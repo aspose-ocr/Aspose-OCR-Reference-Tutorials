@@ -26,10 +26,6 @@ title: Utwórz przeszukiwalny PDF z obrazu arabskiego – Kompletny przewodnik
 url: /pl/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazu arabskiego – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanej arabskiej faktury, ale nie byłeś pewien, jak zachować oryginalny wygląd, jednocześnie umożliwiając zaznaczanie tekstu? Nie jesteś sam. W wielu projektach automatyzacji dokumentów wyzwanie polega nie tylko na konwersji obrazu do PDF, ale także na zachowaniu układu wizualnego i dodaniu ukrytej warstwy tekstu, którą mogą indeksować wyszukiwarki.
@@ -258,8 +254,3 @@ Teraz, gdy wiesz, jak **create searchable PDF** z obrazu arabskiego, możesz roz
 - **Integracja z Azure Blob Storage** – przechowuj wygenerowane PDF‑y bezpośrednio w chmurze dla dalszych przepływów pracy.
 
 Każdy z tych tematów naturalnie obejmuje dodatkowe słowa kluczowe **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

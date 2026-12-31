@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Como realizar OCR e converter imagem em texto rapidamente. Aprenda a
   reconhecer caracteres especiais, extrair texto de imagens e carregar a imagem para
   OCR com um exemplo completo em Python.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -22,10 +22,6 @@ tags:
 title: Como Realizar OCR em Python – Guia Passo a Passo
 url: /pt/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como Realizar OCR em Python – Guia Passo a Passo
 
@@ -228,8 +224,3 @@ O que vem a seguir? Experimente:
 - Integrar a etapa OCR em uma API Flask para que outros serviços a chamem.  
 
 Se encontrar alguma peculiaridade, a comunidade em torno da maioria das bibliotecas OCR é ativa—pesquise por “ocr library language pack installation” ou deixe um comentário abaixo. Boa codificação e aproveite para transformar imagens em texto pesquisável!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PNG'den Metin Çıkar – Görüntüden OCR ile Metin Oku
 url: /tr/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkar – Görüntüden Metin Okuma (OCR)
 
 Hiç **PNG'den metin çıkarmak** gerekti ve hangi kütüphanenin güvenilir sonuçlar vereceğinden emin olmadınız mı? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “Makbuz gibi görüntü dosyalarından özel bir sinir ağı yazmadan metni nasıl okurum?” sorusunu soruyor. İyi haber, Aspose OCR sizin için zor kısmı hallediyor ve hatta hız artışı için GPU'yu da çalıştırabilirsiniz.
@@ -251,8 +247,3 @@ Aspose OCR kullanarak **PNG dosyalarından metin çıkarma** yöntemini, **gör�
 Denemekten çekinmeyin—OCR, doğru ayarları bildiğinizde şaşırtıcı derecede esnek bir araçtır. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha derinlemesine bilgi için Aspose OCR API referansına bakın.
 
 Kodlamanın tadını çıkarın ve inatçı PNG makbuzları aranabilir metne dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

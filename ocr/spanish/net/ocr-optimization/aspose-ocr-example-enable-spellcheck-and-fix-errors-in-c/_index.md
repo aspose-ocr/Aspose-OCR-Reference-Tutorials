@@ -26,10 +26,6 @@ title: Ejemplo de OCR de Aspose – Habilitar la corrección ortográfica y corr
 url: /es/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de Aspose OCR – Habilitar Corrector Ortográfico y Corregir Errores en C#
 
 ¿Alguna vez necesitaste un **ejemplo de Aspose OCR** que no solo lea texto de una imagen sino que también elimine esos molestos errores ortográficos? No eres el único. En muchos proyectos del mundo real la salida cruda del OCR está llena de errores tipográficos, especialmente cuando la imagen de origen contiene fuentes de bajo contraste o notas manuscritas.  
@@ -214,8 +210,3 @@ Ahora tienes un **ejemplo completo de Aspose OCR** que demuestra **cómo habilit
 ¿Listo para el siguiente paso? Prueba cambiar el idioma a español, procesa un PDF de varias páginas o integra la salida en un índice buscable de Azure Cognitive Search. El mismo patrón se aplica: solo ajusta la bandera de idioma y quizá amplía el diccionario personalizado.
 
 Si encontraste útil esta guía, dale una estrella en GitHub, compártela con tus compañeros o deja un comentario abajo. ¡Feliz codificación, y que tus resultados de OCR estén siempre libres de errores!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

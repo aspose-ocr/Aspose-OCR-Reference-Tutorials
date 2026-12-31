@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 使用 Aspose OCR 辨識圖片文字 – 學習如何載入圖片進行 OCR，並在 Python 中使用 AI 後處理執行圖片 OCR。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -67,10 +67,6 @@ tags:
 title: 使用 Aspose OCR 與 AI 從圖像中辨識文字
 url: /zh-hant/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Aspose OCR 與 AI 識別圖像文字
 
@@ -274,8 +270,3 @@ Thank you for your business!
 - [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

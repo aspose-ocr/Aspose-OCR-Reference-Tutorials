@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: ดึงข้อความจากภาพด้วยไลบรารี aocr ของ Python เรียนรู้วิธีทำ OCR กับภาพ
   โหลดภาพสำหรับ OCR และจดจำอักขระพิเศษได้ในไม่กี่บรรทัด.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -41,10 +41,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -54,10 +52,6 @@ tags:
 title: ดึงข้อความจากรูปภาพด้วย Python OCR – วิธีทำ OCR รูปภาพ
 url: /th/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ดึงข้อความจากรูปภาพด้วย Python OCR – วิธี OCR รูปภาพ
 
@@ -164,7 +158,6 @@ print(recognized_text)
 ```
 
 *ตัวอย่างรูปภาพ:*  
-![ดึงข้อความจากรูปภาพ ตัวอย่างผลลัพธ์](https://example.com/ocr-output.png "ดึงข้อความจากรูปภาพ ตัวอย่างผลลัพธ์")
 
 > **หมายเหตุ:** คำสั่ง `print` ใช้การเข้ารหัส UTF‑8 เป็นค่าเริ่มต้นใน Python รุ่นใหม่ จึงควรเห็นอักขระพิเศษอย่างถูกต้องในเทอร์มินัลส่วนใหญ่ หากผลลัพธ์เป็นอักขระเสีย ให้ตั้งค่าคอนโซลเป็น UTF‑8 หรือเขียนสตริงลงไฟล์ด้วย `encoding='utf-8'`
 
@@ -292,8 +285,3 @@ A: ทำได้แน่นอน ใส่ฟังก์ชัน `main` �
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

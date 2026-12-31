@@ -24,10 +24,6 @@ title: 'Aspose के साथ PDF को OCR कैसे करें: पर
 url: /hi/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ PDF को OCR कैसे करें: रूपांतरण, निर्यात और खोज
 
 क्या आप कभी **how to OCR PDF** फ़ाइलों को थर्ड‑पार्टी सेवाओं पर बहुत खर्च किए बिना करने के बारे में सोचते हैं? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस ऑटोमेशन, पुरानी दस्तावेज़ों का अभिलेखन, या सिर्फ़ स्कैन किए गए कॉन्ट्रैक्ट को सर्चेबल बनाना—आपको PDFs के भीतर छिपी छवियों से टेक्स्ट निकालने का एक भरोसेमंद तरीका चाहिए।  
@@ -266,8 +262,3 @@ A: `ocrEngine.ErrorMessage` देखें। आम कारण हैं PDF
 - OCR को AI सारांशण APIs के साथ मिलाकर लंबी कॉन्ट्रैक्ट्स के त्वरित सारांश जेनरेट करें।
 
 इसे आज़माएँ, विकल्पों को अपनी सटीक स्थिति के अनुसार ट्यून करें, और ऑटोमेशन को भारी काम करने दें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

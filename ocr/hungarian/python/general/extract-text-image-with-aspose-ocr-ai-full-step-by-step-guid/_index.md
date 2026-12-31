@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Szövegkivonás képből Aspose OCR és AI segítségével. Tanulja meg, hogyan
   töltsön be képet OCR-hez, javítsa az OCR pontosságát, korrigálja az OCR hibákat,
   és hatékonyan szabadítsa fel az AI erőforrásokat.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -64,10 +64,6 @@ title: Szöveg kinyerése képből Aspose OCR és AI használatával – Teljes 
 url: /hu/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének kinyerése Aspose OCR‑rel és AI‑val – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **extract text image** tartalmat nyerhetsz ki anélkül, hogy hatalmas összeget költenél felhőszolgáltatásokra? Nem vagy egyedül. Sok fejlesztő akad el, amikor a nyers OCR kimenet egy kusza rendetlenségnek tűnik, különösen a zajos szkenneléseknél.  
@@ -100,7 +96,7 @@ A végére egy stabil mintát kapsz, amelyet újra felhasználhatsz számlák, n
 Telepítsd a könyvtárakat a következővel:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -277,8 +273,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

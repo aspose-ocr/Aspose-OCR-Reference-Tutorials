@@ -20,10 +20,6 @@ title: 在 C# 中批量 OCR 图像 – 提取文本的完整指南
 url: /zh/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 批量 OCR 图像 – 完整提取文本指南
 
 是否曾经需要**批量 OCR 图像**但不知从何入手？你并不孤单——许多开发者在首次尝试**批量提取图像中的文本**时都会遇到同样的难题。好消息是，只需几行 C# 代码和 Aspose.OCR，就能把整文件夹的图片快速转换为整洁的 `.txt` 文件。
@@ -146,7 +142,7 @@ Thank you for your business!
 **Q: 这在 Linux 上能运行吗？**  
 A: 当然可以。Aspose.OCR 是跨平台的，这里使用的 `System.IO` API 与操作系统无关。只需调整文件夹路径（如 `/home/user/images`）。
 
-**Q: 如果需要**递归读取目录中的文件**怎么办？**  
+**Q: 如果需要递归读取目录中的文件怎么办？**  
 A: 将 `SearchOption.TopDirectoryOnly` 改为 `SearchOption.AllDirectories`。注意深层文件夹的权限问题。
 
 **Q: OCR 的准确率如何？**  
@@ -161,8 +157,3 @@ A: 准确率取决于图像质量、字体和语言。为获得最佳效果，�
 祝编码愉快，愿你的 OCR 批处理无错误！  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose OCRで画像からテキストを抽出する – ステップバ�
 url: /ja/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド
 
 画像からテキストを **抽出** したいと思ったことはありませんか？どのライブラリを信頼すべきか迷っていたことはありませんか？私の最近のプロジェクトでは、ノイズの多い JPEG から手書きメモを確実に抽出する方法が必要でしたが、Aspose OCR が堅実な選択肢であることが分かりました。このチュートリアルでは、**OCR エンジンの作成**、**OCR 用画像の読み込み**、**メディアンフィルタの適用**、そして最終的に **OCR 認識の実行** を行い、クリーンなテキスト出力を得る方法を正確に示します。
@@ -191,8 +187,3 @@ The quick brown fox jumps over the lazy dog.
 - 特定のフォントで Aspose が苦戦する場合に、`Tesseract` と組み合わせてハイブリッドアプローチを試す。
 
 自由に実験し、フィルタパラメータを調整し、結果をコメントで共有してください。コーディングを楽しんで、画像が常に読めますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

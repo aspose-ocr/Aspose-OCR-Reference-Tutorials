@@ -35,10 +35,6 @@ title: Hogyan hozzunk létre konzol naplózót és ellenőrizzük az OCR szöveg
 url: /hu/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre konzolos naplózót és ellenőrizzük a helyesírást OCR szövegen C#‑ban
 
 Ha **konzolos naplózót** szeretne létrehozni a diagnosztikai kimenethez a beolvasott dokumentumok feldolgozása során, ez az útmutató egy komplett megoldást mutat be. A tutorial végére képes lesz **javítani az OCR szöveget** egy beépített helyesírás-ellenőrző post‑processzor segítségével az Aspose AI SDK‑val.
@@ -187,8 +183,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

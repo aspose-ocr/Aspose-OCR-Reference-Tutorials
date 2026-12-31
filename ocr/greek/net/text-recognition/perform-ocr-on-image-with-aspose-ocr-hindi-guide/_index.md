@@ -55,10 +55,6 @@ title: Εκτελέστε OCR σε εικόνα με το Aspose OCR – Οδη�
 url: /el/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Aspose OCR – Οδηγός για τα Χίντι
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αρχεία αλλά να μην ξέρατε πώς να εξάγετε τους χαρακτήρες Χίντι; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να διαβάσουν μη‑λατινικά σενάρια. Τα καλά νέα είναι ότι το Aspose OCR το κάνει αρκετά απλό, και μπορείτε ακόμη και να το κάνετε εντελώς εκτός σύνδεσης.
@@ -258,7 +254,6 @@ Recognized text:
 
 ![Perform OCR on image example
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -266,8 +261,3 @@ Recognized text:
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

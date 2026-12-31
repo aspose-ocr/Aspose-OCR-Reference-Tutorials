@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python kullanarak PDF'yi OCR'lamak, PDF'den metin çıkarmak, taranmış
   PDF metnini dönüştürmek ve sadece birkaç satır kodla OCR dilini değiştirmek.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -28,10 +28,6 @@ tags:
 title: Python'da PDF'yi OCR ile İşlemek – Tam Adım Adım Rehber
 url: /tr/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da PDF OCR Nasıl Yapılır – Tam Adım‑Adım Kılavuz
 
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

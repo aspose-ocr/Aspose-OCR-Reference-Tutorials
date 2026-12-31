@@ -37,10 +37,6 @@ title: Come eseguire l'OCR su un'immagine usando Aspose OCR e il post‑processo
 url: /it/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su immagine usando Aspose OCR e AI post‑processor in Python
 
 Se hai bisogno di **eseguire OCR su immagine** in Python, questo tutorial ti mostra una soluzione completa, pronta‑all’uso. Imparerai come **caricare l’immagine per OCR**, avviare il motore Aspose OCR e **riconoscere il testo da ricevuta** con un opzionale post‑processing guidato dall’AI.
@@ -52,7 +48,7 @@ Ti guideremo passo passo, dall’installazione dell'SDK al rilascio delle risors
 Prima di iniziare, assicurati di avere:
 
 - Python 3.8+ installato  
-- Un Aspose OCR per Python via pip (`pip install aspose-ocr`)  
+- Un Aspose OCR per Python via pip (`pip install aspose-ocr-python-net`)  
 - Accesso a Internet per il download opzionale del modello AI  
 - Un’immagine di esempio di una ricevuta (`receipt.png`) collocata in una directory nota  
 
@@ -61,7 +57,7 @@ Non sono richiesti servizi esterni aggiuntivi; il codice viene eseguito localmen
 ## Step 1: Installa i pacchetti richiesti
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Il pacchetto `aspose-ocr` contiene sia la classe `OcrEngine` sia il post‑processor `AsposeAI` che useremo per **eseguire OCR su immagine**.
@@ -225,11 +221,5 @@ Buon coding!
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti immagine in testo: estrai testo da immagine usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Come fare OCR su testo di immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Come eseguire OCR in C# – estrai testo da immagine usando Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

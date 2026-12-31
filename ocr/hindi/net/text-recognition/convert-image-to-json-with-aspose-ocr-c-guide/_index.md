@@ -24,10 +24,6 @@ title: Aspose OCR C# गाइड के साथ छवि को JSON मे�
 url: /hi/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# गाइड के साथ इमेज को JSON में बदलें
 
 क्या आपको कभी **इमेज को JSON में बदलने** की ज़रूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको कच्चा टेक्स्ट और सटीक शब्द निर्देशांक दोनों दे सके? आप अकेले नहीं हैं। कई डेवलपर्स इस समस्या का सामना करते हैं जब वे इमेज फ़ाइलों—विशेषकर रसीदों—से टेक्स्ट निकालने की कोशिश करते हैं, साथ ही डाउनस्ट्रीम प्रोसेसिंग के लिए मशीन‑रीडेबल JSON पेलोड की भी आवश्यकता होती है।
@@ -250,8 +246,3 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 अब आगे क्या? इस JSON को एक फ्रंट‑एंड व्यूअर में फीड करें जो प्रत्येक शब्द को हाईलाइट करे, या डेटा को मशीन‑लर्निंग मॉडल में भेजें जो रसीदों पर लाइन आइटम क्लासिफ़ाई करे। आप अन्य भाषाओं, उच्च DPI सेटिंग्स, या कई इमेज को लूप में बैच‑प्रोसेस करने के साथ भी प्रयोग कर सकते हैं।
 
 यदि आपको कोई समस्या आती है, तो फ़ाइल पाथ, DPI, और भाषा एरे के बारे में टिप्स याद रखें। इस डेमो के लिए आप अपना GitHub रेपो बना सकते हैं, टिप्पणी छोड़ सकते हैं या इश्यू खोल सकते हैं। कोडिंग का आनंद लें, और तस्वीरों को संरचित JSON में बदलने का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

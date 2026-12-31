@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: เปิดใช้งานเลเยอร์ GPU เพื่อเร่งความเร็ว Aspose AI OCR. เรียนรู้วิธีดาวน์โหลดโมเดลจาก
   HuggingFace, กำหนดค่าโมเดล LLM, และปรับปรุงความแม่นยำของ OCR ด้วยการประมวลผลหลัง.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -29,10 +29,6 @@ tags:
 title: เปิดใช้งานชั้น GPU ใน Aspose AI OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 url: /th/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # เปิดใช้งาน GPU Layers ใน Aspose AI OCR – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
@@ -223,8 +219,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [ปรับปรุงความแม่นยำ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

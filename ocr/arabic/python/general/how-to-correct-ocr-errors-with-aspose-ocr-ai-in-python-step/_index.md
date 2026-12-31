@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في بايثون – نموذج int8 سريع
   وتصحيح Qwen2.5 الدقيق موضح للمطورين.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في 
 url: /ar/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح أخطاء OCR باستخدام Aspose OCR AI في بايثون
 
 هل تساءلت يومًا **كيفية تصحيح مخرجات OCR** دون قضاء ساعات في التحرير اليدوي؟ لست وحدك. وفقًا لتجربتي، يواجه معظم المطورين نفس العائق: محرك OCR ينتج نصًا مليئًا بالأخطاء الإملائية، ويتوقف المنطق اللاحق عن العمل.  
@@ -34,8 +30,6 @@ url: /ar/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 في هذا الدرس سنستعرض حلًا كاملًا وقابلًا للتنفيذ يُظهر **كيفية تصحيح OCR** باستخدام حزمة Aspose OCR AI Python SDK. سنبدأ بنموذج **int8 quantization** خفيف الوزن لإصلاحات سريعة وقليلة الذاكرة، ثم ننتقل إلى نموذج **Qwen2.5** أقوى لمعالجة الفقرات الطويلة والضوضائية. على طول الطريق سنغطي **معالجة ما بعد OCR**، نصائح لتسريع GPU، ومشكلات شائعة قد تواجهها.
 
 > **نصيحة احترافية:** إذا كنت تحتاج فقط إلى تنظيف عدد قليل من الكلمات، فإن النموذج السريع عادةً ما يوفر لك الوقت وذاكرة GPU. احفظ النموذج الثقيل للمعالجة الضخمة.
-
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
 
 ## ما ستتعلمه
 
@@ -228,8 +222,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

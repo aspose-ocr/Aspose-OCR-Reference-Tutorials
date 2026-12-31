@@ -22,10 +22,6 @@ title: 이미지를 텍스트로 변환 – C# 개발자를 위한 완전한 배
 url: /ko/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 변환 – C# 개발자를 위한 완전한 배치 OCR 가이드
 
 이미지를 **텍스트로 변환**해야 하는데 “전체 폴더를 어떻게 처리하지?” 라는 질문에 막히신 적 있나요? 혼자가 아닙니다. 실제 프로젝트—예를 들어 청구서 디지털화, 영수증 보관, 혹은 손글씨 메모 스캔—에서는 개발자가 **이미지에서 텍스트를 추출**해야 할 때가 많으며, 파일 하나씩이 아니라 대량으로 처리해야 합니다.  
@@ -206,8 +202,3 @@ Aspose의 배치 OCR 기능을 활용해 **이미지를 텍스트로 변환**하
 다음 단계는? 생성된 `.txt` 파일을 **Lucene.NET** 같은 전체 텍스트 검색 엔진에 연결하거나, 감성 분석을 위한 머신러닝 파이프라인에 투입해 보세요. 또한 **텍스트 저장**을 CSV, JSON 등 다른 형식으로 변환해 다운스트림 데이터 모델에 맞출 수도 있습니다.
 
 코딩을 즐기시고, 여러분의 이미지가 언제나 깨끗하고 검색 가능한 텍스트로 변환되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

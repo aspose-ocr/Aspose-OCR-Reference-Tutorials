@@ -50,10 +50,6 @@ title: Преобразовать заметки в текст – исправ�
 url: /ru/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование заметок в текст — исправление ошибок с помощью Aspose OCR
 
 Если вам нужно **преобразовать заметки в текст** и вы устали от ручного исправления ошибок OCR, вы попали в нужное место. Конвейеры преобразования рукописного текста часто неправильно интерпретируют буквы, пропускают символы или меняют похожие знаки, оставляя шумный вывод, требующий утомительной очистки. Встроенный в Aspose OCR механизм проверки орфографии автоматически **извлекает чистый текст** и может быть расширен **пользовательским словарём** для специализированных словарей. В этом **уроке по Java OCR** мы пройдем полный, исполняемый пример, который загружает отсканированное изображение ваших заметок, запускает OCR и возвращает отшлифованный, индексируемый текст.
@@ -269,10 +265,3 @@ public class SpellCheckDemo {
 - [Как выполнить OCR изображения в Java рукописных заметок с проверкой орфографии](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Обнаружение языка изображения с Aspose OCR Java tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Извлечение текста из изображения Java Полное руководство OCR с проверкой орфографии](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

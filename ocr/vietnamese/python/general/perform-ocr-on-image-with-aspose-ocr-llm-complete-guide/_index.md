@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Thực hiện OCR trên hình ảnh bằng Aspose OCR và mô hình Hugging Face.
   Tìm hiểu cách tải mô hình Hugging Face, trích xuất văn bản từ hoá đơn và giải phóng
   tài nguyên GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -32,10 +32,6 @@ tags:
 title: Thực hiện OCR trên hình ảnh với Aspose OCR & LLM – Hướng dẫn toàn diện
 url: /vi/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Thực hiện OCR trên Hình ảnh với Aspose OCR & LLM – Hướng dẫn toàn diện
 
@@ -244,14 +240,8 @@ Chạy script và quan sát quá trình chuyển đổi từ OCR nhiễu sang d�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm code mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

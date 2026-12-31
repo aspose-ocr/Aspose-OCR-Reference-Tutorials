@@ -4,7 +4,7 @@ date: 2026-03-28
 description: छवियों में हस्तलिखित पाठ को पहचानने के लिए OCR का उपयोग कैसे करें। हस्तलिखित
   पाठ निकालना, हस्तलिखित छवि को परिवर्तित करना, और तेज़ी से साफ़ परिणाम प्राप्त करना
   सीखें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: हस्तलेखित पाठ को पहचानने के लिए OCR का उपयोग कैसे करें – पूर्ण गाइड
 url: /hi/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # हाथ से लिखे टेक्स्ट को पहचानने के लिए OCR का उपयोग कैसे करें – पूर्ण गाइड
 
@@ -218,8 +214,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 हमने आपको **OCR का उपयोग कैसे करें** दिखाया ताकि आप हाथ से लिखे टेक्स्ट को पहचान सकें, उसे एक्सट्रैक्ट कर सकें, और परिणाम को उपयोगी स्ट्रिंग में पॉलिश कर सकें। पूरा स्क्रिप्ट रन‑रेडी है, वर्कफ़्लो स्टेप‑बाय‑स्टेप समझाया गया है, और सामान्य एज केस के लिए चेकलिस्ट भी है। अगली मीटिंग नोट की फोटो लें, स्क्रिप्ट में डालें, और मशीन को टाइपिंग का काम करने दें।  
 
 हैप्पी कोडिंग, और आपकी नोट्स हमेशा पढ़ने योग्य रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

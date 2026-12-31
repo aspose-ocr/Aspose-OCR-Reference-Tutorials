@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Jak předzpracovat obrázky pro OCR pomocí Pythonu. Naučte se binarizovat
   obrázek pomocí Otsu, jak vyrovnat skenované dokumenty a zlepšit přesnost OCR pro
   německý text.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: Jak předzpracovat obrázky pro OCR – Kompletní průvodce v Pythonu
 url: /cs/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak předzpracovat obrázky pro OCR – Kompletní průvodce v Pythonu
 
@@ -220,17 +216,10 @@ Vyzkoušejte skript na vlastních skenech, pohrávejte si s parametry a nechte v
 
 Šťastné kódování a ať je vaše OCR vždy přesné!
 
-
 ## Co se naučíte dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

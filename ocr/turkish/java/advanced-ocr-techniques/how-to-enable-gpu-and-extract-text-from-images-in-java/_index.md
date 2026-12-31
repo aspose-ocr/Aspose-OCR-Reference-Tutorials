@@ -48,10 +48,6 @@ title: Java'da GPU'yu etkinleştirme ve görüntülerden metin çıkarma
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da GPU'yu Etkinleştirme ve Görüntülerden Metin Çıkarma
 
 Optik karakter tanıma için **GPU'yu nasıl etkinleştireceğinizi** öğrenmeniz gerekiyorsa, bu kılavuz size tam adımları gösterir. GPU hızlandırmasını açarak **görüntü dosyalarından metin tanıyabilirsiniz** ve CPU‑only işleme göre birkaç kat daha hızlı olur. Örnek Aspose OCR for Java kullanıyor, ancak kavramlar herhangi bir GPU‑uyumlu OCR kütüphanesine de uygulanabilir.
@@ -236,8 +232,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Java'da Aspose OCR Kullanarak Görüntüden Metin Okuma – Tam Kılavuz](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java'da görüntüden metne: Aspose.OCR ile Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

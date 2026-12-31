@@ -52,10 +52,8 @@ schemas:
   - answer: Not with Aspose.OCR alone. Convert PDF pages to images first (e.g., using
       Aspose.PDF) then feed them to the OCR engine.
     question: Can I process PDFs directly?
-  - answer: 'For clean, high‑resolution images the accuracy is >95% for supported
-      languages. Noise, skew, or mixed scripts can lower it. ## Conclusion We’ve just
-      built a tiny yet powerful tool that **detect language from image** and **recognize
-      text from image C#** using Aspose.OCR. The steps are straightforward'
+  - answer: For clean, high‑resolution images the accuracy is >95% for supported languages.
+      Noise, skew, or mixed scripts can lower it.
     question: How accurate is the automatic detection?
   type: FAQPage
 tags:
@@ -65,10 +63,6 @@ tags:
 title: Detekce jazyka z obrázku v C# – Kompletní programovací průvodce
 url: /cs/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Detekce jazyka z obrázku v C# – Kompletní programovací průvodce
 
@@ -306,8 +300,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznání textu na obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

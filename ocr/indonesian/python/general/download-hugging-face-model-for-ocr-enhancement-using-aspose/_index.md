@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Unduh model Hugging Face untuk meningkatkan akurasi OCR. Pelajari post‑processor
   AI ejaan yang benar dan cara meningkatkan hasil OCR dengan Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai
@@ -47,10 +47,6 @@ tags:
 title: Unduh Model Hugging Face untuk Peningkatan OCR menggunakan Aspose OCR
 url: /id/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Unduh Model Hugging Face untuk Peningkatan OCR menggunakan Aspose OCR
 
@@ -264,8 +260,3 @@ Punya pertanyaan atau kasus penggunaan menarik? Tinggalkan komentar, dan mari te
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)  
 - [Cara Mendapatkan Hasil OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)  
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

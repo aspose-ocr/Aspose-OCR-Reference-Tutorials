@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Impara come caricare un'immagine per l'OCR in Python ed estrarre il testo
   dall'immagine in stile Python. Questo tutorial passo‑passo mostra come utilizzare
   la libreria OCR in modo efficiente.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python
@@ -30,10 +30,6 @@ tags:
 title: Carica immagine per OCR in Python – Guida completa
 url: /it/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Carica immagine per OCR in Python – Guida completa
 
@@ -263,14 +259,8 @@ Hai domande su un tipo di immagine specifico, o vuoi sapere come gestire diretta
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Cách chạy bộ xử lý hậu kiểm tra chính tả bằng Aspose OCR
 url: /vi/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy bộ xử lý hậu xử lý kiểm tra chính tả bằng Aspose OCR và AI
 
 Nếu bạn cần **run spellcheck postprocessor** trên đầu ra OCR, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang làm sạch hoá đơn đã quét, xử lý biểu mẫu, hay cải thiện văn bản trích xuất từ ảnh, các bước dưới đây cho phép bạn gắn bộ xử lý kiểm tra chính tả dựa trên AI của Aspose vào bất kỳ đối tượng `OcrResult` nào.
@@ -79,8 +75,6 @@ Bạn sẽ thấy cách cấu hình mô hình AI, bật tải xuống tự độ
 * Giải phóng đúng cách engine AI để giải phóng tài nguyên gốc  
 
 Bạn sẽ hoàn thành với một ứng dụng console có thể chạy được, in ra văn bản OCR đã được sửa trên console.
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Sơ đồ cho thấy cách chạy bộ xử lý hậu xử lý kiểm tra chính tả trên kết quả OCR bằng Aspose OCR"}
 
 ## Bước 1: Cài đặt các gói NuGet cần thiết
 
@@ -295,8 +289,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Bộ Xử Lý Kiểm Tra Chính Tả với Aspose OCR AI – Hướng Dẫn Đầy Đủ](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Cách Chạy OCR với Aspose – Hướng Dẫn Toàn Diện về Thêm Bộ Xử Lý Hậu Xử Lý](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [cách chạy OCR với Aspose AI – Hướng Dẫn Từng Bước](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

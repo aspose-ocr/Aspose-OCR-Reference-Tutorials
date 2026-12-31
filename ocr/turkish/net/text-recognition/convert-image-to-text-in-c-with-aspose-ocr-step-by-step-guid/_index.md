@@ -25,10 +25,6 @@ title: Aspose OCR ile C#'ta Görüntüyü Metne Dönüştür – Adım Adım Reh
 url: /tr/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Görüntüyü Metne Dönüştürme – Tam Aspose OCR Öğreticisi
 
 Hiç **görüntüyü metne dönüştürmek** yapmanız gerektiğinde hangi kütüphaneyi seçeceğinizden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, özellikle farklı yazı tipleri ve gürültü içeren JPEG dosyalarından metin çıkarmaya ilk kez çalıştıklarında bir duvara çarpar.  
@@ -195,10 +191,3 @@ Eğer bir sonraki adımlarla ilgili merakınız varsa, şunları deneyin:
 * **Integrating with Azure Search** – çıkarılan dizeleri hızlı belge erişimi için indeksleyin.
 
 Bir deneyin, ayarları değiştirin ve OCR’un sizin için ağır işi yapmasına izin verin. İyi kodlamalar!  
-
-![convert image to text example](placeholder-image.png){alt="görüntüyü metne dönüştürme örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

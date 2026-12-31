@@ -50,10 +50,6 @@ title: Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn toàn di�
 url: /vi/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi tại sao kết quả OCR của mình lại rối rắm mặc dù ảnh gốc khá rõ ràng? Sự thật là hầu hết các engine OCR—bao gồm cả Aspose OCR—đòi hỏi một hình ảnh sạch sẽ, căn chỉnh tốt. **Tiền xử lý hình ảnh cho OCR** là bước đầu tiên để biến một bản quét mờ, độ tương phản thấp thành văn bản sắc nét, có thể đọc được bởi máy.
@@ -176,8 +172,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

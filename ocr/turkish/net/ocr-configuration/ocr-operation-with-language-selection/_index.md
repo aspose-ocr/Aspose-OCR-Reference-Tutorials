@@ -48,12 +48,6 @@ url: /tr/net/ocr-configuration/ocr-operation-with-language-selection/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma
 
 ## Giriş
@@ -184,19 +178,12 @@ Tebrikler! Aspose.OCR for .NET kullanarak dil seçimiyle **how to extract image 
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-23  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 
 - [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/net/ocr-settings/working-with-different-languages/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR ile OCR Ayarları](/ocr/net/ocr-settings/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

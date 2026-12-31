@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Μάθετε πώς να εκτελείτε OCR σε Python και ανακαλύψτε τον καλύτερο τρόπο
   φόρτωσης εικόνας για OCR, στη συνέχεια ενισχύστε την ακρίβεια με την μετά‑επεξεργασία
   Aspose AI.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -56,10 +56,6 @@ title: Πώς να εκτελέσετε OCR σε Python – Πλήρης οδη�
 url: /el/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Python – Πλήρης Οδηγός Aspose OCR & AI
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε Python χωρίς να παλεύετε με χαμηλού επιπέδου τεχνικές εικόνας; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση μιας εικόνας για OCR, την εκτέλεση εξαγωγής απλού κειμένου και, στη συνέχεια, την επεξεργασία του αποτελέσματος με τον AI post‑processor της Aspose. Στο τέλος θα έχετε ένα έτοιμο προς χρήση script που μετατρέπει θορυβώδεις σαρώσεις σε καθαρό, αναζητήσιμο κείμενο—χωρίς επιπλέον υπηρεσίες.
@@ -82,7 +78,7 @@ url: /el/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guid
 Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -289,8 +285,3 @@ for filename in os.listdir("invoices"):
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR C# ile Rus metnini tanıma – Tam Çok Sayfalı PDF Rehberi
 url: /tr/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# ile Rusça Metin Tanıma – Tam Çok‑Sayfalı PDF Öğreticisi
 
 Hiç **rusça metin tanıma** ihtiyacı duydunuz mu ve her sayfa için ayrı bir araç kullanmadan bunu nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede, İngilizce, Rusça ve hatta Çince içeren tek bir PDF alırsınız ve hâlâ tek, temiz bir metin çıktısı elde etmek istersiniz.
@@ -217,8 +213,3 @@ Kesinlikle mümkündür. `languageMap`’i ek indeksler ve desteklenen `OcrLangu
 Bu deseni daha büyük belgeler için uyarlayın, hata yönetimi ekleyin veya sonuçları bir arama indeksine bağlayın. Sayfa‑sayfa dil seçimi temel fikri, karışık‑dilli PDF’lerde güvenilir **rusça metin tanıma** sağlamak için aynı kalır.
 
 Farklı bir senaryonuz var mı, örneğin PDF yerine görüntü taramak? Aynı motor çalışır; sadece `OcrImage.FromFile` yerine `OcrImage.FromStream` ya da `FromBitmap` kullanın. İyi kodlamalar, OCR’unuz daima doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

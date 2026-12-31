@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: จดจำข้อความจากไฟล์ PNG ด้วย Aspose OCR Python – เรียนรู้วิธีโหลดภาพสำหรับ
   OCR, แปลงภาพเป็นข้อความและอ่านข้อความจากภาพได้อย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -54,10 +54,6 @@ tags:
 title: แยกข้อความจาก PNG ด้วย Aspose OCR Python – คู่มือเต็มขั้นตอนโดยละเอียด
 url: /th/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความจาก png ด้วย Aspose OCR Python – คู่มือฉบับสมบูรณ์
 
@@ -273,8 +269,6 @@ if __name__ == "__main__":
 
 ---
 
-![recognize text from png example](https://example.com/ocr-png-screenshot.png "recognize text from png")
-
 *ภาพแสดงหน้าต่างเทอร์มินัลที่สคริปต์พิมพ์ข้อความที่สกัดจากไฟล์ PNG*
 
 ## คุณควรเรียนรู้อะไรต่อไป?
@@ -284,8 +278,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

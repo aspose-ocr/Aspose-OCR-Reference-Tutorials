@@ -62,10 +62,6 @@ title: Utilizza tutti i core della CPU in Java – Imposta la dimensione del poo
 url: /it/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usa tutti i core CPU in Java – Guida completa alla configurazione del pool di thread
 
 Ti sei mai chiesto come **usare tutti i core CPU** in un'applicazione Java senza complicare eccessivamente la soluzione? Non sei l'unico. Quando avvii un worker in background o una pipeline di elaborazione dati, il numero di thread predefinito spesso lascia molta potenza inutilizzata.  
@@ -256,17 +252,10 @@ Prova lo snippet, modifica i valori e osserva la tua applicazione passare da un 
 
 Buon coding, e che ogni core sia pienamente utilizzato!
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

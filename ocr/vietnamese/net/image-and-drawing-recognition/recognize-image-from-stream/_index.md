@@ -70,10 +70,6 @@ url: /vi/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện chuyển đổi hình ảnh sang văn bản từ luồng với Aspose OCR
 
 Trong hướng dẫn này, bạn sẽ học cách chuyển một luồng hình ảnh thô thành văn bản có thể tìm kiếm và chỉnh sửa bằng **Aspose.OCR for .NET**. Cho dù bạn đang xây dựng một quy trình xử lý tài liệu, tự động nhập dữ liệu, hay chỉ thử nghiệm OCR, các bước dưới đây sẽ hướng dẫn bạn từ một luồng PNG đến một chuỗi sạch chỉ trong vài dòng mã C#.
@@ -190,14 +186,8 @@ Bạn đã thành thạo **image to text conversion** từ một luồng bằng 
 **Kiểm tra với:** Aspose.OCR 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Chuyển đổi hình ảnh sang văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách OCR hình ảnh – Thực hiện OCR trên hình ảnh trong Nhận dạng hình ảnh OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

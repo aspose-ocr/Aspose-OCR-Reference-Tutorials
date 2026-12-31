@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพ –
 url: /th/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ก่อนนำเข้า OCR engine? คุณไม่ได้เป็นคนเดียว การสแกนที่เอียงหรือภาพที่ถ่ายมาที่มุมอาจทำให้การรู้จำข้อความผิดพลาด ทำให้ได้ผลลัพธ์เป็นข้อความสับสน  
@@ -216,8 +212,3 @@ class PreprocessDemo
 มีคำถามหรือกรณีแปลก ๆ ไหม? แสดงความคิดเห็นและเรามาแก้ไขด้วยกัน. Happy coding!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

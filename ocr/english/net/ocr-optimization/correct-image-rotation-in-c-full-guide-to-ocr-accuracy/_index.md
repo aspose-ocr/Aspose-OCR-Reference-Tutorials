@@ -22,10 +22,6 @@ title: Correct Image Rotation in C# – Full Guide to OCR Accuracy
 url: /net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Correct Image Rotation – Boost OCR Accuracy in C#
 
 Ever needed to **correct image rotation** before pulling text from a scanned document? You’re not the only one. Most developers hit a wall when a photo is a few degrees off or riddled with speckles, and the OCR engine spits out gibberish.  
@@ -235,8 +231,3 @@ You now have a solid, end‑to‑end recipe for **correct image rotation** that 
 Next steps? Try experimenting with higher `DenoiseStrength`, play with different binarization thresholds, or integrate the code into an ASP.NET Core endpoint that accepts uploads. The same principles apply whether you’re processing invoices, passports, or handwritten notes.
 
 Happy coding, and may your OCR results always be crystal clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

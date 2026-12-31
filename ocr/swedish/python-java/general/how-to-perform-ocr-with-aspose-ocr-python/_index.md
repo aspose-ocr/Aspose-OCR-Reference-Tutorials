@@ -57,10 +57,6 @@ title: Hur man utför OCR med Aspose OCR Python
 url: /sv/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR med Aspose OCR Python
 
 Har du någonsin undrat **hur man utför OCR** på ett kvitto, en faktura eller något skannat dokument med Python? Du är inte ensam. I många verkliga projekt är extrahering av text från bilder det första steget mot automatisering, analys eller arkivering.  
@@ -82,7 +78,7 @@ Ingen tidigare erfarenhet av Aspose krävs; bara en fungerande Python 3‑milj
 | Krav | Varför det är viktigt |
 |------|-----------------------|
 | Python 3.8+ | Aspose OCR:s wheels riktar sig mot moderna tolkar |
-| `aspose-ocr`‑paketet (`pip install aspose-ocr`) | Kärnbiblioteket som utför det tunga arbetet |
+| `aspose-ocr`‑paketet (`pip install aspose-ocr-python-java`) | Kärnbiblioteket som utför det tunga arbetet |
 | En exempelbild (t.ex. `receipt.tif`) | Vi behöver något att mata in i motorn |
 | Grundläggande kunskap om `json` | Vi kommer att analysera OCR‑utdata till en Python‑dict |
 
@@ -259,11 +255,5 @@ Att köra detta ger dig samma koncisa output som tidigare,
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Riconoscere il testo cinese in C# – Guida completa alla programmazione
 url: /it/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscere testo cinese in C# – Guida completa di programmazione
 
 Ti è mai capitato di **riconoscere testo cinese** da uno screenshot ma non vuoi dipendere da un servizio internet? Non sei l'unico. Molti sviluppatori si trovano di fronte a questo ostacolo quando creano strumenti offline, soprattutto quando la lingua di destinazione è il cinese semplificato.  
@@ -233,8 +229,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Riconosci testo da immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

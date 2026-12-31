@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Reconheça texto manuscrito rapidamente usando o Aocr. Aprenda como habilitar
   o complemento manuscrito, carregar imagem para OCR e extrair texto da imagem.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -49,10 +49,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Reconheça texto manuscrito com Aocr – Guia Completo de Python
 url: /pt/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconhecer texto manuscrito com Aocr – Guia Completo em Python
 
@@ -271,8 +266,3 @@ Tem mais dúvidas ou quer compartilhar seus resultados? Deixe um comentário aba
 - [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como extrair texto de imagem preparando retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrair texto de imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

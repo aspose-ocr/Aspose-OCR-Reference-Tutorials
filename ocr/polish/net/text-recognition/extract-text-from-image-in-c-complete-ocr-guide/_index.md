@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik po OCR
 url: /pl/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka poradzi sobie z gigantycznym plikiem TIFF bez zacinania? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o cyfryzacji faktur czy archiwizacji zeskanowanych książek — możliwość załadowania obrazu do OCR i rozpoznania tekstu z TIFF szybko staje się cechą decydującą o sukcesie.
@@ -45,8 +41,6 @@ W tym przewodniku przeprowadzimy Cię krok po kroku przez praktyczne rozwiązani
 - (Opcjonalnie) GPU obsługujące CUDA 11+ – jeśli go nie masz, biblioteka automatycznie przełączy się na tryb CPU.
 
 To wszystko. Zanurzmy się.
-
-![Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#](image-placeholder.png "Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#")
 
 ## Krok 1: Wyodrębnianie tekstu z obrazu – Inicjalizacja silnika OCR
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Masz teraz kompletny, end‑to‑end przykład, który **wyodrębnia tekst z plików obrazu** przy użyciu Aspose OCR w C#. Ładując obraz do OCR, wywołując silnik w celu rozpoznania tekstu z TIFF oraz obsługując scenariusze GPU vs. CPU, ten tutorial dostarcza gotowej do produkcji podstawy, którą możesz dostosować do faktur, paszportów czy dowolnych zeskanowanych dokumentów.
 
 Co dalej? Spróbuj zamienić TIFF na wielostronicowy PDF, poeksperymentuj z własnymi pakietami językowymi lub podłącz wynik do potoku przetwarzania języka naturalnego w celu automatycznego wydobywania danych. Nie ma granic — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

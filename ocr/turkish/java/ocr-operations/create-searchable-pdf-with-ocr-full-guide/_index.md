@@ -45,10 +45,6 @@ title: OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tarama görüntülerinden oluşan bir topluluktan **aranabilir PDF** oluşturmanız gerektiğinde, hangi ayarları değiştirmeniz gerektiğinden emin olmadınız mı? Tek başınıza değilsiniz—çoğu geliştirici, çıktının devasa ve okunamaz bir yığın haline gelmesiyle aynı duvara çarpıyor.  
@@ -63,8 +59,6 @@ Bu öğreticide, bir Java OCR motoru kullanarak **aranabilir PDF oluşturmayı**
 * Çok sayfalı taramalar veya düşük çözünürlüklü kaynaklar gibi uç durumları ele almak için ipuçları.  
 
 **Önkoşullar** – Java 8+ yüklü, uyumlu bir OCR SDK'sı (kod ABBYY FineReader Engine API'sini kullanıyor, ancak kavramlar `setOutputFormat` ve `setPdfCompression` sunan herhangi bir kütüphane için geçerlidir). IntelliJ IDEA veya Eclipse gibi bir IDE işleri kolaylaştırır, ancak basit bir metin düzenleyicisi de yeterlidir.
-
-![Aranabilir PDF oluşturma iş akışı](image-placeholder.png "Tarama görüntülerinden son PDF'ye aranabilir pdf sürecini gösteren diyagram")
 
 ## Adım 1: OCR Motorunu **Aranabilir PDF Oluşturacak Şekilde** Ayarlama
 
@@ -214,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Görüntüleri PDF C#'a Dönüştür – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

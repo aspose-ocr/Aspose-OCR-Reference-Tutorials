@@ -25,10 +25,6 @@ title: C# में छवि से टेक्स्ट निकालें
 url: /hi/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें C# में – पूर्ण OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन परिणाम बकवास जैसा दिखे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे रसीद स्कैनिंग, नोट डिजिटाइज़ेशन, या लेगेसी डॉक्यूमेंट माइग्रेशन—में तस्वीर से साफ़ टेक्स्ट निकालना पहला, और अक्सर सबसे कठिन, बाधा है।
@@ -254,8 +250,3 @@ Hello world, this is a test 123
 ## Conclusion
 
 हमने Aspose OCR का उपयोग करके C# में **इमेज से टेक्स्ट निकालने** का व्यावहारिक तरीका दिखाया, साथ ही **load image for OCR**, **improve OCR accuracy**, और बिल्ट‑इन स्पेल‑चर और छोटे रेगेक्स क्लीन‑अप के साथ **fix OCR errors** कैसे करें, यह भी बताया। पूरा उदाहरण बॉक्स‑से‑बॉक्स चलता है, केवल एक NuGet पैकेज की आवश्यकता होती है, और इसे लगभग किसी भी डॉक्यूमेंट‑डिजिटाइज़ेशन परिदृश्य में विस्तारित किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

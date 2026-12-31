@@ -23,10 +23,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Szöveg felismerése képből
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – Szöveg felismerése képről
 
 Gondoltad már valaha, **hogyan végezzünk OCR-t** egy szkennerről vagy telefonról kapott képen? Sok projektben **szöveget kell felismerni képfájlokból** – legyen az egy nyugta, kézzel írt jegyzet vagy egy PDF oldal, amely JPEG‑re lett konvertálva. A jó hír, hogy az Aspose.OCR segítségével **szöveget nyerhetünk ki jpg** fájlokból és **képet szöveggé alakíthatunk** néhány C# sorral.
@@ -228,8 +224,3 @@ Most már alaposan ismered, **hogyan végezzünk OCR-t** C#‑ban az Aspose.OCR 
 Mi a következő? Próbáld ki a JPEG helyett a PNG‑t, kísérletezz az `OcrLanguage.Multilingual`‑nal, vagy csatlakoztasd a kinyert szöveget egy természetes nyelvfeldolgozó pipeline‑hoz. A lehetőségek határtalanok, ha képeket kereshető, szerkeszthető karakterláncokká tudsz alakítani.
 
 Van kérdésed vagy elakadtál? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

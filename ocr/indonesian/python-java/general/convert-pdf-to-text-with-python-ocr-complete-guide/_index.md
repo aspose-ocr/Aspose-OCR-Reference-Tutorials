@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Ubah PDF menjadi teks menggunakan Python OCR. Pelajari cara mengekstrak
   teks dari PDF, melakukan pemrosesan OCR batch, dan memuat PDF untuk OCR dalam beberapa
   langkah mudah.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -56,10 +56,6 @@ title: Ubah PDF menjadi Teks dengan OCR Python – Panduan Lengkap
 url: /id/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PDF ke Teks dengan Python OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengonversi PDF ke teks** tanpa susah payah? Mungkin Anda memiliki tumpukan kontrak, faktur, atau makalah penelitian yang dipindai dan membutuhkan versi teks polos untuk pengindeksan atau analisis. Kabar baiknya, beberapa baris Python saja dapat melakukan pekerjaan berat tersebut untuk Anda.
@@ -74,8 +70,6 @@ Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya **mengonve
 - Menangani kasus tepi umum seperti file besar, PDF terenkripsi, dan dokumen berbahasa campuran.  
 
 Tanpa alat GUI berat, tanpa penyalinan manual—hanya kode murni yang dapat Anda masukkan ke dalam pipeline CI atau utilitas desktop.
-
-![Mengonversi PDF ke Teks menggunakan Python OCR](https://example.com/images/convert-pdf-to-text.png "Mengonversi PDF ke Teks menggunakan Python OCR")
 
 ## Prasyarat
 
@@ -267,17 +261,10 @@ if __name__ == "__main__":
 
 Dengan menguasai pola‑pola ini, Anda akan dapat
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cara Mengekstrak Teks dari Arsip ZIP Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

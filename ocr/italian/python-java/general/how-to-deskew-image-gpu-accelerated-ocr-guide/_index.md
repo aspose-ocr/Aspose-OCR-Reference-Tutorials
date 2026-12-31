@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Scopri come raddrizzare le immagini e aumentare il contrasto per ottenere
   rapidamente testo semplice. Include codice Python passo‑passo e consigli per l'estrazione
   del testo.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -23,10 +23,6 @@ tags:
 title: Come raddrizzare l'immagine – Guida OCR accelerata da GPU
 url: /it/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come correggere l'inclinazione di un'immagine – Guida OCR accelerata da GPU
 
@@ -202,8 +198,3 @@ Abbiamo percorso **come correggere l'inclinazione di un'immagine** usando un mot
 Provalo con alcune delle tue ricevute, regola il livello di contrasto e lascia che l'OCR faccia il lavoro pesante. Se incontri stranezze, torna alla tabella dei casi limite sopra—la maggior parte dei problemi si risolve con una piccola regolazione.
 
 Buona programmazione, e che le tue immagini siano sempre dritte e luminose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

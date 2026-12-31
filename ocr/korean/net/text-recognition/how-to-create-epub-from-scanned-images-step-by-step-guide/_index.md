@@ -23,10 +23,6 @@ title: 스캔 이미지로 ePub 만들기 – 단계별 가이드
 url: /ko/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔 이미지에서 ePub 만들기 – 완전한 C# 튜토리얼
 
 책 페이지 사진으로 **ePub 만들기**가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 기존 종이책을 디지털 ePub 파일로 변환해야 하지만, 그 과정은 마치 그림 없는 퍼즐을 맞추는 느낌입니다.  
@@ -283,9 +279,3 @@ Aspose ePub은 EPUB 3.2 사양을 따르며, 대부분의 최신 리더에�
 다음 단계로는 튜토리얼을 확장해 보세요: 목차 추가, 원본 스캔을 이미지로 삽입, 다국어 책을 위한 언어별 OCR 모델 통합 등. 가능성은 무한합니다—행복한 코딩 되세요!
 
 *워크플로우를 보여주는 이미지 (alt text: “Aspose OCR 및 ePub 라이브러리를 사용하여 스캔 이미지에서 ePub 만들기”)*
-![Aspose OCR 및 ePub 라이브러리를 사용하여 스캔 이미지에서 ePub 만들기](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

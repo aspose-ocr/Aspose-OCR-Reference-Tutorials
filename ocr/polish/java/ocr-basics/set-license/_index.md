@@ -55,10 +55,6 @@ url: /pl/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić licencję OCR i zweryfikować ją w Javie
 
 ## Wprowadzenie
@@ -203,17 +199,12 @@ A: Oczywiście. Zintegruj SLF4J, Log4j lub java.util.logging i zaloguj wartość
 **Q: Czy licencja będzie działać w kontenerach Docker?**  
 A: Tak, pod warunkiem że plik licencji zostanie skopiowany do obrazu kontenera lub zamontowany jako wolumen oraz ścieżka zostanie przekazana do `setLicense`. Upewnij się, że użytkownik kontenera ma dostęp do odczytu pliku.
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-08  
+**Testowano z:** Aspose.OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/java/ocr-basics/)
 - [Rozpoznawanie tekstu na obrazie z pełnym samouczkiem Aspose OCR dla Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

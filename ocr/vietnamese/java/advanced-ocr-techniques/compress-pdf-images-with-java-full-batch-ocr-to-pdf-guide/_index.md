@@ -50,10 +50,6 @@ title: Nén hình ảnh PDF bằng Java – Hướng dẫn OCR hàng loạt đ�
 url: /vi/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén Hình Ảnh PDF với Java – Hướng Dẫn Toàn Bộ Batch OCR sang PDF
 
 Bạn đã bao giờ cần **nén hình ảnh PDF** trong khi chuyển một thư mục PNG thành các PDF có thể tìm kiếm chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình tự động, vấn đề lớn nhất là cân bằng chất lượng hình ảnh, độ chính xác OCR và kích thước PDF cuối cùng—tất cả cùng một lúc.  
@@ -285,17 +281,10 @@ Có câu hỏi hoặc muốn chia sẻ các tùy chỉnh của bạn? Để lạ
 
 ![Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output](alt="Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ, ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

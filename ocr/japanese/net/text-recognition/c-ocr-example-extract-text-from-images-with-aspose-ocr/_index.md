@@ -19,10 +19,6 @@ title: C# OCRサンプル – Aspose OCRで画像からテキストを抽出
 url: /ja/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr example – Aspose OCR を使用した画像からテキストを抽出
 
 画像からテキストを抽出する **extract text from image c#** プロジェクトで、髪の毛を引っ張らずに済む方法を考えたことはありませんか？ スキャンしたレシートの束や多言語 PDF、検索可能にしたいスクリーンショットがあるかもしれません。 良いニュースは、単一の **c# ocr example** でそれらの画像を数秒で編集可能な文字列に変換できることです。
@@ -266,8 +262,3 @@ class MultiLangOcr
 - `Config` プロパティを試して、低解像度スキャンの精度を微調整する。
 
 コーディングを楽しんで、OCR の結果が常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

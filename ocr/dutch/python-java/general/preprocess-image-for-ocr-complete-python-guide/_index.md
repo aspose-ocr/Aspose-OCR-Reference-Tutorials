@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Voorverwerk afbeelding voor OCR met Python om de nauwkeurigheid te verhogen.
   Leer een volledige afbeelding‑voorverwerkingspipeline, verbeter OCR‑resultaten en
   extraheer tekst uit Cyrillische afbeeldingen.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: Afbeelding voor OCR voorbewerken – Complete Python-gids
 url: /nl/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Preprocess Image for OCR – Complete Python Guide
 
@@ -286,8 +282,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Skew‑hoek berekenen voor OCR‑beeldvoorverwerking](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hoe drempelwaarde in te stellen bij OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

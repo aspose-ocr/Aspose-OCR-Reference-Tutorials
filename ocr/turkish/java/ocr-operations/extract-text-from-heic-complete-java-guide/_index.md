@@ -19,17 +19,11 @@ title: HEIC'den Metin Çıkarma – Tam Java Rehberi
 url: /tr/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HEIC'ten Metin Çıkarma – Tam Java Rehberi
 
 Hiç **HEIC** dosyalarından metin çıkarmayı, önce JPEG ya da PNG'ye dönüştürmeden nasıl yapabileceğinizi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir mobil uygulama onlara bir `.heic` fotoğraf verdiğinde ve bu fotoğraftaki gömülü metni indeksleme ya da analiz için ihtiyaç duyduklarında bir çıkmaza takılıyor. İyi haber? Aspose OCR for Java ile **HEIC'ten metin çıkarabilir**siniz—ek bir dönüşüm adımına gerek yok.  
 
 Bu öğreticide ayrıca **HEIC'i metne dönüştürme** işlemini tek, temiz bir pipeline içinde nasıl yapacağınızı göstereceğiz, böylece kodu herhangi bir Java projesine ekleyebilir ve bu yüksek verimli görüntülerden metin çekmeye hemen başlayabilirsiniz.
-
-![HEIC'ten metin çıkarma örneği](https://example.com/placeholder.png "HEIC'ten metin çıkarma örneği")
 
 ## Öğrenecekleriniz
 
@@ -246,8 +240,3 @@ Artık şunları yapabilirsiniz:
 İleride **OCR sonucunu aranabilir bir indeks** (ör. Elasticsearch) içine yerleştirmeyi ya da **görüntü ön‑işleme** ekleyerek düşük kontrastlı HEIC fotoğraflarında doğruluğu artırmayı keşfedebilirsiniz. Sınır yok—deneyin, ölçün ve yineleyin.
 
 Sorularınız mı var ya da zor bir HEIC dosyasıyla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

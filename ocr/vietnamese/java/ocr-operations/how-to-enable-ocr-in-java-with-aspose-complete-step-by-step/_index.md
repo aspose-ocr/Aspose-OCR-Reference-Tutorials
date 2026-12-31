@@ -24,10 +24,6 @@ title: Cách bật OCR trong Java với Aspose – Hướng dẫn chi tiết t�
 url: /vi/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật OCR trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách bật OCR** trong ứng dụng Java của mình mà không phải mất hàng ngày để dò tài liệu API chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi họ cần **nhận dạng văn bản từ hình ảnh**—đặc biệt là các tệp PNG lớn—trong khi vẫn duy trì hiệu năng chấp nhận được.  
@@ -226,10 +222,3 @@ Chúng tôi đã trình bày **cách bật OCR** trong Java bằng Aspose, minh 
 Sẵn sàng cho bước tiếp theo? Hãy thử xử lý toàn bộ thư mục PNG, thử các gói ngôn ngữ khác nhau, hoặc đưa đầu ra OCR vào chỉ mục tìm kiếm. Khi đã nắm vững nền tảng, khả năng của bạn sẽ không giới hạn.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận, chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!  
-
-![hình minh họa cách bật OCR](https://example.com/placeholder-image.png "cách bật OCR trong Java với Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

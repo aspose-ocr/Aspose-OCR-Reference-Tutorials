@@ -69,12 +69,6 @@ url: /zh/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for .NET 批量提取图像中的文本
 
 ## 介绍
@@ -213,10 +207,3 @@ for (int i = 0; i < result.Length; i++)
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/net/text-recognition/get-recognition-result/)
 - [从图像中提取文本 – Aspose.OCR OCR 设置](/ocr/net/ocr-settings/)
 - [如何使用 AspOCR：为 .NET 预处理图像 OCR 过滤器](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

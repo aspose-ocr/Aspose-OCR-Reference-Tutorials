@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบชุดใน C# – ดึงข้อ
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ด้วย C# – ดึงข้อความจากการสแกน
 
 เคยสงสัย **วิธีทำ Batch OCR** เมื่อคุณมีโฟลเดอร์ที่เต็มไปด้วย PDF หรือ JPEG ที่สแกนไว้หรือไม่? คุณไม่ได้เป็นคนเดียวที่มองเห็นภาพจำนวนมากและคิดว่า “ต้องมีวิธีที่เร็วกว่าในการดึงข้อความออกมา” ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันที่ใช้งานได้จริง ซึ่งไม่เพียงแต่ช่วย **ดึงข้อความจากการสแกน** แต่ยังเร่งความเร็วด้วยการเร่งด้วย GPU และการประมวลผลแบบขนาน
@@ -240,8 +236,3 @@ Batch completed.
 - **ห่อแอปคอนโซลเป็น Windows Service** เพื่อเฝ้าติดตามโฟลเดอร์ดรอปแบบต่อเนื่อง
 
 ลองปรับแต่งระดับการทำงานแบบขนานหรือสลับโมเดลภาษาได้ตามต้องการ หากเจออุปสรรคใด ๆ คอมเมนต์ไว้ด้านล่าง—ขอให้สนุกกับการ OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

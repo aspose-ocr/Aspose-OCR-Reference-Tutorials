@@ -24,10 +24,6 @@ title: Cómo enderezar imágenes y limpiar escaneos – Guía completa en C#
 url: /es/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen – Tutorial completo de OCR en C#
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** que parece haber sido escaneada con un escáner tambaleante? No estás solo. La mayoría de los desarrolladores se topan con ese problema cuando el TIFF de origen está un poco torcido y los resultados del OCR salen desordenados. ¿La buena noticia? Con un par de líneas de C# puedes enderezar la foto, eliminar el fondo granulado y extraer texto limpio y buscable directamente del archivo.
@@ -207,8 +203,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![ejemplo de cómo enderezar una imagen](https://example.com/deskew-demo.png "ejemplo de cómo enderezar una imagen")
-
 *Texto alternativo de la imagen:* **ejemplo de cómo enderezar una imagen** – muestra un antes/después de un TIFF rotado corregido por AutoDeskewFilter.
 
 ---
@@ -220,8 +214,3 @@ Hemos cubierto **cómo enderezar una imagen**, **cómo reducir el ruido**, y tod
 ¿Listo para el siguiente paso? Prueba cambiar `AutoDeskewFilter` por `AutoRotateFilter` si tus documentos están al revés, o experimenta con `ContrastEnhancementFilter` para impresiones descoloridas. El mismo patrón—motor → filtros → carga → reconocimiento—se aplica a todos los escenarios de Aspose OCR, por lo que puedes reutilizar este esqueleto para PDFs, PNGs o incluso fotos de cámara.
 
 ¡Feliz codificación, y que tu OCR sea siempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

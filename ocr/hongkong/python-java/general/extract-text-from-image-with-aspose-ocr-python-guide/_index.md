@@ -23,10 +23,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – Python 指南
 url: /zh-hant/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – Aspose OCR – Python 指南
 
 是否曾需要 **extract text from image**，卻不確定哪個函式庫能在 PNG 掃描檔上提供可靠的結果？你並不孤單——許多開發者在處理掃描 PDF 或收據照片時都會碰到這個問題。好消息是，使用 Aspose OCR for Python，你可以從 PNG 檔案辨識文字、以 Python 方式將影像轉換成文字，並在僅幾行程式碼內載入影像進行 OCR。
@@ -45,7 +41,7 @@ url: /zh-hant/python-java/general/extract-text-from-image-with-aspose-ocr-python
 
 - 已在機器上安裝 Python 3.8 以上版本。
 - 擁有 Aspose OCR for Python 授權（或免費試用金鑰）——可從 Aspose 官方網站取得。
-- 透過 `pip install aspose-ocr aspose-storage` 安裝 `aspose-ocr` 與 `aspose-storage` 套件。
+- 透過 `pip install aspose-ocr-python-java aspose-storage` 安裝 `aspose-ocr` 與 `aspose-storage` 套件。
 - 一個欲處理的 PNG 或其他支援的影像檔。
 
 現在，讓我們開始吧。
@@ -215,8 +211,3 @@ python extract_text.py
 接下來的建議？試著將一批掃描收據餵入此腳本，將結果匯出為 CSV，或將 OCR 步驟整合至更大的文件處理工作流（例如自動填入資料庫）。你也可以探索 Aspose PDF，將掃描 PDF 轉換為可搜尋的文件——這是處理 **read text from scanned image** PDF 的自然延伸。
 
 祝開發順利，歡迎隨意嘗試不同的語言設定、影像前處理技巧，甚至結合 Aspose OCR 與 Tesseract 形成混合方案。如有任何問題，請在下方留言，我們一起排除故障！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

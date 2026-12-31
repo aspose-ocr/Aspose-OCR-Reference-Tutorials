@@ -24,10 +24,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με δυνατότητα αναζήτησης με Java OCR – Οδηγός βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PDF με δυνατότητα αναζήτησης** από ένα σωρό σαρωμένων εικόνων αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν αντιμετωπίζουν για πρώτη φορά την ψηφιοποίηση αρχείων χαρτιού. Τα καλά νέα είναι ότι με μερικές γραμμές Java και Aspose OCR μπορείτε να **μετατρέψετε σαρωμένο PDF** σε ένα πλήρως αναζητήσιμο έγγραφο σε λίγα λεπτά.
@@ -217,8 +213,3 @@ System.out.println("Text layer present? " + hasText);
 
 * **Batch processing** – Επανάληψη σε έναν φάκελο PDF, επαναχρησιμοποιώντας μια ενιαία παρουσία `PdfOcrConverter` για μείωση του χρόνου εκκίνησης.  
 * **Custom OCR settings** – Ρύθμιση DPI, ενεργοποίηση μείωσης θορύβου, ή
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

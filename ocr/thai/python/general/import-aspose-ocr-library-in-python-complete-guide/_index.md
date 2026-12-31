@@ -50,10 +50,6 @@ title: นำเข้าไลบรารี Aspose OCR ใน Python – ค�
 url: /th/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้า Aspose OCR Library ใน Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีนำเข้า Aspose OCR library** ไปยังโปรเจกต์ Python อย่างไรโดยไม่เจออุปสรรค? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้เมื่อพยายามเพิ่มความสามารถ OCR ที่ทรงพลังเข้าในแอปของคุณ โดยเฉพาะเมื่อเรื่องลิขสิทธิ์เข้ามาเกี่ยวข้อง  
@@ -76,7 +72,7 @@ url: /th/python/general/import-aspose-ocr-library-in-python-complete-guide/
 สิ่งแรกที่คุณต้องมีคือแพคเกจ Python จริง ๆ หากยังไม่ได้ติดตั้งให้รัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 เมื่อติดตั้งเสร็จ การนำเข้าก็ง่ายมาก:
@@ -228,8 +224,3 @@ print("📝 OCR Result:", result.text)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

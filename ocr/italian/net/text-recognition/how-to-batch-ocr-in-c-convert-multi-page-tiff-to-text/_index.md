@@ -22,10 +22,6 @@ title: Come eseguire OCR in batch in C# – Convertire TIFF multi‑pagina in te
 url: /it/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR batch in C# – Convertire TIFF multi‑pagina in testo
 
 Ti sei mai chiesto **come eseguire OCR batch** su una pila di pagine scansionate senza scrivere un ciclo per ogni immagine? Non sei l'unico. In molti progetti—pensa all'elaborazione di fatture o alla digitalizzazione di archivi—la necessità di **convertire TIFF in testo** compare quotidianamente, e farlo pagina per pagina diventa rapidamente un incubo.
@@ -253,8 +249,3 @@ Abbiamo coperto **come eseguire OCR batch** su un TIFF multi‑pagina usando Asp
 Pronto per il passo successivo? Prova a combinare questo approccio con una libreria di generazione PDF per produrre PDF ricercabili, o collega l'output a un database per archivi ricercabili. Puoi anche sperimentare con altri formati immagine (PNG, JPEG) sostituendo `Image.FromMultiPageFile` con `Image.FromFile`.
 
 Hai altre domande su OCR, licenze o ottimizzazione delle prestazioni? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

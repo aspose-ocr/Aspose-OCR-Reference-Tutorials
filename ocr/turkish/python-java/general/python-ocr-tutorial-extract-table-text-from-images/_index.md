@@ -23,10 +23,6 @@ title: 'Python OCR Öğreticisi: Görsellerden Tablo Metnini Çıkarma'
 url: /tr/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Öğreticisi: Görüntülerden Tablo Metnini Çıkarma
 
 Hiç bir **python ocr tutorial**'a ihtiyacınız oldu mu ki taranmış bir formdan tablo çıkarmayı gerçekten gösteriyor? Tek başınıza değilsiniz. Çoğu öğretici genel metin çıkarımıyla durur, size ihtiyacınız olan düzenli veri ızgarasını nasıl izole edeceğinizi tahmin ettirir.  
@@ -55,7 +51,7 @@ Eğer bunlara sahipseniz, hadi başlayalım—gereksiz ayrıntı yok, sadece uyg
 İlk olarak: Aspose OCR kütüphanesine ihtiyacınız var. Paket PyPI'da, tek bir `pip` komutu işi halleder.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Şimdi modülü ve ihtiyacınız olacak yardımcıları içe aktarın.
@@ -154,7 +150,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -231,8 +227,3 @@ Bu uzantıların her biri, bu **python ocr tutorial**'de ele alınan temel kavra
 ---
 
 *Keyifli kodlamalar! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—çıkarma işlemini ince ayarlamanıza yardımcı olmaktan memnuniyet duyarım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

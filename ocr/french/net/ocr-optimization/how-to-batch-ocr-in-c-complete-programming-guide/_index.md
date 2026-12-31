@@ -25,10 +25,6 @@ title: Comment réaliser une OCR par lots en C# – Guide complet de programmati
 url: /fr/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer une OCR par lots en C# – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment faire de l'OCR par lots** sur une montagne de factures numérisées sans écrire un script séparé pour chaque fichier ? Vous n'êtes pas le seul. Dans de nombreux projets réels, le problème n'est pas la précision de l'OCR elle‑même, mais le volume énorme d'images—souvent des TIFF—qui doivent être transformées en texte interrogeable.  
@@ -295,8 +291,3 @@ Nous avons parcouru **comment faire de l'OCR par lots** en C# du début à la fi
 - Ajouter une **gestion des erreurs** pour les TIFF corrompus ou les problèmes de permissions.
 
 Essayez‑le,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

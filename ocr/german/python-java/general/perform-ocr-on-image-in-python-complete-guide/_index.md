@@ -30,10 +30,6 @@ title: OCR auf Bild in Python durchführen – Vollständige Anleitung
 url: /de/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR in Bildern mit Python durchführen – Vollständige Anleitung
 
 Haben Sie schon einmal **OCR auf Bild**‑Dateien ausführen wollen, aber sind schon bei der ersten Code‑Zeile hängen geblieben? Sie sind nicht allein. In diesem Leitfaden zeigen wir Ihnen genau, wie Sie **ein Bild für OCR laden**, eine leichte **OCR‑Engine** einrichten und schließlich **Text aus PNG** mit nur wenigen Befehlen erkennen.
@@ -191,19 +187,10 @@ Was kommt als Nächstes? Probieren Sie, die Whitelist auf Kleinbuchstaben umzust
 
 Haben Sie Fragen oder ein kniffliges Bild, das sich weigert zu kooperieren? Hinterlassen Sie einen Kommentar unten, und happy coding! 
 
-![Diagramm, das die Schritte zur Durchführung von OCR auf Bild mit Python veranschaulicht](https://example.com/ocr-flow.png "Diagramm, das zeigt, wie man OCR auf Bild mit einer Python‑OCR‑Engine durchführt")
-
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

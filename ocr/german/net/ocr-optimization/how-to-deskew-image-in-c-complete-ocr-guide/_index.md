@@ -24,10 +24,6 @@ title: Wie man ein Bild in C# entzerrt – Vollständiger OCR-Leitfaden
 url: /de/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in C# begradigt – Vollständiger OCR-Leitfaden
 
 Haben Sie jemals **wie man ein Bild begradigt** vor dem Ausführen von OCR benötigt, waren sich aber nicht sicher, welche Filter Sie anwenden sollen? Sie sind nicht allein – viele Entwickler stoßen auf dasselbe Problem, wenn das Ausgangsfoto etwas schief oder verrauscht ist. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.OCR können Sie das Bild begradigen, säubern und schließlich Text mit beeindruckender Genauigkeit extrahieren.
@@ -237,8 +233,3 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse kristallklar sein!
 --- 
 
 ![Beispiel für Bildausrichtung](/images/deskew-example.png "Beispiel für Bildausrichtung")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

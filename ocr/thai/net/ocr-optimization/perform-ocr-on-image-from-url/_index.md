@@ -69,12 +69,6 @@ url: /th/net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปภาพจาก URL
 
 ## บทนำ
@@ -219,10 +213,3 @@ A: เยี่ยมชม [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16
 - [วิธีการสกัดข้อความจากรูปภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [สกัดข้อความจากรูปภาพ – การตั้งค่า OCR ด้วย Aspose.OCR](/ocr/net/ocr-settings/)
 - [วิธีสกัดข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

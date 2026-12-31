@@ -26,10 +26,6 @@ title: Rozpoznat čínský text offline – Kompletní průvodce C#
 url: /cs/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání čínského textu offline – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **rozpoznávat čínský text** ze skenovaného dokumentu, ale vaše aplikace běží na počítači bez připojení k internetu? Nejste v tom jediní. V mnoha firemních nebo okrajových zařízeních je síť buď za firewallem, nebo prostě nedostupná, takže musíte nechat OCR engine fungovat zcela offline.  
@@ -208,8 +204,3 @@ Máte další scénáře, o které máte zájem – například zpracování
 ---  
 
 ![Snímek obrazovky výstupu konzole zobrazující rozpoznaný čínský text](/images/recognize-chinese-text-console.png "výstup konzole rozpoznávání čínského textu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

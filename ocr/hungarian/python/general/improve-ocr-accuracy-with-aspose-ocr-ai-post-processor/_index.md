@@ -63,10 +63,6 @@ title: Növelje az OCR pontosságát az Aspose OCR és AI utófeldolgozóval
 url: /hu/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javítsa az OCR pontosságát az Aspose OCR & AI utófeldolgozóval
 
 Szeretne **javítani az OCR pontosságát** anélkül, hogy drága felhőszolgáltatásokra költene? Ebben az útmutatóban végigvezetjük, hogyan **töltsön be képet az OCR-hez**, futtassa az Aspose OCR-t, és **vonjon ki OCR táblázatokat**, miközben egy AI helyesírás‑ellenőrző utófeldolgozót használ a eredmények tisztításához.  
@@ -87,7 +83,7 @@ Nincs szükség nehéz függőségekre az Aspose OCR és Aspose AI mellett, 
 
 ## OCR pontosság javítása – Teljes munkafolyamat
 
-Az alábbiakban a teljes, futtatható szkript látható. Másolja be egy `ocr_enhance.py` nevű fájlba, és futtassa az Aspose csomagok telepítése után (`pip install aspose-ocr aspose-ai`). A kód szándékosan részletes: minden sor meg van kommentálva, hogy megértse *miért* csináljuk, ne csak *mit* csinálunk.
+Az alábbiakban a teljes, futtatható szkript látható. Másolja be egy `ocr_enhance.py` nevű fájlba, és futtassa az Aspose csomagok telepítése után (`pip install aspose-ocr-python-net aspose-ai`). A kód szándékosan részletes: minden sor meg van kommentálva, hogy megértse *miért* csináljuk, ne csak *mit* csinálunk.
 
 ```python
 # ocr_enhance.py
@@ -299,8 +295,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

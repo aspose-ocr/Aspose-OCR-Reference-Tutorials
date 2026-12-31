@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Konvertiere handschriftliche Notizen schnell in Text mit Python. Erfahre,
   wie du Text aus einem Bild mit OCR extrahierst und die Handschriftenerkennung in
   wenigen Schritten aktivierst.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -51,8 +51,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Handgeschriebene Notiz in Text umwandeln mit Python‑OCR‑Engine
 url: /de/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Handgeschriebene Notiz in Text konvertieren mit Python OCR Engine
 
@@ -259,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bild in Text umwandeln – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

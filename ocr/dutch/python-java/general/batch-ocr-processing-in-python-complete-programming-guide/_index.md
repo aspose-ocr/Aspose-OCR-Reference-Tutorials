@@ -44,10 +44,6 @@ title: Batch OCR‑verwerking in Python – Complete programmeergids
 url: /nl/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR-verwerking in Python – Complete Programmeergids
 
 Heb je ooit **batch OCR-verwerking** nodig gehad, maar wist je niet hoe je dit efficiënt kunt uitvoeren op tientallen gescande pagina’s? Je bent niet de enige—ontwikkelaars lopen vaak tegen een muur aan wanneer ze tekst uit een afbeeldingbatch willen halen zonder hun CPU te overbelasten.  
@@ -226,8 +222,6 @@ Voer het script uit met `python batch_ocr.py` en zie hoe de terminal vult met be
 
 ## Visueel overzicht
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Afbeeldings‑alt‑tekst:* *Batch OCR-verwerkingsstroomdiagram dat het maken van de bestandslijst, parallelle OCR‑executie en resultaatsamenvatting toont.*
 
 ---
@@ -250,11 +244,5 @@ Heb je vragen over taalinstellingen, afbeelding‑pre‑processing, of het inzet
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Nhận dạng văn bản tiếng Nga bằng Aspose OCR C# – Hướng d�
 url: /vi/net/text-recognition/recognize-russian-text-with-aspose-ocr-c-full-multi-page-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản tiếng Nga bằng Aspose OCR C# – Hướng dẫn PDF đa trang hoàn chỉnh
 
 Bạn đã bao giờ cần **recognize russian text** trong một tệp PDF hỗn hợp các ngôn ngữ, và tự hỏi làm sao mà không phải dùng công cụ riêng cho mỗi trang? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn sẽ nhận được một tệp PDF duy nhất chứa tiếng Anh, tiếng Nga và thậm chí tiếng Trung trên các trang khác nhau, và bạn vẫn muốn có một đầu ra văn bản duy nhất, sạch sẽ.
@@ -201,8 +197,3 @@ Tóm lại:
 Hãy tự do điều chỉnh mẫu này cho các tài liệu lớn hơn, thêm xử lý lỗi, hoặc tích hợp kết quả vào một chỉ mục tìm kiếm. Ý tưởng cốt lõi—lựa chọn ngôn ngữ theo từng trang—vẫn giữ nguyên, và đó là yếu tố khiến **recognize russian text** đáng tin cậy trong các PDF đa ngôn ngữ.
 
 Có trường hợp khác, chẳng hạn quét ảnh thay vì PDF? Engine vẫn hoạt động; chỉ cần thay `OcrImage.FromFile` bằng `OcrImage.FromStream` hoặc `FromBitmap`. Chúc bạn lập trình vui vẻ và OCR luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

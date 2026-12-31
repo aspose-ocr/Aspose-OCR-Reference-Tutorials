@@ -51,10 +51,6 @@ title: Python'da PNG'den Metin Tanıma – Tam OCR Motoru Rehberi
 url: /tr/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Tanıma Python’da – Tam OCR Motoru Rehberi
 
 Hiç **PNG dosyalarından metin tanıma** ihtiyacı duydunuz mu ama hangi Python kütüphanesini seçeceğinize karar veremediniz mi? Tek başınıza değilsiniz. Tarama kılavuzlarını dijitalleştiriyor, ürün etiketlerinden seri numaralarını çekiyor ya da teknik bir belge görüntüsünden veri çıkarıyorsanız, güvenilir bir OCR akışı manuel kopyala‑yapıştır saatlerini size kazandırabilir.
@@ -78,7 +74,7 @@ Bu öğreticide, **create OCR engine python** nasıl oluşturulur, bir PNG’ye 
 İlk olarak, işi gerçekten yapan bir kütüphaneye ihtiyacımız var. Aspose OCR for Python via .NET, kutudan çıktığı gibi yüksek doğruluk sunan ticari bir seçenek, ancak aynı desen `pytesseract` gibi açık kaynak alternatifleriyle de çalışır. Örneği bağımsız tutmak için Aspose OCR kullanacağız.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **İpucu:** Windows'ta izin hataları alırsanız, komutu yükseltilmiş bir PowerShell'den çalıştırın veya sonuna `--user` ekleyin.
@@ -280,17 +276,11 @@ def main():
     result = run_ocr(engine, img)
 
     # ----
-
+```
 
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen teknikleri temel alan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

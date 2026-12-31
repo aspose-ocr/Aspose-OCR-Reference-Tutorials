@@ -66,10 +66,6 @@ title: GPU के साथ OCR के लिए Python में AsposeAIModelC
 url: /hi/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR के लिए GPU के साथ AsposeAIModelConfig का उपयोग कैसे करें
 
 यदि आपको अपने OCR पाइपलाइन की सटीकता बढ़ाने के लिए **how to use asposeaimodelconfig** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य उदाहरण दिखाता है। आप देखेंगे कि HuggingFace मॉडल को कैसे कॉन्फ़िगर करें, उसका कुछ भाग GPU पर चलाएँ, एक सरल पोस्ट‑प्रोसेसर जोड़ें, और AI‑सुधारित टेक्स्ट प्राप्त करें—सब कुछ Aspose OCR Python SDK के साथ।
@@ -211,17 +207,9 @@ finally:
 
 आगे, संबंधित विषयों का अन्वेषण करें जैसे **Aspose OCR Python** इमेज प्री‑प्रोसेसिंग, **GPU layers OCR** प्रदर्शन बेंचमार्किंग, और एक **post processor AsposeAI** बनाना जो डोमेन‑स्पेसिफिक सुधारों के लिए लैंग्वेज मॉडल का उपयोग करता है। बड़े मॉडल, बैच प्रोसेसिंग, और असिंक्रोनस एक्सीक्यूशन के साथ प्रयोग करें ताकि प्रोडक्शन वर्कलोड्स के लिए समाधान को स्केल किया जा सके।
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [How to use AsposeAI for OCR post‑processing in Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

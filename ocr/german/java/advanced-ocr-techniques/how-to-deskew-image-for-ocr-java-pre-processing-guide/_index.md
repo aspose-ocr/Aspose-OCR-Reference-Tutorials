@@ -23,10 +23,6 @@ title: Wie man ein Bild für OCR entzerrt – Java‑Vorverarbeitungsleitfaden
 url: /de/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild für OCR entneigt – Java‑Vorverarbeitungs‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt** Dateien, die aus einem Scanner in einem seltsamen Winkel kommen? Sie sind nicht der Einzige – viele Entwickler stoßen auf dieses Problem, wenn sie versuchen, Text aus bildlastigen Dokumenten zu extrahieren. Die gute Nachricht? Mit ein paar Zeilen Java und Aspose OCR können Sie das Bild begradigen, entrauschen und sauberen Text extrahieren, ohne ins Schwitzen zu geraten.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Warum das wichtig ist:** Der `DeskewFilter` analysiert die Geometrie des Bildes, schätzt den Rotationswinkel und dreht das Bitmap zurück zu einer waagerechten Ebene. Ohne diesen Schritt behandeln die meisten OCR‑Engines schräg stehende Buchstaben als völlig andere Glyphen, wodurch Ihre Bemühungen, **die OCR‑Genauigkeit zu verbessern**, ins Leere laufen.
 
 > **Pro‑Tipp:** Wenn Sie Dokumente haben, die möglicherweise verkehrt herum sind, aktivieren Sie das `setAutoRotate`‑Flag beim `DeskewFilter` (in neueren Aspose‑Versionen verfügbar). Es dreht das Bild bei Bedarf automatisch um 180°.
-
-![Diagramm, das Vorher‑ und Nachher‑Drehung zeigt – wie man Bild entneigt](https://example.com/deskew-diagram.png "Beispiel für Bild entneigen")
 
 *Bild‑Alt‑Text: Beispiel für Bild entneigen*
 
@@ -176,8 +170,3 @@ Was kommt als Nächstes? Betrachten Sie diese Erweiterungen:
 Probieren Sie diese Ideen aus, experimentieren Sie mit verschiedenen Filterstärken, und Sie werden bald eine robuste Pipeline für jedes Dokument‑Digitalisierungsprojekt haben.
 
 *Viel Spaß beim Coden! Wenn Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar – ich helfe Ihnen, die Entneigungs‑ und Entrauschungs‑Parameter fein abzustimmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

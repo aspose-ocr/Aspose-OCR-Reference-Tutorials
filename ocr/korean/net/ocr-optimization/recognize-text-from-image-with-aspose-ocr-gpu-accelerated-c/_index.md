@@ -21,10 +21,6 @@ title: Aspose OCR을 사용한 이미지 텍스트 인식 – GPU 가속 C# 튜�
 url: /ko/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 완전 GPU‑가속 C# 가이드
 
 이미지에서 **텍스트를 인식**해야 하는데 CPU 버전이 너무 느려서 고민하셨나요? 영수증 파일에서 **텍스트를 추출**하려고 하는데 지연 시간이 사용자 경험을 해치는 경우도 있겠죠. 좋은 소식은 느린 성능에 머무를 필요가 없다는 것입니다—Aspose OCR의 GPU 패키지를 사용하면 프로세스를 터보‑차게 만들 수 있으며, 코드는 몇 줄에 불과합니다.
@@ -181,10 +177,3 @@ catch (GpuDeviceNotFoundException)
 다음 도전 과제는? `GpuOcrEngine`에 실시간 비디오 스트림을 연결해 영수증을 실시간으로 스캔하거나, 결과를 회계 API와 연동해 보세요. 빠른 GPU OCR과 깔끔한 C# 설계가 결합되면 가능성은 무한합니다.
 
 *코딩 즐겁게, OCR도 빠르게!*
-
-![이미지에서 텍스트 인식 데모 스크린샷](placeholder-image.png "이미지에서 텍스트 인식 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

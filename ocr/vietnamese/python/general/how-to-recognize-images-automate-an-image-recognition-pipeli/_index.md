@@ -22,10 +22,6 @@ title: Cách Nhận Dạng Hình Ảnh – Tự Động Hóa Quy Trình Nhận D
 url: /vi/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Diện Hình Ảnh – Tự Động Hóa Quy Trình Nhận Diện Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách nhận diện hình ảnh** mà không cần viết hàng ngàn dòng code chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một rào cản khi lần đầu cần xử lý hàng chục hoặc hàng trăm bức ảnh. Tin tốt là gì? Với một vài bước gọn gàng, bạn có thể khởi động một quy trình nhận diện hình ảnh hoàn chỉnh, tự động batch, chạy và dọn dẹp mọi thứ một cách tự động.
@@ -238,8 +234,3 @@ Muốn tiến xa hơn? Hãy thử các bước tiếp theo:
 - Kết nối CSV writer với một bucket lưu trữ đám mây để **tự động hoá nhận diện hình ảnh** trên các worker phân tán.  
 
 Hãy thoải mái thử nghiệm, phá vỡ, và sau đó sửa lại—đó là cách bạn thực sự làm chủ các pipeline nhận diện hình ảnh. Nếu gặp khó khăn hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

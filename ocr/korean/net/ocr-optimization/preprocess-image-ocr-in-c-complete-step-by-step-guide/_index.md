@@ -22,10 +22,6 @@ title: C#에서 이미지 OCR 전처리 – 완전한 단계별 가이드
 url: /ko/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 OCR 전처리 – 완전 단계별 가이드
 
 스캔한 사진에서 텍스트가 깨져서 나오는 경우 **이미지 OCR 전처리**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증, 신분증, 손글씨 메모와 같은 실제 프로젝트에서는 원본 이미지가 바로 인식될 준비가 되어 있는 경우는 드뭅니다. 좋은 소식은? 몇 가지 간단한 전처리 단계만으로 정확도를 크게 높일 수 있으며, 이를 모두 C#와 Aspose.OCR로 구현할 수 있다는 것입니다.
@@ -221,8 +217,3 @@ Aspose.OCR의 `Apply`는 전체 비트맵에 적용되지만, 먼저 이미지�
 코딩 즐겁게 하시고, OCR이 언제나 깨끗하게 읽히길 바랍니다! 
 
 ![이미지 OCR 전처리 예시](/images/preprocess-image-ocr.png "이미지 OCR 전처리 – 전후 비교")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

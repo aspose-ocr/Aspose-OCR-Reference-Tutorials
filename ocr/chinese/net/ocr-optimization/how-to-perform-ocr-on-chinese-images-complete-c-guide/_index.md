@@ -20,10 +20,6 @@ title: 如何对中文图像进行 OCR – 完整 C# 指南
 url: /zh/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对中文图片进行 OCR – 完整 C# 指南  
 
 是否曾好奇 **如何对包含中文字符的图片进行 OCR**？你并不孤单。在许多应用中——扫描收据、数字化教材或构建多语言搜索引擎——从图像中获取干净的文本是一项成败关键的功能。  
@@ -257,8 +253,3 @@ Contains only Simplified Chinese? True
 ## 结论  
 
 我们已经完整演示了 **如何对中文图片进行 OCR**，从 **提取中文文本**、**转换为 ePub** 到一系列 **提升 OCR** 的实用技巧。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

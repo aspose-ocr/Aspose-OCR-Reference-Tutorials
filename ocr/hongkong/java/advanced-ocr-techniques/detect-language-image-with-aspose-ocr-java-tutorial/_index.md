@@ -49,10 +49,6 @@ title: 如何在 Java 中使用 Aspose OCR 執行影像轉文字
 url: /zh-hant/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 執行圖像轉文字
 
 如果您需要 **image to text java** 並且想要找出圖片所使用的語言，Aspose OCR 讓這一切變得輕鬆。在本教學中，您將學習如何設定引擎、啟用自動語言偵測、從 PNG 中提取可搜尋的文字，並取得偵測到的語言代碼——全部不需要自行編寫機器學習模型。
@@ -324,10 +320,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

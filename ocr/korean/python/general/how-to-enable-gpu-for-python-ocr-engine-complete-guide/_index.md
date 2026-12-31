@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: GPU 가속 OCR을 지원하는 파이썬 OCR 엔진에서 GPU를 활성화하는 방법. 스캔을 텍스트로 변환하고 스캔에서 텍스트를
   효율적으로 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -45,10 +45,6 @@ tags:
 title: Python OCR 엔진에 GPU를 활성화하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR 엔진에서 GPU 활성화 방법 – 완전 가이드
 
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

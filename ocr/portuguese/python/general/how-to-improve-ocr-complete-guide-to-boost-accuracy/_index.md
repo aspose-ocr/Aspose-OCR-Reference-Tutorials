@@ -50,10 +50,6 @@ title: Como melhorar OCR – Guia completo para aumentar a precisão
 url: /pt/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como melhorar OCR – Guia completo para aumentar a precisão
 
 Já se perguntou **como melhorar OCR** quando a saída parece uma bagunça confusa? Você não está sozinho. A maioria dos desenvolvedores bate na parede quando o texto bruto de uma imagem está repleto de erros de digitação, caracteres ausentes ou quebras de linha bizarras. A boa notícia? Um pós‑processador leve pode transformar esse despejo ruidoso em texto limpo e pesquisável sem trocar seu motor OCR.
@@ -311,11 +307,5 @@ Cobriramos uma receita completa, de ponta a ponta, para **como melhorar OCR** re
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair texto de imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Melhorar precisão OCR – Modo de detecção de áreas no OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

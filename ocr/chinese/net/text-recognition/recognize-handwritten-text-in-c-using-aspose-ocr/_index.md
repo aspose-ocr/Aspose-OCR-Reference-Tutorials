@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 在 C# 中识别手写文本
 url: /zh/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 C# 中识别手写文本
 
 是否曾经需要 **识别手写文本**，比如从一张杂货清单的照片中提取文字，却得到一堆乱码？你并不孤单——手写笔记往往非常凌乱，大多数通用 OCR 工具在处理连笔字符时都会失灵。  
@@ -207,8 +203,3 @@ else
 **结论：** 只需几行 C# 代码，你就可以可靠地 **recognize handwritten text**，将 JPEG 或扫描文档中的乱涂乱画转换为干净、可搜索的字符串。试一试，调节预处理标志，让你的笔记瞬间可检索。
 
 祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

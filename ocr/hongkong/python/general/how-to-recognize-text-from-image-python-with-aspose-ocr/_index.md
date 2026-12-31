@@ -35,10 +35,6 @@ title: 如何在 Python 中使用 Aspose OCR 從圖像辨識文字
 url: /zh-hant/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 於 Python 辨識影像文字
 
 如果你需要 **recognize text from image python**，本教學會展示一個完整、可直接執行的解決方案。結合 Aspose OCR 與可選的 AI 後處理器，讓你在不離開 Python 生態系統的前提下取得更高品質的結果。你將會看到如何設定自動模型下載、指定自訂快取資料夾，以及套用簡單的大寫化後處理器。
@@ -66,7 +62,7 @@ url: /zh-hant/python/general/how-to-recognize-text-from-image-python-with-aspose
 安裝 SDK：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **小技巧：** 在虛擬環境中執行安裝，可保持相依性彼此隔離。
@@ -258,11 +254,4 @@ ai.free_resources()
 
 以下教學涵蓋與本指南技術緊密相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [將影像轉換為文字：使用 Aspose OCR (Python) 從影像擷取文字](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [如何在發票上執行 OCR – 使用 Python 從影像擷取文字](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [將影像轉換為文字：使用 Aspose OCR (Python) 從影像擷取文字](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

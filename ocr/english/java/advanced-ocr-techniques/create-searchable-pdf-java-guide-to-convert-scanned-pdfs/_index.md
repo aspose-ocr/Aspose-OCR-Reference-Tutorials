@@ -75,10 +75,6 @@ title: Create searchable PDF – Java guide to convert scanned PDFs
 url: /java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF – Java guide to convert scanned PDFs
 
 Ever needed to **create searchable PDF** from a pile of scanned documents? It’s a common headache—your PDFs look fine, but you can’t hit *Ctrl + F* to find anything. The good news? With a few lines of Java and Aspose OCR you can turn those image‑only PDFs into fully searchable files, **convert scanned PDF** to text, and even shrink the result by **compressing PDF images**.  
@@ -116,8 +112,6 @@ Aspose OCR supports **50+ languages**, can process **up to 500 pages per min
 No heavy frameworks, no external services—just pure Java and a single third‑party JAR.
 
 ---
-
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 [create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
@@ -294,11 +288,3 @@ A: A free evaluation license is sufficient for testing; a commercial license is 
 - [Extract and Recognize PDF Text Using Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [Compress Pdf Images With Java Full Batch Ocr To Pdf Guide](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Create Ocr Engine Java Recognize Text From Large Images](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

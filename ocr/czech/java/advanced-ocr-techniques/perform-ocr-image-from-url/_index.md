@@ -40,12 +40,6 @@ url: /cs/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z URL pomocí Aspose.OCR pro Java
 
 V tomto praktickém **Aspose OCR Java tutoriálu** zjistíte, jak **extrahovat text z obrázků hostovaných na URL** pomocí několika řádků kódu. Na konci průvodce budete mít připravený spustitelný Java úryvek, který stáhne obrázek přímo z webové adresy, spustí vysoce přesný engine Aspose.OCR a vrátí jak prostý text, tak podrobná JSON metadata. Tento pracovní postup je ideální pro webové prohledávače, automatizované dokumentové pipeline nebo jakýkoli systém, který potřebuje převést online obrázky na prohledávatelný text.
@@ -192,10 +186,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Dowiedz się, jak wczytać obraz do OCR w Pythonie i wyodrębnić tekst z
   obrazu w stylu Pythona. Ten krok po kroku poradnik pokazuje, jak efektywnie korzystać
   z biblioteki OCR.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python
@@ -30,10 +30,6 @@ tags:
 title: Ładowanie obrazu do OCR w Pythonie – Kompletny przewodnik
 url: /pl/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Załaduj obraz do OCR w Pythonie – Kompletny przewodnik
 
@@ -254,8 +250,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak wykonać OCR obrazu – wykonaj OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

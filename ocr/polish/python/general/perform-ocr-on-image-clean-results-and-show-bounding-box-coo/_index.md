@@ -24,10 +24,6 @@ title: Wykonaj OCR na obrazie – czyste wyniki i wyświetl współrzędne ramki
 url: /pl/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykonaj OCR na obrazie – Oczyść wyniki i pokaż współrzędne prostokątów ograniczających
 
 Czy kiedykolwiek musiałeś **wykonać OCR na plikach obrazu**, ale otrzymywałeś nieuporządkowany tekst i nie wiedziałeś, gdzie każde słowo znajduje się na zdjęciu? Nie jesteś sam. W wielu projektach — digitalizacja faktur, skanowanie paragonów czy proste wyodrębnianie tekstu — surowy wynik OCR to dopiero pierwszy krok. Dobra wiadomość? Możesz oczyścić ten wynik i natychmiast zobaczyć współrzędne prostokątów ograniczających każdą sekcję, nie pisząc mnóstwa kodu szablonowego.
@@ -44,8 +40,6 @@ W tym przewodniku przejdziemy przez **wyodrębnianie OCR**, uruchomienie **post�
 > **Pro tip:** Jeśli używasz Tesseract, funkcja `pytesseract.image_to_data` już zwraca prostokąty ograniczające. Możesz opakować jej wynik w mały adapter, który naśladuje API `engine.recognize` pokazane poniżej.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
 
 *Alt text: diagram pokazujący, jak wykonać OCR na obrazie i zwizualizować współrzędne prostokątów ograniczających*
 
@@ -179,8 +173,3 @@ Właśnie nauczyłeś się **wykonywać OCR na obrazie**, czyścić surowy wynik
 Jeśli napotkasz problemy, pamiętaj, że największy zysk pochodzi z solidnego kroku post‑procesowania; czysty ciąg znaków jest znacznie łatwiejszy do pracy niż surowy zlepek znaków.
 
 Miłego kodowania i niech Twoje pipeline’y OCR będą zawsze schludne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

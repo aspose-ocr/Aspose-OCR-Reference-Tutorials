@@ -9,10 +9,6 @@ url: /ar/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – التعرف على السطر باستخدام Aspose.OCR
 
 ## المقدمة
@@ -151,10 +147,3 @@ A5: راجع [الوثائق](https://reference.aspose.com/ocr/net/) للحصو�
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.OCR 24.12 لـ .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -60,10 +59,6 @@ tags:
 title: Javaで画像からテキストを認識する – GPU OCRチュートリアル
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java を使用した画像からテキストを認識 – GPU OCR チュートリアル
 
@@ -244,7 +239,7 @@ OCR エンジンが GPU を検出できなかった場合、コンソールに�
 
 ## Frequently asked questions  
 
-**Q: Can I use this to **extract text from tiff** files that contain multiple pages?**  
+**Q: Can I use this to extract text from tiff files that contain multiple pages?**  
 A: Yes. Load each page with `new OcrImage("file.tif", pageIndex)` inside a loop, then concatenate the results.
 
 **Q: What if I don’t have a GPU?**  
@@ -271,8 +266,3 @@ A: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy imag
 - [画像からテキストを抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
 - [Java で画像テキスト抽出 – Aspose.OCR の検出領域モード](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [言語別 OCR 画像テキスト抽出 – Aspose.OCR の使用方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

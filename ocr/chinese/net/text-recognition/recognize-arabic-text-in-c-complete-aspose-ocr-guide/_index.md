@@ -28,10 +28,6 @@ title: 在 C# 中识别阿拉伯文字 – 完整的 Aspose.OCR 指南
 url: /zh/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别阿拉伯文本 – 完整 Aspose.OCR 指南
 
 是否曾想过如何在照片中 **识别阿拉伯文本** 而无需手动输入？你并不孤单——构建发票扫描器、多语言聊天机器人或归档工具的开发者经常会遇到这个难题。好消息是？使用 Aspose.OCR，你可以在几行代码中 **从图像中提取文本**，库甚至会为你处理从右到左 (RTL) 的特殊情况。
@@ -205,8 +201,3 @@ System.Console.WriteLine($"Text saved to {outputPath}");
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

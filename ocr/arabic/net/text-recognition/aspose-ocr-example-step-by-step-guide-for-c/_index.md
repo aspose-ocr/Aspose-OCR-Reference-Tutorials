@@ -47,10 +47,6 @@ title: مثال Aspose OCR – دليل خطوة بخطوة للغة C#
 url: /ar/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose OCR – دليل كامل بلغة C#
 
 هل تساءلت يومًا كيف يعمل **aspose ocr example** عندما تحتاج إلى استخراج النص من فاتورة ممسوحة ضوئيًا؟ لست وحدك. في العديد من المشاريع الواقعية، يواجه المطورون نفس العقبة: تحويل صورة مستند إلى نص قابل للبحث والتحرير دون كتابة محرك تعرّف مخصص.
@@ -85,8 +81,6 @@ url: /ar/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 5. **Write** الـ JSON إلى القرص لاستخدامه لاحقًا.
 
 فيما يلي رسم بياني يوضح تدفق العملية.  
-
-![مخطط سير عمل مثال aspose ocr]((https://example.com/ocr-workflow.png) "مخطط سير عمل مثال aspose ocr")
 
 *نص بديل للصورة: مخطط سير عمل مثال aspose ocr يُظهر إنشاء المحرك، تحميل الصورة، التعرف، تحويل إلى JSON، وحفظ الملف.*
 
@@ -259,8 +253,3 @@ namespace AsposeOcrDemo
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

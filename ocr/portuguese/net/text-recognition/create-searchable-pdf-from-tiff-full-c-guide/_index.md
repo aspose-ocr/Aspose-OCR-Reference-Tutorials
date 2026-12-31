@@ -23,10 +23,6 @@ title: Criar PDF pesquisável a partir de TIFF – Guia completo em C#
 url: /pt/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de TIFF – Guia completo em C#
 
 Já precisou **criar PDF pesquisável** a partir de um TIFF digitalizado, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores se deparam com esse desafio quando precisam de um documento PDF/A‑2b que possa ser indexado por mecanismos de busca. Neste tutorial vamos percorrer o código exato que você precisa, explicar por que cada linha é importante e mostrar como **converter tiff para pdf** sem perder nenhum texto.
@@ -182,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visão geral visual
 
-![Exemplo de criação de PDF pesquisável a partir de TIFF](https://example.com/images/create-searchable-pdf.png "Exemplo de criação de PDF pesquisável a partir de TIFF")
-
 *A captura de tela mostra o PDF aberto no Acrobat com a barra de pesquisa destacando o texto encontrado.*
 
 ---
@@ -222,8 +216,3 @@ Acabamos de **create searchable PDF** a partir de um TIFF multipágina usando As
 Próximos passos? Experimente processar um lote de notas fiscais, teste diferentes configurações de idioma ou combine esse fluxo de trabalho com um sistema de gerenciamento de documentos. O céu é o limite assim que você souber como **create searchable pdf** em escala.
 
 Se você encontrou algum problema ou tem ideias de melhorias, sinta‑se à vontade para deixar um comentário. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

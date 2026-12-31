@@ -43,10 +43,6 @@ title: معالجة OCR الدفعية في بايثون – دليل برمجي
 url: /ar/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة دفعة OCR في بايثون – دليل برمجة شامل
 
 هل احتجت إلى **معالجة دفعة OCR** لكن لم تكن متأكدًا من كيفية تشغيلها بكفاءة على العشرات من الصفحات الممسوحة ضوئيًا؟ لست وحدك—غالبًا ما يواجه المطورون صعوبة عندما يحاولون استخراج النص من مجموعة صور دون أن يثقلوا وحدة المعالجة المركزية.
@@ -225,8 +221,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## نظرة بصرية عامة
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *نص بديل للصورة:* *مخطط تدفق معالجة دفعة OCR يوضح إنشاء قائمة الملفات، تنفيذ OCR المتوازي، وتلخيص النتائج.*
 
 ---
@@ -249,11 +243,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية معالجة دفعة صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

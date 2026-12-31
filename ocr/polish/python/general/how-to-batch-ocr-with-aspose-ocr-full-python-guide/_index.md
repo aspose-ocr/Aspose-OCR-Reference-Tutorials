@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Jak przetwarzać obrazy metodą OCR w trybie wsadowym przy użyciu Aspose
   OCR i AI sprawdzania pisowni. Dowiedz się, jak wyodrębniać tekst z obrazów, stosować
   sprawdzanie pisowni, korzystać z darmowych zasobów AI i korygować błędy OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -26,10 +26,6 @@ tags:
 title: Jak przeprowadzić wsadowe OCR przy użyciu Aspose OCR – Pełny przewodnik w Pythonie
 url: /pl/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak wykonywać OCR wsadowo przy użyciu Aspose OCR – Pełny przewodnik w Pythonie
 
@@ -210,8 +206,3 @@ Z tego miejsca możesz:
 Wykonywanie OCR wsadowo nie musi być uciążliwe. Korzystając z Aspose OCR razem z lekkim modelem AI, otrzymujesz **kompleksowe rozwiązanie**, które **wyodrębnia tekst z obrazów**, **stosuje sprawdzanie pisowni**, **koryguje błędy OCR** i **czysto zwalnia zasoby AI**. Wypróbuj skrypt na folderze testowym, dostosuj liczbę warstw GPU do swojego sprzętu i będziesz mieć gotowy do produkcji pipeline w kilka minut.
 
 Masz pytania dotyczące dostosowywania modelu, obsługi PDF‑ów lub integracji tego w usłudze webowej? zostaw komentarz poniżej lub napisz do mnie na GitHubie. Szczęśliwego kodowania i niech Twój OCR będzie zawsze precyzyjny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

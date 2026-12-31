@@ -23,10 +23,6 @@ title: วิธีดาวน์โหลดทรัพยากร OCR แ�
 url: /th/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดาวน์โหลดทรัพยากร OCR และจดจำข้อความจากภาพใน C#
 
 เคยสงสัย **วิธีดาวน์โหลดโมดูล OCR** เพื่อให้คุณสามารถรัน OCR ได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องประมวลผลภาพบนแล็ปท็อปในสถานที่ห่างไกล ข่าวดีคือ Aspose OCR ทำให้การดึงแพ็คภาษา ที่คุณต้องการ ไปใส่ในโฟลเดอร์ท้องถิ่นและ **จดจำข้อความจากไฟล์ภาพ** เป็นเรื่องง่าย  
@@ -192,8 +188,3 @@ class OfflineOcrDemo
 ต่อไปคุณอาจสำรวจการ **แปลงข้อความภาพภาษาฮินดีเป็น PDF**, หรือรวมผล OCR กับ API แปลภาษา ไม่ว่าคุณจะทำอย่างไร ทรัพยากรออฟไลน์ที่คุณดาวน์โหลดไว้จะทำให้แอปของคุณเร็วและเชื่อถือได้ แม้ไม่มีอินเทอร์เน็ต
 
 มีคำถามหรือเจอปัญหา? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

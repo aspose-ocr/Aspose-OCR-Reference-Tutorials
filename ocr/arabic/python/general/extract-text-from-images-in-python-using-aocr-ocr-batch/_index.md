@@ -4,7 +4,7 @@ date: 2026-06-25
 description: استخراج النص من الصور باستخدام مكتبة Python aocr – تعلم التعرف الضوئي
   على الحروف (OCR) الدفعي، ضبط وضعية التعرف على النص المطبوع، وإضافة معالج ما بعد
   الذكاء الاصطناعي.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch
@@ -48,10 +48,9 @@ schemas:
   - answer: Absolutely—just replace `aocr.RecognitionMode.PRINTED` with `aocr.RecognitionMode.HANDWRITTEN`.
       Expect a slower run time but better results on cursive notes.
     question: Can I change the recognition mode to handwritten?
-  - answer: 'The library ships with language packs. Install the desired language module
+  - answer: The library ships with language packs. Install the desired language module
       (`pip install aocr-lang-fr` for French, etc.) and set `ocr_batch.language =
-      "fr"` before running. ## Next Steps and Related Topics - **Parallel processing:**
-      Wrap the batch execution in a `concurrent.futures.ThreadPoolExecuto'
+      "fr"` before running.
     question: What if I need multilingual support?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: استخراج النص من الصور في بايثون باستخدام aocr OCR Batch
 url: /ar/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج النص من الصور في بايثون باستخدام aocr OCR Batch
 
@@ -322,7 +317,6 @@ python batch_ocr.py
 
 هذا كل شيء—الآن لديك أساس قوي
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -330,8 +324,3 @@ python batch_ocr.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Gyorsan listázd a helyi AI modelleket Pythonban. Tanuld meg, hogyan ellenőrizheted
   az inicializálást, indíthatsz automatikus modellletöltést, és ellenőrizheted a modell
   könyvtárát világos kódrészletekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Helyi AI modellek listázása Pythonban – lépésről lépésre útmutató
 url: /hu/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # List local AI models in Python – step‑by‑step guide
 
@@ -246,17 +242,10 @@ Most már tudod, hogyan **listázhatsz helyi AI modelleket** Pythonban, hogyan e
 
 Nyugodtan adaptáld a kódot a saját SDK‑dhez, vagy egészítsd ki naplózással, hibakezeléssel vagy több modell kiválasztásának logikájával. Boldog modellezést!
 
-
 ## What Should You Learn Next?
-
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

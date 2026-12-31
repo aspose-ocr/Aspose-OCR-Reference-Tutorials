@@ -19,10 +19,6 @@ title: 如何在 C# 中批量 OCR PNG 图像 – 完整指南
 url: /zh/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR PNG 图像 – 完整指南
 
 有没有想过 **如何批量 OCR** 一个充满截图的文件夹，而无需手动打开每个文件？你并不是唯一的——开发者经常询问如何批量 OCR 大量 PNG，尤其是当目标是提取文本 PNG 文件用于后续分析时。
@@ -182,8 +178,3 @@ File.WriteAllText(outputPath, content);
 接下来可以尝试更换 OCR 提供商、加入多线程后处理（例如拼写检查），或将生成的 `.txt` 文件导入搜索索引。掌握批量工作流后，可能性无限。
 
 有新的思路想分享吗？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

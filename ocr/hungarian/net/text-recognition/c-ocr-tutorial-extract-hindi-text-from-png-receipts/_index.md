@@ -24,10 +24,6 @@ title: c# OCR útmutató – Hindi szöveg kinyerése PNG nyugtákról
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Hindi szöveg kinyerése PNG nyugtákból
 
 Gondolkodtál már azon, hogyan **olvashatsz szöveget PNG** fájlokból egy C# alkalmazásban? Lehet, hogy sok hindi nyugtád van, és automatikusan szeretnéd kinyerni a összegeket. Ez pontosan azt a feladatot oldja meg ez a c# ocr tutorial—egy képet kereshető szöveggé alakít néhány kódsorral.
@@ -203,8 +199,6 @@ Ez a kis kódrészlet bemutatja, hogyan alakítható a nyers OCR kimenet struktu
 
 ## Kép illusztráció
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *The screenshot shows a Hindi receipt before and after OCR conversion.*  
 *A képernyőkép egy hindi nyugtát mutat OCR konverzió előtt és után.*
 
@@ -232,8 +226,3 @@ Ha érdekelnek ezek, nézd meg a **képet szöveggé konvertálás C#‑ban** é
 ### Jó kódolást!
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt a **c# ocr tutorial**‑t a saját projektjeidben. Ne feledd, az OCR csak az első lépés – a tiszta adatok jelentik a valódi varázslatot. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

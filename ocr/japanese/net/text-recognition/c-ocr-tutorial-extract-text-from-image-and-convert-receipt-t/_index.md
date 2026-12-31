@@ -20,10 +20,6 @@ title: C# OCRチュートリアル – 画像からテキストを抽出し、�
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-convert-receipt-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – レシート画像を構造化 JSON に変換
 
 C#で低レベルのピクセル計算に苦労せずに **画像からテキストを抽出** する方法を考えたことはありませんか？もしかしたら、簿記アプリを作っていてスキャンしたレシートから項目を取得する必要があるかもしれません。良いニュースは、車輪の再発明をする必要はなく、Aspose OCR が重い作業を代わりにやってくれるということです。
@@ -282,8 +278,3 @@ namespace ReceiptOcrDemo
 --- High‑confidence words (>90) ---
 Subtotal (
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

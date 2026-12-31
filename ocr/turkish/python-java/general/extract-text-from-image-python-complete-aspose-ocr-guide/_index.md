@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR kullanarak Python ile görüntüden metin çıkarın. Karışık Latin‑Kiril
   desteğiyle adım adım bir Python OCR öğreticisini öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -21,10 +21,6 @@ tags:
 title: Python ile Görüntüden Metin Çıkarma – Tam Aspose OCR Rehberi
 url: /tr/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüden Metin Çıkarma Python – Tam Aspose OCR Kılavuzu
 
@@ -216,8 +212,3 @@ Got a different use case or ran into an issue? Drop a comment, share your experi
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

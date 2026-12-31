@@ -43,10 +43,6 @@ title: Batch-OCR-behandling i Python – Komplett programmeringsguide
 url: /sv/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR-bearbetning i Python – Komplett programmeringsguide
 
 Har du någonsin behövt **batch OCR-bearbetning** men varit osäker på hur du kör den effektivt på dussintals skannade sidor? Du är inte ensam – utvecklare stöter ofta på problem när de försöker extrahera text från en bildbatch utan att överbelasta CPU:n.  
@@ -225,8 +221,6 @@ Kör skriptet med `python batch_ocr.py` och se terminalen fyllas med koncisa sta
 
 ## Visuell översikt
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram som illustrerar batch OCR‑bearbetningssteg")
-
 *Bild‑alt‑text:* *Diagram som illustrerar batch OCR‑bearbetningssteg, visar skapande av fillista, parallell OCR‑exekvering och resultatsammanfattning.*
 
 ---
@@ -249,11 +243,5 @@ Har du frågor om språkinställningar, bildförbehandling eller att distribuera
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Aspose OCR GPU를 사용하여 이미지에서 텍스트 인식
 url: /ko/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식하기 (Aspose OCR GPU 사용)
 
 천 줄이 넘는 코드를 작성하지 않고도 **이미지에서 텍스트를 인식**하고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증을 스캔해 비용 보고서를 만들거나 손글씨 메모를 검색 가능한 PDF로 변환하려는 경우 등, 사진에서 깨끗한 순수 텍스트를 추출하는 것은 흔한 요구입니다.
@@ -254,8 +250,3 @@ Intel i7‑12700H와 NVIDIA RTX 3060이 장착된 노트북에서 300 KB JPE
 - [Aspose.OCR for .NET을 사용한 이미지에서 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [언어 선택을 통한 C# 이미지 텍스트 추출 – Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

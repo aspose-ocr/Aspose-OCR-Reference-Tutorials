@@ -55,15 +55,9 @@ title: Cómo extraer texto de png en Java – guía de OCR por lotes
 url: /es/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer texto de png en Java – guía de OCR por lotes
 
 Si alguna vez necesitaste **extraer texto de png** de archivos pero no estabas seguro de cómo escalar la operación más allá de un puñado de imágenes, estás en el lugar correcto. Muchos desarrolladores comienzan con una llamada OCR de una sola imagen y rápidamente se topan con límites de rendimiento cuando la carpeta crece a decenas o cientos de archivos. Con Aspose OCR para Java puedes crear una robusta canalización OCR por lotes que recorre un directorio, filtra solo los tipos de imagen que te interesan, ejecuta el reconocimiento en paralelo y devuelve los resultados en el mismo orden que los archivos de origen. Al final de esta guía tendrás un fragmento Java listo para usar que maneja **procesamiento OCR por lotes** de forma fiable y eficiente.
-
-![Ejemplo de conversión de imágenes a texto](https://example.com/convert-images-to-text.png "Captura de pantalla de la salida de consola Java que muestra texto convertido de archivos PNG")
 
 ## Respuestas rápidas
 - **¿Qué biblioteca maneja OCR?** Aspose OCR for Java.
@@ -433,10 +427,3 @@ public class BatchParallelExample {
 - [Convertir imágenes a texto en Java Guía de procesamiento OCR por lotes](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Leer texto de una imagen en Java Guía completa de Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extraer texto de imágenes usando Aspose.OCR – Caracteres permitidos](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Ενεργοποίηση επιτάχυνσης GPU για OCR σε C# �
 url: /el/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Επιτάχυνσης GPU για OCR σε C# – Εξαγωγή Κειμένου από Αποδείξεις
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενεργοποιήσετε την επιτάχυνση GPU** όταν εκτελείτε OCR σε εικόνα από απόδειξη; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν οι OCR αγωγοί που εξαρτώνται από την CPU καθυστερούν, ειδικά με σαρώσεις υψηλής ανάλυσης.  
@@ -224,10 +220,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 Διασχίσαμε μια πλήρη εφαρμογή κονσόλας C# που **ενεργοποιεί την επιτάχυνση GPU** για το Aspose.OCR, **φορτώνει εικόνα για OCR**, **επιλέγει συσκευή GPU**, και τελικά **εξάγει κείμενο από απόδειξη** μέσω **αναγνώρισης κειμένου από εικόνα**. Ο κώδικας είναι έτοιμος για εκτέλεση, οι έννοιες εξηγήθηκαν, και έχετε έναν σαφή δρόμο για επέκταση της λύσης σε επεξεργασία παρτίδας ή πιο βαθιά εξαγωγή δεδομένων.
 
 Δοκιμάστε το με τις δικές σας αποδείξεις, προσαρμόστε τις ρυθμίσεις γλώσσας, και παρακολουθήστε την άνοδο της απόδοσης. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο—καλή προγραμματιστική!
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

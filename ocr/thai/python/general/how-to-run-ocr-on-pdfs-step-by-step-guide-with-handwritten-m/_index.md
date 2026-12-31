@@ -22,10 +22,6 @@ title: วิธีทำ OCR บน PDF – คู่มือขั้นต�
 url: /th/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน OCR บน PDF – บทเรียนเต็ม
 
 เคยสงสัย **how to run OCR** บน PDF ที่มีหลายภาษาและมีลายมือรก ๆ ไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บถาวรของจดหมายประวัติศาสตร์—การสกัดข้อความธรรมดาไม่เพียงพอ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไรเพื่อรัน OCR บน PDF, โหลด PDF OCR, สลับไปยังโหมด OCR ลายมือ, แล้วปรับผลลัพธ์ด้วย **Hugging Face OCR model** เพื่อการตรวจสอบการสะกดและไวยากรณ์  
@@ -48,8 +44,6 @@ url: /th/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 
 หากคุณเคยลองใช้เครื่องมือ OCR ธรรมดาและได้ผลลัพธ์เป็นตัวอักษรไร้สาระบนบันทึกลายมือ, ธง “handwritten OCR mode” คือสิ่งที่เปลี่ยนเกมที่คุณขาด  
 และด้วยโมเดล Hugging Face, คุณจะได้รับการปรับแต่งระดับมืออาชีพโดยไม่ต้องออกจากสภาพแวดล้อม Python ของคุณ  
-
-![แผนผังการทำงานของการรัน OCR](https://example.com/ocr-workflow.png "how to run OCR")
 
 *ข้อความแทนภาพ: แผนผังการทำงานของการรัน OCR*
 
@@ -193,8 +187,3 @@ spell_corrector.free_resources()
 - ศึกษาเทคนิคการควอนต้าของ Hugging Face ให้ลึกขึ้นเพื่อทำให้ขนาดโมเดลเล็กลงอีก  
 
 ขอให้สนุกกับการทำ OCR!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

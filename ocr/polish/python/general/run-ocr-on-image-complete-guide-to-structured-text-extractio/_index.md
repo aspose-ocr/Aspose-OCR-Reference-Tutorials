@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Dowiedz się, jak uruchomić OCR na obrazie i wyodrębnić tekst z współrzędnymi
   przy użyciu strukturalnego rozpoznawania OCR. Dołączony krok po kroku kod w Pythonie.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Uruchom OCR na obrazie – Kompletny przewodnik po ekstrakcji tekstu strukturalnego
 url: /pl/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Uruchom OCR na obrazie – Kompletny przewodnik po wyodrębnianiu tekstu strukturalnego
 
@@ -156,8 +152,6 @@ img.show()
 
 ![uruchom OCR na obrazie – przykład z bounding boxami](/images/ocr-bounding-boxes.png "uruchom OCR na obrazie – nakładka z bounding boxami")
 
-Tekst alternatywny powyżej zawiera **główne słowo kluczowe**, spełniając wymóg SEO dla atrybutów alt obrazów.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ Masz teraz solidne, samodzielne rozwiązanie do **uruchomienia OCR na obrazie** 
 Co dalej? Spróbuj zamienić silnik `aocr` na inną bibliotekę (Tesseract, EasyOCR) i zobacz, jak różnią się ich wyjścia strukturalne. Eksperymentuj z różnymi strategiami post‑procesingu, takimi jak sprawdzanie pisowni czy własne filtry regex, aby podnieść dokładność w swojej domenie. A jeśli budujesz większy pipeline, rozważ przechowywanie par `(text, bounds)` w bazie danych do późniejszej analizy.
 
 Miłego kodowania i niech Twoje projekty OCR będą zawsze precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

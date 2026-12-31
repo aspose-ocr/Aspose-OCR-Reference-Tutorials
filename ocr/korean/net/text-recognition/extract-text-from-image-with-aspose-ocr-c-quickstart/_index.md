@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 이미지에서 텍스트 추출 – C# 빠른
 url: /ko/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지에서 텍스트 추출 – C# 빠른 시작
 
 이미지에서 **텍스트를 추출**해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 특히 비라틴 스크립트인 경우 jpg 파일에서 텍스트를 읽는 데 지속적으로 고민합니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 C# 코드만으로 이미지 파일에 OCR을 실행할 수 있으며, 라이브러리가 필요에 따라 언어 팩을 다운로드해 줍니다.
@@ -246,8 +242,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 * OCR 흐름을 ASP.NET Core API에 통합해 다른 서비스가 필요할 때 텍스트 추출을 요청하도록 만들기.
 
 행복한 코딩 되시길 바라며, 이미지가 언제나 선명해서 완벽한 OCR 결과를 얻으시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /tr/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş OCR Teknikleri
 
 ## giriiş
@@ -62,7 +58,6 @@ Java OCR performansını artırmak için GPU'yu nasıl etkinleştireceğinizi ad
 Aspose.OCR for Java ile gelişmiş OCR tekniklerinde uzmanlaşmak hiç bu kadar kolay olmamıştı. Bu eğitimlere dalın ve Java projelerinizde metin tanımanın tam potansiyelini ortaya çıkarın. Sorunsuz entegrasyon, yüksek doğruluk ve çok yönlü metin çıkarma yetenekleriyle uygulamalarınızı geliştirin. Hemen indirin ve Aspose.OCR for Java ile OCR mükemmelliğine doğru ilk adımı atın!
 ## Gelişmiş OCR Teknikleri Eğitimleri
 ### [How to recognize text from image in Java using Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
-
 
 ### [Aspose.OCR for Java'da BufferedImage üzerinde OCR gerçekleştirme](./perform-ocr-buffered-image/)
 
@@ -153,12 +148,6 @@ Java'da Aspose OCR ile PDF dosyalarından yüksek doğrulukta metin çıkarın. 
 Java projelerinizde Aspose ile birden çok dili tanıyan OCR'ı etkinleştirin ve yüksek doğrulukla metin çıkarın.
 ### [El Yazısı Notlarda OCR – Aspose OCR ile Hataları Düzeltme](./ocr-handwritten-notes-fix-errors-with-aspose-ocr/)
 Aspose OCR kullanarak el yazısı notlarda OCR yapın ve tanıma hatalarını etkili bir şekilde düzeltin.
-
-
-
-
-
-
 
 ### [Java’da OCR için GPU’yu Etkinleştirme – Tam Kılavuz](./how-to-enable-gpu-for-ocr-in-java-complete-guide/)
 Java projelerinizde OCR performansını artırmak için GPU kullanımını etkinleştirin. Adım adım rehberle yüksek hız ve doğruluk elde edin.
@@ -289,10 +278,3 @@ Aspose.OCR for Java kullanarak görüntü kontrastını artırarak OCR doğrulu�
 ### [Java ile PDF Görüntülerini Sıkıştırma – Tam Toplu OCR'dan PDF'ye Rehber](./compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 Java ve Aspose.OCR kullanarak PDF içindeki görüntüleri sıkıştırın, toplu OCR uygulayın ve yüksek kalite PDF oluşturun.
 ### [Java'da Görüntüden Metin Tanıma – Tam OCR Kılavuzu](./recognize-text-from-image-in-java-complete-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

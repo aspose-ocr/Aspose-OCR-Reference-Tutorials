@@ -4,7 +4,7 @@ date: 2026-06-22
 description: التعرف على النص من ملفات PNG باستخدام Aspose OCR في بايثون – تعلم كيفية
   تحميل الصورة للتعرف الضوئي على الأحرف، تحويل الصورة إلى نص وقراءة النص من الصورة
   بسرعة.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -56,10 +56,6 @@ tags:
 title: التعرف على النص من ملف PNG باستخدام Aspose OCR Python – دليل كامل خطوة بخطوة
 url: /ar/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص من PNG باستخدام Aspose OCR Python – دليل كامل
 
@@ -275,8 +271,6 @@ if __name__ == "__main__":
 
 ---
 
-![مثال على التعرف على النص من PNG](https://example.com/ocr-png-screenshot.png "التعرف على النص من PNG")
-
 *الصورة تُظهر نافذة طرفية حيث يطبع السكريبت النص المستخرج من ملف PNG.*
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
@@ -286,8 +280,3 @@ if __name__ == "__main__":
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف الضوئي على نص الصورة باستخدام لغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للجاڤا](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تنزيل موارد OCR والتعرف على النص من 
 url: /ar/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنزيل موارد OCR والتعرف على النص من صورة في C#
 
 هل تساءلت يومًا **كيف تقوم بتنزيل وحدات OCR** حتى تتمكن من تشغيل OCR بدون اتصال بالإنترنت؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتاجون إلى معالجة الصور على حاسوب محمول في موقع بعيد. الخبر السار هو أن Aspose OCR يجعل الأمر سهلًا للغاية للحصول على حزم اللغات التي تحتاجها، وتوجيه المحرك إلى مجلد محلي، ثم **التعرف على النص من صورة**.
@@ -192,8 +188,3 @@ class OfflineOcrDemo
 في الخطوة التالية، قد تستكشف **استخراج نص صورة هندي** إلى ملفات PDF، أو دمج مخرجات OCR مع واجهة برمجة تطبيقات ترجمة. في كل الأحوال، الموارد غير المتصلة التي قمت بتنزيلها ستجعل تطبيقك سريعًا وموثوقًا حتى عندما يكون الإنترنت غير متاح.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

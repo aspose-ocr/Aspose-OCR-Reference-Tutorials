@@ -25,10 +25,6 @@ title: tutorial OCR c# – Ekstrak Teks dari Gambar dengan Aspose OCR
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# ocr – Ekstrak Teks dari Gambar dengan Aspose OCR
 
 Pernah membutuhkan **tutorial c# ocr** yang benar‑benar bekerja pada file PNG dunia nyata? Mungkin Anda sedang membuat pemindai struk, pemroses formulir multibahasa, atau hanya penasaran bagaimana mengubah gambar teks menjadi string yang dapat dicari. Apa pun kasusnya, Anda berada di tempat yang tepat.
@@ -220,10 +216,3 @@ Kami baru saja menyelesaikan **tutorial c# ocr** yang memandu Anda melalui **men
 Langkah selanjutnya? Coba alirkan output OCR ke indeks pencarian, kirim ke layanan terjemahan, atau gabungkan dengan Azure Cognitive Services untuk pipeline data yang lebih kaya. Langit adalah batasnya setelah Anda menguasai dasar‑dasar konversi gambar‑ke‑teks di C#.
 
 Selamat coding, dan jangan lupa bereksperimen dengan kualitas gambar yang berbeda—mesin OCR Anda akan berterima kasih!
-
-![c# ocr tutorial – contoh output OCR pada PNG skrip campuran](placeholder-image.png "c# ocr tutorial – tangkapan layar hasil OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

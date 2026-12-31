@@ -120,10 +120,6 @@ url: /pl/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów TIFF przy użyciu Aspose.OCR dla Javy
 
 W tym obszernej przewodniku dowiesz się **jak wyodrębnić tekst z tiff** przy użyciu Aspose.OCR dla Javy. Niezależnie od tego, czy potrzebujesz przeszukiwalnych PDF-ów dla systemu zarządzania dokumentami, czy chcesz indeksować zeskanowane umowy, ten tutorial przeprowadzi Cię przez każdy krok — od instalacji biblioteki po wyświetlenie wyników OCR — abyś mógł rozpocząć przetwarzanie obrazów TIFF w ciągu kilku minut.
@@ -266,10 +262,3 @@ A: Dołącz do dyskusji na **[Aspose.OCR forum](https://forum.aspose.com/c/ocr/1
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Javy](/ocr/java/ocr-basics/)
 - [Rozpoznawanie dokumentów PDF w OCR w Aspose.OCR dla Javy](/ocr/java/ocr-operations/recognize-pdf/)
 - [Wyodrębnianie tekstu z obrazu w Javie przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

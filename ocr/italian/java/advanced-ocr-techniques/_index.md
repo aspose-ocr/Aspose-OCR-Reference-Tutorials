@@ -7,10 +7,6 @@ weight: 22
 url: /it/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche OCR avanzate
 
 ## introduzione
@@ -112,12 +108,6 @@ Scopri come eseguire l'OCR su testi in più lingue con Aspose in Java, garantend
 Scopri come correggere gli errori di riconoscimento nelle note scritte a mano con Aspose OCR per Java.
 ### [Crea PDF Ricercabile – Guida Java per Convertire PDF Scansionati](./create-searchable-pdf-java-guide-to-convert-scanned-pdfs/)
 Impara a trasformare PDF scansionati in PDF ricercabili con Aspose.OCR per Java, passo dopo passo.
-
-
-
-
-
-
 
 ### [Come abilitare GPU per OCR ed estrarre testo da TIFF](./how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/)
 Abilita l'accelerazione GPU per l'OCR e estrai testo da file TIFF con Aspose.OCR per Java, garantendo alta velocità e precisione.
@@ -265,10 +255,3 @@ Scopri come migliorare il contrasto delle immagini per ottimizzare l'OCR in Java
 Scopri come comprimere le immagini PDF e eseguire OCR batch in Java, generando PDF ricercabili in modo rapido ed efficiente.
 ### [Come abilitare la GPU ed estrarre testo dalle immagini in Java](./how-to-enable-gpu-and-extract-text-from-images-in-java/)
 Scopri come attivare l'accelerazione GPU in Aspose.OCR per Java per estrarre rapidamente testo dalle immagini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

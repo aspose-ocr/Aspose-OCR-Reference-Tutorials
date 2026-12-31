@@ -25,10 +25,6 @@ title: Hogyan készítsünk ePub-ot képekből C#-ban – Lépésről lépésre 
 url: /hu/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk ePub-ot képekből C#‑ban – Teljes útmutató
 
 Gondoltad már, **hogyan készítsünk ePub‑ot** egy szkennelésből származó oldalak gyűjteményéből? Talán van néhány PNG‑ed egy klasszikus regényből, és szeretnéd őket egy rendezett ePub‑ba átalakítani, amit bármilyen eszközön olvashatsz. A jó hír, hogy az Aspose OCR‑rel **betöltheted a képet OCR‑hez**, kinyerheted a szöveget, majd **konvertálhatod a képet ePub‑ra** néhány C#‑sorral.
@@ -227,8 +223,3 @@ Most már tudod, **hogyan készítsünk ePub‑ot** egy szkennelt képből az As
 Készen állsz a következő kihívásra? Próbáld meg a PDF‑t ePub‑ra konvertálni, vagy kísérletezz az OCR‑bizonyossági küszöbök módosításával a zajos szkennelések pontosságának javítása érdekében. A lehetőségek határtalanok, ha erőteljes OCR‑t kombinálsz rugalmas ePub‑generálással.
 
 Boldog kódolást, és élvezd az újonnan elkészített ePub‑od olvasását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

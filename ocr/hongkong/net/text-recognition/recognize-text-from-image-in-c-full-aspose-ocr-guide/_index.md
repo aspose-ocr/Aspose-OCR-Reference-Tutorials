@@ -22,10 +22,6 @@ title: 在 C# 中從圖像辨識文字 – 完整 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識影像文字 – 完整 Aspose OCR 教學
 
 曾經需要 **辨識影像文字**，卻不確定該選哪個函式庫嗎？也許你手上有一批掃描過的收據、PNG 截圖，或是手寫筆記，想要將它們轉換成可搜尋的資料。好消息是：使用 Aspose.OCR 只要幾行 C# 程式碼，就能完成，而且還會產生一個整齊的 JSON 檔案，方便匯入其他系統。
@@ -176,8 +172,3 @@ foreach (var file in pngFiles)
 對於邊緣案例或效能調校有任何疑問嗎？歡迎在下方留言——祝開發愉快！ 
 
 ![辨識影像文字示範](/images/ocr-demo.png "說明 Aspose OCR 如何辨識影像文字的圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

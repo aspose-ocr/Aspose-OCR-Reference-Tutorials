@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε C# – Εξαγωγή Κειμένου από Εικόνα Γρήγορα
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** όταν χρειάζεται να εξάγετε λέξεις από μια εικόνα; Ίσως έχετε μια σαρωμένη απόδειξη, ένα στιγμιότυπο οθόνης μιας πινακίδας ή μια σελίδα από ινδική εφημερίδα και δεν μπορείτε να αντιγράψετε‑επικολλήσετε το κείμενο. Αυτό είναι ένα κλασικό *extract text from image* σενάριο, και το καλό νέο είναι ότι δεν χρειάζεστε υπηρεσία cloud ή διδακτορικό στην υπολογιστική όραση.
@@ -227,10 +223,3 @@ namespace OcrDemo
 Δοκιμάστε το με διαφορετικό language pack, δοκιμάστε μια φωτογραφία υψηλότερης ανάλυσης, ή τυλίξτε τη λογική σε μια web υπηρεσία. Ο ουρανός είναι το όριο, και έχετε μια σταθερή, αξιόπιστη βάση για να χτίσετε.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

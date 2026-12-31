@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python OCR으로 손글씨를 인식하는 방법을 배워보세요. 이 Python OCR 예제는 손글씨 텍스트를 추출하고 OCR을
   위한 이미지를 로드하는 과정을 안내합니다.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text
@@ -41,10 +41,6 @@ tags:
 title: Python으로 손글씨 인식하기 – 완전한 OCR 가이드
 url: /ko/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 손글씨 인식하기 – 완전한 OCR 가이드
 
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR을 사용해 스트림에서 이미지 텍스트 추출하기](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Aspose.OCR for .NET으로 OCR 최적화하기](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

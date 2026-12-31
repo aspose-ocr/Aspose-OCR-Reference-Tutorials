@@ -27,10 +27,6 @@ title: Запуск OCR на изображении с помощью Java – 
 url: /ru/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении с Java – ускоренное извлечение текста с помощью GPU
 
 Когда‑то вам нужно было **запустить OCR на изображении**, но вы не знали, с чего начать в Java? Вы не одиноки — многие разработчики сталкиваются с тем же самым, когда впервые пытаются извлечь текст из отсканированного чека или скриншота PNG.  
@@ -208,8 +204,3 @@ TOTAL           $8.30
 Счастливого кодинга, и пусть ваши чеки всегда читаются!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

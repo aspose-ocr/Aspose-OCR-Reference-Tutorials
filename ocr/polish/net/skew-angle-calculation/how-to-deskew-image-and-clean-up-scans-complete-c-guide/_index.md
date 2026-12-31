@@ -24,10 +24,6 @@ title: Jak wyprostować obraz i oczyścić skany – Kompletny przewodnik C#
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Pełny samouczek OCR w C#
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** plików, które wyglądają, jakby zostały zeskanowane przy użyciu chwiejnego skanera? Nie jesteś sam. Większość programistów napotyka ten problem, gdy źródłowy plik TIFF jest nieco przekrzywiony, a wyniki OCR są bałaganem. Dobra wiadomość? Kilka linijek C# pozwala wyprostować obraz, usunąć ziarniste tło i wydobyć czysty, przeszukiwalny tekst prosto z pliku.
@@ -193,8 +189,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![przykład prostowania obrazu](https://example.com/deskew-demo.png "przykład prostowania obrazu")
-
 *Tekst alternatywny obrazu:* **przykład prostowania obrazu** – pokazuje przed/po obróceniu TIFF skorygowanym przez AutoDeskewFilter.
 
 ## Podsumowanie
@@ -204,8 +198,3 @@ Omówiliśmy **jak prostować obraz** plików, **jak redukować szum**, oraz ca�
 Gotowy na kolejny krok? Spróbuj zamienić `AutoDeskewFilter` na `AutoRotateFilter`, jeśli Twoje dokumenty są do góry nogami, lub poeksperymentuj z `ContrastEnhancementFilter` w przypadku wyblakłych wydruków. Ten sam schemat — silnik → filtry → ładowanie → rozpoznawanie — obowiązuje we wszystkich scenariuszach Aspose OCR, więc możesz ponownie wykorzystać tę bazę dla PDF‑ów, PNG‑ów czy nawet zdjęć z aparatu.
 
 Miłego kodowania i niech Twój OCR zawsze będzie precyzyjny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

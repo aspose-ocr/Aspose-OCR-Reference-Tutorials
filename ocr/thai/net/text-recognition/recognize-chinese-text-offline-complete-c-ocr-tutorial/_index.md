@@ -21,10 +21,6 @@ title: การจดจำข้อความจีนแบบออฟไ�
 url: /th/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจีนแบบออฟไลน์ – คำแนะนำ C# OCR ฉบับสมบูรณ์
 
 เคยต้องการ **recognize chinese text** จากไฟล์ PNG ที่สแกนแล้ว แต่แอปของคุณทำงานบนเครื่องที่ไม่มีอินเทอร์เน็ตหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ระดับองค์กร—เช่น เซิร์ฟเวอร์ที่แยกออกจากเครือข่ายหรืออุปกรณ์ภาคสนาม—การพึ่งพาบริการคลาวด์ก็ไม่ใช่ตัวเลือก  
@@ -201,8 +197,3 @@ class OfflineExample
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python을 사용하여 OCR을 위한 이미지 전처리 방법. Otsu 방법으로 이미지를 이진화하고, 스캔한 문서의 기울기를 보정하는
   방법, 그리고 독일어 텍스트에 대한 OCR 정확도를 향상시키는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -49,10 +49,6 @@ tags:
 title: OCR을 위한 이미지 전처리 방법 – 완전한 파이썬 가이드
 url: /ko/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR을 위한 이미지 전처리 방법 – 완전한 파이썬 가이드
 
@@ -225,8 +221,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

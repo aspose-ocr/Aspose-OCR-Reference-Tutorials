@@ -29,10 +29,6 @@ title: Cetak Cantik JSON Python – Panduan Lengkap untuk Memformat & Mengonvers
 url: /id/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pretty Print JSON Python – Panduan Lengkap untuk Memformat & Mengonversi
 
 Pernah membutuhkan **pretty print JSON Python** dan bertanya-tanya mengapa outputnya selalu terlihat seperti satu baris yang tidak dapat dibaca? Anda tidak sendirian. Dalam banyak proyek, string JSON mentah adalah kekacauan yang berbelit, membuat proses debugging terasa seperti mencari jarum dalam tumpukan jerami.  
@@ -304,8 +300,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cara menggunakan Aspose OCR untuk mendapatkan hasil JSON dalam pengenalan gambar](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Cara menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

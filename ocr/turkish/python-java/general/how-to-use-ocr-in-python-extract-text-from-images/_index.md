@@ -47,10 +47,6 @@ title: Python'da OCR Nasıl Kullanılır – Görsellerden Metin Çıkarma
 url: /tr/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Kullanılır – Görüntülerden Metin Çıkarma
 
 Ever wondered **how to use OCR** in a Python project? You're not the only one. Whether you're building a receipt scanner, a document archiver, or just curious about turning a screenshot into editable text, the ability to **extract text from image** files is a game‑changer.
@@ -66,14 +62,12 @@ Bu öğreticide, Aspose OCR kütüphanesinin kurulmasından bir PNG dosyasından
 - The Aspose OCR package installed via `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - İşlemek istediğiniz bir görüntü dosyası—demo olarak `sample-multi-lang.png` kullanalım.
 
 Having these prerequisites ready will keep the flow smooth and avoid “module not found” surprises later on.
-
-![Python'da OCR Kullanım İş Akışı](https://example.com/ocr-workflow.png "Python'da OCR Nasıl Kullanılır – adım adım gösterim")
 
 *Görsel alt metni: Python'da OCR kullanarak bir görüntüden metin çıkarma sürecini gösteren diyagram.*
 
@@ -262,11 +256,5 @@ Got questions about handling tricky fonts, scaling performance, or licensing? Dr
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

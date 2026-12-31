@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Az OCR automatikus nyelvfelismerése egyszerű. Tanulja meg, hogyan töltsön
   be képet OCR-hez, engedélyezze az automatikus nyelvfelismerést, és néhány lépésben
   ismerje fel a szöveget a képen.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Automatikus nyelvfelismerés OCR-rel – Teljes Python útmutató
 url: /hu/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Automatikus nyelvfelismerés OCR-rel – Teljes Python útmutató
 
@@ -213,8 +209,6 @@ A nyelvkódot és a kinyert szöveget kell látnod, pontosan úgy, mint a fenti 
 
 ## Vizuális áttekintés
 
-![automatikus nyelvfelismerés példa kimenet](https://example.com/auto-lang-detect.png "automatikus nyelvfelismerés")
-
 *Alt szöveg:* automatikus nyelvfelismerés példa kimenet, amely a felismert nyelvkódot és a kinyert többnyelvű szöveget mutatja.
 
 ---
@@ -236,8 +230,3 @@ Nyugodtan kísérletezz különböző képformátumokkal (`.jpg`, `.tif`), és f
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képen az Aspose OCR-rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 이미지에 OCR 수행 – 완전한 Aspose OCR 가이드
 url: /ko/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에 OCR 수행 – 완전한 Aspose OCR 가이드
 
 이미지 파일에 **perform OCR on image**을 수행해야 했지만 C# 프로젝트에 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캐너, 다국어 표지판 판독기, 아카이브 디지털화와 같은 실제 애플리케이션에서는 **extract text from image**을 빠르게 수행할 수 있는 것이 큰 변화를 가져옵니다.  
@@ -41,8 +37,6 @@ url: /ko/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 - **extract text from image**를 수행하고 표시하는 방법으로, 이후 처리에 사용할 준비된 문자열을 제공합니다.  
 
 > **Prerequisite:** .NET 6.0 이상, Visual Studio(또는 기타 C# IDE), Aspose OCR NuGet 패키지. 사전 OCR 경험은 필요하지 않습니다.
-
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
 
 ## 1단계: Aspose OCR NuGet 패키지 설치
 
@@ -195,8 +189,3 @@ Aspose OCR을 사용해 C#에서 **perform OCR on image**하는 방법을 방금
 이제 배치 처리, OCR 결과를 번역 API와 통합, 혹은 검색 가능한 데이터베이스에 저장하는 등을 탐색해 볼 수 있습니다. 다음 단계가 무엇이든 핵심 패턴은 동일합니다: 엔진 초기화, 언어 설정, 이미지 제공, 텍스트 읽기.
 
 OCR, 다국어 지원, 성능 튜닝 등에 대해 더 궁금한 점이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

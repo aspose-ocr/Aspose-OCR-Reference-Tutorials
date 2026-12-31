@@ -25,10 +25,6 @@ title: Exécuter la reconnaissance optique de caractères sur une image avec Jav
 url: /fr/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter OCR sur une image avec Java – Tutoriel complet
 
 Vous vous êtes déjà demandé comment **exécuter OCR sur image** directement depuis du code Java ? Peut-être avez‑vous une collection de reçus thaïlandais, de documents numérisés ou de captures d’écran et vous avez besoin du texte sans le taper manuellement. C’est un problème courant, surtout lorsque la source est un PNG et que la langue n’est pas latine.  
@@ -215,8 +211,3 @@ Vous pourriez maintenant :
 Essayez‑le avec vos propres images — ajustez les paramètres de pré‑traitement, expérimentez différents formats de fichier, et voyez à quel point la solution est robuste dans votre flux de travail réel.
 
 Bon codage, et que vos pipelines OCR soient toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

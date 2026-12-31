@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Learn how to run OCR on PDF and improve OCR accuracy using a Hugging
   Face model. Step‑by‑step setup, load PDF for OCR, and configure Hugging Face model.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: run OCR on PDF – Complete Guide to Boost Accuracy
 url: /python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # run OCR on PDF – Complete Guide to Boost Accuracy
 
@@ -189,7 +185,7 @@ Notice how the AI‑enhanced version corrected the zero‑letter mix‑ups (`Inv
 
 ## Optional: Visualizing the Process
 
-Below is a simple diagram that outlines the flow. The alt text contains the primary keyword to satisfy SEO.
+Below is a simple diagram that outlines the flow.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -249,17 +245,10 @@ Feel free to experiment—swap the model repo ID for a newer LLM, tweak the prom
 
 If you’ve followed along, you now have a solid foundation for building robust, AI‑enhanced document
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

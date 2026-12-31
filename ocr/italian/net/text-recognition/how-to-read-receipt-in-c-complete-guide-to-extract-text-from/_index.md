@@ -25,10 +25,6 @@ title: Come leggere una ricevuta in C# – Guida completa per estrarre il testo 
 url: /it/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere una ricevuta in C# – Guida completa
 
 Ti sei mai chiesto **come leggere le ricevute** in modo programmatico? Forse stai creando un'app di tracciamento delle spese e hai bisogno di estrarre le voci da una foto di una ricevuta della spesa. Nella mia esperienza il punto dolente più grande è trasformare quel JPEG sfocato in dati strutturati effettivamente utilizzabili. La buona notizia? Con poche righe di C# e Aspose OCR puoi **estrarre testo da immagine**, poi **convertire immagine in JSON** in modo quasi magico.
@@ -270,8 +266,3 @@ Prossimi passi che potresti esplorare:
 - **Sostituire Aspose OCR** con un altro motore (Tesseract, Microsoft Azure OCR) se la licenza è un problema—basta mantenere lo stesso pattern “carica file immagine C#”.
 
 Sentiti libero di sperimentare, rompere le cose e poi tornare qui per un ripasso. Se incontri difficoltà, la community (e i forum Aspose) sono ottimi posti dove chiedere. Buona programmazione e divertiti a trasformare quelle ricevute cartacee in dati puliti e ricercabili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

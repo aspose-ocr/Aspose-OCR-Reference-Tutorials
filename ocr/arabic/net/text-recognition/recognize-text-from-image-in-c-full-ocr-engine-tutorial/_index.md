@@ -30,10 +30,6 @@ title: التعرف على النص من الصورة في C# – دليل كا�
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة في C# – دليل كامل لمحرك OCR
 
 هل احتجت يوماً إلى **التعرف على النص من الصورة** لكن لم تكن متأكدًا أي مكتبة C# تختار؟ لست وحدك—المطورون يواجهون باستمرار تحويل الإيصالات الممسوحة، لقطات الشاشة، أو الملاحظات المكتوبة يدويًا إلى نص قابل للبحث. الخبر السار؟ باستخدام **محرك OCR حديث لـ C#** يمكنك القيام بذلك ببضع أسطر فقط، ثم **تحويل الصورة إلى JSON** أو **تحويل الصورة إلى XML** للمعالجة اللاحقة.
@@ -256,8 +252,3 @@ Total: $1,234.56
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

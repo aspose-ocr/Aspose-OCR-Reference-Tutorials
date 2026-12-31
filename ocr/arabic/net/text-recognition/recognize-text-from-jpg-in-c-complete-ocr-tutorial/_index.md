@@ -23,10 +23,6 @@ title: التعرف على النص من JPG في C# – دليل OCR كامل
 url: /ar/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من JPG في C# – دليل OCR كامل
 
 هل احتجت يوماً إلى **التعرف على النص من ملفات JPG** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون استخراج النص من ملفات الصور لأول مرة، خاصةً عندما يكون المصدر JPEG.
@@ -174,8 +170,3 @@ class Program
 أصبح لديك الآن مثال **C# OCR** قوي يُ **يتعرف على النص من ملفات JPG**، **يستخرج النص من الصورة**، و **يحول الصورة إلى نص** ببضع أسطر من الكود فقط. من خلال إتقان خطوات **load image for OCR**، يمكنك تعديل هذا النمط لأي صيغة صورة أو دمجه في خطوط معالجة مستندات أكبر.
 
 هل أنت مستعد للتحدي التالي؟ جرّب إضافة معالجة مسبقة للصور لتحسين الدقة، أو استكشف قدرات OCR متعددة اللغات من Aspose. إذا واجهت أي عائق، راجع الوثائق الرسمية لـ Aspose.OCR أو اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

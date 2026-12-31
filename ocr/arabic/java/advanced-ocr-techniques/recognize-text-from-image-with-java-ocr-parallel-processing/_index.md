@@ -22,10 +22,6 @@ title: التعرف على النص من الصورة باستخدام Java OCR 
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة باستخدام Java OCR – دليل المعالجة المتوازية
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** لكنك واجهت عنق زجاجة في الأداء؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يمر محرك OCR أحادي الخيط عبر ملفات TIFF متعددة الصفحات، محولاً مهمة سريعة إلى ماراثون.  
@@ -180,8 +176,6 @@ OcrResult part1 = engine.recognize();
 
 ## ملخص بصري
 
-![مثال على التعرف على النص من صورة](image-placeholder.png "التعرف على النص من صورة")
-
 *نص بديل:* “مخطط يوضح تدفق التعرف على النص من صورة باستخدام Java OCR مع المعالجة المتوازية”
 
 ---
@@ -197,8 +191,3 @@ OcrResult part1 = engine.recognize();
 - نشر الحل كخدمة ميكروية خلف نقطة نهاية REST لتوفير OCR عند الطلب.
 
 جرّبه، عدّل عدد الخيوط، وشاهد مدى تسريع خط أنابيبك. إذا واجهت أي صعوبات، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: إنشاء تدفق في الذاكرة BytesIO بايثون – دليل
 url: /ar/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تدفق في الذاكرة BytesIO بايثون – دليل كامل لتراخيص Aspose OCR
 
 هل احتجت يومًا إلى **إنشاء تدفق في الذاكرة BytesIO بايثون** لتتمكن من تمرير الترخيص مباشرةً إلى المكتبة دون لمس نظام الملفات؟ لست وحدك. عند العمل مع Aspose OCR Python SDK، يواجه العديد من المطورين خطأ “ملف الترخيص غير موجود” لأنهم يحاولون تحميل الترخيص من القرص بدلاً من مصدر في الذاكرة.
@@ -228,10 +224,4 @@ WordsLicense().setLicenseFromStream(license_stream)
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

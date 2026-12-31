@@ -25,10 +25,6 @@ title: Durchsuchbares PDF in C# erstellen – Bild zu PDF OCR
 url: /de/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF in C# erstellen – Bild zu PDF OCR
 
 Haben Sie jemals **create searchable PDF** aus einem gescannten Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Büroabläufen ist ein **searchable PDF** der Unterschied zwischen einer Sackgasse‑Datei und einem durchsuchbaren Archiv.  
@@ -184,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 Öffnen Sie `output.pdf` und Sie sollten jedes Wort aus dem ursprünglichen TIFF in das Suchfeld des Viewers eingeben können, wobei die Treffer hervorgehoben werden.
 
-![Beispiel für durchsuchbares PDF](placeholder-image.png){: .align-center alt="Beispiel für durchsuchbares PDF"}
-
 *Der obige Screenshot zeigt ein durchsuchbares PDF, das in einem Viewer geöffnet ist, wobei die versteckte Textebene aktiv ist.*
 
 ---
@@ -239,8 +233,3 @@ Wenn Sie bereit sind, weiterzugehen, probieren Sie:
 
 * **Convert TIFF to PDF** für nicht‑durchsuchbare Archive (einfach den OCR‑Schritt überspringen).  
 * Experimentieren Sie mit **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

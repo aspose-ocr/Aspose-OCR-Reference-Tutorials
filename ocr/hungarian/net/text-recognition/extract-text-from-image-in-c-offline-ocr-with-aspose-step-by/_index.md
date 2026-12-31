@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből C#-ban – Offline OCR az Aspose-szal (Lépé
 url: /hu/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#‑ban – Offline OCR az Aspose‑szal
 
 Valaha is szükséged volt **kép szövegének kinyerésére**, de aggódtál a hálózati késleltetés vagy a licencfeltételek miatt? Nem vagy egyedül. Sok fejlesztő akad el, amikor olyan szerveren akar OCR‑t futtatni, amelynek nincs internetkapcsolata, különösen ha a forrás mind angol, mind arab karaktereket tartalmaz.
@@ -246,8 +242,3 @@ Próbáld ki, módosítsd a nyelvlistát, ha például kínai vagy hindi támoga
 - Kombináld az OCR kimenetet **Entity Framework**‑tel, hogy a kinyert adatokat adatbázisban tárold.
 
 Boldog kódolást, és ne feledd: a legjobb OCR eredmények tiszta képekkel és a megfelelő nyelvi erőforrásokkal kezdődnek. Ha elakadsz, írj egy megjegyzést alább – szívesen segítek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

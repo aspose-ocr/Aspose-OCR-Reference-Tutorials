@@ -23,10 +23,6 @@ title: Cómo usar OCR en Java – Extraer texto de una imagen con corrección or
 url: /es/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en Java – Extraer texto de una imagen con corrección ortográfica
 
 ¿Alguna vez te has preguntado **cómo usar OCR** para convertir una foto borrosa de un recibo en texto limpio y buscable? No estás solo. En muchos proyectos —aplicaciones de seguimiento de gastos, pipelines de digitalización de facturas, o incluso un script rápido para tomar notas— obtener texto fiable de una imagen es el primer obstáculo.  
@@ -211,8 +207,3 @@ A partir de aquí, considera encadenar esta lógica con una escritura en base de
 ¡Feliz codificación, y que tus resultados de OCR siempre sean más limpios que tus recibos manchados de café! 
 
 ![diagrama de cómo usar OCR mostrando imagen → motor OCR → flujo de texto corregido]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

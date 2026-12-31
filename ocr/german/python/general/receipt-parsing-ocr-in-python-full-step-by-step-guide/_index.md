@@ -30,10 +30,6 @@ title: Beleg‑Parsing OCR in Python – Vollständige Schritt‑für‑Schritt�
 url: /de/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beleg‑Parsing‑OCR in Python – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man einen verschwommenen Supermarkt‑Beleg in sauberes, durchsuchbares JSON verwandelt? **Receipt parsing OCR** ist die Antwort, und Sie benötigen keinen Doktortitel in Computer Vision, um es zum Laufen zu bringen. In diesem Tutorial führen wir Sie durch ein praktisches **python ocr example**, das ein Bild lädt, strukturierte Texterkennung ausführt und einen hübsch formatierten JSON‑String ausgibt – perfekt, um ihn in Buchhaltungssoftware oder Analyse‑Pipelines zu speisen.
@@ -186,11 +182,5 @@ Viel Spaß beim Coden!
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

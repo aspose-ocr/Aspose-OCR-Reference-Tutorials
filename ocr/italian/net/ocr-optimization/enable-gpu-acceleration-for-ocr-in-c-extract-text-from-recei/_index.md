@@ -24,10 +24,6 @@ title: Abilita l'accelerazione GPU per l'OCR in C# – Estrai il testo dalle ric
 url: /it/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita l'accelerazione GPU per OCR in C# – Estrai il testo dalle ricevute
 
 Ti sei mai chiesto come **abilitare l'accelerazione GPU** durante l'esecuzione di OCR su un'immagine di una ricevuta? Non sei l'unico. Molti sviluppatori si trovano bloccati quando le loro pipeline OCR legate alla CPU procedono a rilento, soprattutto con scansioni ad alta risoluzione.  
@@ -224,10 +220,3 @@ Ognuna di queste si basa sulla stessa base—**carica l'immagine per OCR**, **se
 Abbiamo illustrato un'app console C# completa che **abilita l'accelerazione GPU** per Aspose.OCR, **carica l'immagine per OCR**, **seleziona il dispositivo GPU**, e infine **estrae il testo dalla ricevuta** **riconoscendo il testo dall'immagine**. Il codice è pronto per l'esecuzione, i concetti sono spiegati, e hai un percorso chiaro per estendere la soluzione a elaborazione batch o estrazione dati più approfondita.
 
 Provalo con le tue ricevute, modifica le impostazioni della lingua e osserva il salto di prestazioni. Se incontri problemi, sentiti libero di lasciare un commento—buon coding! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

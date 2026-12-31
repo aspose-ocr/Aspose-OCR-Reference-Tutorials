@@ -52,10 +52,6 @@ title: Cách sử dụng OCR trong C# – Nhận dạng văn bản tiếng Trung
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-recognize-chinese-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Nhận dạng văn bản tiếng Trung từ JPG
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy các từ ra khỏi một bức ảnh bạn chụp bằng điện thoại chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như máy quét biên lai, ứng dụng dịch thuật, hoặc nhập dữ liệu tự động—bạn sẽ cần **trích xuất văn bản từ hình ảnh** một cách nhanh chóng và đáng tin cậy.
@@ -292,8 +288,3 @@ Có câu hỏi về tối ưu hiệu năng, giấy phép, hoặc tích hợp OCR
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

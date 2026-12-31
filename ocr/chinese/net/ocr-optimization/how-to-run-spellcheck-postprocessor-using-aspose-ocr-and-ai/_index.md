@@ -47,10 +47,6 @@ title: 如何使用 Aspose OCR 和 AI 运行拼写检查后处理器
 url: /zh/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 和 AI 运行拼写检查后处理器
 
 如果您需要 **运行拼写检查后处理器** 对 OCR 输出进行校正，本指南提供了一个完整、可直接运行的解决方案。无论是清理扫描发票、处理表单，还是改进从照片中提取的文本，下面的步骤都可以帮助您将 Aspose 的 AI 驱动拼写检查处理器附加到任意 `OcrResult` 对象上。
@@ -78,8 +74,6 @@ url: /zh/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 * 正确释放 AI 引擎以释放本机资源  
 
 完成后，您将得到一个可运行的控制台应用程序，能够将校正后的 OCR 文本打印到控制台。
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="使用 Aspose OCR 在 OCR 结果上运行拼写检查后处理的示意图"}
 
 ## 步骤 1：安装必需的 NuGet 包
 
@@ -294,8 +288,3 @@ class Program
 - [Create Spell Check Processor with Aspose OCR AI – Full Guide](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [How to Run OCR with Aspose – Complete Guide to Adding a Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [how to run OCR with Aspose AI – Step‑by‑Step Guide](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Känn igen text från en bild snabbt genom att lära dig hur du laddar bilden
   för OCR och extraherar data från ett specifikt område. Följ den här praktiska guiden.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -22,10 +22,6 @@ tags:
 title: Känn igen text från bild – Steg‑för‑steg Python OCR‑handledning
 url: /sv/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # recognize text from image – Complete Python OCR Walkthrough
 
@@ -198,8 +194,3 @@ Nästa steg kan vara att utforska:
 - Byta till en molnbaserad OCR‑tjänst (Google Vision, Azure Computer Vision) när du behöver högre pålitlighet i stor skala.
 
 Prova det, justera rektangelkoordinaterna så att de matchar dina egna formulär, och se automatiseringen ta över. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

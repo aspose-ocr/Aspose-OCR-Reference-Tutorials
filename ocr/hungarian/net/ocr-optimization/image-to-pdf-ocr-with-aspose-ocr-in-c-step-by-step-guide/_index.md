@@ -38,10 +38,6 @@ title: 'Kép PDF-re OCR-rel Aspose OCR segítségével C#-ban: lépésről‑lé
 url: /hu/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép PDF-re OCR-rel az Aspose OCR segítségével C#-ban: lépésről‑lépésre útmutató
 
 Ha **kép PDF-re OCR-rel** szeretne dolgozni egy .NET alkalmazásban, ez az útmutató pontosan megmutatja, hogyan töltsön be egy képet OCR-hez, hogyan végezze el az előfeldolgozást, és hogyan exportálja a felismert szöveget kereshető PDF‑ként. Megtekint egy teljes *Aspose OCR C# példát*, amely cirill szöveget nyer ki egy képből, és az eredményt PDF‑fájlba menti.
@@ -235,8 +231,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

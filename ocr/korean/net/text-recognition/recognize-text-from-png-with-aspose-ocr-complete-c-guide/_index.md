@@ -66,10 +66,6 @@ title: Aspose OCR로 PNG에서 텍스트 인식 – 완전 C# 가이드
 url: /ko/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 PNG 텍스트 인식 – 완전한 C# 가이드
 
 .NET 애플리케이션에서 **PNG에서 텍스트 인식**이 필요했던 적이 있나요? Aspose OCR을 사용하면 **스캔된 페이지에서 텍스트 추출** 및 **이미지에 대한 OCR 수행**을 저수준 이미지 처리 없이 빠르게 할 수 있습니다. 이 튜토리얼에서는 바로 실행 가능한 C# 예제를 단계별로 살펴보고, 각 라인이 왜 중요한지 설명하며, 실제 프로젝트에 적용하는 방법을 보여드립니다.
@@ -202,7 +198,6 @@ Thank you for your purchase!
 빈 문자열이 반환된다면 이미지에 **인식 가능한 텍스트**가 포함되어 있는지(명확한 대비, 흐릿한 표지 사진이 아님) 다시 확인하세요. Aspose OCR은 고품질 스캔(예: 300 dpi 이상)에서 가장 잘 동작합니다.
 
 > **이미지 예시**  
-> ![PNG에서 텍스트 인식 예시 출력](https://example.com/ocr-output.png "PNG에서 텍스트 인식 – 콘솔 출력")
 
 ## 단계 4: **스캔된 페이지에서 텍스트 추출** 시 흔히 발생하는 문제
 
@@ -288,8 +283,3 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지에서 텍스트 추출 – Aspose.OCR로 라인 인식](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

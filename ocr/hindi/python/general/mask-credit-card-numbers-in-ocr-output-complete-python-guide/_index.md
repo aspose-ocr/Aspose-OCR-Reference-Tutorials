@@ -25,10 +25,6 @@ title: OCR आउटपुट में क्रेडिट कार्ड �
 url: /hi/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्रेडिट कार्ड नंबरों को मास्क करें – पूर्ण Python गाइड
 
 क्या आपको कभी OCR इंजन से सीधे प्राप्त टेक्स्ट में **क्रेडिट कार्ड नंबरों को मास्क करने** की ज़रूरत पड़ी है? आप अकेले नहीं हैं। नियामक उद्योगों में, पूर्ण PAN (Primary Account Number) को उजागर करना PCI अनुपालन ऑडिटरों के साथ बड़ी समस्या बन सकता है। अच्छी खबर यह है कि कुछ ही पंक्तियों के Python कोड और AsposeAI के पोस्ट‑प्रोसेसिंग हुक के साथ, आप मध्य के आठ अंकों को स्वचालित रूप से छिपा सकते हैं और सुरक्षित रह सकते हैं।
@@ -43,7 +39,7 @@ url: /hi/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - कई कार्ड फ़ॉर्मेट या अंतरराष्ट्रीय नंबरों के लिए पैटर्न को कैसे विस्तारित करें।
 - अपेक्षित आउटपुट और यह कैसे सत्यापित करें कि मास्किंग काम कर रहा है।
 
-> **Prerequisites** – आपके पास एक कार्यशील Python 3 वातावरण, Aspose.AI for OCR पैकेज इंस्टॉल (`pip install aspose-ocr`), और एक सैंपल इमेज (जैसे `receipt.png`) होनी चाहिए जिसमें क्रेडिट‑कार्ड नंबर हो। अन्य कोई बाहरी सेवा आवश्यक नहीं है।
+> **Prerequisites** – आपके पास एक कार्यशील Python 3 वातावरण, Aspose.AI for OCR पैकेज इंस्टॉल (`pip install aspose-ocr-python-net`), और एक सैंपल इमेज (जैसे `receipt.png`) होनी चाहिए जिसमें क्रेडिट‑कार्ड नंबर हो। अन्य कोई बाहरी सेवा आवश्यक नहीं है।
 
 ---
 
@@ -260,10 +256,3 @@ Date: 2026-04-26
 अगला कदम? इस मास्क को एक **डेटाबेस इन्सर्शन** रूटीन के साथ जोड़ें जो केवल आखिरी चार अंक ही स्टोर करे, या एक **बैच प्रोसेसर** बनाएं जो रात भर पूरी फ़ोल्डर की रसीदें स्कैन करे। आप अन्य **OCR पोस्ट‑प्रोसेसिंग** कार्यों जैसे पता मानकीकरण या भाषा पहचान को भी एक्सप्लोर कर सकते हैं—हर एक यहाँ दिखाए गए पैटर्न का पालन करता है।
 
 यदि आपके पास किनारे के मामलों, प्रदर्शन, या कोड को किसी अन्य OCR लाइब्रेरी के लिए अनुकूलित करने के बारे में प्रश्न हैं, तो नीचे टिप्पणी करें, और बातचीत जारी रखें। Happy coding, and stay secure!
-
-![क्रेडिट कार्ड नंबरों को मास्क करने के OCR पाइपलाइन में कैसे काम करता है का चित्रण](https://example.com/images/ocr-mask-flow.png "OCR पोस्ट‑प्रोसेसिंग मास्किंग फ्लो का चित्र")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

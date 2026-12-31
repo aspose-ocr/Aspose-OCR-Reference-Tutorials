@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Leer hoe je gecachte AI-modellen kunt weergeven met de AI‑SDK in Python.
   Inclusief stappen om de modelcachemap op te halen en lokale AI-modellen efficiënt
   te beheren.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -58,10 +58,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -71,10 +70,6 @@ tags:
 title: Lijst van gecachte AI-modellen in Python – Complete gids
 url: /nl/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lijst van gecachte AI-modellen in Python – Complete gids
 
@@ -162,8 +157,6 @@ Op Windows zie je misschien iets als `C:\Users\you\AppData\Local\ai\models`. Het
 ---
 
 ## Visueel overzicht
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt‑tekst:* Diagram dat laat zien hoe je gecachte AI-modellen opsomt, hun namen ophaalt en de cache‑directory lokaliseert.
 
@@ -309,8 +302,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe batch OCR‑afbeeldingen te verwerken met List in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

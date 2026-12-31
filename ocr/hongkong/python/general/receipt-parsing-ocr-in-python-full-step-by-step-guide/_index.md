@@ -28,10 +28,6 @@ title: Python 中的收據解析 OCR – 完整逐步指南
 url: /zh-hant/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 收據解析 OCR（Python）全步驟指南
 
 有沒有想過如何把模糊的超市收據變成乾淨、可搜尋的 JSON？**Receipt parsing OCR** 就是答案，而且你不需要計算機視覺博士學位就能讓它運作。在本教學中，我們將一步步示範一個實用的 **python ocr example**，從載入影像、執行結構化文字辨識，到輸出格式化的 JSON 字串——非常適合匯入記帳軟體或分析管線。
@@ -200,11 +196,5 @@ print(json_str)
 
 以下教學與本篇內容緊密相關，能在此基礎上延伸更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索不同實作方式。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

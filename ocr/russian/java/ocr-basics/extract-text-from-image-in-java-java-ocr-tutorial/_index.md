@@ -23,10 +23,6 @@ title: Извлечение текста из изображения в Java �
 url: /ru/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в Java – Полное руководство по OCR
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, с чего начать в Java? Вы не одиноки — разработчики постоянно сталкиваются с этой проблемой, когда преобразуют отсканированные вывески, чеки или рукописные заметки в поисковые строки.  
@@ -226,8 +222,3 @@ public class KannadaOcrExample {
 Мы прошли полный пример на Java, который **извлекает текст из изображения**, показав, как **загрузить изображение для OCR**, настроить языковые параметры и **использовать OCR в Java** для получения читаемых строк. Фрагмент автономный, корректно обрабатывает ошибки и может быть вставлен в любой Java‑проект с минимумом усилий.  
 
 Попробуйте, измените код языка, и скоро вы будете превращать отсканированные документы в поисковые данные без усилий. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

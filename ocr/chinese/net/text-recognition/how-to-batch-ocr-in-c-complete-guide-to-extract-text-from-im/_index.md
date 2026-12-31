@@ -20,10 +20,6 @@ title: 如何在 C# 中批量进行 OCR – 提取图像文本的完整指南
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 从图像提取文本的完整指南
 
 有没有想过 **如何批量 OCR** 几十张扫描收据，而不必为每个文件编写单独的程序？你并不是唯一有此困惑的人。在许多真实项目中，快速且可靠地 **从图像中提取文本** 是日常的痛点。
@@ -188,8 +184,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 你刚刚学习了使用 Aspose 的 `OcrEngine` 在 C# 中 **如何批量 OCR**。只需创建一次引擎，准备图像文件列表，并使用简单的预览回调调用 `RecognizeBatch`，就能高效地 **从图像中提取文本** 并实现规模化。调整引擎设置以获得更高准确率，加入错误处理，你就拥有了一个生产就绪的 **批量文本提取** 流程。
 
 祝编码愉快，愿你的 OCR 运行快速且无错误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

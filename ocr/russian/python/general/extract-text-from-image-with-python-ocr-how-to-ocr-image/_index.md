@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Извлеките текст из изображения с помощью библиотеки aocr для Python.
   Узнайте, как выполнять OCR изображения, загружать изображение для OCR и распознавать
   специальные символы всего в несколько строк.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Извлечение текста из изображения с помощью Python OCR – Как распознать изображение
 url: /ru/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Извлечение текста из изображения с помощью Python OCR – Как выполнить OCR изображения
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Пример изображения:*  
-![Пример вывода извлечённого текста из изображения](https://example.com/ocr-output.png "Пример вывода извлечённого текста из изображения")
 
 > **Примечание:** Вызов `print` использует кодировку UTF‑8 по умолчанию в современном Python, поэтому вы должны видеть специальные символы корректно в большинстве терминалов. Если вывод искажается, установите консоль в режим UTF‑8 или запишите строку в файл с параметром `encoding='utf-8'`.
 
@@ -294,8 +287,3 @@ Next, consider exploring these related topics:
 - [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения на C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

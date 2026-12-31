@@ -54,10 +54,10 @@ schemas:
       text from every page, with line breaks preserved as they appeared in the source
       PDF. **Expected output:** The console prints one continuous string'
   - name: handle special scenarios
-    text: '#### How does the engine deal with password‑protected PDFs? Supply the
-      password when adding the file to `OcrInput`: The `add` method overload that
-      accepts a password decrypts the document on the fly, allowing seamless OCR without
-      manual decryption.'
+    text: 'How does the engine deal with password‑protected PDFs? Supply the password
+      when adding the file to `OcrInput`: The `add` method overload that accepts a
+      password decrypts the document on the fly, allowing seamless OCR without manual
+      decryption.'
   type: HowTo
 - questions:
   - answer: Yes, the Aspose OCR free trial works for development and testing; a commercial
@@ -84,10 +84,6 @@ tags:
 title: 'ตัวอย่าง Aspose OCR Java: ดึงข้อความจาก PDF อย่างรวดเร็ว'
 url: /th/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ตัวอย่าง Aspose OCR Java: ดึงข้อความจาก PDF อย่างรวดเร็ว
 
@@ -272,9 +268,9 @@ public class ParallelOcrDemo {
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-24  
+**ทดสอบด้วย:** Aspose OCR for Java 24.11  
+**ผู้เขียน:** Aspose  
 
 ## คำถามที่พบบ่อย
 
@@ -311,10 +307,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [วิธีใช้ OCR ในการประมวลผลขนานด้วย Java และ Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR Java Guide](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [วิธีใช้ OCR ใน Java เพื่อดึงข้อความจาก PDF ด้วย Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hogyan használjuk az OCR-t kézírásos szöveg kinyerésére a képekből. Tanulja
   meg lépésről lépésre, hogyan ismerje fel a kézírásos szöveget, hogyan futtassa az
   OCR-t képfájlokon, és hogyan szűrje ki a magas bizalomú eredményeket.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Hogyan használjunk OCR-t Pythonban – Teljes útmutató kézírásos szövegekhez
 url: /hu/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan használjunk OCR-t Pythonban – Teljes útmutató kézírásos szöveghez
 
@@ -260,8 +256,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan használjuk az AspOCR-t: Képfeldolgozó OCR szűrők .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

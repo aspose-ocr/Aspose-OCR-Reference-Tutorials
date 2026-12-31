@@ -32,10 +32,6 @@ title: Cara Mendapatkan Path Sumber Daya Java dan Mengatur Folder Unduhan
 url: /id/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan path resources java dan mengatur folder unduhan
 
 Jika Anda perlu **mendapatkan path resources java** untuk sebuah proyek yang mengunduh file, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan belajar cara mengonfigurasi folder unduhan dan menyimpan lokasi file yang diunduh tanpa meninggalkan jejak yang terlewat.
@@ -176,14 +172,8 @@ public class Downloader {
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

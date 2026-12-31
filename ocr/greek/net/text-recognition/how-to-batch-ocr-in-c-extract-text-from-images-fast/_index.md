@@ -24,10 +24,6 @@ title: Πώς να κάνετε μαζική OCR σε C# – Εξαγωγή κε
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Εξαγωγή Κειμένου από Εικόνες Γρήγορα
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** όταν έχετε εκατοντάδες εικόνες σε έναν φάκελο; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς πώς να εξάγουν κείμενο από εικόνες χωρίς να γράφουν βρόχο για κάθε αρχείο. Τα καλά νέα είναι ότι το Aspose.OCR σας παρέχει έναν καθαρό, έτοιμο για παράλληλη εκτέλεση τρόπο να **μετατρέψετε εικόνες σε κείμενο** με λίγες μόνο γραμμές C#.
@@ -44,8 +40,6 @@ url: /el/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 Δεν χρειάζονται επιπλέον υπηρεσίες, κλειδιά cloud—απλώς καθαρός κώδικας C# που εκτελείται τοπικά.
 
 ---
-
-![διαδικασία batch OCR](placeholder.png){alt="διάγραμμα διαδικασίας batch OCR"}
 
 ## Βήμα 1: Ρυθμίστε το Έργο και Εγκαταστήστε το Aspose.OCR
 
@@ -259,8 +253,3 @@ class Program
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το `OcrOutputFormat.PlainText` με `SearchablePdf` και δείτε πόσο εύκολο είναι να δημιουργήσετε αναζητήσιμα PDF. Ή πειραματιστείτε με διαφορετικές τιμές `MaxDegreeOfParallelism` για να εξαγάγετε κάθε τελευταίο χιλιοστό του δευτερολέπτου σε ένα πολυπύρηνο μηχάνημα.
 
 Αν αντιμετωπίσετε προβλήματα, ελέγξτε ξανά τις διαδρομές των φακέλων, βεβαιωθείτε ότι οι εικόνες είναι αναγνώσιμες, και επαληθεύστε ότι το enum γλώσσας ταιριάζει με το κείμενο στις εικόνες σας. Καλό κώδικα, και εύχομαι τα batch OCR σας να είναι γρήγορα και ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

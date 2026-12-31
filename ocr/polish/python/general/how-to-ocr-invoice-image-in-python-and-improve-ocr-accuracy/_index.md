@@ -33,10 +33,6 @@ title: Jak wykonać OCR obrazu faktury w Pythonie i poprawić dokładność OCR
 url: /pl/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR obrazu faktury w Pythonie i poprawić dokładność OCR
 
 Jeśli potrzebujesz **ocr invoice image** w projekcie Python, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Dzięki dołączeniu lekkiego post‑procesora AI **poprawisz dokładność OCR** bez płacenia za usługi w chmurze, dzięki **darmowym zasobom AI**.  
@@ -59,7 +55,7 @@ Zanim zaczniesz, upewnij się, że masz:
 Aspose OCR dla Pythona jest dystrybuowany przez PyPI. Zainstaluj go razem z `torch` (wymaganym dla modelu AI) przy użyciu pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` wheel automatycznie wybierze wersję tylko dla CPU, co odpowiada naszemu ustawieniu `gpu_layers=0`. Nie jest potrzebny sterownik GPU, co utrzymuje instalację lekką i w pełni przyjazną **darmowym zasobom AI**.
@@ -231,17 +227,9 @@ Od tego momentu możesz rozważyć:
 
 Miłego kodowania i ciesz się zwiększoną niezawodnością przetwarzania faktur!  
 
-![Diagram przetwarzania obrazu faktury OCR z post‑procesorem AI](placeholder.png){: .center-image alt="Diagram przedstawiający przetwarzanie obrazu faktury OCR z post‑procesorem AI"}
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Jak rozpoznać tekst z obrazu w Pythonie przy użyciu Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Darmowe zasoby AI: Jak wyodrębnić tekst z obrazu przy użyciu silnika OCR w](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

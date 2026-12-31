@@ -24,10 +24,6 @@ title: Extraer texto de una imagen con Aspose OCR – Guía paso a paso
 url: /es/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen con Aspose OCR – Guía paso a paso
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** y no estabas seguro de qué biblioteca confiar? En mi proyecto reciente, necesitaba una forma fiable de extraer notas manuscritas de JPEGs ruidosos, y Aspose OCR resultó ser una opción sólida. En este tutorial verás exactamente cómo **crear el motor OCR**, **cargar la imagen para OCR**, **aplicar un filtro mediano** y, finalmente, **ejecutar el reconocimiento OCR** para obtener una salida de texto limpia.
@@ -194,8 +190,3 @@ Si deseas ir más allá, prueba:
 - Combinar con `Tesseract` para un enfoque híbrido cuando Aspose tenga dificultades con ciertas fuentes.
 
 ¡Experimenta, ajusta los parámetros del filtro y comparte tus resultados en los comentarios! Feliz codificación, y que tus imágenes siempre sean legibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

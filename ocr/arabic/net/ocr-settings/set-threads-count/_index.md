@@ -13,10 +13,6 @@ url: /ar/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط عدد الخيوط لتحسين دقة OCR
 
 ## المقدمة
@@ -128,10 +124,3 @@ Console.WriteLine(result.RecognitionText);
 **آخر تحديث:** 2026-04-29  
 **تم الاختبار مع:** Aspose.OCR 24.11 for .NET  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

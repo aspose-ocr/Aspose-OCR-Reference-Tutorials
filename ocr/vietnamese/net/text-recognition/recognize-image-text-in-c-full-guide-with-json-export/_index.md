@@ -23,10 +23,6 @@ title: Nhận dạng văn bản trong hình ảnh bằng C# – Hướng dẫn �
 url: /vi/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản trong hình ảnh bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **nhận dạng văn bản trong hình ảnh** từ một hoá đơn quét nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—theo dõi chi phí, xử lý hoá đơn, thậm chí các công cụ trợ năng—việc lấy các từ ra khỏi một bức ảnh là rào cản đầu tiên.  
@@ -246,10 +242,3 @@ Tiếp theo là gì? Hãy thử thay Aspose bằng một engine khác (Tesseract
 Có câu hỏi về mở rộng, xử lý lỗi, hoặc tích hợp với Azure Functions? Để lại bình luận hoặc nhắn tin cho tôi trên GitHub. Chúc coding vui vẻ, và mong OCR của bạn luôn sắc nét! 
 
 ---
-
-![Screenshot of OCR JSON output – recognize image text example](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

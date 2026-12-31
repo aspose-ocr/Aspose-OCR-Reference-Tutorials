@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية استخراج OCR من الصور باستخدام بايثون – مثال على OCR في بايثون يوضح
   كيفية تحميل الصورة لاستخدام OCR واستخراج النص من الفاتورة.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: كيفية استخراج OCR في بايثون – دليل خطوة بخطوة
 url: /ar/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخراج OCR في بايثون – دليل كامل
 
@@ -201,8 +197,3 @@ python ocr_receipt.py
 لقد استعرضنا للتو مثالًا كاملًا **python ocr example** يوضح **كيفية استخراج OCR** من صورة إيصال، تصفية الرموز ذات الثقة المنخفضة، وإخراج نتائج نظيفة. الخطوات بسيطة، الكود مستقل، والنهج مرن بما يكفي للتكيف مع مشاريع أكبر.
 
 جرّبه على إيصالاتك الخاصة، عدّل عتبة الثقة، ثم قم بالتوسع إلى معالجة دفعات. إذا صادفت مشاكل — مثل شعار باهت أو خط غير مألوف — تذكّر نصائح الحالات الخاصة أعلاه. برمجة سعيدة، ولتكن خطوط أنابيب OCR دقيقة دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

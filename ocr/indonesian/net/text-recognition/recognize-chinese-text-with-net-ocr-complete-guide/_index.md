@@ -31,10 +31,6 @@ title: Mengenali teks Cina dengan .NET OCR – Panduan Lengkap
 url: /id/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks chinese dengan .NET OCR – Panduan Lengkap
 
 Pernahkah Anda perlu **recognize chinese text** dari dokumen yang dipindai tetapi tidak ingin ada latensi jaringan? Anda tidak sendirian. Baik Anda sedang membangun pemindai struk multibahasa atau alat pelestarian warisan, kemampuan untuk **extract text from image** secara lokal adalah perubahan besar.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [mengenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Ekstrak Teks dari Gambar – Mengenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

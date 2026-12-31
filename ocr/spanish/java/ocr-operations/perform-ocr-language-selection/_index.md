@@ -75,10 +75,6 @@ url: /es/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar la corrección de sesgo OCR y la selección de idioma con Aspose.OCR
 
 ## Introducción
@@ -281,19 +277,12 @@ Ahora has visto cómo **extraer texto de una imagen** usando Aspose.OCR para Jav
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Última actualización:** 2026-06-24  
+**Probado con:** Aspose.OCR 24.11 for Java  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Cómo calcular el ángulo de sesgo en Java usando Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Cómo OCR Texto de Imagen con Selección de Idioma usando Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Reconociendo Documentos PDF en Aspose.OCR para Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

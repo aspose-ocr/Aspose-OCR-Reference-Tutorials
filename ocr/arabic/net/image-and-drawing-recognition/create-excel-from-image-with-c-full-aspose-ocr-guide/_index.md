@@ -23,10 +23,6 @@ title: إنشاء ملف Excel من صورة باستخدام C# – دليل As
 url: /ar/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel من صورة باستخدام C# – دليل Aspose OCR الكامل
 
 هل احتجت يوماً إلى **إنشاء Excel من صورة** لكن لم تعرف من أين تبدأ؟ لست وحدك؛ كثير من المطورين يواجهون هذه العقبة عند التعامل مع الفواتير الممسوحة ضوئياً، الإيصالات، أو الجداول المستخرجة من ملفات PDF. الخبر السار هو أنه باستخدام Aspose.OCR يمكنك **تحويل الصورة إلى Excel** ببضع أسطر من C# فقط—دون الحاجة إلى النسخ واللصق اليدوي.
@@ -195,8 +191,3 @@ ocrResult.SaveAsExcel("YOUR_DIRECTORY/raw_text.xlsx", ExcelExportOptions.SingleC
 الآن يمكنك **تحويل الصورة إلى Excel**، **استخراج جدول من صورة**، وحتى معالجة النصوص الخام بأقل جهد. الخطوة التالية قد تكون ربط هذا الروتين بخدمة مراقبة ملفات بحيث يتحول أي فاتورة ممسوحة تُسقط في مجلد تلقائيًا إلى جدول بيانات. أو استكشف Aspose.Cells لتنسيق المصنف الناتج برمجيًا.
 
 هل لديك أسئلة إضافية حول OCR، أتمتة Excel، أو أي شيء آخر؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Képek szövegének kinyerése Pythonban – Teljes kötegelt OCR útmuta
 url: /hu/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szövegének kinyerése Pythonban – Teljes kötegelt OCR útmutató
 
 Valaha is szükséged volt **képek szövegének kinyerésére**, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők folyamatosan szembesülnek a beolvasott PDF‑ek, fényképezett számlák vagy képernyőképek kereshető szöveggé alakításának kihívásával. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **konvertálhatod a beolvasott képeket szöveggé**, hogyan ismerheted fel a szöveget a képekről, és még **list image files python**‑stílusban is felsorolhatod a képfájlokat. A végére egy újrahasználható szkriptet kapsz, amely egy egész mappát egy lépésben feldolgoz.
@@ -281,11 +277,5 @@ Boldog kódolást, és legyen a szöveged mindig olvasható!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

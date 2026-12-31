@@ -26,10 +26,6 @@ title: Ορισμός ορίου μνήμης GPU με το Aspose OCR – Οδ�
 url: /el/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ορίου μνήμης GPU με Aspose OCR – Πλήρης C# Οδηγός
 
 Έχετε ποτέ χρειαστεί να **ορίσετε όριο μνήμης GPU** για ένα έργο OCR και δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν προβλήματα όταν η GPU τους εξαντλεί τη μνήμη κατά την επεξεργασία αποδείξεων ή τιμολογίων υψηλής ανάλυσης. Τα καλά νέα είναι ότι η υποστήριξη GPU του Aspose OCR σας επιτρέπει να περιορίσετε τη χρήση μνήμης με λίγες γραμμές κώδικα, ώστε η εφαρμογή σας να παραμένει σταθερή και να απολαμβάνει ταχύτητα από την επιτάχυνση υλικού.
@@ -218,10 +214,3 @@ class GpuDemo
 Τι ακολουθεί; Δοκιμάστε με μεγαλύτερες εικόνες, διαφορετικές γλώσσες ή ακόμη και παράλληλη εκτέλεση πολλαπλών `OcrEngine` instances—απλώς θυμηθείτε να κρατάτε το `MaxMemory` κάθε instance εντός του συνολικού προϋπολογισμού VRAM. Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον με συναδέλφους ή αφήστε ένα σχόλιο αν αντιμετωπίσετε προβλήματα.
 
 Καλή προγραμματιστική, και να παραμείνει η GPU σας δροσερή! 
-
-![παράδειγμα ορίου μνήμης GPU](placeholder-image.png "παράδειγμα ορίου μνήμης GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

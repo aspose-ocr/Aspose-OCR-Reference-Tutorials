@@ -26,10 +26,6 @@ title: Come riconoscere le immagini – Automatizzare una pipeline di riconoscim
 url: /it/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Riconoscere le Immagini – Automatizzare una Pipeline di Riconoscimento Immagini
 
 Ti sei mai chiesto **come riconoscere le immagini** senza scrivere migliaia di righe di codice? Non sei solo: molti sviluppatori si trovano davanti allo stesso ostacolo quando, per la prima volta, devono elaborare decine o centinaia di foto. La buona notizia? Con pochi passaggi ordinati puoi creare una pipeline di riconoscimento immagini completa che gestisce i batch, esegue l'elaborazione e pulisce tutto da sola.
@@ -242,8 +238,3 @@ Vuoi andare oltre? Prova questi prossimi passi:
 - Collega il writer CSV a un bucket di storage cloud per **automatizzare il riconoscimento immagini** su worker distribuiti.  
 
 Sentiti libero di sperimentare, rompere le cose e poi sistemarle—è così che si padroneggia davvero una pipeline di riconoscimento immagini. Se incontri problemi o hai idee per miglioramenti, lascia un commento qui sotto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

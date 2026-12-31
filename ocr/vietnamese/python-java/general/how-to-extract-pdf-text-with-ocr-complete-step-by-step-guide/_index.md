@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Cách trích xuất văn bản PDF bằng OCR. Tìm hiểu cách tải PDF dưới dạng
   hình ảnh, nhận dạng văn bản PDF và trích xuất văn bản từ PDF với một ví dụ Python
   đơn giản.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -23,10 +23,6 @@ tags:
 title: Cách Trích Xuất Văn Bản PDF Bằng OCR – Hướng Dẫn Chi Tiết Từng Bước
 url: /vi/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Trích Xuất Văn Bản PDF bằng OCR – Hướng Dẫn Chi Tiết Từng Bước
 
@@ -220,8 +216,3 @@ Bước tiếp theo? Hãy thử đổi chế độ engine mặc định sang cà
 ![ví dụ cách trích xuất pdf](images/ocr_flowchart.png){alt="lưu đồ quy trình trích xuất pdf"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

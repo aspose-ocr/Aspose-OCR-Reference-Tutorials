@@ -35,10 +35,6 @@ title: Cara mengenali teks pada gambar PNG dengan Java OCR
 url: /id/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali gambar PNG teks dengan Java OCR
 
 Jika Anda perlu **mengenali file PNG teks** dalam aplikasi Java, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara memuat gambar, menjalankan OCR, dan mengeluarkan string yang diekstrak—semua dalam beberapa baris kode saja.
@@ -142,8 +138,6 @@ Program ini melakukan persis apa yang dijelaskan oleh cuplikan empat langkah asl
 
 ### ## Mengenali PNG teks dengan Java OCR
 
-Header H2 pertama berisi kata kunci utama, memenuhi persyaratan SEO sekaligus menyatakan tujuan dengan jelas.
-
 #### Langkah 1 – Muat gambar untuk OCR (`load image ocr`)
 
 ```java
@@ -212,8 +206,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Pelajari cara mengenali teks dari gambar PNG menggunakan Aspose OCR di Java – Ekstrak teks secara efisien](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [OCR Gambar Batch di Java – Ekstrak Teks dari File PNG dengan Cepat](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Ekstrak teks dari gambar – konversi PNG ke teks di Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

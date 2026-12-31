@@ -46,10 +46,6 @@ title: PythonでOCRを使用する方法 – ステップバイステップガ�
 url: /ja/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCRを使用する方法 – ステップバイステップガイド
 
 スキャンしたドキュメントやスクリーンショットを編集可能なテキストに変換するために **how to use OCR** が必要な場合、このチュートリアルでは Python での完全なソリューションを示します。画像からテキストを認識し、画像からテキストを抽出し、画像をテキストに変換し、軽量な AI ポストプロセッサで OCR テキストをクリーンアップする方法を学びます。
@@ -229,11 +225,4 @@ AI ポストプロセッサが誤読された文字を修正し、余計な改�
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説付きの完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
 
-- [画像をテキストに変換: Aspose OCR（Python）を使用した画像からテキスト抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR で画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

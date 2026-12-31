@@ -51,10 +51,6 @@ title: Πώς να δημιουργήσετε σταθερό σύνολο νημ
 url: /el/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε σταθερό pool νημάτων στην Java για παράλληλο OCR
 
 Αν χρειάζεστε **create fixed thread pool java** για να επιταχύνετε τις εργασίες OCR, βρίσκεστε στο σωστό μέρος. Το OCR με ένα μόνο νήμα γρήγορα γίνεται bottleneck όταν έχετε δεκάδες εικόνες προς επεξεργασία. Δημιουργώντας ένα pool εργαζόμενων νημάτων που εκτελούνται παράλληλα, μπορείτε να μειώσετε δραστικά το συνολικό χρόνο επεξεργασίας ενώ διατηρείτε τη χρήση CPU υπό έλεγχο. Αυτός ο οδηγός σας καθοδηγεί στη εξαγωγή κειμένου από εικόνες, στην αποδοτική εκτέλεση OCR και στη μετατροπή εικόνας σε κείμενο java χωρίς να υπερφορτώνετε το σύστημά σας.
@@ -224,11 +220,6 @@ A: Το παράδειγμα μεταγλωττίστηκε και εκτελέ�
 **Δοκιμάστηκε με:** Aspose OCR for Java 23.10  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -276,11 +267,3 @@ public class ParallelOcrTutorial {
 - [Σταθερό Pool Νημάτων Java Παράλληλο OCR για PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Αναγνώριση κειμένου από εικόνα με Java OCR Παράλληλη Επεξεργασία](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Παράδειγμα Aspose OCR Java Εξαγωγή κειμένου από TIFF με Παράλληλο](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

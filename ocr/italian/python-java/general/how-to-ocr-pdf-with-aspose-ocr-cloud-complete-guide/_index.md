@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Come fare OCR di PDF con Aspose OCR Cloud. Impara a estrarre il testo
   da PDF, convertire le pagine PDF in PNG e salvare le immagini delle pagine PDF in
   Python.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -30,10 +30,6 @@ tags:
 title: Come eseguire l'OCR di PDF con Aspose OCR Cloud – Guida completa
 url: /it/python-java/general/how-to-ocr-pdf-with-aspose-ocr-cloud-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come fare OCR su PDF con Aspose OCR Cloud – Guida completa
 
@@ -197,8 +193,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

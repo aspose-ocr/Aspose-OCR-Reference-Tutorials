@@ -25,10 +25,6 @@ title: Képből szöveg kinyerése C#-ban – Teljes lépésről‑lépésre út
 url: /hu/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése – Teljes C# oktató
 
 Valaha is szükséged volt **képről szöveg kinyerésére**, de elakadtál a „hogyan‑csináljam‑valójában?” problémán? Nem vagy egyedül. Legyen szó egy bevásárlási nyugtáról, egy beolvasott szerződésről vagy egy orosz jelzés képernyőképről, a vizuális adat szerkeszthető szöveggé alakítása varázslatnak tűnhet.  
@@ -210,8 +206,3 @@ Ezek mind a lefedett alapfogalmakra épülnek, így jó helyzetben vagy a megold
 Áttekintettük a teljes munkafolyamatot a képről szöveg kinyeréséhez C#‑ban: OCR motor létrehozása, az orosz nyelvi csomag letöltése, a nyelv kiválasztása, a nyugta kép szövegének felismerése, és végül az eredmény kiírása. Ez a kompakt példa bemutatja, hogyan **konvertálj képet szöveggé**, **olvasd be a nyugta képet**, **ismerd fel az orosz szöveget**, és **ismerd fel a szöveget fájlból** külső szolgáltatások vagy bonyolult beállítások nélkül.
 
 Próbáld ki – cseréld ki a saját képeidre, kísérletezz különböző nyelvekkel, és nézd meg, milyen gyorsan válhat az OCR a .NET eszköztárad hatékony részévé. Ha elakadsz, nézd át a hibaelhárítási részt, vagy hagyj egy megjegyzést alább. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

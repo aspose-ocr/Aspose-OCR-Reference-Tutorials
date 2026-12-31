@@ -44,10 +44,6 @@ title: Как изменить язык в OCR — пошаговая наст�
 url: /ru/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить язык в OCR – Полное руководство по программированию
 
 Как изменить язык в OCR‑движках – частая проблема, когда вы начинаете работать с многоязычными документами. В этом руководстве мы пройдёмся по точным шагам, чтобы установить язык OCR на арабский, предоставив исполняемый пример кода и объяснения каждой строки. Если вы когда‑нибудь задавались вопросом *«как установить OCR* на другую письменность, не нарушив конвейер*, вы попали в нужное место*.
@@ -70,8 +66,6 @@ url: /ru/python-java/general/how-to-change-language-in-ocr-set-arabic-language-s
 3. **Установить код языка** – для арабского ISO‑639‑2 код `"ar"`.
 
 Ниже представлен минимальный, полностью исполняемый скрипт, демонстрирующий эти шаги.
-
-![Как изменить язык в OCR скриншот](image-placeholder.png "Как изменить язык в OCR пример")
 
 ## Шаг 1: Создать или получить экземпляр OCR‑движка
 
@@ -279,8 +273,3 @@ Current OCR language: ar
 - [Как выполнить OCR текста изображения с указанием языка с использованием Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как выполнить извлечение OCR – Конфигурация OCR](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

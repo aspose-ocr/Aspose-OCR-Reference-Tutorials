@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Előfeldolgozd a képet OCR-hez Pythonban a pontosság növelése érdekében.
   Tanulj meg egy teljes képelőfeldolgozási folyamatot, javítsd az OCR eredményeket,
   és nyerd ki a szöveget cirill betűs képekről.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: Kép előfeldolgozása OCR-hez – Teljes Python útmutató
 url: /hu/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Preprocess Image for OCR – Complete Python Guide
 
@@ -286,8 +282,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ferdeségi szög kiszámítása OCR képelőfeldolgozáshoz](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hogyan állítsuk be a küszöbértéket OCR képfelismerésben](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

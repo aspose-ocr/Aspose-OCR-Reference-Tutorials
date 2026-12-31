@@ -52,10 +52,6 @@ title: Aspose OCR könyvtár importálása Pythonban – Teljes útmutató
 url: /hu/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR könyvtár importálása Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **importálni az Aspose OCR library**-t egy Python projektbe anélkül, hogy akadályba ütköznél? Nem vagy egyedül. Sok fejlesztő ugyanebbe a problémába ütközik, amikor először próbálja beépíteni a hatékony OCR képességeket az alkalmazásaiba, különösen, ha a licencelés is szerepet játszik.  
@@ -78,7 +74,7 @@ Ebben az oktatóanyagról lépésről lépésre végigvezetünk a **Aspose OCR**
 Az első dolog, amire szükséged van, a tényleges Python csomag. Ha még nem telepítetted, futtasd a következőt:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A telepítés után az import egyszerű:
@@ -230,8 +226,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan végezzünk képszöveg‑kivonást stream‑ből az Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hogyan vonjunk ki szöveget egy URL‑ről származó képből az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

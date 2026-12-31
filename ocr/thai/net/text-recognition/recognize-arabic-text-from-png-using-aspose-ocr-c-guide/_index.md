@@ -22,10 +22,6 @@ title: รู้จำข้อความอาหรับจาก PNG ด�
 url: /th/net/text-recognition/recognize-arabic-text-from-png-using-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความอาหรับจาก PNG ด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความอาหรับ** ที่ฝังอยู่ในภาพหน้าจอหรือแบบฟอร์มสแกนบ้างไหม? คุณไม่ได้เป็นคนเดียวที่สับสนกับเรื่องนี้ ในหลายแอปพลิเคชันระดับภูมิภาค—เช่น ระบบออกใบแจ้งหนี้, ตัวสแกนพาสปอร์ต, หรือบอทภาพโซเชียลมีเดีย—อักขระอาหรับมักปรากฏในไฟล์ PNG และการดึงข้อมูลออกมาด้วยความแม่นยำอาจรู้สึกเหมือนตามล่าฝันร้าย
@@ -225,8 +221,3 @@ dotnet run --project MyApp.csproj -- -downloadLanguage Arabic
 พร้อมก้าวต่อไปหรือยัง? ลองสลับ `Language.Arabic` เป็น `Language.French` หรือ `Language.ChineseSimplified` เพื่อดูว่า engine เดียวกันจัดการสคริปต์อื่นอย่างไร หรือรวมการเรียก OCR เข้าใน ASP.NET Core API เพื่อให้ลูกค้าสามารถอัปโหลดภาพและรับข้อความที่สกัดออกมาแบบเรียลไทม์ ความเป็นไปได้ไม่มีที่สิ้นสุด, และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับทุกโครงการ **how to recognize arabic** ที่คุณเจอ
 
 Happy coding, and may your OCR results always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

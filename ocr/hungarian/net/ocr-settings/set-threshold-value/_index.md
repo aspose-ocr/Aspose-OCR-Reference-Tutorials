@@ -69,12 +69,6 @@ url: /hu/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Állítsa be a küszöbértéket az OCR képfelismerésben
 
 Üdvözöljük az izgalmas Aspose.OCR for .NET világában! Ebben az útmutatóban megtanulja, **hogyan állítsa be a küszöböt** az OCR képfelismerésben, és mélyen belemerül az Aspose.OCR képességeibe – egy erőteljes eszköz, amely a optikai karakterfelismerést egyszerűvé teszi a .NET alkalmazásokban. Akár tapasztalt fejlesztő, akár újonc, lépésről lépésre végigvezetjük, hogy javíthassa az OCR pontosságát és magabiztosan felismerje a képek OCR eredményeit.
@@ -202,21 +196,24 @@ A4: Csatlakozzon a közösséghez a [Aspose.OCR fórumon](https://forum.aspose.c
 
 A5: Az összes funkció feloldásához látogassa meg a vásárlási oldalt [itt](https://purchase.aspose.com/buy).
 
-## Gyakran Ismételt Kérdések
+### Q: Befolyásolja a küszöb módosítása a nyelvi támogatást?
 
-**Q: Befolyásolja a küszöb módosítása a nyelvi támogatást?**  
 A: Nem. A küszöb csak a kép binarizálását érinti; a nyelvi felismerés változatlan marad.
 
-**Q: Beállíthatom a küszöböt dinamikusan a képelemzés alapján?**  
+### Q: Beállíthatom a küszöböt dinamikusan a képelemzés alapján?
+
 A: Igen. Kiszámíthat egy optimális értéket (pl. Otsu módszerrel), és a `RecognizeImage` hívása előtt a `ThresholdValue`‑nak adhatja.
 
-**Q: Elérhető a küszöb beállítása a felhő API-ban?**  
+### Q: Elérhető a küszöb beállítása a felhő API-ban?
+
 A: A felhő verzió is támogatja a `ThresholdValue`‑t a JSON kérés payloadben.
 
-**Q: Mi a alapértelmezett küszöb, ha nem adok meg egyet?**  
+### Q: Mi a alapértelmezett küszöb, ha nem adok meg egyet?
+
 A: Az Aspose.OCR adaptív algoritmust használ, amely automatikusan kiválaszt egy megfelelő küszöböt.
 
-**Q: A magasabb küszöb mindig javítja az eredményeket?**  
+### Q: A magasabb küszöb mindig javítja az eredményeket?
+
 A: Nem feltétlenül. A túl magas érték eltüntetheti a gyenge karaktereket. Teszteljen különböző értékeket a saját képkészletén.
 
 ## Következtetés
@@ -225,19 +222,12 @@ Gratulálunk a részletes Aspose.OCR for .NET útmutató befejezéséhez! Felold
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-06-24  
+**Tesztelve:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [OCR képfelismerés beállításai – Figyelmen kívül hagyott karakterek megadása](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL-ből származó képen](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [szövegkép felismertetése az Aspose OCR-rel több nyelven](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

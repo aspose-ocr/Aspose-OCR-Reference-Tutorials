@@ -50,10 +50,6 @@ title: สกัดข้อความจากไฟล์ TIFF ด้วย 
 url: /th/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากไฟล์ TIFF ด้วย Aspose OCR ใน Java  
 
 หากคุณต้องการ **สกัดข้อความจากไฟล์ TIFF** ที่มีขนาดหลายสิบหรือหลายร้อยเมกะไบต์ บทเรียนนี้จะมอบโซลูชันพร้อมใช้งานในระดับการผลิต คุณจะได้เรียนรู้วิธีสร้าง OCR engine ใน Java, สตรีมไฟล์ TIFF ขนาดใหญ่ผ่าน `InputStream` และรับข้อความ Unicode ที่แม่นยำโดยไม่ทำให้ heap ของ JVM หมด
@@ -304,8 +300,3 @@ java -cp ".:aspose-ocr-23.12.jar" LargeImageDemo
 - [จดจำข้อความจากภาพด้วย Aspose Ocr Java Tutorial](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [สกัดข้อความจากภาพด้วย Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [จดจำข้อความจากภาพโดยใช้ Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: जावा में OCR कैसे करें – पूर्ण 
 url: /hi/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR कैसे करें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपने कभी **इमेज फ़ाइल से OCR** करने के बारे में सोचा है बिना लो‑लेवल इमेज प्रोसेसिंग के झंझट के? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस स्कैनिंग, रसीद डिजिटाइज़ेशन, या सिर्फ स्क्रीनशॉट से टेक्स्ट निकालना—डेवलपर्स को **इमेज से टेक्स्ट पहचानने** का भरोसेमंद तरीका चाहिए। अच्छी खबर? Aspose OCR for Java के साथ आप केवल कुछ लाइनों के कोड में **इमेज को टेक्स्ट में बदल** सकते हैं।
@@ -227,8 +223,3 @@ public class AsposeOcrDemo {
 विभिन्न भाषाओं, DPI सेटिंग्स, और बैच प्रोसेसिंग के साथ प्रयोग करने में संकोच न करें—ये ट्यूनिंग अक्सर प्रोटोटाइप को प्रोडक्शन‑ग्रेड सॉल्यूशन में बदल देती हैं। यदि आपको यह गाइड पसंद आया, तो हमारे ट्यूटोरियल **OCR के लिए इमेज प्री‑प्रोसेसिंग** और **OCR परिणामों को Elasticsearch के साथ इंटीग्रेट करना** देखें।
 
 हैप्पी कोडिंग, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

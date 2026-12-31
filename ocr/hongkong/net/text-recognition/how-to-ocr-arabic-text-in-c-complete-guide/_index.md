@@ -50,10 +50,6 @@ title: 如何在 C# 中進行阿拉伯文字 OCR – 完整指南
 url: /zh-hant/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR 阿拉伯文字 – 完整指南
 
 有沒有想過 **如何在 C# 中 OCR 阿拉伯文字**，卻不想花上好幾天去尋找合適的函式庫？你並不孤單。許多開發者在需要從 PNG 檔案辨識阿拉伯文字時會卡關，尤其因為從右至左的書寫方向需要額外的注意。  
@@ -246,8 +242,3 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 - [使用 Aspose.OCR 以語言選擇擷取圖像文字 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 辨識多語言圖像文字](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [透過設定矩形區域從圖像擷取文字 (OCR)](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

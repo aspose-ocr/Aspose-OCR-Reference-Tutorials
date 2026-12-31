@@ -24,10 +24,6 @@ title: Hogyan futtass OCR-t nagy felbontású képeken – Teljes Java útmutat�
 url: /hu/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t nagy felbontású képeken – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy hatalmas beolvasott dokumentumon anélkül, hogy az alkalmazásod leállna? Nem vagy egyedül. Sok valós projektben a bemenet egy több megabájtos TIFF, amelyet gyorsan kell feldolgozni, és az egy szálas megközelítés egyszerűen nem elegendő.  
@@ -215,8 +211,3 @@ Készen állsz a következő kihívásra? Próbáld ki:
 - **Finomhangolást** a motor bizalmi küszöbein, hogy kiszűrd az alacsony minőségű felismeréseket.
 
 Ha kérdésed van a **szöveg felismeréséről TIFF** fájlokból, vagy szeretnél megosztani saját teljesítménytrükköket, írj egy megjegyzést alább. Boldog kódolást, és legyen az OCR‑d mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

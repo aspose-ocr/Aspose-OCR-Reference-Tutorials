@@ -25,10 +25,6 @@ title: Como fazer OCR em lote de arquivos em C# – Exemplo completo de código
 url: /pt/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote de arquivos em C# – Guia Completo
 
 Já se perguntou **como fazer OCR em lote** de uma pilha de PDFs e digitalizações de imagens sem escrever um loop separado para cada arquivo? Você não está sozinho. A maioria dos desenvolvedores esbarra nessa barreira quando precisam extrair texto de dezenas de páginas de uma só vez. A boa notícia? Com o Aspose OCR você pode alimentar uma coleção de arquivos a um único motor e deixá‑lo fazer o trabalho pesado.  
@@ -216,8 +212,3 @@ Execute `dotnet run` a partir da pasta do projeto e veja o console se encher com
 - **Bibliotecas alternativas**: Compare o Aspose OCR com o Tesseract.NET se estiver buscando uma opção open‑source — ambos podem **extrair texto de pdf escaneado**, mas diferem em licenciamento e precisão pronta‑para‑uso.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

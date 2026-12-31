@@ -24,10 +24,6 @@ title: OCR Hình ảnh Hàng loạt trong C# – Hướng Dẫn Toàn Diện Đ�
 url: /vi/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Images in C# – Full Guide to Extract Text
 
 Bạn đã bao giờ cần **batch OCR images** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi lần đầu **extract text from images** hàng loạt. Tin tốt là chỉ với vài dòng C# và Aspose.OCR, bạn có thể biến một thư mục đầy ảnh thành các file `.txt` gọn gàng trong chớp mắt.
@@ -150,7 +146,7 @@ Bây giờ bạn có thể đưa các file này vào một chỉ mục tìm ki�
 **Q: Does this work on Linux?**  
 A: Absolutely. Aspose.OCR là cross‑platform, và các API `System.IO` được dùng ở đây không phụ thuộc vào hệ điều hành. Chỉ cần điều chỉnh đường dẫn thư mục (`/home/user/images`).
 
-**Q: What if I need to **read files from directory** recursively?**  
+**Q: What if I need to read files from directory recursively?**  
 A: Thay `SearchOption.TopDirectoryOnly` bằng `SearchOption.AllDirectories`. Hãy chú ý tới vấn đề quyền truy cập trong các thư mục sâu hơn.
 
 **Q: How accurate is the OCR?**  
@@ -165,8 +161,3 @@ Bước tiếp theo? Thử thêm một UI đơn giản với WinForms hoặc WPF
 Chúc lập trình vui vẻ, và hy vọng các batch OCR của bạn luôn không lỗi!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

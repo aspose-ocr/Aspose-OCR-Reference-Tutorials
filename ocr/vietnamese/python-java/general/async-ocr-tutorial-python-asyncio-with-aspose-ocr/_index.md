@@ -45,10 +45,6 @@ title: Hướng dẫn OCR bất đồng bộ – Python asyncio với Aspose OCR
 url: /vi/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn OCR Bất Đồng Bộ – Python asyncio với Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm sao chạy nhận dạng ký tự quang học (OCR) mà không làm chậm ứng dụng? Trong **hướng dẫn OCR bất đồng bộ** này, bạn sẽ thấy chính xác điều đó — trích xuất văn bản không chặn bằng cách sử dụng `asyncio` của Python và thư viện Aspose OCR.  
@@ -72,7 +68,7 @@ Không cần công cụ bên ngoài nào khác; mọi thứ chạy trong Python 
 Đầu tiên, lấy gói Aspose OCR từ PyPI. Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong môi trường ảo (được khuyến nghị mạnh), hãy kích hoạt nó trước. Điều này giữ các phụ thuộc cách ly và tránh xung đột phiên bản.
@@ -232,11 +228,5 @@ Chúc lập trình vui vẻ, và chúc việc trích xuất văn bản của b�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

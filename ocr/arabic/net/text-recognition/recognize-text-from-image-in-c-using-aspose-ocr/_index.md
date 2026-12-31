@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة في C# باستخدام A
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** لكن لم تكن متأكدًا أي مكتبة ستتعامل مع خط مخصص؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحتوي PNG على خط مملوك لا تلاحظه محركات OCR الافتراضية.  
@@ -218,8 +214,6 @@ dotnet run
 
 ## إضافي: توضيح بصري
 
-![مخطط يوضح التدفق من PNG → نموذج ONNX مخصص → محرك Aspose OCR → مخرجات الكونسول](https://example.com/ocr-flow.png "مخطط تدفق التعرف على النص من صورة")
-
 *نص بديل:* *مخطط يوضح كيفية معالجة PNG عبر نموذج ONNX مخصص باستخدام Aspose OCR.*
 
 ---
@@ -231,8 +225,3 @@ dotnet run
 ما الخطوة التالية؟ جرّب استبدال نموذج ONNX بنموذج لغة أخرى، أو جرب ملفات TIFF متعددة الصفحات، أو دمج استدعاء OCR في واجهة ويب API لمعالجة التحميلات مباشرة. النمط نفسه—إنشاء محرك، ضبط `CustomModelPath`، استدعاء `RecognizeImage`—ينطبق على جميع هذه السيناريوهات.
 
 هل لديك أسئلة حول تحويل النموذج، تحسين الأداء، أو الترخيص؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

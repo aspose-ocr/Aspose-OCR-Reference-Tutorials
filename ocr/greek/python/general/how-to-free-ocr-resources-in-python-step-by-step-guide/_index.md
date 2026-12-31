@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Μάθετε πώς να ελευθερώνετε πόρους OCR και πώς να καταγράφετε τα μοντέλα
   AI στο δίσκο χρησιμοποιώντας το Aspose OCR AI σε Python. Γρήγορος, πλήρης οδηγός
   για προγραμματιστές.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -22,10 +22,6 @@ tags:
 title: Πώς να ελευθερώσετε πόρους OCR σε Python – Οδηγός βήμα‑βήμα
 url: /el/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να ελευθερώσετε πόρους OCR σε Python – Πλήρης Οδηγός
 
@@ -259,8 +255,3 @@ if __name__ == "__main__":
 Έχετε ερωτήσεις ή μια έξυπνη συμβουλή; Αφήστε ένα σχόλιο, μοιραστείτε την εμπειρία σας, και ας κρατήσουμε την κοινότητα OCR ζωντανή. Καλό προγραμματισμό! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

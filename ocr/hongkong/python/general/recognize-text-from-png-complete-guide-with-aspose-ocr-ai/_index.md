@@ -54,10 +54,6 @@ title: 從 PNG 識別文字 – Aspose OCR 與 AI 完整指南
 url: /zh-hant/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 識別文字 – 完整功能的 Aspose OCR 與 AI 教程
 
 有沒有曾經想 **從 png 識別文字**，卻被繁雜的設定細節卡住？你並不孤單。無論是數位化收據、掃描表格，或是將螢幕截圖轉成可搜尋的文字，掌握 Python 中的批次 OCR 圖片處理都能為你省下大量時間。
@@ -95,7 +91,7 @@ url: /zh-hant/python/general/recognize-text-from-png-complete-guide-with-aspose-
 先從 PyPI 取得函式庫。下列指令會一次安裝 OCR 引擎與 AI 輔助套件。
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *小技巧*：使用虛擬環境（`python -m venv .venv`）可以讓套件與全域 Python 安裝隔離。
@@ -308,8 +304,3 @@ python recognize_text_from_png_batch.py
 - [如何在 Aspose.OCR for .NET 中使用 List 進行批次 OCR 圖片](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [在資料夾上執行 OCR 操作以擷取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

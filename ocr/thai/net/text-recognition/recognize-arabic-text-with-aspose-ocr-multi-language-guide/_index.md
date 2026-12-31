@@ -24,10 +24,6 @@ title: การจดจำข้อความอาหรับด้วย 
 url: /th/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความอารบิกด้วย Aspose OCR – การสอนแบบหลายภาษาเต็มรูปแบบ
 
 เคยต้องการ **recognize arabic text** จากรูปภาพแต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการได้โดยไม่ต้องตั้งค่าซับซ้อน? คุณไม่ได้อยู่คนเดียว ในแอปพลิเคชันจริงหลาย ๆ อย่าง—เช่น เครื่องสแกนใบเสร็จ, ตัวแปลป้าย, หรือแชทบอทหลายภาษา—การได้อักขระอารบิกที่สะอาดจากภาพเป็นขั้นตอนแรกและมักเป็นขั้นตอนที่ยากที่สุด
@@ -227,9 +223,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *ภาพประกอบ (ตัวเลือก)*
-![ตัวอย่างการรับรู้ข้อความอารบิก](https://example.com/arabic-ocr.png "ภาพหน้าจอแสดงการทำงานของ OCR ภาษาอารบิก")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

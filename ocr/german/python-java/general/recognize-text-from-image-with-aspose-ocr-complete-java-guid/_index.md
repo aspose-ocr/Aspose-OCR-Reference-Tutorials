@@ -25,10 +25,6 @@ title: Texterkennung aus Bild mit Aspose OCR – Vollständiger Java-Leitfaden
 url: /de/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung aus Bild mit Aspose OCR – Vollständiger Java‑Leitfaden
 
 Haben Sie jemals **Texte aus einem Bild erkennen** müssen, waren sich aber nicht sicher, welche Bibliothek zuverlässige Ergebnisse liefert? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie erstmals versuchen, Daten aus gescannten PDFs, Quittungen oder Laborberichten zu extrahieren. Die gute Nachricht ist, dass Aspose OCR für Java den gesamten Prozess zum Kinderspiel macht, und Sie können sogar **Bild in Text umwandeln** mit nur wenigen Zeilen.
@@ -230,8 +226,3 @@ Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie gern eine
 ![Screenshot des OCR‑Ergebnisses in der Konsole – Texterkennung aus Bild](/images/ocr_console_result.png "Beispiel für Texterkennung aus Bild")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

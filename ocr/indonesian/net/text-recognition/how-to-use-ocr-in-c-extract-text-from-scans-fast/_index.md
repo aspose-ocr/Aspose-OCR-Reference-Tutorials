@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks dari Pemindaian dengan Cepat
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks dari Scan dengan Cepat
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan OCR** untuk mengambil teks yang dapat dibaca dari tumpukan file TIFF yang dipindai? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti digitalisasi faktur, pengarsipan dokumen bersejarah, atau sekadar membuat PDF dapat dicari—para pengembang membutuhkan cara yang andal untuk **mengekstrak teks dari hasil pemindaian** tanpa harus susah payah.
@@ -260,8 +256,3 @@ class Program
 | **GPU tidak terdeteksi** padahal `UseGpu = true` | Mesin secara diam‑diam beralih ke CPU, tetapi Anda dapat memeriksa `ocrEngine.IsGpuAvailable` setelah konstruksi. |
 | **Paket bahasa salah** menghasilkan output kacau | Selalu set `ocrEngine.Language` secara eksplisit; defaultnya mungkin `Language.Unknown`. |
 | **Path file mengandung karakter Unicode** | Gunakan `Path.GetFullPath` untuk menormalkan, atau beri prefix `@"\\?\"` pada Windows jika path melebihi batas |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

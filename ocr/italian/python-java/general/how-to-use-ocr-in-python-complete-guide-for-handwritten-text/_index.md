@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Come utilizzare l'OCR per estrarre testo scritto a mano dalle immagini.
   Impara passo passo come riconoscere il testo scritto a mano, eseguire l'OCR su file
   immagine e filtrare i risultati ad alta affidabilità.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Come usare l'OCR in Python – Guida completa al testo scritto a mano
 url: /it/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come usare OCR in Python – Guida completa per il testo scritto a mano
 
@@ -260,8 +256,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come usare AspOCR: filtri di pre‑elaborazione OCR per immagini in .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

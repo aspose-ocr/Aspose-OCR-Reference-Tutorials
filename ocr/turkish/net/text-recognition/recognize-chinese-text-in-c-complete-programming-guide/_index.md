@@ -49,10 +49,6 @@ title: C#'ta Çince Metni Tanıma – Tam Programlama Rehberi
 url: /tr/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çince Metin Tanıma – Tam Programlama Rehberi
 
 Hiç bir ekran görüntüsünden **çince metin tanıma** ihtiyacı duydunuz mu ama bir internet hizmetine güvenmek istemediniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle hedef dil Basitleştirilmiş Çince olduğunda, çevrim dışı araçlar oluştururken bu engelle karşılaşıyor.  
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR Kullanarak Dil Seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

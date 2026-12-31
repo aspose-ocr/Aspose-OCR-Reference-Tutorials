@@ -22,10 +22,6 @@ title: Come rilevare la lingua con OCR per testi misti
 url: /it/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Rilevare la Lingua con OCR per Testo Misto
 
 Come rilevare la lingua nelle immagini usando Aspose OCR è una sfida comune quando si lavora con documenti multilingue. Ti sei mai chiesto **come estrarre testo da un'immagine** che contiene sia inglese che francese nella stessa pagina? In questo tutorial percorreremo un esempio completo, eseguibile, che mostra esattamente come usare l'OCR per identificare la lingua, estrarre il testo e gestire scenari a lingua mista senza alcuna difficoltà.
@@ -138,8 +134,3 @@ Ora sai **come rilevare la lingua** in un'immagine a lingua mista usando Aspose 
 - Approfondisci casi più complessi di **mixed language OCR**, come documenti che alternano tre o più lingue.
 
 Sentiti libero di modificare il codice, testarlo con le tue immagini e lasciare che il motore faccia il lavoro pesante. Se incontri difficoltà, lascia un commento qui sotto—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

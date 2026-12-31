@@ -50,10 +50,6 @@ title: Jegyzetek szöveggé konvertálása – hibák javítása az Aspose OCR-r
 url: /hu/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek szöveggé konvertálása – hibák javítása az Aspose OCR-rel
 
 Ha **jegyzeteket szeretnél szöveggé konvertálni**, és eleged van a kézi OCR‑hibák javításából, jó helyen vagy. A kézírás‑szöveg átalakító folyamatok gyakran félreértelmezik a betűket, elhagyják a karaktereket, vagy összetévesztik a hasonló szimbólumokat, így zajos kimenetet kapsz, amely fáradságos tisztítást igényel. Az Aspose OCR beépített helyesírás‑ellenőrző motorja automatikusan **tiszta szöveget nyer ki**, és kiterjeszthető **egyedi szótárral** a domain‑specifikus szókincshez. Ebben a **Java OCR oktatóanyagainkban** végigvezetünk egy teljes, futtatható példán, amely betölti a jegyzeteid beolvasott képét, futtatja az OCR‑t, és visszaad egy kifinomult, kereshető szöveget.
@@ -260,19 +256,12 @@ Nyugodtan módosítsd a példát, adj hozzá saját szótárakat, és oszd meg t
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 23.9 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose OCR 23.9 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan OCR-eljünk képet Java-ban kézírásos jegyzetekhez helyesírás‑ellenőrzéssel](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Nyelvfelismerés képen az Aspose OCR Java oktatóval](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Szöveg kinyerése képről Java-ban – Teljes OCR útmutató helyesírás‑ellenőrzéssel](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

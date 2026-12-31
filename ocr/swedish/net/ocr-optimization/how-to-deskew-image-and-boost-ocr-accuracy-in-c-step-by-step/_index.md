@@ -23,10 +23,6 @@ title: Hur man räta upp en bild och förbättra OCR‑noggrannheten i C# – St
 url: /sv/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild och förbättrar OCR‑noggrannhet i C#
 
 **Hur man räta upp bild** är ett vanligt hinder när du behöver extrahera text från ett foto som inte är perfekt inriktat. I den här guiden går vi igenom hur du laddar bilden, förbehandlar den och slutligen **läser av text i bild** med Aspose.OCR:s kraftfulla filterkedja.
@@ -190,8 +186,3 @@ Vi har visat **hur man räta upp bild** programatiskt, gått igenom **ladda bild
 Redo för nästa utmaning? Prova att integrera denna pipeline i ett webb‑API, eller experimentera med handskriven‑textigenkänning genom att lägga till `new BinarizationFilter()` före deskew. Möjligheterna är oändliga—lycka till med kodandet!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

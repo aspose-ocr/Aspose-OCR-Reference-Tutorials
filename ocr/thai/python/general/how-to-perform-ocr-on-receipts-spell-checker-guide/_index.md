@@ -47,10 +47,6 @@ title: วิธีทำ OCR บนใบเสร็จ – คู่มือ
 url: /th/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนใบเสร็จ – คู่มือตรวจสอบการสะกด
 
 เคยสงสัย **how to perform OCR** บนใบเสร็จโดยไม่ต้องบิดผมของคุณไหม? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น ในแอปพลิเคชันจริงหลายๆ อย่าง—ตัวติดตามค่าใช้จ่าย, เครื่องมือทำบัญชี, หรือแม้กระทั่งสแกนเนอร์รายการของชำง่ายๆ—คุณต้อง **extract text from receipt** จากรูปภาพและทำให้ข้อความนั้นอ่านได้ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ Aspose AI คุณสามารถได้สตริงที่สะอาดและตรวจสอบการสะกดในไม่กี่วินาที.
@@ -242,11 +238,5 @@ Thank you for shopping!
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้แบบอื่นในโปรเจกต์ของคุณ.
 
-- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีใช้ AspOCR: ตัวกรองการทำ OCR ก่อนประมวลผลภาพสำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

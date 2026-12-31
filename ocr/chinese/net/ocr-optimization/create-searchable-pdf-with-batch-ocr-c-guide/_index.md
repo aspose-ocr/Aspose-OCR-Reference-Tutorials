@@ -21,10 +21,6 @@ title: 使用批量 OCR 创建可搜索 PDF – C# 指南
 url: /zh/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用批量 OCR 创建可搜索 PDF – C# 指南
 
 是否曾经需要 **create searchable pdf** 文件，却因为扫描图像数量庞大而卡在第一步？你并不孤单——大多数开发者在面对杂乱的扫描件、页面倾斜或批量转换时都会遇到同样的难题。  
@@ -222,8 +218,3 @@ Aspose OCR 能直接读取 PDF；它会对每页进行光栅化，应用相同
 接下来可以尝试自定义命名规则、接入日志框架以捕获 OCR 置信度分数，或实验其他 `ImageFilters`（如 `Sharpen()`）来提升淡文字的识别率。Aspose OCR API 足够灵活，能够随你的需求成长。
 
 祝编码愉快，愿你的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

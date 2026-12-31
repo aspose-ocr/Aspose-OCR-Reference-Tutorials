@@ -57,10 +57,6 @@ title: Aspose OCR Python으로 OCR 수행하는 방법
 url: /ko/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Python으로 OCR 수행 방법
 
 Python을 사용하여 영수증, 청구서 또는 스캔한 문서에서 **OCR을 수행하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 이미지에서 텍스트를 추출하는 것이 자동화, 분석 또는 보관을 위한 첫 번째 단계입니다.  
@@ -82,7 +78,7 @@ Aspose에 대한 사전 경험은 필요하지 않으며, Python 3 환경과 �
 | 요구 사항 | 중요한 이유 |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR의 휠이 최신 인터프리터를 대상으로 함 |
-| `aspose-ocr` 패키지 (`pip install aspose-ocr`) | 핵심 라이브러리로 실제 OCR 작업을 수행 |
+| `aspose-ocr` 패키지 (`pip install aspose-ocr-python-java`) | 핵심 라이브러리로 실제 OCR 작업을 수행 |
 | 샘플 이미지 (예: `receipt.tif`) | 엔진에 전달할 이미지가 필요 |
 | 기본 `json` 지식 | OCR 출력물을 Python dict로 파싱할 예정 |
 
@@ -271,11 +267,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 적용할 수 있는 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Mengenali teks dari gambar dengan Java – Panduan Lengkap Aspose OCR
 url: /id/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Tutorial Lengkap Aspose OCR
 
 Pernah perlu **mengenali teks dari gambar** tetapi hasilnya selalu kehilangan kata‑khas domain? Anda tidak sendirian. Dalam banyak proyek—misalnya memindai skema, manual, atau PDF legal—pemeriksa ejaan bawaan tidak dapat mengenali jargon dengan benar.  
@@ -203,8 +199,3 @@ Silakan tinggalkan komentar jika Anda menemukan kendala, atau bagikan bagaimana 
 - [mengenali teks gambar dengan Aspose OCR – Tutorial Lengkap Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

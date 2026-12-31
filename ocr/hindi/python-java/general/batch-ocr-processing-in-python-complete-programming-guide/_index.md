@@ -45,10 +45,6 @@ title: Python में बैच OCR प्रोसेसिंग – पू�
 url: /hi/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बैच OCR प्रोसेसिंग – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको **बैच OCR प्रोसेसिंग** की ज़रूरत रही है लेकिन स्कैन किए गए दर्जनों पेज़ों पर इसे कुशलता से चलाने का तरीका नहीं पता था? आप अकेले नहीं हैं—डेवलपर्स अक्सर इमेज बैच से टेक्स्ट निकालते समय CPU पर बोझ डालने की समस्या का सामना करते हैं।  
@@ -227,8 +223,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## विज़ुअल ओवरव्यू
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *इमेज अल्ट टेक्स्ट:* *बैच OCR प्रोसेसिंग फ्लो डायग्राम जिसमें फ़ाइल लिस्ट निर्माण, समानांतर OCR निष्पादन, और परिणाम सारांशण दिखाया गया है।*
 
 ---
@@ -251,11 +245,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

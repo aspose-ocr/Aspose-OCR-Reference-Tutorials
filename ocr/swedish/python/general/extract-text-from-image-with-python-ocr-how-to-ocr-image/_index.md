@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Extrahera text från en bild med Pythons aocr‑bibliotek. Lär dig hur du
   OCR:ar en bild, laddar bilden för OCR och känner igen specialtecken på bara några
   rader.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -42,10 +42,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -55,10 +53,6 @@ tags:
 title: Extrahera text från bild med Python OCR – Hur man OCR:ar en bild
 url: /sv/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahera text från bild med Python OCR – Så här OCR:ar du en bild
 
@@ -165,7 +159,6 @@ print(recognized_text)
 ```
 
 *Bildexempel:*  
-![Extrahera text från bild exempelutdata](https://example.com/ocr-output.png "Extrahera text från bild exempelutdata")
 
 > **Obs:** `print`‑anropet använder UTF‑8‑kodning som standard i modern Python, så du bör se specialtecken korrekt i de flesta terminaler. Om du får förvrängd utdata, ställ in din konsol på UTF‑8 eller skriv strängen till en fil med `encoding='utf-8'`.
 
@@ -265,14 +258,16 @@ Du bör se de extraherade tecknen skrivas ut i konsolen, vilket bekräftar att d
 
 ## Vanliga frågor
 
-**F: Fungerar detta på PDF‑filer?**  
-**S: Inte direkt. Konvertera PDF‑sidor till bilder först (t.ex. med `pdf2image`) och mata sedan varje bild till aocr.**
+**Fungerar detta på PDF‑filer?**
 
-**F: Hur snabbt är aocr jämfört med Tesseract?**  
-**S: För typiska 300 dpi‑skanningar bearbetar aocr en sida på ~0,3 s på en modern laptop—ungefär dubbelt så snabbt som vanlig Tesseract med standardinställningar.**
+**Inte direkt. Konvertera PDF‑sidor till bilder först (t.ex. med `pdf2image`) och mata sedan varje bild till aocr.**
 
-**F: Kan jag batch‑processa en mapp med bilder?**  
-**S: Absolut. Lägg `main`‑funktionen i en loop över `Path(folder).glob("*.png")` och samla resultaten i en CSV.
+**Hur snabbt är aocr jämfört med Tesseract?**
+
+**För typiska 300 dpi‑skanningar bearbetar aocr en sida på ~0,3 s på en modern laptop—ungefär dubbelt så snabbt som vanlig Tesseract med standardinställningar.**
+
+**Kan jag batch‑processa en mapp med bilder?**  
+Absolut. Lägg `main`‑funktionen i en loop över `Path(folder).glob("*.png")` och samla resultaten i en CSV.
 
 ---
 
@@ -293,8 +288,3 @@ Prova det, justera språkinställningarna, och se hur dina data blir omedelbart 
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

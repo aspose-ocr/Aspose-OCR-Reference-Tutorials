@@ -22,10 +22,6 @@ title: 'c# OCR οδηγός: Εξαγωγή κειμένου από εικόνα
 url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Εξαγωγή Κειμένου από Εικόνα με το Aspose OCR
 
 Ψάχνετε ένα **c# ocr tutorial** που λειτουργεί πραγματικά; Σε αυτόν τον οδηγό θα σας δείξουμε πώς να **εξάγετε κείμενο από μια εικόνα** και να **εκτελέσετε OCR σε αρχεία JPG** χρησιμοποιώντας τη βιβλιοθήκη Aspose.OCR. Είτε δημιουργείτε έναν σαρωτή αποδείξεων, έναν αρχειοθέτη εγγράφων, είτε απλώς είστε περίεργοι για το πώς να διαβάζετε κείμενο από εικόνες, τα παρακάτω βήματα θα σας μεταφέρουν από το μηδέν σε λειτουργικό κώδικα σε λίγα λεπτά.
@@ -196,8 +192,3 @@ foreach (var file in files)
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το `OcrLanguage.Russian` με `OcrLanguage.English` για να αναγνωρίζετε αγγλικές αποδείξεις, ή πειραματιστείτε με τις επιλογές `OcrEngine.Settings` (π.χ., `PageSegmentationMode`, `ImagePreprocessing`) για να βελτιώσετε την ακρίβεια. Μπορείτε επίσης να ενσωματώσετε το αποτέλεσμα σε μια βάση δεδομένων, να δημιουργήσετε PDFs ή να το στείλετε σε ένα API μετάφρασης.
 
 Αν αντιμετωπίσετε προβλήματα, ελέγξτε την τεκμηρίωση του Aspose.OCR ή αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά, και οι OCR αποτελέσματά σας να είναι πάντα κρυστάλλινα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

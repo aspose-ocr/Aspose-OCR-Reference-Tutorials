@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: Pythonで手書きノートを処理するには、Aspose OCRを使用してJPG画像からテキストを迅速に抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -21,10 +21,6 @@ title: Pythonで手書きノートを処理する – 手書きOCRガイド
 url: /ja/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで手書きメモを処理する – 手書き OCR ガイド
 
 Pythonで**手書きメモを処理**する必要がある場合、このガイドが具体的な手順を示します。メモがスキャンした領収書、教室のホワイトボードの写真、あるいはやることリストのセルフィーであっても、**テキストを抽出する方法**を汗をかかずに学べます。
@@ -41,8 +37,6 @@ Pythonで**手書きメモを処理**する必要がある場合、このガイ�
 *Prerequisites*: Python 3.8+ がインストールされ、 有効な Aspose OCR ライセンス（または無料トライアル）を用意し、プロジェクトフォルダーに `handwritten_notes.jpg` という名前の画像ファイルを置いてください。
 
 ---
-
-![手書きメモの処理例](https://example.com/handwritten-notes.png "手書きメモの処理")
 
 *Alt text: 手書きメモの処理 – OCR 用に準備された手書きテキストを示すサンプル画像です。*
 
@@ -201,8 +195,3 @@ Python と Aspose OCR を使って **process handwritten notes** するための
 ここからは、さまざまな画像前処理手法を試したり、信頼度閾値を上げたり、数百枚のメモをバッチ処理したりしてみてください。可能性は無限大です。学んだコードがあなたの出発点です。
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Tekst extraheren uit afbeeldingen in Python – Complete batch‑OCR‑gi
 url: /nl/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeeldingen in Python – Volledige batch‑OCR‑gids
 
 Heb je ooit **tekst uit afbeeldingen** moeten extraheren maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars staan voortdurend voor de uitdaging om gescande PDF’s, gefotografeerde bonnetjes of screenshots om te zetten in doorzoekbare tekst. In deze tutorial lopen we een compleet, kant‑klaar voorbeeld door dat laat zien hoe je **gescande afbeeldingen naar tekst** kunt **converteren**, tekst uit foto's kunt herkennen, en zelfs **list image files python**‑style. Aan het einde heb je een herbruikbaar script dat een hele map in één keer verwerkt.
@@ -280,11 +276,5 @@ Happy coding, and may your text be ever legible!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekstafbeeldingen extraheren – OCR‑basisprincipes met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Hoe tekst uit een afbeelding via URL extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

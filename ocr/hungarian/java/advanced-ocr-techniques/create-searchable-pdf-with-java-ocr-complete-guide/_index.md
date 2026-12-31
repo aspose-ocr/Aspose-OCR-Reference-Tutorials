@@ -42,10 +42,6 @@ title: Kereshető PDF létrehozása Java OCR-rel – Teljes útmutató
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Java OCR-rel – Teljes útmutató
 
 Valaha is szükséged volt **kereshető PDF** fájlok létrehozására beolvasott dokumentumokból, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok fejlesztő ugyanabba a helyzetbe ütközik, amikor csak képet tartalmazó PDF-eket szeretne szöveg‑kereshetővé alakítani, különösen, ha a teljesítmény fontos.
@@ -67,8 +63,6 @@ Mielőtt belevágnánk, győződj meg róla, hogy a következők rendelkezésre 
 * Egy PDF fájl, amely beolvasott oldalakat tartalmaz (a demó `mixed_lang.pdf`‑t használ).  
 
 Ha bármelyik ismeretlennek tűnik, ne aggódj – az alábbi lépések pontos parancsokat tartalmaznak a gyors beüzemeléshez.
-
-![Kereshető PDF létrehozása Aspose OCR Java-val](https://example.com/images/create-searchable-pdf.png "Kereshető PDF létrehozása Aspose OCR Java-val")
 
 ## 1. lépés: A projekt beállítása és **Create Searchable PDF** – Projekt inicializálás
 
@@ -241,8 +235,3 @@ Kérdésed van a teljesítményhangolással, licenceléssel vagy a workflow Spri
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

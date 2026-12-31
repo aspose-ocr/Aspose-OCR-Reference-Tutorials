@@ -22,10 +22,6 @@ title: 'วิธีใช้ OCR: แยกข้อความจากรู
 url: /th/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR: ดึงข้อความจากรูปภาพใน Python
 
 เคยสงสัย **วิธีใช้ OCR** เมื่อคุณมีภาพหน้าจอที่รกหรือใบเสร็จสแกนไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาต้องดึงข้อความที่อ่านได้ออกจากรูปภาพอยู่เสมอ โดยเฉพาะ PNG ที่มาจากแอปมือถือหรือการอัปโหลดบนเว็บ ในบทเรียนนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งจะแสดงให้คุณเห็น **วิธีดึงข้อความจากไฟล์รูปภาพ** , **วิธีจดจำข้อความจาก PNG** และแม้กระทั่ง **วิธีโหลดรูปภาพสำหรับ OCR** ด้วยเพียงไม่กี่บรรทัดของ Python
@@ -45,8 +41,6 @@ url: /th/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 หากคุณคุ้นเคยกับ Python เบื้องต้นก็พร้อมแล้ว ไม่จำเป็นต้องมีประสบการณ์ OCR มาก่อน แม้แต่การสแกนด็อกเมนต์สั้น ๆ ก็ช่วยได้
 
 ---
-
-![วิธีใช้ OCR บนภาพ PNG](placeholder.png "วิธีใช้ OCR บนภาพ PNG – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน")
 
 ## วิธีใช้ OCR – โหลดรูปภาพและจดจำข้อความ {#how-to-use-ocr}
 
@@ -268,8 +262,3 @@ if __name__ == "__main__":
 - เพิ่มการประมวลผลหลัง (เช่น ทำความสะอาดด้วย regex, ตรวจสอบการสะกด) เพื่อเพิ่มความแม่นยำ
 
 จำไว้ว่า คุณภาพของ OCR ขึ้นกับความชัดเจนของภาพ, language pack ที่เหมาะสม, และบางครั้งการทำ pre‑processing เล็กน้อย—ลองทดลองดู
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: ทำ OCR บน PDF ด้วย Aspose OCR ใน Java – คู่�
 url: /th/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บน PDF ด้วย Aspose OCR ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **ทำ OCR บนไฟล์ PDF** แต่ไม่แน่ใจว่าควรใช้ไลบรารีใดที่จะทำได้โดยไม่ยุ่งยากหรือไม่? คุณไม่ได้อยู่คนเดียว—PDF ที่สแกนอยู่ทั่วทุกที่ ตั้งแต่ใบเสร็จจนถึงสัญญากฎหมาย และการดึงข้อความออกมามักรู้สึกเหมือนการเปิดตู้เซฟ
@@ -238,8 +234,3 @@ Happy coding, and may your PDFs always be searchable!
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

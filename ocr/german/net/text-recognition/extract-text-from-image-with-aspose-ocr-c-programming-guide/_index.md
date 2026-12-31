@@ -24,10 +24,6 @@ title: Text aus Bild mit Aspose OCR extrahieren – C#‑Programmierhandbuch
 url: /de/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild extrahieren mit Aspose OCR – C# Programmierleitfaden
 
 Haben Sie jemals **extract text from image** extrahieren müssen, waren sich aber nicht sicher, welche Bibliothek kyrillische Zeichen problemlos verarbeitet? Sie sind nicht allein. In vielen Projekten – Rechnungsscan, Passverifizierung oder schnelles Notieren – ist es essenziell, zuverlässigen Text aus einem Bild zu erhalten.  
@@ -190,8 +186,3 @@ Wir haben gerade gezeigt, wie man **extract text from image** mit Aspose OCR d
 Probieren Sie es mit Ihren eigenen Screenshots aus, tauschen Sie das Sprachpaket gegen Arabisch oder Chinesisch aus und sehen Sie, wie das gleiche Muster weltweit funktioniert. Viel Spaß beim Programmieren, und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

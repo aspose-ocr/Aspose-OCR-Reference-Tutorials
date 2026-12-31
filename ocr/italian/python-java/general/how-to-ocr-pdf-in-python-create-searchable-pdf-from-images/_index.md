@@ -48,10 +48,6 @@ title: Come fare OCR di PDF in Python – Creare PDF ricercabili da immagini
 url: /it/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come fare OCR su PDF – Trasformare le Immagini Scansionate in PDF Ricercabili
 
 Ti sei mai chiesto **come fare OCR su PDF** quando tutto ciò che hai è un'immagine scansionata di una fattura o di una ricevuta? Non sei l'unico. In molti uffici la documentazione in arrivo arriva come PNG o JPEG piatti, e il passo successivo—rendere quel contenuto ricercabile—sembra una scatola nera.  
@@ -259,8 +255,6 @@ In sintesi, ora sai **come fare OCR su PDF** trasformando una semplice immagine 
 
 Provalo con le tue fatture, ricevute o contratti scansionati. Se incontri difficoltà, lascia un commento qui sotto o consulta la documentazione ufficiale dell'SDK—di solito è ricca di esempi aggiuntivi. Buona programmazione e goditi la nuova capacità di rendere qualsiasi immagine immediatamente ricercabile! 
 
-![Esempio di Come fare OCR su PDF che mostra l'immagine originale e la sovrapposizione del PDF ricercabile](placeholder.png "Esempio di Come fare OCR su PDF")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -268,8 +262,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come fare OCR su PDF in .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Riconoscere Testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/english/java/ocr-operations/)
 - [Convertire Immagini in PDF C# – Salva Risultato OCR Multi‑pagina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

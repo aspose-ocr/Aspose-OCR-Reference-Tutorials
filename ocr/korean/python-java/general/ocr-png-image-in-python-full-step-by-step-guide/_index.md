@@ -52,10 +52,6 @@ title: Python에서 PNG 이미지 OCR – 전체 단계별 가이드
 url: /ko/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR PNG 이미지 – 전체 단계별 가이드
 
 Python 스크립트만으로 **OCR PNG image** 파일을 처리하는 방법이 궁금하셨나요? 스캔한 고대 원고가 가득한 폴더가 있고, **extract text from image** 파일을 일일이 타이핑하지 않고 추출하고 싶을 때가 있죠. 좋은 소식은 컴퓨터 비전 박사 학위가 필요 없다는 겁니다—몇 줄의 코드와 올바른 라이브러리만 있으면 몇 초 만에 고대 그리스를 읽을 수 있습니다.
@@ -324,11 +320,5 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있습니다.
 
-- [이미지에서 텍스트 추출 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [다국어를 위한 Aspose OCR 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

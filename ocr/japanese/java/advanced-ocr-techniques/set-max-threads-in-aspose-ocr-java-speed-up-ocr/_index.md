@@ -18,10 +18,6 @@ title: Aspose OCR Javaで最大スレッド数を設定 – OCRを高速化
 url: /ja/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Javaで最大スレッド数を設定 – OCRを高速化
 
 Aspose OCR を Java で使用する際に **set max threads** する方法を考えたことはありませんか？ 最大スレッド数を設定すると、**speed up OCR** でき、マルチコアマシン上で **extract text image** ファイルをはるかに速く処理できます。このチュートリアルでは、並列処理の設定方法、その重要性、そして期待できる出力を示す、完全に実行可能なサンプルを順を追って解説します。
@@ -179,8 +175,6 @@ public class ParallelOcrDemo {
 
 ## ビジュアル概要
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *このスクリーンショットは `ProcessingSettings` パネルを示しており、スレッド数の調整やタイル分割の切替が可能です。*
 
 ---
@@ -209,8 +203,3 @@ public class ParallelOcrDemo {
 
 1. **Profile First** – 並列設定を行う前にベースラインを測定し、`setMaxParallelThreads` を有効にした後と比較しましょう。  
 2. **Batch Process** – 何十枚もの画像がある場合、同じ `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

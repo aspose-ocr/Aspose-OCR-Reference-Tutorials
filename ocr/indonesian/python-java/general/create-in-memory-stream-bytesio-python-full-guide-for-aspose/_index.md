@@ -52,10 +52,6 @@ title: Buat Stream In‑Memory BytesIO Python – Panduan Lengkap Lisensi Aspose
 url: /id/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat In‑Memory Stream BytesIO Python – Panduan Lengkap untuk Lisensi Aspose OCR
 
 Pernahkah Anda perlu **create in‑memory stream BytesIO Python** sehingga Anda dapat memasukkan lisensi langsung ke dalam sebuah library tanpa menyentuh sistem file? Anda bukan satu-satunya. Saat bekerja dengan Aspose OCR Python SDK, banyak pengembang mengalami error “license file not found” karena mereka mencoba memuat lisensi dari disk alih‑alih sumber in‑memory.
@@ -228,10 +224,4 @@ Punya pertanyaan tentang **Python base64 decoding**, **BytesIO usage**, atau hal
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

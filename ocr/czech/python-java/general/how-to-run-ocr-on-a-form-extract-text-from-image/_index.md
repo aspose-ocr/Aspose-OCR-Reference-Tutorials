@@ -23,10 +23,6 @@ title: Jak spustit OCR na formuláři – extrahovat text z obrázku
 url: /cs/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak spustit ocr na formuláři – extrahovat text z obrázku
 
 Už jste se někdy zamýšleli **jak spustit ocr** na naskenovaném dokumentu, aniž byste strávili hodiny hraním si s nejasnými knihovnami? Nejste v tom sami. V mnoha projektech — ať už jde o digitalizaci faktur, archivaci smluv nebo získávání dat z ručně psaných formulářů — schopnost **extrahovat text z obrázku** je každodenní bolestivý bod.
@@ -152,8 +148,3 @@ Probrali jsme vše, co potřebujete k **jak spustit ocr** na naskenovaném formu
 Další kroky? Zkuste nahradit JPEG vícestránkovým TIFF, experimentujte s různými prahy důvěry, nebo integrujte výstup do databáze pro automatické zadávání dat. Možnosti jsou tak široké, jako jsou dokumenty, které potřebujete zpracovat.
 
 Máte další otázky ohledně OCR, předzpracování obrázků nebo licencování? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: detektera bildspråk i C# – Komplett guide till OCR och textutvinning
 url: /sv/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detektera bildspråk i C# – Komplett guide till OCR & textutdrag
 
 Har du någonsin behövt detektera bildspråk innan du extraherar texten? Du är inte ensam. I många verkliga appar—tänk kvittoskannrar eller flerspråkiga skyltläsare—måste du först veta *vilket* språk bilden innehåller, sedan kan du säkert extrahera tecknen.  
@@ -42,8 +38,6 @@ I den här handledningen visar vi exakt hur du **detekterar bildspråk** *och* e
 - En favorit‑IDE (Visual Studio, Rider, VS Code—välj det som känns bekvämt).
 
 Det är allt. Om du redan har dessa delar kan du hoppa rakt in i koden.
-
-![detektera bildspråk med Aspose OCR i C#](https://example.com/aspose-ocr-demo.png "detektera bildspråk med Aspose OCR i C#")
 
 ## Steg 1: Konfigurera OCR‑motorn (detektera bildspråk)
 
@@ -241,8 +235,3 @@ Du har nu ett robust, end‑to‑end‑exempel som **detekterar bildspråk**, **
 Nästa steg: prova att byta ut `Language.Ukrainian` mot andra stödda språk eller skicka OCR‑resultatet till ett översättnings‑API. Vill du bearbeta PDF‑filer eller skannade dokument? Samma mönster gäller – bara mata in en bitmap som extraherats från PDF‑sidan.  
 
 Känn dig fri att experimentera, dela dina resultat eller ställa frågor i kommentarerna. Lycka till med kodandet, och må dina OCR‑projekt alltid vara träffsäkra!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

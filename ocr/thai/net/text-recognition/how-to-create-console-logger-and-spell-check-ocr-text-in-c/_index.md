@@ -32,10 +32,6 @@ title: วิธีสร้างตัวบันทึกคอนโซล�
 url: /th/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง console logger และตรวจสอบการสะกดข้อความ OCR ใน C#
 
 หากคุณต้อง **สร้าง console logger** เพื่อแสดงผลการวินิจฉัยขณะประมวลผลเอกสารสแกน คำแนะนำนี้จะแสดงวิธีแก้ปัญหาแบบครบวงจร เมื่อจบบทเรียนคุณจะสามารถ **แก้ไขข้อความ OCR** ด้วย post‑processor ตรวจสอบการสะกดในตัวที่มาพร้อมกับ Aspose AI SDK
@@ -184,8 +180,3 @@ post‑processor จะจัดการหน้าว่างอย่าง
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

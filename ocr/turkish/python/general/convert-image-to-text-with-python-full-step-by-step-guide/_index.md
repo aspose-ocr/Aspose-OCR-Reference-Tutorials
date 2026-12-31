@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aspose OCR kullanarak görüntüyü metne dönüştürün ve OCR metnini Python
   tarzında temizleyin. Tek bir betikte görüntü metnini nasıl çıkaracağınızı ve son
   işleme nasıl yapacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Python ile Görüntüyü Metne Dönüştür – Tam Adım Adım Rehber
 url: /tr/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüyü Metne Dönüştür – Tam Python Öğreticisi
 
@@ -267,8 +263,3 @@ Bir sonraki adım için şunları düşünebilirsiniz:
 * Sonuçları anlamsal arama için bir vektör veritabanında saklamak.
 
 Deneyin, model parametreleriyle oynayın ve OCR‑to‑text hattının veri alım aracınızın temel bir parçası olmasına izin verin. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

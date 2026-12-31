@@ -7,10 +7,6 @@ weight: 14
 url: /sv/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange ignorerade tecken i OCR-bildigenkänning
 
 ## Introduktion
@@ -106,9 +102,3 @@ S4: Aspose.OCR stöder ett brett utbud av språk, vilket gör det till ett mång
 ### F5: Kan jag köpa en tillfällig licens för Aspose.OCR?
 
  A5: Ja, om du behöver en tillfällig licens kan du få den[här](https://purchase.aspose.com/temporary-license/) för kortvarig användning.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Lernen Sie, wie man Handschrift mit Python OCR erkennt. Dieses Python‑OCR‑Beispiel
   führt Sie durch das Extrahieren handschriftlichen Textes und das Laden von Bildern
   für OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text
@@ -43,10 +43,6 @@ tags:
 title: Wie man Handschrift in Python erkennt – Vollständiger OCR-Leitfaden
 url: /de/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man Handschrift in Python erkennt – Vollständiger OCR‑Leitfaden
 
@@ -214,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

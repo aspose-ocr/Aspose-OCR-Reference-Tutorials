@@ -23,10 +23,6 @@ title: كيفية تشغيل OCR على الصور – دليل خطوة بخط�
 url: /ar/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR – دليل كامل لاستخراج النص بدقة
 
 هل تساءلت يومًا **كيفية تشغيل OCR** على لقطة شاشة مليئة بالأخطاء الإملائية؟ لست وحدك. في العديد من المشاريع، يحتاج المطورون إلى استخراج نص نظيف وقابل للبحث من المستندات الممسوحة ضوئيًا، الإيصالات، أو حتى الميمات، وغالبًا ما يكون الناتج الخام فوضويًا. الخبر السار؟ ببضع أسطر من Python يمكنك تحميل صورة، تشغيل محرك OCR، ثم تحسين النتائج باستخدام معالج ما بعد المعالجة المدعوم بالذكاء الاصطناعي.
@@ -199,10 +195,3 @@ python ocr_demo.py
 مستعد للتحدي التالي؟ جرّب دمج **استخراج النص من الصورة** في قاعدة بيانات قابلة للبحث، أو جرب قواعد معالجة ما بعد المعالجة المخصصة لمجالك. السماء هي الحد، ومع خط الأنابيب الصحيح نادراً ما يمر خطأ إملائي دون أن يُصحح.
 
 برمجة سعيدة! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

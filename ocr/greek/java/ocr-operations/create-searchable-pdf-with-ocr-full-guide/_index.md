@@ -45,10 +45,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με OCR – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **create searchable PDF** από μια δέσμη σαρωμένων εικόνων αλλά δεν ήσασταν σίγουροι ποιες ρυθμίσεις να αλλάξετε; Δεν είστε οι μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν το αποτέλεσμα καταλήγει σε ένα τεράστιο, μη αναγνώσιμο μπλοκ.  
@@ -65,8 +61,6 @@ url: /el/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **Prerequisites** – Java 8+ εγκατεστημένο, ένα συμβατό OCR SDK (ο κώδικας χρησιμοποιεί το ABBYY FineReader Engine API, αλλά οι έννοιες ισχύουν για οποιαδήποτε βιβλιοθήκη που προσφέρει `setOutputFormat` και `setPdfCompression`). Ένα IDE όπως το IntelliJ IDEA ή το Eclipse θα κάνει τη δουλειά πιο εύκολη, αλλά λειτουργεί και ένας απλός επεξεργαστής κειμένου.
 
 ---
-
-![Δημιουργία αναζητήσιμου PDF workflow](image-placeholder.png "Διάγραμμα που δείχνει τη διαδικασία δημιουργίας αναζητήσιμου pdf από σαρωμένες εικόνες σε τελικό PDF")
 
 ## Βήμα 1: Ορίστε τη Μηχανή OCR σε **Create Searchable PDF**
 
@@ -216,8 +210,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Πολυσελιδικού Αποτελέσματος OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

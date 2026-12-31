@@ -54,10 +54,6 @@ url: /ru/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из изображений с помощью Aspose.OCR для .NET
 
 ## Введение
@@ -171,10 +167,3 @@ A: Обрезка до областей интереса, преобразова
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/net/ocr-optimization/)
 - [Извлечение текстовых изображений – настройки OCR](/ocr/net/ocr-settings/)
 - [Предобработка изображений OCR с фильтрами Aspose.OCR для .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

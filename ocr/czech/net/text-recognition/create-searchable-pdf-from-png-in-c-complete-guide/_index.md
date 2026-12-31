@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF z PNG v C# – kompletní průvodce
 url: /cs/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z PNG v C# – Kompletní průvodce
 
 Potřebujete **vytvořit prohledávatelný pdf** ze souboru PNG v C#? Nejste sami — mnoho vývojářů narazí na tento problém, když chtějí, aby jejich naskenované obrázky byly jak zobrazitelné, **tak** i text‑prohledávatelné. V tomto tutoriálu projdeme celým procesem: **převod obrázku na pdf**, spuštění OCR pro **extrakci textu z png**, a nakonec uložení všeho jako **PDF/A‑2b** kompatibilního prohledávatelného dokumentu.  
@@ -39,8 +35,6 @@ Na konci budete mít jediný, znovupoužitelný úryvek kódu, který můžete v
 > * Platná licence Aspose OCR (nebo bezplatná zkušební verze).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Vytvořit prohledávatelný PDF z PNG pomocí C#"}
 
 ## Krok 1 – Instalace a reference Aspose OCR pro C#
 
@@ -218,8 +212,3 @@ Ukázali jsme vám, jak **create searchable pdf** z PNG pomocí Aspose OCR v C
 4. Uložte soubor a ověřte prohledávatelnou vrstvu.
 
 Vyzkoušejte to, upravte možnosti a brzy budete mít robustní pipeline pro převod jakéhokoli naskenovaného obrázku na archivně připravený, prohledávatelný PDF. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Come correggere l'output OCR ed eseguire l'OCR su un'immagine usando
   Aspose OCR, quindi utilizzare un modello Hugging Face per correggere gli errori.
   Scopri come riconoscere il testo e caricare l'immagine per l'OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -26,10 +26,6 @@ title: Come correggere i risultati OCR con Aspose OCR e Hugging Face – Guida p
   passo
 url: /it/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come correggere i risultati OCR con Aspose OCR e Hugging Face – Guida passo‑passo
 
@@ -256,8 +252,3 @@ In questa guida abbiamo dimostrato **come correggere OCR** concatenando Aspose�
 Ora puoi pulire con sicurezza appunti scritti a mano, ricevute o qualsiasi scansione di bassa qualità senza dover modificare manualmente ogni riga. Vuoi andare oltre? Prova a sostituire il modello Qwen con una variante LLaMA più grande, o integra lo script in un'API Flask così la tua web app può correggere OCR al volo.  
 
 Hai domande su **caricare immagine per OCR**, su come affinare il prompt o su come scalare la soluzione? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

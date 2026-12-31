@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aprenda a executar OCR em imagens e extrair texto com coordenadas usando
   reconhecimento OCR estruturado. Código Python passo a passo incluído.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Execute OCR em imagem – Guia completo para extração de texto estruturado
 url: /pt/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Executar OCR em imagem – Guia Completo para Extração de Texto Estruturado
 
@@ -247,8 +243,3 @@ Agora você tem uma solução sólida e autônoma para **executar OCR em imagem*
 Qual o próximo passo? Experimente trocar o motor `aocr` por outra biblioteca (Tesseract, EasyOCR) e veja como as saídas estruturadas diferem. Experimente estratégias diferentes de pós‑processamento, como correção ortográfica ou filtros regex personalizados, para aumentar a precisão no seu domínio. E se estiver construindo um pipeline maior, considere armazenar os pares `(text, bounds)` em um banco de dados para análises futuras.
 
 Feliz codificação, e que seus projetos de OCR sejam sempre precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

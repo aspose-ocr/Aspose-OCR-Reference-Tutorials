@@ -22,10 +22,6 @@ title: OCR-fouten corrigeren in Python – Gids voor het opschonen van OCR-tekst
 url: /nl/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑fouten corrigeren in Python – Gids voor het opschonen van OCR‑tekst
 
 Heb je ooit naar een gescande factuur gekeken en gedacht: *“Hoe los ik OCR‑fouten op voordat ik dit in mijn database stop?”* Je bent niet de enige. In de wereld van documentautomatisering kan één verkeerd gelezen teken een hele pijplijn breken, dus het leren **hoe OCR‑output op te schonen** is essentieel.  
@@ -214,8 +210,3 @@ Klaar voor de volgende stap? Probeer een regex‑validator toe te voegen voor pr
 ---
 
 *Happy coding, and may your OCR pipelines stay error‑free!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

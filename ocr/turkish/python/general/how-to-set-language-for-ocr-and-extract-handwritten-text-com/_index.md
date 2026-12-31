@@ -23,10 +23,6 @@ title: OCR için Dil Nasıl Ayarlanır ve El Yazısı Metin Nasıl Çıkarılır
 url: /tr/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Dil Nasıl Ayarlanır ve El Yazısı Metin Nasıl Çıkarılır – Tam Kılavuz
 
 Hiç **dil ayarlamayı** OCR motorunuzda nasıl yapacağınızı merak ettiniz mi, böylece gerçekten ihtiyacınız olan karakterleri anlayabilsin? Belki bir market listesi, bir toplantı notu ya da karalanmış bir diyagram fotoğrafınız var ve metni çıkaramıyorsunuz. İyi haber? Bilgisayarlı görme alanında doktora yapmanıza gerek yok—sadece birkaç satır Python ve doğru bayraklar yeterli.
@@ -219,8 +215,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 Şimdi farklı dil paketleriyle denemeler yapın, bir klasördeki görüntüleri toplu‑işleyin ya da bu mantığı JSON sonuç dönen bir web servisine entegre edin. Temel prensipler aynı kalır ve `ocr` kütüphanesinin esnekliği sayesinde hemen hemen her kullanım senaryosuna uyum sağlayabilirsiniz.
 
 Kenar durumları, performans veya betiği diğer dillere genişletme hakkında sorularınız mı var? Yorum bırakın ya da GitHub’da bana mesaj atın – iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

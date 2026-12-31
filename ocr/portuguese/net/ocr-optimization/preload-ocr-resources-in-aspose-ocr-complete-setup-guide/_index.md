@@ -33,10 +33,9 @@ schemas:
       grow quickly if you support dozens of languages, so monitor disk usage on constrained
       devices.
     question: How much disk space does each language pack consume?
-  - answer: 'Yes, the engine implements `IDisposable`. In a real application wrap
-      it in a `using` block or call `ocrEngine.Dispose()` when you’re done to free
-      native resources. --- ## Conclusion We’ve covered everything you need to **preload
-      OCR resources** with Aspose.OCR, from installing the NuGet package to v'
+  - answer: Yes, the engine implements `IDisposable`. In a real application wrap it
+      in a `using` block or call `ocrEngine.Dispose()` when you’re done to free native
+      resources.
     question: Do I need to call `Dispose` on `OcrEngine`?
   type: FAQPage
 tags:
@@ -46,10 +45,6 @@ tags:
 title: Pré-carregue os recursos de OCR no Aspose.OCR – Guia completo de configuração
 url: /pt/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Pré‑carregar Recursos OCR no Aspose.OCR – Guia de Configuração Completo
 
@@ -278,8 +273,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Como realizar extração de texto de imagem a partir de stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

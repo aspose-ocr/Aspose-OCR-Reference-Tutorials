@@ -23,10 +23,6 @@ title: C#'da OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma
 
 Korece metinle dolu bir ekran görüntünüz olduğunda ve düz metin olarak geri almanız gerektiğinde **OCR nasıl kullanılır** diye hiç merak ettiniz mi? Bu konuda yalnız değilsiniz. Bu öğreticide, **görüntüden metin çıkarma**, **görüntüyü metne dönüştürme** ve hatta Aspose.OCR ile **Korece karakterleri okuma** konularını gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -203,8 +199,3 @@ Sizi adım adım **C#'ta OCR nasıl kullanılır** konusunda **görüntüden met
 Bir sonraki meydan okumaya hazır mısınız? Farklı bir dil deneyin, PDF'leri sayfa sayfa işleyin veya OCR çağrısını bir web API'ye entegre edin, böylece kullanıcılar resim yükleyip anında metin sonuçları alabilir. Olasılıklar sonsuzdur ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

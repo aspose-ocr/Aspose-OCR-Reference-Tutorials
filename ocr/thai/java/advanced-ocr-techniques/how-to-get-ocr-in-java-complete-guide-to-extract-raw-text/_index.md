@@ -42,10 +42,6 @@ title: วิธีใช้ OCR ใน Java – คู่มือครบว�
 url: /th/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรับ OCR ใน Java – คู่มือครบถ้วนสำหรับการสกัดข้อความดิบ
 
 เคยสงสัย **how to get OCR** ผลลัพธ์โดยไม่ให้ไลบรารีทำการทำความสะอาดอัตโนมัติหรือไม่? บางครั้งคุณอาจต้องจัดการกับโน้ตที่เขียนด้วยมือและต้องการอักขระที่เครื่องอ่านเห็นจริง ๆ ไม่ใช่เวอร์ชัน “สวยงาม” ที่ผ่านการปรับแต่ง ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างเชิงปฏิบัติที่แสดงให้เห็น **how to get OCR** อย่างชัดเจน, วิธี **extract raw text**, และเหตุผลที่คุณอาจต้อง **turn off spell correction** เมื่อต้องจดจำข้อความเขียนด้วยมือ ท้ายที่สุดคุณจะรู้วิธี **load image** ไฟล์เข้าสู่ Aspose OCR engine อย่างไม่มีปัญหา
@@ -282,8 +278,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

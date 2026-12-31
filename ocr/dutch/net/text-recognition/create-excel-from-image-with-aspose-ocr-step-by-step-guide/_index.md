@@ -25,10 +25,6 @@ title: Maak Excel van afbeelding met Aspose OCR – Stapsgewijze handleiding
 url: /nl/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel van afbeelding met Aspose OCR – Complete tutorial
 
 Heb je ooit **een Excel-bestand van een afbeelding** moeten maken, maar wist je niet welke bibliotheek tabellen betrouwbaar kon verwerken? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze een gescande bon of een PDF‑geëxporteerde grafiek willen omzetten naar een nette spreadsheet.  
@@ -237,8 +233,3 @@ Klaar voor de volgende uitdaging? Probeer deze workflow te koppelen aan een geau
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *Afbeeldingsbijschrift: Het gegenereerde Excel‑bestand weerspiegelt de oorspronkelijke tabel die in de PNG is vastgelegd.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

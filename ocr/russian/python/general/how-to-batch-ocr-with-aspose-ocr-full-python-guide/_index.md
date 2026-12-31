@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Как пакетно выполнять OCR изображений с использованием Aspose OCR и AI‑проверки
   орфографии. Узнайте, как извлекать текст из изображений, применять проверку орфографии,
   использовать бесплатные AI‑ресурсы и исправлять ошибки OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -25,10 +25,6 @@ tags:
 title: Как пакетно выполнять OCR с Aspose OCR – Полное руководство по Python
 url: /ru/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как выполнять пакетный OCR с Aspose OCR – Полное руководство на Python
 
@@ -209,8 +205,3 @@ ai_processor.free_resources()
 Пакетный OCR не обязан быть тяжёлой задачей. Используя Aspose OCR совместно с лёгкой AI‑моделью, вы получаете **универсальное решение**, которое **извлекает текст из изображений**, **применяет проверку орфографии**, **исправляет ошибки OCR** и **чисто освобождает AI‑ресурсы**. Попробуйте скрипт на тестовой папке, подкорректируйте количество GPU‑слоёв под ваше оборудование, и у вас будет готовый к продакшну конвейер за считанные минуты.
 
 Есть вопросы по настройке модели, работе с PDF‑файлами или интеграции в веб‑сервис? Оставляйте комментарий ниже или пишите мне на GitHub. Приятного кодинга, и пусть ваш OCR будет всегда точным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

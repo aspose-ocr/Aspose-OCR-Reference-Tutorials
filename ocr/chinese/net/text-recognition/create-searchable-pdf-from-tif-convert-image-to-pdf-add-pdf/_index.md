@@ -21,10 +21,6 @@ title: 从 TIF 创建可搜索 PDF – 将图像转换为 PDF，添加 PDF 元�
 url: /zh/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 TIF 创建可搜索 PDF – 完整 C# 演练
 
 是否曾需要从扫描的发票 **创建可搜索 PDF**，但不确定如何保持文本可搜索且文件元数据整洁？您并不孤单。在许多自动化项目中，PDF 必须既可机器读取，又要正确标记诸如标题、作者和置信阈值等信息。  
@@ -192,8 +188,3 @@ class Program
 ---
 
 *祝编码愉快！如果遇到任何问题，请在下方留言或查阅 Aspose.OCR 文档获取最新 API 更新。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

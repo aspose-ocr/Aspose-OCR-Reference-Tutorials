@@ -24,10 +24,6 @@ title: C# में अरबी OCR कैसे करें – पूर्�
 url: /hi/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में अरबी OCR कैसे करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी **how to ocr arabic** को स्कैन किए गए दस्तावेज़ से बिना घंटों सेटिंग्स को समायोजित किए निकालने के बारे में सोचा है? आप अकेले नहीं हैं—डेवलपर्स अक्सर तब अटक जाते हैं जब अरबी अक्षर गड़बड़ हो जाते हैं या पूरी तरह गायब हो जाते हैं। अच्छी खबर? Aspose OCR के साथ आप एक अरबी इमेज को कुछ ही लाइनों में साफ़, खोज योग्य टेक्स्ट में बदल सकते हैं।
@@ -210,8 +206,3 @@ class ArabicDemo
 - वर्कफ़्लो को ASP.NET Core API में इंटीग्रेट करें ताकि क्लाइंट इमेज अपलोड कर सकें और JSON‑एन्कोडेड टेक्स्ट प्राप्त कर सकें।
 
 इनको आज़माएँ, और आप अपनी टीम में अरबी OCR के लिए go‑to व्यक्ति बन जाएंगे। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

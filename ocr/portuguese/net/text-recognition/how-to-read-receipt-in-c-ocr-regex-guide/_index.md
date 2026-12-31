@@ -22,10 +22,6 @@ title: Como Ler Recibo em C# – Guia de OCR + Regex
 url: /pt/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Ler Recibos em C# – Guia OCR + Regex
 
 Já se perguntou **como ler recibos** sem precisar digitar cada linha manualmente? Em muitos aplicativos de pequenas empresas você precisa extrair o valor total de uma foto de um recibo, e fazer isso à mão anula o objetivo da automação. A boa notícia? Com o Aspose OCR você pode deixar o motor fazer o trabalho pesado, e então uma simples expressão regular localizará o total. Neste tutorial vamos percorrer **process receipt with OCR**, extrair o valor usando regex e obter um valor total pronto para uso.
@@ -305,8 +301,3 @@ Cobrimos **como ler recibos** em C# usando Aspose OCR e **extrair o valor usan
 Pronto para o próximo passo? Experimente estender a solução para extrair itens individuais, calcular impostos automaticamente ou integrar com uma API de controle de despesas. E se encontrar um recibo que quebre o padrão, lembre‑se de que a abordagem **regex find total** é apenas um ponto de partida—você pode sempre ajustar o padrão para atender ao seu locale específico.
 
 Bom código, e que seu processamento de recibos seja rápido, preciso e totalmente automatizado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

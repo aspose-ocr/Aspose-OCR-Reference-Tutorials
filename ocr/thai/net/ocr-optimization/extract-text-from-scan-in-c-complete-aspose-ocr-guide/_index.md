@@ -19,10 +19,6 @@ title: ดึงข้อความจากการสแกนใน C# –
 url: /th/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากการสแกน – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้องการ **extract text from scan** ไฟล์แต่ผลลัพธ์ออกมาดูเป็นอักขระผสมกันอยู่หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บถาวรเอกสารเก่า—การได้ข้อความที่สะอาดจากภาพสแกนเป็นอุปสรรคแรก ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# และ Aspose OCR คุณสามารถเปลี่ยน JPEG ที่มีสัญญาณรบกวนให้เป็นอักขระที่อ่านได้ และการทำขั้นตอนเตรียมภาพเล็กน้อยทำให้แตกต่างระหว่าง “meh” กับ “wow”.
@@ -189,8 +185,3 @@ if (ocrResult.Confidence < 0.75)
 - ผสานผลลัพธ์ OCR กับ Natural Language Processing เพื่อดึงฟิลด์สำคัญโดยอัตโนมัติ.
 
 หากคุณเจอปัญหาใดหรือพบวิธีปรับปรุงที่เจ๋ง อย่าลังเลที่จะคอมเมนต์ ขอให้สนุกกับการเขียนโค้ดและสแกนของคุณเป็นใสเหมือนคริสตัลเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

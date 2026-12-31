@@ -9,10 +9,6 @@ url: /tr/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü OCR Nasıl Yapılır – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme
 
 ## Giriş
@@ -139,10 +135,3 @@ Yukarıdaki adımları izleyerek **görüntüyü OCR nasıl yaparım** sorusunun
 **Son Güncelleme:** 2026-02-22  
 **Test Edilen Versiyon:** Aspose.OCR for .NET 24.12 (yazım anındaki en yeni sürüm)  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Reconocer texto PDF con Aspose OCR en Java – Guía completa
 url: /es/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto PDF con Aspose OCR en Java – Guía completa
 
 ¿Alguna vez necesitaste **recognize pdf text** pero no estabas seguro de qué biblioteca te ofrecería tanto velocidad como precisión? No eres el único. En muchos proyectos—piensa en procesamiento de facturas, archivos buscables o minería de datos—obtener texto limpio y buscable de un PDF es una habilidad imprescindible.  
@@ -41,8 +37,6 @@ La buena noticia es que Aspose OCR para Java lo hace muy fácil para **recognize
 - Un IDE o editor de texto con el que te sientas cómodo (IntelliJ, Eclipse, VS Code…).
 
 Eso es todo. Sin motores OCR pesados, sin binarios nativos, solo Java puro.
-
-![Diagrama del proceso OCR que reconoce texto PDF](https://example.com/ocr-flow.png "Diagrama del proceso OCR que reconoce texto PDF")
 
 *Texto alternativo de la imagen: diagrama que muestra cómo Aspose OCR reconoce texto PDF a partir de páginas escaneadas.*
 
@@ -210,8 +204,3 @@ Acabamos de recorrer un **java ocr example** completo que muestra cómo **recogn
 ¿Qué sigue? Prueba a alimentar el texto extraído a un índice de búsqueda, a una canalización de procesamiento de lenguaje natural o a un resaltador de palabras clave. También puedes experimentar con diferentes idiomas, ajustar la configuración DPI o integrar el código en un microservicio Spring Boot para OCR bajo demanda.
 
 Si encuentras algún problema—tal vez un error de memoria con PDFs enormes o un idioma que no se reconoce—deja un comentario abajo. ¡Feliz codificación y disfruta convirtiendo esos PDFs escaneados rebeldes en oro buscable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

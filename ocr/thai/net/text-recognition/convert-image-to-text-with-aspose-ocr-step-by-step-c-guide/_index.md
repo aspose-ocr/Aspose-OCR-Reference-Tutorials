@@ -22,10 +22,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความด้วย Aspose OCR – คู่มือขั้นตอน‑ต่อ​ขั้นตอน C# Guide
 
 เคยต้องการ **แปลงรูปภาพเป็นข้อความ** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อรูปภาพมีอักขระที่ไม่ใช่ละติน เช่น Cyrillic. ในบทแนะนำนี้ เราจะพาคุณผ่านโซลูชันที่สมบูรณ์พร้อมรันที่แสดงวิธีการลงทะเบียนโมดูลภาษา, โหลดรูปภาพสำหรับ OCR, และสุดท้ายดึงข้อความจากรูปภาพโดยใช้ Aspose OCR สำหรับ .NET.
@@ -235,11 +231,4 @@ class Program
 
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองทดลองแปลง PDF หลายหน้า, ผสานผลลัพธ์ OCR เข้ากับดัชนีการค้นหา, หรือรวมกับ Azure Cognitive Services เพื่อการตรวจจับภาษา. ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญพื้นฐานของการแปลงรูปภาพเป็นข้อความ.
 
-![ตัวอย่างการแปลงรูปภาพเป็นข้อความ](image-placeholder.png "ตัวอย่างการแปลงรูปภาพเป็นข้อความ")
-
 *ขอให้สนุกกับการเขียนโค้ด! หากคุณเจอปัญหาใด ๆ, ฝากคอมเมนต์ด้านล่างและเราจะช่วยแก้ไขร่วมกัน.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

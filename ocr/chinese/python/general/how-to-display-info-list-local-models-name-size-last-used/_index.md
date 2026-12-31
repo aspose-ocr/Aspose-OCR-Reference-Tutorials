@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 学习如何通过列出本地模型、显示模型名称、大小和最近使用时间戳，在清晰的 Python 示例中展示 AsposeAI 的信息。
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -19,10 +19,6 @@ tags:
 title: 如何显示信息——列出本地模型、名称、大小、最近使用
 url: /zh/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何显示信息 – 列出本地模型、名称、大小、最近使用时间
 
@@ -176,8 +172,3 @@ if __name__ == "__main__":
 请记住，对模型清单的清晰可见性可以节省时间，减少存储冗余，并保持 AI 服务平稳运行。试着运行脚本，按需调整格式，让它成为你工具箱中的常备利器。
 
 祝编码愉快，愿你的模型始终保持新鲜！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

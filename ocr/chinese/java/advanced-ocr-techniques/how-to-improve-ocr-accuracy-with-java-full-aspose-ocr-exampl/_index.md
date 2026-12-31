@@ -65,10 +65,6 @@ title: 如何使用 Java 提升 OCR 准确率 – 完整的 Aspose OCR 示例
 url: /zh/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 提高 OCR 准确率 – 完整的 Aspose OCR 示例
 
 是否曾经想过 **如何提升 OCR** 结果，当你的扫描件看起来一团糟时？你并不孤单。噪声文档、光照不均和低对比度的文字会让本来完美的 OCR 引擎变成猜谜游戏。好消息是？一个智能的预处理流水线可以把这些模糊的图像转换为干净、机器可读的文本。
@@ -285,8 +281,3 @@ Aspose OCR 会在应用预处理流水线前自动将彩色图像转换为灰度
 - [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 计算 Java 中的倾斜角度](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

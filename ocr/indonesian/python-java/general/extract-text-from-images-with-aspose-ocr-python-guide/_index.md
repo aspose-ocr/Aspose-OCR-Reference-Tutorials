@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Python
 url: /id/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Python
 
 Pernah membutuhkan untuk **mengekstrak teks dari gambar** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus-menerus menghadapi kesulitan mengubah PDF yang dipindai, tangkapan layar yang berisik, atau kwitansi yang difoto menjadi string yang dapat dicari dan diedit.  
@@ -71,7 +67,7 @@ Sekarang Anda siap menginstal SDK.
 Aspose mendistribusikan mesin OCR-nya melalui PyPI, jadi satu perintah `pip` sudah cukup:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Tentukan versi (misalnya `aspose-ocr==22.12`) untuk menghindari perubahan yang dapat merusak fungsi di kemudian hari.
@@ -261,8 +257,3 @@ Dalam panduan ini kami menunjukkan cara **mengekstrak teks dari gambar** menggun
 Siap untuk langkah selanjutnya? Pertimbangkan menggabungkan pipeline OCR ini dengan penggabung PDF untuk membuat PDF yang dapat dicari, atau hubungkan dengan pemicu penyimpanan cloud sehingga setiap scan yang diunggah langsung diproses. Langit adalah batasnya, dan Anda kini memiliki fondasi yang kuat untuk membangunnya.
 
 Punya pertanyaan atau ide untuk perbaikan? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

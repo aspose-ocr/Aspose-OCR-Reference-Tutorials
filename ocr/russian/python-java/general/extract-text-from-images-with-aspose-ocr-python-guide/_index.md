@@ -25,10 +25,6 @@ title: Извлечение текста из изображений с помо
 url: /ru/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображений с помощью Aspose OCR – Руководство на Python
 
 Когда‑то вам нужно **извлечь текст из изображений**, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно сталкиваются с проблемой преобразования отсканированных PDF, шумных скриншотов или сфотографированных чеков в поисковые, редактируемые строки.  
@@ -71,7 +67,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Aspose распространяет свой OCR‑движок через PyPI, поэтому достаточно одной команды `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Совет:** Зафиксируйте версию (например, `aspose-ocr==22.12`), чтобы избежать неожиданных несовместимостей в будущем.
@@ -261,8 +257,3 @@ python batch_ocr.py
 Готовы к следующему шагу? Попробуйте связать этот OCR‑конвейер с объединителем PDF, чтобы создавать поисковые PDF, или подключить его к триггеру облачного хранилища, чтобы каждый загруженный скан обрабатывался мгновенно. Возможности безграничны, а у вас теперь есть надёжная база для дальнейшего развития.
 
 Есть вопросы или идеи по улучшению? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

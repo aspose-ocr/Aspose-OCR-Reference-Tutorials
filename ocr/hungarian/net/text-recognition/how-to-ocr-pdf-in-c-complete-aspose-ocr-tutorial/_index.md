@@ -24,10 +24,6 @@ title: Hogyan OCR-elj PDF-et C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR PDF-et – Teljes Aspose OCR útmutató C#-hoz
 
 Gondolkodtál már azon, **hogyan OCR PDF** fájlokat kezelni, amikor a beépített szövegréteg hiányzik vagy sérült? Lehet, hogy egy hatalmas e‑könyved van, és **szöveget szeretnél kinyerni PDF‑ből** anélkül, hogy kézzel másolnád oldalról oldalra. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk végig, amely pontosan ezt teszi, az Aspose OCR for C# használatával. A végére képes leszel **OCR PDF-et futtatni** bármilyen dokumentumon – nagyon vagy kicsin – és tiszta, kereshető szöveget kapni.
@@ -222,8 +218,3 @@ Végigvezettünk egy teljes **Aspose OCR útmutatón C#-ban**, amely pontosan be
 Próbáld ki a saját PDF-jeiden, módosítsd az oldallistát, és nézd meg, milyen gyorsan alakíthatod át az olvashatatlan beolvasásokat kereshető szöveggé. Boldog kódolást!
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

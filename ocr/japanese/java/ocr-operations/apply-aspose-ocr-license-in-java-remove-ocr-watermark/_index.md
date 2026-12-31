@@ -50,10 +50,6 @@ title: JavaでAspose OCRライセンスを適用する – OCRの透かしを削
 url: /ja/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Aspose OCR ライセンスを適用する – OCR の透かしを削除する
 
 Java プロジェクトで **apply Aspose OCR license** を行い、評価用の透かしに直面することなく実行できるか、考えたことはありませんか？ あなただけではありません。無料トライアルを試すと、すべてのスキャン画像に灰色の “Aspose Evaluation” オーバーレイが付与され、最もきれいなドキュメントさえもプロらしくなくなります。  
@@ -254,8 +250,3 @@ public class LicenseIntegrationTest {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

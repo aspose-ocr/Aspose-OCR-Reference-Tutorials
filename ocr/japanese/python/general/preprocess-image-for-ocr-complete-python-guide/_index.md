@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: Pythonで自動回転、二値化、ノイズ除去を行いOCR用に画像を前処理します。OCRエンジンを使用して構造化されたJSON出力を取得します。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -50,10 +50,6 @@ tags:
 title: OCR用画像前処理 – 完全Pythonガイド
 url: /ja/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 用画像前処理 – 完全 Python ガイド
 
@@ -219,8 +215,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

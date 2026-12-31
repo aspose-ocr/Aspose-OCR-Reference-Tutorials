@@ -33,10 +33,6 @@ title: Extraire du texte d'un TIFF avec Aspose OCR Java – Guide
 url: /fr/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'un tiff avec Aspose OCR Java – Guide
 
 Vous avez déjà eu besoin d'**extraire du texte d'un tiff** mais avez trouvé le processus d'une lenteur extrême ? Vous n'êtes pas le seul. Lorsque vous lancez un TIFF multi‑pages sur un moteur OCR mono‑thread, le temps d'attente peut sembler interminable—surtout dans un scénario de traitement par lots.
@@ -161,8 +157,6 @@ Après avoir exécuté la démo, vous devriez voir le texte extrait encadré par
 
 La démo d'un seul fichier est idéale pour apprendre, mais la production nécessite souvent un traitement par lots. Ci‑dessous se trouve une extension légère qui parcourt un répertoire, crée un pool de threads et exécute le moteur OCR sur chaque fichier simultanément. Cela démontre le **traitement OCR parallèle** au niveau de l'application.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -170,8 +164,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire du texte d'images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment extraire du texte d'une image depuis une URL avec Aspose.OCR pour Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

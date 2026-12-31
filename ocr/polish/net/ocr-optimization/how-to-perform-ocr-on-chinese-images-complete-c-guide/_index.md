@@ -24,10 +24,6 @@ title: Jak przeprowadzić OCR na chińskich obrazach – Kompletny przewodnik C#
 url: /pl/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR na chińskich obrazach – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na zdjęciu zawierającym chińskie znaki? Nie jesteś sam. W wielu aplikacjach — skanowanie paragonów, digitalizacja podręczników czy budowanie wielojęzycznej wyszukiwarki — uzyskanie czystego tekstu z obrazu to funkcja decydująca o sukcesie.
@@ -261,8 +257,3 @@ Uruchom program, otwórz `out.txt` lub `out.epub`, a zobaczysz czyste, przeszuki
 ## Podsumowanie
 
 Właśnie omówiliśmy **jak wykonać OCR** na chińskich obrazach od początku do końca, pokazując, jak **wyodrębnić chiński tekst**, **przekonwertować wynik do ePub** oraz zastosować szereg praktycznych wskazówek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

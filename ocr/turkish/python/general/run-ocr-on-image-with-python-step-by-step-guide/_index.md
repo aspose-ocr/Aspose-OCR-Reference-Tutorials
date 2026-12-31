@@ -34,10 +34,6 @@ title: Python ile Görüntüde OCR Çalıştırma – Adım Adım Kılavuz
 url: /tr/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Görüntü Üzerinde OCR Çalıştırma – adım adım rehber
 
 Python'da **run OCR on image** dosyalarına ihtiyacınız varsa, bu rehber size tüm iş akışını adım adım gösterir. **extract text from image** nasıl yapılacağını, **OCR text correction** uygulamayı ve sadece birkaç satır kodla **improve OCR accuracy** öğreneceksiniz.
@@ -54,7 +50,7 @@ Taranmış belgeler, makbuzlar veya ekran görüntüleri işlemek genellikle gü
 Gerekli kütüphaneleri pip ile kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Bağımlılıkları izole tutmak için bir sanal ortam kullanın (`python -m venv .venv`).
@@ -243,11 +239,4 @@ Artık Python'da **run OCR on image** dosyalarını nasıl çalıştıracağın�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Rehber](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

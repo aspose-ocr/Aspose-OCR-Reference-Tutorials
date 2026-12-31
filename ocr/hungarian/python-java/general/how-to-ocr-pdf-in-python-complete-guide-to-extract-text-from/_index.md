@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tanulja meg, hogyan lehet OCR-t végezni PDF-fájlokon Pythonban, szöveget
   kinyerni a PDF-ből, és a PDF-et szöveggé konvertálni egy adatfolyam‑alapú megközelítéssel.
   Egyszerű lépések a beolvasott PDF-ek feldolgozásához.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -48,10 +48,6 @@ tags:
 title: Hogyan OCR-elj PDF-et Pythonban – Teljes útmutató a PDF-ek szövegének kinyeréséhez
 url: /hu/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan OCR PDF-et Pythonban – Teljes útmutató a PDF-ekből szöveg kinyeréséhez
 
@@ -261,8 +257,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan OCR PDF-et .NET‑ben az Aspose.OCR‑rel](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Hogyan nyerjünk ki szöveget ZIP archívumokból az Aspose.OCR for .NET használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

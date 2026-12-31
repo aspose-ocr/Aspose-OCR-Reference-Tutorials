@@ -79,10 +79,6 @@ title: Πώς να μετατρέψετε μια σαρωμένη σελίδα �
 url: /el/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε μια σαρωμένη σελίδα σε PDF με C# και OCR
 
 Αν χρειάζεστε **μετατροπή μιας σαρωμένης σελίδας σε PDF** διατηρώντας το κείμενο αναζητήσιμο, βρίσκεστε στο σωστό μέρος. Αυτό το tutorial σας καθοδηγεί στη χρήση του Aspose OCR για **προεπεξεργασία εικόνας για OCR**, **αναγνώριση εικόνας κειμένου Κορεάτικης**, και τελικά **δημιουργία αναζητήσιμης εικόνας PDF** – όλα από μια απλή εφαρμογή κονσόλας C#.
@@ -296,11 +292,3 @@ ocrEngine.Filters.Add(new ResizeFilter { MaxWidth = 1240, MaxHeight = 1754 });
 - [Δημιουργία Αναζητήσιμου PDF από Σαρωμένα Αρχεία Χρησιμοποιώντας Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Pipeline Προεπεξεργασίας OCR – Πώς να Αναγνωρίσετε Κείμενο από Εικόνα](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Αναγνώριση Κειμένου από Εικόνα με Aspose Ocr – Πλήρης Οδηγός C](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

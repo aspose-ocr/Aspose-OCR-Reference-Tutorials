@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: เรียนรู้วิธีการปล่อยทรัพยากร OCR และวิธีการแสดงรายการโมเดล AI บนดิสก์ด้วย
   Aspose OCR AI ใน Python คู่มือที่รวดเร็วและครบถ้วนสำหรับนักพัฒนา
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,10 +20,6 @@ tags:
 title: วิธีปลดปล่อยทรัพยากร OCR ใน Python – คู่มือแบบขั้นตอนต่อขั้นตอน
 url: /th/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการปลดปล่อยทรัพยากร OCR ใน Python – คู่มือฉบับสมบูรณ์
 
@@ -257,8 +253,3 @@ if __name__ == "__main__":
 มีคำถามหรือเคล็ดลับของคุณเอง? แสดงความคิดเห็น, แบ่งปันประสบการณ์, และมาช่วยกันทำให้ชุมชน OCR ก้าวไกลต่อไป. Happy coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

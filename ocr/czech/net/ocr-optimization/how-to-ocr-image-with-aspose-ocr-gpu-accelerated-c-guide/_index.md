@@ -24,10 +24,6 @@ title: Jak provést OCR obrázku pomocí Aspose OCR – GPU‑akcelerovaný prů
 url: /cs/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR obrázku pomocí Aspose OCR – GPU‑akcelerovaný průvodce v C#
 
 Už jste se někdy zamýšleli **jak provést OCR obrázku**, když je soubor obrovský, 300 DPI sken a potřebujete výsledek během několika sekund? Nejste v tom sami — vývojáři neustále bojují se pomalými OCR enginy běžícími jen na CPU, zejména u obrázků ve vysokém rozlišení. Dobrá zpráva? Aspose OCR vám umožní využít GPU, což dramaticky zkrátí dobu zpracování při zachování vysoké přesnosti.
@@ -48,8 +44,6 @@ dotnet add package Aspose.OCR
 ```
 
 Žádné další nativní knihovny nejsou potřeba; Aspose pro vás zahrnuje CUDA runtime.
-
-![diagram jak provést OCR obrázku](image-placeholder.png "Diagram ilustrující GPU‑akcelerovaný OCR pipeline – jak provést OCR obrázek")
 
 ## Krok 1: Vytvořte OCR engine a nastavte GPU Device ID  
 
@@ -187,8 +181,3 @@ Vyzkoušejte kód na několika různých souborech — zkuste rozmazaný účt
 Dále můžete prozkoumat **batch processing** (procházet složku se skeny) nebo integrovat výsledek OCR do **search indexu** pro rychlé vyhledávání dokumentů. Obě témata přirozeně navazují na koncepty zde popsané a jsou skvělými následnými projekty.
 
 Šťastné programování a ať jsou vaše OCR pipeline rychlé a bezchybné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

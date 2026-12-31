@@ -24,10 +24,6 @@ title: Estrai tabelle dall'immagine – Guida completa Aspose OCR Java
 url: /it/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai tabelle da immagine – Guida completa Aspose OCR Java
 
 Ti è mai capitato di dover **estrarre tabelle da immagine** ma di scontrarti con un ostacolo? Forse hai una ricevuta scansionata o una fattura fotografata e i dati tabulari sono sepolti in un PNG. In questo tutorial vedrai esattamente come *caricare immagine per OCR*, trasformare quell’immagine in righe strutturate e **convertire il testo della tabella dell'immagine** in qualcosa con cui puoi lavorare in Java.  
@@ -242,11 +238,4 @@ Successivamente, prova a concatenare l’output in un file CSV, inserire le righ
 
 Hai domande su come gestire ricevute a bassa risoluzione o scalare questo a elaborazioni batch? Lascia un commento qui sotto, e buona programmazione!  
 
-![Esempio di estrazione tabelle da immagine](https://example.com/assets/extract-tables-from-image.png "Estrai tabelle da immagine – output di esempio")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

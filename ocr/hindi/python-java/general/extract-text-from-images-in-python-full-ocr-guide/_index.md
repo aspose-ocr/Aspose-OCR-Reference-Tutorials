@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python OCR का उपयोग करके छवियों से टेक्स्ट निकालें। स्वचालित भाषा पहचान,
   समानांतर प्रोसेसिंग और बैच पहचान को एक संक्षिप्त ट्यूटोरियल में सीखें।
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -43,10 +43,6 @@ title: Python में छवियों से टेक्स्ट नि�
 url: /hi/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज़ से टेक्स्ट निकालें Python में – पूर्ण OCR गाइड
 
 क्या आपने कभी सोचा है कि **इमेज़ से टेक्स्ट निकालना** बिना हर शब्द को मैन्युअली टाइप किए कैसे संभव है? आप अकेले नहीं हैं। चाहे आप पुराने रसीदों को डिजिटल बना रहे हों, सर्चेबल डॉक्यूमेंट आर्काइव बना रहे हों, या बस कूल AI ट्रिक्स के साथ खेल रहे हों, तस्वीरों से टेक्स्ट निकालने की क्षमता आज के किसी भी Python डेवलपर के लिए आवश्यक कौशल है।
@@ -73,8 +69,6 @@ url: /hi/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. Python फ़ंक्शन और लूप्स की बेसिक समझ।
 
 बस इतना ही—कोई भारी डिपेंडेंसी नहीं, कोई GPU मैजिक नहीं, सिर्फ सादा Python।
-
-![इमेज़ से टेक्स्ट निकालने का उदाहरण](https://example.com/ocr-demo.png "इमेज़ से टेक्स्ट निकालने के आउटपुट का स्क्रीनशॉट")
 
 *Alt text: इमेज़ से टेक्स्ट निकालने का डेमो स्क्रीनशॉट*
 
@@ -269,8 +263,3 @@ python batch_ocr.py ./my_images 4
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

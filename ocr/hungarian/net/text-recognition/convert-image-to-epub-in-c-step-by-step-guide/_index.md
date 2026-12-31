@@ -25,10 +25,6 @@ title: Kép konvertálása ePub formátumba C#-ban – Lépésről lépésre út
 url: /hu/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép konvertálása ePub formátumba C# – Teljes programozási útmutató
 
 Szeretnél **convert image to epub** anélkül, hogy elhagynád a C# projektedet? Ebben az útmutatóban megmutatjuk, hogyan **convert image to epub** a JPG‑ből OCR‑rel szöveget kinyerve. Ha valaha is **extract text from image**‑re volt szükséged egy e‑könyvhöz, jó helyen jársz.
@@ -153,8 +149,3 @@ Most már tudod, hogyan **convert image to epub** végponttól végpontig C#‑b
 Készen állsz a következő kihívásra? Próbáld meg egy egész mappa beolvasott fejezetét egyszerre feldolgozni, adj hozzá fejezetcímeket, és generálj többfejezetes ePub‑ot. Vagy kísérletezz különböző OCR beállításokkal a történelmi dokumentumok pontosságának növelése érdekében. A lehetőségek végtelenek, a eszközök pedig a kezedben vannak.
 
 Boldog kódolást, és élvezd a makacs képek elegáns ePub könyvekké alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

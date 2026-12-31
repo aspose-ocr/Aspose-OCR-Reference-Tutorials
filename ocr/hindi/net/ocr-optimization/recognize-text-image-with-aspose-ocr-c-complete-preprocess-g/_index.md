@@ -22,10 +22,6 @@ title: Aspose OCR C# के साथ टेक्स्ट इमेज को 
 url: /hi/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# के साथ टेक्स्ट इमेज को पहचानें – पूर्ण प्रीप्रोसेस गाइड
 
 क्या आपको कभी **टेक्स्ट इमेज को पहचानने** की जरूरत पड़ी है लेकिन परिणाम पढ़ने योग्य वाक्यों की बजाय बकवास लग रहे थे? आप अकेले नहीं हैं—शोरयुक्त स्कैन, तिरछी रसीदें, या कम‑कंट्रास्ट स्क्रीनशॉट OCR को एक अनुमान खेल बना सकते हैं। अच्छी खबर? Aspose OCR C# के साथ आप उन समस्या वाली तस्वीरों को इंजन के देखे से पहले ही साफ़ कर सकते हैं, और आउटपुट बहुत स्पष्ट हो जाता है।
@@ -255,8 +251,3 @@ Thank you for your business!
 इस कोड को लें, इसे अपनी स्कैन की गई इमेज़ की ओर इंगित करें, थ्रेशहोल्ड को समायोजित करें, और आप इनवॉइस, रसीदें, या हाथ से लिखे नोट्स में समान सुधार देखेंगे। अगला, आप **aspose ocr c#** की उन्नत सुविधाओं जैसे कस्टम डिक्शनरी, रीजन‑बेस्ड OCR, या बड़े‑स्केल पाइपलाइन के लिए Azure Blob स्टोरेज इंटीग्रेशन का पता लगा सकते हैं।
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

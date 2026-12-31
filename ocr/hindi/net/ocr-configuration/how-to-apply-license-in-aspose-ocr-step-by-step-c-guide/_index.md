@@ -55,10 +55,6 @@ title: C# में Aspose लाइसेंस सेट करने का �
 url: /hi/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose लाइसेंस कैसे सेट करें – पूर्ण गाइड
 
 यदि आपको OCR लाइब्रेरी के लिए **Aspose लाइसेंस C#** सेट करने की आवश्यकता है और डिफ़ॉल्ट ट्रायल प्रतिबंधों से बचना चाहते हैं, तो आप सही जगह पर हैं। यह ट्यूटोरियल आपको हर चरण के माध्यम से ले जाता है—`.lic` फ़ाइल को कच्चे बाइट्स के रूप में पढ़ने से लेकर उन बाइट्स को `MemoryStream` में डालने और अंत में `License.SetLicense` को कॉल करने तक। अंत तक आपके पास एक पुन: उपयोग योग्य स्निपेट होगा जो कंसोल ऐप्स, वेब सर्विसेज, Azure Functions, या किसी भी .NET 6+ प्रोजेक्ट में काम करेगा।
@@ -188,9 +184,9 @@ public static byte[] ReadEmbeddedLicense(string resourceName)
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-08-28  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose  
 
 ## अक्सर पूछे जाने वाले प्रश्न
 
@@ -274,11 +270,3 @@ class LicenseDemo
 - [C# में OCR भाषा समर्थन कैसे जांचें – पूर्ण गाइड](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Aspose OCR के लिए GPU कैसे सक्षम करें – चरण‑दर‑चरण गाइड](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – Aspose OCR पूर्ण C गाइड](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

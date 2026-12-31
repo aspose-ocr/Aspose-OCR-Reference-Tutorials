@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Yerleşik imla denetimiyle AI tarafından oluşturulan metni anında temizleyin.
   İmla denetimini nasıl etkinleştireceğinizi, post işlemciyi nasıl uygulayacağınızı
   ve AI metnini dakikalar içinde otomatik olarak nasıl düzelteceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -25,10 +25,6 @@ title: Temiz AI Tarafından Oluşturulan Metin – Yazım Denetimini ve Otomatik
   Etkinleştir
 url: /tr/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Temiz AI Üretilen Metin – Yazım Denetimini ve Otomatik Düzeltmeyi Etkinleştirin
 
@@ -173,8 +169,6 @@ Bu, bellek kullanımını düşük tutar ve aynı **clean ai generated text** ka
 
 Aşağıda ham çıktının temiz metne dönüşüm sürecini gösteren basit bir akış diyagramı yer alıyor.
 
-![clean ai generated text iş akışı](https://example.com/images/clean-ai-text-workflow.png "Ham AI çıktısının spell‑check post‑processor'dan geçerek clean ai generated text haline gelmesini gösteren diyagram")
-
 *Alt metin:* clean ai generated text iş akışı
 
 ## Özet: Neden Önemli
@@ -196,8 +190,3 @@ Denemekten çekinmeyin: yerleşik spell‑check'i harici bir API ile değiştiri
 ---
 
 *Kodlamaktan keyif alın! **cleaning AI generated text** sırasında herhangi bir tuhaflıkla karşılaşırsanız, aşağıya yorum bırakın ya da Twitter'da bana mesaj atın. Çıktıların parlak kalmasını sağlayalım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Python OCR 教程——轻松实现批量 OCR 处理
 url: /zh/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教程 – 批量 OCR 处理轻松实现
 
 是否曾经需要一个 **python ocr tutorial**，能够让你在 dozens of PNG files 上运行 OCR 而不至于抓狂？你并不孤单。在许多真实项目中，你必须 **load png image** 文件，喂给 OCR 引擎，然后在完成后清理 AI 资源。  
@@ -289,8 +285,3 @@ def free_resources():
 现在你拥有了一个 **python ocr tutorial**，演示了如何 **load png image** 文件、执行 **batch OCR processing**，并负责任地管理 **free AI resources**。完整、可运行的示例清晰展示了如何 **recognize text from image** 对象并在后续进行清理，方便你直接复制粘贴到自己的项目中，而无需寻找缺失的代码片段。
 
 准备好下一步了吗？尝试将存根的 `aocr` 与 `ai` 模块替换为真实库，如 `pytesseract` 和 `torchvision`。你还可以扩展脚本以输出 JSON、将结果推送到数据库，或集成到云存储桶中。可能性无限——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

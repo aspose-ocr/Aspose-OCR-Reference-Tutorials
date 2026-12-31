@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 在 OCR 中定義感興趣區域，以從身分證上提取西班牙文文字。學習如何載入影像以進行 OCR，並有效地指定 ROI。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -27,10 +27,6 @@ title: 定義 OCR 中的感興趣區域 – 完整 Python 教學
 url: /zh-hant/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 定義 OCR 中的感興趣區域 – 完整 Python 教學
 
 有沒有想過 **在 OCR 中定義感興趣區域 (ROI)**，只讀取圖像中真正需要的部分？在本教學中，我們會一步步帶你完成這件事，並示範如何 **載入 OCR 圖像**，只用幾行 Python 從身分證上擷取西班牙文文字。
@@ -48,8 +44,6 @@ url: /zh-hant/python-java/general/define-region-of-interest-in-ocr-complete-pyth
 不需要事先精通 OCR——只要有可運行的 Python 3 環境，以及一張想測試的身分證 JPEG 即可。
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="定義感興趣區域範例，顯示在身分證圖像上以高亮矩形標示的區域"}
 
 ## 步驟 1：安裝並匯入 OCR 函式庫
 
@@ -205,8 +199,3 @@ Happy coding!
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

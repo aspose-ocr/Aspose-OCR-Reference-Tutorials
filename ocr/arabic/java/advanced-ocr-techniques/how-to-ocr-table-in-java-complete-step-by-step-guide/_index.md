@@ -56,10 +56,6 @@ title: كيفية التعرف الضوئي على الجداول في جافا 
 url: /ar/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الجداول في Java – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **how to ocr table** من مستند ممسوح ضوئيًا دون تحميل الصفحة بأكملها في الذاكرة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل معالجة الفواتير أو ترحيل البيانات من ملفات PDF القديمة—تكون المنطقة الجدولية فقط هي المهمة، والباقي مجرد ضوضاء.
@@ -237,7 +233,6 @@ public class TableOcrDemo {
 
 ![مثال على كيفية التعرف الضوئي على الجداول](ocr-table-diagram.png "مثال على كيفية التعرف الضوئي على الجداول")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -245,8 +240,3 @@ public class TableOcrDemo {
 - [كيفية التعرف على مستطيلات الصفحة لتعرف النص في Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [التعرف على صورة نصية باستخدام Aspose OCR – دليل OCR كامل بلغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

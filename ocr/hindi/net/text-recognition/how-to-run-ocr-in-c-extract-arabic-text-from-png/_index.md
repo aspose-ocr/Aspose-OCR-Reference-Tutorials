@@ -22,10 +22,6 @@ title: C# में OCR कैसे चलाएँ – PNG से अरबी
 url: /hi/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे चलाएँ – PNG से अरबी टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **OCR कैसे चलाएँ** एक ऐसी तस्वीर पर जिसमें अरबी अक्षर हों? आप अकेले नहीं हैं। कई डेवलपर्स को एक बाधा आती है जब उन्हें PNG से **अरबी टेक्स्ट निकालना** होता है लेकिन उन्हें नहीं पता कि कौन-सी लाइब्रेरी दाएँ‑से‑बाएँ स्क्रिप्ट को बिना समस्या के संभालेगी।  
@@ -218,8 +214,3 @@ ocrEngine.Language = OcrLanguage.AutoDetect;
 अगला कदम? `OcrLanguage.Arabic` को कोरियन या सर्बियन सिरिलिक से बदलें और लाइब्रेरी की बहुभाषी शक्ति देखें। शोरयुक्त स्कैन पर सटीकता बढ़ाने के लिए प्री‑प्रोसेसिंग फ़्लैग्स के साथ प्रयोग करें, या OCR रूटीन को वेब API में एकीकृत करें ताकि उपयोगकर्ता इमेज अपलोड कर सकें और तुरंत टेक्स्ट परिणाम प्राप्त कर सकें।
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा स्पष्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: レシートのOCRのやり方 – スペルチェッカーガイド
 url: /ja/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レシートでOCRを実行する方法 – スペルチェッカーガイド
 
 レシートの **OCR を実行** する方法で、髪の毛を抜くほど悩んだことはありませんか？ あなただけではありません。実際のアプリ—経費トラッカー、簿記ツール、あるいはシンプルな買い物リストスキャナー—では、**レシート画像からテキストを抽出** し、そのテキストが読みやすいことが求められます。朗報です！ Python と Aspose AI を数行書くだけで、数秒でクリーンなスペルチェック済み文字列が手に入ります。
@@ -240,11 +236,5 @@ Happy coding, and may your receipts always be readable!
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、独自プロジェクトで代替実装を試したりするのに役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

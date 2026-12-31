@@ -29,10 +29,6 @@ title: 從影像 PDF 中提取文字 – Python 教學：將掃描文件轉換�
 url: /zh-hant/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像 PDF 提取文字 – Python 教學：將掃描文件轉換為文字
 
 是否曾經想要 **從圖像 PDF 提取文字**，卻不想花上數小時重新打字？在本教學中，我們將示範如何使用簡單的非同步 OCR 工作流程，於 Python 中 **將掃描文件轉換為文字**。
@@ -47,8 +43,6 @@ url: /zh-hant/python-java/general/extract-text-from-images-pdf-python-guide-to-c
 - 取得結果、將其與來源檔案配對，並輸出整潔的文字。  
 
 **先備條件**：Python 3.8+、對 `asyncio` 或 `concurrent.futures` 有基本了解，以及一個提供類似 `OcrEngine` 類別的 OCR 函式庫（例如 Aspose.OCR、Tesseract 包裝器，或自訂包裝器）。不需要繁雜的設定——只要安裝函式庫即可開始。
-
-![從圖像 PDF 提取文字](https://example.com/placeholder.png "OCR 輸出截圖 – 從圖像 PDF 提取文字")
 
 ## 從圖像 PDF 提取文字 – 設定 OCR 引擎
 
@@ -204,11 +198,5 @@ if __name__ == "__main__":
 
 以下教學與本指南的技術緊密相關，能在此基礎上延伸更多 API 功能與實作方式，並提供完整可執行的程式碼範例與逐步說明，協助你在自己的專案中深入應用。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

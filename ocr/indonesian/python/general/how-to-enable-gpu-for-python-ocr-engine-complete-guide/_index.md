@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Cara mengaktifkan GPU pada mesin OCR Python dengan akselerasi GPU. Pelajari
   cara mengubah hasil pemindaian menjadi teks dan mengekstrak teks dari pemindaian
   secara efisien.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: Cara Mengaktifkan GPU untuk Mesin OCR Python – Panduan Lengkap
 url: /id/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mengaktifkan GPU untuk Mesin OCR Python – Panduan Lengkap
 
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

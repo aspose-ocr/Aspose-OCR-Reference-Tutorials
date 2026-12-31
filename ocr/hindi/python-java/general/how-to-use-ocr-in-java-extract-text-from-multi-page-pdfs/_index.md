@@ -24,10 +24,6 @@ title: जावा में OCR का उपयोग कैसे करे�
 url: /hi/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR का उपयोग कैसे करें – मल्टी‑पेज PDF से टेक्स्ट निकालें
 
 **जावा प्रोजेक्ट में OCR का उपयोग कैसे करें?** यदि आपको PDF फ़ाइलों से टेक्स्ट निकालने की ज़रूरत पड़ी है बिना PDF की आंतरिक टेक्स्ट लेयर पर निर्भर हुए, तो आप सही जगह पर हैं। यह ट्यूटोरियल आपको एक पूर्ण, चलाने योग्य समाधान के माध्यम से ले जाता है जो **PDF से टेक्स्ट पहचानता है**, PDF को टेक्स्ट में बदलता है, और यहाँ तक कि **OCR मल्टी‑पेज PDF** को एक ही कॉल में संभालता है।
@@ -50,8 +46,6 @@ url: /hi/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 बस इतना ही—कोई अतिरिक्त OCR इंजन नहीं, कोई नेटिव बाइनरी नहीं, सिर्फ एक JAR और एक लाइसेंस।
 
 ---
-
-![how to use ocr example](https://example.com/ocr-demo.png "जावा में OCR का उपयोग – प्रक्रिया का दृश्य अवलोकन")
 
 *Image alt text: जावा में OCR का उपयोग – लोडिंग, पहचान और टेक्स्ट आउटपुट का दृश्य अवलोकन.*
 
@@ -214,8 +208,3 @@ System.out.println(json);
 यदि आपको कोई समस्या आती है, तो Aspose फ़ोरम मदद के लिए बेहतरीन जगह है, और API रेफ़रेंस यहाँ उपयोग किए गए हर मेथड का विस्तृत विवरण प्रदान करता है।
 
 हैप्पी कोडिंग, और उन जिद्दी स्कैन को सर्चेबल टेक्स्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

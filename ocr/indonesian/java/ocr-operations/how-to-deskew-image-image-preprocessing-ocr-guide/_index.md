@@ -28,10 +28,6 @@ title: Cara Menghilangkan Kemiringan Gambar – Panduan Pra‑pemrosesan Gambar 
 url: /id/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Panduan Pra‑pemrosesan Gambar OCR
 
 Pernah bertanya‑tanya **how to deskew image** sehingga mesin OCR Anda benar‑benar membaca teks? Anda bukan satu‑satunya. Scan yang miring dapat mengubah dokumen sempurna menjadi kekacauan, dan kebanyakan pengembang mengalami masalah ini setidaknya sekali.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

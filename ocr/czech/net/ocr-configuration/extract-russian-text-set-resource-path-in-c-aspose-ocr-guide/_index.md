@@ -24,10 +24,6 @@ title: Extrahovat ruský text a nastavit cestu ke zdrojům v C# – průvodce As
 url: /cs/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahování ruského textu a nastavení cesty ke zdrojům v C# – Aspose OCR průvodce
 
 Už jste někdy potřebovali **extrahovat ruský text** ze skenovaného pasu, ale nevedeli jste, kde začít? V tomto tutoriálu vás provedeme celým procesem – jak extrahovat ruský text pomocí Aspose OCR, jak nastavit cestu ke zdrojům a jak správně načíst obrázek, abyste mohli rychle přečíst data z ruského pasu.
@@ -242,8 +238,3 @@ Každý z těchto nápadů staví na stejných základních krocích, které jsm
 V tomto průvodci jsme vám ukázali, jak **extrahovat ruský text** z obrázku pasu pomocí Aspose OCR, krok za krokem – od **nastavení cesty ke zdrojům** po **načtení obrázku OCR** a nakonec **čtení ruského pasu**. Kompletní, připravený k zkopírování kód vám umožní během minut začít pracovat a tipy na řešení problémů vás ochraňují před běžnými slepými uličkami.
 
 Neváhejte upravit příklad, experimentovat s různými kvalitou obrázků nebo integrovat výstup do větší pipeline pro ověřování identity. Pokud narazíte na problém, podívejte se znovu na kontrolní seznam nebo zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

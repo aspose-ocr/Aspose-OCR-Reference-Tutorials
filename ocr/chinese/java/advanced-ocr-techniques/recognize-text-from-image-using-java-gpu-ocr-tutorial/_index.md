@@ -45,10 +45,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -59,10 +58,6 @@ tags:
 title: 使用 Java 进行图像文字识别 – GPU OCR 教程
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Java 进行图像文字识别 – GPU OCR 教程
 
@@ -242,7 +237,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## 常见问题  
 
-**Q: 我可以用它来**extract text from tiff**包含多页的文件吗？**  
+**Q: 我可以用它来extract text from tiff包含多页的文件吗？**  
 A: 可以。 在循环中使用 `new OcrImage("file.tif", pageIndex)` 加载每一页，然后将结果拼接即可。  
 
 **Q: 如果没有 GPU 怎么办？**  
@@ -269,8 +264,3 @@ A: Aspose OCR 在干净的 300 DPI 扫描件上报告超过 95 % 的准确�
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

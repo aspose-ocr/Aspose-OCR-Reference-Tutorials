@@ -33,9 +33,7 @@ schemas:
       a specialized engine (e.g., Aspose OCR Handwriting or a third‑party AI model).
     question: Does Aspose OCR support handwriting?
   - answer: 'Pre‑process the image: increase DPI to 300+, apply contrast enhancement,
-      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.
-      --- ## Conclusion You now have a solid, production‑ready recipe to **extract
-      text from image using OCR** with Aspose OCR for Java, '
+      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.'
     question: How do I improve accuracy on low‑resolution scans?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: Szöveg kinyerése képből OCR-rel – Teljes Java útmutató
 url: /hu/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kép szövegének kinyerése OCR-rel – Teljes Java útmutató
 
@@ -247,7 +241,6 @@ Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz – mindig van 
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel a saját projektjeidben.
@@ -255,8 +248,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Kép szöveggé konvertálása Java-ban az Aspose.OCR BufferedImage segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

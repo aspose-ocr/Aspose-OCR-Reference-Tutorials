@@ -25,10 +25,6 @@ title: Comment redresser une image et exécuter l’OCR en C# – Guide complet
 url: /fr/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image et exécuter l'OCR en C# – Guide complet
 
 Si vous vous êtes déjà demandé **comment redresser une image** avant d'exécuter l'OCR, vous êtes au bon endroit. Dans ce tutoriel, nous vous guiderons à travers l'amélioration du contraste, le chargement d'une image pour l'OCR, et enfin **l'extraction du texte à partir d'un scan** avec Aspose OCR.  
@@ -215,8 +211,3 @@ Tous ces points s’appuient sur les concepts de base que nous avons couverts : 
 Nous venons de démontrer une méthode complète, prête pour la production, afin de **redresser une image** et d’exécuter l’OCR en C#. En chaînant un filtre de redressement, une étape de débruitage, une augmentation du contraste et un binarisateur, vous obtenez une entrée propre qui permet à Aspose OCR d’**extraire le texte du scan** de façon fiable.  
 
 Testez le code, ajustez les paramètres des filtres selon vos propres documents, et vous verrez rapidement l’amélioration de la précision de reconnaissance. Des questions ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

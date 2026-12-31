@@ -46,10 +46,6 @@ title: 在 Java 中對圖像進行 OCR – 完整逐步指南
 url: /zh-hant/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中對圖像執行 OCR – 完整逐步指南
 
 曾經需要對圖像檔案 **perform OCR on image** 但不確定該選哪個 Java 函式庫嗎？你並不孤單。無論你是要打造收據掃描器、文件歸檔系統，或只是對將圖片轉換成可搜尋文字感到好奇，學習如何在 Java 中 **perform OCR on image** 是一項實用技能。
@@ -306,8 +302,6 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 歡迎自行實驗、調整參數，並分享你的發現。祝開發順利，願你的圖像永遠能轉換成乾淨、可搜尋的文字！
 
-![顯示執行 OCR 工作流程的圖示](https://example.com/ocr-workflow.png "執行 OCR 圖像範例")
-
 ## 接下來你可以學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題，並提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，或在自己的專案中探索替代實作方式。
@@ -315,8 +309,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR BufferedImage 在 Java 中將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [使用 Aspose.OCR Detect Areas 模式在 Java 中提取圖像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

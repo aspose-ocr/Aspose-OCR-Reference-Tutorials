@@ -23,10 +23,6 @@ title: Extrahera text från TIFF med Aspose OCR‑motorn – Komplett exempel
 url: /sv/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från TIFF – Fullständigt OCR-motorexempel i C#
 
 Har du någonsin behövt **extrahera text från TIFF**‑bilder men varit osäker på vilket bibliotek som kan hantera fler‑sidiga filer utan en massa kringgående lösningar? Du är inte ensam. I många äldre system kommer dokument som fler‑sidiga TIFF‑skanningar, och att hämta den råa texten är en nödvändig funktion för sökning, efterlevnad eller automatisering av datainmatning.
@@ -253,8 +249,3 @@ Om du är nyfiken på andra bildformat fungerar samma mönster för PDF‑filer 
 ## Slutsats
 
 Vi har gått igenom ett **fullständigt OCR‑motorexempel** som låter dig **extrahera text från TIFF**‑filer med Aspose OCR, och levererar ren JSON och valfri XML för alla efterföljande arbetsflöden. Koden är självständig, förklaringarna täcker “varför” bakom varje steg
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

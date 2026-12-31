@@ -24,10 +24,6 @@ title: 'c# OCR öğretici: Görüntü ve DJVU dosyalarından metin çıkarma'
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR öğreticisi – Görüntü ve DJVU dosyalarından metin çıkarma
 
 Saçınızı yolmak zorunda kalmadan görüntü dosyalarından metin nasıl çıkarılır merak ettiniz mi? Bu **c# OCR öğreticisinde** normal bir resim *ve* bir DJVU belgesinden metin çıkaran tam, çalıştırmaya hazır bir örnek üzerinden ilerleyeceğiz.  
@@ -248,8 +244,3 @@ Sonraki adımda **PDF'lerden metin çıkarma**, OCR adımını bir web API'ye en
 Başka sorularınız mı var? Bir yorum bırakın, kodu kendi belgelerinizde deneyin ve iyi kodlamalar!
 
 ![c# OCR tutorial screenshot showing console output](/images/csharp-ocr-tutorial.png "c# OCR tutorial – console output example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

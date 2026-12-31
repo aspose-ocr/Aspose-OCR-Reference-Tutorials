@@ -25,10 +25,6 @@ title: Cómo corregir la inclinación de una imagen — Guía paso a paso de pre
 url: /es/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen — Tutorial completo de pre‑procesamiento OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** antes de enviarla a un motor OCR? Tal vez escaneaste un lote de recibos y las páginas parecen estar ligeramente inclinadas, o el escaneo está salpicado de puntos aleatorios. Ese es un problema común: las fotos inclinadas y ruidosas dificultan el reconocimiento de texto.  
@@ -166,8 +162,3 @@ Siéntete libre de experimentar: prueba diferentes estrategias de denoise, proce
 - **Filtros avanzados** – como `setContrastStretch` o `setBinarization` para escaneos de bajo contraste.  
 
 ¿Tienes más preguntas? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Extrahera tabell från bild med Python OCR. Lär dig hur du extraherar
   tabell, konverterar bild till TSV och behärskar OCR‑tabell‑bild‑Python‑tekniker.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -44,10 +44,6 @@ tags:
 title: Extrahera tabell från bild – Konvertera bild till TSV i Python
 url: /sv/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahera tabell från bild – Konvertera bild till TSV i Python
 
@@ -259,7 +255,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## Vad bör du lära dig härnäst?
 
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

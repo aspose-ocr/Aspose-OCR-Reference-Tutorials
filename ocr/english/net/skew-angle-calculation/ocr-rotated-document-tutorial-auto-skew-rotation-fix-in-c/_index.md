@@ -30,10 +30,6 @@ title: OCR Rotated Document Tutorial – Auto Skew & Rotation Fix in C#
 url: /net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Rotated Document Tutorial – Full Guide for C# Developers  
 
 Ever stumbled upon an **ocr rotated document tutorial** when a scanned form came in sideways or slanted? You’re not alone. Those wonky images can ruin a clean text extraction, but the good news is that Aspose OCR can straighten things out for you automatically.  
@@ -260,17 +256,10 @@ From here, you can expand to batch jobs, integrate language packs, or feed the r
 
 Got questions about handling PDFs, multi‑page TIFFs, or integrating with Azure Functions? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optimisasi OCR
 
 ## Pendahuluan
@@ -69,8 +65,6 @@ Simpan hasil OCR multipage sebagai dokumen dengan mudah menggunakan Aspose.OCR u
 Dengan Daftar Tutorial Aspose.OCR untuk .NET, Anda dapat mengakses sumber daya tambahan dan tetap terbarui dengan kemajuan terbaru dalam optimisasi OCR. Menyelami dunia presisi dan efisiensi dengan tutorial Aspose.OCR untuk .NET.
 
 ## Tutorial Optimisasi OCR
-
-
 
 ### [Lakukan OCR pada Gambar dari URL dalam OCR Image Recognition](./perform-ocr-on-image-from-url/)
 Jelajahi integrasi OCR yang mulus dengan Aspose.OCR untuk .NET. Mengenali teks dari gambar dengan presisi.
@@ -321,10 +315,3 @@ A: Aspose menawarkan lisensi perpetual dan berlangganan. Pilih model yang paling
 **Terakhir Diperbarui:** 2025-12-22  
 **Diuji Dengan:** Aspose.OCR untuk .NET (rilis stabil terbaru)  
 **Penulis:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Créer un PDF consultable avec Java OCR – Guide complet
 url: /fr/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable avec Java OCR – Guide complet
 
 Vous avez déjà eu besoin de **créer des PDF interrogeables** à partir de documents numérisés mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient de transformer des PDF uniquement image en actifs texte‑interrogeables, surtout lorsque les performances sont importantes.
@@ -67,8 +63,6 @@ Avant de commencer, assurez‑vous d’avoir :
 * Un fichier PDF contenant des pages numérisées (la démo utilise `mixed_lang.pdf`).  
 
 Si l’un de ces éléments vous est inconnu, ne paniquez pas – les étapes ci‑dessous incluent les commandes exactes pour vous mettre en route.
-
-![Créer un PDF interrogeable avec Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Créer un PDF interrogeable avec Aspose OCR Java")
 
 ## Étape 1 : Configurer le projet et **Créer un PDF interrogeable** – Initialisation du projet
 
@@ -241,8 +235,3 @@ Des questions sur l’optimisation des performances, la licence, ou l’intégra
 - [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
 - [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Comment faire de l'OCR PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

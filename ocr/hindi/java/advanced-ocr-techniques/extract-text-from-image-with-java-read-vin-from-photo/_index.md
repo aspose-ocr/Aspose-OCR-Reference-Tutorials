@@ -51,10 +51,6 @@ title: Aspose OCR read VIN in Java – vehicle ID number को तेज़ी 
 url: /hi/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR read VIN in Java – वाहन पहचान संख्या तेज़ी से निकालें
 
 यदि आपको **फ़ोटो से वाहन पहचान संख्या (VIN) पढ़नी है** और आप जावा में काम कर रहे हैं, तो आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम आपको **Aspose OCR read VIN** का उपयोग करके इमेज से 17‑अक्षरों की VIN स्ट्रिंग निकालने, उसे शामिल करने वाले क्षेत्र को अलग करने, और परिणाम को सत्यापित करने की प्रक्रिया दिखाएंगे। चाहे आप फ़्लीट‑मैनेजमेंट डैशबोर्ड बना रहे हों या एक‑बार के VIN‑लुकअप टूल, नीचे दिए गए कदम आपको एक भरोसेमंद, प्रोडक्शन‑रेडी समाधान देंगे।
@@ -259,7 +255,6 @@ A: हाँ। `OcrResult` ऑब्जेक्ट में `getConfidence()`
 
 कोडिंग का आनंद लें, और आपका OCR हमेशा स्पष्ट रहे! 
 
-![इमेज से टेक्स्ट निकालने का उदाहरण](https://example.com/ocr-demo.png "इमेज से टेक्स्ट निकालने का उदाहरण")
 [इमेज से टेक्स्ट निकालने का उदाहरण](https://example.com/ocr-demo.png "इमेज से टेक्स्ट निकालने का उदाहरण")
 
 ---
@@ -272,10 +267,3 @@ A: हाँ। `OcrResult` ऑब्जेक्ट में `getConfidence()`
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [जावा में इमेज OCR प्रीप्रोसेस करके सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Aspose.OCR का उपयोग करके इमेज से टेक्स्ट निकालें – अनुमत अक्षर](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

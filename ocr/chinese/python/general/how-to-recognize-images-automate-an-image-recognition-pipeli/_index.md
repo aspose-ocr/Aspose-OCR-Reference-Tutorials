@@ -20,10 +20,6 @@ title: 如何识别图像——自动化图像识别流程
 url: /zh/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何识别图像 – 自动化图像识别流水线
 
 是否曾想过 **如何识别图像** 而不需要编写上千行代码？你并不孤单——很多开发者在第一次需要处理数十甚至数百张图片时都会遇到同样的障碍。好消息是，只需几个简洁的步骤，你就可以搭建一个完整的图像识别流水线，自动完成批处理、运行以及清理工作。
@@ -236,8 +232,3 @@ free_resources()
 - 将 CSV 写入器接入云存储桶，实现 **跨分布式工作节点的自动化图像识别**。  
 
 尽情实验、敢于出错并修复它们——这才是掌握图像识别流水线的真正途径。如果遇到问题或有改进建议，欢迎在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

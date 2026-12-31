@@ -33,10 +33,6 @@ title: Esegui OCR su un'immagine ed estrai il testo dall'immagine con Aspose
 url: /it/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su immagine ed estrai testo dall'immagine con Aspose
 
 Se devi **eseguire OCR su file immagine** in Python, questa guida ti mostra una soluzione completa end‑to‑end. Utilizzando Aspose OCR insieme al post‑processore Aspose AI, puoi **estrarre testo dall'immagine** in modo affidabile e migliorare l'output OCR grezzo con un modello linguistico leggero.
@@ -65,7 +61,7 @@ Prima di iniziare, assicurati di avere:
 Installa l'SDK con:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Passo 1: Esegui OCR su immagine
@@ -242,16 +238,3 @@ Ora sai come **eseguire OCR su file immagine** con Aspose OCR, quindi **estrar
 * (Facoltativo) Configurare un modello leggero di Hugging Face.
 * Aggiungere una funzione di post‑processing personalizzata.
 * Rilasciare le risorse al termine.
-
-## Cosa dovresti imparare dopo?
-
-I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

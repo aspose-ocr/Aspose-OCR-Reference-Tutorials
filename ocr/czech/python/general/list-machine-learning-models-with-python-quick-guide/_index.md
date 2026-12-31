@@ -22,10 +22,6 @@ title: Seznam modelů strojového učení v Pythonu – rychlý průvodce
 url: /cs/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # seznam modelů strojového učení – Kompletní Python tutoriál
 
 Už jste se někdy zamysleli, jak **vypsat seznam modelů strojového učení**, které jsou již nainstalovány na vašem počítači? Možná ladíte pipeline, nebo jen chcete ověřit, že máte správnou verzi modelu, než začnete trénovat. Dobrá zpráva je, že nemusíte procházet složky ani hádat s příkazy v terminálu — Python vám řekne přesně, co je k dispozici, přímo ze skriptu.
@@ -186,8 +182,3 @@ Pokud vás zajímá hlubší integrace, podívejte se do dokumentace knihovny na
 ---
 
 *Šťastné kódování! Pokud vám tento návod pomohl vypsat vaše modely, podělte se o své úpravy v komentářích. Čím více víme o správě AI modelových inventářů, tím hladší budou naše projekty.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

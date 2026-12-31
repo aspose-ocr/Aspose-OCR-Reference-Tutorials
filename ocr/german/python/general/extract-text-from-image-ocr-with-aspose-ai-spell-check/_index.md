@@ -25,10 +25,6 @@ title: Text aus Bild extrahieren – OCR mit Aspose KI‑Rechtschreibprüfung
 url: /de/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild extrahieren – Komplett‑OCR‑ & Rechtschreib‑Check‑Leitfaden
 
 Haben Sie schon einmal **Text aus einem Bild extrahieren** müssen, waren sich aber nicht sicher, welche Bibliothek sowohl Geschwindigkeit als auch Genauigkeit liefert? Sie sind nicht allein. In vielen Praxis‑Projekten – denken Sie an Rechnungs‑Verarbeitung, Beleg‑Digitalisierung oder das Scannen von Verträgen – ist das Sauber‑machen von durchsuchbarem Text aus einem Bild die erste Hürde.
@@ -42,7 +38,7 @@ Am Ende dieses Leitfadens können Sie **Text aus Rechnungs‑Bildern erkennen**,
 ## Was Sie benötigen
 
 - Python 3.9 oder neuer (der Code verwendet Typ‑Hints, funktioniert aber auch mit früheren 3.x‑Versionen)
-- `aspose-ocr` und `aspose-ai` Pakete (Installation via `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` und `aspose-ai` Pakete (Installation via `pip install aspose-ocr-python-net aspose-ai`)
 - Eine CUDA‑fähige GPU ist optional; das Skript greift auf die CPU zurück, wenn keine gefunden wird.
 - Ein Beispielbild, z. B. `sample_invoice.png`, das in einem Ordner liegt, den Sie referenzieren können.
 
@@ -223,8 +219,3 @@ A: Etwa 1,5 GB für die quantisierte `q4_k_m`‑Version. Nach dem ersten Lauf 
 In diesem Tutorial haben wir gezeigt, wie man **Text aus Bild extrahiert** mit Aspose OCR, ein kleines KI‑Modell konfiguriert, einen Rechtschreib‑Check‑Post‑Processor anwendet und sicher **GPU‑Ressourcen freigibt**. Der Workflow deckt alles ab – vom Laden des Bildes bis zum Aufräumen – und liefert Ihnen eine zuverlässige Pipeline für **Text aus Rechnung erkennen**‑Szenarien.
 
 Nächste Schritte? Ersetzen Sie den Rechtschreib‑Check durch ein benutzerdefiniertes Entity‑Extraction‑Modell
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

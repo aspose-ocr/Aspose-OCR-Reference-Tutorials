@@ -21,10 +21,6 @@ title: 使用 C# 從圖像建立可搜尋 PDF – 完整指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像建立可搜尋的 PDF（C#）完整指南
 
 是否曾需要 **建立可搜尋的 PDF** 檔案，卻只有幾張掃描過的圖片？你並不孤單——法律團隊、會計師與開發者在將紙本合約轉成可 **Ctrl‑F** 的文件時，都會碰到這個問題。
@@ -245,8 +241,3 @@ class Program
 不妨使用自己的合約、發票或任何掃描文件試試看。掌握此流程後，你將能輕鬆 **convert scanned document** 批次處理、**extract text from scan**，以及 **perform OCR on image**，以支援後續的資料處理需求。
 
 若遇到問題或有進一步自動化的想法，歡迎在下方留言。祝開發順利，將紙本資料轉化為可搜尋的數位資產！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

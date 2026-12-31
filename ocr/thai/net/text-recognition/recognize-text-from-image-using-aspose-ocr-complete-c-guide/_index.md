@@ -53,10 +53,6 @@ title: แปลงข้อความจากภาพด้วย Aspose OC
 url: /th/net/text-recognition/recognize-text-from-image-using-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จดจำข้อความจากรูปภาพ** อย่างไรโดยไม่ต้องบิดผมจนเสียศีรษะจากปัญหาภาษา? คุณไม่ได้เป็นคนแรกที่เจอเรื่องนี้ นักพัฒนามักเจออุปสรรคเมื่อภาพมีอักขระ Cyrillic และเครื่องมือ OCR เริ่มต้นก็ออกมาดูเป็นอักษรไร้สาระ ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันแบบทำมือที่ทำให้ได้ข้อความที่สะอาดและอ่านง่ายในไม่กี่วินาที
@@ -249,8 +245,3 @@ engine.Language = Language.Arabic;             // For Arabic script
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

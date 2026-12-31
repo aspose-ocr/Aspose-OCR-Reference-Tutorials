@@ -22,10 +22,6 @@ title: Extrahera tabell från dokument – Steg‑för‑steg Python‑guide
 url: /sv/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera tabell från dokument – Komplett Python‑handledning
 
 Har du någonsin behövt **extrahera tabell från dokument** men inte vetat var du ska börja? Du är inte ensam – många utvecklare stöter på samma hinder när de hanterar PDF‑filer som gömmer data i tabeller. I den här handledningen går vi igenom en praktisk, end‑to‑end‑lösning som inte bara visar **hur man läser tabeller från pdf**‑filer, utan också demonstrerar **hur man itererar tabellrader** så att du kan föra vidare data var du än behöver.
@@ -212,8 +208,3 @@ Nästa steg du kan utforska:
 - Använd samma pipeline för att **skriva tabeller tillbaka** till en ny PDF (omvänt flöde).  
 
 Kör skriptet på några av dina egna PDF‑filer och se hur snabbt du kan förvandla statiska tabeller till handlingsbar data. Lycka till med extraktionen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

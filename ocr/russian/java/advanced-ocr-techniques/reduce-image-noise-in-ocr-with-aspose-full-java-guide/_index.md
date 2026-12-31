@@ -56,10 +56,6 @@ title: Предобработка изображений для OCR с Aspose н
 url: /ru/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображений для OCR с Aspose на Java – руководство
 
 Если вы когда‑либо пытались извлечь текст из шумного скан‑изображения, вы знаете, как быстро может упасть точность OCR. **Image preprocessing for OCR** — это набор шагов, которые очищают изображение перед запуском движка распознавания: удаляют пятна, выравнивают наклонённые страницы и усиливают контраст. В этом руководстве мы пройдём полный, исполняемый пример на Java, который показывает, как именно применять эти фильтры с Aspose OCR, почему каждый фильтр важен и какие результаты можно ожидать.
@@ -177,11 +173,7 @@ Thank you for your business!
 
 ## Визуальное резюме
 
-![Пример входного изображения, показывающего шум до обработки – пример уменьшения шума изображения](https://example.com/images/noisy-scan.png "уменьшить шум изображения")
-
 [Пример входного изображения, показывающего шум до обработки – пример уменьшения шума изображения](https://example.com/images/noisy-scan.png "уменьшить шум изображения")
-
-Текст alt выше содержит **основное ключевое слово**, удовлетворяя требованиям SEO и одновременно описывая изображение для доступности.
 
 ## Часто задаваемые вопросы (FAQ)
 
@@ -215,17 +207,12 @@ A: Да. Действительная лицензия Aspose OCR снимает
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-18  
+**Тестировано с:** Aspose OCR for Java 23.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 
 - [Распознать текст изображения с полным руководством Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Уменьшить шум изображения в OCR с Aspose – полное руководство Java](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Извлечь текст из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

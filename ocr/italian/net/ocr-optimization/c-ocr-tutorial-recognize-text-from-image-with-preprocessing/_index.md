@@ -23,10 +23,6 @@ title: 'c# tutorial OCR: Riconosci il testo da un''immagine con preprocessing'
 url: /it/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Riconoscere il testo da un'immagine con pre‑elaborazione
 
 Ti sei mai chiesto come **riconoscere il testo da un'immagine** in un'applicazione C# senza passare settimane a perfezionare i filtri? Non sei il solo. In questo **c# ocr tutorial** ti guideremo attraverso un esempio completo, pronto‑da‑eseguire, che non solo legge il testo ma anche **preprocessa l'immagine per l'OCR** per aumentare l'accuratezza.
@@ -223,8 +219,3 @@ In questo **c# ocr tutorial** abbiamo coperto tutto ciò che ti serve per **rico
 Sentiti libero di sperimentare—sostituire un filtro diverso, regolare il livello di contrasto, o integrare il risultato in una pipeline di dati più ampia. I concetti qui si applicano a qualsiasi libreria OCR: la pre‑elaborazione è spesso la differenza tra una fattura parzialmente letta e un documento perfettamente acquisito.
 
 Hai altre domande? Forse sei curioso di gestire testo scritto a mano o di elaborare in batch migliaia di file. Lascia un commento e esploreremo insieme questi scenari. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

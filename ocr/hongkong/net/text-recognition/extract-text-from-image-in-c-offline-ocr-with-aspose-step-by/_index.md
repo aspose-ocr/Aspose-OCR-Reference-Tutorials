@@ -20,10 +20,6 @@ title: 在 C# 中從圖片提取文字 – 使用 Aspose 的離線 OCR（逐步�
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 使用 Aspose 的離線 OCR
 
 是否曾需要 **從圖像中提取文字**，卻擔心網路延遲或授權限制？你並非唯一遇到此問題的人。許多開發者在嘗試於沒有網際網路連線的伺服器上執行 OCR 時會卡住，尤其當來源同時包含英文與阿拉伯文字符時。  
@@ -223,8 +219,3 @@ class Program
 - 將 OCR 輸出與 **Entity Framework** 結合，將提取的資料存入資料庫。
 
 祝編程愉快，且記得：最佳的 OCR 效果始於乾淨的圖像與正確的語言資源。若遇到問題，請在下方留言，我很樂意協助！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

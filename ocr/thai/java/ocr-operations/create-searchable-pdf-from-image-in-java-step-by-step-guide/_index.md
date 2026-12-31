@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ค้นหาได้จากภาพ�
 url: /th/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากรูปภาพใน Java – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **create searchable pdf** จากรูปสแกนแต่ไม่แน่ใจว่าจะเลือก API ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องแปลงบิตแมพเป็น PDF ที่สามารถค้นหาได้ ข่าวดีคือ? ด้วย Aspose OCR คุณทำได้ในไม่กี่บรรทัด และผลลัพธ์ดูเหมือนภาพต้นฉบับอย่างแม่นยำพร้อมยังสามารถค้นหาเป็นข้อความได้
@@ -239,11 +235,4 @@ public class PdfSearchableUtil {
 
 หากคุณพบว่าคู่มือนี้มีประโยชน์ อย่าลืมให้ดาวน์โหลดดาวน์โหลดบน GitHub หรือแสดงความคิดเห็นด้านล่าง ขอให้เขียนโค้ดอย่างสนุกและเปลี่ยนสแกนที่น่าเบื่อให้เป็นเอกสารที่ค้นหาได้เต็มที่!
 
-![ตัวอย่างการสร้าง PDF ที่ค้นหาได้](placeholder-image.png "ตัวอย่างการสร้าง searchable pdf")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

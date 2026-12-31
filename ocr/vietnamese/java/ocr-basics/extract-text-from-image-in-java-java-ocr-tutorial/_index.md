@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ hình ảnh trong Java – Hướng dẫn O
 url: /vi/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong Java – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc bắt đầu từ đâu trong Java? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn này khi chuyển các biển hiệu, biên lai hoặc ghi chú viết tay đã quét thành các chuỗi có thể tìm kiếm.  
@@ -229,8 +225,3 @@ Mỗi chủ đề này dựa trên các khái niệm cốt lõi trong **hướng
 Chúng tôi đã đi qua một ví dụ Java hoàn chỉnh mà **trích xuất văn bản từ hình ảnh**, cho thấy chính xác cách **tải hình ảnh cho OCR**, cấu hình cài đặt ngôn ngữ, và **sử dụng OCR trong Java** để lấy các chuỗi có thể đọc được. Đoạn mã tự chứa, xử lý lỗi một cách nhẹ nhàng, và có thể được chèn vào bất kỳ dự án Java nào mà không gặp rắc rối.  
 
 Hãy thử nghiệm, điều chỉnh mã ngôn ngữ, và sớm bạn sẽ biến các tài liệu đã quét thành dữ liệu có thể tìm kiếm mà không hề khó khăn. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

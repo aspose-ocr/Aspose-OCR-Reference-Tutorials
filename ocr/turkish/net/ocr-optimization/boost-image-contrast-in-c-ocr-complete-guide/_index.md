@@ -24,10 +24,6 @@ title: C# OCR'da Görüntü Kontrastını Artırma – Tam Rehber
 url: /tr/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR'da Görüntü Kontrastını Artırma – Tam Kılavuz
 
 Titrek bir taramada **görüntü kontrastını artırmayı** denediniz ve sadece karışık metin mi elde ettiniz? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde resim döndürülmüş, gürültülü ve tamamen donuk olur, bu da OCR'ın takılmasına neden olur. İyi haber? Birkaç iyi yerleştirilmiş filtre, bu karmaşayı temiz, okunabilir metne dönüştürebilir. Bu öğreticide **görüntü kontrastını artırmayı**, **görüntü gürültüsünü kaldırmayı** ve **OCR doğruluğunu artırmayı** Aspose OCR kullanarak C# içinde nasıl yapacağınızı adım adım göstereceğiz. Sonunda **load image OCR** nasıl yapılır, pipeline nasıl çalıştırılır ve “**how to OCR C#**?” sorusuna tereddüt etmeden nasıl cevap verilir öğreneceksiniz.
@@ -248,8 +244,3 @@ Bulanık, döndürülmüş bir JPEG ile başladık ve öz bir filtre pipeline'ı
 Sonraki adımlar? Daha ince kontrol gerekiyorsa `ContrastBoostFilter` yerine `GammaCorrectionFilter` kullanmayı deneyin ya da **dile özgü sözlükler** ile doğruluğu daha da yükseltin. Tanımadan önce temizlenmiş görüntüyü diske kaydetmeyi (`inputImage.Save("cleaned.png")`) de keşfedebilirsiniz—hata ayıklama için harika.
 
 Pipeline'ı kendi verinize göre uyarlamaktan çekinmeyin, kodlamanın tadını çıkarın! Herhangi bir tuhaflıkla karşılaşırsanız, aşağıya yorum bırakın—birlikte sorunları çözelim.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

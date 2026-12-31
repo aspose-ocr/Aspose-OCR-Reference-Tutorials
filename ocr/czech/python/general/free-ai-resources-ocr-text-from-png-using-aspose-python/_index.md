@@ -22,10 +22,6 @@ title: 'Bezplatné AI zdroje: OCR text z PNG pomocí Aspose Python'
 url: /cs/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bezplatné AI zdroje: OCR text z PNG pomocí Aspose Python
 
 Už jste se někdy ptali, jak extrahovat text z PNG bez placení za cloudovou službu? **Bezplatné AI zdroje** to umožňují a s Aspose OCR Python to můžete provést lokálně během několika řádků. V tomto návodu projdeme celým procesem — rozpoznání textu z PNG, stažení modelu z Hugging Face a uvolnění AI zdrojů, až budete hotovi.
@@ -35,7 +31,7 @@ Probereme vše, co potřebujete vědět: požadované balíčky, krok‑za‑kro
 ## Co budete potřebovat
 
 - **Python 3.9+** – kód používá typové nápovědy, ale funguje i na starších verzích 3.x.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – hlavní OCR engine.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – hlavní OCR engine.  
 - **Internet access** při prvním spuštění skriptu – stáhne model z Hugging Face.  
 - **GPU** (volitelné) – nastavíme `gpu_layers=20`, aby model běžel rychleji, pokud máte CUDA.
 
@@ -207,8 +203,3 @@ Všimněte si, jak se fráze „recognize text from PNG“ po AI post‑processo
 - **Integrate with FastAPI:** Integrace s FastAPI: Zveřejněte OCR endpoint jako mikro‑službu, stále používající pouze bezplatné AI zdroje.  
 
 Pokud vás zajímá **jak extrahovat text** z PDF místo PNG
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR 예제 – C#에서 이미지 텍스트를 JSON으로 변환
 url: /ko/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – 이미지 텍스트를 JSON으로 변환 (C#)
 
 이미지를 읽을 뿐만 아니라 다운스트림 처리용으로 깔끔한 JSON을 출력하는 **aspose ocr example**가 필요하셨나요? 여러분만 그런 것이 아닙니다. 인보이스 자동화, 영수증 스캔, 혹은 간단한 문서 보관 같은 프로젝트에서 개발자들은 흔히 “OCR 결과를 내 API가 선호하는 형식으로 어떻게 전달하지?” 라는 벽에 부딪히곤 합니다.  
@@ -219,8 +215,6 @@ string plainJson = JsonSerializer.Serialize(
 - **JSON 크기:** 텍스트만 필요하면 `Regions` 속성을 제외해 페이로드를 작게 유지합니다.  
 - **버전 확인:** 이 튜토리얼은 Aspose.OCR 23.9.0을 기준으로 테스트되었습니다; 최신 버전도 동일한 API를 제공하지만, 파괴적 변경 사항이 있는지 릴리즈 노트를 항상 확인하세요.
 
-![샘플 OCR JSON 출력 – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON 미리보기")
-
 ## Conclusion
 
 우리는 이미지에서 텍스트를 읽고, 추출한 뒤, 순수 C#만으로 JSON 파일에 기록하는 완전한 **aspose ocr example** 를 단계별로 구현했습니다. 이 솔루션은 자체 포함형이며 프로덕션에 바로 사용할 수 있고, 언어 지원 추가, 신뢰도 임계값 조정, 혹은 JSON을 다운스트림 서비스에 전달하는 등 확장이 쉽습니다.
@@ -228,8 +222,3 @@ string plainJson = JsonSerializer.Serialize(
 다음 단계가 필요하다면, 이 튜토리얼을 **C# OCR tutorial** 과 연결해 Azure Cognitive Search에 JSON을 업로드하거나, 인보이스에서 표를 추출하는 실험을 해보세요. JSON을 손에 넣으면 가능성은 무한합니다.
 
 특별히 공유하고 싶은 팁이 있나요? 댓글을 남기거나, 레포를 포크하거나, GitHub에서 저에게 ping 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Extrahovat tabulku z obrázku pomocí Aspose OCR – kompletní průvodce
 url: /cs/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat tabulku z obrázku – Kompletní průvodce C#
 
 Už jste někdy potřebovali **extrahovat tabulku z obrázku**, ale nebyli jste si jisti, která knihovna to zvládne bez hromady ručního parsování? Nejste v tom sami. V mnoha projektech zpracování faktur nebo skenování účtenek je hlavní problém převést šumivý bitmapový soubor na strukturovanou tabulku, kterou může váš downstream systém využít.  
@@ -274,8 +270,3 @@ Každé z těchto témat přirozeně přináší další sekundární klíčová
 ### Závěr
 
 Ukázali jsme vám, jak **extrahovat tabulku z obrázku** pomocí Aspose OCR, převést tuto tabulku na čistý JSON a dokonce jej deserializovat do C# objektů. Stejný vzor
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

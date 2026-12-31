@@ -22,10 +22,6 @@ title: Jak nastavit jazyk pro OCR a extrahovat ručně psaný text – kompletn�
 url: /cs/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit jazyk pro OCR a extrahovat ručně psaný text – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak nastavit jazyk** ve vašem OCR enginu, aby skutečně rozuměl znakům, které potřebujete? Možná máte fotografii nákupního seznamu, poznámky ze schůzky nebo skicovaného diagramu a prostě se vám nedaří získat text. Dobrá zpráva? Nepotřebujete PhD z počítačového vidění – stačí pár řádků Pythonu a správné přepínače.
@@ -206,8 +202,3 @@ Probrali jsme **jak nastavit jazyk** na OCR engine, zapnuli přepínač pro ruč
 Dále zkuste experimentovat s různými jazykovými balíčky, dávkově zpracovat složku obrázků nebo integrovat tuto logiku do webové služby, která vrací JSON výsledky. Základy zůstávají stejné a flexibilita knihovny `ocr` znamená, že se můžete přizpůsobit téměř jakémukoli případu použití.
 
 Máte otázky ohledně okrajových případů, výkonu nebo rozšíření skriptu na jiné jazyky? Zanechte komentář nebo mě kontaktujte na GitHubu – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

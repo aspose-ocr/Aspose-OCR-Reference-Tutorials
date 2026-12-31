@@ -25,10 +25,6 @@ title: Как выполнить OCR на счетах‑фактурах – и
 url: /ru/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить OCR на счетах‑фактурах – извлечь текст из изображения с помощью Python
 
 Когда‑нибудь задумывались **как выполнить OCR** на отсканированном счете‑фактуре и получить чистый, индексируемый текст? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда необработанный вывод OCR полон опечаток, разорванных переносов строк и отсутствующей пунктуации. В этом руководстве мы пройдем через полное решение, которое не только **извлекает текст из изображения**, но и **повышает точность OCR** с помощью пост‑обработки моделью Aspose AI.
@@ -49,7 +45,7 @@ url: /ru/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Если планируете использовать ускорение GPU, установите `torch` с поддержкой CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -305,8 +301,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 Попробуйте скрипт на разных макетах счетов — может быть, на рукописных чеках или отсканированных контрактах. Тот же конвейер адаптируется с минимальными изменениями, доказывая, что хорошо построенный OCR + AI‑комбо — универсальный инструмент для любой задачи автоматизации документов.
 
 Если руководство оказалось полезным, поделитесь им с коллегами или поставьте звёздочку репозиторию, где размещены пакеты Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

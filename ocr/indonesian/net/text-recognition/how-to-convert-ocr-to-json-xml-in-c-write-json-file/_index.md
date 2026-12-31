@@ -23,10 +23,6 @@ title: Cara Mengonversi OCR ke JSON & XML di C# – Menulis File JSON
 url: /id/net/text-recognition/how-to-convert-ocr-to-json-xml-in-c-write-json-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengonversi OCR ke JSON & XML di C# – Menulis File JSON
 
 **Cara mengonversi OCR** menjadi sesuatu yang benar‑benar dapat Anda gunakan adalah pertanyaan yang sering diajukan oleh banyak pengembang. Dalam panduan ini kami akan menunjukkan cara mengekstrak teks dari gambar, mengubah output OCR menjadi JSON dan XML yang terformat rapi, lalu menulis file‑file tersebut ke disk dengan C#.
@@ -192,8 +188,3 @@ Jalankan program, dan Anda akan menemukan dua file baru—`invoice.json` dan `in
 Anda kini tahu **cara mengonversi OCR** menjadi JSON dan XML menggunakan C#. Dengan mengikuti langkah‑langkah di atas Anda dapat **mengekstrak teks dari gambar**, lalu **menulis file JSON C#** dan **menulis file XML C#** hanya dengan beberapa baris kode. Pendekatan ini cepat, dapat diandalkan, dan bekerja dengan tipe gambar apa pun yang didukung Aspose.OCR.
 
 Siap untuk tantangan berikutnya? Cobalah memberi masukan pada
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

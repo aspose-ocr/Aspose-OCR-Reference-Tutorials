@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Buat instance AsposeAI di Python dengan mudah. Pelajari cara mengatur
   pustaka Aspose AI dengan pengaturan default dan callback logging opsional.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -56,10 +56,6 @@ tags:
 title: Buat Instansi AsposeAI di Python – Panduan Cepat
 url: /id/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Buat Instansi AsposeAI di Python – Panduan Cepat
 
@@ -266,8 +262,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

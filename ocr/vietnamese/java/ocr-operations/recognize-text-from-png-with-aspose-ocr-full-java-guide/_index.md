@@ -22,10 +22,6 @@ title: Nhận dạng văn bản từ PNG bằng Aspose OCR – Hướng dẫn Ja
 url: /vi/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ png với Aspose OCR – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** nhưng không chắc thư viện nào sẽ xử lý đa ngôn ngữ một cách suôn sẻ? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi ứng dụng của họ phải đọc biên lai, hộ chiếu hoặc biển hiệu đa ngôn ngữ.  
@@ -221,8 +217,3 @@ Hãy thoải mái thử nghiệm: thêm `setDetectOrientation(true)` nếu bạn
 Bạn đã có một ví dụ toàn diện, cho thấy cách **nhận dạng văn bản từ png** bằng Aspose OCR, **trích xuất văn bản từ hình ảnh**, và **bật tính năng tự động phát hiện ngôn ngữ** cho nội dung đa ngôn ngữ. Mã nguồn đã đầy đủ, giải thích bao gồm cả “cách làm” và “lý do”, và bạn đã thấy đầu ra dự kiến để có thể xác minh mọi thứ hoạt động trên máy của mình.
 
 Có trường hợp sử dụng khác? Hãy để lại bình luận, chia sẻ kết quả của bạn, hoặc khám phá các bước tiếp theo ở trên. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

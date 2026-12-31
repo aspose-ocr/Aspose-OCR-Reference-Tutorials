@@ -84,10 +84,6 @@ title: Java में Aspose OCR के साथ छवियों पर OCR 
 url: /hi/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें – पूर्ण जावा ट्यूटोरियल
 
 यदि आप जावा का उपयोग करके इमेज फ़ाइलों पर **OCR कैसे करें** के लिए एक विश्वसनीय तरीका खोज रहे हैं, तो आप सही जगह पर आए हैं। Aspose OCR for Java के साथ आप कुछ ही कोड लाइनों में इमेज एसेट्स से टेक्स्ट निकाल सकते हैं, कस्टम डिक्शनरी के साथ सटीकता बढ़ा सकते हैं, और शोरयुक्त स्कैन को साफ़ करने के लिए स्पेल‑करेक्शन सक्षम कर सकते हैं। यह ट्यूटोरियल आपको हर चरण के माध्यम से ले जाता है—OCR के लिए इमेज लोड करने से लेकर सुधारा गया टेक्स्ट प्रिंट करने तक—ताकि आप आज ही अपने एप्लिकेशन में इमेज‑टू‑टेक्स्ट रूपांतरण को एकीकृत कर सकें।
@@ -296,10 +292,3 @@ public class SpellCorrectDemo {
 - [Aspose OCR जावा के साथ इमेज पर OCR करने का चरण-दर-चरण गाइड](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [जावा में इमेज OCR को प्रीप्रोसेस करें, सटीकता बढ़ाएँ, टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [जावा में OCR के लिए GPU कैसे सक्षम करें, इमेज से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

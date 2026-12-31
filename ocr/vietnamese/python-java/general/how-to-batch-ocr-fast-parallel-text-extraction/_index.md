@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: cách thực hiện OCR hàng loạt hiệu quả bằng Python—học cách trích xuất
   văn bản từ hình ảnh và chuyển đổi OCR PDF với xử lý song song.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'Cách thực hiện OCR hàng loạt: trích xuất văn bản nhanh song song'
 url: /vi/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cách thực hiện batch ocr: trích xuất văn bản nhanh song song
 
@@ -162,8 +158,6 @@ Nếu bạn biết phần lớn khối lượng công việc là PDF, bạn có 
 
 ## Visual Overview (optional)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Biểu đồ minh họa luồng từ việc khám phá tệp → tạo batch → thực thi song song → tổng hợp kết quả.*
 
 ## Full Script You Can Copy‑Paste
@@ -241,8 +235,3 @@ Từ đây bạn có thể:
 * Thay thế thread pool tích hợp bằng `asyncio` nếu thư viện OCR của bạn cung cấp API async.  
 
 Tiếp tục thử nghiệm—thay thế bằng Tesseract, Azure Cognitive Services, hoặc Google Vision, và bạn sẽ thấy cùng một mẫu áp dụng. Chúc bạn OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

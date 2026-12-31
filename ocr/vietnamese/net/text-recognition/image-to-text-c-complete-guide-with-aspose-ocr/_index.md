@@ -49,10 +49,6 @@ title: Chuyển hình ảnh sang văn bản C# – Hướng dẫn đầy đủ v
 url: /vi/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text C# – Hướng Dẫn Toàn Diện với Aspose OCR
 
 Bạn đã bao giờ tự hỏi làm thế nào để thực hiện chuyển đổi **image to text C#** mà không phải vật lộn với việc phân tích pixel mức thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần trích xuất văn bản từ các PNG hoặc PDF đã quét, và cách “viết một mạng nơ-ron” thường là quá mức. Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy một cách sạch sẽ, sẵn sàng cho môi trường sản xuất để trích xuất văn bản từ các tệp PNG, thiết lập ngôn ngữ OCR, và đọc các trang đã quét bằng Aspose.OCR.
@@ -268,8 +264,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Trích xuất Văn bản từ Ảnh Sử dụng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

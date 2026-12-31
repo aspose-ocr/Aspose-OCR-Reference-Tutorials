@@ -52,10 +52,6 @@ title: Run OCR on Image – Complete C# Guide
 url: /net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image – Complete C# Guide
 
 Ever needed to **run OCR on image** files but weren’t sure where to start? You’re not alone; many developers hit that wall when they first try to read text from image data. The good news is that with a few lines of C# you can extract text from receipt scans, PDFs, or any picture you throw at it. In this guide we’ll walk through a full, ready‑to‑run example that also shows how to **load image for OCR**, tap into GPU acceleration, and safely limit memory usage.
@@ -84,8 +80,6 @@ No external services required—just a local library and a sample receipt image.
 If you don’t have a GPU, the code will simply fall back to CPU mode—no worries.
 
 ---
-
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
 
 *Alt text: Run OCR on image example output showing recognized receipt text.*
 
@@ -219,14 +213,8 @@ Next steps could include:
 
 Give it a try with a few different receipt layouts, tweak the configuration, and you’ll see how quickly you can turn a blurry photo into actionable data. Happy coding, and may your images always be crisp!
 
-
 ## Related Tutorials
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

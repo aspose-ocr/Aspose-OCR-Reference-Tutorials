@@ -23,10 +23,6 @@ title: Créer un PDF consultable à partir de fichiers numérisés – Guide Jav
 url: /fr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF recherchable à partir de fichiers numérisés – Guide Java
 
 Vous avez déjà eu besoin de **créer un PDF recherchable** à partir d’une pile d’images numérisées mais vous ne saviez pas par où commencer ? Vous n’êtes pas le seul — de nombreux développeurs rencontrent ce problème lorsque leur flux de travail documentaire exige la recherche de texte. La bonne nouvelle ? En quelques lignes de Java et Aspose OCR, vous pouvez transformer un PDF numérisé ordinaire en un document entièrement recherchable en quelques secondes.
@@ -192,8 +188,3 @@ Nous avons commencé avec le problème de transformer un document numérisé ord
 * **Combinez avec l’analyse de texte** – alimentez le texte extrait dans des pipelines NLP pour une classification ou une rédaction automatique.
 
 N’hésitez pas à expérimenter avec différentes langues, à ajuster les paramètres GPU, ou à intégrer le code dans votre pipeline documentaire existant. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous — bon OCR !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

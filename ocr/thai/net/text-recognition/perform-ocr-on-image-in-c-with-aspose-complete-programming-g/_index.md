@@ -47,10 +47,6 @@ title: ทำ OCR บนรูปภาพใน C# ด้วย Aspose – ค�
 url: /th/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่ไม่แน่ใจว่าจะเปลี่ยนพิกเซลดิบให้เป็นข้อความที่ใช้งานได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าจะสแกนใบเสร็จ, ดึงข้อมูลจากพาสปอร์ต, หรือแปลงเอกสารเก่าให้เป็นดิจิทัล ความสามารถในการ **perform OCR on image** ข้อมูลแบบโปรแกรมเป็นตัวเปลี่ยนเกมสำหรับนักพัฒนา .NET ทุกคน
@@ -223,8 +219,6 @@ class JsonResultDemo
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงการไหลของข้อมูลจากไฟล์ภาพ → เครื่องยนต์ OCR → ผลลัพธ์ JSON → การจัดเก็บ ช่วยให้คุณเห็นว่าขั้นตอนแต่ละส่วนเข้ากับ pipeline ใหญ่ได้อย่างไร
 
-![แผนภาพการทำ OCR บนรูปภาพ](https://example.com/ocr-workflow.png "ทำ OCR บนรูปภาพ")
-
 *Alt text: แผนภาพแสดงวิธีทำ OCR บนรูปภาพด้วย Aspose OCR, แปลงเป็น JSON และบันทึกลงไฟล์*
 
 ## Extending the Example
@@ -253,8 +247,3 @@ class JsonResultDemo
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

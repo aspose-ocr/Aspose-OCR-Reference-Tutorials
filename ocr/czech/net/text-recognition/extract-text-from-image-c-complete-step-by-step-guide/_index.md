@@ -24,10 +24,6 @@ title: Extrahování textu z obrázku v C# – Kompletní průvodce krok za krok
 url: /cs/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **extrahovat text z obrázku v C#** bez toho, abyste se museli zabývat nízkoúrovňovým zpracováním pixelů? Nejste v tom sami. V mnoha projektech – skenování faktur, digitalizace účtenek nebo prosté převádění screenshotů na prohledávatelný text – je schopnost vytáhnout slova z obrázku nezbytná dovednost.
@@ -43,8 +39,6 @@ V tomto tutoriálu projdeme praktické řešení pomocí knihovny Aspose.OCR. Na
 * Jak ověřit výstup a integrovat jej do větších pracovních toků.
 
 **Předpoklady** – potřebujete .NET 6 nebo novější, Visual Studio 2022 (nebo libovolný editor dle preference) a soubor obrázku, který chcete zpracovat. Předchozí zkušenosti s OCR nejsou vyžadovány.
-
-![extrahování textu z obrázku c# příklad](https://example.com/placeholder.png "snímek obrazovky extrahování textu z obrázku c#")
 
 ## Krok 1: Nainstalujte NuGet balíček Aspose.OCR
 
@@ -189,8 +183,3 @@ Každé z těchto rozšíření staví na základních konceptech zde popsaný
 ---
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose.OCR pro pokročilé konfigurační možnosti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

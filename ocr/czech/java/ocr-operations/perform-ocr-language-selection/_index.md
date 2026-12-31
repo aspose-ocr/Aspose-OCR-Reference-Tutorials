@@ -75,10 +75,6 @@ url: /cs/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést korekci zkosení OCR a výběr jazyka pomocí Aspose.OCR
 
 ## Úvod
@@ -288,10 +284,3 @@ Nyní jste viděli, jak **extrahovat text z obrázku** pomocí Aspose.OCR pro Ja
 - [Jak vypočítat úhel zkosení v Javě pomocí Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Jak OCR text na obrázku s jazykem pomocí Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

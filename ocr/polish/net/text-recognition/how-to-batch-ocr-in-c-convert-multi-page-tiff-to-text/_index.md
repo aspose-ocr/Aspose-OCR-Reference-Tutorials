@@ -24,10 +24,6 @@ title: Jak przeprowadzić wsadowe OCR w C# – konwersja wielostronicowego TIFF 
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR wsadowe w C# – konwertować wielostronicowy TIFF na tekst
 
 Zastanawiałeś się kiedyś **jak wykonać OCR wsadowe** stos zeskanowanych stron bez pisania pętli dla każdego obrazu? Nie jesteś jedyny. W wielu projektach — myśl o przetwarzaniu faktur lub digitalizacji archiwów — potrzeba **konwertowania TIFF na tekst** pojawia się codziennie, a robienie tego strona po stronie szybko staje się koszmarem.
@@ -255,8 +251,3 @@ Omówiliśmy **jak wykonać OCR wsadowe** wielostronicowego TIFF przy użyciu As
 Gotowy na kolejny krok? Spróbuj połączyć to podejście z biblioteką generującą PDF, aby tworzyć przeszukiwalne PDF‑y, lub podłączyć wynik do bazy danych w celu tworzenia archiwów możliwych do przeszukiwania. Możesz także eksperymentować z innymi formatami obrazów (PNG, JPEG), zamieniając `Image.FromMultiPageFile` na `Image.FromFile`.
 
 Masz więcej pytań o OCR, licencjonowanie lub optymalizację wydajności? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

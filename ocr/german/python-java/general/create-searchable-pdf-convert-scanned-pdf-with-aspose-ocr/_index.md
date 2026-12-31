@@ -25,10 +25,6 @@ title: Durchsuchbare PDF erstellen – Gescanntes PDF mit Aspose OCR konvertiere
 url: /de/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF erstellen – Schritt‑für‑Schritt‑Anleitung  
 
 Haben Sie jemals **durchsuchbare PDFs** aus einem Stapel gescannter Seiten erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – die meisten Entwickler stoßen an diese Grenze, sobald der erste Scan auf ihrem Server landet.  
@@ -47,7 +43,7 @@ Keine externen Dienste, keine versteckte Magie – nur reines Python und Aspose�
 ## Voraussetzungen  
 
 * Python 3.8 oder neuer.  
-* `aspose-ocr`‑Paket – installieren Sie es mit `pip install aspose-ocr`.  
+* `aspose-ocr`‑Paket – installieren Sie es mit `pip install aspose-ocr-python-java`.  
 * Eine gescannte PDF‑Datei (oder ein PDF, das nur Bilder enthält).  
 * Grundlegende Erfahrung mit Python‑Skripting.  
 
@@ -235,8 +231,3 @@ Sie haben nun eine vollständige End‑zu‑End‑Lösung, um **create searchabl
 Als Nächstes möchten Sie vielleicht **convert image pdf**‑Szenarien erkunden, bei denen die Quelle eine Reihe von JPEGs ist, die in ein PDF gepackt wurden, oder tiefer in sprachspezifische OCR eintauchen, um die Genauigkeit bei mehrsprachigen Dokumenten zu verbessern. In jedem Fall bleibt das Muster gleich: Optionen setzen, `recognize()` ausführen und speichern.  
 
 Fühlen Sie sich frei zu experimentieren – ändern Sie den Seitenbereich, passen Sie die DPI an oder schließen Sie ein benutzerdefiniertes Wörterbuch ein. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder prüfen Sie die offiziellen Aspose‑Dokumente für die neuesten API‑Nuancen. Viel Spaß beim OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

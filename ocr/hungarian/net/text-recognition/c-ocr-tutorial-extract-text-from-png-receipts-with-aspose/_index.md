@@ -49,10 +49,6 @@ title: 'c# OCR útmutató: Szöveg kinyerése PNG nyugtákról az Aspose segíts
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Szöveg kinyerése PNG nyugtákról az Aspose segítségével
 
 Valaha is szükséged volt egy **c# OCR tutorial**-ra, ami tényleg elvégzi a feladatot a végtelen googling nélkül? Jó helyen vagy. Ebben az útmutatóban **load image file c#**, **recognize png text**, és **read receipt OCR** eredményeket fogunk bemutatni, miközben megmutatjuk, hogyan **perform OCR image** feldolgozást végezzünk az Aspose OCR-rel.
@@ -212,8 +208,3 @@ Boldog kódolást, és legyenek a nyugtáid mindig olvashatóak!
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan használjuk az OCR-t – Kép felismerése szövegterület-érzékelés nélkül](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

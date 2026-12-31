@@ -50,10 +50,6 @@ title: Hoe OCR in Java in te schakelen – Complete tutorial
 url: /nl/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR in Java in te schakelen – Complete handleiding
 
 Heb je je ooit afgevraagd **hoe OCR in te schakelen** in een Java‑project zonder je haar uit je hoofd te trekken? Je bent niet de enige. Ontwikkelaars die factuur‑verwerkings‑pijplijnen of scan‑apps bouwen, lopen constant tegen dezelfde muur aan: de OCR‑engine werkt, maar de tekst zit vol typfouten, vooral voor niet‑Engelse talen.  
@@ -244,11 +240,3 @@ Heb je vragen of wil je je eigen aanpassingen delen? Laat een reactie achter hie
 - [Tekst afbeelding herkennen met Aspose Ocr volledige Java Ocr tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tekst lezen van afbeelding in Java – Complete Aspose Ocr gids](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Hoe GPU in te schakelen voor Ocr in Java – Tekst herkennen uit afbeelding](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

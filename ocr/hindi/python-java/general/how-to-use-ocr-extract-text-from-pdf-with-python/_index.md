@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: स्कैन किए गए PDF पर OCR का उपयोग कैसे करें, PDF से टेक्स्ट निकालें, PDF
   पर OCR चलाएँ, और कुछ चरणों में स्कैन किए गए PDF को खोज योग्य फ़ाइलों में बदलें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: OCR का उपयोग कैसे करें – Python के साथ PDF से टेक्स्ट निकालें
 url: /hi/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR का उपयोग कैसे करें – Python के साथ PDF से टेक्स्ट निकालें
 
@@ -224,8 +220,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

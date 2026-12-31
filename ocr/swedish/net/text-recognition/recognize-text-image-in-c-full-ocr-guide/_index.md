@@ -31,10 +31,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Igenkänna text i bild i C# – Fullständig OCR-guide
 url: /sv/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # igenkänna textbild i C# – Komplett OCR-handledning
 
@@ -204,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![exempel på recognize text image](https://example.com/ocr-demo.png "Skärmbild av OCR-konsolutdata som visar resultatet av recognize text image")
-
 *Alt text:* **recognize text image**‑utdata från en C# OCR‑konsolapplikation.
 
 ---
@@ -238,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta Görüntüyü OCR Nasıl Yapılır – JPG'yi ePub'a Dönüştür
 url: /tr/net/text-recognition/how-to-ocr-image-in-c-convert-jpg-to-epub/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü OCR ile Okuma – JPG'yi ePub'a Dönüştürme
 
 Bir C# konsol uygulamasından **görüntüyü OCR ile okuma** işlemini doğrudan yapmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir fotoğraftan metin çıkarmak ve ardından bu metni okunabilir bir ePub kitabına paketlemek zorunda kaldığında bir çıkmaza giriyor.  
@@ -180,8 +176,3 @@ Bir sonraki mantıklı adım olarak, ePub çıktısını PDF (`OcrSaveFormat.Pdf
 Belirli bir görüntü formatı hakkında sorunuz mu var, yoksa çok sayfalı bir ePub örneği görmek mi istiyorsunuz? Yorum bırakın, memnuniyetle yardımcı olurum. Mutlu kodlamalar ve fotoğrafları kitaba dönüştürmenin tadını çıkarın!  
 
 ![görüntüyü OCR ile okuma örneği](/images/ocr-image-to-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

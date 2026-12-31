@@ -31,10 +31,6 @@ title: Wyniki pewności OCR w C# – Kompletny przewodnik
 url: /pl/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR confidence scores w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak uzyskać **OCR confidence scores**, gdy potrzebujesz *extract text from image*? Może próbujesz **read receipt image** w celu śledzenia wydatków i chcesz wiedzieć, które znaki silnik rozpoznaje z niepewnością. Dobre wieści? Dzięki Aspose.OCR możesz pobrać procenty pewności, bounding boxes i zwykły tekst z pliku JPG w zaledwie kilku linijkach C#.
@@ -82,7 +78,7 @@ Te przestrzenie nazw dają dostęp do `OcrEngine`, `OcrOptions` oraz typów wyni
 
 ## Krok 2 – Pobieranie OCR confidence scores i OCR bounding boxes
 
-To jest serce tutorialu. Skonfigurujemy silnik tak, aby każdy rozpoznany znak posiadał **confidence score** i **bounding box** (prostokąt obejmujący glif). Sam nagłówek H2 zawiera główne słowo kluczowe, spełniając wymóg SEO.
+To jest serce tutorialu. Skonfigurujemy silnik tak, aby każdy rozpoznany znak posiadał **confidence score** i **bounding box** (prostokąt obejmujący glif).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -259,8 +255,3 @@ Miłego kodowania i niech Twoje wyniki pewności zawsze pozostają wysokie!
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak uzyskać wybory znaków OCR dla rozpoznanych znaków w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

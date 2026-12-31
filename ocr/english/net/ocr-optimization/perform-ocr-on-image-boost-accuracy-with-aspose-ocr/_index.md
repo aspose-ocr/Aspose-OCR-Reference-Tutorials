@@ -21,10 +21,6 @@ title: Perform OCR on Image – Boost Accuracy with Aspose OCR
 url: /net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image – Boost Accuracy with Aspose OCR
 
 Ever needed to **perform OCR on image** files but kept getting garbled output? You’re not alone. In many real‑world projects, a noisy, skewed scan can throw off even the best OCR engines, leaving you with text that looks like it was typed by a cat walking across the keyboard.
@@ -170,8 +166,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Below is a quick before‑and‑after illustration (your actual output may vary).
 
-![Perform OCR on Image result](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Alt text:* “Perform OCR on Image – comparison of original noisy scan and preprocessed version ready for OCR”.
 
 ---
@@ -236,8 +230,3 @@ We’ve just demonstrated how to **perform OCR on image** files using Aspose OCR
 Feel free to experiment with filter strengths, try different image formats, or integrate this code into a larger document‑processing service. The sky’s the limit once the OCR pipeline is solid.
 
 Got questions or a cool use‑case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

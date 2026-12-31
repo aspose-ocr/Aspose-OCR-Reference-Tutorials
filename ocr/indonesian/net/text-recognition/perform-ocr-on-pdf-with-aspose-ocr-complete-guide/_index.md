@@ -23,10 +23,6 @@ title: Lakukan OCR pada PDF dengan Aspose OCR – Panduan Lengkap
 url: /id/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada PDF dengan Aspose OCR – Panduan Lengkap
 
 Pernah perlu **melakukan OCR pada PDF** tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya pemrosesan faktur otomatis atau digitalisasi laporan arsip—kemampuan mengekstrak teks dari PDF yang dipindai sangat penting.  
@@ -264,8 +260,3 @@ Semua ekstensi ini tetap bergantung pada kemampuan inti **memuat PDF untuk OCR**
 Kami telah membahas semua yang Anda perlukan untuk **melakukan OCR pada PDF** menggunakan Aspose OCR dalam C#. Dari instalasi pustaka, memuat PDF, menetapkan bahasa per halaman, menjalankan engine pengenalan, hingga akhirnya **mengekstrak teks dari PDF** dan menyimpannya, tutorial ini memberikan solusi mandiri yang siap produksi.  
 
 Silakan bereksperimen dengan pemrosesan paralel, kombinasi bahasa berbeda, atau bahkan menggabungkan teks OCR dengan pustaka pemrosesan dokumen lainnya. Jika Anda menemui kendala, periksa tabel pemecahan masalah di atas atau tinggalkan komentar—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

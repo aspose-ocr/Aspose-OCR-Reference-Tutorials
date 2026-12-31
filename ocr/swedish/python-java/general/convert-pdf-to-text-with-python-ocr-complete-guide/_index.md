@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Konvertera PDF till text med Python OCR. Lär dig hur du extraherar text
   från PDF, utför batch‑OCR‑behandling och laddar PDF för OCR i några enkla steg.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -55,10 +55,6 @@ title: Konvertera PDF till text med Python OCR – Komplett guide
 url: /sv/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera PDF till text med Python OCR – Komplett guide
 
 Har du någonsin undrat hur man **konverterar PDF till text** utan att svettas? Kanske har du en hög med skannade kontrakt, fakturor eller forskningsartiklar och behöver en ren textversion för indexering eller analys. Den goda nyheten är att några rader Python kan göra det tunga arbetet åt dig.
@@ -73,8 +69,6 @@ I den här handledningen går vi igenom en praktisk lösning som inte bara **kon
 - Hantera vanliga kantfall som stora filer, krypterade PDF‑filer och dokument med blandade språk.  
 
 Inga tunga GUI‑verktyg, ingen manuell kopiering – bara ren kod som du kan slänga in i en CI‑pipeline eller ett skrivbordsverktyg.
-
-![Konvertera PDF till text med Python OCR](https://example.com/images/convert-pdf-to-text.png "Konvertera PDF till text med Python OCR")
 
 ## Förutsättningar
 
@@ -273,8 +267,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

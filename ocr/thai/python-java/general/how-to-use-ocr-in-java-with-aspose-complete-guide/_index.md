@@ -47,10 +47,6 @@ title: วิธีใช้ OCR ใน Java กับ Aspose – คู่ม�
 url: /th/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java กับ Aspose – คู่มือครบถ้วน
 
 เคยสงสัย **วิธีใช้ OCR** ในโครงการ Java โดยไม่ต้องเสียศีรษะกับการตั้งค่ามากหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้อง **extract text image** อย่างรวดเร็ว โดยเฉพาะเมื่อสแกนต้นฉบับเป็นภาพเอียงหรือเป็นภาษาที่ไม่รู้จัก
@@ -250,8 +246,3 @@ Hello World
 - [วิธี OCR ข้อความในภาพพร้อมภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธีใช้ OCR - เทคนิคขั้นสูงกับ Aspose.OCR สำหรับ Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

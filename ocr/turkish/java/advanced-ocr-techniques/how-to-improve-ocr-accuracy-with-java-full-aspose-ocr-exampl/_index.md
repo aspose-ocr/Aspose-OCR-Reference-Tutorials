@@ -69,10 +69,6 @@ title: Java ile OCR Doğruluğunu Nasıl Artırabilirsiniz – Tam Aspose OCR Ö
 url: /tr/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile OCR Doğruluğunu Nasıl Artırabilirsiniz – Tam Aspose OCR Örneği
 
 Tarama sonuçlarınız karışık göründüğünde **OCR'ı nasıl geliştirebileceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Gürültülü belgeler, dengesiz aydınlatma ve düşük‑kontrastlı metin, mükemmel bir OCR motorunu tahmin oyununa dönüştürebilir. İyi haber? Akıllı bir ön işleme hattı, bu titrek görüntüleri temiz, makine‑okunur metne dönüştürebilir.
@@ -289,8 +285,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

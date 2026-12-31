@@ -23,10 +23,6 @@ title: วิธีสร้าง PDF ที่ค้นหาได้จา�
 url: /th/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Searchable PDF จาก JPG – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีสร้าง searchable pdf** จากรูปภาพของเอกสารหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องแปลงภาพสแกนเป็น PDF ที่สามารถค้นหาข้อความได้โดยไม่ต้องเหนื่อยมาก ในคู่มือนี้เราจะสาธิตขั้นตอนนั้น พร้อมกับประโยชน์เพิ่มเติมของการเรียนรู้ **convert jpg to pdf with ocr**, **create pdf from scanned image**, และ **generate pdf from ocr** ด้วย Aspose.OCR.
@@ -171,8 +167,3 @@ new OcrEngine().RecognizeImage("input.jpg").SaveAsPdf("output.pdf");
 คุณสามารถปรับโค้ดให้เข้ากับการทำงานของคุณได้—อาจเปลี่ยนการแสดงผลคอนโซลเป็นไฟล์บันทึก, หรือเชื่อมเมธอดนี้กับ endpoint ของ ASP.NET Core. ไม่มีขีดจำกัดเมื่อคุณรู้ **how to create searchable pdf** ด้วยโปรแกรม
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างและฉันจะช่วยแก้ไข.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

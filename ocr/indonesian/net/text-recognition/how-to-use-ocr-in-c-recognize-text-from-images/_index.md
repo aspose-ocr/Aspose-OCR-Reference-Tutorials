@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Mengenali Teks dari Gambar
 url: /id/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Mengenali Teks dari Gambar
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengubah tangkapan layar menjadi teks yang dapat diedit? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mereka perlu *mengenali teks dari gambar* tetapi tidak memiliki contoh yang jelas dan siap dijalankan.  
@@ -236,10 +232,3 @@ Kami telah membahas **cara menggunakan OCR** di C# mulai dari memuat lisensi hin
 Siap untuk tantangan berikutnya? Coba tambahkan pemotongan region‑of‑interest, integrasikan dengan Azure Blob storage, atau alirkan output OCR ke pipeline pemrosesan bahasa alami. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat untuk membangunnya.
 
 ---
-
-![Diagram showing the OCR flow: load license → create engine → load image stream → recognize → output text](image-placeholder.png "how to use OCR to recognize text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

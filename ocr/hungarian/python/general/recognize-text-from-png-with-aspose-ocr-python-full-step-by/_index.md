@@ -4,7 +4,7 @@ date: 2026-06-22
 description: szöveg felismerése PNG-ből az Aspose OCR Python segítségével – tanulja
   meg, hogyan töltsön be képet OCR-hez, konvertálja a képet szöveggé, és olvassa el
   a szöveget a képről gyorsan.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -57,10 +57,6 @@ title: Szöveg felismerése PNG-ből Aspose OCR Python segítségével – Telje
   lépésre útmutató
 url: /hu/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PNG-ből szöveg felismerése Aspose OCR Python‑nal – Teljes útmutató
 
@@ -260,8 +256,6 @@ Mi a következő? Próbáld meg az OCR kimenetet egy természetes nyelvi csővez
 
 Van kérdésed a színes háttér vagy a többnyelvű dokumentumok kezelésével kapcsolatban? Írj egy megjegyzést alább, és jó kódolást!
 
-![szöveg felismerése png példával](https://example.com/ocr-png-screenshot.png "szöveg felismerése png")
-
 *A kép egy terminálablakot mutat, ahol a szkript kiírja egy PNG fájlból kinyert szöveget.*
 
 ## Mit érdemes még megtanulni?
@@ -271,8 +265,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből URL‑ről az Aspose.OCR Java verzióval](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 学习如何在 Python 中执行 OCR，并使用简单的 OcrEngine 轻松从图像中提取文本、读取扫描件中的文字或从发票中提取文本。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Python 中进行 OCR – 快速提取文本
 url: /zh/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中执行 OCR – 快速提取文本
 
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 接下来可以尝试将一批文件放入循环中处理，实验不同语言，或将输出接入 PDF 生成库，创建可搜索的 PDF。可能性无限，而你刚看到的代码正是坚实的起跳板。
 
 对特定文件格式有疑问或需要微调置信度阈值？在下方留言——乐意帮助你进一步调优 OCR 流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

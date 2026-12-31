@@ -120,10 +120,6 @@ url: /tr/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF görüntülerinden metin çıkarma Aspose.OCR for Java ile
 
 ## Hızlı Yanıtlar
@@ -249,19 +245,12 @@ A: Evet—tüm özellikleri maliyetsiz olarak değerlendirmek için bir deneme *
 **Q5: Topluluk desteğini nereden alabilirim?**  
 A: İpuçları, kod parçacıkları ve sorun giderme yardımı için **[Aspose.OCR forum](https://forum.aspose.com/c/ocr/16)**'a katılın.
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-03  
+**Test Edilen:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Yazar:** Aspose
 
 ## İlgili öğreticiler
 
 - [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/java/ocr-basics/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /id/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Nilai Ambang pada Pengenalan Gambar OCR
 
 Selamat datang di dunia menarik Aspose.OCR untuk .NET! Dalam tutorial ini Anda akan belajar **cara mengatur ambang** dalam pengenalan gambar OCR, menyelami kemampuan Aspose.OCR—sebuah alat kuat yang memudahkan pengenalan karakter optik dalam aplikasi .NET. Baik Anda pengembang berpengalaman maupun yang baru memulai, kami akan memandu Anda melalui setiap langkah sehingga Anda dapat meningkatkan akurasi OCR dan mengenali hasil OCR gambar dengan percaya diri.
@@ -186,20 +180,19 @@ A4: Bergabunglah dengan komunitas di [forum Aspose.OCR](https://forum.aspose.com
 ### Q5: Bagaimana cara membeli versi penuh Aspose.OCR untuk .NET?
 A5: Untuk membuka semua fitur, kunjungi halaman pembelian [di sini](https://purchase.aspose.com/buy).
 
-## Pertanyaan yang Sering Diajukan
-**Q: Apakah mengubah ambang memengaruhi dukungan bahasa?**  
+### Q: Apakah mengubah ambang memengaruhi dukungan bahasa?
 A: Tidak. Ambang hanya memengaruhi binarisasi gambar; pengenalan bahasa tetap tidak berubah.
 
-**Q: Bisakah saya mengatur ambang secara dinamis berdasarkan analisis gambar?**  
+### Q: Bisakah saya mengatur ambang secara dinamis berdasarkan analisis gambar?
 A: Ya. Anda dapat menghitung nilai optimal (mis., menggunakan metode Otsu) dan menetapkannya ke `ThresholdValue` sebelum memanggil `RecognizeImage`.
 
-**Q: Apakah pengaturan ambang tersedia di API cloud?**  
+### Q: Apakah pengaturan ambang tersedia di API cloud?
 A: Versi cloud juga mendukung `ThresholdValue` melalui payload permintaan JSON.
 
-**Q: Apa ambang default jika saya tidak menentukan satu pun?**  
+### Q: Apa ambang default jika saya tidak menentukan satu pun?
 A: Aspose.OCR menggunakan algoritma adaptif yang secara otomatis memilih ambang yang sesuai.
 
-**Q: Apakah ambang yang lebih tinggi selalu meningkatkan hasil?**  
+### Q: Apakah ambang yang lebih tinggi selalu meningkatkan hasil?
 A: Tidak selalu. Nilai yang terlalu tinggi dapat menghapus karakter yang pudar. Uji nilai yang berbeda untuk set gambar spesifik Anda.
 
 ## Kesimpulan
@@ -216,10 +209,3 @@ Selamat atas selesainya tutorial komprehensif ini tentang Aspose.OCR untuk .NET!
 - [Pengaturan Pengenalan Gambar OCR - Tentukan Karakter yang Diabaikan](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Ubah Gambar menjadi Teks – Lakukan OCR pada Gambar dari URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [kenali gambar teks dengan Aspose OCR untuk banyak bahasa](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

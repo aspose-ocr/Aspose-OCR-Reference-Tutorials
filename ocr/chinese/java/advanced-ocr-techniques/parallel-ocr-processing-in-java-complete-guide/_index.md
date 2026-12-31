@@ -42,10 +42,6 @@ title: Java 并行 OCR 处理完整指南
 url: /zh/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 并行 OCR 处理 – 完整指南
 
 是否曾需要 **parallel OCR processing**，但不确定如何为巨大的多页 TIFF 文件进行扩展？你并非唯一面临此问题的开发者——在文档页数达到数百页时，开发者经常与缓慢的单线程扫描作斗争。  
@@ -63,8 +59,6 @@ url: /zh/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 无需外部服务，也没有隐藏的魔法——只需纯 Java 代码，您即可立即运行。
 
 ---
-
-![并行 OCR 处理架构图](https://example.com/parallel-ocr-diagram.png "并行 OCR 处理架构图")
 
 *Alt text: 并行 OCR 处理架构图，展示多个线程处理 TIFF 图像的各页。*
 
@@ -218,8 +212,3 @@ Page 2: Another line appears here.
 - [使用 Aspose OCR 识别图像文字 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [提取文本图像 – Aspose.OCR for Java OCR 基础](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

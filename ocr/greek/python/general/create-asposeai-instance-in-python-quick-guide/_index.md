@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Δημιουργήστε εύκολα μια παρουσία AsposeAI στην Python. Μάθετε πώς να
   ρυθμίσετε τη βιβλιοθήκη Aspose AI με τις προεπιλεγμένες ρυθμίσεις και μια προαιρετική
   κλήση καταγραφής.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -57,10 +57,6 @@ tags:
 title: Δημιουργία Αντιγράφου AsposeAI σε Python – Σύντομος Οδηγός
 url: /el/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Δημιουργία αντικειμένου AsposeAI σε Python – Σύντομος Οδηγός
 
@@ -267,8 +263,3 @@ With Logging health: True
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να κάνετε OCR εγγράφων PDF με Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: تحميل صورة للتعرف الضوئي على الأحرف، اس�
 url: /ar/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة للتعرف الضوئي على الأحرف (OCR)، استخراج النص من منطقة – Java
 
 هل احتجت يوماً إلى **load image for OCR** لكنك لم تكن متأكدًا من كيفية حصر الفحص على الجزء الذي يهمك فقط؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الفواتير، النماذج، أو بطاقات الهوية—تريد فقط **extract text from region** التي تحتوي فعليًا على البيانات، وليس الصورة بأكملها.
@@ -232,8 +228,3 @@ public class RoiOcr {
 - [استخراج نص من الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-basics/)
 - [استخراج نص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

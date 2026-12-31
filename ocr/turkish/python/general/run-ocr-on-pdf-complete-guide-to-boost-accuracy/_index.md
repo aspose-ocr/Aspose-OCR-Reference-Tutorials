@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF üzerinde OCR çalıştırmayı ve Hugging Face modeli kullanarak OCR doğruluğunu
   artırmayı öğrenin. Adım adım kurulum, OCR için PDF yükleme ve Hugging Face modelini
   yapılandırma.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -43,10 +43,6 @@ tags:
 title: PDF'de OCR Çalıştırma – Doğruluğu Artırmak İçin Tam Rehber
 url: /tr/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF üzerinde OCR Çalıştırma – Doğruluğu Artırmak İçin Tam Kılavuz
 
@@ -250,17 +246,10 @@ Deney yapmaktan çekinmeyin—model repo kimliğini daha yeni bir LLM ile deği�
 
 Eğer bu adımları izlediyseniz, artık sağlam, AI‑destekli belge işleme çözümleri geliştirmek için sağlam bir temele sahipsiniz.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

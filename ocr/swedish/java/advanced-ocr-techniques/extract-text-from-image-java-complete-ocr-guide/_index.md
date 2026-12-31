@@ -45,10 +45,6 @@ title: Extrahera text från bild i Java – Komplett OCR-guide
 url: /sv/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild Java – Komplett OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek du ska välja? Du är inte ensam—många utvecklare stöter på samma problem när de första gången försöker läsa Malayalam, Hindi eller något icke‑latinskt skript från en bild. Den goda nyheten? Med Aspose OCR kan du göra det på några få rader, och den här handledningen visar dig exakt hur.
@@ -216,11 +212,6 @@ Prova det med olika språk, testa batch‑bearbetning eller integrera det i en w
 **Testat med:** Aspose.OCR 23.10 for Java  
 **Författare:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -257,11 +248,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java Exempel Extrahera Text Från Bild Med GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Detektera Språk Bild Med Aspose Ocr Java Handledning](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahera Text Från Formulär Med Aspose Ocr Java Komplett Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

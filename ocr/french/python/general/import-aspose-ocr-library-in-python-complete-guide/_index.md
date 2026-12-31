@@ -52,10 +52,6 @@ title: Importer la bibliothèque Aspose OCR dans Python – Guide complet
 url: /fr/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importer la bibliothèque Aspose OCR en Python – Guide complet
 
 Vous vous êtes déjà demandé comment **importer la bibliothèque Aspose OCR** dans un projet Python sans rencontrer d’obstacle ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même problème lorsqu'ils essaient pour la première fois d'intégrer des capacités OCR puissantes dans leurs applications, surtout lorsque la licence entre en jeu.  
@@ -78,7 +74,7 @@ Dans ce tutoriel, nous passerons en revue les étapes exactes pour installer le 
 La première chose dont vous avez besoin est le package Python réel. Si vous ne l'avez pas encore installé, exécutez :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Une fois installé, l'importation est simple :
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

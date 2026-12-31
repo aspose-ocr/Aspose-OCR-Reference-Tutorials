@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Cách liệt kê các mô hình với Aspose AI, bật tải tự động và tải mô hình
   Hugging Face trong Python. Hãy làm theo hướng dẫn từng bước này để thiết lập bộ
   nhớ đệm và bắt đầu sử dụng Aspose AI ngay hôm nay.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -50,10 +50,6 @@ tags:
 title: Cách liệt kê các mô hình với Aspose AI – Hướng dẫn đầy đủ
 url: /vi/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hướng dẫn đầy đủ cách liệt kê mô hình với Aspose AI
 
@@ -276,17 +272,10 @@ Chúng ta đã bao quát mọi thứ cần thiết để **liệt kê mô hình*
 - **Thử nghiệm với các mô hình khác** – thay `cfg.hugging_face_repo_id` bằng repo khác và quan sát danh sách thay đổi.  
 - **Tinh chỉnh cache
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

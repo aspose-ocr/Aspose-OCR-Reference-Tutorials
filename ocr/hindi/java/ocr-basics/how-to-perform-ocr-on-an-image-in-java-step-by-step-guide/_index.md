@@ -35,10 +35,6 @@ title: जावा में छवि पर OCR कैसे करें –
 url: /hi/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to perform OCR on an image in Java – step‑by‑step guide
 
 यदि आपको किसी चित्र पर **OCR कैसे करें** की आवश्यकता है, तो यह ट्यूटोरियल जावा में एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे एक इमेज फ़ाइल पढ़ें, OCR इंजन को कॉन्फ़िगर करें, और वह टेक्स्ट निकालें जो इंजन पहचानता है।
@@ -223,8 +219,3 @@ Happy coding, and enjoy turning pictures into searchable text!
 - [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

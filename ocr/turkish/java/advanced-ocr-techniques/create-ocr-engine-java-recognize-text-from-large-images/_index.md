@@ -52,10 +52,6 @@ title: Java'da Aspose OCR ile TIFF'ten metin çıkarma
 url: /tr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Java'da TIFF'ten Metin Çıkarma  
 
 Eğer onlarca ya da yüzlerce megabayt boyutundaki **TIFF'ten metin çıkarma** dosyalarına ihtiyacınız varsa, bu öğretici size üretim‑hazır bir çözüm sunar. Java'da bir OCR motoru oluşturmayı, büyük bir TIFF'i `InputStream` aracılığıyla akıtmayı ve JVM yığınına aşırı yük bindirmeden doğru Unicode metni elde etmeyi öğreneceksiniz.
@@ -319,8 +315,3 @@ C: Motor, sadece geçici döşemeler için mevcut disk alanı ile sınırlı olm
 - [Aspose Ocr Java ile Görüntüden Metin Tanıma Öğreticisi](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java ile Görüntüden Metin Çıkarma Hızlı Kılavuzu](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Gpu Java ile Metin Görüntüsü Tanıma](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

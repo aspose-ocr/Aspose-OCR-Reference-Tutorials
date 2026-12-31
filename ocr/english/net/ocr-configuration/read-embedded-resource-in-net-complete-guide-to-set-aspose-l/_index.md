@@ -25,10 +25,6 @@ title: Read Embedded Resource in .NET – Complete Guide to Set Aspose License
 url: /net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Embedded Resource – Complete Guide to Set Aspose License
 
 Ever needed to **read embedded resource** at runtime and wondered how to get your Aspose OCR library licensed without hard‑coding paths? You're not the only one. In many corporate apps the license file lives inside the assembly so you don’t have to ship extra files or worry about missing permissions. This tutorial shows you exactly how to read an embedded resource and set Aspose license using the .NET `GetManifestResourceStream` method.
@@ -231,8 +227,3 @@ Feel free to experiment—maybe you’ll embed multiple licenses for different m
 ---
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose forums for more examples.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

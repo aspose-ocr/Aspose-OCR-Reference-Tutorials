@@ -22,10 +22,6 @@ title: การจดจำข้อความ PDF ด้วย Aspose OCR �
 url: /th/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize pdf text with Aspose OCR in Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **recognize pdf text** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ความเร็วและความแม่นยำที่คุณต้องการหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น การประมวลผลใบแจ้งหนี้, คลังข้อมูลที่ค้นหาได้, หรือการทำเหมืองข้อมูล—การได้ข้อความที่สะอาดและค้นหาได้จาก PDF เป็นทักษะที่จำเป็นอย่างยิ่ง  
@@ -40,8 +36,6 @@ url: /th/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 - IDE หรือ text editor ที่คุณถนัด (IntelliJ, Eclipse, VS Code …)
 
 เท่านี้เอง ไม่ต้องใช้ OCR engine ที่หนักหน่วง ไม่ต้องมีไบนารีเนทีฟ เพียงแค่ Java ธรรมดา
-
-![แผนภาพกระบวนการ OCR ที่จดจำข้อความ PDF](https://example.com/ocr-flow.png "แผนภาพกระบวนการ OCR ที่จดจำข้อความ PDF")
 
 *ข้อความแทนภาพ: แผนภาพแสดงวิธีที่ Aspose OCR จดจำข้อความ PDF จากหน้าที่สแกน*
 
@@ -209,8 +203,3 @@ public class MultiCoreExample {
 ต่อไปคุณอาจลองส่งข้อความที่ดึงมาไปยังดัชนีการค้นหา, pipeline การประมวลผลภาษาธรรมชาติ, หรือไฮไลท์คีย์เวิร์ดแบบง่าย ๆ คุณยังสามารถทดลองกับภาษาต่าง ๆ, ปรับค่า DPI, หรือผสานโค้ดนี้เข้าไปใน microservice ของ Spring Boot เพื่อให้บริการ OCR ตามต้องการได้
 
 หากเจอปัญหาใด ๆ—เช่น ปัญหาหน่วยความจำกับ PDF ขนาดใหญ่ หรือภาษาที่ไม่ถูกจดจำ—แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและเปลี่ยน PDF สแกนที่ยากต่อการค้นหาให้กลายเป็นทองคำที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

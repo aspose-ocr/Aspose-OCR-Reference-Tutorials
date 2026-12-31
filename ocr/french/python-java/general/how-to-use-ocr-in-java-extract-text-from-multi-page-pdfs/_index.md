@@ -25,10 +25,6 @@ title: Comment utiliser l'OCR en Java – Extraire du texte à partir de PDF mul
 url: /fr/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser l’OCR en Java – Extraire du texte de PDF multi‑pages
 
 **Comment utiliser l’OCR** dans un projet Java ? Si vous avez déjà eu besoin d’extraire du texte de fichiers PDF sans vous appuyer sur la couche texte interne du PDF, vous êtes au bon endroit. Ce tutoriel vous guide à travers une solution complète, exécutable, qui **reconnaît le texte à partir de PDF**, convertit le PDF en texte, et gère même un **PDF multi‑pages OCR** en un seul appel.
@@ -51,8 +47,6 @@ Avant de commencer, assurez‑vous d’avoir :
 C’est tout — pas de moteurs OCR supplémentaires, pas de binaires natifs, juste un JAR unique et une licence.
 
 ---
-
-![how to use ocr example](https://example.com/ocr-demo.png "How to use OCR in Java – visual overview of the process")
 
 *Texte alternatif de l’image : comment utiliser l’OCR en Java – aperçu visuel du chargement, de la reconnaissance et de la sortie du texte.*
 
@@ -215,8 +209,3 @@ Vous disposez maintenant d’un extrait complet, prêt pour la production, que v
 Si vous rencontrez des difficultés, les forums Aspose sont un excellent endroit pour poser vos questions, et la référence API fournit des détails exhaustifs sur chaque méthode utilisée ici.
 
 Bon codage, et profitez de transformer ces scans récalcitrants en texte recherchable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

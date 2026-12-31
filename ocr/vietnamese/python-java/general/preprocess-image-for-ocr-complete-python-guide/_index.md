@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Tiền xử lý hình ảnh cho OCR bằng Python để tăng độ chính xác. Học quy
   trình tiền xử lý hình ảnh toàn diện, cải thiện kết quả OCR và trích xuất văn bản
   từ hình ảnh Cyrillic.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python toàn diện
 url: /vi/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tiền xử lý ảnh cho OCR – Hướng dẫn Python đầy đủ
 
@@ -282,8 +278,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tính góc nghiêng cho tiền xử lý ảnh OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cách đặt giá trị ngưỡng trong nhận dạng ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

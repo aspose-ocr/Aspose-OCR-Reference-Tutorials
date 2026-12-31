@@ -22,10 +22,6 @@ title: Python में ROI को OCR कैसे करें – प्र�
 url: /hi/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में ROI को OCR कैसे करें – प्रीप्रोसेसिंग कैसे सेट करें
 
 क्या आपने कभी शोरयुक्त इनवॉइस इमेज में पूरे पेज को मेमोरी में लोड किए बिना **ROI को OCR कैसे करें** के बारे में सोचा है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में हमें केवल कुछ फ़ील्ड्स की ज़रूरत होती है—ग्राहक का नाम, पता, कुल—इसलिए पूरे दस्तावेज़ को स्कैन करना ज़रूरत से अधिक है।  
@@ -39,7 +35,7 @@ url: /hi/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ## आपको क्या चाहिए
 
 - **Python 3.8+** (कोड किसी भी हालिया संस्करण पर काम करता है)  
-- **Aspose OCR for Python via .NET** – `pip install aspose-ocr` के साथ इंस्टॉल करें  
+- **Aspose OCR for Python via .NET** – `pip install aspose-ocr-python-java` के साथ इंस्टॉल करें  
 - एक सैंपल इमेज (जैसे `invoice.png`) को किसी फ़ोल्डर में रखें जिसे आप रेफ़र कर सकें  
 - Python फ़ंक्शन्स और ऑब्जेक्ट‑ओरिएंटेड सिंटैक्स की बुनियादी समझ  
 
@@ -208,8 +204,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 अगले कदम के लिए तैयार हैं? अलग दस्तावेज़ प्रकार के लिए ROI कॉर्डिनेट्स को समायोजित करने की कोशिश करें, या `sharpen` या `noise_reduction` जैसे अतिरिक्त प्रीप्रोसेसिंग फ़्लैग्स के साथ प्रयोग करें। Aspose OCR की लचीलापन आपको पाइपलाइन को लगभग किसी भी इमेज क्वालिटी के अनुसार अनुकूलित करने देता है।
 
 यदि आप किसी समस्या में फँसते हैं, तो खाली क्षेत्रों के लिए कंसोल आउटपुट देखें और प्रीप्रोसेसिंग सेटिंग्स को फिर से देखें। कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

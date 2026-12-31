@@ -24,10 +24,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة
 
 هل تحتاج إلى **استخراج النص من الصورة** بسرعة؟ لست وحدك—المطورون يواجهون باستمرار مسحًا ضوضائيًا، وإيصالات، وفواتير. في هذا الدرس سنستعرض حلًا كاملاً لا يوضح فقط كيفية *استخراج النص من الصورة* بل يُظهر أيضًا كيفية **تحديد منطقة الاهتمام**، **تحميل الصورة للـ OCR**، واستخراج السطر الدقيق الذي تحتاجه من الفاتورة.  
@@ -197,8 +193,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 برمجة سعيدة، ولتكن النصوص المستخرجة دائمًا نظيفة!  
 
 ![مخطط تدفق يوضح كيفية استخراج النص من الصورة باستخدام Aspose OCR](workflow.png){: .center-image alt="مخطط تدفق يوضح كيفية استخراج النص من الصورة باستخدام Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

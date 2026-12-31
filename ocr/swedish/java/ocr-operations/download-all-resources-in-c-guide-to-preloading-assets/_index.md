@@ -35,10 +35,6 @@ title: Ladda ner alla resurser i C# – guide för förladdning av tillgångar
 url: /sv/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda ner alla resurser i C# – guide för förhandsladdning av tillgångar
 
 Om du behöver **ladda ner alla resurser** innan din applikation startar, visar den här guiden en komplett lösning. Förhandsladdning av tillgångar minskar fördröjning vid första körning och garanterar att nödvändiga modeller, såsom OCR‑motorer, är tillgängliga när användaren initierar en begäran.
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man extraherar OCR – OCR‑konfiguration](/ocr/english/net/ocr-configuration/)
 - [Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Hur man batchar OCR‑bilder med List i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

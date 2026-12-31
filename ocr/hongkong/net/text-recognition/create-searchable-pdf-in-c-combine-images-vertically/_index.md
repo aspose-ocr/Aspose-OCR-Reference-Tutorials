@@ -19,10 +19,6 @@ title: 在 C# 中建立可搜尋的 PDF – 垂直合併圖像
 url: /zh-hant/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立可搜尋的 PDF – 垂直合併影像
 
 是否曾需要從少量掃描的 PNG 建立 **可搜尋的 PDF**，卻不知從何下手？您並不孤單。在許多文件自動化專案中，最大痛點往往是將一堆影像檔案轉換成一個整齊、可搜尋的 PDF，方便索引與分享。
@@ -213,8 +209,3 @@ canvas.Save("combined_manual.png");
 我們已說明如何在 C# 中從一系列掃描影像 **建立可搜尋的 PDF**。透過初始化支援 GPU 的 `OcrEngine`、使用 `OcrBatchProcessor` 進行平行批次處理、**垂直合併影像**，最後呼叫 `RecognizeToPdf`，即可得到整齊、可搜尋的文件，適合歸檔或索引。額外的 JSON 匯出則提供完整的 OCR 結果資訊，為分析或自訂工作流程開啟可能性。
 
 試著執行看看，實驗不同的過濾器，您會發現文件自動化流程變得更順暢。若遇到任何問題，歡迎留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

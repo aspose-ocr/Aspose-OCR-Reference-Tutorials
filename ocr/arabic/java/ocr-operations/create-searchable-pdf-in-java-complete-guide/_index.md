@@ -31,10 +31,6 @@ title: إنشاء ملف PDF قابل للبحث في جافا – دليل كا
 url: /ar/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في Java – دليل كامل
 
 هل احتجت يومًا إلى **create searchable PDF** من مستند ممسوح ضوئيًا لكن شعرت بالحيرة حيال كيفية القيام بذلك؟ لست وحدك. في العديد من المشاريع، تحويل ملف TIFF أو JPEG إلى PDF يمكنك فعلاً البحث فيه هو ميزة *ضرورية*، خاصة عندما تريد أيضًا **compress images in PDF** للحفاظ على حجم الملفات ضمن نطاق معقول.  
@@ -227,8 +223,3 @@ public class PdfOcrDemo {
 - [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [كيفية OCR لملفات PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

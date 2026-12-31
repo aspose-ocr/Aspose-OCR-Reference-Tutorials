@@ -24,10 +24,6 @@ title: Jak narovnat obrázek a spustit OCR v C# – kompletní průvodce
 url: /cs/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat obrázek a spustit OCR v C# – Kompletní průvodce
 
 Pokud jste se někdy ptali, **jak vyrovnat obrázek** před spuštěním OCR, jste na správném místě. V tomto tutoriálu vás provedeme zvýšením kontrastu, načtením obrázku pro OCR a nakonec **extrahováním textu ze skenu** pomocí Aspose OCR.  
@@ -214,8 +210,3 @@ Všechny tyto body staví na základních konceptech, které jsme probrali: **ja
 Právě jsme ukázali kompletní, produkčně připravený způsob, jak **vyrovnat obrázek** a spustit OCR v C#. Řetězením filtru pro deskew, kroku denoise, zvýšení kontrastu a binarizéru získáte čistý vstup, který umožní Aspose OCR spolehlivě **extrahovat text ze skenu**.  
 
 Vyzkoušejte kód, upravte parametry filtrů pro své dokumenty a uvidíte, jak rychle se zlepší přesnost rozpoznávání. Máte otázky? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,7 +26,7 @@ schemas:
   - name: Prerequisites
     text: '| Requirement | Why it matters | |-------------|----------------| | Python
       3.8+ | Aspose OCR’s wheels target modern interpreters. | | `aspose-ocr` package
-      (`pip install aspose-ocr`) | Provides the `OcrEngine`, `ImagePreprocessor`,
+      (`pip install aspose-ocr-python-java`) | Provides the `OcrEngine`, `ImagePreprocessor`,
       and filter classes. | | A sample image (e.g., `noisy-document.jpg`) |'
   - name: – Initialise the OCR Engine and Load Your Source Image
     text: '```python import aspose.ocr as ocr'
@@ -52,10 +52,9 @@ schemas:
   - answer: 'Set the language before recognition: `engine.set_language(ocr.Language.FRENCH)`.
       The preprocessing filters stay the same; only the language model changes.'
     question: What if my document is in a language other than English?
-  - answer: 'Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter`
+  - answer: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter`
       again. For heavy‑dotted backgrounds, `ocr.Filters.MedianFilter(kernel=3)` can
-      be useful. --- ## Wrap‑Up We’ve just **preprocess image for OCR**, run Aspose’s
-      engine, and **extract text from image** while showcasing several tric'
+      be useful.
     question: Can I chain more filters?
   type: FAQPage
 tags:
@@ -65,10 +64,6 @@ tags:
 title: OCR을 위한 이미지 전처리 – 단계별 파이썬 가이드
 url: /ko/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR용 이미지 전처리 – 전체 Python 튜토리얼
 
@@ -87,7 +82,7 @@ url: /ko/python-java/general/preprocess-image-for-ocr-step-by-step-python-guide/
 | 요구 사항 | 중요한 이유 |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR의 휠이 최신 인터프리터를 대상으로 합니다. |
-| `aspose-ocr` package (`pip install aspose-ocr`) | `OcrEngine`, `ImagePreprocessor`, 그리고 필터 클래스를 제공합니다. |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | `OcrEngine`, `ImagePreprocessor`, 그리고 필터 클래스를 제공합니다. |
 | A sample image (e.g., `noisy-document.jpg`) | 전처리 효과를 보여주기 위해 의도적으로 지저분한 이미지를 사용합니다. |
 | Basic familiarity with Python functions | 스크립트를 자신의 파이프라인에 맞게 조정하는 데 도움이 됩니다. |
 
@@ -243,11 +238,5 @@ A: Absolutely. The `ImagePreprocessor` is extensible—just call `add_filter` ag
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [AspOCR 사용 방법: .NET용 이미지 OCR 전처리 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

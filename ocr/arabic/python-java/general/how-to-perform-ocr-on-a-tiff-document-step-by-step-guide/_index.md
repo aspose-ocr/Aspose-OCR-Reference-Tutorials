@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: كيفية تنفيذ OCR بسرعة ودقة. تعلم تشغيل OCR على المستند، استخراج النص
   من ملف TIFF، تحميل الصورة للـ OCR وتعيين لغة OCR في بايثون.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -22,10 +22,6 @@ tags:
 title: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) في مستند TIFF – دليل خطوة بخطوة
 url: /ar/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية إجراء OCR على مستند TIFF – دليل كامل
 
@@ -201,8 +197,3 @@ python ocr_tiff_example.py
 لا تتردد في التجربة: عدّل عدد الخيوط، غيّر اللغات، أو أدخل مخرجات OCR في خط أنابيب معالجة اللغة الطبيعية. السماء هي الحد عندما تتقن الأساسيات.
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 이미지를 텍스트로 변환 C# – 다운로드 비활성화된 Aspo
 url: /ko/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – 완전한 Aspose OCR 가이드
 
 스캔한 사진을 **image to text c#**를 사용해 편집 가능한 텍스트로 변환하려고 시도했지만, 라이브러리가 실시간으로 언어 팩을 다운로드하려고 할 때 막히신 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로덕션 환경에서는 오프라인 상태를 유지하고 싶습니다—예기치 않은 네트워크 호출도 없고, 숨겨진 지연도 없습니다. 그래서 이 가이드에서는 **load image OCR**을 정확히 수행하고, **disable automatic download** 기능을 끄며, 마지막으로 Aspose OCR을 사용해 **extract Cyrillic text**를 하는 방법을 보여드립니다.  
@@ -231,8 +227,3 @@ Aspose는 인터넷에 연결된 머신에서 한 번 실행할 수 있는 **Lan
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

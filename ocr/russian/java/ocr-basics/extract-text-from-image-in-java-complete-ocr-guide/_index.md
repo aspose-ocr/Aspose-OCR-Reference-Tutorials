@@ -51,10 +51,6 @@ title: Извлечение текста из изображения в Java �
 url: /ru/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в Java – Полное руководство по OCR
 
 Когда‑то вам нужно было **извлечь текст из изображения**, но вы не знали, какую Java‑библиотеку выбрать? Вы не одиноки. Будь то оцифровка чеков, сканирование PDF‑файлов или создание поискового архива, извлечение текста из PNG – ежедневная боль многих разработчиков.
@@ -313,17 +309,10 @@ public class OcrDemo {
 
 *Счастливого кодинга! Если возникнут проблемы
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

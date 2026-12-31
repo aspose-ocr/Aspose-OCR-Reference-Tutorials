@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دليل كامل
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث في C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من كتاب ممسوح ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع—الأرشيفات القانونية، المكتبات البحثية، أو مجرد تدوين ملاحظات شخصية—تحويل PDF نقطي إلى PDF قابل للبحث هو مهارة أساسية.  
@@ -40,8 +36,6 @@ url: /ar/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 - نصائح للتعامل مع المستندات متعددة اللغات ومواطن الأخطاء الشائعة.  
 
 لا توجد متطلبات مسبقة معقدة—فقط .NET 6 (أو أحدث) ورخصة Aspose OCR (الإصدار التجريبي المجاني يكفي للاختبار). لنبدأ.
-
-![إنشاء مثال PDF قابل للبحث](https://example.com/image.png "إنشاء مثال PDF قابل للبحث")
 
 ## المتطلبات المسبقة
 
@@ -203,8 +197,3 @@ for (int i = 0; i < pdfDocument.PageCount; i += batchSize)
 ما الخطوة التالية؟ جرّب إضافة خطوط مخصصة لتحسين دقة OCR، أو دمج سير العمل في واجهة برمجة تطبيقات ويب بحيث يمكن للمستخدمين رفع مسحات والحصول على ملفات PDF قابلة للبحث فورًا. يمكنك أيضًا استكشاف مكونات Aspose الأخرى مثل `Aspose.PDF` للدمج، التقسيم، أو إضافة طوابع إلى ملفات PDF بعد OCR.
 
 برمجة سعيدة، ولتظل ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

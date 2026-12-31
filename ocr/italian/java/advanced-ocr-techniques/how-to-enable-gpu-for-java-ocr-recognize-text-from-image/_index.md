@@ -52,10 +52,6 @@ title: Come abilitare la GPU per Java OCR – Riconoscere il testo da un'immagin
 url: /it/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU per Java OCR – riconoscere il testo da immagine
 
 Ti sei mai chiesto **come abilitare la GPU** quando fai OCR in Java? Non sei solo—molti sviluppatori incontrano un collo di bottiglia di prestazioni durante l'elaborazione di documenti grandi e ad alta risoluzione come le fatture. La buona notizia? Con Aspose OCR puoi attivare un unico interruttore e lasciare che la scheda grafica faccia il lavoro pesante. In questo tutorial percorreremo un **esempio java ocr** che carica un'immagine, abilita l'elaborazione GPU e estrae il testo da una fattura in un attimo.
@@ -249,8 +245,6 @@ Provalo, modifica il pre‑processing dell'immagine e sperimenta con lavori batc
 
 ---
 
-![Diagramma che mostra la pipeline OCR accelerata da GPU – come abilitare la GPU per Java OCR](https://example.com/images/gpu-ocr-pipeline.png "come abilitare gpu per Java OCR")
-
 [Diagramma che mostra la pipeline OCR accelerata da GPU – come abilitare la GPU per Java OCR](https://example.com/images/gpu-ocr-pipeline.png "come abilitare gpu per Java OCR")
 
 ---
@@ -281,10 +275,3 @@ A: Non c'è un limite rigido, ma elaborare batch estremamente grandi potrebbe ri
 - [Estrarre testo da immagine Java Guida OCR completa](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Estrarre testo da immagine con Aspose OCR Java Guida rapida](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

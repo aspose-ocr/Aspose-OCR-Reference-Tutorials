@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Leer hoe je AI kunt loggen met Aspose OCR en een aangepaste logger. Deze
   gids behandelt een voorbeeld van een aangepaste logger, hoe je Aspose OCR importeert
   en een aangepaste logger instelt.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Hoe AI te loggen met Aspose OCR – Voorbeeld van een aangepaste logger
 url: /nl/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe AI te loggen met Aspose OCR – Voorbeeld van een aangepaste logger
 
@@ -232,8 +228,3 @@ Veel programmeerplezier, en moge je logs altijd net zo helder zijn als je OCR‑
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

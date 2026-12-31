@@ -22,10 +22,6 @@ title: كيفية استخدام OCR في جافا – دليل خطوة بخط�
 url: /ar/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في جافا – دليل كامل خطوة بخطوة
 
 هل احتجت يومًا إلى **how to use OCR** على لقطة شاشة مائلة وتساءلت لماذا يبدو الناتج غير مفهوم؟ لست وحدك. في العديد من التطبيقات الواقعية—مسح الإيصالات، رقمنة النماذج، أو استخراج النص من الميمات—يعتمد الحصول على نتائج موثوقة على بعض الإعدادات البسيطة.
@@ -195,8 +191,3 @@ public class OcrDemo {
 هل لديك المزيد من الأسئلة حول OCR أو معالجة الصور أو دمج جافا؟ اترك تعليقًا، وبرمجة سعيدة! 
 
 ![مثال على كيفية استخدام OCR](/images/ocr-demo.png "كيفية استخدام OCR – مثال جافا يوضح المعالجة المسبقة والنتيجة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

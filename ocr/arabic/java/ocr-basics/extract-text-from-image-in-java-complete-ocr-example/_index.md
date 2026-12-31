@@ -22,10 +22,6 @@ title: استخراج النص من صورة في جافا – مثال كامل
 url: /ar/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في جافا – مثال كامل على OCR
 
 هل تساءلت يومًا كيف **استخراج النص من الصورة** دون أن تشعر بالإحباط؟ ربما لديك مجموعة من الفواتير الممسوحة وتحتاج إلى الأرقام بسرعة. في تجربتي، أسهل طريقة هي السماح لمكتبة OCR مخصصة بالقيام بالعمل الشاق. يوضح هذا الدليل *كيفية استخراج النص* من صورة فاتورة نموذجية باستخدام Aspose OCR for Java، ويعرض أيضًا **java ocr example** الذي ينتج نص OCR يمكنك تمريره إلى نظامك اللاحق.
@@ -221,8 +217,3 @@ engine.setLanguage(OcrLanguage.Spanish); // or OcrLanguage.English, etc.
 الخطوات التالية؟ حاول توسيع ROI لتشمل جداول العناصر، جرب إعدادات لغات مختلفة، أو مرر السلاسل المستخرجة إلى مكتبة توليد PDF للوثائق القابلة للبحث. السماء هي الحد عندما تجمع OCR مع أدوات Java الحديثة.
 
 هل لديك المزيد من الأسئلة حول **كيفية استخراج النص** من أنواع مستندات أخرى، أو تحتاج مساعدة في تعديل ROI لتصاميم غير عادية؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# OCR útmutató – Arab szöveg kinyerése képekből
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Arab szöveg kinyerése képekből
 
 Valaha is szükséged volt egy **c# ocr tutorial**-ra, ami tényleg működik arab dokumentumokon? Nem vagy egyedül. Sok projektben akadályba ütköztünk, amikor **arab szöveg kinyerésére** próbáltunk egy beolvasott képről, és a szokásos „image to text c#” kódrészletek vagy nem ismerik a nyelvet, vagy hatalmas konfigurációt igényelnek.  
@@ -237,10 +233,3 @@ Most már szilárd alapod van a **recognize image text** feladatokhoz – legyen
 - Kísérletezz előfeldolgozással (kontraszt, binarizálás) a `System.Drawing` vagy `ImageSharp` használatával, hogy növeld a pontosságot zajos beolvasásoknál.
 
 Van kérdésed vagy egy nehéz kép, ami nem működik? Hagyj megjegyzést, és együtt megoldjuk. Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!  
-
-![c# ocr tutorial arab szöveg kinyerése képről](https://example.com/placeholder-image.jpg "c# ocr tutorial – arab szöveg kinyerése képről")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

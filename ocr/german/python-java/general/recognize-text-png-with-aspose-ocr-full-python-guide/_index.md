@@ -24,10 +24,6 @@ title: Text in PNG mit Aspose OCR erkennen – Vollständige Python‑Anleitung
 url: /de/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texterkennung von PNG mit Aspose OCR – Vollständige Python-Anleitung
 
 Haben Sie jemals **Texterkennung von PNG**-Dateien benötigt, waren sich aber nicht sicher, welche Bibliothek tatsächlich kyrillische Buchstaben lesen kann? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Text aus Bilddateien extrahieren wollen, die nicht‑lateinische Schriften enthalten.  
@@ -52,7 +48,7 @@ Keine Vorkenntnisse mit Aspose sind erforderlich – Sie benötigen lediglich ei
 - `aspose-ocr`‑ und `aspose-storage`‑Pakete, die Sie über pip installieren können:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro‑Tipp:** Wenn Sie eine virtuelle Umgebung verwenden, aktivieren Sie sie zuerst – das hält Ihre Abhängigkeiten übersichtlich.
@@ -186,8 +182,3 @@ Unten sehen Sie einen kleinen Screenshot der Konsolenausgabe. Der Alt‑Text ent
 Sie haben nun eine solide End‑zu‑End‑Lösung, um **Texterkennung von PNG**‑Dateien mit Aspose OCR durchzuführen, automatisch **kyrillische Zeichen** zu **erkennen** und **Text aus Bild** für nachgelagerte Verarbeitung zu **extrahieren**. Das Skript ist einsatzbereit, leicht erweiterbar und enthält einen schnellen Verifizierungsschritt, um sicherzustellen, dass Sie **kyrillische Buchstaben** korrekt lesen können.
 
 Was kommt als Nächstes? Versuchen Sie, die OCR‑Ausgabe an eine Übersetzungs‑API zu übergeben oder sie mit einem PDF‑Generator zu kombinieren, um durchsuchbare Dokumente zu erstellen. Sie können auch die anderen Aspose‑Module erkunden – etwa `aspose.pdf` – um den extrahierten Text direkt in PDFs einzubetten. Experimentieren Sie weiter und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

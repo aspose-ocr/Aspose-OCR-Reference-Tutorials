@@ -45,10 +45,6 @@ title: Java'da Paralel OCR İşleme – Tam Rehber
 url: /tr/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Paralel OCR İşleme – Tam Kılavuz
 
 Hiç **paralel OCR işleme**'ye ihtiyaç duydunuz mu, ancak büyük çok sayfalı TIFF dosyaları için nasıl ölçeklendireceğinizi bilemediniz mi? Tek başına yalnız değilsiniz—geliştiriciler, belgeler yüzlerce sayfaya ulaştığında yavaş tek iş parçacıklı taramalarla sürekli mücadele ediyor.  
@@ -66,8 +62,6 @@ Bu kılavuzun sonunda bir Java programına sahip olacaksınız ki:
 5. Çıkarılan metni konsola yazdırır.
 
 Harici hizmet yok, gizli bir sihir yok—sadece bugün çalıştırabileceğiniz saf Java kodu.
-
-![Paralel OCR işleme mimarisinin diyagramı](https://example.com/parallel-ocr-diagram.png "Paralel OCR işleme mimarisi diyagramı")
 
 *Alt metin: Paralel OCR işleme mimarisi diyagramı, bir TIFF görüntüsünün sayfalarını işleyen birden fazla iş parçacığını gösterir.*
 
@@ -221,8 +215,3 @@ Sorularınız mı var ya da kendi performans ipuçlarınızı paylaşmak mı ist
 - [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Metin Görüntülerini Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Java'da Görüntüyü Metne Dönüştürme – Aspose.OCR BufferedImage Kullanarak](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

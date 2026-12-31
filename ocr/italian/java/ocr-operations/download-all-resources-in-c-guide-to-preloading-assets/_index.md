@@ -35,10 +35,6 @@ title: Scarica tutte le risorse in C# – guida al precaricamento degli asset
 url: /it/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scarica tutte le risorse in C# – guida al pre‑caricamento degli asset
 
 Se hai bisogno di **scaricare tutte le risorse** prima che la tua applicazione inizi, questa guida ti mostra una soluzione completa. Il pre‑caricamento degli asset riduce il ritardo al primo avvio e garantisce che i modelli richiesti, come i motori OCR, siano disponibili quando l'utente avvia una richiesta.
@@ -229,8 +225,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come estrarre OCR – Configurazione OCR](/ocr/english/net/ocr-configuration/)
 - [Come impostare il conteggio dei thread per migliorare l'accuratezza OCR in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Come elaborare in batch immagini OCR con List in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Wie man ein Bild in C# entzerrt – Vollständiger Leitfaden zur OCR‑Vo
 url: /de/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild in C# entneigt – Vollständiger OCR‑Vorverarbeitungs‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien entneigt**, bevor man sie an eine OCR‑Engine übergibt? Vielleicht haben Sie versucht, Text aus einem Bild zu erkennen, und nur ein wirrer Output erhalten, weil das Foto aus einem Winkel aufgenommen wurde. Das ist ein häufiges Problem, besonders wenn Sie mit gescannten Quittungen, Formularen oder irgendeinem Dokument zu tun haben, das nicht perfekt flach ist.
@@ -225,8 +221,3 @@ All das wurde in weniger als 30 Zeilen C# und ohne externe native Abhängigkeite
 - [Bild für OCR vorverarbeiten mit Aspose.OCR-Filtern für .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wie man Schwellenwert in OCR-Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Конвертировать изображение в ePub на C# –
 url: /ru/net/text-recognition/convert-image-to-epub-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование изображения в ePub на C# – Полное пошаговое руководство
 
 Когда‑то вам нужно было **преобразовать изображение в ePub**, но вы не знали, какая библиотека позволит сделать это без тысяч строк кода? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, пытаясь превратить отсканированную страницу в красиво оформленный ePub, особенно когда исходный файл – просто PNG или JPEG.  
@@ -306,16 +302,8 @@ namespace ImageToEpubDemo
 
 Счастливого кодинга, и пусть ваши ePub‑конверсии будут быстрыми и безупречными! 
 
-![Диаграмма, показывающая поток от файла изображения → OCR‑движка → вывода ePub (alt text: конвертация изображения в ePub)](https://example.com/convert-image-to-epub-diagram.png)
-
-
 ## Что изучать дальше?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: OCR画像からExcelへ – スキャンした表をExcelに変換する�
 url: /ja/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 画像から Excel へ – スキャンした表を Excel に変換する完全ガイド
 
 スキャンした表の画像を **OCR 画像から Excel** に変換したいのに、手作業でデータを入力するのに何時間もかかっていませんか？ あなただけではありません。クライアントからスキャンした表が渡され、きれいなスプレッドシートを期待される開発者は多いです。朗報です！ 数行の C# と Aspose.OCR さえあれば、画像を数秒でクリーンな Excel ワークブックに変換できます。
@@ -229,8 +225,3 @@ class ExcelOutputExample
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

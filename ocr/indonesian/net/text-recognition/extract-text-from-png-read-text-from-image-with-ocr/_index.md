@@ -23,10 +23,6 @@ title: Ekstrak Teks dari PNG – Baca Teks dari Gambar dengan OCR
 url: /id/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PNG – Baca Teks dari Gambar dengan OCR
 
 Pernah perlu **mengekstrak teks dari PNG** tetapi tidak yakin perpustakaan mana yang memberikan hasil yang dapat diandalkan? Anda bukan satu‑satunya—para pengembang terus bertanya, “Bagaimana cara membaca teks dari file gambar seperti kwitansi tanpa menulis jaringan saraf khusus?” Kabar baiknya, Aspose OCR melakukan pekerjaan berat untuk Anda, dan Anda bahkan dapat mengaktifkan GPU untuk meningkatkan kecepatan.
@@ -251,8 +247,3 @@ Kami telah membahas cara **mengekstrak teks dari PNG** menggunakan Aspose OCR, m
 Silakan bereksperimen—OCR adalah alat yang sangat fleksibel begitu Anda mengetahui pengaturan yang tepat. Jika mengalami kendala, tinggalkan komentar di bawah atau periksa referensi API Aspose OCR untuk penjelasan lebih mendalam.
 
 Selamat coding, dan nikmati mengubah kwitansi PNG yang membandel menjadi teks yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

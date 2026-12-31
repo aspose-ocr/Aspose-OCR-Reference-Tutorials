@@ -61,10 +61,8 @@ schemas:
       for that exact phrase.
     question: How does this differ from “recognize text from PNG” vs. “recognize text
       from image”?
-  - answer: 'Each `OcrEngine` instance is not thread‑safe. Create a separate instance
-      per thread or use a pool pattern if you need high‑throughput processing. ##
-      Edge cases and variations 1. **Multiple languages** – you can load several language
-      modules at once, e.g., `engine.LoadLanguage("cyrillic,english");`. '
+  - answer: Each `OcrEngine` instance is not thread‑safe. Create a separate instance
+      per thread or use a pool pattern if you need high‑throughput processing.
     question: Is the OCR engine thread‑safe?
   type: FAQPage
 tags:
@@ -75,10 +73,6 @@ tags:
 title: Cara mengunduh bahasa OCR dan mengekstrak teks dari gambar
 url: /id/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara mengunduh bahasa OCR dan mengekstrak teks dari gambar
 
@@ -269,14 +263,8 @@ Selamat coding, dan nikmati kekuatan pengunduhan bahasa OCR secara dinamis!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Melakukan OCR di C# – Mengenali Teks Cyrillic dengan Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [Cara Mengunduh Model Aspose.OCR dan Mengekstrak Teks dari PNG di C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

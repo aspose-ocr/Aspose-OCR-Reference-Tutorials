@@ -23,10 +23,6 @@ title: Create Searchable PDF from Image – Step‑by‑Step Java Guide
 url: /java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Image – Complete Java Tutorial
 
 Ever needed to **create searchable PDF** from a scanned photo but weren’t sure which library to pick? You’re not alone. In many projects—think expense‑report automation or digital archiving—the ability to turn a plain image into a PDF that you can actually search is a game‑changer.
@@ -189,10 +185,3 @@ We’ve just covered everything you need to **create searchable PDF** files from
 Ready for the next step? Try batch‑processing a folder of scanned receipts, or combine this workflow with a cloud storage trigger (AWS Lambda, Azure Functions) to automate document ingestion pipelines. The possibilities are endless—go ahead and experiment!
 
 If you hit any snags or have ideas for improvements, drop a comment below. Happy coding!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

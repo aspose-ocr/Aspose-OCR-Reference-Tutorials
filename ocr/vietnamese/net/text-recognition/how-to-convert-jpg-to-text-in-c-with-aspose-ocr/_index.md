@@ -37,10 +37,6 @@ title: Cách chuyển đổi JPG sang văn bản trong C# với Aspose OCR
 url: /vi/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi JPG sang văn bản trong C# với Aspose OCR
 
 Nếu bạn cần **chuyển đổi JPG sang văn bản** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi kết thúc tutorial, bạn sẽ có một ví dụ OCR C# có thể chạy được, tải một hình ảnh, đọc văn bản từ hình ảnh, và trích xuất chuỗi kết quả — tất cả chỉ với vài dòng mã.
@@ -217,8 +213,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

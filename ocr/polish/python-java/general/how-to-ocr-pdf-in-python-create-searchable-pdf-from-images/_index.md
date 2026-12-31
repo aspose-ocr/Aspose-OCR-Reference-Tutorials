@@ -48,10 +48,6 @@ title: Jak wykonać OCR PDF w Pythonie – Utwórz przeszukiwalny PDF z obrazów
 url: /pl/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR-ować PDF – Zamień zeskanowane obrazy w przeszukiwalne PDFy
 
 Zastanawiałeś się kiedyś **jak OCR-ować PDF** gdy jedyne, co masz, to zeskanowany obraz faktury lub paragonu? Nie jesteś jedyny. W wielu biurach przychodząca dokumentacja pojawia się jako płaskie pliki PNG lub JPEG, a kolejny krok — uczynienie tej treści przeszukiwalną — wydaje się czarną skrzynką.  
@@ -259,8 +255,6 @@ In a nutshell, you now know **how to OCR PDF** files by turning a simple image i
 
 Give it a spin with your own invoices, receipts, or scanned contracts. If you hit any snags, drop a comment below or check the SDK’s official docs—they’re usually packed with extra examples. Happy coding, and enjoy the newfound ability to make any image instantly searchable! 
 
-![Przykład OCR PDF pokazujący oryginalny obraz i nakładkę przeszukiwalnego PDF](placeholder.png "Przykład OCR PDF")
-
 ## Co warto nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -268,8 +262,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak OCR-ować PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/)
 - [Konwertowanie obrazów do PDF C# – zapisywanie wyniku OCR wielostronicowego](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

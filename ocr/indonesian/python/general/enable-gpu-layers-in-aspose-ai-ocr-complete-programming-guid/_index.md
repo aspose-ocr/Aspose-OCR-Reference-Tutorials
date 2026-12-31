@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aktifkan lapisan GPU untuk mempercepat Aspose AI OCR. Pelajari cara mengunduh
   model dari HuggingFace, mengonfigurasi model LLM, dan meningkatkan akurasi OCR dengan
   pemrosesan lanjutan.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -30,10 +30,6 @@ tags:
 title: Aktifkan Lapisan GPU di Aspose AI OCR – Panduan Pemrograman Lengkap
 url: /id/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aktifkan Lapisan GPU pada Aspose AI OCR – Panduan Pemrograman Lengkap
 
@@ -241,8 +237,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Cómo usar image to text java con Aspose OCR – guía
 url: /es/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar image to text java con la guía de Aspose OCR
 
 ¿Alguna vez necesitaste **leer texto de una imagen** pero no estabas seguro por dónde comenzar? No estás solo—los desarrolladores preguntan constantemente, “¿Cómo puedo convertir image to text sin volverme loco?” La buena noticia es que con Aspose OCR for Java puedes lograr **image to text java** en solo unas pocas líneas de código. En este **java OCR tutorial** recorreremos todo el proceso, desde cargar un archivo PNG hasta obtener una salida limpia y con corrección ortográfica.  
@@ -157,7 +153,6 @@ A continuación se muestra el programa completo que incluye ajustes opcionales, 
 
 Ejecutar esto **recognize text from picture** archivos, **convert image to text**, y finalmente **perform OCR on PNG** (o cualquier formato soportado) mientras escribe todo en `ocr-output.txt`.
 
-![leer texto de imagen usando Aspose OCR](https://example.com/placeholder-image.png "leer texto de imagen usando Aspose OCR")
 [leer texto de imagen usando Aspose OCR](https://example.com/placeholder-image.png "leer texto de imagen usando Aspose OCR")
 
 *La imagen anterior simplemente ilustra la idea de extraer texto de una picture; el trabajo real de OCR ocurre en el código.*
@@ -171,20 +166,26 @@ Ejecutar esto **recognize text from picture** archivos, **convert image to text*
 
 ## Preguntas frecuentes
 
-**P: ¿Puedo usar esto en una aplicación comercial?**  
-**R: Sí, se requiere una licencia válida de Aspose para uso en producción; hay una prueba gratuita disponible para evaluación.**
+**¿Puedo usar esto en una aplicación comercial?**
 
-**P: ¿Aspose OCR soporta PDFs multipágina?**  
-**R: Absolutamente. El motor rasteriza cada página y las procesa secuencialmente, devolviendo texto concatenado.**
+**Sí, se requiere una licencia válida de Aspose para uso en producción; hay una prueba gratuita disponible para evaluación.**
 
-**P: ¿Qué versiones de Java son compatibles?**  
-**R: La biblioteca funciona con Java 8, 11, 17 y versiones posteriores.**
+**¿Aspose OCR soporta PDFs multipágina?**
 
-**P: ¿Cómo mejorar la precisión en escaneos ruidosos?**  
-**R: Habilita la corrección ortográfica, incrementa el DPI y, opcionalmente, pre‑procesa la imagen (p. ej., binarización) antes del OCR.**
+**Absolutamente. El motor rasteriza cada página y las procesa secuencialmente, devolviendo texto concatenado.**
 
-**P: ¿Hay un límite al tamaño de la imagen?**  
-**R: Aspose OCR puede manejar imágenes de hasta **100 megapíxeles** sin cargar el archivo completo en memoria, gracias a su arquitectura de transmisión.**
+**¿Qué versiones de Java son compatibles?**
+
+**La biblioteca funciona con Java 8, 11, 17 y versiones posteriores.**
+
+**¿Cómo mejorar la precisión en escaneos ruidosos?**
+
+**Habilita la corrección ortográfica, incrementa el DPI y, opcionalmente, pre‑procesa la imagen (p. ej., binarización) antes del OCR.**
+
+**¿Hay un límite al tamaño de la imagen?**
+
+**Aspose OCR puede manejar imágenes de hasta**  
+100 megapíxeles** sin cargar el archivo completo en memoria, gracias a su arquitectura de transmisión.**
 
 ## Conclusión
 
@@ -205,11 +206,6 @@ Recuerda:
 **Última actualización:** 2026-11-04  
 **Probado con:** Aspose OCR for Java 24.11  
 **Autor:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.ocr.*;
@@ -313,11 +309,3 @@ public class FullOcrDemo {
 - [Ejemplo Java OCR Cargar Imagen y Reconocer Texto con Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Detectar Idioma de Imagen con Tutorial Java Aspose OCR](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose OCR Java Convertir Imagen a HTML Guía Completa Paso a Paso](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 배치 OCR 수행 방법 – 이미지에서 텍스트 추출 �
 url: /ko/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 수행 방법 – 이미지에서 텍스트 추출을 위한 완전 가이드
 
 한 번에 여러 스캔 영수증을 별도의 프로그램을 작성하지 않고 **배치 OCR** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 **이미지에서 텍스트 추출**을 빠르고 안정적으로 해야 하는 것이 일상적인 고민거리입니다.  
@@ -190,8 +186,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 당신은 이제 Aspose의 `OcrEngine`을 사용해 C#에서 **배치 OCR**을 수행하는 방법을 배웠습니다. 엔진을 한 번만 생성하고 이미지 파일 리스트를 준비한 뒤, 간단한 미리 보기 콜백과 함께 `RecognizeBatch`를 호출하면 대규모로 **이미지에서 텍스트 추출**을 효율적으로 할 수 있습니다. 엔진 설정을 조정해 정확도를 높이고, 오류 처리를 추가하면 **배치 텍스트 추출**을 위한 프로덕션 준비 파이프라인이 완성됩니다.
 
 코딩을 즐기시고, OCR 실행이 빠르고 오류 없이 진행되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

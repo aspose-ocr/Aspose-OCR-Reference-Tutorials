@@ -53,10 +53,6 @@ title: 使用 Aspose OCR 於 C# 建立可搜尋 PDF – 逐步指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 C# 中建立可搜尋 PDF – 步驟指南
 
 有沒有想過如何在不購買昂貴軟體的情況下，從掃描影像建立 **可搜尋的 PDF** 檔案？你並不孤單。在許多辦公流程中，可搜尋的 PDF 是死板掃描與可實際閱讀、複製或索引的文件之間的差異。
@@ -257,8 +253,3 @@ Searchable PDF created at: C:\Docs\contract_searchable.pdf
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

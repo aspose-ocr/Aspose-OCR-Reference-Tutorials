@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik pro
 url: /pl/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik programistyczny C#
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka poradzi sobie z cyrylicą bez problemów? Nie jesteś sam. W wielu projektach — skanowanie faktur, weryfikacja paszportów czy szybkie notatki — uzyskanie niezawodnego tekstu z obrazu jest niezbędne.  
@@ -191,8 +187,3 @@ Właśnie pokazaliśmy, jak **wyodrębnić tekst z obrazu** przy użyciu Aspose�
 Wypróbuj go na własnych zrzutach ekranu, wymień pakiet językowy na arabski lub chiński i zobacz, jak ten sam schemat działa na całym świecie. Szczęśliwego kodowania i niech wyniki OCR zawsze będą krystalicznie czyste! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

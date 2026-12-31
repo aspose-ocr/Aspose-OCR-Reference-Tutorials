@@ -25,10 +25,6 @@ title: C# में OCR के लिए GPU डिवाइस सेट कर
 url: /hi/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR के लिए GPU डिवाइस सेट करें – पूर्ण प्रोग्रामिंग गाइड
 
 तेज़ OCR प्रोसेसिंग के लिए **GPU डिवाइस सेट** करना है? इस गाइड में हम आपको बिल्कुल बताएंगे कि Aspose OCR का उपयोग करके GPU डिवाइस कैसे सेट करें, और फिर कुछ ही कोड लाइनों में रसीद की छवि से टेक्स्ट निकालें।  
@@ -236,8 +232,3 @@ class GpuDemo
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, और हैप्पी कोडिंग!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

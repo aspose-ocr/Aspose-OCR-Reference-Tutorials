@@ -86,10 +86,6 @@ title: C# में OCR भाषा समर्थन की जाँच क�
 url: /hi/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR भाषा समर्थन की जाँच – पूर्ण गाइड
 
 कई वास्तविक‑दुनिया के प्रोजेक्ट्स में OCR इंजन पर्दे के पीछे काम करता है, स्कैन की गई छवियों को खोज योग्य टेक्स्ट में बदलता है। समाधान को शिप करने से पहले, आपको **OCR भाषा** मॉड्यूल की जाँच करने का भरोसेमंद तरीका चाहिए ताकि यह फीचर रनटाइम पर कभी फेल न हो। यह गाइड आपको चरण‑दर‑चरण दिखाता है कि Aspose.OCR के साथ C# में OCR भाषा समर्थन की जाँच कैसे करें, सत्यापन क्यों महत्वपूर्ण है, और आवश्यक भाषा पैक गायब होने पर कैसे प्रतिक्रिया दें।
@@ -268,11 +264,6 @@ Aspose.OCR भाषा पैक्स कोर लाइब्रेरी �
 **परीक्षण किया गया:** Aspose.OCR 24.10 for .NET  
 **लेखक:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -336,11 +327,3 @@ Press any key to exit...
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में छवि टेक्स्ट निकालें](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR में लाइसेंस लागू करने की चरण‑दर‑चरण C गाइड](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR के लिए GPU सक्षम करने की चरण‑दर‑चरण गाइड](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

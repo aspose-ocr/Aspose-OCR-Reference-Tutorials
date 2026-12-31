@@ -24,10 +24,6 @@ title: OCR auf Bild ausführen – Text aus PNG schnell extrahieren
 url: /de/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Text schnell aus PNG extrahieren
 
 Haben Sie schon einmal **OCR auf Bild**‑Dateien ausführen müssen, wussten aber nicht, wo Sie anfangen sollen? Vielleicht haben Sie einen gescannten Artikel als `article.png` gespeichert und wollen einfach nur den Klartext, oder Sie benötigen ein durchsuchbares PDF für die Archivierung. So oder so sind Sie hier genau richtig. In diesem Tutorial zeigen wir Ihnen, wie Sie Text aus einer PNG‑Datei extrahieren, das Textbild erkennen und die PNG sogar in ein durchsuchbares PDF umwandeln – alles mit nur wenigen Code‑Zeilen.
@@ -209,8 +205,3 @@ Kombinieren Sie das mit dem OCR‑Schritt, wenn Sie eine durchsuchbare Version b
 Sie wissen jetzt **wie man OCR auf Bilddateien ausführt**, **wie man Text aus PNG extrahiert**, **wie man Textbilder** für nachgelagerte Aufgaben erkennt, **wie man ein durchsuchbares PDF erzeugt** und **wie man PNG in PDF** umwandelt, wenn Sie ein einfaches Archiv benötigen. Das bereitgestellte Skript ist eine komplette Copy‑and‑Paste‑Lösung, die sofort funktioniert, und die optionalen Abschnitte erlauben Ihnen, die Ausgabe exakt an Ihren Workflow anzupassen.
 
 ### Was kommt als Nächstes?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

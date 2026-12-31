@@ -68,10 +68,6 @@ title: Java에서 Aspose OCR을 사용하여 이미지를 문자열로 변환하
 url: /ko/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 Java에서 이미지 문자열 변환 방법
 
 If you need to **convert image to string** quickly and reliably, Aspose OCR for Java is one of the most accurate, out‑of‑the‑box solutions. Whether you have a scanned receipt, a PNG screenshot of a label, or a multi‑page PDF that you want to turn into searchable text, this tutorial walks you through every step—from adding the library to your project, loading the image, recognizing the characters, and finally using the resulting string in your application.
@@ -280,11 +276,3 @@ A: 아니요. Aspose OCR은 순수 Java 라이브러리이며, 모든 네이티�
 - [Aspose Ocr Java 이미지 HTML 변환 전체 단계별 가이드](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Java 배치 이미지 OCR - PNG 파일에서 텍스트 빠르게 추출](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Aspose Ocr Java 튜토리얼 - 이미지 언어 감지](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

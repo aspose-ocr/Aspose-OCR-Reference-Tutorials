@@ -22,10 +22,6 @@ title: Aspose OCR ile Görüntüden Metin Tanıma – Tam C# Rehberi
 url: /tr/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam C# Öğreticisi
 
 Hiç **görüntüden metin tanıma** yapmanız gerekti, ancak sonuçların alan‑spesifik kelimeleri kaçırdığını gördünüz mü? Yalnız değilsiniz. Birçok projede—fatura tarama, rozet okuma veya sadece ekran görüntülerinden altyazı çekme—varsayılan OCR motoru kelime dağarcığınız hakkında yeterince akıllı değil.  
@@ -193,8 +189,3 @@ Bu konular, bu kılavuzda oluşturduğunuz temelin üzerine inşa edilerek basit
 ---
 
 *İyi kodlamalar! Bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da daha derin yapılandırma seçenekleri için Aspose.OCR belgelerine göz atın. Unutmayın, iyi hazırlanmış bir özel sözlük genellikle ortalama OCR’yi bıçak gibi keskin metin çıkarımına dönüştüren gizli sosdur.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

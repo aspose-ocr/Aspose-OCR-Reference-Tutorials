@@ -35,10 +35,6 @@ title: C# 範例 OCR 西里爾文 – 對西里爾文字執行 OCR
 url: /zh-hant/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 範例 OCR 西里爾文 – 執行西里爾文字的 OCR
 
 如果你需要 **c# example ocr cyrillic**，本教學將帶你完成整個流程。你將學習如何設定 C# OCR 函式庫、載入含有西里爾字元的影像，並從辨識引擎取得純文字。
@@ -198,8 +194,3 @@ class Program
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [read text from png – extract Cyrillic text with Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [Extract Text from Image in C# – Complete Aspose OCR Example](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

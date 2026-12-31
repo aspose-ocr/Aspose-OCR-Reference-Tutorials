@@ -25,17 +25,6 @@ title: Cách sửa lỗi OCR bằng AsposeAI – Hướng dẫn từng bước
 url: /vi/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sửa lỗi OCR – một hướng dẫn đầy đủ của AsposeAI
 
 Bạn đã bao giờ tự hỏi **cách sửa lỗi OCR** khi kết quả trông như một mớ hỗn độn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, văn bản thô mà công cụ OCR tạo ra thường đầy lỗi chính tả, ngắt dòng sai và thậm chí là vô nghĩa. Tin tốt là gì? Với bộ xử lý hậu kỳ AI của Aspose.OCR, bạn có thể tự động làm sạch chúng—không cần viết regex phức tạp bằng tay.
@@ -53,7 +42,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua mọi thứ bạn cần biết
 ### Yêu cầu trước
 
 - Python 3.8 hoặc mới hơn.  
-- Gói `aspose-ocr` (bạn có thể cài đặt bằng `pip install aspose-ocr`).  
+- Gói `aspose-ocr` (bạn có thể cài đặt bằng `pip install aspose-ocr-python-net`).  
 - Một GPU vừa phải (tùy chọn, nhưng khuyến nghị cho bước *set gpu layers*).  
 - Một file ảnh (`invoice.png` trong ví dụ) mà bạn muốn OCR.
 
@@ -277,8 +266,3 @@ Thử tăng `context_size` lên `4096`. Ngữ cảnh dài hơn cho phép mô hì
 
 ### 4. *Tôi có thể dùng mô hình HuggingFace khác không?*  
 Chắc chắn rồi. Chỉ cần thay `hugging_face_repo_id` bằng repo khác chứa file GGUF tương thích với quantization `int8`. Giữ nguyên
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#와 Aspose OCR을 사용한 이미지 기울기 보정 방법 – 전�
 url: /ko/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정 방법 – 완전한 Aspose OCR 튜토리얼
 
 스캐너에서 약간 기울어진 이미지 파일을 **이미지 기울기 보정 방법** 하는 것이 궁금하셨나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 원본 사진이 몇 도 기울어져 있고, 소금‑후추 잡음이 섞여 있으며, 여전히 일반 텍스트로 읽어야 하는 경우가 많습니다.  
@@ -48,8 +44,6 @@ url: /ko/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-ful
 ## 이미지 기울기 보정 방법 – 단계별 개요
 
 아래에서는 프로세스를 논리적인 단계로 나눕니다. 각 단계는 명확한 제목, 코드 스니펫, 그리고 해당 호출이 왜 필요한지 설명하는 짧은 “왜” 단락을 포함합니다.
-
-![이미지 기울기 보정 예시](https://example.com/deskew-demo.png "이미지 기울기 보정")
 
 ### 단계 1: OCR 엔진 설정
 
@@ -228,8 +222,3 @@ class Preprocess
 - 다국어 문서를 위한 언어 감지 통합하기.
 
 위 아이디어들을 시도해 보고, 특정 스캔에 맞게 필터 매개변수를 자유롭게 조정하세요. 즐거운 코딩 되시길, 그리고 이미지가 언제나 완벽히 똑바르길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

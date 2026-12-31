@@ -50,10 +50,6 @@ title: εικόνα σε κείμενο c# – Aspose OCR με απενεργο�
 url: /el/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Πλήρης Οδηγός Aspose OCR
 
 Προσπαθήσατε ποτέ να μετατρέψετε μια σαρωμένη εικόνα σε επεξεργάσιμο κείμενο χρησιμοποιώντας **image to text c#**, μόνο και μόνο για να αντιμετωπίσετε πρόβλημα όταν η βιβλιοθήκη προσπαθεί να κατεβάσει πακέτα γλώσσας αυτόματα; Δεν είστε οι μόνοι. Σε πολλά περιβάλλοντα παραγωγής θέλετε να λειτουργείτε εκτός σύνδεσης — χωρίς απρόσμενες κλήσεις δικτύου, χωρίς κρυφή καθυστέρηση. Γι' αυτός ο οδηγός σας δείχνει ακριβώς πώς να **φορτώσετε OCR εικόνας**, να απενεργοποιήσετε τη λειτουργία **disable automatic download**, και τελικά να **εξάγετε κυριλλικό κείμενο** με το Aspose OCR.  
@@ -233,8 +229,3 @@ namespace ImageToTextDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何使用 Aspose OCR 对图像进行文字识别并提升准确率
 url: /zh/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 对图像进行 OCR 并提升准确率
 
 如果您需要在 Python 中 **run OCR on image** 文件，本指南将向您展示一个完整的、可投入生产的工作流。您将了解如何配置 OCR 模型、从发票图片中提取文本，以及使用 Aspose 的 AI 后处理器提升 OCR 准确率。
@@ -55,7 +51,7 @@ url: /zh/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accura
 您首先需要将 Aspose OCR 库添加到您的环境中。该包自带 AI 模型和后处理器，后者将在后续使用。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 运行此命令会安装 `asposeocr`，它提供了 `AsposeAI` 类，用于 **configure OCR model** 设置，例如自动下载和仅 CPU 执行。
@@ -235,10 +231,3 @@ python process_invoice.py
 以下教程涵盖与本指南技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
 
 - [如何在发票上运行 OCR – 使用 Python 从图像提取文本](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [将图像转换为文本：使用 Aspose OCR (Python) 提取图像文本](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

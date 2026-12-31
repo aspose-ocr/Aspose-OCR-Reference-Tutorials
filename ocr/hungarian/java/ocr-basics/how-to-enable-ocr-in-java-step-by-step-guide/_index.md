@@ -51,10 +51,6 @@ title: Hogyan engedélyezzük az OCR-t Java-ban – Teljes útmutató
 url: /hu/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az OCR-t Java-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük az OCR-t** egy Java projektben anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. A számlafeldolgozó csővezetékeket vagy szkennelő alkalmazásokat építő fejlesztők állandóan ugyanabba a falba ütköznek: az OCR motor működik, de a szöveg tele van helyesírási hibákkal, különösen nem angol nyelveknél.  
@@ -245,10 +241,3 @@ Van kérdésed vagy szeretnéd megosztani a saját trükkjeidet? Hagyj egy megje
 - [Szöveg felismerése képről Aspose OCR teljes Java OCR útmutató](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Szöveg olvasása képről Java-ban – Teljes Aspose OCR útmutató](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Hogyan engedélyezzük a GPU-t OCR-hez Java-ban – Szöveg felismerése képről](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

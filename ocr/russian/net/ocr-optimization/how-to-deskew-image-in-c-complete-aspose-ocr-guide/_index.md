@@ -55,10 +55,6 @@ title: Как исправить наклон изображения в C# – 
 url: /ru/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения в C# – Полное руководство по Aspose.OCR
 
 Когда‑нибудь задавались вопросом **как исправить наклон изображения** перед передачей его в OCR‑движок? Вы не одиноки. Сканированные документы часто приходят наклонёнными, и небольшое вращение может сильно ухудшить результаты распознавания. Хорошая новость? С Aspose.OCR вы можете выпрямить (deskew) и очистить изображения всего в несколько строк кода на C#.
@@ -282,8 +278,3 @@ Total: $1,250.00
 - [Как использовать AspOCR: Предобработка изображений OCR фильтрами для .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Как выполнить OCR изображения – Выполнение OCR на изображении в распознавании изображений OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

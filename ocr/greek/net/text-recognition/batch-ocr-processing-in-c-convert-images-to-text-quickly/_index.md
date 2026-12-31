@@ -49,10 +49,6 @@ title: Ομαδική επεξεργασία OCR σε C# – Γρήγορη με
 url: /el/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία OCR σε Παρτίδες σε C# – Γρήγορη Μετατροπή Εικόνων σε Κείμενο
 
 Έχετε αναρωτηθεί ποτέ πώς να **batch OCR processing** ολόκληρο φάκελο σκαναρίσματος χωρίς να γράψετε ξεχωριστό βρόχο για κάθε αρχείο; Δεν είστε ο μόνος. Σε πολλά έργα—σκεφτείτε αυτοματοποίηση τιμολογίων, αρχειοθέτηση παλαιών εγγράφων ή ακόμη και ένα απλό προσωπικό εργαλείο φωτογραφία‑σε‑κείμενο—χρειάζεται να **convert images to text** μαζικά.  
@@ -292,8 +288,3 @@ connection.Execute(
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Λειτουργία OCR σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Πώς να Εκτελέσετε OCR σε Εικόνες σε Παρτίδες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Πώς να Εξάγετε Κείμενο από Αρχεία ZIP Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Pythonで検索可能なPDFを作成する – 完全ステップバイ�
 url: /ja/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで検索可能なPDFを作成する – 完全ステップバイステップガイド
 
 スキャンしたレシートから **searchable PDF** を作成したいと思ったことはありませんか？でも、どこから始めればいいか分からない…という方は多いです。テキストの画像を実際に検索できる PDF に変換しようとしたときに、最初に壁にぶつかる開発者は多数います。
@@ -282,11 +278,5 @@ pdf.add_ocr_text(filtered)
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれているので、API の追加機能習得や別実装アプローチの探索に役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

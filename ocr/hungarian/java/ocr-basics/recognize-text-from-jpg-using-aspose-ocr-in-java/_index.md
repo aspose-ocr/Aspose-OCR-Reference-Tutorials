@@ -51,10 +51,6 @@ title: Szöveg felismerése JPG‑ből Aspose OCR használatával Java‑ban
 url: /hu/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése jpg‑ből Aspose OCR használatával Java‑ban – Teljes útmutató
 
 Ever needed to **recognize text from jpg** but weren’t sure which library would make it painless? You’re not alone. Whether you’re digitizing old invoices, pulling data from scanned forms, or just curious about turning pictures into searchable strings, this tutorial shows exactly how to **load image for OCR**, **extract text from image**, and **convert image to text** with Aspose OCR in Java.
@@ -246,8 +242,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (same as the earlier snippet, with optional tweaks)
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -255,8 +249,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [szöveg felismerése képből Aspose OCR‑rel – Teljes Java OCR tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képből Java‑ban az Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

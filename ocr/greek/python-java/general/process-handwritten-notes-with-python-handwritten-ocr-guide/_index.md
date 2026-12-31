@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Επεξεργαστείτε χειρόγραφες σημειώσεις σε Python χρησιμοποιώντας το Aspose
   OCR – μάθετε πώς να εξάγετε κείμενο από εικόνες jpg γρήγορα.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Επεξεργασία χειρόγραφων σημειώσεων με P
 url: /el/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία Χειρόγραφων Σημειώσεων με Python – Οδηγός Χειρόγραφου OCR
 
 Αν χρειάζεστε να **επεξεργαστείτε χειρόγραφες σημειώσεις** σε Python, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Είτε οι σημειώσεις είναι σε μια σαρωμένη απόδειξη, μια φωτογραφία από λευκό πίνακα στην τάξη, ή ένα γρήγορο selfie μιας λίστας εργασιών, θα μάθετε **πώς να εξάγετε κείμενο** από αυτές τις εικόνες χωρίς κόπο.
@@ -41,8 +37,6 @@ url: /el/python-java/general/process-handwritten-notes-with-python-handwritten-o
 - Οδηγίες για την επέκταση του script σε PDF, πολλαπλές εικόνες ή προσαρμοσμένα πακέτα γλώσσας.
 
 *Προαπαιτούμενα*: Εγκατεστημένο Python 3.8+, έγκυρη άδεια Aspose OCR (ή δωρεάν δοκιμή), και ένα αρχείο εικόνας με όνομα `handwritten_notes.jpg` στον φάκελο του έργου σας.
-
-![Παράδειγμα επεξεργασίας χειρόγραφων σημειώσεων](https://example.com/handwritten-notes.png "επεξεργασία χειρόγραφων σημειώσεων")
 
 *Κείμενο alt: επεξεργασία χειρόγραφων σημειώσεων – δείγμα εικόνας που δείχνει χειρόγραφο κείμενο έτοιμο για OCR.*
 
@@ -201,8 +195,3 @@ if __name__ == "__main__":
 Από εδώ, πειραματιστείτε με διαφορετικές τεχνικές προεπεξεργασίας εικόνας, αυξήστε το όριο εμπιστοσύνης, ή κλιμακώστε τη λύση για μαζική επεξεργασία εκατοντάδων σημειώσεων. Ο ουρανός είναι το όριο, και ο κώδικας που μόλις μάθατε είναι η πλατφόρμα εκκίνησής σας.
 
 *Καλό κώδικα, και εύχομαι οι χειρόγραφες σημειώσεις σας να γίνουν τελικά αναζητήσιμο κείμενο!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

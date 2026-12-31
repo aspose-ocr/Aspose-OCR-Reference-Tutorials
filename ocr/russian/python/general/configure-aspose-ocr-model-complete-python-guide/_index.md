@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Настройте модель Aspose OCR и узнайте, как включить автоматическую загрузку
   модели в Python. Пошаговое руководство с полным кодом и советами.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -54,10 +54,6 @@ tags:
 title: Настройка модели OCR Aspose – Полное руководство по Python
 url: /ru/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Настройка модели Aspose OCR – Полное руководство на Python
 
@@ -227,14 +223,8 @@ print(result.text)   # assuming the result object has a `text` attribute
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

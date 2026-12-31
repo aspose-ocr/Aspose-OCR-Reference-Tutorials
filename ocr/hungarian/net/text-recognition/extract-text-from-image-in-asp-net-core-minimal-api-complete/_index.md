@@ -56,10 +56,6 @@ title: Képből szöveg kinyerése ASP.NET Core Minimal API-ban – Teljes útmu
 url: /hu/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése ASP.NET Core Minimal API‑val – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **extract text from image** anélkül, hogy nehéz keretrendszerekkel bajlódnál? Nem vagy egyedül. Sok fejlesztőnek gyors megoldásra van szüksége, hogy a felhasználók egy képet feltölthessenek, és visszakapják a nyers karaktereket, legyen szó számlák beolvasásáról, kézírásos jegyzetek digitalizálásáról vagy keresőindex működtetéséről.
@@ -297,8 +293,3 @@ Van kérdésed a PDF‑ek kezelésével, kötegelt feldolgozással vagy GPU hang
 - [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#‑ben nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

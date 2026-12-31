@@ -22,10 +22,6 @@ title: C#에서 OCR을 개선하는 방법 – 이미지 기울기 보정, 노�
 url: /ko/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 개선하기 – 디스큐, 디노이즈 및 이미지 회전
 
 거친 · 거친 스캔을 처리할 때 **OCR을 어떻게 개선할 수 있는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 원본 이미지가 기울어져 있거나 잡음이 많아 OCR 엔진이 의미 없는 문자열을 반환할 때 벽에 부딪히게 됩니다. 좋은 소식은? C# 몇 줄만 추가하면 페이지를 자동으로 바로 잡고, 잡음을 제거하며, 인식 정확도를 크게 높일 수 있다는 것입니다.
@@ -178,8 +174,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 아래 다이어그램은 원본 이미지에서 정제된 텍스트까지의 흐름을 간략히 보여줍니다.
 
-![OCR 개선 예제 – 전처리 흐름도](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **OCR 개선 예제 – 전처리 흐름도 (디스큐 및 디노이즈 단계 표시)**
 
 ## 자주 묻는 질문
@@ -208,8 +202,3 @@ Aspose 외에 **c# deskew image** 기술을 더 알고 싶다면 오픈소스 `I
 ---
 
 이제 C#에서 **OCR을 어떻게 개선할 수 있는지**에 대한 견고하고 프로덕션 수준의 접근 방식을 갖추었습니다. 설정을 조정하고 이미지를 추가로 실험해 보면서 인식 품질이 상승하는 모습을 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

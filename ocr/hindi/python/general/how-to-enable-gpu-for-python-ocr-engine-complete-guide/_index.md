@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: GPU एक्सेलेरेशन के साथ Python OCR इंजन में GPU को कैसे सक्षम करें। स्कैन
   को टेक्स्ट में बदलना और स्कैन से टेक्स्ट को प्रभावी ढंग से निकालना सीखें।
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -45,10 +45,6 @@ tags:
 title: Python OCR इंजन के लिए GPU कैसे सक्षम करें – पूर्ण गाइड
 url: /hi/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR Engine के लिए GPU कैसे सक्षम करें – पूर्ण गाइड
 
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

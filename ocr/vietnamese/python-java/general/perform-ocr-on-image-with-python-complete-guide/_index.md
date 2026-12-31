@@ -31,10 +31,6 @@ title: Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn đ�
 url: /vi/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên ảnh bằng Python – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **thực hiện OCR trên các tệp ảnh** nhưng không biết bắt đầu từ đâu trong Python? Bạn không phải là người duy nhất. Dù bạn đang số hoá biên lai, trích xuất dữ liệu từ mẫu khảo sát nhiễu, hay chỉ đơn giản chuyển đổi PDF đã quét thành văn bản có thể tìm kiếm, khả năng trích xuất văn bản từ mẫu quét là một vấn đề thường gặp đối với nhiều nhà phát triển.
@@ -215,17 +211,9 @@ Hãy chạy script, điều chỉnh ngưỡng, và xem tài liệu của bạn t
 
 ![Perform OCR on image example](example.png "Perform OCR on image")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

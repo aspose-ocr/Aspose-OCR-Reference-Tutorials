@@ -21,10 +21,6 @@ title: 在 C# 中将表格保存为 CSV – 完整的 Aspose OCR 指南
 url: /zh/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将表格保存为 CSV – 完整的 Aspose OCR 指南
 
 是否曾经想过在只有扫描的发票或电子表格截图时，如何 **将表格保存为 CSV**？你并不是唯一有此困惑的人。在许多真实项目中，源数据存在于图像中，而将这些数据提取为机器可读的格式常常困难重重。  
@@ -48,8 +44,6 @@ url: /zh/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 | Basic C# knowledge | 用于根据您的场景调整示例 |
 
 如果上述任意项您不熟悉，只需从 Microsoft 下载最新的 .NET SDK，并使用 `dotnet add package Aspose.OCR` 安装 NuGet 包。无需其他外部库。
-
-![Diagram showing how to save table as csv using Aspose OCR](image-placeholder.png "save table as csv diagram")
 
 ## Step 1: Load the Image that Holds the Table
 
@@ -258,8 +252,3 @@ class Program
 随意尝试——更换分隔符、添加日志，或与实时接收图像的 Web API 集成。可能性无限，而现在你已经拥有了任何 **save table as CSV** 工作流的坚实基础。
 
 祝编码愉快，愿你的 CSV 始终保持完美对齐！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

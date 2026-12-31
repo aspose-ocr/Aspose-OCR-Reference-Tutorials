@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Java – Οδηγ�
 url: /el/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Java – Πλήρης Εκπαίδευση
 
 Κάποτε χρειάστηκε να **δημιουργήσετε αναζητήσιμο PDF** από σάρωση εγγράφου, αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· αμέτρητοι προγραμματιστές έχουν αντιμετωπίσει το ίδιο πρόβλημα όταν η ροή εργασίας τους απαιτεί έγγραφα με δυνατότητα αναζήτησης κειμένου αντί για στατικές εικόνες. Τα καλά νέα; Με λίγες γραμμές Java και Aspose OCR μπορείτε να μετατρέψετε οποιοδήποτε σκαναρισμένο PDF σε πλήρως αναζητήσιμο—χωρίς να χρειάζεστε χειροκίνητα εργαλεία OCR.
@@ -198,8 +194,3 @@ ocrEngine.getImageProcessingOptions().setResolution(300); // 300 DPI is a good b
 Έτοιμοι για το επόμενο βήμα; Εξερευνήστε **how to convert pdf** σε άλλες μορφές (DOCX, HTML) με Aspose PDF, ή εμβαθύνετε στο **extract text from pdf** για εργασίες φυσικής γλώσσας. Τα αναζητήσιμα PDFs που θα δημιουργήσετε σήμερα θα γίνουν η βάση για ισχυρές μηχανές αναζήτησης, σενάρια εξόρυξης δεδομένων και προσβάσιμα αρχεία αρχείου στο μέλλον.
 
 Καλή προγραμματιστική, και ας είναι πάντα τα PDFs σας αναζητήσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Rozpoznawanie chińskiego tekstu za pomocą .NET OCR – Kompletny przewo
 url: /pl/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie chińskiego tekstu przy użyciu .NET OCR – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać chiński tekst** ze zeskanowanego dokumentu, ale nie chciałeś żadnych opóźnień sieciowych? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz wielojęzyczną aplikację skanującą paragony, czy narzędzie do zachowania dziedzictwa, możliwość **wyodrębniania tekstu z obrazu** lokalnie to prawdziwy przełom.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [rozpoznawanie tekstu obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnianie tekstu z obrazu – rozpoznawanie linii z Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

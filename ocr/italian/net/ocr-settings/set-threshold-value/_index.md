@@ -69,12 +69,6 @@ url: /it/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il valore di soglia nel riconoscimento OCR delle immagini
 
 Benvenuti nel mondo entusiasmante di Aspose.OCR per .NET! In questo tutorial imparerai **come impostare la soglia** nel riconoscimento OCR delle immagini, approfondendo le capacità di Aspose.OCR—uno strumento potente che rende il riconoscimento ottico dei caratteri un gioco da ragazzi nelle applicazioni .NET. Che tu sia uno sviluppatore esperto o alle prime armi, ti guideremo passo passo così potrai migliorare l'accuratezza OCR e riconoscere i risultati OCR delle immagini con fiducia.
@@ -202,22 +196,25 @@ A4: Unisciti alla community sul [forum Aspose.OCR](https://forum.aspose.com/c/oc
 
 A5: Per sbloccare tutte le funzionalità, visita la pagina di acquisto [qui](https://purchase.aspose.com/buy).
 
-## Domande frequenti
+### Q6: Cambiare la soglia influisce sul supporto linguistico?
 
-**D: Cambiare la soglia influisce sul supporto linguistico?**  
-R: No. La soglia influisce solo sulla binarizzazione dell'immagine; il riconoscimento della lingua rimane invariato.
+A6: No. La soglia influisce solo sulla binarizzazione dell'immagine; il riconoscimento della lingua rimane invariato.
 
-**D: Posso impostare la soglia dinamicamente in base all'analisi dell'immagine?**  
-R: Sì. Puoi calcolare un valore ottimale (ad esempio usando il metodo di Otsu) e assegnarlo a `ThresholdValue` prima di chiamare `RecognizeImage`.
+### Q7: Posso impostare la soglia dinamicamente in base all'analisi dell'immagine?
 
-**D: L'impostazione della soglia è disponibile nell'API cloud?**  
-R: Anche la versione cloud supporta `ThresholdValue` tramite il payload JSON della richiesta.
+A7: Sì. Puoi calcolare un valore ottimale (ad esempio usando il metodo di Otsu) e assegnarlo a `ThresholdValue` prima di chiamare `RecognizeImage`.
 
-**D: Qual è la soglia predefinita se non ne specifico una?**  
-R: Aspose.OCR utilizza un algoritmo adattivo che seleziona automaticamente una soglia adeguata.
+### Q8: L'impostazione della soglia è disponibile nell'API cloud?
 
-**D: Un valore di soglia più alto migliora sempre i risultati?**  
-R: Non necessariamente. Un valore troppo alto può cancellare caratteri deboli. Prova valori diversi per il tuo set di immagini specifico.
+A8: Anche la versione cloud supporta `ThresholdValue` tramite il payload JSON della richiesta.
+
+### Q9: Qual è la soglia predefinita se non ne specifico una?
+
+A9: Aspose.OCR utilizza un algoritmo adattivo che seleziona automaticamente una soglia adeguata.
+
+### Q10: Un valore di soglia più alto migliora sempre i risultati?
+
+A10: Non necessariamente. Un valore troppo alto può cancellare caratteri deboli. Prova valori diversi per il tuo set di immagini specifico.
 
 ## Conclusione
 
@@ -234,10 +231,3 @@ Congratulazioni per aver completato questo tutorial completo su Aspose.OCR per .
 - [Impostazioni riconoscimento OCR delle immagini - Specifica caratteri ignorati](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Riconosci testo in immagine con Aspose OCR per più lingue](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

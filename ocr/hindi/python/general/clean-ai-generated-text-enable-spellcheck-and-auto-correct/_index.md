@@ -4,7 +4,7 @@ date: 2026-03-26
 description: इनबिल्ट स्पेल‑चेक के साथ AI द्वारा उत्पन्न टेक्स्ट को तुरंत साफ़ करें।
   सीखें कि स्पेल‑चेक को कैसे सक्षम करें, पोस्ट‑प्रोसेसर लागू करें, और मिनटों में AI
   टेक्स्ट को स्वचालित रूप से सुधारें।
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: AI‑जनित साफ़ पाठ – वर्तनी जाँच और स्वतः सुधार सक्षम करें
 url: /hi/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # साफ AI जेनरेटेड टेक्स्ट – स्पेलचेक और ऑटो‑करेक्ट सक्षम करें
 
@@ -172,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 नीचे एक सरल फ्लो डायग्राम है जो रॉ आउटपुट से क्लीन टेक्स्ट तक की प्रक्रिया को दर्शाता है।
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text वर्कफ़्लो
 
 ## पुनरावलोकन: क्यों यह महत्वपूर्ण है
@@ -195,8 +189,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *कोडिंग का आनंद लें! यदि आप **cleaning AI generated text** के दौरान किसी अजीब समस्या का सामना करते हैं, तो नीचे टिप्पणी छोड़ें या ट्विटर पर मुझे पिंग करें। चलिए उन आउटपुट को चमकदार बनाते रहें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

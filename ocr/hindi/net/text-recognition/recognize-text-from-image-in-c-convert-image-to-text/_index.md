@@ -44,10 +44,6 @@ title: C# में छवि से पाठ पहचानें – छव�
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – इमेज को टेक्स्ट में बदलें
 
 क्या आपको **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी बिना महंगे लाइसेंस फ़ी के यह काम कराएगी? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम Aspose OCR के फ्री Community मोड का उपयोग करके **इमेज को टेक्स्ट में बदलना**, jpg फ़ाइलों से टेक्स्ट निकालना, और बहुभाषी परिदृश्यों के लिए **OCR भाषा सेट करना** दिखाएंगे।
@@ -62,8 +58,6 @@ url: /hi/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 - `Aspose.OCR` NuGet पैकेज को डाउनलोड करने के लिए इंटरनेट कनेक्शन  
 
 बस इतना ही—कोई अतिरिक्त DLLs नहीं, कोई बाहरी सर्विस नहीं, सिर्फ शुद्ध C#।
-
-![इमेज से टेक्स्ट पहचानने का उदाहरण](https://example.com/ocr-screenshot.png "इमेज से टेक्स्ट पहचानने का उदाहरण")
 
 *(स्क्रीनशॉट में एक सैंपल JPG को पहचानने के बाद कंसोल आउटपुट दिखाया गया है।)*
 
@@ -237,8 +231,3 @@ Hello World!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/ocr-configuration/
 date: 2025-12-21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Configuration
 
 ## Introduction
@@ -63,13 +59,11 @@ Explore the vast potential of Aspose.OCR for .NET as you effortlessly perform OC
 
 ## OCR configuration tutorials
 
-
-
 ### [OCR operation with archive in OCR image recognition](./ocr-operation-with-archive/)
 Unlock the potential of OCR in .NET applications with Aspose.OCR. Learn to extract text from archive images step‑by‑step.
 ### [OCR operation with folder in OCR image recognition](./ocr-operation-with-folder/)
 Unlock the power of OCR image recognition in .NET with Aspose.OCR. Extract text effortlessly from images.
-### [OCR operation with language selection in OCR image recognition]({{< relref "ocr-operation-with-language-selection/_index.md" >}})
+### [OCR operation with language selection in OCR image recognition](ocr-operation-with-language-selection/)
 Unlock powerful OCR capabilities with Aspose.OCR for .NET. Extract text from images seamlessly.
 ### [How to Download OCR Language Pack for Russian – Complete Guide](./how-to-download-ocr-language-pack-for-russian-complete-guide/)
 Learn how to download and install the Russian OCR language pack for Aspose.OCR in .NET applications.
@@ -146,15 +140,15 @@ Learn how to download OCR language packs and extract text from images using Aspo
 ### Tips & pitfalls
 - **Pro tip:** Always preprocess images (e.g., deskew, binarize) to improve accuracy.  
 - **Warning:** Large archives may consume significant memory; consider processing in batches.  
-### [OCR Operation with Archive in OCR Image Recognition]({{< relref "ocr-operation-with-archive/_index.md" >}})
+### [OCR Operation with Archive in OCR Image Recognition](ocr-operation-with-archive/)
 Unlock the potential of OCR in .NET applications with Aspose.OCR. Learn to extract text from archive images step‑by‑step.
-### [OCR Operation with Folder in OCR Image Recognition]({{< relref "ocr-operation-with-folder/_index.md" >}})
+### [OCR Operation with Folder in OCR Image Recognition](ocr-operation-with-folder/)
 Unlock the power of OCR image recognition in .NET with Aspose.OCR. Extract text effortlessly from images.
-### [OCR Operation with Language Selection in OCR Image Recognition]({{< relref "ocr-operation-with-language-selection/_index.md" >}})
+### [OCR Operation with Language Selection in OCR Image Recognition](ocr-operation-with-language-selection/)
 Unlock powerful OCR capabilities with Aspose.OCR for .NET. Extract text from images seamlessly.
-### [OCR Operation with List in OCR Image Recognition]({{< relref "ocr-operation-with-list/_index.md" >}})
+### [OCR Operation with List in OCR Image Recognition](ocr-operation-with-list/)
 Unlock the potential of Aspose.OCR for .NET. Effortlessly perform OCR image recognition with lists. Boost productivity and data extraction in your applications.
-### [extract russian text & set resource path in C# – Aspose OCR guide]({{< relref "extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/_index.md" >}})
+### [extract russian text & set resource path in C# – Aspose OCR guide](extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/)
 Extract Russian text and set resource path in C# using Aspose OCR for .NET applications.
 ### [How to OCR Image in C# – Complete Guide with GPU Support](./how-to-ocr-image-in-c-complete-guide-with-gpu-support/)
 Learn to perform OCR on images using C# with GPU acceleration for faster and more accurate text extraction.
@@ -165,16 +159,12 @@ Learn how to read embedded resources in .NET and set your Aspose license correct
 ### [Download OCR Language Model in C# with Aspose – Full Guide](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Download OCR language models in C# using Aspose. A comprehensive guide to integrate and use language packs for OCR.
 
-
-
 ### [recognize image text in C# – Arabic OCR with Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
 Unlock Arabic OCR capabilities in .NET with Aspose. Recognize image text in C# efficiently.
 ### [How to Enable GPU for Aspose OCR – Step‑by‑Step Guide](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Enable GPU acceleration for Aspose OCR in .NET with this step‑by‑step guide.
 ### [How to Set Aspose License in C# – Complete Guide](./how-to-set-aspose-license-in-c-complete-guide/)
 Learn how to set up Aspose license in C# applications with a step‑by‑step guide.
-
-
 
 ### [How to Apply License in Aspose OCR – Step‑by‑Step C# Guide](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Learn how to apply a license to Aspose OCR in C# with a clear step‑by‑step guide.
@@ -205,10 +195,3 @@ A: Yes, the `OcrResult` object provides confidence values you can inspect progra
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

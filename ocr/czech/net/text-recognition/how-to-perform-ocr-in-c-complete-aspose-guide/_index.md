@@ -22,10 +22,6 @@ title: Jak provést OCR v C# – Kompletní průvodce Aspose
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Kompletní průvodce Aspose
 
 Už jste se někdy zamysleli nad tím, **jak provést OCR** na rozmazaném účtence nebo náhodné fotografii, kterou jste pořízili telefonem? Nejste v tom sami. V mnoha reálných aplikacích potřebujeme **rozpoznat text z fotografie** souborů, **číst text ze skenovaných** dokumentů nebo **extrahovat text z obrázků účtenek** bez odesílání dat do cloudové služby.  
@@ -204,8 +200,3 @@ Nyní máte solidní, end‑to‑end odpověď na **jak provést OCR** v C# s As
 Další kroky? Zkuste vyměnit anglický model za model pro ručně psané texty, experimentujte s různými hodnotami `BinarizeMethod` nebo integrujte volání OCR do ASP.NET API, které zpracovává nahrané soubory za běhu. Možnosti jsou tak široké, jako jsou obrázky, které mu předáte.
 
 Máte další otázky ohledně OCR, předzpracování obrázků nebo knihoven Aspose? Zanechte komentář nebo prozkoumejte oficiální dokumentaci Aspose.OCR pro podrobnější informace. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

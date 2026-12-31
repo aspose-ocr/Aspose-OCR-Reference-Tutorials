@@ -57,10 +57,6 @@ title: Mengenali Teks dari PNG – Panduan Lengkap dengan Aspose OCR & AI
 url: /id/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari png – Tutorial Aspose OCR & AI Fitur Lengkap
 
 Pernah perlu **mengenali teks dari png** tetapi terjebak dalam detail pengaturan? Anda tidak sendirian. Baik Anda mendigitalkan kwitansi, memindai formulir, atau mengubah tangkapan layar menjadi teks yang dapat dicari, menguasai batch OCR images di Python dapat menghemat waktu berjam‑jam.  
@@ -98,7 +94,7 @@ Jika Anda sudah memiliki semua ini, bagus—Anda siap memulai. Jika belum, langk
 Pertama, dapatkan pustaka dari PyPI. Perintah di bawah ini menarik kedua mesin OCR dan bantuan AI sekaligus.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Tip profesional:* Gunakan lingkungan virtual (`python -m venv .venv`) agar paket tetap terisolasi dari instalasi Python global Anda.
@@ -311,8 +307,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Aspose OCR और AI स्पेल‑चेक का उपयोग करके इमेजेज़ को बैच में OCR करने
   का तरीका। इमेजेज़ से टेक्स्ट निकालना, स्पेल चेक लागू करना, मुफ्त AI संसाधनों का
   उपयोग करना और OCR त्रुटियों को सुधारना सीखें।
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Aspose OCR के साथ बैच OCR कैसे करें – पूर्ण Python गाइड
 url: /hi/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR के साथ बैच OCR कैसे करें – पूर्ण Python गाइड
 
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 OCR को बैच करना कोई कठिन काम नहीं होना चाहिए। Aspose OCR को एक हल्के AI मॉडल के साथ उपयोग करके, आपको एक **one‑stop solution** मिलता है जो **extracts text from images**, **applies spell check**, **corrects OCR errors**, और **frees AI resources** को साफ़-सुथरे ढंग से करता है। स्क्रिप्ट को एक टेस्ट फ़ोल्डर पर चलाएँ, अपने हार्डवेयर के अनुसार GPU लेयर काउंट को समायोजित करें, और आपके पास मिनटों में एक प्रोडक्शन‑रेडी पाइपलाइन होगी।
 
 क्या मॉडल को ट्यून करने, PDFs को हैंडल करने, या इसे वेब सर्विस में इंटीग्रेट करने के बारे में प्रश्न हैं? नीचे कमेंट छोड़ें या GitHub पर मुझे पिंग करें। कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

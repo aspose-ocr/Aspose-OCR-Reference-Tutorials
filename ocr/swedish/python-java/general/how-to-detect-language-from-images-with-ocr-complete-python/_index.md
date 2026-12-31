@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Lär dig hur du upptäcker språk från en bild och extraherar text med OCR
   i Python. Steg‑för‑steg‑handledning som täcker automatisk språkdetektering och textutdrag.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -50,10 +50,6 @@ tags:
 title: Hur man upptäcker språk från bilder med OCR – Komplett Python‑guide
 url: /sv/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Så upptäcker du språk från bilder med OCR – Komplett Python‑guide
 
@@ -268,7 +264,6 @@ Har du frågor om kantfall, eller vill du dela ett coolt användningsfall? Lämn
 
 ![hur man upptäcker språk från bild](ocr-demo.png "Skärmbild som visar hur man upptäcker språk från bild med Python OCR")
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -276,8 +271,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man använder AspOCR: Förbehandla bild OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

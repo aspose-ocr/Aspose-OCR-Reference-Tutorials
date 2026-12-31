@@ -26,10 +26,6 @@ title: Cara Meningkatkan OCR di C# – Mengoreksi Kemiringan, Mengurangi Noise, 
 url: /id/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan OCR di C# – Memperbaiki Kemiringan, Mengurangi Noise & Memutar Gambar
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan OCR** ketika berhadapan dengan pemindaian yang berantakan dan berbutir? Anda tidak sendirian. Kebanyakan pengembang menemui kebuntuan ketika mesin OCR mengembalikan teks tak terbaca karena gambar sumber miring atau penuh bintik. Kabar baiknya? Dengan hanya beberapa baris C# Anda dapat secara otomatis meluruskan halaman, menghilangkan noise, dan meningkatkan akurasi pengenalan.
@@ -182,8 +178,6 @@ Sekarang Anda memiliki **contoh c# ocr** lengkap yang tidak hanya meningkatkan a
 
 Berikut diagram singkat yang menggambarkan alur dari gambar mentah ke teks yang sudah dibersihkan.  
 
-![contoh cara meningkatkan OCR – diagram alur pra‑pemrosesan](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **contoh cara meningkatkan OCR – diagram alur pra‑pemrosesan yang menampilkan langkah deskew dan denoise**
 
 ## Pertanyaan yang Sering Diajukan
@@ -212,8 +206,3 @@ Jika Anda tertarik pada teknik **c# deskew image** di luar Aspose, lihat pustaka
 ---
 
 Itu saja! Anda kini memiliki pendekatan yang solid dan siap produksi untuk **meningkatkan OCR** di C#. Bereksperimenlah dengan pengaturan, tambahkan beberapa gambar lagi, dan saksikan kualitas pengenalan meningkat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Pra‑pemrosesan OCR Gambar di C# – Panduan Lengkap Langkah demi Langka
 url: /id/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image OCR in C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah perlu **preprocess image OCR** karena foto hasil scan Anda selalu menghasilkan teks yang berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti struk, kartu identitas, atau catatan tulisan tangan—gambar mentah jarang siap untuk pengenalan langsung. Kabar baiknya? Beberapa langkah preprocessing sederhana dapat meningkatkan akurasi secara dramatis, dan Anda dapat melakukan semuanya di C# dengan Aspose.OCR.
@@ -244,8 +240,3 @@ Cobalah dengan beberapa foto berbeda, mainkan radius filter, dan saksikan akuras
 Selamat coding, semoga OCR Anda selalu membaca dengan bersih! 
 
 ![contoh preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – sebelum dan sesudah pemrosesan")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 使用 Python OCR 引擎识别图像中的文字——学习如何从收据中提取文本，并在几分钟内提升 OCR 准确率。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -44,10 +44,6 @@ tags:
 title: 使用 Python OCR 识别图像中的文本 – 完全指南
 url: /zh/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python OCR 识别图像中的文本 – 完整指南
 
@@ -233,7 +229,6 @@ if __name__ == "__main__":
 
 对特定收据格式有疑问，或想了解如何处理多页 PDF？在下方留言吧，祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供了完整可运行的代码示例和逐步解释。
@@ -241,8 +236,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

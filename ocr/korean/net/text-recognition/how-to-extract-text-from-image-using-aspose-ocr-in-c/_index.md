@@ -56,10 +56,6 @@ title: C#에서 Aspose.OCR을 사용하여 이미지에서 텍스트 추출하�
 url: /ko/net/text-recognition/how-to-extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트를 추출하는 방법 (Aspose.OCR, C#)
 
 .NET 애플리케이션에서 **이미지에서 텍스트를 추출**해야 할 때, 이 가이드는 바로 실행 가능한 전체 솔루션을 단계별로 안내합니다. **이미지를 텍스트로 변환**하는 방법, OCR을 위해 이미지를 로드하는 방법, 추가 설정 없이 Cyrillic 문자도 처리하는 방법을 확인할 수 있습니다.
@@ -216,17 +212,10 @@ Recognized text:
 
 ---
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – C# Quickstart](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

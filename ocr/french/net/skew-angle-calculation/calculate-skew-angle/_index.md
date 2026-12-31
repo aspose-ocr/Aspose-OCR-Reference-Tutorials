@@ -57,10 +57,6 @@ url: /fr/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Calculer l'angle d'inclinaison pour l'OCR
 
 Bienvenue dans le monde d'Aspose.OCR pour .NET, une bibliothèque puissante qui vous permet d'ajouter **ocr image preprocessing** directement dans vos projets C#. Dans ce tutoriel, nous vous montrerons **comment redresser une image** en calculant son angle d'inclinaison, une étape cruciale qui améliore considérablement **la précision de l'OCR**. À la fin, vous comprendrez l'ensemble du flux de travail, du chargement d'une image à la récupération de la valeur de rotation et son application à votre document.
@@ -191,7 +187,6 @@ Félicitations ! Vous savez maintenant **comment redresser une image** en calc
 **Testé avec :** Aspose.OCR 24.11 for .NET  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [Tutoriel de reconnaissance d'image C# – Calculer l'angle d'inclinaison depuis le flux](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Comment utiliser l'OCR – Calculer l'angle d'inclinaison depuis l'URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Prétraiter l'image OCR avec les filtres Aspose.OCR pour .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

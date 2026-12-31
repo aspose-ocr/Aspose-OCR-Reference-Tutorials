@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ PNG trong Java – Hướng dẫn Aspose OC
 url: /vi/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ png trong Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** nhưng không chắc nên dùng thư viện nào? Bạn không phải là người duy nhất—nhiều lập trình viên Java gặp khó khăn này khi lần đầu tiên xử lý trích xuất dữ liệu dựa trên hình ảnh. Tin tốt là Aspose OCR giúp toàn bộ quá trình gần như không đau đầu, và trong hướng dẫn này bạn sẽ thấy cách **trích xuất văn bản từ image java** trong các dự án đồng thời **xử lý hình ảnh với OCR** một cách an toàn với đa luồng.
@@ -41,8 +37,6 @@ Trong vài phút tới, chúng ta sẽ tạo một chương trình Java nhỏ, t
 - IDE yêu thích của bạn hoặc một trình soạn thảo văn bản đơn giản và một terminal.
 
 Hết rồi. Nếu bạn đã có những thứ trên, chúng ta có thể bắt đầu ngay vào giải pháp.
-
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Mã Java để nhận dạng văn bản từ png bằng Aspose OCR"}
 
 ## Các bước thực hiện: nhận dạng văn bản từ png
 
@@ -211,8 +205,3 @@ Chúng ta vừa **nhận dạng văn bản từ png** bằng một chương trì
 Hãy thoải mái thử nghiệm—đổi ảnh, điều chỉnh số luồng, hoặc thay đổi ngôn ngữ. Engine OCR đủ linh hoạt để đáp ứng hầu hết các kịch bản, và với nền tảng bạn vừa có, việc mở rộng sẽ trở nên dễ dàng.
 
 Có câu hỏi, hoặc tìm ra cách tối ưu thông minh? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

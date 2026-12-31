@@ -51,10 +51,6 @@ url: /zh/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for .NET 从图像中提取文本
 
 ## 介绍
@@ -168,10 +164,3 @@ Aspose.OCR for .NET 是一个 .NET 库，可从图像、PDF 和扫描文档中�
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
 - [提取文本图像 – OCR 设置](/ocr/net/ocr-settings/)
 - [使用 Aspose.OCR 过滤器对 .NET 进行图像 OCR 预处理](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

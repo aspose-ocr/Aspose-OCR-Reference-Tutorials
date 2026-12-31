@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Arab szöveg kinyerése képekből
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#-ban – Arab szöveg kinyerése képekből
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy arab számlán vagy egy beolvasott dokumentumon? Nem vagy egyedül – sok fejlesztő akad el, amikor arab karaktereket kell kinyerni egy bitmapből. A jó hír, hogy néhány C# sorral fel tudod ismerni a szöveget képfájlokból, **kép‑szöveg konvertálást** tudsz végezni, és végül **arab szöveget nyerhetsz ki** a további feldolgozáshoz.
@@ -213,8 +209,3 @@ Próbáld ki – cseréld le a képfájlt, változtasd meg a nyelvet urdura, vag
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan alkalmaztad ezt a mintát a saját projektjeidben. Boldog kódolást!  
 
 ![OCR végrehajtásának példája](images/ocr_flow.png "OCR végrehajtásának példája")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

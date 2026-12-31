@@ -23,10 +23,6 @@ title: How to Enable OCR in Java with Aspose – Step‑by‑Step Guide
 url: /java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enable OCR in Java with Aspose – Complete Tutorial
 
 Ever wondered **how to enable OCR** in a Java project without pulling in a mountain of dependencies? You're not alone. Many developers hit a wall when they need to scan a noisy image, extract text, and still get decent spelling. In this guide we’ll walk through exactly **how to enable OCR** using the Aspose OCR library, load an image for OCR, and make the built‑in spell corrector do its magic.
@@ -198,8 +194,6 @@ This pattern keeps the same engine alive, re‑using the configuration you set e
 
 ## Visual Overview
 
-![how to enable OCR example screenshot](image-placeholder.png "how to enable OCR example")
-
 *The image above illustrates the flow: load image → enable spell‑corrector → recognize → output.*
 
 ## Recap: What We Covered
@@ -224,8 +218,3 @@ Feel free to experiment—swap languages, feed handwritten notes, or combine wit
 ---
 
 *Happy coding! If you hit a snag, drop a comment below and we’ll troubleshoot together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Panduan Lengkap dengan Pra‑pemrosesan
 url: /id/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Lengkap dengan Pra‑pemrosesan
 
 Pernah bertanya‑tanya **bagaimana cara melakukan OCR** pada pemindaian yang buram, miring tanpa menghabiskan berjam‑jam mengatur pengaturan? Anda tidak sendirian. Dalam banyak proyek dunia nyata, gambar sumber berisik, terdistorsi, atau hanya kontras rendah, dan memasukkannya langsung ke mesin OCR biasanya menghasilkan sampah.  
@@ -218,8 +214,3 @@ Anda kini tahu **bagaimana cara melakukan OCR** di C# dengan rantai pra‑pemros
 Siap untuk tantangan berikutnya? Cobalah bereksperimen dengan level filter yang berbeda, tambahkan langkah binarisasi, atau integrasikan deteksi bahasa untuk menangani struk multibahasa. Pola yang sama berlaku untuk ID, paspor, dan bahkan catatan tulisan tangan—cukup ganti filter yang sesuai dengan keanehan visual yang Anda temui.
 
 Jika Anda merasa panduan ini berguna, beri bintang di GitHub, bagikan ke rekan tim, atau tinggalkan komentar di bawah. Selamat coding, dan semoga OCR Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

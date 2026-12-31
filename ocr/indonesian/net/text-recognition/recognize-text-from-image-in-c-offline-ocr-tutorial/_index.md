@@ -25,10 +25,6 @@ title: Mengenali teks dari gambar di C# – Tutorial OCR Offline
 url: /id/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dari Gambar – Panduan OCR Offline Lengkap
 
 Pernahkah Anda perlu **mengenali teks dari gambar** saat aplikasi Anda berjalan pada mesin tanpa akses internet? Mungkin Anda sedang membangun pemindai perangkat lapangan, kiosk aman, atau hanya ingin menghindari latensi layanan cloud. Dalam tutorial ini kami akan membahas program C# yang berdiri sendiri yang **mengenali teks dari gambar** menggunakan Aspose OCR, dan kami juga akan menunjukkan cara **mengekstrak teks dari png** dan **memuat gambar untuk ocr** secara tepat ketika sumber daya berada di disk.
@@ -239,8 +235,3 @@ Jika Anda penasaran tentang penanganan PDF, lihat panduan kami tentang “mengen
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, silakan tinggalkan komentar di bawah—saya akan berusaha membantu Anda mengekstrak teks dari gambar apa pun, sekecil apa pun tantangannya.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

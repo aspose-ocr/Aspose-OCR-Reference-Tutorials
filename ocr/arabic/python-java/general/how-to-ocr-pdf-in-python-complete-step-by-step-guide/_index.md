@@ -4,7 +4,7 @@ date: 2026-06-06
 description: كيفية إجراء التعرف الضوئي على الأحرف (OCR) لملف PDF باستخدام بايثون،
   استخراج النص من PDF، تحويل نص PDF الممسوح ضوئياً، وتغيير لغة OCR في بضع أسطر من
   الشيفرة فقط.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -30,10 +30,6 @@ tags:
 title: كيفية تحويل PDF إلى نص باستخدام OCR في بايثون – دليل كامل خطوة بخطوة
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام بايثون – دليل خطوة بخطوة كامل
 
@@ -212,8 +208,3 @@ Next, you might want to explore:
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف الضوئي على PDF في .NET مع Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

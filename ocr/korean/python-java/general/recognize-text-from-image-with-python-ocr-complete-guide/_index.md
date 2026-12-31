@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR 엔진을 사용해 이미지에서 텍스트를 인식하세요 – 영수증에서 텍스트를 추출하고 몇 분 만에 OCR 정확도를
   향상시키는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -46,10 +46,6 @@ tags:
 title: Python OCR로 이미지에서 텍스트 인식하기 – 완전 가이드
 url: /ko/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 파이썬 OCR로 이미지에서 텍스트 인식 – 완전 가이드
 
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

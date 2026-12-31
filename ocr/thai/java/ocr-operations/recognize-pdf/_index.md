@@ -49,10 +49,6 @@ url: /th/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง PDF เป็นข้อความด้วย Aspose.OCR สำหรับ Java
 
 ## บทนำ
@@ -195,20 +191,12 @@ A: มี, ดาวน์โหลดรุ่นทดลองจาก [here
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-18  
+**ทดสอบด้วย:** Aspose.OCR for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR กับ Aspose.OCR สำหรับ Java](/ocr/java/ocr-basics/)
 - [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/java/ocr-basics/set-license/)
 - [ดึงข้อความจากรูปภาพ Java ด้วยโหมด Detect Areas ของ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Como baixar recursos OCR e reconhecer texto de uma imagem em C#
 url: /pt/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Baixar Recursos OCR e Reconhecer Texto de Imagem em C#
 
 Já se perguntou **como baixar módulos OCR** para poder executar OCR sem conexão com a internet? Você não está sozinho — muitos desenvolvedores se deparam com esse obstáculo quando precisam processar imagens em um laptop em um local remoto. A boa notícia é que o Aspose OCR facilita muito a obtenção dos pacotes de idioma que você precisa, apontar o motor para uma pasta local e então **reconhecer texto de arquivos de imagem**.  
@@ -194,8 +190,3 @@ Cobremos **como baixar pacotes de idioma OCR**, configurar o Aspose OCR para u
 A seguir, você pode explorar **extrair texto Hindi de imagens para PDFs**, ou integrar a saída OCR com uma API de tradução. De qualquer forma, os recursos offline que você acabou de baixar manterão seu aplicativo rápido e confiável, mesmo quando a internet estiver indisponível.
 
 Tem perguntas ou encontrou algum problema? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

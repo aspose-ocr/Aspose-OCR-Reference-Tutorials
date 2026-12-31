@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR และแปลงภาพเป็นข้อความอย่างรวดเร็ว เรียนรู้การจดจำอักขระพิเศษ
   การดึงข้อความจากภาพ และการโหลดภาพสำหรับ OCR พร้อมตัวอย่าง Python ฉบับสมบูรณ์
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -20,10 +20,6 @@ tags:
 title: วิธีทำ OCR ด้วย Python – คู่มือขั้นตอนโดยละเอียด
 url: /th/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ OCR ใน Python – คู่มือขั้นตอน
 
@@ -226,8 +222,3 @@ python ocr_demo.py path/to/multilingual.png
 - รวมขั้นตอน OCR เข้าใน Flask API เพื่อให้บริการอื่นเรียกใช้ได้  
 
 หากเจอข้อผิดพลาดใด ๆ ชุมชนของไลบรารี OCR ส่วนใหญ่ค่อนข้างกระตือรือร้น—ค้นหา “ocr library language pack installation” หรือแสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและแปลงรูปภาพเป็นข้อความที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

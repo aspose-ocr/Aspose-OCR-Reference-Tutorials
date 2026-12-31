@@ -52,10 +52,6 @@ title: load image for OCR, extract text from region – Java
 url: /java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for OCR, extract text from region – Java
 
 Ever needed to **load image for OCR** but weren’t sure how to limit the scan to just the part you care about? You’re not alone. In many real‑world projects—think invoices, forms, or ID cards—you only want to **extract text from region** that actually contains the data, not the whole picture.
@@ -227,17 +223,10 @@ Save the Java file, run `mvn compile exec:java -Dexec.mainClass=RoiOcr`, and you
 
 1. **Cache the engine** – creating a new `OcrEngine` for every image is expensive. Reuse a single instance when processing
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

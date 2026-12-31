@@ -22,10 +22,6 @@ title: 'c# دليل OCR: التعرف على النص من صور PNG'
 url: /ar/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – التعرف على النص من صور PNG
 
 هل احتجت يومًا إلى **c# ocr tutorial** يمكنه تحويل فاتورة ممسوحة ضوئيًا إلى نص قابل للتحرير في بضع أسطر من الشيفرة؟ لست وحدك. سواء كنت تبني أداة أتمتة الفوترة أو تحاول استخراج البيانات من لقطة شاشة، فإن التعرف على النص من صور PNG يُعد نقطة ألم شائعة. في هذا الدليل سنستعرض مثالًا كاملًا وجاهزًا للتنفيذ يوضح *كيفية استخراج النص من صورة*، ويحمّل تلقائيًا وحدة اللغة السيريليّة، ويطبع النتيجة على وحدة التحكم.
@@ -209,8 +205,3 @@ dotnet run
 إذا واجهت أي مشاكل — سواء كانت DLL مفقودة، مهلة شبكة أثناء جلب وحدة السيريليّة، أو أحرف غير متوقعة — ارجع إلى جدول “الاختلافات الشائعة وحالات الحافة”. وبالطبع، توثيق Aspose (الموجود في تعليقات الكود) هو محطة جيدة للغوص أعمق في التخصيص.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالبلور!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

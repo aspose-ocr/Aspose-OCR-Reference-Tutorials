@@ -28,10 +28,6 @@ title: C#でのOCR信頼度スコア – 完全ガイド
 url: /ja/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# における OCR 信頼度スコア – 完全ガイド
 
 画像からテキストを*抽出*する必要があるときに、**OCR 信頼度スコア**を取得する方法を考えたことはありますか？経費管理のために**領収書画像**ファイルを読み取り、エンジンがどの文字に自信がないかを知りたいかもしれません。良いニュースは、Aspose.OCR を使えば、C# の数行で JPG から信頼度パーセンテージ、バウンディングボックス、プレーンテキストを取得できることです。
@@ -79,7 +75,7 @@ using Aspose.OCR.Models;
 
 ## Step 2 – Get OCR confidence scores and OCR bounding boxes
 
-このセクションがチュートリアルの核心です。エンジンを構成して、認識された各文字に **信頼度スコア** と **バウンディングボックス**（文字を囲む矩形）が付与されるようにします。H2 見出し自体が主要キーワードを含んでおり、SEO ルールを満たしています。
+このセクションがチュートリアルの核心です。エンジンを構成して、認識された各文字に **信頼度スコア** と **バウンディングボックス**（文字を囲む矩形）が付与されるようにします。
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -256,8 +252,3 @@ Happy coding, and may your confidence scores always stay high!
 - [Aspose.OCR を使用した言語選択付き C# での画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像認識で認識文字の候補を取得する方法](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

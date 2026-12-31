@@ -40,10 +40,6 @@ title: JavaでOCRを取得する方法 – 生テキスト抽出の完全ガイ�
 url: /ja/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRを取得する方法 – 生テキスト抽出の完全ガイド
 
 ライブラリの自動クリーンアップなしで **how to get OCR** 結果を取得したことはありますか？ 手書きのメモを扱っていて、エンジンが見た正確な文字が必要で、「きれいに整形された」バージョンでは足りないかもしれません。このチュートリアルでは、実際に手を動かしながら **how to get OCR** 出力の取得方法、**extract raw text** の方法、手書き文字を認識する際に **turn off spell correction** したい理由を解説します。最後まで読むと、**how to load image** ファイルを Aspose OCR エンジンに問題なく読み込む方法もマスターできます。
@@ -280,8 +276,3 @@ Java で **how to get OCR** の生結果を取得する方法、**turn off spell
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

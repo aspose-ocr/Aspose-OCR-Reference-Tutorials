@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di Java – Mengenali Teks dari Gambar dengan Cepat
 url: /id/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di Java – Mengenali Teks dari Gambar dengan Cepat
 
 Pernah bertanya‑tanya **cara menggunakan OCR** untuk mengekstrak teks dari foto struk? Mungkin Anda sudah mencoba beberapa alat daring, namun yang muncul hanya karakter‑karakter kacau atau format yang sulit diproses. Kabar baiknya, dengan beberapa baris kode Java Anda dapat **mengenali teks dari gambar**, **mengekstrak teks dari PNG** struk, bahkan **mengonversi struk ke JSON** untuk pemrosesan lanjutan.  
@@ -241,8 +237,3 @@ Kami telah membahas **cara menggunakan OCR** di Java untuk **mengenali teks dari
 Selanjutnya, Anda dapat menjelajahi skenario lanjutan: mengirim JSON ke Apache Kafka untuk pemrosesan real‑time, menerapkan pola regex untuk mengekstrak total item, atau mengintegrasikan dengan layanan OCR cloud untuk skalabilitas. Apapun pilihan Anda, dasar‑dasar yang baru saja dipelajari tetap relevan.
 
 Ada pertanyaan, atau mengalami kendala saat mencoba? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding, dan nikmati mengubah gambar struk berantakan menjadi data bersih yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

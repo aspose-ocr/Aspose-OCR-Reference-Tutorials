@@ -48,10 +48,6 @@ title: 如何在 Java 中使用 Aspose OCR 从图像提取文本
 url: /zh/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 在 Java 中从图像提取文本
 
 如果您需要从包含英文、乌克兰文和阿拉伯字符混合的图像文件中**提取文本**，Aspose OCR 可以轻松实现。在本教程中，您将看到一个完整的、可直接运行的示例，展示如何**加载图像进行 OCR**、启用*多语言 OCR*，以及最终**在图像上运行 OCR**以获取干净、可读的文本。步骤以通俗的语言解释，让您了解*做什么*以及*为什么重要*。
@@ -292,11 +288,3 @@ A: Aspose OCR 支持 Java 8 到 Java 21，包括 LTS 版本。
 - [在 Java 中加载图像进行 OCR 的分步指南](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Java OCR 自动语言检测分步指南](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [如何在 Java 中为 OCR 启用 GPU 并提取图像文本](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

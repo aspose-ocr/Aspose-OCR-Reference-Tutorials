@@ -23,10 +23,6 @@ title: Πώς να κάνετε ομαδική OCR σε C# – Μετατροπ�
 url: /el/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Μετατροπή Multi‑Page TIFF σε Κείμενο
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε μια στοίβα σαρωμένων σελίδων χωρίς να γράψετε βρόχο για κάθε εικόνα; Δεν είστε οι μόνοι. Σε πολλά έργα—σκεφτείτε την επεξεργασία τιμολογίων ή την ψηφιοποίηση αρχείων—η ανάγκη για **μετατροπή TIFF σε κείμενο** εμφανίζεται καθημερινά, και η επεξεργασία μιας σελίδας τη φορά γίνεται γρήγορα εφιάλτης.
@@ -254,8 +250,3 @@ ocrEngine.AutoRotate = true;             // Detects rotated text automatically
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να συνδυάσετε αυτήν την προσέγγιση με μια βιβλιοθήκη δημιουργίας PDF για παραγωγή αναζητήσιμων PDF, ή συνδέστε την έξοδο με μια βάση δεδομένων για ευρετήρια αρχεία. Μπορείτε επίσης να πειραματιστείτε με άλλες μορφές εικόνας (PNG, JPEG) αντικαθιστώντας το `Image.FromMultiPageFile` με `Image.FromFile`.
 
 Έχετε περισσότερες ερωτήσεις για OCR, licensing ή βελτιστοποίηση απόδοσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

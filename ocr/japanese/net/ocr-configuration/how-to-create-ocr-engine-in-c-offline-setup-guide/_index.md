@@ -22,10 +22,6 @@ title: C#でOCRエンジンを作成する方法 – オフラインセットア
 url: /ja/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRエンジンを作成する方法 – オフライン設定ガイド
 
 インターネットに一切接続しない **OCRの作り方** を考えたことはありませんか？安全なデスクトップアプリを作っているか、単に不安定なネットワーク呼び出しが嫌いなだけかもしれません。いずれにせよ、クライアントマシンだけで完結するOCRエンジンが必要です。  
@@ -229,8 +225,3 @@ C# プロジェクトで **OCRの作り方** を知るために必要なすべ�
 次の課題に挑戦したいですか？英語モデルを別の言語に置き換えてみたり、画像前処理（グレースケール変換、デスキューなど）を試して精度を向上させてみてください。同じパターンが適用できます—エンジンを別のリソースフォルダーに指すだけです。  
 
 問題が発生した場合は、上記のエッジケース表を再確認するかコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

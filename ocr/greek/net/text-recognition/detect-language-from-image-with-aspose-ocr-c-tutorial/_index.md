@@ -23,10 +23,6 @@ title: Ανίχνευση γλώσσας από εικόνα με Aspose OCR –
 url: /el/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση γλώσσας από εικόνα – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **detect language from image** και αναρωτηθήκατε γιατί τα αποτελέσματα OCR σας φαίνονται ακατάστατα; Δεν είστε μόνοι· τα στιγμιότυπα οθόνης με μικτές γλώσσες είναι ένα κοινό πρόβλημα για προγραμματιστές που εργάζονται στην αυτοματοποίηση εγγράφων. Σε αυτό το σεμινάριο θα σας καθοδηγήσουμε βήμα-βήμα σε μια πρακτική λύση που όχι μόνο **detect language from image**, αλλά επίσης **extract text from image** με το Aspose OCR, διατηρώντας τον κώδικα καθαρό και επαναχρησιμοποιήσιμο.
@@ -155,8 +151,3 @@ Hello world!
 Δοκιμάστε το με τα δικά σας στιγμιότυπα οθόνης, πειραματιστείτε με διαφορετικές ποιότητες εικόνας, και αφήστε τη μηχανή να κάνει το σκληρό έργο. Αν αντιμετωπίσετε οποιεσδήποτε ιδιαιτερότητες, οι παραπάνω συμβουλές θα σας βοηθήσουν να προχωρήσετε χωρίς πολλά εμπόδια.
 
 Καλό κώδικα, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

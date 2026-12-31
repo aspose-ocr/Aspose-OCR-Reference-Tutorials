@@ -25,10 +25,6 @@ title: استخراج النص من الصورة في C# – دليل شامل �
 url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – دليل C# كامل
 
 هل احتجت يومًا إلى **extract text from image** لكن شعرت بالحيرة أمام مشكلة “كيف أفعل ذلك فعليًا؟”؟ لست وحدك. سواء كان إيصال بقالة، أو عقدًا ممسوحًا ضوئيًا، أو لقطة شاشة لعلامة روسية، تحويل تلك البيانات البصرية إلى نص قابل للتحرير قد يبدو كالسحر.  
@@ -208,8 +204,3 @@ foreach (var file in files)
 لقد استعرضنا سير العمل الكامل لاستخراج النص من صورة باستخدام C#: إنشاء محرك OCR، تنزيل حزمة اللغة الروسية، اختيار اللغة، التعرف على النص من صورة إيصال، وأخيرًا طباعة النتيجة. يوضح هذا المثال المختصر كيفية **convert image to text**، **read receipt image**، **recognize russian text**، و **recognize text from file** دون خدمات خارجية أو إعداد معقد.
 
 جرّبه—استبدل بصورك الخاصة، جرب لغات مختلفة، وشاهد كيف يمكن أن يصبح OCR جزءًا قويًا من مجموعة أدوات .NET الخاصة بك. إذا واجهت مشكلة، راجع قسم استكشاف الأخطاء أو اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

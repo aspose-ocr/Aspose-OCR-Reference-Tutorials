@@ -22,10 +22,6 @@ title: Jak provádět dávkové OCR v C# – Kompletní průvodce extrakcí text
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Kompletní průvodce extrakcí textu z obrázků
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** desítky naskenovaných účtenek, aniž byste museli psát samostatný program pro každý soubor? Nejste v tom sami. V mnoha reálných projektech je potřeba **extrahovat text z obrázků** rychle a spolehlivě každodenní bolestivý bod.  
@@ -188,8 +184,3 @@ Všechny tyto rozšíření stále používají stejný **c# OCR engine**, kter�
 Právě jste se naučili **jak provádět hromadné OCR** v C# pomocí `OcrEngine` od Aspose. Vytvořením engine jednou, připravením seznamu souborů s obrázky a voláním `RecognizeBatch` s jednoduchým callbackem pro náhled můžete efektivně **extrahovat text z obrázků** ve velkém měřítku. Upravte nastavení engine pro vyšší přesnost, přidejte zpracování chyb a máte produkčně připravený pipeline pro **hromadnou extrakci textu**.
 
 Šťastné programování a ať jsou vaše OCR běhy rychlé a bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

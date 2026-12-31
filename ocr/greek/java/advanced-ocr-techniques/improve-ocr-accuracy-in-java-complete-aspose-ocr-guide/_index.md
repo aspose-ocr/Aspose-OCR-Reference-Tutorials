@@ -25,10 +25,6 @@ title: Βελτιώστε την ακρίβεια OCR στη Java – Πλήρη
 url: /el/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την ακρίβεια OCR σε Java – Πλήρης οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ γιατί τα αποτελέσματα OCR σας μοιάζουν με το γραπτό ενός μικρού παιδιού; Αν παλεύετε με χαμένα γράμματα, λανθασμένες λέξεις ή απλώς ακατανόητο κείμενο, δεν είστε μόνοι. **Βελτιώστε την ακρίβεια OCR** είναι το πρώτο πράγμα που απευθύνουν οι περισσότεροι προγραμματιστές όταν η εξαγωγή κειμένου τους φαίνεται αναξιόπιστη.  
@@ -249,8 +245,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## Συμπέρασμα
 
 Μόλις **βελτιώσαμε το OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

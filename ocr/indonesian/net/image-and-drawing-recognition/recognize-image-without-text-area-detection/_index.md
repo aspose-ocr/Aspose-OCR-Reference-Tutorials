@@ -10,10 +10,6 @@ url: /id/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari png menggunakan OCR tanpa Deteksi Area Teks
 
 ## Pendahuluan
@@ -151,19 +147,18 @@ A4: Kunjungi [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) untuk mengaju
 
 A5: Ya, Anda dapat memperoleh lisensi sementara [di sini](https://purchase.aspose.com/temporary-license/) untuk pengujian atau evaluasi jangka pendek.
 
-## Pertanyaan Tambahan yang Sering Diajukan
-
-**Q: How can I **how to recognize text** from a multi‑page PDF?**  
+### Q6: How can I how to recognize text from a multi‑page PDF?
 A: Konversi setiap halaman PDF menjadi gambar (misalnya PNG) dan jalankan metode `RecognizeImage` yang sama pada setiap halaman.
 
-**Q: Does Aspose.OCR support **text extraction .net** for handwritten notes?**  
+### Q7: Does Aspose.OCR support text extraction .net for handwritten notes?
 A: Mesin mencakup pengenalan tulisan tangan, tetapi hasilnya tergantung pada kualitas gambar dan kejelasan tulisan tangan.
 
-**Q: What is the best way to **extract text from png** files in bulk?**  
+### Q8: What is the best way to extract text from png files in bulk?
 A: Tulis loop yang menelusuri semua file PNG dalam folder, memanggil `RecognizeImage` untuk masing‑masing, dan menyimpan output ke CSV atau basis data.
 
-**Q: Can I customize the OCR engine to improve accuracy for a specific font?**  
-A: Ya, Anda dapat menyempurnakan pengenalan dengan mengatur properti `Language` dan `RecognitionOptions` pada instance `AsposeOcr`.
+### Q9: Can I customize the OCR engine to improve accuracy for a specific font?
+
+A9: Ya, Anda dapat menyempurnakan pengenalan dengan mengatur properti `Language` dan `RecognitionOptions` pada instance `AsposeOcr`.
 
 ## Kesimpulan
 
@@ -174,10 +169,3 @@ Dengan mengikuti langkah‑langkah ini Anda kini tahu **how to use OCR** dalam l
 **Terakhir Diperbarui:** 2026-02-22  
 **Diuji Dengan:** Aspose.OCR untuk .NET 24.11  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

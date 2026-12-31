@@ -24,10 +24,6 @@ title: görüntüyü eğriltmeyi düzeltme – Aspose OCR ön işleme rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nasıl görüntüyü düzeltiriz – Tam Aspose OCR Rehberi
 
 Bir OCR motoruna göndermeden önce **how to deskew image** dosyalarının nasıl düzeltileceğini hiç merak ettiniz mi? Tek başınıza değilsiniz. Eğri bir tarama ya da açıyla çekilmiş bir fotoğraf, metin tanımayı bozabilir ve size karışık bir çıktı bırakabilir.  
@@ -218,8 +214,3 @@ Bir sonraki meydan okumaya hazır mısınız? Aynı hattı çok sayfalı bir PDF
 Sorularınız veya tuhaf bir uç durumunuz mu var? Yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!  
 
 ![görüntüyü düzeltme örneği](deskew-example.png "görüntüyü düzeltme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

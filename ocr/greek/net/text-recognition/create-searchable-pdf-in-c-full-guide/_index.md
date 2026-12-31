@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε C# – Πλήρη�
 url: /el/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε C# – Πλήρης Οδηγός
 
 Χρειάστηκε ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο βιβλίο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Σε πολλά έργα—νομικά αρχεία, ερευνητικές βιβλιοθήκες ή απλώς προσωπικές σημειώσεις—η μετατροπή ενός raster PDF σε αναζητήσιμο είναι απαραίτητη δεξιότητα.  
@@ -42,8 +38,6 @@ url: /el/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 - Συμβουλές για τη διαχείριση εγγράφων πολλαπλών γλωσσών και κοινών παγίδων.  
 
 Δεν απαιτούνται περίπλοκες προαπαιτήσεις—μόνο .NET 6 (ή νεότερη) και μια άδεια Aspose OCR (η δωρεάν δοκιμή λειτουργεί για δοκιμές). Ας ξεκινήσουμε.
-
-![Παράδειγμα δημιουργίας αναζητήσιμου PDF](https://example.com/image.png "Παράδειγμα δημιουργίας αναζητήσιμου PDF")
 
 ## Προαπαιτήσεις
 
@@ -205,8 +199,3 @@ for (int i = 0; i < pdfDocument.PageCount; i += batchSize)
 Επόμενα βήματα; Δοκιμάστε να προσθέσετε προσαρμοσμένες γραμματοσειρές για βελτίωση της ακρίβειας του OCR, ή ενσωματώστε τη ροή εργασίας σε ένα web API ώστε οι χρήστες να μπορούν να ανεβάζουν σαρώσεις και να λαμβάνουν αμέσως αναζητήσιμα PDFs. Μπορείτε επίσης να εξερευνήσετε άλλα στοιχεία της Aspose όπως το `Aspose.PDF` για συγχώνευση, διαχωρισμό ή σήμανση PDFs μετά το OCR.
 
 Καλό κώδικα, και τα PDFs σας να είναι πάντα αναζητήσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

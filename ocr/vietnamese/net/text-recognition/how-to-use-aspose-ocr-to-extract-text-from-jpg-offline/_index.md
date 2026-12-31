@@ -49,10 +49,6 @@ title: Cách sử dụng Aspose OCR để trích xuất văn bản từ JPG offl
 url: /vi/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose OCR Để Trích Xuất Văn Bản Từ JPG Offline
 
 Bạn đã bao giờ tự hỏi **cách sử dụng aspose** OCR khi bạn đang bị kẹt trên tàu với Wi‑Fi không ổn định? Bạn không phải là người duy nhất. Việc trích xuất văn bản từ một JPG mà không cần gọi mạng là một vấn đề thường gặp, đặc biệt khi xử lý hàng loạt tài liệu đã quét trong môi trường bảo mật.
@@ -239,8 +235,3 @@ Có câu hỏi về các trường hợp cạnh, tối ưu hiệu năng, hoặc 
 - [Cách Sử Dụng Aspose Để Nhận Diện Hình Ảnh Từ Stream Trong Nhận Diện Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cách Sử Dụng Aspose OCR Để Lấy Kết Quả JSON Trong Nhận Diện Ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Trích Xuất Văn Bản Ảnh C# Với Lựa Chọn Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

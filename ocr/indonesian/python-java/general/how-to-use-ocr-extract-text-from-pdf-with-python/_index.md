@@ -4,7 +4,7 @@ date: 2026-04-26
 description: cara menggunakan OCR pada PDF yang dipindai, mengekstrak teks dari PDF,
   menjalankan OCR pada PDF, dan mengonversi PDF yang dipindai menjadi file yang dapat
   dicari dalam beberapa langkah.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -24,10 +24,6 @@ tags:
 title: Cara menggunakan OCR – Ekstrak Teks dari PDF dengan Python
 url: /id/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cara menggunakan OCR – Ekstrak Teks dari PDF dengan Python
 
@@ -226,8 +222,3 @@ Selamat coding, semoga PDF Anda selalu dapat dicari!
 ![contoh cara menggunakan OCR](/images/ocr_workflow.png "cara menggunakan OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

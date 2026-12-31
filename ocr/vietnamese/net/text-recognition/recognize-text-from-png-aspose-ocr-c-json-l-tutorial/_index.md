@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ PNG – Hướng dẫn Aspose OCR C# JSON�
 url: /vi/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ png – Hướng dẫn đầy đủ Aspose OCR C#  
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** nhưng không chắc thư viện nào sẽ cho kết quả sạch sẽ, từng dòng một? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp nhỏ, biên lai được lưu dưới dạng ảnh PNG, và việc trích xuất số tiền, ngày tháng hoặc tên cửa hàng là một vấn đề hàng ngày.  
@@ -245,8 +241,3 @@ Chúng ta vừa trình bày cách **nhận dạng văn bản từ png** bằng A
 Hãy thử với một vài biên lai mẫu, điều chỉnh ngưỡng confidence, và bạn sẽ thấy một đống ảnh nhiễu nhanh chóng biến thành dữ liệu có cấu trúc, sẵn sàng cho phân tích. Khi đã quen, khám phá xử lý batch hoặc thêm một mô hình ML nhỏ để tự động phân loại danh mục chi phí.
 
 Có câu hỏi, hoặc tìm ra cách tối ưu thú vị? Để lại bình luận bên dưới — chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

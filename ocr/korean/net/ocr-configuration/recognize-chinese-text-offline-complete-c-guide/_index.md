@@ -24,10 +24,6 @@ title: 오프라인에서 중국어 텍스트 인식 – 완전 C# 가이드
 url: /ko/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 오프라인에서 중국어 텍스트 인식 – 완전 C# 가이드
 
 스캔한 문서에서 **중국어 텍스트를 인식**해야 하는데 앱이 인터넷이 없는 머신에서 실행돼야 했던 적이 있나요? 당신만 그런 상황에 부딪힌 것이 아닙니다. 많은 기업 환경이나 엣지 디바이스 시나리오에서는 네트워크가 방화벽에 의해 차단되거나 아예 사용할 수 없기 때문에 OCR 엔진을 완전히 오프라인으로 작동시켜야 합니다.  
@@ -206,8 +202,3 @@ Aspose.OCR은 PDF를 직접 처리할 수 있지만 먼저 Aspose.PDF 라이브�
 ---  
 
 ![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

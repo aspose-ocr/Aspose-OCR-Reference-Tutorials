@@ -25,10 +25,6 @@ title: Jak używać wątków do ładowania obrazu dla OCR
 url: /pl/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać wątków do ładowania obrazu dla OCR
 
 Zastanawiałeś się kiedyś **jak używać wątków**, aby ładować obraz dla OCR bez zamrażania aplikacji? To scenariusz, który pojawia się niezależnie od tego, czy tworzysz skaner desktopowy, usługę internetową, czy prosty skrypt przetwarzający masowe obrazy. Dobra wiadomość? Kilka linijek Pythona i odpowiedni wzorzec wątkowania sprawią, że interfejs będzie responsywny, podczas gdy silnik OCR wykona swoją magię.
@@ -205,8 +201,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

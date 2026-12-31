@@ -3,7 +3,7 @@ category: general
 date: 2026-02-27
 description: Naučte se, jak opravit chyby OCR a extrahovat text z obrázku pomocí Aspose
   OCR v Pythonu. Tento průvodce ukazuje, jak načíst obrázek pro OCR a vyčistit výsledky.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -22,10 +22,6 @@ title: Jak opravit chyby OCR – Extrahovat text z obrázku pomocí Aspose OCR �
   krok za krokem
 url: /cs/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak opravit chyby OCR – Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce
 
@@ -54,7 +50,7 @@ Aspose OCR kombinuje rychlý, přesný rozpoznávací engine s volitelným AI po
 
 ### Krok 1: Nainstalovat Aspose OCR a AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -200,11 +196,6 @@ A: Ano. Použijte `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtot
 ---
 
 ![Příklad extrakce textu z obrázku](extract_text_image.png "Extrahovat text z obrázku pomocí Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

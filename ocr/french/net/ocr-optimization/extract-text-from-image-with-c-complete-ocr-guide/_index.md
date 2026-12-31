@@ -24,10 +24,6 @@ title: Extraire du texte d'une image avec C# – Guide complet de l'OCR
 url: /fr/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image – Guide complet OCR
 
 Vous avez déjà eu besoin d'**extract text from image** mais les résultats étaient truffés d'erreurs ? Vous n'êtes pas seul ; une photo bruyante et inclinée peut transformer même le meilleur moteur OCR en un jeu de devinettes. La bonne nouvelle ? Avec quelques étapes de prétraitement, vous pouvez améliorer considérablement la précision et enfin obtenir du texte propre et interrogeable.
@@ -44,8 +40,6 @@ Dans ce tutoriel, nous parcourrons le chargement d'une image pour l'OCR, l'appli
 C’est tout. Pas de bibliothèques supplémentaires, pas de frameworks de traitement d'image lourds. Aspose.OCR est fourni avec des filtres intégrés qui couvrent les problèmes les plus courants.
 
 ---
-
-![Diagramme montrant le pipeline OCR – charger l'image, prétraiter, reconnaître, produire le texte](https://example.com/ocr-pipeline.png "extraire du texte d'une image avec Aspose OCR")
 
 *Texte alternatif de l'image : illustration du pipeline Aspose OCR pour extraire du texte d'une image.*
 
@@ -228,8 +222,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **extract text from image*
 Prêt pour le prochain défi ? Essayez d’alimenter le texte extrait dans un index de recherche plein texte, ou expérimentez avec des notes manuscrites en ajustant la force du débruitage. Le ciel est la limite une fois que vous avez maîtrisé les bases du prétraitement OCR.
 
 Si vous avez trouvé ce tutoriel utile, donnez‑lui une étoile sur GitHub, partagez‑le avec un collègue, ou laissez un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

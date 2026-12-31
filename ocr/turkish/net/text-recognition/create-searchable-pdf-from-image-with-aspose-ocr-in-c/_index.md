@@ -22,10 +22,6 @@ title: Aspose OCR ile C#'ta Görüntüden Aranabilir PDF Oluştur
 url: /tr/net/text-recognition/create-searchable-pdf-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile C#'ta Görüntüden Aranabilir PDF Oluşturma
 
 Hiç **aranabilir PDF** oluşturmak istediğiniz bir taranmış fotoğrafla ne yapacağınızı bilemediniz mi? Yalnız değilsiniz—geliştiriciler sürekli olarak “JPG dosyasını gerçekten arayabileceğim bir PDF'e nasıl dönüştürürüm?” sorusunu soruyor. İyi haber şu ki Aspose OCR bu süreci çocuk oyuncağı haline getiriyor. Bu rehberde **görüntüyü PDF'e dönüştürme**, metni çıkarma ve herkesle paylaşabileceğiniz aranabilir bir belge elde etme adımlarını tam olarak göstereceğiz.
@@ -193,8 +189,3 @@ Toplu olarak **görüntüyü PDF'e dönüştürmek** istiyorsanız, `RecognizeTo
 Denemeler yapmaktan çekinmeyin—dili değiştirin, bellek limitlerini ayarlayın ya da birden çok görüntüyü tek bir belgeye zincirleyin. Olanaklar sınırsız ve Aspose OCR, ağır işleri temiz, okunabilir kodun arkasına gizliyor.
 
 Daha fazla metin çıkarma veya format dönüştürme sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

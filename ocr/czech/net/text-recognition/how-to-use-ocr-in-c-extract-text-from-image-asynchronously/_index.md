@@ -21,10 +21,6 @@ title: Jak použít OCR v C# – Asynchronně extrahovat text z obrázku
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Asynchronně extrahovat text z obrázku
 
 Už jste někdy potřebovali **how to use OCR** na účtence, faktuře nebo naskenovaném formuláři a přemýšleli, proč jsou příklady kódu, které najdete, buď neúplné, nebo uvázlé v synchronním režimu? Nejste v tom sami. V mnoha reálných aplikacích chcete **extract text from image** bez zamrznutí uživatelského rozhraní a také chcete flexibilitu vybrat správný jazyk pro rozpoznávání.  
@@ -44,7 +40,7 @@ Pokud vám něco z toho chybí, stáhněte si NuGet balíček pomocí `dotnet ad
 
 ## Jak používat OCR: Krok za krokem implementace
 
-Níže rozdělíme proces do čtyř logických kroků. Každý krok má vlastní nadpis H2 a první nadpis opakuje primární klíčové slovo pro SEO.
+Níže rozdělíme proces do čtyř logických kroků.
 
 ### Krok 1 – Inicializace OCR enginu (How to Use OCR)
 
@@ -216,8 +212,3 @@ V jediném, samostatném skriptu nyní máte vše, co potřebujete k získáván
 Jste připraveni na další krok? Zkuste vyměnit `OcrLanguage.English` za jiný jazyk, experimentujte s různými formáty obrázků nebo připojte výstup k jednoduché databázi. Možnosti jsou tak široké jako dokumenty, které potřebujete číst.  
 
 Máte otázky nebo narazili na problém? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

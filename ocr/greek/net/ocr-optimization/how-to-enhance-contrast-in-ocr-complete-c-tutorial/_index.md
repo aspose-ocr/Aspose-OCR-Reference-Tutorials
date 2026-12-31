@@ -24,10 +24,6 @@ title: Πώς να βελτιώσετε την αντίθεση στο OCR – �
 url: /el/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Βελτιώσετε την Αντίθεση στο OCR – Πλήρες Tutorial σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε την αντίθεση** στο OCR ώστε μια θολή σάρωση να γίνει ξαφνικά κρυστάλλινη; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, μια ήπια ενίσχυση της αντίθεσης μπορεί να είναι η διαφορά μεταξύ μιας ακατάληπτης συμβολοσειράς και κειμένου που διαβάζεται τέλεια.  
@@ -235,8 +231,3 @@ ocrEngine.LoadImage("temp.png");
 Μη διστάσετε να πειραματιστείτε — τροποποιήστε τις παραμέτρους των φίλτρων, αντικαταστήστε τα με άλλα φίλτρα του Aspose, ή ενσωματώστε αυτόν τον κώδικα σε μια μεγαλύτερη υπηρεσία εισαγωγής εγγράφων. Οι έννοιες που μάθατε εδώ είναι φορητές σε οποιοδήποτε σενάριο .NET OCR, είτε σαρώνετε αποδείξεις, επεξεργάζεστε διαβατήρια, είτε χτίζετε ένα αναζητήσιμο αρχείο.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο, δοκιμάστε το επόμενο tutorial “Batch OCR with Aspose”, ή εξερευνήστε την επίσημη τεκμηρίωση του Aspose.OCR για προχωρημένα χαρακτηριστικά όπως language packs και custom dictionaries. Καλό κώδικα, και απολαύστε τη νέα καθαρότητα στα αποτελέσματα OCR σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Wyodrębnij tekst z obrazu i konwertuj do JSONL – przewodnik C#
 url: /pl/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu i konwersja do JSONL – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, która biblioteka zapewni czyste, ustrukturyzowane wyniki? Nie jesteś sam. W wielu projektach przetwarzania paragonów lub digitalizacji dokumentów wąskim gardłem jest przekształcenie bitmapy w przeszukiwalny tekst *oraz* format czytelny dla maszyn.  
@@ -47,8 +43,6 @@ Dobre wieści? Dzięki Aspose OCR możesz **wyodrębnić tekst z obrazu** i, w
 - IDE lub edytor według wyboru — Visual Studio, VS Code, Rider itp.
 
 Bez skomplikowanej konfiguracji, bez zewnętrznych usług, tylko garść pakietów NuGet.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: wyodrębnić tekst z obrazu przy użyciu C# z Aspose OCR*
 
@@ -251,8 +245,3 @@ Masz teraz solidne, kompleksowe rozwiązanie do **wyodrębniania tekstu z obrazu
 Wypróbuj go na własnych paragonach, fakturach lub zeskanowanych formularzach — zobacz, jak silnik OCR przekształca piksele w przeszukiwalne, liniowo ustrukturyzowane dane w ciągu kilku sekund. Jeśli napotkasz przypadki brzegowe (np. skośne skany lub tekst wielojęzyczny), wróć do sekcji *RecognitionOptions* i dostosuj język lub kroki wstępnego przetwarzania.  
 
 Szczęśliwego kodowania i niech Twoje potoki danych będą zawsze czyste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

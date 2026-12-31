@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 學習如何使用 Aspose OCR 與自訂記錄器記錄 AI。本指南涵蓋自訂記錄器範例、如何匯入 Aspose OCR 以及設定自訂記錄器。
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -19,10 +19,6 @@ tags:
 title: 如何使用 Aspose OCR 記錄 AI – 自訂記錄器範例
 url: /zh-hant/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Aspose OCR 記錄 AI – 自訂記錄器範例
 
@@ -226,8 +222,3 @@ def file_logger(message: str):
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

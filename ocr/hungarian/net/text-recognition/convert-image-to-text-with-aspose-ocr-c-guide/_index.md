@@ -24,10 +24,6 @@ title: Kép szöveggé alakítása az Aspose OCR segítségével – C# útmutat
 url: /hu/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # képről szöveg konvertálása Aspose OCR-rel – C# útmutató
 
 Szeretne **képről szöveget konvertálni** egy C# alkalmazásban? A képről szövegre konvertálás gyakori feladat, különösen akkor, amikor **szöveget kell kinyerni képfájlokból**, amelyek nem latin írásrendszert tartalmaznak. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **kell arab szöveget kinyerni**, hogyan **töltsünk be képet OCR-hez**, és a pontos lépéseket, amelyekkel **felismerhetjük az arab** karaktereket az Aspose.OCR könyvtár segítségével.
@@ -228,8 +224,3 @@ Ezzel a tudással most már beépítheti az OCR-t bármely .NET projektbe – le
 - Használja az `ocrResult.Confidence` tulajdonságot az alacsony bizalmi sorok szűrésére, mielőtt elmentené őket.
 
 Van kérdése a széljegyekkel vagy a teljesítményhangolással kapcsolatban? Hagyjon megjegyzést, vagy írjon a vitafórumban. Boldog kódolást, és legyenek a képei mindig tiszta, kereshető szöveget eredményezőek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

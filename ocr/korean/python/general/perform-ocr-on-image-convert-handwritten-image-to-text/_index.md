@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: 이미지에 OCR을 수행하고 사진에서 손글씨 텍스트를 추출합니다. 손글씨 이미지를 변환하고, JPG에서 텍스트를 추출하며, 사진에서
   텍스트를 인식하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -21,10 +21,6 @@ tags:
 title: 이미지에서 OCR 수행 – 손글씨 이미지를 텍스트로 변환
 url: /ko/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 OCR 수행 – 전체 스택 손글씨 텍스트 추출
 
@@ -221,8 +217,3 @@ Meeting notes:
 이제 **jpg에서 텍스트를 추출**하는 작업을 대량으로 수행하거나, 메모 앱에 결과를 연동하거나, 접근성을 위해 음성 합성에 연결하는 등 다양한 활용이 가능합니다. 위 코드는 실험을 위한 탄탄한 기반을 제공합니다.
 
 다른 파일 포맷이나 독특한 전처리 팁을 공유하고 싶으신가요? 댓글로 알려 주세요. 계속해서 이야기를 나눠요. 즐거운 코딩 되시고, 낙서를 디지털 금으로 바꾸세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

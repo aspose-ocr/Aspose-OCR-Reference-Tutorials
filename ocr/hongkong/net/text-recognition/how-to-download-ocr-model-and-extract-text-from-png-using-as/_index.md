@@ -34,10 +34,6 @@ title: 如何下載 OCR 模型並使用 Aspose.OCR 在 C# 中從 PNG 提取文�
 url: /zh-hant/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何下載 OCR 模型並使用 Aspose.OCR 在 C# 中從 PNG 提取文字
 
 如果您需要為 Aspose.OCR **下載 OCR 模型**，本指南將向您展示如何快速且可靠地 **從 PNG 提取文字**。您將看到如何 **將影像轉換為文字**、**從影像辨識文字**，以及最終在乾淨的 C# 主控台應用程式中 **從影像讀取文字**。
@@ -236,8 +232,3 @@ dotnet run
 - [在 C# 中從影像提取文字 – 使用 Aspose 的離線 OCR（逐步指南）](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [使用 Aspose.OCR 以語言選擇提取影像文字的 C# 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على صورة في بايثون – دليل كامل
 
 هل احتجت يومًا إلى **تنفيذ OCR على صورة** لكنك توقفت عند السطر الأول من الكود؟ لست وحدك. في هذا الشرح سنوضح لك بالضبط كيف **تحمّل صورة لـ OCR**، وتُعدّ محرك **OCR خفيف الوزن**، وأخيرًا **تتعرف على النص من PNG** باستخدام عدد قليل من الأوامر.
@@ -191,9 +187,6 @@ Recognized text: SN12345
 
 هل لديك أسئلة أو صورة غريبة ترفض التعاون؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة! 
 
-![مخطط يوضح خطوات تنفيذ OCR على صورة باستخدام بايثون](https://example.com/ocr-flow.png "مخطط يوضح كيفية تنفيذ OCR على صورة باستخدام محرك OCR بايثون")
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -201,8 +194,3 @@ Recognized text: SN12345
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [كيفية استخدام AspOCR: مرشحات ما قبل معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية استخراج النص من صورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

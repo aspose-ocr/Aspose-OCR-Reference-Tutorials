@@ -36,10 +36,6 @@ title: Εκτελέστε OCR σε εικόνα με Python – βήμα‑βή�
 url: /el/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **εκτέλεση OCR σε εικόνα** με Python, αυτός ο οδηγός σας καθοδηγεί σε όλη τη ροή εργασίας. Θα μάθετε πώς να **εξάγετε κείμενο από εικόνα**, να εφαρμόσετε **διόρθωση κειμένου OCR** και να **βελτιώσετε την ακρίβεια του OCR** με λίγες μόνο γραμμές κώδικα.
@@ -58,7 +54,7 @@ url: /el/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 Μπορείτε να εγκαταστήσετε τις απαιτούμενες βιβλιοθήκες με pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv .venv`) για να διατηρήσετε τις εξαρτήσεις απομονωμένες.
@@ -249,11 +245,4 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση σας.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

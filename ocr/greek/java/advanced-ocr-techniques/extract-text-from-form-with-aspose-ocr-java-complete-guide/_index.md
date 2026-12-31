@@ -52,10 +52,6 @@ title: Εξαγωγή κειμένου από φόρμα με Aspose OCR Java �
 url: /el/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση Κειμένου από Φόρμα με Aspose OCR Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **extract text from form** αλλά δεν ήσασταν σίγουροι πώς να στοχεύσετε μόνο τα πεδία που σας ενδιαφέρουν; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν μια σαρωμένη φόρμα έχει θορυβώδη φόντο ή ανεπιθύμητα περιθώρια. Τα καλά νέα; Με το Aspose OCR for Java μπορείτε να εστιάσετε σε ένα συγκεκριμένο ορθογώνιο, να διορθώσετε αυτόματα την περιστροφή και να εξάγετε καθαρό κείμενο σε λίγες γραμμές.
@@ -233,8 +229,3 @@ John Doe
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να OCR Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

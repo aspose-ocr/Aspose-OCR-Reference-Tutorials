@@ -31,10 +31,6 @@ title: Criar objeto OCRConfig em Java – Guia completo de configuração do Asp
 url: /pt/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar objeto OCRConfig em Java – Guia completo de configuração do Aspose OCR
 
 Já precisou **criar objeto OCRConfig** em Java mas não tinha certeza de quais propriedades ativar primeiro? Você não está sozinho. Muitos desenvolvedores encontram dificuldades ao tentar habilitar o modo de avaliação do Aspose OCR enquanto mantêm o orçamento de processamento sob controle.
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extrair texto de imagem Java com Aspose.OCR no modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Reconhecimento OCR de documentos PDF no Aspose.OCR para Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

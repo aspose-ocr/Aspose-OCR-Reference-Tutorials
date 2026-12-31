@@ -33,10 +33,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة ممسوحة ضو
 url: /ar/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة ممسوحة – دليل كامل للتعرف الضوئي على الأحرف (OCR) باستخدام بايثون
 
 هل تساءلت يومًا كيف يمكنك **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئيًا دون دفع ثمن برامج باهظة؟ لست وحدك. في العديد من المكاتب، تصل ملفات PDF كصور ثابتة—صعبة البحث، ولا يمكن نسخها، وتُعد كابوسًا لتدقيق الامتثال. الخبر السار؟ ببضع أسطر من بايثون يمكنك تحويل تلك الصورة PNG الثابتة إلى PDF قابل للبحث بالكامل، والعملية أسهل مما تتصور.
@@ -58,8 +54,6 @@ url: /ar/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 ## إنشاء PDF قابل للبحث – نظرة عامة
 
 فيما يلي مخطط تدفق عالي المستوى للخطوات التي سننفذها.  
-
-![مخطط سير عمل إنشاء PDF قابل للبحث](https://example.com/flowchart.png "مخطط سير عمل إنشاء PDF قابل للبحث")
 
 *نص بديل: مخطط سير عمل إنشاء PDF قابل للبحث يُظهر تهيئة المحرك، تحميل الصورة، التعرف الضوئي على الأحرف، تحويل إلى PDF، وكتابة الملف.*
 
@@ -278,8 +272,3 @@ python create_searchable_pdf.py
 - [كيفية OCR ملف PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [التعرف الضوئي على مستندات PDF في Aspose.OCR للـ Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

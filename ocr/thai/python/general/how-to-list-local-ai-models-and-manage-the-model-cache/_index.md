@@ -55,10 +55,6 @@ title: วิธีแสดงรายการโมเดล AI ในเค
 url: /th/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแสดงรายการโมเดล AI ในเครื่องและจัดการแคชของโมเดล
 
 หากคุณต้องการ **แสดงรายการโมเดล AI ในเครื่อง** คำแนะนำนี้จะแสดงวิธีที่เชื่อถือได้ในการตรวจสอบแคช ค้นหาโฟลเดอร์ที่เก็บโมเดล และยืนยันว่า AI engine พร้อมทำงาน ไม่ว่าคุณจะกำลังดีบักสภาพแวดล้อมการพัฒนาหรือสร้างเครื่องมือที่รายงานสถานะการพร้อมใช้งานของโมเดล ขั้นตอนด้านล่างครอบคลุมทุกสิ่งที่คุณต้องการ
@@ -276,11 +272,5 @@ INFO:root:AI engine ready for inference.
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [วิธีแสดงข้อมูล – รายการโมเดลในเครื่อง, ชื่อ, ขนาด, การใช้ล่าสุด](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/image-and-drawing-recognition/get-rectangles-for-lines/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Line Rectangles from Images with Aspose.OCR for .NET
 
 ## Introduction
@@ -149,10 +145,3 @@ Congratulations! You've successfully **got OCR line rectangles** for an image us
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

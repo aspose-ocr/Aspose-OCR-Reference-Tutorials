@@ -44,10 +44,6 @@ title: Extrahování textu ze šifrovaného PDF v Javě – Kompletní průvodce
 url: /cs/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z šifrovaného PDF v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **extrahovat text ze šifrovaného PDF** bez zbytečného úsilí? Možná jste obdrželi zprávu chráněnou heslem a potřebujete surový obsah pro indexování, analytiku nebo jen rychlé přečtení. Dobrá zpráva? Můžete to udělat v Javě – bez nutnosti ručního dešifrování – pomocí Aspose OCR.
@@ -231,8 +227,3 @@ Pokud vás zajímají další způsoby, jak **převést PDF na text v Javě**, p
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

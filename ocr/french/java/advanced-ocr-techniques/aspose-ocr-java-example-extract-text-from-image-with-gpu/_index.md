@@ -31,10 +31,6 @@ title: Exemple Aspose OCR Java – Extraire du texte d’une image avec GPU
 url: /fr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exemple Aspose OCR Java – Extraire du texte d’une image avec le GPU
 
 Vous êtes-vous déjà demandé comment **extraire du texte d’une image Java** sans épuiser votre CPU ? Vous n’êtes pas seul. Dans de nombreux scénarios réels – numérisation de reçus, vérification d’identité, archivage massif de documents – le goulot d’étranglement est le moteur OCR lui‑même.  
@@ -217,8 +213,6 @@ Des questions ou besoin d’aide pour ajuster les paramètres de mémoire selon 
 
 ---
 
-![Diagramme d’exemple Aspose OCR Java montrant le flux de l’entrée image → OCR accéléré par GPU → sortie texte](https://example.com/images/aspose-ocr-java-example-diagram.png "diagramme d’exemple aspose ocr java")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -226,8 +220,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extraire du texte d’une image Java avec le mode Détection de zones Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convertir une image en texte en Java avec Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

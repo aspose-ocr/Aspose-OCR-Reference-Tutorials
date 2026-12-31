@@ -50,10 +50,6 @@ title: จดจำข้อความจาก PNG ด้วย Java – ค�
 url: /th/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความ png ด้วย Java – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text png** ไฟล์แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า *how do I convert image to text* โดยไม่ต้องบิดหัวของตนเอง ในบทแนะนำนี้คุณจะได้เห็นโซลูชันแบบทำมือที่ไม่เพียง **recognize text png** แต่ยังแสดงวิธี **get OCR text**, **extract text image java**, และ **read image text java** อย่างสะอาดและทำซ้ำได้
@@ -70,8 +66,6 @@ url: /th/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-gu
 เท่านี้แหละ ไม่ต้องใช้เฟรมเวิร์กเพิ่มเติม ไม่ต้องการ Maven magic—แม้ว่าคุณจะดึง JAR ผ่าน Maven หากต้องการ
 
 ## วิธีจดจำข้อความ png ด้วย Aspose OCR ใน Java
-
-H2 แรกนี้มีคีย์เวิร์ดหลักของเรา ตรงตามกฎ SEO และบอกให้บอทค้นหาและผู้ช่วย AI ทราบทันทีว่าเนื้อหานี้เกี่ยวกับอะไร
 
 ### ขั้นตอน 1: เพิ่มไลบรารี Aspose OCR ลงในโปรเจคของคุณ
 
@@ -209,8 +203,3 @@ try {
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

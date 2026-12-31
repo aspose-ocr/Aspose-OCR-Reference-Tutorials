@@ -61,10 +61,6 @@ title: Jak nastavit licenci Aspose v C# – krok za krokem průvodce
 url: /cs/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci Aspose v C# – krok za krokem průvodce
 
 Pokud potřebujete **nastavit licenci Aspose v C#** bez toho, aby vedle vašeho spustitelného souboru zůstával volný soubor `.lic`, jste na správném místě. Vložení licence do vašeho sestavení udržuje nasazení přehledné, chrání licenci před náhodnou ztrátou a zaručuje, že OCR engine běží vždy v plně licencovaném režimu. V tomto tutoriálu se naučíte, jak vložit soubor licence, získat proud manifestového zdroje a použít licenci pro `OcrEngine` – vše v čistém C#.
@@ -298,9 +294,3 @@ License active: True
 - [Přečtěte si kompletní průvodce čtením vložených zdrojů v .NET pro nastavení Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Jak aplikovat licenci v Aspose OCR krok za krokem C průvodce](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Jak provádět dávkové OCR v C s Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

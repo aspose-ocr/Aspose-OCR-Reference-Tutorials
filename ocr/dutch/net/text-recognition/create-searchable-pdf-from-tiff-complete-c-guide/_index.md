@@ -23,10 +23,6 @@ title: Zoekbare PDF maken van TIFF – Complete C#‑gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorzoekbare PDF maken van TIFF – Complete C# Gids
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een gescande TIFF, maar wist je niet waar je moest beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze doorzoekbare PDF's nodig hebben voor archivering of compliance, en het goede nieuws is dat de oplossing verrassend eenvoudig is met Aspose OCR.
@@ -41,8 +37,6 @@ In deze tutorial lopen we stap voor stap door het converteren van een afbeelding
 - Een ontwikkelomgeving (Visual Studio, VS Code, Rider… alles is geschikt).  
 
 Dat is alles. Geen extra SDK's, geen externe services, en geen verborgen configuratiestappen.
-
-![Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "Voorbeeld van doorzoekbare PDF")
 
 ## Stap 1 – Initialiseer de OCR‑engine en laad het Engelse model
 
@@ -240,8 +234,3 @@ Voel je vrij om te experimenteren met verschillende taalmodellen, DPI‑instelli
 ---
 
 *Veel plezier met coderen, en moge je PDF's altijd doorzoekbaar zijn!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

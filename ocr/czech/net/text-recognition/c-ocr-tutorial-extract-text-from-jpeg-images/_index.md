@@ -22,10 +22,6 @@ title: c# OCR tutoriál – Extrahovat text z JPEG obrázků
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Extrahování textu z JPEG obrázků
 
 Už jste někdy potřebovali **c# OCR tutorial**, který vytáhne text ze skenované účtenky nebo fotografie dokumentu? Nejste sami. V mnoha reálných aplikacích — sledovače výdajů, automatizované zadávání dat nebo dokonce rychlý nástroj na poznámky — budete potřebovat **extrahovat text z JPEG** souborů za běhu.
@@ -40,8 +36,6 @@ V tomto průvodci vám poskytneme kompletní, připravené řešení. Naučíte 
 - Ukázkový JPEG obrázek, např. `receipt.jpg`, umístěný ve složce, na kterou můžete odkazovat.
 
 To je vše. Pokud už máte Visual Studio, otevřete nový konzolový projekt a můžete kopírovat‑vkládat.
-
-![c# OCR tutorial příklad zobrazující zpracování obrázku účtenky being processed](https://example.com/placeholder.jpg "c# OCR tutorial příklad")
 
 *(Alt text: c# OCR tutorial – snímek obrazovky OCR engine zpracovávajícího obrázek účtenky)*
 
@@ -163,8 +157,3 @@ Nyní máte **c# OCR tutorial**, který vás provede každou fází extrahován�
 - **Přepněte na jiného poskytovatele OCR** — většina komerčních SDK nabízí podobné třídy (`Engine`, `Config`, `Result`), takže se naučený vzor snadno přenese.
 
 Vyzkoušejte to, upravte nastavení a uvidíte, jak rychle se OCR může stát spolehlivou součástí vaší C# toolboxu. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

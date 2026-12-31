@@ -31,10 +31,6 @@ title: Comment redresser une image – Guide complet pour le prétraitement OCR
 url: /fr/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Guide complet pour le prétraitement OCR
 
 Vous êtes‑vous déjà demandé **comment redresser une image** qui ressemble à une photo prise avec un scanner de travers ? Vous n'êtes pas le seul. Dans de nombreux projets réels, la première chose à faire avant de pouvoir **extraire du texte d'une image** est de redresser ce désalignement.  
@@ -220,8 +216,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment faire de l'OCR sur une image – Effectuer l'OCR sur une image dans la reconnaissance d'images OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

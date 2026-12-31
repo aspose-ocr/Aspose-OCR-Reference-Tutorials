@@ -23,10 +23,6 @@ title: OCR के लिए इमेज को डेस्क्यू कै�
 url: /hi/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए इमेज को डेस्क्यू कैसे करें – जावा प्री‑प्रोसेसिंग गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है जब स्कैनर से निकली फ़ाइलें अजीब कोण पर आती हैं? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब वे इमेज‑भारी दस्तावेज़ों से टेक्स्ट निकालने की कोशिश करते हैं। अच्छी खबर? कुछ ही लाइनों के जावा कोड और Aspose OCR के साथ आप इमेज को सीधा, शोर‑मुक्त और साफ़ टेक्स्ट निकाल सकते हैं बिना किसी परेशानी के।
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Why this matters:** `DeskewFilter` इमेज की ज्योमेट्री का विश्लेषण करता है, घुमाव का कोण अनुमानित करता है, और बिटमैप को फिर से क्षैतिज कर देता है। इस चरण के बिना अधिकांश OCR इंजन तिरछे अक्षरों को पूरी तरह अलग ग्लिफ़ मानते हैं, जिससे आपका **improve OCR accuracy** प्रयास नीचे गिर जाता है।
 
 > **Pro tip:** यदि आप ऐसे दस्तावेज़ों से निपट रहे हैं जो उल्टे हो सकते हैं, तो `DeskewFilter` पर `setAutoRotate` फ़्लैग सक्षम करें (नए Aspose रिलीज़ में उपलब्ध)। यह आवश्यकता पड़ने पर स्वचालित रूप से 180° घुमा देता है।
-
-![इमेज को डेस्क्यू करने से पहले और बाद का डायग्राम – कैसे इमेज को डेस्क्यू करें](https://example.com/deskew-diagram.png "इमेज को डेस्क्यू करने का उदाहरण")
 
 *Image alt text: इमेज को डेस्क्यू करने का उदाहरण*
 
@@ -178,8 +172,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 ---
 
 *हैप्पी कोडिंग! अगर कोई समस्या आती है, तो नीचे कमेंट करें—मैं आपको डेस्क्यू और डेनॉइज़ पैरामीटर को फाइन‑ट्यून करने में मदद करूंगा।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

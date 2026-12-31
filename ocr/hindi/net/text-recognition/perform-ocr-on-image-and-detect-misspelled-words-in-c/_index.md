@@ -30,10 +30,6 @@ title: इमेज पर OCR करें और C# में गलत वर
 url: /hi/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें और C# में गलत वर्तनी वाले शब्दों का पता लगाएँ
 
 क्या आपने कभी सोचा है कि **इमेज फ़ाइलों पर OCR कैसे करें** बिना सिरदर्द के? आप अकेले नहीं हैं। चाहे आप पुराने पत्रों को डिजिटल बना रहे हों, रसीदें स्कैन कर रहे हों, या एक स्मार्ट डॉक्यूमेंट वर्कफ़्लो बना रहे हों, तस्वीरों से साफ़ टेक्स्ट निकालना पहला बाधा है। अच्छी खबर? Aspose.OCR के साथ आप मिनटों में एक समाधान तैयार कर सकते हैं, और बोनस यह है कि आप **गलत वर्तनी वाले शब्दों का पता लगा सकते हैं** और **स्पेलिंग सुझाव** भी उसी रन में प्राप्त कर सकते हैं।
@@ -234,8 +230,3 @@ class SpellCheckDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

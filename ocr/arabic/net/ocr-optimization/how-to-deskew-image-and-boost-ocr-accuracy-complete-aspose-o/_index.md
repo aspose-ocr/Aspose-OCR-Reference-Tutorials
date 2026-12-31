@@ -58,10 +58,9 @@ schemas:
   - answer: Try increasing the image resolution, or add a `SharpenFilter` before recognition.
       Also verify that the correct language pack is loaded.
     question: What if the OCR still misses characters?
-  - answer: 'Absolutely. Wrap the pipeline creation in a method and call it for each
+  - answer: Absolutely. Wrap the pipeline creation in a method and call it for each
       file path. Remember to dispose of `OcrEngine` objects or reuse a single instance
-      for performance. --- ## Next Steps & Related Topics - **Explore Aspose OCR’s
-      `CharacterWhitelist`** to restrict recognition to digits or specific a'
+      for performance.
     question: Can I process multiple images in a loop?
   type: FAQPage
 tags:
@@ -71,10 +70,6 @@ tags:
 title: كيفية تصحيح انحراف الصورة وتعزيز دقة OCR – دليل Aspose OCR الكامل
 url: /ar/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تصحيح انحراف الصورة وزيادة دقة OCR – دليل Aspose OCR الكامل
 
@@ -299,8 +294,3 @@ class Program
 - [تحضير صورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [كيفية تنفيذ OCR على صورة – أداء OCR على صورة في التعرف على الصور](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

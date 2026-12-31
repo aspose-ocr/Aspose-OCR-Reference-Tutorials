@@ -22,10 +22,6 @@ title: วิธีทำ OCR รูปภาพด้วย Aspose OCR – ค�
 url: /th/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพด้วย Aspose OCR – คำแนะนำ C# ที่เร่งด้วย GPU
 
 เคยสงสัย **วิธีทำ OCR รูปภาพ** เมื่อไฟล์เป็นสแกนขนาดใหญ่ 300 DPI และต้องการผลลัพธ์ภายในไม่กี่วินาทีหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาต่างต่อสู้กับเครื่องมือ OCR ที่ทำงานบน CPU อย่างช้า โดยเฉพาะกับภาพความละเอียดสูง ข่าวดีคือ Aspose OCR ให้คุณใช้ GPU เพื่อลดเวลาการประมวลผลอย่างมหาศาลในขณะที่ยังคงความแม่นยำสูง
@@ -46,8 +42,6 @@ dotnet add package Aspose.OCR
 ```
 
 ไม่ต้องการไลบรารีเนทีฟเพิ่มเติม; Aspose จะบรรจุ CUDA runtime ให้คุณเอง
-
-![วิธีทำ OCR รูปภาพ diagram](image-placeholder.png "แผนภาพแสดงกระบวนการ OCR ที่เร่งด้วย GPU – วิธีทำ OCR รูปภาพ")
 
 ## ขั้นตอนที่ 1: สร้าง OCR Engine และตั้งค่า GPU Device ID  
 
@@ -185,8 +179,3 @@ image = image.AdjustContrast(1.2f).ApplyThreshold(0.5f);
 ต่อไปคุณอาจสำรวจ **การประมวลผลเป็นชุด** (วนลูปโฟลเดอร์สแกน) หรือผสานผล OCR เข้ากับ **ดัชนีการค้นหา** เพื่อการดึงเอกสารที่เร็วขึ้น ทั้งสองหัวข้อพัฒนาต่อยอดจากแนวคิดในบทนี้และเป็นโครงการต่อเนื่องที่เหมาะสม  
 
 ขอให้เขียนโค้ดสนุกและ OCR pipeline ของคุณเร็วและไม่มีที่ติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

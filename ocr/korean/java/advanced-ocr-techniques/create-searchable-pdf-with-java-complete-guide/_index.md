@@ -48,10 +48,6 @@ title: Java PDF OCR library를 사용하여 검색 가능한 PDF 만들기
 url: /ko/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PDF OCR 라이브러리를 사용하여 검색 가능한 PDF 만들기
 
 이미지 전용 PDF를 텍스트 검색이 가능한 문서로 변환해야 한다면, **Java PDF OCR library**가 가장 신뢰할 수 있는 방법입니다. Aspose OCR을 사용하면 스캔된 PDF를 로드하고 최적의 해상도를 설정하여 몇 줄의 Java 코드만으로 검색 가능한 PDF를 생성할 수 있습니다. 이 튜토리얼은 설치, 구성 및 변환 단계까지 모든 과정을 안내하므로 사용자가 즉시 색인하고, 복사하고, 검색할 수 있는 검색 가능한 PDF를 제공할 수 있습니다.
@@ -185,7 +181,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 ## 시각적 개요
 아래는 스캔된 PDF에서 검색 가능한 PDF로 변환되는 흐름을 보여주는 간단한 다이어그램입니다. alt 텍스트에는 주요 키워드가 포함되어 있어 검색 엔진과 AI 모델이 이미지 컨텍스트를 이해하는 데 도움이 됩니다.
 
-![검색 가능한 PDF 생성 예시](https://example.com/images/create-searchable-pdf.png "검색 가능한 PDF 워크플로우")
 [검색 가능한 PDF 생성 예시](https://example.com/images/create-searchable-pdf.png "검색 가능한 PDF 워크플로우")
 
 ## 전체 작업 예제 (복사‑붙여넣기 준비)
@@ -254,8 +249,3 @@ A: OCR 엔진에 전달하기 전에 `PdfLoadOptions` 클래스를 통해 문서
 - [스캔 파일에서 검색 가능한 PDF 만들기 Java 가이드](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [고해상도 이미지에서 OCR 실행하기 완전 Java 가이드](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Java에서 혼합 언어 OCR 완전 단계별 가이드](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

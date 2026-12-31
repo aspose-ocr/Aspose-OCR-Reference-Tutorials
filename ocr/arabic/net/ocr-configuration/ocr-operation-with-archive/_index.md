@@ -47,10 +47,6 @@ url: /ar/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص باستخدام OCR من أرشيفات ZIP مع Aspose.OCR لـ .NET
 
 في هذا الدرس ستكتشف **كيفية استخراج النص باستخدام OCR من أرشيفات ZIP** مع Aspose.OCR لـ .NET. سواء كنت بحاجة إلى تحويل الصور الممسوحة ضوئياً إلى سلاسل قابلة للبحث، أو بناء خط أنابيب لاستيعاب صور بالجملة، أو إنشاء مخزن مستندات قابل للبحث، فإن الخطوات أدناه تغطي كل شيء—من تثبيت المكتبة إلى طباعة النص المعترف به لكل صورة داخل ملف ZIP.
@@ -239,11 +235,3 @@ for (int i = 0; i < result.Length; i++)
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [كيفية معالجة صور OCR دفعةً باستخدام List في Aspose.OCR لـ .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج النص من الصور – إعدادات OCR مع Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

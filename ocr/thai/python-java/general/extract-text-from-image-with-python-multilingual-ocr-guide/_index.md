@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: ดึงข้อความจากภาพโดยใช้ Aspose OCR ใน Python. เรียนรู้วิธีดึงข้อความ,
   แปลงภาพเป็นข้อความ, และโหลดภาพสำหรับ OCR พร้อมการสนับสนุนหลายภาษา.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -21,10 +21,6 @@ tags:
 title: ดึงข้อความจากภาพด้วย Python – คู่มือ OCR หลายภาษา
 url: /th/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ดึงข้อความจากภาพด้วย Python – คู่มือ OCR หลายภาษา
 
@@ -220,10 +216,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 ขอให้เขียนโค้ดสนุกและ OCR pipeline ของคุณแม่นยำเสมอ!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "ตัวอย่างการดึงข้อความจากภาพ")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

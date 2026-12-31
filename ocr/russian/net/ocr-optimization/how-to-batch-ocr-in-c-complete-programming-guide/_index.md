@@ -24,10 +24,6 @@ title: Как выполнять пакетное OCR в C# – Полное р
 url: /ru/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в C# – Полное руководство по программированию
 
 Когда‑то задумывались **как выполнять пакетное OCR** огромного количества отсканированных счетов без написания отдельного скрипта для каждого файла? Вы не одиноки. Во многих реальных проектах проблема заключается не в точности OCR, а в огромном объёме изображений — часто TIFF‑файлов, которые нужно превратить в поисковый текст.  
@@ -294,8 +290,3 @@ dotnet run
 - Добавить **обработку ошибок** для повреждённых TIFF‑файлов или проблем с правами доступа.
 
 Попробуйте сами,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

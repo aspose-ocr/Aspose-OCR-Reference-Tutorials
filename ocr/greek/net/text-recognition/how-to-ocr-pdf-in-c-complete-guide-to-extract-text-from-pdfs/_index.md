@@ -24,10 +24,6 @@ title: Πώς να κάνετε OCR PDF σε C# – Πλήρης οδηγός γ
 url: /el/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR PDF σε C# – Πλήρης Οδηγός για την Εξαγωγή Κειμένου από PDFs
 
 Έχετε αναρωτηθεί ποτέ **how to OCR PDF in C#** όταν έχετε ένα σαρωμένο συμβόλαιο που δεν επιτρέπει αντιγραφή‑επικόλληση; Δεν είστε οι μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο προσπαθώντας να μετατρέψουν PDFs βασισμένα σε εικόνες σε αναζητήσιμο κείμενο. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία—χωρίς ασαφείς αναφορές, μόνο συγκεκριμένο κώδικα που μπορείτε να ενσωματώσετε σε ένα έργο .NET σήμερα. Είτε θέλετε να **extract text from pdf**, **convert pdf to text**, είτε απλώς **recognize pdf pages**, είμαστε εδώ για εσάς.
@@ -42,8 +38,6 @@ url: /el/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 - Ένα αγαπημένο IDE (Visual Studio, Rider ή VS Code) – όποιο και αν προτιμάτε.
 
 Δεν απαιτούνται πρόσθετες βιβλιοθήκες· το Aspose διαχειρίζεται τόσο την ανάλυση PDF όσο και το OCR στο παρασκήνιο.  
-
-![Διάγραμμα που δείχνει πώς ένα σαρωμένο PDF μετατρέπεται σε απλό κείμενο – εικονογράφηση της διαδικασίας how to ocr pdf](https://example.com/ocr-pdf-diagram.png "διάγραμμα how to ocr pdf")
 
 ## Βήμα 1: Αρχικοποίηση του Μηχανήματος OCR — Ορισμός Γλώσσας και Επιλογών  
 
@@ -211,8 +205,3 @@ A: Κατά την εμπειρία μου, το Aspose επιτυγχάνει �
 ### TL;DR
 
 Έχετε τώρα ένα σαφές, ολοκληρωμένο παράδειγμα **how to OCR PDF in C#** χρησιμοποιώντας το Aspose OCR. Ο κώδικας αναγνωρίζει κάθε σελίδα, εξάγει το κείμενο και το γράφει σε ένα τακτοποιημένο αρχείο `.txt`—ιδανικό για αρχειοθέτηση, ευρετηρίαση ή τροφοδοσία σε μηχανή αναζήτησης. Μη διστάσετε να προσαρμόσετε τις ρυθμίσεις γλώσσας, να διαχειριστείτε κωδικούς πρόσβασης ή να κλιμακώσετε την προσέγγιση για μαζική επεξεργασία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

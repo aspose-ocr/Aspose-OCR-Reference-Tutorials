@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar — Panduan Pra‑Pemrosesan OCR Langka
 url: /id/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar — Tutorial Lengkap Pra‑Pemrosesan OCR
 
 Pernah bertanya‑tanya **bagaimana cara mengoreksi kemiringan gambar** sebelum memberi makan ke mesin OCR? Mungkin Anda telah memindai sekumpulan kwitansi, dan halamannya tampak miring sedikit, atau hasil scan dipenuhi titik‑titik acak. Itu adalah masalah umum—gambar yang miring dan berisik membuat pengenalan teks terhambat.  
@@ -166,8 +162,3 @@ Silakan bereksperimen: coba strategi denoise lain, proses PDF, atau rangkaian be
 - **Filter lanjutan** – seperti `setContrastStretch` atau `setBinarization` untuk scan berkontras rendah.  
 
 Punya pertanyaan lebih lanjut? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR .NET을 사용하여 이미지에서 텍스트 추출
 
 ## 소개
@@ -102,10 +98,3 @@ A: 아닙니다. 단일 Aspose.OCR 라이선스로 모든 지원되는 .NET 플�
 **마지막 업데이트:** 2025-12-17  
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

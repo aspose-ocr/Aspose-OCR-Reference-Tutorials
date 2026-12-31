@@ -44,10 +44,6 @@ title: Java로 이미지에서 텍스트 인식 – 완전한 Aspose OCR 가이�
 url: /ko/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 전체 Aspose OCR 튜토리얼
 
 이미지에서 텍스트를 **recognize text from image**해야 했지만 결과에 도메인‑특정 단어가 누락되는 경우가 있나요? 혼자가 아닙니다. 많은 프로젝트—예를 들어 회로도, 매뉴얼, 혹은 법률 PDF를 스캔하는 경우—내장 맞춤법 검사기가 전문 용어를 제대로 인식하지 못합니다.  
@@ -205,8 +201,3 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 - [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR 감지 영역 모드로 이미지에서 텍스트 추출 Java](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

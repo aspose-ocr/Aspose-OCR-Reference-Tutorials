@@ -24,10 +24,6 @@ title: Aumente o Contraste da Imagem no OCR em C# – Guia Completo
 url: /pt/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aumentar o Contraste da Imagem em OCR C# – Guia Completo
 
 Já tentou **boost image contrast** em uma digitalização tremida e acabou obtendo texto confuso? Você não está sozinho. Em muitos projetos do mundo real a imagem está girada, ruidosa e simplesmente sem vida, o que faz o OCR falhar. A boa notícia? Alguns filtros bem posicionados podem transformar essa bagunça em texto limpo e legível. Neste tutorial vamos mostrar exatamente como **boost image contrast**, **remove image noise** e **improve OCR accuracy** usando Aspose OCR em C#. Ao final você saberá como **load image OCR**, executar o pipeline e finalmente responder à antiga pergunta “**how to OCR C#**?” sem suar.
@@ -248,8 +244,3 @@ Começamos com um JPEG borrado e girado e, através de um pipeline de filtros co
 Próximos passos? Experimente trocar `ContrastBoostFilter` por `GammaCorrectionFilter` se precisar de controle mais fino, ou experimente **language-specific dictionaries** para aumentar ainda mais a precisão. Você também pode explorar salvar a imagem limpa no disco (`inputImage.Save("cleaned.png")`) antes do reconhecimento — ótimo para depuração.
 
 Sinta‑se à vontade para adaptar o pipeline aos seus próprios dados, e feliz codificação! Se encontrar algum problema, deixe um comentário abaixo — vamos solucionar juntos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

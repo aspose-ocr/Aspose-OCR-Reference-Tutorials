@@ -24,10 +24,6 @@ title: 'Python OCR Tutorial: Εξαγωγή κειμένου πίνακα από
 url: /el/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial: Εξαγωγή Κειμένου Πίνακα από Εικόνες
 
 Ποτέ χρειάστηκε ένα **python ocr tutorial** που πραγματικά δείχνει πώς να εξάγετε έναν πίνακα από μια σαρωμένη φόρμα; Δεν είστε οι μόνοι. Οι περισσότερες οδηγίες σταματούν στην γενική εξαγωγή κειμένου, αφήνοντάς σας να μαντεύετε πώς να απομονώσετε το καθαρό πλέγμα δεδομένων που σας ενδιαφέρει.  
@@ -56,7 +52,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 Πρώτα απ' όλα: χρειάζεστε τη βιβλιοθήκη Aspose OCR. Το πακέτο είναι στο PyPI, οπότε μια εντολή `pip` αρκεί.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Τώρα εισάγετε το module και τυχόν βοηθητικά εργαλεία που θα χρειαστείτε.
@@ -155,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω—θα χαρώ να σας βοηθήσω να βελτιώσετε την εξαγωγή.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man utför OCR i C# – Offline guide för textutdragning
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i C# – Offline‑guide för textutdragning
 
 Har du någonsin funderat **hur man utför OCR** i en C#‑applikation utan att skicka någon data till molnet? Du är inte ensam. Många utvecklare behöver ett pålitligt sätt att *extrahera text från bild*‑filer samtidigt som allt hålls på‑premises—särskilt när man hanterar känsliga dokument.
@@ -201,8 +197,3 @@ Du har nu ett robust, end‑to‑end‑svar på **hur man utför OCR** i C# utan
 Kom ihåg att nyckeln till framgångsrik OCR är bra resurser, korrekt förbehandling och hantering av kantfall som flersidiga dokument. Experimentera gärna med andra språk, justera motorinställningarna eller integrera koden i ett större arbetsflöde.
 
 Lycka till med kodandet, och må din text alltid vara läsbar! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

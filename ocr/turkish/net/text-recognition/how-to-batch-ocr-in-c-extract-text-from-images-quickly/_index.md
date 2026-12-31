@@ -22,10 +22,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metni Hızlıca Çıka
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Tam Adım‑Adım Kılavuz
 
 Hiç **bir klasördeki tüm resimleri toplu olarak OCR** yapmanın, her dosya için ayrı bir program yazmadan nasıl mümkün olduğunu merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, onlarca—hatta binlerce—tarama sayfası, fiş veya ekran görüntüsünden metin çıkarmaları gerektiğinde bir çıkmaza giriyor. İyi haber? Aspose.OCR ile tüm süreci otomatikleştirebilir, **resimlerden metin çıkarabilir** ve **resimleri txt'ye dönüştürebilirsiniz** sadece birkaç satır kodla.
@@ -220,8 +216,3 @@ Aspose.OCR, `OcrEngine` yapılandırmasıyla GPU'yu destekler, ancak toplu işle
 ---
 
 **Kodlamanın tadını çıkarın!** Paralelliği ayarlayın, daha fazla ön işleme adımı ekleyin veya sürekli izleme için tüm süreci bir Windows servisine sarın. Aspose.OCR'ın toplu yeteneklerini biraz .NET yaratıcılığıyla birleştirdiğinizde, sınır yoktur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

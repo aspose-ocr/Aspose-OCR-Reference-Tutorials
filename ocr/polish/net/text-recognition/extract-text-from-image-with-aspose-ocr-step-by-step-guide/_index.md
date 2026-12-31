@@ -25,10 +25,6 @@ title: Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po
 url: /pl/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, której biblioteki zaufać? W moim ostatnim projekcie potrzebowałem niezawodnego sposobu na wyciągnięcie odręcznych notatek z zaszumionych plików JPEG, a Aspose OCR okazał się solidnym wyborem. W tym samouczku zobaczysz dokładnie, jak **utworzyć silnik OCR**, **wczytać obraz do OCR**, **zastosować filtr medianowy** i w końcu **uruchomić rozpoznawanie OCR**, aby uzyskać czysty wynik tekstowy.
@@ -195,8 +191,3 @@ Jeśli chcesz iść dalej, wypróbuj:
 - Połączenie z `Tesseract` w hybrydowym podejściu, gdy Aspose ma problemy z niektórymi czcionkami.
 
 Śmiało eksperymentuj, dostosowuj parametry filtrów i dziel się wynikami w komentarzach. Szczęśliwego kodowania i niech Twoje obrazy zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

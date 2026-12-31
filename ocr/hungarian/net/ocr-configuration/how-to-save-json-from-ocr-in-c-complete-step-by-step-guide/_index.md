@@ -24,10 +24,6 @@ title: Hogyan mentsünk JSON-t OCR-ből C#-ban – Teljes lépésről‑lépésr
 url: /hu/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk JSON-t OCR-ből C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan menthetünk JSON-t**, amely tartalmazza a képről kinyert szöveget? Nem vagy egyedül. Sok fejlesztő akad el, amikor *szöveget kell kinyerni képből*, majd azt egy szépen formázott JSON fájlban kell tárolni. A jó hír? A megoldás meglehetősen egyszerű, ha a megfelelő elemek a helyükön vannak.
@@ -304,8 +300,3 @@ Ha érdekel a következő lépés, gondold át:
 - A JSON közvetlen streamelése egy web API‑nak a fájl írása helyett (használd a `HttpClient`‑et).
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy az OCR adatok táplálják a fejlesztett alkalmazásodat. Van kérdésed? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

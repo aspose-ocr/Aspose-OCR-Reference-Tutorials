@@ -25,10 +25,6 @@ title: OCR için Görüntüyü Yüklemek İçin Threading Nasıl Kullanılır
 url: /tr/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Threading Kullanarak OCR İçin Görüntü Yükleme Nasıl Yapılır
 
 Uygulamanızın donmasına neden olmadan OCR için görüntüyü yüklemek için **threading nasıl kullanılır** diye hiç merak ettiniz mi? Bu, masaüstü tarayıcı, web servisi ya da büyük resimleri işleyen basit bir betik geliştiriyor olsanız da karşınıza çıkabilecek bir senaryodur. İyi haber? Birkaç satır Python ve doğru threading deseni, OCR motoru sihrini yaparken UI'nizin hızlı kalmasını sağlayacak.
@@ -205,8 +201,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

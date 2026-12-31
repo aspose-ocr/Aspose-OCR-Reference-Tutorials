@@ -24,10 +24,6 @@ title: Omezení využití GPU paměti v C# OCR – Kompletní průvodce
 url: /cs/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # omezení využití GPU paměti v C# OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **omezit využití GPU paměti** při zpracování dávky účtenek? Nejste v tom sami – vývojáři často narazí na chyby typu out‑of‑memory, jakmile je GPU požádáno o zpracování příliš mnoha obrázků najednou. Dobrou zprávou je, že Aspose.OCR vám umožní nastavit maximální paměťový otisk **a** zapnout GPU akceleraci jediným řádkem kódu.  
@@ -220,8 +216,3 @@ Probrali jsme vše, co potřebujete k **omezení využití GPU paměti** při **
 Dále můžete zkoumat pokročilejší témata **c# OCR tutorial** – jako dávkové zpracování, vlastní jazykové balíčky nebo integraci výsledků do databáze. Experimentujte s různými hodnotami `GpuMemoryLimitMb`, abyste našli ideální nastavení pro své zatížení, a sledujte diagnostiku využité paměti, abyste se vyhnuli překvapením.
 
 Šťastné programování a ať vám GPU zůstane chladná, zatímco váš OCR bude ostrý!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

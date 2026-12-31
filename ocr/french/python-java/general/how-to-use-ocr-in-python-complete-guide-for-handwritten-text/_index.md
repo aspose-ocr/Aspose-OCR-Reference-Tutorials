@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Comment utiliser l'OCR pour extraire du texte manuscrit à partir d'images.
   Apprenez pas à pas comment reconnaître le texte manuscrit, exécuter l'OCR sur des
   fichiers image et filtrer les résultats à haute confiance.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Comment utiliser l'OCR en Python – Guide complet pour le texte manuscrit
 url: /fr/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment utiliser l'OCR en Python – Guide complet pour le texte manuscrit
 
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

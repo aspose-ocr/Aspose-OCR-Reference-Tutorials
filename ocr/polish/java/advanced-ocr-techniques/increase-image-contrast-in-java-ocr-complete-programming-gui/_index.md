@@ -57,22 +57,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -82,10 +67,6 @@ tags:
 title: Zwiększ kontrast obrazu w Java OCR – Kompletny przewodnik programistyczny
 url: /pl/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Zwiększ kontrast obrazu w Java OCR – Kompletny przewodnik programistyczny
 
@@ -108,8 +89,6 @@ W tym samouczku przeprowadzimy praktyczny, kompleksowy przykład z użyciem Aspo
 - Przykładowy zaszumiony plik JPEG/PNG, na którym chcesz wykonać OCR.  
 
 Jeśli masz te elementy, zanurzmy się.
-
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "zwiększanie kontrastu obrazu")
 
 *Tekst alternatywny obrazu: przykład zwiększania kontrastu obrazu Java OCR*
 
@@ -337,8 +316,3 @@ O: Nadmierne podbijanie kontrastu może tworzyć ostre krawędzie, które łącz
 
 **P: Czym różni się odszumianie od wyostrzania?**  
 O: Odszumianie wygładza losowe szpilki pikseli, natomiast wyostrzanie podkreśla krawędzie. Uruchamianie ich w tej kolejności (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

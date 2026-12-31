@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR öğreticisi – görüntülerden metni yüksek doğrulukla çıkarma
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR öğreticisi – görüntülerden metni doğru şekilde çıkarma
 
 Eğer görüntülerden veya taranmış belgelerden metni hızlı ve doğru bir şekilde çıkarmak istiyorsanız, **Aspose OCR tutorial** sizin yol haritanızdır. Bu rehberde Aspose.OCR'un .NET ve Java geliştiricilerine resimleri aranabilir, düzenlenebilir metne dönüştürme gücünü nasıl sağladığını göreceksiniz—belge yönetim sistemi, veri girişi otomasyonu aracı veya mobil tarama uygulaması geliştiriyor olun. Kütüphanenin neden öne çıktığını keşfedecek, en faydalı kaynakları inceleyecek ve en iyi sonuçları hemen elde etmek için pratik ipuçları alacaksınız.
@@ -116,27 +112,25 @@ Aspose.OCR **30+ dili** destekler, Arapça ve Hintçe gibi karmaşık betikleri 
 - Aspose web sitesinden indirilen bir Aspose.OCR deneme veya lisanslı paket.
 
 ## Aspose.OCR .NET için öğreticiler
-{{% alert color="primary" %}}
-Aspose.OCR for .NET ile OCR görüntü tanımanın tam potansiyelini ortaya çıkarın. Kesin eğim açısı hesaplamadan metin tanıma ve optimizasyona kadar, kapsamlı öğreticilerimiz adım‑adım rehberlik sağlar. Projelerinizin doğruluk ve verimliliğini zahmetsizce artırın, en yeni OCR yeteneklerinin sorunsuz entegrasyonunu sağlayın. Aspose.OCR for .NET dünyasına dalın ve metin çıkarma yolculuğunuzu devrim yaratın.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.OCR for .NET ile OCR görüntü tanımanın tam potansiyelini ortaya çıkarın. Kesin eğim açısı hesaplamadan metin tanıma ve optimizasyona kadar, kapsamlı öğreticilerimiz adım‑adım rehberlik sağlar. Projelerinizin doğruluk ve verimliliğini zahmetsizce artırın, en yeni OCR yeteneklerinin sorunsuz entegrasyonunu sağlayın. Aspose.OCR for .NET dünyasına dalın ve metin çıkarma yolculuğunuzu devrim yaratın.
 
 İşte bazı faydalı kaynaklara bağlantılar:
-- [Eğim Açısı Hesaplama]({{< relref "net/skew-angle-calculation" >}})
-- [Görüntü ve Çizim Tanıma]({{< relref "net/image-and-drawing-recognition" >}})
-- [Metin Tanıma]({{< relref "net/text-recognition" >}})
-- [OCR Yapılandırması]({{< relref "net/ocr-configuration" >}})
-- [OCR Optimizasyonu]({{< relref "net/ocr-optimization" >}})
-- [OCR Ayarları]({{< relref "net/ocr-settings" >}})
+- [Eğim Açısı Hesaplama](net/skew-angle-calculation/)
+- [Görüntü ve Çizim Tanıma](net/image-and-drawing-recognition/)
+- [Metin Tanıma](net/text-recognition/)
+- [OCR Yapılandırması](net/ocr-configuration/)
+- [OCR Optimizasyonu](net/ocr-optimization/)
+- [OCR Ayarları](net/ocr-settings/)
 
 ## Aspose.OCR Java için öğreticiler
-{{% alert color="primary" %}}
-Java uygulamalarında metin çıkarma gücünü Aspose.OCR ile ortaya çıkarın! Java öğreticilerimiz, OCR yeteneklerini zahmetsizce ustalaşmanız için kapınız. Metin tanıma, yapılandırma ve optimizasyonu kapsayan kapsamlı rehberlere dalın. Aspose.OCR'un hassasiyet ve verimliliğini açarak Java projelerinizi yükseltin, sorunsuz entegrasyon ve doğru sonuçlar sağlayın. Bugün öğreticileri keşfedin ve Java uygulamalarınızı son teknoloji OCR teknolojisiyle güçlendirin.
-{{% /alert %}}
+> [!NOTE]
+> Java uygulamalarında metin çıkarma gücünü Aspose.OCR ile ortaya çıkarın! Java öğreticilerimiz, OCR yeteneklerini zahmetsizce ustalaşmanız için kapınız. Metin tanıma, yapılandırma ve optimizasyonu kapsayan kapsamlı rehberlere dalın. Aspose.OCR'un hassasiyet ve verimliliğini açarak Java projelerinizi yükseltin, sorunsuz entegrasyon ve doğru sonuçlar sağlayın. Bugün öğreticileri keşfedin ve Java uygulamalarınızı son teknoloji OCR teknolojisiyle güçlendirin.
 
 İşte bazı faydalı kaynaklara bağlantılar:
-- [OCR Temelleri]({{< relref "java/ocr-basics" >}})
-- [OCR İşlemleri]({{< relref "java/ocr-operations" >}})
-- [Gelişmiş OCR Teknikleri]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR Temelleri](java/ocr-basics/)
+- [OCR İşlemleri](java/ocr-operations/)
+- [Gelişmiş OCR Teknikleri](java/advanced-ocr-techniques/)
 
 ## Yaygın sorunlar ve çözümler
 | Sorun | Tipik neden | Hızlı çözüm |
@@ -172,10 +166,3 @@ C: Her PDF sayfasını bir görüntüye dönüştürün (ör. Aspose.PDF kullana
 **Son Güncelleme:** 2026-12-23  
 **Test Edilen:** Aspose.OCR en son sürüm (2026 itibarıyla)  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

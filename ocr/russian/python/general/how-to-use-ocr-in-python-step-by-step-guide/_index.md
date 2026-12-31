@@ -50,10 +50,6 @@ title: Как использовать OCR в Python — пошаговое ру
 url: /ru/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR в Python – пошаговое руководство
 
 Если вам нужно **как использовать OCR** для преобразования отсканированных документов или скриншотов в редактируемый текст, этот учебник показывает полное решение на Python. Вы научитесь распознавать текст на изображении, извлекать текст из изображения, конвертировать изображение в текст и очищать OCR‑текст с помощью лёгкого AI‑постпроцессора.
@@ -233,11 +229,4 @@ This is a sample text from an image.
 
 Следующие учебники охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Преобразовать изображение в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Java’da OCR için Görüntü Yükleme – Adım Adım Rehber
 url: /tr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR için Görüntü Yükleme – Tam Programlama Rehberi
 
 Hiç **load image for OCR** yapmanız gerektiğinde hangi çağrıları yapacağınızdan emin olmadınız mı? Yalnız değilsiniz—çoğu geliştirici, ilk görüntü geldiğinde ve OCR motoru kafası karıştığında bu duvara çarpar. İyi haber şu ki, doğru adımları bildiğinizde çözüm oldukça basittir.
@@ -202,8 +198,3 @@ Artık Java’da **load image for OCR** nasıl yapılır, **how to set OCR** se�
 Sırada, farklı görüntü formatları (TIFF, BMP) ile denemeler yapın veya gürültülü taramalarda doğruluğu artırmak için OpenCV ile bir ön‑işleme adımı ekleyin. Birden çok sayfayı nasıl ele alacağınızı merak ediyorsanız, `RoiOcrExample` içindeki döngüyü sayfa indeksleri üzerinde yinelemek için genişletin.
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

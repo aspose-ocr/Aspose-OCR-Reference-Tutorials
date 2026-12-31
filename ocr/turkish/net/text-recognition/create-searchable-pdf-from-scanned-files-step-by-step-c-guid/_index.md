@@ -24,10 +24,6 @@ title: Taranmış dosyalardan aranabilir PDF oluşturma – Adım adım C# rehbe
 url: /tr/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluşturma – Tam C# Öğreticisi
 
 Hiç **create searchable PDF**'i bir yığın taranmış sayfadan oluşturmanız gerekti mi? Belki eski sözleşmeleri dijitalleştiriyorsunuzdur ya da PDF'lerinizin Windows Gezgini'nde aranabilir olmasını istiyorsunuzdur. Her iki durumda da, **convert scanned pdf**'i gerçekten arayabileceğiniz bir şeye nasıl dönüştürebileceğinizi merak ediyor olabilirsiniz.  
@@ -240,8 +236,3 @@ Bunların hepsi, **how to run OCR**'ı verimli bir şekilde çalıştırma ve **
 Artık herhangi bir taranmış belgeyi **create searchable pdf** başyapıtına dönüştürmek için eksiksiz, üretim‑hazır bir tarife sahipsiniz. OCR motorunu yapılandırarak, kaynağı yükleyerek, tanıma çalıştırarak ve sonucu kaydederek tüm süreci—ham görüntüden aranabilir, metin‑çıkartılabilir PDF'ye—tamamladınız.  
 
 Kendi dosyalarınızla deneyin, DPI veya dil ayarlarını değiştirin ve siz...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

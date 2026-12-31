@@ -48,10 +48,6 @@ title: Python में OCR का उपयोग कैसे करें –
 url: /hi/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR का उपयोग कैसे करें – छवियों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to use OCR** को Python प्रोजेक्ट में कैसे उपयोग किया जाए? आप अकेले नहीं हैं। चाहे आप रसीद स्कैनर, दस्तावेज़ आर्काइवर बना रहे हों, या सिर्फ स्क्रीनशॉट को संपादन योग्य टेक्स्ट में बदलने के बारे में जिज्ञासु हों, **extract text from image** फ़ाइलों को निकालने की क्षमता एक गेम‑चेंजर है।
@@ -67,14 +63,12 @@ url: /hi/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 - Aspose OCR पैकेज `pip` के माध्यम से इंस्टॉल किया गया:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - एक इमेज फ़ाइल जिसे आप प्रोसेस करना चाहते हैं—आइए `sample-multi-lang.png` को डेमो के रूप में उपयोग करें।
 
 इन प्री‑रिक्विज़िट्स को तैयार रखने से प्रक्रिया सुगम रहेगी और बाद में “module not found” जैसी आश्चर्यजनक त्रुटियों से बचा जा सकेगा।
-
-![Python में OCR उपयोग करने की कार्यप्रवाह](https://example.com/ocr-workflow.png "Python में OCR उपयोग करने के लिए – चरण‑दर‑चरण चित्रण")
 
 *छवि वैकल्पिक पाठ: एक आरेख जो दिखाता है कि Python में OCR का उपयोग करके छवि से टेक्स्ट कैसे निकाला जाता है।*
 
@@ -263,11 +257,5 @@ print("Recognized text:\n", ocr_result.text)
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

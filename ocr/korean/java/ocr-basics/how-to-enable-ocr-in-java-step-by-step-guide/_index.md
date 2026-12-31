@@ -49,10 +49,6 @@ title: Java에서 OCR을 활성화하는 방법 – 완전 가이드
 url: /ko/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR을 활성화하는 방법 – 전체 튜토리얼
 
 Ever wondered **how to enable OCR** in a Java project without pulling your hair out? You're not the only one. Developers building invoice‑processing pipelines or scanning apps constantly hit the same wall: the OCR engine works, but the text is riddled with typos, especially for non‑English languages.  
@@ -234,20 +230,12 @@ A: 엔진은 최대 20 MB까지의 이미지를 처리할 수 있으며, 더 �
 
 ---
 
-**Last Updated:** 2026-08-22  
-**Tested with:** Aspose OCR for Java 24.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-22  
+**테스트 환경:** Aspose OCR for Java 24.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [Aspose OCR 전체 Java OCR 튜토리얼로 이미지 텍스트 인식](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java에서 이미지 텍스트 읽기 전체 Aspose OCR 가이드](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java에서 OCR을 위한 GPU 활성화 및 이미지 텍스트 인식 방법](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

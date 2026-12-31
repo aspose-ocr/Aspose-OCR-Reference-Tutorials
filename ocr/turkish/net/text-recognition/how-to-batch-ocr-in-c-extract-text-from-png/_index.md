@@ -22,10 +22,6 @@ title: C#'ta toplu OCR nasıl yapılır – PNG'den metin çıkarma
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta toplu OCR nasıl yapılır – PNG'den metin çıkarma
 
 Hiç **toplu OCR nasıl yapılır** diye bir ekran görüntüsü yığınına ayrı ayrı program yazmadan metin çıkarmayı düşündünüz mü? Yalnız değilsiniz. Birçok projede, metinlerinin toplanması gereken onlarca PNG dosyasıyla karşılaşıyoruz ve bunları tek tek işlemek can sıkıcı.
@@ -88,8 +84,6 @@ var imagePaths = new List<string>
 ```
 
 `YOUR_DIRECTORY` kısmını gerçek klasör yolu ile değiştirin. Dinamik bir kümeniz varsa, `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` kullanıp sonucu listeye ekleyebilirsiniz. Önemli nokta, **extract text from PNG** işleminin sadece doğru dosya adlarını kuyruğa beslemek olduğudur.
-
-![Toplu OCR iş akışı](https://example.com/placeholder.png "PNG dosyaları koleksiyonunda toplu OCR'un nasıl yapılacağını gösteren diyagram")
 
 *Görsel alt metni: toplu OCR iş akışı diyagramı*
 
@@ -221,8 +215,3 @@ Artık C#'ta **how to batch OCR** çözümüne sahipsiniz; **extract text from P
 Paralelliği ayarlamaktan, kendi görüntü kaynaklarınızı eklemekten ya da sonuçları bir arama indeksine bağlamaktan çekinmeyin. **how to batch OCR** konusunda uzmanlaştığınızda sınır yok.
 
 İyi kodlamalar, OCR işlemleriniz hızlı ve hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

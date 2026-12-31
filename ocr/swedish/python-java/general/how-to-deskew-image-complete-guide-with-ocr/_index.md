@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Lär dig hur du räta upp en bild, känner igen text från en bild och bygger
   en bildförbehandlingspipeline för att ta bort brus från skanningen och konvertera
   den skannade bilden till text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Hur man räta upp en bild – Fullständig guide med OCR
 url: /sv/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man räta upp en bild – Komplett guide med OCR
 
@@ -202,8 +198,3 @@ Känn dig fri att experimentera med olika tröskelvärden, brusreduceringsradier
 ---
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tạo PDF có thể tìm kiếm bằng Python sử dụng OCR – tìm hiểu cách chuyển
   hình ảnh sang PDF, nhận dạng văn bản trong PDF và tự động hoá quy trình làm việc
   của bạn.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -55,10 +55,6 @@ tags:
 title: Tạo PDF có thể tìm kiếm trong Python – Hướng dẫn OCR toàn diện
 url: /vi/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tạo PDF có thể tìm kiếm trong Python – Hướng dẫn OCR đầy đủ
 
@@ -284,8 +280,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

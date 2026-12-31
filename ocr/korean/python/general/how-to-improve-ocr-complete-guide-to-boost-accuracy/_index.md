@@ -48,10 +48,6 @@ title: OCR을 개선하는 방법 – 정확도를 높이는 완전 가이드
 url: /ko/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 향상 방법 – 정확도 향상을 위한 완전 가이드
 
 출력 결과가 뒤죽박죽일 때 **how to improve OCR**가 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 이미지에서 추출한 원시 텍스트에 오타, 누락된 문자, 이상한 줄 바꿈이 가득할 때 난관에 부딪힙니다. 좋은 소식은? 가벼운 포스트‑프로세서를 사용하면 OCR 엔진을 교체하지 않고도 그 잡음이 섞인 데이터를 깨끗하고 검색 가능한 텍스트로 변환할 수 있습니다.
@@ -309,11 +305,5 @@ if __name__ == "__main__":
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 동작 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /it/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Estrai testo dalle immagini – Impostazioni OCR con Aspose.OCR  
 
 ## Introduzione  
@@ -150,9 +146,3 @@ Carica il tuo motore OCR, configura le impostazioni desiderate e chiama `Recogni
 - [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/net/ocr-optimization/)
 - [Imposta il conteggio dei thread per migliorare la precisione OCR in .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Riconosci testo da immagine con Aspose OCR per più lingue](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

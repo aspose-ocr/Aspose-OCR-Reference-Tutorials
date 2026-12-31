@@ -56,10 +56,6 @@ title: Realizar OCR en una imagen en Java – Extraer texto de JPG
 url: /es/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en una Imagen con Java – Extraer Texto de JPG
 
 ¿Necesitas **realizar OCR en una imagen** usando Java? Estás en el lugar correcto. En los próximos minutos verás cómo **cargar una imagen para OCR**, configurar un motor moderno y, finalmente, **extraer texto de la imagen** con solo unas pocas líneas. Sin bibliotecas misteriosas, sin configuraciones pesadas—solo código limpio y ejecutable.
@@ -228,8 +224,6 @@ Si procesas miles de archivos, habilitar `setUseGpu(true)` puede ahorrar horas e
 
 Aquí tienes el programa completo que puedes copiar y pegar en `OcrDemo.java`. Compila y se ejecuta tal cual, asumiendo que el SDK OCR está en tu classpath.
 
-
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -237,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [reconocer texto de imagen con Aspose OCR – Tutorial Completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extraer Texto de Imagen Java con Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cómo OCR Texto de Imagen con Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

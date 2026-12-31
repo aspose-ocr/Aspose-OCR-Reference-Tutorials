@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – استخراج الن�
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في C# – استخراج النص من الصور بسرعة
 
 هل تساءلت يومًا **كيف تقوم بعملية OCR دفعيًا** عندما يكون لديك مئات الصور مخزنة في مجلد؟ لست وحدك—المطورون يسألون باستمرار كيف يمكن استخراج النص من الصور دون كتابة حلقة لكل ملف. الخبر السار هو أن Aspose.OCR يزودك بطريقة نظيفة وجاهزة للتوازي **لتحويل الصور إلى نص** في بضع أسطر فقط من C#.
@@ -42,8 +38,6 @@ url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 لا خدمات إضافية، لا مفاتيح سحابية—فقط كود C# نقي يعمل محليًا.
 
 ---
-
-![تدفق عمل OCR دفعي](placeholder.png){alt="مخطط تدفق عمل OCR دفعي"}
 
 ## الخطوة 1: إعداد المشروع وتثبيت Aspose.OCR
 
@@ -259,8 +253,3 @@ class Program
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال `OcrOutputFormat.PlainText` بـ `SearchablePdf` وشاهد مدى سهولة إنشاء ملفات PDF قابلة للبحث. أو جرّب قيمًا مختلفة لـ `MaxDegreeOfParallelism` لاستخراج كل مللي ثانية على جهاز متعدد النوى.
 
 إذا واجهت أي مشاكل، تحقق مرة أخرى من مسارات المجلدات، تأكد من أن الصور قابلة للقراءة، وتأكد من أن عدد اللغة يتطابق مع النص في صورك. برمجة سعيدة، ولتكن دفعات OCR سريعة ودقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

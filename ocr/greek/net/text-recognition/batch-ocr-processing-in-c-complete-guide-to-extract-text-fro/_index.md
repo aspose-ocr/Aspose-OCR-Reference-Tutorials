@@ -55,10 +55,6 @@ title: Ομαδική επεξεργασία OCR σε C# – Πλήρης οδη
 url: /el/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία OCR σε Παρτίδες με C# – Πλήρης Οδηγός για την Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε **επεξεργασία OCR σε παρτίδες** με C# χωρίς να γράφετε ξεχωριστό βρόχο για κάθε εικόνα; Δεν είστε οι μόνοι. Όταν έχετε δεκάδες—ή και εκατοντάδες—σαρωμένες αποδείξεις, τιμολόγια ή χειρόγραφα σημειώματα, η χειροκίνητη τροφοδότηση κάθε αρχείου σε μια μηχανή OCR γίνεται γρήγορα εφιάλτης.  
@@ -274,8 +270,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

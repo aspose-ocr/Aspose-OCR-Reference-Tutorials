@@ -22,10 +22,6 @@ title: Aspose OCRでGPUメモリ上限を設定する – C# GPUガイド
 url: /ja/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRでGPUメモリ上限を設定 – 完全C#チュートリアル
 
 OCRワークロードの **GPUメモリ上限を設定** したいが、どこから始めればよいか分からないことはありませんか？ あなたは一人ではありません。高解像度のレシートや請求書を処理中にGPUのメモリが不足して壁にぶつかる開発者は多いです。朗報は、Aspose OCR の GPU サポートを使えば、数行のコードでメモリ使用量を上限設定でき、アプリケーションを安定させつつハードウェアアクセラレーションの速度向上を享受できることです。
@@ -214,10 +210,3 @@ class GpuDemo
 次のステップは？ より大きな画像や別言語で実験したり、複数の `OcrEngine` インスタンスを並列化したりしてみてください。その際は各インスタンスの `MaxMemory` が総 VRAM 予算内に収まるように調整することを忘れずに。この記事が役立ったら、チームと共有するか、問題があればコメントで教えてください。
 
 Happy coding, and may your GPU stay cool! 
-
-![GPUメモリ上限設定例](placeholder-image.png "GPUメモリ上限設定例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

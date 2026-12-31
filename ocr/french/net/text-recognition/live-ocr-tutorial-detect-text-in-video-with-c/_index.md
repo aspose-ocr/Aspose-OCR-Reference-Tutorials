@@ -25,10 +25,6 @@ title: 'Tutoriel OCR en direct : détecter du texte dans une vidéo avec C#'
 url: /fr/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR en direct : détecter du texte dans une vidéo avec C#
 
 Vous avez déjà eu besoin d’un **live OCR tutorial** qui fonctionne réellement sur un flux vidéo ? Peut‑être que vous créez une application de caméra intelligente ou une superposition de traduction en temps réel et que vous êtes bloqué sur « comment extraire le texte de chaque image ? ». La bonne nouvelle, c’est que vous n’avez pas besoin de réinventer la roue. Dans ce guide, nous parcourrons un exemple complet et exécutable qui **définit la langue OCR**, récupère des images d’une caméra, et **détecte du texte vidéo** en temps réel.
@@ -269,8 +265,3 @@ Chacune de ces extensions repose toujours sur les concepts de base que nous avon
 - Le programme complet ci‑dessus est prêt à être exécuté et constitue une base solide pour tout projet de détection de texte en temps réel.
 
 Essayez‑le, ajustez le pipeline de pré‑traitement, et voyez votre application commencer à lire le monde image par image. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

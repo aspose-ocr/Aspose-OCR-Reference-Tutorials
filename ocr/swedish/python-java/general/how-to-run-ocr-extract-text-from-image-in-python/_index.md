@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hur man kör OCR på en PNG-fil och extraherar text från bilden med en
   anpassad ordlista för förbättrad OCR‑noggrannhet. Lär dig att snabbt ladda bilden
   för OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Hur man kör OCR – Extrahera text från bild i Python
 url: /sv/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man kör OCR – Extrahera text från bild i Python
 
@@ -246,8 +242,3 @@ Om du är nyfiken på mer avancerade ämnen, kolla in handledningar om **ladda b
 Prova att byta ut `invoice_terms.txt` mot en lista med medicinsk terminologi, lägg till grekiska tecken, eller mata in motorn med ett lågupplöst foto för att se hur långt noggrannheten kan sträcka sig. Ju mer du pysslar, desto bättre förstår du avvägningarna mellan förbehandling, anpassade vokabulärer och motorinställningar.
 
 Lycka till med kodandet, och må dina OCR‑resultat alltid vara skarpa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

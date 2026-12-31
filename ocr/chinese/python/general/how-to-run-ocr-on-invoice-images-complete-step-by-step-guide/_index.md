@@ -22,10 +22,6 @@ title: 如何对发票图片进行 OCR – 完整的分步指南
 url: /zh/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在发票图像上运行 OCR – 完整分步指南
 
 是否曾想过 **如何在扫描的发票上运行 OCR** 并获得干净、可搜索的文本，而无需花费数小时进行清理？你并不是唯一有此困惑的人。在许多真实项目中，原始 OCR 输出充斥着误识别——比如把 “0” 识别成 “O”、把 “1” 识别成 “l”，甚至整段文字乱码。好消息是？只需几行 Python 代码，你不仅可以 **perform OCR on image** 文件，还能使用 Hugging Face 的轻量模型自动 **correct OCR errors**。
@@ -47,7 +43,7 @@ url: /zh/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-g
 你可以使用以下方式安装所需库：
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **专业提示：** 如果计划在 GPU 上运行 LLM，请安装带有 CUDA 支持的 `torch`（`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`）。
@@ -260,8 +256,3 @@ model_cfg = AsposeAIModelConfig(
 祝编码愉快，愿你的 OCR 结果始终清晰如水！
 
 ![在发票图像上运行 OCR 的示例](ocr_invoice_example.png "在发票上运行 OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 載入影像進行 OCR，並使用 aocr 以逐步 Python 教學在 PNG 上執行 OCR。學習除錯、記錄與最佳實踐。
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -40,10 +40,6 @@ tags:
 title: 載入圖像以作 OCR – 完整指南：對 PNG 檔案執行 OCR
 url: /zh-hant/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 載入影像以進行 OCR – 完整指南：在 PNG 檔案上執行 OCR
 
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 從影像擷取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [從影像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

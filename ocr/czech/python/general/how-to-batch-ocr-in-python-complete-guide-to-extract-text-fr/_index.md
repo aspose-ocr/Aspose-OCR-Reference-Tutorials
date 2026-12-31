@@ -29,10 +29,6 @@ title: Jak provádět hromadné OCR v Pythonu – Kompletní průvodce extrakcí
 url: /cs/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v Pythonu – Kompletní průvodce extrakcí textu z obrázků
 
 Pokud se ptáte **jak provádět hromadné OCR v Pythonu**, jste na správném místě. Tento tutoriál vám ukáže rychlý způsob, jak **extrahovat text z obrázků** a **převést naskenované stránky na text** pomocí jediné instance OCR enginu. Už žádné kopírování‑vkládání souboru po souboru – nechte kód udělat těžkou práci.
@@ -46,7 +42,7 @@ Než se pustíme dál, ujistěte se, že máte:
 * Python 3.9+ nainstalovaný (kód funguje i na 3.8, ale 3.9+ poskytuje nejnovější funkce typování).
 * Moderní OCR knihovnu – zde používáme **Aspose.OCR for Python via .NET**, která poskytuje třídu `OcrEngine` ukázanou v původním úryvku.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Složku s naskenovanými stránkami (`page1.png`, `page2.png`, …). Všechno, co umí otevřít Pillow, bude fungovat, takže PDF, TIFF nebo BMP jsou také v pořádku.
 * Trochu zvědavosti – pokud jste ještě nikdy neautomatizovali převod obrázku na text, brzy uvidíte, proč je hromadné OCR průlomové.
@@ -200,11 +196,5 @@ A: Rozhodně. Nejprve převěďte každou PDF stránku na obrázek (např. pomoc
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

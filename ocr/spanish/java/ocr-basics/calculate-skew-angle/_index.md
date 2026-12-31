@@ -67,12 +67,6 @@ url: /es/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo rotar documentos escaneados y calcular el ángulo de sesgo en Java usando Aspose.OCR
 
 ## Introducción
@@ -194,9 +188,9 @@ Ahora tienes una receta completa y lista para producción sobre **cómo rotar do
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última actualización:** 2026-06-19  
+**Probado con:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 
@@ -233,10 +227,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

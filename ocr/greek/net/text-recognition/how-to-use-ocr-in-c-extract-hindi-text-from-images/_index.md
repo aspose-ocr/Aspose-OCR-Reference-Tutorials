@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε C# – Εξαγωγή Κειμένου Χίντι από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε προτάσεις στα Χίντι από μια σαρωμένη απόδειξη; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζεται να *μετατρέψουν εικόνα σε κείμενο* για γλώσσες που χρησιμοποιούν σύνθετα σενάρια.  
@@ -200,8 +196,3 @@ Detected Hindi text:
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να αντικαταστήσετε το `Language.Hindi` με `Language.Arabic` ή `Language.ChineseSimplified` για να δείτε πώς ο ίδιος κώδικας **εξάγει κείμενο** από άλλα σενάρια. Ή πειραματιστείτε με επεξεργασία παρτίδας πολλαπλών εικόνων σε φάκελο—απλώς κάντε βρόχο πάνω στα ονόματα αρχείων και επαναχρησιμοποιήστε την ίδια παρουσία `OcrEngine` για ταχύτητα.
 
 Καλή προγραμματιστική, και εύχομαι τα αποτελέσματα του OCR σας να είναι πάντα κρυστάλλινα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

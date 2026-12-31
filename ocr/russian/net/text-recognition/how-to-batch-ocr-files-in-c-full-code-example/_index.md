@@ -26,10 +26,6 @@ title: Как пакетно выполнять OCR файлов в C# – По
 url: /ru/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно выполнять OCR файлов в C# – Полное руководство
 
 Когда‑нибудь задумывались **как пакетно выполнять OCR** для множества PDF‑файлов и сканированных изображений, не пиша отдельный цикл для каждого файла? Вы не одиноки. Большинство разработчиков сталкиваются с этой проблемой, когда нужно извлечь текст из десятков страниц за один раз. Хорошая новость? С Aspose OCR вы можете передать коллекцию файлов в один движок и позволить ему выполнить всю тяжелую работу.  
@@ -217,8 +213,3 @@ class Program
 - **Альтернативные библиотеки**: Сравните Aspose OCR с Tesseract.NET, если ищете открытый вариант — обе могут **извлекать текст из отсканированного pdf**, но различаются лицензией и точностью «из коробки».
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

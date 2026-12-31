@@ -30,10 +30,6 @@ title: คะแนนความเชื่อมั่น OCR ใน C# – 
 url: /th/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คะแนนความเชื่อมั่นของ OCR ใน C# – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะแสดง **OCR confidence scores** อย่างไรเมื่อคุณต้องการ *extract text from image*? บางทีคุณอาจกำลังพยายาม **read receipt image** เพื่อการติดตามค่าใช้จ่ายและต้องการรู้ว่าตัวอักษรใดที่เครื่องไม่แน่ใจ ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถดึงเปอร์เซ็นต์ความเชื่อมั่น, bounding boxes, และ plain text จากไฟล์ JPG ได้ในไม่กี่บรรทัดของ C#.
@@ -81,7 +77,7 @@ using Aspose.OCR.Models;
 
 ## ขั้นตอนที่ 2 – Get OCR confidence scores and OCR bounding boxes
 
-นี่คือหัวใจของบทแนะนำ. เราจะกำหนดค่า engine เพื่อให้แต่ละอักขระที่รู้จำมาพร้อมกับ **confidence score** และ **bounding box** (สี่เหลี่ยมที่ล้อมรอบ glyph). ส่วนหัว H2 เองก็มีคีย์เวิร์ดหลักตามกฎ SEO.
+นี่คือหัวใจของบทแนะนำ. เราจะกำหนดค่า engine เพื่อให้แต่ละอักขระที่รู้จำมาพร้อมกับ **confidence score** และ **bounding box** (สี่เหลี่ยมที่ล้อมรอบ glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -251,14 +247,8 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 - [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีรับตัวเลือกอักขระ OCR สำหรับอักขระที่รู้จำในการจดจำภาพ](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [วิธีใช้ Aspose OCR เพื่อผลลัพธ์ JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hur man använder OCR på skannade PDF-filer, extraherar text från PDF,
   kör OCR på PDF och konverterar skannad PDF till sökbara filer på några få steg
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: hur man använder OCR – Extrahera text från PDF med Python
 url: /sv/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hur man använder OCR – Extrahera text från PDF med Python
 
@@ -224,8 +220,3 @@ Lycklig kodning, och må dina PDF:er alltid vara sökbara!
 ![exempel på hur man använder OCR](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: GPU 가속 OCR 활성화 – 완전 C# 가이드
 url: /ko/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 가속 OCR 활성화 – 완전한 C# 가이드
 
 C# 프로젝트에서 **GPU 가속 OCR**을 활성화하는 방법을 고민해 본 적 있나요? 머리카락이 빠질 정도로 어려운 일은 아닙니다. 많은 개발자들이 특히 TIF 파일과 같은 대용량 스캔에서 고속 텍스트 추출이 필요할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.OCR을 사용하면 **GPU 가속 OCR**을 **활성화하고**, **OCR 언어를 설정**하며, **TIF** 이미지에서 텍스트를 **인식**할 수 있습니다, 몇 줄의 코드만으로 가능합니다.
@@ -249,8 +245,3 @@ class GpuDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

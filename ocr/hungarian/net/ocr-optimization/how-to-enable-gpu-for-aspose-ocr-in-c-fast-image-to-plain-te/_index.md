@@ -25,10 +25,6 @@ title: Hogyan engedélyezzük a GPU-t az Aspose OCR-hez C#-ban – Gyors kép ko
 url: /hu/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az Aspose OCR-hez C#‑ban – Gyors kép konvertálása egyszerű szöveggé
 
 Gondolkodtál már azon, **hogyan engedélyezzük a GPU-t**, amikor az Aspose OCR-t használod, hogy egy képet szerkeszthető szöveggé alakíts? Nem vagy egyedül – sok fejlesztő a teljesítménykorlátba ütközik nagy számlák vagy beolvasott szerződések feldolgozásakor. A jó hír? A kép egyszerű szöveggé alakítása villámgyors lehet, ha kihasználod a grafikus kártyádat.
@@ -215,8 +211,3 @@ Nyugodtan kísérletezz: próbálj ki különböző képfájl formátumokat, ál
 <img src="gpu-ocr.png" alt="hogyan engedélyezzük a GPU-t az Aspose OCR-rel C#‑ban – gyors kép konvertálása egyszerű szöveggé">
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg az Aspose hivatalos fórumait a mélyebb részletekért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

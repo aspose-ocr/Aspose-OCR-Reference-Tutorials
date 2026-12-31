@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Извлекать таблицы из изображения и преобразовывать изображение в таблицу
   с помощью OCR на Python. Узнайте, как загрузить изображение для OCR, читать таблицы
   и извлекать данные таблиц.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Извлечение таблиц из изображения – пошаговое руководство по OCR
 url: /ru/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Извлечение таблиц из изображения – Полный OCR‑урок
 
@@ -257,8 +253,3 @@ Row2Col1   Row2Col2   Row2Col3
 Что дальше? Попробуйте подать в OCR‑движок страницу PDF, преобразованную в изображение, или поэкспериментируйте с разными языками и шрифтами. Вы также можете напрямую передавать DataFrame в базу данных или в систему отчётности — границы только у вашего воображения.
 
 Если руководство оказалось полезным, поделитесь им, поставьте звёздочку репозиторию SDK или оставьте комментарий со своими приёмами. Приятного кодинга, и пусть ваши таблицы всегда парсятся без ошибок!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

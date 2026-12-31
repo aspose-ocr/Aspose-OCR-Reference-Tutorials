@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Uruchom model na GPU przy użyciu Aspose OCR. Dowiedz się, jak pobrać
   repozytorium Hugging Face, ustawić warstwy GPU, zaimportować Aspose OCR i w ciągu
   kilku minut załadować model Qwen2.5.
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo
@@ -24,10 +24,6 @@ tags:
 title: Uruchom model na GPU z Aspose OCR – Przewodnik krok po kroku
 url: /pl/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Uruchom model na GPU z Aspose OCR – Pełny samouczek
 
@@ -159,8 +155,3 @@ Jeśli interesuje Cię bardziej zaawansowane tunowanie GPU, zajrzyj do oficjalne
 ---
 
 *Miłego kodowania! Jeśli ten samouczek pomógł Ci uruchomić model na GPU, daj znać w komentarzach lub podziel się własnymi modyfikacjami. Im więcej eksperymentujemy razem, tym szybciej społeczność się uczy.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR GPU ile Görüntüden Metin Çıkarma – Tam C# Rehberi
 url: /tr/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU ile Görüntüden Metin Çıkarma – Tam C# Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama performansın kritik olduğu noktada takıldınız mı? Yalnız değilsiniz—birçok geliştirici OCR bir darboğaz haline geldiğinde aynı duvara çarpar. Bu öğreticide, Aspose OCR'ın GPU çalışma zamanını kullanarak görüntüden metin nasıl çıkarılır, dosyadan nasıl yüklenir ve daha sıkı kaynak kontrolü için GPU bellek sınırı nasıl ayarlanır, adım adım göstereceğiz.
@@ -261,8 +257,3 @@ Sırada ne var? Şunları düşünün:
 Kodu kendi senaryonuza uyarlamaktan çekinmeyin—belge dijitalleştirme boru hattı, gerçek‑zamanlı çeviri uygulaması ya da fiş tarama servisi olsun. Temel adımlar aynı kalır: GPU motorunu başlatın, belleği akıllıca yönetin ve her zaman güven skorunu doğrulayın.
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, birlikte sorun giderelim. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

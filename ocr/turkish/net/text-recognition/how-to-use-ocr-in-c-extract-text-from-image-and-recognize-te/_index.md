@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma ve Fotoğ
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma ve Fotoğraftan Metin Tanıma
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi, bir ekran görüntüsünden, taranmış bir makbuzdan ya da telefonunuzla çektiğiniz rastgele bir fotoğraftan kelimeleri çıkarmak için? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada resimleri aranabilir metne dönüştürmemiz gerekiyor ve bunu yerel olarak—kararsız bir internet bağlantısı olmadan—yapmak bir bulmaca gibi hissettirebilir.
@@ -267,8 +263,3 @@ Gerçek metniniz, görüntü içeriğine bağlı olarak farklılık gösterecek,
 C#'ta **OCR nasıl kullanılır** konusunu baştan sona yürüttük—motoru yapılandırma, dil kaynaklarını yükleme ve sonunda **fotoğraftan metin tanıma** ya da **JPG** dosyalarından metin tanıma, internete hiç dokunmadan. Yukarıdaki adımları izleyerek **görüntüden metin çıkarma** dosyalarını, **görüntüde OCR çalıştırma** varlıklarını ve yeni başlayanları sık sık tuzağa düşüren en yaygın sorunları halledebilirsiniz.
 
 Bir sonraki meydan okumaya hazır mısınız? Motoru bir PDF sayfasını görüntüye dönüştürerek beslemeyi deneyin ya da farklı bir dil paketini deneyerek güven puanlarının nasıl değiştiğini görün. You might
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

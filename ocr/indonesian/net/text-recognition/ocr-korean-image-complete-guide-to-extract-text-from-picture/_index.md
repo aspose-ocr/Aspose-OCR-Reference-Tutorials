@@ -25,10 +25,6 @@ title: 'OCR Gambar Korea: Panduan Lengkap untuk Mengekstrak Teks dari Gambar'
 url: /id/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Gambar Korea – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
 Pernah membutuhkan **OCR Korean image** tetapi tidak yakin pustaka mana yang dapat menangani Hangul dengan andal? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mencoba **how to extract text** dari tanda Korea, menu, atau dokumen yang dipindai.  
@@ -226,8 +222,3 @@ Sekarang Anda dapat **how to extract text** dari tanda, menu, atau dokumen yang 
 **Siap meningkatkan level?** Coba ganti `Language.Korean` dengan `Language.Arabic` atau `Language.Tamil` untuk melihat bagaimana pipeline yang sama **recognize text from image** pada skrip lain. Atau bereksperimen dengan properti `ocrEngine.Config` untuk menyempurnakan kinerja pada pemindaian yang berisik.
 
 Selamat coding, semoga hasil OCR Anda selalu tajam dan akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

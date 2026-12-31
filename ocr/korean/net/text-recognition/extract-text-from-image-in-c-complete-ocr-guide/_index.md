@@ -24,10 +24,6 @@ title: C#에서 이미지 텍스트 추출 – 완벽한 OCR 가이드
 url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 C# – 완전한 OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 거대한 TIFF 파일을 문제 없이 처리할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 디지털화나 스캔한 책의 보관—에서 OCR을 위해 이미지를 로드하고 TIFF에서 텍스트를 인식하는 기능은 곧 성공 여부를 좌우하는 핵심 기능이 됩니다.
@@ -44,8 +40,6 @@ url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 - (선택) CUDA 11+을 지원하는 GPU – GPU가 없으면 라이브러리가 자동으로 CPU 모드로 전환됩니다.
 
 그게 전부입니다. 시작해봅시다.
-
-![Aspose OCR을 사용한 C# 이미지 텍스트 추출](image-placeholder.png "Aspose OCR을 사용한 C# 이미지 텍스트 추출")
 
 ## 단계 1: 이미지에서 텍스트 추출 – OCR 엔진 초기화
 
@@ -175,8 +169,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 이제 Aspose OCR을 사용해 C#에서 **이미지에서 텍스트를 추출**하는 완전한 엔드‑투‑엔드 예제가 준비되었습니다. OCR을 위해 이미지를 로드하고, 엔진을 호출해 TIFF에서 텍스트를 인식하며, GPU와 CPU 상황을 처리함으로써 이 튜토리얼은 청구서, 여권 또는 모든 스캔 문서에 적용할 수 있는 프로덕션 수준의 기반을 제공합니다.
 
 다음은? TIFF 대신 멀티 페이지 PDF로 교체해보거나, 사용자 정의 언어 팩을 실험해보고, 출력 결과를 자연어 처리 파이프라인에 연결해 자동 데이터 추출을 시도해 보세요. 가능성은 무한합니다—코딩을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

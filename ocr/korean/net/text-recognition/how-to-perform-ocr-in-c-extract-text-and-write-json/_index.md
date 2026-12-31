@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 텍스트 추출 및 JSON 작성
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 완전 가이드
 
 C#에서 OCR을 수행하는 것은 **이미지에서 텍스트 추출**이 필요할 때 흔히 마주치는 장애물입니다. 이 가이드에서는 PNG에서 텍스트를 인식하고, 자세한 결과를 JSON 문자열로 내보내며, 마지막으로 **C# 스타일로 JSON 파일 쓰기**를 단계별로 살펴봅니다. 스캔한 양식을 보고 그 잡다한 선들을 검색 가능한 텍스트로 바꾸고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 초기에 이 문제에 부딪힙니다.
@@ -214,8 +210,3 @@ A: 네. Aspose.OCR에는 `XmlExporter`도 포함되어 있습니다. `JsonExport
 다음으로 배치 OCR 파이프라인을 탐색하거나, JSON 출력을 Azure Cognitive Search와 통합하거나, 맞춤형 언어 모델을 실험해볼 수 있습니다. C#에서 OCR 기본을 마스터하면 가능성은 무한합니다.
 
 문제에 부딪히거나 추가 확장 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 픽셀화된 스캔을 깨끗하고 검색 가능한 데이터로 바꾸는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

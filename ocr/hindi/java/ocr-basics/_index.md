@@ -10,10 +10,6 @@ url: /hi/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट इमेज निकालना – OCR मूल बातें
 
 ## परिचय
@@ -179,10 +175,3 @@ Java में थ्रेड पूल का आकार सेट करक
 **अंतिम अपडेट:** 2025-12-08  
 **परीक्षित संस्करण:** Aspose.OCR for Java 24.11  
 **लेखक:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

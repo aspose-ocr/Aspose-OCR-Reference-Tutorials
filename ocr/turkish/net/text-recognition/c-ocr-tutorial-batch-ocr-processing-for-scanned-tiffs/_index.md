@@ -22,10 +22,6 @@ title: c# OCR öğretici – Taralı TIFF'ler için Toplu OCR İşleme
 url: /tr/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Eğitimi – Taralı TIFF'ler için Toplu OCR İşleme
 
 Hiç **taralı belgelerden metin çıkarmayı** manuel olarak her şeyi yazmadan nasıl yapabileceğinizi merak ettiniz mi? İşte **c# OCR eğitimi** tam da bunu çözebilir. Bu rehberde çok sayfalı bir TIFF'i tek bir temiz çağrı ile aranabilir metne dönüştürmeyi adım adım göstereceğiz—toplu OCR işleme için mükemmel.
@@ -189,8 +185,3 @@ Bu yapı taşlarıyla veri girişini otomatikleştirebilir, arşivlerde tam meti
 Kendi görüntü dosyalarınızı değiştirin, çıktı formatını ayarlayın ya da sonuçları bir veritabanına bağlayın. OCR temellerini C#'ta kavradığınızda sınır yoktur.
 
 İyi kodlamalar, ve taramalarınız her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

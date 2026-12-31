@@ -52,10 +52,6 @@ title: C#'ta Arapça Metni OCR Nasıl Yapılır – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Arapça Metni OCR Yapma – Tam Kılavuz
 
 Arapça **OCR nasıl yapılır** sorusunu C# kullanarak, doğru kütüphaneyi bulmak için günler harcamadan merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle sağ‑dan‑sol scriptlerin biraz ekstra özen gerektirmesi nedeniyle, bir PNG dosyasından Arapça metni tanımak zorunda kaldıklarında bir duvara çarpar.
@@ -252,8 +248,3 @@ PNG dosyalarından metin tanıma, diğer sağ‑dan‑sol dillerle çalışma ve
 - [Aspose.OCR kullanarak dil seçimiyle görüntü metni çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile birden çok dilde görüntü metni tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

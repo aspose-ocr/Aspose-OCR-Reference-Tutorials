@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Предобрабатывайте изображение для OCR с автоматическим вращением, бинаризацией
   и шумоподавлением в Python. Получайте структурированный JSON‑вывод с помощью OCR‑движка.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -53,10 +53,6 @@ tags:
 title: Предобработка изображения для OCR — Полное руководство по Python
 url: /ru/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Предобработка изображения для OCR – Полное руководство на Python
 
@@ -215,17 +211,10 @@ print(f"Structured OCR result saved to {output_path}")
 
 Счастливого кодинга, и пусть ваши результаты OCR всегда будут чёткими!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, развивая техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

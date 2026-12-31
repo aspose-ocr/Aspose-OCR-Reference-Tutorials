@@ -35,10 +35,6 @@ title: How to use OCR in C# with image recognition
 url: /net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use OCR in C# with image recognition
 
 If you need to **how to use OCR** in a C# application, this guide walks you through the entire process. Whether you are digitizing scanned contracts or extracting information from photos, you’ll learn to **recognize text image** files quickly and reliably.
@@ -178,17 +174,10 @@ You now know **how to use OCR** in C# to **recognize text image** files, **load 
 
 Feel free to adapt the code to your specific use case, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Use Windows.Media.Ocr to recognize text image in C# – Full OCR Guide](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [How to Use OCR in C# – Extract Text from Image Asynchronously](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [How to Use OCR in C# – Extract Text from Image with Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

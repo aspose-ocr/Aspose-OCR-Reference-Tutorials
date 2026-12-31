@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να εκτελείτε OCR στην Python και να αναγνωρίζετε κείμενο από
   αρχεία εικόνας. Αυτός ο οδηγός δείχνει πώς να εξάγετε κείμενο από PNG και να μετατρέψετε
   την εικόνα σε κείμενο γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε Python – Πλήρης βήμ�
 url: /el/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Python – Πλήρης Βήμα‑προς‑Βήμα Εκπαιδευτικό  
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια εικόνα που μόλις τραβήξατε με το τηλέφωνό σας; Δεν είστε μόνοι—προγραμματιστές παντού χρειάζονται έναν αξιόπιστο τρόπο για να αναγνωρίζουν κείμενο από αρχεία εικόνας χωρίς να παλεύουν με πολύπλοκες εγγενείς βιβλιοθήκες.  
@@ -44,8 +40,6 @@ url: /el/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 **Prerequisites** – χρειάζεστε Python 3.8+ και το πακέτο `ocr` (εγκαθίσταται μέσω `pip install ocr`). Δεν απαιτούνται άλλα εξωτερικά εργαλεία.
 
 ---  
-
-![πώς να εκτελέσετε OCR παράδειγμα](https://example.com/ocr-demo.png "πώς να εκτελέσετε OCR σε Python – εμφανιζόμενο αναγνωρισμένο κείμενο")  
 
 *Image alt text: πώς να εκτελέσετε OCR σε Python – δείγμα εξόδου*  
 
@@ -178,8 +172,3 @@ python run_ocr.py
 Συζητήσαμε όλα όσα χρειάζεστε για να **πώς να εκτελέσετε OCR** σε Python: ενεργοποιήστε μια δοκιμαστική άδεια, δημιουργήστε ένα engine, φορτώστε ένα PNG, εκτελέστε την αναγνώριση και εκτυπώστε το αποτέλεσμα. Με λίγες μόνο γραμμές μπορείτε να **recognize text from image**, **extract text from PNG**, και **convert image to text** για οποιαδήποτε επόμενη εφαρμογή.  
 
 Δοκιμάστε το, προσαρμόστε τις ρυθμίσεις DPI ή γλώσσας, και αφήστε το engine να κάνει το σκληρό έργο. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

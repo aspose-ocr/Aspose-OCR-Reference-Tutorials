@@ -21,10 +21,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – จดจำข้อความจากสตรีม
 
 เคยสงสัยไหมว่า **วิธีทำให้ OCR** ทำงานในแอป .NET โดยไม่ต้องบันทึกรูปภาพทั้งหมดลงดิสก์ก่อน? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนต้องการ **จดจำข้อความจากสตรีม** — เช่นเมื่อประมวลผลภาพที่มาจากเครือข่าย, ฟีดกล้อง, หรือ API ของคลาวด์สตอเรจ  
@@ -271,8 +267,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - ผสานกับ Azure Functions หรือ AWS Lambda เพื่อสร้างไพป์ไลน์การสกัดข้อความแบบ serverless  
 
 ขอให้เขียนโค้ดสนุกและสตรีมของคุณคมชัดเสมอ ผลลัพธ์ OCR ของคุณก็จะไม่มีที่ติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

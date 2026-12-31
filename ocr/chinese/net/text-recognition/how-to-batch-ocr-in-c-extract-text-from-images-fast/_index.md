@@ -20,10 +20,6 @@ title: 如何在 C# 中批量 OCR – 快速提取图像文字
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 快速从图像提取文本
 
 是否曾经想过 **如何批量 OCR**，当你有数百张图片放在一个文件夹中时？ 你并不孤单——开发者经常询问如何在不为每个文件编写循环的情况下从图像中提取文本。 好消息是 Aspose.OCR 为你提供了一种简洁、支持并行的方式，只需几行 C# 代码即可 **将图像转换为文本**。
@@ -40,8 +36,6 @@ url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 无需额外服务，无需云密钥——只需本地运行的纯 C# 代码。
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="批量 OCR 工作流图"}
 
 ## 步骤 1：设置项目并安装 Aspose.OCR
 
@@ -255,8 +249,3 @@ class Program
 准备好下一步了吗？尝试将 `OcrOutputFormat.PlainText` 替换为 `SearchablePdf`，感受生成可搜索 PDF 的简便。 或者实验不同的 `MaxDegreeOfParallelism` 值，在多核机器上挤出每一毫秒的性能。
 
 如果遇到问题，请再次检查文件夹路径、确保图像可读，并确认语言枚举与图片中的文字相匹配。 祝编码愉快，愿你的 OCR 批处理快速且精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

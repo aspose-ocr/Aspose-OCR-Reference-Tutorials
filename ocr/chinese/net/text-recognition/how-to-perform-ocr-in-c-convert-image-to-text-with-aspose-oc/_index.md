@@ -28,10 +28,6 @@ title: 如何在 C# 中执行 OCR – 使用 Aspose OCR 将图像转换为文本
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 完整指南
 
 是否曾想过 **how to perform OCR** 在 C# 应用程序中，而不必与底层图像处理纠缠？你并不孤单。许多开发者需要一种可靠的方式来 **convert image to text**，尤其是在处理扫描文档或收据照片时。在本教程中，我们将逐步演示如何加载用于 OCR 的图像、运行识别引擎，最后读取提取的文本——全部使用 Aspose OCR。
@@ -230,14 +226,8 @@ This is a sample image for OCR testing.
 
 ![How to perform OCR example](/images/ocr-example.png "How to perform OCR in C# – visual overview")
 
-
 ## 相关教程
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

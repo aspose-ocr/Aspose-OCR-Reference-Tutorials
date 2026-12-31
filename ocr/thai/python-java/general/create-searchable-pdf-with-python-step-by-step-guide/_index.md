@@ -49,10 +49,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Python 
 url: /th/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ด้วย Python – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่าจะ **สร้าง PDF ที่สามารถค้นหาได้** จากหน้าที่สแกนโดยไม่ต้องใช้เครื่องมือหลายสิบอย่าง? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานของสำนักงาน ไฟล์ TIFF หรือ JPEG ที่สแกนแล้วจะถูกวางไว้บนไดรฟ์ร่วมกัน และคนถัดไปต้องคัดลอก‑วางข้อความด้วยตนเอง – ทำให้เจ็บปวด มีโอกาสผิดพลาด และเสียเวลา  
@@ -62,14 +58,14 @@ url: /th/python-java/general/create-searchable-pdf-with-python-step-by-step-guid
 ## สิ่งที่คุณต้องมี
 
 - Python 3.9+ (เวอร์ชันล่าสุดใดก็ได้)
-- แพคเกจ `aspose-ocr` และ `aspose-pdf` (ติดตั้งด้วย `pip install aspose-ocr aspose-pdf`)
+- แพคเกจ `aspose-ocr` และ `aspose-pdf` (ติดตั้งด้วย `pip install aspose-ocr-python-java aspose-pdf`)
 - ไฟล์ภาพสแกน (`.tif`, `.png`, `.jpg` หรือแม้แต่ PDF หน้าเดียวที่เป็นภาพ)
 - RAM ปริมาณปานกลาง (เอนจิน OCR มีน้ำหนักเบา; แม้แล็ปท็อปก็จัดการได้)
 
 > **เคล็ดลับมืออาชีพ:** หากคุณใช้ Windows วิธีที่ง่ายที่สุดในการรับแพคเกจคือรันคำสั่งใน PowerShell ที่เปิดด้วยสิทธิ์ผู้ดูแลระบบ
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 เมื่อเงื่อนไขเบื้องต้นเรียบร้อยแล้ว ไปดูกันที่โค้ดกันเลย
@@ -232,8 +228,3 @@ pdf_save_options.compression = "None"
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

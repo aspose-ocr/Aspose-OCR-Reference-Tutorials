@@ -23,10 +23,6 @@ title: แยกข้อความจาก PNG – บทเรียน Asp
 url: /th/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก png – คู่มือ Aspose OCR C# เต็มรูปแบบ
 
 เคยต้อง **จดจำข้อความจากไฟล์ png** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่สะอาดและเป็นบรรทัดต่อบรรทัดหรือไม่? คุณไม่ได้อยู่คนเดียว ในแอปธุรกิจขนาดเล็กหลาย ๆ ตัว ใบเสร็จจะอยู่ในรูปภาพ PNG และการดึงจำนวนเงิน วันที่ หรือชื่อผู้ขายออกมานั้นเป็นปัญหาประจำวัน  
@@ -244,8 +240,3 @@ class JsonLExample
 ลองใช้กับใบเสร็จตัวอย่างหลายใบ, ปรับค่า threshold ของความเชื่อมั่น, แล้วคุณจะเห็นว่ากองภาพที่รกกลายเป็นข้อมูลโครงสร้างพร้อมวิเคราะห์ได้เร็วแค่ไหน เมื่อคุณคุ้นเคยแล้ว, ลองทำ batch processing หรือเพิ่มโมเดล ML เล็ก ๆ เพื่อจำแนกประเภทค่าใช้จ่ายโดยอัตโนมัติ
 
 มีคำถามหรือพบวิธีปรับปรุงที่เจ๋ง? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

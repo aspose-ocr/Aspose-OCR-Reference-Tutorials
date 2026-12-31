@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Lernen Sie, wie Sie die Inferenzzeit in Python messen, ein GGUF‑Modell
   von Hugging Face laden und die GPU‑Nutzung für schnellere Ergebnisse optimieren.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Messung der Inferenzzeit – GGUF-Modell laden & GPU optimieren
 url: /de/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Inference‑Zeit messen – GGUF‑Modell laden & GPU optimieren
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![Diagramm zur Messung der Inferenzzeit](https://example.com/measure-inference-time.png){alt="Diagramm zur Messung der Inferenzzeit"}
 
 ## Schritt 1: GGUF‑Modell laden – HuggingFace‑Modell konfigurieren
 
@@ -219,8 +213,3 @@ Als Nächstes könnten Sie:
 - Das Modell mit einer echten OCR‑Pipeline kombinieren statt des hier verwendeten Dummy‑Texts.
 
 Viel Spaß beim Coden, und mögen Ihre Latenz‑Zahlen stets niedrig bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: How to enable GPU in Java OCR – Complete Step‑by‑Step Guide
 url: /java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to enable GPU in Java OCR – Complete Step‑by‑Step Guide
 
 Ever wondered **how to enable GPU** for optical character recognition in Java? You’re not the only one—developers constantly ask, “Can I make OCR faster without rewriting everything?” The short answer is yes, and the long answer is right here. In this tutorial we’ll walk through a **java ocr example** that **extracts text from JPEG** files, **converts image to text**, and leverages **GPU accelerated OCR** for blazing‑quick results.
@@ -238,19 +234,10 @@ What’s next? Try adding language packs, experiment with different image format
 
 Got more questions about GPU‑accelerated OCR or need help tweaking the settings? Drop a comment, and happy coding! 
 
-![How to enable GPU in Java OCR example](https://example.com/images/gpu-ocr-java.png "How to enable GPU in Java OCR")
-
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

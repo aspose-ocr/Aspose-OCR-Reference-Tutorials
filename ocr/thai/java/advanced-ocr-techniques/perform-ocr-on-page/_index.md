@@ -37,12 +37,6 @@ url: /th/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Specific Page Java – การสอนการจดจำอักขระด้วยแสง (OCR) ใน Java
 
 หากคุณต้องการ **extract text from an image in Java**, โดยเฉพาะเมื่อคุณสนใจเพียงหน้าเดียว, บทเรียนนี้จะแสดงให้คุณเห็นวิธีทำด้วย Aspose.OCR อย่างละเอียด เราจะเดินผ่านการตั้งค่าสภาพแวดล้อม, การนำเข้าแพ็กเกจที่จำเป็น, และการเขียนโค้ด Java ที่ทำ **ocr specific page java** อย่างรวดเร็ว เมื่อเสร็จคุณจะเข้าใจว่าการมุ่งเป้าไปที่หน้าเดียวสามารถ **improve OCR performance** ได้อย่างไร และคุณจะได้สคริปต์ที่นำกลับมาใช้ใหม่สำหรับโครงการใด ๆ ที่ต้องการการสกัดข้อความที่แม่นยำ
@@ -132,7 +126,6 @@ A: ไลบรารีทำงานกับ Java 8 ขึ้นไป ร
 **Q: มีเคล็ดลับในการเพิ่มประสิทธิภาพหรือไม่?**  
 A: ปรับขนาดภาพขนาดใหญ่ให้ประมาณ 300 DPI และลบช่องสีที่ไม่จำเป็น; นี้สามารถลดเวลา CPU ลงประมาณ 40 % ต่อภาพ.
 
-## คำถามที่พบบ่อย (เพิ่มเติม)
 **Q: Aspose.OCR รองรับข้อความที่เขียนด้วยมือหรือไม่?**  
 A: ใช่, เอนจินมีโมเดลสำหรับการจดจำลายมือในหลายภาษา ให้ความแม่นยำใกล้เคียงกับข้อความที่พิมพ์.
 
@@ -155,10 +148,3 @@ A: API ของ Java ปัจจุบันคืนค่าเป็นข�
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธีจดจำสี่เหลี่ยมหน้าสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [ตัวอย่าง Aspose OCR Java – การจดจำเส้นในภาพ](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

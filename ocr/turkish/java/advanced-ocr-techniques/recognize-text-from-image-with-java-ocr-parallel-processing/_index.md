@@ -24,10 +24,6 @@ title: Java OCR ile görüntüden metin tanıma – Paralel İşleme Rehberi
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma Java OCR ile – Paralel İşleme Rehberi
 
 Hiç **görüntüden metin tanıma** dosyalarıyla çalışmanız gerektiğinde performans darboğazına takıldıysanız? Yalnız değilsiniz. Birçok geliştirici, tek‑iş parçacıklı bir OCR motorunun çok sayfalı TIFF dosyalarını tararken bir görevi maratona dönüştürmesiyle karşılaşıyor.
@@ -182,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Görsel Özet
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt metin:* “Java OCR ile paralel işleme kullanarak görüntüden metin tanıma akışını gösteren diyagram”
 
 ---
@@ -199,8 +193,3 @@ Tam bir **java ocr example** üzerinden **görüntüden metin tanıma** dosyalar
 - Çözümü bir REST uç noktası arkasında mikroservis olarak dağıtmak ve isteğe bağlı OCR sağlamak.
 
 Deneyin, iş parçacığı sayısını ayarlayın ve boru hattınızın ne kadar hızlı olduğunu görün. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

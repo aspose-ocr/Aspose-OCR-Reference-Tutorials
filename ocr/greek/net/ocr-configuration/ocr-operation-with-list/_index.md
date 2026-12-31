@@ -71,12 +71,6 @@ url: /el/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μαζική Εξαγωγή Κειμένου από Εικόνες με Aspose.OCR για .NET
 
 ## Εισαγωγή
@@ -206,19 +200,12 @@ A: Μη διστάσετε να ζητήσετε βοήθεια στο [Aspose.O
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-07-23  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Εξαγωγή Κειμένου από Εικόνες – Ρυθμίσεις OCR με Aspose.OCR](/ocr/net/ocr-settings/)
 - [Πώς να Χρησιμοποιήσετε το AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

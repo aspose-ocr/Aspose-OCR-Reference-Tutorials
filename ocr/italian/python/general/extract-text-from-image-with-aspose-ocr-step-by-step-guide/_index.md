@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Scopri come correggere gli errori OCR ed estrarre il testo da un'immagine
   usando Aspose OCR in Python. Questa guida mostra come caricare l'immagine per l'OCR
   e pulire i risultati.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -24,13 +24,6 @@ title: Come correggere gli errori OCR – Estrarre testo da un'immagine con Aspo
   – Guida passo passo
 url: /it/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come correggere gli errori OCR – Estrarre testo da immagine con Aspose OCR – Guida passo‑passo
 
@@ -59,7 +52,7 @@ Aspose OCR combina un motore di riconoscimento veloce e accurato con un opzional
 
 ### Passo 1: Installa Aspose OCR e il post‑processore AI
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -203,11 +196,6 @@ R: Elabora le immagini in blocchi, scrivi ogni risultato in un database o in una
 R: Sì. Usa `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` prima di eseguire il post‑processore.
 
 ![Esempio di estrazione testo da immagine](extract_text_image.png "Estrai testo da immagine con Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

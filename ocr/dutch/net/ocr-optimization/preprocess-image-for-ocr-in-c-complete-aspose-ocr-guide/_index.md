@@ -30,10 +30,6 @@ title: Afbeelding voor OCR in C# voorbewerken – Complete Aspose OCR-gids
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding voor OCR preprocessen in C# – Complete Aspose OCR-gids
 
 Heb je je ooit afgevraagd hoe je **afbeelding voor OCR preprocessen** zodat de engine elk teken foutloos leest? Je bent niet de enige. In veel real‑world projecten—denk aan gescande bonnetjes, wazige ID‑foto's of gedraaide facturen—volstaat de ruwe foto gewoon niet. Het goede nieuws? Met de Aspose OCR‑bibliotheek kun je een afbeelding in een paar regels opschonen, rechtzetten en ruis verwijderen, en vervolgens aan de OCR‑engine geven voor perfecte resultaten.
@@ -220,8 +216,3 @@ Deze nuances helpen je te bepalen **wanneer je afbeelding voor OCR preprocessen*
 ## Conclusie
 
 We hebben zojuist behandeld hoe je **afbeelding voor OCR preprocessen** in C# kunt doen met de Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

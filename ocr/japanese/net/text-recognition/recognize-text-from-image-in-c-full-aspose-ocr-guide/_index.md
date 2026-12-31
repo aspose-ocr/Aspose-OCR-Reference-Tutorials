@@ -20,10 +20,6 @@ title: C#で画像からテキストを認識する – 完全なAspose OCRガ�
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを認識する – 完全 Aspose OCR チュートリアル
 
 Ever needed to **画像からテキストを認識する** but weren't sure which library to pick? Maybe you have a batch of scanned receipts, a PNG screenshot, or a handwritten note that you want to turn into searchable data. The good news: with Aspose.OCR you can do it in a few lines of C# code, and you’ll even get a tidy JSON file you can feed into other systems.
@@ -174,8 +170,3 @@ foreach (var file in pngFiles)
 エッジケースやパフォーマンスチューニングに関する質問がありますか？下にコメントを残してください—楽しいコーディングを！
 
 ![画像からテキストを認識するデモ](/images/ocr-demo.png "Aspose OCR が画像からテキストを認識する様子を示す図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: สกัดข้อความจากภาพด้วย Aspose OC
 url: /th/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR – สาธิตขั้นตอนโดยละเอียด
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำการสแกนใบเสร็จหรือยืนยันตัวตนด้วยบัตรประชาชน ข่าวดีคืออะไร? ด้วย Aspose OCR คุณสามารถโหลดรูปภาพ กำหนดพื้นที่ที่ข้อความอยู่ แล้วดึงอักขระออกมาได้ในไม่กี่บรรทัดโค้ด
@@ -206,8 +202,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **การหลังประมวลผล** – ใช้ regex หรือ fuzzy matching เพื่อลบข้อผิดพลาดของ OCR
 
 ลองนำไอเดียเหล่านี้ไปใช้ ปรับสี่เหลี่ยมให้เหมาะกับเอกสารของคุณ แล้วคุณจะมีระบบดึงข้อความที่แข็งแรงในเวลาอันรวดเร็ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

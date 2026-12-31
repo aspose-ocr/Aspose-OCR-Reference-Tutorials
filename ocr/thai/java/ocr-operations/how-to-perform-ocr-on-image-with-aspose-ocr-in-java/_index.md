@@ -57,10 +57,6 @@ title: วิธีทำ OCR บนรูปภาพด้วย Aspose OCR �
 url: /th/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนรูปภาพด้วย Aspose OCR ใน Java
 
 หากคุณต้องการ **perform OCR on image** ไฟล์ในแอปพลิเคชัน Java คู่มือนี้จะให้โซลูชันที่ครบถ้วนและพร้อมใช้งาน คุณจะได้เห็นวิธี **recognize text from JPEG** ไฟล์, **extract text from image** ข้อมูล, และ **convert image to text** โดยใช้ API สมัยใหม่ของ Aspose OCR  
@@ -222,7 +218,6 @@ Hello World
 --- 
 
 *Image illustrating the code output*  
-![ตัวอย่างการทำ OCR บนรูปภาพด้วย Aspose OCR Java](image-placeholder.png){alt="ทำ OCR บนรูปภาพด้วย Aspose OCR Java"}
 
 ## สิ่งที่คุณควรเรียนต่อไป?
 
@@ -231,8 +226,3 @@ Hello World
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR – บทแนะนำ OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [วิธีทำ OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [เตรียมข้อมูล OCR รูปภาพใน Java ด้วย Aspose OCR – เพิ่มความแม่นยำและสกัดข้อความ](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

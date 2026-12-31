@@ -61,10 +61,6 @@ title: Extrahujte hindský text z obrázků pomocí Aspose OCR – Kompletní pr
 url: /cs/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování hindského textu z obrázků pomocí Aspose OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **extrahovat hindský text** z fotografie, ale nebyli jste si jisti, kterou knihovnu použít? S Aspose OCR můžete **extrahovat hindský text** během několika řádků C# a nechat SDK zvládnout těžkou práci.  
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

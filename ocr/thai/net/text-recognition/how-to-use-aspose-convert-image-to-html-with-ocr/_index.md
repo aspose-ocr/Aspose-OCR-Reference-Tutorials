@@ -57,10 +57,6 @@ title: 'วิธีใช้ Aspose: แปลงภาพเป็น HTML ด
 url: /th/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose: แปลงรูปภาพเป็น HTML ด้วย OCR
 
 เคยสงสัย **วิธีใช้ Aspose** เพื่อแปลงรูปสแกนให้เป็น HTML ที่เรียบร้อยหรือไม่? บางทีคุณอาจมีหน้าหนังสือพิมพ์ ใบเสร็จ หรือบันทึกมือและต้องการให้ข้อความและการจัดวางคงไว้สำหรับการเผยแพร่บนเว็บ ข่าวดีคือคุณไม่จำเป็นต้องเขียนพาร์เซอร์เองหรือสู้กับการประมวลผลภาพระดับต่ำ—Aspose.OCR จะทำงานหนักให้คุณ
@@ -268,8 +264,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - [ดึงข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [จดจำข้อความในรูปด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

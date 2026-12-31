@@ -21,10 +21,6 @@ title: 在 C# 中批量 OCR 图像 – 并行 OCR JPG 扫描
 url: /zh/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中批量 OCR 图像 – JPG 扫描的并行 OCR
 
 是否曾需要**批量 OCR 图像**，但不确定如何在多个文件之间扩展工作？你并不孤单——开发者在尝试逐个读取扫描件的文本时常常遇到瓶颈。好消息是，使用 Aspose OCR，你可以**从 jpg 文件中提取文本**、**从扫描件读取文本**，以及**并行处理图像列表**，只需几行 C# 代码。
@@ -210,10 +206,3 @@ class BatchDemo
 准备好下一步了吗？尝试将语言切换为法语，添加 PDF 转图像的转换，或将 OCR 文本存入数据库。模式保持不变：一次初始化，提供列表，让 Aspose 并行完成繁重工作。
 
 有问题或想分享自己的改动吗？在下方留言吧，祝编码愉快！ 
-
-![批量 OCR 图像处理流程](https://example.com/placeholder.png "展示批量 OCR 图像工作流的示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

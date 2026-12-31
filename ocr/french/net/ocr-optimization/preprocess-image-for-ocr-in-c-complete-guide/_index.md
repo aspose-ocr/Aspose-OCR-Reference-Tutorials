@@ -51,10 +51,6 @@ title: Prétraitement d'image pour l'OCR en C# – Guide complet
 url: /fr/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraiter l'image pour l'OCR – Guide complet
 
 Vous êtes-vous déjà demandé pourquoi vos résultats d'OCR ressemblent à un méli‑mélange alors que la photo source est assez nette ? La vérité, c’est que la plupart des moteurs OCR—y compris Aspose OCR—attendent une image propre et bien alignée. **Prétraiter l'image pour l'OCR** est la première étape pour transformer un scan flou et à faible contraste en texte net et lisible par la machine.
@@ -177,8 +173,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

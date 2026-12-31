@@ -43,10 +43,6 @@ title: 如何使用 Aspose AI 后处理器提升 OCR 准确率
 url: /zh/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose AI 后处理器提升 OCR 准确率
 
 如果您需要**提升 OCR 准确率**，本指南将向您展示如何使用 Aspose AI 后处理器将原始 OCR 结果转换为干净的纯文本和**结构化 OCR 输出**。您将看到一个完整的、可运行的 Python 示例，了解每一步为何重要，并获取处理边缘情况的技巧。
@@ -68,7 +64,7 @@ url: /zh/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processo
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 `aspose-ocr` 包执行初始字符识别，而 `aspose-ai` 提供后处理引擎，能够**提升 OCR 准确率**并生成**结构化 OCR 输出**。
@@ -298,8 +294,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 与 AI 后处理器提升 OCR 准确率](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [如何使用 Aspose OCR 与 AI 提升 OCR – 步骤指南](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [使用 Aspose OCR 提升 OCR 准确率 – 完整 Python 指南](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

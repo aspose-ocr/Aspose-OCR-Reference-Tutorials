@@ -53,10 +53,6 @@ title: Crea PDF Ricercabile da Immagini Scansionate – Guida OCR Java
 url: /it/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagini Scansionate – Guida OCR Java
 
 Ti sei mai chiesto come **creare PDF ricercabili** da una pila di pagine scansionate senza spendere una fortuna in servizi di terze parti? Non sei l'unico. Molti sviluppatori si trovano di fronte allo stesso ostacolo quando devono **convertire PDF scansionati** in qualcosa che i loro utenti possano effettivamente cercare.  
@@ -242,14 +238,8 @@ Hai altre domande su **come fare OCR di un documento** in Java, o vuoi approfond
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

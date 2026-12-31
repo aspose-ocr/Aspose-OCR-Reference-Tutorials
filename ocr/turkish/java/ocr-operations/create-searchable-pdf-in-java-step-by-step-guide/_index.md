@@ -48,10 +48,6 @@ title: aspose ocr java örneğini kullanarak searchable PDF nasıl oluşturulur
 url: /tr/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java örneğini kullanarak aranabilir PDF oluşturma
 
 Ever wondered how to **create searchable pdf** files from a stack of scanned images? You’re not alone—many developers hit this roadblock when they need text‑searchable documents for archiving or compliance. The good news is that with a few lines of Java and Aspose OCR you can turn any scanned PDF into a fully searchable PDF in seconds. This tutorial shows an **aspose ocr java example** that walks you through setup, DPI and language tuning, and the final conversion call.
@@ -79,7 +75,6 @@ Ever wondered how to **create searchable pdf** files from a stack of scanned ima
 
 ---
 
-![Aranabilir PDF oluşturma örneği](image-placeholder.png "aranabilir pdf oluşturma örneği")
 [Aranabilir PDF oluşturma örneği](image-placeholder.png "aranabilir pdf oluşturma örneği")
 
 ## searchable pdf – genel bakış
@@ -227,19 +222,12 @@ Bu eklentiler, Aspose OCR ile **how to make searchable pdf**'i Java uygulaman�
 **Q: Aspose OCR olmadan aranabilir metin eklemenin bir yolu var mı?**  
 **A:** Diğer araçlar mevcut, ancak Aspose OCR, **60+ dil** desteği ve harici ikili dosya olmadan en kapsamlı Java API'sini sunar.
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-18  
+**Test Edilen:** Aspose OCR for Java 24.11  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [Aspose.OCR for Java ile PDF Belgelerini OCR'lamak](/ocr/java/ocr-operations/recognize-pdf/)
 - [Java'da OCR Metni Alın – Tam Aspose OCR Örneği](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [OCR Java Öğreticisi ile Görüntüden Aranabilir PDF Oluşturma](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

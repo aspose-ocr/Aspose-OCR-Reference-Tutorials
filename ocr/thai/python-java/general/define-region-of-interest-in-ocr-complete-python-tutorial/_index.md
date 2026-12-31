@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: กำหนดพื้นที่สนใจใน OCR เพื่อดึงข้อความสเปนจากบัตรประจำตัว เรียนรู้วิธีโหลดภาพสำหรับ
   OCR และระบุ ROI อย่างมีประสิทธิภาพ
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -29,10 +29,6 @@ title: กำหนดพื้นที่สนใจใน OCR – บทเ�
 url: /th/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดพื้นที่สนใจใน OCR – บทเรียน Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าคุณจะ **define region of interest in OCR** อย่างไรเพื่อให้คุณอ่านเฉพาะส่วนของภาพที่ต้องการ? ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนนั้น รวมถึงแสดงวิธี **load image for OCR** และสกัดข้อความภาษาสเปนจากบัตรประจำตัวด้วยเพียงไม่กี่บรรทัดของ Python.  
@@ -48,8 +44,6 @@ url: /th/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 - เคล็ดลับการจัดการกรณีขอบเช่นบัตรที่หมุนหรือสแกนที่คอนทราสต์ต่ำ.  
 
 ไม่จำเป็นต้องมีความเชี่ยวชาญ OCR มาก่อน—เพียงมีสภาพแวดล้อม Python 3 ที่ทำงานได้และไฟล์ JPEG ของบัตรประจำตัวที่คุณต้องการทดสอบ
-
-![Define region of interest illustration](placeholder.png){alt="ตัวอย่างการกำหนดพื้นที่สนใจที่แสดงสี่เหลี่ยมไฮไลท์บนภาพบัตรประจำตัว"}
 
 ## ขั้นตอนที่ 1: ติดตั้งและนำเข้าไลบรารี OCR
 
@@ -203,8 +197,3 @@ if __name__ == "__main__":
 - [วิธีสกัดข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [สกัดข้อความภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [สกัดข้อความจากภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

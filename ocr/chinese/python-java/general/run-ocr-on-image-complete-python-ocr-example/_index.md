@@ -20,10 +20,6 @@ title: 在图像上运行 OCR – 完整的 Python OCR 示例
 url: /zh/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上运行 OCR – 完整的 Python OCR 示例
 
 是否曾经需要 **在图像上运行 OCR**，但不知从何入手？你并不孤单；许多开发者在首次处理扫描文档的文本提取时都会遇到这个难题。在本教程中，我们将逐步演示一个 **Python OCR 示例**，帮助你 **从 PNG 文件中识别文本**、**加载图像进行 OCR**，以及 **从图像中提取带置信度的单词**——只需几行代码即可完成。
@@ -232,8 +228,3 @@ print(full_text)
 ### TL;DR
 
 我们展示了一个简洁的 **python OCR 示例**，演示了如何 **加载图像进行 OCR**、**在图像上运行 OCR**，以及 **从图像中提取单词** 并报告置信度。完整脚本已准备就绪，你现在掌握了将其迁移到任何需要 **从 PNG（或其他格式）识别文本** 的项目中的方法。快去尝试，调节置信度阈值，让你的应用在几分钟内具备文本感知能力。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

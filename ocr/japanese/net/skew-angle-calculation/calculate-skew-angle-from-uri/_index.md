@@ -68,10 +68,6 @@ url: /ja/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR精度を向上させる方法 – URIから傾き角度を計算する
 
 ## はじめに
@@ -200,15 +196,8 @@ A: すべての利用可能な API と使用パターンの詳細情報は [docu
 **テスト環境:** Aspose.OCR for .NET 24.11  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [OCR画像前処理のための傾き角度計算](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [画像のスペルチェックでOCR精度を向上させる](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

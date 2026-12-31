@@ -19,17 +19,11 @@ title: Wyodrębnij tekst z HEIC – Kompletny przewodnik Java
 url: /pl/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z HEIC – Kompletny przewodnik Java
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z plików HEIC** bez najpierw konwertowania ich na JPEG lub PNG? Nie jesteś sam. Wielu programistów napotyka problem, gdy aplikacja mobilna przekazuje im zdjęcie w formacie `.heic` i potrzebują wbudowanego tekstu do indeksowania lub analiz. Dobra wiadomość? Dzięki Aspose OCR for Java możesz **wyodrębnić tekst z HEIC** bezpośrednio — bez dodatkowego kroku konwersji.  
 
 W tym samouczku pokażemy także, jak **przekształcić HEIC na tekst** w jednym, czystym potoku, abyś mógł wkleić kod do dowolnego projektu Java i od razu zacząć wyciągać ciągi znaków z tych wysokowydajnych obrazów.
-
-![przykład wyodrębniania tekstu z heic](https://example.com/placeholder.png "przykład wyodrębniania tekstu z heic")
 
 ## Czego się nauczysz
 
@@ -228,8 +222,3 @@ Teraz możesz:
 Następnie możesz zbadać **osadzanie wyniku OCR w indeksie przeszukiwalnym** (np. Elasticsearch) lub **dodawanie przetwarzania wstępnego obrazu**, aby zwiększyć dokładność przy słabo kontrastowych zdjęciach HEIC. Nie ma granic — eksperymentuj, mierz i iteruj.
 
 Masz pytania lub napotkałeś trudny plik HEIC? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

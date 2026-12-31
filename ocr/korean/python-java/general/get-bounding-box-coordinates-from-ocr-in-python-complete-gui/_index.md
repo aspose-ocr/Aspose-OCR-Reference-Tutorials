@@ -28,7 +28,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -60,10 +60,6 @@ title: Python에서 OCR을 사용해 경계 상자 좌표 얻기 – 완전 가�
 url: /ko/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR을 사용해 바운딩 박스 좌표 가져오기 – 완전 가이드
 
 스캔한 청구서의 모든 단어에 대해 **바운딩 박스 좌표**를 얻어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 텍스트를 이미지 위에 표시하거나 가리거나, 후속 분석에 전달해야 할 때가 있습니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose.OCR만 있으면 텍스트 **와** 정확한 위치를 한 번에 가져올 수 있다는 것입니다.
@@ -87,7 +83,7 @@ url: /ko/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - 머신에 Python 3.8+이 설치되어 있어야 합니다.  
 - 활성화된 Aspose.OCR for Python 라이선스 또는 무료 체험판(라이선스 없이도 사용 가능하지만 워터마크가 추가됩니다).  
-- `pip install aspose-ocr` (PyPI에 등록된 패키지 이름).  
+- `pip install aspose-ocr-python-java` (PyPI에 등록된 패키지 이름).  
 - `invoice.png` 라는 샘플 이미지를 참조 가능한 폴더에 배치합니다.
 
 그게 전부—무거운 프레임워크도, 외부 서비스도 필요 없습니다. 바로 시작해 보세요.
@@ -99,7 +95,7 @@ url: /ko/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 먼저 Aspose OCR 패키지와 내장 `json` 모듈이 사용 가능한지 확인합니다. `json` 모듈은 Python에 기본 포함되어 있으므로 Aspose만 설치하면 됩니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 이제 스크립트에서 임포트합니다:
@@ -312,18 +308,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제를 제공합니다.
 
-- [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 인식에서 JSON 결과를 사용하기 위한 Aspose OCR 활용법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

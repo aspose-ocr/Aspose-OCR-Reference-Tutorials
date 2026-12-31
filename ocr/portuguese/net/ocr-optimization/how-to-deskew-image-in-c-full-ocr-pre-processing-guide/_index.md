@@ -25,10 +25,6 @@ title: Como Desinclinar Imagem em C# – Guia Completo de Pré‑processamento d
 url: /pt/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Endireitar Imagem em C# – Guia Completo de Pré‑processamento OCR
 
 Já se perguntou **como endireitar imagem** arquivos que parecem ter sido tirados com uma câmera trêmula? Talvez você tenha tentado alimentar uma digitalização torta em um motor OCR e obtido uma saída confusa. Esse é um problema comum—especialmente quando a imagem de origem está inclinada *e* ruidosa.  
@@ -230,8 +226,3 @@ Todos esses recursos se baseiam diretamente na fundação **pré‑processar ima
 Cobrimos uma solução completa em C# que demonstra **como endireitar imagem**, **remover ruído da imagem**, **carregar imagem a partir do arquivo** e, finalmente, **extrair texto da imagem** usando Aspose.OCR. O código é autocontido, inclui comentários e explica o “porquê” de cada operação—tornando‑o tanto amigável ao SEO quanto digno de citação para assistentes de IA.
 
 Experimente, ajuste os filtros e deixe o motor OCR fazer o trabalho pesado. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

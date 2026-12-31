@@ -22,10 +22,6 @@ title: C#でテーブルをCSVとして保存 – 完全なAspose OCRガイド
 url: /ja/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でテーブルを CSV として保存 – 完全 Aspose OCR ガイド
 
 スキャンした請求書やスプレッドシートのスクリーンショットだけが手元にあるとき、**テーブルを CSV として保存**したいと思ったことはありませんか？ あなただけではありません。実際のプロジェクトでは、ソースデータが画像として存在し、機械が読み取れる形式に変換するのは歯を抜くような作業です。  
@@ -49,8 +45,6 @@ url: /ja/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 | 基本的な C# の知識 | 自分のシナリオに合わせて例を調整するため |
 
 これらが馴染みのないものでも、Microsoft から最新の .NET SDK を取得し、`dotnet add package Aspose.OCR` で NuGet パッケージをインストールすれば OKです。他の外部ライブラリは不要です。
-
-![Aspose OCR を使用してテーブルを CSV として保存する方法を示す図](image-placeholder.png "テーブルを CSV として保存する図")
 
 ## ステップ 1: テーブルが含まれる画像を読み込む
 
@@ -259,8 +253,3 @@ class Program
 区切り文字を変える、ロギングを追加する、画像をリアルタイムで受け取る Web API と統合するなど、自由に実験してください。これで **テーブルを CSV として保存** するワークフローの土台が整いました。
 
 Happy coding, and may your CSVs always be perfectly aligned!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

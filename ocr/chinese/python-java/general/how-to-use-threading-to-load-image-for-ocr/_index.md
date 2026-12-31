@@ -21,10 +21,6 @@ title: 如何使用线程加载图像进行 OCR
 url: /zh/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用线程加载图像进行 OCR
 
 是否曾想过 **如何使用线程** 在不冻结应用的情况下加载图像进行 OCR？无论你是在构建桌面扫描仪、Web 服务，还是处理海量图片的简单脚本，这种情况都会出现。好消息是？只需几行 Python 代码和正确的线程模式，就能在 OCR 引擎工作时保持 UI 的流畅。
@@ -201,8 +197,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

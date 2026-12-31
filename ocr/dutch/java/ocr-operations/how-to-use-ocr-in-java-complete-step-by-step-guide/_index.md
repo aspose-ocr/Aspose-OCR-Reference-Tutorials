@@ -23,10 +23,6 @@ title: Hoe OCR in Java te gebruiken – Complete stap‑voor‑stap gids
 url: /nl/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in Java – Complete stapsgewijze gids
 
 Heb je ooit **how to use OCR** nodig gehad op een scheve screenshot en je afgevraagd waarom de output eruitziet als wartaal? Je bent niet de enige. In veel real‑world apps—het scannen van bonnetjes, het digitaliseren van formulieren, of het halen van tekst uit memes—betrouwbare resultaten hangen af van een paar eenvoudige instellingen.
@@ -198,8 +194,3 @@ Klaar voor de volgende stap? Probeer het ROI‑rechthoek te wijzigen om op versc
 Heb je meer vragen over OCR, beeld‑preprocessing, of Java‑integratie? Laat een reactie achter, en happy coding! 
 
 ![Voorbeeld van hoe OCR te gebruiken](/images/ocr-demo.png "hoe OCR te gebruiken – Java‑voorbeeld dat preprocessing en resultaat toont")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

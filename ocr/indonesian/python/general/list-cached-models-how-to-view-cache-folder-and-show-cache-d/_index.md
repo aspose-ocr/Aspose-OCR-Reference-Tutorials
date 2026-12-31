@@ -26,10 +26,6 @@ title: Daftar model yang di‑cache – cara melihat folder cache dan menampilka
 url: /id/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list cached models – panduan cepat untuk melihat direktori cache
 
 Pernah bertanya-tanya bagaimana cara **list cached models** di workstation Anda tanpa harus menggali folder yang tidak jelas? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka perlu memverifikasi model AI mana yang sudah disimpan secara lokal, terutama ketika ruang disk terbatas. Kabar baik? Dalam beberapa baris saja Anda dapat **list cached models** dan **show cache directory**, memberi Anda visibilitas penuh ke folder cache Anda.
@@ -203,8 +199,6 @@ Jalankan dan Anda akan langsung melihat daftar model yang di‑cache **dan** lok
 
 ## Gambaran Visual
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – output konsol yang menampilkan nama model yang di‑cache dan jalur direktori cache.*
 
 ## Kesimpulan
@@ -214,8 +208,3 @@ Kami telah membahas semua yang Anda perlukan untuk **list cached models**, **sho
 Selanjutnya, Anda mungkin ingin menjelajahi **how to clear the cache** secara programatik, atau mengintegrasikan panggilan ini ke dalam pipeline deployment yang lebih besar yang memvalidasi ketersediaan model sebelum meluncurkan pekerjaan inferensi. Bagaimanapun, Anda kini memiliki dasar untuk mengelola penyimpanan model AI lokal dengan percaya diri.  
 
 Ada pertanyaan tentang SDK AI tertentu? Tinggalkan komentar di bawah, dan selamat mengelola cache!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

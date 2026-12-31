@@ -56,22 +56,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -81,10 +66,6 @@ tags:
 title: Öka bildkontrasten i Java OCR – Komplett programmeringsguide
 url: /sv/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Öka bildkontrast i Java OCR – Komplett programmeringsguide
 
@@ -107,8 +88,6 @@ I den här handledningen går vi igenom ett praktiskt, end‑to‑end‑exempel 
 - Ett exempel på en brusig JPEG/PNG som du vill köra OCR på.  
 
 Om du har det, låt oss dyka in.
-
-![exempel på ökad bildkontrast Java OCR](https://example.com/ocr-contrast.png "öka bildkontrast")
 
 *Bildens alt‑text: exempel på ökad bildkontrast Java OCR*
 
@@ -336,8 +315,3 @@ A: Att överdriva kontrasten kan skapa hårda kanter som slår ihop närliggande
 
 **Q: Hur skiljer sig brusreducering från skärpning?**  
 A: Brusreducering jämnar ut slumpmässiga pixelspikar, medan skärpning förstärker kanter. Att köra dem i denna ordning (brus...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man ein Bild für OCR entzerrt – Schritt‑für‑Schritt C#‑Anle
 url: /de/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt – Vollständiges C# OCR‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt**, damit Ihre OCR‑Engine den Text tatsächlich liest? Sie sind nicht allein. In vielen realen Projekten – gescannte Quittungen, fotografierte Verträge oder unscharfe Belege von einer Handykamera – ist das Bild nicht perfekt gerade. Eine gekippte Seite verwirrt den Zeichenerkenner, und das Ergebnis ist ein Durcheinander von Unsinn.
@@ -251,8 +247,3 @@ All diese Schritte lassen sich in dieselbe `FilterBuilder`‑Kette einfügen und
 ## Fazit
 
 Wir haben alles behandelt, was Sie über **wie man ein Bild entneigt** für OCR wissen müssen, warum die Anpassung des Kontrasts ein günstiger, aber wirkungsvoller Weg ist, die **OCR‑Genauigkeit zu verbessern**, und wie Sie **Text aus Bild** mit einer sauberen, wiederverwendbaren 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

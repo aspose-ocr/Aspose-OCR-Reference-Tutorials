@@ -35,10 +35,6 @@ title: Скачивание всех ресурсов и языковых пак
 url: /ru/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скачайте все ресурсы и языковые пакеты в C# – полное руководство
 
 Если вам нужно **скачать все ресурсы** для библиотеки, работающей с языковыми данными, это руководство покажет, как сделать это в C#. Независимо от того, хотите ли вы **скачать языковой пакет** для OCR, настроить **автоскачивание ресурсов** или получить конкретные файлы, нижеописанные шаги покрывают все сценарии.
@@ -271,8 +267,3 @@ OCR result: The quick brown fox jumps over the lazy dog.
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

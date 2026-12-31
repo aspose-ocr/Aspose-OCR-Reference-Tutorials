@@ -23,10 +23,6 @@ title: How to Deskew Image with Aspose OCR – Complete C# Guide
 url: /net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image with Aspose OCR – Complete C# Guide
 
 How to deskew image is a common hurdle when you’re trying to extract text from a skewed photo. If you’ve ever struggled to **preprocess image for OCR**, you’ll appreciate a clean, straightened file that also **reduces noise** before you **recognize text from image**.  
@@ -208,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Below is a placeholder illustration showing the original skewed image on the left and the deskewed, denoised version on the right.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – visual comparison of original vs. processed image.
 
 ## Conclusion
@@ -217,8 +211,3 @@ Below is a placeholder illustration showing the original skewed image on the lef
 We’ve covered **how to deskew image** using Aspose OCR, walked through **preprocess image for OCR** with noise reduction, and demonstrated a clean way to **recognize text from image** in C#. By chaining `AdaptiveDeskewFilter`, `NoiseReductionFilter`, and an optional `ColorChannelFilter`, you get a robust pipeline that works on most real‑world photos.
 
 What’s next? Try swapping the red channel filter for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

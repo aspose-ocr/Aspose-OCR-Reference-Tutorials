@@ -42,10 +42,6 @@ title: Java'da Şifreli PDF'den Metin Çıkarma – Tam Rehber
 url: /tr/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifreli PDF'den Metin Çıkarma Java’da – Tam Kılavuz
 
 Hiç **şifreli PDF'den metin çıkarma** konusunda zorlanmadan merak ettiniz mi? Belki bir şifre korumalı rapor aldınız ve ham içeriği indeksleme, analiz veya sadece hızlı bir okuma için ihtiyacınız var. İyi haber? Bunu Java’da yapabilirsiniz—manuel şifre çözmeye gerek yok—Aspose OCR kullanarak.
@@ -230,8 +226,3 @@ Tüm bunlar tek bir, kolay‑çalıştırılabilir sınıfa sığar—harici ara
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

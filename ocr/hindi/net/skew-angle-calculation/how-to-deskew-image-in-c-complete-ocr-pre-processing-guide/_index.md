@@ -24,10 +24,6 @@ title: C# में छवि को डेस्क्यू कैसे क�
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण OCR प्री‑प्रोसेसिंग गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है इससे पहले कि आप उन्हें OCR इंजन को दें? आप अकेले नहीं हैं। स्कैन किए गए दस्तावेज़ अक्सर तिरछे, शोरयुक्त, या कम‑कॉन्ट्रास्ट होते हैं, और यह किसी भी टेक्स्ट‑रिकग्निशन प्रयास को बिगाड़ देता है।  
@@ -238,8 +234,3 @@ and the OCR engine has correctly read them.
 अगले कदम? विभिन्न फ़िल्टर स्ट्रेंथ के साथ प्रयोग करें, शुद्ध ब्लैक‑एंड‑व्हाइट आउटपुट के लिए `BinarizationFilter` जोड़ें, या साफ़ की गई इमेज को डाउनस्ट्रीम NLP पाइपलाइन में फीड करें। यही पैटर्न रसीदों, पासपोर्ट और ऐतिहासिक दस्तावेज़ों के लिए भी काम करता है।  
 
 क्या आपके पास अन्य भाषाओं या फ्रेमवर्क में **OCR का उपयोग कैसे करें** के बारे में और प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

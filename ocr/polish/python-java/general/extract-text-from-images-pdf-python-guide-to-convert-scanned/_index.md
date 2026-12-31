@@ -34,10 +34,6 @@ title: Wyodrębnij tekst z obrazów PDF – Przewodnik Pythona do konwersji zesk
 url: /pl/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów PDF – Przewodnik Pythona do konwertowania zeskanowanych dokumentów na tekst
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów pdf** bez spędzania godzin na przepisywaniu? W tym przewodniku pokażemy, jak **przekształcić zeskanowane dokumenty na tekst** przy użyciu prostego asynchronicznego przepływu pracy OCR w Pythonie.  
@@ -52,8 +48,6 @@ Jeśli kiedykolwiek patrzyłeś na stos zeskanowanych PDF‑ów i pomyślałeś:
 - Pobieranie wyników, łączenie ich z plikami źródłowymi i wyświetlanie czystego wyjścia.  
 
 **Wymagania wstępne**: Python 3.8+, podstawowa znajomość `asyncio` lub `concurrent.futures` oraz biblioteka OCR udostępniająca klasę `OcrEngine` podobną do tej w przykładzie (np. Aspose.OCR, wrapper Tesseract lub własny wrapper). Nie wymaga skomplikowanej konfiguracji — wystarczy zainstalować bibliotekę i możesz zaczynać.
-
-![wyodrębnić tekst z obrazów pdf](https://example.com/placeholder.png "Zrzut ekranu wyniku OCR – wyodrębnić tekst z obrazów pdf")
 
 ## Wyodrębnianie tekstu z obrazów PDF – Konfiguracja silnika OCR
 
@@ -209,11 +203,5 @@ Masz własny pomysł, który chciałbyś podzielić — może OCR na notatkach o
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

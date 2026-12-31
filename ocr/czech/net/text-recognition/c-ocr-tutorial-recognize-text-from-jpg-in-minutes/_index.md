@@ -21,10 +21,6 @@ title: c# OCR tutoriál – Rozpoznání textu z JPG během několika minut
 url: /cs/net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Rozpoznání textu z JPG během několika minut
 
 Už jste někdy potřebovali **c# ocr tutorial**, který vás opravdu provede od nuly až po čtení textu v souboru JPEG? Nejste sami. Ať už vytváříte skener pasů, zaznamenávač účtenek, nebo jste jen zvědaví na extrakci slov z obrázků, tento průvodce vám přesně ukáže, jak **rozpoznat text z jpg** pomocí Aspose.OCR.  
@@ -232,8 +228,3 @@ Odtud můžete dále zkoumat:
 - Integrace OCR kroku do webového API pro zpracování obrázků za běhu.
 
 Neváhejte experimentovat s různou kvalitou obrázků, přidávat předzpracování (odstranění šumu, binarizaci) nebo kombinovat výstup s databází pro prohledávatelné archivy. Šťastné programování a ať jsou vaše OCR výsledky vždy naprosto jasné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

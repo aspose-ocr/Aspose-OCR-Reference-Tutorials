@@ -51,10 +51,6 @@ title: Java에서 이미지의 텍스트 인식 – 완전한 OCR 가이드
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 텍스트 인식 – 완전한 OCR 가이드
 
 If you need to **이미지에서 텍스트 인식** in a Java application, this tutorial shows you exactly how. By the end of the guide you’ll be able to extract text from image files, improve OCR accuracy, and run OCR on PNG assets with multi‑core and GPU support.
@@ -216,8 +212,6 @@ Because the engine is already configured for multi‑core and GPU, this loop can
 
 Putting everything together, here’s a self‑contained class you can copy‑paste into an IDE, add the proper Maven dependency, and run immediately:
 
-
-
 ## 다음에 배워야 할 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -225,8 +219,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR 감지 영역 모드로 Java에서 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Aspose.OCR로 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

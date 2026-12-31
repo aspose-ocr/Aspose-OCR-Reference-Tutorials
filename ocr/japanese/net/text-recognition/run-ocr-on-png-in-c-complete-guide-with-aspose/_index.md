@@ -21,10 +21,6 @@ title: C#でPNG画像にOCRを実行する – Asposeを使った完全ガイド
 url: /ja/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPNGのOCRを実行 – Asposeによる完全ガイド
 
 **PNG** ファイルに対して **OCR を実行** したいけど、どこから始めればいいか分からないことはありませんか？ 開発者は高解像度のスクリーンショット、領収書、スキャンした図面から *テキストを抽出* する方法を常に質問しています。このチュートリアルでは、Aspose.OCR ライブラリを使用して **PNG の OCR を実行** する実用的なエンドツーエンドのソリューションを、純粋な C# で解説します。
@@ -233,8 +229,6 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 
 <img src="https://example.com/ocr-output.png" alt="Run OCR on PNG example output showing extracted invoice text">
 
-*Alt テキストには主要キーワードを含め、SEO 要件を満たしています。*
-
 ---
 
 ## 結論
@@ -244,8 +238,3 @@ ocrEngine.PreprocessOptions = PreprocessOptions.EnhanceContrast | PreprocessOpti
 次のステップは？ `LanguageModel.English` を別言語に差し替えてみる、ノイズが多いスキャン向けに `PreprocessOptions` を試す、あるいは結果を全文検索インデックスに統合するなど、可能性は無限です。今回書いたコードは、これらすべての冒険の再利用可能な基盤となります。
 
 問題が発生したらコメントを残すか、Aspose のドキュメントで詳細設定を確認してください。コーディングを楽しみながら、頑固な PNG を編集可能なテキストへ変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

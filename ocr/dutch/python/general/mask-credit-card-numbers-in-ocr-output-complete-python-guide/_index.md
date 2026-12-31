@@ -23,10 +23,6 @@ title: Maskeer creditcardnummers in OCR‑uitvoer – Complete Python‑gids
 url: /nl/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creditcardnummers maskeren – Complete Python-gids
 
 Heb je ooit **creditcardnummers moeten maskeren** in tekst die rechtstreeks uit een OCR‑engine komt? Je bent niet de enige. In gereguleerde sectoren kan het blootstellen van een volledige PAN (Primary Account Number) je in de problemen brengen bij PCI‑compliance‑auditors. Het goede nieuws? Met een paar regels Python en de post‑processing‑hook van AsposeAI kun je automatisch de middelste acht cijfers verbergen en veilig blijven.
@@ -41,7 +37,7 @@ In deze tutorial lopen we door een real‑world scenario: OCR uitvoeren op een b
 - Manieren om het patroon uit te breiden voor meerdere kaartformaten of internationale nummers.
 - Verwachte output en hoe je kunt verifiëren dat de maskering heeft gewerkt.
 
-> **Prerequisites** – Je moet een werkende Python 3‑omgeving hebben, het Aspose.AI for OCR‑pakket geïnstalleerd (`pip install aspose-ocr`), en een voorbeeldafbeelding (bijv. `receipt.png`) die een creditcardnummer bevat. Er zijn geen andere externe services vereist.
+> **Prerequisites** – Je moet een werkende Python 3‑omgeving hebben, het Aspose.AI for OCR‑pakket geïnstalleerd (`pip install aspose-ocr-python-net`), en een voorbeeldafbeelding (bijv. `receipt.png`) die een creditcardnummer bevat. Er zijn geen andere externe services vereist.
 
 ---
 
@@ -242,10 +238,3 @@ We hebben je net laten zien hoe je **creditcardnummers kunt maskeren** in OCR‑
 Klaar voor de volgende stap? Probeer deze maskering te koppelen aan een **database‑invoeg**‑routine die alleen de laatste vier cijfers opslaat voor referentie, of integreer een **batch‑processor** die ’s nachts een hele map bonnen scant. Je kunt ook andere **OCR post‑processing**‑taken verkennen, zoals adresstandaardisatie of taaldetectie—elk volgt hetzelfde patroon dat we hier hebben gebruikt.
 
 Heb je vragen over randgevallen, prestaties, of hoe je de code kunt aanpassen voor een andere OCR‑bibliotheek? Laat een reactie achter hieronder, en laten we het gesprek voortzetten. Veel plezier met coderen, en blijf veilig!
-
-![Diagram dat laat zien hoe het maskeren van creditcardnummers werkt in een OCR‑pipeline](https://example.com/images/ocr-mask-flow.png "Diagram van OCR post‑processing maskeringsstroom")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

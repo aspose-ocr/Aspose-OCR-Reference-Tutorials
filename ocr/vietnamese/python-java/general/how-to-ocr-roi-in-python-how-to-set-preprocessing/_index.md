@@ -22,10 +22,6 @@ title: Cách OCR ROI trong Python – Cách thiết lập tiền xử lý
 url: /vi/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR ROI trong Python – Cách thiết lập tiền xử lý
 
 Bạn đã bao giờ tự hỏi **cách OCR ROI** trong một hình ảnh hoá đơn nhiễu mà không cần tải toàn bộ trang vào bộ nhớ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, chúng ta chỉ cần một vài trường—tên khách hàng, địa chỉ, tổng tiền—nên việc quét toàn bộ tài liệu là quá mức.
@@ -39,7 +35,7 @@ Kết thúc hướng dẫn, bạn sẽ có một script sẵn sàng chạy để
 ## Những gì bạn cần
 
 - **Python 3.8+** (code hoạt động trên bất kỳ phiên bản gần đây nào)  
-- **Aspose OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – cài đặt bằng `pip install aspose-ocr-python-java`  
 - Một hình ảnh mẫu (ví dụ: `invoice.png`) đặt trong thư mục bạn có thể tham chiếu  
 - Kiến thức cơ bản về hàm Python và cú pháp hướng đối tượng  
 
@@ -210,8 +206,3 @@ Bạn đã có một ví dụ hoàn chỉnh, có thể chạy được, cho th�
 Sẵn sàng cho bước tiếp theo? Hãy thử điều chỉnh tọa độ ROI cho loại tài liệu khác, hoặc thử các cờ tiền xử lý bổ sung như `sharpen` hoặc `noise_reduction`. Tính linh hoạt của Aspose OCR cho phép bạn tùy chỉnh pipeline cho hầu hết mọi chất lượng hình ảnh.
 
 Nếu gặp khó khăn, kiểm tra đầu ra console để tìm các vùng rỗng và xem lại cài đặt tiền xử lý. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

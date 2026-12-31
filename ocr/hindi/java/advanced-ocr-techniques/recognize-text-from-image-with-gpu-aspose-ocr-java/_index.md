@@ -24,10 +24,6 @@ title: GPU Aspose OCR (Java) के साथ छवि से टेक्स�
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU Aspose OCR (Java) के साथ छवि से टेक्स्ट पहचानें
 
 क्या आपको कभी Java बैकएंड पर जल्दी से **छवि से टेक्स्ट पहचानने** की जरूरत पड़ी है? Aspose OCR की GPU एक्सेलेरेशन के साथ आप प्रत्येक स्कैन में सेकंड बचा सकते हैं—CPU को मेगाबाइट्स पिक्सल प्रोसेस करने का इंतजार नहीं करना पड़ेगा। इस ट्यूटोरियल में हम GPU को चालू करने, वैकल्पिक रूप से **GPU मेमोरी लिमिट सेट करने**, और अंत में **OCR के लिए छवि लोड करने** के चरणों को देखेंगे ताकि आप कुछ ही कोड लाइनों में साफ़ टेक्स्ट स्ट्रिंग प्राप्त कर सकें।
@@ -147,8 +143,3 @@ Total          $3.75
 | **पहली बार चलाने पर धीमी प्रदर्शन** | GPU कॉन्टेक्स्ट इनिशियलाइज़ेशन ओवरहेड | वास्तविक कार्यभार से पहले एक छोटी डमी छवि प्रोसेस करके इंजन को वार्म‑अप करें |
 
 याद रखें, **set gpu memory limit** वैकल्पिक है लेकिन
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

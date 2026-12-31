@@ -51,10 +51,6 @@ title: Come eseguire l'OCR su un'immagine e riconoscere il testo scritto a mano
 url: /it/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su immagine e riconoscere testo scritto a mano
 
 Hai mai avuto bisogno di **recognize handwritten text** da una foto ma hai continuato a ottenere spazzatura? Non sei l'unico. In molti progetti—app per la gestione delle ricevute, app per prendere appunti o strumenti di archiviazione—l'OCR per testo scritto a mano può sembrare inseguire un bersaglio in movimento.  
@@ -313,10 +309,3 @@ for (String path : imagePaths) {
 - [Esempio Aspose Ocr Java Riconoscere Testo da Immagine Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Preprocess Image Ocr in Java per aumentare l'accuratezza estrazione testo](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Come abilitare GPU per Ocr in Java Riconoscere testo da immagine](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

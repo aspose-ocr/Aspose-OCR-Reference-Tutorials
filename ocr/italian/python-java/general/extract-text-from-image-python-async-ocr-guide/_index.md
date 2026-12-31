@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Estrai testo da un'immagine in Python usando Aspose OCR. Scopri come
   convertire un'immagine scannerizzata in testo con codice asincrono in pochi minuti.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -18,10 +18,6 @@ tags:
 title: Estrai testo da immagine con Python – Guida OCR asincrona
 url: /it/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Estrarre testo da immagine Python – Guida OCR asincrono
 
@@ -39,8 +35,6 @@ Prima di immergerci, assicurati di avere:
 - Familiarità di base con `asyncio` (se non ce l'hai, non preoccuparti – spiegheremo ogni passaggio)
 
 Non sono richieste dipendenze di sistema aggiuntive; Aspose OCR include tutto il necessario.
-
-![Diagramma che mostra il flusso OCR asincrono – estrarre testo da immagine python](https://example.com/async-ocr-diagram.png "flusso OCR asincrono – estrarre testo da immagine python")
 
 ## Passo 1 – Configurare la funzione di supporto asincrona  
 
@@ -187,8 +181,3 @@ Sentiti libero di adattare il codice ai tuoi flussi di lavoro—che tu stia cost
 - Integrare con un framework web come FastAPI per un servizio OCR RESTful.
 
 Buona programmazione e divertiti a trasformare quelle immagini scansionate in testo ricercabile e modificabile!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

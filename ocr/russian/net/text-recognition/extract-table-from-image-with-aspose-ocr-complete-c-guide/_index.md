@@ -26,10 +26,6 @@ title: Извлечение таблицы из изображения с пом
 url: /ru/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение таблицы из изображения – Полное руководство по C#  
 
 Когда‑нибудь вам нужно было **extract table from image**, но вы не знали, какая библиотека справится с этим без горы ручного парсинга? Вы не одиноки. Во многих проектах по обработке счетов‑фактур или сканированию чеков основной проблемой является преобразование шумного битмапа в структурированную таблицу, которую может использовать ваша downstream система.  
@@ -275,8 +271,3 @@ First cell value: Item
 ### Заключение  
 
 Мы только что продемонстрировали, как **extract table from image** с помощью Aspose OCR, преобразовать эту таблицу в чистый JSON и даже десериализовать его в объекты C#. Та же схема  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

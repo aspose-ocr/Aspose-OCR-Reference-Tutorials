@@ -57,22 +57,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -82,10 +67,6 @@ tags:
 title: Képkontraszt növelése Java OCR-ben – Teljes programozási útmutató
 url: /hu/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Képek kontrasztjának növelése Java OCR‑ben – Teljes programozási útmutató
 
@@ -108,8 +89,6 @@ Ebben az útmutatóban egy gyakorlati, vég‑től‑végig példán keresztül 
 - Egy zajos JPEG/PNG minta, amelyen OCR‑t szeretnél futtatni.  
 
 Ha megvannak ezek, merüljünk el benne.
-
-![növelt kép kontraszt Java OCR példa](https://example.com/ocr-contrast.png "növelt kép kontraszt")
 
 *Kép alternatív szöveg: növelt kép kontraszt Java OCR példa*
 
@@ -337,8 +316,3 @@ V: A túlzott kontrasztfokozás kemény éleket hozhat létre, amelyek összeolv
 
 **K: Miben különbözik a zajszűrés az élesítéstől?**  
 V: A zajszűrés simítja a véletlenszerű pixelcsúcsokat, míg az élesítés fokozza az éleket. Ezeket ebben a sorrendben (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

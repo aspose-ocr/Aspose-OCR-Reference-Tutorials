@@ -34,10 +34,6 @@ title: Aspose AI로 누락된 모델 다운로드 – 완전 가이드
 url: /ko/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI로 누락된 모델 다운로드 – 전체 가이드
 
 Aspose AI에 **누락된 모델을 다운로드**해야 할 경우, 이 튜토리얼에서는 C#에서 자동 모델 검색을 활성화하고 후처리기를 연결하는 방법을 정확히 보여줍니다. SDK가 AI 모델을 자동으로 다운로드하고, 맞춤법 검사 프로세서를 구성하며, 텍스트에 적용하는 과정을 확인할 수 있습니다.
@@ -255,17 +251,10 @@ PDF, Word 파일, 원시 문자열 등 다양한 입력 소스를 실험해 보�
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Calculate OCR with Aspose.OCR for .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

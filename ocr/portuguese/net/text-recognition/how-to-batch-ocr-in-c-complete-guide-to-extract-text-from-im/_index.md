@@ -22,10 +22,6 @@ title: Como fazer OCR em lote em C# – Guia completo para extrair texto de imag
 url: /pt/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote no C# – Guia completo para extrair texto de imagens
 
 Já se perguntou **como fazer OCR em lote** em dezenas de recibos escaneados sem precisar escrever um programa separado para cada arquivo? Você não está sozinho. Em muitos projetos reais a necessidade de **extrair texto de imagens** de forma rápida e confiável é um ponto de dor diário.  
@@ -190,8 +186,3 @@ Todas essas extensões ainda dependem do mesmo **c# OCR engine** que você acabo
 Você acabou de aprender **como fazer OCR em lote** no C# usando o `OcrEngine` da Aspose. Criando o engine uma única vez, preparando uma lista de arquivos de imagem e chamando `RecognizeBatch` com um callback simples de pré‑visualização, você pode extrair **texto de imagens** de forma eficiente e em escala. Ajuste as configurações do engine para maior precisão, adicione tratamento de erros e você terá um pipeline pronto para produção de **extração de texto em lote**.
 
 Feliz codificação, e que suas execuções de OCR sejam rápidas e sem erros!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

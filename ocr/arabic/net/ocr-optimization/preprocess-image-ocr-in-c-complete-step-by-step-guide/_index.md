@@ -22,10 +22,6 @@ title: معالجة مسبقة لتقنية OCR للصور في C# – دليل 
 url: /ar/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ما قبل OCR للصور في C# – دليل خطوة بخطوة كامل
 
 هل احتجت يومًا إلى **preprocess image OCR** لأن الصور الممسوحة ضوئيًا تعطي نصًا مشوشًا؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الإيصالات، بطاقات الهوية، أو الملاحظات المكتوبة يدويًا—نادرًا ما تكون الصورة الخام جاهزة للتعرف الفوري. الخبر السار؟ بضع خطوات بسيطة للمعالجة المسبقة يمكنها تحسين الدقة بشكل كبير، ويمكنك تنفيذها كلها في C# باستخدام Aspose.OCR.
@@ -221,8 +217,3 @@ class PreprocessExample
 برمجة سعيدة، ولتكن OCR دائمًا تقرأ بنقاء! 
 
 ![مثال على preprocess image OCR](/images/preprocess-image-ocr.png "preprocess image OCR – قبل وبعد المعالجة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

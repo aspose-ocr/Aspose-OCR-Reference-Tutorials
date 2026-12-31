@@ -24,10 +24,6 @@ title: C# में JPEG इमेजेज का बैच OCR कैसे �
 url: /hi/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में JPEG इमेजेज का बैच OCR कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **कैसे बैच OCR** एक फ़ोल्डर में मौजूद कई तस्वीरों को प्रत्येक फ़ाइल के लिए अलग प्रोग्राम लिखे बिना किया जाए? इस गाइड में हम आपको बिल्कुल **कैसे बैच OCR** JPEG फ़ाइलों को Aspose.OCR का उपयोग करके दिखाएंगे, ताकि आप **jpg से टेक्स्ट निकाल सकें** और **jpg को txt में बदल सकें** कुछ ही लाइनों के कोड से।  
@@ -257,8 +253,3 @@ class Program
 बिना हिचकिचाए प्रयोग करें—भाषा बदलें, GPU बंद करें, या टेक्स्ट को डेटाबेस में पाइप करें। कोर पैटर्न वही रहता है, और अब आपके पास निर्माण के लिए एक ठोस नींव है।
 
 Happy coding, and may your OCR pipelines be ever fast and accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

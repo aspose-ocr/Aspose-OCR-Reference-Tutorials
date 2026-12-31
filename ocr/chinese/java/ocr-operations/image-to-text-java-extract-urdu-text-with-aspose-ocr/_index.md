@@ -21,10 +21,6 @@ title: 图像转文本 Java：使用 Aspose OCR 提取乌尔都语文本
 url: /zh/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java：使用 Aspose OCR 提取乌尔都文文本
 
 如果您需要对乌尔都文档进行 **image to text java** 转换，您来对地方了。是否曾想过 *如何从手写笔记或扫描的报纸页面的图片中提取文本*？本指南将带您了解一个 **java ocr example**，使用 Aspose OCR 直接从图像中提取乌尔都字符。
@@ -172,8 +168,3 @@ java -cp ".:aspose-ocr-23.10.jar" UrduDemo
 您现在拥有一个完整的 **image to text java** 工作流，可使用 Aspose OCR 从图像中提取乌尔都字符。教程涵盖了每一步——从授权和语言选择到加载图像并打印结果——因此您可以将代码粘贴到任何 Java 项目中并看到它的运行效果。
 
 接下来，尝试使用更大的 PDF、不同的文字脚本，或甚至将 OCR 步骤集成到 Spring Boot REST 接口中。相同的原则——**how to extract text**、**load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

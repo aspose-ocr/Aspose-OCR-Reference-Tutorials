@@ -52,10 +52,6 @@ title: Áp dụng giấy phép Aspose OCR trong Java – Loại bỏ watermark O
 url: /vi/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng giấy phép Aspose OCR trong Java – Xóa watermark OCR
 
 Bạn có bao giờ tự hỏi làm thế nào để **apply Aspose OCR license** trong một dự án Java mà không gặp watermark đánh giá đáng sợ không? Bạn không phải là người duy nhất. Ngay khi bạn thử bản dùng thử miễn phí, mọi hình ảnh đã quét đều bị dán lớp phủ màu xám “Aspose Evaluation”, và nó có thể làm cho ngay cả tài liệu sạch sẽ nhất trông không chuyên nghiệp.  
@@ -260,8 +256,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tính góc nghiêng với Aspose OCR Java – Hướng dẫn đầy đủ](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

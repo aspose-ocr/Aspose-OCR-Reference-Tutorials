@@ -22,10 +22,6 @@ title: การหมุนภาพให้ถูกต้องใน C# –
 url: /th/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การหมุนภาพให้ถูกต้อง – เพิ่มความแม่นยำของ OCR ใน C#
 
 ## สิ่งที่คุณจะได้เรียนรู้
@@ -229,8 +225,3 @@ namespace OcrDemo
 ขั้นตอนต่อไป? ลองทดลองเพิ่ม `DenoiseStrength` สูงขึ้น, ปรับค่าธรณีของการ binarization, หรือรวมโค้ดนี้เข้าไปใน endpoint ASP.NET Core ที่รับการอัปโหลด. หลักการเดียวกันใช้ได้กับการประมวลผลใบแจ้งหนี้, หนังสือเดินทาง, หรือโน้ตมือ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และผลลัพธ์ OCR ของคุณเป็นใสเหมือนคริสตัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

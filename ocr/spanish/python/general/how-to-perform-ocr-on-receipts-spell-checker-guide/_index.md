@@ -47,10 +47,6 @@ title: Cómo realizar OCR en recibos – Guía del corrector ortográfico
 url: /es/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en recibos – Guía del corrector ortográfico
 
 ¿Alguna vez te has preguntado **cómo realizar OCR** en un recibo sin volverte loco? No eres el único. En muchas aplicaciones del mundo real—seguidores de gastos, herramientas de contabilidad, o incluso un escáner simple de listas de la compra—necesitas **extraer texto de recibos** de imágenes y asegurarte de que el texto sea legible. ¿La buena noticia? Con unas pocas líneas de Python y Aspose AI puedes obtener una cadena limpia y con corrección ortográfica en segundos.
@@ -242,11 +238,5 @@ Si buscas **extraer texto de recibos** a gran escala, considera añadir procesam
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

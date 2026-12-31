@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình PNG bằng C# – OCR hàng loạt s�
 url: /vi/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất hình ảnh văn bản từ PNG bằng C# – Batch OCR sử dụng Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất hình ảnh văn bản** từ một thư mục chứa các PNG đã quét nhưng lại băn khoăn “làm sao để nhanh hơn?” chưa? Bạn không đơn độc. Trong nhiều dự án thực tế, các nhà phát triển phải **đặt max parallelism** để hàng chục trang được xử lý trong vài giây thay vì vài phút.  
@@ -216,8 +212,3 @@ Bạn đã có một công thức hoàn chỉnh, đầu‑đến‑cuối để 
 Tiếp theo bạn muốn làm gì? Hãy thử thay danh sách PNG bằng vòng lặp động `Directory.GetFiles`, thử các số luồng khác nhau, hoặc đưa đầu ra vào một PDF có thể tìm kiếm. Mẫu này có thể mở rộng lên hàng trăm trang mà chỉ cần thêm một vài dòng code.
 
 Có câu hỏi hoặc trường hợp góc cạnh khó xử? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

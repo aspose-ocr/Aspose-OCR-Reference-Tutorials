@@ -24,10 +24,6 @@ title: Erstelle ein durchsuchbares PDF aus einem Bild in Java – Schritt‑für
 url: /de/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDF aus Bild in Java – Schritt‑für‑Schritt‑Anleitung
 
 Hast du jemals **durchsuchbare PDFs** aus einem gescannten Bild erstellen wollen, warst dir aber unsicher, welche API du wählen sollst? Du bist nicht allein – viele Entwickler stoßen an diese Hürde, wenn sie versuchen, ein Bitmap in ein PDF zu verwandeln, das man tatsächlich durchsuchen kann. Die gute Nachricht? Mit Aspose OCR geht das in wenigen Zeilen, und das Ergebnis sieht exakt wie das Originalbild aus, bleibt dabei aber textdurchsuchbar.
@@ -241,11 +237,4 @@ Mache den nächsten Schritt, indem du mit verschiedenen Bildformaten experimenti
 
 Wenn dir dieser Leitfaden geholfen hat, gib ihm einen Stern auf GitHub oder hinterlasse einen Kommentar unten. Viel Spaß beim Coden und beim Verwandeln dieser langweiligen Scans in voll durchsuchbare Dokumente!  
 
-![Beispielbild für erstelltes durchsuchbares PDF](placeholder-image.png "Beispiel für erstelltes durchsuchbares PDF")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

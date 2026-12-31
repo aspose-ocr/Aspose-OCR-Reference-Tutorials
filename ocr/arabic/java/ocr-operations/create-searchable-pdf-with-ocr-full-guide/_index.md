@@ -43,10 +43,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام OCR – دلي
 url: /ar/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام OCR – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من مجموعة من الصور الممسوحة ضوئياً لكن لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما يصبح الناتج ملفًا ضخمًا غير قابل للقراءة.  
@@ -63,8 +59,6 @@ url: /ar/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **المتطلبات المسبقة** – تثبيت Java 8+، وجود SDK OCR متوافق (الكود يستخدم واجهة ABBYY FineReader Engine API، لكن المفاهيم تنطبق على أي مكتبة توفر `setOutputFormat` و `setPdfCompression`). بيئة تطوير مثل IntelliJ IDEA أو Eclipse ستسهل العملية، لكن محرر نصوص بسيط يكفي أيضًا.
 
 ---
-
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
 
 ## الخطوة 1: ضبط محرك OCR لإنشاء **PDF قابل للبحث**
 
@@ -214,8 +208,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [OCR للتعرف على مستندات PDF في Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

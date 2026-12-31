@@ -25,10 +25,6 @@ title: Come correggere l'inclinazione dell'immagine e migliorare l'accuratezza O
 url: /it/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come raddrizzare un'immagine e migliorare l'accuratezza OCR in C#
 
 **Come raddrizzare un'immagine** è un ostacolo comune ogni volta che devi estrarre testo da una foto che non è perfettamente allineata. In questa guida vedremo come caricare l'immagine, pre‑elaborarla e infine **riconoscere il testo dell'immagine** usando la potente catena di filtri di Aspose.OCR.
@@ -192,8 +188,3 @@ Abbiamo mostrato **come raddrizzare un'immagine** programmaticamente, attraversa
 Pronto per la prossima sfida? Prova a integrare questa pipeline in una Web API, o sperimenta il riconoscimento di note scritte a mano aggiungendo `new BinarizationFilter()` prima del deskew. Le possibilità sono infinite—buon coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

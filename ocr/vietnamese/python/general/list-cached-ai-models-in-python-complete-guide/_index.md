@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tìm hiểu cách liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm bằng
   AI SDK trong Python. Bao gồm các bước để lấy thư mục bộ nhớ đệm của mô hình và quản
   lý các mô hình AI cục bộ một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -73,10 +72,6 @@ title: Danh sách các mô hình AI được lưu trong bộ nhớ đệm bằng
   toàn diện
 url: /vi/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm bằng Python – Hướng dẫn đầy đủ
 
@@ -164,8 +159,6 @@ Trên Windows bạn có thể thấy một thứ gì đó như `C:\Users\you\App
 ---
 
 ## Tóm tắt trực quan
-
-![Sơ đồ cho thấy cách liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm, lấy tên của chúng và xác định vị trí thư mục bộ nhớ đệm](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Sơ đồ minh họa quy trình **liệt kê các mô hình AI đã được lưu trong bộ nhớ đệm** bằng AI SDK trong Python.
 
@@ -309,8 +302,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xử lý hàng loạt ảnh OCR với List trong Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách trích xuất văn bản từ các tệp ZIP bằng Aspose.OCR cho .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

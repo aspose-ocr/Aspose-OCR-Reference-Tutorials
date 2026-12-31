@@ -51,10 +51,6 @@ title: Распознавание текста с изображения в C# 
 url: /ru/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавать текст с изображения в C# – Полный пример OCR
 
 Когда‑то задавались вопросом, как **распознавать текст с изображения** в приложении C# без мучений из‑за размытых сканов? Вы не одиноки. Будь то оцифровка чеков, извлечение данных из форм или просто эксперименты с AI‑поддерживаемыми трюками над изображениями, получение чистых результатов OCR зависит от правильной предобработки — подумайте об автоматическом выравнивании изображения и уменьшении шума.  
@@ -279,8 +275,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tabel opslaan als CSV in C# – Complete Aspose OCR-gids
 url: /nl/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel opslaan als CSV in C# – Complete Aspose OCR-gids
 
 Heb je je ooit afgevraagd hoe je **tabel opslaan als CSV** kunt doen wanneer je alleen een gescande factuur of een screenshot van een spreadsheet hebt? Je bent niet de enige. In veel real‑world projecten bevindt de brondata zich in afbeeldingen, en het extraheren van die data naar een machinaal leesbaar formaat voelt als tanden trekken.  
@@ -52,8 +48,6 @@ Het goede nieuws? Met Aspose.OCR kun je **de tabel extraheren**, deze omzetten n
 | Basis C#-kennis | Om het voorbeeld aan te passen aan je eigen scenario |
 
 Als een van deze je onbekend voorkomt, haal dan gewoon de nieuwste .NET SDK van Microsoft en installeer het NuGet‑pakket met `dotnet add package Aspose.OCR`. Er zijn geen andere externe bibliotheken nodig.
-
-![Diagram dat laat zien hoe je een tabel opslaat als csv met Aspose OCR](image-placeholder.png "diagram tabel opslaan als csv")
 
 ## Stap 1: Laad de afbeelding die de tabel bevat
 
@@ -262,8 +256,3 @@ We hebben zojuist **hoe je tabel**-data uit een afbeelding kunt extraheren, **oc
 Voel je vrij om te experimenteren — wissel het scheidingsteken, voeg logging toe, of integreer met een web‑API die afbeeldingen on‑the‑fly ontvangt. De mogelijkheden zijn eindeloos, en nu heb je een solide basis voor elke **tabel opslaan als CSV** workflow.
 
 Veel programmeerplezier, en moge je CSV‑bestanden altijd perfect uitgelijnd zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

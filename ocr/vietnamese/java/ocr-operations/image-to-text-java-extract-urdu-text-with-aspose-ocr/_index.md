@@ -23,10 +23,6 @@ title: 'hình ảnh sang văn bản java: Trích xuất văn bản Urdu bằng A
 url: /vi/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: Trích xuất Văn bản Urdu bằng Aspose OCR
 
 Nếu bạn cần thực hiện chuyển đổi **image to text java** cho các tài liệu Urdu, bạn đã đến đúng nơi. Bạn đã bao giờ tự hỏi *cách trích xuất văn bản* từ một bức ảnh ghi chú viết tay hoặc một trang báo đã quét chưa? Hướng dẫn này sẽ dẫn bạn qua một **java ocr example** lấy các ký tự Urdu trực tiếp từ hình ảnh bằng Aspose OCR.
@@ -174,8 +170,3 @@ Tất cả các ý tưởng này dựa trên **java ocr example** mà chúng ta 
 Bạn đã có một quy trình **image to text java** vững chắc để trích xuất ký tự Urdu từ hình ảnh bằng Aspose OCR. Hướng dẫn đã bao phủ mọi bước—từ cấp phép và chọn ngôn ngữ đến tải hình ảnh và in kết quả—để bạn có thể dán mã vào bất kỳ dự án Java nào và thấy nó hoạt động.
 
 Tiếp theo, hãy thử nghiệm với các PDF lớn hơn, các script khác, hoặc thậm chí tích hợp bước OCR vào một endpoint Spring Boot REST. Các nguyên tắc giống nhau—**how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Cómo mejorar la precisión del OCR con el post‑procesador de IA de Asp
 url: /es/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar la precisión del OCR con el post‑procesador de Aspose AI
 
 Si necesitas **mejorar la precisión del OCR**, esta guía te muestra cómo usar el post‑procesador de Aspose AI para convertir los resultados crudos del OCR en texto plano limpio y **salida estructurada del OCR**. Verás un ejemplo completo y ejecutable en Python, aprenderás por qué cada paso es importante y obtendrás consejos para manejar casos límite.
@@ -70,7 +66,7 @@ Primero, crea un entorno virtual e instala los paquetes requeridos:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 El paquete `aspose-ocr` realiza el reconocimiento de caracteres inicial, mientras que `aspose-ai` proporciona el motor de post‑procesamiento que **mejora la precisión del OCR** y produce **salida estructurada del OCR**.
@@ -300,8 +296,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Mejorar la precisión del OCR con Aspose OCR y AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [Cómo mejorar el OCR con Aspose OCR y AI – Guía paso a paso](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Aumentar la precisión del OCR con Aspose OCR – Guía completa de Python](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

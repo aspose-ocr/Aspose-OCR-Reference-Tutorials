@@ -23,10 +23,6 @@ title: كيفية تصحيح انحراف الصورة – دليل ما قبل 
 url: /ar/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح ميل الصورة – دليل Aspose OCR الكامل
 
 هل تساءلت يوماً **عن كيفية تصحيح ميل الصورة** قبل تمريرها إلى محرك OCR؟ لست وحدك. المسح المائل أو الصورة الملتقطة بزاوية قد يفسد التعرف على النص، مما ينتج عنه مخرجات غير مفهومة.  
@@ -217,8 +213,3 @@ class PreprocessDemo
 هل لديك أسئلة أو حالة خاصة غريبة؟ اترك تعليقاً، وسنساعدك على حلها معاً. برمجة سعيدة!  
 
 ![مثال على كيفية تصحيح ميل الصورة](deskew-example.png "مثال على كيفية تصحيح ميل الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

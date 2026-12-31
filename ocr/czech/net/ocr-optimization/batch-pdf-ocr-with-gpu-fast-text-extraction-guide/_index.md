@@ -21,10 +21,6 @@ title: Dávkový OCR PDF s GPU – Průvodce rychlým extrahováním textu
 url: /cs/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hromadné PDF OCR s GPU – Průvodce rychlým získáváním textu
 
 Potřebujete spustit **hromadné PDF OCR s GPU**, abyste urychlili masivní zpracování dokumentů? V tomto průvodci vám ukážeme, jak **extrahovat text z PDF** souborů pomocí **GPU‑akcelerovaného OCR** enginu od Aspose.OCR. Ať už zpracováváte tisíce faktur nebo skenujete právní archivy, možnost nastavit jazyk OCR a zapnout GPU vám může ušetřit minuty – nebo dokonce hodiny – práce.
@@ -219,8 +215,6 @@ dotnet run
 
 Měli byste vidět počty znaků a vygenerované soubory `.txt` vedle každého PDF.
 
-![Diagram zpracování hromadného PDF OCR s GPU](https://example.com/image.png "Hromadné PDF OCR s GPU")
-
 *Alt text obrázku: **Hromadné PDF OCR s GPU** diagram ukazující PDF → GPU OCR → Výstup textu.*
 
 ## Další kroky a související témata
@@ -238,8 +232,3 @@ Právě jste zvládli **hromadné PDF OCR s GPU**, naučili se efektivně **extr
 Vyzkoušejte to na vlastním datasetu — upravte seznam jazyků, experimentujte s různými GPU zařízeními nebo zabalte logiku do background služby. Možnosti jsou neomezené, když spojíte vysoce výkonné OCR s moderními .NET nástroji.
 
 Máte otázky nebo jste narazili na okrajový případ, který zde není pokryt? Zanechte komentář nebo otevřete issue na fóru Aspose. Šťastné programování a ať jsou vaše OCR běhy rychlé a bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

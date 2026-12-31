@@ -46,10 +46,6 @@ title: Jak zlepšit přesnost OCR pomocí postprocesoru Aspose AI
 url: /cs/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit přesnost OCR pomocí post‑procesoru Aspose AI
 
 Pokud potřebujete **zlepšit přesnost OCR**, tento průvodce vám ukáže, jak použít post‑procesor Aspose AI k převodu surových výsledků OCR na čistý prostý text a **strukturovaný výstup OCR**. Uvidíte kompletní, spustitelný příklad v Pythonu, dozvíte se, proč je každý krok důležitý, a získáte tipy pro řešení okrajových případů.
@@ -71,7 +67,7 @@ Nejprve vytvořte virtuální prostředí a nainstalujte požadované balíčky:
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Balíček `aspose-ocr` provádí počáteční rozpoznání znaků, zatímco `aspose-ai` poskytuje post‑procesor, který **zlepšuje přesnost OCR** a vytváří **strukturovaný výstup OCR**.
@@ -301,8 +297,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zlepšení přesnosti OCR s Aspose OCR & AI post‑procesorem](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [Jak zlepšit OCR s Aspose OCR & AI – krok za krokem průvodce](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Zvýšení přesnosti OCR s Aspose OCR – kompletní průvodce pro Python](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

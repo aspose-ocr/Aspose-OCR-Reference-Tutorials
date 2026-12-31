@@ -65,10 +65,6 @@ title: Maak Spellingscontroleprocessor met Aspose OCR AI – Volledige gids
 url: /nl/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Spellingscontroleprocessor met Aspose OCR AI – Volledige Gids
 
 Heb je ooit een **spellingscontroleprocessor** moeten maken voor je OCR‑pipeline, maar wist je niet waar te beginnen? Je bent niet de enige. In veel document‑automatiseringsprojecten zit de ruwe OCR‑output vol typfouten, en ze handmatig corrigeren ondermijnt het doel van automatisering.
@@ -300,8 +296,6 @@ This is an example
 
 Als het model gedownload moest worden, zie je een korte logregel zoals:
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -309,8 +303,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

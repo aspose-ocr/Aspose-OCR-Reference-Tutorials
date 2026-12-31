@@ -43,10 +43,6 @@ title: كيفية الحصول على OCR في جافا – دليل كامل ل
 url: /ar/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحصل على OCR في جافا – دليل كامل لاستخراج النص الخام
 
 هل تساءلت يومًا **كيف تحصل على OCR** دون التنظيف التلقائي للمكتبة؟ ربما تتعامل مع ملاحظة مكتوبة يدويًا وتحتاج إلى الأحرف الدقيقة التي رآها المحرك، وليس نسخة “منسقة”. في هذا الدرس سنستعرض مثالًا عمليًا يوضح بالضبط **كيف تحصل على OCR**، وكيفية **استخراج النص الخام**، ولماذا قد ترغب في **إيقاف تصحيح الإملاء** عند التعرف على النص المكتوب يدويًا. في النهاية ستعرف أيضًا **كيف تحمل صورة** إلى محرك Aspose OCR دون أي مشاكل.
@@ -275,8 +271,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

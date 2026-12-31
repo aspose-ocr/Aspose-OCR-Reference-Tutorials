@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 在 C# 中辨識圖片文字
 url: /zh-hant/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose OCR 識別圖像文字
 
 曾經需要 **recognize text from image**，卻不確定哪個函式庫能處理自訂字型嗎？你並不孤單——許多開發者在 PNG 包含專有字體、預設 OCR 引擎無法辨識時，都會卡在這裡。  
@@ -204,8 +200,6 @@ dotnet run
 
 ## 加分：視覺說明
 
-![顯示從 PNG → 自訂 ONNX 模型 → Aspose OCR 引擎 → 主控台輸出 流程圖](https://example.com/ocr-flow.png "recognize text from image 流程圖")
-
 *Alt text:* *recognize text from image 流程圖，說明 PNG 如何透過自訂 ONNX 模型使用 Aspose OCR 進行處理。*
 
 ## 結論
@@ -215,8 +209,3 @@ dotnet run
 接下來可以嘗試換成其他語言的 ONNX 模型、實驗多頁 TIFF，或將 OCR 呼叫整合至 Web API，讓上傳的檔案即時處理。建立引擎、設定 `CustomModelPath`、呼叫 `RecognizeImage` 的模式，在所有情境下皆適用。
 
 對模型轉換、效能調校或授權有任何疑問，歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

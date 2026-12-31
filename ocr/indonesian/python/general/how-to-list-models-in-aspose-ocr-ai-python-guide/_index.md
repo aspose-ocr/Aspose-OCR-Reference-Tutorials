@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cara menampilkan daftar model di Aspose OCR AI menggunakan Python – pelajari
   cara mendapatkan jalur model, memeriksa model yang terpasang, dan mengambil daftar
   model Python dalam hitungan detik.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -23,10 +23,6 @@ tags:
 title: Cara Menampilkan Daftar Model di Aspose OCR AI – Panduan Python
 url: /id/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Menampilkan Daftar Model di Aspose OCR AI – Panduan Python
 
@@ -243,11 +239,4 @@ Selamat coding, semoga daftar model Anda selalu terbaru!
 
 ---
 
-![Cara menampilkan model screenshot](https://example.com/images/how-to-list-models.png "Cara menampilkan model")
-
 *Image alt text:* **tangkapan layar cara menampilkan model** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

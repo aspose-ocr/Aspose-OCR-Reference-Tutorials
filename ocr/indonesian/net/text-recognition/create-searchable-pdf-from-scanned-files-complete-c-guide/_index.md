@@ -64,10 +64,6 @@ title: Buat PDF yang Dapat Dicari dari File yang Dipindai – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari File yang Dipindai – Panduan Lengkap C#
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari sekumpulan dokumen yang dipindai tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur kerja kantor, mengonversi PDF yang dipindai menjadi PDF yang dapat dicari adalah tautan yang hilang yang mengubah gambar statis menjadi teks yang dapat diedit dan diindeks.
@@ -259,19 +255,10 @@ Cobalah, ubah DPI, ganti paket bahasa, atau alirkan teks yang diekstrak ke alur 
 
 Jangan ragu meninggalkan komentar jika Anda mengalami kendala atau ingin berbagi peningkatan Anda. Selamat coding!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

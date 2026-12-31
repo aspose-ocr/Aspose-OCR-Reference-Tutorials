@@ -19,10 +19,6 @@ title: C#에서 스캔 텍스트 추출 – 완전한 Aspose OCR 가이드
 url: /ko/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔에서 텍스트 추출 – 완전한 Aspose OCR 가이드
 
 스캔 파일에서 **스캔에서 텍스트 추출**해야 했지만 계속 깨진 결과가 나왔던 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 디지털화나 오래된 문서 보관—에서 스캔된 이미지에서 깨끗한 텍스트를 얻는 것이 첫 번째 장벽입니다. 좋은 소식은? 몇 줄의 C#과 Aspose OCR만으로 잡음이 많은 JPEG를 읽을 수 있는 문자로 변환할 수 있으며, 약간의 전처리만으로 “그저 그래”와 “와우” 사이의 차이를 만들 수 있습니다.
@@ -187,8 +183,3 @@ ASP.NET Core 엔드포인트를 통해 추출 로직을 노출합니다. 핵심 
 - OCR 결과를 자연어 처리와 결합해 주요 필드를 자동으로 추출하세요.
 
 문제가 발생하거나 유용한 팁을 발견하면 언제든 댓글을 남겨 주세요. 즐거운 코딩 되시고, 스캔이 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PythonでPDFをOCRする方法 – ステップバイステップガイ�
 url: /ja/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPDFをOCRする方法 – ステップバイステップガイド
 
 PDFファイルがページの画像だけの場合、**PDFをOCRする方法**を疑問に思ったことはありませんか？ あなただけではありません。このチュートリアルでは、PDFファイルをOCRし、PDFからテキストを抽出し、スキャンされたPDFを検索可能なテキストに変換する正確な手順を、シンプルなPythonコードだけで解説します。
@@ -45,7 +41,7 @@ Aspose OCRライブラリのインストールから各ページの認識テキ�
 最初に行うべきことは、Aspose OCRモジュールをマシンに導入することです。パッケージ名は `aspose-ocr` で、pipを使ってインストールできます：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境（`python -m venv venv`）を使用すると、依存関係が整理された状態を保てます。
@@ -104,8 +100,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 この出力は、Aspose OCR を使用して **PDFからテキストを抽出** し、**PDFからテキストを認識** に成功したことを示しています。これで文字列をデータベースや検索インデックス、あるいは downstream の NLP パイプラインに流し込むことができます。
-
-![OCR PDF の例](placeholder-image.png "OCR PDF の例")
 
 *画像の代替テキスト:* **OCR PDF の例** – ページごとの認識テキストのコンソール出力を示しています。
 
@@ -206,8 +200,3 @@ python ocr_pdf.py
 ## 結論
 
 Python を使用した **PDFのOCR方法** を解説し、**ocr pdf with python** のクリーンな手法を示し、**PDFからテキストを抽出** する方法を紹介し、**recognize text from PDF** の仕組みを説明し、最後に **スキャンされたPDFをテキストに変換** できる実用的なスニペットを提供しました。全体のプロセスは以下のようにまとめられます
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

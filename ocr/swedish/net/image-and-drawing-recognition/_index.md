@@ -9,10 +9,6 @@ url: /sv/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Aspose.OCR .NET
 
 ## Introduction
@@ -112,10 +108,3 @@ A: Nej, en enda Aspose.OCR‑licens täcker alla stödjade .NET‑plattformar.
 **Senast uppdaterad:** 2025-12-17  
 **Testad med:** Aspose.OCR 24.11 for .NET  
 **Författare:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 画像からテキストを抽出 – Aspose AI スペルチェックに�
 url: /ja/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全OCR＆スペルチェックガイド
 
 **画像からテキストを抽出**したいことはありますか、しかしどのライブラリが速度と精度の両方を提供するか分からなかったことはありませんか？ あなただけではありません。実際のプロジェクトでは、請求書処理、レシートのデジタル化、契約書のスキャンなど、画像からクリーンで検索可能なテキストを取得することが最初のハードルです。
@@ -40,7 +36,7 @@ url: /ja/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## 必要なもの
 
 - Python 3.9 以上（コードは型ヒントを使用していますが、以前の 3.x バージョンでも動作します）
-- `aspose-ocr` と `aspose-ai` パッケージ（`pip install aspose-ocr aspose-ai` でインストール）
+- `aspose-ocr` と `aspose-ai` パッケージ（`pip install aspose-ocr-python-net aspose-ai` でインストール）
 - CUDA 対応 GPU はオプションです。GPU が見つからない場合はスクリプトが CPU にフォールバックします。
 - 例として `sample_invoice.png` のような画像を、参照できるフォルダーに配置します。
 
@@ -221,8 +217,3 @@ A: 量子化された `q4_k_m` バージョンで約 1.5 GB です。最初の
 このチュートリアルでは Aspose OCR を使用して **画像からテキストを抽出** する方法、小さな AI モデルの構成、スペルチェックポストプロセッサの適用、そして安全に **GPU リソースを解放** する方法を示しました。このワークフローは画像のロードから後始末までを網羅し、**請求書からテキストを認識**するシナリオに信頼できるパイプラインを提供します。
 
 次のステップは？ スペルチェックをカスタムエンティティ抽出モデルに置き換えてみてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

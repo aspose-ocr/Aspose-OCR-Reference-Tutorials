@@ -20,10 +20,6 @@ title: 如何在 C# 中批量 OCR – 快速从图像中提取文本
 url: /zh/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR – 完整分步指南
 
 有没有想过 **如何批量 OCR** 整个文件夹的图片，而不必为每个文件编写单独的程序？你并不是唯一的。许多开发者在需要从数十甚至数千页扫描的文档、收据或截图中提取文本时会遇到瓶颈。好消息是？使用 Aspose.OCR，你可以自动化整个流程，**从图像中提取文本**，并 **将图像转换为 txt**，只需几行代码。
@@ -218,8 +214,3 @@ Aspose.OCR 通过 `OcrEngine` 配置支持 GPU，但批处理器的 `MaxDegreeOf
 ---
 
 **祝编码愉快！** 随意调整并行度、添加更多预处理步骤，或将整个程序封装为 Windows 服务实现持续监控。结合 Aspose.OCR 的批处理能力和一点 .NET 创意，天地皆可为你所用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

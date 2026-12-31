@@ -45,10 +45,6 @@ title: Skapa sökbar PDF i Python – Komplett steg‑för‑steg‑guide
 url: /sv/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF i Python – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa sökbar PDF** från ett skannat kvitto men inte vetat var du ska börja? Du är inte ensam—många utvecklare stöter på samma hinder när de första gången försöker omvandla en bild av text till en PDF som du faktiskt kan söka i.  
@@ -283,11 +279,5 @@ Har du ett eget knep du vill dela? Kommentera gärna, fork
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

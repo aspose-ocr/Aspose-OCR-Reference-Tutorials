@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Học cách đo thời gian suy luận trong Python, tải mô hình GGUF từ Hugging
   Face và tối ưu việc sử dụng GPU để đạt kết quả nhanh hơn.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Đo thời gian suy luận – Tải mô hình GGUF & Tối ưu GPU
 url: /vi/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Đo Thời Gian Suy Luận – Tải Mô Hình GGUF & Tối Ưu GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![sơ đồ đo thời gian suy luận](https://example.com/measure-inference-time.png){alt="sơ đồ đo thời gian suy luận"}
 
 ## Bước 1: Tải Mô Hình GGUF – Cấu Hình Mô Hình HuggingFace
 
@@ -219,8 +213,3 @@ Tiếp theo, bạn có thể muốn:
 - Kết hợp mô hình với pipeline OCR thực tế thay vì văn bản giả mà chúng tôi đã dùng ở đây.
 
 Chúc lập trình vui vẻ, và hy vọng các con số độ trễ của bạn luôn thấp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

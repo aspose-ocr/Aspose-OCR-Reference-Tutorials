@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: كيفية استخدام OCR في بايثون لتحويل ملفات TIFF إلى نص بسرعة. تعلّم خطوات
   مكتبة OCR في بايثون لاستخراج النص من صور TIFF وبناء محرك OCR باستخدام بايثون.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python
@@ -48,10 +48,6 @@ tags:
 title: كيفية استخدام OCR في بايثون – استخراج النص من ملف TIFF
 url: /ar/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخدام OCR في بايثون – استخراج النص من TIFF
 
@@ -245,8 +241,3 @@ for page, result in zip(tiff_image.pages, page_results):
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من tiff باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [كيفية تنفيذ استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

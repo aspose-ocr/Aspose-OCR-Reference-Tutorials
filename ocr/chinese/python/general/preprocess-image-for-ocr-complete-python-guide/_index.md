@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 在 Python 中对图像进行 OCR 预处理，包括自动旋转、二值化和去噪。使用 OCR 引擎获取结构化的 JSON 输出。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -50,10 +50,6 @@ tags:
 title: OCR 图像预处理——完整 Python 指南
 url: /zh/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 预处理图像用于 OCR – 完整 Python 指南
 
@@ -212,7 +208,6 @@ JSON 片段可能如下所示：
 
 祝编码愉快，愿你的 OCR 结果始终清晰锐利！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助你在已有技巧的基础上进一步深化。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索替代实现方案。
@@ -220,8 +215,3 @@ JSON 片段可能如下所示：
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

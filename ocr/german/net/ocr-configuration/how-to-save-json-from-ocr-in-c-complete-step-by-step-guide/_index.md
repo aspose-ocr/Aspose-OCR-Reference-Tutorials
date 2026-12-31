@@ -25,10 +25,6 @@ title: Wie man JSON aus OCR in C# speichert – Vollständige Schritt‑für‑S
 url: /de/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man JSON aus OCR in C# speichert – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man JSON** speichert, das den Text enthält, den Sie gerade aus einem Bild extrahiert haben? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie *Text aus Bild*‑Daten extrahieren und diese Informationen dann als sauber formatiertes JSON‑File persistieren müssen. Die gute Nachricht? Die Lösung ist ziemlich einfach, sobald Sie die richtigen Bausteine haben.
@@ -305,8 +301,3 @@ Wenn Sie neugierig auf das nächste Level sind, denken Sie an:
 - Direktes Streamen des JSON zu einer Web‑API statt einer Datei (mit `HttpClient`).
 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die OCR‑Daten Ihre Anwendung antreiben. Fragen? Hinterlassen Sie einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

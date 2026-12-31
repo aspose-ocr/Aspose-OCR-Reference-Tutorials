@@ -39,10 +39,6 @@ url: /cs/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR PDF v .NET s Aspose.OCR (how to ocr pdf)
 
 ## Úvod
@@ -176,15 +172,8 @@ A: Můžete vytvořit nový prohledávatelný PDF překrytím OCR textu na půvo
 **Testováno s:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

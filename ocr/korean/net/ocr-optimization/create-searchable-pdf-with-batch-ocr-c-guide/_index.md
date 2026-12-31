@@ -23,10 +23,6 @@ title: 배치 OCR로 검색 가능한 PDF 만들기 – C# 가이드
 url: /ko/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 배치 OCR을 사용한 검색 가능한 PDF 만들기 – C# 가이드
 
 수많은 스캔 이미지에서 **검색 가능한 PDF** 파일을 만들고 싶었지만 첫 단계에서 막히신 적 있나요? 혼자가 아닙니다—대부분의 개발자는 지저분한 스캔, 페이지가 고르지 않음, 혹은 대량 변환 작업에서 같은 벽에 부딪힙니다.  
@@ -224,8 +220,3 @@ Aspose OCR은 PDF를 직접 받아들입니다; 각 페이지를 래스터화�
 다음 단계는? 커스텀 파일명 규칙을 추가하거나, OCR 신뢰도 점수를 기록하는 로깅 프레임워크를 연결하거나, `Sharpen()` 같은 다른 `ImageFilters`를 실험해 보세요. Aspose OCR API는 여러분의 요구에 맞게 확장할 수 있도록 설계되었습니다.
 
 행복한 코딩 되시고, 언제나 PDF가 검색 가능하도록 유지하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

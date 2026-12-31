@@ -20,10 +20,6 @@ title: 画像の傾き除去 – 完全なOCR前処理ガイド
 url: /ja/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き除去 – 完全な OCR 前処理ガイド
 
 OCR エンジンに渡す前に **画像の傾きを除去** したことがありますか？ あなただけではありません。スキャンした文書やレシートの写真、スクリーンショットはしばしば傾いて届き、その小さな角度がテキスト認識を妨げてしまいます。  
@@ -237,8 +233,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 次のステップに進みませんか？ `BinarizeFilter` を追加して白黒出力にしたり、`ContrastBoostFilter` のレベルを変えて認識精度への影響を試したりしてみてください。パイプラインをいろいろ試すほど、各フィルタがクリーンな OCR 結果にどのように貢献するかが分かります。
 
 Happy coding, and may your images always stay straight!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

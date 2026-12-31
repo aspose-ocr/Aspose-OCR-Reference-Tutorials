@@ -61,10 +61,8 @@ schemas:
       for that exact phrase.
     question: How does this differ from “recognize text from PNG” vs. “recognize text
       from image”?
-  - answer: 'Each `OcrEngine` instance is not thread‑safe. Create a separate instance
-      per thread or use a pool pattern if you need high‑throughput processing. ##
-      Edge cases and variations 1. **Multiple languages** – you can load several language
-      modules at once, e.g., `engine.LoadLanguage("cyrillic,english");`. '
+  - answer: Each `OcrEngine` instance is not thread‑safe. Create a separate instance
+      per thread or use a pool pattern if you need high‑throughput processing.
     question: Is the OCR engine thread‑safe?
   type: FAQPage
 tags:
@@ -75,10 +73,6 @@ tags:
 title: Как скачать язык OCR и извлечь текст из изображения
 url: /ru/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как скачать языковой пакет OCR и извлечь текст из изображения
 
@@ -267,17 +261,10 @@ dotnet run
 
 Приятного кодинга и наслаждайтесь возможностями динамической загрузки OCR‑языков!
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, построенные на техниках, продемонстрированных в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Download OCR Resources and Recognize Text from Image in C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

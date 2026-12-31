@@ -21,10 +21,6 @@ title: 如何在 C# 中執行 OCR 並建立可搜尋的 PDF
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR 並建立可搜尋的 PDF
 
 是否曾需要 **執行 OCR** 於掃描文件，但不確定如何將結果轉換成可搜尋的 PDF？你並不孤單——許多開發者在處理舊有的 TIFF 檔案或只有影像的 PDF 時，都會卡在這裡。好消息是，只要幾行 C# 程式碼加上 Aspose.OCR 套件，就能在數秒內把 TIFF 或任何影像轉換成完整可搜尋的 PDF。
@@ -193,8 +189,3 @@ Console.WriteLine("First page text snippet: " + extracted.Substring(0, 100));
 之後即可探索語言設定、大批次處理，或將輸出與其他 PDF 操作結合。相同模式同樣適用於 **tiff 轉可搜尋 pdf**、**從影像產生可搜尋 pdf**，甚至掃描 PDF。
 
 準備好接受下一個挑戰了嗎？試著將 OCR 嵌入 Web API，讓使用者上傳掃描檔即時取得可搜尋的 PDF，或探索 `OcrEngine` 的手寫筆記辨識進階設定。可能性無限——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

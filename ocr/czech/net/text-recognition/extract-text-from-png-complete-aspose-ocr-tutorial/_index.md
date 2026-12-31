@@ -22,10 +22,6 @@ title: Extrahovat text z PNG – Kompletní tutoriál Aspose OCR
 url: /cs/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z PNG – Kompletní tutoriál Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text z PNG** souborů, ale výstup byl plný nesmyslů? Nejste v tom sami. V mnoha reálných projektech – faktury, účtenky nebo naskenované formuláře – kvalita OCR výstupu může rozhodnout o úspěchu automatizačních pipeline.
@@ -216,8 +212,3 @@ Jste připraveni na další krok? Vyzkoušejte nahradit PNG naskenovanou účten
 Šťastné programování a ať je vaše OCR vždy na jedničku! 
 
 ![Extrahování textu z png příklad](/images/extract-text-from-png.png "extrahování textu z png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

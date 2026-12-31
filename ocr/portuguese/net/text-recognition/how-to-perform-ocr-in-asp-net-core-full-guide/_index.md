@@ -31,10 +31,6 @@ title: Como realizar OCR no ASP.NET Core – Guia completo
 url: /pt/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR em ASP.NET Core – Guia Completo
 
 Já se perguntou **como realizar OCR** dentro de uma API web moderna sem perder a cabeça? Você não está sozinho. Os desenvolvedores precisam constantemente permitir que os usuários enviem uma foto — talvez um recibo, uma digitalização de passaporte ou uma nota manuscrita — e obter o texto bruto de volta em JSON.  
@@ -238,8 +234,3 @@ Feliz codificação, e que seu texto esteja sempre legível!
 - [Como fazer OCR de Imagem – Realizar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Como usar Aspose para reconhecer imagem a partir de stream no Reconhecimento de Imagem OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Como definir valor de limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

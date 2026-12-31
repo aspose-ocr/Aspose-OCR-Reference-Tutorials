@@ -48,10 +48,6 @@ title: Java에서 이미지에 OCR 수행 – 완전한 단계별 가이드
 url: /ko/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 OCR 수행 – 완전 단계별 가이드
 
 이미지 파일에 **perform OCR on image** 해야 하는데 어떤 Java 라이브러리를 선택해야 할지 고민한 적 있나요? 혼자가 아닙니다. 영수증 스캐너를 만들든, 문서 보관 시스템을 구축하든, 사진을 검색 가능한 텍스트로 변환하고 싶든, Java로 **perform OCR on image** 하는 방법을 배우면 큰 도움이 됩니다.
@@ -308,9 +304,6 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 실험하고 파라미터를 조정해 보세요. 여러분의 발견을 공유해 주시면 좋겠습니다. 즐거운 코딩 되시고, 이미지가 언제나 깨끗한 검색 가능한 텍스트로 변환되길 바랍니다! 
 
-![이미지에서 OCR 워크플로우를 보여주는 다이어그램](https://example.com/ocr-workflow.png "perform OCR on image example")
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하여 보다 깊이 있게 활용할 수 있도록 도와줍니다. 각 자료는 완전한 코드 예제와 단계별 설명을 제공하므로 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색하는 데 유용합니다.
@@ -318,8 +311,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

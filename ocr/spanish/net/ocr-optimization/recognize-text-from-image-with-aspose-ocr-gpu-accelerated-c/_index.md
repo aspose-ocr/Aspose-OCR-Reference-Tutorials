@@ -24,10 +24,6 @@ title: Reconocer texto de una imagen con Aspose OCR – Tutorial de C# acelerado
 url: /es/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto de una imagen – Guía completa acelerada por GPU en C#
 
 ¿Alguna vez necesitaste **reconocer texto de una imagen** y descubriste que la versión CPU era dolorosamente lenta? Tal vez estés intentando **extraer texto de recibos** y la latencia está matando la experiencia del usuario. La buena noticia es que no tienes que conformarte con un rendimiento lento: el paquete GPU de Aspose OCR puede turbo‑cargar el proceso, y el código ocupa solo unas pocas líneas.
@@ -184,10 +180,3 @@ Ahora dispones de un **ejemplo completo y ejecutable** que muestra cómo **recon
 ¿Listo para el siguiente desafío? Prueba a alimentar un flujo de video en vivo a `GpuOcrEngine` para escaneo de recibos en tiempo real, o integra el resultado en una API de contabilidad. El cielo es el límite cuando combinas OCR rápido en GPU con un diseño limpio en C#.
 
 *¡Feliz codificación, y que tu OCR sea siempre veloz!*
-
-![recognize text from image demo screenshot](placeholder-image.png "recognize text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

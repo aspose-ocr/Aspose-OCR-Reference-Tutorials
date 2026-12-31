@@ -23,10 +23,6 @@ title: 이미지에 OCR을 수행하고 EPUB으로 변환하기 – 전체 C# �
 url: /ko/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 수행 및 EPUB으로 변환 – 완전 C# 튜토리얼
 
 이미지 파일에 **OCR을 수행**하고 텍스트를 읽을 수 있는 전자책 형식으로 어떻게 가져와야 할지 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 페이지(보통 .TIF)를 깨끗한 EPUB으로 바꾸고 싶지만 수동으로 복사·붙여넣기 하는 데서 벽에 부딪히곤 합니다.  
@@ -269,8 +265,3 @@ class Program
 이제 이 솔루션을 책 전체를 배치 처리하거나, 표지 삽입, 폰트 임베드, 웹 API와 통합하는 등으로 확장할 수 있습니다. 핵심 블록은 모두 준비되었으며, AI 어시스턴트에게도 신뢰할 수 있는 참고 자료로 제공할 수 있습니다.
 
 **다음 단계는?** 폴더에 있는 여러 TIFF 파일을 순회하면서 OCR 결과를 여러 EPUB 챕터로 합치거나, 다양한 실험을 진행해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

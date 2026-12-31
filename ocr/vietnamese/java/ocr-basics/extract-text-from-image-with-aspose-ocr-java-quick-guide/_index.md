@@ -70,10 +70,6 @@ title: Cách chuyển đổi hình ảnh thành chuỗi với Aspose OCR trong J
 url: /vi/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi hình ảnh thành chuỗi với Aspose OCR trong Java
 
 Nếu bạn cần **convert image to string** nhanh chóng và đáng tin cậy, Aspose OCR cho Java là một trong những giải pháp chính xác nhất, hoạt động ngay sau khi cài đặt. Cho dù bạn có một biên lai đã quét, một ảnh chụp màn hình PNG của nhãn, hoặc một PDF đa trang mà bạn muốn chuyển thành văn bản có thể tìm kiếm, hướng dẫn này sẽ dẫn bạn qua mọi bước — từ việc thêm thư viện vào dự án, tải hình ảnh, nhận dạng ký tự, và cuối cùng sử dụng chuỗi kết quả trong ứng dụng của bạn.
@@ -264,10 +260,3 @@ A: Không. Aspose OCR là thư viện Java thuần; tất cả các thành phầ
 - [Aspose Ocr Java Chuyển Đổi Hình Ảnh Sang HTML Hướng Dẫn Toàn Bộ Bước](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [OCR Hình Ảnh Hàng Loạt Trong Java Trích Xuất Văn Bản Từ Tệp PNG Nhanh](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Phát Hiện Ngôn Ngữ Hình Ảnh Với Aspose Ocr Java Hướng Dẫn](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Szöveg kinyerése TIFF-fájlból az Aspose OCR segítségével Java-ban
 url: /hu/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése TIFF-ből az Aspose OCR-rel Java-ban  
 
 Ha **szöveget kell kinyerni TIFF** fájlokból, amelyek tíz vagy több száz megabájt méretűek, ez a tutorial egy termelésre kész megoldást nyújt. Megtanulja, hogyan hozhat létre OCR motorot Java-ban, hogyan streamelhet egy hatalmas TIFF-et `InputStream`-en keresztül, és hogyan szerezhet pontos Unicode szöveget anélkül, hogy kimerítené a JVM halmot.
@@ -322,9 +318,3 @@ A: A motor több gigabájtnyi képet is képes kezelni, csak a rendelkezésre á
 - [Kép szövegének felismerése Aspose OCR Java tutorial segítségével](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [Szöveg kinyerése képből Aspose OCR Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Szöveg felismerése képen Aspose OCR GPU Java használatával](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 画像の傾きを補正し、画像からテキストを認識し、スキャンのノイズを除去してスキャン画像をテキストに変換する画像前処理パイプラインの構築方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -19,10 +19,6 @@ tags:
 title: 画像の傾き補正方法 – OCR 完全ガイド
 url: /ja/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像の傾き補正方法 – OCR 完全ガイド
 
@@ -198,8 +194,3 @@ print(recognized_text)
 ---
 
 *Happy coding! 問題が発生したら下のコメント欄に書き込んでください。パイプラインの微調整を喜んでお手伝いします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

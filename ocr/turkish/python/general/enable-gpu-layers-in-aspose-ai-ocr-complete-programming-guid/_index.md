@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aspose AI OCR'yi hızlandırmak için GPU katmanlarını etkinleştirin. HuggingFace'ten
   modeli nasıl indireceğinizi, LLM modelini nasıl yapılandıracağınızı öğrenin ve post‑işleme
   ile OCR doğruluğunu artırın.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -31,10 +31,6 @@ tags:
 title: Aspose AI OCR'de GPU Katmanlarını Etkinleştirme – Tam Programlama Rehberi
 url: /tr/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose AI OCR'de GPU Katmanlarını Etkinleştirme – Tam Programlama Rehberi
 
@@ -239,13 +235,7 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum
 
 ## Sonra Ne Öğrenmelisin?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artır](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Jak provést OCR obrázku v C# – Kompletní průvodce s podporou GPU
 url: /cs/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR obrázku v C# – Kompletní průvodce s podporou GPU
 
 Už jste se někdy zamysleli nad tím, **jak provést OCR obrázku** přímo ve vaší .NET aplikaci? Nejste jediní – vývojáři neustále potřebují získávat text z PDF, TIFF a fotografií, zejména při práci s velkými naskenovanými dokumenty. Dobrá zpráva? S Aspose.OCR můžete **extrahovat text z obrázku** během několika řádků a můžete dokonce **povolit GPU** akceleraci pro rychlejší zpracování.
@@ -196,8 +192,3 @@ Prošli jsme kompletním příkladem **jak provést OCR obrázku** pomocí Aspos
 Vyzkoušejte to na několika svých skenech – experimentujte s různými formáty obrázků, přepínejte příznak GPU a sledujte, jak se mění výkon. Až budete připraveni, prozkoumejte pokročilé funkce jako jazykové slovníky nebo extrakci ohraničovacích boxů, aby bylo vaše řešení ještě chytřejší.
 
 Šťastné programování a ať jsou vaše OCR pipeline rychlé, přesné a bez problémů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 從圖片提取文字（C#）— 完整逐步指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字 C# – 完整步驟指南
 
 有沒有想過如何在不與低階像素處理糾纏的情況下 **extract text from image C#**？你並不是唯一有此需求的人。在許多專案中——發票掃描、收據數位化，或只是將螢幕截圖轉換為可搜尋的文字——能夠從圖片中抽取文字是一項必備技能。
@@ -40,8 +36,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-c-complete-step-by-st
 * 如何驗證輸出結果並將其整合到更大的工作流程中。
 
 **Prerequisites** – 需要 .NET 6 或更新版本、Visual Studio 2022（或任何你慣用的編輯器），以及一張想要處理的圖像檔案。無需事先具備 OCR 經驗。
-
-![從圖像中提取文字 C# 範例](https://example.com/placeholder.png "從圖像中提取文字 C# 截圖")
 
 ## Step 1: Install the Aspose.OCR NuGet Package
 
@@ -186,8 +180,3 @@ Preview:
 ---
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose.OCR documentation for advanced configuration options.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

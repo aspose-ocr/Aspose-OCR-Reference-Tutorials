@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Ismerje fel a szöveget a képről egy Python OCR motor segítségével – tanulja
   meg, hogyan nyerjen ki szöveget egy nyugtából, és percek alatt javítsa az OCR pontosságát.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -47,10 +47,6 @@ tags:
 title: Szöveg felismerése képről Python OCR-rel – Teljes útmutató
 url: /hu/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Szöveg felismerése képről Python OCR‑rel – Teljes útmutató
 
@@ -236,7 +232,6 @@ Mi a következő lépés? Próbálj meg egy köteg nyugtát egy ciklusban feldol
 
 Van kérdésed egy adott nyugta formátummal kapcsolatban, vagy szeretnéd látni, hogyan kezeljünk többoldalas PDF‑eket? Írj egy megjegyzést alább, és boldog kódolást!
 
-
 ## Mit érdemes még tanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -244,8 +239,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

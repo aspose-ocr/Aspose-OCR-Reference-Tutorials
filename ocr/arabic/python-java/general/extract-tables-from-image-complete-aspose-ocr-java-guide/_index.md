@@ -24,10 +24,6 @@ title: استخراج الجداول من الصورة – دليل Aspose OCR �
 url: /ar/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الجداول من الصورة – دليل Aspose OCR الكامل للـ Java
 
 هل احتجت يوماً إلى **استخراج الجداول من ملفات الصورة** لكنك واجهت صعوبة؟ ربما لديك إيصال ممسوح ضوئياً أو فاتورة مصورة وتكون البيانات الجدولية مخبأة داخل ملف PNG. في هذا الدرس ستتعرف بالضبط على كيفية *تحميل الصورة للـ OCR*، تحويل تلك الصورة إلى صفوف منظمة، و **تحويل نص جدول الصورة** إلى شيء يمكنك العمل معه في Java.  
@@ -242,11 +238,4 @@ public class TableExtractor {
 
 هل لديك أسئلة حول التعامل مع إيصالات منخفضة الدقة أو توسيع هذا إلى معالجة دفعات؟ اترك تعليقاً أدناه، ونتمنى لك برمجة سعيدة!  
 
-![مثال لاستخراج الجداول من الصورة](https://example.com/assets/extract-tables-from-image.png "استخراج الجداول من الصورة – مثال النتيجة")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

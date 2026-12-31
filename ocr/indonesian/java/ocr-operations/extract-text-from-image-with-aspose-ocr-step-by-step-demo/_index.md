@@ -23,10 +23,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR – Demo Langkah demi Langkah
 url: /id/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR – Demo Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **mengekstrak teks dari gambar** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan saat pertama kali menangani pemindaian struk atau verifikasi ID. Kabar baiknya? Dengan Aspose OCR Anda dapat memuat sebuah gambar, menentukan wilayah tepat tempat teks berada, dan mengambil karakter‑karakter tersebut dalam beberapa baris kode.
@@ -204,8 +200,3 @@ Dari sini Anda mungkin ingin mengeksplor:
 * **Pasca‑pemrosesan** – terapkan regex atau pencocokan fuzzy untuk membersihkan keanehan OCR.
 
 Cobalah ide‑ide tersebut, sesuaikan persegi panjang agar cocok dengan dokumen Anda, dan Anda akan memiliki alur ekstraksi teks yang kuat dalam waktu singkat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

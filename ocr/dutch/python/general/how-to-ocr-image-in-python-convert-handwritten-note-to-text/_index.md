@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hoe een afbeelding OCR’en in Python en tekst uit een afbeelding extraheren.
   Leer hoe je een notitie naar tekst kunt omzetten met een Python OCR‑voorbeeld met
   behulp van Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -24,10 +24,6 @@ title: Hoe een afbeelding OCR'en in Python – Handgeschreven notitie omzetten n
   tekst
 url: /nl/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR‑afbeelding in Python – Handgeschreven notitie omzetten naar tekst
 
@@ -285,8 +281,3 @@ A: Probeer de afbeelding voor te bewerken: verhoog het contrast, pas een mediane
 ## Conclusie
 
 We hebben de kernvraag beantwoord van **hoe je afbeelding OCR‑t** in Python, laten zien hoe je **tekst uit afbeelding kunt extraheren**, en een praktische manier getoond om **notitie naar tekst te converteren** met een beknopt **python OCR voorbeeld**. Door de engine te schakelen naar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

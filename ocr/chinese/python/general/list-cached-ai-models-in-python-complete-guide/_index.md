@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 学习如何使用 Python 中的 AI SDK 列出缓存的 AI 模型。包括获取模型缓存目录的步骤以及高效管理本地 AI 模型的方法。
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -55,10 +55,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -68,10 +67,6 @@ tags:
 title: Python 中列出缓存的 AI 模型——完整指南
 url: /zh/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中列出缓存的 AI 模型 – 完整指南
 
@@ -161,8 +156,6 @@ Model cache directory: /home/you/.cache/ai/models
 ---
 
 ## 可视化概览
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* 使用 AI SDK 在 Python 中 **列出缓存的 AI 模型** 的流程示意图。
 
@@ -308,8 +301,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: C# में Aspose OCR का उपयोग कैसे करें 
 url: /hi/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR को C# में कैसे उपयोग करें – छवियों से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **Aspose का उपयोग कैसे करें** ताकि दस्तावेज़ की फोटो से शब्द निकाले जा सकें? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड उदाहरण के माध्यम से दिखाएंगे कि छवियों से टेक्स्ट कैसे निकालें, बैच में छवियों पर OCR चलाएँ, और कुछ ही C# लाइनों से स्कैन से टेक्स्ट पहचानें।
@@ -133,7 +129,6 @@ Terms and Conditions
 
 यही वह “sweet spot” है—**Aspose का उपयोग कैसे करें** ताकि स्कैन किए हुए PDF या JPEG को सर्चेबल, एडिटेबल टेक्स्ट में बदला जा सके।
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
 *Image alt text: “Aspose OCR उदाहरण आउटपुट जिसमें स्कैन से पहचाना गया टेक्स्ट दिखाया गया है।”*
 
 ## वैकल्पिक: सटीकता बढ़ाएँ – जब **छवियों से टेक्स्ट निकालना** ज़रूरत से कम हो
@@ -226,8 +221,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

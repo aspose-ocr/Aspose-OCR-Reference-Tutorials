@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνα C# – Πλήρης �
 url: /el/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνα C#** χωρίς να παλεύετε με επεξεργασία χαμηλού επιπέδου εικονοστοιχείων; Δεν είστε οι μόνοι. Σε πολλά έργα—σάρωση τιμολογίων, ψηφιοποίηση αποδείξεων ή απλώς μετατροπή στιγμιοτύπων σε αναζητήσιμο κείμενο—η δυνατότητα να εξάγετε λέξεις από μια εικόνα είναι απαραίτητη δεξιότητα.
@@ -44,8 +40,6 @@ url: /el/net/text-recognition/extract-text-from-image-c-complete-step-by-step-gu
 * Πώς να επαληθεύσετε το αποτέλεσμα και να το ενσωματώσετε σε μεγαλύτερες ροές εργασίας.
 
 **Prerequisites** – χρειάζεστε .NET 6 ή νεότερο, Visual Studio 2022 (ή οποιονδήποτε επεξεργαστή προτιμάτε) και ένα αρχείο εικόνας που θέλετε να επεξεργαστείτε. Δεν απαιτείται προηγούμενη εμπειρία OCR.
-
-![παράδειγμα εξαγωγής κειμένου από εικόνα c#](https://example.com/placeholder.png "στιγμιότυπο εξαγωγής κειμένου από εικόνα c#")
 
 ## Step 1: Install the Aspose.OCR NuGet Package
 
@@ -190,8 +184,3 @@ Preview:
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.OCR για προχωρημένες επιλογές ρύθμισης.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

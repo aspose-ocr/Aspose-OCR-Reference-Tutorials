@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 快速在 Python 中建立 AsposeAI 實例，涵蓋預設模型設定與自訂日誌回呼，以獲得更深入的洞察。
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -45,10 +45,6 @@ tags:
 title: 在 Python 中建立 AsposeAI 實例 – 完整指南
 url: /zh-hant/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中建立 AsposeAI 實例 – 完整指南
 
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 - [如何提取 OCR – OCR 設定](/ocr/english/net/ocr-configuration/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 OCR 操作從資料夾中提取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة لاستخراج النص من
   الصورة بسرعة. تعلم كيفية تحميل الصورة للتعرف الضوئي على الأحرف، وإنشاء محرك OCR،
   وتحسين دقة OCR باستخدام خيارات اللغة.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: تنفيذ التعرف الضوئي على الأحرف في الصورة – دليل خطوة بخطوة
 url: /ar/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إجراء OCR على الصورة – دليل برمجة كامل
 
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Wrong language** | قد تكون اللغة الافتراضية مضبوطة على شيء غير الإنجليزية | استدعِ `engine.setLanguage("eng")` قبل `recognize()` |
 | **Missing dictionary terms** | الكلمات المتخصصة في المجال تصبح مشوشة | أضفها عبر `setDictionary` كما هو موضح في الخطوة 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

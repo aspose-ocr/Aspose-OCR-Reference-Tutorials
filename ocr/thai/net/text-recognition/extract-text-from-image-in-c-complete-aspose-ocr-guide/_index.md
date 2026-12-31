@@ -21,10 +21,6 @@ title: ดึงข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพ – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้องการ **สกัดข้อความจากรูปภาพ** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อทำงานกับ PDF ที่สแกน, TIFF หลายหน้า, หรือใบเสร็จที่เป็นรูปถ่าย. ข่าวดีคือด้วย Aspose OCR คุณสามารถ **แปลงข้อความจากเอกสารที่สแกน** ได้ด้วยเพียงไม่กี่บรรทัดของ C#.
@@ -149,8 +145,6 @@ Data tables and figures follow.
 ด้านล่างเป็นแผนภาพกระบวนการอย่างง่ายที่แสดงขั้นตอนทั้งหมด.  
 *Alt text:* “แผนภาพแสดงวิธีสกัดข้อความจากรูปภาพโดยใช้การประมวลผลแบบแบตช์ของ Aspose OCR ใน C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(หากคุณกำลังเผยแพร่บทแนะนำนี้บนเว็บไซต์แบบสแตติก, ให้แทนที่ placeholder ด้วยไฟล์ SVG หรือ PNG จริง.)*
 
 ## คำถามที่พบบ่อย
@@ -243,8 +237,3 @@ dotnet run
 ลองทดลองเพิ่มเติม: ใช้ภาษาต่าง ๆ, เปลี่ยนเป็นการส่งออกเป็น JSON, หรือรวมตรรกะนี้เข้าไปใน Web API ที่ประมวลผลไฟล์อัปโหลดแบบเรียลไทม์. รูปแบบหลักยังคงเหมือนเดิม—โหลด, จดจำ, สะสม, และบันทึก.
 
 มีคำถามเพิ่มเติมเกี่ยวกับ OCR, การลิขสิทธิ์ Aspose, หรือการจัดการชุดเอกสารขนาดใหญ่? แสดงความคิดเห็นด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose เพื่อข้อมูลเชิงลึกเพิ่มเติม. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

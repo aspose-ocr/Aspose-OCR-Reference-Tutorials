@@ -23,10 +23,6 @@ title: Hogyan kiegyenesítsük a képet – Teljes C# előfeldolgozási útmutat
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan lehet kiegyenlíteni a kép dőlését – Teljes C# előfeldolgozási útmutató OCR-hez
 
 Gondolkodtál már azon, **hogyan lehet kiegyenlíteni a kép dőlését** mielőtt egy OCR motorba táplálnád? Nem vagy egyedül. Sok valós helyzetben – beolvasott szerződések, nyugták vagy régi fényképmásolatok – a szöveg kissé ferde, a kép szemcsés, és a kontraszt ingadozik. A jó hír? Néhány C# sor képes kiegyenesíteni a ferdeséget, eltávolítani a képzajt és növelni a kontrasztot, így az OCR egy szilárd alapra épül.
@@ -221,8 +217,3 @@ Most már tudod, **hogyan lehet kiegyenlíteni a kép dőlését** C#-ban, mikö
 Készen állsz a következő lépésre? Próbáld ki a `ContrastFilter` helyett a `BinarizeFilter` használatát, hogy lásd, a fekete‑fehér konverzió hogyan befolyásolja az eredményt, vagy kísérletezz a `ResizeFilter`-rel, hogy nagyobb felbontású képet adj a motorhoz. Ugyanaz a minta alkalmazható bármely szűrőre, így rugalmas alapot kapsz minden jövőbeli OCR projektedhez.
 
 Van kérdésed PDF-ek kezeléséről, többnyelvű OCR-ról vagy az integrálásról egy ASP.NET API-ba? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

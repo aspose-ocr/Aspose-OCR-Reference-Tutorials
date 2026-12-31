@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar di C# – Tutorial OCR Lengkap
 url: /id/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Tutorial OCR Lengkap
 
 Pernah membutuhkan untuk **extract text from image** tetapi tidak yakin perpustakaan mana yang memberi Anda kecepatan *dan* akurasi? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat membangun pipeline digitalisasi dokumen. Kabar baik? Dengan Aspose OCR Anda dapat menarik teks dari hampir semua bitmap, dan dengan beberapa baris kode Anda akan memiliki akselerasi GPU yang berjalan di latar belakang.
@@ -203,8 +199,3 @@ A: Set `ocrEngine.Language = OcrLanguage.Spanish` (atau bahasa lain yang didukun
 Anda kini memiliki **C# OCR tutorial** yang solid yang menunjukkan secara tepat **how to extract text** dari sebuah gambar, memanfaatkan akselerasi GPU, dan menangani file multi‑page dengan elegan. Dengan mengikuti langkah‑langkah di atas Anda dapat mengintegrasikan Aspose OCR ke dalam proyek .NET apa pun dan mulai mengubah gambar menjadi teks yang dapat dicari dan diedit dalam waktu singkat.
 
 Siap untuk tantangan berikutnya? Coba matikan flag GPU untuk melihat selisih performa, atau bereksperimen dengan format gambar lain seperti PNG atau JPEG. Langit adalah batasnya—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

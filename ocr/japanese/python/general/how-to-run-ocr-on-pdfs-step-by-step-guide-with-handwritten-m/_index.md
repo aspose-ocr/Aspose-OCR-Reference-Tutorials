@@ -21,10 +21,6 @@ title: PDFでOCRを実行する方法 – 手書きモード付きステップ�
 url: /ja/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFでOCRを実行する方法 – 完全チュートリアル
 
 Ever wondered **how to run OCR** on a multi‑language PDF that contains messy handwriting? You're not alone. In many real‑world projects—think invoice digitization or archival of historic letters—plain text extraction just isn’t enough. This guide shows you exactly how to run OCR on PDFs, load PDF OCR, switch to handwritten OCR mode, and then polish the results with a **Hugging Face OCR model** for spelling and grammar fixes.
@@ -68,8 +64,6 @@ We'll walk through everything you need: from installing the Aspose OCR Cloud SDK
 If you’ve ever tried a vanilla OCR engine and got gibberish on handwritten notes, the “handwritten OCR mode” flag is the game‑changer you’ve been missing. And thanks to the Hugging Face model, you’ll also get a professional‑grade polish without leaving your Python environment.
 
 手書きノートで文字化けが発生したことがあるなら、「手書き OCR モード」フラグが欠かせません。また、Hugging Face モデルのおかげで、Python 環境を離れることなくプロフェッショナルな仕上がりが得られます。
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *Image alt text: how to run OCR workflow diagram*
 
@@ -285,8 +279,3 @@ Give it a spin with your own documents, experiment with different models, or int
 Happy OCR hacking!
 
 OCRハッキングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

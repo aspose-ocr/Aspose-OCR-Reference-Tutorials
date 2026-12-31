@@ -20,10 +20,6 @@ title: 在 C# 中对图像 OCR 进行预处理 – 完整的逐步指南
 url: /zh/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中预处理图像 OCR – 完整分步指南
 
 是否曾因为扫描的照片返回乱码而需要 **预处理图像 OCR**？你并不孤单。在许多真实项目中——比如收据、身份证或手写笔记——原始图像很少能直接用于识别。好消息是，几个简单的预处理步骤就能显著提升准确率，而且全部可以在 C# 中使用 Aspose.OCR 完成。
@@ -241,8 +237,3 @@ Aspose.OCR 的 `Apply` 会作用于整张位图，但你可以先裁剪图像（
 祝编码愉快，愿你的 OCR 永远干净可读！
 
 ![预处理图像 OCR 示例](/images/preprocess-image-ocr.png "预处理图像 OCR – 前后对比")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Esegui OCR su PNG – Guida completa Python per estrarre testo dalle imma
 url: /it/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su PNG – Guida Completa Python per Estrarre Testo dalle Immagini
 
 Ti è mai capitato di dover **eseguire OCR su file PNG** ma non eri sicuro quale libreria ti avrebbe fornito risultati puliti e strutturati? Non sei solo. In molti progetti reali — pensa all'automazione delle fatture o alla scansione delle ricevute — il primo passo è **estrarre testo da file immagine**, e PNG è un formato comune perché preserva la qualità senza perdita.
@@ -51,7 +47,7 @@ In questo tutorial percorreremo un esempio pratico usando il pacchetto Aspose.OC
 Prima di poter **eseguire OCR su PNG**, la libreria deve essere presente sul tuo sistema.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Consiglio Pro:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate. Previene conflitti di versione se gestisci più progetti.
@@ -276,8 +272,3 @@ Successivamente, potresti esplorare:
 Provalo, regola le soglie di confidenza e guarda il tuo flusso di lavoro di elaborazione documenti diventare una passeggiata. Hai altre domande o un caso d'uso interessante da condividere? Lascia un commento qui sotto — buona OCR!
 
 ![esempio di OCR su PNG](run-ocr-on-png.png "esempio visivo del risultato OCR su PNG")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

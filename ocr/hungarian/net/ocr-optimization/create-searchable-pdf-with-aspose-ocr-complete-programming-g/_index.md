@@ -31,10 +31,6 @@ title: Kereshető PDF létrehozása az Aspose OCR-rel – Teljes programozási �
 url: /hu/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Aspose OCR-rel – Teljes programozási útmutató
 
 Szükséged volt már **kereshető PDF** létrehozására egy beolvasott képből, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor először foglalkozik OCR projekttel. A jó hír, hogy az Aspose OCR a teljes folyamatot – a kép betöltését, a kép finomítását a jobb eredmény érdekében, és végül a kereshető PDF mentését – meglehetősen egyszerűvé teszi.
@@ -203,8 +199,3 @@ Van kérdésed vagy elakadtál? Hagyj egy megjegyzést, és jó kódolást!
 - [Hogyan OCR‑elj PDF‑et .NET‑ben az Aspose.OCR használatával](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hogyan extrahálj táblázatot képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/recognize-table/)
 - [Hogyan OCR‑elj képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

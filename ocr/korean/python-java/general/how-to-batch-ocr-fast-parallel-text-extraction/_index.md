@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python을 사용해 OCR을 효율적으로 배치 처리하는 방법—이미지와 PDF에서 텍스트를 추출하고 병렬 처리를 통한 OCR
   변환을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: '배치 OCR 방법: 빠른 병렬 텍스트 추출'
 url: /ko/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 배치 OCR 방법: 빠른 병렬 텍스트 추출
 
@@ -160,8 +156,6 @@ Batch result:
 
 ## Visual Overview (optional)
 
-![배치 OCR 워크플로우 다이어그램](https://example.com/ocr-workflow.png "배치 OCR 워크플로우")
-
 *다이어그램은 파일 탐색 → 배치 생성 → 병렬 실행 → 결과 집계 흐름을 보여줍니다.*
 
 ## Full Script You Can Copy‑Paste
@@ -239,8 +233,3 @@ if __name__ == "__main__":
 * OCR 라이브러리가 async API를 제공한다면 내장 스레드 풀을 `asyncio`로 교체  
 
 계속 실험해 보세요—Tesseract, Azure Cognitive Services, Google Vision 등으로 교체해도 동일한 패턴이 적용됩니다. 즐거운 OCR 작업 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Узнайте, как исправлять наклон изображения и повышать контраст, чтобы
   быстро получить чистый текст. Включает пошаговый код на Python и советы по извлечению
   текста.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -22,10 +22,6 @@ tags:
 title: Как выпрямить изображение — Руководство по OCR с ускорением на GPU
 url: /ru/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как исправить наклон изображения – Руководство по OCR с ускорением на GPU
 
@@ -201,8 +197,3 @@ python deskew_and_ocr.py
 Попробуйте на нескольких своих чеках, отрегулируйте уровень контраста и позвольте OCR выполнить тяжёлую работу. Если столкнётесь с проблемами, обратитесь к таблице граничных случаев выше — большинство вопросов решаются небольшими настройками.
 
 Счастливого кодинга, и пусть ваши изображения всегда будут ровными и яркими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

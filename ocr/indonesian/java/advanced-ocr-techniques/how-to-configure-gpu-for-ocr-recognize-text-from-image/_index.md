@@ -46,10 +46,6 @@ title: Aktifkan percepatan GPU untuk OCR, kenali teks dari gambar
 url: /id/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktifkan akselerasi GPU untuk OCR, kenali teks dari gambar
 
 Jika Anda perlu **mengaktifkan akselerasi GPU** untuk pipeline OCR Anda, Anda berada di tempat yang tepat. Panduan ini menunjukkan, langkah demi langkah, cara mengaktifkan dukungan GPU di Aspose OCR untuk Java, menetapkan batas memori yang aman, dan mengekstrak teks dari file PNG atau JPEG dalam sebagian kecil waktu yang diperlukan pada CPU saja.
@@ -88,7 +84,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -248,9 +243,3 @@ Selamat coding, semoga GPU Anda tetap dingin sementara OCR Anda tetap cepat!
 - [Mengenali Teks Dari Gambar Java Ocr Dengan Akselerasi GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Contoh Aspose Ocr Java Ekstrak Teks Dari Gambar Dengan GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Jalankan Ocr Pada Gambar Dengan Ekstraksi Teks Bertenaga GPU Java](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Hoe batch‑OCR efficiënt te gebruiken met Python—leer tekst uit afbeeldingen
   en PDF’s te extraheren en OCR‑conversie met parallelle verwerking.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'Hoe batch-OCR: snelle parallelle tekstelextractie'
 url: /nl/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hoe batch-ocr uit te voeren: snelle parallelle tekstextractie
 
@@ -163,8 +159,6 @@ Als je weet dat het grootste deel van je werklast PDF's zijn, kun je meer thread
 
 ## Visueel overzicht (optioneel)
 
-![workflow diagram batch ocr](https://example.com/ocr-workflow.png "workflow batch ocr")
-
 *Het diagram illustreert de stroom van bestandsdetectie → batch‑creatie → parallelle uitvoering → resultaatsaggregatie.*
 
 ## Volledig script dat je kunt copy‑pasten
@@ -242,8 +236,3 @@ Vanaf hier kun je:
 * De ingebouwde thread‑pool vervangen door `asyncio` als je OCR‑bibliotheek async‑API's biedt.  
 
 Blijf experimenteren—verwissel Tesseract, Azure Cognitive Services, of Google Vision, en je zult zien dat hetzelfde patroon werkt. Veel plezier met OCR‑en!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

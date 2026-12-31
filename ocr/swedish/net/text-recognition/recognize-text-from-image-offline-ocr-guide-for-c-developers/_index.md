@@ -21,10 +21,6 @@ title: igenkänna text från bild – Offline OCR‑guide för C#‑utvecklare
 url: /sv/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen text från bild – Komplett Offline OCR-handledning
 
 Har du någonsin behövt **igenkänna text från bild** men din app kan inte förlita sig på en internetanslutning? Kanske bygger du ett fältservice‑verktyg som körs på robusta surfplattor, eller en säker miljö där data aldrig får lämna enheten. I sådana situationer är en offline OCR‑motor svaret.  
@@ -187,8 +183,3 @@ Du vet nu hur du **igenkänner text från bild** i en offline C#‑miljö, hur d
 Redo för nästa utmaning? Prova att byta ut det polska språket mot engelska, lägg till ett enkelt förbehandlingssteg med `System.Drawing`, eller integrera resultatet i en sökbar PDF. Himlen är gränsen, och du har de grundläggande byggstenarna för att komma dit.
 
 Lycklig kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

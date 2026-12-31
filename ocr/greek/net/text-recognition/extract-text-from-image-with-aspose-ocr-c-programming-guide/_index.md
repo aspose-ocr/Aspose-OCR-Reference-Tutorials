@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα με το Aspose OCR 
 url: /el/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Προγραμματισμού C#
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα διαχειριστεί τους κυριλλικούς χαρακτήρες χωρίς προβλήματα; Δεν είστε μόνοι. Σε πολλά έργα—σάρωση τιμολογίων, επαλήθευση διαβατηρίου ή γρήγορη λήψη σημειώσεων—η αξιόπιστη εξαγωγή κειμένου από μια φωτογραφία είναι απαραίτητη.  
@@ -192,8 +188,3 @@ namespace ExtractCyrillicDemo
 Δοκιμάστε το με τις δικές σας στιγμιότυπες, αντικαταστήστε το language pack με Αραβικά ή Κινέζικα, και δείτε πώς το ίδιο μοτίβο λειτουργεί παγκοσμίως. Καλό προγραμματισμό, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα kristall‑clear! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

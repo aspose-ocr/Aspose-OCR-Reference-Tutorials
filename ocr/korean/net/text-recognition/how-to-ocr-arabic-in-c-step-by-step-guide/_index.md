@@ -23,10 +23,6 @@ title: C#에서 아랍어 OCR 하는 방법 – 단계별 가이드
 url: /ko/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 아랍어 OCR 하는 방법 – 완전 프로그래밍 가이드
 
 .NET 애플리케이션에서 **아랍어 OCR**을 수행하는 방법이 궁금하신가요? 이번 튜토리얼에서는 Aspose OCR을 사용해 이미지에서 **아랍어 텍스트를 추출**하는 정확한 단계를 안내합니다. 다국어 스캐너를 만들든, 아랍어 표지판을 데이터베이스에 저장하든, 올바른 구성만 갖추면 과정은 매우 간단합니다.
@@ -217,8 +213,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *Happy coding! 문제가 발생하면 아래 댓글을 남기거나 Aspose.OCR 문서를 참고해 더 깊은 설정 옵션을 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /ru/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Извлечение текста из изображений – настройки OCR с Aspose.OCR  
 
 ## Введение  
@@ -151,9 +147,3 @@ Aspose.OCR поставляется с языковыми пакетами дл�
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/net/ocr-optimization/)
 - [Установить количество потоков для повышения точности OCR в .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Распознавание текстовых изображений с Aspose OCR для нескольких языков](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

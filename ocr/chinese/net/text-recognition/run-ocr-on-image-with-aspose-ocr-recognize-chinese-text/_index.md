@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 对图像进行 OCR – 识别中文文本
 url: /zh/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上运行 OCR – 完整的 C# 中文文本指南
 
 是否曾经需要 **run OCR on image** 文件，但不确定哪个库能够轻松处理简体中文？你并不孤单。许多开发者在尝试 **recognize Chinese text** 时会遇到障碍，甚至为编码问题抓狂。  
@@ -210,8 +206,3 @@ class Program
 对 OCR 设置的微调或其他文字脚本有疑问吗？欢迎留言，祝编码愉快！ 
 
 ![运行 OCR 示例](image.png "运行 OCR 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – 완전 C# 가이드
 url: /ko/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (Aspose OCR) – 완전한 C# 가이드
 
 이미지를 **텍스트로 추출**하려고 했지만 결과에 오류가 많았던 적 있나요? 당신만 그런 것이 아닙니다—소스 사진이 기울어져 있거나, 노이즈가 많거나, 대비가 낮을 때 대부분의 개발자가 같은 벽에 부딪힙니다. 좋은 소식은 짧은 전처리 루틴만으로 흔들린 스냅샷을 OCR에 적합한 깨끗한 소스로 바꿀 수 있다는 점이며, Aspose OCR 덕분에 이 과정은 식은 죽 먹기입니다.
@@ -210,8 +206,3 @@ foreach (var region in ocrResult.Regions)
 이제 더 고급 필터를 탐색하거나, 다페이지 문서를 처리하거나, OCR 결과를 검색 인덱스에 통합하는 등 다양한 확장을 시도해 보세요. 핵심 패턴—초기화, 전처리, 인식, 결과 활용—은 언제나 동일합니다.
 
 실력을 한 단계 끌어올리고 싶나요? 흑백 스캔에는 `BinarizationFilter`를 추가하거나, 결과를 데이터베이스에 저장해 검색 가능한 PDF를 만들 수 있습니다. 즐거운 코딩 되시고, Aspose가 모든 이미지에서 선명하고 읽기 쉬운 텍스트를 반환하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

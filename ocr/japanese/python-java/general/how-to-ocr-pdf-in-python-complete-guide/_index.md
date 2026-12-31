@@ -46,10 +46,6 @@ title: PythonでPDFをOCRする方法 – 完全ガイド
 url: /ja/python-java/general/how-to-ocr-pdf-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPDFをOCRする方法 – 完全ガイド
 
 スキャンしたページを検索可能なテキストに変換しようとして、**PDFをOCRする方法**で悩んだことはありませんか？ あなただけではありません。多くの開発者が同じ壁にぶつかります。朗報です！数行のPythonコードで PDF を OCR 用に読み込み、ページごとに OCR を実行し、数秒でクリーンで編集可能な文字列を取得できます。
@@ -204,8 +200,3 @@ Python で **how to OCR PDF** という疑問から始め、次の手順を実�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

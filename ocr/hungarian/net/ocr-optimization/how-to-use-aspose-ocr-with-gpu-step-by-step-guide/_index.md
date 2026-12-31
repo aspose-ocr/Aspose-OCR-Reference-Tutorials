@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t GPU-val – Lépésről lépésre útm
 url: /hu/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t GPU-val – Teljes programozási útmutató
 
 Volt már szükséged arra, hogy egy csomó beolvasott számlát villámgyorsan feldolgozz, de a CPU már a szélén volt? Ez egy klasszikus fájdalompont, amikor **hogyan használjuk az Aspose**-t OCR-hez nagy léptékben. Ebben a bemutatóban egy valós példán keresztül mutatjuk be, **hogyan használjuk az Aspose**-t szöveg felismerésére jpg fájlokból, szöveg kinyerésére képből, és hogyan hozhatod ki a legtöbbet a GPU-ból.
@@ -207,8 +203,3 @@ Mindezek a kiterjesztések ugyanazon az alapon épülnek, amelyet most felállí
 ---
 
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alább vagy írj a Aspose közösségi fórumaira. A GPU készen áll – tegyük az OCR‑t villámgyorssá.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

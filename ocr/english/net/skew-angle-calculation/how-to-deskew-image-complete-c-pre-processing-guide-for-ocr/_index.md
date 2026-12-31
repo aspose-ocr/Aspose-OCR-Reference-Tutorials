@@ -22,10 +22,6 @@ title: how to deskew image – Complete C# Pre‑processing Guide for OCR
 url: /net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to deskew image – Complete C# Pre‑processing Guide for OCR
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You're not alone. In many real‑world scenarios—scanned contracts, receipts, or old photocopies—the text sits at a slight angle, the picture looks grainy, and the contrast is all over the place. The good news? A few lines of C# code can straighten that slant, remove image noise, and boost contrast, giving your OCR a solid foundation.
@@ -220,8 +216,3 @@ We’ve just covered **how to deskew image** files in C# while simultaneously **
 Ready for the next step? Try swapping the `ContrastFilter` for a `BinarizeFilter` to see how binary (black‑and‑white) conversion affects your results, or experiment with the `ResizeFilter` to feed a higher‑resolution image into the engine. The same pattern applies no matter which filters you choose, so you’ve got a flexible foundation for all your future OCR projects.
 
 Got questions about handling PDFs, multi‑language OCR, or integrating this into an ASP.NET API? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

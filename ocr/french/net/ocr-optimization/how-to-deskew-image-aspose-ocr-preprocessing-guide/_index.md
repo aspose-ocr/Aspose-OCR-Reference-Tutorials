@@ -24,10 +24,6 @@ title: Comment redresser une image – Guide de prétraitement OCR d'Aspose
 url: /fr/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment redresser une image – Guide complet Aspose OCR
 
 Vous êtes-vous déjà demandé **comment redresser une image** avant de la soumettre à un moteur OCR ? Vous n'êtes pas le seul. Un scan de travers ou une photo prise sous un angle peut fausser la reconnaissance du texte, vous laissant avec un résultat illisible.  
@@ -218,8 +214,3 @@ Prêt pour le prochain défi ? Essayez d’alimenter un PDF multi‑pages dans
 Des questions ou un cas particulier ? Laissez un commentaire, et résolvons-le ensemble. Bon codage !  
 
 ![exemple de comment redresser une image](deskew-example.png "exemple de comment redresser une image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

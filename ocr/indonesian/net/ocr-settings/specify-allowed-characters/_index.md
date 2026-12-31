@@ -65,10 +65,6 @@ url: /id/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan OCR – Menetapkan Karakter yang Diizinkan dengan Aspose.OCR untuk .NET
 
 Dalam tutorial ini Anda akan menemukan **cara meningkatkan OCR** dengan **menentukan karakter yang diizinkan** saat menggunakan Aspose.OCR untuk .NET. Membatasi mesin OCR ke whitelist yang dikenal—seperti hanya digit—meningkatkan akurasi, mempercepat waktu pemrosesan, dan menghilangkan simbol yang tidak diinginkan. Baik Anda mengekstrak nomor seri, ID faktur, atau pembacaan meter, langkah-langkah di bawah ini akan memungkinkan Anda menerapkan teknik ini dalam hitungan menit.
@@ -204,11 +200,3 @@ Dengan mengikuti langkah-langkah ini, Anda telah mempelajari **cara meningkatkan
 - [Pengaturan Pengenalan Gambar OCR - Tentukan Karakter yang Diabaikan](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Pra-proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

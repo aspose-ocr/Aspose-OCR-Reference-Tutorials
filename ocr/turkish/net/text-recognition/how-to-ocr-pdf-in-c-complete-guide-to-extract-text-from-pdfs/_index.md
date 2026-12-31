@@ -25,10 +25,6 @@ title: C# ile PDF'yi OCR'lamak – PDF'lerden Metin Çıkarma İçin Tam Kılavu
 url: /tr/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF OCR Nasıl Yapılır – PDF'lerden Metin Çıkarma İçin Tam Kılavuz
 
 Hiç **C#'ta PDF OCR nasıl yapılır** diye merak ettiniz mi, taranmış bir sözleşmenin kopyala‑yapıştır yapılamamasına rağmen? Tek başınıza değilsiniz; birçok geliştirici, görüntü‑tabanlı PDF'leri aranabilir metne dönüştürmeye çalışırken bu engelle karşılaşıyor. Bu rehberde tüm süreci adım adım inceleyeceğiz—belirsiz referanslar yok, sadece .NET projenize hemen ekleyebileceğiniz somut kod. **pdf'den metin çıkarma**, **pdf'yi metne dönüştürme** ya da sadece **pdf sayfalarını tanıma** istiyorsanız, ihtiyacınız olan her şey burada.
@@ -43,8 +39,6 @@ Hiç **C#'ta PDF OCR nasıl yapılır** diye merak ettiniz mi, taranmış bir s�
 - Sevdiğiniz bir IDE (Visual Studio, Rider veya VS Code) – herhangi biri yeterli.
 
 Ek bir kütüphane gerekmez; Aspose PDF ayrıştırmasını ve OCR'ı arka planda halleder.
-
-![Taralı bir PDF'nin düz metne dönüştürülmesini gösteren diyagram – OCR pdf süreci illüstrasyonu](https://example.com/ocr-pdf-diagram.png "ocr pdf diyagramı")
 
 ## Adım 1: OCR Motorunu Başlatma — Dil ve Seçenekleri Ayarlama  
 
@@ -210,8 +204,3 @@ Bu fikirlerin tümü temel anahtar kelimelerimizle—**extract text from pdf**, 
 ### TL;DR
 
 Artık Aspose OCR kullanarak **C#'ta PDF OCR nasıl yapılır** konusundaki net, uçtan uca örneğe sahipsiniz. Kod her sayfayı tanır, metni çıkarır ve düzenli bir `.txt` dosyasına yazar—arşivleme, indeksleme veya bir arama motoruna besleme için mükemmeldir. Dil ayarlarını değiştirmek, şifreleri işlemek ya da toplu işlemler için ölçeklendirmekten çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

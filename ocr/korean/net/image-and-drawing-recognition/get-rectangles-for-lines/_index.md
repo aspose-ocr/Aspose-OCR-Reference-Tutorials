@@ -9,10 +9,6 @@ url: /ko/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 레이아웃 분석 OCR – 이미지에서 라인 사각형 가져오기
 
 ## 소개
@@ -150,10 +146,3 @@ A: .NET Framework 4.5 이상, .NET Core 3.1 이상, .NET 5/6을 지원합니다.
 **마지막 업데이트:** 2026-02-22  
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

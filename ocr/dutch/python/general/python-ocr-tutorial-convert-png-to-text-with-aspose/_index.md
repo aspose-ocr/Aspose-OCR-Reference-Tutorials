@@ -54,10 +54,6 @@ title: 'Python OCR‑tutorial: PNG naar tekst converteren met Aspose'
 url: /nl/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR-tutorial: PNG naar tekst converteren met Aspose
 
 Als je een **python OCR tutorial** nodig hebt die een PNG‑afbeelding omzet in bewerkbare tekst, biedt deze gids een complete, kant‑klaar oplossing. Je ziet hoe je de Aspose OCR‑bibliotheek installeert, een afbeelding laadt, de herkenningsengine uitvoert en de resultaten afdrukt — allemaal in een paar beknopte stappen.
@@ -79,7 +75,7 @@ Je hebt **geen** aparte OCR‑engine of externe binaries nodig — Aspose OCR be
 De eerste stap is het toevoegen van de bibliotheek aan je omgeving. Aspose biedt een pure‑Python‑pakket dat via pip kan worden geïnstalleerd.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) om afhankelijkheden geïsoleerd te houden van andere projecten.
@@ -207,7 +203,7 @@ Alle stappen samenvoegen levert een zelfstandige programma op dat je kunt kopië
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -258,10 +254,4 @@ Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar doorz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar tekst converteren: Tekst extraheren uit afbeelding met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR-tutorial: Tabeltekst extraheren uit afbeeldingen](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

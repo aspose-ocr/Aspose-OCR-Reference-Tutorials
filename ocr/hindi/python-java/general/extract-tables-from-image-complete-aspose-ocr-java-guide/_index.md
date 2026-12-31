@@ -24,10 +24,6 @@ title: छवि से तालिकाएँ निकालें – प�
 url: /hi/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेबल निकालें – Complete Aspose OCR Java Guide
 
 क्या आपको कभी **extract tables from image** फ़ाइलों को निकालने की ज़रूरत पड़ी है लेकिन आप रुकावट पर अटके रहे? शायद आपके पास एक स्कैन किया हुआ रसीद या फ़ोटोग्राफ़ किया हुआ इनवॉइस है और टेबल डेटा PNG में छिपा हुआ है। इस ट्यूटोरियल में आप देखेंगे कि कैसे *load image for OCR* किया जाता है, उस तस्वीर को संरचित पंक्तियों में बदला जाता है, और **convert image table text** को ऐसा रूप दिया जाता है जिसे आप Java में उपयोग कर सकें।  
@@ -242,11 +238,4 @@ public class TableExtractor {
 
 लो‑रेज़ोल्यूशन रसीदों को हैंडल करने या बैच प्रोसेसिंग के लिए स्केल करने के बारे में सवाल हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!  
 
-![Extract tables from image example](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – sample output")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

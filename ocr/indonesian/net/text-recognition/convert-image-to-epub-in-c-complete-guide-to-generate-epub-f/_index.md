@@ -24,10 +24,6 @@ title: Mengonversi Gambar ke ePub dengan C# – Panduan Lengkap Membuat File ePu
 url: /id/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke ePub di C# – Panduan Lengkap untuk Membuat File ePub
 
 Pernah membutuhkan untuk **convert image to ePub** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal yang sama ketika mereka memiliki halaman buku yang dipindai (seringkali file TIF) dan menginginkan ePub yang rapi untuk e‑reader.  
@@ -44,8 +40,6 @@ Dalam tutorial ini kami akan membimbing Anda melalui solusi praktis end‑to‑e
 Tidak ada alat eksternal, tidak ada penyalinan‑tempel manual, hanya beberapa baris C#.
 
 > **Pro tip:** Simpan gambar Anda di bawah 5 MB masing‑masing; Aspose OCR dapat menangani file yang lebih besar, tetapi penggunaan memori akan meningkat dengan cepat.
-
-![Workflow diagram for convert image to ePub using Aspose OCR](https://example.com/workflow.png "Workflow for convert image to ePub using Aspose OCR")
 
 *Alt text: Workflow for convert image to ePub using Aspose OCR*
 
@@ -208,8 +202,3 @@ Anda kini memiliki resep solid dan siap produksi untuk **convert image to ePub**
 Selanjutnya, Anda mungkin ingin mengeksplor **adding cover images**, **styling the ePub with CSS**, atau **batch‑processing an entire scanned book**. Semua ekstensi tersebut dibangun di atas langkah‑langkah inti yang baru saja kami bahas.
 
 Ada pertanyaan tentang kasus edge tertentu? Tinggalkan komentar, dan selamat menerbitkan e‑book!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

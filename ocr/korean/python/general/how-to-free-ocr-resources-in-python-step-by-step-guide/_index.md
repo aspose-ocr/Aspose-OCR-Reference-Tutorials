@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Python에서 Aspose OCR AI를 사용하여 OCR 리소스를 해제하고 디스크에 있는 AI 모델을 나열하는 방법을 배웁니다.
   개발자를 위한 빠르고 완전한 가이드.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,18 +20,6 @@ tags:
 title: Python에서 OCR 리소스를 해제하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 파이썬에서 OCR 리소스를 해제하는 방법 – 완전 가이드
 
@@ -265,8 +253,3 @@ if __name__ == "__main__":
 질문이나 자신만의 팁이 있나요? 댓글로 공유하고 OCR 커뮤니티가 활기롭게 성장하도록 함께해요. 즐거운 코딩 되세요! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

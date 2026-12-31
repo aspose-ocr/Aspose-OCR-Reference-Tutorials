@@ -25,10 +25,6 @@ title: Hogyan futtassunk OCR-t az Aspose és a Hugging Face segítségével – 
 url: /hu/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t az Aspose & Hugging Face segítségével – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy halom beolvasott dokumentumon anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok projektben a fejlesztőknek gyorsan kell **szöveget felismerni a beolvasott képekről**, de elakadnak a modell letöltéseknél és az utófeldolgozásnál.  
@@ -38,13 +34,11 @@ Jó hír: ez a tutorial egy azonnal futtatható megoldást mutat be, amely **Hug
 ## Amire szükséged lesz
 
 - Python 3.8+ (a kód f‑stringeket használ, ezért a régebbi verziók nem elegendőek)
-- `aspose-ocr` csomag (telepítsd a `pip install aspose-ocr` paranccsal)
+- `aspose-ocr` csomag (telepítsd a `pip install aspose-ocr-python-net` paranccsal)
 - Internetkapcsolat az első modellletöltéshez  
 - Egy mappa képes beolvasott fájlokkal (`.png`, `.jpg`, vagy `.tif`)
 
 Ennyi—nincsenek extra binárisok, nincs kézi modellkezelés. Merüljünk el benne.
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
 
 ## 1. lépés: Aspose OCR osztályok importálása és a környezet beállítása
 
@@ -176,8 +170,3 @@ Nyugodtan kísérletezz—cseréld ki a modellt, módosítsd a `gpu_layers`-t, v
 ---
 
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose OCR dokumentációt a mélyebb konfigurációs beállításokért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,10 @@ schemas:
       text from every page, with line breaks preserved as they appeared in the source
       PDF. **Expected output:** The console prints one continuous string'
   - name: handle special scenarios
-    text: '#### How does the engine deal with password‑protected PDFs? Supply the
-      password when adding the file to `OcrInput`: The `add` method overload that
-      accepts a password decrypts the document on the fly, allowing seamless OCR without
-      manual decryption.'
+    text: 'How does the engine deal with password‑protected PDFs? Supply the password
+      when adding the file to `OcrInput`: The `add` method overload that accepts a
+      password decrypts the document on the fly, allowing seamless OCR without manual
+      decryption.'
   type: HowTo
 - questions:
   - answer: Yes, the Aspose OCR free trial works for development and testing; a commercial
@@ -89,10 +89,6 @@ tags:
 title: 'Aspose OCR Java example: extract text from PDF quickly'
 url: /java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR Java example: extract text from PDF quickly
 
@@ -281,11 +277,6 @@ You now have a complete **Aspose OCR Java example** that extracts searchable tex
 
 Ready for the next step? Try feeding the extracted text into Elasticsearch for full‑text search, or chain the output with a language‑translation API to create a multilingual searchable repository. Happy coding!
 
-
-
-
-
-
 ---
 
 **Last Updated:** 2026-10-24  
@@ -327,11 +318,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [How To Use Ocr In Java Parallel Processing With Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Create Searchable Pdf With Aspose Ocr Java Guide](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [How To Use Ocr In Java Extract Text From Pdf Aspose Ocr](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

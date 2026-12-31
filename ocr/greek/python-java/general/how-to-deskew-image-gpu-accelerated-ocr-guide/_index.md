@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Μάθετε πώς να διορθώνετε την κλίση της εικόνας και να ενισχύετε την αντίθεση
   της εικόνας για να λαμβάνετε γρήγορα απλό κείμενο. Περιλαμβάνει βήμα‑βήμα κώδικα
   Python και συμβουλές για την εξαγωγή κειμένου.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -23,10 +23,6 @@ tags:
 title: Πώς να διορθώσετε την κλίση της εικόνας – Οδηγός OCR με επιτάχυνση GPU
 url: /el/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Διορθώσετε την Κλίση μιας Εικόνας – Οδηγός OCR με Επιτάχυνση GPU
 
@@ -202,8 +198,3 @@ python deskew_and_ocr.py
 Δοκιμάστε το με μερικές από τις δικές σας αποδείξεις, ρυθμίστε το επίπεδο αντίθεσης, και αφήστε το OCR να κάνει το σκληρό έργο. Αν συναντήσετε δυσκολίες, επιστρέψτε στον πίνακα ακραίων περιπτώσεων παραπάνω—τα περισσότερα προβλήματα λύνουν με μια μικρή προσαρμογή.
 
 Καλή προγραμματιστική δουλειά, και ας είναι οι εικόνες σας πάντα ευθείες και φωτεινές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

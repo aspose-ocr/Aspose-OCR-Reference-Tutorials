@@ -54,10 +54,6 @@ title: Java'da Aranabilir PDF Oluşturma – Tam Rehber
 url: /tr/java/ocr-operations/create-searchable-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tarayıcı görüntülerinden **aranabilir PDF** dosyaları **oluşturmanız** gerektiğinde, bunu bir yığın tekrarlayan kod olmadan yapmanıza izin verecek kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Birçok geliştirici, bir makbuzun PNG'sini gerçekten arama yapabileceğiniz bir PDF'ye dönüştürmeye çalışırken bu engelle karşılaşıyor.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR ile .NET'te PDF'yi OCR'lamak](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

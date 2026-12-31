@@ -53,10 +53,6 @@ title: C#'ta OCR Motoru Oluşturma – Tam Rehber
 url: /tr/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Motoru Oluşturma – Tam Kılavuz
 
 C#'ta **OCR motoru** nesnelerini sonsuz belgeler arasında dolaşmadan nasıl oluşturacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir OCR motoru başlatmaları, deneme modunda çalışıp çalışmadığını doğrulamaları ve lisans durumunu kullanıcılara göstermeleri gerektiğinde bir duvara çarpar.  
@@ -254,14 +250,8 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 
 Bunları deneyin; her türlü uygulama için sağlam bir OCR temeli oluşturmuş olacaksınız. Kodlamanın tadını çıkarın!
 
-
 ## İlgili Öğreticiler
 
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

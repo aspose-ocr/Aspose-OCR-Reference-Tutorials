@@ -60,10 +60,6 @@ title: 'OCR tiếng Trung giản thể: OCR offline với Aspose trong C# – H�
 url: /vi/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-c-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr chinese simplified: Offline OCR với Aspose trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **ocr chinese simplified** văn bản từ một tệp TIFF đã quét nhưng không muốn phụ thuộc vào kết nối internet chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp, mạng thường bị hạn chế hoặc hoàn toàn bị chặn, vì vậy một công cụ OCR ngoại tuyến trở thành điều không thể thiếu.  
@@ -280,8 +276,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR Văn Bản Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Nhận dạng văn bản ảnh với Aspose OCR – Hướng Dẫn Toàn Diện Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

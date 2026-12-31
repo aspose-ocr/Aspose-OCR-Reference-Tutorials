@@ -38,10 +38,6 @@ title: สร้างตัวประมวลผลหลัง OCR แบ�
 url: /th/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง post‑processor OCR แบบกำหนดเองใน Python ด้วย Aspose AI
 
 หากคุณต้องการ **สร้าง post‑processor OCR แบบกำหนดเอง** ใน Python คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียดว่าต้องทำอย่างไรด้วย Aspose OCR AI คุณจะได้เรียนรู้วิธีเปิดใช้งานการดาวน์โหลดโมเดลอัตโนมัติ, กำหนดฟังก์ชัน post‑processor, ลงทะเบียนมัน, และเรียกใช้กระบวนการ OCR ที่ได้รับการปรับปรุง
@@ -53,7 +49,7 @@ pipeline OCR ปกติจะคืนค่าข้อความดิบ�
 ก่อนเขียนโค้ดใด ๆ ให้ติดตั้งแพคเกจ Aspose OCR AI อย่างเป็นทางการจาก PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 แพคเกจนี้รวมคลาส `AsposeAI` ซึ่งจัดการโมเดลและให้ hook สำหรับการ post‑processing แบบกำหนดเอง
@@ -206,11 +202,4 @@ print(enhanced)   # Output: SMAPLE TXT
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการดำเนินการทางเลือกในโครงการของคุณเอง
 
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

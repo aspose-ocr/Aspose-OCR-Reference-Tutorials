@@ -30,10 +30,6 @@ title: Como Desinclinar Imagem – Guia de Pré‑processamento de Imagem para O
 url: /pt/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem – Guia de Pré‑processamento de Imagem OCR
 
 Já se perguntou **como desinclinar imagem** para que seu motor OCR realmente leia o texto? Você não está sozinho. Uma digitalização inclinada pode transformar um documento perfeito em uma bagunça incompreensível, e a maioria dos desenvolvedores encontra esse problema pelo menos uma vez.
@@ -220,8 +216,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as t
 - [Como Usar AspOCR: Filtros de Pré‑processamento de Imagem OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calcular Ângulo de Inclinação para Pré‑processamento de Imagem OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: OCR için Görüntüyü Düzeltme – Java Ön İşleme Kılavuzu
 url: /tr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntüyü Düzeltme – Java Ön‑İşleme Kılavuzu
 
 Tarayıcıdan garip bir açıyla çıkan **görüntüyü nasıl düzeltiriz** dosyalarını hiç merak ettiniz mi? Tek başınıza değilsiniz—çok sayıda geliştirici, görüntü ağırlıklı belgelerden metin çıkarmaya çalışırken bu soruna takılıyor. İyi haber? Birkaç Java satırı ve Aspose OCR ile görüntüyü düzeltebilir, gürültüyü azaltabilir ve temiz metni zahmetsizce elde edebilirsiniz.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Why this matters:** `DeskewFilter` görüntünün geometrisini analiz eder, dönüş açısını tahmin eder ve bitmap'i düz bir ufka geri döndürür. Bu adım olmadan çoğu OCR motoru eğik harfleri tamamen farklı glifler olarak algılar ve **OCR doğruluğunu artırma** çabalarınızı zorlaştırır.
 
 > **Pro tip:** Belgelerinizin baş aşağı olma ihtimali varsa, `DeskewFilter` üzerindeki `setAutoRotate` bayrağını etkinleştirin (yeni Aspose sürümlerinde bulunur). Gerekli olduğunda otomatik olarak 180° döndürür.
-
-![Dönüşüm öncesi ve sonrası diyagramı – görüntüyü nasıl düzeltiriz](https://example.com/deskew-diagram.png "görüntüyü nasıl düzeltiriz örneği")
 
 *Görsel alt metni: görüntüyü nasıl düzeltiriz örneği*
 
@@ -178,8 +172,3 @@ Bu fikirleri deneyin, farklı filtre güçleriyle oynayın ve kısa sürede herh
 ---
 
 *Kodlamada iyi eğlenceler! Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—düzeltme ve gürültü azaltma parametrelerini ince ayarlamanıza yardımcı olurum.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

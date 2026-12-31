@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: ตั้งค่าไดเรกทอรีโมเดลและดาวน์โหลดโมเดลโดยอัตโนมัติด้วย AsposeAI เรียนรู้วิธีแคชโมเดลอย่างมีประสิทธิภาพในไม่กี่ขั้นตอน
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -43,10 +43,6 @@ tags:
 title: ตั้งค่าไดเรกทอรีโมเดลใน AsposeAI – คู่มือฉบับสมบูรณ์
 url: /th/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ตั้งค่าไดเรกทอรีโมเดลใน AsposeAI – คู่มือฉบับสมบูรณ์
 
@@ -253,8 +249,3 @@ except Exception as e:
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

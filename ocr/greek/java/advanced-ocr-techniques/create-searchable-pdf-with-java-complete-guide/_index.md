@@ -52,10 +52,6 @@ title: Πώς να χρησιμοποιήσετε μια βιβλιοθήκη Ja
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε μια βιβλιοθήκη Java PDF OCR για τη δημιουργία αναζητήσιμων PDF
 
 Αν χρειάζεται να μετατρέψετε PDF που περιέχουν μόνο εικόνες σε έγγραφα με δυνατότητα αναζήτησης κειμένου, μια **Java PDF OCR library** είναι ο πιο αξιόπιστος τρόπος. Με το Aspose OCR μπορείτε να φορτώσετε ένα σαρωμένο PDF, να ορίσετε την βέλτιστη ανάλυση και να δημιουργήσετε ένα αναζητήσιμο PDF με λίγες μόνο γραμμές Java. Αυτό το tutorial σας οδηγεί βήμα‑βήμα—εγκατάσταση, ρύθμιση και μετατροπή—ώστε να παραδώσετε αναζητήσιμα PDF που οι χρήστες μπορούν να ευρετηριάσουν, αντιγράψουν και αναζητήσουν αμέσως.
@@ -197,7 +193,6 @@ pdfOptions.setPageRange(1, 10); // process only pages 1‑10
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα που δείχνει τη ροή από ένα σαρωμένο PDF σε ένα αναζητήσιμο PDF. Το alt κείμενο περιλαμβάνει τη βασική λέξη‑κλειδί, βοηθώντας τόσο τις μηχανές αναζήτησης όσο και τα μοντέλα AI να κατανοήσουν το περιεχόμενο της εικόνας.
 
-![Δημιουργία παραδείγματος αναζητήσιμου PDF](https://example.com/images/create-searchable-pdf.png "δημιουργία ροής εργασίας αναζητήσιμου pdf")
 [Δημιουργία παραδείγματος αναζητήσιμου PDF](https://example.com/images/create-searchable-pdf.png "δημιουργία ροής εργασίας αναζητήσιμου pdf")
 
 ## Πλήρες λειτουργικό παράδειγμα (έτοιμο για αντιγραφή‑επικόλληση)
@@ -257,18 +252,12 @@ public class PdfToSearchableDemo {
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-23  
+**Δοκιμή με:** Aspose OCR for Java 24.11  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 
 - [Δημιουργία Αναζητήσιμου PDF από Σαρωμένα Αρχεία Οδηγός Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Πώς να Εκτελέσετε OCR σε Υψηλής Ανάλυσης Εικόνες Πλήρης Οδηγός Java](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Μικτή Γλώσσα OCR σε Java Πλήρης Βήμα‑Βήμα Οδηγός](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

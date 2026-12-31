@@ -20,10 +20,6 @@ title: C# と Aspose OCR で画像の傾き補正を行う方法 – 完全ガ�
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の傾きを補正する方法 – 完全な Aspose OCR チュートリアル
 
 スキャナーから取得した画像が少しだけ傾いている **how to deskew image** 方法を考えたことがありますか？ あなたは一人ではありません。多くの実務プロジェクトでは、元画像が数度傾いていたり、塩胡椒ノイズが散在していたりし、それでもプレーンテキストとして読み取る必要があります。  
@@ -44,8 +40,6 @@ url: /ja/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-ful
 ## 画像の傾き補正 – ステップバイステップ概要
 
 以下では、プロセスを論理的なステップに分解します。各ステップには明確な見出し、コードスニペット、そして「なぜ」その呼び出しが必要かを説明する短い段落が付いています。
-
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image")
 
 ### ステップ 1: OCR エンジンのセットアップ
 
@@ -224,8 +218,3 @@ class Preprocess
 - 多言語文書向けに言語検出を統合する。
 
 これらのアイデアを試してみて、特定のスキャンに合わせてフィルタパラメータを自由に調整してください。コーディングを楽しんで、画像が常に完璧に真っ直ぐでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

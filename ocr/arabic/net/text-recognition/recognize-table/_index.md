@@ -52,12 +52,6 @@ url: /ar/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على الجدول في التعرف الضوئي على الأحرف (OCR) من الصور
 
 ## مقدمة
@@ -180,22 +174,23 @@ Console.WriteLine(result.RecognitionText);
 
 ج5: نعم، يمكنك الوصول إلى النسخة التجريبية المجانية [هنا](https://releases.aspose.com/) لاستكشاف الميزات قبل الشراء.
 
-## الأسئلة المتكررة
+### س6: هل تعمل API مع .NET Core؟
 
-**س: هل تعمل API مع .NET Core؟**  
-ج: بالتأكيد. Aspose.OCR متوافق تمامًا مع .NET Core و .NET 5 والإصدارات اللاحقة.
+ج6: بالتأكيد. Aspose.OCR متوافق تمامًا مع .NET Core و .NET 5 والإصدارات اللاحقة.
 
-**س: هل يمكنني معالجة جداول متعددة في صورة واحدة؟**  
-ج: نعم. من خلال التكرار على `RecognitionResult` يمكنك استخراج كل جدول مكتشف على حدة.
+### س7: هل يمكنني معالجة جداول متعددة في صورة واحدة؟
 
-**س: هل يمكن تصدير الجدول المعترف به إلى CSV؟**  
-ج: بعد الحصول على `result.RecognitionText`، يمكنك تحليل الصفوف والأعمدة وكتابتها إلى ملف CSV باستخدام فئات I/O القياسية في .NET.
+ج7: نعم. من خلال التكرار على `RecognitionResult` يمكنك استخراج كل جدول مكتشف على حدة.
+
+### س8: هل يمكن تصدير الجدول المعترف به إلى CSV؟
+
+ج8: بعد الحصول على `result.RecognitionText`، يمكنك تحليل الصفوف والأعمدة وكتابتها إلى ملف CSV باستخدام فئات I/O القياسية في .NET.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-19  
+**تم الاختبار مع:** Aspose.OCR 24.11 for .NET  
+**المؤلف:** Aspose  
 
 ---
 
@@ -204,10 +199,3 @@ Console.WriteLine(result.RecognitionText);
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [كيفية استخراج النص من صورة عن طريق إعداد المستطيلات في OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [كيفية تنفيذ OCR على صورة – إجراء OCR على صورة في التعرف الضوئي على الأحرف من الصور](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

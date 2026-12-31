@@ -46,10 +46,6 @@ title: Crea un'istanza di licenza in Python – Guida passo‑a‑passo
 url: /it/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un'istanza di licenza in Python – Guida completa di configurazione
 
 Devi **creare un'istanza di licenza** per Aspose OCR in Python? Sei nel posto giusto. In questo tutorial ti mostreremo anche come **configurare il percorso della licenza** affinché l'SDK sappia dove trovare il tuo file `.lic`.
@@ -72,7 +68,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose OCR, basta un'installaz
 Prima di poter **creare un'istanza di licenza**, la libreria deve essere presente. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Suggerimento:** Se usi un ambiente virtuale (altamente consigliato), attivalo prima. Questo mantiene ordinate le dipendenze e previene conflitti di versione.
@@ -236,8 +232,3 @@ Hai domande su deployment, Docker o gestione di più licenze? Lascia un commento
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

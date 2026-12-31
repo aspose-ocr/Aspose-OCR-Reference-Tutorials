@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 이미지를 빠르게 OCR에 로드하고 특정 영역에서 데이터를 추출하는 방법을 배워 텍스트를 인식하세요. 이 실습 가이드를 따라보세요.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -21,10 +21,6 @@ tags:
 title: 이미지에서 텍스트 인식 – 단계별 파이썬 OCR 튜토리얼
 url: /ko/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # recognize text from image – Complete Python OCR Walkthrough
 
@@ -197,8 +193,3 @@ if __name__ == "__main__":
 - 대규모 운영 시 높은 신뢰성을 위해 Google Vision, Azure Computer Vision 같은 클라우드 OCR 서비스로 전환  
 
 코드를 실행해보고, 사각형 좌표를 자신의 양식에 맞게 조정해 보세요. 자동화가 여러분을 대신해 작업을 처리하게 될 것입니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

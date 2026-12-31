@@ -23,10 +23,6 @@ title: Utwórz przeszukiwalny PDF w C# – Łącz obrazy pionowo
 url: /pl/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF w C# – Łączenie obrazów pionowo
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z kilku zeskanowanych plików PNG, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. W wielu projektach automatyzacji dokumentów największym problemem jest przekształcenie stosu plików graficznych w jeden schludny, przeszukiwalny PDF, który możesz indeksować i udostępniać.  
@@ -217,8 +213,3 @@ Wszystkie te rozszerzenia naturalnie opierają się na tych samych podstawowych 
 Omówiliśmy wszystko, co potrzebne, aby **utworzyć przeszukiwalny PDF** z zestawu zeskanowanych obrazów w C#. Inicjalizując silnik `OcrEngine` z obsługą GPU, uruchamiając równoległe przetwarzanie wsadowe przy użyciu `OcrBatchProcessor`, **łącząc obrazy pionowo** i na koniec wywołując `RecognizeToPdf`, otrzymujesz schludny, przeszukiwalny dokument gotowy do archiwizacji lub indeksowania. Dodatkowy eksport JSON zapewnia pełną widoczność wyników OCR, otwierając możliwości analizy lub niestandardowych przepływów pracy.
 
 Wypróbuj to, eksperymentuj z różnymi filtrami i obserwuj, jak Twój pipeline automatyzacji dokumentów staje się znacznie płynniejszy. Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

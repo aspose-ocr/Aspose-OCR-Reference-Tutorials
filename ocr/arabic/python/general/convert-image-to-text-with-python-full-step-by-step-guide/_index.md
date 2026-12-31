@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تحويل الصورة إلى نص باستخدام Aspose OCR وتنظيف نص OCR بطريقة بايثونية.
   تعلّم كيفية استخراج نص الصورة ومعالجته لاحقًا في سكريبت واحد.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -23,10 +23,6 @@ tags:
 title: تحويل الصورة إلى نص باستخدام بايثون – دليل كامل خطوة بخطوة
 url: /ar/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل الصورة إلى نص – دليل بايثون كامل
 
@@ -267,8 +263,3 @@ spell_checker.free_resources()
 * تخزين النتائج في قاعدة بيانات متجهات للبحث الدلالي.
 
 جرّبه، عدّل معلمات النموذج، ودع خط أنابيب OCR‑to‑text يصبح أداة أساسية في صندوق أدوات استيعاب البيانات الخاص بك. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

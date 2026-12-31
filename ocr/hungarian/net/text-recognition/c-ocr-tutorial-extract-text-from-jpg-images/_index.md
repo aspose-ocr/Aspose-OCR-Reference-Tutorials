@@ -23,10 +23,6 @@ title: 'c# OCR útmutató: Szöveg kinyerése JPG képekből'
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Képek átalakítása szerkeszthető szöveggé
 
 Valaha is szükséged volt **c# OCR tutorial**-ra egy gyors proof‑of‑concepthez, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár egy nyugtaolvasót, egy dokumentumarchívumot építesz, vagy csak képről‑szövegre konvertálással kísérletezel, a *szöveg kinyerése képfájlokból* képesség hasznos minden .NET fejlesztő számára.
@@ -176,8 +172,3 @@ Mindez önálló, másolhatod a kódrészleteket, beillesztheted egy új projekt
 - Kombináld az OCR kimenetet **Természetes Nyelvfeldolgozással**, hogy automatikusan címkézd a dokumentumokat vagy töltsd fel adatbázisokba.
 
 Van kérdésed egy konkrét szituációval kapcsolatban, vagy szeretnéd megosztani, hogyan finomítottad a folyamatot? Írj egy megjegyzést alább – szívesen segítek, hogy a *c# OCR tutorial* utad a lehető legjobban sikerüljön!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

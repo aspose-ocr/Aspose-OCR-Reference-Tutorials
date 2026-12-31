@@ -56,12 +56,6 @@ url: /ko/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 결과를 문서로 저장하는 방법
 
 ## 소개
@@ -169,10 +163,3 @@ A5: 지원 및 토론을 위해 **[Aspose Forum](https://forum.aspose.com/c/ocr/
 - [Aspose.OCR .NET을 사용하여 이미지에서 텍스트 추출](/ocr/net/image-and-drawing-recognition/)
 - [이미지를 PDF C#로 변환 – 다중 페이지 OCR 결과 저장](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [텍스트 이미지 추출 – OCR 설정](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

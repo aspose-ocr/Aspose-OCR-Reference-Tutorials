@@ -24,10 +24,6 @@ title: Jak otočit obrázek a provést OCR pomocí Aspose v Pythonu
 url: /cs/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak otočit obrázek a provést OCR pomocí Aspose v Pythonu
 
 Už jste se někdy zamýšleli **jak otočit obrázek**, aby OCR engine skutečně dokázal přečíst text? Možná jste naskenovali formulář, který skončil na boku, nebo zachycení fotoaparátem se otočilo o 90° po směru hodinových ručiček. V takovém případě text vypadá pro lidské oko v pořádku, ale OCR engine vidí jen nepořádek. Dobrá zpráva? Opravit orientaci, oříznout požadovanou oblast a poté extrahovat text je hračka – stačí jen pár řádků Pythonu a knihovny Aspose.
@@ -241,8 +237,3 @@ Pokud chcete jít dál, zkuste experimentovat s:
 - **Integrací** s downstream systémy (např. ukládání extrahovaných dat do databáze)
 
 Neváhejte kód přizpůsobit svému vlastnímu případu a šťastné programování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

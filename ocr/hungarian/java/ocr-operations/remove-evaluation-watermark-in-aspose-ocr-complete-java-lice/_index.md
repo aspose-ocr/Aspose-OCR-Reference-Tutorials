@@ -24,10 +24,6 @@ title: Az értékelési vízjel eltávolítása az Aspose OCR-ben – Teljes Jav
 url: /hu/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Értékelési vízjel eltávolítása – Teljes Java licenc útmutató
 
 Gondolkodtál már azon, hogyan **távolítható el az értékelési vízjel** az Aspose OCR kimenetéről anélkül, hogy egy végtelenül megjelenő splash képernyővel kellene küzdeni? Nem vagy egyedül. Sok Java projektben az első dolog, ami egy próbafuttatás után megjelenik, az a makacs vízjel, és ez gyorsan professzionálisságtól elrontja a demót.  
@@ -204,8 +200,3 @@ Most már tudod, hogyan **távolítható el az értékelési vízjel** az Aspose
 Következő lépésként nézd meg, hogyan **töltsd be a licencet** más Aspose termékekhez (PDF, Words, Slides) ugyanazzal a mintával, vagy merülj el az OCR haladó beállításaiban, mint a nyelvi csomagok és egyedi előfeldolgozók. Mindkét téma természetesen kiterjeszti a most elsajátított koncepciókat.
 
 Boldog kódolást, és élvezd a vízjel‑mentes OCR eredményeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

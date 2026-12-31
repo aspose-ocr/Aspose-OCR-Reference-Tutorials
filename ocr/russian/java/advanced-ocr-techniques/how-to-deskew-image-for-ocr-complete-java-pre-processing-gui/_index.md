@@ -64,10 +64,6 @@ title: Как улучшить точность OCR в Java – руководс
 url: /ru/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить точность OCR в Java – исправление наклона изображения и руководство по предобработке
 
 Если вам нужно **повысить точность OCR в Java** в проектах, работающих со сканированными счетами, рукописными формами или архивными газетами, первым шагом является устранение наклона изображения. Наклоненный скан сбивает алгоритмы сегментации строк, приводя к пропущенным символам и дорогой ручной коррекции. В этом руководстве вы узнаете, как выпрямить, очистить и бинаризовать изображения с помощью Aspose OCR для Java, а затем извлечь надёжный текст из форм всего за несколько строк кода.
@@ -205,7 +201,6 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![пример deskew изображения](https://example.com/cleaned_form.png "Результат применения deskew к изображению с помощью Aspose OCR")
 [пример deskew изображения](https://example.com/cleaned_form.png "Результат применения deskew к изображению с помощью Aspose OCR")
 
 Текст **alt** включает основной ключевой запрос, удовлетворяя требованиям SEO и помогая скринридерам.
@@ -262,10 +257,3 @@ A: Да, она поддерживает **50+ языков**, включая а
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

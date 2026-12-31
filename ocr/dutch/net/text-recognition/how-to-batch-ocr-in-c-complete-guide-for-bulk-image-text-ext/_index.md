@@ -24,10 +24,6 @@ title: Hoe batch‑OCR in C# uit te voeren – Complete gids voor bulkafbeelding
 url: /nl/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch OCR uit te voeren – Een volledige C#‑tutorial
 
 Heb je je ooit afgevraagd **hoe je batch OCR** kunt uitvoeren op een hele map met afbeeldingen zonder voor elk bestand een aparte routine te schrijven? Je bent niet de enige. In veel real‑world projecten—denk aan factuurverwerking, archivering van gescande boeken, of massaal digitaliseren van bonnetjes—hebben ontwikkelaars een snelle, betrouwbare manier nodig om tekst uit tientallen of zelfs duizenden afbeeldingen te extraheren.  
@@ -42,8 +38,6 @@ In deze gids lopen we stap voor stap door een compleet, kant‑klaar voorbeeld d
 - Veelvoorkomende randgevallen afhandelen, zoals niet‑ondersteunde bestandstypen, lege mappen en Unicode‑tekens.  
 
 **Prerequisites** – Je hebt .NET 6+ (of .NET Framework 4.7.2+), Visual Studio 2022 of een IDE naar keuze, en een geldige Aspose.OCR‑licentie nodig (de gratis proefversie werkt voor demo’s). Er zijn geen andere third‑party libraries vereist.
-
-![diagram van batch OCR](https://example.com/ocr-flow.png "flowdiagram van batch OCR")
 
 ## Stap 1: Installeer Aspose.OCR en maak een nieuw console‑project
 
@@ -308,8 +302,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Conclusie
 
 Je hebt nu een **volledige, productie‑klare oplossing voor hoe je batch OCR** kunt uitvoeren met C#. De tutorial behandelde alles van het installeren van Aspose.OCR, het initialiseren van de engine, het verwerken van een volledige map, tot het exporteren van een CSV‑samenvatting
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

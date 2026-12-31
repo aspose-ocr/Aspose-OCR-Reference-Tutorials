@@ -52,10 +52,6 @@ title: Εφαρμογή άδειας Aspose OCR σε Java – Αφαίρεση �
 url: /el/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή άδειας Aspose OCR σε Java – Αφαίρεση υδατογραφήματος OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **εφαρμόσετε την άδεια Aspose OCR** σε ένα έργο Java χωρίς να αντιμετωπίσετε το ανεπιθύμητο υδατογράφημα αξιολόγησης; Δεν είστε ο μόνος. Μόλις δοκιμάσετε τη δωρεάν δοκιμή, κάθε σαρωμένη εικόνα σφραγίζεται με το γκρι «Aspose Evaluation» επικάλυψη, και μπορεί να κάνει ακόμη και το πιο καθαρό έγγραφο να φαίνεται μη επαγγελματικό.  
@@ -256,8 +252,3 @@ public class LicenseIntegrationTest {
 - [Πώς να ορίσετε άδεια και να επαληθεύσετε την άδεια Aspose.OCR σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Αναγνώριση κειμένου σε εικόνα με Aspose OCR – Πλήρης οδηγός Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Υπολογισμός γωνίας κλίσης με Aspose OCR Java – Πλήρης οδηγός](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

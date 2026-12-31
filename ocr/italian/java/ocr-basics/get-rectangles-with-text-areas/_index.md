@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -60,12 +60,6 @@ title: Image to Text Java – Converti immagine in testo e recupera i rettangoli
 url: /it/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Immagine a Testo Java – Converti Immagine in Testo e Recupera i Rettangoli delle Aree di Testo
 
@@ -170,8 +164,6 @@ for (Rectangle r : rectResult) {
 ### Passo 5: Ottieni i Rettangoli con le Aree di Testo
 Retrieve the bounding rectangles for each paragraph (or other area types). This step returns a collection of `Rectangle` objects that precisely enclose the detected text blocks, enabling you to highlight or further process individual sections.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Problemi Comuni & Risoluzione
 
 | Sintomo | Probabile Causa | Correzione |
@@ -212,10 +204,3 @@ In this **aspose ocr java tutorial** you learned how to **convert image to text*
 - [Estrai Testo da Immagini – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/java/ocr-basics/)
 - [Estrai Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Converti Immagine in Testo in Java usando Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

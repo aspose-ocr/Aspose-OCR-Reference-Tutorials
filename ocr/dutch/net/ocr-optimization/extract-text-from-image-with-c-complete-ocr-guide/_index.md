@@ -24,10 +24,6 @@ title: Tekst extraheren uit afbeelding met C# – Complete OCR-gids
 url: /nl/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Complete OCR‑gids
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren, maar kwamen de resultaten vol fouten te staan? Je bent niet de enige; een ruisvolle, scheve foto kan zelfs de beste OCR‑engine tot een gokspel maken. Het goede nieuws? Met een paar voorverwerkingsstappen kun je de nauwkeurigheid dramatisch verbeteren en eindelijk schone, doorzoekbare tekst krijgen.
@@ -44,8 +40,6 @@ In deze tutorial lopen we door het laden van een afbeelding voor OCR, het toepas
 Dat is alles. Geen extra bibliotheken, geen zware beeld‑verwerkingsframeworks. Aspose.OCR wordt geleverd met ingebouwde filters die de meest voorkomende problemen dekken.
 
 ---
-
-![Diagram dat de OCR-pijplijn toont – afbeelding laden, voorverwerken, herkennen, tekst output](https://example.com/ocr-pipeline.png "tekst uit afbeelding extraheren met Aspose OCR")
 
 *Afbeeldingsalt‑tekst: tekst uit afbeelding extraheren met Aspose OCR‑pijplijnillustratie.*
 
@@ -228,8 +222,3 @@ We hebben alles behandeld wat je nodig hebt om **extract text from image** te do
 Klaar voor de volgende uitdaging? Probeer de geëxtraheerde tekst in een full‑text zoekindex te voeren, of experimenteer met handgeschreven notities door de denoise‑sterkte aan te passen. De mogelijkheden zijn eindeloos zodra je de basis van OCR‑voorverwerking onder de knie hebt.
 
 Als je deze tutorial nuttig vond, geef hem dan een ster op GitHub, deel hem met een collega, of laat een reactie achter hieronder. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

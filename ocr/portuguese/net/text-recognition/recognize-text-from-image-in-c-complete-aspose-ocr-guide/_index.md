@@ -25,10 +25,6 @@ title: Reconhecer texto a partir de imagem em C# – Guia Completo de OCR da Asp
 url: /pt/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem – Tutorial completo de C# Aspose OCR
 
 Já precisou **reconhecer texto de imagem** mas não tinha certeza de qual biblioteca lhe daria resultados confiáveis? Você não está sozinho. Seja lidando com faturas escaneadas, arquivos DJVU históricos ou uma simples captura de tela PNG, extrair os caracteres exatos pode parecer decifrar um script antigo.
@@ -221,8 +217,3 @@ Próximos passos sugeridos:
 - Usar a conversão PDF da Aspose para transformar o texto extraído em PDFs pesquisáveis.
 
 Experimente, ajuste o DPI, teste diferentes formatos de imagem e deixe o motor OCR fazer o trabalho pesado por você. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

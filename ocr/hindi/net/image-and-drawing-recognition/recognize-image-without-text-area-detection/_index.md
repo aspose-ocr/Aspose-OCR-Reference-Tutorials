@@ -10,10 +10,6 @@ url: /hi/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेक्स्ट एरिया डिटेक्शन के बिना OCR का उपयोग करके PNG से टेक्स्ट निकालने का तरीका
 
 ## परिचय
@@ -152,19 +148,18 @@ A4: प्रश्न पूछने और समुदाय के सा�
 
 A5: हाँ, आप शॉर्ट‑टर्म टेस्टिंग या मूल्यांकन के लिए टेम्पररी लाइसेंस [here](https://purchase.aspose.com/temporary-license/) से प्राप्त कर सकते हैं।
 
-## अतिरिक्त अक्सर पूछे जाने वाले प्रश्न
-
-**Q: मैं एक मल्टी‑पेज PDF से **how to recognize text** कैसे निकाल सकता हूँ?**  
+### Q6: मैं एक मल्टी‑पेज PDF से how to recognize text कैसे निकाल सकता हूँ?
 A: प्रत्येक PDF पेज को इमेज (जैसे, PNG) में कनवर्ट करें और प्रत्येक पेज पर वही `RecognizeImage` मेथड चलाएँ।
 
-**Q: क्या Aspose.OCR **text extraction .net** को हैंडराइटन नोट्स के लिए सपोर्ट करता है?**  
+### Q7: क्या Aspose.OCR text extraction .net को हैंडराइटन नोट्स के लिए सपोर्ट करता है?
 A: इंजन में हैंडराइटिंग रिकग्निशन शामिल है, लेकिन परिणाम इमेज क्वालिटी और हैंडराइटिंग की स्पष्टता पर निर्भर करते हैं।
 
-**Q: बड़े पैमाने पर **extract text from png** फ़ाइलों को निकालने का सबसे अच्छा तरीका क्या है?**  
+### Q8: बड़े पैमाने पर extract text from png फ़ाइलों को निकालने का सबसे अच्छा तरीका क्या है?
 A: एक लूप लिखें जो फ़ोल्डर में सभी PNG फ़ाइलों को एन्क्यूमरेट करे, प्रत्येक पर `RecognizeImage` कॉल करे, और आउटपुट को CSV या डेटाबेस में स्टोर करे।
 
-**Q: क्या मैं किसी विशेष फ़ॉन्ट के लिए सटीकता बढ़ाने हेतु OCR इंजन को कस्टमाइज़ कर सकता हूँ?**  
-A: हाँ, आप `AsposeOcr` इंस्टेंस पर `Language` और `RecognitionOptions` प्रॉपर्टीज़ सेट करके रिकग्निशन को फाइन‑ट्यून कर सकते हैं।
+### Q9: क्या मैं किसी विशेष फ़ॉन्ट के लिए सटीकता बढ़ाने हेतु OCR इंजन को कस्टमाइज़ कर सकता हूँ?
+
+A9: हाँ, आप `AsposeOcr` इंस्टेंस पर `Language` और `RecognitionOptions` प्रॉपर्टीज़ सेट करके रिकग्निशन को फाइन‑ट्यून कर सकते हैं।
 
 ## निष्कर्ष
 
@@ -172,13 +167,6 @@ A: हाँ, आप `AsposeOcr` इंस्टेंस पर `Language` औ�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**अंतिम अपडेट:** 2026-02-22  
+**परीक्षित संस्करण:** Aspose.OCR for .NET 24.11  
+**लेखक:** Aspose  

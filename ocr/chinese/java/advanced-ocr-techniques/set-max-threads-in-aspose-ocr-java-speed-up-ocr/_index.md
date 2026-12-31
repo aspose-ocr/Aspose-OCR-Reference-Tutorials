@@ -18,10 +18,6 @@ title: 在 Aspose OCR Java 中设置最大线程数 – 加速 OCR
 url: /zh/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose OCR Java 中设置最大线程数 – 加速 OCR
 
 是否曾想过在 Java 中使用 Aspose OCR 时**设置最大线程数**？设置最大线程数可以让你在多核机器上**加速 OCR**并更快地**提取文本图像**文件。在本教程中，我们将通过一个完整、可直接运行的示例，展示如何配置并行处理、为何这很重要，以及可以期待的输出结果。
@@ -179,8 +175,6 @@ public class ParallelOcrDemo {
 
 ## 可视化概览
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *截图展示了 `ProcessingSettings` 面板，你可以在此调节线程数并切换分块功能。*
 
 ---
@@ -215,8 +209,3 @@ public class ParallelOcrDemo {
 通过上述方法，你可以在多核机器上充分利用 Aspose OCR 的并行能力，实现显著的**加速 OCR**效果。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

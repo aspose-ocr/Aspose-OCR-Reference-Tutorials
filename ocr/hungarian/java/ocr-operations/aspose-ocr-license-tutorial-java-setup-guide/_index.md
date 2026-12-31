@@ -30,10 +30,6 @@ title: Aspose OCR licenc tutorial – Java beállítási útmutató
 url: /hu/java/ocr-operations/aspose-ocr-license-tutorial-java-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Licenc Bemutató – Java Beállítási Útmutató
 
 Gondolkodtál már azon, hogyan lehet a **Aspose OCR License Tutorial**-t elindítani anélkül, hogy futásidőben akadályba ütköznél? Nem vagy egyedül – sok Java fejlesztő elakad, amikor először próbálja alkalmazni az Aspose OCR licencfájlját.  
@@ -207,8 +203,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java‑ban](/ocr/english/java/ocr-basics/set-license/)
 - [szöveg felismerése képen Aspose OCR‑rel – Teljes Java OCR bemutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hogyan nyerj ki szöveget TIFF‑ből Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

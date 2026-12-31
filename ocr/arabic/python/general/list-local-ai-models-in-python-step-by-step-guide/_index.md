@@ -4,7 +4,7 @@ date: 2026-08-15
 description: قائمة نماذج الذكاء الاصطناعي المحلية في بايثون بسرعة. تعلم كيفية التحقق
   من التهيئة، وتفعيل تنزيل النموذج تلقائيًا، والتحقق من دليل النموذج باستخدام أمثلة
   شفرة واضحة.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: قائمة نماذج الذكاء الاصطناعي المحلية في بايثون – دليل خطوة بخطوة
 url: /ar/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # قائمة نماذج الذكاء الاصطناعي المحلية في بايثون – دليل خطوة بخطوة
 
@@ -253,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [قائمة نماذج التعلم الآلي باستخدام بايثون – دليل سريع](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

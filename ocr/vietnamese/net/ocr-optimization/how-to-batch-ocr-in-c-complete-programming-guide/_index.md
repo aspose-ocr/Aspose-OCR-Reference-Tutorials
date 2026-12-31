@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Hướng dẫn lập tr
 url: /vi/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** một đống hoá đơn đã quét mà không cần viết một script riêng cho mỗi tệp? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, vấn đề không phải là độ chính xác của OCR mà là khối lượng hình ảnh—thường là TIFF—cần được chuyển thành văn bản có thể tìm kiếm.  
@@ -295,8 +291,3 @@ Từ đây bạn có thể khám phá:
 - Thêm **xử lý lỗi** cho các TIFF bị hỏng hoặc vấn đề quyền truy cập.
 
 Hãy thử ngay,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: OCR εικόνα σε Excel – Πλήρης οδηγός για τη μ�
 url: /el/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Πλήρης Οδηγός για τη Μετατροπή Σαρωμένων Πινάκων σε Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **OCR image to Excel** χωρίς να περνάτε ώρες πληκτρολογώντας δεδομένα με το χέρι; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν ένας πελάτης παραδίδει έναν σαρωμένο πίνακα και περιμένει ένα τακτοποιημένο φύλλο εργασίας. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.OCR μπορείτε να μετατρέψετε αυτήν την εικόνα σε ένα καθαρό βιβλίο εργασίας Excel σε δευτερόλεπτα.
@@ -230,8 +226,3 @@ class ExcelOutputExample
 - [Πώς να εξάγετε πίνακα από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

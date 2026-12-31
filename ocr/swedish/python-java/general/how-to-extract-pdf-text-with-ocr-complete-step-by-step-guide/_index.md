@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Hur man extraherar PDF‑text med OCR. Lär dig att ladda PDF som bild,
   känna igen PDF‑text och extrahera text från PDF med ett enkelt Python‑exempel.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -21,10 +21,6 @@ tags:
 title: Hur man extraherar PDF‑text med OCR – Komplett steg‑för‑steg‑guide
 url: /sv/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man extraherar PDF‑text med OCR – Komplett steg‑för‑steg‑guide
 
@@ -218,8 +214,3 @@ Nästa steg? Prova att byta standard‑motormodell mot en hög‑noggrannhetsins
 ![how to extract pdf example](images/ocr_flowchart.png){alt="hur man extraherar pdf arbetsflödesdiagram"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Предобработка изображения для OCR — пов�
 url: /ru/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR – Полный учебник на C#
 
 Когда‑нибудь вам нужно было **preprocess image for OCR**, но вы не были уверены, какие фильтры действительно имеют значение? Вы не одиноки — отсканированные страницы часто искривлены, покрыты пятнами или просто шумные, и это мешает любой OCR‑системе.  
@@ -140,8 +136,6 @@ Thank you for your business!
 
 Если текст выглядит искажённым, дважды проверьте разрешение оригинального скана (300 dpi — хорошая отправная точка) и подумайте о настройке силы `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *На изображении выше показан вид «до» и «после» отсканированной страницы после применения трёх фильтров.*
 
 ## Дополнительные советы по удалению шума из скан‑файлов
@@ -172,8 +166,3 @@ Thank you for your business!
 Готовы к следующему шагу? Попробуйте передать вывод в CSV‑писатель, загрузить его в поисковый индекс или поэкспериментировать с другими фильтрами Aspose, такими как `ContrastFilter` или `SharpenFilter`. Возможности безграничны, когда вы сочетаете надёжную предобработку с мощным OCR‑движком.
 
 Удачной разработки, и пусть ваши сканы всегда будут чёткими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

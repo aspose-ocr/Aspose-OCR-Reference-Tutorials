@@ -24,10 +24,6 @@ title: Cómo realizar OCR en Java – Tutorial completo de Aspose OCR
 url: /es/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en Java – Tutorial completo de Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo realizar OCR** en un archivo PNG sin lidiar con el procesamiento de imágenes de bajo nivel? No eres el único. En muchos proyectos —escaneo de facturas, digitalización de recibos o simplemente extraer texto de capturas de pantalla— los desarrolladores necesitan una forma fiable de **reconocer texto de imagen**. ¿La buena noticia? Con Aspose OCR para Java puedes **convertir imagen a texto** en solo unas pocas líneas de código.
@@ -205,7 +201,7 @@ Ejecuta el programa y verás el texto extraído impreso en la consola, seguido d
 **Q: ¿Aspose OCR funciona con archivos PDF?**  
 A: Sí. Puedes proporcionar una página PDF como imagen usando `ocrEngine.recognizePdf("file.pdf", pageNumber)`. La API devuelve el mismo objeto `OcrResult`.
 
-**Q: ¿Qué pasa si necesito **reconocer texto de imagen** desde streams en lugar de archivos?**  
+**Q: ¿Qué pasa si necesito reconocer texto de imagen desde streams en lugar de archivos?**  
 A: Usa `ocrEngine.recognizeImage(InputStream)` — perfecto para cargas web o blobs de almacenamiento en la nube.
 
 **Q: ¿Puedo ejecutar esto en Android?**  
@@ -223,8 +219,3 @@ Hemos cubierto **cómo realizar OCR** en Java usando Aspose OCR, desde la licenc
 Siéntete libre de experimentar con diferentes idiomas, configuraciones de DPI y procesamiento por lotes —esos ajustes a menudo marcan la diferencia entre un prototipo inestable y una solución de nivel producción. Si disfrutaste esta guía, consulta nuestros tutoriales sobre **preprocesamiento de imágenes para OCR** y **integración de resultados OCR con Elasticsearch** para archivos de documentos buscables.
 
 ¡Feliz codificación, y que tus resultados de OCR siempre sean cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

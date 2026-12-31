@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何在 Aspose OCR Python 中設定語言並使用自訂字典從圖像提取文字。開發人員逐步教學。
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image
@@ -20,10 +20,6 @@ tags:
 title: 如何在 Aspose OCR Python 中設定語言 – 完整指南
 url: /zh-hant/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Aspose OCR Python 中設定語言 – 完整指南
 
@@ -167,8 +163,3 @@ SKU: SKU-001
 準備好接受下一個挑戰了嗎？試著將 `ocr.Language.ENGLISH` 換成 `ocr.Language.FRENCH`，觀察法語標籤的辨識提升。或是使用 `set_user_defined_words` 方法加入整個產品目錄——你的 OCR 引擎會將每個條目視為高信心匹配。
 
 祝程式開發順利，願你的 OCR 結果永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

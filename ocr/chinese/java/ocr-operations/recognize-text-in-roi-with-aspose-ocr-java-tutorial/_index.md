@@ -25,10 +25,6 @@ title: 使用 Aspose OCR 在 ROI 中识别文本 – Java 教程
 url: /zh/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ROI 中识别文本 – Aspose OCR Java 教程
 
 是否曾经需要 **在 ROI 中识别文本**，却不确定如何只定位到你关心的那一部分？你并不孤单。无论是从扫描表单中提取姓名字段，还是从标签上获取序列号，将 OCR 聚焦在特定区域都能节省时间并提升准确率。
@@ -198,14 +194,8 @@ System.out.println(testEngine.recognize());
 
 ---
 
-
 ## 接下来该学习什么？
 
 - [如何在 Aspose.OCR 中为 OCR 文本识别准备页面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [将图像转换为文本 – 识别图像中的文本并获取文本区域矩形](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

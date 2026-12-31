@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: วิธีใช้ OCR เพื่อจดจำข้อความลายมือในภาพ เรียนรู้การสกัดข้อความลายมือ,
   แปลงภาพลายมือ, และได้ผลลัพธ์ที่สะอาดและรวดเร็ว
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -20,10 +20,6 @@ tags:
 title: วิธีใช้ OCR เพื่อจดจำข้อความลายมือ – คู่มือฉบับสมบูรณ์
 url: /th/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีใช้ OCR เพื่อจดจำข้อความที่เขียนด้วยมือ – คู่มือฉบับสมบูรณ์
 
@@ -133,7 +129,7 @@ else:
 
 ## ภาพรวมโดยรวม
 
-ด้านล่างเป็นภาพตัวอย่างที่แสดงขั้นตอนการทำงาน — ตั้งแต่โน้ตที่ถ่ายภาพจนถึงข้อความที่สะอาด. ข้อความ alt มีคีย์เวิร์ดหลัก ทำให้ภาพเป็นมิตรต่อ SEO
+ด้านล่างเป็นภาพตัวอย่างที่แสดงขั้นตอนการทำงาน — ตั้งแต่โน้ตที่ถ่ายภาพจนถึงข้อความที่สะอาด.
 
 ![วิธีใช้ OCR กับภาพโน้ตที่เขียนด้วยมือ](/images/handwritten_ocr_flow.png "วิธีใช้ OCR กับภาพโน้ตที่เขียนด้วยมือ")
 
@@ -215,8 +211,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 เราได้แสดงให้คุณ **how to use OCR** เพื่อจดจำข้อความที่เขียนด้วยมือ, ดึงข้อความนั้น, และปรับผลลัพธ์ให้เป็นสตริงที่ใช้งานได้. สคริปต์เต็มพร้อมรัน, ขั้นตอนทำงานอธิบายเป็นขั้นตอน, และคุณมีรายการตรวจสอบสำหรับ edge case ทั่วไปแล้ว. ถ่ายภาพโน้ตการประชุมครั้งต่อไปของคุณ, ใส่ลงในสคริปต์, แล้วให้เครื่องทำการพิมพ์ให้คุณ  
 
 ขอให้เขียนโค้ดอย่างสนุก, และขอให้โน้ตของคุณอ่านได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

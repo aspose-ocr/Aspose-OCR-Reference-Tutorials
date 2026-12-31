@@ -20,10 +20,6 @@ title: 建立 ROI 多邊形 – 選取區域 OCR 逐步指南
 url: /zh-hant/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 ROI 多邊形 – 完整教學：對選取區域執行 OCR
 
 是否曾需要 **create ROI polygon** 以便只對影像中重要的部分執行 OCR？也許你在掃描收據時只在乎總金額，或是表單中只需要讀取簽名欄位。在這些情況下，**ocr on selected area** 可以節省時間並提升準確度。  
@@ -211,8 +207,3 @@ print(result)
 試著使用自己的影像來操作——調整座標、加入更多多邊形，或將輸出連接至資料庫。掌握基於區域的 OCR 後，應用的可能性無限。  
 
 有任何問題或想分享有趣的使用案例嗎？在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

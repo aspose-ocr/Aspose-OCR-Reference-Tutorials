@@ -35,10 +35,6 @@ title: C# में सभी संसाधनों को डाउनलो
 url: /hi/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सभी संसाधनों को डाउनलोड करें – एसेट्स को प्रीलोड करने की गाइड
 
 यदि आपको अपने एप्लिकेशन के शुरू होने से पहले **सभी संसाधनों को डाउनलोड** करना है, तो यह गाइड एक पूर्ण समाधान दिखाती है। एसेट्स को प्रीलोड करने से पहले‑रन देरी कम होती है और यह सुनिश्चित होता है कि आवश्यक मॉडल, जैसे OCR इंजन, उपयोगकर्ता के अनुरोध पर उपलब्ध हों।
@@ -231,8 +227,3 @@ All download operations completed.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

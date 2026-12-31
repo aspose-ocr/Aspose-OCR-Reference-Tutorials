@@ -22,10 +22,6 @@ title: c# OCR‑Tutorial – Stapel‑OCR‑Verarbeitung für gescannte TIFFs
 url: /de/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Batch-OCR-Verarbeitung für gescannte TIFFs
 
 Haben Sie sich jemals gefragt, wie man **Text aus gescannten Dokumenten** extrahiert, ohne alles manuell abzutippen? Genau das kann ein **c# OCR Tutorial** lösen. In diesem Leitfaden zeigen wir, wie man ein mehrseitiges TIFF in durchsuchbaren Text umwandelt, und das mit einem einzigen, sauberen Aufruf – perfekt für die Batch-OCR-Verarbeitung.
@@ -189,8 +185,3 @@ Diese Bausteine ermöglichen die Automatisierung von Dateneingaben, das Volltext
 Fühlen Sie sich frei zu experimentieren – tauschen Sie eigene Bilddateien aus, passen Sie das Ausgabeformat an oder integrieren Sie die Ergebnisse in eine Datenbank. Der Himmel ist die Grenze, wenn Sie die Grundlagen von OCR in C# beherrschen.
 
 Viel Spaß beim Coden und mögen Ihre Scans stets gestochen scharf sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

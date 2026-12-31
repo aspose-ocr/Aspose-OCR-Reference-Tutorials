@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Πώς να διορθώσετε σφάλματα OCR χρησιμοποιώντας έναν προσαρμοσμένο μετα-επεξεργαστή
   σε Python. Μάθετε να καταχωρίζετε, να καθαρίζετε το κείμενο OCR, να διαχειρίζεστε
   δομημένη έξοδο και να απελευθερώνετε τους πόρους του μοντέλου.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -39,10 +39,6 @@ title: Πώς να διορθώσετε τα σφάλματα OCR με έναν 
   Python
 url: /el/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να διορθώσετε σφάλματα OCR με έναν προσαρμοσμένο post‑processor σε Python
 
@@ -279,7 +275,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
@@ -288,8 +284,3 @@ print("After first line  :", cleaned_struct["
 - [Δημιουργία προσαρμοσμένου OCR post‑processor σε Python με Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Καθαρισμός κειμένου OCR με προσαρμοσμένο OCR Post Processor – Πλήρης οδηγός Python](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Πώς να βελτιώσετε την ακρίβεια OCR με Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

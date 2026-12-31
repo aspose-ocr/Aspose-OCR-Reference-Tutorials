@@ -22,10 +22,6 @@ title: Extrahera tabell från bild med Aspose OCR – Komplett C#-guide
 url: /sv/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera tabell från bild – Komplett C#‑guide
 
 Har du någonsin behövt **extract table from image** men varit osäker på vilket bibliotek som kan göra det utan en berg av manuell parsning? Du är inte ensam. I många fakturabehandlings‑ eller kvittoscan‑projekt är den verkliga smärtan att omvandla en brusig bitmap till en strukturerad tabell som ditt downstream‑system kan konsumera.  
@@ -271,8 +267,3 @@ Varje av dessa ämnen introducerar naturligt de andra sekundära nyckelorden som
 ### Slutsats
 
 Vi har just visat dig hur du **extract table from image** med Aspose  OCR, omvandlar den tabellen till ren JSON, och till och med deserialiserar den till C#‑objekt. Samma mönster
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

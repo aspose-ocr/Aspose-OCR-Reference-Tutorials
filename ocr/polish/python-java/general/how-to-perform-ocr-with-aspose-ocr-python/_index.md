@@ -59,10 +59,6 @@ title: Jak wykonać OCR przy użyciu Aspose OCR w Pythonie
 url: /pl/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR przy użyciu Aspose OCR Python
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na paragonie, fakturze lub dowolnym zeskanowanym dokumencie przy użyciu Pythona? Nie jesteś jedyny. W wielu rzeczywistych projektach wyodrębnianie tekstu z obrazów jest pierwszym krokiem w kierunku automatyzacji, analizy lub archiwizacji.  
@@ -84,7 +80,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose; wystarczy działające środ
 | Wymaganie | Dlaczego jest ważne |
 |-----------|---------------------|
 | Python 3.8+ | Koła Aspose OCR są przeznaczone dla nowoczesnych interpreterów |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Główna biblioteka wykonująca ciężką pracę |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Główna biblioteka wykonująca ciężką pracę |
 | Przykładowy obraz (np. `receipt.tif`) | Potrzebujemy czegoś, co zostanie przekazane do silnika |
 | Podstawowa znajomość `json` | Będziemy parsować wynik OCR do słownika Pythona |
 
@@ -273,11 +269,5 @@ Uruchomienie tego daje taki sam zwięzły wynik jak wcześniej,
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

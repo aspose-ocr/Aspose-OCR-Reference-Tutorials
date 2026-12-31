@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Πώς να εξάγετε PDF χρησιμοποιώντας OCR σε Python – βήμα‑βήμα tutorial
   που καλύπτει την εξαγωγή κειμένου από PDF, την αναγνώριση κειμένου από εικόνα και
   ένα παράδειγμα OCR σε Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -53,10 +53,6 @@ tags:
 title: Πώς να εξάγετε κείμενο PDF με OCR σε Python – Πλήρης οδηγός
 url: /el/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να εξάγετε κείμενο PDF με OCR στην Python – Πλήρης Οδηγός
 
@@ -230,7 +226,6 @@ print(full_text)
 
 ![How to extract PDF using OCR in Python](image.png "How to extract PDF using OCR in Python")
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -238,8 +233,3 @@ print(full_text)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

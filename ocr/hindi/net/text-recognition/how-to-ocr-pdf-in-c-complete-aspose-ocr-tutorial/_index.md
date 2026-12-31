@@ -23,10 +23,6 @@ title: C# में PDF को OCR कैसे करें – पूर्ण
 url: /hi/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे करें OCR PDF – C# के लिए पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपने कभी सोचा है **कैसे OCR PDF** फ़ाइलों को तब किया जाए जब अंतर्निहित टेक्स्ट लेयर गायब या भ्रष्ट हो? शायद आपके पास एक विशाल ई‑बुक है और आपको **PDF से टेक्स्ट निकालना** है बिना पेज‑दर‑पेज मैन्युअली कॉपी किए। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान के माध्यम से इसे करेंगे, Aspose OCR for C# का उपयोग करके। अंत तक आप **OCR PDF चलाना** किसी भी दस्तावेज़—बड़ा हो या छोटा—पर सक्षम हो जाएंगे और साफ़, सर्चेबल टेक्स्ट प्राप्त करेंगे।
@@ -247,8 +243,3 @@ dotnet run > extracted_text.txt
 ---
 
 ![PDF को OCR कैसे करें](/images/how-to-ocr-pdf.png "PDF को OCR कैसे करें – Aspose OCR उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

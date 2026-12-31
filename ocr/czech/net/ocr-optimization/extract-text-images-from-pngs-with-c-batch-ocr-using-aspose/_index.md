@@ -27,10 +27,6 @@ title: Extrahovat textové obrázky z PNG souborů pomocí C# – Dávkové OCR 
 url: /cs/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahovat textové obrázky z PNG pomocí C# – Dávkový OCR s Aspose OCR
 
 Už jste někdy potřebovali **extrahovat textové obrázky** ze složky naskenovaných PNG, ale uvízli jste u otázky „jak to udělat rychle?“? Nejste v tom sami. V mnoha reálných projektech musí vývojáři **nastavit maximální paralelismus**, aby se desítky stránek zpracovávaly během sekund místo minut.  
@@ -218,8 +214,3 @@ Nyní máte solidní, end‑to‑end návod, jak **extrahovat textové obrázky*
 Co dál? Zkuste nahradit seznam PNG dynamickým `Directory.GetFiles` cyklem, experimentujte s různým počtem vláken nebo výstup přesuňte do prohledávatelného PDF. Stejný vzor škáluje na stovky stránek s téměř žádným dalším kódem.
 
 Máte otázky nebo složitý hraniční případ? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

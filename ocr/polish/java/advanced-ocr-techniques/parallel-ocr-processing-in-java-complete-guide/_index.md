@@ -45,10 +45,6 @@ title: Równoległe przetwarzanie OCR w Javie – Kompletny przewodnik
 url: /pl/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie OCR równoległe w Javie – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **równoległego przetwarzania OCR**, ale nie wiedziałeś, jak skalować je dla ogromnych, wielostronicowych plików TIFF? Nie jesteś sam — programiści nieustannie zmagają się z wolnymi skanami jednowątkowymi, gdy dokumenty liczą setki stron.  
@@ -68,8 +64,6 @@ Po zakończeniu tego przewodnika będziesz mieć program w Javie, który:
 Bez zewnętrznych usług, bez ukrytej magii — po prostu czysty kod Java, który możesz uruchomić już dziś.
 
 ---
-
-![Diagram architektury równoległego przetwarzania OCR](https://example.com/parallel-ocr-diagram.png "Diagram architektury równoległego przetwarzania OCR")
 
 *Tekst alternatywny: Diagram architektury równoległego przetwarzania OCR ilustrujący wiele wątków obsługujących strony obrazu TIFF.*
 
@@ -223,8 +217,3 @@ Masz pytania lub chcesz podzielić się własnymi trikami wydajnościowymi? Doda
 - [rozpoznaj tekst na obrazie przy użyciu Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Erfahren Sie, wie Sie OCR in Python durchführen und entdecken Sie die
   beste Methode, ein Bild für OCR zu laden, um dann die Genauigkeit mit der Aspose
   KI‑Nachbearbeitung zu steigern.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -56,10 +56,6 @@ title: Wie man OCR in Python durchführt – Vollständiger Aspose OCR‑ und KI
 url: /de/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Python durchführt – Vollständiger Aspose OCR‑&‑KI‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man OCR** in Python durchführt, ohne sich mit Low‑Level‑Bildtricks herumzuschlagen? Sie sind nicht allein. In diesem Tutorial führen wir Sie durch das Laden eines Bildes für OCR, die reine Textextraktion und das Verfeinern der Ausgabe mit Asposes KI‑Post‑Processor. Am Ende haben Sie ein einsatzbereites Skript, das verrauschte Scans in sauberen, durchsuchbaren Text verwandelt – ohne zusätzliche Dienste.
@@ -82,7 +78,7 @@ Wenn Ihnen irgendeiner dieser Punkte unbekannt ist, keine Panik – die Installa
 Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -289,8 +285,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

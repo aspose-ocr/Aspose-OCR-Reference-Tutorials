@@ -50,10 +50,6 @@ title: Hoe tekst uit een afbeelding te extraheren met Aspose OCR in Java
 url: /nl/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit een afbeelding te extraheren met Aspose OCR in Java
 
 Als je **extract text from image** bestanden nodig hebt die een mix van Engelse, Oekraïense en Arabische tekens bevatten, maakt Aspose OCR het eenvoudig. In deze tutorial zie je een compleet, kant‑klaar voorbeeld dat laat zien hoe je **load image for OCR**, *multi‑language OCR* inschakelt, en uiteindelijk **run OCR on image** om schone, leesbare tekst te verkrijgen. De stappen worden in eenvoudige taal uitgelegd, zodat je zowel *wat* je moet doen als *waarom* het belangrijk is begrijpt.
@@ -296,10 +292,3 @@ Voel je vrij om te experimenteren, dingen kapot te maken en ze vervolgens te rep
 - [Afbeelding laden voor OCR in Java stap‑voor‑stap gids](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Automatische taaldetectie in Java OCR stap‑voor‑stap gids](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Hoe GPU voor OCR in Java in te schakelen om tekst uit afbeelding te extraheren](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

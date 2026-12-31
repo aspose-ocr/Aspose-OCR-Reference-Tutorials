@@ -61,10 +61,6 @@ title: วิธีปรับปรุงความแม่นยำขอ�
 url: /th/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR ใน Java – การจัดแนวภาพและคำแนะนำการเตรียมข้อมูลล่วงหน้า
 
 หากคุณต้องการ **improve OCR accuracy Java** โครงการที่จัดการกับใบแจ้งหนี้ที่สแกน, ฟอร์มที่เขียนด้วยมือ, หรือหนังสือพิมพ์ที่เก็บไว้, สิ่งแรกที่ต้องแก้ไขคือการเอียงของภาพ. การสแกนที่เอียงทำให้ขั้นตอนการแบ่งบรรทัดสับสน, ทำให้ตัวอักษรหายและต้องแก้ไขด้วยมือที่มีค่าใช้จ่ายสูง. ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีการจัดแนว, ทำความสะอาด, และทำให้ภาพเป็นแบบไบนารีโดยใช้ Aspose OCR for Java, จากนั้นสกัดข้อความที่เชื่อถือได้จากฟอร์มด้วยเพียงไม่กี่บรรทัดของโค้ด.
@@ -202,10 +198,7 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![ตัวอย่างการจัดแนวภาพ](https://example.com/cleaned_form.png "ผลลัพธ์ของการจัดแนวภาพโดยใช้ Aspose OCR")
 [ตัวอย่างการจัดแนวภาพ](https://example.com/cleaned_form.png "ผลลัพธ์ของการจัดแนวภาพโดยใช้ Aspose OCR")
-
-**alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.
 
 ## สรุป – สิ่งที่เราได้ครอบคลุม  
 
@@ -244,9 +237,9 @@ A: Yes, it supports **50+ languages**, including Arabic, Chinese, and Hindi.
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-12-29  
+**ทดสอบด้วย:** Aspose.OCR 23.12 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
@@ -261,10 +254,3 @@ A: Yes, it supports **50+ languages**, including Arabic, Chinese, and Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

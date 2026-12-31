@@ -22,10 +22,6 @@ title: Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑demo
 url: /sv/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Aspose OCR – Steg‑för‑steg-demo
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på den muren när de först tar itu med kvittoskanning eller ID‑verifiering. Den goda nyheten? Med Aspose OCR kan du ladda en bild, definera exakt det område där texten finns, och hämta tecknen med några få rader.
@@ -211,8 +207,3 @@ Från här kan du utforska:
 * **Efterbehandling** – applicera regex eller fuzzy‑matchning för att rensa upp OCR‑egenskaper.
 
 Prova dessa idéer, justera rektangeln så den passar dina egna dokument, så har du en robust text‑extraktionspipeline på nolltid. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

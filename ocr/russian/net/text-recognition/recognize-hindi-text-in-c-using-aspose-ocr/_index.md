@@ -24,10 +24,6 @@ title: распознавание текста на хинди в C# с помо
 url: /ru/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание хинди текста в C# с помощью Aspose OCR
 
 Когда‑нибудь вам нужно было **распознать хинди текст** со сканированного чека, но вы не были уверены, какая библиотека может работать с нелатинским скриптом? Вы не одиноки. Во многих проектах самая большая преграда — не сам движок OCR, а то, как *установить язык OCR*, чтобы нужная модель была загружена и кэширована.  
@@ -176,8 +172,6 @@ class LanguageModuleExample
 
 ## Визуальный обзор (необязательно)
 
-![recognize hindi text flow diagram](https://example.com/recognize-hindi-text-diagram.png "Diagram showing the flow of recognizing Hindi text with Aspose OCR")
-
 *Alt text:* *recognize hindi text flow diagram* — изображение иллюстрирует инициализацию движка, настройку языка, загрузку ресурсов и извлечение текста.
 
 ---
@@ -216,8 +210,3 @@ class LanguageModuleExample
 Отсюда вы можете экспериментировать с пакетной обработкой, интегрировать API перевода или даже создать небольшой настольный сканер, который автоматически извлекает данные хинди из чеков.
 
 Есть вопросы по обработке низкокачественных сканов или комбинированию нескольких языковых пакетов? Оставьте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

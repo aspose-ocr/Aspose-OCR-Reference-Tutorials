@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: OCR के लिए छवि लोड करें और aocr का उपयोग करके PNG पर चरण‑दर‑चरण Python
   ट्यूटोरियल के साथ OCR करें। डिबगिंग, लॉगिंग और सर्वोत्तम प्रथाएँ सीखें।
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -43,10 +43,6 @@ tags:
 title: OCR के लिए इमेज लोड करें – PNG फ़ाइलों पर OCR करने के लिए पूर्ण मार्गदर्शिका
 url: /hi/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR के लिए इमेज लोड करें – PNG फ़ाइलों पर OCR करने की पूर्ण गाइड
 
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

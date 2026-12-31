@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'Python ile OCR nasıl yapılır: Görüntüden metin çıkarmayı ve temel bir
   OCR örneği kullanarak tiff dosyasını Python ile okumayı öğrenin. Hızlı, çalıştırılabilir
   kod dahil.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Python ile OCR nasıl yapılır – Metin Çıkarma için Temel OCR Örneği
 url: /tr/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # python ile ocr nasıl yapılır – Metin Çıkarma için Temel OCR Örneği
 
@@ -188,8 +184,3 @@ Denemeler yapmaktan çekinmeyin—OCR arka ucunu değiştirin, ön işleme adım
 Kenar durumları, dil paketleri ya da performans ayarları hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
 
 ![python ile ocr örneği](/images/ocr-python-example.png "python ile ocr betik çıktısının ekran görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

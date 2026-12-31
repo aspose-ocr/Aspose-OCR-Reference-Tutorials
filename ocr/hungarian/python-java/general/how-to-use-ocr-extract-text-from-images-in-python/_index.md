@@ -23,10 +23,6 @@ title: 'Hogyan használjuk az OCR-t: Szöveg kinyerése képekből Pythonban'
 url: /hu/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t: Szöveg kinyerése képekből Pythonban
 
 Gondolkodtál már **hogyan használjunk OCR-t**, amikor egy rendezetlen képernyőképről vagy beolvasott nyugtáról van szó? Nem vagy egyedül – a fejlesztőknek folyamatosan kell olvasható szöveget kinyerniük a képekből, különösen a mobilalkalmazásokból vagy webes feltöltésekből származó PNG‑ekből. Ebben a bemutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan **nyerhetünk ki szöveget képfájlokból**, **ismerhetünk fel szöveget PNG‑eszközökből**, és még **betölthetünk képet OCR‑hez** néhány Python‑sorral.
@@ -46,8 +42,6 @@ A következő szakaszokban:
 Ha már ismered az alap Python‑t, készen állsz. Nem szükséges előzetes OCR‑tapasztalat, bár egy gyors pillantás a könyvtár dokumentációjára sosem árt.
 
 ---
-
-![Hogyan használjunk OCR-t PNG képen](placeholder.png "Hogyan használjunk OCR-t PNG képen – lépésről‑lépésre útmutató")
 
 ## Hogyan használjunk OCR‑t – Kép betöltése és szöveg felismerése {#how-to-use-ocr}
 
@@ -269,8 +263,3 @@ Innen tovább:
 - Adj hozzá utófeldolgozást (pl. regex‑tisztítás, helyesírás‑ellenőrzés) a pontosság növelése érdekében.
 
 Ne feledd, az OCR minősége a kép tisztaságától, a megfelelő nyelvi csomagoktól és néha egy kis előfeldolgozástól függ – ezért kísérletezz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

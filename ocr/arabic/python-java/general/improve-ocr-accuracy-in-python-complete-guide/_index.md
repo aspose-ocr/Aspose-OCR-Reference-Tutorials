@@ -60,10 +60,6 @@ title: تحسين دقة OCR في بايثون – دليل كامل
 url: /ar/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR في بايثون – دليل شامل
 
 هل تساءلت يومًا كيف **تحسن دقة OCR** عندما يحتوي النص الذي تقوم بمسحه على رموز غريبة أو رموز منتجات أو أسماء علامات تجارية؟ لست وحدك. في العديد من المشاريع ينتج المحرك الافتراضي نصًا غير مفهوم، وهذا يقتل الإنتاجية حقًا.
@@ -80,7 +76,7 @@ url: /ar/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### المتطلبات المسبقة
 
 - Python 3.8 أو أحدث مثبت على جهازك.  
-- حزمة `aspose-ocr` (تثبيت عبر `pip install aspose-ocr`).  
+- حزمة `aspose-ocr` (تثبيت عبر `pip install aspose-ocr-python-java`).  
 - صورة نموذجية (`technical_doc.png`) تحتوي على النص الذي تريد قراءته.  
 - إلمام أساسي ببايثون—لا شيء معقد مطلوب.
 
@@ -94,7 +90,7 @@ url: /ar/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -302,7 +298,6 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -310,8 +305,3 @@ python improve_ocr_accuracy.py
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

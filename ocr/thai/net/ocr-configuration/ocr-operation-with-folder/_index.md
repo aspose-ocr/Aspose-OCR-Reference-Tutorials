@@ -69,12 +69,6 @@ url: /th/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากภาพโดยใช้การดำเนินการ OCR บนโฟลเดอร์
 
 ## บทนำ
@@ -235,10 +229,3 @@ Console.WriteLine("OCROperationWithFolder executed successfully");
 - [วิธีทำ OCR ภาพเป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [สกัดข้อความจากภาพ – การตั้งค่า OCR กับ Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

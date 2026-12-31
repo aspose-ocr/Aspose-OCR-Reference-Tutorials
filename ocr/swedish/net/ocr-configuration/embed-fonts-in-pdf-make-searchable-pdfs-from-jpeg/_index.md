@@ -25,10 +25,6 @@ title: Bädda in teckensnitt i PDF – Skapa sökbara PDF-filer från JPEG
 url: /sv/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in typsnitt i PDF – Skapa sökbara PDF-filer från JPEG
 
 Har du någonsin behövt **embed fonts in PDF** filer som genererats från skannade bilder? Du är inte ensam. De flesta utvecklare stöter på problemet att den resulterande PDF-filen ser bra ut på deras maskin men visar saknad text när den öppnas någon annanstans eftersom typsnitten inte bäddades in.  
@@ -237,8 +233,3 @@ Vi har gått igenom hela pipeline‑processen för **embed fonts in PDF** samtid
 5. Spara med de konfigurerade alternativen.
 
 Nu kan du integrera detta flöde i webbtjänster, skrivbordsverktyg eller batch‑jobb som behöver **convert image to searchable PDF** i realtid. Nästa steg kan vara att utforska **how to create searchable PDF** från flersidiga PDF‑filer eller PDF‑filer som genereras
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

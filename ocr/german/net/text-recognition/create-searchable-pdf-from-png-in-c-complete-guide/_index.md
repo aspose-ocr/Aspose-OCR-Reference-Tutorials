@@ -24,10 +24,6 @@ title: Erstelle ein durchsuchbares PDF aus PNG in C# – Vollständige Anleitung
 url: /de/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus PNG in C# erstellen – Komplettanleitung
 
 Möchten Sie **create searchable pdf** aus einer PNG‑Datei in C# erstellen? Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem, wenn ihre gescannten Bilder sowohl angezeigt **und** text‑durchsuchbar sein sollen. In diesem Tutorial gehen wir den gesamten Ablauf durch: **convert image to pdf**, OCR ausführen, um **extract text from png** zu erhalten, und schließlich alles als **PDF/A‑2b**‑konformes durchsuchbares Dokument speichern.  
@@ -40,8 +36,6 @@ Am Ende haben Sie einen einzelnen, wiederverwendbaren Code‑Snippet, den Sie in
 > * Eine gültige Aspose OCR‑Lizenz (oder ein kostenloser Test).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Durchsuchbares PDF aus PNG mit C# erstellen"}
 
 ## Schritt 1 – Aspose OCR für C# installieren und referenzieren
 
@@ -219,8 +213,3 @@ Wir haben gezeigt, wie man **create searchable pdf** aus einer PNG mit Aspose 
 4. Datei speichern und die durchsuchbare Ebene prüfen.
 
 Probieren Sie es aus, passen Sie die Optionen an, und Sie haben bald eine robuste Pipeline, um jedes gescannte Bild in ein archivierungs‑bereites, durchsuchbares PDF zu verwandeln. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

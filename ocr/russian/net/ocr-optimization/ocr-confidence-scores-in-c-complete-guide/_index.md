@@ -31,10 +31,6 @@ title: Оценки уверенности OCR в C# — Полное руко�
 url: /ru/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оценки уверенности OCR в C# – Полное руководство
 
 Когда‑нибудь задумывались, как получить **оценки уверенности OCR**, когда нужно *извлечь текст из изображения*? Возможно, вы пытаетесь **прочитать изображение чека** для учёта расходов и хотите знать, какие символы вызывают сомнения у движка. Хорошая новость? С Aspose.OCR вы можете получить проценты уверенности, ограничительные рамки и простой текст из JPG всего за несколько строк кода на C#.
@@ -259,8 +255,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как получить варианты символов OCR для распознанных символов в распознавании изображений](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Как использовать Aspose OCR для получения результата в JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man die Sprache für OCR festlegt und handgeschriebenen Text extrahie
 url: /de/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Sprache für OCR festlegt und handgeschriebenen Text extrahiert – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man die Sprache** auf Ihrer OCR‑Engine einstellt, damit sie die Zeichen, die Sie benötigen, tatsächlich versteht? Vielleicht haben Sie ein Foto einer Einkaufsliste, einer Sitzungsnotiz oder eines skizzenhaften Diagramms und können den Text einfach nicht extrahieren. Die gute Nachricht? Sie benötigen keinen Doktortitel in Computer Vision – nur ein paar Zeilen Python und die richtigen Flags.
@@ -208,8 +204,3 @@ Wir haben behandelt, **wie man die Sprache** auf einer OCR‑Engine einstellt, d
 Als Nächstes können Sie mit verschiedenen Sprachpaketen experimentieren, einen Ordner mit Bildern batch‑verarbeiten oder diese Logik in einen Web‑Service integrieren, der JSON‑Ergebnisse zurückgibt. Die Grundlagen bleiben gleich, und die Flexibilität der `ocr`‑Bibliothek ermöglicht es Ihnen, fast jeden Anwendungsfall anzupassen.
 
 Haben Sie Fragen zu Randfällen, Performance oder zur Erweiterung des Skripts auf andere Sprachen? Hinterlassen Sie einen Kommentar oder schreiben Sie mir auf GitHub – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

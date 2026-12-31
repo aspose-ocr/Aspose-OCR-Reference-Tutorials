@@ -52,10 +52,6 @@ title: Aspose OCR read VIN en Java – extrae el vehicle ID number rápidamente
 url: /es/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR read VIN en Java – extraiga el número de identificación del vehículo rápidamente
 
 Si necesita **leer un número de identificación del vehículo (VIN) a partir de una foto** y está trabajando en Java, ha llegado al lugar correcto. En este tutorial le guiaremos usando **Aspose OCR read VIN** para extraer la cadena VIN de 17 caracteres de una imagen, aislar la región que lo contiene y validar el resultado. Ya sea que esté construyendo un panel de gestión de flotas o una herramienta puntual de búsqueda de VIN, los pasos a continuación le ofrecen una solución fiable y lista para producción.
@@ -262,7 +258,6 @@ En esta guía mostramos cómo **leer el número de identificación del vehículo
 
 ¡Feliz codificación, y que su OCR siempre sea cristalino!
 
-![ejemplo de extracción de texto de imagen](https://example.com/ocr-demo.png "ejemplo de extracción de texto de imagen")
 [ejemplo de extracción de texto de imagen](https://example.com/ocr-demo.png "ejemplo de extracción de texto de imagen")
 
 ---
@@ -275,10 +270,3 @@ En esta guía mostramos cómo **leer el número de identificación del vehículo
 - [Extraer texto de imagen Java con Aspose.OCR modo Detectar áreas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Preprocesar imagen OCR en Java para mejorar la precisión de extracción de texto](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extraer texto de imágenes usando Aspose.OCR – caracteres permitidos](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

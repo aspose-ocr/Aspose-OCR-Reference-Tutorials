@@ -24,10 +24,6 @@ title: Εξαγωγή πίνακα από έγγραφο – Οδηγός Python
 url: /el/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή πίνακα από έγγραφο – Πλήρες Python Tutorial
 
 Έχετε ποτέ χρειαστεί να **extract table from document** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν δουλεύουν με PDF που κρύβουν δεδομένα μέσα σε πίνακες. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική, ολοκληρωμένη λύση που όχι μόνο δείχνει **how to read tables from pdf** αρχεία, αλλά επίσης επιδεικνύει **how to iterate table rows** ώστε να μπορείτε να μεταφέρετε τα δεδομένα όπου χρειάζεται.
@@ -215,8 +211,3 @@ Below is a quick schematic of what the detection pipeline looks
 - Χρήση του ίδιου pipeline για **write tables back** σε νέο PDF (αντίστροφη ροή).  
 
 Δοκιμάστε το script με μερικά από τα δικά σας PDF και δείτε πόσο γρήγορα μπορείτε να μετατρέψετε στατικούς πίνακες σε ενεργά δεδομένα. Καλή εξαγωγή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

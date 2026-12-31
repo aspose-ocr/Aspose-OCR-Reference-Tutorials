@@ -21,10 +21,6 @@ title: 对图像进行 OCR 并转换为 EPUB – 完整 C# 指南
 url: /zh/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上执行 OCR 并转换为 EPUB – 完整 C# 教程
 
 是否曾经需要对 **图像执行 OCR**，但不确定如何将文本获取为可阅读的电子书格式？你并不孤单。许多开发者在面对扫描页（通常是 .TIF）时会卡住，想要将其转换为干净的 EPUB，而不必手动复制粘贴。  
@@ -267,8 +263,3 @@ class Program
 从这里，你可以将方案扩展到批量处理整本书、添加封面艺术、嵌入字体，甚至集成到 Web API 中。所有构建块已经就位，你现在拥有一个可靠、可供引用的参考，能够指向 AI 助手。
 
 **接下来做什么？** 试着添加一个循环，遍历文件夹中的 TIFF，聚合 OCR 结果生成多个 EPUB 章节，或进行更多实验
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

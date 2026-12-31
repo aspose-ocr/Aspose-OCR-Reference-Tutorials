@@ -20,10 +20,6 @@ title: Görüntüden Metin Çıkar ve JSONL'ye Dönüştür – C# Rehberi
 url: /tr/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkar ve JSONL'e Dönüştür – Tam C# Öğreticisi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama hangi kütüphanenin temiz, yapılandırılmış bir çıktı vereceğinden emin değildiniz mi? Tek başınıza değilsiniz. Birçok fiş‑işleme veya belge‑dijitalleştirme projesinde darboğaz, bir bitmap'i aranabilir metne *ve* makine‑okunabilir bir formata dönüştürmek oluyor.  
@@ -47,8 +43,6 @@ Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama hangi kütüph
 - Tercih ettiğiniz IDE veya editör — Visual Studio, VS Code, Rider vb.
 
 Yoğun kurulum yok, harici hizmet yok, sadece birkaç NuGet paketi.
-
-![C# kullanarak görüntüden metin çıkarma](https://example.com/assets/ocr-sample.png)
 
 *Alt metin: Aspose OCR ile C# kullanarak görüntüden metin çıkarma*
 
@@ -251,8 +245,3 @@ Aspose OCR ve C# kullanarak **görüntüden metin çıkarma** ve **görüntüy
 Kendi fişleriniz, faturalarınız veya taranmış formlarınızla deneyin — OCR motorunun pikselleri saniyeler içinde aranabilir, satır‑yapılı verilere dönüştürmesini izleyin. Kenar durumlarla (ör. eğik taramalar veya çok dilli metin) karşılaşırsanız, *RecognitionOptions* bölümüne geri dönüp dil ya da ön‑işleme adımlarını ayarlayın.
 
 Kodlamanın tadını çıkarın, veri hatlarınız her daim temiz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

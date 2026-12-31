@@ -72,12 +72,6 @@ url: /net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text – Perform OCR on Image from URL
 
 ## Introduction
@@ -222,10 +216,3 @@ With Aspose.OCR for .NET, converting image to text from a remote URL is straight
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Images – OCR Settings with Aspose.OCR](/ocr/net/ocr-settings/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

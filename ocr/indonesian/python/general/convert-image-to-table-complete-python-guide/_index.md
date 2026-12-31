@@ -23,10 +23,6 @@ title: Ubah gambar menjadi tabel – Panduan Python Lengkap
 url: /id/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert image to table – Complete Python Guide
 
 Pernah butuh **convert image to table** tetapi terjebak menatap screenshot yang buram? Anda tidak sendirian. Dalam banyak proyek berbasis data, cara tercepat untuk memasukkan angka ke dalam dataframe adalah dengan mengambil foto tabel cetak dan membiarkan skrip melakukan pekerjaan berat. Kabar baik? Dengan mesin OCR modern yang digabungkan dengan post‑processor AI kecil, Anda dapat mengekstrak tabel bersih dan terstruktur dari hampir semua gambar.
@@ -174,8 +170,3 @@ Ambil screenshot dari spreadsheet apa pun, arahkan skrip ke sana, dan Anda akan 
 Siap untuk tantangan berikutnya? Coba beri pipeline frame video langsung, atau bereksperimen dengan post‑processor berbasis model bahasa yang dapat menebak nama kolom yang hilang. Langit adalah batasnya, dan kini Anda memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

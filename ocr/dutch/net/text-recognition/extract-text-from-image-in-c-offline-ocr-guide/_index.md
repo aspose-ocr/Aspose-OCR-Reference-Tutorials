@@ -22,10 +22,6 @@ title: Tekst extraheren uit afbeelding in C# – Offline OCR‑gids
 url: /nl/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren in C# – Offline OCR‑handleiding
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar haat je het idee om bestanden via internet te versturen? Je bent niet de enige. In veel gereguleerde sectoren mag data de locatie niet verlaten, waardoor een offline OCR‑oplossing essentieel wordt. Deze tutorial laat precies zien hoe je tekst uit een afbeelding in C# kunt extraheren met Aspose OCR in offline‑modus—geen netwerkverkeer, alleen lokale verwerking.
@@ -190,8 +186,3 @@ Elk van deze uitbreidingen omvat ook het laden van afbeeldingsbestanden met C# e
 - Roep `Recognize()` aan en je hebt succesvol **tekst uit afbeelding geëxtraheerd**.
 
 Probeer het, pas de taalarray aan, en zie hoe snel je gescande documenten kunt omzetten naar doorzoekbare tekst. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

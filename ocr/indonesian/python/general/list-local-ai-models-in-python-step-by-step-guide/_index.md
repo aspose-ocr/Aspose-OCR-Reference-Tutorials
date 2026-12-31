@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Daftar model AI lokal di Python dengan cepat. Pelajari cara memverifikasi
   inisialisasi, memicu pengunduhan model otomatis, dan memeriksa direktori model dengan
   contoh kode yang jelas.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Daftar model AI lokal di Python – panduan langkah demi langkah
 url: /id/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Daftar model AI lokal di Python – panduan langkah demi langkah
 
@@ -251,8 +247,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

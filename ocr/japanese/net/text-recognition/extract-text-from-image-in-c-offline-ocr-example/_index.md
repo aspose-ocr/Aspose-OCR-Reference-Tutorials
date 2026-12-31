@@ -21,10 +21,6 @@ title: C#で画像からテキストを抽出 – オフラインOCRの例
 url: /ja/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを抽出 – オフライン OCR の例
 
 画像からテキストを抽出**（extract text from image）**する必要があったが、ネットワーク依存の API に行き詰まったことはありませんか？ あなたは一人ではありません。特に制限された環境では、OCR サービスが実行時に言語パックをダウンロードしようとして壁にぶつかる開発者が多数います。
@@ -219,8 +215,3 @@ dotnet run
 コードを自由に調整したり、言語を追加したり、出力をデータベースに接続したりしてください。画像を OCR 用に読み込む基本と、パスポート形式の写真からテキストを認識する方法をマスターすれば、可能性は無限です。
 
 質問がある、または独自の調整を共有したい方は、下にコメントを残してください。コーディングをお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

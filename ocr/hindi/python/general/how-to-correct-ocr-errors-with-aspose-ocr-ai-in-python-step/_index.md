@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Python में Aspose OCR AI का उपयोग करके OCR त्रुटियों को कैसे सुधारें
   – तेज़ int8 मॉडल और सटीक Qwen2.5 सुधार का विवरण डेवलपर्स के लिए।
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -24,10 +24,6 @@ title: Python में Aspose OCR AI के साथ OCR त्रुटिय
 url: /hi/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI के साथ Python में OCR त्रुटियों को कैसे सुधारें
 
 क्या आपने कभी **OCR को कैसे सुधारें** आउटपुट को घंटों हाथ से संपादित किए बिना करने के बारे में सोचा है? आप अकेले नहीं हैं। मेरे अनुभव में, अधिकांश डेवलपर्स इसी समस्या का सामना करते हैं: OCR इंजन टाइपो से भरा टेक्स्ट देता है, और डाउनस्ट्रीम लॉजिक रुक जाता है।  
@@ -35,8 +31,6 @@ url: /hi/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य समाधान के माध्यम से दिखाएंगे **OCR को कैसे सुधारें** Aspose OCR AI Python SDK का उपयोग करके। हम तेज़, कम‑मेमोरी सुधार के लिए हल्के **int8 क्वांटाइज़ेशन** मॉडल से शुरू करेंगे, फिर लंबे, शोरयुक्त पैराग्राफ़ के लिए अधिक शक्तिशाली **Qwen2.5** मॉडल पर स्विच करेंगे। इस दौरान हम **OCR पोस्ट‑प्रोसेसिंग**, GPU एक्सेलेरेशन टिप्स, और सामान्य समस्याओं को कवर करेंगे।
 
 > **Pro tip:** यदि आपको केवल कुछ शब्द साफ़ करने की ज़रूरत है, तो तेज़ मॉडल आमतौर पर समय और GPU मेमोरी दोनों बचाता है। भारी मॉडल को बड़े पैमाने पर प्रोसेसिंग के लिए रखें।
-
-![Aspose OCR AI मॉडलों का उपयोग करके OCR को कैसे सुधारें, यह दर्शाने वाला वर्कफ़्लो आरेख](https://example.com/ocr-correction-workflow.png "Aspose AI मॉडलों का उपयोग करके OCR को कैसे सुधारें, यह दर्शाने वाला आरेख")
 
 ## आप क्या सीखेंगे
 
@@ -249,8 +243,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

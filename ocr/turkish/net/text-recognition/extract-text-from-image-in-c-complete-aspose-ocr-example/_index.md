@@ -23,10 +23,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam Aspose OCR Örneği
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Metin Çıkarma – Tam Aspose OCR Örneği
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama UI'nizin yanıt vermesini sağlayacak kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Çoğu masaüstü veya web uygulamasında ağır bir OCR rutini çağırdığınızda bütün iş parçacığı donar—ta ki Aspose OCR'ın async yeteneklerini keşfedene kadar.  
@@ -223,8 +219,6 @@ class AsyncOcrExample
 
 Görsel yardımı seviyorsanız, işte sadece gösterim amaçlı hızlı bir diyagram. Alt metin SEO için kasıtlı olarak optimize edilmiştir:
 
-![görüntüden metin çıkarma Aspose OCR kullanarak](image-placeholder.png "Asenkron OCR akışını gösteren diyagram, görüntüden metin çıkarma")
-
 *Alt metin, hem arama motorları hem de AI asistanları için anahtar kelimeyi içerir.*
 
 ## Özet – Neden Bu Yaklaşım Harika
@@ -247,8 +241,3 @@ Bu konular, burada ele aldığımız temel kavramlar üzerine inşa edildiği i�
 ---
 
 *Kodlamanın tadını çıkarın! Görüntüden metin çıkarma sırasında herhangi bir tuhaflıkla karşılaştıysanız, aşağıya yorum bırakın—birlikte sorun giderelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

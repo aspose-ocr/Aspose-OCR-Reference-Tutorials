@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – học cách tải hình ảnh
   để OCR và thực hiện OCR trên hình ảnh bằng xử lý hậu kỳ AI trong Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -70,10 +70,6 @@ tags:
 title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR & AI
 url: /vi/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # nhận dạng văn bản từ hình ảnh bằng Aspose OCR & AI
 
@@ -276,8 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

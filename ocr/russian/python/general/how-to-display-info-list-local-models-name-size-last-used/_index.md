@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Узнайте, как отображать информацию из AsposeAI, перечисляя локальные
   модели, показывая имя модели, размер и метку времени последнего использования в
   понятном примере на Python.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -25,10 +25,6 @@ title: Как отображать информацию — список лок�
   раз использовано
 url: /ru/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как вывести информацию – список локальных моделей, имя, размер, последнее использование
 
@@ -182,8 +178,3 @@ if __name__ == "__main__":
 Помните, чёткая видимость вашего инвентаря моделей экономит время, уменьшает накопление ненужных данных и поддерживает ваши AI‑сервисы в стабильной работе. Попробуйте скрипт, подправьте форматирование под свои нужды, и он станет надёжным инструментом в вашем арсенале.
 
 Счастливого кодинга, и пусть ваши модели всегда остаются свежими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

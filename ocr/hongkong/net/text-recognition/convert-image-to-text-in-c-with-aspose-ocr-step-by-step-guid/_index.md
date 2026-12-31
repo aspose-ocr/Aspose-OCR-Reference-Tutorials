@@ -21,10 +21,6 @@ title: 將圖片轉換為文字（C#）使用 Aspose OCR – 步驟指南
 url: /zh-hant/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將影像轉換為文字（C#） – 完整 Aspose OCR 教學
 
 是否曾經需要 **convert image to text** 卻不確定該選擇哪個函式庫？你並不孤單。許多開發者在首次嘗試從影像檔案（尤其是包含多種字型與雜訊的 JPEG）中擷取文字時，常會卡關。  
@@ -191,10 +187,3 @@ namespace ImageToTextDemo
 * **結合 Azure Search** – 將擷取的字串建立索引，以快速文件檢索。  
 
 試試看，調整設定，讓 OCR 為你完成繁重的工作。祝開發愉快！  
-
-![convert image to text example](placeholder-image.png){alt="將影像轉換為文字範例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

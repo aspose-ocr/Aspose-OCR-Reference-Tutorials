@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีใช้ OCR กับภาพ PNG ภาษาอาหรับและดึงข้อความภาษาอาหรับออกอย่างรวดเร็ว
   คู่มือนี้แสดงการแปลงภาพเป็นข้อความด้วยโค้ด Python ทีละขั้นตอน
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text
@@ -21,10 +21,6 @@ tags:
 title: วิธีทำ OCR บนไฟล์ PNG ภาษาอารบิก – แยกข้อความจากรูปภาพ
 url: /th/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการรัน OCR บน PNG ภาษาอารบิก – แยกข้อความจากภาพ
 
@@ -222,8 +218,3 @@ A: ได้ `ocr_result` มักมีเมธอด `get_confidences()` ใ
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

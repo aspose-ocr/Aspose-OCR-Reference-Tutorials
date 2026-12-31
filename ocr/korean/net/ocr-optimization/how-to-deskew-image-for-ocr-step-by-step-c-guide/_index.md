@@ -22,10 +22,6 @@ title: OCR을 위한 이미지 기울기 보정 방법 – 단계별 C# 가이�
 url: /ko/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – 완전한 C# OCR 튜토리얼
 
 Ever wondered **how to deskew image** so your OCR engine actually reads the text? You're not the only one. In many real‑world projects—scanned receipts, photographed contracts, or blurry receipts from a phone camera—the picture isn’t perfectly upright. A tilted page throws off the character recognizer, and the result is a jumble of nonsense.
@@ -249,8 +245,3 @@ Meeting Minutes
 ## 결론
 
 우리는 OCR을 위한 **how to deskew image**에 대해 알아야 할 모든 것을 다루었으며, 대비 조정이 **improve OCR accuracy**를 위한 저비용이면서 강력한 방법임을 설명하고, 깔끔하고 재사용 가능한 방법으로 **recognize text from image**를 수행하는 방법을 소개했습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak použít OCR v C# – Extrahovat text z obrázků offline
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Extrahovat text z obrázků offline
 
 Už jste se někdy zamýšleli **jak používat OCR** v .NET projektu, aniž byste odesílali data do cloudu? Nejste v tom sami. Mnoho vývojářů potřebuje *extrahovat text z obrázku* souborů na zabezpečeném pracovním stanovišti a obávají se, že síťový provoz může odhalit citlivé informace.
@@ -216,10 +212,3 @@ Vezměte výše uvedený kód, nahraďte vlastní cesty k obrázkům a začněte
 Šťastné programování a nebojte se experimentovat – OCR je překvapivě shovívavé, jakmile je engine správně nastaven!
 
 --- 
-
-![Diagram ukazující offline OCR workflow – jak používat OCR v zabezpečeném prostředí](https://example.com/ocr-workflow.png "jak používat OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

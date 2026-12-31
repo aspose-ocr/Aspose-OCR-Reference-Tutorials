@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 스캔한 PDF에 OCR을 적용하고, PDF에서 텍스트를 추출하며, PDF에 OCR을 실행하고, 스캔한 PDF를 몇 단계만에
   검색 가능한 파일로 변환하는 방법.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: OCR 사용 방법 – Python으로 PDF에서 텍스트 추출
 url: /ko/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 사용 방법 – Python으로 PDF에서 텍스트 추출
 
@@ -224,8 +220,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![OCR 사용 예시](/images/ocr_workflow.png "OCR 사용 방법")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

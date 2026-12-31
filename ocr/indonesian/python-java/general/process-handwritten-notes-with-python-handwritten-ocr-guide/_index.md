@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Proses catatan tulisan tangan di Python menggunakan Aspose OCR – pelajari
   cara mengekstrak teks dari gambar jpg dengan cepat.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Proses Catatan Tertulis Tangan dengan Python – Panduan OCR Tertulis Tan
 url: /id/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proses Catatan Tulis Tangan dengan Python – Panduan OCR Tulis Tangan
 
 Jika Anda perlu **memproses catatan tulisan tangan** dengan Python, panduan ini menunjukkan secara tepat caranya. Baik catatan tersebut berada pada struk yang dipindai, foto papan tulis kelas, atau selfie cepat dari daftar tugas, Anda akan belajar **cara mengekstrak teks** dari gambar-gambar tersebut tanpa kesulitan.
@@ -43,8 +39,6 @@ Kami akan membahas setiap langkah—mengimpor pustaka Aspose OCR, memuat JPG, me
 *Prasyarat*: Python 3.8+ terpasang, lisensi Aspose OCR yang valid (atau percobaan gratis), dan file gambar bernama `handwritten_notes.jpg` di folder proyek Anda.
 
 ---
-
-![Contoh proses catatan tulisan tangan](https://example.com/handwritten-notes.png "proses catatan tulisan tangan")
 
 *Teks alternatif: proses catatan tulisan tangan – contoh gambar menampilkan teks tulisan tangan siap untuk OCR.*
 
@@ -201,8 +195,3 @@ Anda kini memiliki solusi menyeluruh untuk **process handwritten notes** menggun
 Dari sini, coba berbagai teknik pra‑pemrosesan gambar, tingkatkan ambang kepercayaan, atau skalakan solusi untuk memproses ratusan catatan secara batch. Langit adalah batasnya, dan kode yang baru Anda pelajari adalah landasan peluncuran Anda.
 
 *Selamat coding, semoga catatan tulisan tangan Anda akhirnya menjadi teks yang dapat dicari!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Chuyển đổi hình ảnh sang JSON với Aspose OCR – Hướng dẫn
 url: /vi/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # chuyển đổi hình ảnh sang json với Aspose OCR – hướng dẫn từng bước
 
 Bạn đã bao giờ cần **convert image to json** cho một API downstream nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều kịch bản data‑pipeline, bạn đầu tiên phải **read text from jpg** các tệp, chuyển văn bản thô thành định dạng có cấu trúc, và sau đó gửi nó dưới dạng JSON.  
@@ -176,8 +172,3 @@ Bạn hiện có một đoạn mã C# hoàn chỉnh, có thể **convert image t
 Hãy thử nghiệm—thay `form.jpg` bằng một hoá đơn đã quét, một biên lai, hoặc thậm chí một ghi chú viết tay. Khi bạn thấy đầu ra JSON, bạn sẽ cảm nhận được OCR không khó khăn khi thư viện phù hợp thực hiện công việc nặng.
 
 Có câu hỏi, trường hợp đặc biệt, hoặc ý tưởng cho hướng dẫn tiếp theo? Để lại bình luận bên dưới hoặc nhắn tin cho tôi trên Twitter. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

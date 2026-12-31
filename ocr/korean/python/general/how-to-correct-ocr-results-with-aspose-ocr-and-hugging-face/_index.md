@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Aspose OCR을 사용해 이미지에서 OCR을 실행하고 OCR 출력 결과를 수정한 뒤, Hugging Face 모델로 오류를
   바로잡는 방법. 텍스트를 인식하고 OCR을 위한 이미지를 로드하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCR와 Hugging Face를 사용한 OCR 결과 교정 방법 – 단계별 가이드
 url: /ko/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR와 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별 가이드
 
@@ -252,8 +248,3 @@ ocr_engine.dispose()
 이제 손글씨 메모, 영수증, 저품질 스캔 등을 수동 편집 없이도 깔끔하게 정리할 수 있습니다. 더 나아가고 싶다면 Qwen 모델을 더 큰 LLaMA 변형으로 교체하거나, Flask API에 통합해 웹 앱에서 실시간 OCR 교정을 구현해 보세요.
 
 이미지 로드, 프롬프트 튜닝, 솔루션 확장 등에 관한 질문이 있으면 아래 댓글로 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Comment corriger les erreurs OCR à l’aide d’Aspose OCR AI en Python –
   modèle int8 rapide et correction précise Qwen2.5 expliquées pour les développeurs.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -24,10 +24,6 @@ title: Comment corriger les erreurs OCR avec Aspose OCR AI en Python – Guide �
 url: /fr/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment corriger les erreurs OCR avec Aspose OCR AI en Python
 
 Vous vous êtes déjà demandé **comment corriger OCR** sans passer des heures à éditer manuellement ? Vous n'êtes pas seul. D’après mon expérience, la plupart des développeurs rencontrent le même obstacle : le moteur OCR génère du texte truffé de fautes, et la logique en aval s’arrête net.  
@@ -35,8 +31,6 @@ Vous vous êtes déjà demandé **comment corriger OCR** sans passer des heures 
 Dans ce tutoriel, nous allons parcourir une solution complète et exécutable qui montre **comment corriger OCR** en utilisant le SDK Python Aspose OCR AI. Nous commencerons avec un modèle **int8 quantisé** léger pour des corrections rapides et à faible consommation de mémoire, puis passerons à un modèle plus puissant **Qwen2.5** pour des paragraphes longs et bruyants. En chemin, nous aborderons le **post‑traitement OCR**, des astuces d’accélération GPU, et les pièges courants que vous pourriez rencontrer.
 
 > **Astuce :** Si vous n’avez besoin de nettoyer que quelques mots, le modèle rapide vous fera gagner du temps et de la mémoire GPU. Réservez le modèle lourd pour le traitement en masse.
-
-![Diagramme du flux de travail illustrant comment corriger l'OCR à l'aide des modèles Aspose OCR AI](https://example.com/ocr-correction-workflow.png "Diagramme montrant comment corriger l'OCR à l'aide des modèles Aspose AI")
 
 ## Ce que vous allez apprendre
 
@@ -249,8 +243,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

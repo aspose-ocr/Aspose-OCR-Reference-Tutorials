@@ -22,10 +22,6 @@ title: Java에서 PNG 이미지의 텍스트 인식 – Aspose OCR 튜토리얼
 url: /ko/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 PNG 텍스트 인식 – 완전한 Aspose OCR 가이드
 
 이미 **png에서 텍스트를 인식**해야 하는데 어떤 라이브러리를 골라야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—이미지 기반 데이터 추출을 처음 시도하는 많은 Java 개발자들이 같은 장벽에 부딪히곤 합니다. 좋은 소식은 Aspose OCR이 전체 과정을 거의 고통 없이 처리해 주며, 이 가이드에서는 **image java에서 텍스트를 추출**하면서 **스레드‑안전하게 OCR로 이미지 처리**하는 방법을 정확히 보여줍니다.
@@ -40,8 +36,6 @@ url: /ko/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 - 좋아하는 IDE 혹은 간단한 텍스트 편집기와 터미널.
 
 그게 전부입니다. 준비가 되었다면 바로 솔루션으로 들어갑니다.
-
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "PNG 텍스트 인식 Java 예제"){alt="Aspose OCR을 사용해 PNG에서 텍스트를 인식하는 Java 코드"}
 
 ## 단계별 가이드: png에서 텍스트 인식
 
@@ -210,8 +204,3 @@ Aspose는 수십 개의 언어 팩을 제공하므로, 이미지 내용에 맞�
 이미지를 바꾸거나, 스레드 수를 조정하거나, 언어를 바꾸는 등 자유롭게 실험해 보세요. OCR 엔진은 대부분의 시나리오를 유연하게 처리하도록 설계됐으며, 이제 여러분이 가진 기반 위에 확장하는 일은 식은 죽 먹기입니다.
 
 질문이 있거나 멋진 최적화 방법을 발견했다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

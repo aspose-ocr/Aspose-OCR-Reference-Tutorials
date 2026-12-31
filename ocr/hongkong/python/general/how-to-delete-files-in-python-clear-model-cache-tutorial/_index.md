@@ -20,17 +20,11 @@ title: 如何在 Python 中刪除檔案 – 清除模型快取教學
 url: /zh-hant/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中刪除檔案 – 清除模型快取教學
 
 有沒有想過 **how to delete files** 是什麼時候不再需要，尤其是當它們堆滿模型快取目錄時？你並不孤單；許多開發者在實驗大型語言模型時會遇到這個問題，最終產生大量 *.gguf* 檔案。  
 
 在本指南中，我們將示範一個簡潔、可直接執行的解決方案，不僅教導 **how to delete files**，還說明 **clear model cache**、**list directory files python**、**filter files by extension** 以及 **delete file python**，以安全、跨平台的方式執行。完成後，你將擁有一行程式碼可直接放入任何專案，並附上一些處理邊緣案例的技巧。
-
-![刪除檔案示意圖](https://example.com/clear-cache.png "在 Python 中刪除檔案")
 
 ## 如何在 Python 中刪除檔案 – 清除模型快取
 
@@ -199,8 +193,3 @@ print("\nOld model files removed.")
 接下來的步驟？試著將腳本改寫成支援其他副檔名（例如 `.bin` 或 `.ckpt`），或將其整合到每次模型下載後執行的更大型清理流程中。你也可以探索 `pathlib` 以獲得更物件導向的寫法，或使用 `cron`/`Task Scheduler` 排程腳本，讓工作區自動保持整潔。
 
 對於邊緣案例有疑問，或想了解在 Windows 與 Linux 上的執行情形？歡迎在下方留言，祝清理愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

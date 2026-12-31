@@ -20,10 +20,6 @@ title: 如何对图像进行去倾斜以进行 OCR – 完整 C# 指南
 url: /zh/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对图像进行去倾斜以进行 OCR – 完整的 C# 指南
 
 是否曾经想过在将图像文件送入 OCR 引擎之前**如何去倾斜图像**？你并不孤单——大多数开发者在扫描的照片稍微倾斜、噪点较多或难以阅读时都会遇到同样的难题。好消息是？使用 Aspose OCR，你可以在几行 C# 代码中将图像校正、清理，然后提取文本。
@@ -241,8 +237,3 @@ Hello World
 祝编码愉快，愿你的图像永远保持完美水平！
 
 ![校正后文档的示例](deskewed_example.png "如何去倾斜图像")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

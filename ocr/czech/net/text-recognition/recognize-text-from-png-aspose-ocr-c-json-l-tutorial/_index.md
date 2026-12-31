@@ -23,10 +23,6 @@ title: rozpoznat text z PNG – Aspose OCR C# JSON‑L tutoriál
 url: /cs/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu z png – Kompletní průvodce Aspose OCR pro C#
 
 Už jste někdy potřebovali **rozpoznat text z png** souborů, ale nebyli jste si jisti, která knihovna vám poskytne čisté výsledky po řádcích? Nejste sami. V mnoha malých firemních aplikacích je účtenka uložena jako PNG obrázek a získání částky, data nebo názvu obchodníka je každodenní problém.  
@@ -244,8 +240,3 @@ Ukázali jsme vám, jak **rozpoznat text z png** souborů pomocí Aspose OCR, **
 Vyzkoušejte to na několika ukázkových účtenkách, upravte práh důvěry a uvidíte, jak rychle se špinavý stack obrázků promění ve strukturovaná data připravená k analytice. Jakmile budete mít jistotu, prozkoumejte dávkové zpracování nebo přidejte malý ML model pro automatickou klasifikaci kategorií výdajů.
 
 Máte otázky nebo jste objevili chytrý trik? Zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

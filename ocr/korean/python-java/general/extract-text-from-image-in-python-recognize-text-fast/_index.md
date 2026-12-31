@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용하여 이미지에서 텍스트를 추출합니다. 이미지에서 텍스트를 인식하고, OCR용 이미지를 로드하며, 몇
   줄만으로 OCR 언어를 설정하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image
@@ -28,10 +28,6 @@ tags:
 title: Python으로 이미지에서 텍스트 추출 – 텍스트를 빠르게 인식
 url: /ko/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 이미지에서 텍스트 추출 – 빠르게 텍스트 인식
 
@@ -200,8 +196,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose OCR을 이용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

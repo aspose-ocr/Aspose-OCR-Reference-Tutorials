@@ -25,10 +25,6 @@ title: Как выполнять OCR на изображениях высоко�
 url: /ru/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на изображениях высокого разрешения – Полное руководство по Java
 
 Когда‑нибудь задумывались **как выполнить OCR** на огромном отсканированном документе, не заставляя ваше приложение зависать? Вы не одиноки. Во многих реальных проектах входом является многомегабайтный TIFF, который нужно быстро обработать, и обычный однопоточный подход просто не справляется.  
@@ -214,8 +210,3 @@ public class ParallelOcrDemo {
 - **Тонкую настройку** порогов уверенности движка, чтобы отфильтровать распознавания низкого качества.  
 
 Если у вас есть вопросы о **распознавании текста из TIFF**‑файлов или вы хотите поделиться своими приёмами по повышению производительности, оставляйте комментарий ниже. Приятного кодинга, и пусть ваш OCR всегда будет точным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

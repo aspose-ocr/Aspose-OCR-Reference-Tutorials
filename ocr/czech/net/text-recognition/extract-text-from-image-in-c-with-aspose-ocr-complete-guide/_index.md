@@ -42,10 +42,6 @@ title: Extrahování textu z obrázku v C# pomocí Aspose OCR – Kompletní pr�
 url: /cs/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# s Aspose OCR – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **extrahovat text z obrázku** bez psaní vlastního neuronového sítě? Nejste jediní. Ať už je obrázek naskenovaná faktura, snímek obrazovky nebo rozmazaná fotografie tabule, převod na editovatelný text je běžná potřeba. V tomto tutoriálu vám přesně ukážeme, jak **číst text z BMP** souborů a **spouštět OCR na fotografiích** pomocí asynchronního API Aspose OCR.
@@ -262,8 +258,6 @@ Co dál? Zkuste změnit jazyk na francouzštinu, experimentujte s `Region` pro z
 
 Pokud narazíte na problémy nebo máte nápady na vylepšení, neváhejte zanechat komentář níže. Šťastné programování! 
 
-![Extrahování textu z obrázku pomocí Aspose OCR v C#](https://example.com/placeholder-image.png "Extrahování textu z obrázku pomocí Aspose OCR v C#")
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -271,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak provést extrahování textu z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

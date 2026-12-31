@@ -69,12 +69,6 @@ url: /es/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el valor de umbral en el reconocimiento de imágenes OCR
 
 ¡Bienvenido al emocionante mundo de Aspose.OCR para .NET! En este tutorial aprenderá **cómo establecer el umbral** en el reconocimiento de imágenes OCR, profundizando en las capacidades de Aspose.OCR—una herramienta poderosa que hace que el reconocimiento óptico de caracteres sea muy fácil en aplicaciones .NET. Ya sea que sea un desarrollador experimentado o que recién esté comenzando, le guiaremos paso a paso para que pueda mejorar la precisión del OCR y reconocer los resultados de OCR de imágenes con confianza.
@@ -202,21 +196,24 @@ R4: Únase a la comunidad en el [foro de Aspose.OCR](https://forum.aspose.com/c/
 
 R5: Para desbloquear todas las funciones, visite la página de compra [aquí](https://purchase.aspose.com/buy).
 
-## Preguntas frecuentes
+### Q: ¿Cambiar el umbral afecta el soporte de idioma?
 
-**P: ¿Cambiar el umbral afecta el soporte de idioma?**  
 R: No. El umbral solo influye en la binarización de la imagen; el reconocimiento de idioma permanece sin cambios.
 
-**P: ¿Puedo establecer el umbral de forma dinámica basándome en el análisis de la imagen?**  
+### Q: ¿Puedo establecer el umbral de forma dinámica basándome en el análisis de la imagen?
+
 R: Sí. Puede calcular un valor óptimo (p. ej., usando el método de Otsu) y asignarlo a `ThresholdValue` antes de llamar a `RecognizeImage`.
 
-**P: ¿La configuración del umbral está disponible en la API en la nube?**  
+### Q: ¿La configuración del umbral está disponible en la API en la nube?
+
 R: La versión en la nube también admite `ThresholdValue` a través del cuerpo de la solicitud JSON.
 
-**P: ¿Cuál es el umbral predeterminado si no especifico uno?**  
+### Q: ¿Cuál es el umbral predeterminado si no especifico uno?
+
 R: Aspose.OCR utiliza un algoritmo adaptativo que selecciona automáticamente un umbral adecuado.
 
-**P: ¿Un umbral más alto siempre mejora los resultados?**  
+### Q: ¿Un umbral más alto siempre mejora los resultados?
+
 R: No necesariamente. Un valor demasiado alto puede borrar caracteres tenues. Pruebe diferentes valores para su conjunto de imágenes específico.
 
 ## Conclusión
@@ -234,10 +231,3 @@ R: No necesariamente. Un valor demasiado alto puede borrar caracteres tenues. Pr
 - [Configuración de reconocimiento de imágenes OCR - Especificar caracteres ignorados](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convertir imagen a texto – Realizar OCR en imagen desde URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

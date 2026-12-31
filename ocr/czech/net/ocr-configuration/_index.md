@@ -10,10 +10,6 @@ url: /cs/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace OCR
 
 ## Úvod
@@ -163,18 +159,11 @@ A: API přeskočí nepodporované soubory; můžete filtrovat podle přípony, p
 **Q: Existuje způsob, jak získat skóre důvěry pro každé rozpoznané slovo?**  
 A: Ano, objekt `OcrResult` poskytuje hodnoty důvěry, které můžete programově zkontrolovat.
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Poslední aktualizace:** 2025-12-21  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 Závěrem lze říci, že tyto konfigurační kurzy OCR nabízejí holistické pochopení Aspose.OCR pro .NET. Ať už pracujete s archivními obrázky, složkami, výběrem jazyka nebo seznamy, tyto podrobné příručky zajistí, že využijete plný potenciál OCR a zvýšíte možnosti extrakce textu vaší aplikace. Ponořte se, prozkoumejte a odemkněte kouzlo OCR s Aspose.OCR!
 ## Výukové programy pro konfiguraci OCR
 ### [Jak zkontrolovat podporu jazyků OCR v C# – Kompletní průvodce](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Zjistěte, jak v C# ověřit, které jazyky OCR Aspose.OCR podporuje, a optimalizujte rozpoznávání textu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Předzpracování obrazu pro OCR – Zvyšte přesnost extrakce textu v J
 url: /cs/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – Kompletní průvodce v Javě
 
 Už jste někdy zkusili **preprocess image for OCR** a stále jste skončili s nečitelným výstupem? Nejste v tom sami. V mnoha reálných projektech obsahuje surový sken nebo snímek z telefonu šikmost, šum nebo nízký kontrast, který zmátne i ten nejchytřejší rozpoznávací engine. Dobrá zpráva? Krátká předzpracovací pipeline—de‑skew, denoise, binarize—může dramaticky **improve OCR accuracy preprocessing**.
@@ -213,8 +209,3 @@ Každý filtr snižuje konkrétní typ vizuálního šumu. De‑skew zarovnává
 Ovládnutím workflow **preprocess image for OCR** zjistíte, že extrahování textu z fotografií se stane předvídatelným, opakovatelným úkolem místo pokusu‑a‑chyby.
 
 *Připraveni vylepšit vaši OCR pipeline? Vezměte si kód, upravte filtry a sledujte, jak přesnost roste. Pokud narazíte na problém, zanechte komentář níže—šťastné kódování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

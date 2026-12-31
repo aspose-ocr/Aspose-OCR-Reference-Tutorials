@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: AsposeAI का उपयोग करके Python में AI को जल्दी से इनिशियलाइज़ करना, ऑटोमैटिक
   डाउनलोड सक्षम करना, मॉडल पाथ सेट करना, और GPU लेयर्स को कॉन्फ़िगर करना।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -50,10 +50,6 @@ tags:
 title: ऑटोमैटिक डाउनलोड और GPU लेयर्स के साथ AI को कैसे प्रारंभ करें
 url: /hi/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # स्वचालित डाउनलोड और GPU लेयर्स के साथ AI को इनिशियलाइज़ कैसे करें
 
@@ -252,17 +248,10 @@ Model is ready for inference.
 
 ---
 
-
 ## अब आपको आगे क्या सीखना चाहिए?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
 - [Python के साथ मशीन लर्निंग मॉडल की सूची – त्वरित गाइड](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [इमेज को डेस्क्यू कैसे करें – GPU‑एक्सेलेरेटेड OCR गाइड](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [.NET में OCR सटीकता सुधारने के लिए थ्रेड्स काउंट सेट करना](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

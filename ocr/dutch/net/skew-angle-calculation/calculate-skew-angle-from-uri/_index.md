@@ -72,10 +72,6 @@ url: /nl/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-nauwkeurigheid te verbeteren – bereken scheefhoek vanuit URI
 
 ## Introductie
@@ -204,15 +200,8 @@ A: Raadpleeg de [documentation](https://reference.aspose.com/ocr/net/) voor gede
 **Getest met:** Aspose.OCR for .NET 24.11  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Bereken scheefhoek voor OCR-beeldvoorbewerking](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Tekst extraheren uit afbeelding – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [OCR-nauwkeurigheid verbeteren met spellingscontrole in afbeeldingen](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

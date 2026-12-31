@@ -23,11 +23,6 @@ title: OCR टेक्स्ट निकालने का पूर्ण �
 url: /hi/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR टेक्स्ट निकालने का तरीका – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपने कभी सोचा है **OCR कैसे निकालें** स्कैन किए गए दस्तावेज़ से, बिना टाइपो और टूटे हुए लाइनों की गड़बड़ी के? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में OCR इंजन का कच्चा आउटपुट एक बिखरा हुआ पैराग्राफ जैसा दिखता है, और उसे साफ़ करना एक झंझट जैसा लगता है।  
@@ -274,8 +269,4 @@ def final_cleanup(structured: StructuredResult) -> str:
         for line in block.lines:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

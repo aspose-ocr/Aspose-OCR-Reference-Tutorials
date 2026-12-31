@@ -26,10 +26,6 @@ title: Maak een doorzoekbare PDF van een Arabische afbeelding – Complete gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van een Arabische afbeelding – Complete gids
 
 Heb je ooit moeten **een doorzoekbare PDF maken** van een gescande Arabische factuur, maar wist je niet hoe je de oorspronkelijke uitstraling kunt behouden terwijl de tekst wel selecteerbaar blijft? Je bent niet de enige. In veel document‑automatiseringsprojecten is de uitdaging niet alleen om een afbeelding naar PDF te converteren, maar ook om de visuele lay-out te behouden en een verborgen tekstlaag toe te voegen die zoekmachines kunnen indexeren.
@@ -258,8 +254,3 @@ Nu je weet hoe je een **doorzoekbare PDF** kunt maken van een Arabische afbeeldi
 - **Integratie met Azure Blob Storage** – sla de gegenereerde PDF’s direct op in de cloud voor downstream‑workflows.
 
 Elk van deze onderwerpen omvat natuurlijk de secundaire zoekwoorden **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

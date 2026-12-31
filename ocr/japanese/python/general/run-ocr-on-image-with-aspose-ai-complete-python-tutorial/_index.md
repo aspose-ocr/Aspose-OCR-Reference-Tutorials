@@ -33,10 +33,6 @@ title: Aspose AIで画像のOCRを実行する – 完全なPythonチュート�
 url: /ja/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI を使用した画像の OCR 実行 – 完全な Python チュートリアル
 
 低レベルの API と格闘せずに **画像で OCR を実行** する方法を考えたことはありませんか？ あなたは一人ではありません。請求書処理、領収書スキャン、古い文書のデジタル化など、多くのプロジェクトで、画像からクリーンで検索可能なテキストを取得することが最初のステップであり、しばしば最も難しいステップです。
@@ -61,7 +57,7 @@ Before we dive, make sure you have:
 Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 The package pulls in the core OCR engine plus the lightweight `aspose.ocr` namespace we’ll use throughout the tutorial.
@@ -245,11 +241,5 @@ Aspose OCR を使用して画像ファイルの **OCR を実行** に成功し�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

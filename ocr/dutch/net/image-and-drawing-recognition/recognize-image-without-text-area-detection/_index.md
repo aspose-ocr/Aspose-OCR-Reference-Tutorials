@@ -10,10 +10,6 @@ url: /nl/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit png te extraheren met OCR zonder tekstgebieddetectie
 
 ## Introductie
@@ -151,19 +147,18 @@ A4: Bezoek het [Aspose.OCR‑forum](https://forum.aspose.com/c/ocr/16) om vragen
 
 A5: Ja, je kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/) voor kortetermijntesten of evaluatie.
 
-## Aanvullende veelgestelde vragen
-
-**Q: Hoe kan ik **tekst herkennen** van een meer‑pagina PDF?**  
+### Q6: Hoe kan ik tekst herkennen van een meer‑pagina PDF?
 A: Converteer elke PDF‑pagina naar een afbeelding (bijv. PNG) en voer dezelfde `RecognizeImage`‑methode uit op elke pagina.
 
-**Q: Ondersteunt Aspose.OCR **text extraction .net** voor handgeschreven notities?**  
+### Q7: Ondersteunt Aspose.OCR text extraction .net voor handgeschreven notities?
 A: De engine bevat handschriftherkenning, maar de resultaten hangen af van de beeldkwaliteit en de duidelijkheid van het handschrift.
 
-**Q: Wat is de beste manier om **tekst uit png**‑bestanden in bulk te **extraheren**?**  
+### Q8: Wat is de beste manier om tekst uit png‑bestanden in bulk te **extraheren**?
 A: Schrijf een lus die alle PNG‑bestanden in een map opsomt, `RecognizeImage` voor elk aanroept en de output opslaat in een CSV‑bestand of database.
 
-**Q: Kan ik de OCR‑engine aanpassen om de nauwkeurigheid voor een specifiek lettertype te verbeteren?**  
-A: Ja, je kunt de herkenning fijn afstellen door de `Language`‑ en `RecognitionOptions`‑eigenschappen op de `AsposeOcr`‑instantie in te stellen.
+### Q9: Kan ik de OCR‑engine aanpassen om de nauwkeurigheid voor een specifiek lettertype te verbeteren?
+
+A9: Ja, je kunt de herkenning fijn afstellen door de `Language`‑ en `RecognitionOptions`‑eigenschappen op de `AsposeOcr`‑instantie in te stellen.
 
 ## Conclusie
 
@@ -171,13 +166,6 @@ Door deze stappen te volgen weet je nu **hoe OCR te gebruiken** in een .NET‑om
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Laatst bijgewerkt:** 2026-02-22  
+**Getest met:** Aspose.OCR for .NET 24.11  
+**Auteur:** Aspose  

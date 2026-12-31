@@ -66,10 +66,6 @@ url: /sv/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bild till text i Java: OCR på BufferedImage med Aspose.OCR
 
 ## Introduktion
@@ -171,29 +167,12 @@ Ladda bilden i en `BufferedImage` med `ImageIO.read(File)`. Denna metod stödjer
 | Garbled characters | Fel språkinställningar | Använd `api.setLanguage(Language.<desired>)` före `RecognizePage` |
 | Slow performance on large images | Bildens upplösning är för hög | Ändra storlek på bilden eller skicka en skalad `BufferedImage` till API:et |
 
-## Vanliga frågor (tillägg)
-
-**Q1: Kan Aspose.OCR hantera flera språk?**  
-A: Ja – det stödjer 70+ språk direkt. Ställ in målspråket med `api.setLanguage(Language.English)` (eller något annat stödjande språk).
-
-**Q2: Är Aspose.OCR kompatibel med olika bildformat?**  
-A: Absolut. PNG, JPEG, BMP, TIFF och GIF stöds alla.
-
-**Q3: Hur ofta uppdateras Aspose.OCR?**  
-A: Aspose släpper regelbundna uppdateringar. Kontrollera de senaste versionsnoterna på [documentation page](https://reference.aspose.com/ocr/java/).
-
-**Q4: Kan jag prova Aspose.OCR innan jag köper?**  
-A: Ja – en gratis provversion finns tillgänglig [here](https://releases.aspose.com/).
-
-**Q5: Var kan jag få community‑support för Aspose.OCR?**  
-A: Gå med i diskussionen på [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – Snabbreferens för Java OCR‑tutorialen
 
-**Q: Vad är det enklaste sättet att starta en **java ocr tutorial**?**  
+**Q: Vad är det enklaste sättet att starta en java ocr tutorial?**  
 A: Installera JDK, lägg till Aspose.OCR‑JAR‑filen i ditt projekt, och följ det tre‑stegs kodmönster som visas ovan.
 
-**Q: Kan jag använda detta tillvägagångssätt för att **process scanned documents** i bulk?**  
+**Q: Kan jag använda detta tillvägagångssätt för att process scanned documents i bulk?**  
 A: Ja. Loopa igenom filer i en katalog, återanvänd samma `AsposeOCR`‑instans och samla varje resultat.
 
 **Q: Behöver jag ange ett språk för engelsk text?**  
@@ -205,22 +184,30 @@ A: Motorn är lättviktig; vanliga bilder (<2 MB) bearbetas på under en sekun
 **Q: Hur hanterar jag licensiering i produktion?**  
 A: Ladda din licensfil med `License license = new License(); license.setLicense("Aspose.OCR.lic");` innan du skapar `AsposeOCR`‑instansen.
 
+**Q: Kan Aspose.OCR hantera flera språk?**  
+Ja – det stödjer 70+ språk direkt. Ställ in målspråket med `api.setLanguage(Language.English)` (eller något annat stödjande språk).
+
+**Q: Är Aspose.OCR kompatibel med olika bildformat?**  
+Absolut. PNG, JPEG, BMP, TIFF och GIF stöds alla.
+
+**Q: Hur ofta uppdateras Aspose.OCR?**  
+Aspose släpper regelbundna uppdateringar. Kontrollera de senaste versionsnoterna på [documentation page](https://reference.aspose.com/ocr/java/).
+
+**Q: Kan jag prova Aspose.OCR innan jag köper?**  
+Ja – en gratis provversion finns tillgänglig [here](https://releases.aspose.com/).
+
+**Q: Var kan jag få community‑support för Aspose.OCR?**  
+Gå med i diskussionen på [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
+
 **Senast uppdaterad:** 2026-07-18  
 **Testat med:** Aspose.OCR for Java 24.11 (senaste vid skrivande)  
 **Författare:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Relaterade handledningar
 
 - [Extrahera text från bilder – OCR-grunder med Aspose.OCR för Java](/ocr/java/ocr-basics/)
 - [Extrahera text från bild Java med Aspose.OCR Detektera områden‑läge](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man OCR‑bilder med språk med Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

@@ -54,10 +54,6 @@ title: Java'da Aspose OCR kullanarak görüntüden metin nasıl tanınır
 url: /tr/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR kullanarak görüntüden metin tanıma
 
 Java uygulamasında **görüntüden metin tanıma** ihtiyacınız varsa, bu öğretici size çalıştırmaya hazır bir çözüm gösterir. jpg dosyalarından metin nasıl çıkarılır, GPU hızlandırması nasıl etkinleştirilir ve yaygın soru olan *OCR doğruluğunu nasıl artırılır* sorusuna yanıt olarak yazım düzeltmesi nasıl uygulanır, göreceksiniz.
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Java'da Aspose OCR ile Görüntü OCR'yi Ön‑İşleme – Doğruluğu Artırma ve Metin Çıkarma](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Java'da OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Tanıma](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Kılavuzu](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

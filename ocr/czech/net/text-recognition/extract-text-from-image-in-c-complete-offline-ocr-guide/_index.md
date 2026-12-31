@@ -24,10 +24,6 @@ title: Extrahovat text z obrázku v C# – Kompletní offline průvodce OCR
 url: /cs/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku – Kompletní offline OCR průvodce
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale obávali jste se latence sítě nebo licenčních omezení? Nejste v tom sami. Mnoho vývojářů narazilo na problém, když jejich aplikace musí fungovat v sandboxovaném prostředí, ale stále potřebuje spolehlivé OCR. Dobrá zpráva? S Aspose OCR můžete spustit celý proces lokálně, **extrahovat text z obrázku** aniž byste se kdykoli dotkli internetu.
@@ -201,8 +197,3 @@ Od nastavení NuGet balíčku po řešení okrajových případů, jako jsou chy
 Co dál? Zkuste zpracovávat PDF, skenovat více stránek nebo integrovat výstup do vyhledávacího indexu. Možnosti jsou neomezené, jakmile ovládnete offline OCR.
 
 Šťastné programování a ať jsou vaše obrázky vždy dokonale ostré!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

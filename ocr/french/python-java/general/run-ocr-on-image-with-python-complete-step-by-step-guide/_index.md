@@ -59,10 +59,8 @@ schemas:
   - answer: Absolutely. After the low‑confidence loop, write `ocr_results` to a `csv.DictWriter`
       where each row contains `text`, `confidence`, and bounding‑box coordinates.
     question: Can I export the results to CSV?
-  - answer: 'EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
-      Verify with `torch.cuda.is_available()` before running the script. --- ## Conclusion
-      We’ve just **run OCR on image** using Python, inspected the overall confidence,
-      and isolated any low‑confidence words that need a {{< /b'
+  - answer: EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
+      Verify with `torch.cuda.is_available()` before running the script.
     question: Is there a GPU‑accelerated version?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: Exécuter l'OCR sur une image avec Python – Guide complet étape par étape
 url: /fr/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Exécuter l'OCR sur une image avec Python – Guide complet étape par étape
 
@@ -332,8 +326,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Comment définir la valeur du seuil dans la reconnaissance d'image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Comment utiliser Aspose OCR pour obtenir un résultat JSON dans la reconnaissance d'image](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

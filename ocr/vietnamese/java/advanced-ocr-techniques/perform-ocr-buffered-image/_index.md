@@ -66,10 +66,6 @@ url: /vi/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java: OCR trên BufferedImage với Aspose.OCR
 
 ## Giới thiệu
@@ -169,23 +165,6 @@ Tải hình ảnh vào một `BufferedImage` bằng `ImageIO.read(File)`. Phươ
 | Ký tự bị rối | Cài đặt ngôn ngữ sai | Sử dụng `api.setLanguage(Language.<desired>)` trước `RecognizePage` |
 | Hiệu năng chậm với hình ảnh lớn | Độ phân giải hình ảnh quá cao | Thu nhỏ hình ảnh hoặc truyền một `BufferedImage` đã được thu phóng cho API |
 
-## Câu Hỏi Thường Gặp (Bổ Sung)
-
-**Câu hỏi 1: Aspose.OCR có thể xử lý đa ngôn ngữ không?**  
-A: Có – nó hỗ trợ hơn 70 ngôn ngữ ngay từ đầu. Đặt ngôn ngữ mục tiêu bằng `api.setLanguage(Language.English)` (hoặc bất kỳ ngôn ngữ nào khác được hỗ trợ).
-
-**Câu hỏi 2: Aspose.OCR có tương thích với các định dạng hình ảnh khác nhau không?**  
-A: Chắc chắn. PNG, JPEG, BMP, TIFF và GIF đều được hỗ trợ.
-
-**Câu hỏi 3: Aspose.OCR được cập nhật thường xuyên như thế nào?**  
-A: Aspose phát hành các bản cập nhật thường xuyên. Kiểm tra ghi chú phát hành mới nhất trên [trang tài liệu](https://reference.aspose.com/ocr/java/).
-
-**Câu hỏi 4: Tôi có thể dùng thử Aspose.OCR trước khi mua không?**  
-A: Có – bản dùng thử miễn phí có sẵn [tại đây](https://releases.aspose.com/).
-
-**Câu hỏi 5: Tôi có thể nhận hỗ trợ cộng đồng cho Aspose.OCR ở đâu?**  
-A: Tham gia thảo luận trên [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – Tham Khảo Nhanh cho Hướng Dẫn OCR Java
 
 **Câu hỏi: Cách dễ nhất để bắt đầu một **java ocr tutorial** là gì?**  
@@ -203,22 +182,30 @@ A: Engine nhẹ; các hình ảnh tiêu chuẩn (<2 MB) được xử lý dư�
 **Câu hỏi: Làm thế nào để xử lý giấy phép trong môi trường sản xuất?**  
 A: Tải tệp giấy phép bằng `License license = new License(); license.setLicense("Aspose.OCR.lic");` trước khi tạo thể hiện `AsposeOCR`.
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Câu hỏi 1: Aspose.OCR có thể xử lý đa ngôn ngữ không?**  
+A: Có – nó hỗ trợ hơn 70 ngôn ngữ ngay từ đầu. Đặt ngôn ngữ mục tiêu bằng `api.setLanguage(Language.English)` (hoặc bất kỳ ngôn ngữ nào khác được hỗ trợ).
 
-{{< blocks/products/products-backtop-button >}}
+**Câu hỏi 2: Aspose.OCR có tương thích với các định dạng hình ảnh khác nhau không?**  
+A: Chắc chắn. PNG, JPEG, BMP, TIFF và GIF đều được hỗ trợ.
+
+**Câu hỏi 3: Aspose.OCR được cập nhật thường xuyên như thế nào?**  
+A: Aspose phát hành các bản cập nhật thường xuyên. Kiểm tra ghi chú phát hành mới nhất trên [trang tài liệu](https://reference.aspose.com/ocr/java/).
+
+**Câu hỏi 4: Tôi có thể dùng thử Aspose.OCR trước khi mua không?**  
+A: Có – bản dùng thử miễn phí có sẵn [tại đây](https://releases.aspose.com/).
+
+**Câu hỏi 5: Tôi có thể nhận hỗ trợ cộng đồng cho Aspose.OCR ở đâu?**  
+A: Tham gia thảo luận trên [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16).
+
+**Cập nhật lần cuối:** 2026-07-18  
+**Kiểm tra với:** Aspose.OCR for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Các Hướng Dẫn Liên Quan
 
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Vùng của Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

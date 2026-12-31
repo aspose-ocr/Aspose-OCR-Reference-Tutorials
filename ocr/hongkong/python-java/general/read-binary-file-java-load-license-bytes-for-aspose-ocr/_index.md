@@ -21,10 +21,6 @@ title: 讀取二進位檔案 Java – 載入 Aspose OCR 授權位元組
 url: /zh-hant/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 Binary File Java – 載入 Aspose OCR 的授權位元組
 
 有沒有曾經在處理第三方函式庫的授權時，需要 **read binary file Java**？你並不孤單。大多數 Java 開發者在嘗試將 `.lic` 檔案餵入 OCR 引擎時，都會卡在這裡，而一般的文字檔案技巧根本無法解決。  
@@ -236,8 +232,3 @@ Failed to load license file: License file not found at: YOUR_DIRECTORY/Aspose.OC
 接下來，你可以著手實際的 OCR 任務——從 PDF、影像或掃描文件中擷取文字——且不必擔心授權層會卡住你。若對相關主題感興趣，可參考 **Java FileInputStream**、**binary data handling Java**、以及 **read license file Java** 等其他函式庫的教學。
 
 祝程式開發順利，願你的 OCR 結果清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να κάνετε μαζική OCR σε C# – Γρήγορος τ
 url: /el/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε C# – Γρήγορος τρόπος εξαγωγής κειμένου από αρχεία PNG
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε ολόκληρο φάκελο στιγμιότυπων χωρίς να γράψετε βρόχο για κάθε αρχείο; Δεν είστε οι μόνοι. Σε πολλά έργα—σκεφτείτε την ψηφιοποίηση τιμολογίων ή την αρχειοθέτηση σαρωμένων αποδείξεων—τελειώνετε με δεκάδες, μερικές φορές εκατοντάδες, αρχεία PNG που χρειάζονται εξαγωγή κειμένου. Τα καλά νέα; Με το Aspose.OCR μπορείτε να **εξάγετε κείμενο PNG** εικόνες παράλληλα, και όλη η διαδικασία μπορεί να ολοκληρωθεί με λίγες μόνο γραμμές C#.
@@ -243,8 +239,3 @@ Engine = new OcrEngine { Language = Language.English };
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αλλάξετε την callback ώστε να σπρώχνει τα αποτελέσματα σε μια βάση δεδομένων, ή προσθέστε προ‑επεξεργασία εικόνας (π.χ., διόρθωση κλίσης) πριν το OCR. Το μοτίβο κλιμακώνεται καλά, ώστε να το προσαρμόσετε σε οποιοδήποτε σενάριο batch‑processing που συναντάτε.
 
 Καλή προγραμματιστική, και εύχομαι οι OCR pipelines σας να είναι γρήγοροι και χωρίς σφάλματα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพด้วย C# – ค�
 url: /th/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพ – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่ผลลัพธ์เต็มไปด้วยข้อผิดพลาดหรือไม่? คุณไม่ได้อยู่คนเดียว; ภาพที่มีเสียงรบกวนหรือเอียงอาจทำให้เครื่องมือ OCR ที่ดีที่สุดก็แค่เดาได้ ข่าวดีคือ? ด้วยขั้นตอนการเตรียมภาพล่วงหน้าบางอย่าง คุณสามารถเพิ่มความแม่นยำได้อย่างมากและได้ข้อความที่สะอาดและค้นหาได้
@@ -42,8 +38,6 @@ url: /th/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 เท่านี้แค่นั้น ไม่ต้องใช้ไลบรารีเพิ่มเติม ไม่ต้องใช้เฟรมเวิร์กการประมวลผลภาพที่หนักหน่วง Aspose.OCR มาพร้อมฟิลเตอร์ในตัวที่ครอบคลุมปัญหาที่พบบ่อยที่สุด
 
 ---
-
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
 
 *ข้อความแทนภาพ: ภาพอธิบาย pipeline OCR – โหลดภาพ, เตรียมภาพ, จดจำ, ส่งออกข้อความ*
 
@@ -226,8 +220,3 @@ class OcrDemo
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองส่งข้อความที่ดึงได้เข้าไปยังดัชนีการค้นหาแบบเต็มข้อความ, หรือทดลองกับโน้ตมือโดยปรับความแรงของ denoise. ท้องฟ้าคือขอบเขตเมื่อคุณเชี่ยวชาญพื้นฐานของการเตรียม OCR
 
 หากคุณพบว่าบทเรียนนี้เป็นประโยชน์ อย่าลืมให้ดาวบน GitHub, แชร์กับเพื่อนร่วมงาน, หรือแสดงความคิดเห็นด้านล่าง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

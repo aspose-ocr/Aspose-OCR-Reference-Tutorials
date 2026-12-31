@@ -21,10 +21,6 @@ title: 在 C# 中创建可搜索的 PDF – 完整指南
 url: /zh/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可搜索 PDF – 完整指南
 
 是否曾需要 **创建可搜索的 PDF**，但不知从何入手？你并不孤单；许多开发者在处理 TIFF 文件和 OCR 时都会遇到同样的难题。在本教程中，我们将手把手演示一个解决方案，帮助你 **从图像生成 PDF**，嵌入原始图片以实现完美的可搜索性，并完成一个简洁的 **OCR to PDF C#** 工作流。
@@ -258,8 +254,3 @@ namespace SearchablePdfDemo
 如果你对将此方案扩展到成千上万文件或集成到 ASP.NET API 有疑问，欢迎在下方留言或在 GitHub 上私信我——祝编码愉快！
 
 ![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

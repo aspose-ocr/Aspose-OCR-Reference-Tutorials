@@ -63,12 +63,6 @@ url: /zh-hant/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.OCR 旋轉掃描文件並計算傾斜角度
 
 ## 介紹
@@ -190,9 +184,9 @@ weight: 11
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最後更新：** 2026-06-19  
+**測試環境：** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ## 相關教學
 
@@ -229,10 +223,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

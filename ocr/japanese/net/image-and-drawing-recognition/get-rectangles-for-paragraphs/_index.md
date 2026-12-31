@@ -8,10 +8,6 @@ url: /ja/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR画像認識で段落の矩形を抽出する方法
 
 ## はじめに
@@ -126,10 +122,3 @@ A: コミュニティサポートやディスカッションは [Aspose.OCR foru
 **最終更新日:** 2025-12-17  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

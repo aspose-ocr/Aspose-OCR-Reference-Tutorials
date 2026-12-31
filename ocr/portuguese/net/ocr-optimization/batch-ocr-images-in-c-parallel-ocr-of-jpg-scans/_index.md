@@ -26,10 +26,6 @@ title: OCR em lote de imagens em C# – OCR paralelo de digitalizações JPG
 url: /pt/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR em lote de imagens em C# – OCR paralelo de digitalizações JPG
 
 Já precisou fazer **batch OCR images** mas não tinha certeza de como escalar o trabalho entre vários arquivos? Você não está sozinho—desenvolvedores frequentemente encontram um obstáculo ao tentar ler texto de digitalizações uma a uma. A boa notícia é que com Aspose OCR você pode **extract text from jpg** files, **read text from scans**, e **process image list** items em paralelo com apenas algumas linhas de C#.
@@ -215,10 +211,3 @@ Acabamos de demonstrar um fluxo de trabalho limpo de **batch OCR images** que **
 Pronto para o próximo passo? Experimente trocar a linguagem para francês, adicionar conversão de PDF para imagem, ou armazenar o texto OCR em um banco de dados. O padrão permanece o mesmo: inicializar uma vez, alimentar uma lista e deixar a Aspose fazer o trabalho pesado em paralelo.
 
 Tem perguntas ou quer compartilhar suas próprias adaptações? Deixe um comentário abaixo, e feliz codificação! 
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

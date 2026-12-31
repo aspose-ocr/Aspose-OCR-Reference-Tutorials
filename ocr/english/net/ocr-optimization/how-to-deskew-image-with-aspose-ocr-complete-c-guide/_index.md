@@ -22,10 +22,6 @@ title: how to deskew image with Aspose OCR – Complete C# Guide
 url: /net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to deskew image with Aspose OCR – Complete C# Guide
 
 Ever wondered **how to deskew image** before feeding it to an OCR engine? You're not the only one—tilted scans, photos taken at an angle, or even slightly crooked PDFs can throw off any text‑recognition library.  
@@ -207,8 +203,3 @@ Ready for the next challenge? Try chaining multiple images together to create a 
 Got questions about a specific file type or need help tweaking the `ContrastBoost` value? Drop a comment below or fire up the Aspose forums. Happy coding, and may your OCR always be spot‑on!  
 
 ![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

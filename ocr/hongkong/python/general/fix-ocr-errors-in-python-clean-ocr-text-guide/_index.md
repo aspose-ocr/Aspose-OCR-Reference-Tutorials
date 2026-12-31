@@ -21,10 +21,6 @@ title: 在 Python 中修復 OCR 錯誤 – OCR 文本清理指南
 url: /zh-hant/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修正 Python 中的 OCR 錯誤 – OCR 文字清理指南
 
 曾經盯著掃描過的發票發呆，心想「*要怎樣在把資料寫入資料庫前先修正 OCR 錯誤呢？*」嗎？你並不孤單。在文件自動化的世界裡，單一個讀錯的字元就可能讓整條流水線崩潰，因此學會 **如何清理 OCR** 輸出相當重要。  
@@ -213,8 +209,3 @@ test_correct_ocr_errors()
 ---
 
 *祝程式開發順利，願你的 OCR 流程永遠無錯！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

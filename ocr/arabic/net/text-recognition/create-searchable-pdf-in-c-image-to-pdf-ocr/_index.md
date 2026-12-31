@@ -23,10 +23,6 @@ title: إنشاء PDF قابل للبحث في C# – تحويل الصورة إ
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث في C# – تحويل صورة إلى PDF مع OCR
 
 هل احتجت يومًا إلى **إنشاء ملف PDF قابل للبحث** من مستند ممسوح ضوئيًا لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سير عمل المكاتب، يكون ملف PDF القابل للبحث هو الفرق بين ملف غير قابل للاستخدام وأرشيف يمكن البحث فيه.
@@ -184,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="مثال على إنشاء PDF قابل للبحث"}
-
 *الصورة أعلاه تُظهر ملف PDF قابل للبحث مفتوحًا في عارض مع تفعيل طبقة النص المخفي.*
 
 ---
@@ -239,8 +233,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **تحويل TIFF إلى PDF** للأرشفة غير القابلة للبحث (فقط تخطى خطوة OCR).  
 * تجربة **صورة إلى PDF قابل للبحث**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

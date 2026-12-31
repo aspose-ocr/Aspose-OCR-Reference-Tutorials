@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Ottieni rapidamente i caratteri supportati dall'OCR usando la libreria
   aocr. Scopri come elencare i caratteri OCR, impostare le lingue e fare il debug
   del tuo motore OCR in Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python
@@ -47,10 +47,8 @@ schemas:
   - answer: 'Absolutely. Use `ord(ch)` inside a list comprehension: ```python code_points
       = [hex(ord(ch)) for ch in supported_chars] ```'
     question: Can I get the Unicode code point for each character?
-  - answer: 'aocr includes an `ARABIC` enum. The character list will contain Arabic
-      glyphs, but you may need to enable RTL rendering in your downstream UI. ---
-      ## Conclusion You now know **how to get OCR supported characters** using the
-      aocr library in Python, how to switch between **supported OCR languages**, a'
+  - answer: aocr includes an `ARABIC` enum. The character list will contain Arabic
+      glyphs, but you may need to enable RTL rendering in your downstream UI.
     question: What about right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: Ottieni i caratteri supportati da OCR in Python – Guida completa
 url: /it/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ottieni i caratteri supportati da OCR in Python – Guida completa
 
@@ -286,8 +280,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Specifica i caratteri consentiti OCR – Utilizzando Aspose.OCR per .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Come eseguire OCR su testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Post‑processing OCR – Ottenere le scelte dei caratteri](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

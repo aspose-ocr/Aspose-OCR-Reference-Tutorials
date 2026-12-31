@@ -38,10 +38,6 @@ title: Hogyan hajtsunk végre OCR-t egy képen az Aspose OCR és AI utófeldolgo
 url: /hu/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t képen az Aspose OCR és AI post‑processzor segítségével Pythonban
 
 Ha Pythonban **OCR-t végezzen képen** fájlokkal kell dolgoznod, ez a bemutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan **töltsön be képet OCR-hez**, futtatod az Aspose OCR motorját, és **szöveg felismerése nyugtából** dokumentumokból opcionális AI‑vezérelt post‑processzort használva.
@@ -51,7 +47,7 @@ Végigvezetünk minden lépésen, a SDK telepítésétől az erőforrások felsz
 ## Előkövetelmények
 
 - Python 3.8+ telepítve  
-- Aspose OCR for Python pip‑en keresztül (`pip install aspose-ocr`)  
+- Aspose OCR for Python pip‑en keresztül (`pip install aspose-ocr-python-net`)  
 - Internetkapcsolat az opcionális AI modell letöltéséhez  
 - Egy minta nyugta kép (`receipt.png`) egy ismert könyvtárban elhelyezve  
 
@@ -60,7 +56,7 @@ Nem szükséges további külső szolgáltatás; a kód helyben fut, és a szaba
 ## 1. lépés: A szükséges csomagok telepítése
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Az `aspose-ocr` csomag tartalmazza az `OcrEngine` osztályt és az `AsposeAI` post‑processzort, amelyet a **OCR-t végezzen képen** fájlokhoz használunk.
@@ -224,11 +220,5 @@ Boldog kódolást!
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szöveggé konvertálása: Szöveg kinyerése képből az Aspose OCR (Python) használatával](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hogyan OCR-eljük a képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan végezzünk OCR-t C#‑ban – Szöveg kinyerése képből az Aspose OCR használatával](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

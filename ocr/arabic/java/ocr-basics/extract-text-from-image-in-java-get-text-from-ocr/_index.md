@@ -57,10 +57,6 @@ title: استخراج النص من الصورة في جافا – الحصول 
 url: /ar/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة في جافا – الحصول على النص من OCR
 
 هل احتجت يومًا إلى **استخراج النص من صورة** لكن لم تكن متأكدًا أي مكتبة جافا تختار؟ لست وحدك. سواءً كنت تقوم برقمنة الإيصالات، أو استخراج أرقام السيريال من صور المنتجات، أو مجرد تجربة مشروع جانبي ممتع، تحويل الصورة إلى نص قابل للتحرير هو عائق شائع.
@@ -295,8 +291,3 @@ public class FullDemo {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

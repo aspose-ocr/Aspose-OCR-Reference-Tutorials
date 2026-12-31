@@ -20,10 +20,6 @@ title: 如何在 C# 中运行 OCR – 从 PNG 中提取阿拉伯文文本
 url: /zh/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中运行 OCR – 从 PNG 中提取阿拉伯语文本
 
 有没有想过 **如何运行 OCR** 来处理包含阿拉伯字符的图片？你并不孤单。许多开发者在需要 **从 PNG 中提取阿拉伯语文本** 时会卡住，因为不知道哪个库能够轻松处理从右到左的脚本。  
@@ -216,8 +212,3 @@ ocrEngine.Language = OcrLanguage.AutoDetect;
 下一步？尝试将 `OcrLanguage.Arabic` 替换为韩语或塞尔维亚西里尔文，以体验库的多语言能力。尝试使用预处理标志提升噪声扫描的准确性，或将 OCR 过程集成到 Web API 中，让用户上传图像并即时获取文本结果。
 
 祝编码愉快，愿你的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

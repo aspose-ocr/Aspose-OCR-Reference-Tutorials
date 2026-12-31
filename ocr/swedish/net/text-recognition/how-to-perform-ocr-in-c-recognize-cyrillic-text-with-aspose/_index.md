@@ -23,10 +23,6 @@ title: Hur man utför OCR i C# – Känn igen kyrillisk text med Aspose
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så utför du OCR i C# – Känn igen kyrillisk text med Aspose
 
 Har du någonsin undrat **how to perform OCR** på en bild som innehåller kyrilliska bokstäver? Du är inte ensam. Många utvecklare stöter på problem när de behöver extrahera text från bildfiler, särskilt när språket inte är latinbaserat. De goda nyheterna? Med Aspose OCR kan du **process image with OCR** på bara några rader C#-kod, och du får ren, sökbar text tillbaka.
@@ -216,8 +212,3 @@ Vi har gått igenom allt du behöver för att **how to perform OCR** på bilder 
 Nästa steg? Prova att byta språkmodellen till **recognize cyrillic text** tillsammans med engelska, experimentera med olika bildformat, eller skicka utdata till ett översättnings‑API. Himlen är gränsen när du kan **convert image to text** på ett pålitligt sätt.
 
 Har du frågor om kantfall—som lågupplösta skanningar eller brusiga bakgrunder? Lägg en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

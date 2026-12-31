@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Cara melakukan OCR batch pada gambar menggunakan Aspose OCR dan pemeriksaan
   ejaan AI. Pelajari cara mengekstrak teks dari gambar, menerapkan pemeriksaan ejaan,
   memanfaatkan sumber daya AI gratis, dan memperbaiki kesalahan OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -25,10 +25,6 @@ tags:
 title: Cara Batch OCR dengan Aspose OCR – Panduan Python Lengkap
 url: /id/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Batch OCR dengan Aspose OCR – Panduan Python Lengkap
 
@@ -209,8 +205,3 @@ Dari sini Anda dapat:
 Batching OCR tidak harus menjadi pekerjaan yang melelahkan. Dengan memanfaatkan Aspose OCR bersama model AI ringan, Anda mendapatkan **one‑stop solution** yang **extracts text from images**, **applies spell check**, **corrects OCR errors**, dan **frees AI resources** secara bersih. Jalankan skrip pada folder percobaan, sesuaikan jumlah lapisan GPU agar cocok dengan perangkat keras Anda, dan Anda akan memiliki pipeline siap produksi dalam hitungan menit.
 
 Ada pertanyaan tentang menyesuaikan model, menangani PDF, atau mengintegrasikan ini ke layanan web? Tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

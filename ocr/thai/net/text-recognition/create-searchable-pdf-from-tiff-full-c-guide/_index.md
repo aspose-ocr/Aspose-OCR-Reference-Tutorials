@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จาก TIFF – �
 url: /th/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จาก TIFF – คู่มือเต็ม C#
 
 เคยต้องการ **create searchable PDF** จาก TIFF ที่สแกนแล้วแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อพวกเขาต้องการเอกสาร PDF/A‑2b ที่สามารถทำดัชนีโดยเครื่องมือค้นหา ในบทแนะนำนี้เราจะพาคุณผ่านโค้ดที่จำเป็นอย่างละเอียด อธิบายว่าทำไมแต่ละบรรทัดจึงสำคัญ และแสดงวิธี **convert tiff to pdf** โดยไม่สูญเสียข้อความใดๆ
@@ -182,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## ภาพรวมโดยภาพ
 
-![ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้จาก TIFF](https://example.com/images/create-searchable-pdf.png "ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้จาก TIFF")
-
 *ภาพหน้าจอแสดง PDF ที่เปิดใน Acrobat พร้อมแถบค้นหาที่ไฮไลท์ข้อความที่พบ.*
 
 ---
@@ -227,8 +221,3 @@ DPI ที่สูงขึ้นทำให้ความแม่นยำ�
 ขั้นตอนต่อไป? ลองประมวลผลชุดใบแจ้งหนี้, ทดลองตั้งค่าภาษาต่างๆ, หรือรวมเวิร์กโฟลว์นี้กับระบบจัดการเอกสาร. ไม่มีขีดจำกัดเมื่อคุณรู้วิธี **create searchable pdf** ในระดับใหญ่.
 
 หากคุณเจอปัญหาใดหรือมีไอเดียปรับปรุง, อย่าลังเลที่จะคอมเมนต์. ขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

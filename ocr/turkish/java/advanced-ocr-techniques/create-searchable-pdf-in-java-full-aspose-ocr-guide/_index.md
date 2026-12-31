@@ -62,10 +62,6 @@ title: Java'da Aranabilir PDF Oluşturma – Tam Aspose OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aranabilir PDF Oluşturma – Tam Aspose OCR Rehberi
 
 Java'dan doğrudan **aranabilir PDF** dosyaları oluşturmanın nasıl yapılacağını hiç merak ettiniz mi, komut satırı araçlarıyla uğraşmadan? Yalnız değilsiniz. Birçok geliştirici, özellikle kaynak PDF'ler birkaç sayfaya yayıldığında, taranmış PDF'leri metin‑aranabilir belgelere dönüştürmek zorunda kaldıklarında bir duvara çarpar.
@@ -194,8 +190,6 @@ Eğer ham metne de ihtiyacınız varsa—indeksleme, analiz veya sadece bir web 
 
 Aşağıda, her adımı ilgili kod bloğuna eşleyen basit bir akış diyagramı bulunuyor. Giriş PDF'inin ön‑işleme, OCR ve sonunda aranabilir bir belgeye dönüşümünü görselleştirmenize yardımcı olur.
 
-![Aranabilir PDF akış diyagramı](https://example.com/flow-diagram.png "Aranabilir PDF akış diyagramı")
-
 *Alt metin, görüntü SEO'sunu karşılamak için anahtar kelimeyi içerir.*
 
 ## Yaygın Sorular ve Kenar Durumları
@@ -266,8 +260,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR for Java'da PDF Belgelerinin OCR Tanıması (İspanyolca)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

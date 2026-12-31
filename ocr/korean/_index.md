@@ -47,10 +47,6 @@ tags:
 title: Aspose OCR 튜토리얼 – 이미지를 정확하게 텍스트로 추출하기
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 튜토리얼 – 이미지를 정확하게 텍스트로 추출
 
 이미지나 스캔된 문서에서 텍스트를 빠르고 정확하게 추출하고 싶다면, **Aspose OCR 튜토리얼**이 로드맵이 됩니다. 이 가이드에서는 Aspose.OCR이 .NET 및 Java 개발자 모두가 사진을 검색 가능하고 편집 가능한 텍스트로 변환하도록 어떻게 지원하는지 확인할 수 있습니다—문서 관리 시스템, 데이터 입력 자동화 도구, 모바일 스캔 앱을 구축하든 말든. 라이브러리가 돋보이는 이유를 발견하고, 가장 유용한 리소스를 탐색하며, 즉시 최상의 결과를 얻기 위한 실용적인 팁을 얻을 수 있습니다.
@@ -115,27 +111,25 @@ Aspose.OCR은 아라비아어와 힌디어와 같은 복잡한 스크립트를 �
 - Aspose 웹사이트에서 다운로드한 Aspose.OCR 체험판 또는 라이선스 패키지.
 
 ## .NET용 Aspose.OCR 튜토리얼
-{{% alert color="primary" %}}
-Aspose.OCR for .NET를 사용하여 OCR 이미지 인식의 전체 잠재력을 활용하십시오. 정밀한 기울기 각도 계산부터 텍스트 인식 및 최적화까지, 포괄적인 튜토리얼이 단계별 안내를 제공합니다. 프로젝트의 정확도와 효율성을 손쉽게 향상시키고 최첨단 OCR 기능을 원활히 통합할 수 있습니다. .NET용 Aspose.OCR의 세계에 뛰어들어 텍스트 추출 여정을 혁신하십시오.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.OCR for .NET를 사용하여 OCR 이미지 인식의 전체 잠재력을 활용하십시오. 정밀한 기울기 각도 계산부터 텍스트 인식 및 최적화까지, 포괄적인 튜토리얼이 단계별 안내를 제공합니다. 프로젝트의 정확도와 효율성을 손쉽게 향상시키고 최첨단 OCR 기능을 원활히 통합할 수 있습니다. .NET용 Aspose.OCR의 세계에 뛰어들어 텍스트 추출 여정을 혁신하십시오.
 
 다음은 유용한 리소스 링크입니다:
-- [기울기 각도 계산]({{< relref "net/skew-angle-calculation" >}})
-- [이미지 및 도면 인식]({{< relref "net/image-and-drawing-recognition" >}})
-- [텍스트 인식]({{< relref "net/text-recognition" >}})
-- [OCR 구성]({{< relref "net/ocr-configuration" >}})
-- [OCR 최적화]({{< relref "net/ocr-optimization" >}})
-- [OCR 설정]({{< relref "net/ocr-settings" >}})
+- [기울기 각도 계산](net/skew-angle-calculation/)
+- [이미지 및 도면 인식](net/image-and-drawing-recognition/)
+- [텍스트 인식](net/text-recognition/)
+- [OCR 구성](net/ocr-configuration/)
+- [OCR 최적화](net/ocr-optimization/)
+- [OCR 설정](net/ocr-settings/)
 
 ## Java용 Aspose.OCR 튜토리얼
-{{% alert color="primary" %}}
-Aspose.OCR를 사용하여 Java 애플리케이션에서 텍스트 추출의 힘을 발휘하십시오! 우리의 Java 튜토리얼 페이지는 OCR 기능을 손쉽게 마스터할 수 있는 관문입니다. 텍스트 인식, 구성 및 최적화를 다루는 포괄적인 가이드를 살펴보세요. Aspose.OCR의 정밀도와 효율성을 활용하여 Java 프로젝트를 향상시키고, 원활한 통합과 정확한 결과를 보장합니다. 오늘 튜토리얼을 탐색하고 최신 OCR 기술로 Java 애플리케이션을 강화하십시오.
-{{% /alert %}}
+> [!NOTE]
+> Aspose.OCR를 사용하여 Java 애플리케이션에서 텍스트 추출의 힘을 발휘하십시오! 우리의 Java 튜토리얼 페이지는 OCR 기능을 손쉽게 마스터할 수 있는 관문입니다. 텍스트 인식, 구성 및 최적화를 다루는 포괄적인 가이드를 살펴보세요. Aspose.OCR의 정밀도와 효율성을 활용하여 Java 프로젝트를 향상시키고, 원활한 통합과 정확한 결과를 보장합니다. 오늘 튜토리얼을 탐색하고 최신 OCR 기술로 Java 애플리케이션을 강화하십시오.
 
 다음은 유용한 리소스 링크입니다:
-- [OCR 기본]({{< relref "java/ocr-basics" >}})
-- [OCR 작업]({{< relref "java/ocr-operations" >}})
-- [고급 OCR 기술]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR 기본](java/ocr-basics/)
+- [OCR 작업](java/ocr-operations/)
+- [고급 OCR 기술](java/advanced-ocr-techniques/)
 
 ## 일반적인 문제 및 해결책
 | 문제 | 일반적인 원인 | 빠른 해결책 |
@@ -173,10 +167,3 @@ A: 각 PDF 페이지를 이미지로 변환(예: Aspose.PDF 사용)한 뒤, 이�
 **마지막 업데이트:** 2026-12-23  
 **테스트 대상:** Aspose.OCR latest release (as of 2026)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

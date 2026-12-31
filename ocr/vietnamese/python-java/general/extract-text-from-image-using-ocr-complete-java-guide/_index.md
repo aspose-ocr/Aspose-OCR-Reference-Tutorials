@@ -35,9 +35,7 @@ schemas:
       a specialized engine (e.g., Aspose OCR Handwriting or a third‑party AI model).
     question: Does Aspose OCR support handwriting?
   - answer: 'Pre‑process the image: increase DPI to 300+, apply contrast enhancement,
-      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.
-      --- ## Conclusion You now have a solid, production‑ready recipe to **extract
-      text from image using OCR** with Aspose OCR for Java, '
+      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.'
     question: How do I improve accuracy on low‑resolution scans?
   type: FAQPage
 tags:
@@ -48,10 +46,6 @@ tags:
 title: Trích xuất văn bản từ hình ảnh bằng OCR – Hướng dẫn Java đầy đủ
 url: /vi/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Trích xuất Văn bản từ Hình ảnh bằng OCR – Hướng dẫn Java đầy đủ
 
@@ -263,17 +257,10 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại bình luận n
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

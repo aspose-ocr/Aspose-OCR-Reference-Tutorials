@@ -10,12 +10,6 @@ url: /es/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconocer texto PDF con Aspose.OCR para Java
 
 ## Introducción
@@ -625,10 +619,3 @@ Aprende a generar PDFs buscables usando Aspose OCR con instrucciones detalladas 
 Aprende a convertir múltiples imágenes a texto en Java usando procesamiento OCR por lotes con Aspose.OCR.
 ### [Descargar todos los recursos y paquetes de idioma en C# – guía completa](./download-all-resources-and-language-packs-in-c-complete-guid/)
 Aprende a descargar todos los recursos y paquetes de idioma para Aspose OCR en C#, paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

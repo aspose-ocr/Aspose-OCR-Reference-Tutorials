@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: OCR 字元集指南：學習如何使用 OCR 引擎列出拉丁文與西里爾文腳本支援的字元，並附完整的 Python 範例。
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -26,10 +26,6 @@ tags:
 title: OCR字元集 – 於 Python 中檢索與使用 OCR 引擎
 url: /zh-hant/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 字元集 – 在 Python 中取得與使用 OCR 引擎
 
@@ -212,8 +208,6 @@ else:
 
 以下將所有步驟整合成一個可直接複製貼上執行的腳本：
 
-
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能幫助您進一步掌握 API 功能，並在自己的專案中探索其他實作方式。
@@ -221,8 +215,3 @@ else:
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

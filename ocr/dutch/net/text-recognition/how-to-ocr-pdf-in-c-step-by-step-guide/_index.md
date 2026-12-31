@@ -24,10 +24,6 @@ title: Hoe PDF OCR'en in C# – Stapsgewijze handleiding
 url: /nl/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR'en in C# – Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je PDF OCR't** direct vanuit je C#‑applicatie? Misschien heb je een stapel gescande facturen en moet je de tekst eruit halen zonder handmatig te kopiëren en plakken. Dat is een veelvoorkomend pijnpunt, vooral wanneer de PDF’s beeld‑gebaseerd zijn en traditionele tekste­xtractie faalt.  
@@ -248,10 +244,3 @@ Je hebt nu een volledige, end‑to‑end oplossing voor **hoe je PDF OCR't** met
 Klaar voor de volgende stap? Probeer de OCR‑output te voeden aan een full‑text zoekmachine zoals Lucene.NET, of genereer doorzoekbare PDF’s door de herkende tekst over de originele afbeeldingen te leggen. De mogelijkheden zijn eindeloos, en jij hebt nu de tools om ze te realiseren.
 
 ---
-
-![voorbeeld van hoe pdf te OCR'en](image-placeholder.png "Illustratie van OCR‑verwerking op een PDF‑pagina")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

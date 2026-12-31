@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Aspose AI를 사용해 Hugging Face에서 모델을 로드하고 GPU 레이어를 설정하여 추론 속도를 높이는 방법을 배워보세요.
   단계별 설명이 포함된 전체 Python 예제.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -50,10 +50,6 @@ tags:
 title: Aspose AI를 사용하여 Hugging Face에서 모델 로드하는 방법
 url: /ko/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose AI로 Hugging Face에서 모델 로드하는 방법
 
@@ -250,8 +246,3 @@ Aspose AI와 함께 **how to load model from Hugging Face**에 대한 완전하�
 - [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Java에서 Aspose OCR 라이선스 설정 및 확인 방법](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

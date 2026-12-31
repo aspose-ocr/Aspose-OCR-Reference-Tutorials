@@ -67,12 +67,6 @@ url: /hu/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan forgassuk el a beolvasott dokumentumot és számítsuk ki a ferdeségi szöget Java-ban az Aspose.OCR segítségével
 
 ## Bevezetés
@@ -194,9 +188,9 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **how to rotate 
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-06-19  
+**Tesztelve:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 
@@ -233,10 +227,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

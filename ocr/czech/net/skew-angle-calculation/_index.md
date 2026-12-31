@@ -7,10 +7,6 @@ weight: 20
 url: /cs/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet úhlu zkosení
 
 ## Úvod
@@ -60,9 +56,3 @@ Objevte podrobný návod, jak pomocí Aspose OCR v C# odstranit zkosení obrázk
 Objevte kompletní průvodce deskewováním obrázků v C# s Aspose OCR a zvyšte přesnost rozpoznávání textu.
 ### [OCR tutoriál pro otočený dokument – automatické opravy zkosení a rotace v C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Naučte se automaticky odhalit a opravit zkosení a rotaci dokumentů pomocí Aspose.OCR pro .NET v C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Temel OCR Python – TIFF'i Metne Dönüştür
 url: /tr/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – TIFF'i Metne Dönüştürme ve AI Son İşleme
 
 Tarayıcı belgelerinizde **basic ocr python** yapmanın bir yolunu mu arıyorsunuz? Bu rehberde Aspose OCR ve bir AI son işlemci kullanarak bir TIFF dosyasını temiz, aranabilir metne dönüştürmeyi adım adım göstereceğiz.  
@@ -48,7 +44,7 @@ Bu öğreticinin sonunda, herhangi bir TIFF dosyasını cilalı, aranabilir metn
 ### Önkoşullar
 
 - Makinenizde yüklü Python 3.8+.  
-- `aspose-ocr` paketi (`pip install aspose-ocr`).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net`).  
 - İsteğe bağlı: **set GPU layers** yapmak istiyorsanız en az 4 GB VRAM'li bir GPU; aksi takdirde kod otomatik olarak CPU'ya geçer.  
 
 ---
@@ -197,8 +193,3 @@ Denemekten çekinmeyin: farklı bir kuantizasyon deneyin (`float16` daha yüksek
 - Flask veya FastAPI ile bir UI ekleyerek teknik olmayan kullanıcıların dosya yükleyip anında temiz metin almasını sağlamak.  
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman net ve sıfır‑sız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

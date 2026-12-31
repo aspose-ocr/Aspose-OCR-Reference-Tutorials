@@ -22,10 +22,6 @@ title: Como Realizar OCR em C# – Guia Multilíngue
 url: /pt/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR em C# – Guia Multilíngue
 
 Já se perguntou **como realizar OCR** em imagens que contêm mais de um idioma? Talvez você tenha um recibo russo e um folheto em hindi lado a lado, e precise do texto de ambos sem ter que usar ferramentas separadas. Essa é uma dor de cabeça comum para quem lida com documentos internacionais.  
@@ -233,8 +229,3 @@ Teste o código, substitua as imagens de exemplo pelas suas próprias e experime
 Boa codificação, e que suas aventuras de extração de texto sejam livres de erros! 
 
 ![how to perform OCR example](/images/ocr-demo.png "exemplo de como realizar OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

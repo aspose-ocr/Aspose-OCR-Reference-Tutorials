@@ -57,10 +57,6 @@ title: วิธีทำ OCR ด้วย Aspose OCR Python
 url: /th/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ด้วย Aspose OCR Python
 
 เคยสงสัย **วิธีทำ OCR** บนใบเสร็จ, ใบแจ้งหนี้ หรือเอกสารสแกนใด ๆ ด้วย Python หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายโครงการจริง ๆ การสกัดข้อความจากภาพเป็นขั้นตอนแรกสู่การทำอัตโนมัติ, การวิเคราะห์, หรือการเก็บถาวรข้อมูล.  
@@ -82,7 +78,7 @@ url: /th/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | ข้อกำหนด | เหตุผลที่สำคัญ |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR ใช้ wheel ที่ออกแบบมาสำหรับ interpreter รุ่นใหม่ |
-| `aspose-ocr` package (`pip install aspose-ocr`) | ไลบรารีหลักที่ทำงานหนัก |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | ไลบรารีหลักที่ทำงานหนัก |
 | A sample image (e.g., `receipt.tif`) | ภาพตัวอย่าง (เช่น `receipt.tif`) – เราต้องการสิ่งที่จะป้อนให้กับ engine |
 | Basic `json` knowledge | ความรู้พื้นฐานเกี่ยวกับ `json` – เราจะทำการแยกวิเคราะห์ผลลัพธ์ OCR เป็น dict ของ Python |
 
@@ -265,11 +261,5 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือแบบขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีใช้ Aspose OCR เพื่อผลลัพธ์ JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
 - [วิธีทำการสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

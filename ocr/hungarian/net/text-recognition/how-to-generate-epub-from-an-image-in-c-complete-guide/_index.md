@@ -25,10 +25,6 @@ title: Hogyan generáljunk EPUB-ot egy képből C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-generate-epub-from-an-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk EPUB-ot egy képből C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan generáljunk EPUB‑ot** közvetlenül egy képfájlból? Lehet, hogy beolvasott oldalakat, képernyőképeket vagy kézzel írt jegyzeteket szeretnél hordozható e‑könyvvé alakítani anélkül, hogy manuálisan kellene átírnod őket. A jó hír, hogy az Aspose.OCR segítségével **kép‑EPUB konvertálás** egyetlen metódushívással megoldható – köztes PDF‑ek, extra könyvtárak nélkül, csak tiszta kód.
@@ -275,8 +271,3 @@ V: Igen. Az első EPUB generálása után csomagold ki (az EPUB csak egy ZIP arc
 ## Összegzés
 
 Most már tudod, **hogyan generáljunk EPUB‑ot** egyetlen képből az Aspose.OCR C#‑os használatával. Az útmutató lefedte a SDK telepítését, a kép betöltését és a `RecognizeToEpub` meghívását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

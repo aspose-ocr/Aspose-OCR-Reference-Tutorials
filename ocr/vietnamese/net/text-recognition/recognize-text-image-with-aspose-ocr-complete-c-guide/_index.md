@@ -57,10 +57,6 @@ title: Nhận dạng văn bản trong hình ảnh bằng Aspose OCR – Hướng
 url: /vi/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản trong hình ảnh với Aspose OCR – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **recognize text image** nhưng kết quả lại mờ nhạt hoặc chậm chạp đến mức đau đầu? Bạn không phải là người duy nhất. Dù bạn đang quét một hoá đơn độ phân giải cao hay trích xuất dữ liệu từ hợp đồng đã scan, việc có được đầu ra sạch sẽ, đáng tin cậy là vô cùng quan trọng. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ đầy đủ, sẵn sàng chạy, để **recognize text image** từ tệp độ phân giải cao, **extract text image**, và thậm chí **set OCR language** để đạt độ chính xác tốt nhất — tất cả đều tận dụng tăng tốc GPU.
@@ -277,7 +273,6 @@ Bước tiếp theo? Hãy thử:
 
 Có câu hỏi về **process invoice OCR** hoặc cần hỗ trợ tinh chỉnh gói ngôn ngữ? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui!  
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -285,8 +280,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

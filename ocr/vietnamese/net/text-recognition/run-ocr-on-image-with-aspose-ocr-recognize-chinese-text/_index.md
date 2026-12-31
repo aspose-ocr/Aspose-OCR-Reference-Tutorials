@@ -25,10 +25,6 @@ title: Chạy OCR trên hình ảnh với Aspose OCR – Nhận dạng văn bả
 url: /vi/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh – Hướng dẫn C# đầy đủ cho Văn bản Trung Quốc
 
 Bạn đã bao giờ cần **run OCR on image** nhưng không chắc thư viện nào sẽ xử lý tiếng Trung giản thể mà không gặp rắc rối? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi cố **recognize Chinese text** và cuối cùng phải vật lộn với các vấn đề mã hoá.  
@@ -215,8 +211,3 @@ Bây giờ bạn có thể tự tin **recognize Chinese text** trong bất kỳ 
 Có câu hỏi về việc tinh chỉnh cài đặt OCR hoặc xử lý các script khác? Hãy để lại bình luận, và chúc bạn coding vui! 
 
 ![Run OCR on image example](image.png "Run OCR on image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Ciril betűk felismerése az Aspose-s
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése az Aspose segítségével
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy olyan képen, amely cirill betűket tartalmaz? Nem vagy egyedül. Sok fejlesztő akad el, amikor szöveget kell kinyerni képfájlokból, különösen, ha a nyelv nem latin‑alapú. A jó hír? Az Aspose OCR segítségével **process image with OCR** néhány C# sorban elvégezhető, és tiszta, kereshető szöveget kapsz vissza.
@@ -217,8 +213,3 @@ Mindezt lefedtük, ami szükséges a **how to perform OCR** elvégzéséhez ciri
 Következő lépések? Próbáld ki a nyelvi modell cseréjét **recognize cyrillic text**-re az angol mellett, kísérletezz különböző képformátumokkal, vagy irányítsd a kimenetet egy fordító API felé. A lehetőségek határtalanok, ha megbízhatóan tudsz **convert image to text**.
 
 Van kérdésed a szélsőséges esetekkel kapcsolatban – például alacsony felbontású beolvasások vagy zajos háttér? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

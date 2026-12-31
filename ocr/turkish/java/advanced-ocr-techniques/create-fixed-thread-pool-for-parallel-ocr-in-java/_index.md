@@ -51,10 +51,6 @@ title: Java'da paralel OCR için fixed thread pool nasıl oluşturulur
 url: /tr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da paralel OCR için sabit iş parçacığı havuzu nasıl oluşturulur
 
 Eğer OCR görevlerini hızlandırmak için **create fixed thread pool java** oluşturmanız gerekiyorsa, doğru yerdesiniz. Tek iş parçacıklı OCR, işlenecek onlarca görüntü olduğunda hızla bir darboğaza dönüşür. Paralel çalışan işçi iş parçacıkları havuzu oluşturarak, toplam işleme süresini büyük ölçüde azaltabilir ve CPU kullanımını kontrol altında tutabilirsiniz. Bu kılavuz, görüntülerden metin çıkarmayı, OCR'ı verimli bir şekilde çalıştırmayı ve **convert image to text java** işlemini sisteminizi zorlamadan nasıl yapacağınızı adım adım gösterir.
@@ -226,11 +222,6 @@ C: Örnek, Aspose OCR for Java 23.10 sürümüyle derlenip çalıştırıldı.
 **Test Edilen Versiyon:** Aspose OCR for Java 23.10  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -278,11 +269,3 @@ public class ParallelOcrTutorial {
 - [Fixed Thread Pool Java Parallel Ocr For Png](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Recognize Text From Image With Java Ocr Parallel Processing](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose Ocr Java Example Extract Text From Tiff With Parallel](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Hogyan használjuk az OCR-t Pythonban a TIFF gyors szöveggé alakításához.
   Ismerje meg az OCR könyvtár Python lépéseit a TIFF képek szövegének kinyeréséhez
   és egy Python OCR motor felépítéséhez.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python
@@ -50,10 +50,6 @@ tags:
 title: Hogyan használjuk az OCR-t Pythonban – Szöveg kinyerése TIFF-ből
 url: /hu/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan használjunk OCR-t Pythonban – Szöveg kinyerése TIFF-ből
 
@@ -245,8 +241,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan nyerjünk ki szöveget TIFF‑ből Aspose.OCR Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Hogyan végezzünk képszöveg‑kinyerést stream‑ből Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何使用 Aspose OCR 对 PDF 进行 OCR – 完整的逐步指南
 url: /zh/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 对 PDF 进行 OCR – 完整分步指南
 
 是否曾想过 **如何对 PDF 进行 OCR**，而不必与命令行工具搏斗或支付昂贵的 SaaS 费用？你并不孤单。在许多项目中——发票自动化、扫描合同的归档，或构建可搜索的知识库——你都会遇到需要快速、可靠地从 PDF 中提取文本的情况。
@@ -176,8 +172,3 @@ public class PdfOcrDemo {
 动手试一试，调节 DPI 或语言设置，观察原本不可搜索的 PDF 变成可检索的资产。想更进一步？尝试将 JSON 索引到 Elasticsearch，或使用 XSLT 对 XML 进行后处理，生成自定义报告。
 
 祝编码愉快，愿你的 PDF 永远可读！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

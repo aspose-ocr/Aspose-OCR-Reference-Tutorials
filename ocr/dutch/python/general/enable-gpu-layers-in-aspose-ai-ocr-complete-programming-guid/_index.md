@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Schakel GPU‑lagen in om Aspose AI OCR te versnellen. Leer hoe je het
   model van HuggingFace downloadt, het LLM‑model configureert en de OCR‑nauwkeurigheid
   verbetert met post‑processing.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -30,10 +30,6 @@ tags:
 title: GPU-lagen inschakelen in Aspose AI OCR – Complete programmeergids
 url: /nl/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # GPU‑lagen inschakelen in Aspose AI OCR – Complete programmeergids
 
@@ -242,8 +238,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,9 @@ schemas:
       grow quickly if you support dozens of languages, so monitor disk usage on constrained
       devices.
     question: How much disk space does each language pack consume?
-  - answer: 'Yes, the engine implements `IDisposable`. In a real application wrap
-      it in a `using` block or call `ocrEngine.Dispose()` when you’re done to free
-      native resources. --- ## Conclusion We’ve covered everything you need to **preload
-      OCR resources** with Aspose.OCR, from installing the NuGet package to v'
+  - answer: Yes, the engine implements `IDisposable`. In a real application wrap it
+      in a `using` block or call `ocrEngine.Dispose()` when you’re done to free native
+      resources.
     question: Do I need to call `Dispose` on `OcrEngine`?
   type: FAQPage
 tags:
@@ -45,10 +44,6 @@ tags:
 title: تحميل موارد OCR مسبقًا في Aspose.OCR – دليل الإعداد الكامل
 url: /ar/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحميل موارد OCR مسبقًا في Aspose.OCR – دليل الإعداد الكامل
 
@@ -277,8 +272,3 @@ All requested resources are cached locally.
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

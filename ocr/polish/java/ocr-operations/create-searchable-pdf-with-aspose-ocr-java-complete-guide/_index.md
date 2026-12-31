@@ -56,10 +56,6 @@ title: Utwórz przeszukiwalny PDF przy użyciu Aspose OCR Java – Kompletny prz
 url: /pl/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF przy użyciu Aspose OCR Java – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego paragonu, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny. Przekształcenie statycznego obrazu w PDF, który można rzeczywiście przeszukiwać, to przełomowa umiejętność dla każdego, kto pracuje z fakturami, umowami lub jakimkolwiek procesem opartym na papierze.
@@ -206,8 +202,6 @@ Zapisz to jako `SearchablePdfDemo.java`, dostosuj ścieżki plików, skompiluj p
 
 ## Przegląd wizualny
 
-![Utwórz przykład PDF przeszukiwalnego – kod Java konwertujący zeskanowany obraz na przeszukiwalny PDF](https://example.com/create-searchable-pdf.png)
-
 *Tekst alternatywny obrazu: „Przykład PDF przeszukiwalnego w Javie pokazujący przepływ pracy silnika OCR.”*
 
 ## Zakończenie
@@ -223,8 +217,3 @@ Masz pytania o **jak używać OCR** w innym kontekście lub potrzebujesz pomocy 
 - [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
 - [Rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

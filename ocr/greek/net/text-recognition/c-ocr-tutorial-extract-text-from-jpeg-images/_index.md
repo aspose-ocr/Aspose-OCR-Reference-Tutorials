@@ -24,10 +24,6 @@ title: c# OCR οδηγός – Εξαγωγή κειμένου από εικόν
 url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Εξαγωγή Κειμένου από Εικόνες JPEG
 
 Κάποτε χρειάστηκε ένα **c# OCR tutorial** για να εξάγετε κείμενο από μια σαρωμένη απόδειξη ή μια φωτογραφία εγγράφου; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—εφαρμογές παρακολούθησης εξόδων, αυτοματοποιημένη εισαγωγή δεδομένων ή ακόμη και ένα γρήγορο εργαλείο λήψης σημειώσεων—θα χρειαστείτε να **εξάγετε κείμενο από JPEG** αρχεία άμεσα.
@@ -42,8 +38,6 @@ url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 - Ένα δείγμα εικόνας JPEG, π.χ. `receipt.jpg`, τοποθετημένο σε φάκελο που μπορείτε να αναφέρετε.
 
 Αυτό είναι όλο. Αν έχετε ήδη το Visual Studio, ανοίξτε ένα νέο έργο κονσόλας και είστε έτοιμοι να αντιγράψετε‑και‑επικολλήσετε.
-
-![c# OCR tutorial example showing a receipt image being processed](https://example.com/placeholder.jpg "παράδειγμα c# OCR tutorial – επεξεργασία εικόνας απόδειξης")
 
 *(Alt text: c# OCR tutorial – στιγμιότυπο οθόνης της μηχανής OCR που επεξεργάζεται μια εικόνα απόδειξης)*
 
@@ -165,8 +159,3 @@ Total          $7.57
 - **Αλλαγή παρόχου OCR** – τα περισσότερα εμπορικά SDK εκθέτουν παρόμοιες κλάσεις (`Engine`, `Config`, `Result`), έτσι το μοτίβο που μάθατε μεταφέρεται εύκολα.
 
 Δοκιμάστε το, ρυθμίστε τις παραμέτρους, και θα δείτε πόσο γρήγορα το OCR μπορεί να γίνει αξιόπιστο μέρος του εργαλείου σας C#. Καλή προγραμματιστική!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

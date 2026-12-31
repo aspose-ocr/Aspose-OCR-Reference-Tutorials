@@ -72,10 +72,6 @@ title: 创建可搜索 PDF – Java 转换扫描 PDF 的指南
 url: /zh/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索 PDF – Java 指南：将扫描的 PDF 转换
 
 是否曾经需要从一堆扫描文档中**创建可搜索 PDF**？这是一件常见的烦恼——你的 PDF 看起来不错，但无法使用 *Ctrl + F* 来查找任何内容。好消息是？只需几行 Java 代码和 Aspose OCR，你就可以将这些仅包含图像的 PDF 转换为完全可搜索的文件，**将扫描的 PDF**转换为文本，甚至通过**压缩 PDF 图像**来缩小结果。  
@@ -106,8 +102,6 @@ Aspose OCR 支持 **50+ 种语言**，在标准 3.2 GHz 服务器上每分�
 - 您熟悉的 IDE 或文本编辑器（IntelliJ、VS Code、Eclipse…）  
 
 无需繁重的框架，也不需要外部服务——仅使用纯 Java 和一个第三方 JAR。
-
-![创建可搜索 PDF 示例](placeholder-image.png "从扫描文档创建的可搜索 PDF 的示意图")
 
 [创建可搜索 PDF 示例](placeholder-image.png "从扫描文档创建的可搜索 PDF 的示意图")
 
@@ -260,11 +254,3 @@ A: 免费评估许可证足以用于测试；生产部署需要商业许可证�
 - [使用 Aspose.OCR Java API 提取并识别 PDF 文本](/ocr/java/ocr-operations/)
 - [使用 Java 完整批处理 OCR 到 PDF 的压缩 PDF 图像指南](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [创建 OCR 引擎 Java 从大图像识别文本](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

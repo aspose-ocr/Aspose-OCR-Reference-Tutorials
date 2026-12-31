@@ -23,10 +23,6 @@ title: Jak wykonać OCR w C# – wyodrębnić arabski tekst z obrazów
 url: /pl/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR w C# – wyodrębnić arabski tekst z obrazów
 
 Zastanawiałeś się kiedyś **jak wykonać OCR** na arabskiej fakturze lub zeskanowanym dokumencie? Nie jesteś sam — wielu programistów napotyka trudności, gdy muszą wyciągnąć arabskie znaki z bitmapy. Dobrą wiadomością jest to, że przy kilku linijkach C# możesz rozpoznawać tekst z plików obrazów, konwertować obraz na tekst i ostatecznie **wyodrębnić arabski tekst** do dalszego przetwarzania.
@@ -230,8 +226,3 @@ Spróbuj — zamień ścieżkę obrazu, zmień język na urdu lub podłącz wyj�
 Śmiało zostaw komentarz, jeśli napotkasz problemy, lub podziel się, jak dostosowałeś ten wzorzec do własnych projektów. Szczęśliwego kodowania!  
 
 ![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

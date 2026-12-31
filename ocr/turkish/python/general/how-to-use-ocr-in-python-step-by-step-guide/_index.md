@@ -49,10 +49,6 @@ title: Python'da OCR Nasıl Kullanılır – Adım Adım Rehber
 url: /tr/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Nasıl Kullanılır – adım adım rehber
 
 Eğer taranmış belgeleri veya ekran görüntülerini düzenlenebilir metne **how to use OCR** ile dönüştürmeniz gerekiyorsa, bu öğretici Python’da eksiksiz bir çözüm gösterir. Görüntüden metin tanıma, görüntüden metin çıkarma, görüntüyü metne çevirme ve hafif bir AI sonrası işleyiciyle OCR metnini temizleme konularını öğreneceksiniz.
@@ -232,11 +228,4 @@ Kodunuzu özgün iş akışınıza göre uyarlamaktan çekinmeyin ve temiz, aran
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Rehber](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -57,12 +57,6 @@ title: Image to Text Java – Convert Image to Text a Retrieve Text Area Rectang
 url: /cs/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Obrázek na text v Javě – Převod obrazu na text a získání obdélníků oblastí textu
 
@@ -160,8 +154,6 @@ for (Rectangle r : rectResult) {
 ### Krok 5: Získat obdélníky s oblastmi textu
 Získejte ohraničující obdélníky pro každý odstavec (nebo jiné typy oblastí). Tento krok vrací kolekci objektů `Rectangle`, které přesně obklopují detekované bloky textu, což vám umožní zvýraznit nebo dále zpracovat jednotlivé sekce.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Časté problémy a řešení
 
 | Symptom | Předpokládaná příčina | Řešení |
@@ -202,10 +194,3 @@ V tomto **aspose ocr java tutoriálu** jste se naučili, jak **převést obráze
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/java/ocr-basics/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Legen Sie das Modelldirectory fest und laden Sie Modelle automatisch
   mit AsposeAI herunter. Erfahren Sie, wie Sie Modelle in nur wenigen Schritten effizient
   zwischenspeichern.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -46,10 +46,6 @@ tags:
 title: Modellverzeichnis in AsposeAI festlegen – Komplettanleitung
 url: /de/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Modellverzeichnis in AsposeAI festlegen – Komplettanleitung
 
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
 - [Thread‑Anzahl setzen, um OCR‑Genauigkeit in .NET zu verbessern](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Wie man Schwellenwert in OCR‑Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

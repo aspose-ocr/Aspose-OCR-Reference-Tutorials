@@ -49,10 +49,6 @@ title: Jak używać OCR w Pythonie – wyodrębnianie tekstu z obrazów
 url: /pl/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Pythonie – Wyodrębnianie tekstu z obrazów
 
 Zastanawiałeś się kiedyś **jak używać OCR** w projekcie Pythona? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz skaner paragonów, archiwizator dokumentów, czy po prostu jesteś ciekawy, jak zamienić zrzut ekranu w edytowalny tekst, możliwość **wyodrębniania tekstu z obrazu** jest przełomowa.
@@ -70,14 +66,12 @@ Zanim zanurkujemy, upewnij się, że masz następujące elementy:
 - Pakiet Aspose OCR zainstalowany za pomocą `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Plik obrazu, który chcesz przetworzyć — użyjmy `sample-multi-lang.png` jako przykładu.
 
 Posiadanie tych wymagań przygotowanych zapewni płynny przebieg i uniknie niespodzianek typu „module not found” później.
-
-![Jak używać OCR w Pythonie – przepływ pracy](https://example.com/ocr-workflow.png "Jak używać OCR w Pythonie – ilustracja krok po kroku")
 
 *Tekst alternatywny obrazu: Diagram pokazujący, jak używać OCR w Pythonie do wyodrębniania tekstu z obrazu.*
 
@@ -266,11 +260,5 @@ Masz pytania dotyczące obsługi trudnych czcionek, skalowania wydajności lub l
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

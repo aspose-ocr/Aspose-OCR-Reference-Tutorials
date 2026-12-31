@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tekst extraheren uit een afbeelding met Aspose OCR in Python. Leer hoe
   je tekst kunt extraheren, een afbeelding naar tekst kunt converteren en een afbeelding
   kunt laden voor OCR met meertalige ondersteuning.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: tekst uit afbeelding halen met Python – Meertalige OCR‑gids
 url: /nl/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # tekst uit afbeelding extraheren met Python – Meertalige OCR-gids
 
@@ -219,10 +215,3 @@ Vanaf hier kun je:
 Veel programmeerplezier, en moge je OCR‑pijplijnen altijd accuraat zijn!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "voorbeeld van tekst uit afbeelding")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

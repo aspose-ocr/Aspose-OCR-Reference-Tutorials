@@ -24,10 +24,6 @@ title: przykład aspose ocr – konwersja tekstu obrazu do JSON w C#
 url: /pl/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Konwersja tekstu z obrazu do JSON w C#
 
 Kiedykolwiek potrzebowałeś **aspose ocr example**, które nie tylko odczytuje obraz, ale także generuje schludny JSON do dalszego przetwarzania? Nie jesteś sam. W wielu projektach — automatyzacja faktur, skanowanie paragonów czy nawet proste archiwizowanie dokumentów — programiści napotykają ten sam problem: „Jak uzyskać wynik OCR w formacie, który moja API akceptuje?”
@@ -220,8 +216,6 @@ Przykład koncentruje się na pojedynczym obrazie, ale możesz iterować po każ
 - **Rozmiar JSON:** Jeśli potrzebujesz tylko tekstu, usuń właściwość `Regions`, aby utrzymać ładunek mały.  
 - **Sprawdzenie wersji:** Ten tutorial został przetestowany z Aspose.OCR 23.9.0; nowsze wersje zachowują tę samą powierzchnię API, ale zawsze sprawdzaj notatki wydania pod kątem zmian łamiących.
 
-![Przykładowy wynik OCR JSON – aspose ocr example](https://example.com/sample-ocr-json.png "Podgląd JSON aspose ocr example")
-
 ## Podsumowanie
 
 Przeszliśmy przez kompletny **aspose ocr example**, który odczytuje obraz, wyodrębnia jego tekst i zapisuje wynik do pliku JSON przy użyciu czystego C#. Rozwiązanie jest samodzielne, gotowe do produkcji i łatwe do rozszerzenia — niezależnie od tego, czy chcesz dodać obsługę języków, dostosować progi pewności, czy przekazać JSON do usługi downstream.
@@ -229,8 +223,3 @@ Przeszliśmy przez kompletny **aspose ocr example**, który odczytuje obraz, wyo
 Jeśli szukasz kolejnego kroku, spróbuj połączyć ten tutorial z **C# OCR tutorial**, który przesyła JSON do Azure Cognitive Search, lub poeksperymentuj z wyodrębnianiem tabel z faktur. Nie ma ograniczeń, gdy masz już JSON w ręku.
 
 Masz własny pomysł, którym chcesz się podzielić? Dodaj komentarz, fork repozytorium lub napisz do mnie na GitHubie. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Java OCR – Hướng d�
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh với Java OCR – Hướng dẫn Xử lý Song song
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng gặp phải nút thắt hiệu năng? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi một engine OCR chạy đơn luồng phải duyệt qua các tệp TIFF đa trang, biến một công việc nhanh thành một cuộc marathon.  
@@ -181,8 +177,6 @@ OcrResult part1 = engine.recognize();
 
 ## Tóm tắt Hình ảnh
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *Alt text:* “Sơ đồ mô tả luồng **recognize text from image** bằng Java OCR với xử lý song song”
 
 ---
@@ -198,8 +192,3 @@ Tiếp theo, bạn có thể khám phá:
 - Triển khai giải pháp dưới dạng microservice phía sau endpoint REST để thực hiện OCR theo yêu cầu.
 
 Hãy thử nghiệm, điều chỉnh số luồng, và cảm nhận tốc độ tăng lên của pipeline. Nếu gặp khó khăn, hãy để lại bình luận bên dưới — chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

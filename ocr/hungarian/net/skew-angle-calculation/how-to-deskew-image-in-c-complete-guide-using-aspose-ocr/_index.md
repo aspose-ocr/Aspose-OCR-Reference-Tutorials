@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsünk képet C#-ban – Teljes útmutató az Aspose OC
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljunk ferde képet C#‑ban – Teljes útmutató az Aspose OCR használatával
 
 Gondolkodtál már azon, **hogyan korrigáljunk ferde képet** olyan fájloknál, amelyek egy szkennertől származnak és furcsa szögben vannak elfordítva? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor számlákról, bizonylatokról vagy kézzel írt jegyzetekről próbál szöveget kinyerni. A jó hír, hogy az Aspose OCR segítségével korrigálhatod a kép forgását, és tiszta, kereshető szöveget nyerhetsz ki néhány sor kóddal.
@@ -214,8 +210,3 @@ A következő lépések, amelyeket érdemes felfedezni:
 - Kísérletezés különböző OCR beállításokkal, mint a `ocrEngine.Settings.Language` vagy a `ocrEngine.Settings.RecognitionMode`, a nem angol dokumentumok pontosságának javítása érdekében.  
 
 Próbáld ki, finomítsd a beállításokat, és hagyd, hogy a motor végezze a nehéz munkát. Ahogy mindig, ha elakadsz vagy van egy okos optimalizációd, oszd meg a megjegyzésben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

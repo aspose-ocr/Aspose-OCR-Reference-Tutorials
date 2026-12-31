@@ -22,10 +22,6 @@ title: जावा में OCR का उपयोग कैसे करे�
 url: /hi/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR का उपयोग कैसे करें – Aspose.OCR के साथ PDF से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **OCR का उपयोग कैसे करें** ताकि स्कैन किया गया PDF खोज योग्य टेक्स्ट में बदल सके? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब रुकावट आती है जब PDF कई छवियों के रूप में आता है, और सामान्य टेक्स्ट‑एक्सट्रैक्टर्स कुछ भी नहीं लौटाते। अच्छी खबर? कुछ ही जावा लाइनों और Aspose.OCR के साथ आप **PDF से टेक्स्ट निकाल सकते हैं**, **PDF को छवियों में बदल सकते हैं**, और **स्कैन किए गए PDF को पहचान सकते हैं** एक ही सरल वर्कफ़्लो में।
@@ -41,8 +37,6 @@ url: /hi/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 - एक IDE या साधारण टेक्स्ट एडिटर प्लस टर्मिनल।
 
 बस इतना ही। कोई Maven, कोई Gradle, कोई अतिरिक्त डिपेंडेंसी नहीं—सिर्फ आपके क्लासपाथ में Aspose.OCR JAR।
-
-![OCR उपयोग करने का उदाहरण](image-placeholder.png "OCR उपयोग करने का उदाहरण")
 
 ## चरण 1 – अपना Aspose.OCR लाइसेंस लोड करें (यह क्यों महत्वपूर्ण है)
 
@@ -225,8 +219,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *हैप्पी कोडिंग! अगर आपको लाइसेंस एरर या अनपेक्षित null रिजल्ट जैसी कोई समस्या आती है, तो नीचे कमेंट करें। मैं हमेशा डिबगिंग सेशन के लिए तैयार हूँ।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

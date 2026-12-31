@@ -24,10 +24,6 @@ title: c# OCR οδηγός – εξαγωγή κειμένου από εικόν
 url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Εξαγωγή Κειμένου από Εικόνα
 
 Έχετε αναρωτηθεί ποτέ πώς να εξάγετε τις λέξεις από μια εικόνα χρησιμοποιώντας C#; Δεν είστε ο μόνος. Σε αυτό το **c# ocr tutorial** θα περάσουμε από τα ακριβή βήματα που χρειάζεστε για να **extract text from image** αρχεία, είτε είναι JPEG, PNG ή ακόμη και σαρωμένα PDF.  
@@ -160,8 +156,3 @@ var inputImage = Image.Load(@"YOUR_DIRECTORY/sample.png");
 Σε αυτό το **c# ocr tutorial** καλύψαμε τα πάντα από την εγκατάσταση του Aspose.OCR μέχρι την εξαγωγή αναγνώσιμων συμβολοσειρών από αρχείο JPEG. Τώρα ξέρετε πώς να **extract text from image**, **recognize text from jpg**, και **convert image to text** με λίγες μόνο γραμμές κώδικα.
 
 Δοκιμάστε το παράδειγμα, προσαρμόστε τη γλώσσα, δοκιμάστε διαφορετικό τύπο αρχείου, και θα δείτε γρήγορα γιατί το OCR είναι ένα τόσο ισχυρό εργαλείο στις σύγχρονες εφαρμογές C#. Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

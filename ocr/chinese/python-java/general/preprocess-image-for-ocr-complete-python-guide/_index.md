@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 使用 Python 对图像进行 OCR 预处理以提升准确率。学习完整的图像预处理流程，改善 OCR 结果，并从西里尔字母图像中提取文本。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -48,10 +48,6 @@ tags:
 title: OCR图像预处理——完整Python指南
 url: /zh/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 预处理图像用于 OCR – 完整 Python 指南
 
@@ -282,8 +278,3 @@ def batch_extract(folder: str):
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [计算 OCR 图像预处理的倾斜角度](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

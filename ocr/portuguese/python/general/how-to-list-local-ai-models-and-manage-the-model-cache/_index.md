@@ -56,10 +56,6 @@ title: Como listar modelos de IA locais e gerenciar o cache de modelos
 url: /pt/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como listar modelos de IA locais e gerenciar o cache de modelos
 
 Se você precisa **listar modelos de IA locais**, este guia mostra uma maneira confiável de inspecionar o cache, localizar a pasta onde os modelos são armazenados e confirmar que o mecanismo de IA está pronto para ser executado. Seja depurando um ambiente de desenvolvimento ou construindo uma ferramenta que relata a disponibilidade de modelos, os passos abaixo cobrem tudo o que você precisa.
@@ -277,11 +273,5 @@ Sinta‑se à vontade para adaptar o script ao seu ambiente, experimentar recurs
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como exibir informações – Listar modelos locais, nome, tamanho, último uso](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [Listar modelos em cache – como visualizar a pasta de cache e mostrar o diretório de cache](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [Como excluir arquivos em Python – tutorial de limpeza de cache de modelo](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

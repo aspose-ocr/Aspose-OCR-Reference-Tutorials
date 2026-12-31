@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Lär dig hur du räta upp bilden och ökar bildkontrasten för att snabbt
   få ren text. Inkluderar steg‑för‑steg Python‑kod och tips för att extrahera text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: Hur man räta upp en bild – GPU‑accelererad OCR‑guide
 url: /sv/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man räta upp bild – GPU‑accelererad OCR‑guide
 
@@ -200,8 +196,3 @@ Vi har gått igenom **how to deskew image** med en GPU‑accelererad OCR‑motor
 Prova det med några av dina egna kvitton, justera kontrastnivån, och låt OCR‑motorn göra det tunga arbetet. Om du stöter på egenheter, gå tillbaka till tabellen med kantfall ovan—de flesta problem är bara ett litet justering bort.
 
 Lycka till med kodningen, och må dina bilder alltid vara raka och ljusa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

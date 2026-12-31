@@ -19,10 +19,6 @@ title: 如何在 C# 中使用 OCR – 异步从图像提取文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 异步从图像提取文本
 
 是否曾经需要在收据、发票或扫描表单上**使用 OCR**，却发现找到的代码示例要么不完整，要么停留在同步的世界？你并非唯一遇到这种情况。在许多真实场景的应用中，你希望**从图像中提取文本**而不冻结 UI，同时还能灵活选择合适的识别语言。
@@ -42,7 +38,7 @@ url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynch
 
 ## 如何使用 OCR：逐步实现
 
-下面我们将过程拆分为四个逻辑步骤。每个步骤都有自己的 H2 标题，首个标题重复主要关键词以满足 SEO。
+下面我们将过程拆分为四个逻辑步骤。
 
 ### 步骤 1 – 初始化 OCR 引擎（How to Use OCR）
 
@@ -214,8 +210,3 @@ Your extracted text appears here, line by line.
 准备好迈出下一步了吗？尝试将 `OcrLanguage.English` 替换为其他语言，实验不同的图像格式，或将输出挂接到简单的数据库。可能性与待阅读的文档一样广阔。
 
 有问题或遇到卡点？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

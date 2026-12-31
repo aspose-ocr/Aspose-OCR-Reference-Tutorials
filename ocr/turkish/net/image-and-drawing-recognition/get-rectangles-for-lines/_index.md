@@ -9,10 +9,6 @@ url: /tr/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Düzen Analizi OCR – Görüntülerden Satır Dikdörtgenlerini Al
 
 ## Giriş
@@ -150,10 +146,3 @@ Tebrikler! Aspose.OCR for .NET kullanarak bir görüntü için **OCR satır dikd
 **Son Güncelleme:** 2026-02-22  
 **Test Edilen Versiyon:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

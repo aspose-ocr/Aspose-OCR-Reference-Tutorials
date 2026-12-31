@@ -48,10 +48,6 @@ title: Python में छवि से टेक्स्ट पहचान�
 url: /hi/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट को पहचानें Python में – पूर्ण सेटअप ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि सिर्फ कुछ पंक्तियों के Python कोड से **recognize text from image** कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप रसीद‑स्कैनर, दस्तावेज़ डिजिटाइज़र, या एक साधा शौकिया प्रोजेक्ट बना रहे हों, इमेज से टेक्स्ट निकालने की क्षमता एक ऐसी कौशल है जो जल्दी ही लाभ देता है।  
@@ -252,11 +248,5 @@ python ocr_demo.py
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर करने में मदद करती हैं।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालना](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

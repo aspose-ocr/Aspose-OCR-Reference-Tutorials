@@ -24,10 +24,6 @@ title: Запуск OCR на PNG с использованием GPU – П�
 url: /ru/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на PNG с GPU – Полное руководство на C#
 
 Когда‑то вам нужно **запустить OCR на PNG**‑файлах, но вы сталкиваетесь с проблемой производительности? Вы не одиноки. Во многих реальных конвейерах один высоко‑разрешённый PNG может «задушить» OCR‑движок, работающий только на CPU, превращая быструю проверку в минутную задержку.  
@@ -268,8 +264,3 @@ class GpuExample
 Помните, важен не только код, но и понимание, почему каждое настройка имеет значение. Когда вы знаете, как **установить ограничение памяти GPU** и когда переключаться на CPU, вы создаёте OCR‑решения, которые масштабируются без проблем.
 
 Есть вопросы о конкретном размере PNG, многополосных TIFF‑файлах или ошибках GPU? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

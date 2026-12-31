@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: كيفية تمكين وحدة معالجة الرسومات (GPU) في محرك OCR بلغة بايثون مع تسريع
   GPU. تعلم تحويل المسح الضوئي إلى نص واستخراج النص من المسح الضوئي بكفاءة.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: كيفية تمكين الـ GPU لمحرك OCR في بايثون – دليل شامل
 url: /ar/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تمكين GPU لمحرك OCR في بايثون – دليل كامل
 
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-basics/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

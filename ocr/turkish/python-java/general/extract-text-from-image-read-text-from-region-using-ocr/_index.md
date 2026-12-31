@@ -33,10 +33,6 @@ title: Görüntüden Metin Çıkar – OCR Kullanarak Bölgeden Metin Oku
 url: /tr/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Bölgeden Metin Okuma OCR Kullanarak
 
 Hiç **extract text from image** yapmanız gerekti, ancak sadece belirli bir kısmı önemli oldu mu—örneğin bir faturadaki toplam tutar? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde, tüm resmi ayrıştırmak yerine **read text from region** yapmanız gerekir. Neyse ki, birkaç Python satırıyla bir görüntüyü OCR için yükleyebilir, ilgi bölgesi (ROI) tanımlayabilir ve tam olarak ihtiyacınız olan karakterleri çıkarabilirsiniz.
@@ -232,11 +228,5 @@ Denemekten çekinmeyin
 
 Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

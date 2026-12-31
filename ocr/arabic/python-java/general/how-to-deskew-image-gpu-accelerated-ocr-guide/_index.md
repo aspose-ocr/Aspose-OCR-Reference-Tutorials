@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: تعلم كيفية تصحيح انحراف الصورة وتعزيز تباينها للحصول على نص عادي بسرعة.
   يتضمن كود بايثون خطوة بخطوة ونصائح لاستخراج النص.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: كيفية تصحيح ميل الصورة – دليل OCR المعزز باستخدام وحدة معالجة الرسومات (GPU)
 url: /ar/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيف تُصحّح انحراف الصورة – دليل OCR مع تسريع GPU
 
@@ -200,8 +196,3 @@ python deskew_and_ocr.py
 جرّبه على بعض إيصالاتك، عدّل مستوى التباين، ودع OCR يتولى العمل الشاق. إذا واجهت أي مشاكل، ارجع إلى جدول حالات الحافة أعلاه—معظم القضايا تُحل بتعديل بسيط.
 
 برمجة سعيدة، ولتكن صورك دائمًا مستقيمة ومضيئة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

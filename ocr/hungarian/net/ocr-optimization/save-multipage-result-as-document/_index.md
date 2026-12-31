@@ -16,10 +16,6 @@ url: /hu/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek konvertálása PDF C#-ra – Többoldalas OCR eredmény mentése
 
 ## Bevezetés
@@ -161,10 +157,3 @@ Most már egy teljes, termelésre kész munkafolyamatod van a **képek konvertá
 **Utolsó frissítés:** 2026-04-29  
 **Tesztelve ezzel:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

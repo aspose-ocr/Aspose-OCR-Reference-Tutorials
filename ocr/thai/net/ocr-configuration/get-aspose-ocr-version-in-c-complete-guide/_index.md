@@ -57,10 +57,6 @@ title: รับเวอร์ชัน Aspose OCR ใน C# – คู่ม�
 url: /th/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเวอร์ชัน Aspose OCR ใน C# – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **จะดึงเวอร์ชัน Aspose OCR** จากโปรเจกต์ .NET ของคุณได้อย่างไร? บางทีคุณอาจกำลังแก้ไขปัญหาความไม่ตรงกัน, หรือแค่ต้องการบันทึกหมายเลขบิลด์ของไลบรารีที่กำลังทำงานในสภาพแวดล้อม production ไม่ว่าด้วยเหตุผลใด คุณมาถูกที่แล้ว
@@ -285,8 +281,3 @@ Happy coding, and may your OCR pipelines stay sharp!
 - [วิธีดึงผล OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [แยกข้อความจากภาพ C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีทำ Batch OCR รูปภาพด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

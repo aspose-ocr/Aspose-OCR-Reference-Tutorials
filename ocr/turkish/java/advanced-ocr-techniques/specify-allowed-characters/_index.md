@@ -58,10 +58,6 @@ url: /tr/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Kullanılır – Aspose.OCR ile Görüntülerden Metin Çıkarma
 
 Modern Java uygulamalarında, **OCR nasıl kullanılır** sık sorulan bir sorudur, özellikle taranmış faturaları, makbuzları veya basılı formları aranabilir metne dönüştürmeniz gerektiğinde. Bu öğretici, **Aspose.OCR for Java** örneğiyle sizi adım adım yönlendirir: görüntülerden metin çıkarma, çıktıyı özel bir karakter kümesiyle sınırlama ve hızlı değerlendirme için geçici bir lisans uygulama.
@@ -188,14 +184,8 @@ Bu **Aspose OCR Java öğreticisini** izleyerek artık **OCR nasıl kullanılır
 **Test Edilen:** Aspose.OCR for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Lisans Ayarlama ve Aspose.OCR Lisansını Doğrulama](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR BufferedImage Kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java Örneği – Görüntülerde Satır Tanıma](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

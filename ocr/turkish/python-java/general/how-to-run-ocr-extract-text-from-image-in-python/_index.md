@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Özel bir sözlük kullanarak OCR doğruluğunu artırmak için PNG dosyasında
   OCR çalıştırma ve görüntüden metin çıkarma. OCR için görüntüyü hızlıca yüklemeyi
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: OCR Nasıl Çalıştırılır – Python'da Görüntüden Metin Çıkarma
 url: /tr/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Nasıl Çalıştırılır – Görüntüden Metin Çıkarma Python'da
 
@@ -252,8 +248,3 @@ Daha ileri konularla ilgileniyorsanız, OpenCV ön işleme ile **OCR için gör�
 `invoice_terms.txt` dosyasını tıbbi terimler listesiyle değiştirin, Yunanca karakterler ekleyin veya motoru düşük çözünürlüklü bir fotoğrafla besleyerek doğruluğun ne kadar uzayabileceğini görün. Ne kadar çok denerseniz, ön işleme, özel sözlükler ve motor ayarları arasındaki dengeyi o kadar iyi anlarsınız.
 
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

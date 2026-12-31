@@ -22,10 +22,6 @@ title: Extrahování tabulky z dokumentu – krok za krokem průvodce v Python
 url: /cs/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat tabulku z dokumentu – Kompletní Python tutoriál
 
 Už jste někdy potřebovali **extrahovat tabulku z dokumentu**, ale nevedeli ste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na stejnou překážku při práci s PDF, které skrývají data v tabulkách. V tomto tutoriálu projdeme praktické, end‑to‑end řešení, které nejen ukazuje **jak číst tabulky z pdf** souborů, ale také demonstruje **jak iterovat řádky tabulky**, abyste mohli data poslat kamkoli potřebujete.
@@ -212,8 +208,3 @@ Další kroky, které můžete prozkoumat:
 - Použití stejné pipeline k **zápisu tabulek zpět** do nového PDF (reverzní tok).  
 
 Vyzkoušejte skript na několika svých PDF a uvidíte, jak rychle můžete proměnit statické tabulky v akční data. Šťastné extrahování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

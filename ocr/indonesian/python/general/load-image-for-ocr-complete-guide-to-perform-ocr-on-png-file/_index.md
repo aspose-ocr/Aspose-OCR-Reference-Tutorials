@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Muat gambar untuk OCR dan lakukan OCR pada PNG dengan tutorial Python
   langkah demi langkah menggunakan aocr. Pelajari debugging, logging, dan praktik
   terbaik.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -44,10 +44,6 @@ tags:
 title: Muat Gambar untuk OCR – Panduan Lengkap Melakukan OCR pada File PNG
 url: /id/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Memuat Gambar untuk OCR – Panduan Lengkap Melakukan OCR pada File PNG
 
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengakuan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

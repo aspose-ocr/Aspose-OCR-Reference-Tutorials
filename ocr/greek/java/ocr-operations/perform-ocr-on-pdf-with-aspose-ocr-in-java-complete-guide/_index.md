@@ -50,10 +50,6 @@ title: Εκτέλεση OCR σε PDF με Aspose OCR σε Java – Πλήρης 
 url: /el/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εκτέλεση ocr σε pdf με Aspose OCR σε Java – Πλήρης Οδηγός
 
 Ποτέ δεν χρειάστηκε να **εκτελέσετε OCR σε αρχεία PDF** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα το έκανε χωρίς προβλήματα; Δεν είστε μόνοι—τα σαρωμένα PDF είναι παντού, από αποδείξεις μέχρι νομικά συμβόλαια, και η εξαγωγή του κειμένου μπορεί να μοιάζει με άνοιγμα θυρίδας χρηματοκιβωτίου.
@@ -240,8 +236,3 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF στο Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

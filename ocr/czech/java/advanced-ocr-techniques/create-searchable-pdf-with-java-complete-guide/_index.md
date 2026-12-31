@@ -50,10 +50,6 @@ title: Jak použít Java PDF OCR library k vytvoření prohledávatelných PDF
 url: /cs/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Java PDF OCR knihovnu k vytvoření prohledávatelných PDF
 
 Pokud potřebujete převést PDF soubory obsahující jen obrázky na dokumenty, ve kterých lze vyhledávat text, **Java PDF OCR knihovna** je nejspolehlivější způsob, jak to udělat. S Aspose OCR můžete načíst naskenovaný PDF, nastavit optimální rozlišení a vytvořit prohledávatelný PDF během několika řádků Java kódu. Tento tutoriál vás provede každým krokem – instalací, konfigurací a konverzí – takže můžete poskytovat prohledávatelné PDF, které uživatelé mohou okamžitě indexovat, kopírovat a vyhledávat.
@@ -195,7 +191,6 @@ Tato malá změna může dramaticky zkrátit dobu zpracování u velkých smluv,
 
 Níže je jednoduchý diagram zobrazující tok od naskenovaného PDF k prohledávatelnému PDF. Alt text obsahuje hlavní klíčové slovo, což pomáhá jak vyhledávačům, tak AI modelům pochopit kontext obrázku.
 
-![Příklad vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "průběh vytvoření prohledávatelného pdf")
 [Příklad vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "průběh vytvoření prohledávatelného pdf")
 
 ## Kompletní funkční příklad (připravený ke kopírování a vložení)
@@ -264,8 +259,3 @@ Nyní máte kompletní, připravený workflow pro **vytváření prohledávateln
 - [Vytvořit prohledávatelný PDF ze skenovaných souborů – Java průvodce](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Jak spustit OCR na obrázcích s vysokým rozlišením – kompletní Java průvodce](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Míchání jazyků OCR v Java – kompletní krok za krokem průvodce](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

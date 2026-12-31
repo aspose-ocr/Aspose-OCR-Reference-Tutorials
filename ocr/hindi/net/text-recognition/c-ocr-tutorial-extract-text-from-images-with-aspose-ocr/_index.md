@@ -25,10 +25,6 @@ title: c# OCR ट्यूटोरियल – Aspose OCR के साथ छ
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Aspose OCR के साथ इमेज से टेक्स्ट निकालें
 
 क्या आपको कभी **c# ocr tutorial** की ज़रूरत पड़ी है जो वास्तविक‑दुनिया की PNG फ़ाइल पर काम करे? शायद आप रसीद‑स्कैनर, बहुभाषी फ़ॉर्म प्रोसेसर बना रहे हैं, या सिर्फ यह जानना चाहते हैं कि टेक्स्ट की तस्वीर को खोज योग्य स्ट्रिंग में कैसे बदला जाए। जो भी कारण हो, आप सही जगह पर हैं।
@@ -220,10 +216,3 @@ A: पहले प्रत्येक PDF पेज को इमेज म�
 अगले कदम? OCR आउटपुट को सर्च इंडेक्स में फीड करें, इसे ट्रांसलेशन सर्विस को भेजें, या Azure Cognitive Services के साथ मिलाकर और भी समृद्ध डेटा पाइपलाइन बनाएं। एक बार जब आप C# में इमेज‑टू‑टेक्स्ट कन्वर्ज़न की बुनियादें समझ लेते हैं, तो संभावनाएँ असीमित हैं।
 
 हैप्पी कोडिंग, और विभिन्न इमेज क्वालिटी के साथ प्रयोग करना न भूलें—आपका OCR इंजन आपका धन्यवाद करेगा! 
-
-![c# ocr tutorial – example of OCR output on a mixed‑script PNG](placeholder-image.png "c# ocr tutorial – OCR result screenshot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

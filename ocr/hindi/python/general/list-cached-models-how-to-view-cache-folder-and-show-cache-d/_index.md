@@ -24,10 +24,6 @@ title: कैश्ड मॉडल सूची – कैश फ़ोल्�
 url: /hi/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सूचीबद्ध कैश्ड मॉडल – कैश डायरेक्टरी देखने के लिए त्वरित गाइड
 
 क्या आपने कभी सोचा है कि **list cached models** को अपने वर्कस्टेशन पर बिना अजीब फ़ोल्डरों में खोदे कैसे देखें? आप अकेले नहीं हैं। कई डेवलपर्स को यह पता लगाने में दिक्कत होती है कि कौन‑से AI मॉडल पहले से ही स्थानीय रूप से संग्रहीत हैं, ख़ासकर जब डिस्क स्पेस कम हो। अच्छी खबर? कुछ ही लाइनों के कोड से आप **list cached models** और **show cache directory** दोनों कर सकते हैं, जिससे आपको अपने कैश फ़ोल्डर की पूरी दृश्यता मिलती है।
@@ -201,8 +197,6 @@ if __name__ == "__main__":
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – कंसोल आउटपुट जिसमें कैश्ड मॉडल नाम और कैश डायरेक्टरी पाथ दिखाया गया है।*
 
 ## Conclusion
@@ -212,8 +206,3 @@ if __name__ == "__main__":
 अगला कदम आप **कैश को प्रोग्रामेटिकली क्लियर करने** के बारे में देख सकते हैं, या इन कॉल्स को बड़े डिप्लॉयमेंट पाइपलाइन में इंटीग्रेट कर सकते हैं जो इनफ़रेंस जॉब्स शुरू करने से पहले मॉडल उपलब्धता को वैलिडेट करता है। चाहे जो भी हो, अब आपके पास स्थानीय AI मॉडल स्टोरेज को आत्मविश्वास के साथ मैनेज करने की नींव है।
 
 किसी विशेष AI SDK के बारे में सवाल हैं? नीचे कमेंट करें, और हैप्पी कैशिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

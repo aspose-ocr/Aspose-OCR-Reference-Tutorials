@@ -47,10 +47,6 @@ title: บทเรียน OCR ด้วย Python – การจดจำ�
 url: /th/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – การจดจำข้อความในรูปภาพด้วยการเร่งความเร็วด้วย GPU
 
 เคยสงสัยไหมว่า **recognize image text** ในสคริปต์ Python จะทำอย่างไรโดยไม่ต้องใช้เวลาหลายชั่วโมงปรับแต่งการตั้งค่า? คุณไม่ได้เป็นคนเดียว ใน **python ocr tutorial** นี้เราจะสาธิตวิธีที่สะอาดและครบวงจรในการสกัดข้อความสเปนจากภาพความละเอียดสูง พร้อมใส่การเร่งความเร็วด้วย GPU เพื่อให้กระบวนการทำงานเร็วเหมือนสายฟ้า
@@ -284,17 +280,9 @@ print(final_text)
 
 **ผลลัพธ์ที่คาดหวัง (ตัวอย่าง):**
 
-
-
 ## What Should You Learn Next?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [สกัดข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธี OCR ข้อความในรูปภาพพร้อมภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [วิธีจดจำสี่เหลี่ยมหน้ากระดาษสำหรับ OCR Text Recognition ใน Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

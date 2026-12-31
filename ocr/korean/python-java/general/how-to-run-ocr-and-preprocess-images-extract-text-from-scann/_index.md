@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 스캔한 양식에서 OCR을 실행하는 방법, 노이즈를 줄이기 위해 이미지를 전처리하는 방법을 배우고, 이미지를 빠르게 텍스트로
   추출하는 방법.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -20,10 +20,6 @@ tags:
 title: OCR 실행 및 이미지 전처리 방법 – 스캔된 양식에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 실행 방법 – 이미지에서 텍스트 추출을 위한 완전 가이드
 
@@ -173,8 +169,3 @@ Amount: $123.45
 시작부터 끝까지 **OCR을 실행하는 방법**을 다루었고, **이미지를 전처리해 노이즈를 감소**시키는 방법을 보여주었으며, **이미지에서 텍스트를 추출**하는 깔끔하고 재현 가능한 스크립트를 제공했습니다. 핵심 포인트는 몇 가지 간단한 필터—이진화와 중간값 블러—만으로도 시끄러운 스캔을 신뢰할 수 있는 데이터 소스로 바꿀 수 있다는 점이며, 이는 수작업 정리 시간을 크게 절감합니다.
 
 스크립트를 직접 실행해 보고, 임계값을 조정하며 정확도가 상승하는 모습을 확인해 보세요. 준비가 되면 배치 처리로 확장하거나 데이터베이스에 결과를 저장해 검색 가능한 아카이브를 구축해 보시기 바랍니다. 즐거운 코딩 되세요, 그리고 OCR이 언제나 정확히 작동하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'c# OCR-handledning: känna igen text från bild med förbehandling'
 url: /sv/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – känna igen text från bild med förbehandling
 
 Har du någonsin undrat hur man **känner igen text från bild** i en C#‑applikation utan att spendera veckor på att justera filter? Du är inte ensam. I den här **c# ocr tutorial** går vi igenom ett komplett, färdigt exempel som inte bara läser texten utan också **förbehandlar bilden för OCR** för att öka noggrannheten.
@@ -224,8 +220,3 @@ I den här **c# ocr tutorial** har vi gått igenom allt du behöver för att **k
 Känn dig fri att experimentera – byt ut ett filter, justera kontrastnivån, eller integrera resultatet i en större datapipeline. Koncepten gäller för alla OCR‑bibliotek: förbehandling är ofta skillnaden mellan en halvt läst faktura och ett perfekt fångat dokument.
 
 Har du fler frågor? Kanske är du nyfiken på att hantera handskriven text eller batch‑processa tusentals filer. Lämna en kommentar så utforskar vi de scenarierna tillsammans. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

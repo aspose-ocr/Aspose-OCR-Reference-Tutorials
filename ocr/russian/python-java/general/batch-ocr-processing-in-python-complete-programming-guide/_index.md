@@ -45,10 +45,6 @@ title: Пакетная обработка OCR в Python — Полное ру�
 url: /ru/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетная обработка OCR в Python — Полное руководство по программированию
 
 Когда‑то вам понадобилась **пакетная обработка OCR**, но вы не знали, как выполнить её эффективно на десятках отсканированных страниц? Вы не одиноки — разработчики часто сталкиваются с проблемой, пытаясь извлечь текст из пакета изображений, не перегружая процессор.  
@@ -227,8 +223,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## Визуальный обзор
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *Текст alt изображения:* *Диаграмма потоков пакетной обработки OCR, показывающая создание списка файлов, параллельное выполнение OCR и суммирование результатов.*
 
 ---
@@ -251,11 +245,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

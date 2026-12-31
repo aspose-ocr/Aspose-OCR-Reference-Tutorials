@@ -48,10 +48,6 @@ title: 'Учебник по пакетному OCR на Python: эффектив
 url: /ru/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – Быстрый многопоточный OCR для PNG‑изображений
 
 Задумывались когда‑нибудь, как **python batch ocr tutorial** пройтись по сотням скриншотов PNG, не позволяя процессору перегреться? Вы не одиноки. Независимо от того, оцифровываете ли вы сканированные формы, извлекаете текст из чеков или создаёте поисковый архив, надёжный пакетный OCR‑конвейер экономит часы.
@@ -239,8 +235,3 @@ Each `.txt` contains the raw OCR output. Open any file and you’ll see the extr
 - [Aspose OCR Tutorial – Оптическое распознавание символов](/ocr/english/)
 - [Как пакетно распознавать изображения OCR со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

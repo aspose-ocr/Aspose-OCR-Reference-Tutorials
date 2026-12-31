@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python का उपयोग करके छवियों से OCR निकालना – एक Python OCR उदाहरण जो
   दिखाता है कि OCR के लिए छवि कैसे लोड करें और रसीद से टेक्स्ट निकालें।
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: Python में OCR निकालने का तरीका – चरण-दर-चरण ट्यूटोरियल
 url: /hi/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to extract ocr in Python – Complete Guide
 
@@ -203,8 +199,3 @@ python ocr_receipt.py
 हमने एक पूर्ण **python ocr example** के माध्यम से दिखाया कि **how to extract ocr** टेक्स्ट को रसीद इमेज से कैसे निकाला जाए, लो‑confidence सिम्बॉल को फ़िल्टर किया जाए, और साफ़ परिणाम आउटपुट किया जाए। स्टेप्स सरल हैं, कोड स्वयं‑समाहित है, और यह तरीका बड़े प्रोजेक्ट्स में आसानी से अनुकूलित किया जा सकता है।
 
 अपनी रसीदों के साथ इसे आज़माएँ, confidence थ्रेशोल्ड को समायोजित करें, और फिर बैच प्रोसेसिंग की ओर बढ़ें। यदि आपको कोई अजीब चीज़ मिलती है—जैसे धुंधला लोगो या अनोखा फ़ॉन्ट—तो ऊपर दिए गए एज़‑केस टिप्स याद रखें। Happy coding, और आपका OCR पाइपलाइन हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

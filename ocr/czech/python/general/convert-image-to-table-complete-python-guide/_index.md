@@ -21,10 +21,6 @@ title: Převod obrázku na tabulku – Kompletní průvodce Pythonem
 url: /cs/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na tabulku – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **convert image to table**, ale uvízli jste před rozmazaným screenshotem? Nejste v tom sami. V mnoha datově řízených projektech je nejrychlejší způsob, jak dostat čísla do dataframe, pořídit si fotografii tištěné tabulky a nechat skript udělat těžkou práci. Dobrá zpráva? S moderním OCR enginem v kombinaci s malým AI post‑processor můžete získat čistou, strukturovanou tabulku z téměř jakéhokoli obrázku.
@@ -182,8 +178,3 @@ Pořiďte snímek obrazovky libovolného tabulkového listu, nasměrujte na něj
 Jste připraveni na další výzvu? Zkuste napájet pipeline živými snímky videa, nebo experimentujte s post‑processory založenými na jazykových modelech, které dokážou odhadnout chybějící názvy sloupců. Obloha je limit a nyní máte pevný základ, na kterém můžete stavět.
 
 Šťastné kódování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

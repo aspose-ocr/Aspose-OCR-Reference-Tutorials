@@ -57,22 +57,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -82,10 +67,6 @@ tags:
 title: Aumentar el contraste de la imagen en Java OCR – Guía completa de programación
 url: /es/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aumentar el Contraste de Imagen en Java OCR – Guía Completa de Programación
 
@@ -108,8 +89,6 @@ En este tutorial recorreremos un ejemplo práctico, de extremo a extremo, usando
 - Un JPEG/PNG ruidoso de ejemplo con el que quieras ejecutar OCR.  
 
 Si tienes eso, vamos a sumergirnos.
-
-![ejemplo de OCR Java con aumento de contraste de imagen](https://example.com/ocr-contrast.png "aumentar contraste de imagen")
 
 *Texto alternativo de la imagen: ejemplo de OCR Java con aumento de contraste de imagen*
 
@@ -326,13 +305,10 @@ Si aún ves letras faltantes, prueba:
 
 ## Preguntas frecuentes respondidas
 
-**P: ¿Aumentar el contraste de la imagen alguna vez perjudica la precisión del OCR?**  
-**R: Un exceso de contraste puede crear bordes duros que fusionan caracteres cercanos, especialmente en escrituras densas. Mantén un factor moderado (1.1‑1.3) y prueba con un conjunto de muestra.**
+**¿Aumentar el contraste de la imagen alguna vez perjudica la precisión del OCR?**
 
-**P: ¿En qué se diferencia el denoise del sharpen?**  
-**R: El denoise suaviza picos de píxeles aleatorios, mientras que el sharpen realza los bordes. Ejecutarlos en este orden (den**
+**Un exceso de contraste puede crear bordes duros que fusionan caracteres cercanos, especialmente en escrituras densas. Mantén un factor moderado (1.1‑1.3) y prueba con un conjunto de muestra.**
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**¿En qué se diferencia el denoise del sharpen?**
+
+**El denoise suaviza picos de píxeles aleatorios, mientras que el sharpen realza los bordes. Ejecutarlos en este orden (den**

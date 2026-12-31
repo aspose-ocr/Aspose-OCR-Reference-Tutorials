@@ -52,10 +52,6 @@ url: /cs/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Tutorial – Komplexní průvodci a příklady
 
 ## Úvod
@@ -145,19 +141,12 @@ A: Předzpracujte obrázek (binarizace, odstranění šumu), vypočítejte a opr
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-04  
+**Testováno s:** Aspose.OCR for Java 24.12  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Rozpoznat textový obrázek s kompletním tutoriálem Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

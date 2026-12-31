@@ -20,10 +20,6 @@ title: JavaでOCRを使用する方法 – 画像からテキストを素早く�
 url: /ja/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で OCR を使う方法 – 画像からテキストをすばやく認識する
 
 レシートの写真からテキストを抽出する **OCR の使い方** が気になったことはありませんか？いくつかのオンラインツールを試したものの、文字化けしたり解析できない形式になってしまった経験はありませんか。実は、数行の Java コードさえ書けば、画像ファイルから **テキストを認識** でき、PNG のレシートから **テキストを抽出** し、さらには **レシートを JSON に変換** して下流処理に回すことができます。
@@ -237,8 +233,3 @@ Java で **OCR を使う方法** を学び、**画像からテキストを認識
 次のステップとしては、JSON を Apache Kafka に流してリアルタイム処理を行ったり、正規表現で項目合計を抽出したり、クラウド OCR サービスと組み合わせてスケーラビリティを高めたりできます。どのシナリオを選んでも、ここで学んだ基礎は変わりません。
 
 質問や実装中に問題が発生した場合は、下のコメント欄に書き込んでください。一緒にトラブルシュートしましょう。コーディングを楽しみながら、乱雑なレシート画像をクリーンで検索可能なデータに変換してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

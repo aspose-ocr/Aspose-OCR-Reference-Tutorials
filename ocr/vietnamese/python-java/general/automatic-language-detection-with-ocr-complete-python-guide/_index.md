@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Phát hiện ngôn ngữ tự động trong OCR trở nên dễ dàng. Tìm hiểu cách tải
   OCR hình ảnh, bật phát hiện ngôn ngữ tự động và nhận dạng văn bản trong hình ảnh
   chỉ trong vài bước.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Phát hiện ngôn ngữ tự động với OCR – Hướng dẫn Python toàn diện
 url: /vi/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Phát hiện Ngôn ngữ Tự động với OCR – Hướng dẫn Python Toàn diện
 
@@ -215,8 +211,6 @@ Bạn sẽ thấy mã ngôn ngữ theo sau là văn bản đã trích xuất, gi
 
 ## Tổng quan Trực quan
 
-![kết quả ví dụ phát hiện ngôn ngữ tự động](https://example.com/auto-lang-detect.png "phát hiện ngôn ngữ tự động")
-
 *Alt text:* ví dụ kết quả phát hiện ngôn ngữ tự động hiển thị mã ngôn ngữ và văn bản đa ngôn ngữ đã trích xuất.
 
 ---
@@ -233,14 +227,8 @@ Nếu bạn muốn tiến xa hơn, hãy cân nhắc:
 
 Hãy thử nghiệm với các định dạng ảnh khác nhau (`.jpg`, `.tif`) và xem độ chính xác phát hiện thay đổi như thế nào. Có câu hỏi hay ảnh khó đọc? Để lại bình luận bên dưới—chúc bạn lập trình vui!  
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Cách OCR Văn bản Ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

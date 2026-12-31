@@ -24,10 +24,6 @@ title: C#'de Görüntüyü Metne Dönüştür – Tam OCR Rehberi
 url: /tr/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Metne Dönüştür – Tam OCR Rehberi
 
 Bir .NET projesinde **convert image to text** yapmanız gerektiğinde hangi kütüphaneyi seçeceğinizden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, ekran görüntülerinden, taranmış PDF'lerden veya el yazısı notlardan karakter çıkarmakla uğraşıyor ve sonunda aynı çarkı yeniden icat ediyor.
@@ -216,8 +212,3 @@ Bunların tümü, kapsadığımız **create OCR engine**, **load image file C#**
 Artık Aspose OCR kullanarak C#'ta **convert image to text** nasıl yapılacağını biliyorsunuz. **create OCR engine**, **load image file C#**, **read image stream C#**, ve **extract image text C#** öğrenerek, herhangi bir metin resmini saniyeler içinde aranabilir bir dizeye dönüştürebilirsiniz.
 
 Farklı diller, daha büyük toplular veya gerçek zamanlı webcam akışlarıyla denemeler yapın – aynı desen geçerlidir. Herhangi bir sorunla karşılaşırsanız, yukarıdaki sorun giderme tablosuna bakın veya Aspose topluluk forumlarına göz atın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

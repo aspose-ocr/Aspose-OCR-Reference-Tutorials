@@ -35,10 +35,6 @@ title: Unduh semua sumber daya di C# – panduan pra‑muat aset
 url: /id/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unduh semua sumber daya di C# – panduan memuat aset sebelumnya
 
 Jika Anda perlu **mengunduh semua sumber daya** sebelum aplikasi Anda mulai, panduan ini menunjukkan solusi lengkap. Memuat aset sebelumnya mengurangi penundaan saat pertama kali dijalankan dan menjamin bahwa model yang diperlukan, seperti mesin OCR, tersedia ketika pengguna memulai permintaan.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

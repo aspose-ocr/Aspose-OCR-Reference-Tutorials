@@ -4,7 +4,7 @@ date: 2026-07-05
 description: تنفيذ التعرف الضوئي على الأحرف (OCR) على صورة باستخدام بايثون. تعلم كيفية
   تحويل الصورة إلى نص بايثون، تحميل الصورة للتعرف الضوئي على الأحرف واستخراج النص
   السيريلي من الصورة في دقائق.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -31,10 +31,6 @@ title: إجراء التعرف الضوئي على الحروف (OCR) على ص�
   بخطوة
 url: /ar/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إجراء OCR على صورة باستخدام بايثون – دليل خطوة بخطوة كامل
 
@@ -222,8 +218,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

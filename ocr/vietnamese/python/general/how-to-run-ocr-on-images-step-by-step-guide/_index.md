@@ -24,10 +24,6 @@ title: Cách chạy OCR trên hình ảnh – Hướng dẫn từng bước
 url: /vi/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy OCR – Hướng Dẫn Toàn Diện Để Trích Xuất Văn Bản Chính Xác
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một ảnh chụp màn hình đầy lỗi chính tả chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, các nhà phát triển cần lấy văn bản sạch, có thể tìm kiếm được từ các tài liệu quét, biên lai, hoặc thậm chí meme, và kết quả thô thường rối rắm. Tin tốt là gì? Chỉ với vài dòng Python, bạn có thể tải ảnh, chạy engine OCR, và sau đó nâng cao kết quả bằng một bộ xử lý hậu kỳ được tăng cường AI.  
@@ -200,10 +196,3 @@ Bây giờ bạn đã biết **cách chạy OCR** trên bất kỳ hình ảnh n
 Sẵn sàng cho thử thách tiếp theo? Hãy thử tích hợp **extract text from image** vào một cơ sở dữ liệu có thể tìm kiếm, hoặc thử nghiệm các quy tắc xử lý hậu kỳ tùy chỉnh phù hợp với lĩnh vực của bạn. Bầu trời là giới hạn, và với pipeline đúng, bạn sẽ hiếm khi thấy lỗi chính tả trượt qua nữa.
 
 Chúc lập trình vui vẻ! 🚀
-
-![ví dụ cách chạy OCR](https://example.com/ocr-demo.png "ví dụ cách chạy OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

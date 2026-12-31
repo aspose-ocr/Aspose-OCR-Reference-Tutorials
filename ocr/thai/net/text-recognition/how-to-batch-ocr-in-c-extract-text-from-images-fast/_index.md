@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบกลุ่มใน C# – ดึงข
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน C# – ดึงข้อความจากรูปภาพอย่างรวดเร็ว
 
 เคยสงสัย **วิธีทำ batch OCR** เมื่อคุณมีรูปภาพหลายร้อยรูปอยู่ในโฟลเดอร์หรือไม่?  คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธีดึงข้อความจากรูปภาพโดยไม่ต้องเขียนลูปสำหรับแต่ละไฟล์ ข่าวดีคือ Aspose.OCR ให้วิธีที่สะอาดและพร้อมทำงานแบบขนานเพื่อ **แปลงรูปภาพเป็นข้อความ** เพียงไม่กี่บรรทัดของ C#.
@@ -42,8 +38,6 @@ url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 ไม่มีบริการเสริม, ไม่มีคีย์คลาวด์—เพียงโค้ด C# ธรรมดาที่ทำงานในเครื่อง.
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="how to batch OCR workflow diagram"}
 
 ## ขั้นตอนที่ 1: ตั้งค่าโปรเจกต์และติดตั้ง Aspose.OCR
 
@@ -261,8 +255,3 @@ class Program
 พร้อมขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน `OcrOutputFormat.PlainText` เป็น `SearchablePdf` แล้วดูว่าการสร้าง PDF ที่ค้นหาได้ง่ายแค่ไหน. หรือทดลองค่า `MaxDegreeOfParallelism` ต่างๆ เพื่อดึงประสิทธิภาพสูงสุดจากเครื่องหลายคอร์.
 
 หากเจอปัญหา, ตรวจสอบพาธของโฟลเดอร์อีกครั้ง, ให้แน่ใจว่าภาพอ่านได้, และตรวจสอบว่า enum ภาษาแมตช์กับข้อความในรูปของคุณ. โค้ดสนุกนะ, ขอให้ batch OCR ของคุณเร็วและแม่นยำ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

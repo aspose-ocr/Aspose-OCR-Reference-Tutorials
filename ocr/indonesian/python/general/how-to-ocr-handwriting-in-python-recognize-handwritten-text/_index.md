@@ -32,10 +32,6 @@ title: Cara OCR Tulisan Tangan di Python – Mengenali Teks Tulisan Tangan
 url: /id/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Tulisan Tangan di Python – Mengenali Teks Tulisan Tangan
 
 Pernah bertanya-tanya **cara OCR tulisan tangan** langsung dari foto buku catatan Anda? Anda tidak sendirian. Dalam banyak proyek—baik Anda mendigitalkan notulen rapat atau membangun aplikasi pencatatan—**mengenali teks tulisan tangan** adalah potongan yang hilang yang mengubah gambar berantakan menjadi data yang dapat dicari.
@@ -54,7 +50,7 @@ Dalam tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang *
 Anda dapat menginstal pustaka Aspose OCR dengan pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tip pro:** Jika Anda bekerja di dalam lingkungan virtual, aktifkan terlebih dahulu (`python -m venv venv && source venv/bin/activate`) untuk menghindari pencemaran paket situs global Anda.
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

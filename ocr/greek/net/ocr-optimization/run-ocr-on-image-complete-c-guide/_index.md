@@ -54,10 +54,6 @@ title: Εκτέλεση OCR σε εικόνα – Πλήρης οδηγός C#
 url: /el/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα – Πλήρης οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να διαβάσουν κείμενο από δεδομένα εικόνας. Τα καλά νέα είναι ότι με μερικές γραμμές C# μπορείτε να εξάγετε κείμενο από σκανάρισμα αποδείξεων, PDF ή οποιαδήποτε εικόνα. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που δείχνει επίσης πώς να **φορτώσετε εικόνα για OCR**, να αξιοποιήσετε την επιτάχυνση GPU και να περιορίσετε με ασφάλεια τη χρήση μνήμης.
@@ -84,8 +80,6 @@ url: /el/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 | Any C# IDE (Visual Studio, Rider, VS Code) | Για γρήγορη μεταγλώττιση και αποσφαλμάτωση |
 
 Αν δεν έχετε GPU, ο κώδικας θα επιστρέψει απλώς σε λειτουργία CPU—χωρίς πρόβλημα.
-
-![Παράδειγμα εξόδου OCR σε εικόνα](https://example.com/ocr-output.png "OCR σε εικόνα – δείγμα εξόδου κονσόλας")
 
 *Κείμενο εναλλακτικής περιγραφής: Παράδειγμα εξόδου OCR σε εικόνα που εμφανίζει το αναγνωρισμένο κείμενο της απόδειξης.*
 
@@ -224,8 +218,3 @@ Thank you!
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

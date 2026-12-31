@@ -51,12 +51,6 @@ url: /zh-hant/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OCR 圖像識別中辨識表格
 
 ## 介紹
@@ -159,42 +153,43 @@ Aspose.OCR for .NET 讓開發人員能以極少程式碼無縫 **extract table f
 
 ## 常見問答
 
-### Q1：Aspose.OCR 是否相容所有圖像格式？
+### Q1: Aspose.OCR 是否相容所有圖像格式？
 
-A1：Aspose.OCR 支援多種圖像格式，包括 PNG、JPEG、BMP 與 GIF。完整清單請參閱 [documentation](https://reference.aspose.com/ocr/net/)。
+A1: Aspose.OCR 支援多種圖像格式，包括 PNG、JPEG、BMP 與 GIF。完整清單請參閱 [documentation](https://reference.aspose.com/ocr/net/)。
 
-### Q2：我可以自訂 OCR 設定以符合特定辨識需求嗎？
+### Q2: 我可以自訂 OCR 設定以符合特定辨識需求嗎？
 
-A2：可以，Aspose.OCR 提供多項設定以微調辨識過程。請參閱 [documentation](https://reference.aspose.com/ocr/net/) 瞭解詳細資訊。
+A2: 可以，Aspose.OCR 提供多項設定以微調辨識過程。請參閱 [documentation](https://reference.aspose.com/ocr/net/) 瞭解詳細資訊。
 
-### Q3：如何取得 Aspose.OCR 的臨時授權？
+### Q3: 如何取得 Aspose.OCR 的臨時授權？
 
-A3：可於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權，用於測試與評估。
+A3: 可於 [here](https://purchase.aspose.com/temporary-license/) 取得臨時授權，用於測試與評估。
 
-### Q4：在哪裡可以找到 Aspose.OCR 的社群支援？
+### Q4: 在哪裡可以找到 Aspose.OCR 的社群支援？
 
-A4：加入 [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) 與社群互動並取得協助。
+A4: 加入 [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) 與社群互動並取得協助。
 
-### Q5：是否提供 Aspose.OCR 的免費試用？
+### Q5: 是否提供 Aspose.OCR 的免費試用？
 
-A5：可以，您可於 [here](https://releases.aspose.com/) 取得免費試用，先行體驗功能再決定是否購買。
+A5: 可以，您可於 [here](https://releases.aspose.com/) 取得免費試用，先行體驗功能再決定是否購買。
 
-## 常見問題
+### Q6: API 能在 .NET Core 上運作嗎？
 
-**Q: API 能在 .NET Core 上運作嗎？**  
-A: 當然可以。Aspose.OCR 完全相容 .NET Core、.NET 5 以及更高版本。
+A6: 當然可以。Aspose.OCR 完全相容 .NET Core、.NET 5 以及更高版本。
 
-**Q: 我可以在單一圖像中處理多個表格嗎？**  
-A: 可以。透過遍歷 `RecognitionResult`，您能分別提取每個偵測到的表格。
+### Q7: 我可以在單一圖像中處理多個表格嗎？
 
-**Q: 能將辨識出的表格匯出為 CSV 嗎？**  
-A: 取得 `result.RecognitionText` 後，您可解析行列並使用標準 .NET I/O 類別寫入 CSV 檔案。
+A7: 可以。透過遍歷 `RecognitionResult`，您能分別提取每個偵測到的表格。
+
+### Q8: 能將辨識出的表格匯出為 CSV 嗎？
+
+A8: 取得 `result.RecognitionText` 後，您可解析行列並使用標準 .NET I/O 類別寫入 CSV 檔案。
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-06-19  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ---
 
@@ -203,10 +198,3 @@ A: 取得 `result.RecognitionText` 後，您可解析行列並使用標準 .NET 
 - [如何使用 Aspose.OCR for .NET 從圖像提取文字](/ocr/net/text-recognition/get-recognition-result/)
 - [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [如何 OCR 圖像 – 在 OCR 圖像識別中對圖像執行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

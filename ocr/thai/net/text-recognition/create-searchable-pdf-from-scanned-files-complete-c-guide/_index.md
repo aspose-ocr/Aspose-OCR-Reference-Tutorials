@@ -62,10 +62,6 @@ title: สร้าง PDF ที่ค้นหาได้จากไฟล�
 url: /th/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จากไฟล์สแกน – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF ที่สามารถค้นหาได้** จากกองเอกสารสแกนหลายไฟล์แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายกระบวนการทำงานของสำนักงาน การแปลง PDF สแกนให้เป็นไฟล์ที่ค้นหาได้เป็นลิงก์ที่ขาดหายไปซึ่งทำให้ภาพคงที่กลายเป็นข้อความที่แก้ไขและทำดัชนีได้  
@@ -257,9 +253,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 หากคุณเจอปัญหาใดหรืออยากแบ่งปันการปรับปรุงของคุณ โปรดแสดงความคิดเห็นไว้ได้เลย Happy coding!  
 
-![Create searchable PDF flow diagram](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบอื่นในโปรเจกต์ของคุณ
@@ -267,8 +260,3 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

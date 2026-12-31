@@ -67,12 +67,6 @@ url: /ja/net/ocr-optimization/perform-ocr-on-image-from-url/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をテキストに変換 – URLから画像のOCRを実行
 
 ## はじめに
@@ -215,10 +209,3 @@ Aspose.OCR for .NET を使用すれば、リモート URL から画像をテキ�
 - [Aspose OCR を使用したストリームからの画像テキスト抽出の実行方法](/ocr/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [画像からテキスト抽出 – Aspose.OCR の OCR 設定](/ocr/net/ocr-settings/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

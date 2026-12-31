@@ -58,10 +58,6 @@ title: Jak provést OCR v C# – extrahovat text z obrázků
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – extrahovat text z obrázků
 
 Pokud potřebujete **how to perform OCR** v .NET aplikaci, tento tutoriál vám poskytne kompletní, připravené řešení. Pomocí Aspose.OCR můžete **extract text from image** soubory, **convert image to text** a **recognize text from JPEG** pomocí jen několika řádků kódu.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít OCR v C# – Extrahovat text z obrazových souborů](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Převést obrázek na text v C# s Aspose OCR – Průvodce krok za krokem](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Jak provést OCR v C# – Extrahovat text a zapisovat JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

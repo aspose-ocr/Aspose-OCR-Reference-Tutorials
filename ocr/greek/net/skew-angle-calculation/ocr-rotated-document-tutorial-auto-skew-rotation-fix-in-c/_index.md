@@ -34,10 +34,6 @@ title: Οδηγός OCR για Περιστρεφόμενα Έγγραφα – �
 url: /el/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός OCR για Περιστρεφόμενα Έγγραφα – Πλήρης Εγχειρίδιο για Προγραμματιστές C#
 
 Έχετε ποτέ βρεθεί αντιμέτωποι με ένα **ocr rotated document tutorial** όταν μια σαρωμένη φόρμα ήρθε πλαγίως ή λοξά; Δεν είστε μόνοι. Αυτές οι παραμορφωμένες εικόνες μπορούν να χαλάσουν την καθαρή εξαγωγή κειμένου, αλλά το καλό νέο είναι ότι το Aspose OCR μπορεί να τα διορθώσει αυτόματα.
@@ -266,8 +262,3 @@ dotnet run
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

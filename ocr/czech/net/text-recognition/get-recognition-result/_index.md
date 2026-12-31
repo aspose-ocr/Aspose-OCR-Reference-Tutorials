@@ -48,10 +48,6 @@ url: /cs/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET
 
 ## Úvod
@@ -196,11 +192,3 @@ V tomto průvodci jsme pokryli **jak extrahovat text z obrázku** pomocí Aspose
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/net/ocr-optimization/)
 - [Extrahovat text z obrázků – nastavení OCR s Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Leer hoe je OCR op een afbeelding uitvoert en tekst met coördinaten extraheert
   met gestructureerde OCR‑herkenning. Stap‑voor‑stap Python‑code inbegrepen.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: OCR uitvoeren op afbeelding – Complete gids voor gestructureerde tekstextractie
 url: /nl/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR uitvoeren op afbeelding – Complete gids voor gestructureerde teksteextractie
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-De alt‑tekst hierboven bevat het **primary keyword**, wat voldoet aan de SEO‑vereiste voor alt‑attributen van afbeeldingen.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ Je hebt nu een solide, zelfstandige oplossing om **run OCR on image** en **extra
 Wat is de volgende stap? Probeer de `aocr`‑engine te vervangen door een andere bibliotheek (Tesseract, EasyOCR) en kijk hoe hun gestructureerde output verschilt. Experimenteer met verschillende post‑processingstrategieën, zoals spell‑checking of aangepaste regex‑filters, om de nauwkeurigheid voor jouw domein te verhogen. En als je een grotere pipeline bouwt, overweeg dan om de `(text, bounds)`‑paren in een database op te slaan voor latere analyses.
 
 Veel plezier met coderen, en moge je OCR‑projecten altijd nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

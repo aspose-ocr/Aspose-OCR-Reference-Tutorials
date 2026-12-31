@@ -22,10 +22,6 @@ title: استخراج النص من الصورة في C# – دليل خطوة �
 url: /ar/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك—المطورون يسألون باستمرار، “كيف أحول JPG إلى نص دون إرسال البيانات إلى السحابة؟” الخبر السار هو أن Aspose OCR يوفر لك حلاً كاملاً دون اتصال يعمل مباشرة داخل تطبيق .NET الخاص بك.
@@ -55,8 +51,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 2. **تعيين** اللغة المطلوبة (مثلاً الروسية) باستخدام تعداد `OcrLanguage`.  
 3. **استدعاء** `RecognizeImage` على ملف JPG محلي.  
 4. **طباعة** السلسلة المستخرجة إلى وحدة التحكم أو توجيهها إلى سير عملك الخاص.
-
-![استخراج النص من الصورة باستخدام Aspose OCR في C#](https://example.com/placeholder-image.png){.align-center alt="استخراج النص من الصورة باستخدام Aspose OCR في C#"}
 
 *المخطط توضيحي فقط؛ الشيفرة تقوم بالعمل الشاق.*
 
@@ -215,8 +209,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

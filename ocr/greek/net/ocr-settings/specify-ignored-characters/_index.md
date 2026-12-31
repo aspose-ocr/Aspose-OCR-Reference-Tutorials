@@ -7,10 +7,6 @@ weight: 14
 url: /el/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορίστε τους αγνοούμενους χαρακτήρες στην Αναγνώριση εικόνας OCR
 
 ## Εισαγωγή
@@ -106,9 +102,3 @@ A4: Το Aspose.OCR υποστηρίζει ένα ευρύ φάσμα γλωσσ
 ### Ε5: Μπορώ να αγοράσω μια προσωρινή άδεια για το Aspose.OCR;
 
  A5: Ναι, εάν χρειάζεστε μια προσωρινή άδεια, μπορείτε να την αποκτήσετε[εδώ](https://purchase.aspose.com/temporary-license/) για βραχυπρόθεσμη χρήση.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

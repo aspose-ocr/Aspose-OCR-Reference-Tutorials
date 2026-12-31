@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μετατρέψτε την εικόνα σε κείμενο με Python OCR – ένα βήμα‑προς‑βήμα παράδειγμα
   Python OCR που δείχνει πώς να εξάγετε κείμενο από εικόνα και να αναγνωρίσετε κείμενο
   από jpg.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -31,10 +31,6 @@ tags:
 title: Μετατροπή εικόνας σε κείμενο με Python – Πλήρες μάθημα μηχανής OCR σε Python
 url: /el/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Μετατροπή Εικόνας σε Κείμενο με Python – Πλήρης Οδηγός OCR Engine σε Python
 
@@ -174,8 +170,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 Παρακάτω είναι το πλήρες, έτοιμο‑για‑εκτέλεση σκριπτ που συνδυάζει όλα τα κομμάτια. Αποθηκεύστε το ως `convert_image_to_text.py` και εκτελέστε `python convert_image_to_text.py`.
 
-
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -183,8 +177,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

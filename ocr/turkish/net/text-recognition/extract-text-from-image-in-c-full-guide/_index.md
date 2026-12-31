@@ -19,10 +19,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam Rehber
 url: /tr/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# ile – Tam Kılavuz
 
 Görüntüden **metin çıkarmak** için hızlı ve güvenilir bir çözüm mü arıyorsunuz? Aspose OCR ile bunu birkaç satır C# koduyla yapabilirsiniz.  
@@ -274,8 +270,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

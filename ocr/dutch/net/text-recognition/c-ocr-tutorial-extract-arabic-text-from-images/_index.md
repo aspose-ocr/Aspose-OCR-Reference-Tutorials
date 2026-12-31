@@ -23,10 +23,6 @@ title: c# OCR-tutorial – Arabische tekst uit afbeeldingen extraheren
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Arabische tekst uit afbeeldingen extraheren
 
 Heb je ooit een **c# ocr tutorial** nodig gehad die echt werkt met Arabische documenten? Je bent niet de enige. In veel projecten lopen we tegen een muur aan wanneer we proberen **arabische tekst** uit een gescande foto te halen, en de gebruikelijke “image to text c#” fragmenten missen de taal of vereisen een berg aan configuratie.  
@@ -232,10 +228,3 @@ Je beschikt nu over een solide basis voor **afbeeldingstekst herkennen**‑taken
 Heb je vragen of een lastige afbeelding die niet wil meewerken? Laat een reactie achter, dan lossen we het samen op. Veel programmeerplezier, en geniet van het omzetten van afbeeldingen naar doorzoekbare tekst!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

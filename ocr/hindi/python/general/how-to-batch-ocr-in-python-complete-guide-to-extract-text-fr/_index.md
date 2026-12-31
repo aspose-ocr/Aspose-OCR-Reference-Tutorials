@@ -28,10 +28,6 @@ title: Python में बैच OCR कैसे करें – छविय
 url: /hi/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में बैच OCR कैसे करें – छवियों से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 यदि आप सोच रहे हैं **how to batch OCR in Python**, तो आप सही जगह पर हैं। यह ट्यूटोरियल आपको **extract text from images** और **convert scanned pages to text** करने का एक तेज़ तरीका दिखाता है, एक ही OCR इंजन इंस्टेंस का उपयोग करके। अब एक‑एक फ़ाइल को कॉपी‑पेस्ट करने की ज़रूरत नहीं—कोड को ही भारी काम करने दें।
@@ -43,7 +39,7 @@ url: /hi/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * Python 3.9+ स्थापित हो (कोड 3.8 पर भी काम करता है, लेकिन 3.9+ आपको नवीनतम टाइपिंग फीचर देता है)।
 * एक आधुनिक OCR लाइब्रेरी—यहाँ हम **Aspose.OCR for Python via .NET** का उपयोग करते हैं, जो मूल स्निपेट में दिखाए गए `OcrEngine` क्लास को एक्सपोज़ करता है।  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * स्कैन किए हुए पेजों की एक फ़ोल्डर (`page1.png`, `page2.png`, …)। जो भी Pillow खोल सकता है, वह काम करेगा, इसलिए PDFs, TIFFs, या BMPs भी ठीक हैं।
 * थोड़ी सी जिज्ञासा—यदि आपने पहले कभी image‑to‑text ऑटोमेट नहीं किया है, तो आप देखेंगे कि बैच OCR क्यों एक गेम‑चेंजर है।
@@ -195,11 +191,5 @@ A: बिल्कुल। प्रत्येक PDF पेज को पह
 
 निम्नलिखित ट्यूटोरियल्स उन निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

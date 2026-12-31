@@ -24,10 +24,6 @@ title: Come abilitare l'OCR in Java con Aspose – Guida completa passo passo
 url: /it/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare OCR in Java – Guida completa passo‑passo
 
 Ti sei mai chiesto **come abilitare OCR** nella tua app Java senza passare giorni a scavare nella documentazione delle API? Non sei l'unico. La maggior parte degli sviluppatori si imbatte in un ostacolo quando deve **riconoscere testo da immagini**—soprattutto PNG di grandi dimensioni—mantendone le prestazioni accettabili.  
@@ -210,10 +206,3 @@ Abbiamo coperto **come abilitare OCR** in Java usando Aspose, dimostrato come **
 Pronto per il passo successivo? Prova a elaborare un'intera cartella di PNG, sperimenta con diversi pacchetti linguistici, o invia l'output OCR in un indice di ricerca. Il cielo è il limite una volta che hai padroneggiato le basi.
 
 Hai domande o hai incontrato un problema? Lascia un commento e risolviamo insieme. Buon coding!  
-
-![illustrazione su come abilitare OCR](https://example.com/placeholder-image.png "come abilitare OCR in Java con Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

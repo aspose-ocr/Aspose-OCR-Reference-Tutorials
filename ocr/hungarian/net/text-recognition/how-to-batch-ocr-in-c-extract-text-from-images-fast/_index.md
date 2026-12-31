@@ -23,10 +23,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Gyors szövegkivonás képe
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#‑ban – Szöveg gyors kinyerése képekből
 
 Gondoltad már valaha, **hogyan végezzünk kötegelt OCR-t**, amikor egy mappában több száz kép van? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, hogyan lehet szöveget kinyerni a képekből anélkül, hogy minden fájlhoz ciklust írnának. A jó hír, hogy az Aspose.OCR egy tiszta, párhuzamosan használható módot biztosít a **képek szöveggé konvertálására** néhány C# sorban.  
@@ -43,8 +39,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható példán,
 Nincs szükség extra szolgáltatásokra, felhőkulcsokra – csak tiszta C# kód, amely helyben fut.
 
 ---
-
-![kötegelt OCR munkafolyamat](placeholder.png){alt="kötegelt OCR munkafolyamat diagram"}
 
 ## 1. lépés: A projekt beállítása és az Aspose.OCR telepítése
 
@@ -258,8 +252,3 @@ Most bemutattuk, **hogyan végezzünk kötegelt OCR-t** C#‑ban az Aspose.OCR s
 Készen állsz a következő lépésre? Próbáld megcserélni az `OcrOutputFormat.PlainText`‑et `SearchablePdf`‑re, és lásd, milyen egyszerű kereshető PDF‑eket generálni. Vagy kísérletezz különböző `MaxDegreeOfParallelism` értékekkel, hogy minden egyes milliszekundumot kihozz egy többmagos gépről.
 
 Ha problémákba ütközöl, ellenőrizd újra a mappák útvonalait, győződj meg róla, hogy a képek olvashatóak, és ellenőrizd, hogy a nyelv enum egyezik-e a képeken lévő szöveggel. Boldog kódolást, és legyen az OCR köteged gyors és pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

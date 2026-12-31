@@ -60,9 +60,7 @@ schemas:
       implementations (e.g., `DeskewFilter` from Aspose OCR).
     question: Can I add more filters, like skew correction?
   - answer: '`OcrImage.FromFile` supports most common formats—PNG, JPEG, BMP, TIFF—so
-      no extra code is needed. ## Conclusion We’ve just **preprocess image for OCR**
-      in C# from the ground up: a custom binary threshold filter, a built‑in image
-      denoise step, and the final recognition call using Aspose OCR. The appr'
+      no extra code is needed.'
     question: What if my image is in TIFF format?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: Förbehandla bild för OCR i C# – Komplett programmeringsguide
 url: /sv/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Förbehandla bild för OCR i C# – Komplett programmeringsguide
 
@@ -342,8 +336,3 @@ De följande handledningarna behandlar närliggande ämnen som bygger vidare på
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

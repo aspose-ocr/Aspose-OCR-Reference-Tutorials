@@ -56,10 +56,6 @@ title: Mixed Language OCR in Java – Complete Step‑by‑Step Guide
 url: /java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mixed Language OCR in Java – Complete Step‑by‑Step Guide
 
 Ever needed **mixed language OCR** but weren’t sure how to pull it off in Java? You’re not the only one. Whether you’re digitizing old documents that switch between English and Malayalam, or building a scanner app that supports several scripts, the challenge is real. In this tutorial we’ll show you exactly how to **get OCR text** from a bitmap that contains both languages, using a concise **image to text Java** workflow.
@@ -239,8 +235,6 @@ mixed-ocr-demo/
 
 Having the entire project layout in the article makes it easy for readers to copy the structure into their IDE and run it instantly.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Image alt text:* mixed language OCR example output – shows English and Malayalam text extracted from the same picture.
 
 ## Recap & Next Steps
@@ -259,17 +253,10 @@ If you’re ready to push further, try these ideas:
 
 Feel free to drop a comment if something didn’t work as expected, or share your own tweaks. Happy coding, and may your scans always be crystal‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

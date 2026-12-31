@@ -25,10 +25,6 @@ title: Táblázat mentése CSV‑ként C#‑ban – Teljes Aspose OCR útmutató
 url: /hu/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat mentése CSV‑ként C#‑ban – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, hogyan **mentsd a táblázatot CSV‑ként**, ha csak egy beolvasott számla vagy egy táblázat képernyőképe áll rendelkezésedre? Nem vagy egyedül. Sok valós projektben a forrásadatok képekben vannak, és ezek géppel olvasható formátumba hozása olyan nehéz, mint a fogak kihúzása.  
@@ -52,8 +48,6 @@ A jó hír? Az Aspose.OCR‑rel **kivonhatod a táblázatot**, átalakíthatod e
 | Alap C# ismeretek | Ahhoz, hogy a példát a saját szituációdra szabhasd |
 
 Ha bármelyik ismeretlennek tűnik, csak töltsd le a legújabb .NET SDK‑t a Microsofttól, és telepítsd a NuGet csomagot a `dotnet add package Aspose.OCR` paranccsal. Más külső könyvtárra nincs szükség.
-
-![Diagram showing how to save table as csv using Aspose OCR](image-placeholder.png "save table as csv diagram")
 
 ## 1. lépés: A táblázatot tartalmazó kép betöltése
 
@@ -262,8 +256,3 @@ Most bemutattuk, **hogyan nyerjünk ki táblázatot** egy képből, elvégezzük
 Nyugodtan kísérletezz – cseréld le az elválasztót, adj hozzá naplózást, vagy integráld egy web‑API‑val, amely valós időben kap képeket. A lehetőségek végtelenek, és most már egy szilárd alapod van bármely **save table as CSV** munkafolyamathoz.
 
 Boldog kódolást, és legyenek a CSV‑k mindig tökéletesen igazítottak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

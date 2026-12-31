@@ -23,10 +23,6 @@ title: Как включить OCR в C# — легко преобразоват
 url: /ru/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить OCR в C# – легко преобразовать PDF в текст
 
 Как включить OCR в C# — вопрос, который задают многие разработчики, когда им нужно извлечь текст из PDF. Если вы когда‑нибудь смотрели на отсканированный счет и задавались вопросом *«Как извлечь этот текст без перепечатывания?»* — вы попали по адресу. В этом руководстве мы пройдем через полностью готовое решение, которое не только показывает **how to enable OCR**, но также демонстрирует **how to convert PDF to text**, **how to extract text** из многоязычных документов и **how to recognize PDF** с помощью C#.
@@ -219,8 +215,3 @@ Welcome to our report...
 Следующие шаги? Попробуйте заменить флаги языков, чтобы включить китайский или корейский, поэкспериментировать с `ImageProcessingOptions` для шумных сканов или передать извлечённый текст в конвейер обработки естественного языка. Все эти расширения всё равно опираются на тот же основной принцип: **how to enable OCR** правильно в начале.
 
 Удачной разработки, и пусть ваши PDF всегда будут доступными для поиска!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

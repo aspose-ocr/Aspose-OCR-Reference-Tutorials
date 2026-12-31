@@ -25,10 +25,6 @@ title: C#'de Tabloyu CSV Olarak Kaydet – Tam Aspose OCR Rehberi
 url: /tr/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Tabloyu CSV Olarak Kaydet – Tam Aspose OCR Rehberi
 
 Hiç **tabloyu CSV olarak kaydet**mek istediğinizde elinizde sadece taranmış bir fatura ya da bir elektronik tablo ekran görüntüsü olduğunu düşündünüz mü? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde kaynak veri görüntülerde bulunur ve bu veriyi makine‑okunur bir formata çekmek diş çekmek gibi bir iştir.  
@@ -52,8 +48,6 @@ Hiç **tabloyu CSV olarak kaydet**mek istediğinizde elinizde sadece taranmış 
 | Temel C# bilgisi | Örneği kendi senaryonuza göre uyarlamak için |
 
 Eğer bu terimler size yabancı geliyorsa, Microsoft’tan en yeni .NET SDK’sını indirin ve `dotnet add package Aspose.OCR` komutuyla NuGet paketini kurun. Başka bir dış kütüphane gerekmez.
-
-![Aspose OCR kullanarak tabloyu csv olarak kaydetmeyi gösteren diyagram](image-placeholder.png "tabloyu csv olarak kaydet diyagramı")
 
 ## Adım 1: Tabloyu İçeren Görüntüyü Yükleyin
 
@@ -262,8 +256,3 @@ Programı çalıştırın (`dotnet run`) ve bir onay mesajı göreceksiniz. CSV 
 Denemeler yapmaktan çekinmeyin—ayırıcıyı değiştirin, loglama ekleyin ya da anlık görüntü alan bir web API’siyle bütünleştirin. Ufkunuz geniş, ve artık **tabloyu CSV olarak kaydet** iş akışı için sağlam bir temeliniz var.
 
 İyi kodlamalar, ve CSV dosyalarınız her zaman mükemmel hizalanmış olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

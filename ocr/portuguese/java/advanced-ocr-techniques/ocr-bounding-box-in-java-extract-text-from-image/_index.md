@@ -32,10 +32,6 @@ title: Caixa delimitadora de OCR em Java – Extrair texto da imagem
 url: /pt/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caixa Delimitadora OCR em Java – Extrair Texto de Imagem
 
 Já se perguntou como obter a **ocr bounding box** para cada trecho de texto em uma imagem Java? Neste tutorial vamos mostrar como **extract text from image**, **read text from image** e até ver a **ocr confidence score** enquanto você **recognize text from jpg**. A resposta curta? Algumas linhas de código usando uma biblioteca OCR moderna, mais uma explicação sobre por que cada chamada importa.
@@ -183,7 +179,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## O que Você Deve Aprender a Seguir?
 
@@ -192,8 +188,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extrair Imagens de Texto – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Como fazer OCR de Texto em Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

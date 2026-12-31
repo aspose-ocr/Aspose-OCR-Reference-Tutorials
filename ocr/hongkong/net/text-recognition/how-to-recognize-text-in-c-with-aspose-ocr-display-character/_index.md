@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose OCR 進行文字辨識 – 顯示字元計�
 url: /zh-hant/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR 識別文字 – 完整教學
 
 有沒有想過 **如何從相片中識別文字** 而不至於抓狂？你並不是唯一的。許多開發者在需要從掃描的收據、身分證或螢幕截圖中提取字串時，常會卡關，且不清楚該選擇哪個 API 或如何在評估限制內使用。  
@@ -189,8 +185,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 準備好下一步了嗎？試著處理 PDF（先將每頁轉為影像），探索其他語言，或將此程式碼片段整合至回傳 JSON 的 ASP.NET Core API。沒有什麼做不到——只要持續關注評估配額即可。
 
 祝程式開發順利，願你的 OCR 永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

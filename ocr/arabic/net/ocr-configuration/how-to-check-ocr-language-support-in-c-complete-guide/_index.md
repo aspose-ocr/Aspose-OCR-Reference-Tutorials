@@ -84,10 +84,6 @@ title: تحقق من دعم لغات OCR في C# – دليل خطوة بخطو�
 url: /ar/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحقق من دعم لغة OCR في C# – دليل كامل
 
 في العديد من المشاريع الواقعية، يعمل محرك OCR خلف الكواليس، محولاً الصور الممسوحة إلى نص قابل للبحث. قبل نشر الحل، تحتاج إلى طريقة موثوقة **check OCR language** للوحدات حتى لا يفشل الميزة أثناء التشغيل. يوضح هذا الدليل، خطوة بخطوة، كيفية التحقق من دعم لغة OCR في C# باستخدام Aspose.OCR، ولماذا التحقق مهم، وكيفية الاستجابة عندما تكون حزمة اللغة المطلوبة مفقودة.
@@ -335,10 +331,3 @@ Press any key to exit...
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية تطبيق الترخيص في Aspose OCR خطوة بخطوة دليل C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [كيفية تمكين GPU لـ Aspose OCR دليل خطوة بخطوة](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

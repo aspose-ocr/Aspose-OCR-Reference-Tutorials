@@ -24,10 +24,6 @@ title: Hogyan olvassuk be a nyugtát C#-ban – OCR + Regex útmutató
 url: /hu/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be a nyugtát C#‑ban – OCR + Regex útmutató
 
 Gondolkodtál már azon, **hogyan olvass be nyugtákat** képekből anélkül, hogy minden sort kézzel beírnál? Sok kisvállalkozási alkalmazásban a nyugta fényképéről kell kinyerni a teljes összeget, és a kézi beírás aláássa az automatizálás célját. A jó hír? Az Aspose OCR segítségével a motor elvégezheti a nehéz munkát, majd egy egyszerű reguláris kifejezés megtalálja a végösszeget. Ebben az útmutatóban végigvezetünk a **process receipt with OCR** folyamaton, kinyerjük az összeget regex‑szel, és egy használatra kész végösszeggel zárunk.
@@ -307,8 +303,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 Készen állsz a következő lépésre? Próbáld meg bővíteni a megoldást, hogy egyedi tételeket vonjon ki, automatikusan számolja a adót, vagy integrálja egy költségkövető API‑val. És ha olyan nyugtával találkozol, amely megtöri a mintát, ne feledd, hogy a **regex find total** megközelítés csak egy kiindulópont – a mintát mindig módosíthatod a saját területedhez.
 
 Boldog kódolást, és legyen a nyugta‑feldolgozásod gyors, pontos és teljesen automatizált!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

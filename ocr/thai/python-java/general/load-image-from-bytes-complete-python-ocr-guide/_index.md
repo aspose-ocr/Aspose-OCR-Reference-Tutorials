@@ -22,10 +22,6 @@ title: โหลดภาพจากไบต์ – คู่มือ OCR ด
 url: /th/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดรูปภาพจากไบต์ – คู่มือ OCR ด้วย Python ฉบับสมบูรณ์
 
 เคยต้องการ **load image from bytes** ใน Python แต่ไม่แน่ใจว่าจะดึงข้อความออกมาอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ คุณจะได้รับรูปภาพเป็นสตรีมไบต์ดิบ—เช่น การตอบกลับจาก API, คิวข้อความ, หรือบล็อบในฐานข้อมูล—and ขั้นตอนต่อไปมักจะเป็นการ **extract text from image**  
@@ -47,7 +43,7 @@ url: /th/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 หรือใหม่กว่า | ไวยากรณ์สมัยใหม่, การจัดการ `io.BytesIO` ที่ดีกว่า |
-| แพ็กเกจ `asposeocrjava` (ติดตั้งด้วย `pip install aspose-ocr`) | ให้คลาส `OcrEngine` ที่ใช้ในตัวอย่าง |
+| แพ็กเกจ `asposeocrjava` (ติดตั้งด้วย `pip install aspose-ocr-python-java`) | ให้คลาส `OcrEngine` ที่ใช้ในตัวอย่าง |
 | ไลบรารี `requests` | ช่วยดาวน์โหลดรูปภาพจาก endpoint ระยะไกล |
 | การเชื่อมต่ออินเทอร์เน็ต (สำหรับ URL ของรูปภาพ) | ตัวสาธิตดึงรูปตัวอย่างจาก `example.com` |
 
@@ -168,7 +164,7 @@ if __name__ == "__main__":
 | `OcrEngine` raises `FileNotFoundError` | สตรีมไบต์ว่างเปล่า (อาจเป็น 404) | ตรวจสอบ URL และดู `response.status_code` |
 | ตัวอักษรแสดงผลเป็นอักขระผิด | รูปภาพไม่อยู่ในฟอร์แมตที่รองรับหรือถูกบีบอัดมากเกินไป | แปลงรูปเป็น PNG/JPEG ก่อน OCR, หรือเพิ่ม DPI ด้วย `engine.setResolution(300)` |
 | คะแนนความเชื่อมั่นต่ำ | คุณภาพภาพแย่ (เบลอ, คอนทราสต์ต่ำ) | ทำการพรี‑โปรเซสด้วย OpenCV (`cv2.threshold`) ก่อนส่งสตรีม |
-| `ImportError: No module named asposeocrjava` | ยังไม่ได้ติดตั้งแพ็กเกจ | `pip install aspose-ocr` และตรวจสอบว่าใช้ virtual environment ที่ถูกต้อง |
+| `ImportError: No module named asposeocrjava` | ยังไม่ได้ติดตั้งแพ็กเกจ | `pip install aspose-ocr-python-java` และตรวจสอบว่าใช้ virtual environment ที่ถูกต้อง |
 
 ### ขยายเป็นการประมวลผลแบบชุด
 
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

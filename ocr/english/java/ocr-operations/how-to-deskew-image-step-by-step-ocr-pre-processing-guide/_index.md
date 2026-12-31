@@ -24,10 +24,6 @@ title: How to Deskew Image — Step‑by‑Step OCR Pre‑Processing Guide
 url: /java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image — Complete OCR Pre‑Processing Tutorial
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? Maybe you’ve scanned a batch of receipts, and the pages look like they’re leaning a bit, or the scan is speckled with random dots. That’s a common pain point—tilted, noisy pictures make text recognition stumble.  
@@ -165,8 +161,3 @@ Feel free to experiment: try different denoise strategies, feed PDFs, or chain m
 - **Advanced filters** – like `setContrastStretch` or `setBinarization` for low‑contrast scans.  
 
 Got more questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#で画像の言語を検出 – OCRとテキスト抽出の完全ガイ
 url: /ja/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像言語を検出する – OCR とテキスト抽出の完全ガイド
 
 画像からテキストを抽出する前に画像の言語を検出する必要がありましたか？ あなただけではありません。実際のアプリケーションでは、レシートスキャナや多言語サインリーダーなど、まず画像が含む*何の*言語かを把握し、その後で文字を安全に抽出する必要があります。  
@@ -40,8 +36,6 @@ url: /ja/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 - お好みの IDE（Visual Studio、Rider、VS Code など、使いやすいものを選んでください）。
 
 それだけです。これらが揃っていれば、すぐにコードに取り掛かれます。
-
-![Aspose OCR を使用した C# での画像言語検出](https://example.com/aspose-ocr-demo.png "Aspose OCR を使用した C# での画像言語検出")
 
 ## 手順 1: OCR エンジンの設定 (画像言語の検出)
 
@@ -239,8 +233,3 @@ All done! You've successfully detected image language and extracted text.
 次は `Language.Ukrainian` を他のサポート言語に置き換えてみたり、OCR 出力を翻訳 API に渡したりしてみてください。PDF やスキャン文書を処理したいですか？ 同じパターンで、PDF ページから抽出したビットマップを渡すだけです。
 
 ぜひ実験し、結果を共有したり、コメントで質問したりしてください。コーディングを楽しんで、OCR プロジェクトが常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

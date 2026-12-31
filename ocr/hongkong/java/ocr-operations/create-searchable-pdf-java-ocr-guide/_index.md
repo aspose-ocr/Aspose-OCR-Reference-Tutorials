@@ -21,10 +21,6 @@ title: 建立可搜尋的 PDF – Java OCR 指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋的 PDF – Java OCR 指南
 
 有沒有曾經需要從一堆掃描書籍 **create searchable PDF**，卻在第一步就卡住了？你並不是唯一遇到這個問題的人。大多數開發者在 PDF 只是一張靜態影像、無法被搜尋工具索引時，都會卡在同一個牆壁。好消息是，只要寫幾行 Java 程式，搭配能使用 GPU 的 OCR 引擎，就能把只含影像的 PDF 迅速轉換成完整可搜尋的文件。
@@ -237,10 +233,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 試著動手實作，依硬體調整設定，讓可搜尋的 PDF 為你分擔繁重的工作。祝程式開發愉快！
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="create searchable pdf workflow diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Bir Görüntüden Aranabilir PDF Oluşturma – Tam Adım Adım Kılavuz
 url: /tr/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Searchable PDF Oluşturma – Tam C# Öğreticisi
 
 Hiç **tarama yoluyla alınan bir faturadan** saatlerce bir GUI aracıyla uğraşmadan **arama yapılabilir PDF** oluşturmayı düşündünüz mü? Yalnız değilsiniz. Birçok geliştirici, bir görüntüyü hem orijinali gibi görünüp hem de kullanıcıların metni kopyalayıp arayabileceği bir PDF’ye dönüştürmek zorunda kaldığında bir çıkmaza giriyor.  
@@ -231,17 +227,10 @@ Bir sonraki zorluğa hazır mısınız? Su işaretleri eklemeyi, birden çok ara
 
 *Bu rehberi faydalı bulduysanız bir ⭐ verin, ekip arkadaşlarınızla paylaşın ya da kendi düzenlemelerinizi yorum olarak bırakın. Mutlu kodlamalar!*
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

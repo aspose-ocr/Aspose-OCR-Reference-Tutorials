@@ -59,10 +59,8 @@ schemas:
   - answer: Absolutely. After the low‑confidence loop, write `ocr_results` to a `csv.DictWriter`
       where each row contains `text`, `confidence`, and bounding‑box coordinates.
     question: Can I export the results to CSV?
-  - answer: 'EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
-      Verify with `torch.cuda.is_available()` before running the script. --- ## Conclusion
-      We’ve just **run OCR on image** using Python, inspected the overall confidence,
-      and isolated any low‑confidence words that need a {{< /b'
+  - answer: EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
+      Verify with `torch.cuda.is_available()` before running the script.
     question: Is there a GPU‑accelerated version?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: Jalankan OCR pada Gambar dengan Python – Panduan Lengkap Langkah demi Langkah
 url: /id/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jalankan OCR pada Gambar dengan Python – Panduan Lengkap Langkah‑per‑Langkah
 
@@ -327,14 +321,8 @@ Kami baru saja **menjalankan OCR pada gambar** menggunakan Python, memeriksa kep
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Menetapkan Nilai Ambang pada Pengakuan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengakuan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

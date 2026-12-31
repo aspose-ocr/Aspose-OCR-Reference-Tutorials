@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python OCR का उपयोग करके छवि से टेक्स्ट निकालें। जानें कि OCR के लिए
   छवि कैसे लोड करें, Python में OCR कैसे करें, और कुछ सरल चरणों में रसीद को JSON में
   कैसे परिवर्तित करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR
@@ -55,10 +55,6 @@ tags:
 title: Python में छवि से टेक्स्ट निकालें – पूर्ण OCR गाइड
 url: /hi/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेक्स्ट निकालें Python में – पूर्ण OCR गाइड
 
@@ -257,8 +253,3 @@ python receipt_ocr.py
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR अनुकूलन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल निकालें](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

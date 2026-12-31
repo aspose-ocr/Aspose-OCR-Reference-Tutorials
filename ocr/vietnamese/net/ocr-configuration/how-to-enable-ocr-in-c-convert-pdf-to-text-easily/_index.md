@@ -23,10 +23,6 @@ title: Cách bật OCR trong C# – Chuyển PDF sang văn bản một cách d�
 url: /vi/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật OCR trong C# – Chuyển PDF sang Văn bản một cách dễ dàng
 
 Cách bật OCR trong C# là câu hỏi mà nhiều nhà phát triển đặt ra khi họ cần trích xuất văn bản từ PDF. Nếu bạn đã bao giờ nhìn chằm chằm vào một hoá đơn đã quét và tự hỏi *“Làm sao tôi có thể trích xuất văn bản đó mà không phải gõ lại toàn bộ?”* thì bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn qua một giải pháp hoàn chỉnh, sẵn sàng chạy, không chỉ cho thấy **cách bật OCR** mà còn minh họa **cách chuyển PDF sang văn bản**, **cách trích xuất văn bản** từ tài liệu đa ngôn ngữ, và **cách nhận dạng nội dung PDF** bằng C#.
@@ -219,8 +215,3 @@ Chúng tôi đã trình bày **cách bật OCR** trong C#, cho bạn thấy các
 Bước tiếp theo? Hãy thử đổi các cờ ngôn ngữ để bao gồm tiếng Trung hoặc tiếng Hàn, thử nghiệm `ImageProcessingOptions` cho các bản quét nhiễu, hoặc đưa văn bản đã trích xuất vào quy trình xử lý ngôn ngữ tự nhiên. Tất cả các mở rộng này vẫn dựa trên nguyên tắc cốt lõi: **cách bật OCR** đúng từ đầu.
 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn có thể tìm kiếm được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

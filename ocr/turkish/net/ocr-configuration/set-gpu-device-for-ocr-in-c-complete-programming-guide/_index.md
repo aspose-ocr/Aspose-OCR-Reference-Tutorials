@@ -25,10 +25,6 @@ title: C#'ta OCR için GPU Aygıtını Ayarlama – Tam Programlama Rehberi
 url: /tr/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için GPU Aygıtını C#'da Ayarlama – Tam Programlama Rehberi
 
 Daha hızlı OCR işleme için **GPU aygıtını ayarlamanız** mı gerekiyor? Bu rehberde Aspose OCR kullanarak GPU aygıtını nasıl ayarlayacağınızı adım adım gösterecek ve ardından bir fiş görüntüsünden sadece birkaç satır kodla metin çıkaracağız.  
@@ -220,8 +216,3 @@ Bir sonraki adıma hazır mısınız? Şunları deneyin:
 Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin, iyi kodlamalar!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

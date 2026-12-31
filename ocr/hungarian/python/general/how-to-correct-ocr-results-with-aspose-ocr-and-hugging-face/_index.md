@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hogyan javítsuk az OCR kimenetet és futtassuk az OCR-t képen az Aspose
   OCR segítségével, majd egy Hugging Face modellt használjunk a hibák kijavításához.
   Tanulja meg, hogyan ismerje fel a szöveget és töltse be a képet az OCR-hez.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -26,10 +26,6 @@ title: Hogyan javítsuk az OCR eredményeket az Aspose OCR és a Hugging Face se
   – Lépésről lépésre útmutató
 url: /hu/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan javítsuk ki az OCR eredményeket az Aspose OCR és a Hugging Face segítségével – Lépésről‑lépésre útmutató
 
@@ -256,8 +252,3 @@ Ebben az útmutatóban bemutattuk, **hogyan javítsuk ki az OCR** eredményeket 
 Most már magabiztosan tisztíthatod a kézzel írt jegyzeteket, számlákat vagy bármilyen alacsony minőségű szkennt anélkül, hogy manuálisan szerkesztenéd a sorokat. Szeretnél tovább menni? Próbáld ki a Qwen modellt egy nagyobb LLaMA változatra cserélve, vagy integráld a szkriptet egy Flask API‑ba, hogy a webalkalmazásod valós időben javítsa az OCR‑t.  
 
 Van kérdésed a load image for OCR‑ról, a prompt finomhangolásáról vagy a megoldás skálázásáról? Írj egy megjegyzést alább, és jó kódolást kívánok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

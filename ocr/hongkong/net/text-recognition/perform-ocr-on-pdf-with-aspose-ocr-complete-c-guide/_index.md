@@ -50,10 +50,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: 使用 Aspose.OCR 在 PDF 上執行 OCR – 完整 C# 指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 PDF 上執行 OCR – 完整 C# 教學
 
@@ -166,8 +161,6 @@ Console.WriteLine("Searchable PDF created.");
 `Binary` 屬性保存原始 PDF 位元組。若你在開發 API，也可以直接將其串流回應。
 
 ---
-
-![顯示 OCR 轉換流程以建立可搜尋 PDF 的圖示](https://example.com/ocr-flow.png "執行 PDF OCR 流程圖示")
 
 *圖片說明：執行 PDF OCR 流程圖示，說明如何將掃描 PDF 轉換為可搜尋 PDF。*
 
@@ -295,8 +288,3 @@ A: 準確度取決於來源品質。乾淨且高解析度（>300 dpi）的掃�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

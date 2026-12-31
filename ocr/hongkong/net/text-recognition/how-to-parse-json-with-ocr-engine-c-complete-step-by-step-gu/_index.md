@@ -23,10 +23,6 @@ title: 如何使用 OCR 引擎 C# 解析 JSON – 完整逐步指南
 url: /zh-hant/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR 引擎 C# 解析 JSON – 完整逐步指南
 
 有沒有想過 **how to parse json** 直接從 OCR 引擎產生的 JSON？你並不孤單。大多數開發者都會遇到相同的問題——取得原始 JSON，然後想辦法提取有用的資訊，例如信心分數或實際文字。在本指南中，我們將逐步說明如何載入 OCR 圖片、執行 OCR 辨識，最後以乾淨且易於維護的方式 **how to parse json**。
@@ -272,8 +268,3 @@ A: 可以。將 `engine.Recognize()` 改為 `await engine.RecognizeAsync()`，�
 A: 取得 `result.Text` 後，呼叫 `File.WriteAllText(@"output.json", result.Text);`。之後可使用 `JObject.Parse(File.ReadAllText(...))` 重新載入。
 
 ## 下一步
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

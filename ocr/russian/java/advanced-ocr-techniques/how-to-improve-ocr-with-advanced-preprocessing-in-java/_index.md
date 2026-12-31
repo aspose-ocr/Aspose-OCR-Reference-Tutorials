@@ -22,10 +22,6 @@ title: Как улучшить OCR с помощью продвинутой пр
 url: /ru/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить OCR с помощью продвинутой предобработки в Java
 
 Когда‑нибудь задавались вопросом **how to improve OCR** результатов, когда ваши сканы выглядят как беспорядок? Возможно, документ повернут, покрыт зернистыми артефактами или просто имеет слишком низкий контраст для чтения. Хорошая новость в том, что несколько шагов предобработки могут превратить нечеткое изображение в чистый, машинно‑читаемый текст — без волшебства.
@@ -203,8 +199,3 @@ public class PreprocessDemo {
 ![Как улучшить предобработку OCR](/images/ocr-preprocess-example.png "как улучшить OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

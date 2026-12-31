@@ -35,10 +35,6 @@ title: วิธีใช้ OCR ใน C# ด้วยการจดจำภ�
 url: /th/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# กับการจดจำภาพ
 
 หากคุณต้องการ **วิธีใช้ OCR** ในแอปพลิเคชัน C# คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด ไม่ว่าคุณจะกำลังแปลงสัญญาที่สแกนเป็นดิจิทัลหรือดึงข้อมูลจากรูปภาพ คุณจะได้เรียนรู้การ **จดจำไฟล์ภาพข้อความ** อย่างรวดเร็วและเชื่อถือได้
@@ -183,8 +179,3 @@ class Program
 - [ใช้ Windows.Media.Ocr เพื่อจดจำภาพข้อความใน C# – คู่มือ OCR เต็มรูปแบบ](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพแบบอะซิงโครนัส](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [วิธีใช้ OCR ใน C# – ดึงข้อความจากภาพด้วย Aspose OCR](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

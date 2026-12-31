@@ -46,10 +46,6 @@ title: 如何提升 OCR — 完整指南提升準確度
 url: /zh-hant/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR – 完整指南提升準確度
 
 有沒有想過 **how to improve OCR**，但輸出卻像是一團亂碼？你並不是唯一遇到這種情況的人。大多數開發者在從影像取得的原始文字充斥錯字、缺字或奇怪的換行時，往往卡住。好消息是？一個輕量級的後處理器就能把這些雜訊轉換成乾淨、可搜尋的文字，而不必更換 OCR 引擎。
@@ -307,11 +303,5 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像擷取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [提升 OCR 準確度 – OCR 偵測區域模式](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

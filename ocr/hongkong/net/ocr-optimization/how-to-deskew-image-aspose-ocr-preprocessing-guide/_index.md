@@ -20,10 +20,6 @@ title: 如何校正圖像傾斜 – Aspose OCR 前置處理指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正圖像 – 完整 Aspose OCR 指南
 
 有沒有想過在將 **how to deskew image** 檔案送入 OCR 引擎前先校正圖像？你並不是唯一的疑問。歪斜的掃描或斜角拍攝的照片會影響文字辨識，導致輸出雜亂。
@@ -214,8 +210,3 @@ class PreprocessDemo
 有任何問題或特殊情況想討論？留下評論，我們一起排除故障。祝程式開發愉快！  
 
 ![校正圖像範例](deskew-example.png "校正圖像範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

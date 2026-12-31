@@ -46,10 +46,6 @@ title: 將筆記轉換為文字 – 使用 Aspose OCR 修正錯誤
 url: /zh-hant/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將筆記轉換為文字 – 使用 Aspose OCR 修正錯誤
 
 如果你需要**將筆記轉換為文字**且已厭倦手動更正 OCR 錯誤，這裡正是你的理想之處。手寫文字轉文字的流程常常誤讀字母、遺漏字元或交換相似符號，導致產生雜訊輸出，需要繁瑣的清理。Aspose OCR 內建的拼寫檢查引擎會自動**提取乾淨的文字**，並且可以透過**自訂字典**擴充以支援領域特定詞彙。在本**Java OCR 教學**中，我們將逐步示範完整且可執行的範例，載入你的筆記掃描圖像、執行 OCR，並回傳整理過、可搜尋的文字。
@@ -265,10 +261,3 @@ public class SpellCheckDemo {
 - [如何在 Java 手寫筆記中使用拼寫檢查進行 OCR 圖像](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [使用 Aspose OCR Java 教學偵測圖像語言](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [使用 Java 完整 OCR 指南與拼寫檢查從圖像提取文字](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

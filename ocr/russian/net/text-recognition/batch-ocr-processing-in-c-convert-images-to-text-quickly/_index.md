@@ -49,10 +49,6 @@ title: Пакетная обработка OCR в C# — быстрое прео
 url: /ru/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетная обработка OCR в C# – Быстрое преобразование изображений в текст
 
 Задумывались ли вы когда‑нибудь, как выполнить **batch OCR processing** целой папки сканов без написания отдельного цикла для каждого файла? Вы не одиноки. Во многих проектах — например, автоматизация обработки счетов, архивирование старых документов или даже простая личная утилита «фото‑в‑текст» — вам нужно **convert images to text** в больших объёмах.  
@@ -294,8 +290,3 @@ connection.Execute(
 - [Извлечение текста из изображений с помощью операции OCR по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Как пакетно выполнять OCR изображений со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Как извлекать текст из ZIP‑архивов с помощью Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

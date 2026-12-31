@@ -25,10 +25,6 @@ title: Tworzenie przeszukiwalnego PDF w C# – Przewodnik krok po kroku
 url: /pl/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF w C# – Pełny poradnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego dokumentu, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem, gdy ich przepływ pracy wymaga przeszukiwalnego archiwum, a nie płaskiego obrazu. Dobra wiadomość? Kilka linijek C# i Aspose OCR pozwala zamienić dowolny zeskanowany plik TIFF (lub inny obraz) w plik PDF/A‑2b, który jest od razu przeszukiwalny i gotowy do wyodrębniania tekstu.
@@ -194,8 +190,3 @@ Właśnie omówiliśmy, jak **create searchable PDF** w C# przy użyciu Aspose�
 Co dalej? Spróbuj przetworzyć dziesiątki plików TIFF jednocześnie, eksperymentuj z różnymi językami OCR lub zintegrować wynik z systemem zarządzania dokumentami. Możesz także rozważyć dodanie znaków wodnych, podpisów cyfrowych lub kompresję końcowego PDF w celu zwiększenia efektywności przechowywania.
 
 Śmiało zostaw komentarz, jeśli napotkasz problem, lub podziel się, jak rozbudowałeś ten przykład w swoich projektach. Miłego kodowania i ciesz się przekształcaniem statycznych skanów w przeszukiwalne, przyszłościowe PDFy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

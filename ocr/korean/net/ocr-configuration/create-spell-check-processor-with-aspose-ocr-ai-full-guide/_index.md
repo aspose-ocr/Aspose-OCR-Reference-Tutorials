@@ -63,10 +63,6 @@ title: Aspose OCR AI를 활용한 맞춤법 검사 프로세서 만들기 – �
 url: /ko/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI로 맞춤법 검사 프로세서 만들기 – 전체 가이드
 
 OCR 파이프라인을 위해 **맞춤법 검사 프로세서**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 문서 자동화 프로젝트에서 원시 OCR 출력은 오타로 가득 차 있으며, 이를 수동으로 수정하는 것은 자동화의 목적에 어긋납니다.
@@ -298,8 +294,6 @@ This is an example
 
 모델을 다운로드해야 하는 경우 다음과 같은 짧은 로그 라인이 표시됩니다:
 
-
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색할 수 있도록 돕습니다.
@@ -307,8 +301,3 @@ This is an example
 - [이미지에서 맞춤법 검사로 OCR 정확도 향상](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 사용한 이미지 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

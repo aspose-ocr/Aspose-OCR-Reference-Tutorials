@@ -24,10 +24,6 @@ title: Tabellen extraheren uit afbeelding – Complete Aspose OCR Java-gids
 url: /nl/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen extraheren uit afbeelding – Complete Aspose OCR Java-gids
 
 Heb je ooit **extract tables from image** bestanden moeten extraheren maar liep je tegen een muur aan? Misschien heb je een gescande bon of een gefotografeerde factuur en zijn de tabelgegevens begraven in een PNG. In deze tutorial zie je precies hoe je *load image for OCR* laadt, die foto omzet in gestructureerde rijen, en **convert image table text** naar iets waarmee je in Java kunt werken.  
@@ -242,11 +238,4 @@ Probeer vervolgens de output te koppelen aan een CSV‑bestand, de rijen in een 
 
 Heb je vragen over het verwerken van bonnen met lage resolutie of het opschalen naar batchverwerking? Laat een reactie achter hieronder, en happy coding!  
 
-![Voorbeeld van tabellen extraheren uit afbeelding](https://example.com/assets/extract-tables-from-image.png "Extract tables from image – voorbeeldoutput")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

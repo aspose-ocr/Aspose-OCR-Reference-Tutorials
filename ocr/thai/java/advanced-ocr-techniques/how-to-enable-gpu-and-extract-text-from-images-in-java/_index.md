@@ -48,10 +48,6 @@ title: วิธีเปิดใช้งาน GPU และดึงข้�
 url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU และดึงข้อความจากรูปภาพใน Java
 
 หากคุณต้องการ **วิธีเปิดใช้งาน GPU** สำหรับการจดจำอักขระด้วยแสง (OCR) คู่มือนี้จะแสดงขั้นตอนที่แน่นอน โดยการเปิดการเร่งความเร็วด้วย GPU คุณสามารถ **จดจำข้อความจากรูปภาพ** ได้เร็วหลายเท่ากว่าการประมวลผลด้วย CPU‑only ตัวอย่างใช้ Aspose OCR for Java แต่แนวคิดสามารถใช้กับไลบรารี OCR ที่รองรับ GPU ใดก็ได้
@@ -236,8 +232,3 @@ public class GpuEnabledOcrExample {
 - [วิธีอ่านข้อความจากรูปภาพใน Java ด้วย Aspose OCR – คู่มือเต็ม](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR – บทเรียน OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java: แปลงรูปภาพเป็นข้อความด้วย Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

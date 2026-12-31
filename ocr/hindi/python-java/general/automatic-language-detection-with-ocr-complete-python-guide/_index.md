@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: ऑसीआर में स्वचालित भाषा पहचान को आसान बनाया गया है। सीखें कैसे इमेज ओसीआर
   लोड करें, ऑटो भाषा पहचान सक्षम करें, और कुछ ही चरणों में टेक्स्ट इमेज को पहचानें।
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -51,10 +51,6 @@ tags:
 title: OCR के साथ स्वचालित भाषा पहचान – पूर्ण पायथन गाइड
 url: /hi/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # स्वचालित भाषा पहचान OCR के साथ – पूर्ण Python गाइड
 
@@ -214,8 +210,6 @@ python automatic_language_detection_ocr.py
 
 ## दृश्य सारांश
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* स्वचालित भाषा पहचान का उदाहरण आउटपुट, जिसमें पता लगी भाषा कोड और निकाला गया बहुभाषी टेक्स्ट दिखाया गया है।
 
 ---
@@ -237,8 +231,3 @@ python automatic_language_detection_ocr.py
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

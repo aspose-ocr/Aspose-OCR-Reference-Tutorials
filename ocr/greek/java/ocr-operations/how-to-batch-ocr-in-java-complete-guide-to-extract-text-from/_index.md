@@ -46,10 +46,6 @@ title: Πώς να εξάγετε κείμενο από εικόνες σε Java
 url: /el/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από εικόνες σε Java με batch OCR
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνες** γρήγορα και χωρίς να γράψετε βρόχο για κάθε αρχείο, το batch OCR είναι η λύση. Σε πολλά πραγματικά έργα λαμβάνετε έναν φάκελο γεμάτο σαρώσεις—αποδείξεις PNG, στιγμιότυπα JPG ή πολυσελίδες TIFF—και πρέπει να τις μετατρέψετε σε αναζητήσιμο κείμενο. Το Aspose OCR σας επιτρέπει να το κάνετε αυτό με μία κλήση μεθόδου που επεξεργάζεται αρχεία PNG, JPG και TIFF μαζί, εξοικονομώντας χρόνο ανάπτυξης και κύκλους CPU.
@@ -300,11 +296,3 @@ ocrProcessor.setResolution(300); // increase DPI for better accuracy
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

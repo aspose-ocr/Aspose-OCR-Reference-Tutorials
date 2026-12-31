@@ -22,10 +22,6 @@ title: C#でバッチOCRを行う方法 – PNGからテキストを抽出
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR を実行する方法 – PNG からテキストを抽出
 
 **バッチ OCR** で大量のスクリーンショットを個別にプログラムを書かずに処理したいと思ったことはありませんか？ あなたは一人ではありません。多くのプロジェクトで、テキスト抽出が必要な PNG が何十枚もあり、1 枚ずつ処理するのは面倒です。  
@@ -88,8 +84,6 @@ var imagePaths = new List<string>
 ```
 
 `YOUR_DIRECTORY` を実際のフォルダー パスに置き換えてください。動的に取得したい場合は `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` を使ってリストに流し込むこともできます。重要なのは、**PNG からテキストを抽出** するには正しいファイル名をキューに渡すだけという点です。
-
-![バッチ OCR ワークフロー](https://example.com/placeholder.png "PNG ファイルのコレクションに対してバッチ OCR を実行するフローを示す図")
 
 *画像代替テキスト: バッチ OCR ワークフロー図*
 
@@ -221,8 +215,3 @@ lic.SetLicense("Aspose.OCR.lic");
 並列度を調整したり、独自の画像ソースに差し替えたり、結果を検索インデックスに流し込んだりして自由にカスタマイズしてください。**C# でバッチ OCR をマスターすれば、可能性は無限大です。**
 
 Happy coding, and may your OCR runs be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

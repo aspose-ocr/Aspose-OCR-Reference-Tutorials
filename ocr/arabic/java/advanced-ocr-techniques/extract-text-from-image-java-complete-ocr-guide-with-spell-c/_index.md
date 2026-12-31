@@ -74,10 +74,6 @@ title: 'مثال Aspose OCR Java: استخراج النص من صورة'
 url: /ar/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال Aspose OCR Java: استخراج النص من الصورة
 
 هل احتجت يومًا إلى **extract text from image java** لكن الناتج كان مليئًا بالأخطاء الإملائية؟ لست وحدك. الإيصالات الممسوحة ضوئيًا، لقطات الشاشة الضوضائية، وملفات PDF منخفضة الدقة كلها تنتج نتائج فوضوية، ومعظم المطورين ينتهي بهم الأمر بتنظيف النص يدويًا.  
@@ -291,10 +287,3 @@ public class SpellCorrectionTutorial {
 
 - [التعرف على النص من الصورة في Java كامل Aspose Ocr Spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [مثال Java Ocr تحميل الصورة والتعرف على النص باستخدام Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

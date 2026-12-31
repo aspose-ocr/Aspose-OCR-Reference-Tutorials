@@ -21,10 +21,6 @@ title: Конвертировать изображение в JSON с помощ
 url: /ru/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # конвертировать изображение в json с помощью Aspose OCR – пошаговое руководство
 
 Когда‑нибудь вам нужно было **convert image to json** для downstream API, но вы не знали, с чего начать? Вы не одиноки. Во многих сценариях конвейера данных сначала нужно **read text from jpg** файлы, превратить этот сырой текст в структурированный формат и затем отправить его как JSON.  
@@ -159,8 +155,3 @@ class Program
 Попробуйте — замените `form.jpg` на отсканированный счёт, чек или даже рукописную записку. Как только вы увидите вывод JSON, вы оцените, насколько безболезненным может быть OCR, когда правильная библиотека делает всю тяжёлую работу.
 
 Есть вопросы, сценарии с краевыми случаями или идеи для следующего руководства? Оставьте комментарий ниже или напишите мне в Twitter. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wyodrębnij tekst z PNG – Odczytaj tekst z obrazu za pomocą OCR
 url: /pl/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PNG – Odczytywanie tekstu z obrazu przy użyciu OCR
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z PNG**, ale nie byłeś pewien, która biblioteka da Ci niezawodne wyniki? Nie jesteś sam — programiści ciągle pytają: „Jak odczytać tekst z plików obrazów, takich jak paragony, bez pisania własnej sieci neuronowej?” Dobra wiadomość jest taka, że Aspose OCR wykonuje ciężką pracę za Ciebie, a dodatkowo możesz uruchomić GPU, aby przyspieszyć działanie.
@@ -252,8 +248,3 @@ Omówiliśmy, jak **wyodrębnić tekst z plików PNG** przy użyciu Aspose OCR, 
 Eksperymentuj — OCR to niezwykle elastyczne narzędzie, gdy znasz właściwe pokrętła. Jeśli napotkasz problemy, zostaw komentarz poniżej lub zajrzyj do dokumentacji API Aspose OCR po bardziej szczegółowe informacje.
 
 Miłego kodowania i przyjemności z zamieniania uciążliwych PNG‑paragonów w przeszukiwalny tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

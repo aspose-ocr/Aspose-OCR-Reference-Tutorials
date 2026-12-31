@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Töltsd le gyorsan az OCR modellt az Aspose OCR Python segítségével. Tanuld
   meg, hogyan állítsd be a modell könyvtárát, konfiguráld a modell útvonalát, és hogyan
   töltsd le a modellt néhány sorban.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -23,10 +23,6 @@ tags:
 title: OCR modell letöltése az Aspose OCR Python segítségével – Lépésről lépésre útmutató
 url: /hu/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ocr modell letöltése – Teljes Aspose OCR Python útmutató
 
@@ -250,8 +246,3 @@ Lépésről lépésre bemutattuk, hogyan **letöltsd az ocr modellt** az Aspose 
 Ezután érdemes lehet megvizsgálni a tényleges OCR hívást (`ocr_ai.recognize_image(...)`) vagy egy másik Hugging Face modellt kipróbálni a pontosság növelése érdekében. Bármelyik úton is jársz, az itt felépített alap – tiszta konfiguráció, automatikus letöltés és útvonal ellenőrzés – megkönnyíti a jövőbeli integrációkat.
 
 Van kérdésed a széljegyekkel kapcsolatban, vagy szeretnéd megosztani, hogyan állítottad be a modell könyvtárát felhőalapú telepítésekhez? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

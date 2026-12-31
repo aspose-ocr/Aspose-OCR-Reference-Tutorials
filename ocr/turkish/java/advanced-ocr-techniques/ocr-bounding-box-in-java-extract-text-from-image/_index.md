@@ -32,10 +32,6 @@ title: Java'da OCR Sınır Kutusu – Görüntüden Metin Çıkarma
 url: /tr/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Sınırlama Kutusu – Görüntüden Metin Çıkarma
 
 Her zaman bir Java görüntüsündeki her metin parçası için **ocr bounding box** nasıl alınır merak ettiniz mi? Bu öğreticide **görüntüden metin çıkarma**, **görüntüden metin okuma** ve **jpg dosyalarından metin tanıma** sırasında **ocr confidence score** nasıl görüntülenir göstereceğiz. Kısa cevap? Modern bir OCR kütüphanesiyle birkaç satır kod ve her çağrının neden önemli olduğuna dair bir açıklama.
@@ -183,18 +179,12 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

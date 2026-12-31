@@ -24,10 +24,6 @@ title: Преобразование изображения в текст с по
 url: /ru/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация изображения в текст с помощью Aspose OCR Java – Полный учебник
 
 Когда‑то вам нужно было **конвертировать изображение в текст**, но результаты выглядели как набор бессмысленных символов? Вы не одиноки — многие разработчики сталкиваются с тем же, когда вывод OCR содержит опечатки, пропущенные символы или просто нелепый набор.  
@@ -244,10 +240,3 @@ public class ConvertImageToText {
 - Интеграцией вывода в поисковый индекс, такой как Elasticsearch, для быстрого поиска по документам  
 
 Если столкнётесь с проблемами или у вас есть идеи для расширения, оставляйте комментарий ниже. Приятного кодинга и наслаждайтесь превращением картинок в индексируемый текст! 
-
-![пример конвертации изображения в текст](image-placeholder.png "пример конвертации изображения в текст")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

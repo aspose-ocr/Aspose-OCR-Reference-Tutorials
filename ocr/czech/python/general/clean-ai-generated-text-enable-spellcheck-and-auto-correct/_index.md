@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Okamžitě vyčistěte AI generovaný text pomocí vestavěné kontroly pravopisu.
   Naučte se, jak povolit kontrolu pravopisu, použít postprocesor a automaticky opravit
   AI text během několika minut.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: Vyčistit AI generovaný text – povolit kontrolu pravopisu a automatické opravy
 url: /cs/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Povolení kontroly pravopisu a automatické opravy
 
@@ -172,8 +168,6 @@ Tím se udržuje nízká spotřeba paměti a stále poskytuje stejnou kvalitu **
 
 Níže je jednoduchý diagram toku ilustrující proces od surového výstupu po vyčištěný text.
 
-![workflow čistého AI generovaného textu](https://example.com/images/clean-ai-text-workflow.png "Diagram ukazující, jak surový výstup AI prochází post‑processorem kontroly pravopisu a stává se clean ai generated text")
-
 *Alt text:* workflow čistého AI generovaného textu
 
 ## Shrnutí: Proč je to důležité
@@ -195,8 +189,3 @@ Neváhejte experimentovat: vyměňte vestavěnou kontrolu pravopisu za externí 
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké problémy při **cleaning AI generated text**, zanechte komentář níže nebo mi pošlete zprávu na Twitteru. Udržujme ty výstupy zářivé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

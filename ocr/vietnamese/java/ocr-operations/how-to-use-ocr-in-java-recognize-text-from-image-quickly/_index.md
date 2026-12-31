@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong Java – Nhận dạng văn bản từ hình 
 url: /vi/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong Java – Nhận Dạng Văn Bản từ Hình Ảnh Nhanh Chóng
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để lấy văn bản từ một bức ảnh biên lai chưa? Có thể bạn đã thử một vài công cụ trực tuyến, chỉ để nhận được các ký tự lộn xộn hoặc định dạng mà bạn không thể phân tích. Tin tốt là với một vài dòng mã Java, bạn có thể **nhận dạng văn bản từ hình ảnh**, **trích xuất văn bản từ PNG** biên lai, và thậm chí **chuyển biên lai sang JSON** để xử lý downstream.  
@@ -240,8 +236,3 @@ Chúng ta đã bao phủ **cách sử dụng OCR** trong Java để **nhận d�
 Tiếp theo, bạn có thể khám phá các kịch bản nâng cao: đưa JSON vào Apache Kafka để xử lý thời gian thực, áp dụng regex để lấy tổng các mục, hoặc tích hợp với dịch vụ OCR đám mây để mở rộng quy mô. Dù bạn chọn gì, những nguyên tắc cơ bản vừa học sẽ luôn hữu ích.
 
 Có câu hỏi, hoặc gặp khó khăn khi thực hiện? Hãy để lại bình luận bên dưới, chúng mình sẽ cùng giải quyết. Chúc bạn lập trình vui vẻ, và tận hưởng việc biến những bức ảnh biên lai lộn xộn thành dữ liệu sạch, có thể tìm kiếm!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

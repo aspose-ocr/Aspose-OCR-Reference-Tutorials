@@ -32,10 +32,6 @@ title: Ví dụ Aspose OCR Java – Hướng dẫn đầy đủ để tải ản
 url: /vi/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Hướng Dẫn Đầy Đủ Để Tải Ảnh, Sửa Chính Tả, và Xử Lý OCR
 
 Bạn đã bao giờ cần một **ví dụ Aspose OCR Java** hoạt động ngay từ đầu chưa? Bạn không phải là người duy nhất—các nhà phát triển thường nhìn vào một ảnh chụp mờ và tự hỏi tại sao văn bản trích xuất ra lại lộn xộn. Tin tốt là engine OCR của Aspose đã tích hợp sẵn tính năng sửa chính tả, và bạn thậm chí có thể chèn danh sách từ của riêng mình. Trong hướng dẫn này, chúng ta sẽ đi qua các bước tải ảnh OCR, bật tính năng sửa lỗi, tùy chọn thiết lập từ điển tùy chỉnh, và cuối cùng xử lý OCR ảnh để có được văn bản sạch, dễ đọc.  
@@ -185,8 +181,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Come eseguire OCR batch in C# – Guida completa per estrarre testo dalle
 url: /it/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR batch in C# – Guida completa per estrarre testo dalle immagini
 
 Ti sei mai chiesto **come fare OCR batch** su una dozzina di ricevute scannerizzate senza scrivere un programma separato per ogni file? Non sei l'unico. In molti progetti reali la necessità di **estrarre testo dalle immagini** in modo rapido e affidabile è un problema quotidiano.  
@@ -189,8 +185,3 @@ Tutte queste estensioni si basano ancora sullo stesso **c# OCR engine** che hai 
 Hai appena imparato **come fare OCR batch** in C# usando `OcrEngine` di Aspose. Creando il motore una sola volta, preparando un elenco di file immagine e chiamando `RecognizeBatch` con un semplice callback di anteprima, puoi estrarre **testo dalle immagini** in modo efficiente su larga scala. Regola le impostazioni del motore per una maggiore precisione, aggiungi la gestione degli errori, e avrai una pipeline pronta per la produzione per **batch text extraction**.
 
 Buona programmazione, e che le tue esecuzioni OCR siano rapide e prive di errori!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: recognize text in jpg with Aspose OCR – Complete C# Guide
 url: /net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text in jpg – Complete C# Guide
 
 Ever needed to **recognize text in jpg** files but weren’t sure which library to pick? You’re not alone. Many developers hit the same wall when they first try to pull words out of a photograph or scanned document.  
@@ -229,10 +225,3 @@ From here you might:
 Give it a try, experiment with different image qualities, and let the OCR engine do the heavy lifting. Happy coding!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

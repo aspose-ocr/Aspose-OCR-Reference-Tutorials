@@ -22,10 +22,6 @@ title: Aspose OCR을 사용하여 스캔 파일에서 검색 가능한 PDF 만�
 url: /ko/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 스캔 파일에서 검색 가능한 PDF 만들기
 
 스캔한 문서가 쌓여 있을 때 **검색 가능한 PDF를 만들**고 싶지만 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 문서 관리 파이프라인을 구축할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 **스캔된 PDF를 변환**하고 OCR을 적용한 뒤 이미지 품질을 몇 줄의 C# 코드만으로 미세 조정할 수 있다는 것입니다.
@@ -229,8 +225,3 @@ A: PDF를 로드한 뒤 `ocrEngine.ExtractText();` 를 호출하면 평문 문�
 코드 사용 중 어려움이 있거나 유용한 팁을 발견하면 댓글로 알려 주세요. 즐거운 코딩 되시고, 즉시 검색 가능한 PDF를 마음껏 활용하시기 바랍니다! 
 
 ![검색 가능한 PDF 흐름도: OCR 엔진 → 언어 설정 → PDF 저장 옵션 → 검색 가능한 PDF 출력](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

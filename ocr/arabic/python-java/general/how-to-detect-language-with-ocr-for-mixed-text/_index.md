@@ -22,10 +22,6 @@ title: كيفية اكتشاف اللغة باستخدام OCR للنص المخ
 url: /ar/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية اكتشاف اللغة باستخدام OCR للنص المختلط
 
 اكتشاف اللغة في الصور باستخدام Aspose OCR هو تحدٍ شائع عند التعامل مع مستندات متعددة اللغات. هل تساءلت يومًا **how to extract text from image** التي تحتوي على كل من الإنجليزية والفرنسية في نفس الصفحة؟ في هذا الدرس سنستعرض مثالًا كاملاً وقابلاً للتنفيذ يوضح لك بالضبط كيفية استخدام OCR لتحديد اللغة، استخراج النص، ومعالجة سيناريوهات اللغات المختلطة بسهولة.
@@ -126,8 +122,3 @@ Total: $1,250.00
 - تعمّق في حالات **mixed language OCR** الأكثر تعقيدًا، مثل المستندات التي تتنقل بين ثلاث لغات أو أكثر.
 
 لا تتردد في تعديل الكود، واختباره على صورك الخاصة، ودع المحرك يقوم بالعمل الشاق. إذا واجهت أي مشاكل، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: इमेज को जल्दी टेक्स्ट में बदलें—जानें कैसे इमेज से टेक्स्ट निकालें और
   Aspose OCR का उपयोग करके Python में PNG से टेक्स्ट पहचानें। चरण‑दर‑चरण गाइड।
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -24,10 +24,6 @@ title: 'छवि को टेक्स्ट में बदलें: Aspose
   निकालें'
 url: /hi/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज को टेक्स्ट में बदलें – पूर्ण Python गाइड
 
@@ -242,8 +238,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 अगला कदम क्या है? स्क्रिप्ट को स्कैन किए हुए रसीदों के फ़ोल्डर पर चलाएँ, या OCR आउटपुट को सर्चेबल SQLite डेटाबेस में इंटीग्रेट करें। संभावनाएँ अनंत हैं, और Aspose OCR के साथ आपके पास एक भरोसेमंद इंजन है।
 
 यदि कोई समस्या आती है, तो नीचे कमेंट करें या उन्नत कॉन्फ़िगरेशन विकल्पों के लिए Aspose OCR डॉक्यूमेंटेशन देखें। हैप्पी कोडिंग, और तस्वीरों को सर्चेबल टेक्स्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

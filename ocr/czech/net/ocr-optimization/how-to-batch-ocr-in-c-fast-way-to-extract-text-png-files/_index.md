@@ -22,10 +22,6 @@ title: Jak provádět dávkové OCR v C# – Rychlý způsob, jak extrahovat tex
 url: /cs/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Rychlý způsob extrakce textu z PNG souborů
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** celé složky snímků obrazovky, aniž byste museli psát smyčku pro každý soubor? Nejste v tom sami. V mnoha projektech – například digitalizace faktur nebo archivace naskenovaných účtenek – skončíte s desítkami, někdy stovkami PNG souborů, ze kterých je potřeba získat text. Dobrá zpráva? S Aspose.OCR můžete **extrahovat text z PNG** obrázků paralelně a celý proces lze zabalit do několika řádků C#.
@@ -242,8 +238,3 @@ Nyní máte solidní, připravený recept na **jak provádět hromadné OCR** ad
 Jste připraveni na další krok? Zkuste změnit callback tak, aby výsledky ukládal do databáze, nebo přidejte předzpracování obrazu (např. deskew) před OCR. Vzor se dobře škáluje, takže jej můžete přizpůsobit libovolnému scénáři hromadného zpracování.
 
 Šťastné programování a ať jsou vaše OCR pipeline rychlé a bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

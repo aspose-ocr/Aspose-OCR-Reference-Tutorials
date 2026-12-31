@@ -23,10 +23,6 @@ title: حفظ الجدول كملف CSV في C# – دليل Aspose OCR الكا
 url: /ar/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الجدول كملف CSV في C# – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا كيف **تحفظ الجدول كملف CSV** عندما يكون لديك فقط فاتورة ممسوحة ضوئيًا أو لقطة شاشة لجدول بيانات؟ لست وحدك. في العديد من المشاريع الواقعية، تكون بيانات المصدر مخزنة في صور، وتحويل تلك البيانات إلى صيغة قابلة للقراءة آليًا يبدو كعملية صعبة.  
@@ -50,8 +46,6 @@ url: /ar/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 | معرفة أساسية بـ C# | لتعديل المثال وفقًا لسيناريوك الخاص |
 
 إذا كان أي من هذه غير مألوف لك، فقط احصل على أحدث .NET SDK من Microsoft وقم بتثبيت حزمة NuGet باستخدام `dotnet add package Aspose.OCR`. لا توجد مكتبات خارجية أخرى مطلوبة.
-
-![Diagram showing how to save table as csv using Aspose OCR](image-placeholder.png "save table as csv diagram")
 
 ## الخطوة 1: تحميل الصورة التي تحتوي على الجدول
 
@@ -260,8 +254,3 @@ class Program
 لا تتردد في التجربة—غيّر الفاصل، أضف سجلات، أو دمج مع واجهة ويب API تستقبل الصور مباشرة. السماء هي الحد، والآن لديك أساس قوي لأي سير عمل **حفظ جدول كملف CSV**.
 
 برمجة سعيدة، ولتكن ملفات CSV دائمًا مرتبة تمامًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

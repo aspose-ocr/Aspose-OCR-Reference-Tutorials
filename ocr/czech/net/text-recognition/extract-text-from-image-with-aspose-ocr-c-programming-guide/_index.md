@@ -24,10 +24,6 @@ title: Extrahovat text z obrázku pomocí Aspose OCR – Průvodce programován�
 url: /cs/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – Průvodce programováním v C#
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna zvládne cyrilické znaky bez problémů? Nejste v tom sami. V mnoha projektech—skenování faktur, ověřování pasů nebo rychlé poznámky—je získání spolehlivého textu z obrázku nezbytné.  
@@ -192,8 +188,3 @@ Právě jsme ukázali, jak **extrahovat text z obrázku** pomocí Aspose OCR, 
 Vyzkoušejte to na vlastních snímcích obrazovky, vyměňte jazykový balíček za arabštinu nebo čínštinu a uvidíte, jak stejný vzor funguje po celém světě. Šťastné programování a ať jsou vaše výsledky OCR vždy naprosto čisté! 
 
 ![Příklad extrahování textu z obrázku](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

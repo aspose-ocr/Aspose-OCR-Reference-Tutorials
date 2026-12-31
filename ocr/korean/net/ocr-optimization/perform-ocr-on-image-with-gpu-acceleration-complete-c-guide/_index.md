@@ -23,10 +23,6 @@ title: GPU 가속으로 이미지 OCR 수행 – 완전 C# 가이드
 url: /ko/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 가속을 이용한 이미지 OCR 수행 – 완전한 C# 가이드
 
 거대한 TIFF 파일 때문에 CPU가 버거워 본 적 있나요? 혼자가 아닙니다. 실제 프로젝트에서는 큰 문서를 처리할 때 몇 초가 몇 분으로 늘어날 수 있으며, 이는 사용자와 예산 모두에 부담이 됩니다.  
@@ -198,8 +194,3 @@ namespace GpuOcrDemo
 언제든 실험해 보세요—`OcrLanguage.English` 를 다른 언어로 바꾸거나, 다양한 이미지 포맷을 시도하거나, 엔진을 ASP.NET API에 통합하는 등 가능성은 무한합니다. **GPU OCR을** 책임감 있게 활용한다면, OCR 작업이 번개처럼 빠르게 실행될 것입니다.
 
 행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

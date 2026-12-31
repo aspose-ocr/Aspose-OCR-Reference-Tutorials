@@ -47,10 +47,6 @@ title: Opravte text generovaný AI pomocí vlastního postprocesoru pro kontrolu
 url: /cs/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správný AI generovaný text s vlastním post‑procesorem pro kontrolu pravopisu
 
 Pokud potřebujete **opravit AI generovaný text**, tento průvodce vám ukáže stručný způsob, jak to provést v Pythonu. **Aplikací kontroly pravopisu** jako post‑procesoru můžete automaticky odstranit všechny překlepy nebo gramatické chyby, které může jazykový model vytvořit.
@@ -222,11 +218,4 @@ Neváhejte experimentovat s volitelnými nastaveními a sdílet své vylepšení
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
-- [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'วิธีทำ OCR รูปภาพ: เพิ่มความ�
 url: /th/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพ – เพิ่มคอนทราสต์และลบนอยส์ใน C#
 
 เคยสงสัยไหมว่า **วิธีทำ OCR รูปภาพ** ที่เอียง มีนอยส์ หรืออ่านยาก? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น การสแกนใบเสร็จหรือดิจิไทซ์เอกสารเก่า—ภาพดิบมักไม่สมบูรณ์ ข่าวดีคือ ด้วยบรรทัดโค้ด C# ไม่กี่บรรทัดและ Aspose OCR คุณสามารถ **ลบนอยส์ของภาพ**, **เพิ่มคอนทราสต์ของภาพ**, และสุดท้าย **ดึงข้อความจากภาพ** ได้โดยไม่ต้องลำบาก
@@ -143,8 +139,3 @@ Thank you for your business!
 
 ### สามารถรันใน Web API ได้ไหม?  
 ทำได้แน่นอน ห่อหุ้มโลจิกเดียวกันในคอนโทรลเลอร์ ASP.NET Core รับ `IFormFile` แล้วคืนผล OCR เป็น JSON อย่าลืม Dispose อ็อบเจ็กต์ `Image` เพื่อป้องกันการรั่วของทรัพยากร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

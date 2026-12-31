@@ -23,10 +23,6 @@ title: Taranmış Belgeden Aranabilir PDF Oluşturma – Tam C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Belgesinden Aranabilir PDF Oluşturma – Tam C# Rehberi
 
 Hiç **aranabilir PDF** oluşturmak istediğinizde kağıt taramasından nasıl başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz; birçok geliştirici ilk kez yalnızca görüntü içeren PDF yığınıyla karşılaştığında bu duvara çarpar. İyi haber şu ki, birkaç satır C# ve Aspose OCR ile **tarama PDF'yi dönüştürebilir**, gizli metni çıkarabilir ve yerel bir PDF gibi davranan bir dosya elde edebilirsiniz.  
@@ -41,8 +37,6 @@ Bu öğreticide tüm süreci adım adım inceleyeceğiz—**PDF metnini tanıma*
 - Sevdiğiniz bir IDE (Visual Studio, Rider veya VS Code)  
 
 Hepsi bu—harici hizmetler yok, karmaşık komut satırı araçları yok. Hadi başlayalım.
-
-![Aranabilir PDF oluşturma örneği](https://example.com/create-searchable-pdf.png "aranabilir pdf örneği")
 
 ## Adım 1 – Projenizi Oluşturun ve Aspose.OCR’ı Yükleyin
 
@@ -243,8 +237,3 @@ C#’ta **aranabilir PDF** dosyaları oluşturmak için ihtiyacınız olan her �
 Sırada ne var? Arka plan servisinde toplu işler işleyin, özel görüntü ön işleme deneyin ya da çıkarılan metni tam metin arama motoruna besleyin. **PDF OCR nasıl yapılır** temellerini kavradığınızda sınır yoktur.
 
 Bu rehberi faydalı bulduysanız paylaşın, kullanım senaryonuzu yorum olarak bırakın ya da PDF manipülasyonu ve belge otomasyonu üzerine diğer öğreticilerimize göz atın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

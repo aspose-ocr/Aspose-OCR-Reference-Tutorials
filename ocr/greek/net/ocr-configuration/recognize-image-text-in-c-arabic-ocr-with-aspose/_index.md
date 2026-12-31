@@ -25,10 +25,6 @@ title: Αναγνώριση κειμένου εικόνας σε C# – Αραβ
 url: /el/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου εικόνας σε C# – Αραβικό OCR με Aspose
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο εικόνας** από μια απόδειξη γραμμένη στα αραβικά αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν δουλεύουν με γραφές από δεξιά προς αριστερά. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο προς εκτέλεση παράδειγμα C# OCR που εξάγει αραβικό κείμενο, κατεβάζει αυτόματα το απαιτούμενο μοντέλο γλώσσας και εκτυπώνει το αποτέλεσμα στην κονσόλα.
@@ -218,8 +214,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - Επέκταση της λύσης σε άλλες γλώσσες από δεξιά προς αριστερά όπως εβραϊκά ή περσικά.
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές προεπεξεργασίας, και αφήστε το OCR να κάνει το δύσκολο μέρος. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

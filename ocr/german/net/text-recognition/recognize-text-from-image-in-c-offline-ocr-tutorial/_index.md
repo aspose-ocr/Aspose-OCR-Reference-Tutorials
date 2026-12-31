@@ -24,10 +24,6 @@ title: Text aus Bild in C# erkennen – Offline-OCR-Tutorial
 url: /de/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild erkennen – Vollständiger Offline-OCR-Leitfaden
 
 Haben Sie jemals **recognize text from image** benötigt, während Ihre Anwendung auf einem Rechner ohne Internetzugang läuft? Vielleicht bauen Sie einen Feld‑Geräte‑Scanner, ein sicheres Kiosk oder möchten einfach die Latenz von Cloud‑Diensten vermeiden. In diesem Tutorial führen wir Sie durch ein eigenständiges C#‑Programm, das **recognize text from image** mit Aspose OCR verwendet, und zeigen Ihnen außerdem, wie Sie **extract text from png** und korrekt **load image for ocr** durchführen, wenn die Ressourcen auf der Festplatte liegen.
@@ -238,8 +234,3 @@ Wenn Sie neugierig auf die Verarbeitung von PDFs sind, schauen Sie sich unseren 
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie gerne einen Kommentar unten – ich versuche Ihnen zu helfen, den Text aus jedem Bild zu extrahieren, egal wie hartnäckig er ist.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

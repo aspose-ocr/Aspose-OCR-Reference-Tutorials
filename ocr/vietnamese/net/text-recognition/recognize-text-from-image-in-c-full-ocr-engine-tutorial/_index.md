@@ -30,10 +30,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn đ�
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn đầy đủ về Engine OCR
 
 Bạn đã bao giờ cần **recognize text from image** nhưng không chắc thư viện C# nào nên chọn? Bạn không phải là người duy nhất—các nhà phát triển luôn phải vật lộn với việc chuyển các biên lai đã quét, ảnh chụp màn hình hoặc ghi chú viết tay thành văn bản có thể tìm kiếm. Tin tốt? Với một **OCR engine C#** hiện đại, bạn có thể thực hiện chỉ trong vài dòng, và sau đó **convert image to JSON** hoặc **convert image to XML** cho các quy trình tiếp theo.
@@ -256,8 +252,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

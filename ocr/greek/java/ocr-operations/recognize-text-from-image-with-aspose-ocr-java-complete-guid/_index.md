@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου από εικόνα με Aspose OCR
 url: /el/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Κειμένου από Εικόνα με Aspose OCR Java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σάρωση αποδείξεων, ψηφιοποίηση φορμών ή εξαγωγή λεζάντων από στιγμιότυπα—η λήψη καθαρού, ακατέργαστου κειμένου από ένα bitmap είναι καθημερινή δουλειά.  
@@ -206,8 +202,3 @@ public class SpellCorrectionDemo {
 Στη συνέχεια, ίσως θελήσετε να εξερευνήσετε **extract text from image** μαζικά, να πειραματιστείτε με hints γλώσσας, ή να ενσωματώσετε το αποτέλεσμα σε ευρετήριο αναζήτησης. Ό,τι και αν επιλέξετε, τα θεμέλια που καλύψαμε εδώ θα κρατήσουν την OCR pipeline σας αξιόπιστη και εύκολη στη συντήρηση.
 
 Έχετε κάποιο twist που δοκιμάζετε; Μη διστάσετε να αφήσετε σχόλιο ή να μοιραστείτε το δικό σας **Aspose OCR Java example**. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

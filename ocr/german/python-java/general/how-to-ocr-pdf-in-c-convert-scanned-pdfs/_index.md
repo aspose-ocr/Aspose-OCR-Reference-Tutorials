@@ -25,10 +25,6 @@ title: Wie man PDFs in C# OCRt – gescannte PDFs umwandeln
 url: /de/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF in C# OCRt – gescannte PDFs konvertieren
 
 Haben Sie schon einmal **wie man PDF OCRt** müssen, aber standen vor einer gescannten Datei, die nicht mitarbeiten wollte? Sie sind nicht allein. In vielen realen Projekten – denken Sie an die Digitalisierung von Rechnungen oder die Archivierung historischer Berichte – endet man häufig mit einem Stapel von Bildern, die in einem PDF versteckt sind, und der einzige Weg, sie durchsuchbar zu machen, besteht darin, OCR darüber laufen zu lassen.  
@@ -202,10 +198,3 @@ Sie haben nun eine komplette End‑zu‑End‑Lösung, um **wie man PDF OCRt** i
 Nächste Schritte? Binden Sie diesen Workflow in ein Dokumenten‑Management‑System ein oder experimentieren Sie mit anderen Sprachen (`engine.Language = OcrLanguage.French;`). Sie können auch die Stapelverarbeitung mehrerer Dateien in einem Ordner ausprobieren – einfach die Schritte in einer Schleife mit einer frischen `engine`‑Instanz wiederholen.
 
 Viel Spaß beim Coden, und mögen Ihre PDFs immer durchsuchbar sein! 
-
-![Wie man PDF OCRt Beispiel, das Eingabe‑ und Ausgabedateien zeigt](https://example.com/ocr-pdf-demo.png "wie man pdf ocr macht")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

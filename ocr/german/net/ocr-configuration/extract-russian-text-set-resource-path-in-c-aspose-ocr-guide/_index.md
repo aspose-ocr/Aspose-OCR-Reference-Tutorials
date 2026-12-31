@@ -23,10 +23,6 @@ title: Russischen Text extrahieren & Ressourcenpfad in C# festlegen – Aspose O
 url: /de/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # russischen Text extrahieren & Ressourcenpfad in C# festlegen – Aspose OCR‑Leitfaden
 
 Haben Sie jemals **russischen Text extrahieren** aus einem gescannten Reisepass müssen, wussten aber nicht, wo Sie anfangen sollen? In diesem Tutorial führen wir Sie durch den gesamten Prozess – wie man russischen Text mit Aspose OCR extrahiert, wie man den Ressourcenpfad festlegt und wie man das Bild korrekt lädt, sodass Sie russische Reisepassdaten im Handumdrehen lesen können.
@@ -241,8 +237,3 @@ Jede dieser Ideen baut auf den gleichen Kernschritten auf, die wir behandelt hab
 In diesem Leitfaden haben wir Ihnen gezeigt, wie Sie **russischen Text extrahieren** aus einem Passbild mit Aspose OCR Schritt für Schritt – vom **Ressourcenpfad festlegen** über **Bild laden für OCR** bis hin zum **russischen Reisepass lesen** – durchführen. Der komplette, copy‑paste‑bereite Code lässt Sie in wenigen Minuten starten, und die Tipps zur Fehlerbehebung bewahren Sie vor gängigen Stolperfallen.
 
 Passen Sie das Beispiel gern an, experimentieren Sie mit verschiedenen Bildqualitäten oder integrieren Sie die Ausgabe in eine größere Identitäts‑Verifikations‑Pipeline. Wenn Sie auf ein Problem stoßen, schauen Sie noch einmal in die Checkliste oder hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

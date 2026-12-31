@@ -22,10 +22,6 @@ title: Aspose OCR로 아랍어와 힌디어 텍스트를 OCR하는 방법
 url: /ko/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 아랍어 및 힌디어 텍스트 OCR하는 방법
 
 Ever wondered **how to ocr arabic** characters that flow right‑to‑left, while also pulling Hindi glyphs from a receipt? You’re not alone. Many developers hit the same snag when they need to **recognize arabic text** and **recognize hindi text** in the same workflow.
@@ -191,8 +187,3 @@ class MultiLangDemo
 * **Hybrid language detection** – 열거형을 선택하기 전에 원시 비트맵을 언어 식별 모델에 전달합니다.  
 
 시도해 보고 전처리 단계를 조정하면 OCR 정확도가 빠르게 향상되는 것을 볼 수 있습니다. 문제가 발생하면,  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

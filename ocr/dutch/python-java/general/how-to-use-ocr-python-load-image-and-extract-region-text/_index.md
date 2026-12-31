@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Hoe OCR te gebruiken in Python – leer hoe je een afbeelding laadt voor
   OCR, tekst in een gebied herkent en de tekst uit dat gebied snel extraheert.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -28,10 +28,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: 'Hoe OCR Python te gebruiken: afbeelding laden en regio‑tekst extraheren'
 url: /nl/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR in Python te gebruiken: Afbeelding laden en regio‑tekst extraheren
 
@@ -236,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Durchsuchbare PDF erstellen – Bild in EPUB konvertieren & Text hinzufü
 url: /de/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDF – Bild in EPUB konvertieren & Text hinzufügen
 
 Möchten Sie **durchsuchbare PDF** aus einem gescannten Beleg oder einem beliebigen Bild erstellen? In diesem Tutorial zeigen wir Ihnen, wie Sie mit Aspose OCR durchsuchbare PDF erstellen, gleichzeitig **Bild in EPUB konvertieren** und **durchsuchbare Text**‑Ebenen hinzufügen – alles in einem einzigen C#‑Projekt.  
@@ -179,8 +175,3 @@ Wenn Sie das PDF in Adobe Acrobat öffnen und **Datei → Eigenschaften �
 ## Häufige Fragen & Randfälle
 
 **F: Funktioniert das mit nicht‑englischen Sprachen?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

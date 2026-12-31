@@ -45,10 +45,6 @@ title: Aspose OCR 範例 – C# 逐步指南
 url: /zh-hant/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 範例 – 完整 C# 教學
 
 有沒有想過在需要從掃描的發票中提取文字時，**aspose ocr example** 是如何運作的？你並不是唯一有此疑問的人。在許多實務專案中，開發人員都會遇到相同的難題：將文件的圖片轉換成可搜尋、可編輯的文字，而不必自行編寫辨識引擎。
@@ -81,8 +77,6 @@ url: /zh-hant/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 5. **Write** JSON 至磁碟以供日後使用。
 
 Below is a diagram that visualizes the flow.  
-
-![aspose ocr 範例工作流程圖](https://example.com/ocr-workflow.png "aspose ocr 範例工作流程")
 
 *圖片說明：aspose ocr 範例工作流程顯示引擎建立、影像載入、辨識、JSON 轉換與檔案儲存。*
 
@@ -255,8 +249,3 @@ namespace AsposeOcrDemo
 - [如何使用 Aspose.OCR for .NET 從影像中擷取表格](/ocr/english/net/text-recognition/recognize-table/)
 - [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 於 C# 抽取影像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

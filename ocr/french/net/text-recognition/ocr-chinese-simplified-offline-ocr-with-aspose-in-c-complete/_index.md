@@ -60,10 +60,6 @@ title: 'OCR chinois simplifié : OCR hors ligne avec Aspose en C# – Guide comp
 url: /fr/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-c-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr chinese simplified : OCR hors ligne avec Aspose en C# – Guide complet
 
 Vous avez déjà eu besoin de **ocr chinese simplified** du texte d’un fichier TIFF numérisé sans vouloir dépendre d’une connexion Internet ? Vous n’êtes pas le seul. Dans de nombreux scénarios d’entreprise, le réseau est soit limité, soit complètement bloqué, de sorte qu’un moteur OCR hors ligne devient indispensable.  
@@ -273,17 +269,10 @@ Quelles sont les prochaines étapes ? Essayez d’ajouter des étapes de post�
 
 Vous avez d’autres questions sur l’OCR, les packs de langues ou l’optimisation des performances ? Laissez un commentaire ci‑dessous ou consultez la documentation officielle d’Aspose pour des approfondissements. Bon codage !
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: บทเรียน OCR เอกสารที่หมุน – แ
 url: /th/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ OCR เอกสารหมุน – คู่มือเต็มสำหรับนักพัฒนา C#  
 
 เคยเจอ **ocr rotated document tutorial** บ้างไหมเมื่อแบบฟอร์มสแกนมามุมเอียงหรือหมุน sideways? คุณไม่ได้เป็นคนเดียว ภาพที่เอียงเหล่านั้นอาจทำให้การสกัดข้อความไม่สะอาด แต่ข่าวดีคือ Aspose OCR สามารถจัดเรียงให้ตรงได้โดยอัตโนมัติ  
@@ -263,8 +259,3 @@ dotnet run
 - [โหมดเอกสาร OCR – โหมดตรวจจับพื้นที่ใน OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)  
 - [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)  
 - [Aspose OCR Tutorial – การจดจำอักขระด้วยแสง (Optical Character Recognition)](/ocr/english/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

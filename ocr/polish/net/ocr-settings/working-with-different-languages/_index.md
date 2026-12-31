@@ -64,10 +64,6 @@ url: /pl/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# przykład – Rozpoznawanie obrazu tekstowego przy użyciu Aspose OCR w .NET
 
 ## Wprowadzenie
@@ -176,19 +172,12 @@ A: Aspose.OCR działa z .NET Framework 4.5+, .NET Core 3.1+, .NET 5 i .NET
 **Q: Jak mogę poprawić dokładność dla odręcznego tekstu?**  
 A: Chociaż Aspose.OCR koncentruje się na tekście drukowanym, możesz zwiększyć wyniki poprzez wstępne przetworzenie obrazu (poprawa kontrastu, usuwanie szumów) przed wywołaniem `RecognizeImage`.
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-05-24  
+**Testowano z:** Aspose.OCR 24.12 for .NET  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazów – ustawienia OCR](/ocr/net/ocr-settings/)
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

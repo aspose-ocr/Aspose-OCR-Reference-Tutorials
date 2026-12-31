@@ -58,10 +58,6 @@ title: Rozpoznání textu z obrázku v Javě – Kompletní průvodce kontrolou 
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku v Javě – Kompletní průvodce Aspose OCR s kontrolou pravopisu
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale obávali se, že výstup bude plný překlepů? Nejste v tom sami. V mnoha projektech skenování účtenek nebo digitalizace dokumentů vypadá surový OCR text, jako kdyby ho psala ospalá kočka. Dobrá zpráva? S Aspose OCR můžete ten hlučný výpis převést na čistý, pravopisně opravený text – přímo v Javě.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

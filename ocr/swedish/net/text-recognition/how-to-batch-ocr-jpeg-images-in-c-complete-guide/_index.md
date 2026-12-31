@@ -24,10 +24,6 @@ title: Hur man batch-OCR:ar JPEG‑bilder i C# – Komplett guide
 url: /sv/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch-OCR:ar JPEG-bilder i C# – Komplett guide
 
 Har du någonsin funderat på **hur man batch-OCR:ar** en mapp full av bilder utan att skriva ett separat program för varje fil? I den här guiden visar vi exakt **hur man batch-OCR:ar** JPEG-filer med Aspose.OCR, så att du kan **extrahera text från jpg** och **konvertera jpg till txt** med bara några rader kod.  
@@ -257,8 +253,3 @@ Om du är redo att gå vidare, överväg dessa nästa steg:
 Känn dig fri att experimentera—byt ut språket, stäng av GPU:n, eller skicka texten till en databas. Kärnmönstret förblir detsamma, och nu har du en solid grund att bygga vidare på.
 
 Lycka till med kodningen, och må dina OCR‑pipelines alltid vara snabba och korrekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Extrahera text från bild i C# – Komplett OCR-guide
 url: /sv/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i C# – Komplett OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som kan hantera en gigantisk TIFF utan att hänga? Du är inte ensam. I många verkliga projekt—tänk fakturadigitalisering eller arkivering av skannade böcker—blir förmågan att ladda en bild för OCR och sedan känna igen text från TIFF snabbt en avgörande funktion.
@@ -44,8 +40,6 @@ I den här guiden går vi igenom en praktisk lösning som gör exakt det med Asp
 - (Valfritt) Ett GPU som stödjer CUDA 11+ – om du inte har ett, byter biblioteket automatiskt till CPU‑läge.
 
 Det är allt. Låt oss dyka ner.
-
-![Extrahera text från bild med Aspose OCR i C#](image-placeholder.png "Extrahera text från bild med Aspose OCR i C#")
 
 ## Steg 1: Extrahera text från bild – Initiera OCR-motorn
 
@@ -175,8 +169,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Du har nu ett komplett, end‑to‑end‑exempel som **extraherar text från bild**‑filer med Aspose OCR i C#. Genom att ladda bilden för OCR, anropa motorn för att känna igen text från TIFF och hantera GPU‑ vs. CPU‑scenarier ger den här handledningen dig en produktionsklar grund som du kan anpassa för fakturor, pass, eller vilken skannad dokumentation som helst.
 
 Vad blir nästa steg? Prova att byta ut TIFF‑filen mot en fler‑sidig PDF, experimentera med anpassade språkpaket, eller skicka outputen till en naturlig språk‑bearbetningspipeline för automatiserad dataextraktion. Himlen är gränsen—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

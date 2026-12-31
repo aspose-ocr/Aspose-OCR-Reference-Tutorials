@@ -23,10 +23,6 @@ title: इमेज से सर्चेबल PDF बनाएं – चर�
 url: /hi/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से सर्चेबल PDF बनाएं – पूर्ण जावा ट्यूटोरियल
 
 क्या आपको कभी **सर्चेबल PDF** बनाना पड़ा हो लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे खर्च‑रिपोर्ट ऑटोमेशन या डिजिटल आर्काइविंग—एक साधारण इमेज को ऐसे PDF में बदलने की क्षमता जो आप वास्तव में खोज सकें, एक गेम‑चेंजर है।
@@ -189,10 +185,3 @@ Searchable PDF created.
 अगला कदम तैयार है? स्कैन किए हुए रसीदों के फ़ोल्डर को बैच‑प्रोसेस करें, या इस वर्कफ़्लो को क्लाउड स्टोरेज ट्रिगर (AWS Lambda, Azure Functions) के साथ जोड़ें ताकि डॉक्यूमेंट इनजेशन पाइपलाइन ऑटोमेट हो सके। संभावनाएँ अनंत हैं—जाकर प्रयोग करें!
 
 यदि आपको कोई समस्या आती है या सुधार के लिए आइडिया है, तो नीचे कमेंट करें। हैप्पी कोडिंग!  
-
-![इमेज → OCR इंजन → सर्चेबल PDF दिखाने वाला डायग्राम](image-placeholder.png "सर्चेबल pdf फ्लोचार्ट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

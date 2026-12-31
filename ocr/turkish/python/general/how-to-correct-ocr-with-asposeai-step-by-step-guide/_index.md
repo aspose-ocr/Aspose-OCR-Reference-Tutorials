@@ -25,10 +25,6 @@ title: AsposeAI ile OCR'ı nasıl düzeltirsiniz – adım adım rehber
 url: /tr/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr nasıl düzeltilir – kapsamlı bir AsposeAI öğreticisi
 
 Hiç **ocr nasıl düzeltilir** sonuçların karışık bir karmaşa gibi göründüğünü merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde OCR motorunun ürettiği ham metin, yazım hataları, kırık satır sonları ve tamamen saçmalıklarla doludur. İyi haber? Aspose.OCR’nin AI post‑işlemcisiyle bunu otomatik olarak temizleyebilirsiniz—manuel regex akrobasiye gerek yok.
@@ -46,7 +42,7 @@ Bu rehberde, AsposeAI, bir HuggingFace modeli ve *set context size* ve *set gpu 
 ### Önkoşullar
 
 - Python 3.8 ve üzeri.  
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurabilirsiniz).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net` ile kurabilirsiniz).  
 - Orta seviye bir GPU (isteğe bağlı, ancak *set gpu layers* adımı için önerilir).  
 - OCR yapmak istediğiniz bir görüntü dosyası (`invoice.png` örnekte).
 
@@ -270,8 +266,3 @@ Makinenizin `https://huggingface.co` adresine erişebildiğinden emin olun. Kuru
 
 ### 4. *Farklı bir HuggingFace modeli kullanabilir miyim?*  
 Kesinlikle. `hugging_face_repo_id` değerini, `int8` kuantizasyonuyla uyumlu bir GGUF dosyası içeren başka bir repo ile değiştirin. Şunu tutun
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

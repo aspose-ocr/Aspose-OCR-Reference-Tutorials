@@ -21,10 +21,6 @@ title: 在 Java 中识别图像文字 – 完整 OCR 教程
 url: /zh/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中识别图像文字 – 完整 OCR 教程
 
 是否曾经需要**从图像中识别文字**，但不确定哪个 Java 库能够完成繁重的工作？你并不孤单。许多开发者在尝试从扫描的发票或收据中提取数据时都会遇到同样的难题。
@@ -232,8 +228,3 @@ for (OcrWord word : ocrResult.getWords()) {
 接下来可以尝试扩展该方案：
 
 - 将识别的文本解析为结构化字段 (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

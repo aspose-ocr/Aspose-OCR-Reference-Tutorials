@@ -32,10 +32,6 @@ title: Voer OCR uit op afbeelding en detecteer verkeerd gespelde woorden in C#
 url: /nl/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding en spelfouten detecteren in C#
 
 Heb je je ooit afgevraagd hoe je **OCR op afbeelding** kunt uitvoeren zonder je haar uit te trekken? Je bent niet de enige. Of je nu oude brieven digitaliseert, bonnetjes scant of een slimme documentworkflow bouwt, ruwe tekst uit afbeeldingen halen is de eerste horde. Het goede nieuws? Met Aspose.OCR kun je in enkele minuten een oplossing opzetten, en het extra voordeel is dat je ook **spelfouten kunt detecteren** en **spellingsuggesties kunt krijgen** in dezelfde run.
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

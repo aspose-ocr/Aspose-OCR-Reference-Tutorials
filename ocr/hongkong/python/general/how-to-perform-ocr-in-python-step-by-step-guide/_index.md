@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何快速執行 OCR 並將圖像轉換為文字。學習辨識特殊字符、從圖像提取文字，以及使用完整的 Python 範例載入圖像進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Python 中執行 OCR – 步驟指南
 url: /zh-hant/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中執行 OCR – 步驟指南
 
@@ -223,8 +219,3 @@ python ocr_demo.py path/to/multilingual.png
 - 將 OCR 步驟整合至 Flask API，讓其他服務呼叫。  
 
 若遇到任何奇怪的情況，OCR 函式庫的社群相當活躍——可搜尋 “ocr library language pack installation” 或在下方留言。祝編程愉快，盡情將圖片變成可搜尋的文字吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

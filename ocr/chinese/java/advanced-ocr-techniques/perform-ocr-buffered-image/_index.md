@@ -66,10 +66,6 @@ url: /zh/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为文本（Java）：使用 Aspose.OCR 对 BufferedImage 进行 OCR
 
 ## 介绍
@@ -169,29 +165,12 @@ System.out.println("Extracted text: " + result);
 | 字符乱码 | 语言设置错误 | 在 `RecognizePage` 之前使用 `api.setLanguage(Language.<desired>)` |
 | 大图像处理慢 | 图像分辨率过高 | 调整图像大小或将缩放后的 `BufferedImage` 传递给 API |
 
-## 常见问题（附加）
-
-**Q1: Aspose.OCR 能处理多语言吗？**  
-A: 可以——它开箱即支持 70 多种语言。使用 `api.setLanguage(Language.English)`（或其他受支持的语言）设置目标语言。
-
-**Q2: Aspose.OCR 与不同的图像格式兼容吗？**  
-A: 完全兼容。支持 PNG、JPEG、BMP、TIFF 和 GIF 等格式。
-
-**Q3: Aspose.OCR 更新频率如何？**  
-A: Aspose 定期发布更新。请在[文档页面](https://reference.aspose.com/ocr/java/)查看最新发布说明。
-
-**Q4: 我可以在购买前试用 Aspose.OCR 吗？**  
-A: 可以——免费试用可在[此处](https://releases.aspose.com/)获取。
-
-**Q5: 我在哪里可以获得 Aspose.OCR 的社区支持？**  
-A: 加入[Aspose.OCR 论坛](https://forum.aspose.com/c/ocr/16)的讨论。
-
 ## FAQ – Java OCR 教程快速参考
 
-**Q: 开始 **java ocr tutorial** 的最简方法是什么？**  
+**Q: 开始 java ocr tutorial 的最简方法是什么？**  
 A: 安装 JDK，将 Aspose.OCR JAR 添加到项目中，并遵循上面展示的三步代码模式。
 
-**Q: 我可以使用此方法批量 **process scanned documents** 吗？**  
+**Q: 我可以使用此方法批量 process scanned documents 吗？**  
 A: 可以。遍历目录中的文件，复用同一个 `AsposeOCR` 实例，并收集每个结果。
 
 **Q: 是否需要为英文文本设置语言？**  
@@ -203,21 +182,30 @@ A: 引擎轻量；典型图像（<2 MB）处理时间不到一秒。对于高�
 **Q: 如何在生产环境中处理授权？**  
 A: 在创建 `AsposeOCR` 实例之前，使用 `License license = new License(); license.setLicense("Aspose.OCR.lic");` 加载授权文件。
 
+**Q: Aspose.OCR 能处理多语言吗？**  
+可以——它开箱即支持 70 多种语言。使用 `api.setLanguage(Language.English)`（或其他受支持的语言）设置目标语言。
+
+**Q: Aspose.OCR 与不同的图像格式兼容吗？**  
+完全兼容。支持 PNG、JPEG、BMP、TIFF 和 GIF 等格式。
+
+**Q: Aspose.OCR 更新频率如何？**  
+Aspose 定期发布更新。请在[文档页面](https://reference.aspose.com/ocr/java/)查看最新发布说明。
+
+**Q: 我可以在购买前试用 Aspose.OCR 吗？**  
+可以——免费试用可在[此处](https://releases.aspose.com/)获取。
+
+**Q: 我在哪里可以获得 Aspose.OCR 的社区支持？**  
+加入[Aspose.OCR 论坛](https://forum.aspose.com/c/ocr/16)的讨论。
+
 **最后更新：** 2026-07-18  
 **测试环境：** Aspose.OCR for Java 24.11（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 相关教程
 
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/java/ocr-basics/)
 - [使用 Aspose.OCR 检测区域模式从图像提取文本（Java）](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 进行语言 OCR 图像文本提取](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

@@ -49,10 +49,6 @@ title: دورة بايثون للتعرف الضوئي على الأحرف – �
 url: /ar/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بلغة Python – التعرف على نص الصورة مع تسريع GPU
 
 هل تساءلت يومًا كيف **تتعرف على نص الصورة** في سكريبت Python دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. في هذا **python ocr tutorial** سنظهر لك طريقة نظيفة وشاملة لاستخراج النص الإسباني من صورة عالية الدقة، وسنضيف تسريع GPU لتصبح العملية سريعة كالبرق.
@@ -286,17 +282,9 @@ print(final_text)
 
 **الإخراج المتوقع (مثال):**
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف على مستطيلات الصفحة لتعرف نص OCR في Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

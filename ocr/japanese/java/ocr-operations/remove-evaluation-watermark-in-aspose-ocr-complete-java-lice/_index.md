@@ -21,10 +21,6 @@ title: Aspose OCR の評価ウォーターマークを削除する – 完全な
 url: /ja/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 評価ウォーターマークの削除 – 完全な Java ライセンスチュートリアル
 
 評価ウォーターマークを Aspose OCR の出力から、終わりのないスプラッシュ画面と格闘せずに削除する方法を考えたことがありますか？ あなただけではありません。多くの Java プロジェクトでは、トライアル実行後に最初に表示されるのが頑固なウォーターマークで、デモがすぐに非プロフェッショナルに見えてしまいます。  
@@ -187,8 +183,3 @@ try {
 次に、同じパターンで他の Aspose 製品（PDF、Words、Slides）の **how to load license** を調査したり、言語パックやカスタム前処理など高度な OCR 設定に取り組んでみてください。これらのトピックは、習得した概念を自然に拡張します。
 
 コーディングを楽しんで、ウォーターマークのない OCR 結果をお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

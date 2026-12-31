@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése képekből GPU�
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése képekből GPU-val
 
 Valaha is elgondolkodtál már azon, **hogyan használjunk OCR-t**, hogy egy beolvasott dokumentumból könnyedén kinyerjünk szöveget? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik: „Hogyan tudok hatékonyan szöveget kinyerni képfájlokból?” A jó hír, hogy az Aspose.OCR segítségével pontosan ezt megteheted, és még **GPU feldolgozást is engedélyezhetsz**, ami jelentős sebességnövekedést biztosít a támogatott hardveren.
@@ -184,8 +180,3 @@ Most bemutattuk, **hogyan használjunk OCR-t** egy C# konzolalkalmazásban, megm
 - Az OCR-t kombináld **fordítási API‑kkal**, hogy automatikusan lefordítsd a beolvasott, idegen nyelvű dokumentumokat.  
 
 További kérdésed van? Hagyj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

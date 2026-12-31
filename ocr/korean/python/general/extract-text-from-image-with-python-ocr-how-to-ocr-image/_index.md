@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Python의 aocr 라이브러리를 사용해 이미지에서 텍스트를 추출합니다. 몇 줄만으로 이미지 OCR 방법, OCR용 이미지
   로드, 특수 문자 인식을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -41,10 +41,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -54,10 +52,6 @@ tags:
 title: Python OCR로 이미지에서 텍스트 추출 – 이미지 OCR 방법
 url: /ko/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 추출하기 – Python OCR 사용법
 
@@ -164,7 +158,6 @@ print(recognized_text)
 ```
 
 *이미지 예시:*  
-![이미지에서 텍스트 추출 예시 출력](https://example.com/ocr-output.png "이미지에서 텍스트 추출 예시 출력")
 
 > **참고:** `print` 호출은 최신 Python에서 기본적으로 UTF‑8 인코딩을 사용하므로 대부분의 터미널에서 특수 문자를 정상적으로 볼 수 있습니다. 출력이 깨진다면 콘솔을 UTF‑8로 설정하거나 `encoding='utf-8'` 옵션을 사용해 파일에 저장하세요.
 
@@ -292,8 +285,3 @@ A: 가능합니다. `main` 함수를 `Path(folder).glob("*.png")` 루프 안에 
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 이용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 텍스트 OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

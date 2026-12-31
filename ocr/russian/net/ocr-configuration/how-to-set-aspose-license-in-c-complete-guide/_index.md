@@ -62,10 +62,6 @@ title: Как установить лицензию Aspose в C# – пошаг�
 url: /ru/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить лицензию Aspose в C# – пошаговое руководство
 
 Если вам нужно **установить лицензию Aspose в C#** без оставления отдельного файла `.lic` рядом с исполняемым файлом, вы попали по адресу. Встраивание лицензии в сборку упрощает развертывание, защищает лицензию от случайной потери и гарантирует, что OCR‑движок работает в полностью лицензированном режиме каждый раз. В этом руководстве вы узнаете, как встроить файл лицензии, получить поток ресурса манифеста и применить лицензию к `OcrEngine` – всё на чистом C#.
@@ -167,9 +163,9 @@ Aspose.OCR 22.10+ поддерживает .NET Standard 2.0, .NET Core и
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Последнее обновление:** 2026-09-08  
+**Тестировано с:** Aspose.OCR 24.11 for .NET  
+**Автор:** Aspose  
 
 ```csharp
 using System;
@@ -298,9 +294,3 @@ License active: True
 - [Читать встроенный ресурс в .NET: Полное руководство по установке Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Как применить лицензию в Aspose OCR пошаговое руководство C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Как выполнять пакетный OCR в C с Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

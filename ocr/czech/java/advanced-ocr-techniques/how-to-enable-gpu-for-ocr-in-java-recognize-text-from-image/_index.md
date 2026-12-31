@@ -68,10 +68,6 @@ title: Jak povolit GPU pro OCR v Javě – Rychlé rozpoznávání textu z obrá
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro OCR v Javě – Rychle rozpoznat text z obrázku
 
 Povolení akcelerace GPU v Java OCR aplikaci může dramaticky zkrátit dobu zpracování, zejména když potřebujete extrahovat text z velkých obrázků nebo velkých dávek. V tomto tutoriálu se naučíte **jak povolit GPU**, jak **rozpoznat text z obrázku** souborů a přesné kroky **k extrakci textu z PNG** pomocí knihovny Aspose OCR. Také projdeme možnosti předzpracování obrázku, které zlepšují přesnost, a odpovíme na časté otázky „jak rozpoznat text“.
@@ -294,9 +290,3 @@ Jste připraveni na další krok? Zkuste vyměnit výchozí anglický model za v
 - [Rozpoznat text z obrázku s Aspose OCR kompletní Java OCR tutoriál](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Jak nastavit licenci Aspose OCR a ověřit ji v Javě](/ocr/java/ocr-basics/set-license/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中校正影像傾斜 – 完整 OCR 指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正影像 – 完整 OCR 指南
 
 是否曾經在執行 OCR 前需要 **how to deskew image**，卻不確定該使用哪種過濾器？你並不孤單——許多開發者在來源照片稍微傾斜或有雜訊時都會遇到相同的問題。好消息是？只要幾行 C# 程式碼加上 Aspose.OCR，就能將影像校正、清理，最後以相當高的準確度擷取文字。
@@ -233,8 +229,3 @@ Aspose.OCR 能將 PDF 頁面讀取為影像，但必須先使用 Aspose.PDF 套�
 --- 
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

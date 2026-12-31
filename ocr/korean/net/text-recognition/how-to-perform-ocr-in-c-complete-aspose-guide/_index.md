@@ -22,10 +22,6 @@ title: C#에서 OCR을 수행하는 방법 – 완전한 Aspose 가이드
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 완전한 Aspose 가이드
 
 흐릿한 영수증이나 휴대폰으로 찍은 무작위 사진에서 **how to perform OCR** 하는 것이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 실제 애플리케이션에서 우리는 **recognize text from photo** 파일, **read text from scan** 문서, 또는 **extract text from receipt** 이미지를 클라우드 서비스에 데이터를 전송하지 않고도 처리해야 합니다.  
@@ -203,8 +199,3 @@ ocrEngine.LoadLanguage(LanguageModel.Spanish);
 다음 단계는? 영어 모델을 손글씨 모델로 교체해 보거나, 다양한 `BinarizeMethod` 값을 실험하거나, OCR 호출을 실시간 업로드를 처리하는 ASP.NET API에 통합해 보세요. 가능성은 여러분이 제공하는 이미지만큼 넓습니다.
 
 OCR, 이미지 전처리, Aspose 라이브러리에 대해 더 궁금한 점이 있나요? 댓글을 남기거나 공식 Aspose.OCR 문서를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

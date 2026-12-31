@@ -24,10 +24,6 @@ title: Aspose OCR के साथ इमेज को टेक्स्ट म
 url: /hi/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज को टेक्स्ट में बदलें – C# गाइड
 
 क्या आप C# एप्लिकेशन में **इमेज को टेक्स्ट में बदलना** चाहते हैं? इमेज को टेक्स्ट में बदलना एक सामान्य कार्य है, विशेष रूप से जब आपको **पिक्चर से टेक्स्ट निकालना** पड़ता है ऐसी फ़ाइलों से जिनमें गैर‑लैटिन स्क्रिप्ट होते हैं। इस ट्यूटोरियल में हम एक पूर्ण, तुरंत चलाने योग्य उदाहरण के माध्यम से आपको ले चलेंगे जो दिखाता है **कैसे अरबी टेक्स्ट निकाला जाए**, कैसे **OCR के लिए इमेज लोड की जाए**, और Aspose.OCR लाइब्रेरी का उपयोग करके **अरबी** अक्षरों को पहचानने के लिए आवश्यक सटीक चरण।
@@ -228,8 +224,3 @@ class ConvertImageToText
 - `ocrResult.Confidence` प्रॉपर्टी का उपयोग करके कम‑कॉन्फिडेंस लाइनों को सहेजने से पहले फ़िल्टर करें।
 
 एज केस या परफॉर्मेंस ट्यूनिंग के बारे में सवाल हैं? टिप्पणी छोड़ें या चर्चा थ्रेड में पूछें। कोडिंग का आनंद लें, और आपकी इमेज हमेशा साफ़, सर्चेबल टेक्स्ट प्रदान करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 使用 C# OCR 从图像识别文本 – 完整示例
 url: /zh/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# OCR 从图像识别文本 – 完整示例
 
 是否曾经需要 **从图像识别文本**，却不确定该选哪个 C# 库？你并不孤单——开发者们常常问：“如何把照片中的标志转成可编辑的文字？”好消息是，只需几行代码，你就能让完整的 **c# ocr 示例** 运行起来。
@@ -288,8 +284,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

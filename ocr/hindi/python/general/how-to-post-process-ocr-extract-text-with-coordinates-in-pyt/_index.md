@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR परिणामों को पोस्ट‑प्रोसेस कैसे करें और निर्देशांक के साथ टेक्स्ट
   निकालें। संरचित आउटपुट और AI सुधार का उपयोग करके चरण‑दर‑चरण समाधान सीखें।
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: OCR को पोस्ट‑प्रोसेस कैसे करें – पाइथन में निर्देशांक के साथ टेक्स्ट निकालें
 url: /hi/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR को पोस्ट‑प्रोसेस कैसे करें – Python में कॉर्डिनेट्स के साथ टेक्स्ट निकालें
 
@@ -249,8 +245,3 @@ python ocr_postprocess_demo.py
 अब आपके पास **how to post‑process OCR** और विश्वसनीय रूप से **extract text with coordinates** के लिए एक ठोस, एंड‑टू‑एंड रेसिपी है। Structured output को सक्षम करके, परिणाम को AI सुधार लेयर से गुजारकर, और मूल बाउंडिंग बॉक्स को संरक्षित रखकर, आप शोरयुक्त OCR स्कैन को साफ़, स्पैशियल‑अवेयर टेक्स्ट में बदल सकते हैं जो PDF जेनरेशन, डेटा एंट्री ऑटोमेशन, या ऑगमेंटेड‑रियलिटी ओवरले जैसे डाउनस्ट्रीम टास्क के लिए तैयार है।
 
 अगले कदम के लिए तैयार? स्टब AI को OpenAI `gpt‑4o‑mini` कॉल से बदलें, या पाइपलाइन को FastAPI में इंटीग्रेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Python에서 손글씨 인식하는 방법 – 전체 튜토리얼
 url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 손글씨 인식하기 – 전체 튜토리얼
 
 파이썬 프로젝트에서 **손글씨를 인식하는 방법**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 “스캔한 메모에서 텍스트를 추출할 수 있을까?” 라는 질문을 자주 합니다. 좋은 소식은 최신 OCR 라이브러리 덕분에 이 작업이 아주 쉬워졌다는 것입니다. 이 가이드에서는 Aspose OCR을 사용해 **손글씨를 인식하는 방법**을 단계별로 살펴보고, **손글씨 텍스트를 추출**하는 방법도 배울 수 있습니다.
@@ -36,7 +32,7 @@ url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## 준비물
 
 - **Python 3.9+** (최신 안정 버전 권장)  
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` 로 설치  
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-net` 로 설치  
 - 처리하고 싶은 **손글씨 이미지** (JPEG/PNG)  
 - 선택 사항: 의존성을 깔끔하게 관리할 수 있는 가상 환경  
 
@@ -54,7 +50,7 @@ url: /ko/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -150,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -270,8 +266,3 @@ Aspose OCR은 PDF 페이지도 처리할 수 있지만, 각 페이지를 이미�
 다음 단계로는 다국어 손글씨 인식이나 OCR 결과를 자연어 처리와 결합해 회의록을 자동 요약하는 작업을 시도해볼 수 있습니다. 가능성은 무한합니다—코드로 필기를 살아 움직이게 해보세요.
 
 행복한 코딩 되시고, 질문이 있으면 댓글로 남겨 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Create Searchable PDF with OCR – Full Guide
 url: /java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF with OCR – Full Guide
 
 Ever needed to **create searchable PDF** from a batch of scanned images but weren’t sure which settings to flip? You’re not the only one—most developers hit the same wall when the output ends up a huge, unreadable blob.  
@@ -63,8 +59,6 @@ In this tutorial we’ll walk through a clean, end‑to‑end example that shows
 **Prerequisites** – Java 8+ installed, a compatible OCR SDK (the code uses the ABBYY FineReader Engine API, but the concepts apply to any library offering `setOutputFormat` and `setPdfCompression`). An IDE such as IntelliJ IDEA or Eclipse will make life easier, but a simple text editor works too.
 
 ---
-
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
 
 ## Step 1: Set the OCR Engine to **Create Searchable PDF**
 
@@ -207,17 +201,10 @@ From here you can experiment with fonts, add watermarks, or batch‑process enti
 
 Got questions, or spotted a snag? Drop a comment below—happy coding, and enjoy your newly searchable PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

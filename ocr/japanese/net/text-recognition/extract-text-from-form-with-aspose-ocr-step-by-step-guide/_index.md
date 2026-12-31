@@ -23,10 +23,6 @@ title: Aspose OCRでフォームからテキストを抽出する – ステッ�
 url: /ja/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォームからテキストを抽出する Aspose OCR – ステップバイステップガイド
 
 **フォームからテキストを抽出**したいのに、ページ全体がノイズだらけだったことはありませんか？ 開発者は PDF、スキャンした請求書、手書きアンケートなど、1つのフィールドだけが重要なケースと格闘しています。 良いニュースは、Aspose OCR に必要な部分だけを見させ、残りは無視させることができるということです。
@@ -254,8 +250,3 @@ using (var conn = new SqlConnection(connectionString))
 ## 結論
 
 これで Aspose OCR を使って **フォーム画像からテキストを抽出**する、堅牢で本番環境向けの手法が手に入りました。特定の矩形に焦点を当てることで、不要な領域を無視し、効率的かつ正確に目的のデータを取得できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

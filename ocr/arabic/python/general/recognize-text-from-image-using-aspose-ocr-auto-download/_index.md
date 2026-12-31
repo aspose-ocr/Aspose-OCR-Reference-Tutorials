@@ -34,10 +34,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Aspose OCR – دليل شامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكن نتائج OCR كانت عبارة عن فوضى غير مفهومة؟ لست وحدك. في العديد من المشاريع الواقعية، يفتقد الناتج الخام علامات الترقيم، يخلط بين الأرقام، أو يفشل تمامًا مع الصور ذات الجودة المنخفضة.  
@@ -60,7 +56,7 @@ url: /ar/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 أولًا، تحتاج إلى المكتبة التي تتواصل مع محرك OCR. افتح الطرفية ونفّذ الأمر التالي:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 هذا الأمر الواحد يجلب الثنائيات الأساسية لـ OCR **وأيضًا** بيئة تشغيل الاستدلال AI الاختيارية. إذا كنت على Windows قد تحتاج إلى حزمة Visual C++ redistributable — عادةً ما تكون موجودة مسبقًا على معظم أجهزة المطورين.
@@ -100,17 +96,9 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 هنا يحدث السحر. عبر تفعيل بعض الخصائص، تُخبر Aspose بتحميل أحدث نموذج Qwen2.5‑3B‑Instruct من Hugging Face في المرة الأولى التي يُشغل فيها. في المرات اللاحقة سيُعيد استخدام النسخة المخزنة، لذا لا توجد تكلفة شبكة بعد التحميل الأول.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

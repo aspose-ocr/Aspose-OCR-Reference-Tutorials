@@ -23,10 +23,6 @@ title: 'OCR का उपयोग कैसे करें: पायथन �
 url: /hi/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR कैसे उपयोग करें: Python में इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी **OCR कैसे उपयोग करें** के बारे में सोचा है जब आपके पास एक गड़बड़ स्क्रीनशॉट या स्कैन किया हुआ रसीद हो? आप अकेले नहीं हैं—डेवलपर्स को लगातार चित्रों से पढ़ने योग्य टेक्स्ट निकालना पड़ता है, खासकर PNG फ़ाइलें जो मोबाइल ऐप्स या वेब अपलोड्स से आती हैं। इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से दिखाएंगे कि कैसे **इमेज से टेक्स्ट निकालें**, **PNG से टेक्स्ट पहचानें**, और यहाँ तक कि **OCR के लिए इमेज लोड करें** केवल कुछ पंक्तियों के Python कोड से।
@@ -46,8 +42,6 @@ url: /hi/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 यदि आप बेसिक Python में सहज हैं, तो आप तैयार हैं। पहले से OCR का अनुभव आवश्यक नहीं, हालांकि लाइब्रेरी की डॉक्यूमेंटेशन को एक झटके में देखना हमेशा फायदेमंद रहता है।
 
 ---
-
-![PNG इमेज पर OCR कैसे उपयोग करें](placeholder.png "PNG इमेज पर OCR कैसे उपयोग करें – चरण-दर-चरण गाइड")
 
 ## OCR कैसे उपयोग करें – इमेज लोड करें और टेक्स्ट पहचानें {#how-to-use-ocr}
 
@@ -269,8 +263,3 @@ if __name__ == "__main__":
 - पोस्ट‑प्रोसेसिंग (जैसे regex क्लीनिंग, स्पेल‑चेकिंग) जोड़ें ताकि सटीकता बढ़े।
 
 याद रखें, OCR की गुणवत्ता इमेज की स्पष्टता, सही भाषा पैक्स, और कभी‑कभी थोड़ा प्री‑प्रोसेसिंग पर निर्भर करती है—तो प्रयोग करते रहें।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

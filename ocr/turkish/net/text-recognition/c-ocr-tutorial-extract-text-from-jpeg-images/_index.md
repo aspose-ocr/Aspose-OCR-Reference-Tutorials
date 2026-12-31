@@ -22,10 +22,6 @@ title: c# OCR öğretici – JPEG Görüntülerinden Metin Çıkarma
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – JPEG Görsellerinden Metin Çıkarma
 
 Hiç **c# OCR tutorial** arayıp taranmış bir fişin ya da bir belgenin fotoğrafından metin çıkarmak zorunda kaldınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—gider takipçileri, otomatik veri girişi ya da hızlı not alma aracı—**JPEG** dosyalarından anlık olarak **metin çıkarmak** isteyeceksiniz.
@@ -40,8 +36,6 @@ Bu rehberde size tamamen çalıştırılabilir bir çözüm sunacağız. **Gör�
 - Örnek bir JPEG görüntüsü, ör. `receipt.jpg`, referans verebileceğiniz bir klasöre yerleştirilmiş.
 
 Hepsi bu. Visual Studio’nuz varsa yeni bir console projesi açın ve kopyala‑yapıştır yapmaya hazırsınız.
-
-![c# OCR tutorial örneği, işlenen bir fiş görüntüsü gösteriyor](https://example.com/placeholder.jpg "c# OCR tutorial örneği")
 
 *(Alt metin: c# OCR tutorial – OCR motorunun bir fiş görüntüsünü işlediği ekran görüntüsü)*
 
@@ -163,8 +157,3 @@ Artık **c# OCR tutorial** sayesinde bir JPEG fişinden metin çıkarmanın tüm
 - **Farklı bir OCR sağlayıcısına geç** – çoğu ticari SDK benzer sınıflar (`Engine`, `Config`, `Result`) sunduğu için öğrendiğiniz desen kolayca taşınabilir.
 
 Deneyin, ayarları değiştirin ve OCR’un C# araç kutunuzun güvenilir bir parçası haline nasıl hızlıca dönüşebileceğini görün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Kullanılır – GPU Hızlandırmalı Görüntülerden M
 url: /tr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Tam Kılavuz
 
 Binlerce satır kod yazmadan bir .NET projesinde **OCR nasıl kullanılır** diye hiç merak ettiniz mi? Belki devasa bir TIFF dosyasını taradınız ve metni hızlıca ihtiyacınız var, ya da sadece raporlama panosu için karakter saymak istiyorsunuz. Hangi durumda olursanız olun, doğru yerdesiniz. Bu öğreticide bir görüntüden metin çıkarma, karakter sayısını gösterme ve **GPU hızlandırmalı OCR** ile süreci süper‑hızlandırma adımlarını **C# Aspose OCR** kütüphanesiyle birlikte ele alacağız.
@@ -302,8 +298,3 @@ Bundan sonra metni bir veritabanına kaydedebilir, bir arama indeksine besleyebi
 - Çözümü Azure Functions veya AWS Lambda’da GPU‑destekli örneklerle ölçeklendirmek.  
 
 Deneyin, kırın ve geliştirin. Gerçek dünya OCR projeleri böyle inşa edilir. Kodlamanın tadını çıkarın, taramalarınız her daim okunabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

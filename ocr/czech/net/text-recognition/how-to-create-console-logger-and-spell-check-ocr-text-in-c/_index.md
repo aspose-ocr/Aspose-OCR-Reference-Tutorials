@@ -34,10 +34,6 @@ title: Jak vytvořit konzolový logger a kontrolovat pravopis OCR textu v C#
 url: /cs/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit konzolový logger a provést kontrolu pravopisu OCR textu v C#
 
 Pokud potřebujete **vytvořit konzolový logger** pro diagnostický výstup při zpracování naskenovaných dokumentů, tento návod vám ukáže kompletní řešení. Na konci tutoriálu budete schopni **opravit OCR text** pomocí vestavěného post‑processoru pro kontrolu pravopisu s využitím Aspose AI SDK.
@@ -184,8 +180,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extrahujte text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak vytvořit prohledávatelný PDF s dávkovým zpracováním Aspose OCR – C# průvodce](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

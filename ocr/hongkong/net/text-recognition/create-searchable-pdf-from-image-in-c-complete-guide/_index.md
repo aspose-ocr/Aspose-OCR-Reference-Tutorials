@@ -20,10 +20,6 @@ title: 在 C# 中從圖像建立可搜尋 PDF – 完整指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從影像建立可搜尋的 PDF – 完整教學
 
 是否曾需要 **建立可搜尋的 PDF**，卻不知從何下手？你並不孤單；許多開發者在首次面對 OCR 工作流程時都會卡關。好消息是，只要幾行 C# 程式碼加上 Aspose OCR，就能在數秒內把任何位圖（TIFF、JPEG、PNG…）轉換成可搜尋的 PDF。
@@ -237,8 +233,3 @@ A: 可以。PDF 寫入器會自動嵌入標準字型集，若需要公司專屬�
 
 * 嘗試一次轉換整個資料夾的掃描檔，並合併成單一可搜尋 PDF。  
 * 研究 Aspose PDF 的加密功能以
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

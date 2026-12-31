@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak rychle a spolehlivě vytvořit OCR. Naučte se extrahovat text z obrázku,
   načíst obrázek pro OCR a spustit OCR na PNG s vlastním slovníkem.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Jak vytvořit OCR v Pythonu – Extrahovat text z obrázku
 url: /cs/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak vytvořit OCR v Pythonu – krok za krokem průvodce
 
@@ -233,8 +229,3 @@ Vyzkoušejte skript, upravte slovník tak, aby odpovídal vašemu vlastnímu ža
 Pokud narazíte na problémy, zanechte komentář níže – rádi pomůžeme. A nezapomeňte sdílet své úspěšné příběhy; komunita se nejlépe učí z reálných příkladů.
 
 **Připravení automatizovat papírování?** Vezměte si kód, upravte ho a začněte dnes převádět pixely na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

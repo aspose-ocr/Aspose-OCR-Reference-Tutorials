@@ -24,10 +24,6 @@ title: Como fazer OCR de PDF em C# – Guia passo a passo
 url: /pt/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR de PDF em C# – Guia passo a passo
 
 Já se perguntou **como fazer OCR de PDF** diretamente da sua aplicação C#? Talvez você tenha uma pilha de notas fiscais escaneadas e precise extrair o texto sem copiar‑e‑colar manualmente. Esse é um ponto de dor comum, especialmente quando os PDFs são baseados em imagens e a extração tradicional de texto falha.  
@@ -248,10 +244,3 @@ Agora você tem uma resposta completa, de ponta a ponta, para **como fazer OCR d
 Pronto para o próximo passo? Experimente alimentar a saída OCR em um motor de busca full‑text como Lucene.NET, ou gerar PDFs pesquisáveis sobrepondo o texto reconhecido às imagens originais. O céu é o limite, e você acabou de ganhar as ferramentas para chegar lá.
 
 ---
-
-![exemplo de como fazer ocr pdf](image-placeholder.png "Ilustração do processamento OCR em uma página de PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

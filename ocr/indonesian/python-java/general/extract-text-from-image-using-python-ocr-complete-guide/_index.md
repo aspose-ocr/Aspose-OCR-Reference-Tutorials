@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Ekstrak teks dari gambar dengan Python OCR dalam hitungan menit. Temukan
   OCR gambar multibahasa, deteksi otomatis bahasa OCR, dan cara mengekstrak teks OCR
   secara akurat.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Ekstrak Teks dari Gambar Menggunakan Python OCR – Panduan Lengkap
 url: /id/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extract Text from Image Using Python OCR – Complete Guide
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Silakan ganti `multilang_page.png` dengan gambar apa pun yang berisi teks dalam bahasa lain—berkat **auto detect language OCR**, skrip tetap akan memberikan tag bahasa yang masuk akal serta teks yang bersesuaian.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Conclusion
 
 Anda kini tahu persis **how to extract OCR text** dari gambar, cara mengaktifkan **auto detect language OCR**, dan cara menangani skenario **multilingual image OCR** dengan kode minimal. Dengan membuat OCR engine instance, mengaktifkan deteksi bahasa otomatis, dan memanggil `recognize_image`, Anda dapat secara andal mengambil identifier bahasa serta teks mentah.
@@ -211,8 +205,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Akselerasi GPU OCR di Java – Panduan Pemrograman Lengkap
 url: /id/java/advanced-ocr-techniques/ocr-gpu-acceleration-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akselerasi GPU OCR di Java – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana **ocr gpu acceleration** dapat mengurangi beberapa detik dari pipeline ekstraksi teks Anda? Jika Anda pernah secara manual menggulir halaman PDF yang dipindai atau berjuang dengan OCR hanya CPU yang lambat, Anda tidak sendirian. Dengan beberapa baris Java, Anda dapat **recognize text from image** file dalam sekejap, bahkan ketika mereka adalah JPG besar.
@@ -252,8 +248,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [mengenali teks gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

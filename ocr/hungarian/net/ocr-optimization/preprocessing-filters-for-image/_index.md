@@ -48,10 +48,6 @@ url: /hu/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek OCR előfeldolgozása Aspose.OCR szűrőkkel .NET-hez
 
 ## Bevezetés
@@ -190,11 +186,3 @@ Az előfeldolgozó szűrők OCR előtt alkalmazása akár 35 %-kal is növelhe
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/net/ocr-optimization/)
 - [Döntés szögének kiszámítása OCR képelőfeldolgozáshoz](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hogyan állítsuk be a szálak számát az OCR pontosságának javításához .NET-ben](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man ein durchsuchbares PDF aus JPG erstellt – Schritt‑für‑Schr
 url: /de/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein durchsuchbares PDF aus JPG erstellt – Komplettes C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man ein durchsuchbares PDF** aus einem Bild eines Dokuments erstellt? Sie sind nicht allein – Entwickler müssen ständig gescannte Bilder in textdurchsuchbare PDFs umwandeln, und das ganz unkompliziert. In diesem Leitfaden zeigen wir Ihnen genau das, plus die zusätzlichen Vorteile, **jpg zu pdf mit ocr zu konvertieren**, **pdf aus gescanntem Bild zu erstellen** und **pdf aus ocr zu generieren** mit Aspose.OCR.
@@ -175,8 +171,3 @@ Passen Sie den Code gern an Ihren eigenen Workflow an – ersetzen Sie ggf. die 
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar und ich helfe Ihnen beim Troubleshooting.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

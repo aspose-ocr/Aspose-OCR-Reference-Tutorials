@@ -26,10 +26,6 @@ title: Arab szöveg felismerése az Aspose OCR segítségével – Többnyelvű 
 url: /hu/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # arabic szöveg felismerése az Aspose OCR-rel – Teljes többnyelvű útmutató
 
 Valaha is szükséged volt **arabic szöveg felismerésére** egy fényképről, de nem tudtad, melyik könyvtár tudja ezt megoldani anélkül, hogy hatalmas beállítási munkát igényelne? Nem vagy egyedül. Sok valós alkalmazásban – gondolj a nyugtáskölcsönzőkre, jelfordítókról vagy többnyelvű chatbotokra – az első, s gyakran legnehezebb lépés, hogy tiszta arab karaktereket nyerjünk ki egy képből.
@@ -229,9 +225,3 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig pontosak!
 --- 
 
 *Image illustration (optional)*  
-![arabic szöveg felismerése példa](https://example.com/arabic-ocr.png "Képernyőkép, amely bemutatja az arab OCR működését")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

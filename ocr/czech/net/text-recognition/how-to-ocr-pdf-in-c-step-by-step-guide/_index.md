@@ -24,10 +24,6 @@ title: Jak provést OCR PDF v C# – krok za krokem
 url: /cs/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR PDF v C# – krok za krokem průvodce
 
 Už jste se někdy zamysleli, **jak provést OCR PDF** soubory přímo ze své C# aplikace? Možná máte hromadu naskenovaných faktur a potřebujete z nich vytáhnout text bez ručního kopírování. To je častý problém, zejména když jsou PDF založeny na obrázcích a tradiční extrakce textu selže.  
@@ -248,10 +244,3 @@ Nyní máte kompletní, end‑to‑end odpověď na **jak provést OCR PDF** pom
 Jste připraveni na další krok? Zkuste předat výstup OCR do full‑textového vyhledávače jako Lucene.NET, nebo generovat prohledávatelná PDF překrytím rozpoznaného textu na původní obrázky. Možnosti jsou neomezené a právě jste získali nástroje, jak je využít.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: OCR végrehajtása képen Python segítségével – Teljes útmutató
 url: /hu/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása Pythonban – Teljes útmutató
 
 Valaha is szükséged volt **perform OCR on image** fájlok feldolgozására, de elakadtál a modell letöltése vagy a GPU‑memória tisztítási lépésnél? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor először próbálja kombinálni az optikai karakterfelismerést (OCR) nagy nyelvi modellekkel.  
@@ -40,7 +36,7 @@ Ebben az útmutatóban egyetlen, vég‑től‑végig megoldáson keresztül vez
 ## Amire szükséged lesz
 
 - Python 3.9 vagy újabb (a példa 3.11‑en lett tesztelve)  
-- `aspose-ocr` csomag (telepítés: `pip install aspose-ocr`)  
+- `aspose-ocr` csomag (telepítés: `pip install aspose-ocr-python-net`)  
 - Internetkapcsolat a **download HuggingFace model python** lépéshez  
 - CUDA‑kompatibilis GPU, ha a sebességnövekedést szeretnéd (opcionális, de ajánlott)  
 
@@ -202,8 +198,3 @@ Most megmutattuk, hogyan **perform OCR on image** fájlokat dolgozhatsz fel Pyth
 Következő lépések? Próbáld megcserélni a Qwen 2.5 modellt egy nagyobb LLaMA változatra, kísérletezz különböző utánfeldolgozókkal, vagy integráld a megtisztított kimenetet egy kereshető Elasticsearch indexbe. A lehetőségek végtelenek, és most már egy szilárd alapod van a további fejlesztéshez.
 
 Boldog kódolást, és legyenek az OCR csővezetékeid mindig tiszták és memória‑kímélőek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

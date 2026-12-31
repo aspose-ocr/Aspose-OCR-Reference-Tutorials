@@ -24,10 +24,6 @@ title: C# में छवि से टेक्स्ट निकालें
 url: /hi/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Complete Aspose OCR Guide
 
 क्या आपको कभी **छवि से टेक्स्ट निकालना** पड़ा है लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उनके पास PNG स्क्रीनशॉट, स्कैन किया हुआ इनवॉइस, या बहुभाषी साइन हो और वे पिक्सेल को सर्चेबल टेक्स्ट में बदलना चाहते हैं।  
@@ -50,8 +46,6 @@ url: /hi/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 - NuGet पैकेज **Aspose.OCR** (इंस्टॉल करने के लिए `dotnet add package Aspose.OCR`)  
 
 अगर आपके पास ये सब है, तो चलिए शुरू करते हैं।
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## Step 1 – Load the Image for OCR
 
@@ -222,8 +216,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 अगली चुनौती के लिए तैयार हैं? निकाले गए स्ट्रिंग को सर्च इंडेक्स में डालें, Azure Cognitive Services से ट्रांसलेट करें, या उसी टेक्स्ट लेयर के साथ सर्चेबल PDF बनाएं। संभावनाएँ अनंत हैं, और अब आपके पास किसी भी **c# image to text** प्रोजेक्ट के लिए एक ठोस आधार है।
 
 बिना झिझक प्रयोग करें, भाषा सेटिंग्स को ट्यून करें, या इस स्निपेट को बड़े एप्लिकेशन में इंटीग्रेट करें। अगर कोई दिक्कत आए, तो नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

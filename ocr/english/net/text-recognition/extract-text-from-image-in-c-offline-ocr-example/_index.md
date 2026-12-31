@@ -23,10 +23,6 @@ title: Extract Text from Image in C# – Offline OCR Example
 url: /net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Offline OCR Example
 
 Ever needed to **extract text from image** but were stuck on network‑dependent APIs? You’re not alone. Many developers hit the wall when the OCR service tries to download language packs at runtime, especially in restricted environments.
@@ -221,8 +217,3 @@ We’ve just shown you how to **extract text from image** using a fully offline 
 Feel free to tweak the code, add more languages, or plug the output into a database. The sky’s the limit once you’ve mastered the basics of loading an image for OCR and recognising text from a passport‑style photo.
 
 Got questions or want to share your own tweaks? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

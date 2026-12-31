@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar di C# – OCR Offline dengan Aspose (Panduan Lan
 url: /id/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – OCR Offline dengan Aspose
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi khawatir tentang latensi jaringan atau batas lisensi? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mencoba menjalankan OCR pada server yang tidak memiliki akses internet, terutama ketika sumbernya berisi karakter bahasa Inggris dan Arab.  
@@ -247,8 +243,3 @@ Cobalah, sesuaikan daftar bahasa jika Anda memerlukan bahasa Cina atau Hindi, da
 - Gabungkan output OCR dengan **Entity Framework** untuk menyimpan data yang diekstrak ke dalam basis data.
 
 Selamat coding, dan ingat: hasil OCR terbaik dimulai dengan gambar yang bersih dan sumber daya bahasa yang tepat. Jika Anda menemui kendala, tinggalkan komentar di bawah—saya siap membantu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

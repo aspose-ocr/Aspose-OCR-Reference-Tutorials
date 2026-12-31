@@ -36,10 +36,6 @@ title: Comment convertir une image en texte en Java avec Aspose OCR
 url: /fr/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir une image en texte en Java avec Aspose OCR
 
 Si vous devez **convertir une image en texte** rapidement, ce tutoriel vous montre le code exact que vous pouvez copier‑coller dans n'importe quel projet Java. Vous apprendrez comment **lire du texte à partir d'une image** en utilisant la bibliothèque Aspose OCR, définir l'image pour l'OCR et récupérer la chaîne reconnue — le tout en moins de dix lignes de code.
@@ -229,8 +225,6 @@ public class SimpleOcrExample {
 
 L'exécution du programme affiche la chaîne extraite dans la console, complétant le flux de travail **convert image to text**.
 
-![flux de travail de conversion d'image en texte en Java](image-placeholder.png){: .align-center alt="flux de travail de conversion d'image en texte en Java"}
-
 ## Conclusion
 
 Vous savez maintenant comment **convertir une image en texte** en Java avec Aspose OCR, depuis la définition de l'image (`set image OCR`) jusqu'à l'appel de `recognize()` et enfin **lire le texte à partir d'une image**. L'exemple illustre les étapes essentielles — création du moteur, chargement de l'image, ajustement des paramètres de reconnaissance et gestion du résultat — tout en couvrant les cas limites les plus courants.
@@ -248,8 +242,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment lire du texte à partir d'une image en Java avec Aspose OCR – Guide complet](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java : Convertir une image en texte avec Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

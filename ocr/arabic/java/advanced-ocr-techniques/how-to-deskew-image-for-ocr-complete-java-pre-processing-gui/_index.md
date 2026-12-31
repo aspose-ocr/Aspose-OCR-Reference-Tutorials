@@ -62,10 +62,6 @@ title: كيفية تحسين دقة OCR في Java – دليل تصحيح ميل
 url: /ar/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين دقة OCR في Java – دليل تصحيح الميل ومعالجة ما قبل التعرف
 
 إذا كنت بحاجة إلى **تحسين دقة OCR Java** في مشاريع تتعامل مع الفواتير الممسوحة ضوئياً، النماذج المكتوبة بخط اليد، أو الصحف المؤرشفة، فإن أول شيء يجب معالجته هو ميل الصورة. المسح المائل يربك خوارزميات تقسيم السطر، مما يؤدي إلى فقدان الأحرف وتصحيح يدوي مكلف. في هذا الدرس ستتعلم كيفية تعديل، تنظيف، وتثنائي الصور باستخدام Aspose OCR for Java، ثم استخراج نص موثوق من النماذج ببضع أسطر من الشيفرة.
@@ -203,7 +199,6 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![مثال على تصحيح ميل الصورة](https://example.com/cleaned_form.png "نتيجة تصحيح ميل الصورة باستخدام Aspose OCR")
 [مثال على تصحيح ميل الصورة](https://example.com/cleaned_form.png "نتيجة تصحيح ميل الصورة باستخدام Aspose OCR")
 
 يتضمن **نص البديل** الكلمة المفتاحية الأساسية، مما يفي بمتطلبات SEO ويساعد قارئات الشاشة.
@@ -262,10 +257,3 @@ Total                $6.50
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

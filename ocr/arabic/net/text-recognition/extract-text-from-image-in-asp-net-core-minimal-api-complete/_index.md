@@ -56,10 +56,6 @@ title: استخراج النص من الصورة في ASP.NET Core Minimal API �
 url: /ar/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في ASP.NET Core Minimal API – دليل كامل
 
 هل تساءلت يومًا كيف **استخراج النص من الصورة** دون التعامل مع أطر عمل ضخمة؟ أنت لست وحدك. يحتاج العديد من المطورين إلى طريقة سريعة لتمكين المستخدمين من إلقاء صورة والحصول على الأحرف الخام، سواء كان ذلك لمسح الفواتير، أو تحويل الملاحظات المكتوبة يدويًا إلى نص، أو تعزيز فهرس بحث.
@@ -297,8 +293,3 @@ From here you can:
 - [استخراج النص من الصورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

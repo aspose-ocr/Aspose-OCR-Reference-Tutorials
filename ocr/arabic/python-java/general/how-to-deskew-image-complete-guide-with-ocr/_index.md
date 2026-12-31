@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية تصحيح انحراف الصورة، والتعرف على النص من الصورة، وبناء خط
   أنابيب لمعالجة الصور لإزالة الضوضاء من المسح الضوئي وتحويل الصورة الممسوحة إلى نص.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -22,10 +22,6 @@ tags:
 title: كيفية تصحيح ميل الصورة – دليل كامل مع OCR
 url: /ar/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيف تُصحّح انحراف الصورة – دليل كامل مع OCR
 
@@ -201,8 +197,3 @@ print(recognized_text)
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشكلة، اترك تعليقًا أدناه—سأكون سعيدًا بمساعدتك على تحسين الخط.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

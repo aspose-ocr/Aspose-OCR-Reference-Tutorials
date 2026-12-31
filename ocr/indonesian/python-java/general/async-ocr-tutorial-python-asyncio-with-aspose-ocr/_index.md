@@ -45,10 +45,6 @@ title: Tutorial OCR Asinkron – Python asyncio dengan Aspose OCR
 url: /id/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Asinkron – Python asyncio dengan Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara menjalankan optical character recognition tanpa memblokir aplikasi Anda? Dalam **tutorial OCR asinkron** Anda akan melihat hal itu—ekstraksi teks non‑blocking menggunakan `asyncio` Python dan pustaka Aspose OCR.  
@@ -72,7 +68,7 @@ Tidak ada alat eksternal lain yang diperlukan; semuanya berjalan di Python murni
 Hal pertama, dapatkan paket Aspose OCR dari PyPI. Buka terminal dan jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam virtual environment (sangat disarankan), aktifkan terlebih dahulu. Ini menjaga dependensi terisolasi dan menghindari bentrok versi.
@@ -232,11 +228,5 @@ Selamat coding, semoga ekstraksi teks Anda selalu cepat!
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

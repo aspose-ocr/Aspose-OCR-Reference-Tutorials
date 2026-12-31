@@ -4,7 +4,7 @@ date: 2026-07-05
 description: كيفية سرد النماذج باستخدام Aspose AI، تمكين التحميل التلقائي، وتنزيل
   نموذج Hugging Face في بايثون. اتبع هذا الدليل خطوة بخطوة لإعداد التخزين المؤقت وابدأ
   في استخدام Aspose AI اليوم.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -49,10 +49,6 @@ tags:
 title: كيفية سرد النماذج باستخدام Aspose AI – دليل كامل
 url: /ar/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية سرد النماذج باستخدام Aspose AI – دليل شامل
 
@@ -262,8 +258,3 @@ if __name__ == "__main__":
 - [كيفية تجميع صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [كيفية تعيين ترخيص Aspose OCR والتحقق منه في Java](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

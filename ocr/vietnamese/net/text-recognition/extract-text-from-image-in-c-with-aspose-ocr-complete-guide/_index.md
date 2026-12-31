@@ -42,10 +42,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# với Aspose OCR – H
 url: /vi/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Ảnh trong C# với Aspose OCR – Hướng dẫn Đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **trích xuất văn bản từ ảnh** mà không cần viết một mạng nơ-ron tùy chỉnh chưa? Bạn không phải là người duy nhất. Dù ảnh là hoá đơn đã quét, ảnh chụp màn hình, hay bức ảnh mờ của bảng trắng, việc chuyển nó thành văn bản có thể chỉnh sửa là nhu cầu phổ biến. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **đọc văn bản từ file bmp** và **chạy OCR trên ảnh** bằng API bất đồng bộ của Aspose OCR.
@@ -264,19 +260,10 @@ Tiếp theo bạn muốn làm gì? Hãy thử đổi ngôn ngữ sang tiếng Ph
 
 Nếu gặp khó khăn hoặc có ý tưởng cải tiến, đừng ngần ngại để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ! 
 
-![Trích xuất văn bản từ ảnh bằng Aspose OCR trong C#](https://example.com/placeholder-image.png "Trích xuất văn bản từ ảnh bằng Aspose OCR trong C#")
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

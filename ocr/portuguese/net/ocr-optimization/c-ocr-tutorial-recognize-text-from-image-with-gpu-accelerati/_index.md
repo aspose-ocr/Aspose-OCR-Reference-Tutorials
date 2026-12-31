@@ -23,10 +23,6 @@ title: Tutorial de OCR em C# – Reconheça Texto de Imagem com Aceleração por
 url: /pt/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Reconhecer Texto de Imagem com Aceleração GPU
 
 Já precisou de um **c# ocr tutorial** que realmente faça o trabalho sem intermináveis tentativas e erros? Talvez você esteja olhando para uma fatura de alta resolução e se perguntando como **extrair texto de fatura** arquivos em questão de segundos. A boa notícia é que você não precisa reinventar a roda—Aspose.OCR oferece uma API limpa, acelerada por GPU, que faz o trabalho pesado por você.
@@ -277,8 +273,3 @@ namespace GpuOcrDemo
 ```
 
 **Run it** (`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

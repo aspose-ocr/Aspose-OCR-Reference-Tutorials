@@ -23,10 +23,6 @@ title: Cara Async OCR di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara async OCR di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **cara async OCR di C#** tanpa memblokir thread UI Anda? Anda tidak sendirian. Ketika Anda perlu mengekstrak teks dari dokumen yang dipindai sambil menjaga aplikasi tetap responsif, OCR asynchronous adalah rahasia di baliknya. Pada tutorial ini kami akan menuntun Anda melalui langkah‑langkah tepat untuk melakukan async OCR dengan Aspose OCR, menjelaskan mengapa setiap bagian penting, dan memberikan contoh siap‑jalankan yang dapat Anda masukkan ke proyek .NET apa pun.
@@ -182,8 +178,3 @@ Langkah selanjutnya? Coba proses batch PDF, bereksperimen dengan bahasa lain (`O
 Ada pertanyaan tentang **Aspose OCR async** atau butuh bantuan menyesuaikan kode untuk kasus spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

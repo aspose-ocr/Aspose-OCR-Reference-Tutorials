@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari TIFF – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari TIFF – Panduan Lengkap C# 
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari TIFF yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika mereka membutuhkan dokumen PDF/A‑2b yang dapat diindeks oleh mesin pencari. Dalam tutorial ini kami akan membahas kode tepat yang Anda perlukan, menjelaskan mengapa setiap baris penting, dan menunjukkan cara **mengonversi tiff ke pdf** tanpa kehilangan teks apa pun.  
@@ -184,8 +180,6 @@ namespace SearchablePdfDemo
 
 ## Gambaran Visual  
 
-![Contoh membuat PDF yang dapat dicari dari TIFF](https://example.com/images/create-searchable-pdf.png "Contoh membuat PDF yang dapat dicari dari TIFF")  
-
 *Tangkapan layar menunjukkan PDF yang dibuka di Acrobat dengan bilah pencarian menyorot teks yang ditemukan.*  
 
 ---  
@@ -224,8 +218,3 @@ Kami baru saja **membuat PDF yang dapat dicari** dari TIFF multi‑halaman mengg
 Langkah selanjutnya? Cobalah memproses batch faktur, bereksperimen dengan pengaturan bahasa yang berbeda, atau gabungkan alur kerja ini dengan sistem manajemen dokumen. Tidak ada batasan setelah Anda tahu cara **membuat PDF yang dapat dicari** secara skala besar.  
 
 Jika Anda mengalami kendala atau memiliki ide untuk perbaikan, silakan tinggalkan komentar. Selamat coding!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

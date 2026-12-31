@@ -48,10 +48,6 @@ url: /tr/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP arşivlerinden OCR kullanarak metin çıkarma - Aspose.OCR for .NET
 
 Bu öğreticide, Aspose.OCR for .NET ile **ZIP arşivlerinden OCR kullanarak metin çıkarma** yöntemini keşfedeceksiniz. Tarama görüntülerini aranabilir metinlere dönüştürmeniz, toplu görüntü alım hattı oluşturmanız veya aranabilir bir belge deposu yaratmanız gerekse, aşağıdaki adımlar her şeyi kapsar—kütüphanenin kurulumu ve bir ZIP dosyasındaki her görüntü için tanınan metnin yazdırılmasına kadar.
@@ -240,11 +236,3 @@ A: Her `RecognitionResult` bir `Confidence` özelliği (0‑100 %) içerir. Bu
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET'te Liste ile Toplu OCR Görüntü İşleme](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR ile OCR Ayarları](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: مربع حدود OCR في جافا – استخراج النص من ال
 url: /ar/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مربع حدود OCR في Java – استخراج النص من الصورة
 
 هل تساءلت يومًا كيف تحصل على **ocr bounding box** لكل قطعة نص في صورة Java؟ في هذا الدرس سنظهر لك كيفية **extract text from image**، **read text from image**، وحتى رؤية **ocr confidence score** أثناء **recognize text from jpg**. الجواب المختصر؟ بضع أسطر من الشيفرة باستخدام مكتبة OCR حديثة، بالإضافة إلى شرح بسيط لماذا كل استدعاء مهم.
@@ -181,7 +177,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
@@ -190,8 +186,3 @@ public class OcrBoundingBoxDemo {
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR لـ Java](/ocr/english/java/ocr-basics/)
 - [كيفية OCR نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Jak wyodrębnić tekst z obrazów w Javie przy użyciu batch OCR
 url: /pl/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z obrazów w Javie przy użyciu OCR wsadowego
 
 Jeśli potrzebujesz **wyodrębnić tekst z obrazów** szybko i bez pisania pętli dla każdego pliku, OCR wsadowe jest rozwiązaniem. W wielu projektach rzeczywistych otrzymujesz folder pełen skanów — paragony PNG, zrzuty ekranu JPG lub wielostronicowe TIFF‑y — i musisz zamienić je w przeszukiwalny tekst. Aspose OCR pozwala zrobić to dokładnie w ten sposób, wywołując jedną metodę, która przetwarza pliki PNG, JPG i TIFF jednocześnie, oszczędzając zarówno czas programistyczny, jak i cykle CPU.
@@ -300,10 +296,3 @@ A: Obsługiwane są pojedyncze pliki obrazów do 200 MB; większe pliki należ
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR dla Javy](/ocr/java/ocr-basics/)
 - [Jak wykonać OCR wsadowe w Javie – Kompletny przewodnik po wyodrębnianiu tekstu](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Wstępne przetwarzanie obrazu OCR w Javie – Zwiększ dokładność wyodrębniania tekstu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

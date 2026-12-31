@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tìm hiểu cách thực hiện OCR trong Python, khám phá cách tải hình ảnh
   tối ưu cho OCR, và nâng cao độ chính xác bằng xử lý hậu kỳ AI của Aspose.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -54,10 +54,6 @@ title: Cách thực hiện OCR trong Python – Hướng dẫn toàn diện Aspo
 url: /vi/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong Python – Hướng Dẫn Toàn Diện Aspose OCR & AI
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trong Python mà không phải vật lộn với các thủ thuật ảnh mức thấp chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách tải ảnh để OCR, thực hiện trích xuất văn bản thô, và sau đó tinh chỉnh kết quả bằng bộ xử lý hậu kỳ AI của Aspose. Khi kết thúc, bạn sẽ có một script sẵn sàng sử dụng để biến các bản scan nhiễu thành văn bản sạch, có thể tìm kiếm — không cần dịch vụ bổ sung.
@@ -80,7 +76,7 @@ Nếu bất kỳ mục nào trong số này còn lạ, đừng hoảng sợ — 
 Mở terminal và chạy:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -287,8 +283,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách sử dụng AspOCR: Tiền xử lý Bộ lọc OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Trích xuất Văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

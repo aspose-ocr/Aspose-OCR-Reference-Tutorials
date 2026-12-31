@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Python OCR kullanarak görüntüden metni tanıyın. OCR için görüntüyü nasıl
   yükleyeceğinizi, yüksek doğruluk modunu nasıl ayarlayacağınızı ve görüntüyü metne
   dönüştürmek için OCR tanımasını nasıl çalıştıracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -44,10 +44,6 @@ tags:
 title: Python ile görüntüden metin tanıma – Tam Adım Adım Kılavuz
 url: /tr/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # görüntüden metin tanıma – Tam Python OCR Eğitimi
 
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تعيين الترخيص في Aspose OCR – دليل C# ال
 url: /ar/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الترخيص في Aspose OCR – دليل C# الكامل
 
 تعيين الترخيص في Aspose OCR هو عائق شائع للمطورين. في هذا الدرس سنستعرض الخطوات الدقيقة لتعيين الترخيص، تضمينه كموارد، وتحميله من تدفق—حتى تتمكن من بدء عملية OCR دون علامة مائية مزعجة لوضع التجربة.
@@ -225,8 +221,3 @@ Recognized text:
 لقد أوضحنا لك **how to set license** في Aspose OCR باستخدام ثلاث تقنيات موثوقة: التحميل من ملف، تضمين `.lic` كمورد، وتطبيقه عبر تدفق. اتبع الكود، واحترس من المشكلات المذكورة، وستعمل محرك OCR بأقصى سرعة—بدون علامات مائية تجريبية، دون مفاجآت.
 
 برمجة سعيدة، ولتكن نتائج OCR واضحة كالكريستال!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

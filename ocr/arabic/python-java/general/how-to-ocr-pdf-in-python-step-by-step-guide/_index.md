@@ -25,10 +25,6 @@ title: كيفية التعرف الضوئي على النص في ملفات PDF 
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام بايثون – دليل خطوة بخطوة
 
 هل تساءلت يومًا **how to OCR PDF** عندما يكون الملف مجرد صورة لصفحة؟ لست وحدك. في هذا الدرس سنستعرض الخطوات الدقيقة للتعرف الضوئي على النص في ملفات PDF، استخراج النص من PDF، وتحويل PDF الممسوح ضوئيًا إلى نص قابل للبحث—كل ذلك باستخدام كود بايثون بسيط.
@@ -50,7 +46,7 @@ url: /ar/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 أول شيء عليك فعله هو الحصول على وحدة Aspose OCR على جهازك. الحزمة تسمى `aspose-ocr`، ويمكنك تثبيتها عبر pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** استخدم بيئة افتراضية (`python -m venv venv`) لتبقى تبعياتك منظمة.
@@ -109,8 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 هذا الإخراج يثبت أنك نجحت في **extract text from PDF** و**recognize text from PDF** باستخدام Aspose OCR. الآن يمكنك تمرير السلاسل إلى قاعدة بيانات، فهرس بحث، أو أي خط أنابيب NLP لاحق.
-
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 
 *نص بديل للصورة:* **how to ocr pdf example** – يُظهر مخرجات وحدة التحكم للنص المعترف به لكل صفحة.
 
@@ -211,8 +205,3 @@ python ocr_pdf.py
 ## الخلاصة
 
 غطّينا **how to OCR PDF** باستخدام بايثون، عرضنا طريقة نظيفة لـ **ocr pdf with python**، أظهرنا لك كيفية **extract text from PDF**، شرحنا آلية **recognize text from PDF**، وأخيرًا قدمنا مقتطفًا جاهزًا لـ **convert scanned PDF to text**. العملية بأكملها مغلفة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

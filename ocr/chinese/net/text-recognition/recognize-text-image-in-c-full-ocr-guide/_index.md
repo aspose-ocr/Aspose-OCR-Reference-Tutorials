@@ -28,10 +28,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: 在 C# 中识别文本图像 – 完整 OCR 指南
 url: /zh/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 C# 中识别文本图像 – 完整 OCR 教程
 
@@ -201,8 +195,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alt text:* **recognize text image** 输出，来自 C# OCR 控制台应用程序。
 
 ---
@@ -235,8 +227,3 @@ Console.WriteLine(text);
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

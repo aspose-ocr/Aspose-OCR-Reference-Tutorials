@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: ทำ OCR บนภาพโดยใช้ไลบรารี ocr ของ Python เรียนรู้วิธีตรวจจับข้อความจากภาพ,
   จดจำข้อความจากไฟล์ JPEG, และสกัดข้อความจากภาพสแกนอย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg
@@ -50,22 +50,7 @@ schemas:
       libraries expose `image_preprocessing.sharpen = True` or you can use OpenCV’s
       `cv2.GaussianBlur` in reverse.
     question: What if the image is blurry?
-  - answer: 'Yes. Wrap `perform_ocr` in a loop over a list of file paths, ## What
-      Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-      - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-      - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes.
     question: Does the script support batch processing?
   type: FAQPage
 tags:
@@ -76,10 +61,6 @@ tags:
 title: ทำ OCR บนรูปภาพด้วย Python – คู่มือการสกัดข้อความเต็มรูปแบบ
 url: /th/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพด้วย Python – คู่มือการสกัดข้อความเต็มรูปแบบ
 
@@ -277,8 +258,3 @@ A: พิจารณาเพิ่มฟิลเตอร์ทำให้�
 
 **Q: Does the script support batch processing?**  
 A: ใช่. ห่อ `perform_ocr` ไว้ในลูปที่วนผ่านรายการของพาธไฟล์,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

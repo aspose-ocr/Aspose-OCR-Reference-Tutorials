@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้ใน C# – แป
 url: /th/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ใน C# – การแปลงภาพเป็น PDF OCR
 
 เคยต้องการ **สร้าง PDF ที่สามารถค้นหาได้** จากเอกสารสแกนแต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการทำงานของสำนักงาน PDF ที่สามารถค้นหาได้เป็นความแตกต่างระหว่างไฟล์ที่ไม่มีประโยชน์และคลังข้อมูลที่สามารถค้นหาได้  
@@ -184,8 +180,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้](placeholder-image.png){: .align-center alt="ตัวอย่างการสร้าง PDF ที่สามารถค้นหาได้"}
-
 *ภาพหน้าจอด้านบนแสดง PDF ที่สามารถค้นหาได้เปิดอยู่ในโปรแกรมดูพร้อมกับเลเยอร์ข้อความที่ซ่อนอยู่ทำงานอยู่*
 
 ---
@@ -239,8 +233,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** สำหรับเอกสารที่ไม่ต้องการค้นหา (เพียงข้ามขั้นตอน OCR)  
 * ทดลองกับ **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

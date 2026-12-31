@@ -26,10 +26,6 @@ title: Come raddrizzare l'immagine e aumentare il contrasto per una migliore pre
 url: /it/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine e aumentare il contrasto per una migliore precisione OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** proveniente da uno scanner o da uno smartphone?  
@@ -257,8 +253,3 @@ Buon coding, e che i risultati OCR siano sempre cristallini!
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

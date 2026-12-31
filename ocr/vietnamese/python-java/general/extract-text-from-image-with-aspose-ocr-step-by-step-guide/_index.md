@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước
 
 Cần **trích xuất văn bản từ hình ảnh** nhanh chóng? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với các bản scan nhiễu, biên lai và hoá đơn. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp hoàn chỉnh không chỉ cho thấy cách *trích xuất văn bản từ hình ảnh* mà còn minh họa cách **định nghĩa vùng quan tâm**, **tải hình ảnh cho OCR**, và lấy dòng chính xác bạn cần từ một hoá đơn.  
@@ -197,8 +193,3 @@ Bạn đã sẵn sàng cho bước tiếp theo? Hãy thử tích hợp script n�
 Chúc lập trình vui vẻ, và hy vọng văn bản bạn trích xuất luôn sạch sẽ!  
 
 ![Sơ đồ quy trình cho việc trích xuất văn bản từ hình ảnh bằng Aspose OCR](workflow.png){: .center-image alt="Quy trình trích xuất văn bản từ hình ảnh bằng Aspose OCR"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

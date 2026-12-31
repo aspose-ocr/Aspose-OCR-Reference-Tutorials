@@ -32,10 +32,6 @@ title: Rettangolo di delimitazione OCR in Java – Estrai testo dall'immagine
 url: /it/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box in Java – Estrarre Testo da Immagine
 
 Ti sei mai chiesto come ottenere il **ocr bounding box** per ogni frammento di testo in un'immagine Java? In questo tutorial ti mostreremo come **estrarre testo da immagine** file, **leggere testo da immagine**, e persino vedere il **ocr confidence score** mentre **rilevi testo da file jpg**. La risposta breve? Alcune righe di codice usando una libreria OCR moderna, più una breve spiegazione del perché ogni chiamata è importante.
@@ -157,8 +153,6 @@ Affrontare questi problemi in anticipo ti farà risparmiare ore di debug in segu
 
 Di seguito trovi una classe Java autonoma che puoi copiare‑incollare in una cartella `src/main/java` ed eseguire con `mvn exec:java`. Raccoglie tutto ciò di cui abbiamo parlato.
 
-
-
 ## Cosa Dovresti Imparare Dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -166,8 +160,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrarre Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Estrarre Immagini di Testo – Nozioni Base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Come Eseguire OCR su Testo di Immagine con Lingua Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: إنشاء ملف PDF قابل للبحث من ملفات ممسوحة ض
 url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من ملفات ممسوحة ضوئياً – دليل C# الكامل
 
 هل احتجت يوماً إلى **إنشاء ملف PDF قابل للبحث** من مجموعة من المستندات الممسوحة ضوئياً لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سير عمل المكاتب، تحويل ملف PDF ممسوح إلى ملف قابل للبحث هو الرابط المفقود الذي يحول الصور الثابتة إلى نص قابل للتحرير والفهرسة.  
@@ -258,8 +254,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات أو رغبت في مشاركة تحسيناتك. برمجة سعيدة!  
 
-![مخطط تدفق إنشاء PDF قابل للبحث](https://example.com/images/searchable-pdf-flow.png "Create searchable PDF flow")
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -267,8 +261,3 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

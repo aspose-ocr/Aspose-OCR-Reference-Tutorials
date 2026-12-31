@@ -48,10 +48,6 @@ title: 노트를 텍스트로 변환 – Aspose OCR으로 오류 수정
 url: /ko/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노트를 텍스트로 변환 – Aspose OCR로 오류 수정
 
 노트를 텍스트로 **변환**해야 하고 OCR 오류를 수동으로 교정하는 데 지쳤다면, 여기가 바로 적합한 곳입니다. 손글씨‑텍스트 파이프라인은 종종 글자를 오해하거나, 문자를 누락하거나, 비슷한 기호를 바꾸어 잡음이 섞인 출력물을 만들며, 이는 번거로운 정리가 필요합니다. Aspose OCR의 내장 맞춤법 검사 엔진은 자동으로 **깨끗한 텍스트를 추출**하고 도메인‑특정 어휘를 위한 **사용자 사전**으로 확장할 수 있습니다. 이 **Java OCR 튜토리얼**에서는 스캔한 노트 이미지를 로드하고 OCR을 실행하여 다듬어진 검색 가능한 텍스트를 반환하는 완전한 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -267,11 +263,3 @@ public class SpellCheckDemo {
 - [Java 손글씨 노트 이미지 OCR 및 맞춤법 검사 방법](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Aspose OCR Java 튜토리얼로 이미지 언어 감지](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java 이미지에서 텍스트 추출: 맞춤법 검사 포함 전체 OCR 가이드](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

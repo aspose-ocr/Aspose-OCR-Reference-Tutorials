@@ -22,10 +22,6 @@ title: 'แปลงภาพเป็นข้อความใน Java: ด�
 url: /th/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: แยกข้อความ Urdu ด้วย Aspose OCR
 
 หากคุณต้องการทำการแปลง **image to text java** สำหรับเอกสาร Urdu คุณมาถูกที่แล้ว. เคยสงสัยไหมว่า *วิธีการแยกข้อความ* จากรูปภาพของโน้ตมือหรือหน้าหนังสือพิมพ์ที่สแกน? คู่มือนี้จะพาคุณผ่าน **java ocr example** ที่ดึงอักขระ Urdu ออกมาจากภาพโดยใช้ Aspose OCR.
@@ -173,8 +169,3 @@ java -cp ".:aspose-ocr-23.10.jar" UrduDemo
 ตอนนี้คุณมีเวิร์กโฟลว์ **image to text java** ที่มั่นคงสำหรับแยกอักขระ Urdu จากภาพด้วย Aspose OCR คำแนะนำได้ครอบคลุมทุกขั้นตอน—from การขอใบอนุญาตและการเลือกภาษาไปจนถึงการโหลดภาพและการพิมพ์ผลลัพธ์—เพื่อให้คุณสามารถคัดลอกโค้ดไปใส่ในโปรเจกต์ Java ใดก็ได้และเห็นการทำงาน.  
 
 ต่อไป ลองทดลองกับ PDF ที่ใหญ่ขึ้น, สคริปต์ต่าง ๆ, หรือแม้กระทั่งผสานขั้นตอน OCR เข้าไปใน Spring Boot REST endpoint. หลักการเดียวกัน—**how to extract text**, **load image o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

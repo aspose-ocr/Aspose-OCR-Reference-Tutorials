@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python में इमेज को OCR कैसे करें और इमेज से टेक्स्ट निकालें। Aspose OCR
   Cloud का उपयोग करके एक Python OCR उदाहरण के साथ नोट को टेक्स्ट में बदलना सीखें।
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Python में इमेज को OCR कैसे करें – हस्तलिखित नोट को टेक्स्ट में बदलें
 url: /hi/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में इमेज को OCR कैसे करें – हस्तलिखित नोट को टेक्स्ट में बदलें
 
@@ -265,8 +261,3 @@ print(result.text)
 ## निष्कर्ष
 
 हमने Python में **how to OCR image** का मूल प्रश्न उत्तर दिया, **extract text from image** कैसे करें दिखाया, और एक संक्षिप्त **python OCR example** का उपयोग करके **convert note to text** का व्यावहारिक तरीका प्रस्तुत किया। इंजन को स्विच करके
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: 'Så här använder du Aspose: Konvertera bild till HTML med OCR'
 url: /sv/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose: Konvertera bild till HTML med OCR
 
 Har du någonsin undrat **hur man använder Aspose** för att förvandla en skannad bild till prydlig HTML? Kanske har du en magasin‑sida, ett kvitto eller en handskriven anteckning och du behöver texten och layouten bevarade för webbpublicering. Den goda nyheten är att du inte behöver skriva en egen parser eller kämpa med låg‑nivå bildbehandling—Aspose.OCR sköter det tunga arbetet åt dig.
@@ -272,8 +268,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Känna igen text i bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

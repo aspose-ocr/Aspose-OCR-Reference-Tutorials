@@ -19,10 +19,6 @@ title: 将图像转换为表格 – 完整的 Python 指南
 url: /zh/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为表格 – 完整 Python 指南
 
 是否曾经需要**将图像转换为表格**却被模糊的截图卡住？你并不孤单。在许多数据驱动的项目中，将数字快速导入 dataframe 的最简方式就是拍摄打印表格的照片，然后让脚本完成繁重的工作。好消息是：结合现代 OCR 引擎和一个小型 AI 后处理器，你几乎可以从任何图像中提取出干净、结构化的表格。
@@ -182,8 +178,3 @@ A: 可以。对于许多项目来说，几条正则替换（例如将 “O” �
 准备好迎接下一个挑战了吗？尝试将流水线应用于实时视频帧，或实验基于语言模型的后处理器来推断缺失的列名。可能性无限，而你已经拥有坚实的基础。
 
 祝编码愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

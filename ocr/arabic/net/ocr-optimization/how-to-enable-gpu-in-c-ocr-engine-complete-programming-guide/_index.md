@@ -32,10 +32,6 @@ title: كيفية تمكين وحدة معالجة الرسومات في محر�
 url: /ar/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات (GPU) في محرك OCR بلغة C# – دليل برمجي كامل
 
 هل تساءلت يومًا **عن كيفية تمكين GPU** عندما تقوم بتشغيل عبء عمل OCR في C#؟ لست وحدك—المطورون يواجهون باستمرار بطء المعالجة على الـ CPU فقط، خاصةً مع المسحات عالية الدقة.  
@@ -218,7 +214,6 @@ Console.ReadKey();
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -226,8 +221,3 @@ Console.ReadKey();
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: จดจำข้อความในภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความจากรูปภาพด้วย Aspose OCR – คำแนะนำเต็มสำหรับ C#
 
 เคยต้อง **รับรู้ข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าคลังใดจะให้ผลลัพธ์ที่สะอาดโดยไม่ต้องตั้งค่าซับซ้อนหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—การประมวลผลใบแจ้งหนี้, การเก็บถาวรของหนังสือสแกน, หรือการป้อนข้อมูลอย่างรวดเร็ว—การดึงข้อความออกจากรูปภาพเป็นปัญหาประจำวัน  
@@ -209,8 +205,3 @@ class ExportDemo
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

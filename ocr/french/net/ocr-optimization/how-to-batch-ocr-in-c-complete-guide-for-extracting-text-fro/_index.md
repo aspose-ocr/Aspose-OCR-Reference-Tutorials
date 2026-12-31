@@ -25,10 +25,6 @@ title: Comment faire de l’OCR par lots en C# – Guide complet pour extraire d
 url: /fr/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire du OCR par lots en C# – Guide complet pour extraire du texte d'images
 
 Vous vous êtes déjà demandé **comment faire du OCR par lots** sur une douzaine de pages numérisées sans écrire un appel séparé pour chaque fichier ? Vous n'êtes pas seul. Dans de nombreux projets—automatisation de factures, numérisation d'archives, ou simplement extraction de données à partir de captures d'écran—les développeurs ont besoin d'une méthode fiable pour **extraire du texte d'images** en masse.  
@@ -245,8 +241,3 @@ Tous ces scénarios réutilisent le même modèle de base que nous venons de cou
 Nous venons de démystifier **comment faire du OCR par lots** en C# avec Aspose.OCR. Le tutoriel vous a montré comment **extraire du texte d'images**, en particulier **reconnaître du texte à partir de fichiers PNG**, et ajuster le **traitement OCR par lots** pour la vitesse et la fiabilité. Avec le code complet, les explications de chaque paramètre, et une poignée **de conseils pratiques**, vous êtes prêt **à intégrer** cela **dans** vos **propres** projets—que vous numérisiez des reçus, archiviez d'anciens manuels ou construisiez un référentiel d'images consultable.
 
 Testez-le, ajustez le parallélisme, changez la langue, et voyez votre pipeline d'extraction de texte prendre vie. Si vous rencontrez des problèmes ou avez des idées d'optimisation supplémentaire, n’hésitez pas à laisser un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

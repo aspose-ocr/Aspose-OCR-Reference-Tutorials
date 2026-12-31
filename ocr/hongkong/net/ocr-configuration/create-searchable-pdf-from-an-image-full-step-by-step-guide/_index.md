@@ -45,10 +45,6 @@ title: 從圖像建立可搜尋 PDF – 完整逐步指南
 url: /zh-hant/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋 PDF – 完整 C# 教學
 
 有沒有想過如何在不花費數小時於圖形介面工具的情況下，從掃描的發票**建立可搜尋的 PDF**？你並不孤單。許多開發者在需要將影像轉換成既保留原始外觀又能讓使用者複製或搜尋文字的 PDF 時，常會卡關。
@@ -233,8 +229,3 @@ namespace SearchablePdfDemo
 - [如何在 .NET 使用 Aspose.OCR 進行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [將影像轉換為 PDF C# – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

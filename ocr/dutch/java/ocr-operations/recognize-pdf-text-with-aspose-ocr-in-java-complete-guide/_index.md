@@ -23,10 +23,6 @@ title: PDF-tekst herkennen met Aspose OCR in Java – Complete gids
 url: /nl/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pdf‑tekst herkennen met Aspose OCR in Java – Complete Guide
 
 Heb je ooit **pdf‑tekst moeten herkennen** maar wist je niet welke bibliotheek zowel snelheid als nauwkeurigheid biedt? Je bent niet de enige. In veel projecten—denk aan factuurverwerking, doorzoekbare archieven of data‑mining—is het verkrijgen van schone, doorzoekbare tekst uit een PDF een onmisbare vaardigheid.  
@@ -41,8 +37,6 @@ Het goede nieuws is dat Aspose OCR voor Java het een fluitje van een cent maakt 
 - Een IDE of teksteditor waar je je prettig bij voelt (IntelliJ, Eclipse, VS Code…).
 
 Dat is alles. Geen zware OCR‑engines, geen native binaries, alleen pure Java.
-
-![Diagram van OCR-proces dat pdf‑tekst herkent](https://example.com/ocr-flow.png "Diagram van OCR-proces dat pdf‑tekst herkent")
 
 *Afbeeldingsalt‑tekst: diagram dat laat zien hoe Aspose OCR pdf‑tekst herkent van gescande pagina's.*
 
@@ -210,8 +204,3 @@ We hebben zojuist een volledige **java ocr example** doorlopen die laat zien hoe
 Wat nu? Probeer de geëxtraheerde tekst te voeden aan een zoekindex, een natural‑language‑processing‑pipeline, of een eenvoudige keyword‑highlighter. Je kunt ook experimenteren met verschillende talen, DPI‑instellingen aanpassen, of de code integreren in een Spring Boot‑microservice voor on‑demand OCR.
 
 Als je ergens vastloopt—bijvoorbeeld een geheugenprobleem bij enorme PDF’s of een taal die niet wordt herkend—laat dan een reactie achter. Veel plezier met coderen, en geniet van het omzetten van die koppige gescande PDF’s naar doorzoekbaar goud!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

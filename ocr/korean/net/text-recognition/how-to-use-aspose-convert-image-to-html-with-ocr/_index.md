@@ -57,10 +57,6 @@ title: 'Aspose 사용법: OCR을 이용해 이미지를 HTML로 변환'
 url: /ko/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법: OCR을 이용해 이미지를 HTML로 변환하기
 
 스캔한 사진을 깔끔한 HTML로 변환하는 **Aspose 사용 방법**이 궁금하셨나요? 잡지 페이지, 영수증, 손글씨 메모 등 텍스트와 레이아웃을 웹 게시용으로 보존해야 할 경우가 있을 겁니다. 좋은 소식은 직접 파서를 작성하거나 저수준 이미지 처리를 할 필요가 없다는 것입니다—Aspose.OCR이 모든 작업을 대신 수행합니다.
@@ -270,8 +266,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

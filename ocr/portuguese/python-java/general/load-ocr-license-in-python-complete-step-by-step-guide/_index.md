@@ -29,10 +29,6 @@ title: Carregar Licença OCR em Python – Guia Completo Passo a Passo
 url: /pt/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar Licença OCR em Python – Guia Completo Passo a Passo
 
 Já se perguntou como **load OCR license** sem reiniciar sua aplicação? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando o arquivo de licença muda durante a execução, e acabam perseguindo mensagens de erro que poderiam ter sido evitadas. Neste tutorial vamos percorrer o código exato que você precisa para **load OCR license**, então **apply updated license** em tempo real, e finalmente **set license file** corretamente para que seu motor OCR permaneça feliz.
@@ -185,8 +181,6 @@ Agora você tem um helper reutilizável que pode **set license file** com base e
 
 ## Resumo Visual
 
-![Diagrama mostrando como carregar licença OCR em Python e aplicar uma licença atualizada sem reiniciar](https://example.com/images/load-ocr-license-diagram.png "Fluxo de carregamento de licença OCR")
-
 *Texto alternativo:* **Diagrama mostrando como carregar licença OCR em Python** – a imagem descreve o fluxo da chamada inicial `set_license` até a aplicação de uma licença atualizada e a verificação da validade.
 
 ---
@@ -206,8 +200,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

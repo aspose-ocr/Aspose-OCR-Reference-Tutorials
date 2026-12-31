@@ -25,10 +25,6 @@ title: Πώς να κάνετε OCR PDF σε C# – Μετατροπή σαρω�
 url: /el/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR PDF σε C# – Μετατροπή Σαρωμένων PDF
 
 Έχετε ποτέ χρειαστεί να **how to OCR PDF** αλλά να κολλήσετε σε ένα σαρωμένο αρχείο που δεν συνεργάζεται; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε την ψηφιοποίηση τιμολογίων ή την αρχειοθέτηση ιστορικών αναφορών—τέλος πάντων έχετε ένα σωρό εικόνων μέσα σε ένα PDF, και ο μόνος τρόπος να τα κάνετε αναζητήσιμα είναι να τρέξετε OCR πάνω τους.  
@@ -202,10 +198,3 @@ namespace OcrPdfDemo
 Επόμενα βήματα; Δοκιμάστε να συνδέσετε αυτή τη ροή εργασίας με ένα σύστημα διαχείρισης εγγράφων, ή πειραματιστείτε με διαφορετικές γλώσσες (`engine.Language = OcrLanguage.French;`). Μπορείτε επίσης να εξερευνήσετε την επεξεργασία πολλαπλών αρχείων σε φάκελο—απλώς επαναλάβετε τα βήματα με μια νέα παρουσία `engine` κάθε φορά.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας να είναι πάντα αναζητήσιμα! 
-
-![Παράδειγμα OCR PDF που δείχνει αρχεία εισόδου και εξόδου](https://example.com/ocr-pdf-demo.png "πώς να κάνετε OCR PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Képről szöveg kinyerése C#‑ban – Automatikus forgatás OCR és ki
 url: /hu/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#‑ban – Automatikus forgatás OCR és kiegyenesítés útmutató
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de a fájl egy furcsa szögben érkezett? Ez gyakori fejfájás – különösen, ha beolvasott számlákkal, fényképezett nyugtákkal vagy ferde PDF‑ekkel dolgozol. A jó hír, hogy nem kell saját forgatási algoritmust írnod. Az Aspose OCR beépített *auto rotate OCR* funkciójával a motor egyenlíti a képet, majd **szöveg kinyerése képből** egyetlen sima lépésben történik.
@@ -212,8 +208,3 @@ Most bemutattuk, hogyan **szöveg kinyerése képből** C#‑ban, miközben az A
 Nyugodtan kísérletezz nagyobb kötegekkel, különböző nyelvekkel, vagy integráld a kimenetet egy kereshető PDF‑be. A lehetőségek csak a képzeletedre vannak korlátozva, amíg az OCR motor elvégzi a nehéz munkát.
 
 **Készen állsz, hogy szintet lépj a dokumentumfolyamodban?** Vedd a kódot, irányítsd a saját beolvasásaidra, és nézd, ahogy a forgatási szögek eltűnnek. Ha bármi akadályba ütközöl, írj egy megjegyzést alul – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

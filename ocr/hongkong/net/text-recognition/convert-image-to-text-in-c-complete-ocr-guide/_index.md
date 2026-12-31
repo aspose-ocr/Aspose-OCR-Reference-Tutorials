@@ -21,10 +21,6 @@ title: 在 C# 中將圖像轉換為文字 – 完整 OCR 指南
 url: /zh-hant/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將影像轉換為文字 – 完整 OCR 教學
 
 是否曾在 .NET 專案中需要 **將影像轉換為文字**，卻不確定該選哪個函式庫？你並不孤單。許多開發者都在與從螢幕截圖、掃描 PDF 或手寫筆記中抽取字元的問題奮戰，最終往往自行重造輪子。  
@@ -213,8 +209,3 @@ dotnet run
 現在你已掌握如何在 C# 中使用 Aspose OCR **convert image to text**。透過學會 **create OCR engine**、**load image file C#**、**read image stream C#**、以及 **extract image text C#**，即可在數秒內將任何文字影像轉換為可搜尋的字串。  
 
 試著以不同語言、較大批次，甚至即時的 webcam 影像來驗證——相同的模式皆適用。若遇到問題，請參考上方的故障排除表，或前往 Aspose 社群論壇尋求協助。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

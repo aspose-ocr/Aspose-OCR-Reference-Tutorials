@@ -53,10 +53,6 @@ title: OCR obrázek do HTML v C# – Kompletní programovací průvodce
 url: /cs/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR obrázek do HTML v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, jak **OCR image to HTML** provést, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů potřebuje **extract text from PNG** soubory a poté převést tento text do pěkně strukturovaného HTML pro webové zobrazení nebo následné zpracování.  
@@ -284,8 +280,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

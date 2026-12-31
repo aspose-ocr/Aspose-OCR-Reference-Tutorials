@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Konversi gambar menjadi teks dengan Python OCR – contoh OCR Python langkah
   demi langkah yang menunjukkan cara mengekstrak teks dari gambar dan mengenali teks
   dari JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -31,10 +31,6 @@ tags:
 title: Mengonversi Gambar ke Teks di Python – Tutorial Lengkap Mesin OCR Python
 url: /id/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengonversi Gambar ke Teks dalam Python – Tutorial Lengkap Mesin OCR Python
 
@@ -174,8 +170,6 @@ Penyesuaian ini sering mengubah **python ocr example** yang biasa menjadi kode t
 
 Berikut adalah skrip lengkap yang siap dijalankan yang menyatukan semua bagian. Simpan sebagai `convert_image_to_text.py` dan jalankan `python convert_image_to_text.py`.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -183,8 +177,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara Ekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

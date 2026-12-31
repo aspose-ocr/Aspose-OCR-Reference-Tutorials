@@ -23,10 +23,6 @@ title: Преобразование изображения в таблицу �
 url: /ru/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert image to table – Complete Python Guide
 
 Когда‑нибудь вам нужно было **convert image to table**, но вы застряли, глядя на размытый скриншот? Вы не одиноки. Во многих data‑driven проектах самый быстрый способ получить числа в dataframe — сделать снимок печатной таблицы и позволить скрипту выполнить тяжелую работу. Хорошая новость? С современным OCR‑движком в сочетании с небольшим AI‑пост‑процессором вы можете извлечь чистую, структурированную таблицу из почти любого изображения.
@@ -174,8 +170,3 @@ A: Да. Для многих проектов достаточно нескол�
 Готовы к следующему вызову? Попробуйте подавать в конвейер кадры живого видео или поэкспериментировать с пост‑процессорами на основе языковых моделей, которые могут угадывать недостающие названия столбцов. Возможности безграничны, и теперь у вас есть прочная основа для дальнейшего развития.
 
 Счастливого кодинга! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

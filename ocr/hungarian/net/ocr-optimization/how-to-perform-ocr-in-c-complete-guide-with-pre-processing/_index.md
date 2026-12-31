@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Teljes útmutató előfeldolgozással
 url: /hu/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – Teljes útmutató előfeldolgozással
 
 Valaha is elgondolkodtál már azon, **hogyan végezzünk OCR-t** egy homályos, ferde beolvasáson anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül. Sok valós projektben a forráskép zajos, ferde, vagy egyszerűen alacsony kontrasztú, és ha közvetlenül egy OCR motorba táplálod, általában szemét eredményt kapsz.  
@@ -218,8 +214,3 @@ Most már tudod, **hogyan végezzünk OCR-t** C#‑ban egy robusztus előfeldolg
 Készen állsz a következő kihívásra? Kísérletezz különböző szűrőszintekkel, adj hozzá egy binarizációs lépést, vagy integrálj nyelvfelismerést a többnyelvű nyugták kezeléséhez. Ugyanez a minta működik személyi igazolványok, útlevelek és még kézírásos jegyzetek esetén is—csak cseréld ki a szűrőket a vizuális sajátosságoknak megfelelően.
 
 Ha hasznosnak találtad ezt az útmutatót, adj neki egy csillagot a GitHub‑on, oszd meg egy kollégával, vagy hagyj megjegyzést alább. Boldog kódolást, és legyen az OCR‑d mindig éles!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

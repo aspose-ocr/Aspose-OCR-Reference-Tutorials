@@ -36,10 +36,6 @@ title: C# में Aspose OCR के साथ JPG को टेक्स्ट
 url: /hi/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ JPG को टेक्स्ट में कैसे बदलें
 
 यदि आपको जल्दी से **convert JPG to text** करना है, तो यह गाइड आपको बिल्कुल दिखाता है कैसे। ट्यूटोरियल के अंत तक आपके पास एक चलाने योग्य C# OCR उदाहरण होगा जो एक इमेज लोड करता है, टेक्स्ट इमेज पढ़ता है, और परिणामी स्ट्रिंग निकालता है—सिर्फ कुछ लाइनों के कोड से।
@@ -216,8 +212,3 @@ Console.WriteLine("Text saved to output.txt");
 - [C# में OCR कैसे करें – Aspose OCR का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [C# में Aspose OCR के साथ इमेज को टेक्स्ट में बदलें – चरण‑दर‑चरण गाइड](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

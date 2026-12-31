@@ -30,10 +30,6 @@ title: Jak provést OCR v ASP.NET Core – kompletní průvodce
 url: /cs/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v ASP.NET Core – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak provádět OCR** v moderním web API, aniž byste si trhali vlasy? Nejste v tom sami. Vývojáři neustále potřebují umožnit uživatelům nahrát obrázek – možná účtenku, sken pasu nebo ručně psanou poznámku – a získat surový text zpět v JSON.  
@@ -233,8 +229,3 @@ Klidně experimentujte – vyměňte OCR engine, vyzkoušejte různé kroky pře
 - [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Jak použít Aspose k rozpoznání obrázku ze streamu v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

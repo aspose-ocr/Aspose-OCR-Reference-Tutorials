@@ -20,10 +20,6 @@ title: 如何使用 OCR：在 C# 中將圖像轉換為 HTML
 url: /zh-hant/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR：在 C# 中將圖像轉換為 HTML
 
 有沒有想過 **如何使用 OCR** 把菜單照片變成乾淨、可搜尋的 HTML？你並不是唯一有此需求的人——開發者經常需要 **extract text from image**，尤其是處理收據、傳單或掃描的 PDF 時。好消息是，只要幾行 C# 程式碼，就能從 JPG 辨識文字、取得原始字串，並立即寫出帶樣式的 HTML 頁面。
@@ -212,8 +208,3 @@ A: 大體上可以，但若來源圖像可能包含惡意腳本（雖然純 OCR 
 * 把這段程式碼整合到 ASP.NET Core API，讓客戶端上傳圖像後即時取得 HTML。
 
 盡情實驗、勇於嘗試，並在留言區提出問題吧。祝程式開發順利，願你的 OCR 冒險永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Python में OCR कैसे चलाएँ – पूर्ण म
 url: /hi/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR in Python – Complete Guide
 
 क्या आपने कभी सोचा है **कैसे OCR चलाएँ** एक बैच स्कैन किए गए PDFs पर बिना घंटों सेटिंग्स को ट्यून किए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में पहली बाधा बस इमेज से भरोसेमंद टेक्स्ट निकालना होती है, और एक अस्थिर परिणाम और साफ़ एक्सट्रैक्शन के बीच का अंतर अक्सर कुछ स्मार्ट कदमों पर निर्भर करता है।
@@ -290,8 +286,3 @@ Total $60.50
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

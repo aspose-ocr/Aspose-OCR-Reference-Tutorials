@@ -56,10 +56,6 @@ title: Wie man OcrEngineConfig verwendet – OCR‑Engine‑Konfiguration in C#
 url: /de/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OcrEngineConfig verwendet – OCR‑Engine‑Konfiguration in C#
 
 Wie man OcrEngineConfig verwendet, ist eine häufige Frage für Entwickler, die eine feinkörnige Kontrolle über ihre OCR‑Pipelines benötigen. Egal, ob Sie gescannte Rechnungen verarbeiten, historische arabische Manuskripte digitalisieren oder einen mehrsprachigen Scanner bauen – das Beherrschen der OCR‑Engine‑Konfiguration kann Ihnen Zeit und Kopfschmerzen ersparen.
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man OCR extrahiert – OCR‑Konfiguration](/ocr/english/net/ocr-configuration/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man den Schwellenwert in der OCR‑Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose OCR ile PNG'den Metin Tanıma – Tam Java Rehberi
 url: /tr/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin tanıma – Aspose OCR ile Tam Java Öğreticisi
 
 Hiç **png dosyalarından metin tanıma** ihtiyacı duydunuz mu ama karışık dilleri sorunsuz bir şekilde işleyebilecek kütüphaneyi bulamadınız mı? Yalnız değilsiniz—uygulamalarının makbuz, pasaport veya çok dilli tabelaları okuması gerektiğinde birçok geliştirici bu sorunla karşılaşıyor.  
@@ -220,8 +216,3 @@ Denemekten çekinmeyin: döndürülmüş taramalarınız varsa `setDetectOrienta
 Artık Aspose OCR kullanarak **png'den metin tanıma**, **görüntüden metin çıkarma** ve karışık‑dilli içerik için **otomatik dil algılamayı etkinleştirme** nasıl yapılır gösteren sağlam, uçtan uca bir örneğiniz var. Kod eksiksiz, açıklamalar hem “nasıl” hem de “neden” yönlerini kapsıyor ve beklenen çıktıyı gördünüz, böylece her şeyin makinenizde çalıştığını doğrulayabilirsiniz.
 
 Farklı bir kullanım senaryonuz mu var? Bir yorum bırakın, bulgularınızı paylaşın veya yukarıdaki sonraki adımları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

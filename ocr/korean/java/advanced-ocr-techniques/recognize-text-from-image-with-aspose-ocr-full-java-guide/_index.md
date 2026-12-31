@@ -52,10 +52,6 @@ title: Java에서 이미지 텍스트를 추출하기 위해 Aspose OCR Maven �
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Maven 종속성을 추가하여 Java에서 이미지 텍스트 추출
 
 Java에서 **이미지 텍스트를 추출**하려면 빠르고 안정적으로 Aspose OCR Maven 종속성을 추가하는 것이 가장 간단한 시작 방법입니다. 청구서 처리 파이프라인, 검색 가능한 아카이브, 혹은 손글씨 양식을 읽는 모바일 백엔드를 구축하든, 이 라이브러리는 내장 맞춤법 검사, 언어 선택 및 사용자 사전 지원이 포함된 즉시 사용 가능한 OCR 엔진을 제공합니다. 이 튜토리얼에서는 Maven 종속성을 추가하고, 엔진을 구성하며, 지원되는 모든 이미지 형식에서 깨끗하고 교정된 텍스트를 가져오는 방법을 보여줍니다.
@@ -216,14 +212,9 @@ A: 예—Aspose OCR은 프로덕션 배포에 유효한 라이선스가 필요�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR 24.10 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**마지막 업데이트:** 2026-09-18  
+**테스트 환경:** Aspose OCR 24.10 for Java  
+**작성자:** Aspose  
 
 ```xml
 <dependency>
@@ -312,11 +303,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [이미지에서 텍스트 추출 – Java용 OCR 기본](/ocr/java/ocr-basics/)
 - [image to text java: Aspose.OCR로 이미지 텍스트 변환](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Java로 이미지에서 OCR 실행 – 완전한 Aspose OCR 가이드](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

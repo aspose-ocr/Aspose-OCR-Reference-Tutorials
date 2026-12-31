@@ -25,10 +25,6 @@ title: Hogyan korrigáljuk a kép dőlését C#‑ban – Teljes OCR előfeldolg
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép ferdeségét C#‑ban – Teljes OCR előfeldolgozási útmutató
 
 Gondoltad már, **hogyan korrigáljuk a kép ferdeségét** a fájloknál, mielőtt OCR motorba táplálnád őket? Nem vagy egyedül. A beolvasott dokumentumok gyakran ferde, zajos vagy alacsony kontrasztúak, ami megzavar minden szövegfelismerési kísérletet.
@@ -239,8 +235,3 @@ Ha a kimenet összezavarodottnak tűnik, ellenőrizd, hogy a forráskép nem for
 Következő lépések? Kísérletezz különböző szűrő erősségekkel, adj hozzá egy `BinarizationFilter`‑t a tiszta fekete‑fehér kimenethez, vagy tápláld a megtisztított képet egy későbbi NLP csővezetékbe. Ugyanez a minta működik nyugták, útlevelek és történelmi dokumentumok esetén is.
 
 További kérdéseid vannak a **how to use OCR** más nyelveken vagy keretrendszerekben? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

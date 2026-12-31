@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像提取文字 – C# 快速入門
 url: /zh-hant/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從圖像提取文字 – C# 快速入門
 
 有沒有曾經需要 **從圖像提取文字**，卻不確定該選哪個函式庫？你並不孤單——開發者常常在讀取 jpg 檔案中的文字時掙扎，尤其是內容是非拉丁文字時。好消息是？使用 Aspose OCR，只需幾行 C# 程式碼即可對圖像檔案執行 OCR，且函式庫會自行按需下載語言包。
@@ -246,8 +242,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 * 將 OCR 流程整合至 ASP.NET Core API，讓其他服務可即時請求文字提取。
 
 祝程式開發順利，願你的圖像永遠足夠清晰，以獲得完美的 OCR 效果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

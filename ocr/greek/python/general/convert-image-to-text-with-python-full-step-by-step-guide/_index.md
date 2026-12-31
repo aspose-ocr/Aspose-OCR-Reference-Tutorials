@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μετατρέψτε την εικόνα σε κείμενο χρησιμοποιώντας το Aspose OCR και καθαρίστε
   το κείμενο OCR με Python. Μάθετε πώς να εξάγετε κείμενο από εικόνα και να το επεξεργαστείτε
   σε ένα ενιαίο script.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Μετατροπή εικόνας σε κείμενο με Python – Πλήρης οδηγός βήμα‑βήμα
 url: /el/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Μετατροπή Εικόνας σε Κείμενο – Πλήρης Οδηγός Python
 
@@ -271,8 +267,3 @@ spell_checker.free_resources()
 * Αποθήκευση των αποτελεσμάτων σε βάση δεδομένων vector για semantic search.
 
 Δοκιμάστε το, πειραματιστείτε με τις παραμέτρους του μοντέλου, και αφήστε την αλυσίδα OCR‑to‑text να γίνει βασικό εργαλείο στην εργαλειοθήκη εισαγωγής δεδομένων σας. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

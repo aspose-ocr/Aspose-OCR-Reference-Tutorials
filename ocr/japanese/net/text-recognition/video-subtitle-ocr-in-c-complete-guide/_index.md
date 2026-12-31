@@ -42,10 +42,6 @@ title: C#でのビデオ字幕OCR – 完全ガイド
 url: /ja/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# におけるビデオ字幕 OCR 完全ガイド
 
 ビデオ字幕 OCR が必要だったが、どこから始めればいいかわからなかったことはありませんか？ あなたは一人ではありません。講義録画をデジタル化したり、トレーニングビデオからキャプションを抽出したり、単にビデオからテキストを読むことに興味があるだけでも、このチュートリアルでは C# と Aspose.OCR を使って正確にやり方を示します。  
@@ -271,8 +267,3 @@ Happy coding, and may your subtitles always be crystal‑clear!
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/english/net/image-and-drawing-recognition/)
 - [Aspose.OCR for .NET による画像テキスト抽出の最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

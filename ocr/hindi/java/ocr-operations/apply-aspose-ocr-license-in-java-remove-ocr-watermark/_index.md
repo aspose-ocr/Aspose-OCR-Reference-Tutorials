@@ -52,10 +52,6 @@ title: जावा में Aspose OCR लाइसेंस लागू क�
 url: /hi/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose OCR लाइसेंस लागू करें – OCR वॉटरमार्क हटाएँ
 
 क्या आप कभी सोचते थे कि जावा प्रोजेक्ट में **apply Aspose OCR license** कैसे लागू करें बिना डरावने इवैल्यूएशन वॉटरमार्क के? आप अकेले नहीं हैं। जब आप फ्री ट्रायल आज़माते हैं, तो हर स्कैन की गई इमेज पर ग्रे “Aspose Evaluation” ओवरले लग जाता है, और यह सबसे साफ़ दस्तावेज़ को भी अनप्रोफेशनल बना सकता है।  
@@ -254,8 +250,3 @@ public class LicenseIntegrationTest {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

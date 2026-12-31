@@ -24,10 +24,6 @@ title: كيفية تمكين OCR في جافا باستخدام Aspose – دل�
 url: /ar/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين OCR في Java باستخدام Aspose – دليل كامل
 
 هل تساءلت يومًا **how to enable OCR** في مشروع Java دون الحاجة إلى سحب مجموعة ضخمة من التبعيات؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى مسح صورة مشوشة، استخراج النص، والحصول على تهجئة مقبولة. في هذا الدليل سنستعرض خطوة بخطوة **how to enable OCR** باستخدام مكتبة Aspose OCR، تحميل صورة للـ OCR، وجعل المصحح الإملائي المدمج يقوم بسحره.
@@ -195,8 +191,6 @@ System.out.println(fullText);
 
 ## نظرة بصرية
 
-![لقطة شاشة مثال كيفية تمكين OCR](image-placeholder.png "مثال كيفية تمكين OCR")
-
 *الصورة أعلاه توضح التدفق: تحميل صورة → تمكين المصحح الإملائي → التعرف → الإخراج.*
 
 ## ملخص: ما تم تغطيته
@@ -219,8 +213,3 @@ System.out.println(fullText);
 لا تتردد في التجربة—بدّل اللغات، قدّم ملاحظات مكتوبة يدويًا، أو اجمعها مع واجهة برمجة تطبيقات ترجمة اللغة. السماء هي الحد عندما تعرف **how to enable OCR** بشكل صحيح.
 
 *برمجة سعيدة! إذا واجهت مشكلة، اترك تعليقًا أدناه وسنقوم بحلها معًا.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

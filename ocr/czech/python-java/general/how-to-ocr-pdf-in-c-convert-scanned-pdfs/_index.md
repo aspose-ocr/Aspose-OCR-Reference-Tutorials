@@ -25,10 +25,6 @@ title: Jak provést OCR PDF v C# – Převod naskenovaných PDF
 url: /cs/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR PDF v C# – Převod naskenovaných PDF
 
 Už jste někdy potřebovali **how to OCR PDF**, ale uvízli jste u naskenovaného souboru, který nechtěl spolupracovat? Nejste v tom sami. V mnoha reálných projektech—například digitalizace faktur nebo archivace historických zpráv—se vám může dostat hromada obrázků vložených do PDF a jediný způsob, jak je učinit prohledávatelnými, je spustit na nich OCR.  
@@ -202,10 +198,3 @@ Nyní máte kompletní end‑to‑end řešení pro **how to OCR PDF** v C#. Ini
 Další kroky? Zkuste propojit tento workflow s dokumentovým systémem, nebo experimentujte s různými jazyky (`engine.Language = OcrLanguage.French;`). Můžete také prozkoumat hromadné zpracování více souborů ve složce—stačí projít kroky v cyklu s novou instancí `engine` pokaždé.
 
 Šťastné programování a ať jsou vaše PDF vždy prohledávatelná! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

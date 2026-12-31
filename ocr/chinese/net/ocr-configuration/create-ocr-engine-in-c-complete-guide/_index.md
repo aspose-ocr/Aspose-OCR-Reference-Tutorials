@@ -51,10 +51,6 @@ title: 在 C# 中创建 OCR 引擎 – 完整指南
 url: /zh/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 OCR 引擎 – 完整指南
 
 是否曾经想过 **创建 OCR 引擎** 对象却在海量文档中找不到答案？你并不孤单。许多开发者在需要启动 OCR 引擎、检查是否处于试用模式以及向用户展示授权状态时会卡住。
@@ -257,8 +253,3 @@ if (engine == null)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

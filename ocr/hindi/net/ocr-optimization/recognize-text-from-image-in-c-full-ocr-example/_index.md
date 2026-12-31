@@ -50,10 +50,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – पूर्ण OCR उदाहरण
 
 क्या आपने कभी सोचा है कि C# एप्लिकेशन में **इमेज से टेक्स्ट पहचानें** कैसे किया जाए बिना धुंधली स्कैन के कारण सिर दर्द हुए? आप अकेले नहीं हैं। चाहे आप रसीदों को डिजिटल बना रहे हों, फ़ॉर्म से डेटा निकाल रहे हों, या सिर्फ AI‑संचालित इमेज ट्रिक्स के साथ खेल रहे हों, साफ़ OCR परिणाम प्राप्त करने के लिए उचित प्री‑प्रोसेसिंग आवश्यक है—जैसे ऑटो डेस्क्यू इमेज और शोर कम करना।  
@@ -278,8 +274,3 @@ Thank you for your business!  -->  {X=12,Y=112,Width=300,Height=22}
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

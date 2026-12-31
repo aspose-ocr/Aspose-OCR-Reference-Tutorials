@@ -20,10 +20,6 @@ title: 如何閱讀西里爾文字：使用 Aspose OCR 將圖像轉換為文字
 url: /zh-hant/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何讀取西里爾字母：使用 Aspose OCR 將圖像轉換為文字
 
 有沒有想過直接從螢幕截圖或掃描文件中 **讀取西里爾字母**？你並不是唯一有此需求的人——開發者經常需要從圖像中提取俄文文字，以進行資料輸入、本地化或聊天機器人訓練。好消息是？只要幾行 C# 程式碼加上 Aspose OCR，就能快速 **將圖像轉換為文字**。
@@ -175,8 +171,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 如需烏克蘭語可將語言代碼改為 `"uk"`，或改為 `"bg"` 以支援保加利亞語——Aspose OCR 能處理整個西里爾字族。
 
 對於特殊情況或效能調校有任何疑問嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

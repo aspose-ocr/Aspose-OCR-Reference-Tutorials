@@ -50,10 +50,6 @@ title: Hoe forms c# in te schakelen en tabellen met OCR in C# te extraheren
 url: /nl/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe enable forms c# en tabellen extraheren met OCR in C#
 
 Als je **enable forms c#** moet inschakelen tijdens het verwerken van facturen, bonnen of een gestructureerde scan, laat deze gids je precies zien hoe je dat doet. Je leert ook **how to extract tables c#** van dezelfde afbeelding en OCR op de afbeelding uitvoeren in één enkele oproep. Aan het einde van de tutorial heb je een kant‑klaar C# consoleprogramma dat tabellen detecteert, sleutel‑waardeparen haalt en alles naar de console print.
@@ -321,10 +317,3 @@ public class OcrDemo
 - [Hoe een licentie toe te passen in Aspose Ocr stap‑voor‑stap C‑gids](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Hoe GPU in te schakelen voor Aspose Ocr stap‑voor‑stap gids](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met behulp van Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

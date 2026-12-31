@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何对扫描表单进行 OCR，学习如何预处理图像以降低噪声，并快速从图像中提取文本。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -19,10 +19,6 @@ tags:
 title: 如何运行 OCR 并预处理图像——从扫描表单中提取文本
 url: /zh/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何运行 OCR – 提取图像中文本的完整指南
 
@@ -172,8 +168,3 @@ Amount: $123.45
 我们已经从头到尾完整演示了 **如何运行 OCR**，展示了 **如何预处理图像** 以 **降低噪声**，并演示了 **如何从图像中提取文本** 的可复现脚本。关键要点是：几种简单的滤镜——二值化和中值模糊——即可将嘈杂的扫描件转化为可靠的数据来源，为你节省大量手动清理时间。
 
 尝试使用自己的文档运行脚本，调节阈值，观察准确率提升。当你准备好后，可探索批量处理或将输出集成到数据库，实现可搜索的档案。祝编码愉快，愿你的 OCR 永远精准无误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Resim Dosyasını Yükle ve C#'ta GPU OCR ile Makbuz Metnini Çıkar
 url: /tr/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Dosyasını Yükle ve GPU OCR ile Fiş Metnini Çıkar C#'ta
 
 Hiç **görüntü dosyasını yükleyip** bir fişten tam metni almak istediğinizde OCR adımında takıldıysanız yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—gider takipçileri, envanter sistemleri ya da basit fiş tarama botları—bir fiş görüntüsünü hızlıca okuyabilmek oyunun kurallarını değiştirebilir.  
@@ -233,8 +229,3 @@ Motor o zaman uygun karakter setini uygular.
 Temelleri kavradığınıza göre şu konuları keşfetmeyi düşünün:
 
 * **OCR doğruluğunu ince ayar yapma** – `gpuEngine.RecognitionOptions` içinde `EnableDeskew` veya `ContrastEnhancement` gibi seçenekleri deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

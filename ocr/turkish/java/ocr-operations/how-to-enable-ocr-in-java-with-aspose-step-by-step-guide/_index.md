@@ -24,10 +24,6 @@ title: Aspose ile Java’da OCR’yi Etkinleştirme – Adım Adım Rehber
 url: /tr/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Aspose ile OCR Nasıl Etkinleştirilir – Tam Kılavuz
 
 Bir Java projesinde **OCR nasıl etkinleştirilir** sorusunu, bağımlılık yığınına boğulmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, gürültülü bir görüntüyü taramak, metni çıkarmak ve hâlâ makul bir imla kalitesine ulaşmak zorunda kaldığında bir duvara çarpar. Bu rehberde, Aspose OCR kütüphanesini kullanarak **OCR nasıl etkinleştirilir**, bir görüntüyü OCR için nasıl yüklenir ve yerleşik imla düzelticisinin nasıl çalıştığını adım adım göstereceğiz.
@@ -199,8 +195,6 @@ Bu desen, aynı motoru canlı tutar, daha önce ayarladığınız yapılandırma
 
 ## Görsel Genel Bakış
 
-![how to enable OCR example screenshot](image-placeholder.png "how to enable OCR example")
-
 *Yukarıdaki görsel akışı gösterir: görüntüyü yükle → imla‑düzelticiyi etkinleştir → tanı → çıktı.*
 
 ## Özet: Neler Kaptık
@@ -225,8 +219,3 @@ Denemeler yapmaktan çekinmeyin—dilleri değiştirin, el yazısı notları bes
 ---
 
 *Kodlamanın tadını çıkarın! Bir sorunla karşılaşırsanız, aşağıya yorum bırakın, birlikte çözelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

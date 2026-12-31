@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari – Konversi PDF yang Dipindai dengan Aspose O
 url: /id/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Panduan Langkah‑per‑Langkah  
 
 Pernah perlu **membuat PDF yang dapat dicari** dari sekumpulan halaman yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika pemindaian pertama tiba di server mereka.  
@@ -47,7 +43,7 @@ Tidak ada layanan eksternal, tidak ada sihir tersembunyi—hanya Python murni da
 ## Prasyarat  
 
 * Python 3.8 atau lebih baru.  
-* Paket `aspose-ocr` – instal dengan `pip install aspose-ocr`.  
+* Paket `aspose-ocr` – instal dengan `pip install aspose-ocr-python-java`.  
 * File PDF yang dipindai (atau PDF yang hanya berisi gambar).  
 * Familiaritas dasar dengan scripting Python.  
 
@@ -235,8 +231,3 @@ Anda kini memiliki solusi lengkap, end‑to‑end untuk **create searchable PDF*
 Selanjutnya, Anda mungkin ingin menjelajahi skenario **convert image pdf** di mana sumbernya adalah serangkaian JPEG yang dikemas ke dalam PDF, atau menyelami OCR spesifik bahasa untuk meningkatkan akurasi dokumen multibahasa. Bagaimanapun, pola tetap sama: atur opsi, jalankan `recognize()`, dan simpan.  
 
 Silakan bereksperimen—ubah rentang halaman, sesuaikan DPI, atau pasang kamus khusus. Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose untuk nuansa API terbaru. Selamat OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

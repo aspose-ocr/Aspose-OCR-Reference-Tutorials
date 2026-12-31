@@ -50,10 +50,6 @@ title: 使用 Aspose OCR 创建可搜索的 PDF – 对 PDF 进行 OCR
 url: /zh/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 创建可搜索 PDF – 对 PDF 进行 OCR
 
 是否曾需要 **create searchable PDF** 文件来处理一堆扫描文档？你并不孤单。在许多办公流程中，阻挡你实现完整可搜索归档的唯一障碍，只是几行在 PDF 页面上运行 OCR 的代码。
@@ -290,8 +286,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR（西班牙语）](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR（阿拉伯语）](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

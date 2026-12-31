@@ -25,10 +25,6 @@ title: Hindi szöveg felismerése C#-ban az Aspose OCR használatával
 url: /hu/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hindi szöveg felismerése C#-ban az Aspose OCR használatával
 
 Valaha szükséged volt **hindi szöveg felismerésére** egy beolvasott nyugtán, de nem tudtad, melyik könyvtár képes kezelni a nem latin írásrendszert? Nem vagy egyedül. Sok projektben a legnagyobb akadály nem magában az OCR motorban rejlik – hanem abban, hogy hogyan *állítsuk be az OCR nyelvet*, hogy a megfelelő modell letöltődjön és gyorsítótárba kerüljön.  
@@ -177,8 +173,6 @@ Mentsd, építsd (`dotnet build`), és futtasd (`dotnet run`). A konzol kiírja 
 
 ## Vizuális áttekintés (opcionális)
 
-![recognize hindi text flow diagram](https://example.com/recognize-hindi-text-diagram.png "Diagram showing the flow of recognizing Hindi text with Aspose OCR")
-
 *Alt text:* *recognize hindi text flow diagram* – a kép bemutatja a motor inicializálását, a nyelv beállítását, az erőforrás letöltését és a szöveg kinyerését.
 
 ---
@@ -217,8 +211,3 @@ A fő tanulságok:
 Innen tovább kísérletezhetsz kötegelt feldolgozással, integrálhatod a fordító API-kat, vagy akár egy kis asztali szkennert is építhetsz, amely automatikusan kinyeri a Hindi adatokat a nyugtákról.  
 
 Van kérdésed az alacsony minőségű beolvasások kezelésével vagy több nyelvi csomag kombinálásával kapcsolatban? Hagyj megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

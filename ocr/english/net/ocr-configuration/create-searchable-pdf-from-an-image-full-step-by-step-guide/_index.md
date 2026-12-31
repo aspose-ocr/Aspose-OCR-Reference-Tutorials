@@ -43,10 +43,6 @@ title: Generate Searchable PDF from an Image with Aspose.OCR – Full Step‑by�
 url: /net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF – Complete C# Tutorial
 
 Ever wondered how to **create searchable PDF** from a scanned invoice without spending hours in a GUI tool? You're not alone. Many developers hit a wall when they need to turn an image into a PDF that both looks like the original and lets users copy or search the text.  
@@ -230,11 +226,6 @@ Ready for the next challenge? Try adding watermarks, merging multiple searchable
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to OCR PDF in .NET with Aspose.OCR]({{< relref "ocr/english/net/text-recognition/recognize-pdf/_index.md" >}})
-- [Convert Images to PDF C# – Save Multipage OCR Result]({{< relref "ocr/english/net/ocr-optimization/save-multipage-result-as-document/_index.md" >}})
-- [How to OCR Image – Perform OCR on Image in OCR Image Recognition]({{< relref "ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/_index.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [How to OCR PDF in .NET with Aspose.OCR](../../text-recognition/recognize-pdf/)
+- [Convert Images to PDF C# – Save Multipage OCR Result](../../ocr-optimization/save-multipage-result-as-document/)
+- [How to OCR Image – Perform OCR on Image in OCR Image Recognition](../../image-and-drawing-recognition/perform-ocr-on-image/)

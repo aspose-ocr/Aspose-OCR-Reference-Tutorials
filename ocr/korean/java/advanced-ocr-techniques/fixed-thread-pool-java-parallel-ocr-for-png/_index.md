@@ -53,10 +53,6 @@ title: Fixed thread pool java – PNG용 병렬 OCR
 url: /ko/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고정 스레드 풀 Java – PNG 병렬 OCR
 
 대량의 PNG 파일 컬렉션에서 OCR 속도를 높여야 한다면, **fixed thread pool java**는 필요한 동시성을 제공하면서 리소스 사용을 예측 가능하게 유지합니다. 이 튜토리얼에서는 **PNG에서 텍스트 추출**을 병렬로 수행하고, **스캔한 페이지 텍스트를** 깔끔한 문자열로 변환하며, **executor service를 올바르게 종료**하여 애플리케이션이 정상적으로 종료되도록 하는 방법을 배웁니다. 이 접근 방식이 멀티코어 CPU에서 어떻게 확장되는지와 Aspose OCR이 구현을 얼마나 간단하게 만드는지 확인할 수 있습니다.
@@ -237,11 +233,3 @@ A: 네, 첫 사용 이후 엔진 설정을 변경하지 않으면 스레드‑�
 - [Create Fixed Thread Pool For Parallel Ocr In Java](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

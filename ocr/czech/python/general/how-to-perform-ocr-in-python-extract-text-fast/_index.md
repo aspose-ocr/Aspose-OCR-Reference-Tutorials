@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Naučte se provádět OCR v Pythonu a snadno extrahovat text z obrázku,
   číst text ze skenu nebo extrahovat text z faktury pomocí jednoduchého OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Jak provést OCR v Pythonu – rychle extrahovat text
 url: /cs/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provádět OCR v Pythonu – Extrahujte text rychle
 
@@ -229,8 +225,3 @@ Nyní máte solidní, end‑to‑end řešení, jak **provádět OCR** v Pythonu
 Co dál? Zkuste zpracovat dávku souborů ve smyčce, experimentujte s různými jazyky nebo výstup připojte k knihovně pro generování PDF, abyste vytvořili prohledávatelné PDF. Možnosti jsou neomezené a kód, který jste právě viděli, je pevná výchozí platforma.
 
 Máte otázky ohledně konkrétního formátu souboru nebo potřebujete pomoci s nastavením prahů důvěry? Napište komentář níže – rádi vám pomůžeme doladit váš OCR pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

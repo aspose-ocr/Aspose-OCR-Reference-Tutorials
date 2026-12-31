@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Pelajari cara mengoreksi kemiringan gambar dan meningkatkan kontras gambar
   untuk mendapatkan teks biasa dengan cepat. Termasuk kode Python langkah demi langkah
   serta tips untuk mengekstrak teks.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -22,10 +22,6 @@ tags:
 title: Cara Mengoreksi Kemiringan Gambar – Panduan OCR yang Dipercepat GPU
 url: /id/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mengoreksi Kemiringan Gambar – Panduan OCR Berakselerasi GPU
 
@@ -201,8 +197,3 @@ Kami telah membahas **cara mengoreksi kemiringan gambar** menggunakan mesin OCR 
 Cobalah dengan beberapa kwitansi Anda sendiri, sesuaikan tingkat kontras, dan biarkan OCR melakukan pekerjaan berat. Jika Anda menemukan keanehan, tinjau kembali tabel kasus tepi di atas—sebagian besar masalah hanya memerlukan penyesuaian kecil.
 
 Selamat coding, semoga gambar Anda selalu lurus dan terang!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

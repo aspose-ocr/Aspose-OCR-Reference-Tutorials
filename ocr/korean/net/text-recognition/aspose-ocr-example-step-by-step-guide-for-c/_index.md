@@ -47,10 +47,6 @@ title: Aspose OCR 예제 – C# 단계별 가이드
 url: /ko/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 예제 – 전체 C# 워크스루
 
 스캔한 청구서에서 텍스트를 추출해야 할 때 **aspose ocr example** 가 어떻게 작동하는지 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 개발자들은 동일한 난관에 직면합니다: 문서 사진을 검색 가능하고 편집 가능한 텍스트로 변환하는데, 별도의 인식 엔진을 직접 만들지 않아도 됩니다.  
@@ -85,8 +81,6 @@ url: /ko/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 5. **Write** the JSON to disk for later consumption.
 
 아래 다이어그램은 흐름을 시각화한 것입니다.  
-
-![aspose ocr 예제 워크플로](https://example.com/ocr-workflow.png "aspose ocr 예제 워크플로")
 
 *이미지 대체 텍스트: aspose ocr 예제 워크플로 – 엔진 생성, 이미지 로드, 인식, JSON 변환, 파일 저장을 보여줍니다.*
 
@@ -259,8 +253,3 @@ namespace AsposeOcrDemo
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

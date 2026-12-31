@@ -75,10 +75,6 @@ title: 'Ví dụ Aspose OCR Java: trích xuất văn bản từ hình ảnh'
 url: /vi/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR Java: trích xuất văn bản từ hình ảnh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh java** nhưng kết quả lại đầy lỗi chính tả? Bạn không phải là người duy nhất. Hóa đơn quét, ảnh chụp màn hình nhiễu, và các PDF độ phân giải thấp đều tạo ra kết quả lộn xộn, và hầu hết các nhà phát triển cuối cùng phải tự làm sạch văn bản.  
@@ -292,11 +288,3 @@ Hãy thử với các bản scan của bạn, điều chỉnh DPI, và thử ngh
 
 - [Nhận dạng Văn bản Từ Hình ảnh Trong Java Hoàn chỉnh Aspose Ocr Spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Ví dụ Java Ocr Tải Hình ảnh và Nhận dạng Văn bản Với Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

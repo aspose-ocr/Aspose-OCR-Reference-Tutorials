@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -57,12 +57,6 @@ title: Image to Text Java – 将图像转换为文本并检索文本区域矩�
 url: /zh/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java 图像转文本 – 将图像转换为文本并检索文本区域矩形
 
@@ -162,8 +156,6 @@ for (Rectangle r : rectResult) {
 ### 步骤 5：获取带有文本区域的矩形
 检索每个段落（或其他区域类型）的边界矩形。此步骤返回 `Rectangle` 对象的集合，精确包围检测到的文本块，使您能够突出显示或进一步处理各个部分。
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## 常见问题与故障排除
 
 | 症状 | 可能原因 | 解决方案 |
@@ -204,10 +196,3 @@ CODE_BLOCK_PLACEHOLDER_5_END
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/java/ocr-basics/)
 - [使用 Aspose.OCR 检测区域模式的 Java 图像提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

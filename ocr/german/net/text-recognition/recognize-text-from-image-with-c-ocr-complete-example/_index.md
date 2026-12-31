@@ -54,10 +54,6 @@ title: Text aus Bild mit C# OCR erkennen – Vollständiges Beispiel
 url: /de/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit C# OCR erkennen – Komplettes Beispiel
 
 Haben Sie jemals **Text aus Bild** erkennen müssen, waren sich aber nicht sicher, welche C#‑Bibliothek Sie wählen sollen? Sie sind nicht allein – Entwickler fragen immer wieder: „Wie verwandle ich ein Foto eines Schildes in editierbaren Text?“ Die gute Nachricht ist, dass Sie mit nur wenigen Codezeilen ein voll funktionsfähiges **c# ocr example** zum Laufen bringen können.
@@ -272,8 +268,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Bildtext in C# mit Sprachauswahl mit Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man Bildtext aus einem Stream mit Aspose OCR extrahiert](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

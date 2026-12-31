@@ -25,10 +25,6 @@ title: Aspose OCR के साथ OCR कैसे करें – GPU‑त�
 url: /hi/net/ocr-optimization/how-to-perform-ocr-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR कैसे करें – GPU‑Accelerated C# Tutorial
 
 क्या आपको कभी बड़े TIFF स्कैन पर OCR करने की ज़रूरत पड़ी है और आप सोचते रहे हैं कि यह इतना समय क्यों ले रहा है? आप अकेले नहीं हैं। इस गाइड में हम आपको **OCR कैसे करें** एक उच्च‑रिज़ॉल्यूशन छवि पर GPU का उपयोग करके दिखाएंगे, और आप एक तैयार‑चलाने‑योग्य C# प्रोग्राम के साथ निकलेंगे जो TIFF फ़ाइलों से टेक्स्ट को झटके में निकालता है।
@@ -205,8 +201,3 @@ RTX 3070 वाले मशीन पर इसे चलाने से प
 अब आप **OCR कैसे करें** उच्च‑रिज़ॉल्यूशन TIFF फ़ाइलों पर Aspose OCR और GPU एक्सेलेरेशन का उपयोग करके जानते हैं, और आप आत्मविश्वास के साथ **tiff से टेक्स्ट निकालें** दस्तावेज़ों को CPU‑only अप्रोच की तुलना में बहुत कम समय में कर सकते हैं। पूरा, कॉपी‑पेस्ट‑रेडी उदाहरण पूरी प्रक्रिया को दर्शाता है—GPU को सक्षम करने से लेकर प्रोसेसिंग टाइम प्रिंट करने और अंतिम टेक्स्ट तक।
 
 इसे आज़माएँ, भाषा सेटिंग्स को ट्यून करें, और पेजों की एक बैच प्रोसेस करने की कोशिश करें। यदि कोई समस्या आती है, तो “Using GPU OCR for Faster Processing” तालिका को फिर से देखें; अधिकांश मुद्दे वहाँ कवर किए गए हैं। हैप्पी कोडिंग, और गति बढ़ोतरी का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

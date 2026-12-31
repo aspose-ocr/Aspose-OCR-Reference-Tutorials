@@ -25,10 +25,6 @@ title: Come raddrizzare un'immagine con Aspose OCR – Guida completa C#
 url: /it/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come correggere l'inclinazione di un'immagine con Aspose OCR – Guida completa C#
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di passarla a un motore OCR? Non sei l'unico: scansioni inclinate, foto scattate di traverso o PDF leggermente storti possono compromettere qualsiasi libreria di riconoscimento del testo.  
@@ -210,8 +206,3 @@ Pronto per la prossima sfida? Prova a concatenare più immagini per creare un fl
 Hai domande su un tipo di file specifico o hai bisogno di aiuto per regolare il valore `ContrastBoost`? Lascia un commento qui sotto o visita i forum di Aspose. Buona programmazione, e che il tuo OCR sia sempre impeccabile!  
 
 ![Diagramma che mostra l'immagine originale inclinata a sinistra e il risultato corretto e pulito a destra](deskew-diagram.png "Diagramma che mostra l'immagine originale inclinata e il risultato corretto – esempio di come correggere l'inclinazione dell'immagine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

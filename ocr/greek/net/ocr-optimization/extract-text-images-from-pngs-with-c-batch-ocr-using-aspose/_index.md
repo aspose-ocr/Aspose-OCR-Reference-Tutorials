@@ -26,10 +26,6 @@ title: Εξαγωγή κειμένου από εικόνες PNG με C# – Μ�
 url: /el/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή κειμένου από εικόνες PNG με C# – Batch OCR χρησιμοποιώντας Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνες** από έναν φάκελο σαρωμένων PNG αλλά να έχετε κολλήσει στο ερώτημα «πώς θα το κάνω γρήγορα;»; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, οι προγραμματιστές πρέπει να **ορίσουν το μέγιστο παράλληλο** ώστε δεκάδες σελίδες να επεξεργάζονται σε δευτερόλεπτα αντί για λεπτά.  
@@ -217,8 +213,3 @@ class BatchExample
 Τι έπεται; Δοκιμάστε να αντικαταστήσετε τη λίστα PNG με έναν δυναμικό βρόχο `Directory.GetFiles`, πειραματιστείτε με διαφορετικούς αριθμούς νημάτων, ή τροφοδοτήστε την έξοδο σε αναζητήσιμο PDF. Το ίδιο μοτίβο κλιμακώνεται σε εκατοντάδες σελίδες με ελάχιστο επιπλέον κώδικα.
 
 Έχετε ερωτήσεις ή ένα δύσκολο edge case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

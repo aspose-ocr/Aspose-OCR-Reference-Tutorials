@@ -54,10 +54,6 @@ title: Aspose OCR ile PNG'den Metin Çıkarma – Tam C# Rehberi
 url: /tr/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma – Aspose OCR ile Tam C# Rehberi
 
 Hiç **PNG'den metin çıkarmak** gerekti, ancak kutudan çıkar çıkmaz Kiril alfabesini işleyebilecek bir kütüphanenin olup olmadığından emin değildin? Yalnız değilsin. Birçok projede—otomatik fiş işleme veya çok dilli belge arşivleme gibi—**görüntüyü metne dönüştürmek** günlük bir sorun.
@@ -245,8 +241,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR'da Dikdörtgenler Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygulama](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

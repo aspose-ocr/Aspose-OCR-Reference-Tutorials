@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine per OCR – Guida di pre‑elaborazione Java
 url: /it/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine per OCR – Guida di pre‑processing Java
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** che esce dallo scanner con un angolo strano? Non sei l'unico—molti sviluppatori incontrano questo problema quando cercano di estrarre testo da documenti ricchi di immagini. La buona notizia? Con poche righe di Java e Aspose OCR puoi raddrizzare, ridurre il rumore e ottenere testo pulito senza sforzo.
@@ -83,8 +79,6 @@ public class PreprocessDemo {
 > **Perché è importante:** Il `DeskewFilter` analizza la geometria dell'immagine, stima l'angolo di rotazione e ruota il bitmap fino a riportarlo su un orizzonte livellato. Senza questo passaggio la maggior parte dei motori OCR tratta le lettere inclinate come glifi completamente diversi, ostacolando i tuoi sforzi di **migliorare l'accuratezza OCR**.  
 > 
 > **Consiglio esperto:** Se devi gestire documenti che potrebbero essere capovolti, abilita il flag `setAutoRotate` sul `DeskewFilter` (disponibile nelle versioni più recenti di Aspose). Ruota automaticamente di 180° quando necessario.
-
-![Diagramma che mostra prima e dopo la rotazione – come correggere l'inclinazione dell'immagine](https://example.com/deskew-diagram.png "esempio di come correggere l'inclinazione dell'immagine")
 
 *Testo alternativo dell'immagine: esempio di come correggere l'inclinazione dell'immagine*
 
@@ -177,8 +171,3 @@ Cosa fare dopo? Considera queste estensioni:
 Prova queste idee, sperimenta con diverse intensità dei filtri e avrai presto una pipeline solida per qualsiasi progetto di digitalizzazione documentale.
 
 *Buon coding! Se incontri un problema, lascia un commento qui sotto—ti aiuterò a perfezionare i parametri di correzione dell'inclinazione e di riduzione del rumore.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

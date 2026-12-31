@@ -57,10 +57,6 @@ title: Nhận dạng văn bản từ PNG – Hướng dẫn đầy đủ với A
 url: /vi/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ png – Hướng dẫn Aspose OCR & AI đầy đủ tính năng
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ png** nhưng lại gặp rắc rối trong các chi tiết cài đặt? Bạn không phải là người duy nhất. Dù bạn đang số hoá biên lai, quét mẫu đơn, hay chuyển ảnh chụp màn hình thành văn bản có thể tìm kiếm, việc thành thạo batch OCR images trong Python có thể tiết kiệm hàng giờ cho bạn.  
@@ -98,7 +94,7 @@ Nếu bạn đã có những thứ này, tuyệt vời — bạn đã sẵn sàn
 Đầu tiên, lấy các thư viện từ PyPI. Lệnh dưới đây sẽ tải cả engine OCR và trợ giúp AI trong một lần.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* Sử dụng môi trường ảo (`python -m venv .venv`) để các gói được cô lập khỏi cài đặt Python toàn cục của bạn.
@@ -304,17 +300,10 @@ Bạn sẽ thấy mỗi tên file PNG kèm theo văn bản đã trích xuất, c
 
 Chúng ta vừa đi qua một quy trình hoàn chỉnh, sẵn sàng sản xuất để **nhận dạng văn bản từ png** bằng Aspose OCR và Aspose AI trong Python. Bằng cách gói các bước vào một script sạch sẽ, bạn có thể dễ dàng **batch OCR images**, và nhờ vào `set gpu layers`
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

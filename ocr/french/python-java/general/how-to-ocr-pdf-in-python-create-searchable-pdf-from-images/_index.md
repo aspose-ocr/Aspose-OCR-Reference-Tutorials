@@ -50,10 +50,6 @@ title: Comment faire de l'OCR d'un PDF en Python – Créer un PDF consultable �
 url: /fr/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment OCR un PDF – Transformer des images numérisées en PDF recherchables
 
 Vous vous êtes déjà demandé **comment OCR un PDF** lorsqu’il ne vous reste qu’une image numérisée d’une facture ou d’un reçu ? Vous n’êtes pas le seul. Dans de nombreux bureaux, les documents entrants arrivent sous forme de PNG ou JPEG plats, et l’étape suivante—rendre ce contenu interrogeable—semble être une boîte noire.  
@@ -279,8 +275,6 @@ En résumé, vous savez maintenant **comment OCR un PDF** en transformant une si
 
 Testez-le avec vos propres factures, reçus ou contrats numérisés. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou consultez la documentation officielle du SDK — elle regorge généralement d’exemples supplémentaires. Bon codage, et profitez de votre nouvelle capacité à rendre n’importe quelle image instantanément interrogeable ! 
 
-![Exemple de comment OCR un PDF montrant l’image originale et la superposition du PDF recherché](placeholder.png "Exemple de comment OCR un PDF montrant l’image originale et la superposition du PDF recherché")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -288,8 +282,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment OCR un PDF en .NET avec Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Reconnaître le texte d’un PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
 - [Convertir des images en PDF C# – Enregistrer le résultat OCR multi‑pages](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

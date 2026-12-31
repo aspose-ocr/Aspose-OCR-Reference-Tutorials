@@ -26,10 +26,6 @@ title: Wie man Batch-OCR in C# durchführt – Vollständiger Leitfaden zur mass
 url: /de/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Batch‑OCR durchführt – Ein umfassendes C#‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man Batch‑OCR** für einen ganzen Ordner mit Bildern durchführt, ohne für jede Datei eine separate Routine zu schreiben? Sie sind nicht allein. In vielen realen Projekten – denken Sie an die Rechnungsverarbeitung, die Archivierung gescannter Bücher oder das massenhafte Digitalisieren von Quittungen – benötigen Entwickler eine schnelle, zuverlässige Methode, um Text aus Dutzenden oder sogar Tausenden von Bildern zu extrahieren.  
@@ -44,8 +40,6 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch ein komplettes, sofort 
 - Häufige Randfälle wie nicht unterstützte Dateitypen, leere Ordner und Unicode‑Zeichen behandeln.  
 
 **Voraussetzungen** – Sie benötigen .NET 6+ (oder .NET Framework 4.7.2+), Visual Studio 2022 oder eine IDE Ihrer Wahl und eine gültige Aspose.OCR‑Lizenz (die kostenlose Testversion reicht für Demos). Weitere Bibliotheken sind nicht nötig.
-
-![Diagramm zum Batch‑OCR](https://example.com/ocr-flow.png "Diagramm zum Batch‑OCR Ablauf")
 
 ## Schritt 1: Aspose.OCR installieren und ein neues Konsolenprojekt erstellen
 
@@ -310,8 +304,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Fazit
 
 Sie haben jetzt eine **vollständige, produktionsreife Lösung, um Batch‑OCR** mit C# durchzuführen. Das Tutorial hat alles behandelt – von der Installation von Aspose.OCR, über die Initialisierung der Engine, die Verarbeitung eines gesamten Ordners bis hin zum Export einer CSV‑Zusammenfassung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

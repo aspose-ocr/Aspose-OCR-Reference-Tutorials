@@ -23,10 +23,6 @@ title: Wie man Handschrift in Python erkennt – Vollständiges Tutorial
 url: /de/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Handschrift in Python erkennt – Vollständiges Tutorial
 
 Haben Sie schon einmal **wie man Handschrift erkennt** in einem Python‑Projekt gebraucht, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler fragen ständig: „Kann ich Text aus einer gescannten Notiz extrahieren?“ Die gute Nachricht: Moderne OCR‑Bibliotheken machen das zum Kinderspiel. In diesem Leitfaden zeigen wir Ihnen **wie man Handschrift erkennt** mit Aspose OCR, und Sie lernen außerdem, **handgeschriebenen Text zuverlässig zu extrahieren**.
@@ -38,7 +34,7 @@ Wir decken alles ab, von der Installation der Bibliothek bis zum Anpassen von Co
 ## Was Sie benötigen
 
 - **Python 3.9+** (die neueste stabile Version funktioniert am besten)  
-- **Aspose.OCR for Python via .NET** – installieren Sie es mit `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installieren Sie es mit `pip install aspose-ocr-python-net`  
 - Ein **handgeschriebenes Bild** (JPEG/PNG), das Sie verarbeiten möchten  
 - Optional: eine virtuelle Umgebung, um Abhängigkeiten sauber zu halten  
 
@@ -56,7 +52,7 @@ Zuerst benötigen wir die OCR‑Engine selbst. Aspose bietet eine klare API, die
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -152,7 +148,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -272,8 +268,3 @@ Wir haben **wie man Handschrift in Python erkennt** von Anfang bis Ende behandel
 Als Nächstes könnten Sie **handwritten text recognition python** für mehrsprachige Notizen erkunden oder OCR mit Natural‑Language‑Processing kombinieren, um Meeting‑Protokolle automatisch zusammenzufassen. Der Himmel ist die Grenze – probieren Sie es aus und lassen Sie Ihren Code den Kritzeleien Leben einhauchen.
 
 Viel Spaß beim Coden, und hinterlassen Sie gern Ihre Fragen in den Kommentaren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

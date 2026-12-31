@@ -46,10 +46,6 @@ title: Hoe tekst uit afbeeldingen te extraheren in Java met batch OCR
 url: /nl/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit afbeeldingen te extraheren in Java met batch-OCR
 
 Als je snel **tekst uit afbeeldingen** wilt **extraheren** zonder voor elk bestand een lus te schrijven, is batch OCR de oplossing. In veel real‑world projecten ontvang je een map vol scans—PNG‑bonnen, JPG‑screenshots of multi‑page TIFF‑bestanden—en moet je ze omzetten naar doorzoekbare tekst. Aspose OCR laat je dat precies doen met één methode‑aanroep die PNG, JPG en TIFF‑bestanden samen verwerkt, waardoor zowel ontwikkelingstijd als CPU‑cycli worden bespaard.
@@ -291,20 +287,12 @@ A: Individuele afbeeldingsbestanden tot 200 MB worden ondersteund; grotere bes
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose OCR 24.9 for Java  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Tekst extraheren uit afbeeldingen – OCR-basis voor Java](/ocr/java/ocr-basics/)
 - [Hoe batch-OCR in Java – Complete gids om tekst uit te extraheren](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Afbeelding voorbewerken OCR in Java – Nauwkeurigheid verhogen, tekst extraheren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

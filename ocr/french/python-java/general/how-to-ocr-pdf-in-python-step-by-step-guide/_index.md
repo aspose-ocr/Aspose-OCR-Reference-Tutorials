@@ -24,10 +24,6 @@ title: Comment faire de l’OCR d’un PDF en Python – Guide étape par étape
 url: /fr/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR de PDF en Python – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment faire de l'OCR de PDF** lorsqu'un fichier n'est qu'une image d'une page ? Vous n'êtes pas seul. Dans ce tutoriel, nous passerons en revue les étapes exactes pour faire de l'OCR de fichiers PDF, extraire du texte d'un PDF et transformer un PDF numérisé en texte recherchable — le tout avec du code Python simple.
@@ -49,7 +45,7 @@ Si vous avez déjà tout cela, super — passons à l'action. Sinon, l'insta
 La première chose à faire est d'obtenir le module Aspose OCR sur votre machine. Le package s'appelle `aspose-ocr`, et vous pouvez l'installer via pip :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Astuce :** Utilisez un environnement virtuel (`python -m venv venv`) afin que vos dépendances restent bien organisées.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Cette sortie prouve que vous avez bien **extrait du texte d'un PDF** et **reconnu du texte à partir d'un PDF** avec Aspose OCR. Vous pouvez maintenant acheminer les chaînes vers une base de données, un index de recherche, ou tout pipeline NLP en aval.
-
-![exemple de OCR de PDF](placeholder-image.png "exemple de OCR de PDF")
 
 *Texte alternatif de l'image :* **exemple de OCR de PDF** – montre la sortie console du texte reconnu page par page.
 
@@ -210,8 +204,3 @@ Vous devriez voir une sortie console confirmant le texte de chaque page ainsi qu
 ## Conclusion
 
 Nous avons couvert **comment faire de l'OCR de PDF** avec Python, démontré une méthode propre pour **ocr pdf with python**, montré comment **extraire du texte d'un PDF**, expliqué les mécanismes derrière **reconnaître du texte à partir d'un PDF**, et enfin fourni un extrait prêt à l'emploi qui **convertit un PDF numérisé en texte**. L'ensemble du processus est encapsulé
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

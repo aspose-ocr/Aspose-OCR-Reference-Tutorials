@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Apprenez comment libérer les ressources OCR et comment lister les modèles
   d'IA sur le disque en utilisant Aspose OCR AI en Python. Guide rapide et complet
   pour les développeurs.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -22,10 +22,6 @@ tags:
 title: Comment libérer les ressources OCR en Python – Guide étape par étape
 url: /fr/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment libérer les ressources OCR en Python – Guide complet
 
@@ -259,8 +255,3 @@ Prêt pour le prochain défi ? Essayez de remplacer le modèle Aspose par défau
 Des questions ou une astuce à partager ? Laissez un commentaire, partagez votre expérience, et continuons à faire vibrer la communauté OCR. Bon codage ! 
 
 ![Diagramme montrant comment libérer les ressources OCR après le traitement](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Nhận dạng văn bản viết tay trong C# bằng Aspose OCR
 url: /vi/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản viết tay trong C# bằng Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản viết tay** từ một bức ảnh danh sách mua sắm, nhưng kết quả lại giống như vô nghĩa? Bạn không phải là người duy nhất—các ghi chú viết tay thường rất lộn xộn, và hầu hết các công cụ OCR chung đều gặp khó khăn với các vòng chữ viết liền.  
@@ -211,8 +207,3 @@ Nếu bạn muốn khám phá cách xử lý các định dạng ảnh khác, h�
 **Kết luận:** Chỉ với vài dòng C# bạn có thể đáng tin cậy **nhận dạng văn bản viết tay** từ JPEG hoặc tài liệu quét, biến những nét vẽ lộn xộn thành chuỗi sạch, có thể tìm kiếm. Hãy thử, điều chỉnh các cờ tiền xử lý, và xem các ghi chú của bạn ngay lập tức trở nên có thể tìm kiếm.  
 
 Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

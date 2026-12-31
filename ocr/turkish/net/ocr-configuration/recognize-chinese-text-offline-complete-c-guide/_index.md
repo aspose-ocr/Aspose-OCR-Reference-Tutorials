@@ -26,10 +26,6 @@ title: Çince Metni Çevrim Dışı Tanıma – Tam C# Rehberi
 url: /tr/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çevrim dışı Çince metin tanıma – Tam C# Kılavuzu
 
 Hiç taranmış bir belgeden **çince metin tanıma** ihtiyacı duydunuz mu ama uygulamanız internetsiz bir makinede çalışıyor? Bu duvara yalnızca siz çarpmıyorsunuz. Birçok kurumsal ya da kenar‑cihaz senaryosunda ağ ya güvenlik duvarı arkasında ya da basitçe mevcut değil, bu yüzden OCR motorunu tamamen çevrim dışı çalıştırmanız gerekiyor.  
@@ -208,8 +204,3 @@ Daha fazla senaryo merak ediyorsanız—örneğin çok sayfalı PDF’ler işlem
 ---  
 
 ![Konsol çıktısının ekran görüntüsü, tanınan Çince metni gösteriyor](/images/recognize-chinese-text-console.png "çince metin tanıma konsol çıktısı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

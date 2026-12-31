@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: OCR字符集指南：学习如何使用OCR引擎列出拉丁文和西里尔文脚本的支持字符，附完整的Python示例。
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -26,10 +26,6 @@ tags:
 title: OCR字符集 – 在Python中检索和使用OCR引擎
 url: /zh/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR字符集 – 在Python中检索和使用OCR引擎
 
@@ -223,7 +219,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## 接下来应该学习什么？
 
@@ -232,8 +228,3 @@ def plot_character_grid(chars, title="OCR Character Set"):
 - [Aspose OCR 教程 – 光学字符识别](/ocr/english/)
 - [OCR 后处理 – 获取字符选项](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

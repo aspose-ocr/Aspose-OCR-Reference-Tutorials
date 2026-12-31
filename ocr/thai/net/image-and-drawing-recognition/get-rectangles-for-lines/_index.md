@@ -9,10 +9,6 @@ url: /th/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout Analysis OCR – Get Line Rectangles from Images
 
 ## Introduction
@@ -147,13 +143,6 @@ A: The library works with .NET Framework 4.5+, .NET Core 3.1+, and .NET 5/6.
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-02-22  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose  

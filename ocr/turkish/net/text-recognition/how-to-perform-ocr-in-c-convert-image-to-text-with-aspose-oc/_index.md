@@ -30,10 +30,6 @@ title: C#'ta OCR Nasıl Yapılır – Aspose OCR ile Görüntüyü Metne Dönü�
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Tam Kılavuz
 
 Hiç **OCR nasıl yapılır** sorusunu, düşük seviyeli görüntü işleme ile uğraşmadan bir C# uygulamasında merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle taranmış belgeler ya da makbuz fotoğraflarıyla çalışırken **görüntüyü metne dönüştürmek** için güvenilir bir yol arar. Bu öğreticide, OCR için bir görüntüyü nasıl yükleyeceğinizi, tanıma motorunu çalıştıracağınızı ve sonunda çıkarılan metni nasıl okuyacağınızı adım adım göstereceğiz—hepsi Aspose OCR ile.
@@ -232,14 +228,8 @@ Herhangi bir sorunla karşılaşırsanız ya da akıllı bir püf noktası keşf
 
 ![How to perform OCR example](/images/ocr-example.png "C#'ta OCR Nasıl Yapılır – görsel özet")
 
-
 ## İlgili Öğreticiler
 
 - [Aspose.OCR ile dil seçimi kullanarak C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yapma](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Görüntü OCR – Görüntü Tanıma İçinde OCR Yapma](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

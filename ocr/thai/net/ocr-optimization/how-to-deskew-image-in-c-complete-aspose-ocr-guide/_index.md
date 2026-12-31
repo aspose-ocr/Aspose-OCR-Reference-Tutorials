@@ -53,10 +53,6 @@ title: วิธีทำให้ภาพตรงใน C# – คู่ม�
 url: /th/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ภาพไม่เอียงใน C# – คู่มือ Aspose.OCR ฉบับเต็ม
 
 เคยสงสัย **วิธีทำให้ภาพไม่เอียง** ก่อนนำไปประมวลผลด้วย OCR หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ เอกสารสแกนมักจะมาพร้อมกับการเอียงเล็กน้อย ซึ่งการเอียงเพียงเล็กน้อยก็ทำให้ผลลัพธ์การจดจำผิดพลาดได้ ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถทำให้ภาพตรง (deskew) และทำความสะอาดได้ในไม่กี่บรรทัดของ C# เท่านั้น
@@ -280,8 +276,3 @@ Total: $1,250.00
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

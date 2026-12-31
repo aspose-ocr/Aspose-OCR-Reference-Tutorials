@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: ทำ OCR บนภาพและดึงข้อความที่เขียนด้วยมือจากรูปถ่าย เรียนรู้วิธีแปลงภาพที่เขียนด้วยมือ
   ดึงข้อความจากไฟล์ JPG และจดจำข้อความจากรูปถ่าย
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -21,10 +21,6 @@ tags:
 title: ทำ OCR บนภาพ – แปลงภาพที่เขียนด้วยมือเป็นข้อความ
 url: /th/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพ – การสกัดข้อความที่เขียนด้วยมือแบบ Full‑Stack
 
@@ -221,8 +217,3 @@ Meeting notes:
 จากนี้คุณอาจ **extract text from jpg** ไฟล์เป็นจำนวนมาก, ส่งผลลัพธ์ไปยังแอปจดบันทึก, หรือรวมกับการสังเคราะห์เสียงสำหรับการเข้าถึง ความเป็นไปได้ไม่มีขีดจำกัด และโค้ดข้างบนให้พื้นฐานที่มั่นคงสำหรับการทดลอง  
 
 มีวิธีการหรือฟอร์แมตไฟล์อื่นที่คุณอยากแชร์? หรือเทคนิค preprocessing ที่แปลกใหม่? แสดงความคิดเห็นและเราจะคุยต่อกันต่อไป ขอให้สนุกกับการเขียนโค้ดและเปลี่ยนลายมือเป็นทองดิจิทัล!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

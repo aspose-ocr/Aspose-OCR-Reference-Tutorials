@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python’da PDF dosyalarını OCR ile nasıl okuyacağınızı, PDF’den metin
   çıkartmayı ve akış‑tabanlı bir yöntemle PDF’yi metne dönüştürmeyi öğrenin. Tarama
   yapılmış PDF’leri işlemek için basit adımlar.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -48,10 +48,6 @@ tags:
 title: Python'da PDF'yi OCR ile İşlemek – PDF'lerden Metin Çıkarma İçin Tam Kılavuz
 url: /tr/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da PDF OCR Nasıl Yapılır – PDF'lerden Metin Çıkarma İçin Tam Kılavuz
 
@@ -268,17 +264,10 @@ Sırada ne var? Çıkarılan string'leri bir arama indeksine, bir dil‑modeli �
 
 ![PDF OCR iş akışını gösteren diyagram – how to OCR PDF, akıştan PDF yükleme, sayfaları tanıma ve metin çıkarma](ocr-pdf-workflow.png "how to OCR PDF iş akışı diyagramı")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

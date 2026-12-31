@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Tìm hiểu cách chạy OCR trên hình ảnh và trích xuất văn bản cùng tọa độ
   bằng nhận dạng OCR có cấu trúc. Bao gồm mã Python từng bước.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Chạy OCR trên hình ảnh – Hướng dẫn toàn diện về trích xuất văn bản có cấu trúc
 url: /vi/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Chạy OCR trên hình ảnh – Hướng dẫn đầy đủ về Trích xuất Văn bản có cấu trúc
 
@@ -156,8 +152,6 @@ img.show()
 
 ![ví dụ chạy OCR trên hình ảnh hiển thị các bounding box](/images/ocr-bounding-boxes.png "chạy OCR trên hình ảnh – lớp phủ bounding box")
 
-Văn bản alt phía trên chứa **primary keyword**, đáp ứng yêu cầu SEO cho thuộc tính alt của hình ảnh.
-
 ---
 
 ## Tại sao Structured OCR Recognition vượt trội so với Trích xuất Văn bản Đơn giản
@@ -247,8 +241,3 @@ Bây giờ bạn đã có một giải pháp vững chắc, tự chứa để **
 Tiếp theo? Hãy thử thay thế engine `aocr` bằng một thư viện khác (Tesseract, EasyOCR) và xem cách đầu ra có cấu trúc của chúng khác nhau như thế nào. Thử nghiệm các chiến lược post‑processing khác nhau, như kiểm tra chính tả hoặc bộ lọc regex tùy chỉnh, để nâng cao độ chính xác cho lĩnh vực của bạn. Và nếu bạn đang xây dựng một pipeline lớn hơn, hãy cân nhắc lưu trữ các cặp `(text, bounds)` trong cơ sở dữ liệu để phân tích sau này.
 
 Chúc lập trình vui vẻ, và chúc các dự án OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

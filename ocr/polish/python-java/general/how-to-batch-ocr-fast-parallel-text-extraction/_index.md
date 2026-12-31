@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak efektywnie przetwarzać OCR wsadowo w Pythonie — dowiedz się, jak
   wyodrębniać tekst z obrazów i konwertować PDF przy użyciu OCR z równoległym przetwarzaniem.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'Jak przetwarzać OCR wsadowo: szybkie równoległe wyodrębnianie tekstu'
 url: /pl/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak przetwarzać OCR wsadowo: szybkie równoległe wyodrębnianie tekstu
 
@@ -163,8 +159,6 @@ Jeśli wiesz, że większość twojego obciążenia to PDFy, możesz przydzieli�
 
 ## Przegląd wizualny (opcjonalnie)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Diagram ilustruje przepływ od wykrywania plików → tworzenia wsadu → równoległego wykonania → agregacji wyników.*
 
 ## Pełny skrypt, który możesz skopiować i wkleić
@@ -242,8 +236,3 @@ Od tego momentu możesz:
 * Zastąpić wbudowaną pulę wątków `asyncio`, jeśli twoja biblioteka OCR oferuje asynchroniczne API.  
 
 Kontynuuj eksperymenty — wymień na Tesseract, Azure Cognitive Services lub Google Vision, a zobaczysz, że ten sam wzorzec działa. Szczęśliwego OCR-owania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

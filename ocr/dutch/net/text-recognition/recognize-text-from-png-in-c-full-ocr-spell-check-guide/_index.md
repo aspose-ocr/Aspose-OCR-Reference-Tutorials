@@ -22,10 +22,6 @@ title: tekst herkennen uit png in C# – Complete OCR‑ en spellingscontrolegid
 url: /nl/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit png – Complete C# OCR & Spell‑Check Tutorial
 
 Heb je ooit **tekst uit png**‑bestanden moeten herkennen maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst beeld‑gebaseerde data‑extractie aanpakken. Het goede nieuws? Met Aspose OCR kun je een afbeeldingsbestand in C# laden, de tekst extraheren en zelfs een ingebouwde spellingscontrole uitvoeren — allemaal in een handvol regels.
@@ -231,8 +227,3 @@ Elk van deze punten bouwt voort op de kernstappen die we hebben behandeld, zodat
 We hebben een compleet, end‑to‑end voorbeeld doorlopen dat laat zien hoe je **tekst uit png** in C# kunt **herkennen**, **afbeeldingsbestand C#** correct kunt **laden**, en vervolgens **tekst uit afbeelding C#** kunt **extraheren** terwijl je spelfouten opvangt. De code is zelf‑voorzienend, de uitleg behandelt zowel het “hoe” als het “waarom”, en je hebt nu een solide basis voor elke OCR‑gedreven functionaliteit die je nodig hebt.
 
 Probeer het, pas de preprocessing‑opties aan, en zie hoe schoon je geëxtraheerde tekst kan worden. Als je tegen vreemde gedragingen aanloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

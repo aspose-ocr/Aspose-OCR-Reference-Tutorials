@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF met Java – Stapsgewijze handleiding
 url: /nl/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF met Java – Complete tutorial
 
 Heb je ooit **doorzoekbare PDF** moeten maken van een papieren scan, maar wist je niet waar je moest beginnen? Je bent niet de enige; talloze ontwikkelaars lopen tegen dit obstakel aan wanneer hun workflow tekst‑doorzoekbare documenten vereist in plaats van statische afbeeldingen. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je elke gescande PDF omzetten in een volledig doorzoekbare PDF — zonder handmatige OCR‑tools.
@@ -198,8 +194,3 @@ Je weet nu hoe je **doorzoekbare PDF**‑bestanden maakt in Java met Aspose OC
 Klaar voor de volgende stap? Verken **how to convert pdf** naar andere formaten (DOCX, HTML) met Aspose PDF, of duik dieper in **extract text from pdf** voor natural‑language‑processing‑taken. De doorzoekbare PDF’s die je vandaag genereert, vormen de basis voor krachtige zoekmachines, data‑mining‑scripts en toegankelijke documentarchieven van morgen.
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

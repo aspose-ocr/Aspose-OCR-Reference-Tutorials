@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Python 快速加载图像 OCR。学习如何创建 OCR 引擎、处理错误以及在一步步的教程中提取文本。
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -19,10 +19,6 @@ tags:
 title: 加载图像 OCR – 用 Python 创建 OCR 引擎 – 完整指南
 url: /zh/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 加载图像 OCR – 在 Python 中创建 OCR 引擎
 
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - 将 OCR 输出集成到数据库或搜索索引中，以实现文档检索等业务场景。
 
 有任何问题或遇到奇怪的边缘案例？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Rozpoznání textu z obrázku v C# s Aspose OCR – kompletní průvodce
 url: /cs/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání textu z obrázku v C# s Aspose OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale nebyli jste si jisti, které API zvládne obrázky s více jazyky bez zbytečných komplikací? Nejste v tom sami. V mnoha reálných aplikacích — například skenery účtenek nebo čtečky vícejazyčných značek — musíte **číst text z PNG** souborů a zároveň chcete, aby engine sám určil jazyk.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF – Complete C#‑gids voor afbeelding naar PDF
 url: /nl/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF – Complete C# Gids
 
 Moet je **doorzoekbare pdf** maken van een gescande afbeelding? Je bent niet de enige die naar een enorme PNG heeft gekeken en zich afvroeg hoe je die kunt omzetten in een lichtgewicht, tekst‑doorzoekbaar document. Het goede nieuws is dat je met Aspose.OCR dit in een handvol regels kunt doen, en je leert ook hoe je **PDF‑afbeeldingen comprimeert**, **fonts in PDF embedt**, en **tekst in afbeelding herkent** zonder al te veel moeite.
@@ -210,8 +206,3 @@ We hebben alles behandeld wat je nodig hebt om **doorzoekbare pdf**‑bestanden 
 Klaar voor de volgende stap? Probeer een watermerk toe te voegen, meerdere doorzoekbare PDF's samen te voegen, of deze routine te integreren in een web‑API zodat gebruikers scans kunnen uploaden en direct doorzoekbare PDF's ontvangen. De mogelijkheden zijn eindeloos, en met de basis op zijn plaats vind je het eenvoudig om de workflow uit te breiden.
 
 Veel plezier met coderen, en moge je PDF's klein, doorzoekbaar en perfect weergegeven blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

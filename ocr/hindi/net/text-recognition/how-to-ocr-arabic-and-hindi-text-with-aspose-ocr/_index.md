@@ -24,10 +24,6 @@ title: Aspose OCR के साथ अरबी और हिंदी टेक
 url: /hi/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ अरबी और हिंदी टेक्स्ट को OCR कैसे करें
 
 क्या आप कभी सोचते रहे हैं **how to ocr arabic** ऐसे अक्षरों को जो दाएँ‑से‑बाएँ लिखे जाते हैं, जबकि रसीद से हिंदी अक्षर भी निकालना चाहते हैं? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब उन्हें एक ही वर्कफ़्लो में **recognize arabic text** और **recognize hindi text** करने की जरूरत होती है।  
@@ -177,8 +173,3 @@ class MultiLangDemo
 * **Hybrid language detection** – एनोम चुनने से पहले कच्चे बिटमैप को भाषा‑पहचान मॉडल में फ़ीड करें।  
 
 इसे आज़माएँ, प्री‑प्रोसेसिंग स्टेप्स को समायोजित करें, और आप देखेंगे कि OCR की सटीकता जल्दी बढ़ती है। यदि आप किसी अजीब समस्या का सामना करते हैं, तो ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

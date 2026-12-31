@@ -20,10 +20,6 @@ title: 使用 Java 从图像提取文本 – 加载图像进行 OCR
 url: /zh/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – 完整指南
 
 是否曾经需要 **extract text from image java** 但不确定该选哪个库？你并不孤单。许多开发者在尝试 load image for OCR 时会遇到瓶颈，随后得到的原始文本格式难以使用。  
@@ -217,11 +213,4 @@ public class JsonExportExample {
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *图示：OCR 流程的可视化表示——从图像文件到 JSON 输出。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

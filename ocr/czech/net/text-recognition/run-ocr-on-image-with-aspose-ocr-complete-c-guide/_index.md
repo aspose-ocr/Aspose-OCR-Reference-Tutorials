@@ -22,10 +22,6 @@ title: Spusťte OCR na obrázku s Aspose OCR – kompletní průvodce C#
 url: /cs/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku s Aspose OCR – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **spustit OCR na obrázku** soubory, ale nebyli jste si jisti, kde začít? V mnoha reálných aplikacích – například skenery faktur nebo sledovače účtenek – je první překážkou získat spolehlivý text z JPEG. Dobrá zpráva? S Aspose OCR můžete **spustit OCR na obrázku** soubory během několika řádků C# kódu a také se naučíte, jak **extrahovat text z jpg**, **předzpracovat obrázek pro OCR** a **načíst obrázek pro OCR** bez prohledávání roztříštěné dokumentace.
@@ -226,8 +222,3 @@ Klidně experimentujte s různými kombinacemi filtrů, jazykovými balíčky ne
 ---
 
 Pokud jste narazili na nějaké potíže, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose OCR pro pokročilá nastavení. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

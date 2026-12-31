@@ -24,10 +24,6 @@ title: التعرف على النص المكتوب بخط اليد في C# با�
 url: /ar/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص المكتوب بخط اليد في C# باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **التعرف على النص المكتوب بخط اليد** من صورة لقائمة بقالة، لكن النتيجة ظهرت كهراء؟ لست وحدك—الملاحظات المكتوبة بخط اليد فوضوية بطبيعتها، ومعظم أدوات OCR العامة تتعثر أمام الحلقات المتصلة.  
@@ -211,8 +207,3 @@ else
 **الخلاصة:** ببضع أسطر فقط من C# يمكنك التعرف بثقة على **النص المكتوب بخط اليد** من صورة JPEG أو مستند ممسوح، وتحويل الخربشات الفوضوية إلى سلاسل نظيفة وقابلة للبحث. جرّبه، عدّل إعدادات ما قبل المعالجة، وشاهد ملاحظاتك تصبح قابلة للبحث فورًا.  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Extrair Texto de Cabeçalho com OCR usando Python Aspose OCR – Guia Pas
 url: /pt/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Cabeçalho OCR – Tutorial Completo de Python Aspose OCR
 
 Já precisou **extrair texto de cabeçalho OCR** de uma fatura escaneada, mas não queria processar a página inteira? Você não está sozinho. Em muitos pipelines do mundo real, o cabeçalho contém as informações mais críticas—número da fatura, data, nome do fornecedor—então extraí‑lo rapidamente pode economizar muito trabalho nas etapas posteriores.
@@ -60,7 +56,7 @@ Ao final, você poderá inserir este código em qualquer projeto que precise **e
 Primeiro, adicione a biblioteca ao seu ambiente. O pacote oficial é `aspose-ocr`. Execute isso uma vez:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Se você estiver usando um ambiente virtual (altamente recomendado), ative‑o antes de instalar. Isso garante que o pacote não entre em conflito com outros projetos.
@@ -242,8 +238,3 @@ Agora você tem um guia **completo e citável** para **extrair texto de cabeçal
 Em seguida, você pode explorar **extrair texto de áreas específicas** para outras zonas como rodapés ou linhas de itens, ou combinar esta abordagem com um conversor PDF‑para‑imagem para automatizar pipelines de documentos completos. As possibilidades são infinitas—apenas lembre‑se de manter as coordenadas da ROI precisas e suas imagens em alta resolução.
 
 Tem um layout complicado? Compartilhe nos comentários e ajustaremos a ROI juntos. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

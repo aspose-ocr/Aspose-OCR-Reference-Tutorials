@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: 使用 Aspose AI 在 Python 中快速加载 GGUF 模型，并学习在配置 Hugging Face 模型时如何增加模型上下文大小以实现最佳性能。
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size
@@ -53,17 +53,11 @@ title: 加载 GGUF 模型 Python – 配置 Hugging Face 模型
 url: /zh/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 GGUF 模型 Python – 配置 Hugging Face 模型
 
 Ever wondered how to **load GGUF model python** without wrestling with obscure CLI tools? You’re not the only one. In many projects the biggest roadblock is getting a quantized GGUF file to run efficiently on a local machine, especially when you also need a bigger context window for long prompts.  
 
 在本教程中，我们将逐步演示如何使用 Aspose AI SDK 在 Python 中加载 GGUF 模型，**increase model context size**，并展示 **how to configure Hugging Face model** 参数，以便你充分利用 GPU 的每一个 token。内容简洁实用，提供一个完整可运行的示例，今天即可复制粘贴使用。
-
-![加载 GGUF 模型 python 示意图](placeholder.png "加载 GGUF 模型 python 示意图")
 
 ## 您将构建的内容
 
@@ -215,8 +209,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR 进行带语言的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose OCR 从流中提取图像文字](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

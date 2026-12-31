@@ -23,10 +23,6 @@ title: Πώς να εκτελέσετε OCR σε C# – Οδηγός πολλα�
 url: /el/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε C# – Οδηγός Πολλαπλών Γλωσσών
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε εικόνες που περιέχουν περισσότερες από μία γλώσσες; Ίσως έχετε μια ρωσική απόδειξη και ένα φυλλάδιο στα Χίντι δίπλα-δίπλα, και χρειάζεστε το κείμενο και από τα δύο χωρίς να χρησιμοποιήσετε ξεχωριστά εργαλεία. Αυτό είναι ένα κοινό πρόβλημα για όποιον ασχολείται με διεθνή έγγραφα.  
@@ -234,8 +230,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 Καλό κώδικα, και οι περιπέτειές σας στην εξαγωγή κειμένου να είναι χωρίς σφάλματα! 
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

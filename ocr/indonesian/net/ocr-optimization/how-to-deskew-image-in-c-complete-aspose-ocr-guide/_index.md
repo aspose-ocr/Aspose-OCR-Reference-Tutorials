@@ -55,10 +55,6 @@ title: Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Aspose.OCR
 url: /id/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Aspose.OCR
 
 Pernah bertanya-tanya **cara mengoreksi kemiringan gambar** sebelum memasukkannya ke mesin OCR? Anda tidak sendirian. Dokumen yang dipindai sering kali datang dengan kemiringan, dan rotasi kecil itu dapat merusak hasil pengenalan. Kabar baik? Dengan Aspose.OCR Anda dapat meluruskan (deskew) dan membersihkan gambar hanya dengan beberapa baris kode C#.
@@ -282,8 +278,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

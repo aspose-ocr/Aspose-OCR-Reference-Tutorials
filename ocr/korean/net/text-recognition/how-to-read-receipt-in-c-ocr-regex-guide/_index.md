@@ -22,10 +22,6 @@ title: C#에서 영수증을 읽는 방법 – OCR + 정규식 가이드
 url: /ko/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 영수증 읽는 방법 – OCR + 정규식 가이드
 
 영수증 이미지를 일일이 수동으로 입력하지 않고도 읽을 수 있는 방법이 궁금하셨나요? 많은 소규모 비즈니스 앱에서는 영수증 사진에서 총 금액을 추출해야 하는데, 수동으로 하는 것은 자동화의 목적에 어긋납니다. 좋은 소식은? Aspose OCR을 사용하면 엔진이 무거운 작업을 처리하고, 간단한 정규식을 통해 총액을 찾아낼 수 있습니다. 이 튜토리얼에서는 **process receipt with OCR**을 단계별로 살펴보고, 정규식을 사용해 금액을 추출한 뒤 바로 사용할 수 있는 총액 값을 얻는 과정을 보여드립니다.
@@ -303,8 +299,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 다음 단계가 준비되셨나요? 솔루션을 확장해 개별 항목을 추출하고, 세금을 자동으로 계산하거나, 비용 추적 API와 통합해 보세요. 패턴에 맞지 않는 영수증을 만나면 **regex find total** 접근법은 시작점일 뿐이며, 필요에 따라 패턴을 조정해 특정 지역에 맞출 수 있습니다.
 
 코딩을 즐기세요, 그리고 영수증 처리 작업이 빠르고 정확하며 완전히 자동화되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

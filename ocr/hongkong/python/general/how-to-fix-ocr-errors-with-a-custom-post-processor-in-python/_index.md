@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-03
 description: 如何使用 Python 的自訂後處理器修正 OCR 錯誤。學習註冊、清理 OCR 文字、處理結構化輸出，以及釋放模型資源。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -32,10 +32,6 @@ tags:
 title: 如何使用 Python 的自訂後處理器修正 OCR 錯誤
 url: /zh-hant/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用自訂後處理器在 Python 中修正 OCR 錯誤
 
@@ -272,7 +268,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## 接下來應該學什麼？
 
@@ -281,8 +277,3 @@ print("After first line  :", cleaned_struct["
 - [在 Python 中使用 Aspose AI 建立自訂 OCR 後處理器](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [使用自訂 OCR 後處理器清理 OCR 文字 – 完整 Python 指南](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [如何透過 Aspose AI 後處理器提升 OCR 準確度](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

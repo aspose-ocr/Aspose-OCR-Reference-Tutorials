@@ -25,10 +25,6 @@ title: छवि से पाठ पहचानें – GPU त्वरण 
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – Java OCR with GPU Acceleration
 
 क्या आपने कभी इमेज से टेक्स्ट पहचानने की कोशिश की है और गड़बड़ आउटपुट मिला है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे आप रसीदें डिजिटल कर रहे हों, पासपोर्ट स्कैन कर रहे हों, या प्रोडक्ट लेबल से डेटा निकाल रहे हों—OCR की क्वालिटी पूरी पाइपलाइन को सफल या विफल बना सकती है।
@@ -204,8 +200,3 @@ public class GpuExample {
 अगली चुनौती के लिए तैयार हैं? इस OCR पाइपलाइन को डेटाबेस इन्सर्ट के साथ चेन करने की कोशिश करें, या परिणामों को ऑटोमैटिक कैटेगराइज़ेशन के लिए नेचुरल‑लैंग्वेज‑प्रोसेसिंग मॉडल में फीड करें। संभावनाएँ अनंत हैं, और कोर पैटर्न—**load image for OCR → enable GPU → recognize → extract**—वही रहता है।
 
 यदि आपको कोई समस्या आती है, तो अपने CUDA ड्राइवर संस्करण को दोबारा चेक करें, सुनिश्चित करें कि Aspose OCR JAR आपके JDK से मेल खाता है, और प्रत्येक बैच के बाद इंजन को डिस्पोज़ करना याद रखें। कोडिंग का आनंद लें, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

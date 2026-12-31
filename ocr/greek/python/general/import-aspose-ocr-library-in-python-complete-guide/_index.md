@@ -52,10 +52,6 @@ title: Εισαγωγή της βιβλιοθήκης Aspose OCR σε Python –
 url: /el/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή της βιβλιοθήκης Aspose OCR σε Python – Πλήρης Οδηγός
 
 Σας έχει τύχει ποτέ να αναρωτιέστε πώς να **εισάγετε τη βιβλιοθήκη Aspose OCR** σε ένα έργο Python χωρίς να αντιμετωπίσετε προβλήματα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο ζήτημα όταν προσπαθούν για πρώτη φορά να ενσωματώσουν ισχυρές δυνατότητες OCR στις εφαρμογές τους, ειδικά όταν εμπλέκεται η άδεια χρήσης.
@@ -78,7 +74,7 @@ url: /el/python/general/import-aspose-ocr-library-in-python-complete-guide/
 Το πρώτο που χρειάζεστε είναι το πραγματικό πακέτο Python. Εάν δεν το έχετε εγκαταστήσει ακόμη, εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Μόλις εγκατασταθεί, η εισαγωγή είναι απλή:
@@ -230,8 +226,3 @@ print("📝 OCR Result:", result.text)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Stream Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Πώς να Χρησιμοποιήσετε Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak wyodrębnić tabele z obrazów przy użyciu Aspose OCR (C#)
 url: /pl/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tabele z obrazów przy użyciu Aspose OCR (C#)
 
 Zastanawiałeś się kiedyś **jak wyodrębnić tabele** ze zeskanowanej faktury lub zrzutu ekranu arkusza kalkulacyjnego? Nie jesteś jedyny. W wielu projektach rzeczywistych musimy przekształcić zdjęcie tabeli w coś, co możemy zapytać — zazwyczaj CSV lub DataTable. Dobra wiadomość? Aspose OCR sprawia, że to dziecinnie proste i możesz to zrobić w kilku linijkach C#.
@@ -257,8 +253,3 @@ Teraz, gdy wiesz **jak wyodrębnić tabele** z obrazów, możesz chcieć zbadać
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Rozwiążemy to razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

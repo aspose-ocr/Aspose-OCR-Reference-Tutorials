@@ -23,10 +23,6 @@ title: Jak wyrównać obraz i zwiększyć dokładność OCR w C# – Przewodnik 
 url: /pl/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz i zwiększyć dokładność OCR w C#
 
 **How to deskew image** jest powszechną przeszkodą, gdy trzeba wyodrębnić tekst ze zdjęcia, które nie jest idealnie wyrównane. W tym przewodniku przeprowadzimy Cię przez ładowanie obrazu, jego wstępne przetwarzanie oraz ostateczne **recognize text image** przy użyciu potężnego łańcucha filtrów Aspose.OCR.
@@ -190,8 +186,3 @@ Pokazaliśmy, jak programowo **how to deskew image**, przeszliśmy przez krok **
 Gotowy na kolejne wyzwanie? Spróbuj zintegrować ten pipeline z API internetowym lub poeksperymentuj z rozpoznawaniem odręcznych notatek, dodając `new BinarizationFilter()` przed prostowaniem. Możliwości są nieograniczone — szczęśliwego kodowania!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

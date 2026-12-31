@@ -51,10 +51,6 @@ title: Aspose OCR を使用して画像からテキストを認識する – 完
 url: /ja/net/text-recognition/recognize-text-from-image-using-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する – 完全な C# ガイド
 
 画像から **recognize text from image** する方法で、言語特有の問題に頭を抱えることはありませんか？ あなただけではありません。開発者は、画像にキリル文字が含まれているときに壁にぶつかりがちで、デフォルトの OCR エンジンは意味不明な文字列を返してしまいます。このチュートリアルでは、数秒でクリーンで読みやすいテキストを取得できる実践的な解決策をご紹介します。
@@ -247,8 +243,3 @@ Happy coding, and may your OCR results be ever accurate!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

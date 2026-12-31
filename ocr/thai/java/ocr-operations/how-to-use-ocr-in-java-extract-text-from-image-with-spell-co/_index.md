@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน Java – แยกข้อความ�
 url: /th/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java – แยกข้อความจากภาพพร้อมการแก้ไขการสะกด
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อเปลี่ยนรูปใบเสร็จที่เบลอให้เป็นข้อความที่สะอาดและค้นหาได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—แอปติดตามค่าใช้จ่าย, ระบบแปลงใบแจ้งหนี้เป็นดิจิทัล, หรือแม้แต่สคริปต์บันทึกโน้ตอย่างรวดเร็ว—การได้ข้อความที่เชื่อถือได้จากภาพเป็นอุปสรรคแรก  
@@ -210,8 +206,3 @@ A: แน่นอน—ตั้งค่า `setEnableSpellCorrection(false)` 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ผลลัพธ์ OCR ของคุณสะอาดกว่ารอยกาแฟบนใบเสร็จเสมอ!
 
 ![แผนภาพวิธีใช้ OCR แสดงภาพ → OCR engine → ข้อความที่แก้ไขแล้ว]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

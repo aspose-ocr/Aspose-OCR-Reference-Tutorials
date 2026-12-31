@@ -26,10 +26,6 @@ title: Crea PDF ricercabile da immagine araba – Guida completa
 url: /it/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagine Araba – Guida Completa
 
 Ti è mai capitato di **creare PDF ricercabile** da una fattura araba scansionata ma non sapevi come mantenere l'aspetto originale mantenendo il testo selezionabile? Non sei l'unico. In molti progetti di automazione dei documenti la sfida non è solo convertire un'immagine in PDF, ma anche preservare il layout visivo e aggiungere uno strato di testo nascosto che i motori di ricerca possano indicizzare.
@@ -258,8 +254,3 @@ Ora che sai **creare PDF ricercabile** da un'immagine araba, potresti voler appr
 - **Integrare con Azure Blob Storage** – archivia i PDF generati direttamente nel cloud per flussi di lavoro successivi.
 
 Ognuno di questi argomenti coinvolge naturalmente le parole chiave secondarie **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

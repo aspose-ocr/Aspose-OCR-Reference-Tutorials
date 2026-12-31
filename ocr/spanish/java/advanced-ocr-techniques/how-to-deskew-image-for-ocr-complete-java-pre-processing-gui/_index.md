@@ -62,10 +62,6 @@ title: Cómo mejorar la precisión de OCR en Java – guía para deskew y prepro
 url: /es/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar la precisión de OCR en Java – guía para enderezar imágenes y preprocesar
 
 Si necesitas **improve OCR accuracy Java** proyectos que manejan facturas escaneadas, formularios manuscritos o periódicos archivados, lo primero a abordar es la inclinación de la imagen. Un escaneo inclinado confunde los algoritmos de segmentación de líneas, lo que lleva a caracteres perdidos y costosas correcciones manuales. En este tutorial aprenderás a enderezar, limpiar y binarizar imágenes usando Aspose OCR para Java, y luego extraer texto fiable de los formularios en solo unas pocas líneas de código.
@@ -207,10 +203,7 @@ Si deseas ver la imagen limpia antes de OCR, puedes exportarla:
                  .save("cleaned_form.png");
 ```
 
-![ejemplo de cómo enderezar una imagen](https://example.com/cleaned_form.png "Resultado de cómo enderezar una imagen usando Aspose OCR")
 [ejemplo de cómo enderezar una imagen](https://example.com/cleaned_form.png "Resultado de cómo enderezar una imagen usando Aspose OCR")
-
-El **alt text** incluye la palabra clave principal, cumpliendo con el requisito SEO y ayudando a los lectores de pantalla.
 
 ## Resumen – lo que cubrimos  
 
@@ -264,10 +257,3 @@ A: Sí, soporta **50+ languages**, incluyendo Árabe, Chino y Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsünk képet – Teljes C# útmutató az OCR előfeldo
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – Teljes C# útmutató az OCR előfeldolgozáshoz
 
 Gondolkodtál már azon, **hogyan korrigáljuk a kép dőlését** olyan beolvasott fájloknál, amelyek egy ferdén álló képeslapra emlékeztetnek? Nem vagy egyedül. Sok valós projektben a forrásképek ferdeek, zajosak vagy foltos háttérrel rendelkeznek, ami megnehezíti az OCR működését.  
@@ -209,8 +205,3 @@ Lépésről‑lépésre bemutattuk, **hogyan korrigáljuk a kép dőlését**, m
 Készen állsz a következő kihívásra? Próbáld meg egy mappában lévő beolvasott PDF-eket átküldeni ebbe a csővezetékbe, vagy kísérletezz különböző zajszűrési beállításokkal, hogy lásd, hogyan befolyásolják a biztonsági pontszámokat. Minél többet játszol a paraméterekkel, annál jobban megérted a sebesség és pontosság közötti kompromisszumokat.
 
 Van kérdésed vagy egy makacs kép, amely még mindig nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

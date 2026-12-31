@@ -26,10 +26,6 @@ title: Распознавание китайского текста офлайн
 url: /ru/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание китайского текста офлайн – Полное руководство C#  
 
 Когда‑нибудь вам нужно было **распознать китайский текст** из отсканированного документа, но ваше приложение работает на машине без интернета? Вы не единственный, кто сталкивается с этой проблемой. Во многих корпоративных или edge‑устройствах сеть либо защищена файрволом, либо просто недоступна, поэтому вам необходимо заставить OCR‑движок работать полностью офлайн.  
@@ -208,8 +204,3 @@ Aspose.OCR может работать с PDF напрямую, но для ра
 ---  
 
 ![Скриншот вывода консоли, показывающий распознанный китайский текст](/images/recognize-chinese-text-console.png "вывод консоли распознавания китайского текста")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

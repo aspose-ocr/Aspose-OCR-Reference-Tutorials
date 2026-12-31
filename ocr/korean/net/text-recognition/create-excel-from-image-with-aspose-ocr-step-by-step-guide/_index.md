@@ -23,10 +23,6 @@ title: Aspose OCR을 사용하여 이미지에서 Excel 만들기 – 단계별 
 url: /ko/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 이미지에서 Excel 만들기 – 완전 튜토리얼
 
 이미지에서 Excel을 **create Excel from image** 해야 할 때, 어떤 라이브러리가 테이블을 안정적으로 처리할 수 있을지 확신이 서지 않나요? 당신만 그런 것이 아닙니다—많은 개발자들이 스캔한 영수증이나 PDF‑내보낸 차트를 깔끔한 스프레드시트로 바꾸려 할 때 난관에 부딪히곤 합니다.  
@@ -241,8 +237,3 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *이미지 캡션: 생성된 Excel 파일은 PNG에 캡처된 원본 테이블을 그대로 반영합니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

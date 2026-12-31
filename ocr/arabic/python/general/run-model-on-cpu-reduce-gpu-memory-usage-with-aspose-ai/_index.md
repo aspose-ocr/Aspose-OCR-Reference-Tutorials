@@ -4,7 +4,7 @@ date: 2026-06-22
 description: شغّل النموذج على وحدة المعالجة المركزية وتعلم كيفية تقليل استهلاك ذاكرة
   وحدة معالجة الرسومات عن طريق تكوين طبقات GPU في Aspose AI. دليل خطوة بخطوة مع مقاطع
   شفرة.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -45,10 +45,6 @@ title: تشغيل النموذج على وحدة المعالجة المركزي
   الرسومات باستخدام Aspose AI
 url: /ar/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تشغيل النموذج على وحدة المعالجة المركزية – تقليل استهلاك ذاكرة GPU باستخدام Aspose AI
 
@@ -209,8 +205,3 @@ def switch_to_gpu(layers=12):
 - [دروس Aspose OCR – التعرف الضوئي على الأحرف](/ocr/english/)
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

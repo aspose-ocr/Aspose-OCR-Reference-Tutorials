@@ -52,10 +52,6 @@ title: Extraer texto de una imagen con Aspose OCR – Cirílico
 url: /es/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen con Aspose OCR – Cirílico
 
 ¿Alguna vez te has preguntado cómo **extraer texto de una imagen** cuando esa imagen contiene caracteres cirílicos? No eres el único. En muchos proyectos—ya sea escaneando pasaportes, digitalizando archivos antiguos o creando un chatbot multilingüe—llegarás al punto en que necesitas extraer texto cirílico de una foto sin copiar‑pegar manualmente.  
@@ -198,8 +194,6 @@ public static class CyrillicOcrDemo
 
 Ejecuta `CyrillicOcrDemo.RecognizeCyrillic();` desde `Main()` y deberías ver los caracteres cirílicos extraídos impresos en la consola.
 
-![Ejemplo de extracción de texto de una imagen](https://example.com/ocr-screenshot.png "Captura de pantalla que muestra la extracción de texto de una imagen usando Aspose OCR")
-
 *Texto alternativo de la imagen: “Captura de pantalla que muestra la extracción de texto de una imagen usando Aspose OCR”* – esto cumple con el requisito de alt‑texto para la palabra clave principal.
 
 ## Manejo de casos límite comunes
@@ -250,14 +244,8 @@ using (OcrEngine engine = new OcrEngine())
 |-----|--------|
 | Re
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

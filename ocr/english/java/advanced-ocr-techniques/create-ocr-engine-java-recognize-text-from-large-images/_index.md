@@ -53,10 +53,6 @@ title: Extract text from TIFF with Aspose OCR in Java
 url: /java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract text from TIFF with Aspose OCR in Java  
 
 If you need to **extract text from TIFF** files that are tens or hundreds of megabytes in size, this tutorial gives you a production‑ready solution. You’ll learn how to create an OCR engine in Java, stream a massive TIFF via `InputStream`, and obtain accurate Unicode text without exhausting the JVM heap.
@@ -322,9 +318,3 @@ A: The engine can handle images up to several gigabytes, limited only by availab
 - [Recognize Text From Image With Aspose Ocr Java Tutorial](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Recognize Text Image Using Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

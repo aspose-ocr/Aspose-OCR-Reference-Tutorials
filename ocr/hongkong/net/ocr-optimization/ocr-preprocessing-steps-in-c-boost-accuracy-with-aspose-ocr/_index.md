@@ -39,10 +39,6 @@ title: C# 中的 OCR 前置處理步驟 – 使用 Aspose.OCR 提升準確度
 url: /zh-hant/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Preprocessing Steps in C# – Boost Accuracy with Aspose.OCR
 
 有沒有想過一次就做好 **ocr preprocessing steps**？如果你曾經在將傾斜的照片輸入 OCR 引擎後看到亂碼文字，你就知道那種痛苦。好消息是？只要幾個前處理技巧就能 **improve OCR accuracy** 大幅提升，而且只需幾行 C# 程式碼即可實作。
@@ -231,8 +227,3 @@ The following tutorials cover closely related topics that build on the technique
 - [使用 Aspose.OCR 的 C# 圖像文字提取與語言選擇](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
 - [計算 OCR 圖像前處理的傾斜角度](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

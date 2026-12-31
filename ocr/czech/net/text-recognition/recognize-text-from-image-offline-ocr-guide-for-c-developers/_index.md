@@ -22,10 +22,6 @@ title: Rozpoznání textu z obrázku – Offline OCR průvodce pro vývojáře C
 url: /cs/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku – Kompletní offline OCR tutoriál
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale vaše aplikace nemůže spoléhat na internetové připojení? Možná vytváříte nástroj pro terénní služby, který běží na odolných tabletech, nebo pracujete v zabezpečeném prostředí, kde data nesmí opustit zařízení. V takových situacích je odpovědí offline OCR engine.  
@@ -190,8 +186,3 @@ Nyní víte, jak **rozpoznat text z obrázku** v offline C# prostředí, jak **n
 Jste připraveni na další výzvu? Zkuste nahradit polský jazyk angličtinou, přidejte jednoduchý krok předzpracování pomocí `System.Drawing` nebo integrujte výstup do prohledávatelného PDF. Možnosti jsou neomezené a máte základní stavební bloky, které vás tam dovedou.
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

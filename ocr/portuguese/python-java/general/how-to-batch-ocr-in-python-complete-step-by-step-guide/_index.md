@@ -43,10 +43,6 @@ title: Como fazer OCR em lote no Python – Guia completo passo a passo
 url: /pt/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote em Python – Guia completo passo a passo
 
 Já se perguntou **como fazer OCR em lote** em uma pilha de páginas escaneadas sem escrever um loop que bloqueia sua UI? Você não é o único. Processar dezenas de arquivos PNG um a um pode parecer assistir a tinta secar, especialmente quando cada imagem leva um segundo ou dois para decodificar.  
@@ -274,11 +270,5 @@ Experimente, ajuste as configurações de idioma e talvez até substitua `pyocr`
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /el/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PDF σε Κείμενο με Aspose.OCR για Java
 
 ## Εισαγωγή
@@ -206,11 +202,3 @@ A: Ναι, κατεβάστε μια δοκιμαστική έκδοση από 
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/java/ocr-basics/)
 - [Πώς να Ορίσετε Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/java/ocr-basics/set-license/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

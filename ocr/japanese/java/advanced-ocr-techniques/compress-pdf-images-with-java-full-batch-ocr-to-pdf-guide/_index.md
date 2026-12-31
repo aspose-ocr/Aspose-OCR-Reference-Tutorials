@@ -48,10 +48,6 @@ title: JavaでPDF画像を圧縮 – バッチOCRでPDFに変換する完全ガ�
 url: /ja/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で PDF 画像を圧縮 – バッチ OCR から PDF への完全ガイド
 
 フォルダ内の PNG を検索可能な PDF に変換しながら **PDF 画像を圧縮** したことがありますか？ あなただけではありません。多くの自動化パイプラインで最大の課題は、画像品質、OCR 精度、最終 PDF サイズを同時に調整することです。
@@ -283,17 +279,10 @@ name.toLowerCase().endsWith(".bmp")
 
 ![バッチ OCR ワークフローの図（入力画像、前処理、OCR エンジン、圧縮 PDF 出力）](alt="バッチ OCR ワークフローの図（入力画像、前処理、OCR エンジン、圧縮 PDF 出力）")
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
 - [PDF テキスト認識 – Aspose.OCR for Java の OCR 操作](/ocr/english/java/ocr-operations/)
 - [Aspose OCR で画像テキストを認識 – 完全 Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR BufferedImage を使用した Java での画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

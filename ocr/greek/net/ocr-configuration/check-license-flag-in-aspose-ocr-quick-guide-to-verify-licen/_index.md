@@ -25,10 +25,6 @@ title: Έλεγχος σημαίας άδειας στο Aspose OCR – Σύντ
 url: /el/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # έλεγχος σημαίας άδειας – Επαλήθευση αδειοδότησης Aspose OCR σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **ελέγξετε τη σημαία άδειας** για το Aspose OCR χωρίς να σκάβετε μέσα σε ατελείωτα έγγραφα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο προσπαθώντας να καταλάβουν αν η εφαρμογή τους εκτελείται με πλήρη άδεια ή είναι κολλημένη σε λειτουργία αξιολόγησης. Τα καλά νέα; Είναι μια μιά γραμμή κώδικα σε C# και θα δείτε το αποτέλεσμα αμέσως.
@@ -228,8 +224,3 @@ Press any key to exit...
 Αν αντιμετωπίσατε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα, και εύχομαι οι επεξεργασίες OCR σας να παραμείνουν πλήρως αδειοδοτημένες! 
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

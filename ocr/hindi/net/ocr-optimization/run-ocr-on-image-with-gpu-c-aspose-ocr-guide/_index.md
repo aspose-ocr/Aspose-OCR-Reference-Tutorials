@@ -24,10 +24,6 @@ title: GPU के साथ छवि पर OCR चलाएँ – C# Aspose O
 url: /hi/net/ocr-optimization/run-ocr-on-image-with-gpu-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR चलाएँ – GPU एक्सेलेरेशन के साथ पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **run OCR on image** फ़ाइलों को चलाने की ज़रूरत पड़ी है लेकिन प्रक्रिया बहुत धीमी लग रही थी? शायद आपने केवल CPU‑only लाइब्रेरी आज़माई और लेटेंसी बर्दाश्त से बाहर थी, खासकर हाई‑रेज़ोल्यूशन इनवॉइस या स्कैन किए गए कॉन्ट्रैक्ट्स के साथ।  
@@ -271,8 +267,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.png"))
 अगला कदम तैयार है? OCR आउटपुट को नेचुरल‑लैंग्वेज प्रोसेसिंग पाइपलाइन में फीड करें, या मल्टी‑लैंग्वेज सपोर्ट के साथ प्रयोग करें। आप इस स्निपेट को ASP.NET Core API में इंटीग्रेट कर OCR को सर्विस के रूप में भी दे सकते हैं।
 
 Aspose, GPU सेटअप, या OCR बेस्ट प्रैक्टिसेज़ के बारे में और सवाल हैं? नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

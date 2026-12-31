@@ -24,10 +24,6 @@ title: Preelabora l'immagine per OCR – Aumenta l'accuratezza con Aspose OCR
 url: /it/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocessare l'immagine per OCR – Un tutorial completo in C#
 
 Hai mai avuto bisogno di **preprocessare l'immagine per OCR** ma non eri sicuro di quali filtri facciano davvero la differenza? Non sei solo—le pagine scansionate sono spesso storte, macchiate o semplicemente rumorose, e questo interferisce con qualsiasi motore OCR.  
@@ -140,8 +136,6 @@ Thank you for your business!
 
 Se il testo appare confuso, ricontrolla la risoluzione della scansione originale (300 dpi è una buona base) e considera di regolare l'intensità del `DenoiseFilter`.
 
-![esempio di preprocessare l'immagine per OCR](https://example.com/images/preprocess-ocr.png "esempio di preprocessare l'immagine per OCR")
-
 *L'immagine sopra illustra una vista prima‑e‑dopo di una pagina scansionata dopo l'applicazione dei tre filtri.*
 
 ## Suggerimenti aggiuntivi per rimuovere il rumore dai file di scansione
@@ -172,8 +166,3 @@ Ora hai un esempio completo, pronto‑all'uso, che **preprocessa l'immagine per 
 Pronto per il passo successivo? Prova a inviare l'output a un writer CSV, a inserirlo in un indice di ricerca, o sperimenta con altri filtri Aspose come `ContrastFilter` o `SharpenFilter`. Il cielo è il limite quando combini una solida pre‑elaborazione con un potente motore OCR.
 
 Buona programmazione, e che le tue scansioni siano sempre nitide!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

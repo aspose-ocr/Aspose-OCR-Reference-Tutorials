@@ -24,10 +24,6 @@ title: Aspose OCR ile PNG Metin Tanıma – Tam Python Rehberi
 url: /tr/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile metin png tanıma – Tam Python Rehberi
 
 Hiç **recognize text png** dosyalarını tanımanız gerekti, ancak hangi kütüphanenin gerçekten Kiril harflerini okuyacağını bilmiyor muydunuz? Yalnız değilsiniz—birçok geliştirici, Latin dışı betikler içeren görüntü dosyalarından metin çıkarmaya çalıştığında bu duvara çarpıyor.
@@ -52,7 +48,7 @@ Aspose ile ilgili önceden bir deneyim gerekmiyor—sadece temel bir Python kuru
 - `aspose-ocr` ve `aspose-storage` paketleri, pip aracılığıyla kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Sanal bir ortam kullanıyorsanız, önce etkinleştirin—bu, bağımlılıklarınızı düzenli tutar.
@@ -200,8 +196,3 @@ Aşağıda konsol çıktısının küçük bir ekran görüntüsü yer alıyor. 
 Artık Aspose OCR ile **recognize text png** dosyaları için sağlam, uçtan uca bir çözüme sahipsiniz; otomatik olarak **detect cyrillic characters** ve **extract text from image** işlemlerini aşağı akış işlemeleri için yapabilirsiniz. Betik çalıştırmaya hazır, genişletmesi kolay ve **read cyrillic letters** doğru bir şekilde okuyabildiğinizi doğrulayan hızlı bir kontrol adımı içerir.
 
 Sırada ne var? OCR çıktısını bir çeviri API'sine beslemeyi deneyin ya da aranabilir belgeler oluşturmak için bir PDF oluşturucu ile birleştirin. Ayrıca Aspose'un diğer modüllerini—ör. `aspose.pdf`—inceleyerek çıkarılan metni doğrudan PDF'lere gömebilirsiniz. Denemeye devam edin ve kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

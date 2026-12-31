@@ -55,15 +55,9 @@ title: Wie man Text aus PNG in Java extrahiert – Batch-OCR-Leitfaden
 url: /de/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Text aus PNG in Java extrahiert – Batch-OCR-Leitfaden
 
 Wenn Sie jemals **Text aus PNG**‑Dateien extrahieren mussten, aber nicht wussten, wie Sie den Vorgang über ein paar Bilder hinaus skalieren können, sind Sie hier genau richtig. Viele Entwickler beginnen mit einem einzelnen Bild‑OCR‑Aufruf und stoßen schnell an Leistungsgrenzen, sobald der Ordner auf Dutzende oder Hunderte von Dateien anwächst. Mit Aspose OCR für Java können Sie eine robuste Batch‑OCR‑Pipeline aufsetzen, die ein Verzeichnis durchläuft, nur die Bildtypen filtert, die Sie benötigen, die Erkennung parallel ausführt und die Ergebnisse in derselben Reihenfolge wie die Quelldateien zurückgibt. Am Ende dieses Leitfadens haben Sie ein sofort einsetzbares Java‑Snippet, das **Batch‑OCR‑Verarbeitung** zuverlässig und effizient handhabt.
-
-![Beispiel für die Konvertierung von Bildern zu Text](https://example.com/convert-images-to-text.png "Screenshot der Java-Konsolenausgabe, die den konvertierten Text aus PNG-Dateien zeigt")
 
 ## Schnelle Antworten
 - **Welche Bibliothek übernimmt OCR?** Aspose OCR for Java.
@@ -277,11 +271,6 @@ A: Ja. Beim Erzeugen von `ParallelRecognizer` übergeben Sie die gewünschte max
 **Getestet mit:** Aspose OCR für Java 24.10  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -438,11 +427,3 @@ public class BatchParallelExample {
 - [Bilder in Text konvertieren in Java Batch-OCR-Verarbeitungsleitfaden](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Text aus Bild in Java lesen – vollständiger Aspose-OCR-Leitfaden](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Text aus Bildern extrahieren mit Aspose.OCR – erlaubte Zeichen](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

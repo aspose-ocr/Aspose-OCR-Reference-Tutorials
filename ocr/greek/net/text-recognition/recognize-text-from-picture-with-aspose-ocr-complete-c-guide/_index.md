@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου από εικόνα με Aspose OCR
 url: /el/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρης Οδηγός C# Aspose OCR
 
 Έχετε ποτέ χρειαστεί να αναγνωρίσετε κείμενο από εικόνα αλλά δεν ξέρατε ποια βιβλιοθήκη θα κάνει πραγματικά τη σκληρή δουλειά; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε σαρωτές τιμολογίων, αναγνώστες αποδείξεων ή εργαλεία μετάφρασης πολυγλωσσικών πινακίδων—η δυνατότητα εξαγωγής χαρακτήρων από ένα JPEG ή PNG είναι απολύτως κρίσιμη.
@@ -219,8 +215,3 @@ Console.WriteLine("Annotated image saved as hindi_sample_annotated.png");
 > **Επόμενα βήματα** – Δοκιμάστε να αντικαταστήσετε το `OcrLanguage.Hindi` με `OcrLanguage.Multilingual` για να διαχειριστείτε έγγραφα με μεικτές γραφές, ή ενσωματώστε τη μέθοδο σε ένα ASP.NET Core API ώστε οι χρήστες να μπορούν να ανεβάζουν εικόνες άμεσα. Μπορείτε επίσης να εξερευνήσετε τα μεταδεδομένα του `OcrResult` για να δημιουργήσετε αναζητήσιμα PDF ή να τροφοδοτήσετε το κείμενο σε υπηρεσία μετάφρασης.
 
 Αν αντιμετωπίσετε οποιεσδήποτε ιδιαιτερότητες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα φόρουμ του Aspose OCR. Καλή προγραμματιστική δουλειά, και εύχομαι οι εικόνες σας να είναι πάντα κρυστάλλινα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 对图像执行 OCR，以快速提取图像中的文本。了解如何加载图像进行 OCR，创建 OCR 引擎，并通过语言选项提升 OCR 准确性。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -20,10 +20,6 @@ tags:
 title: 对图像进行 OCR – 步骤指南
 url: /zh/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在图像上执行 OCR – 完整编程教程
 
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 | **语言错误** | 默认语言可能设置为非英文 | 在 `recognize()` 之前调用 `engine.setLanguage("eng")` |
 | **缺少词典条目** | 特定领域的词汇会变成乱码 | 如步骤 3 所示，通过 `setDictionary` 添加它们 |
 | **黑名单字符导致** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine – Guida completa C# per il pre‑processing
 url: /it/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Guida completa C# per il pre‑processing OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** che proviene da uno scanner e sembra una cartolina storta? Non sei l'unico. In molti progetti reali le immagini di origine sono inclinate, rumorose o afflitte da uno sfondo macchiato, e questo fa inciampare l'OCR.  
@@ -209,8 +205,3 @@ Abbiamo coperto **come correggere l'inclinazione di un'immagine** passo dopo pas
 Pronto per la prossima sfida? Prova a fornire una cartella di PDF scansionati a questa pipeline, o sperimenta diverse impostazioni di denoise per vedere come influenzano i punteggi di confidenza. Più giochi con i parametri, più comprenderai i compromessi tra velocità e precisione.
 
 Hai domande o un'immagine difficile che ancora non collabora? Lascia un commento qui sotto, e risolviamo insieme. Buona programmazione, e che i risultati del tuo OCR siano sempre cristallini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

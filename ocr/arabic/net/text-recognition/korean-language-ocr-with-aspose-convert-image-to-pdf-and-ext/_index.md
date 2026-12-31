@@ -35,10 +35,6 @@ title: 'التعرف الضوئي على الأحرف للغة الكورية ب
 url: /ar/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف الضوئي على الأحرف (OCR) للغة الكورية باستخدام Aspose: تحويل الصورة إلى PDF واستخراج النص في C#
 
 هل تساءلت يومًا كيف تشغّل **Korean Language OCR** على صورة دون إرسال أي شيء إلى السحابة؟ لست وحدك. سواءً كنت تقوم برقمنة لافتات الشوارع، أو معالجة الإيصالات، أو بناء فهرس بحث متعدد اللغات، فإن القدرة على التعرف على الأحرف الكورية محليًا يمكن أن توفر لك الوقت والمال وتجنب مشاكل الخصوصية.
@@ -278,8 +274,3 @@ Aspose.OCR يسمح لك بتعيين `Language = Language.AutoDetect` أو دم
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

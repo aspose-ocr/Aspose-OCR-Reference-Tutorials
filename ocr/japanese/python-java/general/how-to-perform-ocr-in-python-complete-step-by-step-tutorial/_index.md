@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: PythonでOCRを実行し、画像ファイルからテキストを認識する方法を学びましょう。このガイドでは、PNGからテキストを抽出し、画像を素早くテキストに変換する手順を示します。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -20,10 +20,6 @@ title: PythonでOCRを実行する方法 – 完全ステップバイステッ�
 url: /ja/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでOCRを実行する方法 – 完全ステップバイステップチュートリアル  
 
 スマートフォンで撮影した画像で **OCRを実行する方法** を知りたくなったことはありませんか？ あなたは一人ではありません—世界中の開発者が、複雑なネイティブライブラリと格闘せずに画像ファイルからテキストを認識する信頼できる方法を必要としています。  
@@ -40,8 +36,6 @@ url: /ja/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 **前提条件** – Python 3.8 以上と `ocr` パッケージ（`pip install ocr` でインストール可能）が必要です。その他の外部ツールは不要です。
 
 ---  
-
-![OCR実行例](https://example.com/ocr-demo.png "PythonでOCRを実行 – 認識されたテキストが表示")  
 
 *画像の代替テキスト: PythonでOCRを実行 – サンプル出力*  
 
@@ -174,8 +168,3 @@ python run_ocr.py
 Python で **OCRを実行する方法** に必要なすべてを網羅しました：トライアルライセンスの有効化、エンジンの作成、PNG のロード、認識の実行、結果の出力。数行のコードで **画像からテキストを認識**、**PNGからテキストを抽出**、そして **画像をテキストに変換** でき、あらゆる下流アプリケーションに活用できます。  
 
 ぜひ試してみて、DPI や言語設定を調整しながらエンジンに任せてみてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

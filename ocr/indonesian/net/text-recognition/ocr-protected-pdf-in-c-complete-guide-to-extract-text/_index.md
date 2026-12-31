@@ -50,10 +50,6 @@ title: OCR PDF yang dilindungi di C# – Panduan Lengkap untuk Mengekstrak Teks
 url: /id/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR pdf yang dilindungi di C# – Panduan Lengkap untuk Mengekstrak Teks
 
 Pernah membutuhkan file **OCR protected pdf** tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang menemui kebuntuan ketika PDF terkunci dengan kata sandi dan mereka tetap membutuhkan teks di dalamnya.  
@@ -284,8 +280,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cara melakukan PDF OCR di .NET menggunakan Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

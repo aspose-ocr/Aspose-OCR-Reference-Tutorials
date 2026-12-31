@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Trích xuất văn bản từ hình ảnh bằng Aspose OCR trong Python. Tìm hiểu
   cách trích xuất văn bản, chuyển đổi hình ảnh thành văn bản và tải hình ảnh cho OCR
   với hỗ trợ đa ngôn ngữ.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -24,10 +24,6 @@ tags:
 title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫn OCR đa ngôn ngữ
 url: /vi/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫn OCR đa ngôn ngữ
 
@@ -223,10 +219,3 @@ Từ đây bạn có thể:
 Chúc lập trình vui vẻ, và hy vọng các pipeline OCR của bạn luôn chính xác!  
 
 ---  
-
-![Ảnh chụp màn hình văn bản đa ngôn ngữ đã trích xuất – ví dụ trích xuất văn bản từ hình ảnh](image-placeholder.png "ví dụ trích xuất văn bản từ hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

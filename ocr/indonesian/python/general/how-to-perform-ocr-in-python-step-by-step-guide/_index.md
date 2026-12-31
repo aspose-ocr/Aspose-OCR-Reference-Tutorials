@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cara melakukan OCR dan mengonversi gambar menjadi teks dengan cepat.
   Pelajari cara mengenali karakter khusus, mengekstrak teks dari gambar, dan memuat
   gambar untuk OCR dengan contoh Python lengkap.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -23,10 +23,6 @@ tags:
 title: Cara Melakukan OCR di Python – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Melakukan OCR di Python – Panduan Langkah‑demi‑Langkah
 
@@ -227,8 +223,3 @@ Apa selanjutnya? Cobalah bereksperimen dengan:
 - Mengintegrasikan langkah OCR ke dalam API Flask sehingga layanan lain dapat memanggilnya.  
 
 Jika Anda menemui keanehan apa pun, komunitas di sekitar kebanyakan pustaka OCR aktif—cari “ocr library language pack installation” atau tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

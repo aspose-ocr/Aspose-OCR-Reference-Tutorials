@@ -56,10 +56,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट पह
 url: /hi/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज से टेक्स्ट पहचानें – पूर्ण Java गाइड
 
 यदि आपको Java एप्लिकेशन में **इमेज से टेक्स्ट पहचानने** की आवश्यकता है, तो यह ट्यूटोरियल एक तैयार‑चलाने योग्य समाधान दिखाता है। गाइड के अंत तक आप jpg फ़ाइलों से टेक्स्ट निकाल सकेंगे, इमेज को टेक्स्ट में बदल सकेंगे, और कुछ ही लाइनों के कोड से `ocr image to string` मान प्राप्त कर सकेंगे।
@@ -281,7 +277,6 @@ Hello World
 
 Happy coding, and let the text in your images work for you!
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -289,8 +284,3 @@ Happy coding, and let the text in your images work for you!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /hu/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t – Szöveg kinyerése képekből az Aspose.OCR segítségével
 
 A modern Java alkalmazásokban a **hogyan használjuk az OCR-t** gyakori kérdés, különösen akkor, amikor beolvasott számlákat, nyugtákat vagy nyomtatott űrlapokat kell kereshető szöveggé alakítani. Ez a bemutató egy teljes **Aspose.OCR for Java** példán keresztül vezeti végig: szöveg kinyerése képekből, a kimenet korlátozása egy egyedi karakterkészletre, és egy ideiglenes licenc alkalmazása a gyors értékeléshez.
@@ -188,15 +184,8 @@ Ezzel a **Aspose OCR Java bemutatóval** most már tudja, **hogyan használjuk a
 **Tesztelve ezzel:** Aspose.OCR for Java 24.11  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó bemutatók
 
 - [Hogyan állítsuk be a licencet és ellenőrizzük az Aspose.OCR licencet Java-ban](/ocr/java/ocr-basics/set-license/)
 - [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java példa – sorok felismerése képeken](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -10,10 +10,6 @@ url: /es/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenga el Resultado como JSON en el Reconocimiento de Imágenes OCR
 
 ## Introducción
@@ -127,10 +123,3 @@ Al seguir estos pasos, ahora sabe **how to use Aspose** OCR para **extract text 
 **Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

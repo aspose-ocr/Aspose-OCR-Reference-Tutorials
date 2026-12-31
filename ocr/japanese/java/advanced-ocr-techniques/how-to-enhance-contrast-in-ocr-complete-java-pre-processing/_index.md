@@ -20,10 +20,6 @@ title: OCRでコントラストを強化する方法 – 完全なJava前処理�
 url: /ja/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR におけるコントラスト強化方法 – 完全な Java 前処理ガイド
 
 **コントラストを強化**すれば、OCR エンジンが文字化けせずにテキストを正しく読み取れると考えたことはありませんか？ あなたは一人ではありません。画像が暗い、傾いている、またはノイズだらけの場合、開発者は壁にぶつかり、結果は「画像からテキストを認識」できないというフラストレーションです。  
@@ -152,9 +148,7 @@ Thank you for your business!
 
 ## Step 5 – ビジュアルチェック：ビフォー＆アフター（任意）
 
-見ることで納得できます。以下はオリジナルファイルと処理後画像を比較したプレースホルダーイラストです。alt テキストは SEO 用に主要キーワードを明示しています。
-
-![OCR 前処理におけるコントラスト強化の比較 – 元画像と強化画像](https://example.com/contrast-demo.png "OCR 前処理におけるコントラスト強化")
+見ることで納得できます。以下はオリジナルファイルと処理後画像を比較したプレースホルダーイラストです。
 
 *自分の画像でコードを実行すれば、可読性が劇的に向上するのが実感できるはずです。*
 
@@ -208,8 +202,3 @@ Thank you for your business!
 ### Happy Coding!
 
 これで **コントラストを強化** する方法と、乱れたスキャンをクリーンで検索可能なテキストに変える前処理全体の流れが分かりました。問題があればコメントで教えてください。また、独自にカスタマイズしたパイプラインがあればぜひ共有してください。OCR の話題を一緒に広げていきましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

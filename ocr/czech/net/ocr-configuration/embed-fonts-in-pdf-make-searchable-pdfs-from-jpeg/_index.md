@@ -24,10 +24,6 @@ title: Vložit písma do PDF – Vytvořit prohledávatelné PDF z JPEG
 url: /cs/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání fontů do PDF – Vytvořte prohledávatelné PDF z JPEG
 
 Už jste někdy potřebovali **vložit fonty do PDF** souborů, které byly vytvořeny ze skenovaných obrázků? Nejste v tom sami. Většina vývojářů narazí na problém, kdy výsledné PDF vypadá v pořádku na jejich počítači, ale po otevření jinde chybí text, protože fonty nebyly vloženy.  
@@ -253,8 +249,3 @@ Probrali jsme celý proces **vkládání fontů do PDF** při **rozpoznávání 
 5. Uložte s nastavenými možnostmi.
 
 Nyní můžete tento tok integrovat do webových služeb, desktopových utilit nebo dávkových úloh, které potřebují **převést obrázek na prohledávatelné PDF** za běhu. Dalším krokem může být **vytvoření prohledávatelného PDF** z více stránek PDF nebo PDF generovaných
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

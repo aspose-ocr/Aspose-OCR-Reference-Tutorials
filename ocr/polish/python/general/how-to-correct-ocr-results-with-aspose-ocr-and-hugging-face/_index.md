@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Jak poprawić wynik OCR i przeprowadzić OCR na obrazie przy użyciu Aspose
   OCR, a następnie użyć modelu Hugging Face do naprawy błędów. Dowiedz się, jak rozpoznawać
   tekst i wczytywać obraz do OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -25,10 +25,6 @@ title: Jak poprawić wyniki OCR przy użyciu Aspose OCR i Hugging Face – przew
   krok po kroku
 url: /pl/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak poprawić wyniki OCR przy użyciu Aspose OCR i Hugging Face – Przewodnik krok po kroku
 
@@ -255,8 +251,3 @@ W tym przewodniku pokazaliśmy **how to correct OCR** poprzez połączenie Aspos
 Teraz możesz pewnie czyścić odręczne notatki, paragony czy jakiekolwiek niskiej jakości skany bez ręcznej edycji każdej linii. Chcesz iść dalej? Spróbuj zamienić model Qwen na większy wariant LLaMA, lub zintegrować skrypt z API Flask, aby Twoja aplikacja webowa mogła poprawiać OCR w locie.  
 
 Masz pytania dotyczące **load image for OCR**, dopasowywania promptu lub skalowania rozwiązania? Zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

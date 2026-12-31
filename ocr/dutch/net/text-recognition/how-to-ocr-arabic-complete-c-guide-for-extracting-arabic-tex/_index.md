@@ -25,10 +25,6 @@ title: Hoe Arabisch te OCR’en – Complete C#‑gids voor het extraheren van A
 url: /nl/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR Arabisch – Complete C#-gids voor het extraheren van Arabische tekst
 
 Heb je je ooit afgevraagd **how to OCR Arabic** tekst van een foto van een straatbord kunt krijgen zonder uren te verspillen aan instellingen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de taalrichting van rechts‑naar‑links verandert en de tekenset niet Latijn is. Het goede nieuws? Met Aspose.OCR kun je **load image for OCR**, **convert image arabic text**, en **recognize arabic characters** in slechts een paar regels C#.
@@ -214,8 +210,3 @@ Probeer het met je eigen afbeeldingen, pas de DPI aan en experimenteer met batch
 *Afbeeldingsalt‑tekst: voorbeeld van OCR Arabisch console‑output*
 
 Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt of een slimme voorverwerkings‑truc ontdekt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

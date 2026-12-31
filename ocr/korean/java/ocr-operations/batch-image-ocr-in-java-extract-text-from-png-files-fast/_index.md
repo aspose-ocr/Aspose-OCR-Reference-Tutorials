@@ -22,10 +22,6 @@ title: Java에서 배치 이미지 OCR – PNG 파일에서 텍스트를 빠르�
 url: /ko/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 배치 이미지 OCR – PNG 파일에서 텍스트 빠르게 추출하기
 
 PNG 스캔 폴더에 **배치 이미지 OCR**을 실행해야 하는데 속도가 걱정되셨나요? 혼자가 아닙니다. 실제 프로젝트—청구서 디지털화, 스캔된 책 보관, 영수증 처리—에서 개발자는 **PNG에서 텍스트 추출**을 빠르고 안정적으로 해야 합니다.  
@@ -226,8 +222,3 @@ A: 가능합니다—Aspose 라이브러리를 포함한 JAR를 패키징해 AWS
 행복한 코딩 되시고, 텍스트 추출이 빠르고 정확하길 바랍니다! 
 
 ![여러 PNG 파일을 처리하는 병렬 OCR 워커를 보여주는 다이어그램](/images/batch-ocr-diagram.png){: .center alt="Batch image OCR processing diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

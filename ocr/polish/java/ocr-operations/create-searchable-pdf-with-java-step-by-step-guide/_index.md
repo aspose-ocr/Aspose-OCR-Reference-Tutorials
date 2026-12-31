@@ -24,10 +24,6 @@ title: Tworzenie przeszukiwalnego PDF w Javie – przewodnik krok po kroku
 url: /pl/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF w Javie – Kompletny poradnik
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze skanu papieru, ale nie wiedziałeś od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem, gdy ich przepływ pracy wymaga dokumentów możliwych do przeszukiwania tekstu zamiast statycznych obrazów. Dobra wiadomość? Kilka linii Javy i Aspose OCR pozwoli zamienić dowolny zeskanowany PDF w w pełni przeszukiwany — bez ręcznych narzędzi OCR.
@@ -198,8 +194,3 @@ Teraz wiesz, jak **tworzyć przeszukiwalne PDF** w Javie przy użyciu Aspose O
 Gotowy na kolejny krok? Zobacz **jak konwertować pdf** do innych formatów (DOCX, HTML) z Aspose PDF lub zagłęb się w **wyodrębnianie tekstu z pdf** dla zadań przetwarzania języka naturalnego. Przeszukiwalne PDF‑y, które tworzysz dziś, będą fundamentem potężnych silników wyszukiwania, skryptów data‑miningu i dostępnych archiwów dokumentów jutro.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ฝังฟอนต์ใน PDF – ทำ PDF ที่ค้นห�
 url: /th/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน PDF – สร้าง PDF ที่ค้นหาได้จาก JPEG
 
 เคยต้องการ **ฝังฟอนต์ใน PDF** ที่สร้างจากภาพสแกนหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาส่วนใหญ่มักเจอว่า PDF ที่ได้ดูดีบนเครื่องของตนเอง แต่เมื่อเปิดในที่อื่นจะเห็นข้อความหายไป เพราะฟอนต์ไม่ได้ถูกฝัง  
@@ -257,8 +253,3 @@ Aspose OCR จะสลับทิศทางของข้อความอ
 5. บันทึกด้วยตัวเลือกที่กำหนดไว้
 
 ตอนนี้คุณสามารถนำกระบวนการนี้ไปผสานในบริการเว็บ, ยูทิลิตี้เดสก์ท็อป, หรืองานแบตช์ที่ต้อง **แปลงภาพเป็น PDF ที่ค้นหาได้** ได้อย่างอัตโนมัติ หากต้องการต่อยอด คุณอาจสำรวจ **วิธีสร้าง PDF ที่ค้นหาได้จาก PDF หลายหน้า** หรือ PDF ที่สร้างจากแหล่งอื่น ๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

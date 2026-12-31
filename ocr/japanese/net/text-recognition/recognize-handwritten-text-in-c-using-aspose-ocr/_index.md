@@ -20,10 +20,6 @@ title: Aspose OCR を使用して C# で手書きテキストを認識する
 url: /ja/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR を使用して手書きテキストを認識する
 
 買い物リストの写真から **手書きテキストを認識** したことがありますか？しかし結果が意味不明な文字列になってしまった…という経験はありませんか？あなたは一人ではありません。手書きのメモは非常に乱雑で、ほとんどの汎用 OCR ツールは筆記体のループでつまずきます。
@@ -207,8 +203,3 @@ else
 **結論:** 数行の C# コードだけで、JPEG やスキャン文書から確実に **手書きテキストを認識** でき、乱雑な落書きをクリーンで検索可能な文字列に変換できます。ぜひ試してみて、前処理フラグを調整し、メモが即座に検索可能になる様子をご確認ください。  
 
 コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

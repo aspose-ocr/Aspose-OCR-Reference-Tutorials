@@ -53,17 +53,11 @@ title: Převod obrázků na text pomocí Aspose OCR – Průvodce hromadným zpr
 url: /cs/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázků na text pomocí Aspose OCR – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **převést obrázky na text** bez ručního otevírání každého souboru? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **zpracovávat obrázky pomocí OCR** ve velkém měřítku, zejména když je požadavek na výstup jen první řádek každého dokumentu.  
 
 V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které využívá `BatchRecognizer` z Aspose OCR k provedení **dávkového zpracování OCR**, připojení k událostem postupu a nakonec **výstupu první řádky textu** pro každý obrázek. Žádné zbytečnosti, jen kód, který můžete vložit do konzolové aplikace a spustit ještě dnes.
-
-> ![převod obrázků na text pomocí Aspose OCR](https://example.com/convert-images-to-text.png "Illustration of converting images to text with Aspose OCR")
 
 ## Co se naučíte
 
@@ -205,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

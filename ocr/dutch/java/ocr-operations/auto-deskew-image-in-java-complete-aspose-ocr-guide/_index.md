@@ -30,10 +30,6 @@ title: Afbeelding automatisch rechtzetten in Java – Complete Aspose OCR-gids
 url: /nl/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Deskew Image in Java – Complete Aspose OCR Guide
 
 Heb je je ooit afgevraagd hoe je **auto deskew image** bestanden kunt rechtzetten voordat je OCR uitvoert? Misschien heb je een bon gefotografeerd op een scheef tafel, of is een gescand formulier binnengekomen met een subtiele kanteling, en eindigt de teksterkenning in een warboel. Dat is een veelvoorkomend probleem, vooral wanneer je betrouwbare **extract text OCR** resultaten nodig hebt voor verdere verwerking.
@@ -215,17 +211,10 @@ If you hit any snags, drop a comment below or check Aspose’s official Java doc
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Hoe bereken je de skew‑hoek in Java met Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Tekst herkennen in een afbeelding met Aspose OCR – Volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tekst extraheren uit een afbeelding in Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

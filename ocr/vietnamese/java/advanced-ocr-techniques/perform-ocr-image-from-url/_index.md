@@ -40,12 +40,6 @@ url: /vi/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ URL bằng Aspose.OCR cho Java
 
 Trong **bài hướng dẫn Aspose OCR Java** thực hành này, bạn sẽ khám phá cách **trích xuất văn bản từ các hình ảnh được lưu trữ trên URL** chỉ với vài dòng mã. Khi kết thúc hướng dẫn, bạn sẽ có một đoạn mã Java sẵn sàng chạy, tải ảnh trực tiếp từ địa chỉ web, chạy engine OCR độ chính xác cao của Aspose.OCR, và trả về cả văn bản thuần và siêu dữ liệu JSON chi tiết. Quy trình này lý tưởng cho các trình thu thập web, pipeline tài liệu tự động, hoặc bất kỳ hệ thống nào cần chuyển đổi hình ảnh trực tuyến thành văn bản có thể tìm kiếm.
@@ -190,10 +184,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

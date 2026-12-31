@@ -22,10 +22,6 @@ title: Aspose OCR으로 이미지 OCR하는 방법 – GPU 가속 C# 가이드
 url: /ko/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 OCR 방법 – GPU 가속 C# 가이드
 
 파일이 거대한 300 DPI 스캔이고 몇 초 안에 결과가 필요할 때 **이미지를 OCR하는 방법**을 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 특히 고해상도 이미지에서 느린 CPU 전용 OCR 엔진과 끊임없이 싸우고 있습니다. 좋은 소식은? Aspose OCR은 GPU를 활용하게 해 주어 처리 시간을 크게 단축하면서도 높은 정확도를 유지합니다.
@@ -46,8 +42,6 @@ dotnet add package Aspose.OCR
 ```
 
 추가 네이티브 라이브러리는 필요하지 않습니다; Aspose가 CUDA 런타임을 포함하고 있습니다.
-
-![이미지 OCR 방법 다이어그램](image-placeholder.png "GPU 가속 OCR 파이프라인을 보여주는 다이어그램 – 이미지 OCR 방법")
 
 ## 1단계: OCR 엔진 생성 및 GPU 디바이스 ID 설정  
 
@@ -185,8 +179,3 @@ image = image.AdjustContrast(1.2f).ApplyThreshold(0.5f);
 다음 단계로 **배치 처리**(스캔 폴더를 순회)나 OCR 결과를 **검색 인덱스**에 통합해 빠른 문서 검색을 구현해 볼 수 있습니다. 이 두 주제는 여기서 다룬 개념을 자연스럽게 확장한 것으로 좋은 후속 프로젝트가 됩니다.
 
 코딩을 즐기세요, 그리고 OCR 파이프라인이 빠르고 완벽하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

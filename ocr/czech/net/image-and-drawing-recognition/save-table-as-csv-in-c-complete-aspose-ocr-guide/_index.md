@@ -24,10 +24,6 @@ title: Uložte tabulku jako CSV v C# – Kompletní průvodce Aspose OCR
 url: /cs/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení tabulky jako CSV v C# – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamýšleli, jak **uložit tabulku jako CSV**, když máte jen naskenovanou fakturu nebo snímek obrazovky tabulky? Nejste v tom sami. V mnoha reálných projektech jsou zdrojová data uložena v obrázcích a jejich převod do strojově čitelného formátu připomíná tahání zubů.  
@@ -51,8 +47,6 @@ Dobrá zpráva? S Aspose.OCR můžete **extrahovat tabulku**, převést ji na `D
 | Základní znalost C# | Pro úpravu příkladu podle vašeho scénáře |
 
 Pokud některý z těchto bodů neznáte, jednoduše si stáhněte nejnovější .NET SDK od Microsoftu a nainstalujte NuGet balíček pomocí `dotnet add package Aspose.OCR`. Žádné další externí knihovny nejsou potřeba.
-
-![Diagram ukazující, jak uložit tabulku jako csv pomocí Aspose OCR](image-placeholder.png "diagram ukládání tabulky jako csv")
 
 ## Krok 1: Načtení obrázku, který obsahuje tabulku
 
@@ -261,8 +255,3 @@ Ukázali jsme **jak extrahovat data tabulky** z obrázku, provedli **ocr table e
 Nebojte se experimentovat – měňte oddělovač, přidávejte logování nebo integrujte s webovým API, které přijímá obrázky za běhu. Možnosti jsou neomezené a nyní máte pevný základ pro jakýkoli **workflow ukládání tabulky jako CSV**.
 
 Šťastné kódování a ať jsou vaše CSV vždy perfektně zarovnané!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

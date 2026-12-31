@@ -23,10 +23,6 @@ title: Rozpoznání textu z obrázku – Kompletní tutoriál Aspose OCR v Javě
 url: /cs/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznat text z obrázku – Kompletní tutoriál Aspose OCR pro Java
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale uvízli jste u otázky „jak to vlastně udělat“? Nejste v tom sami. V mnoha projektech – ať už jde o skenování faktur, ověřování ID nebo jen získávání titulků z fotografií – získat spolehlivý text z JPEG může připomínat honbu za jednorožcem.  
@@ -196,8 +192,3 @@ Pokud vás zajímají další kroky, podívejte se na:
 - **Post‑zpracování** pomocí regulárních výrazů k vyčištění běžných OCR chyb (např. „0“ vs „O“).
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cara Menggunakan OcrEngineConfig – Konfigurasi Mesin OCR di C#
 url: /id/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OcrEngineConfig – Konfigurasi Mesin OCR di C#
 
 Cara menggunakan OcrEngineConfig adalah pertanyaan umum bagi pengembang yang membutuhkan kontrol detail atas pipeline OCR mereka. Baik Anda memproses faktur yang dipindai, mendigitalkan manuskrip Arab bersejarah, atau membangun pemindai multibahasa, menguasai konfigurasi mesin OCR dapat menghemat waktu dan mengurangi masalah.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

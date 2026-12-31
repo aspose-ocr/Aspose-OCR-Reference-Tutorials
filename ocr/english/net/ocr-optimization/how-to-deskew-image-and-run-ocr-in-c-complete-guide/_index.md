@@ -23,10 +23,6 @@ title: How to Deskew Image and Run OCR in C# – Complete Guide
 url: /net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Run OCR in C# – Complete Guide
 
 If you ever wondered **how to deskew image** before running OCR, you’re in the right place. In this tutorial we’ll walk you through boosting contrast, loading an image for OCR, and finally **extracting text from scan** with Aspose OCR.  
@@ -213,8 +209,3 @@ All of these build on the core concepts we covered: **how to deskew image**, **h
 We’ve just demonstrated a complete, production‑ready way to **how to deskew image** and run OCR in C#. By chaining a deskew filter, a denoise step, a contrast boost, and a binarizer, you get a clean input that lets Aspose OCR reliably **extract text from scan**.  
 
 Give the code a spin, tweak the filter parameters for your own documents, and you’ll see how quickly the recognition accuracy improves. Got questions? Drop a comment, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

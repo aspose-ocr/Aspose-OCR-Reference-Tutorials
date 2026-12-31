@@ -23,10 +23,6 @@ title: Tiền xử lý OCR ảnh trong C# – Hướng dẫn đầy đủ với 
 url: /vi/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn đầy đủ với các bộ lọc
 
 Bạn đã bao giờ gặp khó khăn khi **tiền xử lý OCR hình ảnh** vì các bản quét của bạn bị lệch, nhiễu hạt, hoặc chỉ đơn giản là khó đọc? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một bức ảnh mờ của biên lai hoặc một mẫu quét nhiễu có thể khiến engine OCR đưa ra kết quả vô nghĩa thay vì dữ liệu hữu ích.  
@@ -141,8 +137,6 @@ Ngay cả khi tệp gốc bị xoay 10°, có nhiễu hạt và độ tương ph
 
 Dưới đây là một minh hoạ nhanh về pipeline tiền xử lý. Sơ đồ không bắt buộc để mã chạy, nhưng nó giúp hình dung luồng xử lý.
 
-![sơ đồ tiền xử lý OCR hình ảnh](https://example.com/ocr-pipeline.png "pipeline tiền xử lý OCR hình ảnh")
-
 *Văn bản thay thế: pipeline tiền xử lý OCR hình ảnh hiển thị các bước deskew, denoise, tăng độ tương phản và nhị phân thích ứng.*
 
 ## Các Câu Hỏi Thường Gặp & Lưu Ý  
@@ -174,8 +168,3 @@ Trong hướng dẫn này, chúng tôi **preprocess image OCR** bằng cách th�
 Hãy nhớ, chìa khóa để có OCR tốt không chỉ là một engine mạnh—mà là đầu vào sạch. Bằng cách giảm nhiễu hình ảnh và căn chỉnh đúng văn bản, bạn cung cấp cho bộ nhận dạng cơ hội tốt nhất để thành công.
 
 Bạn có thể thoải mái thử nghiệm các giá trị bộ lọc, thử các định dạng hình ảnh khác nhau, hoặc kết hợp cách tiếp cận này với các thư viện Aspose khác. Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của Aspose để tìm hiểu sâu hơn về từng lớp bộ lọc. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

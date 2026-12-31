@@ -22,10 +22,6 @@ title: แปลงข้อความจากภาพด้วย Java OCR 
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Java OCR – คู่มือการประมวลผลแบบขนาน
 
 เคยต้อง **จดจำข้อความจากภาพ** ไฟล์แล้วเจอคอขวดเรื่องประสิทธิภาพหรือไม่? คุณไม่ได้เป็นคนเดียวที่ประสบปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อเครื่อง OCR แบบใช้เธรดเดียวต้องค่อย ๆ ไหลผ่านไฟล์ TIFF หลายหน้า ทำให้งานที่ควรจะเร็วกลับกลายเป็นมาราธอน  
@@ -180,8 +176,6 @@ OcrResult part1 = engine.recognize();
 
 ## สรุปภาพรวม
 
-![recognize text from image example](image-placeholder.png "recognize text from image")
-
 *ข้อความแทนภาพ:* “แผนภาพแสดงกระบวนการจดจำข้อความจากภาพด้วย Java OCR พร้อมการประมวลผลแบบขนาน”
 
 ---
@@ -197,8 +191,3 @@ OcrResult part1 = engine.recognize();
 - ปรับโซลูชันเป็น microservice ที่ให้บริการผ่าน REST endpoint สำหรับ OCR ตามต้องการ  
 
 ลองใช้งาน ปรับจำนวนเธรด แล้วดูว่ากระบวนการของคุณเร็วขึ้นเท่าไหร่ หากเจออุปสรรคใด ๆ คอมเมนต์ไว้ด้านล่างได้เลย – Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

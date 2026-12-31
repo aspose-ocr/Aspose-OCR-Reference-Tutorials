@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – OCR offline với 
 url: /vi/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong C# – OCR Offline với Aspose
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng lo lắng về độ trễ mạng hoặc các ràng buộc giấy phép? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi chạy OCR trên một máy chủ không có kết nối internet, đặc biệt khi nguồn chứa cả ký tự tiếng Anh và tiếng Ả Rập.  
@@ -247,8 +243,3 @@ Hãy thử, điều chỉnh danh sách ngôn ngữ nếu bạn cần tiếng Tru
 - Kết hợp đầu ra OCR với **Entity Framework** để lưu trữ dữ liệu đã trích xuất vào cơ sở dữ liệu.
 
 Chúc bạn lập trình vui vẻ, và nhớ: kết quả OCR tốt nhất bắt đầu từ hình ảnh sạch và tài nguyên ngôn ngữ phù hợp. Nếu gặp khó khăn, để lại bình luận bên dưới—tôi sẵn sàng hỗ trợ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

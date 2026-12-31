@@ -46,10 +46,6 @@ title: Μετατροπή Εικόνων σε Κείμενο με Python – Π�
 url: /el/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εικόνων σε Κείμενο με Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert images to text python** χωρίς να ψάχνετε σε δεκάδες βιβλιοθήκες; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε παλιές αποδείξεις, εξάγετε δεδομένα από σαρωμένα τιμολόγια, είτε δημιουργείτε ένα ευρετήριο PDF με δυνατότητα αναζήτησης, η μετατροπή εικόνων σε απλά αρχεία κειμένου είναι καθημερινή εργασία για πολλούς προγραμματιστές.
@@ -97,7 +93,7 @@ source venv/bin/activate
 Το Aspose.OCR είναι εμπορική βιβλιοθήκη, αλλά διανέμεται με ένα δωρεάν wheel τύπου NuGet που μπορείτε να κατεβάσετε από το PyPI. Εκτελέστε την παρακάτω εντολή μέσα στο ενεργοποιημένο virtual environment:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Αν αντιμετωπίσετε σφάλμα δικαιωμάτων, προσθέστε τη σημαία `--user` ή τρέξτε την εντολή με `sudo` (μόνο Linux/macOS). Μετά την εγκατάσταση θα πρέπει να δείτε κάτι σαν:
@@ -251,11 +247,5 @@ deactivate
 
 ## What Should You Learn Next?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

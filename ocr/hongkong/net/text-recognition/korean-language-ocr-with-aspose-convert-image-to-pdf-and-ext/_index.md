@@ -29,10 +29,6 @@ title: 使用 Aspose 的韓文 OCR：將圖像轉換為 PDF 並在 C# 中提取�
 url: /zh-hant/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 進行韓文 OCR：將影像轉換為 PDF 並在 C# 中擷取文字
 
 有沒有想過在不將資料上傳至雲端的情況下執行 **Korean Language OCR**？你並不是唯一有此需求的人。無論是數位化街道招牌、處理收據，或是建構多語言搜尋索引，能在本機辨識韓文字元都能為你節省時間、成本與隱私上的麻煩。
@@ -272,8 +268,3 @@ What’s next
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

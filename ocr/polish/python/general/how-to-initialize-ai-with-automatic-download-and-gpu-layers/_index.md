@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Jak szybko zainicjować AI, włączyć automatyczne pobieranie, ustawić ścieżkę
   modelu i skonfigurować warstwy GPU w Pythonie przy użyciu AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -49,10 +49,6 @@ tags:
 title: Jak zainicjować AI z automatycznym pobieraniem i warstwami GPU
 url: /pl/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak zainicjować AI z automatycznym pobieraniem i warstwami GPU
 
@@ -251,17 +247,10 @@ Każdy z tych tematów opiera się na koncepcjach konfiguracji omówionych tutaj
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które budują na technikach przedstawionych w tym przewodniku. Każde źródło zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Jak prostować obraz – przewodnik OCR przyspieszony GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Jak ustawić liczbę wątków, aby poprawić dokładność OCR w .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

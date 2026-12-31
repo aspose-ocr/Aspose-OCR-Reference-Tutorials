@@ -52,10 +52,6 @@ title: Maak doorzoekbare PDF met Aspose OCR – Voer OCR uit op PDF
 url: /nl/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF met Aspose OCR – OCR uitvoeren op PDF
 
 Heb je ooit **doorzoekbare PDF**‑bestanden moeten maken van een stapel gescande documenten? Je bent niet de enige. In veel kantoorprocessen is het enige wat je tegenhoudt van een volledig doorzoekbaar archief een paar regels code die OCR op PDF‑pagina's uitvoeren.  
@@ -292,8 +288,3 @@ Voel je vrij om het voorbeeld aan te passen, te integreren in je document‑behe
 - [Hoe OCR PDF in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

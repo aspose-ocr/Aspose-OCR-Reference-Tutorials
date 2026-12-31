@@ -20,10 +20,6 @@ title: 如何使用 OCR：在 Python 中從圖像提取文字
 url: /zh-hant/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR：在 Python 中從圖像提取文字
 
 有沒有想過在截圖或掃描收據雜亂時 **如何使用 OCR**？你並不孤單——開發者經常需要從圖片中提取可讀文字，尤其是來自手機應用程式或網上上傳的 PNG。於本教學，我們將逐步示範一個完整且可執行的範例，說明如何 **從圖像檔案提取文字**、**從 PNG 資產辨識文字**，甚至 **載入圖像以供 OCR**，只需幾行 Python 程式碼。
@@ -41,8 +37,6 @@ url: /zh-hant/python-java/general/how-to-use-ocr-extract-text-from-images-in-pyt
 如果你對基本的 Python 已經熟悉，就可以直接開始。不需要先前的 OCR 經驗，雖然快速瀏覽函式庫文件總是有幫助的。
 
 ---
-
-![如何在 PNG 圖像上使用 OCR](placeholder.png "如何在 PNG 圖像上使用 OCR – 步驟指南")
 
 ## 如何使用 OCR – 載入圖像並辨識文字 {#how-to-use-ocr}
 
@@ -264,8 +258,3 @@ if __name__ == "__main__":
 - 加入後處理（例如正規表達式清理、拼寫檢查）以提升準確度。
 
 請記住，OCR 的品質取決於圖像清晰度、正確的語言套件，有時還需要一些前處理——因此請多加實驗
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

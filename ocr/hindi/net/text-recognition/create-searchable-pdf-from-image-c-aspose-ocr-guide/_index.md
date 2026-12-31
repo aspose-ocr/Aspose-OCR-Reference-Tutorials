@@ -24,10 +24,6 @@ title: इमेज से सर्चेबल PDF बनाएं – C# Aspo
 url: /hi/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से सर्चेबल PDF बनाएं – C# Aspose OCR गाइड
 
 क्या आपको कभी स्कैन की गई तस्वीर से **searchable PDF** बनाने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? शायद आपके पास एक PNG रसीद, एक JPEG अनुबंध की, या कोई भी बिटमैप है जिसे आप एक ऐसे PDF में बदलना चाहते हैं जिसे आप वास्तव में खोज सकें। यह एक सामान्य समस्या है, विशेष रूप से जब आप लेगेसी स्कैनों से निपट रहे हों जो फ़ोल्डर में बेकार पड़े हैं।
@@ -219,8 +215,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## विज़ुअल परिणाम
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *ऊपर का स्क्रीनशॉट एक PDF दिखाता है जहाँ इमेज दिखाई देती है, लेकिन टेक्स्ट लेयर सर्च की जा सकती है।*
 
 ## निष्कर्ष
@@ -230,8 +224,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 अगला क्या? एक वॉटरमार्क जोड़ने की कोशिश करें, PDF को एन्क्रिप्ट करें, या निकाले गए टेक्स्ट को Elasticsearch जैसे सर्च इंडेक्स में फीड करें। संभावनाएँ अनंत हैं, और वही पैटर्न—load → recognize → save—आपको किसी भी OCR‑ड्रिवेन वर्कफ़्लो में अच्छी सेवा देगा।
 
 यदि आपको कोई समस्या आती है या आपके पास कोई शानदार उपयोग‑केस है साझा करने के लिए, नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें, और उन जिद्दी स्कैन को सर्चेबल सोने में बदलने का मज़ा लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

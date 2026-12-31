@@ -22,10 +22,6 @@ title: Hoe PDF/A te maken van gescande afbeeldingen in C# – Stapsgewijze handl
 url: /nl/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF/A te maken van gescande afbeeldingen in C# – Volledige tutorial
 
 Heb je je ooit afgevraagd **hoe je PDF/A** kunt maken van een gescande foto zonder te zoeken naar obscure command‑line tools? Je bent niet de enige. In veel document‑beheerprojecten komt de behoefte om **afbeelding naar PDF** te converteren terwijl het bestand doorzoekbaar blijft, en de compliance‑vereiste (PDF/A‑2b) kan aanvoelen als een onverwachte hindernis.  
@@ -142,8 +138,6 @@ class Program
 }
 ```
 
-![C# code om PDF/A te maken van een gescande afbeelding met Aspose OCR](https://example.com/placeholder-image.png "C# code om PDF/A te maken van een gescande afbeelding met Aspose OCR")
-
 ### Verwachte uitvoer
 
 Het uitvoeren van het programma print een bevestigingsregel, en het resulterende `archived-document.pdf`:
@@ -218,8 +212,3 @@ Vanaf hier kun je:
 Voel je vrij om te experimenteren met taalinstellingen, voorbewerkingsopties, of zelfs het insluiten van aangepaste metadata. De enige beperking is de PDF‑specificatie — en je verbeelding.
 
 Heb je een eigen twist die je wilt delen? Laat een reactie achter, of ping me op GitHub. Veel plezier met coderen, en geniet van je nieuw‑gearchiveerde PDF's!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

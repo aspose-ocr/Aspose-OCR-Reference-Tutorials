@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF ze skanowanych plików – przewodnik krok po 
 url: /pl/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z stosu zeskanowanych stron? Być może digitalizujesz stare umowy lub po prostu chcesz, aby Twoje PDF‑y były przeszukiwalne w Eksploratorze Windows. Tak czy inaczej, prawdopodobnie zastanawiasz się, jak **przekształcić zeskanowany pdf** w coś, co naprawdę da się przeszukać.  
@@ -242,8 +238,3 @@ Wszystko to opiera się na podstawowej koncepcji **jak uruchomić OCR** efektywn
 Masz teraz kompletny, gotowy do produkcji przepis na przekształcenie dowolnego zeskanowanego dokumentu w **utworzenie przeszukiwalnego pdf** arcydzieło. Konfigurując silnik OCR, ładując źródło, uruchamiając rozpoznawanie i zapisując wynik, pokryłeś cały proces — od surowego obrazu po przeszukiwalny, możliwy do wyodrębnienia tekstu PDF.  
 
 Wypróbuj to na własnych plikach, dostosuj ustawienia DPI lub języka i będziesz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: C#로 이미지에서 텍스트 인식 – 전체 OCR 엔진 튜토리얼
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지의 텍스트 인식 – 전체 OCR 엔진 튜토리얼
 
 이미지에서 **텍스트를 인식**해야 했지만 어떤 C# 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 스캔한 영수증, 스크린샷, 손글씨 메모 등을 검색 가능한 텍스트로 변환하는 데 끊임없이 고민합니다. 좋은 소식은? 최신 **OCR engine C#**을 사용하면 몇 줄의 코드만으로 가능하고, 이후 **convert image to JSON** 혹은 **convert image to XML**을 통해 다운스트림 처리도 할 수 있다는 것입니다.
@@ -255,8 +251,3 @@ Total: $1,234.56
 - [Aspose OCR를 사용하여 이미지 인식에서 JSON 결과 얻기](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR를 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

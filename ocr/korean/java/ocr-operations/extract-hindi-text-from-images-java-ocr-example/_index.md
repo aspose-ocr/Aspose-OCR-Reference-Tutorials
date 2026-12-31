@@ -23,10 +23,6 @@ title: 이미지에서 힌디어 텍스트 추출 – Java OCR 예제
 url: /ko/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 힌디어 텍스트 추출 – Java OCR 예제
 
 스캔한 문서에서 **힌디어 텍스트를 추출**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—다국어 이미지를 다룰 때 많은 개발자들이 같은 장벽에 부딪힙니다. 이 튜토리얼에서는 Aspose OCR을 사용하여 **이미지를 텍스트로 변환**하고, 더 중요한 **힌디어 텍스트를 신뢰성 있게 추출**하는 방법을 보여주는 완전한 **java ocr example**을 단계별로 살펴보겠습니다.
@@ -187,8 +183,3 @@ public class HindiOcrDemo {
 샘플 이미지를 교체하거나 다른 언어 코드를 시도하거나 출력을 번역 서비스에 연결하는 등 자유롭게 실험해 보세요. Aspose OCR과 Java 생태계를 결합하면 가능성은 무한합니다. 문제가 발생하면 아래에 댓글을 남기거나 Aspose Java OCR 문서를 확인하여 더 깊은 설정 옵션을 찾아보세요.
 
 코딩을 즐기세요, 그리고 힌디어 스크린샷을 검색 가능하고 편집 가능한 텍스트로 변환하는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

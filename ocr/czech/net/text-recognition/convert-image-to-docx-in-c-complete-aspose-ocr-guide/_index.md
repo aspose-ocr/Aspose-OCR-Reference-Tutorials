@@ -23,10 +23,6 @@ title: Převod obrázku na DOCX v C# – Kompletní průvodce Aspose OCR
 url: /cs/net/text-recognition/convert-image-to-docx-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na DOCX v C# – Kompletní průvodce Aspose OCR
 
 Potřebujete **převést obrázek na DOCX**, ale nevíte, kde začít? Převod naskenovaného formuláře do editovatelného Word dokumentu je jednodušší, než si myslíte. V tomto tutoriálu projdeme celý proces – načtení JPG, extrakci textu z formuláře, zachování rozvržení a nakonec uložení všeho jako soubor DOCX. Na konci budete schopni **extrahovat text z formulářových** obrázků, **převést jpg na word** a dokonce řešit speciální případy jako vícestránkové skeny.
@@ -243,7 +239,4 @@ namespace ImageToDocxDemo
             // Step 4: Save the result as a DOCX file (convert image to DOCX)
             // -----------------------------------------------------------
             string outputPath = @"YOUR_DIRECTORY\form.docx"; // <-- change this
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

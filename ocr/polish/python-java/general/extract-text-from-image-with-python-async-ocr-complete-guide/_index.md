@@ -26,10 +26,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu asynchronicznego OCR w Python
 url: /pl/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu asynchronicznego OCR w Pythonie – Kompletny przewodnik
 
 Potrzebujesz **wyodrębnić tekst z obrazu** szybko? Dzięki asynchronicznemu OCR w Pythonie możesz to zrobić w zaledwie kilku linijkach kodu. Niezależnie od tego, czy masz do czynienia z ogromnym skanem .tif, czy kilkoma plikami JPEG, ten tutorial pokaże Ci, jak skonwertować tif do tekstu, załadować obraz do OCR i w końcu rozpoznać tekst z obrazu bez blokowania pętli zdarzeń.
@@ -250,8 +246,3 @@ Aspose obsługuje ponad 60 języków; sprawdź dokumentację, aby poznać dokła
 Masz teraz solidne rozwiązanie **wyodrębniające tekst z obrazu**, które wykorzystuje `asyncio` w Pythonie i asynchroniczne API Aspose OCR Cloud. Postępując zgodnie z powyższymi krokami, możesz **konwertować tif do tekstu**, **załadować obraz do OCR** i **rozpoznawać tekst z obrazu** w sposób nieblokujący — idealny zarówno dla narzędzi wiersza poleceń, jak i usług internetowych o dużym natężeniu ruchu.
 
 Co dalej? Spróbuj przetworzyć wsadowo folder skanów, eksperymentuj z ustawieniami językowymi lub podłącz wynik OCR do dalszego potoku NLP. Niebo jest
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

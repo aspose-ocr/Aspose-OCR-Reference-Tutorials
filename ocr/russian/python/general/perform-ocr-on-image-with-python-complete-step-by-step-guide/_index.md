@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Выполните OCR изображения с помощью Python. Узнайте, как преобразовать
   изображение в текст на Python, загрузить изображение для OCR и извлечь кириллический
   текст из изображения за несколько минут.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: Распознавание текста на изображении с помощью Python — Полное пошаговое руководство
 url: /ru/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Выполнить OCR на изображении с помощью Python – Полное пошаговое руководство
 
@@ -241,8 +237,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Извлечь текст из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Преобразовать изображение в текст – Выполнить OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

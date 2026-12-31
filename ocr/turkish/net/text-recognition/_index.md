@@ -7,10 +7,6 @@ weight: 21
 url: /tr/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metin Tanıma
 
 ## giriiş
@@ -30,7 +26,6 @@ Aspose.OCR for .NET'in yeteneklerini keşfedin ve görüntülerdeki metin tanım
 JSON formatında OCR sonuçlarını zahmetsizce nasıl elde edeceğinizi öğrenerek Aspose.OCR for .NET'in tüm potansiyelini ortaya çıkarın. Bu adım adım kılavuz, görüntü tanıma yeteneklerinizi geliştirmeye yönelik sorunsuz bir yolculuk sağlar. Aspose.OCR'ın güçlü özellikleri ve sektör lideri teknolojisiyle uygulamanızın verimliliğini artırın.
 
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [C# ile Aspose kullanarak Görüntüden JSON'a OCR Yapma](./perform-ocr-on-image-to-json-in-c-with-aspose/)
 Aspose OCR ile bir görüntüyü JSON formatında tanıma sonuçlarıyla elde etmeyi adım adım öğrenin.
@@ -169,10 +164,6 @@ Aspose OCR kullanarak C# ile bir görüntüden metin nasıl tanınır, adım ad�
 ### [C#'ta Aspose.OCR kullanarak görüntüden metin çıkarma](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
 C#'ta Aspose.OCR ile bir görüntüden metin çıkarma adımlarını öğrenin.
 
-
-
-
-
 ### [Aspose.OCR ile OCR Modelini İndirip PNG'den Metin Çıkarma (C#)](./how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 Aspose.OCR kullanarak OCR modelini indirip PNG dosyalarından metin çıkarmayı adım adım öğrenin.
 
@@ -285,13 +276,8 @@ Aspose.OCR kullanarak C# ile aranabilir PDF oluşturmayı adım adım öğrenin 
 ### [C# ile Aspose OCR Kullanarak Metin Tanıma – Karakter Sayısını Gösterme ve Görüntü Yükleme](./how-to-recognize-text-in-c-with-aspose-ocr-display-character/)
 C# ve Aspose OCR ile metni tanıyın, karakter sayısını görüntüleyin ve görüntüyü yükleyerek adım adım öğrenin.
 
-
-
-
 ### [C#'ta Aspose.OCR ile Görüntüden Metin Tanıma](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 Aspose.OCR kullanarak C# ile bir görüntüden metni nasıl tanıyacağınızı adım adım öğrenin.
-
-
 
 ### [C#'ta OCR Kullanarak Kiril Metni Çıkarma](./how-to-use-ocr-in-c-to-extract-cyrillic-text/)
 C# kullanarak Kiril alfabesindeki metni Aspose.OCR ile çıkarmayı öğrenin.
@@ -460,10 +446,3 @@ Görsel dosyaları EPUB'a dönüştürüp metin ekerek arama yapılabilir PDF ol
 
 ### [C#'ta Görüntü Tanıma ile OCR Nasıl Kullanılır](./how-to-use-ocr-in-c-with-image-recognition/)
 C# ile Aspose.OCR kullanarak görüntü tanıma üzerinden OCR işlemini adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

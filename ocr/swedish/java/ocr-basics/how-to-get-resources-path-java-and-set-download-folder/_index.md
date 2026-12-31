@@ -32,10 +32,6 @@ title: Hur man får resurssökväg i Java och anger nedladdningsmapp
 url: /sv/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man får resurssökväg java och anger nedladdningsmapp
 
 Om du behöver **få resurssökväg java** för ett projekt som laddar ner filer, visar den här guiden en komplett, färdig‑körbar lösning. Du lär dig hur du konfigurerar nedladdningsmappen och lagrar platsen för nedladdade filer utan lösa ändar.
@@ -181,8 +177,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

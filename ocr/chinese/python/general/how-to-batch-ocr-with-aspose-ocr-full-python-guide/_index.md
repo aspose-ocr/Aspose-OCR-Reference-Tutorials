@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: 如何使用 Aspose OCR 与 AI 拼写检查批量处理图像 OCR。学习从图像中提取文本、应用拼写检查、免费使用 AI 资源并纠正 OCR
   错误。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 如何使用 Aspose OCR 批量 OCR – 完整 Python 指南
 url: /zh/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Aspose OCR 批量 OCR – 完整 Python 指南
 
@@ -206,8 +202,3 @@ ai_processor.free_resources()
 批量 OCR 并非繁琐的任务。结合 Aspose OCR 与轻量级 AI 模型，你即可获得一个 **一站式解决方案**，能够 **从图像中提取文本**、**应用拼写检查**、**纠正 OCR 错误**，并且 **干净地释放 AI 资源**。在测试文件夹上运行脚本，调整 GPU 层数以匹配你的硬件，你将在几分钟内拥有可投入生产的流水线。
 
 对模型调优、处理 PDF 或将其集成到 Web 服务有疑问？在下方留言或在 GitHub 上联系我。祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

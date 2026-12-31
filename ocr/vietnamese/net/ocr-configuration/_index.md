@@ -10,10 +10,6 @@ url: /vi/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình OCR
 
 ## Giới thiệu
@@ -55,8 +51,6 @@ Khám phá tiềm năng rộng lớn của Aspose.OCR cho .NET khi bạn thực 
 
 ## Hướng dẫn Cấu hình OCR
 
-
-
 ### [OCROperation with Archive in OCR Image Recognition](./ocr-operation-with-archive/)
 Mở khóa tiềm năng của OCR trong các ứng dụng .NET với Aspose.OCR. Học cách trích xuất văn bản từ các hình ảnh trong archive từng bước một.
 ### [OCROperation with Folder in OCR Image Recognition](./ocr-operation-with-folder/)
@@ -81,12 +75,6 @@ Hướng dẫn chi tiết cách đọc tài nguyên nhúng và thiết lập gi�
 ### [Tải mô hình ngôn ngữ OCR trong C# với Aspose – Hướng dẫn đầy đủ](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Hướng dẫn chi tiết cách tải và sử dụng mô hình ngôn ngữ OCR trong C# với Aspose.
 
-
-
-
-
-
-
 ### [Nhận dạng văn bản hình ảnh trong C# – OCR tiếng Ả Rập với Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
 Mở khóa khả năng OCR tiếng Ả Rập trong C# với Aspose, trích xuất văn bản từ hình ảnh một cách chính xác.
 ### [Cách bật GPU cho Aspose OCR – Hướng dẫn từng bước](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
@@ -94,16 +82,8 @@ Kích hoạt GPU cho Aspose OCR với hướng dẫn chi tiết từng bước �
 ### [Cách thiết lập giấy phép Aspose trong C# – Hướng dẫn đầy đủ](./how-to-set-aspose-license-in-c-complete-guide/)
 Hướng dẫn chi tiết cách cấu hình giấy phép Aspose trong C# để kích hoạt đầy đủ các tính năng.
 
-
-
-
-
-
-
 ### [Cách áp dụng giấy phép trong Aspose OCR – Hướng dẫn C# từng bước](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Hướng dẫn chi tiết cách cài đặt giấy phép Aspose OCR trong dự án C# của bạn.
-
-
 
 ### [Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn chuyển đổi OCR](./create-searchable-pdf-in-c-ocr-conversion-guide/)
 Hướng dẫn tạo PDF có thể tìm kiếm trong C# bằng Aspose.OCR, chuyển đổi hình ảnh thành văn bản có thể tìm kiếm.
@@ -186,15 +166,8 @@ A: Có, đối tượng `OcrResult` cung cấp các giá trị confidence mà b�
 
 ---
 
-**Last Updated:** 2025-12-21  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2025-12-21  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

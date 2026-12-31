@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Как эффективно выполнять пакетное OCR с помощью Python — изучите извлечение
   текста из изображений и PDF, конвертацию OCR с параллельной обработкой.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'Как пакетно выполнять OCR: быстрое параллельное извлечение текста'
 url: /ru/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # как выполнять пакетный OCR: быстрое параллельное извлечение текста
 
@@ -163,8 +159,6 @@ Batch result:
 
 ## Визуальный обзор (опционально)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Диаграмма иллюстрирует поток от обнаружения файлов → создания пакета → параллельного выполнения → агрегации результатов.*
 
 ## Полный скрипт, который можно скопировать и вставить
@@ -242,8 +236,3 @@ if __name__ == "__main__":
 * Заменить встроенный пул потоков на `asyncio`, если ваша OCR‑библиотека предоставляет асинхронные API.  
 
 Продолжайте экспериментировать — замените Tesseract, Azure Cognitive Services или Google Vision, и вы увидите, что тот же шаблон применим. Счастливого OCR‑инга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

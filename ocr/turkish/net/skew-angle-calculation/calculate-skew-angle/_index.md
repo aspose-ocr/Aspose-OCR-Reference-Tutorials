@@ -57,10 +57,6 @@ url: /tr/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Düzeltme – OCR için Eğiklik Açısını Hesaplama
 
 Aspose.OCR for .NET dünyasına hoş geldiniz, C# projelerinize **ocr image preprocessing**'i doğrudan eklemenizi sağlayan güçlü bir kütüphane. Bu öğreticide, **görüntüyü nasıl düzeltileceği**'ni eğiklik açısını hesaplayarak göstereceğiz, bu kritik adım OCR doğruluğunu büyük ölçüde **artırır**. Sonunda, bir görüntüyü yüklemekten dönüş değerini almaya ve belgeye uygulamaya kadar tüm iş akışını anlayacaksınız.
@@ -190,7 +186,6 @@ Tebrikler! Artık Aspose.OCR for .NET ile eğiklik açısını hesaplayarak **g�
 **Test Edilen:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -201,8 +196,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Görüntü Tanıma Öğreticisi – Akıştan Eğiklik Açısını Hesapla](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [OCR Nasıl Kullanılır – URI'dan Eğiklik Açısını Hesapla](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Aspose.OCR Filtreleri ile .NET için Görüntü OCR Ön İşleme](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

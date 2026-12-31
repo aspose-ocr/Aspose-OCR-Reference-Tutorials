@@ -22,10 +22,6 @@ title: Cara Mengatur Bahasa untuk OCR dan Mengekstrak Teks Tangan – Panduan Le
 url: /id/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Bahasa untuk OCR dan Mengekstrak Teks Tulisan Tangan – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara mengatur bahasa** pada mesin OCR Anda sehingga benar‑benar memahami karakter yang Anda butuhkan? Mungkin Anda memiliki foto daftar belanja, catatan rapat, atau diagram yang tampak berantakan dan Anda tidak dapat mengekstrak teksnya. Kabar baiknya? Anda tidak memerlukan PhD dalam computer vision—hanya beberapa baris Python dan flag yang tepat.
@@ -206,8 +202,3 @@ Kami telah membahas **cara mengatur bahasa** pada mesin OCR, mengaktifkan flag t
 Selanjutnya, coba bereksperimen dengan paket bahasa yang berbeda, proses batch folder gambar, atau integrasikan logika ini ke layanan web yang mengembalikan hasil JSON. Dasar‑dasarnya tetap sama, dan fleksibilitas library `ocr` memungkinkan Anda menyesuaikan hampir semua kasus penggunaan.
 
 Ada pertanyaan tentang kasus tepi, performa, atau memperluas skrip ke bahasa lain? Tinggalkan komentar atau hubungi saya di GitHub – selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

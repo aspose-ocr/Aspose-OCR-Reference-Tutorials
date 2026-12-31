@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatisk språkdetektion i OCR gjort enkelt. Lär dig hur du laddar OCR
   för bilder, aktiverar automatisk språkdetektion och känner igen text i bilden på
   bara några steg.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Automatisk språkidentifiering med OCR – Komplett Python‑guide
 url: /sv/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Automatisk språkdetektering med OCR – Komplett Python‑guide
 
@@ -215,8 +211,6 @@ Du bör se språkkoden följt av den extraherade texten, precis som i exempelutd
 
 ## Visuell översikt
 
-![exempel på utdata för automatisk språkdetektering](https://example.com/auto-lang-detect.png "automatisk språkdetektering")
-
 *Alt‑text:* exempel på utdata för automatisk språkdetektering som visar upptäckt språkkod och extraherad flerspråkig text.
 
 ---
@@ -238,8 +232,3 @@ Känn dig fri att experimentera med olika bildformat (`.jpg`, `.tif`) och se hur
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Känna igen bildtext med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Создание PDF с возможностью поиска – Пол�
 url: /ru/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF – Полное руководство C#
 
 Нужно **create searchable pdf** из отсканированного изображения? Вы не единственный, кто уставился на огромный PNG и задумался, как превратить его в лёгкий, текстово‑поисковый документ. Хорошая новость в том, что с Aspose.OCR вы можете сделать это в паре строк, а также узнаете, как **compress PDF images**, **embed fonts PDF** и **recognize text image** без усилий.
@@ -210,8 +206,3 @@ class Program
 Готовы к следующему шагу? Попробуйте добавить водяной знак, объединить несколько поисковых PDF‑файлов или интегрировать эту процедуру в веб‑API, чтобы пользователи могли загружать сканы и мгновенно получать поисковые PDF. Возможностей бесконечно много, а с фундаментальными знаниями их легко реализовать.
 
 Счастливого кодинга, и пусть ваши PDF остаются маленькими, поисковыми и идеально отрисованными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

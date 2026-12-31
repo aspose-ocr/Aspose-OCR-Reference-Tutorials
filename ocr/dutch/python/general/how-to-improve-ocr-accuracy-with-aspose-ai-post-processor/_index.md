@@ -45,10 +45,6 @@ title: Hoe de OCR‑nauwkeurigheid te verbeteren met de Aspose AI‑postprocesso
 url: /nl/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-nauwkeurigheid te verbeteren met Aspose AI post‑processor
 
 Als je de **OCR-nauwkeurigheid wilt verbeteren**, laat deze gids zien hoe je de Aspose AI post‑processor gebruikt om ruwe OCR-resultaten om te zetten in schone platte tekst en **gestructureerde OCR-uitvoer**. Je ziet een volledig, uitvoerbaar Python‑voorbeeld, leert waarom elke stap belangrijk is, en krijgt tips voor het omgaan met randgevallen.
@@ -70,7 +66,7 @@ Eerst maak je een virtual environment aan en installeer je de benodigde pakkette
 ```bash
 python -m venv venv
 source venv/bin/activate   # on Windows use `venv\Scripts\activate`
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 Het `aspose-ocr`‑pakket voert de initiële tekenherkenning uit, terwijl `aspose-ai` de post‑processing engine levert die **OCR‑nauwkeurigheid verbetert** en **gestructureerde OCR‑output** produceert.
@@ -300,8 +296,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Verbeter OCR-nauwkeurigheid met Aspose OCR & AI Post‑Processor](/ocr/english/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/)
 - [hoe OCR te verbeteren met Aspose OCR & AI – Stapsgewijze gids](/ocr/english/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/)
 - [Verhoog OCR-nauwkeurigheid met Aspose OCR – Complete Python-gids](/ocr/english/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

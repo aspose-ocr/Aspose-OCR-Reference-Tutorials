@@ -26,10 +26,6 @@ title: PNG'den Metin Çıkar – Python ve Aspose ile Hızlı Paralel OCR
 url: /tr/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma – Python ile Hızlı Paralel OCR
 
 PNG dosyalarından **PNG'den metin çıkarma** gerektiğinde tek‑iş parçacıklı OCR'un acı verici derecede yavaş olduğunu gördünüz mü? Yalnız değilsiniz. İster taranmış makbuz yığınını dijitalleştiriyor olun, ister ders slaytlarını aranabilir PDF'lere dönüştürüyor olun, darboğaz genellikle OCR adımıdır.  
@@ -53,7 +49,7 @@ Bu öğreticide, Aspose OCR'un asenkron toplu modunu Python'un `ThreadPoolExecut
 Aspose kütüphanelerini şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro ipucu:** Paketlerinizi güncel tutun (`pip list --outdated`) böylece en son performans iyileştirmelerinden faydalanabilirsiniz.
@@ -244,8 +240,3 @@ Bunu daha da ileriye taşımaya hazırsanız, şunları deneyin:
 Unutmayın, yüksek performanslı OCR'ın anahtarı sadece daha hızlı bir motor olmak değil; aynı zamanda motoru, eşzamanlılığı en üst düzeye çıkaracak şekilde beslemektir. Burada gösterilen desenle, kodda minimal değişiklikle onlarca hatta yüzlerce PNG taramasını işleyebilirsiniz.
 
 Kodlamaktan keyif alın, ve PDF'leriniz her zaman aranabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

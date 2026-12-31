@@ -67,12 +67,6 @@ url: /zh/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OCR 图像识别中设置阈值
 
 欢迎来到 Aspose.OCR for .NET 的精彩世界！在本教程中，您将学习 **如何设置阈值** 在 OCR 图像识别中，深入了解 Aspose.OCR 的功能——这是一款强大的工具，使 .NET 应用程序中的光学字符识别变得轻而易举。无论您是经验丰富的开发者还是刚入门，我们都会一步步指导您，以提升 OCR 准确率并自信地识别图像 OCR 结果。
@@ -182,21 +176,20 @@ A4：加入 [Aspose.OCR 论坛](https://forum.aspose.com/c/ocr/16) 社区获取�
 ### Q5：如何购买 Aspose.OCR for .NET 的完整版本？
 A5：要解锁全部功能，请访问购买页面 [此处](https://purchase.aspose.com/buy)。
 
-## 常见问答
-**Q：更改阈值会影响语言支持吗？**  
-A：不会。阈值仅影响图像二值化，语言识别保持不变。
+### Q: 更改阈值会影响语言支持吗？
+A: 不会。阈值仅影响图像二值化，语言识别保持不变。
 
-**Q：我可以根据图像分析动态设置阈值吗？**  
-A：可以。您可以计算一个最佳值（例如使用 Otsu 方法），并在调用 `RecognizeImage` 前将其赋给 `ThresholdValue`。
+### Q: 我可以根据图像分析动态设置阈值吗？
+A: 可以。您可以计算一个最佳值（例如使用 Otsu 方法），并在调用 `RecognizeImage` 前将其赋给 `ThresholdValue`。
 
-**Q：云 API 是否支持阈值设置？**  
-A：云版本同样通过 JSON 请求负载支持 `ThresholdValue`。
+### Q: 云 API 是否支持阈值设置？
+A: 云版本同样通过 JSON 请求负载支持 `ThresholdValue`。
 
-**Q：如果我未指定阈值，默认阈值是多少？**  
-A：Aspose.OCR 使用自适应算法自动选择合适的阈值。
+### Q: 如果我未指定阈值，默认阈值是多少？
+A: Aspose.OCR 使用自适应算法自动选择合适的阈值。
 
-**Q：更高的阈值是否总能提升结果？**  
-A：不一定。阈值过高会抹去淡字符。请针对您的图像集测试不同的阈值。
+### Q: 更高的阈值是否总能提升结果？
+A: 不一定。阈值过高会抹去淡字符。请针对您的图像集测试不同的阈值。
 
 ## 结论
 恭喜您完成了 Aspose.OCR for .NET 的完整教程！您已经解锁了光学字符识别的潜力，并轻松学会了 **如何设置阈值**。请记住，微调阈值可以显著提升在复杂成像场景下的 OCR 准确率，帮助您更可靠地 **识别图像 OCR** 结果。探索其他设置，如语言选择和页面分割，以进一步提升性能。
@@ -212,10 +205,3 @@ A：不一定。阈值过高会抹去淡字符。请针对您的图像集测试�
 - [OCR 图像识别设置 - 指定忽略字符](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [将图像转换为文本 – 从 URL 执行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose OCR 识别多语言文本图像](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

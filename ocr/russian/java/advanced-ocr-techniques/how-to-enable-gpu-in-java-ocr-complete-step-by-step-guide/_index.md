@@ -54,10 +54,6 @@ title: Как включить GPU в Java OCR – полное пошагово
 url: /ru/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить GPU в Java OCR – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **как включить GPU** для оптического распознавания символов в Java? Вы не одиноки — разработчики постоянно спрашивают: «Могу ли я ускорить OCR, не переписывая всё заново?» Краткий ответ — да, а подробный — прямо здесь. В этом руководстве мы пройдем через **java ocr example**, который **извлекает текст из JPEG** файлов, **преобразует изображение в текст**, и использует **GPU accelerated OCR** для молниеносных результатов.
@@ -238,8 +234,6 @@ for (String path : imagePaths) {
 
 Есть вопросы по GPU‑ускоренному OCR или нужна помощь с настройкой? Оставляйте комментарий, и счастливого кодинга!
 
-![Как включить GPU в примере Java OCR](https://example.com/images/gpu-ocr-java.png "Как включить GPU в Java OCR")
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -247,8 +241,3 @@ for (String path : imagePaths) {
 - [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
 - [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Как выполнять OCR текста изображения с учётом языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

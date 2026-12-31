@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 使用 Aspose OCR 與 Hugging Face 模型對圖像執行 OCR。了解如何下載 Hugging Face 模型、從發票中提取文字，並釋放
   GPU 資源。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -30,10 +30,6 @@ tags:
 title: 使用 Aspose OCR 與 LLM 進行圖像文字辨識 – 完整指南
 url: /zh-hant/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Aspose OCR 與 LLM 執行影像 OCR – 完整指南
 
@@ -253,8 +249,3 @@ engine.dispose()
 - [使用 Aspose.OCR 以語言選擇抽取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR for .NET 進行影像 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [從 URL 執行影像 OCR – 轉換影像為文字](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

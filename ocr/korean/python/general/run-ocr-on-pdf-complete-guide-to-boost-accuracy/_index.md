@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: PDF에서 OCR을 실행하고 Hugging Face 모델을 사용하여 OCR 정확도를 향상시키는 방법을 배웁니다. 단계별 설정,
   OCR을 위한 PDF 로드, 그리고 Hugging Face 모델 구성.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: PDF에서 OCR 실행 – 정확도 향상을 위한 완전 가이드
 url: /ko/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF에서 OCR 실행 – 정확도 향상을 위한 완전 가이드
 
@@ -256,8 +252,3 @@ LLM은 **Hugging Face 모델 설정**한 모델이 대상 언어를 지원하는
 - [.NET에서 Aspose.OCR을 사용해 PDF OCR하는 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용해 PDF OCR하는 방법](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

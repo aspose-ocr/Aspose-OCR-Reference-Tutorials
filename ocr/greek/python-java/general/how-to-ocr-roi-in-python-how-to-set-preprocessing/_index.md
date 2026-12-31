@@ -23,10 +23,6 @@ title: Πώς να κάνετε OCR σε ROI σε Python – Πώς να ορί�
 url: /el/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR ROI σε Python – Πώς να ορίσετε προεπεξεργασία
 
 Αναρωτηθήκατε ποτέ **πώς να κάνετε OCR ROI** σε μια θορυβώδη εικόνα τιμολογίου χωρίς να φορτώνετε ολόκληρη τη σελίδα στη μνήμη; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα χρειάζονται μόνο μερικά πεδία — όνομα πελάτη, διεύθυνση, σύνολα — οπότε η σάρωση ολόκληρου του εγγράφου είναι υπερβολική.  
@@ -40,7 +36,7 @@ url: /el/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ## Τι Θα Χρειαστεί
 
 - **Python 3.8+** (ο κώδικας λειτουργεί σε οποιαδήποτε πρόσφατη έκδοση)  
-- **Aspose OCR for Python via .NET** – εγκαταστήστε το με `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – εγκαταστήστε το με `pip install aspose-ocr-python-java`  
 - Ένα δείγμα εικόνας (π.χ., `invoice.png`) τοποθετημένο σε φάκελο που μπορείτε να αναφέρετε  
 - Βασική εξοικείωση με συναρτήσεις Python και αντικειμενοστραφή σύνταξη  
 
@@ -211,8 +207,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσαρμόσετε τις συντεταγμένες ROI για διαφορετικό τύπο εγγράφου, ή πειραματιστείτε με επιπλέον σημαίες προεπεξεργασίας όπως `sharpen` ή `noise_reduction`. Η ευελιξία του Aspose OCR σημαίνει ότι μπορείτε να προσαρμόσετε τη ροή εργασίας σε σχεδόν οποιαδήποτε ποιότητα εικόνας.
 
 Αν αντιμετωπίσετε πρόβλημα, ελέγξτε την έξοδο της κονσόλας για κενές περιοχές και επανεξετάστε τις ρυθμίσεις προεπεξεργασίας. Καλή προγραμματιστική δουλειά, και εύχομαι το OCR σας να είναι πάντα ακριβές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

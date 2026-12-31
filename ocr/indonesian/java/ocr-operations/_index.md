@@ -10,12 +10,6 @@ url: /id/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks PDF dengan Aspose.OCR untuk Java
 
 ## Introduction
@@ -71,7 +65,6 @@ Ucapkan selamat tinggal pada ekstraksi teks manual dari gambar TIFF. Biarkan Asp
 [TIFF Recognition Tutorial](./recognize-tiff/)
 
 ### [How to recognize text from PNG in Java with Aspose OCR](./how-to-recognize-text-from-png-in-java-with-aspose-ocr/)
-
 
 ### [Cara mengenali teks dari gambar PNG menggunakan Aspose OCR di Java](./how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 Panduan langkah demi langkah mengenali teks dari gambar PNG dengan Aspose OCR di Java, menghasilkan teks yang akurat dan dapat diproses lebih lanjut.
@@ -245,9 +238,9 @@ J: Proses gambar TIFF dalam potongan-potongan atau gunakan multi-threading untuk
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2025-12-10  
+**Diuji Dengan:** Aspose.OCR for Java 24.12  
+**Penulis:** Aspose  
 
 ### [Mengenali Teks Gambar dengan Aspose OCR – Tutorial OCR Java Lengkap](./recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 Panduan lengkap mengenali teks pada gambar menggunakan Aspose OCR dengan Java, mencakup langkah‑langkah detail untuk hasil akurat.
@@ -259,12 +252,5 @@ Panduan Java untuk mengonversi gambar menjadi PDF yang dapat dicari menggunakan 
 Pelajari cara memproses banyak gambar sekaligus menjadi teks menggunakan Aspose.OCR di Java dengan efisiensi tinggi.
 ### [Membuat PDF yang Dapat Dicari dengan Aspose OCR – Panduan Langkah‑per‑Langkah](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Panduan lengkap untuk membuat PDF yang dapat dicari menggunakan Aspose OCR dengan langkah‑langkah mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ### [Cara mengenali teks gambar PNG dengan OCR Java](./how-to-recognize-text-png-images-with-java-ocr/)

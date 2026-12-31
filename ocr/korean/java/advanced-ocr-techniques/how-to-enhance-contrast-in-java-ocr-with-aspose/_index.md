@@ -62,10 +62,6 @@ title: Aspose를 사용한 Java OCR에서 대비 향상 방법
 url: /ko/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR에서 Aspose를 사용하여 대비 향상하는 방법
 
 흔들리거나 잡음이 많은 사진에서 OCR을 실행하면서 **대비를 어떻게 향상시킬 수 있는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는—예를 들어 모바일 폰으로 영수증을 스캔하거나 스캔된 양식에서 데이터를 추출할 때—원본 이미지가 전혀 완벽하지 않은 경우가 많습니다. 다행히 Aspose OCR for Java는 **이미지에서 텍스트를 인식**할 수 있는 깔끔한 전처리 파이프라인을 제공하여, 사진이 형편없는 셀카처럼 보여도 작업을 수행할 수 있게 해줍니다.
@@ -232,8 +228,3 @@ public class FilterPipelineDemo {
 - [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR를 사용한 Java 왜곡 각도 계산 방법](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

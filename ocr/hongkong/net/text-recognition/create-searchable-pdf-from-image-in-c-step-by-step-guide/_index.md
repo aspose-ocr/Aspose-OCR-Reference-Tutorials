@@ -21,10 +21,6 @@ title: 在 C# 中從圖像建立可搜尋的 PDF – 逐步指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從圖像建立可搜尋的 PDF – 完整指南
 
 是否曾需要從掃描的發票 **建立可搜尋的 PDF**，卻不想手動輸入所有文字？你並不是唯一有此需求的人。在許多辦公流程中，將位圖掃描檔轉換成可實際搜尋的 PDF 是每日的痛點。好消息是？只要幾行 C# 程式碼加上 Aspose 的 OCR 與 PDF 函式庫，就能自動化整個流程——不需要手動複製貼上。
@@ -274,8 +270,3 @@ pdfDocument.Encrypt("ownerPwd", "userPwd", EncryptionAlgorithms.AES256);
 準備好進一步嗎？試著將程式碼擴充為批次處理資料夾內的收據，或整合到即時回傳可搜尋 PDF 的 Web API。你也可以嘗試不同字型、加入 Metadata，甚至把 OCR 信心分數以 PDF 註解方式嵌入，以作稽核追蹤。
 
 如果本指南對你有幫助，請給予星標、分享給同事，或在下方留言分享你的客製化技巧。祝開發順利，願你的 PDF 永遠可搜尋！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

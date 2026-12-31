@@ -23,10 +23,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam Aspose OCR Kılavuzu
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam Aspose OCR Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici taranmış PDF'ler, çok sayfalı TIFF'ler veya fotoğraf tabanlı makbuzlarla çalışırken bu engelle karşılaşıyor. İyi haber, Aspose OCR ile sadece birkaç C# satırıyla **taran belge metnini dönüştürebilirsiniz**.
@@ -151,8 +147,6 @@ Artık **görüntüden metin çıkarma** işlemini gerçekleştirdiniz ve **tara
 Aşağıda süreci gösteren basit bir akış diyagramı bulunmaktadır.  
 *Alt metin:* “Aspose OCR toplu işleme ile C#’ta görüntüden metin çıkarma sürecini gösteren diyagram”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Bu öğreticiyi statik bir siteye yayınlıyorsanız, yer tutucuyu gerçek bir SVG veya PNG ile değiştirin.)*
 
 ## Sıkça Sorulan Sorular
@@ -245,8 +239,3 @@ Aspose OCR kullanarak **görüntüden metin çıkarma** için pratik bir yol g
 Denemekten çekinmeyin: farklı diller deneyin, JSON çıktısına geçin veya bu mantığı anlık yükleme işleyen bir web API’sine entegre edin. Temel desen aynı kalır—yükle, tanı, biriktir ve kalıcı hale getir.
 
 OCR, Aspose lisanslaması veya devasa belge gruplarıyla ilgili daha fazla sorunuz mu var? Aşağıya yorum bırakın ya da Aspose’un resmi dokümantasyonuna göz atarak daha derinlemesine bilgi edinin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

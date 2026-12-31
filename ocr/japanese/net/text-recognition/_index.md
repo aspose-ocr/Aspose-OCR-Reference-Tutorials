@@ -7,10 +7,6 @@ weight: 21
 url: /ja/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキスト認識
 
 ## 導入
@@ -31,7 +27,6 @@ OCR 結果を JSON 形式で簡単に取得する方法を学び、Aspose.OCR fo
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [C# OCR チュートリアル – 画像からテキストを抽出し、フォーマットされた JSON を取得](./c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/)
 Aspose.OCR を使用して C# で画像からテキストを抽出し、フォーマットされた JSON として取得する手順をステップバイステップで解説します。
@@ -68,7 +63,6 @@ Aspose OCR と C# を活用し、画像内のテーブルを正確に抽出す�
 .NET アプリケーションに革命を起こす準備はできていますか?テキスト認識チュートリアルに取り組み、Aspose.OCR の力を活用して、画像内の正確かつ効率的なテキスト認識を実現します。今すぐダウンロードして、強化された OCR 機能の旅に乗り出しましょう。
 ## テキスト認識のチュートリアル
 ### [How to perform OCR in C# – extract text from images](./how-to-perform-ocr-in-c-extract-text-from-images/)
-
 
 ### [OCR画像認識で認識された文字の選択肢を取得する](./get-choices-for-recognized-characters/)
 Aspose.OCR を使用して .NET アプリケーションを強化し、正確な文字認識を実現します。ステップバイステップのガイドに従って、画像認識で認識された文字の選択肢を取得します。
@@ -778,10 +772,3 @@ Aspose.OCR を使用して C# で画像の OCR を実行する方法をステッ
 Aspose OCR を使用して C# で JPG 画像をテキストに変換する手順をステップバイステップで解説します。
 ### [画像上で OCR を実行する – C# で Aspose.OCR を使用](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 Aspose.OCR を使用して C# で画像の OCR を実行する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

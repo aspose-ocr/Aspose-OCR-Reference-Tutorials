@@ -22,10 +22,6 @@ title: Jak vytvořit OCR engine v C# – Offline průvodce nastavením
 url: /cs/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit OCR engine v C# – Průvodce offline nastavením
 
 Už jste se někdy zamýšleli **jak vytvořit OCR**, které se nikdy nepřipojuje k internetu? Možná vytváříte zabezpečenou desktopovou aplikaci, nebo vám prostě vadí nespolehlivé síťové volání. V každém případě budete chtít OCR engine, který běží výhradně na klientském počítači.  
@@ -229,8 +225,3 @@ Probrali jsme vše, co potřebujete vědět o **jak vytvořit OCR** v C# projekt
 Jste připraveni na další výzvu? Zkuste vyměnit anglický model za jiný jazyk, nebo experimentujte s různými předzpracovatelskými kroky obrázku (převod na odstíny šedi, deskewing) pro zvýšení přesnosti. Stejný vzor platí – stačí nasměrovat engine na jinou složku s prostředky.
 
 Pokud narazíte na problémy, podívejte se znovu na tabulku s okrajovými případy výše nebo zanechte komentář; šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

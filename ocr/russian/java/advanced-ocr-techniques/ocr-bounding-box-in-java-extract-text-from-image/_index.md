@@ -32,10 +32,6 @@ title: Ограничивающий прямоугольник OCR в Java – 
 url: /ru/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box в Java – Извлечение текста из изображения
 
 Задумывались ли вы когда‑нибудь, как получить **ocr bounding box** для каждого фрагмента текста на изображении в Java? В этом руководстве мы покажем, как **extract text from image** файлы, **read text from image**, и даже увидеть **ocr confidence score**, пока вы **recognize text from jpg** файлы. Краткий ответ? Пара строк кода с использованием современной OCR‑библиотеки и небольшое объяснение, почему каждый вызов важен.
@@ -183,7 +179,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Что вам следует изучить дальше?
 
@@ -192,8 +188,3 @@ public class OcrBoundingBoxDemo {
 - [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Извлечение текста из изображений – основы OCR с Aspose.OCR для Java](/ocr/english/java/ocr-basics/)
 - [Как выполнять OCR текста изображения с указанием языка, используя Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

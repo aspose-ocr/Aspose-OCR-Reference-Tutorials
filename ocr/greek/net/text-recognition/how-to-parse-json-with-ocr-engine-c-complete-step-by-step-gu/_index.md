@@ -25,10 +25,6 @@ title: Πώς να Αναλύσετε JSON με τη Μηχανή OCR C# – Π�
 url: /el/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναλύσετε JSON με τη Μηχανή OCR C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναλύσετε json** που προέρχεται κατευθείαν από μια μηχανή OCR; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα—παίρνουν ακατέργαστο JSON και πρέπει να βρουν τον καλύτερο τρόπο να εξάγουν τα χρήσιμα στοιχεία όπως τα confidence scores ή το πραγματικό κείμενο. Σε αυτόν τον οδηγό θα δούμε πώς να φορτώσουμε μια εικόνα για OCR, να εκτελέσουμε την αναγνώριση OCR και, τέλος, **πώς να αναλύσετε json** με καθαρό, συντηρήσιμο τρόπο.
@@ -274,8 +270,3 @@ Passport No: 123456789
 Α: Αφού ληφθεί το `result.Text`, καλέστε `File.WriteAllText(@"output.json", result.Text);`. Στη συνέχεια μπορείτε να το φορτώσετε ξανά με `JObject.Parse(File.ReadAllText(...))`.
 
 ## Επόμενα Βήματα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Automatyczne prostowanie obrazu w Javie – Kompletny przewodnik Aspose O
 url: /pl/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne prostowanie obrazu w Javie – Kompletny przewodnik Aspose OCR
 
 Zastanawiałeś się kiedyś, jak **auto deskew image** pliki przed uruchomieniem OCR? Być może zrobiłeś zdjęcie paragonu na pochyłym stole, albo zeskanowany formularz przybył z delikatnym pochyleniem, a wyodrębnianie tekstu kończy się zniekształceniem. To powszechny problem, szczególnie gdy potrzebujesz niezawodnych wyników **extract text OCR** do dalszego przetwarzania.
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak obliczyć kąt pochylenia w Javie przy użyciu Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Rozpoznawanie tekstu na obrazie z Aspose OCR – Pełny samouczek Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Wyodrębnianie tekstu z obrazu w Javie z Aspose.OCR w trybie wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

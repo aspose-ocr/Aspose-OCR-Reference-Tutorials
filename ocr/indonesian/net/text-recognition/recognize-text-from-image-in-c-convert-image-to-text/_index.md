@@ -46,10 +46,6 @@ title: Mengenali Teks dari Gambar di C# – Mengonversi Gambar ke Teks
 url: /id/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dalam C# – Mengonversi Gambar ke Teks
 
 Pernahkah Anda perlu **mengenali teks dari gambar** tetapi tidak yakin perpustakaan mana yang memungkinkan Anda melakukannya tanpa biaya lisensi yang tinggi? Anda tidak sendirian. Dalam tutorial ini kami akan menjelaskan cara menggunakan mode Community gratis Aspose OCR untuk **mengonversi gambar ke teks**, mengekstrak teks dari file jpg, dan bahkan **mengatur bahasa OCR** untuk skenario multibahasa.
@@ -64,8 +60,6 @@ Kami akan membahas semuanya mulai dari menginstal paket NuGet hingga menangani k
 - Akses internet untuk mengunduh paket NuGet `Aspose.OCR`
 
 Itu saja—tanpa DLL tambahan, tanpa layanan eksternal, hanya C# murni.
-
-![contoh mengenali teks dari gambar](https://example.com/ocr-screenshot.png "contoh mengenali teks dari gambar")
 
 *(Tangkapan layar menunjukkan output konsol setelah mengenali JPG contoh.)*
 
@@ -239,8 +233,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

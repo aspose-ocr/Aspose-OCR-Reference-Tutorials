@@ -41,10 +41,6 @@ title: OCR‑förbehandlingssteg i C# – Öka noggrannheten med Aspose.OCR
 url: /sv/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-förbehandlingssteg i C# – Öka noggrannheten med Aspose.OCR
 
 Har du någonsin undrat hur man får **ocr preprocessing steps** rätt på första försöket? Om du någonsin har stirrat på förvrängd text efter att ha matat in ett snett foto i en OCR-motor, vet du hur det känns. De goda nyheterna? Ett fåtal förbehandlingstrick kan **improve OCR accuracy** dramatiskt, och du kan implementera dem på bara några rader C#.
@@ -233,8 +229,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ställ in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Beräkna snedvinkel för OCR‑bildförbehandling](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

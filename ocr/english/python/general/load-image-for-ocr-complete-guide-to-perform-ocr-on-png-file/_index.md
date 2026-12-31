@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Load image for OCR and perform OCR on PNG with a step‑by‑step Python
   tutorial using aocr. Learn debugging, logging, and best practices.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -42,10 +42,6 @@ tags:
 title: Load Image for OCR – Complete Guide to Perform OCR on PNG Files
 url: /python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Load Image for OCR – Complete Guide to Perform OCR on PNG Files
 
@@ -238,17 +234,10 @@ Next steps? Try feeding the engine different image types (JPEG, TIFF) to see how
 
 Happy coding, and may your OCR pipelines be ever error‑free!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

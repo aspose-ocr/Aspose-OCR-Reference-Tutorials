@@ -52,10 +52,6 @@ title: Esegui OCR su ROI in Java – Guida completa di Aspose OCR
 url: /it/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su ROI in Java – Tutorial Completo Aspose OCR
 
 Ti sei mai chiesto come **eseguire OCR su ROI** in Java? Non sei l’unico—gli sviluppatori chiedono spesso: *“Come posso estrarre solo la parte tabellare di una fattura senza scansionare l’intera immagine?”* In questa guida vedremo passo passo come **eseguire OCR su ROI** usando Aspose OCR, e mostreremo anche come **riconoscere testo in regione** quando appaiono lingue diverse fianco a fianco.
@@ -257,8 +253,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

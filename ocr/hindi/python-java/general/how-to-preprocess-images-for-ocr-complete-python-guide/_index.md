@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Python का उपयोग करके OCR के लिए छवियों की पूर्व-प्रसंस्करण कैसे करें।
   Otsu विधि से छवि को बाइनराइज़ करना, स्कैन किए गए दस्तावेज़ों को डेस्क्यू करना, और
   जर्मन टेक्स्ट के लिए OCR की सटीकता सुधारना सीखें।
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: OCR के लिए छवियों को कैसे प्रीप्रोसेस करें – पूर्ण पायथन गाइड
 url: /hi/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR के लिए इमेज प्रीप्रोसेस कैसे करें – पूर्ण Python गाइड
 
@@ -220,7 +216,6 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 
 Happy coding, and may your OCR be ever accurate!
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -228,8 +223,3 @@ Happy coding, and may your OCR be ever accurate!
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [इमेज OCR – OCR इमेज रिकग्निशन में इमेज पर OCR कैसे करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

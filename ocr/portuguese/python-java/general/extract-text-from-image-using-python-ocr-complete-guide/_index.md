@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extraia texto de imagens com OCR em Python em minutos. Descubra OCR de
   imagens multilíngue, detecção automática de idioma no OCR e como extrair texto OCR
   com precisão.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Extrair Texto de Imagem Usando OCR em Python – Guia Completo
 url: /pt/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrair Texto de Imagem Usando Python OCR – Guia Completo
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Sinta‑se à vontade para substituir `multilang_page.png` por qualquer foto que contenha texto em outros idiomas—graças ao **auto detect language OCR**, o script ainda fornecerá uma tag de idioma coerente e o texto correspondente.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Conclusão
 
 Agora você sabe exatamente **como extrair texto OCR** de uma imagem, como habilitar **auto detect language OCR** e como lidar com cenários de **multilingual image OCR** com código mínimo. Ao criar uma instância do motor OCR, ativar a detecção automática de idioma e chamar `recognize_image`, você pode extrair de forma confiável tanto o identificador de idioma quanto o texto bruto.
@@ -211,8 +205,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

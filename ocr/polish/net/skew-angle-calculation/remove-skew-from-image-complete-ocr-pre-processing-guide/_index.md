@@ -26,10 +26,6 @@ title: Usuwanie przechylenia obrazu – Kompletny przewodnik po przetwarzaniu ws
 url: /pl/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie pochylenia obrazu – Kompletny przewodnik przetwarzania wstępnego OCR
 
 Czy kiedykolwiek potrzebowałeś **remove skew from image** przed przekazaniem go do silnika OCR? Nie jesteś jedyny — zeskanowane dokumenty, zdjęcia paragonów lub zrzuty ekranu często przychodzą przechylone, a ten niewielki kąt może sabotować rozpoznawanie tekstu.  
@@ -241,8 +237,3 @@ Pokażemy, jak **remove skew from image**, **reduce noise in image** i **preproc
 Gotowy na kolejny krok? Spróbuj dodać `BinarizeFilter`, aby wymusić wyjście czarno‑białe, lub eksperymentuj z różnymi poziomami `ContrastBoostFilter`, aby zobaczyć, jak wpływają na dokładność rozpoznawania. Im więcej bawisz się pipeline, tym lepiej zrozumiesz, jak każdy filtr przyczynia się do czystego wyniku OCR.
 
 Miłego kodowania i niech Twoje obrazy zawsze pozostają proste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

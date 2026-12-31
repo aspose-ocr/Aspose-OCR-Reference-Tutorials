@@ -45,10 +45,6 @@ title: 使用 Aspose 在 C# 中对图像执行 OCR – 完整编程指南
 url: /zh/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像执行 OCR – 完整编程指南
 
 是否曾需要**对图像文件执行 OCR**，却不确定如何将原始像素转换为可用文本？你并不孤单。无论是扫描收据、从护照中提取数据，还是数字化旧文档，能够以编程方式**对图像执行 OCR**对任何 .NET 开发者来说都是改变游戏规则的利器。
@@ -221,8 +217,6 @@ class JsonResultDemo
 
 下面是一张快速示意图，展示了从图像文件 → OCR 引擎 → JSON 输出 → 存储的整体数据流。帮助你了解每一步在更大管道中的位置。
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Alt text: Diagram showing how to perform OCR on image using Aspose OCR, converting to JSON and saving to file.*
 
 ## 扩展示例
@@ -244,7 +238,6 @@ class JsonResultDemo
 
 如果本指南对你有帮助，请考虑给 Aspose.OCR 的 GitHub 仓库加星，分享本文给团队成员，或在评论中留下你的技巧。祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步探索 API 功能和替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -252,8 +245,3 @@ class JsonResultDemo
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

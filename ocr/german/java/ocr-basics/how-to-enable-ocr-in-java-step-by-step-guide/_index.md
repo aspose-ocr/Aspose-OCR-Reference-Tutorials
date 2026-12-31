@@ -50,10 +50,6 @@ title: Wie man OCR in Java aktiviert – Vollständiges Tutorial
 url: /de/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Java aktiviert – Vollständiges Tutorial
 
 Haben Sie sich jemals gefragt **wie man OCR** in einem Java‑Projekt aktiviert, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. Entwickler, die Rechnungs‑Verarbeitungspipelines oder Scan‑Apps bauen, stoßen ständig an dieselbe Wand: Die OCR‑Engine funktioniert, aber der Text ist voller Tippfehler, besonders bei nicht‑englischen Sprachen.  
@@ -244,11 +240,3 @@ Haben Sie Fragen oder möchten Sie Ihre eigenen Anpassungen teilen? Hinterlassen
 - [Texterkennung Bild mit Aspose Ocr Vollständiges Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Text aus Bild in Java lesen – Vollständiger Aspose Ocr Leitfaden](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Wie man GPU für OCR in Java aktiviert – Texterkennung aus Bild](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

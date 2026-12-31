@@ -22,10 +22,6 @@ title: Cómo configurar el idioma para OCR y extraer texto manuscrito – Guía 
 url: /es/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el idioma para OCR y extraer texto manuscrito – Guía completa
 
 ¿Alguna vez te has preguntado **cómo establecer el idioma** en tu motor OCR para que realmente entienda los caracteres que necesitas? Tal vez tengas una foto de una lista de la compra, una nota de reunión o un diagrama de aspecto esquemático y simplemente no puedas extraer el texto. ¿La buena noticia? No necesitas un doctorado en visión por computadora—solo unas cuantas líneas de Python y los indicadores correctos.
@@ -218,8 +214,3 @@ Hemos cubierto **cómo establecer el idioma** en un motor OCR, activado la bande
 A continuación, prueba experimentar con diferentes paquetes de idioma, procesa por lotes una carpeta de imágenes o integra esta lógica en un servicio web que devuelva resultados en JSON. Los fundamentos siguen siendo los mismos, y la flexibilidad de la biblioteca `ocr` te permite adaptarte a casi cualquier caso de uso.
 
 ¿Tienes preguntas sobre casos límite, rendimiento o cómo extender el script a otros idiomas? Deja un comentario o envíame un mensaje en GitHub – ¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

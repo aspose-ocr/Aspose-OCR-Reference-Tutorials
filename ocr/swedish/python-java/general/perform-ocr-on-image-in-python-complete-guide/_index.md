@@ -28,10 +28,6 @@ title: Utför OCR på bild i Python – Komplett guide
 url: /sv/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild i Python – Komplett guide
 
 Har du någonsin behövt **utföra OCR på bild**-filer men känt dig fast redan på den första kodraden? Du är inte ensam. I den här genomgången visar vi exakt hur du **laddar bild för OCR**, sätter upp en lättviktig **OCR-motor**, och slutligen **läser text från PNG** med bara några få kommandon.
@@ -189,9 +185,6 @@ Vad blir nästa steg? Prova att byta vitlistan till gemena bokstäver, experimen
 
 Har du frågor eller en märklig bild som vägrar samarbeta? Lägg en kommentar nedan, och lycka till med kodandet! 
 
-![Diagram som illustrerar stegen för att utföra OCR på bild med Python](https://example.com/ocr-flow.png "Diagram som visar hur man utför OCR på bild med en Python OCR-motor")
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -199,8 +192,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hur man använder AspOCR: Förprocessa bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

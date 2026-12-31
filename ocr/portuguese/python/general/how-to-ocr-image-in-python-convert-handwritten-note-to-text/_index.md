@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Como fazer OCR de imagem em Python e extrair texto da imagem. Aprenda
   a converter notas em texto com um exemplo de OCR em Python usando o Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Como fazer OCR de imagem em Python – Converter nota manuscrita em texto
 url: /pt/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como fazer OCR de Imagem em Python – Converter Nota Escrita à Mão em Texto
 
@@ -284,8 +280,3 @@ A: Tente pré‑processar a imagem: aumente o contraste, aplique um filtro media
 ## Conclusão
 
 Respondemos à pergunta central de **como fazer OCR de imagem** em Python, demonstramos como **extrair texto da imagem** e mostramos uma forma prática de **converter nota em texto** usando um conciso **exemplo de OCR python**. Ao mudar o motor para
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

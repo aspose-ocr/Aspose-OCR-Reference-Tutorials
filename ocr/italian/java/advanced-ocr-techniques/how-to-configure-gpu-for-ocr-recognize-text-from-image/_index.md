@@ -47,10 +47,6 @@ title: Abilita l'accelerazione GPU per OCR, riconosci il testo dalle immagini
 url: /it/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita l'accelerazione GPU per OCR, riconosci il testo dalle immagini
 
 Se hai bisogno di **abilitare l'accelerazione GPU** per il tuo pipeline OCR, sei nel posto giusto. Questa guida ti mostra, passo dopo passo, come attivare il supporto GPU in Aspose OCR per Java, impostare un limite di memoria sicuro e estrarre testo da file PNG o JPEG in una frazione del tempo necessario con la sola CPU.
@@ -89,7 +85,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -249,8 +244,3 @@ Buona programmazione, e che la tua GPU rimanga fresca mentre il tuo OCR resta ve
 - [Riconoscere il testo da immagine Java OCR con accelerazione GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Esempio Aspose OCR Java estrarre testo da immagine con GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Eseguire OCR su immagine con estrazione di testo alimentata da GPU Java](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

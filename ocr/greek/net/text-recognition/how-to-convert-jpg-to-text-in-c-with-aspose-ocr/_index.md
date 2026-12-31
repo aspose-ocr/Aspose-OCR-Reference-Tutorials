@@ -37,10 +37,6 @@ title: Πώς να μετατρέψετε JPG σε κείμενο σε C# με �
 url: /el/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μετατρέψετε JPG σε κείμενο σε C# με το Aspose OCR
 
 Αν χρειάζεστε να **μετατρέψετε JPG σε κείμενο** γρήγορα, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Στο τέλος του tutorial θα έχετε ένα εκτελέσιμο παράδειγμα C# OCR που φορτώνει μια εικόνα, διαβάζει το κείμενο της εικόνας και εξάγει τη προκύπτουσα συμβολοσειρά—όλα με μόνο λίγες γραμμές κώδικα.
@@ -217,8 +213,3 @@ Console.WriteLine("Text saved to output.txt");
 - [Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμένου από εικόνα με το Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [Μετατροπή εικόνας σε κείμενο σε C# με το Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

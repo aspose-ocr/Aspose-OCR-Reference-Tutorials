@@ -39,10 +39,6 @@ title: Utwórz własny post‑procesor OCR w Pythonie z Aspose AI
 url: /pl/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz własny post‑procesor OCR w Pythonie z Aspose AI
 
 Jeśli potrzebujesz **utworzyć własną logikę post‑procesora OCR** w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić z Aspose OCR AI. Zobaczysz, jak włączyć automatyczne pobieranie modelu, zdefiniować funkcję post‑procesora, zarejestrować ją i uruchomić ulepszony przepływ OCR.
@@ -54,7 +50,7 @@ Typowy pipeline OCR zwraca surowy tekst, który często wymaga czyszczenia — s
 Przed napisaniem jakiegokolwiek kodu, zainstaluj oficjalny pakiet Aspose OCR AI z PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Pakiet zawiera klasę `AsposeAI`, która zarządza modelami i udostępnia hak do własnego post‑procesowania.
@@ -207,11 +203,4 @@ Te rozszerzenia opierają się na tej samej podstawie `Aspose OCR AI`, którą w
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Jak logować AI z Aspose OCR – Przykład własnego loggera](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Konwertuj obraz na tekst: wyodrębnij tekst z obrazu przy użyciu Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Post‑processing OCR – Pobierz wybory znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

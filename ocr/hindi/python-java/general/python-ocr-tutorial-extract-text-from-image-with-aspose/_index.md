@@ -23,10 +23,6 @@ title: Python OCR ट्यूटोरियल – Aspose के साथ छ
 url: /hi/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – Aspose के साथ इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है कि धुंधली रसीद या स्कैन किए गए फॉर्म से टेक्स्ट कैसे निकालें बिना कस्टम रेगेक्स लिखने में घंटों खर्च किए? आप अकेले नहीं हैं। इस **python ocr tutorial** में हम OCR के लिए इमेज लोड करने, Python में OCR करने, और अंत में Aspose OCR लाइब्रेरी का उपयोग करके रसीद फ़ाइलों से टेक्स्ट पहचानने की प्रक्रिया देखेंगे।  
@@ -36,7 +32,7 @@ url: /hi/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## आपको क्या चाहिए
 
 - Python 3.8 या नया (कोड टाइप हिंट्स का उपयोग करता है, इसलिए नवीनतम इंटरप्रेटर बेहतर है)
-- `asposeocrjava` पैकेज `pip install aspose-ocr` द्वारा इंस्टॉल किया गया
+- `asposeocrjava` पैकेज `pip install aspose-ocr-python-java` द्वारा इंस्टॉल किया गया
 - एक सैंपल इमेज – उदाहरण के लिए `receipt_noisy.jpg` जिसमें एक सामान्य स्टोर रसीद है
 - (वैकल्पिक) डिपेंडेंसीज़ को व्यवस्थित रखने के लिए एक वर्चुअल एनवायरनमेंट
 
@@ -48,7 +44,7 @@ url: /hi/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 स्क्रिप्ट चलाने पर रसीद की सामग्री आपके कंसोल में दिखेगी और साथ ही `receipt_output.txt` फ़ाइल भी उसी डेटा के साथ बन जाएगी।
 
-![Python OCR ट्यूटोरियल – नमूना रसीद आउटपुट](https://example.com/receipt_output.png "python ocr ट्यूटोरियल उदाहरण")
-
 *छवि वैकल्पिक पाठ:* **python ocr ट्यूटोरियल – नमूना रसीद आउटपुट**
 
 ## पुनरावलोकन और अगले कदम
@@ -223,8 +217,3 @@ if __name__ == "__main__":
 मल्टी‑पेज PDF या गैर‑लैटिन स्क्रिप्ट्स को संभालने के बारे में सवाल हैं? टिप्पणी छोड़ें—खुशी से मदद करेंगे!
 
 **क्या आप अपने डॉक्यूमेंट ऑटोमेशन को अगले स्तर पर ले जाना चाहते हैं?** कोड प्राप्त करें, विभिन्न इमेज के साथ प्रयोग करें, और OCR इंजन को भारी काम करने दें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose OCR untuk Mengonversi Gambar ke JSON
 url: /id/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose OCR untuk Mengonversi Gambar ke JSON
 
 Cara menggunakan Aspose OCR adalah pertanyaan umum ketika pengembang perlu mengekstrak teks dari gambar. Jika Anda ingin **convert image to JSON** atau **recognize text from PNG**, panduan ini akan membantu Anda—tanpa basa‑basi, hanya solusi praktis end‑to‑end.
@@ -45,8 +41,6 @@ Dalam beberapa menit ke depan kami akan membahas semua yang Anda perlukan: mengi
 - Visual Studio, VS Code, atau editor C# apa pun yang Anda sukai  
 
 Itu saja—tanpa dependensi tambahan, tanpa layanan eksternal. Siap? Mari kita mulai.
-
-![cara menggunakan mesin aspose OCR](image-placeholder.png "cara menggunakan mesin aspose OCR")
 
 ## Cara Menggunakan Aspose OCR – Mengonfigurasi Output JSON
 
@@ -258,8 +252,3 @@ class JsonOutputExample
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

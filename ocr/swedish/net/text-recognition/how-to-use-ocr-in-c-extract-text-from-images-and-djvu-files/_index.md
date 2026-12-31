@@ -22,10 +22,6 @@ title: Hur man använder OCR i C# – Extrahera text från bilder och DJVU‑fil
 url: /sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du OCR i C# – Extrahera text från bilder och DJVU-filer
 
 Har du någonsin funderat **hur man använder OCR** för att dra ut ord från en skannad sida utan att skriva in dem manuellt? Du är inte ensam. I många projekt—oavsett om du digitaliserar gamla böcker eller extraherar data från kvitton—är det en daglig smärta att få text från en bild. Den goda nyheten? Med Aspose.OCR kan du göra det på några få rader, även när källan är en DJVU‑fil.
@@ -198,8 +194,3 @@ Alla dessa bygger på samma grund du just har lagt, och varje steg drar nytta av
 Vi har gjort en djupdykning i **hur man använder OCR** i C# med Aspose, och täckt allt från att ladda en bild, **extrahera text från bild**, hantera **DJVU**‑filer och felsöka vanliga problem. Det kompletta, körbara exemplet ovan ger dig en solid startpunkt, och tipsen som sprids genom texten bör hjälpa dig att anpassa lösningen till verkliga projekt.  
 
 Prova det, justera inställningarna för dina specifika dokument, så förvandlar du skannade sidor till sökbar text på nolltid. Har du frågor eller en knepig fil som vägrar samarbeta? Lämna en kommentar—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

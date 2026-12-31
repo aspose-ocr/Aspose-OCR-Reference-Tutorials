@@ -50,10 +50,6 @@ title: C#でのバッチOCR処理 – 画像からテキストを抽出する完
 url: /ja/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# におけるバッチ OCR 処理 – 画像からテキストを抽出する完全ガイド
 
 C# で **バッチ OCR 処理** を、画像ごとに個別のループを書かずに行う方法を考えたことはありませんか？ あなただけではありません。スキャンした領収書、請求書、手書きメモが数十、あるいは数百枚もあると、各ファイルを手動で OCR エンジンに渡す作業はすぐに悪夢のようになります。  
@@ -269,8 +265,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET でリストを使用して画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

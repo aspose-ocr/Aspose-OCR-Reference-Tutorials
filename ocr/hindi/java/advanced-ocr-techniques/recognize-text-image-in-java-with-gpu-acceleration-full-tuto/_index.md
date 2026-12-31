@@ -52,10 +52,6 @@ title: जावा में GPU त्वरण के साथ टेक्�
 url: /hi/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acceleration-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में GPU त्वरण के साथ टेक्स्ट इमेज को पहचानें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **टेक्स्ट इमेज को** रीयल‑टाइम प्रोसेसिंग के लिए कितनी तेज़ी से पहचानें? शायद आपने साधारण CPU OCR लाइब्रेरी आज़माई और हाई‑रेज़ोल्यूशन स्कैन पर लैग महसूस किया। अच्छी खबर? Aspose.OCR for Java के साथ आप एक ही लाइन में GPU सपोर्ट चालू कर सकते हैं और गति में नाटकीय वृद्धि देख सकते हैं।
@@ -73,8 +69,6 @@ url: /hi/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 आपको सिर्फ़ Java 17 (या बाद का) रनटाइम और CUDA‑संगत GPU चाहिए; अगर आपके पास नहीं है, तो कोड स्वचालित रूप से CPU मोड में फॉल बैक हो जाएगा, जिससे आप अभी भी **extract text example** को एक्शन में देख पाएँगे।
 
 ---
-
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
 
 *Alt text: Aspose OCR Java का उपयोग करके टेक्स्ट इमेज को पहचानें*
 
@@ -261,8 +255,3 @@ Aspose.OCR OpenCL को भी सपोर्ट करता है, जो �
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

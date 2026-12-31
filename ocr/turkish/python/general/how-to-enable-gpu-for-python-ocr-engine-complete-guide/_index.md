@@ -4,7 +4,7 @@ date: 2026-06-25
 description: GPU hızlandırmalı OCR ile Python OCR motorunda GPU'yu nasıl etkinleştirirsiniz.
   Tarama dosyasını metne dönüştürmeyi ve taramadan metni verimli bir şekilde çıkarmayı
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: Python OCR Motoru için GPU'yu Nasıl Etkinleştirirsiniz – Tam Rehber
 url: /tr/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR Motoru için GPU'yu Etkinleştirme – Tam Kılavuz
 
@@ -277,8 +273,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Metin Görüntülerini Çıkarma – Aspose.OCR ile Java için OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

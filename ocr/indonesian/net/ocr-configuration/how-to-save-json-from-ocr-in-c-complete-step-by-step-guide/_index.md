@@ -24,10 +24,6 @@ title: Cara Menyimpan JSON dari OCR di C# – Panduan Lengkap Langkah demi Langk
 url: /id/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan JSON dari OCR di C# – Panduan Lengkap Langkah‑ demi‑Langkah
 
 Pernah bertanya‑tanya **cara menyimpan JSON** yang berisi teks yang baru saja Anda ambil dari gambar? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus *mengekstrak teks dari data gambar* dan kemudian menyimpan informasi tersebut sebagai file JSON yang terformat rapi. Kabar baik? Solusinya cukup sederhana setelah Anda memiliki komponen yang tepat.
@@ -304,8 +300,3 @@ Jika Anda penasaran dengan frontier berikutnya, pertimbangkan:
 - Men-stream JSON langsung ke API web alih‑alih menulis file (gunakan `HttpClient`).
 
 Cobalah, sesuaikan opsinya, dan biarkan data OCR menggerakkan aplikasi apa pun yang Anda bangun. Ada pertanyaan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /id/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Tata Letak OCR – Dapatkan Persegi Panjang Garis dari Gambar
 
 ## Pendahuluan
@@ -151,10 +147,3 @@ Selamat! Anda telah berhasil **mendapatkan persegi panjang baris OCR** untuk seb
 **Terakhir Diperbarui:** 2026-02-22  
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

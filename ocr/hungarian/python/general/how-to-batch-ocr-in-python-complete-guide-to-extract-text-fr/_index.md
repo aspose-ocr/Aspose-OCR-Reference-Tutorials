@@ -30,10 +30,6 @@ title: Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes útmutató a kép
 url: /hu/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t Pythonban – Teljes útmutató a képekből történő szövegkivonáshoz
 
 Ha kíváncsi vagy **hogyan végezzünk kötegelt OCR-t Pythonban**, jó helyen vagy. Ez az útmutató gyors módot mutat be a **képekből történő szövegkivonásra** és a **beolvasott oldalak szöveggé alakítására** egyetlen OCR motor példány használatával. Nincs több másolás‑beillesztés egyes fájlok között – hagyd, hogy a kód végezze a nehéz munkát.
@@ -45,7 +41,7 @@ Végigvezetünk minden szükséges lépésen: a könyvtár telepítésén, a beo
 * Python 3.9+ telepítve (a kód 3.8‑on is működik, de a 3.9+ a legújabb típusdefiníciós funkciókat biztosítja).
 * Egy modern OCR könyvtár – itt a **Aspose.OCR for Python via .NET**‑t használjuk, amely a `OcrEngine` osztályt teszi elérhetővé, ahogy az eredeti kódrészletben látható.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Egy mappa beolvasott oldalakkal (`page1.png`, `page2.png`, …). Bármilyen formátum, amit a Pillow megnyithat, működik, így a PDF‑ek, TIFF‑ek vagy BMP‑k is rendben vannak.
 * Egy kis kíváncsiság – ha még sosem automatizáltad a kép‑szöveg átalakítást, most meglátod, miért forradalmi a kötegelt OCR.
@@ -199,11 +195,5 @@ V: Teljesen. Először konvertáld minden PDF‑oldalt képpé (például a `pdf
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hogyan nyerjünk ki szöveget ZIP archívumokból Aspose.OCR for .NET használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

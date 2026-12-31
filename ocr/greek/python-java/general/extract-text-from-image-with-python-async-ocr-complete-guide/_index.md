@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα με Python Async OCR
 url: /el/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Python Async OCR – Πλήρης Οδηγός
 
 Χρειάζεστε να **εξάγετε κείμενο από εικόνα** γρήγορα; Με το async OCR της Python μπορείτε να το κάνετε σε λίγες μόνο γραμμές κώδικα. Είτε εργάζεστε με μια τεράστια σάρωση .tif είτε με μερικά JPEG, αυτό το tutorial σας δείχνει πώς να μετατρέψετε tif σε κείμενο, να φορτώσετε εικόνα για OCR και τελικά να αναγνωρίσετε κείμενο από εικόνα χωρίς να μπλοκάρετε το event loop σας.
@@ -246,8 +242,3 @@ engine.language = "spa"   # Spanish ISO code
 Τώρα έχετε μια σταθερή, **εξαγωγή κειμένου από εικόνα** λύση που αξιοποιεί το `asyncio` της Python και το ασύγχρονο API του Aspose OCR Cloud. Ακολουθώντας τα παραπάνω βήματα μπορείτε να **μετατρέψετε tif σε κείμενο**, **φορτώσετε εικόνα για OCR**, και να **αναγνωρίσετε κείμενο από εικόνα** με μη‑μπλοκαριστικό τρόπο—ιδανικό τόσο για εργαλεία γραμμής εντολών όσο και για υπηρεσίες web υψηλής κίνησης.
 
 Τι ακολουθεί; Δοκιμάστε την παρτίδα ενός φακέλου σαρώσεων, πειραματιστείτε με τις ρυθμίσεις γλώσσας, ή διοχετεύστε το αποτέλεσμα OCR σε μια επόμενη NLP pipeline. Ο ουρανός είναι
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

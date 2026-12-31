@@ -39,10 +39,6 @@ title: Egyedi OCR utófeldolgozó létrehozása Pythonban az Aspose AI segítsé
 url: /hu/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készíts egy egyedi OCR utófeldolgozót Pythonban az Aspose AI-val
 
 Ha **egyedi OCR utófeldolgozó** logikát kell létrehoznod Pythonban, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose OCR AI segítségével. Meg fogod látni, hogyan engedélyezheted az automatikus modellletöltést, hogyan definiálj egy utófeldolgozó függvényt, regisztráld, és futtasd a továbbfejlesztett OCR munkafolyamatot.
@@ -54,7 +50,7 @@ Egy tipikus OCR csővezeték nyers szöveget ad vissza, amelyet gyakran tisztít
 Mielőtt bármilyen kódot írnál, telepítsd az hivatalos Aspose OCR AI csomagot a PyPI‑ról:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A csomag tartalmazza az `AsposeAI` osztályt, amely kezeli a modellkezelést és egy horgot biztosít az egyedi utófeldolgozáshoz.
@@ -207,11 +203,4 @@ Ezek a kiegészítések ugyanazon az `Aspose OCR AI` alapon épülnek, amelyet m
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API‑funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
-- [Hogyan loggoljuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Kép konvertálása szöveggé: Szöveg kinyerése képből az Aspose OCR (Python) segítségével](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Utófeldolgozás – Karakterválasztások lekérése](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

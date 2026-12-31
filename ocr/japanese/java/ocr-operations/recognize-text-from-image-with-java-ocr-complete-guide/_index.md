@@ -27,10 +27,6 @@ title: Java OCRで画像からテキストを認識する – 完全ガイド
 url: /ja/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する Java OCR – 完全ガイド
 
 画像から **テキストを認識** したいことはありますか？しかし、どの Java API が混在言語の画像に対応できるか分からない…という方は多いです。開発者は、複数言語が混在したスキャン、レシート、看板など、単一言語設定では対応できないケースに頻繁に直面しています。
@@ -212,8 +208,3 @@ Bonjour le monde!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

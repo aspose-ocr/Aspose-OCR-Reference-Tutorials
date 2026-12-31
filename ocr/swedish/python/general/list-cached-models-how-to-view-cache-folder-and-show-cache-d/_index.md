@@ -24,10 +24,6 @@ title: lista cachade modeller – hur man visar cache‑mappen och visar cacheka
 url: /sv/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list cached models – snabbguide för att visa cache‑katalogen
 
 Har du någonsin undrat hur du **listar cachade modeller** på din arbetsstation utan att rota i dolda mappar? Du är inte ensam. Många utvecklare fastnar när de måste verifiera vilka AI‑modeller som redan är lagrade lokalt, särskilt när diskutrymmet är begränsat. Den goda nyheten? På bara några rader kod kan du både **lista cachade modeller** och **visa cache‑katalogen**, vilket ger dig full insyn i din cache‑mapp.
@@ -201,8 +197,6 @@ Kör det så får du omedelbart både listan över cachade modeller **och** plat
 
 ## Visuell översikt
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – konsolutskrift som visar modeller och cache‑sökväg")
-
 *Alt‑text:* *list cached models – konsolutskrift som visar namn på cachade modeller och sökvägen till cache‑katalogen.*
 
 ## Slutsats
@@ -212,8 +206,3 @@ Vi har gått igenom allt du behöver för att **lista cachade modeller**, **visa
 Nästa steg kan vara att utforska **hur du rensar cachen** programatiskt, eller integrera dessa anrop i en större deployments‑pipeline som validerar modellens tillgänglighet innan inferens‑jobb startas. Oavsett vad, har du nu grunden för att hantera lokal AI‑modell‑lagring med självförtroende.
 
 Har du frågor om ett specifikt AI‑SDK? Kommentera nedan, och lycka till med cachning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

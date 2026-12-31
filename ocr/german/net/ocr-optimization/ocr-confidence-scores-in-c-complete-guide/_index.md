@@ -31,10 +31,6 @@ title: OCR-Konfidenzwerte in C# – Vollständiger Leitfaden
 url: /de/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑Vertrauenswerte in C# – Vollständiger Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **OCR‑Vertrauenswerte** erhält, wenn man *Text aus einem Bild extrahieren* muss? Vielleicht möchten Sie **Beleg‑Bilddateien** für die Spesenabrechnung auslesen und wissen, bei welchen Zeichen die Engine unsicher ist. Die gute Nachricht: Mit Aspose.OCR können Sie Prozentsätze für das Vertrauen, Begrenzungsrahmen und Klartext aus einer JPG‑Datei in nur wenigen Zeilen C# abrufen.
@@ -259,8 +255,3 @@ Viel Spaß beim Coden und mögen Ihre Vertrauenswerte stets hoch bleiben!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

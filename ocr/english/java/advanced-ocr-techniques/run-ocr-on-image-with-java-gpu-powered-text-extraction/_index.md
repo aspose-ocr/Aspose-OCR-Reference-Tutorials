@@ -24,10 +24,6 @@ title: Run OCR on Image with Java – GPU Powered Text Extraction
 url: /java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image with Java – GPU Powered Text Extraction
 
 Ever needed to **run OCR on image** files but weren’t sure where to start in Java? You’re not alone—many developers hit the same wall when they first try to extract text from a scanned receipt or a PNG screenshot.  
@@ -205,8 +201,3 @@ Next steps? Try swapping the GPU flag off to see the performance difference, exp
 Happy coding, and may your receipts always be readable!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

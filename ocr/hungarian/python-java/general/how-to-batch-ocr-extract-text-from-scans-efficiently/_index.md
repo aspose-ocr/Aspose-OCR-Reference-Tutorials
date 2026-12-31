@@ -24,10 +24,6 @@ title: Hogyan végezzünk kötegelt OCR-t – Hatékony szövegkinyerés szkenne
 url: /hu/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t – Szöveg kinyerése a beolvasott dokumentumokból hatékonyan
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR-t** egy hegy óriási beolvasott PDF-en anélkül, hogy elveszítenéd a józan eszed? Nem vagy egyedül – a fejlesztők állandóan kérdezik, *„Hogyan tudok szöveget kinyerni a beolvasott dokumentumokból egyetlen lépésben?”* A jó hír, hogy néhány Python sor átalakíthatja ezt a fáradságos feladatot egy sima, automatizált folyamatba.  
@@ -51,8 +47,6 @@ Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható megoldás
 | Write permissions for the output folder | JSON eredmények mentése |
 
 Ha már megvannak ezek, nagyszerű – merüljünk el.
-
-![hogyan kötegelt OCR munkafolyamat](image-placeholder.png){alt="hogyan kötegelt OCR munkafolyamat"}
 
 ## 1. lépés – Az OCR motor inicializálása (hogyan kötegelt OCR)
 
@@ -228,8 +222,3 @@ A nyers OCR‑kivont szöveget kell látnod a konzolon.
 Már lefedtük, **hogyan végezzünk kötegelt OCR‑t** egy teljes könyvtár beolvasott képeken, és **kinyerjük a szöveget a beolvasott dokumentumokból** tiszta, gép‑olvasható JSON fájlokba. A megközelítés szándékosan egyszerű: egyszer állítsd be a motort, mutasd rá egy mappára, és hagyd, hogy a könyvtár elvégezze a nehéz munkát. Innen tovább:
 
 - Plug the JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

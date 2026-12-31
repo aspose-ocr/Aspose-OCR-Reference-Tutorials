@@ -23,10 +23,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट नि
 url: /hi/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **छवि से टेक्स्ट निकालने** की जरूरत पड़ी, लेकिन यह नहीं पता था कि किस लाइब्रेरी पर भरोसा किया जाए? मेरे हालिया प्रोजेक्ट में, मुझे शोरयुक्त JPEG फ़ाइलों से हाथ से लिखे नोट्स निकालने का भरोसेमंद तरीका चाहिए था, और Aspose OCR एक ठोस विकल्प साबित हुआ। इस ट्यूटोरियल में आप देखेंगे कि **OCR इंजन कैसे बनाएं**, **OCR के लिए छवि लोड करें**, **मीडियन फ़िल्टर लागू करें**, और अंत में **OCR रिकग्निशन चलाएँ** ताकि साफ़ टेक्स्ट आउटपुट मिल सके।
@@ -193,8 +189,3 @@ The quick brown fox jumps over the lazy dog.
 - जब Aspose कुछ फ़ॉन्ट्स पर संघर्ष करे, तो `Tesseract` के साथ हाइब्रिड अप्रोच अपनाएँ।
 
 बिना हिचकिचाहट प्रयोग करें, फ़िल्टर पैरामीटर्स को ट्यून करें, और अपने परिणाम कमेंट्स में शेयर करें। हैप्पी कोडिंग, और आपकी छवियां हमेशा पठनीय रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

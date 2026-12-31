@@ -23,10 +23,6 @@ title: دورة OCR بايثون – استخراج النص من الصورة �
 url: /ar/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج Python OCR – استخراج النص من صورة باستخدام Aspose
 
 هل تساءلت يومًا كيف تستخرج النص من إيصال غير واضح أو نموذج ممسوح ضوئيًا دون قضاء ساعات في كتابة تعبيرات regex مخصصة؟ لست وحدك. في هذا **python ocr tutorial** سنستعرض تحميل صورة لـ OCR، تنفيذ OCR في Python، وأخيرًا التعرف على النص من ملفات الإيصالات باستخدام مكتبة Aspose OCR.  
@@ -36,7 +32,7 @@ url: /ar/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## ما ستحتاجه
 
 - Python 3.8 أو أحدث (الكود يستخدم تلميحات الأنواع، لذا يُفضَّل مفسّر حديث)
-- حزمة `asposeocrjava` مثبتة عبر `pip install aspose-ocr`
+- حزمة `asposeocrjava` مثبتة عبر `pip install aspose-ocr-python-java`
 - صورة نموذجية – على سبيل المثال `receipt_noisy.jpg` التي تحتوي على إيصال متجر نموذجي
 - (اختياري) بيئة افتراضية للحفاظ على تنظيم الاعتمادات
 
@@ -48,7 +44,7 @@ url: /ar/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 تشغيل السكربت يجب أن يعرض محتويات الإيصال في وحدة التحكم الخاصة بك، كما سيُنشئ ملف `receipt_output.txt` بنفس البيانات.
 
-![Python OCR tutorial – عينة مخرجات الإيصال](https://example.com/receipt_output.png "مثال python ocr tutorial")
-
 *نص بديل للصورة:* **python ocr tutorial – sample receipt output**
 
 ## ملخص وخطوات مستقبلية
@@ -223,8 +217,3 @@ if __name__ == "__main__":
 هل لديك أسئلة حول معالجة ملفات PDF متعددة الصفحات أو النصوص غير اللاتينية؟ اترك تعليقًا—سأكون سعيدًا بالمساعدة!  
 
 **هل أنت مستعد للارتقاء بأتمتة مستنداتك؟** احصل على الكود، جرب صورًا مختلفة، ودع محرك OCR يقوم بالعمل الشاق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

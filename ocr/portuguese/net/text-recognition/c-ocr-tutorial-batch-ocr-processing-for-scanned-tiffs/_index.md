@@ -23,10 +23,6 @@ title: Tutorial de OCR em C# – Processamento em lote de OCR para TIFFs digital
 url: /pt/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR em c# – Processamento em lote de OCR para TIFFs digitalizados
 
 Já se perguntou como **extrair texto de documentos digitalizados** sem precisar digitar tudo manualmente? É exatamente isso que um **tutorial de OCR em c#** pode resolver. Neste guia vamos percorrer a conversão de um TIFF de várias páginas em texto pesquisável usando uma única chamada limpa – perfeito para processamento em lote de OCR.
@@ -190,8 +186,3 @@ Esses blocos de construção permitem automatizar a entrada de dados, habilitar 
 Sinta‑se à vontade para experimentar – troque suas próprias imagens, ajuste o formato de saída ou conecte os resultados a um banco de dados. O céu é o limite quando você domina os fundamentos de OCR em C#.
 
 Bom código, e que seus scans estejam sempre nítidos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

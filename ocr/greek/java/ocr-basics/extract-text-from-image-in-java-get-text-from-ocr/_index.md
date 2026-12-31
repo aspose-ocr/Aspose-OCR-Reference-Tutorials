@@ -58,10 +58,6 @@ title: Εξαγωγή κειμένου από εικόνα σε Java – Λήψ�
 url: /el/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε Java – Λήψη Κειμένου από OCR
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από εικόνα** αλλά δεν ήξερατε ποια βιβλιοθήκη Java να επιλέξετε; Δεν είστε μόνοι. Είτε ψηφιοποιείτε αποδείξεις, εξάγετε σειριακούς αριθμούς από φωτογραφίες προϊόντων, είτε απλώς πειραματίζεστε με ένα διασκεδαστικό side project, η μετατροπή μιας εικόνας σε επεξεργάσιμο κείμενο είναι ένα συχνό εμπόδιο.
@@ -291,14 +287,8 @@ public class FullDemo {
 
 Περπατήσαμε από όλα όσα χρειάζεστε για **εξαγωγή κειμένου από εικόνα** χρησιμοποιώντας Java: από την προσθήκη της εξάρτησης OCR, μέχρι το **φόρτωση εικόνας για OCR**,
 
-
 ## Σχετικά Tutorials
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

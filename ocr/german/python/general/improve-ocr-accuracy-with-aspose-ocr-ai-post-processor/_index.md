@@ -61,10 +61,6 @@ title: Verbessern Sie die OCR‑Genauigkeit mit Aspose OCR & KI‑Nachbearbeitun
 url: /de/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbesserung der OCR‑Genauigkeit mit Aspose OCR & KI‑Nachbearbeitung
 
 Möchten Sie **die OCR‑Genauigkeit verbessern**, ohne für teure Cloud‑Dienste tief in die Tasche zu greifen? In diesem Tutorial zeigen wir Ihnen, wie Sie **ein Bild für OCR laden**, Aspose OCR ausführen und **OCR‑Tabellen extrahieren**, während Sie einen KI‑Rechtschreib‑Nachbearbeiter einsetzen, um die Ergebnisse zu säubern.  
@@ -85,7 +81,7 @@ Keine schweren Abhängigkeiten außer Aspose OCR und Aspose AI sowie einer B
 
 ## Verbesserung der OCR‑Genauigkeit – Vollständiger Workflow
 
-Unten finden Sie das komplette, ausführbare Skript. Kopieren Sie es in eine Datei namens `ocr_enhance.py` und führen Sie es aus, nachdem Sie die Aspose‑Pakete installiert haben (`pip install aspose-ocr aspose-ai`). Der Code ist bewusst ausführlich kommentiert: Jede Zeile erklärt *warum* wir sie ausführen, nicht nur *was* wir tun.
+Unten finden Sie das komplette, ausführbare Skript. Kopieren Sie es in eine Datei namens `ocr_enhance.py` und führen Sie es aus, nachdem Sie die Aspose‑Pakete installiert haben (`pip install aspose-ocr-python-net aspose-ai`). Der Code ist bewusst ausführlich kommentiert: Jede Zeile erklärt *warum* wir sie ausführen, nicht nur *was* wir tun.
 
 ```python
 # ocr_enhance.py
@@ -292,14 +288,8 @@ Wenn Sie auf Probleme stoßen – etwa das Bild lässt sich nicht laden oder Tab
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

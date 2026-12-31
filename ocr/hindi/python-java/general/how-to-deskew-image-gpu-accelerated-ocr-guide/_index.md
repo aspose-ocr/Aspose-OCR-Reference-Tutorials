@@ -4,7 +4,7 @@ date: 2026-01-02
 description: इमेज को डेस्क्यू करने और इमेज कॉन्ट्रास्ट बढ़ाने के तरीकों को सीखें ताकि
   सादा टेक्स्ट जल्दी प्राप्त हो सके। इसमें चरण-दर-चरण पायथन कोड और टेक्स्ट निकालने
   के टिप्स शामिल हैं।
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -22,10 +22,6 @@ tags:
 title: इमेज को डेस्क्यू कैसे करें – GPU‑त्वरित OCR गाइड
 url: /hi/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज को डेस्क्यू कैसे करें – GPU‑त्वरित OCR गाइड
 
@@ -201,8 +197,3 @@ python deskew_and_ocr.py
 अपनी कुछ रसीदों के साथ इसे आज़माएँ, कंट्रास्ट लेवल को ट्यून करें, और OCR को भारी काम करने दें। यदि कोई अजीब बात मिले, तो ऊपर दी गई एज़‑केस टेबल को फिर देखें—अधिकतर समस्याएँ सिर्फ एक छोटा बदलाव ही हल कर देता है।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा सीधी और उज्ज्वल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

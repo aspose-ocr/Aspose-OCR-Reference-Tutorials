@@ -47,10 +47,6 @@ title: تحويل الصورة إلى نص C# – دليل كامل مع Aspose 
 url: /ar/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص C# – دليل شامل باستخدام Aspose OCR
 
 هل تساءلت يومًا كيف تقوم بعملية **تحويل الصورة إلى نص C#** دون الحاجة إلى تحليل البكسل منخفض المستوى؟ لست وحدك. يحتاج العديد من المطورين إلى استخراج النص من ملفات PNG أو PDF الممسوحة ضوئيًا، والطريق المعتاد “كتابة شبكة عصبية” هو مبالغ فيه. في هذا الدرس سنظهر لك طريقة نظيفة وجاهزة للإنتاج لاستخراج النص من ملفات PNG، وتعيين لغة OCR، وقراءة الصفحات الممسوحة باستخدام Aspose.OCR.
@@ -266,8 +262,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

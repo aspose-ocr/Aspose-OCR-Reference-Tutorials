@@ -23,10 +23,6 @@ title: GPU त्वरण के साथ छवि पर OCR करें �
 url: /hi/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर GPU एक्सेलेरेशन के साथ OCR करें – पूर्ण C# गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा है लेकिन आपका CPU बड़े TIFF फ़ाइलों पर जाम हो रहा था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में, बड़े दस्तावेज़ों को प्रोसेस करना कुछ सेकंड को मिनटों में बदल सकता है, और यह धीमा होना उपयोगकर्ताओं और बजट दोनों को नुकसान पहुँचाता है।  
@@ -196,8 +192,3 @@ namespace GpuOcrDemo
 बिना झिझक प्रयोग करें—`OcrLanguage.English` को किसी अन्य भाषा में बदलें, विभिन्न इमेज फ़ॉर्मेट आज़माएँ, या इंजन को ASP.NET API में इंटीग्रेट करें। जब आप **GPU OCR** को जिम्मेदारी से उपयोग करते हैं तो संभावनाएँ असीमित हैं।
 
 कोडिंग का आनंद लें, और आपका OCR जॉब बिजली की गति से चले!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

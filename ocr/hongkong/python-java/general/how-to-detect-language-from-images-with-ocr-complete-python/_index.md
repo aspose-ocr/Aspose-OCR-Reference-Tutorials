@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 學習如何從圖像偵測語言並使用 Python 進行 OCR 文字擷取。一步一步的教學，涵蓋自動語言偵測與文字擷取。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -47,10 +47,6 @@ tags:
 title: 使用 OCR 從圖片偵測語言 – 完整 Python 指南
 url: /zh-hant/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 OCR 從圖像偵測語言 – 完整 Python 教學
 
@@ -283,7 +279,6 @@ if __name__ == "__main__":
 
 ![如何從圖像偵測語言](ocr-demo.png "顯示如何使用 Python OCR 從圖像偵測語言的螢幕截圖")
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技巧密切相關，能進一步擴展你的能力。每篇資源皆提供完整可執行的程式碼範例與逐步說明，助你掌握更多 API 功能，或在自己的專案中探索不同的實作方式。
@@ -291,8 +286,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

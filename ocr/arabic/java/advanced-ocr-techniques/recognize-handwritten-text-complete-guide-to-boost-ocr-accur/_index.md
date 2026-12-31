@@ -49,10 +49,6 @@ title: كيفية تشغيل OCR على الصورة والتعرف على ال�
 url: /ar/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على صورة والتعرف على النص المكتوب بخط اليد
 
 هل احتجت يومًا إلى **التعرف على النص المكتوب بخط اليد** من صورة ولكنك استمرّ في الحصول على نص غير مفهوم؟ لست وحدك. في العديد من المشاريع—تطبيقات أخذ الإيصالات، تطبيقات تدوين الملاحظات، أو أدوات الأرشفة—يمكن أن يبدو OCR للخط اليدوي كمطاردة هدف متحرك.  
@@ -293,11 +289,6 @@ java -cp .:ocr-lib.jar HandwrittenOcrDemo
 **تم الاختبار مع:** Example OCR Library 3.2.1 (Java)  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -316,11 +307,3 @@ for (String path : imagePaths) {
 - [مثال Aspose Ocr Java للتعرف على النص من صورة Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [معالجة مسبقة لصورة Ocr في Java لزيادة الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [كيفية تمكين GPU لـ Ocr في Java للتعرف على النص من صورة](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

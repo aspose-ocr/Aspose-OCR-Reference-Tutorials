@@ -27,10 +27,6 @@ title: Hoe een bon te lezen in C# – Complete gids voor het extraheren van teks
 url: /nl/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Kassabon te Lezen in C# – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je een kassabon** afbeeldingen programmatisch kunt lezen? Misschien bouw je een uitgaven‑tracking app en moet je regel‑items halen uit een foto van een supermarktbon. Naar mijn ervaring is het grootste pijnpunt het omzetten van die wazige JPEG naar gestructureerde data die je daadwerkelijk kunt gebruiken. Het goede nieuws? Met een paar regels C# en Aspose OCR kun je **tekst uit afbeelding extraheren**, vervolgens **afbeelding naar JSON converteren** op een manier die bijna magisch aanvoelt.
@@ -260,8 +256,3 @@ Volgende stappen die je kunt verkennen:
 - **Vervang Aspose OCR** door een andere engine (Tesseract, Microsoft Azure OCR) als licenties een zorg zijn — houd gewoon het “load image file C#” patroon aan.
 
 Voel je vrij om te experimenteren, dingen kapot te maken, en daarna hier terug te komen voor een opfrisser. Als je vastloopt, zijn de community (en de Aspose‑forums) uitstekende plekken om vragen te stellen. Veel programmeerplezier, en geniet van het omzetten van papieren kassabonnen naar schone, doorzoekbare data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

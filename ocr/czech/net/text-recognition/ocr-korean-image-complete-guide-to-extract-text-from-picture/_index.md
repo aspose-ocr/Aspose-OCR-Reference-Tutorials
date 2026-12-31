@@ -23,10 +23,6 @@ title: 'OCR korejského obrázku: Kompletní průvodce extrakcí textu z obrázk
 url: /cs/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR korejského obrázku – Kompletní průvodce extrakcí textu z obrázků
 
 Už jste někdy potřebovali **OCR Korean image** ale nebyli jste si jisti, která knihovna dokáže spolehlivě zpracovat Hangul? Nejste sami. Mnoho vývojářů narazí na problém, když se snaží **how to extract text** z korejských značek, menu nebo naskenovaných dokumentů.  
@@ -210,8 +206,3 @@ Nyní můžete **how to extract text** z korejských značek, menu nebo naskenov
 **Ready to level up?** Zkuste nahradit `Language.Korean` za `Language.Arabic` nebo `Language.Tamil`, abyste viděli, jak stejná pipeline **recognize text from image** funguje v jiných skriptech. Nebo experimentujte s vlastnostmi `ocrEngine.Config` pro jemné ladění výkonu u špinavých skenů.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy ostré a přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan végezzünk OCR-t és konvertáljuk gyorsan a képet szöveggé. Tanulja
   meg a speciális karakterek felismerését, a szöveg kinyerését a képből, és a kép
   betöltését OCR-hez egy teljes Python példával.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -23,10 +23,6 @@ tags:
 title: Hogyan végezzünk OCR-t Pythonban – Lépésről lépésre útmutató
 url: /hu/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan végezzünk OCR-t Pythonban – Lépésről‑lépésre útmutató
 
@@ -227,8 +223,3 @@ Mi a következő? Próbálj ki a következőket:
 - Az OCR lépés integrálása egy Flask API-ba, hogy más szolgáltatások is hívhassák.
 
 Ha bármilyen furcsaságba ütközöl, a legtöbb OCR könyvtár körüli közösség aktív – keress rá a „ocr library language pack installation” kifejezésre, vagy hagyj megjegyzést alább. Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

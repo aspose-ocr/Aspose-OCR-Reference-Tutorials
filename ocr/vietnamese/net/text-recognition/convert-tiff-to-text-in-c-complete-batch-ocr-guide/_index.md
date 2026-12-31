@@ -48,10 +48,6 @@ title: Chuyển đổi TIFF sang Văn bản trong C# – Hướng dẫn OCR Batc
 url: /vi/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi TIFF sang Văn bản trong C# – Hướng dẫn OCR Batch hoàn chỉnh
 
 Bạn đã bao giờ cần **chuyển đổi TIFF sang văn bản** nhưng không biết bắt đầu từ đâu? Bạn không cô độc—nhiều nhà phát triển gặp khó khăn với OCR batch khi làm việc với tài liệu đã quét. Trong tutorial này, chúng ta sẽ thực hành một giải pháp **trích xuất văn bản từ các tệp TIFF** bằng Aspose.OCR, và thực hiện song song để các thư mục lớn hoàn thành trong vài giây.
@@ -192,14 +188,8 @@ Hãy thử nghiệm, điều chỉnh mức song song, và bắt đầu đưa nh�
 
 ---
 
-
 ## Các Tutorial Liên Quan
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

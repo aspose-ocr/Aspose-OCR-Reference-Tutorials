@@ -31,10 +31,6 @@ title: Buat PDF yang Dapat Dicari dengan Aspose OCR – Panduan Pemrograman Leng
 url: /id/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dengan Aspose OCR – Panduan Pemrograman Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebingungan saat pertama kali menangani proyek OCR. Kabar baiknya, Aspose OCR membuat seluruh alur kerja—memuat gambar, memperbaiki gambar untuk hasil yang lebih baik, dan akhirnya menyimpan PDF yang dapat dicari—menjadi cukup sederhana.
@@ -203,8 +199,3 @@ Ada pertanyaan atau menemukan kendala? Tinggalkan komentar, dan selamat coding!
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

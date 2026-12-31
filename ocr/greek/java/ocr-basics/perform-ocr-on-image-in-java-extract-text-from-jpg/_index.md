@@ -56,10 +56,6 @@ title: Εκτέλεση OCR σε εικόνα με Java – Εξαγωγή κε�
 url: /el/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Java – Εξαγωγή κειμένου από JPG
 
 Χρειάζεστε **εκτέλεση OCR σε εικόνα** χρησιμοποιώντας Java; Βρίσκεστε στο σωστό μέρος. Στα επόμενα λεπτά θα δείτε πώς να **φορτώσετε εικόνα για OCR**, να διαμορφώσετε μια σύγχρονη μηχανή και τελικά να **εξάγετε κείμενο από εικόνα** με μερικές μόνο γραμμές κώδικα. Χωρίς μυστηριώδεις βιβλιοθήκες, χωρίς βαριά εγκατάσταση—απλός, εκτελέσιμος κώδικας.
@@ -228,8 +224,6 @@ if (m.find()) {
 
 Ακολουθεί ολόκληρο το πρόγραμμα που μπορείτε να αντιγράψετε‑και‑επικολλήσετε στο `OcrDemo.java`. Συγκεντώνεται και εκτελείται όπως είναι, εφόσον το OCR SDK βρίσκεται στο classpath σας.
 
-
-
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -237,8 +231,3 @@ if (m.find()) {
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρης Οδηγός OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Λειτουργία Ανίχνευσης Περιοχών](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να κάνετε OCR σε Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

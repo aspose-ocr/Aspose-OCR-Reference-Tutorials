@@ -47,10 +47,6 @@ title: Aspose OCR Example – Step‑by‑Step Guide for C#
 url: /net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Example – Full C# Walkthrough
 
 Ever wondered how to **aspose ocr example** works when you need to extract text from a scanned invoice? You're not the only one. In many real‑world projects, developers face the same hurdle: turning a picture of a document into searchable, editable text without writing a custom recognition engine.  
@@ -85,8 +81,6 @@ At a high level the process looks like this:
 5. **Write** the JSON to disk for later consumption.
 
 Below is a diagram that visualizes the flow.  
-
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
 
 *Image alt text: aspose ocr example workflow showing engine creation, image loading, recognition, JSON conversion, and file saving.*
 
@@ -254,14 +248,8 @@ Feel free to experiment—swap out the invoice image for a receipt, a passport s
 
 Got questions about tweaking recognition settings or integrating the JSON output into a larger workflow? Drop a comment below, and happy coding!
 
-
 ## Related Tutorials
 
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

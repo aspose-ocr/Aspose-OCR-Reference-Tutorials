@@ -24,10 +24,6 @@ title: 'Ücretsiz AI Kaynakları: Aspose Python ile PNG''den OCR Metni'
 url: /tr/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ücretsiz AI Kaynakları: PNG'den OCR Metni Aspose Python Kullanarak
 
 Bir PNG'den metin çıkarmanın bulut hizmeti için ödeme yapmadan nasıl yapılacağını hiç merak ettiniz mi? **Ücretsiz AI kaynakları** bunu mümkün kılıyor ve Aspose OCR Python ile bunu sadece birkaç satırda yerel olarak yapabilirsiniz. Bu rehberde tüm süreci adım adım inceleyeceğiz—PNG'den metni tanıma, bir Hugging Face modelini indirme ve işiniz bittiğinde ücretsiz AI kaynaklarını serbest bırakma.
@@ -37,7 +33,7 @@ Gerekli paketler, adım adım kod, her parçanın neden önemli olduğu ve resmi
 ## Gereksinimler
 
 - **Python 3.9+** – kod tip ipuçları kullanıyor ancak daha eski 3.x sürümlerinde de çalışır.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – temel OCR motoru.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – temel OCR motoru.  
 - **Internet access** betiği ilk kez çalıştırdığınızda – model Hugging Face'ten çekilir.  
 - Bir **GPU** (isteğe bağlı) – `gpu_layers=20` ayarlayacağız, böylece CUDA varsa model daha hızlı çalışır.
 
@@ -209,8 +205,3 @@ This is a simple text from a PNG image.
 - **Integrate with FastAPI:** OCR uç noktasını bir mikro‑servis olarak aç, hâlâ sadece ücretsiz AI kaynakları kullanarak.  
 
 Eğer **PDF'lerden metin çıkarmanın** PNG'lere göre nasıl farklı olduğunu merak ediyorsanız
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

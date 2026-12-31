@@ -46,10 +46,6 @@ title: Lizenzinstanz in Python erstellen – Schritt‑für‑Schritt‑Anleitun
 url: /de/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lizenzinstanz in Python erstellen – Komplett‑Anleitung
 
 Möchten Sie eine **license instance** für Aspose OCR in Python **erstellen**? Sie sind hier genau richtig. In diesem Tutorial zeigen wir Ihnen außerdem, wie Sie den **license path** **konfigurieren**, damit das SDK weiß, wo Ihre `.lic`‑Datei zu finden ist.
@@ -72,7 +68,7 @@ Keine Vorkenntnisse mit Aspose OCR sind erforderlich, nur eine funktionierende P
 Bevor wir eine **license instance** **erstellen** können, muss die Bibliothek selbst vorhanden sein. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Wenn Sie eine virtuelle Umgebung verwenden (dringend empfohlen), aktivieren Sie diese zuerst. So bleiben Ihre Abhängigkeiten übersichtlich und Versionskonflikte werden vermieden.
@@ -236,8 +232,3 @@ Haben Sie Fragen zu Deployment, Docker oder dem Umgang mit mehreren Lizenzen? Hi
 - [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
 - [Wie man Lizenz setzt und Aspose.OCR Lizenz in Java überprüft](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

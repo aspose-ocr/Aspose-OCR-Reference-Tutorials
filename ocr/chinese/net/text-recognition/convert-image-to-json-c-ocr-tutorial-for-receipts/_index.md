@@ -23,10 +23,6 @@ title: 将图像转换为 JSON – C# 收据 OCR 教程
 url: /zh/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图像转换为 JSON – C# 收据 OCR 教程
 
 是否曾经需要**将图像转换为 JSON**但不知从何入手？在本指南中，我们将带您完成一个完整的、端到端的 C# OCR 教程，拍摄收据照片，识别文本，并输出整洁的 JSON 负载。
@@ -184,8 +180,6 @@ Custom JSON output:
 
 ## 可视化概览
 
-![展示从图像文件 → OCR 客户端 → JSON 响应 → 自定义解析 → 最终 JSON 输出的流程图](https://example.com/ocr-flow-diagram.png "将图像转换为 JSON")
-
 *Alt text:* *展示本教程所涵盖步骤的将图像转换为 JSON 流程图*。
 
 ## 小结
@@ -207,8 +201,3 @@ Custom JSON output:
 随意尝试不同的图像格式（PNG、TIFF），或在移动设备拍摄的照片上尝试 **使用 OCR 处理收据** 流程。一旦拥有可靠的 **将图像转换为 JSON** 方法，可能性无限。
 
 有问题或遇到卡点？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

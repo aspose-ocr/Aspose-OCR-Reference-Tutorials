@@ -24,10 +24,6 @@ title: Mengenali teks tulisan tangan di C# menggunakan Aspose OCR
 url: /id/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks tulisan tangan dalam C# menggunakan Aspose OCR
 
 Pernahkah Anda perlu **mengenali teks tulisan tangan** dari foto daftar belanja, namun hasilnya terlihat seperti omong kosong? Anda tidak sendirian—catatan tulisan tangan terkenal berantakan, dan kebanyakan alat OCR umum kesulitan dengan lengkungan kursif.  
@@ -211,8 +207,3 @@ Jika Anda penasaran tentang penanganan format gambar lain, lihat dokumentasi Asp
 **Intinya:** Dengan hanya beberapa baris C# Anda dapat secara andal **mengenali teks tulisan tangan** dari JPEG atau dokumen hasil pemindaian, mengubah coretan berantakan menjadi string bersih yang dapat dicari. Cobalah, sesuaikan flag pra‑pemrosesan, dan saksikan catatan Anda menjadi dapat dicari seketika.  
 
 Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

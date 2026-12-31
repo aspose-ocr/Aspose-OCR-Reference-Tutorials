@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python OCR kullanarak görüntüden tabloları çıkarın ve görüntüyü elektronik
   tabloya dönüştürün. OCR için görüntüyü nasıl yükleyeceğinizi, tabloları nasıl okuyacağınızı
   ve tablo verilerini nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Görüntüden Tablo Çıkarma – Adım Adım OCR Rehberi
 url: /tr/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüden Tablo Çıkarma – Tam OCR Eğitimi
 
@@ -257,8 +253,3 @@ Artık **görüntüden tablo çıkarmak**, sonucu düzenli bir elektronik tabloy
 Sırada ne var? OCR motoruna PDF sayfasını görüntü olarak verin ya da farklı diller ve yazı tipleriyle deneyler yapın. DataFrame’leri doğrudan bir veritabanına ya da raporlama aracına da aktarabilirsiniz—hayal gücünüz sınırlama.
 
 Bu rehberi faydalı bulduysanız, paylaşın, SDK’yı barındıran depoyu yıldızlayın ya da kendi püf noktalarınızı yorum olarak bırakın. İyi kodlamalar, ve tablolarınız her zaman kusursuz ayrışsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

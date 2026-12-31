@@ -21,10 +21,6 @@ title: C#에서 OCR 사용 방법 – 이미지를 비동기적으로 텍스트 
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 텍스트를 비동기적으로 추출하기
 
 영수증, 청구서, 혹은 스캔한 양식에서 **OCR 사용 방법**이 필요했지만, 찾은 코드 예제가 불완전하거나 동기식으로만 동작하는 경우가 많아 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션에서는 UI가 멈추지 않도록 **이미지에서 텍스트 추출**을 원하고, 인식에 적합한 언어를 선택할 수 있는 유연성도 필요합니다.  
@@ -216,8 +212,3 @@ Your extracted text appears here, line by line.
 다음 단계가 준비되셨나요? `OcrLanguage.English`를 다른 언어로 바꾸어 보거나, 다양한 이미지 형식을 실험해 보세요. 혹은 출력 결과를 간단한 데이터베이스에 연결해 보세요. 읽어야 할 문서만큼 가능성은 무한합니다.  
 
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

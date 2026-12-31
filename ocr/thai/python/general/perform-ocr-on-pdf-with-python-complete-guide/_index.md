@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: ทำ OCR บน PDF ด้วย Python—เรียนรู้วิธีโหลด PDF เพื่อทำ OCR, แยกข้อความจากหน้า
   PDF, และดูตัวอย่างข้อความที่ถูกจดจำอย่างมีประสิทธิภาพ.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -49,10 +49,6 @@ tags:
 title: ทำ OCR บน PDF ด้วย Python – คู่มือฉบับสมบูรณ์
 url: /th/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บน PDF ด้วย Python – คู่มือเต็ม
 
@@ -302,8 +298,3 @@ A: แน่นอน. แค่เปลี่ยนการเรียก `a
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

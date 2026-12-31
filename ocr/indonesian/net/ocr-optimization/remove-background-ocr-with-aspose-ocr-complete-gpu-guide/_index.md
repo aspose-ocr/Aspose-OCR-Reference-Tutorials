@@ -23,10 +23,6 @@ title: Hapus latar belakang OCR dengan Aspose OCR – Panduan GPU Lengkap
 url: /id/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menghapus latar belakang ocr dengan Aspose OCR – Panduan Lengkap GPU
 
 Pernah bertanya-tanya bagaimana cara **menghapus latar belakang ocr** ketika Anda harus mengekstrak teks dari pemindaian yang berisik? Anda tidak sendirian. Dalam banyak proyek dunia nyata, kekacauan latar belakang membuat hasil OCR hampir tidak terbaca, dan alur kerja hanya CPU‑saja berjalan sangat lambat. Panduan ini menunjukkan cara cepat berbasis GPU untuk *menghapus latar belakang ocr* dan mendapatkan teks bersih dari sebuah gambar.
@@ -208,8 +204,3 @@ Simpan gambar yang telah dipraproses ke disk menggunakan `ocrEngine.SavePreproce
 Anda baru saja menguasai **remove background ocr** menggunakan Aspose OCR pada GPU. Dengan memilih perangkat GPU yang tepat, mengonfigurasi pipeline **preprocess image ocr** yang terarah, dan menjalankan langkah pengenalan, Anda dapat secara andal **extract text image** dari pemindaian yang berisik. Contoh lengkap yang dapat dijalankan di atas memberi Anda fondasi kuat untuk membangun pipeline pemrosesan dokumen yang lebih besar, baik itu kontrak, faktur, atau foto arsip.
 
 Siap untuk tantangan berikutnya? Coba gabungkan pendekatan ini dengan alat konversi PDF Aspose untuk OCR seluruh portofolio PDF, atau bereksperimen dengan aliran GPU paralel untuk throughput masif. Langit adalah batasnya—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Ví dụ Aspose OCR – Hướng dẫn từng bước cho C#
 url: /vi/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi **aspose ocr example** hoạt động như thế nào khi cần trích xuất văn bản từ một hoá đơn đã quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, các nhà phát triển gặp cùng một rào cản: biến một bức ảnh của tài liệu thành văn bản có thể tìm kiếm, có thể chỉnh sửa mà không cần viết một engine nhận dạng tùy chỉnh.  
@@ -85,8 +81,6 @@ Nếu bất kỳ mục nào còn thiếu, phần hướng dẫn vẫn có ý ngh
 5. **Write** JSON ra đĩa để sử dụng sau.
 
 Dưới đây là sơ đồ minh họa luồng công việc.  
-
-![đồ họa quy trình ví dụ aspose ocr](https://example.com/ocr-workflow.png "đồ họa quy trình ví dụ aspose ocr")
 
 *Văn bản thay thế hình ảnh: quy trình ví dụ aspose ocr hiển thị việc tạo engine, tải ảnh, nhận dạng, chuyển sang JSON và lưu file.*
 
@@ -259,8 +253,3 @@ Có câu hỏi về việc tinh chỉnh cài đặt nhận dạng hoặc tích h
 - [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

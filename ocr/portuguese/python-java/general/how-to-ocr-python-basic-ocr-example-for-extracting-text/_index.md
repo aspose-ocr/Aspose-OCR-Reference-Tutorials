@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'como fazer OCR em Python: Aprenda a extrair texto de imagens e ler arquivos
   TIFF em Python usando um exemplo básico de OCR. Código rápido e executável incluído.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Como fazer OCR em Python – Exemplo básico de OCR para extrair texto
 url: /pt/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # como fazer OCR python – Exemplo Básico de OCR para Extrair Texto
 
@@ -187,8 +183,3 @@ Sinta‑se à vontade para experimentar — troque o backend OCR, ajuste o pré�
 Tem dúvidas sobre casos extremos, pacotes de idioma ou otimização de desempenho? Deixe um comentário abaixo, e feliz codificação! 
 
 ![exemplo de como fazer OCR python](/images/ocr-python-example.png "Captura de tela da saída do script como fazer OCR python")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

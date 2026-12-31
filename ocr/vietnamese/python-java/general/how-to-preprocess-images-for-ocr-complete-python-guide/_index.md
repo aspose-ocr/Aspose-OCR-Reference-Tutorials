@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Cách tiền xử lý hình ảnh cho OCR bằng Python. Học cách nhị phân hoá hình
   ảnh bằng Otsu, cách chỉnh nghiêng tài liệu đã quét và cải thiện độ chính xác OCR
   cho văn bản tiếng Đức.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: Cách Tiền Xử Lý Hình Ảnh cho OCR – Hướng Dẫn Python Toàn Diện
 url: /vi/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Tiền Xử Lý Ảnh Cho OCR – Hướng Dẫn Python Đầy Đủ
 
@@ -222,14 +218,8 @@ Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Đặt Giá Trị Ngưỡng Trong Nhận Diện Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Cách OCR Ảnh – Thực Hiện OCR Trên Ảnh Trong Nhận Diện Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

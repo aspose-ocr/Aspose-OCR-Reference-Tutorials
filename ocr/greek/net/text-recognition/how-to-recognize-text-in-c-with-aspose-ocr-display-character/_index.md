@@ -25,10 +25,6 @@ title: Πώς να αναγνωρίσετε κείμενο σε C# με Aspose O
 url: /el/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αναγνωρίσετε Κείμενο σε C# με Aspose OCR – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναγνωρίσετε κείμενο** από μια φωτογραφία χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να εξάγουν συμβολοσειρές από σαρωμένες αποδείξεις, ταυτότητες ή στιγμιότυπα οθόνης, και δεν ξέρουν ποιο API να επιλέξουν ή πώς να παραμείνουν εντός των ορίων αξιολόγησης.  
@@ -193,8 +189,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να επεξεργαστείτε PDF (μετατρέποντας κάθε σελίδα σε εικόνα πρώτα), πειραματιστείτε με άλλες γλώσσες, ή ενσωματώστε αυτό το απόσπασμα σε ένα ASP.NET Core API που επιστρέφει JSON. Ο ουρανός είναι το όριο – απλώς προσέξτε το όριο αξιολόγησης.
 
 Καλή προγραμματιστική δουλειά και να είναι το OCR σας πάντα ακριβές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

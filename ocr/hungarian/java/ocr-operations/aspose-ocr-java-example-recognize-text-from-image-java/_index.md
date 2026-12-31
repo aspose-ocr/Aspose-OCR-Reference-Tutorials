@@ -30,10 +30,6 @@ title: 'aspose OCR Java példa: szöveg felismerése képből Java'
 url: /hu/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java példa: szöveg felismerése képről java
 
 Valaha is elgondolkodtál, hogyan lehet egy zajos képből tiszta, javított szöveget kinyerni Java-val? A **aspose ocr java example** a keresett gyorsmegoldás. Ebben az útmutatóban egy teljesen működő kódrészletet mutatunk be, amely nem csak beolvassa a képet, hanem angol nyelvű tartalomra is helyesírási javítást alkalmaz.
@@ -187,8 +183,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

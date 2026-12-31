@@ -49,10 +49,6 @@ title: Afbeelding naar tekst C# – Complete gids met Aspose OCR
 url: /nl/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # afbeelding naar tekst C# – Complete gids met Aspose OCR
 
 Heb je je ooit afgevraagd hoe je **image to text C#** conversie kunt doen zonder te worstelen met low‑level pixelanalyse? Je bent niet de enige. Veel ontwikkelaars moeten tekst uit gescande PNG's of PDF's halen, en de gebruikelijke “schrijf een neuraal netwerk” route is overkill. In deze tutorial laten we je een schone, productie‑klare manier zien om tekst uit PNG‑bestanden te extraheren, de OCR‑taal in te stellen en gescande pagina's te lezen met Aspose.OCR.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

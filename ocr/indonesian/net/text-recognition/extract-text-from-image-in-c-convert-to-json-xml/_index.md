@@ -25,10 +25,6 @@ title: Ekstrak teks dari gambar di C# – Konversi ke JSON & XML
 url: /id/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari gambar dalam C# – Konversi ke JSON & XML
 
 Pernah membutuhkan untuk **mengekstrak teks dari gambar** dalam proyek .NET tetapi merasa terhambat pada “bagaimana cara saya benar‑benar mendapatkan data tersebut?” Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—seperti pemrosesan faktur, pemindaian struk, atau verifikasi lencana—mengambil karakter mentah dari sebuah gambar adalah langkah pertama yang krusial.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Sadari bahwa set bahasa yang lebih luas dapat
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

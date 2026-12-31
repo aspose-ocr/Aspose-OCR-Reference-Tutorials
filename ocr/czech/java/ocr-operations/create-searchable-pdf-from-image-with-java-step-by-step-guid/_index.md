@@ -22,10 +22,6 @@ title: Vytvořte prohledávatelný PDF z obrázku v Javě – krok za krokem
 url: /cs/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku pomocí Javy – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného obrázku, ale nevedeli ste, kde začít? Nejste v tom sami – vývojáři se neustále ptají, jak převést PNG na PDF, který lze skutečně prohledávat. V tomto průvodci vás provedeme přesnými kroky, pomocí Aspose OCR pro Javu, jak převést obrázek na plně prohledávatelný PDF dokument. Na konci budete mít připravené řešení, které zvládne *obrázek na prohledávatelné PDF* konverzi, a pochopíte, proč má každé nastavení význam.
@@ -46,8 +42,6 @@ Probereme vše: potřebné knihovny, rozbor kódu řádek po řádku, volitelné
 > - PNG obrázek, který chcete převést na PDF (libovolné rozlišení funguje, ale 300 dpi je ideální).  
 
 Pokud máte vše připravené, pojďme na to.
-
-![Příklad vytvoření prohledávatelného PDF](image-placeholder.png "Vytvoření prohledávatelného PDF z PNG pomocí Aspose OCR")
 
 ## Krok 1: Přidejte Aspose OCR pro Javu do svého projektu
 
@@ -196,8 +190,3 @@ Právě jsme **vytvořili prohledávatelné PDF** soubory z PNG obrázků pomoc�
 Další kroky? Zkuste převést celou složku obrázků pomocí jednoduché smyčky `for‑each`, nebo experimentujte s funkcemi *java ocr pdf* jako je detekce čárových kódů. Můžete také prozkoumat Aspose PDF pro přidání vodoznaků nebo sloučení více prohledávatelných PDF do jedné zprávy.  
 
 Máte otázky ohledně nuancí *png to pdf java* nebo licenčních podmínek pro Aspose OCR? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

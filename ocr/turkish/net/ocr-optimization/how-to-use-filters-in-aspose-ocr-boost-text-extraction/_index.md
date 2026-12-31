@@ -23,10 +23,6 @@ title: Aspose OCR'de Filtreleri Nasıl Kullanılır – Metin Çıkarımını Ar
 url: /tr/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'de Filtreleri Nasıl Kullanılır – Metin Çıkarma Performansını Artırma
 
 Hiç **filtreleri nasıl kullanacağınızı** merak ettiniz mi ve bir görüntüden metin okurken daha temiz sonuçlar elde etmek istediniz mi? Tek başınıza değilsiniz—gürültülü makbuzlar veya eğimli taramalar OCR çıktısını bozduğunda birçok geliştirici takılıp kalıyor. İyi haber şu ki Aspose OCR, **OCR doğruluğunu** büyük ölçüde **artırabilecek** bir dizi ön‑işleme filtresi sunuyor; ayrıca herhangi bir özel görüntü‑işleme kodu yazmanıza gerek kalmıyor.
@@ -166,8 +162,6 @@ Buna çok yakın bir sonuç görmelisiniz; hatalar minimum düzeydedir. Filtrele
 
 ## Görsel Özet
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt metin: Filtreler uygulandıktan sonra çıkarılan metni gösteren OCR motoru çıktısının ekran görüntüsü.*
 
 ---
@@ -218,8 +212,3 @@ Bu konuların tümü aynı temele dayanır: **filtreleri nasıl kullanılır** v
 ---
 
 *Kodlamanın tadını çıkarın! Bir sorunla karşılaştıysanız ya da paylaşmak istediğiniz akıllı bir filtre kombinasyonu varsa, aşağıya yorum bırakın. Sohbeti sürdürelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

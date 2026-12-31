@@ -22,10 +22,6 @@ title: Jak vyrovnat obrázek v C# s Aspose OCR – Kompletní průvodce
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit sklon obrazu v C# – Kompletní tutoriál Aspose OCR
 
 Už jste se někdy zamýšleli **jak opravit sklon obrazu** souborů, které pocházejí ze skeneru, jenž je mírně nakřivo? Nejste v tom sami. V mnoha reálných projektech je zdrojový obrázek nakloněn o několik stupňů, posetý šumem typu sůl‑a‑pepř, a přesto je potřeba jej přečíst jako prostý text.
@@ -50,8 +46,6 @@ To je vše. Žádné další OCR enginy, žádné nativní DLL, jen jediná refe
 ## Jak opravit sklon obrazu – Přehled krok za krokem
 
 Níže rozdělíme proces do logických kroků. Každý krok má jasný nadpis, úryvek kódu a krátký odstavec „proč“, abyste pochopili důvod volání.
-
-![příklad jak opravit sklon obrazu](https://example.com/deskew-demo.png "jak opravit sklon obrazu")
 
 ### Krok 1: Nastavení OCR enginu
 
@@ -227,8 +221,3 @@ Zde můžete dále zkoumat:
 - Integraci detekce jazyka pro vícejazyčné dokumenty.
 
 Vyzkoušejte tyto nápady a nebojte se upravit parametry filtrů podle vašich konkrétních skenů. Šťastné programování a ať jsou vaše obrázky vždy dokonale rovné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

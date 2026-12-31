@@ -53,10 +53,6 @@ title: إنشاء ملف PDF قابل للبحث من الصور الممسوح�
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من الصور الممسوحة – دليل OCR للجاڤا
 
 هل تساءلت يومًا كيف تُنشئ **PDF قابل للبحث** من مجموعة من الصفحات الممسوحة ضوئيًا دون إنفاق ثروة على الخدمات الخارجية؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحتاجون إلى **تحويل ملفات PDF الممسوحة** إلى شيء يمكن لمستخدميهم البحث فيه فعليًا.  
@@ -245,8 +241,3 @@ searchablePdf.getInfo().setAuthor(original.getInfo().getAuthor());
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Wie man die Sprache in Aspose OCR mit Python einstellt – Vollständige 
 url: /de/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Sprache in Aspose OCR mit Python festlegt – Vollständige Anleitung
 
 Die Sprache in Aspose OCR mit Python festzulegen ist oft der erste Schritt, um genaue Ergebnisse zu erhalten. In diesem Tutorial führen wir Sie durch das Festlegen der Sprache, die Verwendung von OCR und das Extrahieren von Text aus einem PNG‑Bild – alles in einem einzigen, ausführbaren Skript.
@@ -75,7 +71,7 @@ Keine schweren Frameworks, kein Docker‑Gymnastik – nur reines Python und die
 Zuerst benötigen Sie die Bibliothek auf Ihrem Rechner. Öffnen Sie ein Terminal und führen Sie aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Wenn Sie eine Lizenz haben, legen Sie `Aspose.OCR.Java.lic` (ja, die Java‑Lizenz funktioniert auch für Python) an einem sicheren Ort ab und laden Sie sie wie folgt:
@@ -257,11 +253,5 @@ Haben Sie Fragen zu einer bestimmten Sprache oder benötigen Hilfe beim Debuggen
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

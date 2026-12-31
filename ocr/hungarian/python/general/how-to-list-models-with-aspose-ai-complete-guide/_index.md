@@ -5,7 +5,7 @@ description: Hogyan listázhatók a modellek az Aspose AI-val, engedélyezhető 
   letöltés, és letölthető a Hugging Face modell Pythonban. Kövesse ezt a lépésről‑lépésre
   útmutatót a gyorsítótár beállításához, és kezdje el használni az Aspose AI-t még
   ma.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -51,10 +51,6 @@ tags:
 title: Hogyan listázhat modelleket az Aspose AI-val – Teljes útmutató
 url: /hu/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan listázzuk a modelleket az Aspose AI-val – Teljes útmutató
 
@@ -282,8 +278,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

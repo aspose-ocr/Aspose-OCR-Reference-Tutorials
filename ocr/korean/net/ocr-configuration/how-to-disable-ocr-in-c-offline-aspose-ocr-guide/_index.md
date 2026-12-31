@@ -23,10 +23,6 @@ title: C#에서 OCR 비활성화 방법 – 오프라인 Aspose OCR 가이드
 url: /ko/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 비활성화하는 방법 – 오프라인 Aspose OCR 가이드
 
 진정한 오프라인 솔루션이 필요할 때 **OCR을 비활성화하는 방법**이 궁금하셨나요? 네트워크 연결에 의존할 수 없는 보안 데스크톱 앱을 만들고 있거나, 예기치 않은 다운로드를 피하고 싶을 수도 있습니다. 어느 경우든 좋은 소식은 Aspose OCR이 자동 리소스 가져오기를 끌 수 있게 해 주며, 로컬 폴더를 지정해 모든 것을 온프레미스에 유지할 수 있다는 점입니다. 이 튜토리얼에서는 **이미지에서 텍스트 추출** 방법과 **OCR을 위한 이미지 로드** 방법도 문제 없이 확인할 수 있습니다.
@@ -161,8 +157,3 @@ class OfflineDemo
 다음 단계가 준비되셨나요? 스캔한 PDF 전체 폴더를 처리해 보거나, 다양한 언어 팩을 실험하거나, OCR 결과를 검색 가능한 데이터베이스에 통합해 보세요. 오늘 구축한 오프라인 설정은 온프레미스 문서 처리 워크플로우의 견고한 기반이 됩니다.
 
 코딩을 즐기세요, 그리고 문제가 발생하면 언제든 댓글을 남겨 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

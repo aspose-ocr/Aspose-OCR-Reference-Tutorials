@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR tutorial – extract text from images accurately
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR tutorial – extract text from images accurately
 
 If you’re looking to extract text from images or scanned documents quickly and accurately, the **Aspose OCR tutorial** is your roadmap. In this guide you’ll see how Aspose.OCR empowers both .NET and Java developers to turn pictures into searchable, editable text—whether you’re building a document‑management system, a data‑entry automation tool, or a mobile scanning app. You’ll discover why the library stands out, explore the most useful resources, and get practical tips for achieving the best results right away.
@@ -117,29 +113,27 @@ Aspose.OCR supports **30+ languages**, including complex scripts like Arabic and
 - An Aspose.OCR trial or licensed package downloaded from the Aspose website.  
 
 ## Aspose.OCR for .NET tutorials
-{{% alert color="primary" %}}
-Unlock the full potential of OCR image recognition with Aspose.OCR for .NET. From precise skew angle calculation to text recognition and optimization, our comprehensive tutorials provide step‑by‑step guidance. Elevate the accuracy and efficiency of your projects effortlessly, ensuring seamless integration of cutting‑edge OCR capabilities. Dive into the world of Aspose.OCR for .NET and revolutionize your text extraction journey.
-{{% /alert %}}
+> [!NOTE]
+> Unlock the full potential of OCR image recognition with Aspose.OCR for .NET. From precise skew angle calculation to text recognition and optimization, our comprehensive tutorials provide step‑by‑step guidance. Elevate the accuracy and efficiency of your projects effortlessly, ensuring seamless integration of cutting‑edge OCR capabilities. Dive into the world of Aspose.OCR for .NET and revolutionize your text extraction journey.
 
 These are links to some useful resources:
 
-- [Skew Angle Calculation]({{< relref "net/skew-angle-calculation" >}})
-- [Image and Drawing Recognition]({{< relref "net/image-and-drawing-recognition" >}})
-- [Text Recognition]({{< relref "net/text-recognition" >}})
-- [OCR Configuration]({{< relref "net/ocr-configuration" >}})
-- [OCR Optimization]({{< relref "net/ocr-optimization" >}})
-- [OCR Settings]({{< relref "net/ocr-settings" >}})
+- [Skew Angle Calculation](net/skew-angle-calculation/)
+- [Image and Drawing Recognition](net/image-and-drawing-recognition/)
+- [Text Recognition](net/text-recognition/)
+- [OCR Configuration](net/ocr-configuration/)
+- [OCR Optimization](net/ocr-optimization/)
+- [OCR Settings](net/ocr-settings/)
 
 ## Aspose.OCR for Java tutorials
-{{% alert color="primary" %}}
-Unleash the power of text extraction in Java applications with Aspose.OCR! Our Java tutorials page is your gateway to mastering OCR capabilities effortlessly. Dive into comprehensive guides covering text recognition, configuration, and optimization. Elevate your Java projects by unlocking the precision and efficiency of Aspose.OCR, ensuring seamless integration and accurate results. Explore the tutorials today and empower your Java applications with state‑of‑the‑art OCR technology.
-{{% /alert %}}
+> [!NOTE]
+> Unleash the power of text extraction in Java applications with Aspose.OCR! Our Java tutorials page is your gateway to mastering OCR capabilities effortlessly. Dive into comprehensive guides covering text recognition, configuration, and optimization. Elevate your Java projects by unlocking the precision and efficiency of Aspose.OCR, ensuring seamless integration and accurate results. Explore the tutorials today and empower your Java applications with state‑of‑the‑art OCR technology.
 
 These are links to some useful resources:
 
-- [OCR Basics]({{< relref "java/ocr-basics" >}})
-- [OCR Operations]({{< relref "java/ocr-operations" >}})
-- [Advanced OCR Techniques]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR Basics](java/ocr-basics/)
+- [OCR Operations](java/ocr-operations/)
+- [Advanced OCR Techniques](java/advanced-ocr-techniques/)
 
 ## Common issues and solutions
 | Issue | Typical cause | Quick fix |
@@ -177,10 +171,3 @@ A: Convert each PDF page to an image (e.g., using Aspose.PDF) and feed the image
 **Last Updated:** 2026-12-23  
 **Tested With:** Aspose.OCR latest release (as of 2026)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

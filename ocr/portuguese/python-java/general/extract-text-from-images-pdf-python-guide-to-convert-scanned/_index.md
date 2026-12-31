@@ -32,10 +32,6 @@ title: Extrair Texto de PDFs de Imagens – Guia Python para Converter Documento
 url: /pt/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PDFs de Imagens – Guia Python para Converter Documentos Escaneados em Texto
 
 Já precisou **extrair texto de PDFs de imagens** sem gastar horas digitando novamente? Neste guia, mostraremos como **converter documentos escaneados em texto** usando um fluxo de trabalho OCR assíncrono simples em Python.  
@@ -50,8 +46,6 @@ Se você já ficou encarando uma pilha de PDFs escaneados e pensou: “Tem que h
 - Recuperar os resultados, associá‑los aos arquivos de origem e imprimir uma saída limpa.  
 
 **Pré‑requisitos**: Python 3.8+, compreensão básica de `asyncio` ou `concurrent.futures`, e uma biblioteca OCR que exponha uma classe `OcrEngine` semelhante à do exemplo (por exemplo, Aspose.OCR, wrapper do Tesseract ou um wrapper personalizado). Nenhuma configuração pesada necessária—basta instalar a biblioteca e você está pronto para usar.
-
-![extrair texto de PDFs de imagens](https://example.com/placeholder.png "Captura de tela da saída OCR – extrair texto de PDFs de imagens")
 
 ## Extrair Texto de PDFs de Imagens – Configurando o Motor OCR
 
@@ -207,11 +201,5 @@ Tem alguma variação que gostaria de compartilhar—talvez OCR em notas manuscr
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrair Texto de Imagens Usando Aspose.OCR – Caracteres Permitidos](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

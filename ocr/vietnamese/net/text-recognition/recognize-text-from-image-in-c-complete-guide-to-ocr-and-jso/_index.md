@@ -21,10 +21,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn to�
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR C# đầy đủ
 
 Bạn đã bao giờ cần nhận dạng văn bản từ hình ảnh nhưng không chắc thư viện nào nên chọn? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—trình theo dõi chi phí, máy quét biên lai, hoặc lưu trữ tài liệu—việc trích xuất văn bản một cách đáng tin cậy là rào cản đầu tiên.  
@@ -286,8 +282,3 @@ Bước tiếp theo? Hãy thử đưa JSON vào giao diện front‑end để v�
 Có thêm câu hỏi về OCR, Aspose, hoặc xử lý JSON? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
 ![Ví dụ hình ảnh biên lai cho nhận dạng văn bản từ hình ảnh](receipt.jpg "Ví dụ hình ảnh biên lai")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

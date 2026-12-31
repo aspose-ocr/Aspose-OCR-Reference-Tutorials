@@ -18,10 +18,6 @@ title: Aspose OCR C# を使用した TIFF からのテキスト抽出 – 完全
 url: /ja/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFFからテキストを抽出 – 完全な Aspose OCR C# チュートリアル
 
 TIFF 画像から **テキストを抽出** したいことはありますか？どのライブラリを信頼すべきか分からないと感じたことはありませんか？同じ悩みを抱える開発者は多いです。特にパフォーマンスが重要な場合、マルチページ TIFF から検索可能なテキストを取得しようとして壁にぶつかることがよくあります。
@@ -250,10 +246,3 @@ A: Absolutely. Replace the `Console.WriteLine` with a `StreamWriter` and write `
 ---
 
 *Happy coding! If you run into any quirks, drop a comment below – I’ll do my best to help you fine‑tune the OCR pipeline.* 
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

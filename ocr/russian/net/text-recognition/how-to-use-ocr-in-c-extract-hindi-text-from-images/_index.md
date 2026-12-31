@@ -24,10 +24,6 @@ title: Как использовать OCR в C# — извлекать хинд
 url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR в C# – Извлечение хинди‑текста из изображений
 
 Когда‑нибудь задумывались **как использовать OCR**, чтобы извлечь хинди‑предложения из отсканированного чека? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно *преобразовать изображение в текст* для языков со сложными письменными системами.  
@@ -199,8 +195,3 @@ Aspose.OCR ориентирован на печатный текст. Распо
 Готовы к следующему вызову? Попробуйте заменить `Language.Hindi` на `Language.Arabic` или `Language.ChineseSimplified`, чтобы увидеть, как тот же код **извлекает текст** из других письменностей. Или поэкспериментируйте с пакетной обработкой нескольких изображений в папке — просто пройдитесь по именам файлов и переиспользуйте один экземпляр `OcrEngine` для ускорения.
 
 Счастливого кодинга, и пусть результаты OCR всегда будут кристально чистыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

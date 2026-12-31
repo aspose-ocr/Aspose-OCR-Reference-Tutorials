@@ -24,10 +24,6 @@ title: Cách chỉnh nghiêng ảnh bằng Aspose OCR – Hướng dẫn C# đ�
 url: /vi/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách deskew ảnh với Aspose OCR – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ tự hỏi **cách deskew ảnh** trước khi đưa vào một engine OCR chưa? Bạn không phải là người duy nhất—các bản quét nghiêng, ảnh chụp góc độ, hoặc thậm chí các PDF hơi lệch cũng có thể làm rối bất kỳ thư viện nhận dạng văn bản nào.  
@@ -209,8 +205,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối nhiều ảnh lại v
 Có câu hỏi về một loại tệp cụ thể hoặc cần trợ giúp điều chỉnh giá trị `ContrastBoost`? Để lại bình luận bên dưới hoặc tham gia các diễn đàn Aspose. Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn chính xác!  
 
 ![Sơ đồ hiển thị ảnh gốc lệch bên trái và kết quả đã deskew, làm sạch bên phải](deskew-diagram.png "Sơ đồ hiển thị ảnh gốc lệch và kết quả deskew – ví dụ cách deskew ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

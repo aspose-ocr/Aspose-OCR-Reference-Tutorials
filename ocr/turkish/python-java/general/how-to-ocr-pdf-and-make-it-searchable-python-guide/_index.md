@@ -24,10 +24,6 @@ title: PDF'yi OCR'layarak Aranabilir Hale Getirme – Python Rehberi
 url: /tr/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi OCR'leyin ve Aranabilir Hale Getirin – Python Rehberi
 
 Ticari yazılımlara büyük bir bütçe harcamadan **PDF'yi OCR'leme** yollarını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, taranmış bir sözleşme, fatura ya da herhangi bir görüntü‑tabanlı PDF'yi aranabilir bir belgeye dönüştürmek zorunda kaldığında bir duvara çarpar. İyi haber? Birkaç satır Python ve Aspose OCR ile taranmış PDF'yi dönüştürebilir, metin PDF'si çıkarabilir ve sonunda PDF'yi dakikalar içinde aranabilir hâle getirebilirsiniz.
@@ -55,7 +51,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Paket kurulduktan sonra betiği yazmaya başlayabilirsiniz.
@@ -204,10 +200,3 @@ Kendi sözleşmeleriniz, faturalarınız veya arşivlenmiş araştırma makalele
 **ocr scanned pdf python** hakkında daha fazla sorunuz mu var ya da zor bir tarama için yardım mı gerekiyor? Aşağıya yorum bırakın, iyi kodlamalar!
 
 --- 
-
-![ocr pdf örneği](image-placeholder.png){alt="ocr pdf örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 C# 中執行光學字符辨識 – 從圖像中提取阿拉伯�
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 從圖像中擷取阿拉伯文文字
 
 有沒有想過 **如何執行 OCR** 於阿拉伯語發票或掃描文件？你並不孤單——許多開發者在需要從位圖中抽取阿拉伯字元時會卡關。好消息是，只要幾行 C# 程式碼，就能辨識圖像檔案中的文字、將圖像轉換為文字，最終 **擷取阿拉伯文字** 供後續處理使用。
@@ -228,8 +224,3 @@ namespace ArabicOcrDemo
 如果在實作過程中遇到任何問題，或想分享你如何將此模式套用到自己的專案，歡迎留言討論。祝開發順利！
 
 ![如何執行 OCR 範例](images/ocr_flow.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man ein Bild in C# entzerrt – Vollständiger Leitfaden zur OCR‑Vo
 url: /de/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder in C# entneigt – Vollständiger OCR‑Vorverarbeitungs‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien entneigt**, bevor man sie an eine OCR‑Engine übergibt? Sie sind nicht der Einzige. Gescannte Dokumente sind oft schief, verrauscht oder haben geringen Kontrast, und das beeinträchtigt jede Texterkennungs‑Versuch.  
@@ -258,8 +254,3 @@ Wir haben **wie man Bild entneigt** mit Aspose.OCR behandelt, eine vollständige
 Nächste Schritte? Experimentieren Sie mit unterschiedlichen Filterstärken, fügen Sie einen `BinarizationFilter` für reine Schwarz‑Weiß‑Ausgabe hinzu oder geben Sie das bereinigte Bild an eine nachgelagerte NLP‑Pipeline weiter. Das gleiche Muster funktioniert ebenso für Quittungen, Reisepässe und historische Dokumente.  
 
 Haben Sie weitere Fragen zu **wie man OCR verwendet** in anderen Sprachen oder Frameworks? Hinterlassen Sie einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

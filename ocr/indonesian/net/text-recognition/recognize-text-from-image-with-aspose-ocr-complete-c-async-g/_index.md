@@ -24,10 +24,6 @@ title: Mengenali teks dari gambar dengan Aspose OCR – Panduan Lengkap Async C#
 url: /id/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Panduan Lengkap Async C#
 
 Pernah perlu **recognize text from image** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka memiliki TIFF besar atau PDF yang dipindai dan ingin mengambil kata‑kata dengan cepat. Kabar baik? Dengan Aspose OCR Anda dapat **recognize text from image** dalam beberapa baris C#—dan Anda dapat melakukannya secara asynchronous sehingga UI Anda tetap responsif.
@@ -202,8 +198,3 @@ Selamat coding, semoga gambar Anda selalu jernih!
 - Pelajari cara **extract text from document** PDF dengan Aspose.PDF.
 - Jelajahi pengaturan OCR spesifik bahasa untuk pemindaian multibahasa.
 - Integrasikan alur OCR async ke dalam ASP.NET Core Web API untuk pemrosesan dokumen secara langsung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

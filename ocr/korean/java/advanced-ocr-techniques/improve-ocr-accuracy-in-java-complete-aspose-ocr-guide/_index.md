@@ -23,10 +23,6 @@ title: Java에서 OCR 정확도 향상 – 완전한 Aspose OCR 가이드
 url: /ko/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 정확도 향상 – Aspose OCR 완전 가이드
 
 OCR 결과가 어린아이의 손글씨처럼 보인 적 있나요? 문자가 누락되거나, 잘못된 단어가 나오거나, 완전한 난독화가 발생한다면 혼자가 아닙니다. **OCR 정확도 향상**은 텍스트 추출이 신뢰할 수 없을 때 대부분의 개발자가 가장 먼저 찾는 해결책입니다.  
@@ -251,8 +247,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## 결론
 
 우리는 이제 **OCR 정확도를 향상시켰습니다**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

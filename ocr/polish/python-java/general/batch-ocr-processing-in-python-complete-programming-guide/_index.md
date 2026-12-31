@@ -45,10 +45,6 @@ title: Przetwarzanie wsadowe OCR w Pythonie – Kompletny przewodnik programisty
 url: /pl/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie wsadowe OCR w Pythonie – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **przetwarzania wsadowego OCR**, ale nie wiedziałeś, jak uruchomić je wydajnie na dziesiątkach zeskanowanych stron? Nie jesteś sam — programiści często napotykają problemy, gdy próbują wyodrębnić tekst z partii obrazów, nie przeciążając procesora.  
@@ -227,8 +223,6 @@ Uruchom skrypt poleceniem `python batch_ocr.py` i obserwuj, jak terminal wypełn
 
 ## Przegląd wizualny
 
-![Diagram przepływu przetwarzania wsadowego OCR](image-placeholder.png "Diagram ilustrujący kroki przetwarzania wsadowego OCR")
-
 *Tekst alternatywny obrazu:* *Diagram przepływu przetwarzania wsadowego OCR pokazujący tworzenie listy plików, równoległe wykonywanie OCR i podsumowanie wyników.*
 
 ---
@@ -251,11 +245,5 @@ Masz pytania dotyczące ustawień języka, wstępnego przetwarzania obrazów lub
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak przetwarzać wsadowo obrazy OCR przy użyciu listy w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: PNG에서 텍스트 인식 – Aspose OCR 및 AI를 활용한 완전 가�
 url: /ko/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png에서 텍스트 인식 – 전체 기능 Aspose OCR & AI 튜토리얼
 
 png 파일에서 **텍스트를 인식**해야 하는데 설정 과정이 복잡하게 느껴진 적이 있나요? 당신만 그런 것이 아닙니다. 영수증을 디지털화하거나, 양식을 스캔하거나, 스크린샷을 검색 가능한 텍스트로 변환할 때, Python에서 배치 OCR 이미지를 마스터하면 몇 시간을 절약할 수 있습니다.  
@@ -97,7 +93,7 @@ png 파일에서 **텍스트를 인식**해야 하는데 설정 과정이 복잡
 먼저 PyPI에서 라이브러리를 가져옵니다. 아래 명령은 OCR 엔진과 AI 헬퍼를 한 번에 설치합니다.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* 가상 환경(`python -m venv .venv`)을 사용하면 패키지가 전역 Python 설치와 격리됩니다.
@@ -310,8 +306,3 @@ python recognize_text_from_png_batch.py
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

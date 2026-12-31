@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Извлечение текста из изображения с помощью Aspose OCR и ИИ. Узнайте,
   как загружать изображение для OCR, повышать точность OCR, исправлять ошибки OCR
   и эффективно освобождать ресурсы ИИ.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -64,10 +64,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR & AI – Полное пошаговое руководство
 
 Когда‑то задавались вопросом, как **извлечь текст из изображения** без огромных расходов на облачные сервисы? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда сырые результаты OCR выглядят как беспорядочная каша, особенно на шумных сканах.  
@@ -100,7 +96,7 @@ url: /ru/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 Установите библиотеки с помощью:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -278,17 +274,10 @@ def fix_with_formatting(text, _):
 
 Замена `ai_processor.set_post_processor(fix_with_formatting, None)` даёт более чистый результат, сохраняющий форматирование — ещё один способ **улучшить**
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Cách trích xuất văn bản từ hình ảnh với Aspose OCR tăng t�
 url: /vi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản với Aspose OCR tăng tốc bằng GPU
 
 Bạn đã bao giờ tự hỏi **how to enable GPU** cho OCR và nhận kết quả ngay lập tức từ một bức ảnh chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thị giác máy tính, bước OCR là nút thắt cổ chai, đặc biệt khi bạn làm việc với các tệp PNG độ phân giải cao. Tin tốt là Aspose OCR cho phép bạn bật tăng tốc GPU chỉ bằng một dòng mã, giúp giảm thời gian xử lý một cách đáng kể. Trong hướng dẫn này, bạn sẽ học cách **extract text from image** files, **recognize text from PNG** assets, **read text from photo** inputs, và cuối cùng **convert image to text** bằng thư viện Aspose OCR.
@@ -262,11 +258,3 @@ Hãy thoải mái thử nghiệm—thay PNG bằng PDF đã quét, bật `setPre
 - [Cách bật GPU cho OCR trong Java - Trích xuất văn bản từ hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Nhận dạng văn bản ảnh bằng Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Batch Image OCR trong Java - Trích xuất văn bản nhanh từ tệp PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

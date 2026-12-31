@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: สร้างอินสแตนซ์ AsposeAI ใน Python อย่างรวดเร็ว ครอบคลุมการกำหนดค่าโมเดลเริ่มต้นและการเรียกกลับการบันทึกแบบกำหนดเองเพื่อให้ได้ข้อมูลเชิงลึกที่ดียิ่งขึ้น
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -46,10 +46,6 @@ tags:
 title: สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือฉบับสมบูรณ์
 url: /th/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือฉบับสมบูรณ์
 
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [วิธีการดึงข้อมูล OCR – การกำหนดค่า OCR](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

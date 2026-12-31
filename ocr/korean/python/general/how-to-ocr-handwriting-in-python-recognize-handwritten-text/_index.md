@@ -30,10 +30,6 @@ title: Python에서 손글씨 OCR 하는 방법 – 손글씨 텍스트 인식
 url: /ko/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬으로 손글씨 OCR하기 – 손글씨 텍스트 인식
 
 노트 사진에서 **손글씨를 OCR하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 회의록을 디지털화하거나 메모 앱을 만들 때—**손글씨 텍스트 인식**은 지저분한 이미지를 검색 가능한 데이터로 바꾸는 핵심 요소입니다.
@@ -54,7 +50,7 @@ url: /ko/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 pip으로 Aspose OCR 라이브러리를 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** 가상 환경 안에서 작업한다면 먼저 활성화하세요 (`python -m venv venv && source venv/bin/activate`). 이렇게 하면 전역 site‑packages가 오염되는 것을 방지할 수 있습니다.
@@ -222,14 +218,8 @@ if __name__ == "__main__":
 
 ## 다음에 배워야 할 내용은?
 
-
 아래 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

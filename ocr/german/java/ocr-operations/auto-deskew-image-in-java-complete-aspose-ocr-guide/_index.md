@@ -30,10 +30,6 @@ title: Automatisches Bild‑Entzerren in Java – Vollständiger Aspose‑OCR‑
 url: /de/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisches Deskew von Bildern in Java – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **auto deskew image** Dateien vor dem Ausführen von OCR automatisch begradigt? Vielleicht haben Sie einen Beleg auf einem schrägen Tisch fotografiert oder ein gescanntes Formular kam mit einer leichten Neigung an, und die Textextraktion wird dadurch unleserlich. Das ist ein häufiges Problem, besonders wenn Sie zuverlässige **extract text OCR** Ergebnisse für nachgelagerte Prozesse benötigen.
@@ -215,17 +211,10 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder schau
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält komplette, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

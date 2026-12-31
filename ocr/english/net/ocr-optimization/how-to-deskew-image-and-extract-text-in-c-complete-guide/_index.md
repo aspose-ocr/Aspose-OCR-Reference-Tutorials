@@ -22,10 +22,6 @@ title: How to Deskew Image and Extract Text in C# – Complete Guide
 url: /net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Extract Text in C# – Complete Guide
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You're not alone. A crooked scan can turn a perfect‑text extraction job into a guessing game, especially when the picture is also noisy or low‑contrast. In this tutorial we’ll walk through the exact steps to straighten, clean, and brighten an image so you can **extract text image** reliably. Along the way we’ll also cover **how to remove noise**, **how to boost contrast**, and finally **how to extract text** using Aspose.OCR.
@@ -40,8 +36,6 @@ By the end of this guide you’ll have a ready‑to‑run C# program that takes 
 - Any IDE you like—Visual Studio, Rider, or VS Code will do.
 
 That’s it. No extra native libraries, no external services.
-
-![how to deskew image example](image-placeholder.png)
 
 *(Image alt text: how to deskew image example – before and after processing)*
 
@@ -240,8 +234,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

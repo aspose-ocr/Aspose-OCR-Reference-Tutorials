@@ -64,10 +64,6 @@ title: Как извлечь текст из JPG с помощью учебни�
 url: /ru/net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из JPG с помощью учебника C# OCR
 
 Если вам нужно извлечь текст из JPG‑изображений в приложении .NET, это руководство покажет, как это сделать. Вы загрузите изображение для OCR, зададите язык OCR и получите распознанный текст с помощью Aspose.OCR — всё в одной самостоятельной программе на C#.
@@ -299,8 +295,3 @@ class Program
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения в C# – Офлайн OCR с Aspose (Пошаговое руководство)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Извлечение текста из изображения в C# – Полное руководство по Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Leer hoe je OCR‑resources vrijgeeft en hoe je AI‑modellen op de schijf
   kunt weergeven met Aspose OCR AI in Python. Snelle, volledige gids voor ontwikkelaars.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,10 +20,6 @@ tags:
 title: Hoe OCR‑bronnen vrij te maken in Python – Stapsgewijze handleiding
 url: /nl/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR‑resources in Python vrij te geven – Complete gids
 
@@ -257,8 +253,3 @@ Klaar voor de volgende uitdaging? Probeer het standaard Aspose‑model te vervan
 Heb je vragen of een slimme tip? Laat een reactie achter, deel je ervaring, en laten we de OCR‑community laten bruisen. Happy coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

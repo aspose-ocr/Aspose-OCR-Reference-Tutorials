@@ -25,10 +25,6 @@ title: Cara meningkatkan OCR dengan Aspose OCR & AI – Panduan Langkah demi Lan
 url: /id/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara meningkatkan ocr – Tutorial Lengkap Aspose OCR & AI
 
 Pernah bertanya‑tanya **bagaimana cara meningkatkan ocr** ketika memindai faktur yang berisik atau kwitansi beresolusi rendah? Anda tidak sendirian. Dalam banyak proyek dunia nyata, teks mentah yang dihasilkan OCR penuh dengan typo, karakter yang hilang, atau bahkan tidak masuk akal. Kabar baiknya? Dengan menggabungkan Aspose OCR dengan post‑processor AI‑nya, Anda dapat meningkatkan akurasi secara dramatis tanpa mengganti pipeline yang sudah ada.
@@ -46,7 +42,7 @@ Dalam panduan ini kami akan menelusuri contoh praktis yang menunjukkan **bagaima
 **Prasyarat** – Anda memerlukan Python 3.8+ dan lisensi Aspose OCR yang aktif (atau percobaan gratis). Instal paketnya dengan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Itu saja. Mari kita mulai.
@@ -178,8 +174,3 @@ Anda kini memiliki contoh lengkap end‑to‑end yang menunjukkan **bagaimana ca
 Siap untuk langkah selanjutnya? Cobalah mengganti faktur contoh dengan formulir tulisan tangan, bereksperimen dengan model yang lebih besar, atau integrasikan alur ini ke layanan web yang memproses unggahan secara real‑time. Kemungkinannya tak terbatas, dan pola inti—OCR mentah ➜ koreksi AI—tetap sama.
 
 Selamat coding, semoga OCR Anda selalu terbaca seperti manusia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

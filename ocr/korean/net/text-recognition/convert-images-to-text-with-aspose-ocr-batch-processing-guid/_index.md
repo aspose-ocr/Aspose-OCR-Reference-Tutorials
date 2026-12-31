@@ -52,17 +52,11 @@ title: Aspose OCR로 이미지에서 텍스트로 변환 – 배치 처리 가�
 url: /ko/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 텍스트 변환 – 완전 가이드
 
 각 파일을 수동으로 열지 않고도 **이미지를 텍스트로 변환**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 대규모로 **OCR로 이미지를 처리**해야 할 때, 특히 출력 요구사항이 각 문서의 첫 번째 줄만 필요할 때 벽에 부딪히곤 합니다.  
 
 이 튜토리얼에서는 Aspose OCR의 `BatchRecognizer`를 사용해 **배치 OCR 처리**를 수행하고, 진행 이벤트에 연결한 뒤, 최종적으로 모든 이미지에 대해 **첫 번째 줄 텍스트를 출력**하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 살펴봅니다. 불필요한 내용 없이 바로 콘솔 앱에 넣어 실행할 수 있는 코드만 제공합니다.
-
-> ![Aspose OCR을 사용한 이미지 텍스트 변환](https://example.com/convert-images-to-text.png "Aspose OCR을 사용한 이미지 텍스트 변환 일러스트")
 
 ## 배울 내용
 
@@ -204,8 +198,3 @@ Meeting Minutes – 2024
 - [Aspose.OCR for .NET에서 리스트를 사용한 배치 OCR 이미지 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [폴더에서 OCR 작업을 사용해 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách chạy OCR trên ảnh TIFF đa trang với Aspose OCR – Hướng
 url: /vi/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên ảnh TIFF đa trang với Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một tệp TIFF đã quét chứa nhiều trang chưa? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi họ cần trích xuất văn bản có thể tìm kiếm từ các tài liệu cũ. Tin tốt là gì? Với Aspose OCR, bạn có thể nhận dạng văn bản từ các tệp hình ảnh chỉ trong vài dòng mã C#, và bạn sẽ có được văn bản thuần được nối liền, sẵn sàng để lập chỉ mục hoặc xử lý tiếp.
@@ -241,8 +237,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑tới‑cuối đ
 Sẵn sàng cho bước tiếp theo? Hãy thử kết hợp cách này với một dịch vụ folder‑watcher để tự động **thực hiện OCR trên hình ảnh** khi chúng xuất hiện trong thư mục đích, hoặc tích hợp đầu ra vào chỉ mục tìm kiếm để có khả năng tìm kiếm toàn văn ngay lập tức. Các khả năng là vô hạn, và đoạn mã bạn vừa xem là nền tảng vững chắc.
 
 Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc bạn lập trình vui vẻ, và tận hưởng việc biến những tệp TIFF cứng đầu thành văn bản có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

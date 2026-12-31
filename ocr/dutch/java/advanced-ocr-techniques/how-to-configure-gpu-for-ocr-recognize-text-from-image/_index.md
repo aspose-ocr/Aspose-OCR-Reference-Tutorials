@@ -46,10 +46,6 @@ title: GPU-versnelling inschakelen voor OCR, tekst uit afbeeldingen herkennen
 url: /nl/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-versnelling inschakelen voor OCR, tekst herkennen uit afbeeldingen
 
 Als je **GPU-versnelling** voor je OCR-pijplijn moet inschakelen, ben je op de juiste plek. Deze gids laat je stap voor stap zien hoe je GPU-ondersteuning in Aspose OCR voor Java inschakelt, een veilig geheugenlimiet instelt en tekst uit PNG- of JPEG‑bestanden haalt in een fractie van de tijd die het alleen op de CPU kost.
@@ -88,7 +84,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -245,9 +240,3 @@ Veel plezier met coderen, en moge je GPU koel blijven terwijl je OCR snel blijft
 - [Tekst herkennen uit afbeelding Java OCR met GPU-versnelling](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Aspose OCR Java voorbeeld tekst extraheren uit afbeelding met GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [OCR uitvoeren op afbeelding met Java GPU-ondersteunde tekstekstractie](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

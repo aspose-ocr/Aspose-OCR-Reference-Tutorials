@@ -31,10 +31,6 @@ title: Herken Chinese tekst met .NET OCR – Complete gids
 url: /nl/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chinese tekst herkennen met .NET OCR – Complete gids
 
 Heb je ooit **Chinese tekst** moeten herkennen uit een gescand document, maar wilde je geen netwerkvertraging? Je bent niet de enige. Of je nu een meertalige kassabon‑scanner bouwt of een tool voor cultureel erfgoed, lokaal **tekst uit afbeelding extraheren** is een echte game‑changer.
@@ -234,8 +230,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [herken tekst in afbeelding met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Tekst extraheren uit afbeelding – Regel herkennen met Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

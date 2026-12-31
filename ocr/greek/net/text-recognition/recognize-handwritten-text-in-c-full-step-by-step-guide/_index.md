@@ -32,10 +32,6 @@ title: Αναγνώριση χειρόγραφου κειμένου σε C# – 
 url: /el/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Χειρόγραφου Κειμένου σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε χειρόγραφο κείμενο** αλλά δεν ήξερες ποιο API να επιλέξεις; Δεν είστε μόνοι—οι χειρόγραφες σημειώσεις είναι παντού, από σημειώσεις συναντήσεων μέχρι πίνακες τάξης, και η μετατροπή τους σε αναζητήσιμες συμβολοσειρές μπορεί να φαίνεται σαν μαγεία.  
@@ -232,7 +228,6 @@ class Program
 
 ![παράδειγμα αναγνώρισης χειρόγραφου κειμένου](/images/recognize-handwritten-text.png "Στιγμιότυπο οθόνης που δείχνει τη μηχανή OCR να αναγνωρίζει χειρόγραφο κείμενο")
 
-
 ## Τι Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -240,8 +235,3 @@ class Program
 - [Απόσπαση Κειμένου από Εικόνα – Αναγνώριση Γραμμής με Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Απόσπαση κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Αποσπάσετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

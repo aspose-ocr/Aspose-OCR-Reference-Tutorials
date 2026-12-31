@@ -21,10 +21,6 @@ title: 從 PNG 擷取文字 – 使用 OCR 讀取圖片文字
 url: /zh-hant/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 提取文字 – 使用 OCR 從圖像讀取文字
 
 是否曾需要 **從 PNG 提取文字**，卻不確定哪個函式庫能提供可靠的結果？你並不孤單——開發者常問：「如何在不自行開發神經網路的情況下，讀取收據等圖像檔案中的文字？」好消息是 Aspose OCR 已為你處理好繁重的工作，甚至可以啟用 GPU 以提升速度。
@@ -249,8 +245,3 @@ namespace ReceiptOcrDemo
 盡情實驗吧——只要掌握正確的調整點，OCR 就是一個相當彈性的工具。若遇到問題，歡迎在下方留言或參考 Aspose OCR API 文件深入了解。
 
 祝開發順利，玩得開心，將那些頑固的 PNG 收據轉換成可搜尋的文字吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

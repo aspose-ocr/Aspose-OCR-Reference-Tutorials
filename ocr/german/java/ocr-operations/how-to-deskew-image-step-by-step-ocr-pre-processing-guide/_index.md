@@ -24,10 +24,6 @@ title: Wie man ein Bild entzerrt — Schritt‑für‑Schritt OCR‑Vorverar
 url: /de/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild deskew — Komplettes OCR‑Vorverarbeitungs‑Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man Bilddateien deskew** kann, bevor man sie an eine OCR‑Engine übergibt? Vielleicht haben Sie einen Stapel Belege gescannt und die Seiten sehen ein wenig schief aus, oder der Scan ist mit zufälligen Punkten übersät. Das ist ein häufiges Problem – schiefe, verrauschte Bilder lassen die Texterkennung stolpern.  
@@ -165,8 +161,3 @@ Probieren Sie gern aus: verschiedene Denoise‑Strategien, PDFs einspeisen oder 
 - **Erweiterte Filter** – wie `setContrastStretch` oder `setBinarization` für Scans mit geringem Kontrast.  
 
 Haben Sie weitere Fragen? Hinterlassen Sie einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hoe OCR uit te voeren op een gescand formulier, leer hoe je de afbeelding
   voorbewerkt om ruis te verminderen, en haal snel tekst uit de afbeelding.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -22,10 +22,6 @@ title: Hoe OCR uit te voeren en afbeeldingen voor te bewerken – Tekst extraher
   gescande formulieren
 url: /nl/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR uit te voeren – Een volledige gids voor het extraheren van tekst uit afbeeldingen
 
@@ -175,8 +171,3 @@ Deze uitbreidingen laten je de oplossing opschalen van één enkel formulier naa
 We hebben **hoe OCR uit te voeren** van begin tot eind behandeld, laten zien **hoe afbeelding voor te verwerken** om **ruis te verminderen**, en demonstreren **hoe tekst uit een afbeelding te extraheren** met een schoon, reproduceerbaar script. De belangrijkste les? Een paar eenvoudige filters — binarisatie en median blur — kunnen een ruisvolle scan omzetten in een betrouwbare gegevensbron, waardoor je uren handmatige opschoning bespaart.
 
 Probeer het script met je eigen documenten, pas de drempels aan, en zie de nauwkeurigheid stijgen. Wanneer je er klaar voor bent, verken batchverwerking of integreer de output in een database voor doorzoekbare archieven. Veel programmeerplezier, en moge je OCR altijd spot‑on zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

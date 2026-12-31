@@ -29,10 +29,6 @@ title: How to Use Aspose OCR in C# – Extract Text from Images
 url: /net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose OCR in C# – Extract Text from Images
 
 Ever wondered **how to use Aspose** to pull words out of a photo of a document? You're not the first one scratching their head over that. In this tutorial we’ll walk through a practical, end‑to‑end example that shows you exactly how to extract text from images, run OCR on images in a batch, and even recognize text from scans with just a few lines of C#.
@@ -133,8 +129,6 @@ Terms and Conditions
 
 That’s the sweet spot—**how to use Aspose** to turn a stack of scanned PDFs or JPEGs into searchable, editable text.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Optional: Tweaking Accuracy – When **Extract Text from Images** Needs a Boost
@@ -220,17 +214,10 @@ We’ve walked through a complete, production‑ready example that answers the q
 
 Give it a spin, tweak the configuration flags, and soon you’ll be turning mountains of paper into searchable
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

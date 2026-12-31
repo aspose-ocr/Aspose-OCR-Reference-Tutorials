@@ -23,10 +23,6 @@ title: 在 PDF 中嵌入字型 – 從 JPEG 製作可搜尋的 PDF
 url: /zh-hant/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中嵌入字型 – 從 JPEG 建立可搜尋的 PDF
 
 曾經需要在由掃描圖像產生的 PDF 檔案中 **embed fonts in PDF** 嗎？你並非唯一遇到此情況的人。大多數開發人員都會碰到這種問題：產生的 PDF 在自己的機器上看起來正常，但在其他地方開啟時會顯示缺少文字，因為字型未被嵌入。
@@ -237,8 +233,3 @@ Aspose OCR 會自動切換文字方向，且在 `EmbedFonts` 為 true 時嵌入�
 5. 使用上述設定儲存。
 
 現在你可以將此流程整合至 Web 服務、桌面工具或需要即時 **convert image to searchable PDF** 的批次工作。接下來，你或許會想探索如何從多頁 PDF 或已產生的 PDF **create searchable PDF**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-07
 description: كيفية سرد النماذج في Aspose OCR AI باستخدام بايثون – تعلم الحصول على
   مسار النموذج، والتحقق من النماذج المثبتة، واسترجاع قائمة النماذج في بايثون خلال
   ثوانٍ.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -22,10 +22,6 @@ tags:
 title: كيفية سرد النماذج في Aspose OCR AI – دليل بايثون
 url: /ar/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية سرد النماذج في Aspose OCR AI – دليل Python
 
@@ -242,11 +238,4 @@ if __name__ == "__main__":
 
 ---
 
-![لقطة شاشة لكيفية سرد النماذج](https://example.com/images/how-to-list-models.png "كيفية سرد النماذج")
-
 *نص بديل الصورة:* **لقطة شاشة لكيفية سرد النماذج** (يفي بمتطلبات الكلمة المفتاحية الأساسية).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

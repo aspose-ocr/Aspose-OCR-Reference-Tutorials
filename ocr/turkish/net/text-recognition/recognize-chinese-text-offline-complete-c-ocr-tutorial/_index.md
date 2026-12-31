@@ -23,10 +23,6 @@ title: Çince metni çevrim dışı tanıma – Tam C# OCR Öğreticisi
 url: /tr/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çevrimdışı Çince Metin Tanıma – Tam C# OCR Öğreticisi
 
 Hiç **çince metni** taranmış bir PNG'den tanımanız gerekti, ancak uygulamanız internet olmayan bir makinede çalışıyor mu? Yalnız değilsiniz. Birçok kurumsal senaryoda—örneğin hava boşluğu (air‑gapped) sunucular veya saha cihazları—bulut hizmetlerine güvenmek bir seçenek değildir.  
@@ -203,8 +199,3 @@ Diğer görüntü formatlarından metin çıkarmakla ilgileniyorsanız, aynı de
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

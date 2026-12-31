@@ -22,10 +22,6 @@ title: Cách chạy OCR với Aspose & Hugging Face – Hướng dẫn đầy đ
 url: /vi/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Chạy OCR với Aspose & Hugging Face – Toàn Bộ Quy Trình
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một đống tài liệu đã quét mà không phải tốn hàng giờ chỉnh sửa cài đặt chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, các nhà phát triển cần **nhận dạng văn bản từ ảnh quét** nhanh chóng, nhưng lại gặp khó khăn với việc tải mô hình và xử lý hậu kỳ.  
@@ -35,13 +31,11 @@ Tin tốt: hướng dẫn này sẽ cho bạn một giải pháp đã sẵn sàn
 ## Những Gì Bạn Cần Chuẩn Bị
 
 - Python 3.8+ (code dùng f‑strings, các phiên bản cũ hơn sẽ không hoạt động)
-- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr`)
+- Gói `aspose-ocr` (cài đặt bằng `pip install aspose-ocr-python-net`)
 - Kết nối Internet để tải mô hình lần đầu tiên  
 - Một thư mục chứa các ảnh quét (`.png`, `.jpg`, hoặc `.tif`)
 
 Đó là tất cả—không cần binary bổ sung, không cần can thiệp mô hình thủ công. Hãy bắt đầu.
-
-![how to run OCR example](https://example.com/ocr-demo.png "hướng dẫn chạy OCR")
 
 ## Bước 1: Nhập Các Lớp Aspose OCR & Thiết Lập Môi Trường
 
@@ -173,8 +167,3 @@ Hãy thoải mái thử nghiệm—đổi mô hình, điều chỉnh `gpu_layers
 ---
 
 *Chúc lập trình vui! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose OCR để biết các tùy chọn cấu hình sâu hơn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

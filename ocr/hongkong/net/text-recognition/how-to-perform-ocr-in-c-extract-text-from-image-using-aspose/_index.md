@@ -21,10 +21,6 @@ title: 如何在 C# 中執行 OCR – 使用 Aspose OCR 從圖像提取文字
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 使用 Aspose OCR 從圖像提取文字
 
 有沒有想過在 C# 中 **如何執行 OCR** 而不讓自己抓狂？你並不孤單。許多開發人員在需要從掃描的表格、收據或手寫筆記中提取文字時會卡關。好消息是？使用 Aspose OCR，你只需幾行程式碼就能 **從圖像提取文字**。
@@ -193,10 +189,3 @@ namespace AsposeOcrDemo
 接下來要做什麼？試著將 English 模型換成其他語言、測試不同的圖像格式，或將 JSON 負載整合至搜尋索引。只要有這些基礎，你就能應對任何文字提取的挑戰。
 
 祝程式開發順利，願你的 OCR 結果永遠精準！ 
-
-![說明如何在 C# 中使用 Aspose OCR 函式庫執行 OCR 的示意圖](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

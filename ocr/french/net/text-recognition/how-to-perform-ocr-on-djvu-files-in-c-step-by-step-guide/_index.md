@@ -27,10 +27,6 @@ title: Comment effectuer la reconnaissance optique de caractères (OCR) sur des 
 url: /fr/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer une OCR sur des fichiers DjVu en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment effectuer une OCR** sur un document DjVu sans perdre patience ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent **reconnaître du texte à partir d'images** contenues dans des conteneurs DjVu. La bonne nouvelle ? En quelques lignes de C# et avec la bibliothèque Aspose OCR, vous pouvez extraire ce texte caché en un clin d'œil.
@@ -259,8 +255,3 @@ L'exécution de ce script crée `sample_extracted.txt` avec le contenu de chaque
 ## Conclusion
 
 Nous avons couvert **comment effectuer une OCR** sur les fichiers DjVu du début à la fin, et exploré des méthodes pour **reconnaître le texte à partir de**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

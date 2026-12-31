@@ -25,10 +25,6 @@ title: Durchsuchbares PDF aus Bild in C# erstellen – Vollständige Anleitung
 url: /de/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus Bild in C# erstellen – Vollständige Anleitung
 
 Haben Sie jemals **durchsuchbare PDF**‑Dateien aus ein paar gescannten Bildern erstellen müssen? Sie sind nicht allein — Rechtsabteilungen, Buchhalter und Entwickler stoßen immer wieder auf dieses Problem, wenn sie Papierverträge in etwas verwandeln wollen, das Sie mit Strg‑F durchsuchen können.  
@@ -249,8 +245,3 @@ Wir haben alles behandelt, was Sie benötigen, um **durchsuchbare PDF**‑Dateie
 Probieren Sie es mit Ihren eigenen Verträgen, Rechnungen oder anderen gescannten Dokumenten aus. Sobald Sie diesen Ablauf beherrschen, wird es Ihnen leichtfallen, **gescannte Dokumente** stapelweise zu **konvertieren**, **Text aus Scan zu extrahieren** und **OCR auf Bild** für jede nachgelagerte Datenverarbeitung anzuwenden.
 
 Wenn Sie auf Probleme stoßen oder Ideen für weitere Automatisierung haben, hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden und beim Umwandeln von Papierbergen in durchsuchbare digitale Assets!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

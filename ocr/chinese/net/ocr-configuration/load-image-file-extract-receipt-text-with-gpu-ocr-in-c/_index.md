@@ -22,10 +22,6 @@ title: 在 C# 中加载图像文件并使用 GPU OCR 提取收据文本
 url: /zh/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载图像文件并使用 GPU OCR 在 C# 中提取收据文本
 
 是否曾经需要 **加载图像文件** 并从收据中提取精确文本，却在 OCR 步骤卡住了？你并不是唯一遇到这种情况的人。在许多实际应用中——费用跟踪器、库存系统，甚至是简单的收据扫描机器人——快速读取收据图像的能力可以改变游戏规则。
@@ -230,8 +226,3 @@ gpuEngine.Language = OcrLanguage.French;
 掌握基础后，你可以进一步探索：
 
 * **微调 OCR 准确度**——尝试 `gpuEngine.RecognitionOptions` 中的 `EnableDeskew`、`ContrastEnhancement` 等选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

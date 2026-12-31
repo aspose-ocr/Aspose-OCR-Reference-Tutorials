@@ -59,10 +59,6 @@ title: Hogyan lehet szöveget kinyerni képből az Aspose.OCR használatával C#
 url: /hu/net/text-recognition/how-to-extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni egy képből az Aspose.OCR segítségével C#‑ban
 
 Ha **szöveget kell kinyerni egy képből** egy .NET alkalmazásban, ez az útmutató egy teljes, azonnal futtatható megoldáson keresztül vezet végig. Megmutatjuk, hogyan **alakítsa át a képet szöveggé**, hogyan töltsön be képet OCR‑hez, és hogyan kezelje a cirill karaktereket extra konfiguráció nélkül.
@@ -219,17 +215,10 @@ A tutorial lépéseinek követésével szilárd alapot kap minden olyan projekth
 
 ---
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – C# Quickstart](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

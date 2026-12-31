@@ -51,10 +51,6 @@ url: /zh-hant/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR for .NET 從圖像中提取文字
 
 ## 介紹
@@ -167,10 +163,3 @@ Aspose.OCR for .NET 是一個 .NET 函式庫，可從圖像、PDF 及掃描文�
 - [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
 - [提取文字圖像 – OCR 設定](/ocr/net/ocr-settings/)
 - [使用 Aspose.OCR 濾鏡為 .NET 前處理圖像 OCR](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

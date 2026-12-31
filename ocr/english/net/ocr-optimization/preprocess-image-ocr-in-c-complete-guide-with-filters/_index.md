@@ -22,10 +22,6 @@ title: Preprocess Image OCR in C# – Complete Guide with Filters
 url: /net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image OCR in C# – Complete Guide with Filters
 
 Ever struggled to **preprocess image OCR** because your scans are crooked, grainy, or just plain hard to read? You're not the only one. In many real‑world projects, a shaky photo of a receipt or a noisy scanned form can make the OCR engine spit out gibberish instead of useful data.  
@@ -152,8 +148,6 @@ Even if the original file was rotated 10°, had speckles, and low contrast, the 
 
 Below is a quick illustration of the preprocessing pipeline. The diagram isn’t required for the code to run, but it helps visualize the flow.
 
-![preprocess image OCR diagram](https://example.com/ocr-pipeline.png "preprocess image OCR pipeline")
-
 *Alt text: preprocess image OCR pipeline showing deskew, denoise, contrast boost, and adaptive binarization steps.*
 
 ---
@@ -191,8 +185,3 @@ In this guide we **preprocess image OCR** by adding a series of built‑in filte
 Remember, the key to great OCR isn’t just a powerful engine—it's a clean input. By reducing image noise and correctly aligning the text, you give the recognizer the best possible chance to succeed.  
 
 Feel free to experiment with filter values, try different image formats, or combine this approach with other Aspose libraries. If you hit a snag, drop a comment below or check Aspose’s official documentation for deeper dives into each filter class. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

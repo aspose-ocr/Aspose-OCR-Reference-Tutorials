@@ -23,10 +23,6 @@ title: hur man använder OCR i C# – Extrahera text från kvitton snabbt
 url: /sv/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # så här använder du OCR i C# – Extrahera text från kvitton snabbt
 
 Har du någonsin undrat **how to use OCR** för att hämta data direkt från ett foto av ett matvarukvitto? Du är inte ensam. I många småföretagsappar är flaskhalsen att omvandla en suddig PNG till strukturerad text som du faktiskt kan arbeta med.  
@@ -52,8 +48,6 @@ När du är klar har du ett självständigt program som extraherar texten från 
 * En exempelkvittobild – `receipt.png` fungerar bra, men vilket vanligt rasterformat som helst går.  
 
 Om du redan har dem, toppen – låt oss dyka ner.
-
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
 
 ## Steg 1: Installera Aspose.OCR och skapa ett nytt projekt
 
@@ -224,8 +218,3 @@ A: Skapa en `Parallel.ForEach`‑loop och återanvänd en enda `OcrEngine`‑ins
 
 **Q: Fungerar detta med mobilfoton tagna i vinkeln?**  
 A: Motorn innehåller grundläggande deskewing, men för kraftigt snedvridna bilder kan du förbehandla med ett bildbehandlingsbibliotek (t.ex. OpenCV) för att räta upp kvittot först.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

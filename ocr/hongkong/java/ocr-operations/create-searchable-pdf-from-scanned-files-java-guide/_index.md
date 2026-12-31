@@ -20,10 +20,6 @@ title: 從掃描檔案建立可搜尋 PDF – Java 指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從掃描檔案建立可搜尋的 PDF – Java 指南
 
 是否曾需要從一堆掃描圖像**建立可搜尋的 PDF**，卻不知從何入手？你並非唯一遇到此問題的人——許多開發者在文件工作流程需要文字搜尋時都會卡關。好消息是，只要幾行 Java 程式碼搭配 Aspose OCR，即可在數秒內將普通的掃描 PDF 轉換為完整可搜尋的文件。
@@ -189,8 +185,3 @@ public class PdfToSearchableDemo {
 * **結合文字分析** – 將抽取的文字送入 NLP 流程，實現自動分類或遮蔽。
 
 歡迎自行嘗試不同語言、調整 GPU 設定，或將程式碼掛接到現有的文件處理管線。若在實作過程中遇到任何問題，請在下方留言——祝你 OCR 順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

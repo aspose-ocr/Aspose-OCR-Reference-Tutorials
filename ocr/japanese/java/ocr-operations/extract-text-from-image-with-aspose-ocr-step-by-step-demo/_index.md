@@ -21,10 +21,6 @@ title: Aspose OCRで画像からテキストを抽出 – ステップバイス�
 url: /ja/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR で画像からテキストを抽出 – ステップバイステップ デモ
 
 画像から **テキストを抽出** したいことはありませんか？でも、どこから始めればいいか分からない…という方は多いです。レシートのスキャンや身分証明書の確認に初めて取り組むときに、壁にぶつかることがよくあります。良いニュースは、Aspose OCR を使えば画像を読み込み、テキストが存在する正確な領域を指定し、数行のコードで文字を取り出すことができるということです。
@@ -206,8 +202,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **後処理** – 正規表現やファジーマッチングで OCR のゆらぎを補正。
 
 ぜひこれらのアイデアを試し、矩形を自分の文書に合わせて調整し、堅牢なテキスト抽出パイプラインをすぐに構築してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

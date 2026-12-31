@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python में ऑटो‑रोटेट, बाइनराइज़ेशन और डीनॉइज़िंग के साथ OCR के लिए छवि
   को प्रीप्रोसेस करें। OCR इंजन का उपयोग करके संरचित JSON आउटपुट प्राप्त करें।
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -52,10 +52,6 @@ tags:
 title: OCR के लिए इमेज का प्रीप्रोसेसिंग – पूर्ण पायथन गाइड
 url: /hi/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR के लिए इमेज प्रीप्रोसेस – पूर्ण Python गाइड
 
@@ -219,8 +215,3 @@ JSON का एक स्निपेट इस तरह दिख सकता
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [OCR इमेज रिकग्निशन में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

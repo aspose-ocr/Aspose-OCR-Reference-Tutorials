@@ -26,10 +26,6 @@ title: Jak odczytać paragon w C# – Kompletny przewodnik po wyodrębnianiu tek
 url: /pl/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać paragon w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak odczytać paragon** ze zdjęcia programistycznie? Być może tworzysz aplikację do śledzenia wydatków i potrzebujesz wyciągnąć pozycje z fotografii paragonu spożywczego. Z mojego doświadczenia największym problemem jest przekształcenie rozmytego pliku JPEG w ustrukturyzowane dane, które naprawdę możesz wykorzystać. Dobra wiadomość? Kilka linijek C# i Aspose OCR pozwoli Ci **wyodrębnić tekst z obrazu**, a następnie **przekształcić obraz do JSON** w sposób, który wydaje się prawie magiczny.
@@ -271,8 +267,3 @@ Kolejne kroki, które możesz rozważyć:
 - **Zamiana Aspose OCR** na inny silnik (Tesseract, Microsoft Azure OCR), jeśli licencjonowanie jest problemem — zachowaj ten sam wzorzec „load image file C#”.
 
 Eksperymentuj, łam rzeczy, a potem wróć po odświeżenie. Jeśli napotkasz problem, społeczność (oraz fora Aspose) to świetne miejsca, by poprosić o pomoc. Szczęśliwego kodowania i miłego przekształcania papierowych paragonów w czyste, przeszukiwalne dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

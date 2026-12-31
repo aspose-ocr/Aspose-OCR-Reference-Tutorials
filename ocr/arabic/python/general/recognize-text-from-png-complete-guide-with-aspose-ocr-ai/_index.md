@@ -56,10 +56,6 @@ title: التعرف على النص من PNG – دليل شامل باستخد�
 url: /ar/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG – دليل Aspose OCR و AI المتكامل
 
 هل احتجت يومًا إلى **recognize text from png** للملفات لكن شعرت بالتعقيد في تفاصيل الإعداد؟ لست وحدك. سواءً كنت تقوم برقمنة الإيصالات، أو مسح النماذج، أو تحويل لقطات الشاشة إلى نص قابل للبحث، فإن إتقان **batch OCR images** في بايثون يمكن أن يوفر لك ساعات.  
@@ -95,7 +91,7 @@ url: /ar/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 أولاً، احصل على المكتبات من PyPI. الأمر أدناه يجلب كلًا من محرك OCR ومساعد AI في خطوة واحدة.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *نصيحة احترافية:* استخدم بيئة افتراضية (`python -m venv .venv`) لتبقى الحزم معزولة عن تثبيت بايثون العام لديك.
@@ -301,7 +297,6 @@ python recognize_text_from_png_batch.py
 
 لقد استعرضنا معًا سير عمل كامل وجاهز للإنتاج لت **recognize text from png** باستخدام Aspose OCR و Aspose AI في بايثون. من خلال تجميع الخطوات في سكربت نظيف، يمكنك بسهولة **batch OCR images**، وبفضل `set gpu layers`
 
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يحتوي على أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -309,8 +304,3 @@ python recognize_text_from_png_batch.py
 - [كيفية معالجة مجموعة من صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [كيفية التعرف على نص الصورة باستخدام اللغة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

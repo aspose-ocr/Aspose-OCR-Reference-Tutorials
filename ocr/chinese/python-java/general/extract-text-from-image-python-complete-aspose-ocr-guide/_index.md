@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 使用 Aspose OCR 在 Python 中提取图像文字。学习一步步的 Python OCR 教程，支持混合的拉丁文和西里尔文。
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -19,10 +19,6 @@ tags:
 title: 使用 Python 从图像提取文本 – 完整的 Aspose OCR 指南
 url: /zh/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 从图像中提取文本 Python – 完整的 Aspose OCR 指南
 
@@ -214,8 +210,3 @@ Aspose OCR 内置去倾斜和降噪功能，但对于严重退化的照片，你
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

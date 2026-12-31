@@ -53,10 +53,6 @@ title: ローカルAIモデルを一覧表示し、モデルキャッシュを�
 url: /ja/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ローカル AI モデルを一覧表示し、モデルキャッシュを管理する方法
 
 ローカル AI モデルを **一覧表示** したい場合、このガイドではキャッシュを検査し、モデルが保存されているフォルダーを特定し、AI エンジンが実行準備できていることを確認する信頼できる手順を示します。開発環境のデバッグや、モデルの可用性を報告するツールの構築に役立ちます。以下の手順ですべてカバーしています。
@@ -274,11 +270,5 @@ INFO:root:AI engine ready for inference.
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能習得や代替実装アプローチの探求に役立ちます。
 
-- [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

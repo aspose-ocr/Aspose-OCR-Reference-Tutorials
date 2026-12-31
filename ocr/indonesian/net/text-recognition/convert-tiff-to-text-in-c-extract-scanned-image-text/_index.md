@@ -22,10 +22,6 @@ title: Konversi TIFF ke Teks dalam C# – Ekstrak Teks Gambar yang Dipindai
 url: /id/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi TIFF ke Teks dalam C# – Ekstrak Teks Gambar Pindai
 
 Perlu **mengonversi TIFF ke teks dalam C#**? Anda bukan satu-satunya yang berjuang dengan gambar pindai multi‑halaman yang keras kepala menolak menjadi string yang dapat dicari.  
@@ -233,8 +229,3 @@ namespace TiffToTextDemo
 ```
 
 Simpan ini sebagai `Program.cs`, jalankan `dotnet run`, dan saksikan teksnya
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

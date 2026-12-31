@@ -33,10 +33,6 @@ title: Tutorial OCR per Documenti Ruotati – Correzione Automatica di Inclinazi
 url: /it/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR per Documenti Ruotati – Guida Completa per Sviluppatori C#  
 
 Ti è mai capitato di imbattersi in un **ocr rotated document tutorial** quando un modulo scansionato arriva di lato o inclinato? Non sei l'unico. Quelle immagini storte possono rovinare un'estrazione di testo pulita, ma la buona notizia è che Aspose OCR può raddrizzare le cose automaticamente per te.  
@@ -270,8 +266,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

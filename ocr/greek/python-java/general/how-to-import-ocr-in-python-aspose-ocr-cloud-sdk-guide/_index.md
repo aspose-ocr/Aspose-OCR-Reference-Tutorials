@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Πώς να εισάγετε OCR στην Python χρησιμοποιώντας το Aspose OCR Cloud SDK.
   Μάθετε πώς να εγκαταστήσετε το SDK και να εμφανίσετε την έκδοσή του γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK
@@ -30,10 +30,9 @@ schemas:
   - answer: Use `pip install asposeocrcloud==23.5.0` to lock to a particular **OCR
       SDK version**. Pinning versions helps with reproducible builds.
     question: What if I need a specific version of the SDK?
-  - answer: 'The cloud SDK sends images to Aspose’s servers for processing, so an
-      internet connection is required for OCR operations. Importing and version checking,
-      however, are purely local. ## Next Steps – Extending Your OCR Workflow Now that
-      you know **how to import OCR** and verify the library, you might wa'
+  - answer: The cloud SDK sends images to Aspose’s servers for processing, so an internet
+      connection is required for OCR operations. Importing and version checking, however,
+      are purely local.
     question: Can I use this SDK offline?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Πώς να εισάγετε το OCR στην Python – Οδηγός SDK Aspose OCR Cloud
 url: /el/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να εισάγετε OCR σε Python – Πλήρης Οδηγός Βήμα‑βήμα
 
@@ -179,8 +174,3 @@ Aspose OCR Cloud SDK version: 23.5.0
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα μέσω URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

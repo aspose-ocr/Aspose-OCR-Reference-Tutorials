@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: OCR結果を後処理し、座標付きテキストを抽出する方法。構造化出力とAI補正を用いたステップバイステップの解決策を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -20,10 +20,6 @@ tags:
 title: OCRの後処理 – Pythonで座標付きテキストを抽出する
 url: /ja/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCRのポストプロセス方法 – Pythonで座標付きテキストを抽出する
 
@@ -263,8 +259,3 @@ python ocr_postprocess_demo.py
 これで、**OCRのポストプロセス方法**と、信頼性の高い**座標付きテキストの抽出**のためのエンドツーエンドの手順が手に入りました。構造化出力を有効にし、結果をAI補正レイヤーに通し、元のバウンディングボックスを保持することで、ノイズの多いOCRスキャンをクリーンで空間情報を持つテキストに変換でき、PDF生成、データ入力自動化、拡張現実のオーバーレイなどの下流タスクに活用できます。
 
 次のステップに進みませんか？スタブAIをOpenAI の `gpt‑4o‑mini` 呼び出しに置き換えるか、パイプラインを FastAPI に統合してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

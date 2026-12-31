@@ -25,10 +25,6 @@ title: Διαδικασία προεπεξεργασίας OCR – Πώς να �
 url: /el/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # οδός επεξεργασίας OCR – Πλήρης Οδηγός C#
 
 Έχετε αντιμετωπίσει ποτέ δυσκολία στο **να αναγνωρίσετε κείμενο από αρχεία εικόνας** που είναι στραβά, θορυβώδη ή απλώς δύσκολα στην ανάγνωση; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η ακατέργαστη φωτογραφία που λαμβάνετε από σαρωτή ή κάμερα κινητού χρειάζεται λίγη φροντίδα πριν η μηχανή OCR κάνει τη δουλειά της.  
@@ -222,8 +218,3 @@ class PreprocessExample
 ---
 
 ![Διάγραμμα μιας οδού επεξεργασίας OCR που δείχνει τα βήματα: φόρτωση εικόνας → έξυπνη διόρθωση κλίσης → μείωση θορύβου → OCR → έξοδο κειμένου](ocr-preprocessing-pipeline.png "Διάγραμμα οδού επεξεργασίας OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Proveďte OCR na obrázku a detekujte pravopisně chybné slova v C#
 url: /cs/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku a detekujte pravopisné chyby v C#
 
 Už jste se někdy zamysleli, jak **perform OCR on image** soubory bez toho, aby vám to vytrhávalo vlasy? Nejste jediní. Ať už digitalizujete staré dopisy, skenujete účtenky nebo budujete inteligentní workflow dokumentů, získání čistého textu z obrázků je první překážkou. Dobrá zpráva? S Aspose.OCR můžete během několika minut vytvořit řešení a navíc můžete také **detect misspelled words** a **get spelling suggestions** během jednoho běhu.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

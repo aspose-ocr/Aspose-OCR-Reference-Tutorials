@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan korrigálja a kép dőlését, hogyan ismerje fel a szöveget
   a képről, és hogyan építsen fel egy képelőfeldolgozó csővezetéket a szkennelés zajának
   eltávolítására, valamint a szkennelt kép szöveggé alakítására.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Hogyan korrigáljuk a kép ferdeségét – Teljes útmutató OCR-rel
 url: /hu/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan korrigáljuk a kép dőlését – Teljes útmutató OCR-rel
 
@@ -202,8 +198,3 @@ Nyugodtan kísérletezz különböző küszöbökkel, zajszűrési sugarakkal, v
 ---
 
 *Boldog kódolást! Ha problémába ütközöl, hagyj egy megjegyzést alább – szívesen segítek finomhangolni a pipeline‑t.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

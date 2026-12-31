@@ -65,10 +65,6 @@ title: Предобработка изображения для OCR в Python �
 url: /ru/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR в Python – Полное руководство
 
 Когда‑нибудь задумывались, как **preprocess image for OCR** так, чтобы текст получался чистым и надёжным? Вы не одиноки — большинство разработчиков сталкиваются с той же проблемой, когда отсканированная страница наклонена или контраст сильно варьируется. Хорошая новость в том, что несколько строк кода на Python могут выпрямить этот беспорядок, бинаризовать изображение и вернуть вам чёткий, индексируемый текст.
@@ -261,11 +257,5 @@ Acme Corp.
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

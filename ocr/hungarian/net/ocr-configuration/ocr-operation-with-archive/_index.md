@@ -50,10 +50,6 @@ url: /hu/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni OCR-rel ZIP archívumokból az Aspose.OCR for .NET segítségével
 
 Ebben az útmutatóban megtudja, **hogyan lehet szöveget kinyerni OCR-rel ZIP archívumokból** az Aspose.OCR for .NET segítségével. Akár beolvasott képeket szeretne kereshető karakterláncokká alakítani, akár tömeges képbeviteli csővezetéket épít, vagy kereshető dokumentumtárat kíván létrehozni, az alábbi lépések mindent lefednek – a könyvtár telepítésétől a ZIP-fájlban lévő minden kép felismert szövegének kiírásáig.
@@ -233,19 +229,12 @@ V: Minden `RecognitionResult` tartalmaz egy `Confidence` tulajdonságot (0‑100
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-08-17  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hogyan kötegelt OCR képeket használjunk listával az Aspose.OCR for .NET-ben](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Szöveg kinyerése képekből – OCR beállítások az Aspose.OCR-rel](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

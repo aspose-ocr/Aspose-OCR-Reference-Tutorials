@@ -75,10 +75,6 @@ title: 'Ejemplo de Aspose OCR Java: extraer texto de una imagen'
 url: /es/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de Aspose OCR Java: extraer texto de una imagen
 
 ¿Alguna vez necesitaste **extraer texto de una imagen java** pero la salida estaba llena de errores? No estás solo. Los recibos escaneados, capturas de pantalla ruidosas y PDFs de baja resolución generan resultados desordenados, y la mayoría de los desarrolladores terminan limpiando el texto manualmente.  
@@ -294,11 +290,3 @@ Pruébalo con tus propios escaneos, ajusta el DPI y experimenta con paquetes de 
 
 - [Reconocer texto de una imagen en Java con Aspose OCR completo y corrección ortográfica](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Ejemplo Java OCR: cargar imagen y reconocer texto con Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

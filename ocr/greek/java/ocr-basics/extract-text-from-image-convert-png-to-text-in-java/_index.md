@@ -50,10 +50,6 @@ title: Εξαγωγή κειμένου από εικόνα – μετατροπ�
 url: /el/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση κειμένου από εικόνα – μετατροπή PNG σε κείμενο σε Java
 
 Έχετε ποτέ χρειαστεί να **αποσπάσετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας το επιτρέψει χωρίς πολύπλοκες διαδικασίες; Δεν είστε μόνοι—οι προγραμματιστές ρωτούν συνεχώς, «Πώς μπορώ να μετατρέψω ένα PNG σε κείμενο σε Java;» Τα καλά νέα είναι ότι το Aspose OCR κάνει όλη τη διαδικασία να φαίνεται σαν μια βόλτα στο πάρκο. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες **java ocr tutorial**, θα σας δείξουμε πώς να **load image for OCR**, και θα καταλήξουμε με καθαρό, αναζητήσιμο κείμενο.
@@ -258,18 +254,11 @@ mvn compile exec:java -Dexec.mainClass=ExtractTextExample
 
 Καλό κώδικα, και εύχομαι το επόμενο έργο σας να είναι γεμάτο καθαρό, αναζητήσιμο κείμενο!
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-10-30  
+**Δοκιμή με:** Aspose OCR for Java 24.10  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 - [Απόσπαση Κειμένου Από Εικόνα Java Φόρτωση Εικόνας Για Ocr](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Παράδειγμα Aspose Ocr Java Μετατροπή Εικόνας Σε Κείμενο Γρήγορα](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Ομαδική Εικόνα Ocr Σε Java Απόσπαση Κειμένου Από Αρχεία Png Γρήγορα](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

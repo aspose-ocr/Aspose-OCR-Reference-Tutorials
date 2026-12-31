@@ -25,10 +25,6 @@ title: अरबी इमेज से सर्चेबल PDF बनाए�
 url: /hi/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic Image से Searchable PDF बनाना – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए Arabic इनवॉइस से **searchable PDF बनाना** पड़ा है लेकिन आप यह नहीं जानते थे कि मूल रूप को कैसे बनाए रखें और साथ ही टेक्स्ट को selectable बनाएं? आप अकेले नहीं हैं। कई दस्तावेज़‑ऑटोमेशन प्रोजेक्ट्स में चुनौती केवल इमेज को PDF में बदलना नहीं, बल्कि विज़ुअल लेआउट को संरक्षित करना और एक hidden text लेयर जोड़ना है जिसे सर्च इंजन इंडेक्स कर सके।
@@ -257,8 +253,3 @@ class Program
 - **Integrating with Azure Blob Storage** – जनरेट किए गए PDFs को सीधे क्लाउड में स्टोर करें ताकि डाउनस्ट्रीम वर्कफ़्लोज़ में उपयोग हो सके।
 
 Each of those topics naturally involves the secondary keywords **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

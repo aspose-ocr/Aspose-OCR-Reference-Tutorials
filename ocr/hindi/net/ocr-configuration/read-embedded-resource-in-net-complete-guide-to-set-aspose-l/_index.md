@@ -25,10 +25,6 @@ title: .NET में एम्बेडेड रिसोर्स पढ़�
 url: /hi/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Embedded Resource – Aspose लाइसेंस सेट करने के लिए पूर्ण गाइड
 
 क्या आपको कभी **read embedded resource** को रनटाइम पर पढ़ने की ज़रूरत पड़ी है और सोचा है कि Aspose OCR लाइब्रेरी को बिना पाथ हार्ड‑कोड किए लाइसेंस कैसे दें? आप अकेले नहीं हैं। कई कॉरपोरेट एप्लिकेशन्स में लाइसेंस फ़ाइल असेंबली के अंदर रहती है ताकि आपको अतिरिक्त फ़ाइलें शिप न करनी पड़े या परमिशन की कमी की चिंता न हो। यह ट्यूटोरियल आपको दिखाता है कि कैसे एक embedded resource पढ़ें और .NET के `GetManifestResourceStream` मेथड का उपयोग करके Aspose लाइसेंस सेट करें।
@@ -231,8 +227,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Happy coding! अगर आपको कोई दिक्कत आती है, तो नीचे कमेंट करें या अधिक उदाहरणों के लिए Aspose फ़ोरम देखें।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

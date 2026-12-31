@@ -25,10 +25,6 @@ title: Igenkänn text från bild med Aspose OCR – Komplett Java‑guide
 url: /sv/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild med Aspose OCR – Komplett Java-guide
 
 Har du någonsin behövt **recognize text from image** men varit osäker på vilket bibliotek som ger pålitliga resultat? Du är inte ensam—många utvecklare stöter på samma problem när de först försöker extrahera data från skannade PDF‑filer, kvitton eller laboratorierapporter. Den goda nyheten är att Aspose OCR för Java gör hela processen enkel som en smörgås, och du kan till och med **convert image to text** med bara några få rader.
@@ -212,8 +208,3 @@ Lycklig kodning! Om du stött på några problem, lämna gärna en kommentar ned
 ![Screenshot of OCR result in console – recognize text from image](/images/ocr_console_result.png "recognize text from image example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Asposeの使い方 – C#でPDFからテキストを抽出する – 完�
 url: /ja/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方 – C# で PDF からテキストを抽出する – 完全ガイド
 
 PDF からテキストを抽出するために **Aspose の使い方** が必要だったことはありませんか？しかし、どこから始めればよいか分からなかったことはありませんか？私の経験では、最大のハードルはライブラリ自体ではなく、すべてのページからクリーンで検索可能なテキストを取得するための正しい呼び出し順序を見つけることです。このチュートリアルでは、Aspose の OCR エンジンを使って **PDF からテキストを抽出**し、数行の C# で **PDF を txt に変換**する方法を正確に示します。
@@ -216,10 +212,3 @@ class PdfMultiPage
 ここからはバッチ処理、言語設定、抽出文字列の下流分析へのパイプなどを試してみてください。コードが自己完結しているので、任意の .NET コンソールアプリやバックグラウンドサービスにコピペしてすぐに利用できます。
 
 暗号化 PDF の取り扱いや、混在コンテンツファイル向けに Aspose.PDF と組み合わせる方法など質問があればコメントで教えてください。Happy coding!
-
-![Aspose OCR ワークフロー図](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

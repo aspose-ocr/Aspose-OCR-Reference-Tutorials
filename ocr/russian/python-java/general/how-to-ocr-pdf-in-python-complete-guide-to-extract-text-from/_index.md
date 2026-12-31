@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Узнайте, как выполнять OCR PDF‑файлов в Python, извлекать текст из PDF
   и конвертировать PDF в текст с использованием потокового подхода. Простые шаги для
   обработки отсканированных PDF.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -49,10 +49,6 @@ title: Как выполнить OCR PDF в Python – Полное руково
   PDF
 url: /ru/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как выполнять OCR PDF в Python – Полное руководство по извлечению текста из PDF
 
@@ -265,8 +261,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

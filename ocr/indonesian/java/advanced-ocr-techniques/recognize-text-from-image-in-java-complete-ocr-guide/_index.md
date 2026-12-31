@@ -53,10 +53,6 @@ title: Mengenali teks dari gambar di Java – panduan OCR lengkap
 url: /id/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar di Java – panduan OCR lengkap
 
 Jika Anda perlu **mengenali teks dari gambar** dalam aplikasi Java, tutorial ini menunjukkan secara tepat caranya. Pada akhir panduan Anda akan dapat mengekstrak teks dari file gambar, meningkatkan akurasi OCR, dan menjalankan OCR pada aset PNG dengan dukungan multi‑core dan GPU.
@@ -218,8 +214,6 @@ Karena mesin sudah dikonfigurasi untuk multi‑core dan GPU, loop ini dapat memp
 
 Menggabungkan semua komponen, berikut kelas mandiri yang dapat Anda salin‑tempel ke IDE, tambahkan dependensi Maven yang tepat, dan jalankan segera:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -227,8 +221,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [gambar ke teks java: Konversi Gambar ke Teks dengan Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

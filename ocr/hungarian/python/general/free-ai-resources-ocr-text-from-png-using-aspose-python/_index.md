@@ -24,10 +24,6 @@ title: 'Ingyenes AI erőforrások: OCR szöveg PNG-ből Aspose Python használat
 url: /hu/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingyenes AI erőforrások: OCR szöveg PNG‑ből Aspose Python‑nal
 
 Gondoltad már, hogyan lehet szöveget kinyerni egy PNG‑ből anélkül, hogy felhőszolgáltatásért fizetnél? **Ingyenes AI erőforrások** teszik ezt lehetővé, és az Aspose OCR Python segítségével helyben, néhány sor kóddal megteheted. Ebben az útmutatóban végigvezetünk a teljes folyamaton – a PNG‑ből történő szövegfelismerés, egy Hugging Face modell letöltése, majd az ingyenes AI erőforrások felszabadítása.
@@ -37,7 +33,7 @@ Mindent lefedünk, ami szükséges: a szükséges csomagok, lépés‑ről‑lé
 ## Amire szükséged lesz
 
 - **Python 3.9+** – a kód típusjelöléseket használ, de korábbi 3.x verziókon is működik.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – a fő OCR motor.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – a fő OCR motor.  
 - **Internetkapcsolat** az első futtatáskor – a modell a Hugging Face‑ről töltődik le.  
 - **GPU** (opcionális) – beállítjuk a `gpu_layers=20`‑at, hogy a modell gyorsabban fusson, ha van CUDA.
 
@@ -209,8 +205,3 @@ Vedd észre, hogy a „recognize text from PNG” kifejezés tökéletesen olvas
 - **Integráció FastAPI‑val:** Az OCR végpont kitetítése mikro‑szolgáltatásként, továbbra is csak ingyenes AI erőforrásokat használva.  
 
 Ha érdekel, **hogyan lehet szöveget kinyerni** PDF‑ekből PNG‑ek helyett
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

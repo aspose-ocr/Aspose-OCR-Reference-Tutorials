@@ -31,7 +31,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -64,10 +64,6 @@ title: Получение координат ограничивающего пр
 url: /ru/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение координат ограничивающего прямоугольника из OCR в Python – Полное руководство
 
 Когда‑нибудь вам нужно было **получить координаты ограничивающего прямоугольника** для каждого слова в отсканированном счете, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах автоматизации необходимо определить расположение текста на изображении, чтобы выделить, замазать или передать его в последующий анализ. Хорошая новость? С несколькими строками кода на Python и Aspose.OCR вы можете получить как текст, **так и** его точное положение за один проход.
@@ -91,7 +87,7 @@ url: /ru/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - Установленный Python 3.8+ на вашем компьютере.  
 - Действующая лицензия Aspose.OCR для Python или бесплатная пробная версия (библиотека работает без лицензии, но добавляет водяной знак).  
-- `pip install aspose-ocr` (имя пакета в PyPI).  
+- `pip install aspose-ocr-python-java` (имя пакета в PyPI).  
 - Пример изображения с именем `invoice.png`, размещённый в папке, к которой вы можете обратиться.  
 
 Вот и всё — без тяжёлых фреймворков, без внешних сервисов. Приступим.
@@ -103,7 +99,7 @@ url: /ru/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 Сначала убедитесь, что пакет Aspose OCR и встроенный модуль `json` доступны. Модуль `json` поставляется с Python, поэтому нужно установить только Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Теперь импортируйте их в ваш скрипт:
@@ -281,17 +277,9 @@ img.show()
 
 Ниже приведён полный, готовый к запуску пример, объединяющий все шаги. Сохраните его как `extract_bboxes.py` и выполните `python extract_bboxes.py`.
 
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR — пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

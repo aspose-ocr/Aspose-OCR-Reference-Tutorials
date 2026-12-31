@@ -47,10 +47,6 @@ title: Python में PDF को OCR कैसे करें – छवि�
 url: /hi/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF को OCR कैसे करें – स्कैन किए गए चित्रों को खोज योग्य PDF में बदलें
 
 क्या आपने कभी सोचा है **PDF को OCR कैसे किया जाए** जब आपके पास केवल इनवॉइस या रसीद की स्कैन की हुई छवि है? आप अकेले नहीं हैं। कई कार्यालयों में आने वाले कागजात PNG या JPEG के रूप में आते हैं, और अगला कदम—उस सामग्री को खोज योग्य बनाना—एक ब्लैक‑बॉक्स जैसा लगता है।
@@ -276,8 +272,6 @@ if __name__ == "__main__":
 
 अपने इनवॉइस, रसीद या स्कैन किए हुए कॉन्ट्रैक्ट के साथ इसे आज़माएँ। यदि कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें या SDK की आधिकारिक डॉक्यूमेंटेशन देखें—वहाँ अक्सर अतिरिक्त उदाहरण होते हैं। Happy coding, और अब किसी भी इमेज को तुरंत खोज योग्य बनाने की नई क्षमता का आनंद लें! 
 
-![PDF को OCR करने का उदाहरण, मूल इमेज और searchable PDF ओवरले दिखाते हुए](placeholder.png "PDF को OCR करने का उदाहरण")
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -285,8 +279,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Esegui OCR su un'immagine con Aspose AI – Tutorial completo in Python
 url: /it/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine con Aspose AI – Tutorial Python Completo
 
 Ti sei mai chiesto come **run OCR on image** file senza combattere con API di basso livello? Non sei l'unico. In molti progetti—elaborazione di fatture, scansione di ricevute o digitalizzazione di vecchi documenti—ottenere testo pulito e ricercabile da un'immagine è il primo, e spesso il più difficile, passo.
@@ -62,7 +58,7 @@ Tutto qui—nessun motore OCR pesante, nessuna chiamata a servizi cloud esterni,
 Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Il pacchetto scarica il motore OCR core più lo spazio dei nomi leggero `aspose.ocr` che utilizzeremo durante tutto il tutorial.
@@ -246,11 +242,5 @@ Abbiamo eseguito con successo **run OCR on image** su file usando Aspose OCR, di
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai Testo da Immagine con Aspose OCR – Guida Passo‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Estrai testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Estrai Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

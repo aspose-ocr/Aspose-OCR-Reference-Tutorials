@@ -31,10 +31,6 @@ title: Kínai szöveg felismerése .NET OCR-rel – Teljes útmutató
 url: /hu/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kínai szöveg felismerése .NET OCR-rel – Teljes útmutató
 
 Valaha szükséged volt **kínai szöveg felismerésére** egy beolvasott dokumentumból, de nem akartál hálózati késleltetést? Nem vagy egyedül. Akár többnyelvű nyugtavételi szkenner, akár örökség‑megőrző eszközt építesz, a **szöveg képből történő kinyerése** helyben igazi áttörést jelent.
@@ -234,8 +230,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [kép szövegének felismerése Aspose OCR-rel több nyelvre](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Szöveg kinyerése képből – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

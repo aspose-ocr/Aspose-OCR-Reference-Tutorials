@@ -21,10 +21,6 @@ title: 如何对PDF进行OCR – 手写模式逐步指南
 url: /zh/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 上运行 OCR – 完整教程
 
 有没有想过 **如何在包含凌乱手写文字的多语言 PDF** 上运行 OCR？你并不孤单。在许多真实项目中——比如发票数字化或历史信件的归档——仅仅提取纯文本根本不够。本指南将准确展示如何在 PDF 上运行 OCR、加载 PDF OCR、切换到手写 OCR 模式，然后使用 **Hugging Face OCR 模型** 对拼写和语法进行修正。
@@ -48,8 +44,6 @@ url: /zh/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 - 清理 AI 资源以避免内存泄漏
 
 如果你曾尝试过普通的 OCR 引擎，却在手写笔记上得到乱码，那么 “handwritten OCR mode” 标志就是你一直缺少的改变游戏规则的功能。借助 Hugging Face 模型，你还能在不离开 Python 环境的情况下获得专业级的润色。
-
-![如何运行 OCR 工作流图](https://example.com/ocr-workflow.png "如何运行 OCR")
 
 *图片替代文字：如何运行 OCR 工作流图*
 
@@ -211,8 +205,3 @@ spell_corrector.free_resources()
 - 深入研究 Hugging Face 的量化技术，以进一步压缩模型体积。
 
 祝 OCR 开发愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

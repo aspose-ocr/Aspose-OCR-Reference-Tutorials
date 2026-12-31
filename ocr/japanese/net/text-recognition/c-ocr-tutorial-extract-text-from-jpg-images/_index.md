@@ -20,10 +20,6 @@ title: c# OCRチュートリアル：JPG画像からテキストを抽出する
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – 画像を編集可能なテキストに変換する
 
 クイックな概念実証のために **c# OCR tutorial** が必要だったことはありませんか、でもどこから始めればいいか分からなかった…？ あなただけではありません。レシートスキャナーを作るにせよ、文書アーカイブを構築するにせよ、単に画像からテキストへの変換を試すにせよ、*extract text from image* ファイルを取得できる能力は、すべての .NET 開発者にとって便利なスキルです。
@@ -173,8 +169,3 @@ public class OcrController : ControllerBase
 - OCR 出力を **Natural Language Processing** と組み合わせ、文書の自動タグ付けやデータベースへの自動入力を実装
 
 特定のシナリオについて質問がある、またはパイプラインをカスタマイズした経験を共有したい場合は、下のコメント欄にどうぞ—*c# OCR tutorial* の旅を最大限に活かすお手伝いをします！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Aspose OCR Java 예제 – 이미지 로드, 맞춤법 교정 및 OCR 처
 url: /ko/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 예제 – 이미지 로드, 맞춤법 교정 및 OCR 처리 완전 가이드
 
 실제로 바로 사용할 수 있는 **Aspose OCR Java 예제**가 필요하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 흐릿한 스크린샷을 보며 추출된 텍스트가 엉망인 이유를 고민하곤 합니다. 좋은 소식은 Aspose의 OCR 엔진에 이미 맞춤법 교정 기능이 내장되어 있으며, 필요에 따라 자체 단어 목록을 연결할 수도 있다는 점입니다. 이번 튜토리얼에서는 이미지 OCR을 로드하고, 교정 기능을 활성화하며, 선택적으로 사용자 사전을 설정하고, 최종적으로 이미지 OCR을 처리해 깔끔하고 읽기 쉬운 텍스트를 얻는 과정을 단계별로 살펴보겠습니다.  
@@ -184,8 +180,3 @@ The OCR engine has successfully recognized and corrected the content.
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/) → **Java에서 Aspose.OCR 라이선스 설정 및 확인 방법**
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/) → **Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 수행 방법**
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/) → **Aspose OCR Java 예제 – 이미지에서 라인 인식하기**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

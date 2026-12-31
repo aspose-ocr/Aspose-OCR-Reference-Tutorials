@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في جافا – الكشف التلقائي �
 url: /ar/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في Java – الكشف التلقائي عن اللغة واستخراج النص
 
 هل احتجت يومًا إلى معرفة **كيفية تنفيذ OCR** على صورة تمزج بين الإنجليزية والإسبانية وربما بعض الأحرف اليابانية؟ لست وحدك—المطورون يواجهون هذه العقبة باستمرار عندما يتعين على تطبيقاتهم قراءة النص من المستندات الممسوحة، الإيصالات، أو العلامات متعددة اللغات.  
@@ -223,8 +219,3 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 هل لديك سيناريو غير مغطى هنا؟ اترك تعليقًا، ولنحل المشكلة معًا. برمجة سعيدة!  
 
 ![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

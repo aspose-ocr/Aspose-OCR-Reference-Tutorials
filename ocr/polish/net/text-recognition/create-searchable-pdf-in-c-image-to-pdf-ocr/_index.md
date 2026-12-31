@@ -24,10 +24,6 @@ title: Utwórz przeszukiwalny PDF w C# – Obraz do PDF OCR
 url: /pl/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF w C# – Obraz do PDF OCR
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego dokumentu, ale nie wiedziałeś od czego zacząć? Nie jesteś w tym sam. W wielu procesach biurowych przeszukiwalny PDF stanowi różnicę między plikiem bez perspektyw a archiwum, które można przeszukiwać.  
@@ -185,8 +181,6 @@ Otwórz `output.pdf` i powinieneś móc wpisać dowolne słowo z oryginalnego TI
 
 ---
 
-![Przykład tworzenia przeszukiwalnego PDF](placeholder-image.png){: .align-center alt="przykład tworzenia przeszukiwalnego pdf"}
-
 *Powyższy zrzut ekranu pokazuje przeszukiwalny PDF otwarty w przeglądarce z aktywną ukrytą warstwą tekstu.*
 
 ---
@@ -240,8 +234,3 @@ Jeśli jesteś gotowy na dalsze kroki, spróbuj:
 
 * **Convert TIFF to PDF** dla nie‑przeszukiwalnych archiwów (po prostu pomiń krok OCR).  
 * Eksperymentuj z **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'OCR koreai kép: Teljes útmutató a képek szövegének kinyeréséhez'
 url: /hu/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Koreai Kép – Teljes útmutató a szöveg képekből történő kinyeréséhez
 
 Valaha szükséged volt **OCR Korean image**-re, de nem tudtad, melyik könyvtár tudja megbízhatóan kezelni a Hangult? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál **how to extract text**-et kinyerni a koreai táblákról, menükből vagy beolvasott dokumentumokból.  
@@ -226,8 +222,3 @@ Most már **how to extract text**-et tudsz végezni koreai táblákból, menükb
 **Ready to level up?** Próbáld megcserélni a `Language.Korean`-t `Language.Arabic` vagy `Language.Tamil` értékre, hogy lásd, a ugyanaz a folyamat hogyan **recognize text from image** más írásrendszerekben. Vagy kísérletezz a `ocrEngine.Config` tulajdonságokkal a zajos beolvasások teljesítményének finomhangolásához.  
 
 Boldog kódolást, és legyen az OCR eredményed mindig tiszta és pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

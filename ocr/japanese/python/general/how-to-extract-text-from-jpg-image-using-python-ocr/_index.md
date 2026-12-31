@@ -31,10 +31,6 @@ title: Python OCR を使用して JPG 画像からテキストを抽出する方
 url: /ja/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG画像からテキストを抽出する方法（Python OCR使用）
 
 JPG画像からテキストを **迅速に抽出したい** 場合、このガイドでは基本的なOCRとAI駆動の補正を組み合わせた完全なPythonワークフローを紹介します。チュートリアルの最後までに、任意のJPG写真からクリーンで検索可能なテキストを生成する実行可能なスクリプトが手に入ります。
@@ -214,10 +210,4 @@ Happy coding, and enjoy turning pictures into searchable text!
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [画像からテキストへ変換: Aspose OCR (Python) を使用して画像からテキストを抽出](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [請求書でOCRを実行する方法 – Pythonで画像からテキストを抽出](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

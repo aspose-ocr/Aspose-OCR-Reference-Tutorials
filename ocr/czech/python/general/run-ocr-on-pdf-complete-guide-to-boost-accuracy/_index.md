@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Naučte se, jak spustit OCR na PDF a zlepšit přesnost OCR pomocí modelu
   Hugging Face. Krok za krokem nastavení, načtení PDF pro OCR a konfigurace modelu
   Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -43,10 +43,6 @@ tags:
 title: Proveďte OCR na PDF – Kompletní průvodce ke zvýšení přesnosti
 url: /cs/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Spusťte OCR na PDF – Kompletní průvodce ke zvýšení přesnosti
 
@@ -190,7 +186,7 @@ Všimněte si, jak AI‑vylepšená verze opravila záměny nuly a písmen (`Inv
 
 ## Volitelné: Vizualizace procesu
 
-Níže je jednoduchý diagram, který znázorňuje tok. Alt‑text obsahuje hlavní klíčové slovo pro SEO.
+Níže je jednoduchý diagram, který znázorňuje tok.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -250,7 +246,6 @@ Nebojte se experimentovat — vyměňte ID repozitáře modelu za novější
 
 Pokud jste šli krok za krokem, máte nyní solidní základ pro tvorbu robustních, AI‑vylepšených dokumentových řešení.
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -258,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Come raddrizzare l'immagine in C# – Guida completa alla pre‑elaborazi
 url: /it/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine in C# – Guida completa al pre‑processing OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di inviarla a un motore OCR? Forse hai provato a riconoscere il testo da un'immagine e hai ottenuto un risultato incomprensibile perché la foto è stata scattata di lato. È un problema comune, soprattutto quando si tratta di ricevute scannerizzate, moduli o qualsiasi documento che non è perfettamente piatto.
@@ -230,8 +226,3 @@ Buona programmazione, e che i tuoi risultati OCR siano cristallini!
 - [Preprocessa l'immagine OCR con i filtri Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Come impostare il valore di soglia nel riconoscimento OCR di immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

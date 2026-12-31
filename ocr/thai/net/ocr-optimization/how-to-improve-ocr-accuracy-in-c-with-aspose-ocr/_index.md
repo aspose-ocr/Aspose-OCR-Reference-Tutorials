@@ -22,10 +22,6 @@ title: วิธีปรับปรุงความแม่นยำขอ�
 url: /th/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR ใน C# ด้วย Aspose OCR
 
 เคยสงสัย **วิธีปรับปรุง OCR** เมื่อสแกนของคุณออกมาดูเหมือนเป็นกลุ่มข้อความสับสนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับหน้าที่เอียง, พื้นหลังที่มีเสียงรบกวน, และข้อความที่คอนทราสต์ต่ำ ข่าวดีคือ? ด้วยการปรับแต่งเชิงกลยุทธ์เล็กน้อย คุณสามารถเพิ่มอัตราความสำเร็จของการสกัดข้อความได้อย่างมาก
@@ -203,8 +199,3 @@ namespace AsposeOcrDemo
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองนำผลลัพธ์ OCR ไปตรวจสอบด้วย spell‑checker, หรือประมวลผลชุด PDF จำนวนมากด้วย `Parallel.ForEach` เพื่อความเร็ว คุณยังสามารถสำรวจ Aspose OCR Cloud API หากต้องการประมวลผลภาพในระดับใหญ่
 
 มีคำถามเกี่ยวกับประเภทไฟล์เฉพาะหรืออยากเห็นวิธีทำงานกับ multi‑page TIFFs หรือไม่? แสดงความคิดเห็นด้านล่าง—ยินดีช่วยคุณผลักดันความแม่นยำของ OCR ให้สูงขึ้นต่อไป!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Java OCR için GPU'yu nasıl etkinleştirirsiniz – adım adım kılavuz
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR için GPU'yu nasıl etkinleştirirsiniz – adım adım kılavuz
 
 Java ile görüntülerden metin çıkarırken **GPU'yu nasıl etkinleştirirsiniz** sorusunun cevabını arıyorsanız doğru yerdesiniz. GPU hızlandırması, OCR işleme süresini birkaç saniyeden bir saniyenin çok altına düşürebilir, özellikle yüksek çözünürlüklü taramalarda. Bu kılavuzda Aspose OCR'ı kurmayı, GPU cihazını yapılandırmayı ve GPU destekli ve sadece CPU çalışan makinelerde güvenilir şekilde çalışan tam bir metin çıkarma programını çalıştırmayı adım adım göstereceğiz.
@@ -135,7 +131,6 @@ Koddan referans verebileceğiniz bir klasöre yüksek çözünürlüklü bir dos
 
 > **İpucu:** Ayrı bir GPU'su olmayan bir dizüstü bilgisayarda test ediyorsanız, kod hâlâ çalışır; motor otomatik olarak CPU'ya geri döner.
 
-![GPU'yu etkinleştirme illüstrasyonu](placeholder.png "GPU hızlandırmalı Java OCR pipeline'ını gösteren diyagram – GPU'yu etkinleştirme")
 [GPU'yu etkinleştirme illüstrasyonu](placeholder.png "GPU hızlandırmalı Java OCR pipeline'ını gösteren diyagram – GPU'yu etkinleştirme")
 
 ## Adım 2 – OCR motorunu oluşturun ve görüntüyü yükleyin (görüntüden metin çıkarma)
@@ -254,11 +249,6 @@ C: Üretim dağıtımları için ticari bir Aspose OCR lisansı gereklidir; geli
 **Test Edildi:** Aspose OCR 24.11 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -276,11 +266,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [Aspose Ocr Java Örneği GPU ile Görüntüden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [GPU Hızlandırmalı Java Ocr ile Görüntüden Metin Tanıma](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU Hızlandırmalı Ocr Eğitim Java Rehberi Hızlı Görüntüden Metne](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

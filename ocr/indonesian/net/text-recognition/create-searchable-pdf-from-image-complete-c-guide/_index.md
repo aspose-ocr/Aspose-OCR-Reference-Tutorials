@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar – Panduan Lengkap C#
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari PNG yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek—misalnya digitalisasi faktur atau pengarsipan manual lama—kemampuan mengubah gambar menjadi PDF yang dapat Anda cari benar‑benar merupakan perubahan besar.  
@@ -239,8 +235,3 @@ Anda baru saja belajar cara **membuat PDF yang dapat dicari** dari gambar PNG me
 Mulai dari sini, silakan bereksperimen dengan konversi batch, bahasa yang berbeda, atau kompresi yang lebih ketat—apa pun yang sesuai dengan alur kerja Anda. Jika Anda menemukan kejanggalan, forum Aspose dan dokumentasi API adalah sumber yang solid, tetapi langkah‑langkah inti di atas akan mencakup 90 % dari kasus penggunaan umum.
 
 Selamat coding, dan semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

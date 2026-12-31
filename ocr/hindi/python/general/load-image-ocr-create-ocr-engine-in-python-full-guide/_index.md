@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python के साथ तेज़ी से इमेज OCR लोड करें। जानें कि OCR इंजन कैसे बनाएं,
   त्रुटियों को कैसे संभालें, और चरण‑दर‑चरण ट्यूटोरियल में टेक्स्ट कैसे निकालें।
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: छवि लोड OCR – पाइथन में OCR इंजन बनाएं – पूर्ण मार्गदर्शिका
 url: /hi/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Load Image OCR – Python में OCR Engine बनाएं
 
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - OCR आउटपुट को डेटाबेस या सर्च इंडेक्स में इंटीग्रेट करें ताकि दस्तावेज़‑रिट्रीवल उपयोग मामलों को सपोर्ट किया जा सके।
 
 कोई प्रश्न या अजीब केस जिसका आप सामना कर रहे हैं? नीचे कमेंट छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

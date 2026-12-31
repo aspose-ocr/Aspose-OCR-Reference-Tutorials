@@ -24,10 +24,6 @@ title: Cách Sử Dụng Aspose OCR Với GPU – Hướng Dẫn Từng Bước
 url: /vi/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose OCR với GPU – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần xử lý một đống hoá đơn đã quét nhanh chóng, nhưng CPU lại bị nghẽn? Đó là một vấn đề phổ biến khi bạn đang cố gắng **how to use aspose** cho OCR ở quy mô lớn. Trong hướng dẫn này, chúng tôi sẽ dẫn bạn qua một ví dụ thực tế cho thấy **how to use aspose** để nhận dạng văn bản từ các tệp jpg, trích xuất văn bản từ hình ảnh, và khai thác tối đa GPU của bạn.
@@ -204,8 +200,3 @@ Tất cả các mở rộng này dựa trên nền tảng bạn vừa thiết l�
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới hoặc nhắn tin trên diễn đàn cộng đồng Aspose. GPU đã sẵn sàng—hãy làm cho OCR nhanh như chớp.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

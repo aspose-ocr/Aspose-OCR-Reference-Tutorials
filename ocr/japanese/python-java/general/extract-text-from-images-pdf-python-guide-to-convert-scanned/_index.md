@@ -29,10 +29,6 @@ title: 画像PDFからテキストを抽出 – スキャンした文書をテ�
 url: /ja/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像PDFからテキスト抽出 – スキャンした文書をテキストに変換するPythonガイド
 
 何度も **画像PDFからテキストを抽出** したくて、何時間も手入力するのに疲れたことはありませんか？このガイドでは、シンプルな非同期OCRワークフローを使って **スキャンした文書をテキストに変換** する方法をPythonで紹介します。  
@@ -47,8 +43,6 @@ url: /ja/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - 結果を取得し、元ファイルと組み合わせて、きれいに出力する方法。  
 
 **前提条件**: Python 3.8以上、`asyncio` または `concurrent.futures` の基本的な理解、そして例で使用しているような `OcrEngine` クラスを提供するOCRライブラリ（例: Aspose.OCR、Tesseractラッパー、またはカスタムラッパー）。重いセットアップは不要で、ライブラリをインストールすればすぐに使用できます。
-
-![画像PDFからテキスト抽出](https://example.com/placeholder.png "OCR出力のスクリーンショット – 画像PDFからテキスト抽出")
 
 ## 画像PDFからテキスト抽出 – OCRエンジンの設定
 
@@ -204,11 +198,5 @@ if __name__ == "__main__":
 
 以下のチュートリアルは本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、追加のAPI機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
 
-- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [フォルダー上での OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR を使用した画像からのテキスト抽出 – 許可文字](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

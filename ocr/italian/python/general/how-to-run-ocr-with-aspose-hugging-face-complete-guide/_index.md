@@ -23,10 +23,6 @@ title: Come eseguire OCR con Aspose e Hugging Face – Guida completa
 url: /it/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR con Aspose & Hugging Face – Guida completa
 
 Ti sei mai chiesto **come eseguire OCR** su una pila di documenti scansionati senza passare ore a regolare le impostazioni? Non sei il solo. In molti progetti, gli sviluppatori devono **riconoscere il testo dalle scansioni** rapidamente, ma si imbattono in download dei modelli e post‑processing.
@@ -36,13 +32,11 @@ Buone notizie: questo tutorial ti mostra una soluzione pronta all'uso che **util
 ## Cosa ti serve
 
 - Python 3.8+ (il codice usa le f‑string, quindi le versioni più vecchie non vanno bene)
-- Pacchetto `aspose-ocr` (installalo con `pip install aspose-ocr`)
+- Pacchetto `aspose-ocr` (installalo con `pip install aspose-ocr-python-net`)
 - Accesso a Internet per il download del modello al primo avvio  
 - Una cartella di scansioni immagine (`.png`, `.jpg` o `.tif`)
 
 Tutto qui—nessun binario extra, nessuna manipolazione manuale del modello. Iniziamo.
-
-![esempio di come eseguire OCR](https://example.com/ocr-demo.png "esempio di come eseguire OCR")
 
 ## Passo 1: Importa le classi Aspose OCR e configura l'ambiente
 
@@ -174,8 +168,3 @@ Sentiti libero di sperimentare—cambia modello, regola `gpu_layers` o aggiungi 
 ---
 
 *Buon coding! Se incontri problemi, lascia un commento qui sotto o consulta la documentazione di Aspose OCR per opzioni di configurazione più approfondite.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

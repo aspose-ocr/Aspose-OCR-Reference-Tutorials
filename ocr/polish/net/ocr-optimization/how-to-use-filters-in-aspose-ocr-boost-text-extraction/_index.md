@@ -23,10 +23,6 @@ title: Jak używać filtrów w Aspose OCR – zwiększ wydobycie tekstu
 url: /pl/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać filtrów w Aspose OCR – zwiększ wydobycie tekstu
 
 Zastanawiałeś się kiedyś **jak używać filtrów**, aby uzyskać czystsze wyniki przy odczytywaniu tekstu z obrazu? Nie jesteś sam — wielu programistów napotyka problemy, gdy szumy na paragonach lub przekrzywione skany psują wynik OCR. Dobrą wiadomością jest to, że Aspose OCR oferuje kilka filtrów wstępnego przetwarzania, które mogą znacząco **poprawić dokładność OCR** bez konieczności pisania własnego kodu przetwarzania obrazu.
@@ -166,8 +162,6 @@ Powinieneś zobaczyć coś bardzo zbliżonego do tego, z minimalną liczbą lite
 
 ## Podsumowanie wizualne
 
-![Zrzut ekranu wyjścia silnika OCR pokazujący wyodrębniony tekst po zastosowaniu filtrów](https://example.com/ocr-output.png "Wyjście OCR po użyciu filtrów")
-
 *Alt text: Zrzut ekranu wyjścia silnika OCR pokazujący wyodrębniony tekst po zastosowaniu filtrów.*
 
 ---
@@ -218,8 +212,3 @@ Wszystkie te tematy opierają się na tej samej podstawie: **jak używać filtr�
 ---
 
 *Miłego kodowania! Jeśli napotkasz problem lub masz sprytną kombinację filtrów do podzielenia się, zostaw komentarz poniżej. Kontynuujmy dyskusję.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

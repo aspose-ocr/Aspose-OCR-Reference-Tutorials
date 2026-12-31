@@ -24,10 +24,6 @@ title: Jalankan OCR pada Gambar dengan Java – Ekstrak Teks Thai dari PNG
 url: /id/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Java – Tutorial Lengkap
 
 Pernah bertanya-tanya bagaimana **menjalankan OCR pada gambar** langsung dari kode Java? Mungkin Anda memiliki koleksi struk Thailand, dokumen yang dipindai, atau tangkapan layar dan Anda membutuhkan teksnya tanpa harus mengetiknya secara manual. Itu adalah masalah umum, terutama ketika sumbernya berupa PNG dan bahasanya bukan Latin.  
@@ -214,8 +210,3 @@ Dari sini Anda dapat:
 Cobalah dengan gambar Anda sendiri—sesuaikan pengaturan preprocessing, bereksperimen dengan format file berbeda, dan lihat seberapa kuat solusi ini dalam alur kerja dunia nyata Anda.
 
 Selamat coding, semoga pipeline OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

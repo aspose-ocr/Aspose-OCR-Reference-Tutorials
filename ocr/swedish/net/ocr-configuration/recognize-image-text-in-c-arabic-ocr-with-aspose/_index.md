@@ -24,10 +24,6 @@ title: igenkänna bildtext i C# – Arabisk OCR med Aspose
 url: /sv/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna bildtext i C# – Arabisk OCR med Aspose
 
 Har du någonsin behövt **igenkänna bildtext** från ett kvitto skrivet på arabiska men var osäker på var du skulle börja? Du är inte ensam—många utvecklare stöter på samma problem när de hanterar skript som skrivs från höger till vänster. I den här handledningen går vi igenom ett komplett, färdigt att köra C# OCR‑exempel som extraherar arabisk text, automatiskt laddar ner den erforderliga språkmodellen och skriver ut resultatet i konsolen.
@@ -217,8 +213,3 @@ Från och med nu kan du utforska:
 - Att utöka lösningen till andra höger‑till‑vänster‑språk såsom hebreiska eller persiska.
 
 Ge det ett försök, justera förbehandlingsalternativen, och låt OCR:n göra det tunga arbetet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

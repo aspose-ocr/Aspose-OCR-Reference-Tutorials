@@ -22,10 +22,6 @@ title: 이미지를 인식하는 방법 – 이미지 인식 파이프라인 자
 url: /ko/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 인식 방법 – 이미지 인식 파이프라인 자동화
 
 천 줄이 넘는 코드를 작성하지 않고 **이미지를 인식하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 수십에서 수백 장의 사진을 처리해야 할 때 같은 장벽에 부딪히곤 합니다. 좋은 소식은? 몇 가지 간단한 단계만으로 배치 처리하고 실행하며 자동으로 정리되는 완전한 이미지 인식 파이프라인을 구축할 수 있다는 것입니다.
@@ -238,8 +234,3 @@ free_resources()
 - CSV 라이터를 클라우드 스토리지 버킷에 연결해 **이미지 인식 자동화**를 분산 워커에서도 수행하도록 합니다.  
 
 실험하고, 오류를 만들고, 다시 고쳐 보세요—그것이 이미지 인식 파이프라인을 진정으로 마스터하는 방법입니다. 문제가 발생하거나 개선 아이디어가 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

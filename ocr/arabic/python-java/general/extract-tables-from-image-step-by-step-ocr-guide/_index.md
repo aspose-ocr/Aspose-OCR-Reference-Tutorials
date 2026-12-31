@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: استخراج الجداول من الصورة وتحويل الصورة إلى جدول بيانات باستخدام OCR
   في بايثون. تعلم كيفية تحميل الصورة للـ OCR، قراءة الجداول واستخراج بيانات الجدول.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -21,10 +21,6 @@ tags:
 title: استخراج الجداول من الصورة – دليل OCR خطوة بخطوة
 url: /ar/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج الجداول من الصورة – دليل OCR كامل
 
@@ -255,8 +251,3 @@ Row2Col1   Row2Col2   Row2Col3
 ما الخطوة التالية؟ جرّب إمداد محرك OCR بصفحة PDF محوّلة إلى صورة، أو جرب لغات وخطوط مختلفة. يمكنك أيضًا توجيه الـ DataFrames مباشرة إلى قاعدة بيانات أو أداة تقارير—الخيال هو الحد.
 
 إذا وجدت هذا الدليل مفيدًا، لا تتردد في مشاركته، وضع نجمة على المستودع الذي يستضيف الـ SDK، أو ترك تعليق بأفكارك الخاصة. برمجة سعيدة، ولتكون جداولك دائمًا مُستخرجة بدقة! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

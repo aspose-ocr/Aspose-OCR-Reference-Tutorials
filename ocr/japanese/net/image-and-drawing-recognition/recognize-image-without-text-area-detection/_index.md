@@ -8,10 +8,6 @@ url: /ja/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG からテキストを抽出する方法（テキスト領域検出なし）
 
 ## はじめに
@@ -149,19 +145,18 @@ A4: [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) で質問したり、�
 
 A5: はい、短期テストや評価用の一時ライセンスを [here](https://purchase.aspose.com/temporary-license/) から取得できます。
 
-## 追加のよくある質問
-
-**Q: マルチページ PDF から **how to recognize text** するには？**  
+### Q6: マルチページ PDF から how to recognize text するには？
 A: 各 PDF ページを画像（例: PNG）に変換し、同じ `RecognizeImage` メソッドを各ページに対して実行します。
 
-**Q: Aspose.OCR は手書きメモの **text extraction .net** をサポートしていますか？**  
+### Q7: Aspose.OCR は手書きメモの text extraction .net をサポートしていますか？
 A: エンジンは手書き文字認識を備えていますが、結果は画像品質と筆跡の明瞭さに依存します。
 
-**Q: 大量の **extract text from png** ファイルを処理するベストプラクティスは？**  
+### Q8: 大量の extract text from png ファイルを処理するベストプラクティスは？
 A: フォルダー内のすべての PNG ファイルを列挙し、各ファイルに対して `RecognizeImage` を呼び出し、結果を CSV やデータベースに保存するループを作成します。
 
-**Q: 特定フォント向けに OCR エンジンをカスタマイズできますか？**  
-A: はい、`AsposeOcr` インスタンスの `Language` と `RecognitionOptions` プロパティを設定して認識精度を調整できます。
+### Q9: 特定フォント向けに OCR エンジンをカスタマイズできますか？
+
+A9: はい、`AsposeOcr` インスタンスの `Language` と `RecognitionOptions` プロパティを設定して認識精度を調整できます。
 
 ## 結論
 
@@ -172,10 +167,3 @@ A: はい、`AsposeOcr` インスタンスの `Language` と `RecognitionOptions
 **最終更新日:** 2026-02-22  
 **テスト環境:** Aspose.OCR for .NET 24.11  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

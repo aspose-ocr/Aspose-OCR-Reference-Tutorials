@@ -22,10 +22,6 @@ title: c# OCR οδηγός – Εξαγωγή αραβικού κειμένου 
 url: /el/net/text-recognition/c-ocr-tutorial-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Εξαγωγή Αραβικού Κειμένου από Εικόνες
 
 Έχετε ποτέ χρειαστεί ένα **c# ocr tutorial** που να λειτουργεί πραγματικά με αραβικά έγγραφα; Δεν είστε μόνοι. Σε πολλά έργα συναντάμε εμπόδιο όταν προσπαθούμε να **εξαγωγή αραβικού κειμένου** από μια σαρωμένη εικόνα, και τα συνηθισμένα αποσπάσματα “image to text c#” είτε παραβλέπουν τη γλώσσα είτε απαιτούν τεράστια διαμόρφωση.  
@@ -211,10 +207,3 @@ System.IO.File.WriteAllText("output.txt", ocrResult.Text);
 Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική δουλειά, και απολαύστε τη μετατροπή εικόνων σε αναζητήσιμο κείμενο!  
 
 ---
-
-![c# ocr tutorial extracting Arabic text from picture](https://example.com/placeholder-image.jpg "c# ocr tutorial – extract arabic text from image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

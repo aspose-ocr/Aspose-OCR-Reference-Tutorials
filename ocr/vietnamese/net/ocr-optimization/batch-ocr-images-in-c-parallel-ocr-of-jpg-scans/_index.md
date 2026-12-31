@@ -25,10 +25,6 @@ title: OCR Hình ảnh Hàng loạt trong C# – OCR Song song các ảnh JPG
 url: /vi/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Images in C# – Parallel OCR of JPG Scans
 
 Bạn đã bao giờ cần **batch OCR images** nhưng không chắc làm sao để mở rộng công việc trên nhiều tệp? Bạn không đơn độc—các nhà phát triển thường gặp khó khăn khi cố gắng đọc văn bản từ các bản scan từng cái một. Tin tốt là với Aspose OCR bạn có thể **extract text from jpg** files, **read text from scans**, và **process image list** các mục một cách song song chỉ với vài dòng C#.
@@ -214,10 +210,3 @@ Chúng ta vừa trình diễn một quy trình **batch OCR images** sạch sẽ,
 Sẵn sàng cho bước tiếp theo? Hãy thử đổi ngôn ngữ sang tiếng Pháp, thêm chuyển đổi PDF‑to‑image, hoặc lưu văn bản OCR vào cơ sở dữ liệu. Mô hình vẫn giữ nguyên: khởi tạo một lần, đưa vào danh sách, và để Aspose thực hiện công việc nặng trong chế độ song song.
 
 Có câu hỏi hoặc muốn chia sẻ cách tùy biến của bạn? Để lại bình luận bên dưới, và chúc bạn lập trình vui! 
-
-![Luồng xử lý batch OCR hình ảnh](https://example.com/placeholder.png "Sơ đồ minh họa quy trình batch OCR hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

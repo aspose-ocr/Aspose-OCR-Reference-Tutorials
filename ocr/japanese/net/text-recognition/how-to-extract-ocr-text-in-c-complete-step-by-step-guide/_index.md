@@ -20,10 +20,6 @@ title: C#でOCRテキストを抽出する方法 – 完全ステップバイス
 url: /ja/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRテキストを抽出する方法 – 完全ステップバイステップガイド
 
 スキャンしたフォームから **OCR を抽出** する方法を、カスタムパーサーを書いて何時間も費やすことなく知りたくありませんか？ あなただけではありません。請求書処理、パスポートスキャン、古いアーカイブのデジタル化など、実際のプロジェクトでは画像ファイルからテキストを確実に取り出す手段が必要です。良いニュースは、Aspose.OCR を使えば C# の数行で実現できることです。
@@ -247,10 +243,3 @@ C# で画像から OCR テキストを抽出する方法を習得しました。
 次のステップは？ スキャンした請求書のバッチを同じパイプラインに流し込んだり、別言語パックで実験したり、JSON 出力を検索可能なデータベースに統合したりしてみてください。可能性は無限大です。このコードがその出発点です。
 
 このガイドが役立ったら、チームと共有したり、リポジトリにスターを付けたり、OCR 成功体験をコメントで教えてください。Happy coding!
-
-![OCR抽出例](https://example.com/ocr-demo.png "OCR抽出例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

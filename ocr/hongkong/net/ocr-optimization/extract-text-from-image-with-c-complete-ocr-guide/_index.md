@@ -20,10 +20,6 @@ title: 使用 C# 從圖片提取文字 – 完整 OCR 指南
 url: /zh-hant/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 完整 OCR 指南
 
 是否曾需要**從圖像提取文字**，卻發現結果錯誤百出？你並不孤單；噪點多、傾斜的照片會讓即使是最好的 OCR 引擎也只能猜測。好消息是，只要做幾個前置處理步驟，就能大幅提升準確度，最終取得乾淨、可搜尋的文字。
@@ -40,8 +36,6 @@ url: /zh-hant/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-g
 就這樣。無需額外函式庫，亦不需要大型影像處理框架。Aspose.OCR 內建的濾鏡已涵蓋最常見的問題。
 
 ---
-
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
 
 *圖片說明文字：使用 Aspose OCR 流程圖說明從圖像提取文字。*
 
@@ -224,8 +218,3 @@ A: 當然可以。Aspose.OCR 為跨平台套件，只要在 Linux 主機上安�
 準備好接受下一個挑戰了嗎？試著把擷取出的文字餵入全文搜尋索引，或透過調整去噪強度來處理手寫筆記。只要掌握了 OCR 前置處理的基礎，未來的可能性無限。
 
 如果你覺得本教學對你有幫助，歡迎在 GitHub 上給予星標、與同事分享，或在下方留下評論。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

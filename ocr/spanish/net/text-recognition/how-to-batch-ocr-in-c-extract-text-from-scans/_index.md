@@ -24,10 +24,6 @@ title: Cómo realizar OCR por lotes en C# – Extraer texto de escaneos
 url: /es/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR por lotes en C# – Extraer texto de escaneos
 
 ¿Alguna vez te has preguntado **cómo hacer OCR por lotes** cuando tienes una carpeta llena de PDFs o JPEGs escaneados? No eres el único que mira una montaña de imágenes y piensa: “Tiene que haber una forma más rápida de extraer el texto”. En este tutorial recorreremos una solución práctica que no solo te permite **extraer texto de escaneos**, sino que también acelera el proceso con aceleración GPU y paralelismo.
@@ -242,8 +238,3 @@ Ahora dispones de una forma sólida y lista para producción de **cómo hacer OC
 - **Encapsular la aplicación de consola en un Windows Service** para monitorear continuamente una carpeta de llegada.
 
 Siéntete libre de experimentar, ajustar el nivel de paralelismo o cambiar el modelo de idioma. Si encuentras algún problema, deja un comentario abajo—¡feliz OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

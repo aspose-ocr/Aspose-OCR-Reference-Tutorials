@@ -22,10 +22,6 @@ title: إصلاح أخطاء OCR في بايثون – دليل تنظيف نص 
 url: /ar/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إصلاح أخطاء OCR في بايثون – دليل تنظيف نص OCR
 
 هل سبق لك أن نظرت إلى فاتورة ممسوحة ضوئياً وفكرت، *“كيف أصلح أخطاء OCR قبل أن أدخلها إلى قاعدة البيانات الخاصة بي؟”* لست وحدك. في عالم أتمتة المستندات، حرف واحد غير مقروء يمكن أن يعرقل كامل الخط الإنتاجي، لذا فإن تعلم **كيفية تنظيف مخرجات OCR** أمر أساسي.  
@@ -214,8 +210,3 @@ test_correct_ocr_errors()
 ---
 
 *برمجة سعيدة، ولتظل خطوط OCR خالية من الأخطاء!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

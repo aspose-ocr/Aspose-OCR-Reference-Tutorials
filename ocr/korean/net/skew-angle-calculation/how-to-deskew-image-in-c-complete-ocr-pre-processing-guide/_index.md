@@ -22,10 +22,6 @@ title: C#에서 이미지 기울기 보정 방법 – 완벽한 OCR 전처리 �
 url: /ko/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정하기 – 완전한 OCR 전처리 가이드
 
 OCR 엔진에 넣기 전에 **이미지 기울기 보정** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 스캔한 문서는 종종 기울어져 있거나, 잡음이 있거나, 대비가 낮아 텍스트 인식에 방해가 됩니다.  
@@ -256,8 +252,3 @@ and the OCR engine has correctly read them.
 다음 단계는 필터 강도를 조정해 보거나, 순수 흑백 출력을 위해 `BinarizationFilter`를 추가하거나, 정리된 이미지를 downstream NLP 파이프라인에 연결해 보는 것입니다. 영수증, 여권, 역사 문서 등 다양한 경우에 동일한 패턴을 적용할 수 있습니다.
 
 **OCR을 다른 언어나 프레임워크에서 사용하는 방법**에 대해 궁금한 점이 있으면 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

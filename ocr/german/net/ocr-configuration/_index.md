@@ -10,10 +10,6 @@ url: /de/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Konfiguration
 
 ## Einführung
@@ -147,11 +143,6 @@ Erfahren Sie, wie Sie eingebettete Ressourcen in .NET auslesen und die Aspose-Li
 ### [Download des OCR-Sprachmodells in C# mit Aspose – Vollständige Anleitung](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Erfahren Sie, wie Sie das OCR-Sprachmodell in C# herunterladen und in Aspose.OCR integrieren.
 
-
-
-
-
-
 ### [Wie man GPU für Aspose OCR aktiviert – Schritt‑für‑Schritt‑Anleitung](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Erfahren Sie, wie Sie die GPU‑Unterstützung für Aspose OCR aktivieren und die Leistung Ihrer OCR‑Anwendungen steigern.
 ### [Bildtext in C# erkennen – Arabisches OCR mit Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
@@ -159,20 +150,8 @@ Erfahren Sie, wie Sie arabischen Text aus Bildern in C# mit Aspose OCR extrahier
 ### [Wie man die Aspose-Lizenz in C# setzt – Komplettanleitung](./how-to-set-aspose-license-in-c-complete-guide/)
 Erfahren Sie, wie Sie die Aspose-Lizenz in C# korrekt einbinden und die volle Funktionalität aktivieren.
 
-
-
-
-
-
-
 ### [So wenden Sie die Lizenz in Aspose OCR an – Schritt‑für‑Schritt C#‑Leitfaden](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Erfahren Sie, wie Sie die Lizenz in Aspose OCR für .NET aktivieren und Ihre Anwendung freischalten.
-
-
-
-
-
-
 
 ## Häufig gestellte Fragen
 
@@ -205,10 +184,3 @@ Zusammenfassend bieten diese OCR-Konfigurations-Tutorials ein ganzheitliches Ver
 Erfahren Sie, wie Sie in C# die unterstützten OCR-Sprachen ermitteln und optimal nutzen.
 ### [Wie man OCR-Sprachpakete herunterlädt und Text aus einem Bild extrahiert](./how-to-download-ocr-language-and-extract-text-from-an-image/)
 Laden Sie ein OCR‑Sprachpaket herunter und extrahieren Sie Text aus einem Bild.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

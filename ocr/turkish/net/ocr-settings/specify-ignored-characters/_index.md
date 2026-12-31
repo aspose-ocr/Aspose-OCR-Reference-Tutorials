@@ -7,10 +7,6 @@ weight: 14
 url: /tr/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Görüntü Tanıma'da Yoksayılan Karakterleri Belirleme
 
 ## giriiş
@@ -106,9 +102,3 @@ Cevap4: Aspose.OCR çok çeşitli dilleri destekler, bu da onu OCR görevleri i�
 ### S5: Aspose.OCR için geçici bir lisans satın alabilir miyim?
 
  Cevap5: Evet, geçici lisansa ihtiyacınız varsa alabilirsiniz.[Burada](https://purchase.aspose.com/temporary-license/) kısa süreli kullanım için.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

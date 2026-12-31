@@ -25,10 +25,6 @@ title: Jak poprawić OCR przy użyciu Aspose OCR i AI – przewodnik krok po kro
 url: /pl/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak poprawić OCR – Kompletny poradnik Aspose OCR & AI
 
 Zastanawiałeś się kiedyś, **jak poprawić wyniki OCR** przy skanowaniu zaszumionych faktur lub niskiej rozdzielczości paragonów? Nie jesteś sam. W wielu rzeczywistych projektach surowy tekst zwracany przez OCR jest pełen literówek, brakujących znaków lub po prostu bezsensowny. Dobra wiadomość? Łącząc Aspose OCR z jego AI post‑procesorem możesz znacząco zwiększyć dokładność, nie zmieniając istniejącego potoku.
@@ -46,7 +42,7 @@ W tym przewodniku przeprowadzimy praktyczny przykład, który pokaże **jak popr
 **Wymagania wstępne** – Potrzebujesz Pythona 3.8+ oraz aktywnej licencji Aspose OCR (lub darmowej wersji próbnej). Zainstaluj pakiet poleceniem:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 To wszystko. Zanurzmy się.
@@ -178,8 +174,3 @@ Masz teraz kompletny, end‑to‑end przykład, który pokazuje **jak poprawić 
 Gotowy na kolejny krok? Spróbuj zamienić przykładową fakturę na formularz odręczny, poeksperymentuj z większym modelem lub zintegrować ten przepływ z usługą webową przetwarzającą pliki w locie. Możliwości są nieograniczone, a podstawowy wzorzec — surowy OCR ➜ korekta AI — pozostaje ten sam.
 
 Miłego kodowania i niech Twój OCR zawsze czyta się jak ludzki tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

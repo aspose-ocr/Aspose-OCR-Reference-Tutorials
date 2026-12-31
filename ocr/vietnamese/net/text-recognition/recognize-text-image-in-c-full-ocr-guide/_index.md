@@ -31,10 +31,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Nhận dạng ảnh văn bản trong C# – Hướng dẫn OCR đầy đủ
 url: /vi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # nhận dạng văn bản trong hình ảnh bằng C# – Hướng dẫn OCR toàn diện
 
@@ -204,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![ví dụ nhận dạng văn bản trong hình ảnh](https://example.com/ocr-demo.png "Ảnh chụp màn hình đầu ra console OCR hiển thị kết quả nhận dạng văn bản trong hình ảnh")
-
 *Alt text:* **nhận dạng văn bản trong hình ảnh** từ một ứng dụng console OCR C#.
 
 ---
@@ -238,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Chuyển hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

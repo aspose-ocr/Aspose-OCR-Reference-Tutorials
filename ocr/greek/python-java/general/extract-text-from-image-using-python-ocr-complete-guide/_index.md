@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από εικόνα με Python OCR σε λίγα λεπτά. Ανακαλύψτε πολυγλωσσικό
   OCR εικόνας, αυτόματη ανίχνευση γλώσσας OCR και πώς να εξάγετε κείμενο OCR με ακρίβεια.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -49,10 +49,6 @@ tags:
 title: Απόσπαση κειμένου από εικόνα με Python OCR – Πλήρης οδηγός
 url: /el/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Κειμένου από Εικόνα με Python OCR – Πλήρης Οδηγός
 
@@ -193,8 +189,6 @@ Welcome to our multilingual brochure.
 
 Αντικαταστήστε το `multilang_page.png` με οποιαδήποτε εικόνα περιέχει κείμενο σε άλλες γλώσσες—χάρη στο **auto detect language OCR**, το script θα δώσει ακόμα μια λογική ετικέτα γλώσσας και το αντίστοιχο κείμενο.
 
-![Εξαγωγή κειμένου από εικόνα παράδειγμα](https://example.com/ocr-sample.png "Εξαγωγή κειμένου από εικόνα")
-
 ## Συμπέρασμα
 
 Τώρα ξέρετε ακριβώς **πώς να εξάγετε OCR κείμενο** από μια εικόνα, πώς να ενεργοποιήσετε το **auto detect language OCR**, και πώς να διαχειριστείτε σενάρια **πολυγλωσσικού OCR εικόνας** με ελάχιστο κώδικα. Δημιουργώντας ένα OCR engine instance, ενεργοποιώντας την αυτόματη ανίχνευση γλώσσας, και καλώντας το `recognize_image`, μπορείτε αξιόπιστα να εξάγετε τόσο τον αναγνωριστικό γλώσσας όσο και το ακατέργαστο κείμενο.
@@ -210,8 +204,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

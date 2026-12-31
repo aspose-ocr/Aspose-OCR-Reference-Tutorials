@@ -21,10 +21,6 @@ title: 使用批次 OCR 建立可搜尋的 PDF – C# 指南
 url: /zh-hant/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋 PDF（批次 OCR） – C# 教學
 
 曾經需要 **建立可搜尋的 PDF** 檔案，卻因為大量掃描圖像而卡在第一步嗎？你並不孤單——大多數開發者在面對雜亂的掃描、頁面傾斜或大量轉換時，都會遇到同樣的障礙。  
@@ -222,8 +218,3 @@ Aspose OCR 能直接接受 PDF；它會將每頁光柵化，套用相同的 **
 接下來的步驟是什麼？試著加入自訂命名規則、接上日誌框架以捕捉 OCR 信心分數，或是實驗其他 `ImageFilters`（如 `Sharpen()`）以提升淡文字的辨識度。Aspose OCR API 足夠彈性，能隨你的需求成長。
 
 祝開發順利，願你的 PDF 永遠可搜尋！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

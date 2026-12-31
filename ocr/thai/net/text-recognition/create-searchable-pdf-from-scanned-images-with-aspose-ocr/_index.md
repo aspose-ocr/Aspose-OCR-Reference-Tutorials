@@ -22,17 +22,11 @@ title: สร้าง PDF ที่ค้นหาได้จากภาพ�
 url: /th/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากภาพสแกนด้วย Aspose OCR
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากใบแจ้งหนี้ที่เป็นกระดาษเท่านั้นแต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? ด้วย Aspose OCR คุณสามารถ **สร้าง PDF ที่ค้นหาได้** ได้ในไม่กี่บรรทัดของ C#—ไม่ต้องใช้บริการภายนอก ไม่ต้องคัดลอก‑วางด้วยตนเอง  
 
 ในคู่มือนี้เราจะพาคุณผ่านทุกขั้นตอนที่จำเป็นเพื่อ **แปลงไฟล์ pdf ที่สแกน** ให้เป็น PDF ที่ค้นหาได้เต็มรูปแบบ อธิบายว่าทำไมแต่ละขั้นตอนจึงสำคัญ และแม้กระทั่งแสดงวิธี **ดึงข้อความจาก pdf** หากคุณต้องการสตริงดิบแทนการสร้าง PDF สุดท้าย เมื่อเสร็จแล้วคุณจะได้โค้ดส่วนนำกลับมาใช้ใหม่ที่จัดการกับปัญหา “PDF ที่มีเฉพาะภาพ” อย่างทั่วไปและเคล็ดลับสำหรับกรณีขอบ
-
-![สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR](image-placeholder.png "สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR")
 
 ## สิ่งที่คุณต้องมี
 
@@ -201,8 +195,3 @@ A: เวอร์ชันทดลองฟรีจำกัดที่ 20 �
 ## สรุป
 
 ตอนนี้คุณรู้วิธี **create searchable PDF** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

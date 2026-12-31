@@ -31,10 +31,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Szöveges kép felismerése C#-ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # szövegfelismerő kép C#‑ban – Teljes OCR útmutató
 
@@ -204,8 +198,6 @@ Console.WriteLine(text);
 
 ---
 
-![szövegfelismerő kép példa](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alternatív szöveg:* **recognize text image** output from a C# OCR console application.
 
 ---
@@ -236,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Aspose OCR ile PDF'yi OCR'lamak – Tam Adım Adım Kılavuz
 url: /tr/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Aspose OCR ile Nasıl OCR Yapılır – Tam Adım‑Adım Kılavuz
 
 Hiç **PDF'yi OCR yapmanın** komut satırı araçlarıyla uğraşmadan ya da pahalı SaaS hizmetlerine para ödeyerek nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—fatura otomasyonu, taranmış sözleşmelerin arşivlenmesi veya aranabilir bir bilgi tabanı oluşturma—PDF'lerden hızlı ve güvenilir bir şekilde metin çıkarmanız gerekir.  
@@ -178,8 +174,3 @@ Artık Aspose OCR for Java kullanarak **PDF'yi OCR yapmanın** tam, üretim‑ha
 Biraz deneyin, DPI veya dil ayarlarını değiştirin ve önceki opak PDF'lerinizin aranabilir varlıklara dönüşümünü izleyin. Daha ileri gitmek mi istiyorsunuz? JSON'u Elasticsearch'e indeksleyin ya da XML'i XSLT ile işleyerek özel raporlar oluşturun.
 
 İyi kodlamalar, PDF'leriniz her zaman okunabilir olsun! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: 如何在 Java 中使用 OCR 将图像转换为文本（手写笔记）
 url: /zh/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用手写笔记进行图像 OCR 转文本
 
 Ever wondered **how to OCR image to text** when the source is a scribbled grocery list or a meeting‑minute sketch? You’re not alone. In many real‑world apps, developers need to read handwritten notes and turn them into searchable text—no manual re‑typing required.  
@@ -316,20 +312,12 @@ Got questions about a particular edge case, or want to share how you integrated 
 
 ![how to OCR image example](/images/ocr-handwritten-example.png "how to OCR image of handwritten notes")
 
-**Last Updated:** 2026-09-28  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**最后更新：** 2026-09-28  
+**测试环境：** Aspose OCR for Java 24.11  
+**作者：** Aspose
 
 ## 相关教程
 
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

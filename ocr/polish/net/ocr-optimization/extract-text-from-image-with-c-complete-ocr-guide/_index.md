@@ -24,10 +24,6 @@ title: Wyodrębnij tekst z obrazu w C# – Kompletny przewodnik po OCR
 url: /pl/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny przewodnik OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale wyniki były pełne błędów? Nie jesteś sam; zaszumione, przechylone zdjęcie może zamienić nawet najlepszy silnik OCR w zgadywankę. Dobra wiadomość? Dzięki kilku krokom wstępnego przetwarzania możesz znacząco poprawić dokładność i w końcu uzyskać czysty, przeszukiwalny tekst.
@@ -44,8 +40,6 @@ W tym samouczku przejdziemy przez ładowanie obrazu do OCR, zastosowanie solidne
 To wszystko. Żadnych dodatkowych bibliotek, żadnych ciężkich frameworków przetwarzania obrazu. Aspose.OCR dostarcza wbudowane filtry, które obejmują najczęstsze problemy.
 
 ---
-
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
 
 *Image alt text: wyodrębnianie tekstu z obrazu przy użyciu ilustracji pipeline OCR Aspose*
 
@@ -228,8 +222,3 @@ Omówiliśmy wszystko, co potrzebne, aby **wyodrębnić tekst z obrazu** przy u�
 Gotowy na kolejny wyzwanie? Spróbuj przekazać wyodrębniony tekst do pełnotekstowego indeksu wyszukiwania lub poeksperymentuj z odręcznymi notatkami, dostosowując siłę odszumiania. Niebo jest granicą, gdy opanujesz podstawy wstępnego przetwarzania OCR.
 
 Jeśli ten samouczek okazał się pomocny, daj mu gwiazdkę na GitHubie, podziel się nim z kolegą lub zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

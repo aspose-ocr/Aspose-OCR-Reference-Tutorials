@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Konvertera bild till text snabbt—lär dig hur du extraherar text från
   en bild och känner igen text från PNG med Aspose OCR i Python. Steg‑för‑steg‑guide.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: 'Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)'
 url: /sv/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Konvertera bild till text – Komplett Python‑guide
 
@@ -241,8 +237,3 @@ Vi har gått igenom allt du behöver för att **konvertera bild till text** med 
 Redo för nästa steg? Prova att mata in en mapp med skannade kvitton i skriptet, eller integrera OCR‑utdata i en sökbar SQLite‑databas. Möjligheterna är oändliga, och med Aspose OCR har du en pålitlig motor under huven.
 
 Om du stöter på problem, lämna en kommentar nedan eller kolla in Aspose OCR‑dokumentationen för avancerade konfigurationsalternativ. Lycka till med kodandet, och njut av att förvandla bilder till sökbar text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

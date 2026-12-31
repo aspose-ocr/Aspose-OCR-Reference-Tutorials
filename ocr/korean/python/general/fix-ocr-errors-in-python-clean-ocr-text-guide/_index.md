@@ -22,10 +22,6 @@ title: Python에서 OCR 오류 수정 – OCR 텍스트 정리 가이드
 url: /ko/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이썬에서 OCR 오류 수정 – OCR 텍스트 정리 가이드
 
 스캔한 청구서를 보며 *“데이터베이스에 넣기 전에 OCR 오류를 어떻게 고쳐야 할까?”* 라고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 문서 자동화 세계에서는 하나의 잘못 읽힌 문자만으로도 전체 파이프라인이 중단될 수 있기 때문에 **OCR을 정리하는 방법**을 배우는 것이 필수적입니다.  
@@ -214,8 +210,3 @@ test_correct_ocr_errors()
 ---
 
 *코딩 즐겁게 하시고, OCR 파이프라인이 오류 없이 유지되길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

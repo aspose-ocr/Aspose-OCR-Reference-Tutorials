@@ -50,10 +50,6 @@ url: /hi/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ZIP अभिलेखों से OCR का उपयोग करके टेक्स्ट निकालने का तरीका Aspose.OCR for .NET के साथ
 
 इस ट्यूटोरियल में आप Aspose.OCR for .NET के साथ **ZIP अभिलेखों से OCR का उपयोग करके टेक्स्ट निकालने** के बारे में जानेंगे। चाहे आपको स्कैन की गई तस्वीरों को खोज योग्य स्ट्रिंग्स में बदलना हो, बड़े पैमाने पर इमेज इन्जेशन पाइपलाइन बनानी हो, या खोज योग्य दस्तावेज़ स्टोर बनाना हो, नीचे दिए गए चरण सभी चीज़ों को कवर करते हैं—लाइब्रेरी को इंस्टॉल करने से लेकर ZIP फ़ाइल के भीतर प्रत्येक इमेज के लिए पहचाने गए टेक्स्ट को प्रिंट करने तक।
@@ -238,11 +234,3 @@ A: प्रत्येक `RecognitionResult` में `Confidence` प्र
 - [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेजेज़ से टेक्स्ट निकालें](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET में लिस्ट के साथ बैच OCR इमेजेज़ कैसे करें](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [इमेजेज़ से टेक्स्ट निकालें – Aspose.OCR के साथ OCR सेटिंग्स](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

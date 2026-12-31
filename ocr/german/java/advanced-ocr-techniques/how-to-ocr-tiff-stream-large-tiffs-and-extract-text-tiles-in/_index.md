@@ -21,10 +21,6 @@ title: Wie man TIFFs OCRt – Große TIFFs streamen und Textkacheln in Java extr
 url: /de/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wie man tiff OCR macht – Große TIFFs streamen und Textkacheln extrahieren in Java
 
 Haben Sie sich jemals gefragt, **how to ocr tiff** Dateien, die zu groß sind, um sie auf einmal in den Speicher zu laden? Sie sind nicht der Einzige. Viele Entwickler stoßen an ihre Grenzen, wenn ihre TIFF‑Bilder in Dutzende von Kacheln aufgeteilt sind und der übliche Aufruf `ocrEngine.recognize()` einfach scheitert.  
@@ -227,8 +223,3 @@ Sie haben nun ein solides Verständnis davon, **how to ocr tiff** Dateien mit de
 Nächste Schritte? Tauschen Sie `"en"` gegen eine andere Sprache aus oder experimentieren Sie mit verschiedenen Bildformaten (`.png`, `.jpg`). Sie könnten das OCR‑Ergebnis auch direkt in einen Suchindex oder einen PDF‑Generator einspeisen. Das Muster bleibt gleich: streamen, zusammenfügen, erkennen.
 
 Haben Sie Fragen zur Skalierung auf Hunderte von Kacheln oder benötigen Sie Hilfe bei der Fehlerbehandlung? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: OCR uitvoeren op afbeelding met Aspose – Complete C#-gids
 url: /nl/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voer OCR uit op afbeelding met Aspose – Complete C# gids
 
 Heb je ooit **OCR op afbeelding** moeten uitvoeren, maar waren de resultaten wazig, ontbraken er tekens, of gewoonweg fout? Je bent niet de enige—het scannen van bonnetjes, facturen of handgeschreven notities wordt vaak een gokspel. In deze gids lopen we een praktische manier door om **afbeelding laden voor OCR**, deze op te schonen, en uiteindelijk **tekst uit bonnetje extraheren** met merkbaar **OCR-nauwkeurigheid verbeteren**.
@@ -267,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Hoe AspOCR te gebruiken: afbeelding preprocessen OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze met behulp van Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

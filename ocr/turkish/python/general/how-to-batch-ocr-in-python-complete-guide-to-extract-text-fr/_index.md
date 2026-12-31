@@ -28,10 +28,6 @@ title: Python'da Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma İ
 url: /tr/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Toplu OCR Nasıl Yapılır – Görsellerden Metin Çıkarma Tam Kılavuzu
 
 Python'da **toplu OCR nasıl yapılır** diye merak ediyorsanız, doğru yerdesiniz. Bu öğretici, **görsellerden metin çıkarmanın** ve **taratılmış sayfaları metne dönüştürmenin** tek bir OCR motoru örneği kullanarak hızlı bir yolunu gösterir. Artık bir dosyayı bir bir kopyalayıp yapıştırmak yok—kod ağır işi halletsin.
@@ -43,7 +39,7 @@ Python'da **toplu OCR nasıl yapılır** diye merak ediyorsanız, doğru yerdesi
 * Python 3.9+ yüklü (kod 3.8'de de çalışır, ancak 3.9+ en yeni tip özelliklerini sağlar).
 * Modern bir OCR kütüphanesi—burada **Aspose.OCR for Python via .NET** kullanıyoruz, bu kütüphane orijinal kod parçacığında gösterilen `OcrEngine` sınıfını sunar.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Taratılmış sayfaların bulunduğu bir klasör (`page1.png`, `page2.png`, …). Pillow'ın açabildiği her şey çalışır, bu yüzden PDF'ler, TIFF'ler veya BMP'ler de uygundur.
 * Biraz merak—eğer daha önce görüntü‑den‑metne otomasyon yapmadıysanız, toplu OCR'un neden bir oyun değiştirici olduğunu göreceksiniz.
@@ -197,11 +193,5 @@ C: Kesinlikle. Önce her PDF sayfasını bir görüntüye dönüştürün (ör. 
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görsellerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Extrahovat text z obrázku pomocí Aspose OCR – cyrilice
 url: /cs/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – Cyrilština
 
 Už jste se někdy zamysleli, jak **extrahovat text z obrázku**, když obrázek obsahuje cyrilické znaky? Nejste v tom sami. V mnoha projektech – ať už jde o skenování pasů, digitalizaci starých archivů nebo tvorbu vícejazyčného chatbota – narazíte na situaci, kdy potřebujete získat cyrilický text z obrázku bez ručního kopírování.  
@@ -194,8 +190,6 @@ public static class CyrillicOcrDemo
 
 Spusťte `CyrillicOcrDemo.RecognizeCyrillic();` z `Main()` a měli byste vidět extrahované cyrilické znaky vytištěné do konzole.
 
-![Příklad extrakce textu z obrázku](https://example.com/ocr-screenshot.png "Snímek obrazovky ukazující extrakci textu z obrázku pomocí Aspose OCR")
-
 *Text alt obrázku: “Snímek obrazovky ukazující extrakci textu z obrázku pomocí Aspose OCR”* – to splňuje požadavek na alt text obrázku pro primární klíčové slovo.
 
 ## Řešení běžných okrajových případů
@@ -251,8 +245,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznání textu z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: OCR出力でクレジットカード番号をマスクする – 完全Py
 url: /ja/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # クレジットカード番号のマスク – 完全な Python ガイド
 
 OCR エンジンから直接取得したテキストで **クレジットカード番号をマスク** する必要があったことはありませんか？ あなただけではありません。規制の厳しい業界では、完全な PAN（Primary Account Number）を露出させると PCI コンプライアンス監査人から厳しい指摘を受ける可能性があります。良いニュースは、数行の Python と AsposeAI の post‑processing フックを使えば、真ん中の 8 桁を自動的に隠すことができ、安全に対応できるということです。
@@ -39,7 +35,7 @@ OCR エンジンから直接取得したテキストで **クレジットカー�
 - 複数のカードフォーマットや国際番号に対応するためのパターン拡張方法
 - 期待される出力と、マスクが正しく機能したかを検証する方法
 
-> **前提条件** – Python 3 環境が動作していること、Aspose.AI for OCR パッケージがインストールされていること（`pip install aspose-ocr`）、クレジットカード番号を含むサンプル画像（例: `receipt.png`）が用意されていることが必要です。その他の外部サービスは不要です。
+> **前提条件** – Python 3 環境が動作していること、Aspose.AI for OCR パッケージがインストールされていること（`pip install aspose-ocr-python-net`）、クレジットカード番号を含むサンプル画像（例: `receipt.png`）が用意されていることが必要です。その他の外部サービスは不要です。
 
 ---
 
@@ -256,10 +252,3 @@ AsposeAI の post‑processing フック、簡潔な正規表現ルーチン、�
 次のステップに進みませんか？マスクした後に **データベース挿入** ルーチンで下4桁だけを保存したり、**バッチプロセッサ** を組んで一晩でフォルダ内のレシート全体を走査したりしてみましょう。また、住所標準化や言語検出といった他の **OCR post‑processing** タスクにも挑戦できます—いずれもここで示したパターンに沿って実装できます。
 
 エッジケースやパフォーマンス、別の OCR ライブラリへの適用方法について質問があれば、下のコメント欄にどうぞ。皆さんのコードが安全であることを願っています。Happy coding, and stay secure!
-
-![クレジットカード番号のマスクが OCR パイプラインでどのように機能するかを示す図](https://example.com/images/ocr-mask-flow.png "OCR post‑processing マスクフローの図")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

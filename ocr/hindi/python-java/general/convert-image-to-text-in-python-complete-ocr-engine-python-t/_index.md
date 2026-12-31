@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR के साथ छवि को टेक्स्ट में बदलें – एक चरण‑दर‑चरण Python OCR
   उदाहरण जो दिखाता है कि छवि से टेक्स्ट कैसे निकालें और JPG से टेक्स्ट कैसे पहचानें।
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -29,10 +29,6 @@ tags:
 title: Python में छवि को पाठ में बदलें – पूर्ण OCR इंजन Python ट्यूटोरियल
 url: /hi/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में इमेज को टेक्स्ट में बदलें – पूर्ण OCR इंजन Python ट्यूटोरियल
 
@@ -172,8 +168,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 नीचे पूर्ण, तैयार‑चलाने योग्य स्क्रिप्ट है जो सभी भागों को जोड़ती है। इसे `convert_image_to_text.py` के रूप में सहेजें और `python convert_image_to_text.py` चलाएँ।
 
-
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -181,8 +175,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

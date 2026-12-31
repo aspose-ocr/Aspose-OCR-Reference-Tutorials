@@ -20,10 +20,6 @@ title: C#でスキャン画像からPDF/Aを作成する方法 – ステップ�
 url: /ja/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でスキャン画像から PDF/A を作成する方法 – 完全チュートリアル
 
 スキャンした画像から **PDF/A を作成** する方法を、 obscure なコマンドラインツールを探さずに知りたくありませんか？同じように考えている人は多いです。多くの文書管理プロジェクトでは、 **画像を PDF に変換** しつつファイルを検索可能にしたいという要件が出てきますし、コンプライアンス要件（PDF/A‑2b）も意外と厄介に感じられます。  
@@ -140,8 +136,6 @@ class Program
 }
 ```
 
-![スキャン画像から Aspose OCR を使用して PDF/A を作成する C# コード](https://example.com/placeholder-image.png "スキャン画像から Aspose OCR を使用して PDF/A を作成する C# コード")
-
 ### 期待される出力
 
 プログラムを実行すると確認メッセージが表示され、生成された `archived-document.pdf` は次の特性を持ちます：
@@ -216,8 +210,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 言語設定や前処理オプション、カスタムメタデータ埋め込みなど、自由に実験してみてください。制限は PDF 仕様と想像力だけです。
 
 何か面白い使い方があればコメントや GitHub で教えてください。ハッピーコーディング、そして新しくアーカイブされた PDF をお楽しみください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

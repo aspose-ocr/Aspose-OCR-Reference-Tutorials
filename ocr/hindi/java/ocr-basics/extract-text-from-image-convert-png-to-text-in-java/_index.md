@@ -49,10 +49,6 @@ title: इमेज से टेक्स्ट निकालें – Java 
 url: /hi/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट निकालें – जावा में PNG को टेक्स्ट में बदलें
 
 क्या आपको कभी **छवि से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी बिना झंझट के यह काम कर सके? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, “जावा में PNG को टेक्स्ट में कैसे बदलें?” अच्छी खबर यह है कि Aspose OCR पूरी प्रक्रिया को आसान बना देता है। इस गाइड में हम एक पूर्ण **जावा OCR ट्यूटोरियल** के माध्यम से चलेंगे, आपको दिखाएंगे कि **OCR के लिए छवि लोड करें** कैसे करें, और अंत में साफ़, खोजने योग्य टेक्स्ट प्राप्त करेंगे।
@@ -267,10 +263,3 @@ A: लाइब्रेरी JDK 8, 11, 17, और बाद के LTS र�
 - [छवि से टेक्स्ट निकालें जावा – OCR के लिए छवि लोड करें](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose OCR जावा उदाहरण – इमेज को तेज़ी से टेक्स्ट में बदलें](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [बैच इमेज OCR जावा – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

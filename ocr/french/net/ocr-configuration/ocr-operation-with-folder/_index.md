@@ -71,12 +71,6 @@ url: /fr/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir d'images à l'aide d'une opération OCR sur des dossiers
 
 ## Introduction
@@ -230,19 +224,12 @@ R : Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour le sup
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-23  
+**Testé avec :** Aspose.OCR 24.11 for .NET  
+**Auteur :** Aspose
 
 ## Related Tutorials
 
 - [Comment traiter par lots des images OCR avec une liste dans Aspose.OCR pour .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Comment extraire du texte d'archives ZIP avec Aspose.OCR pour .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [Extraire du texte d'images – Paramètres OCR avec Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

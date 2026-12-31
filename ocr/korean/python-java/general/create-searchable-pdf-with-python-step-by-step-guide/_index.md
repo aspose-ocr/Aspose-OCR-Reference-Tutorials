@@ -49,10 +49,6 @@ title: Python으로 검색 가능한 PDF 만들기 – 단계별 가이드
 url: /ko/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 검색 가능한 PDF 만들기 – 단계별 가이드
 
 스캔한 페이지에서 **검색 가능한 PDF**를 만들기 위해 수많은 도구를 뒤섞어 쓰는 것이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 많은 사무 환경에서 스캔한 TIFF나 JPEG 파일이 공유 드라이브에 올라가고, 다음 사용자는 텍스트를 직접 복사‑붙여넣기 해야 합니다—불편하고 오류가 발생하기 쉬우며 시간도 많이 소요됩니다.  
@@ -62,14 +58,14 @@ url: /ko/python-java/general/create-searchable-pdf-with-python-step-by-step-guid
 ## 필요 사항
 
 - Python 3.9+ (최근 버전이면 모두 사용 가능)
-- `aspose-ocr` 및 `aspose-pdf` 패키지 (`pip install aspose-ocr aspose-pdf` 로 설치)
+- `aspose-ocr` 및 `aspose-pdf` 패키지 (`pip install aspose-ocr-python-java aspose-pdf` 로 설치)
 - 스캔 이미지 파일 (`.tif`, `.png`, `.jpg` 또는 이미지만 포함된 PDF 페이지)
 - 적당한 양의 RAM (OCR 엔진은 가볍고 노트북에서도 충분히 처리 가능)
 
 > **Pro tip:** Windows 환경이라면 관리자 권한으로 PowerShell을 실행한 뒤 위 명령을 실행하는 것이 가장 간편합니다.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 이제 사전 준비가 끝났으니 코드로 들어가 보겠습니다.
@@ -227,14 +223,8 @@ pdf_save_options.compression = "None"
 
 ![스캔 이미지 → OCR 엔진 → 검색 가능한 PDF 흐름 (create searchable pdf)](searchable-pdf-flow.png "검색 가능한 pdf 흐름도")
 
-
 ## 다음에 배울 내용은?
 
 - [Aspose.OCR을 사용한 .NET에서 PDF OCR 처리 방법](/ocr/english/net/text-recognition/recognize-pdf/)
 - [C#으로 이미지들을 PDF로 변환 – 다중 페이지 OCR 결과 저장](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR을 사용해 언어별 이미지 텍스트 OCR 처리 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

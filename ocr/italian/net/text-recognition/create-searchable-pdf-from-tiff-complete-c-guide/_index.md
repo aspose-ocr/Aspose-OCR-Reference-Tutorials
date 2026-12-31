@@ -23,10 +23,6 @@ title: Crea PDF ricercabile da TIFF – Guida completa C#
 url: /it/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF ricercabile da TIFF – Guida completa C#
 
 Ti è mai capitato di dover **creare PDF ricercabili** da un TIFF scansionato ma non sapevi da dove cominciare? Non sei solo. Molti sviluppatori incontrano questo ostacolo quando hanno bisogno di PDF ricercabili per l'archiviazione o la conformità, e la buona notizia è che la soluzione è sorprendentemente semplice con Aspose OCR.
@@ -41,8 +37,6 @@ In questo tutorial vedremo come convertire un'immagine in PDF, estrarre testo da
 - Un ambiente di sviluppo (Visual Studio, VS Code, Rider… qualsiasi va bene).  
 
 È tutto. Nessun SDK aggiuntivo, nessun servizio esterno e nessuna configurazione nascosta.
-
-![Esempio di PDF ricercabile](image-placeholder.png "Anteprima PDF ricercabile")
 
 ## Passo 1 – Inizializzare il motore OCR e caricare il modello inglese
 
@@ -240,8 +234,3 @@ Sentiti libero di sperimentare con diversi modelli linguistici, impostazioni DPI
 ---
 
 *Buon coding, e che i tuoi PDF siano sempre ricercabili!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

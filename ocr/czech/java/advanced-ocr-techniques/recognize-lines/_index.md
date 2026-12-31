@@ -67,12 +67,6 @@ url: /cs/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Příklad – Rozpoznávání řádků na obrázcích
 
 ## Úvod
@@ -210,10 +204,3 @@ A: Ano. Stáhněte si bezplatnou zkušební verzi z webu Aspose [here](https:/
 - [Extrahovat text z obrázku v Javě pomocí Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extrahovat text z obrázků pomocí Aspose.OCR – Povolené znaky](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR και AI. Μάθετε
   πώς να φορτώνετε OCR εικόνας, να βελτιώνετε την ακρίβεια του OCR, να διορθώνετε
   τα σφάλματα του OCR και να ελευθερώνετε πόρους AI αποδοτικά.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -63,10 +63,6 @@ title: Εξαγωγή κειμένου από εικόνα με Aspose OCR & AI 
 url: /el/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα με Aspose OCR & AI – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνα** χωρίς να ξοδέψετε μια περιουσία σε υπηρεσίες cloud; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το ακατέργαστο αποτέλεσμα OCR μοιάζει με ακατάστατο μπερδεμένο κείμενο, ειδικά σε θορυβώδεις σκαναρίσματα.  
@@ -99,7 +95,7 @@ url: /el/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 Εγκαταστήστε τις βιβλιοθήκες με:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -284,8 +280,3 @@ def fix_with_formatting(text, _):
 - [Εξαγωγή κειμένου από εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Thực hiện OCR trên hình ảnh với Aspose AI – Hướng dẫn Py
 url: /vi/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thực hiện OCR trên hình ảnh** mà không phải vật lộn với hàng chục thư viện chưa? Theo kinh nghiệm của tôi, vấn đề thường là phải điều khiển một engine OCR thô, sau đó cố gắng làm sạch đầu ra nhiễu. May mắn là Aspose OCR cho Python kết hợp với bộ xử lý hậu AI giúp toàn bộ quy trình trở nên dễ dàng.
@@ -79,7 +75,7 @@ Không cần dịch vụ bên ngoài, không cần API key—chỉ vài dòng Py
 - Python 3.8 hoặc mới hơn (mã sử dụng type hints nhưng không bắt buộc).  
 - Gói `aspose-ocr` và `aspose-ai` được cài đặt qua `pip`.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Một hình ảnh mẫu (PNG, JPG, hoặc TIFF) được lưu ở vị trí bạn có thể tham chiếu, ví dụ `sample_invoice.png`.  
 - (Tùy chọn) GPU hỗ trợ CUDA và driver phù hợp nếu bạn muốn **tăng tốc GPU**.
@@ -264,17 +260,9 @@ Bạn sẽ thấy đầu ra thô và đã được làm sạch được in ra co
 
 ## Kết luận
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Chuyển đổi Hình ảnh thành Văn bản – Thực hiện OCR trên Hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Prétraiter l'OCR d'image en C# – Guide complet pour améliorer la pré
 url: /fr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraitement d'Image OCR en C# – Guide complet pour améliorer la précision
 
 Vous vous êtes déjà demandé comment **prétraiter l'image OCR** pour que l'extraction de texte soit parfaite ? Vous n'êtes pas le seul. Une photo bruitée et inclinée peut transformer un moteur OCR parfait en un jeu de devinettes, ce qui est frustrant lorsqu'on a besoin de données fiables rapidement. Dans ce tutoriel, nous allons parcourir une solution pratique qui non seulement *charge l'image en C#* mais aussi **améliore la précision OCR** en appliquant des filtres intelligents avant de **exécuter OCR sur image**.
@@ -185,8 +181,3 @@ Essayez-le avec vos propres scans bruyants—ajustez les paramètres des filtres
 Bon codage, et que votre OCR soit toujours d'une clarté cristalline !
 
 ![exemple de prétraitement d'image OCR](/images/ocr-preprocess-example.png "Illustration des étapes de prétraitement pour l'OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

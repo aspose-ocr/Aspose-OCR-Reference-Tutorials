@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من PNG باستخدام C# �
 url: /ar/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من PNG في C# – دليل كامل
 
 هل تحتاج إلى **إنشاء ملف PDF قابل للبحث** من ملف PNG في C#؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يرغبون في أن تكون صورهم الممسوحة ضوئياً قابلة للعرض **و** قابلة للبحث بالنص. في هذا البرنامج التعليمي سنستعرض كامل العملية: **تحويل الصورة إلى PDF**، تشغيل OCR **لاستخراج النص من png**، وأخيراً حفظ كل شيء كوثيقة **PDF/A‑2b** متوافقة وقابلة للبحث.
@@ -38,8 +34,6 @@ url: /ar/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide
 > * رخصة Aspose OCR صالحة (أو تجربة مجانية).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Create searchable PDF from PNG using C#"}
 
 ## الخطوة 1 – تثبيت وإضافة مرجع Aspose OCR لـ C#
 
@@ -217,8 +211,3 @@ class Program
 4. حفظ الملف والتحقق من طبقة البحث.
 
 جرّبه، عدّل الخيارات، وستحصل قريبًا على خط أنابيب قوي لتحويل أي صورة ممسوحة ضوئياً إلى PDF جاهز للأرشفة وقابل للبحث. ترميز سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

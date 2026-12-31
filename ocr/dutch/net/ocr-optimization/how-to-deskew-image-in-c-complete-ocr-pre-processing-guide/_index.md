@@ -44,10 +44,6 @@ title: Hoe een afbeelding rechtzetten in C# – Complete gids voor OCR-voorverwe
 url: /nl/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten in C# – Complete OCR‑preprocessinggids
 
 Heb je je ooit afgevraagd **hoe een afbeelding rechtzetten** voordat je ze aan een OCR‑engine voert? Misschien heb je geprobeerd tekst uit een afbeelding te herkennen en kreeg je een onsamenhangende output omdat de foto onder een hoek was genomen. Dat is een veelvoorkomend probleem, vooral bij gescande bonnetjes, formulieren of elk document dat niet perfect plat ligt.
@@ -231,8 +227,3 @@ Veel plezier met coderen, en moge je OCR‑resultaten kristalhelder zijn!
 - [Afbeelding OCR preprocessen met Aspose.OCR‑filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe tekst uit afbeelding extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Hoe drempelwaarde instellen in OCR‑beeldherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

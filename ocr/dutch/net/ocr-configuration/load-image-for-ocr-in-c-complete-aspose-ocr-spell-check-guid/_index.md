@@ -23,10 +23,6 @@ title: Afbeelding laden voor OCR in C# – Complete Aspose OCR‑ en spellingsco
 url: /nl/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # afbeelding laden voor OCR in C# – Volledige Aspose OCR‑ en Spell‑Check‑handleiding
 
 Heb je je ooit afgevraagd hoe je **afbeelding laden voor OCR** in een C# console‑applicatie kunt doen zonder je haar uit te trekken? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer ze ruwe OCR‑output willen combineren met intelligente spell‑checking, vooral bij het gebruik van externe bibliotheken zoals **Aspose OCR**.
@@ -44,7 +40,6 @@ Hier is het ding: de oplossing is eigenlijk best eenvoudig zodra je de twee bewe
 
 Dat is alles. Geen extra SDK's, geen cloud‑sleutels—alleen de twee NuGet‑pakketten en een afbeelding.
 
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 *Alt‑tekst: voorbeeld van afbeelding laden voor OCR waarbij een bonafbeelding wordt verwerkt.*
 
 ## Stap 1: Afbeelding laden voor OCR
@@ -240,8 +235,3 @@ Wanneer je het programma uitvoert op een typische bonafbeelding, zou je een net 
 |----------|--------|
 | **Wat als de afbeelding zich in een stream bevindt in plaats van een bestand?** | Gebruik `OcrImage.FromStream(yourStream)` – de rest van de pipeline blijft identiek. |
 | **Kan ik meerdere afbeeldingen in een lus verwerken?** | Absoluut. Maak één `OcrEngine` en één `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

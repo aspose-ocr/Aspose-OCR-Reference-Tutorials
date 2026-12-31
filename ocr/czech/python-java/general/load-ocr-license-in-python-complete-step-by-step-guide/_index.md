@@ -29,10 +29,6 @@ title: Načtení OCR licence v Pythonu – Kompletní krok‑za‑krokem průvod
 url: /cs/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení OCR licence v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **load OCR license** bez restartování aplikace? Nejste sami. Mnoho vývojářů narazí na problém, když se soubor licence během běhu změní, a pak pronásledují chybové zprávy, kterým se dalo předejít. V tomto tutoriálu projdeme přesně kód, který potřebujete k načtení OCR licence, poté **apply updated license** za běhu a nakonec **set license file** správně, aby váš OCR engine zůstal spokojený.
@@ -185,8 +181,6 @@ Nyní máte znovupoužitelnou pomocnou funkci, která může **set license file*
 
 ## Vizualizovaný souhrn
 
-![Diagram ukazující, jak načíst OCR licenci v Pythonu a aplikovat aktualizovanou licenci bez restartování](https://example.com/images/load-ocr-license-diagram.png "Průběh načítání OCR licence")
-
 *Alt text:* **Diagram ukazující, jak načíst OCR licenci v Pythonu** – obrázek znázorňuje tok od počátečního volání `set_license` po aplikaci aktualizované licence a ověření platnosti.
 
 ---
@@ -206,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci Aspose OCR a ověřit ji v Java](/ocr/english/java/ocr-basics/set-license/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak extrahovat text z TIFF pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

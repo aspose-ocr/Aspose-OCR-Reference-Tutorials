@@ -23,10 +23,6 @@ title: görüntüden metin çıkarma java – OCR için görüntü yükleme
 url: /tr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin çıkarma java – Tam Kılavuz
 
 Hiç **extract text from image java** yapmanız gerektiğinde hangi kütüphaneyi seçeceğinizden emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, OCR için görüntüyü yüklemeye çalıştığında ve ardından ham metni tüketmesi zor bir formatta aldığında bir duvara çarpar.  
@@ -220,11 +216,4 @@ Deneyin, ayarları belgelerinize göre özelleştirin ve makinenin ağır işini
 
 ---
 
-![görüntüden metin çıkarma java](placeholder-image.png "görüntüden metin çıkarma java")
-
 *Şekil: OCR boru hattının görsel temsili – görüntü dosyasından JSON çıktısına.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

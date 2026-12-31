@@ -52,10 +52,6 @@ url: /hi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java ट्यूटोरियल – व्यापक गाइड और उदाहरण
 
 ## परिचय
@@ -155,10 +151,3 @@ A: इमेज को प्री‑प्रोसेस करें (बा
 - [Aspose Ocr पूर्ण Java OCR ट्यूटोरियल के साथ टेक्स्ट इमेज पहचानें](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java में लाइसेंस सेट करने और Aspose.OCR लाइसेंस सत्यापित करने का तरीका](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

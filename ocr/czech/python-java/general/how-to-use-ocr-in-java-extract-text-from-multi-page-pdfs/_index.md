@@ -24,10 +24,6 @@ title: Jak použít OCR v Javě – Extrahovat text z vícestránkových PDF
 url: /cs/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – Extrahovat text z vícestránkových PDF
 
 **Jak používat OCR** v projektu Java? Pokud jste někdy potřebovali získat text z PDF souborů, aniž byste se spolehli na interní textovou vrstvu PDF, jste na správném místě. Tento tutoriál vás provede kompletním, spustitelným řešením, které **rozpoznává text z PDF**, převádí PDF na text a dokonce zvládne **OCR vícestránkové PDF** jedním voláním.
@@ -50,8 +46,6 @@ Než se pustíme dál, ujistěte se, že máte:
 To je vše — žádné další OCR enginy, žádné nativní binárky, jen jeden JAR a licence.
 
 ---
-
-![how to use ocr example](https://example.com/ocr-demo.png "How to use OCR in Java – visual overview of the process")
 
 *Alt text obrázku: jak používat OCR v Javě – vizuální přehled načítání, rozpoznávání a výstupu textu.*
 
@@ -214,8 +208,3 @@ Nyní máte kompletní, připravený úryvek, který můžete vložit do libovol
 Pokud narazíte na problémy, fórum Aspose je skvělým místem, kde se můžete zeptat, a referenční dokumentace API poskytuje podrobné informace ke všem použitým metodám.
 
 Šťastné programování a užívejte si převod těch neústupných skenů na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

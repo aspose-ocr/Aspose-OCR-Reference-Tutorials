@@ -36,10 +36,6 @@ title: Unduh semua sumber daya dan paket bahasa di C# – panduan lengkap
 url: /id/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unduh semua sumber daya dan paket bahasa di C# – panduan lengkap
 
 Jika Anda perlu **mengunduh semua sumber daya** untuk sebuah perpustakaan yang bekerja dengan data bahasa, panduan ini menunjukkan secara tepat cara melakukannya di C#. Baik Anda ingin **mengunduh paket bahasa** untuk OCR, menyiapkan **unduhan otomatis sumber daya**, atau mengambil file tertentu, langkah-langkah di bawah ini mencakup semua skenario.
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: การประมวลผล OCR แบบชุดใน C# – ค
 url: /th/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผล OCR แบบกลุ่มใน C# – คู่มือครบถ้วนในการแปลงข้อความจากรูปภาพ
 
 เคยสงสัยไหมว่า **batch OCR processing** ใน C# จะทำอย่างไรโดยไม่ต้องเขียนลูปแยกสำหรับแต่ละรูปภาพ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ เมื่อคุณมีใบเสร็จ, ใบแจ้งหนี้, หรือบันทึกมือเป็นจำนวนหลายสิบหรือแม้แต่หลายร้อยไฟล์ การป้อนไฟล์แต่ละไฟล์เข้าสู่เครื่องมือ OCR ด้วยตนเองจะกลายเป็นความยุ่งยากอย่างรวดเร็ว  
@@ -271,8 +267,3 @@ Batch processor จะสตรีมแต่ละภาพ, ทำให้�
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /id/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi PDF ke Teks dengan Aspose.OCR untuk Java
 
 ## Pendahuluan
@@ -206,10 +202,3 @@ A: Ya, unduh percobaan dari [tautan ini](https://releases.aspose.com/) untuk men
 - [Ekstrak Teks Gambar – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/java/ocr-basics/)
 - [Cara Menetapkan Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/java/ocr-basics/set-license/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

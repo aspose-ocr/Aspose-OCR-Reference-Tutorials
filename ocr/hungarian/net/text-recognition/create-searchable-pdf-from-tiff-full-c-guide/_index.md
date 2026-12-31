@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása TIFF‑ből – Teljes C# útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása TIFF-ből – Teljes C# útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott TIFF-ből, de nem tudtad, hol kezdjed? Nem vagy egyedül — sok fejlesztő ütközik ebbe a helyzetbe, amikor PDF/A‑2b dokumentumra van szükség, amelyet a keresőmotorok indexelni tudnak. Ebben az útmutatóban lépésről‑lépésre bemutatjuk a szükséges kódot, elmagyarázzuk, miért fontos minden sor, és megmutatjuk, hogyan **konvertálj tiff‑et pdf‑be** anélkül, hogy a szöveg elveszne.
@@ -184,8 +180,6 @@ namespace SearchablePdfDemo
 
 ## Vizuális áttekintés
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *A képernyőkép az Acrobatban megnyitott PDF‑et mutatja, a keresősáv kiemeli a megtalált szöveget.*
 
 ---
@@ -224,8 +218,3 @@ Most **kereshető PDF‑t hoztunk létre** egy többoldalas TIFF‑ből az Aspos
 Mi a következő lépés? Próbáld ki egy számla köteg feldolgozását, kísérletezz különböző nyelvi beállításokkal, vagy integráld a munkafolyamatot egy dokumentumkezelő rendszerrel. A lehetőségek határtalanok, ha már tudod, hogyan **kereshető pdf‑t** hozz létre nagy léptékben.
 
 Ha bármilyen problémába ütköztél, vagy ötleteid vannak a fejlesztéshez, nyugodtan hagyj megjegyzést. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

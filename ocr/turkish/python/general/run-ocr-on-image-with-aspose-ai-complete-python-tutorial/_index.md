@@ -35,10 +35,6 @@ title: Aspose AI ile Görüntüde OCR Çalıştırma – Tam Python Eğitimi
 url: /tr/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image with Aspose AI – Complete Python Tutorial
 
 Hiç **run OCR on image** dosyalarını düşük seviyeli API'lerle uğraşmadan çalıştırmak istediniz mi? Tek başınıza değilsiniz. Birçok projede—fatura işleme, makbuz tarama veya eski belgeleri dijitalleştirme—bir resimden temiz, aranabilir metin elde etmek ilk ve çoğu zaman en zor adımdır.
@@ -63,7 +59,7 @@ Hepsi bu—ağır OCR motorları, dış bulut çağrıları yok, sadece tek bir 
 Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket, çekirdek OCR motorunu ve öğreticide kullanacağımız hafif `aspose.ocr` ad alanını getirir.
@@ -247,11 +243,5 @@ Aspose OCR kullanarak **run OCR on image** dosyalarını başarıyla çalıştı
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

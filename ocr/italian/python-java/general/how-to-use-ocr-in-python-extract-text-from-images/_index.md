@@ -48,10 +48,6 @@ title: Come usare l'OCR in Python – Estrarre testo dalle immagini
 url: /it/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare l'OCR in Python – Estrarre testo dalle immagini
 
 Ti sei mai chiesto **come usare l'OCR** in un progetto Python? Non sei l'unico. Che tu stia costruendo uno scanner di ricevute, un archivio di documenti o semplicemente sia curioso di trasformare uno screenshot in testo modificabile, la capacità di **estrarre testo da file immagine** è una vera rivoluzione.
@@ -69,14 +65,12 @@ Prima di immergerci, assicurati di avere quanto segue:
 - Il pacchetto Aspose OCR installato tramite `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Un file immagine che desideri elaborare—usiamo `sample-multi-lang.png` come demo.
 
 Avere questi prerequisiti pronti garantirà un flusso fluido ed eviterà sorprese del tipo “module not found” più avanti.
-
-![How to use OCR in Python workflow](https://example.com/ocr-workflow.png "How to use OCR in Python – step‑by‑step illustration")
 
 *Testo alternativo dell'immagine: Diagramma che mostra come usare l'OCR in Python per estrarre testo da un'immagine.*
 
@@ -265,11 +259,5 @@ Hai domande su come gestire font difficili, ottimizzare le prestazioni o le lice
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

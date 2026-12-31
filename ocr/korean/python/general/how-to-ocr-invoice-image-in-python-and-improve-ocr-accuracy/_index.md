@@ -32,10 +32,6 @@ title: Python에서 청구서 이미지를 OCR하고 OCR 정확도를 향상시�
 url: /ko/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 청구서 이미지 OCR 및 정확도 향상 방법
 
 Python 프로젝트에서 **ocr invoice image**가 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 보여줍니다. 가벼운 AI 후처리기를 연결하면 **free AI resources** 덕분에 클라우드 서비스를 비용을 지불하지 않고도 **OCR 정확도 향상**을 할 수 있습니다.  
@@ -56,7 +52,7 @@ Python 프로젝트에서 **ocr invoice image**가 필요하다면, 이 가이�
 Aspose OCR for Python은 PyPI를 통해 배포됩니다. `torch`(AI 모델에 필요)와 함께 pip로 설치합니다:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` 휠은 자동으로 CPU‑only 빌드를 선택하며, 이는 우리의 `gpu_layers=0` 설정과 일치합니다. GPU 드라이버가 필요 없으며, 설정은 가볍고 **free AI resources**‑친화적입니다.
@@ -228,17 +224,9 @@ Total Amount: $1,250.00
 
 코딩을 즐기시고 청구서 처리 신뢰성 향상을 경험하세요!  
 
-![AI 후처리기가 포함된 OCR 청구서 이미지 처리 파이프라인 다이어그램](placeholder.png){: .center-image alt="AI 후처리기가 포함된 OCR 청구서 이미지 처리 파이프라인을 보여주는 다이어그램"}
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
 - [Aspose OCR을 사용한 Python 이미지 텍스트 인식 방법](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [이미지를 텍스트로 변환: Aspose OCR(Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: OCR 엔진으로 이미지에서 텍스트 추출 방법](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

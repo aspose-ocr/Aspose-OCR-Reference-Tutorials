@@ -23,10 +23,6 @@ title: วิธีแก้ไขการเอียงของภาพ –
 url: /th/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการปรับแนวภาพ – คู่มือ C# ฉบับสมบูรณ์สำหรับการเตรียม OCR
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ที่สแกนออกมามีมุมแปลก ๆ? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อต้องส่งรูปภาพให้กับเครื่อง OCR. ข่าวดีคือด้วยไม่กี่บรรทัดของ C# และ Aspose OCR คุณสามารถทำให้ภาพตรง, ลดสัญญาณรบกวน, และเพิ่มคอนทราสต์ในขั้นตอนเดียว—ไม่ต้องใช้ Photoshop.
@@ -215,8 +211,3 @@ Hello World!
 มีคำถามหรือภาพที่ยากต่อการจัดการ? แสดงความคิดเห็นด้านล่าง, แล้วเราจะช่วยแก้ไขร่วมกัน. Happy coding!
 
 ![ตัวอย่างการปรับแนวภาพ](/images/deskew-example.png "ภาพประกอบของการปรับแนวภาพโดยใช้ Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

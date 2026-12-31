@@ -24,10 +24,6 @@ title: Wie man ein Bild mit Aspose OCR OCRt – GPU‑beschleunigter C#‑Leitfa
 url: /de/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild mit Aspose OCR – GPU‑beschleunigtem C#‑Leitfaden OCRt
 
 Haben Sie sich jemals gefragt, **wie man ein Bild OCRt**, wenn die Datei ein massiver 300 DPI‑Scan ist und Sie Ergebnisse in Sekunden benötigen? Sie sind nicht allein – Entwickler kämpfen ständig mit langsamen, nur‑CPU‑basierten OCR‑Engines, besonders bei hochauflösenden Bildern. Die gute Nachricht? Aspose OCR ermöglicht die Nutzung Ihrer GPU und verkürzt die Verarbeitungszeit dramatisch, während die Genauigkeit hoch bleibt.
@@ -48,8 +44,6 @@ dotnet add package Aspose.OCR
 ```
 
 Es werden keine zusätzlichen nativen Bibliotheken benötigt; Aspose liefert die CUDA‑Runtime für Sie.
-
-![Diagramm, das die GPU‑beschleunigte OCR‑Pipeline – wie man ein Bild OCRt – veranschaulicht](image-placeholder.png "Diagramm, das die GPU‑beschleunigte OCR‑Pipeline – wie man ein Bild OCRt – veranschaulicht")
 
 ## Schritt 1: OCR‑Engine erstellen und GPU‑Geräte‑ID festlegen  
 
@@ -187,8 +181,3 @@ Probieren Sie den Code mit verschiedenen Dateien aus – ein verschwommener Kass
 Als Nächstes könnten Sie **Batch‑Verarbeitung** (Schleife über einen Ordner mit Scans) erkunden oder das OCR‑Ergebnis in einen **Suchindex** integrieren, um schnelle Dokumenten‑Abrufe zu ermöglichen. Beide Themen bauen natürlich auf den hier behandelten Konzepten auf und eignen sich hervorragend für weiterführende Projekte.
 
 Viel Spaß beim Coden und mögen Ihre OCR‑Pipelines schnell und fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

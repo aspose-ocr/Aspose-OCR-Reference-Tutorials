@@ -52,10 +52,6 @@ title: Batch OCR Processing in C# – Complete Guide to Extract Text from Images
 url: /net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Processing in C# – Complete Guide to Extract Text from Images
 
 Ever wondered how to **batch OCR processing** in C# without writing a separate loop for every picture? You're not the only one. When you have dozens—or even hundreds—of scanned receipts, invoices, or handwritten notes, manually feeding each file to an OCR engine quickly becomes a nightmare.  
@@ -264,17 +260,10 @@ Each of those topics builds on the same core concepts we covered, so you’re we
 
 **Happy coding!** If you hit a snag or have ideas for improvements, drop a comment below. Let’s keep the conversation going and make OCR automation even smoother.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

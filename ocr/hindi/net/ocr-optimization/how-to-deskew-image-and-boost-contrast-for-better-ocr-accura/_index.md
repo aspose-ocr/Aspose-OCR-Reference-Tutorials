@@ -22,10 +22,6 @@ title: इमेज को डेस्क्यू कैसे करें �
 url: /hi/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें और बेहतर OCR सटीकता के लिए कंट्रास्ट बढ़ाएँ
 
 क्या आपने कभी **इमेज को डेस्क्यू** करने के बारे में सोचा है जो स्कैनर या स्मार्टफ़ोन से आती हैं?  
@@ -253,8 +249,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![छवि को डेस्क्यू करने का उदाहरण](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

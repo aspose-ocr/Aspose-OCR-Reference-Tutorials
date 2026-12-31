@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Tanulja meg, hogyan jelenítheti meg az AsposeAI adatait a helyi modellek
   felsorolásával, a modell nevét, méretét és az utolsó használati időbélyeget egy
   világos Python példában.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -25,10 +25,6 @@ title: Hogyan jelenítsük meg az információt – Helyi modellek listája, né
   legutóbb használt
 url: /hu/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan jelenítsünk meg információkat – Helyi modellek listázása, név, méret, legutóbbi használat
 
@@ -182,8 +178,3 @@ Innen tovább:
 Ne feledd, a modellkészlet átláthatósága időt takarít meg, csökkenti a tárolási fölösleget, és biztosítja, hogy az AI szolgáltatásaid zökkenőmentesen működjenek. Próbáld ki a szkriptet, igazítsd a formázást ízlésed szerint, és tedd a mindennapi eszköztárad részévé.
 
 Boldog kódolást, és legyenek mindig friss modelljeid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: AsposeAI の情報を表示する方法を学び、ローカルモデルを一覧にして、モデル名・サイズ・最終使用日時を明確な Python の例で示す。
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -19,10 +19,6 @@ tags:
 title: 情報の表示方法 – ローカルモデルの一覧、名前、サイズ、最終使用日時
 url: /ja/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 情報の表示方法 – ローカルモデルの一覧、名前、サイズ、最終使用日時
 
@@ -176,8 +172,3 @@ From here you might:
 モデル在庫を明確に把握することで、時間を節約し、ストレージの肥大化を防ぎ、AI サービスをスムーズに稼働させ続けられます。スクリプトを試してみて、好みのフォーマットに調整し、ツールキットの必需品にしてください。
 
 コーディングを楽しんで、モデルが常に新鮮でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

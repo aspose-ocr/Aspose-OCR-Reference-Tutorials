@@ -52,10 +52,6 @@ title: Kép konvertálása szöveggé C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása C#-ban – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, hogyan **convert image to text** egy C# alkalmazásban anélkül, hogy alacsony szintű képfeldolgozással kellene küzdened? Nem vagy egyedül. Akár egy nyugtavételi szkenner, egy dokumentum-archiváló, vagy egyszerűen csak kíváncsi vagy arra, hogyan lehet szavakat kinyerni képernyőképekből, a kép fájlokból szöveg olvasásának képessége hasznos trükk a szerszámosládában.
@@ -261,8 +257,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan vonjunk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

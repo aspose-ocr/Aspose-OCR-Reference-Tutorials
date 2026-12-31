@@ -24,10 +24,6 @@ title: ทำ OCR บนภาพด้วย Java – แยกข้อคว�
 url: /th/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Java – จดจำข้อความจาก PNG
 
 เคยต้องการ **ทำ OCR บนรูปภาพ** แต่ผลลัพธ์กลับเป็นข้อความที่อ่านไม่ออกหรือเปล่า? คุณไม่ได้เป็นคนเดียว—การสแกนที่มีเสียงรบกวน, PNG ที่คอนทราสต์ต่ำ, และฟอนต์แปลก ๆ สามารถทำให้เอกสารที่สะอาดกลายเป็นกลุ่มอักขระที่ยุ่งยาก  
@@ -231,8 +227,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## สรุป
 
 เราได้เดินผ่านโซลูชันครบวงจรจากต้นจนจบเพื่อ **ทำ OCR บนรูปภาพ** ด้วย Aspose OCR สำหรับ Java โดยการเปิดใช้ฟีเจอร์การแก้ไขการสะกดในตัว คุณสามารถ **ปรับปรุง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

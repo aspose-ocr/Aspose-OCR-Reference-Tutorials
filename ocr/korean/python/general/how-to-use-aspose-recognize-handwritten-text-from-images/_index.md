@@ -22,10 +22,6 @@ title: 'Aspose 사용 방법: 이미지에서 손글씨 텍스트 인식하기'
 url: /ko/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법: 이미지에서 손글씨 텍스트 인식하기
 
 사진 안에 있는 **손글씨 메모**를 읽어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 흐릿한 회의 스케치를 검색 가능한 텍스트로 바꾸는 일에 끊임없이 씨름합니다. 좋은 소식은? **Aspose 사용 방법**은 꽤 직관적이며, 특히 Python용 Aspose OCR 라이브러리를 사용하면 더욱 쉽습니다.
@@ -38,7 +34,7 @@ url: /ko/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 이상 (코드에 f‑strings가 사용되므로 이전 버전은 동작하지 않음)
 - 활성화된 Aspose OCR 라이선스 또는 임시 평가 키 (Handwritten 패키지는 별도 애드온)
-- `pip install aspose-ocr` 로 설치한 `aspose-ocr` 패키지
+- `pip install aspose-ocr-python-net` 로 설치한 `aspose-ocr` 패키지
 - 명확한 손글씨가 포함된 샘플 이미지 (`meeting.jpg`)
 
 이 중 익숙하지 않은 것이 있더라도 걱정 마세요—패키지 설치와 체험 키 발급은 1분이면 충분합니다.
@@ -51,7 +47,7 @@ url: /ko/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -180,8 +176,3 @@ if __name__ == "__main__":
 ---
 
 ![Aspose OCR 예시 이미지](/images/aspose-ocr-handwriting.png "Aspose OCR을 사용해 손글씨 메모 읽기")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

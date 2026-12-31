@@ -28,10 +28,6 @@ title: Görüntüyü Nasıl Düzeltiriz – Görüntü Ön İşleme OCR Kılavuz
 url: /tr/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Image Preprocessing OCR Guide
 
 Hiç **görüntüyü eğik düzeltme (deskew)** nasıl yapılır diye merak ettiniz mi, böylece OCR motorunuz metni gerçekten okuyabilir? Tek başınıza değilsiniz. Eğik bir tarama, kusursuz bir belgeyi karışık bir karmaşaya dönüştürebilir ve çoğu geliştirici bu sorunu en az bir kez yaşamıştır.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

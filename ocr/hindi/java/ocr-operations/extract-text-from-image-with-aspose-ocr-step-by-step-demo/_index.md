@@ -23,10 +23,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट नि
 url: /hi/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण डेमो
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन शुरुआत कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं—कई डेवलपर्स को रसीद स्कैनिंग या आईडी वेरिफिकेशन जैसी पहली बार की चुनौतियों में यही समस्या आती है। अच्छी खबर? Aspose OCR के साथ आप इमेज लोड कर सकते हैं, टेक्स्ट वाले सटीक क्षेत्र को परिभाषित कर सकते हैं, और कुछ ही लाइनों में कैरेक्टर निकाल सकते हैं।
@@ -208,8 +204,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **Post‑processing** – OCR की गड़बड़ियों को साफ़ करने के लिए रेगुलर एक्सप्रेशन या फज़ी मैचिंग लागू करना।
 
 इन विचारों को आज़माएँ, अपने दस्तावेज़ों के अनुसार रेक्टेंगल को समायोजित करें, और आप जल्दी ही एक मजबूत टेक्स्ट‑एक्सट्रैक्शन पाइपलाइन बना लेंगे। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

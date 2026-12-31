@@ -52,10 +52,6 @@ title: Lakukan OCR pada Gambar di C# – Panduan Lengkap Aspose
 url: /id/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar di C# – Panduan Lengkap Aspose
 
 Pernahkah Anda perlu **perform OCR on image** file tetapi tidak yakin perpustakaan .NET mana yang akan memberikan hasil yang bersih dan terstruktur? Anda tidak sendirian—para pengembang terus menanyakan cara **recognize text from image** aset, terutama saat menangani faktur atau kwitansi. Dalam tutorial ini kami akan memandu contoh langsung yang tidak hanya **loads image for OCR**, tetapi juga **extracts text from invoice** data dan **writes JSON to file** untuk pemrosesan lanjutan.
@@ -247,8 +243,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Kenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

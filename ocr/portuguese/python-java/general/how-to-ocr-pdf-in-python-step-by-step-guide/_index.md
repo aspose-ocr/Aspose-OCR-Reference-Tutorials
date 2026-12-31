@@ -24,10 +24,6 @@ title: Como fazer OCR de PDF em Python – Guia passo a passo
 url: /pt/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em PDF com Python – Guia Passo a Passo
 
 Já se perguntou **como fazer OCR em PDF** quando o arquivo é apenas uma foto de uma página? Você não está sozinho. Neste tutorial vamos percorrer os passos exatos para fazer OCR em arquivos PDF, extrair texto de PDF e transformar um PDF escaneado em texto pesquisável — tudo com código Python puro.
@@ -49,7 +45,7 @@ Se já tem tudo isso, ótimo — vamos começar. Caso contrário, a instalação
 A primeira coisa que você precisa fazer é obter o módulo Aspose OCR na sua máquina. O pacote se chama `aspose-ocr` e pode ser instalado via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv venv`) para que suas dependências fiquem organizadas.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Essa saída prova que você conseguiu **extract text from PDF** e **recognize text from PDF** usando Aspose OCR. Agora você pode encaminhar as strings para um banco de dados, um índice de busca ou qualquer pipeline de NLP subsequente.
-
-![exemplo de como OCR PDF](placeholder-image.png "exemplo de como OCR PDF")
 
 *Texto alternativo da imagem:* **exemplo de como OCR PDF** – mostra a saída no console do texto reconhecido por página.
 
@@ -210,8 +204,3 @@ Você deverá ver a saída no console confirmando o texto de cada página e a lo
 ## Conclusão
 
 Cobremos **como fazer OCR em PDF** usando Python, demonstramos uma forma limpa de **ocr pdf with python**, mostramos como **extract text from PDF**, explicamos a mecânica por trás de **recognize text from PDF** e, por fim, fornecemos um snippet pronto para uso que **convert scanned PDF to text**. Todo o processo está encapsulado
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /it/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare l'angolo di skew da uno stream in C# – Tutorial di riconoscimento immagini
 
 ## Introduzione
@@ -191,11 +187,3 @@ R: Il [forum](https://forum.aspose.com/c/ocr/16) della community Aspose.OCR è u
 - [Calcola l'angolo di skew per la pre‑elaborazione delle immagini OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Come usare OCR – Calcola l'angolo di skew da URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Come usare AspOCR: Filtri di pre‑elaborazione immagine OCR per .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

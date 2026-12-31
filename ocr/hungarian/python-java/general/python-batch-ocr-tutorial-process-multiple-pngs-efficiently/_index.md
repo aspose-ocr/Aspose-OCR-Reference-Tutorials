@@ -47,10 +47,6 @@ title: 'Python kötegelt OCR útmutató: Több PNG hatékony feldolgozása'
 url: /hu/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – Gyors többmagos OCR PNG képekhez
 
 Ever wondered how to **python batch ocr tutorial** your way through hundreds of PNG screenshots without watching your CPU melt? You're not the only one. Whether you're digitizing scanned forms, extracting text from receipts, or building a searchable archive, a solid batch OCR pipeline saves you hours.
@@ -244,8 +240,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR Tutorial – Optikai karakterfelismerés](/ocr/english/)
 - [Hogyan batch OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

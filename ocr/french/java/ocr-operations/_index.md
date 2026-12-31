@@ -10,12 +10,6 @@ url: /fr/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître le texte PDF avec Aspose.OCR pour Java
 
 ## Introduction
@@ -363,9 +357,9 @@ R : Traitez les images TIFF par blocs ou utilisez le multithreading pour optimi
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2025-12-10  
+**Testé avec :** Aspose.OCR for Java 24.12  
+**Auteur :** Aspose  
 
 ### [Reconnaître le texte d'image avec Aspose OCR – Tutoriel complet Java OCR](./recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 Apprenez à extraire du texte d'images en Java avec Aspose OCR grâce à ce guide complet étape par étape.
@@ -377,10 +371,3 @@ Apprenez à transformer des images PNG en PDF consultable avec Aspose.OCR pour J
 Apprenez à convertir des images en texte avec un traitement OCR par lots en Java, optimisant la productivité et la précision.
 ### [Créer un PDF consultable avec Aspose OCR – Guide étape par étape](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 Apprenez à créer des PDF consultables avec Aspose OCR grâce à un guide complet étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

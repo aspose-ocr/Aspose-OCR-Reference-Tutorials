@@ -44,12 +44,6 @@ url: /ar/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام المستطيلات – دليل OCR
 
 ## مقدمة
@@ -215,10 +209,3 @@ You now know how to **extract text from image** by preparing custom rectangles w
 - [كيفية استخراج المستطيلات للفقرات في التعرف على الصور باستخدام OCR](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [كيفية إجراء OCR على صورة – تنفيذ OCR على الصورة في التعرف على الصور باستخدام OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [كيفية استخراج النص من الصورة باستخدام Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

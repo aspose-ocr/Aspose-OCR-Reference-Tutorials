@@ -21,10 +21,6 @@ title: C#でOCRのGPUアクセラレーションを有効化 – レシートか
 url: /ja/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR の GPU アクセラレーションを有効化 – レシートからテキストを抽出
 
 レシート画像で OCR を実行するときに **GPU アクセラレーションを有効にする** 方法を考えたことはありませんか？ あなただけではありません。高解像度スキャンで CPU に依存した OCR パイプラインが遅くなる壁に、多くの開発者がぶつかっています。
@@ -221,10 +217,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 本稿では、Aspose.OCR の **GPU アクセラレーションを有効化** し、**OCR 用に画像をロード**、**GPU デバイスを選択**、そして **レシートからテキストを抽出** する完全な C# コンソール アプリを構築しました。コードはそのまま実行可能で、概念も丁寧に解説しています。バッチ処理や高度なデータ抽出へ拡張する道筋も明確です。
 
 ぜひ自分のレシートで試し、言語設定を調整し、パフォーマンス向上を体感してください。問題があればコメントで遠慮なく質問をどうぞ — ハッピーコーディング！
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

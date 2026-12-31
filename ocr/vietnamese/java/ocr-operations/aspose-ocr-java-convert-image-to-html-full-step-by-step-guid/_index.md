@@ -62,10 +62,6 @@ title: Chuyển đổi hình ảnh sang HTML với Aspose OCR Java – hướng 
 url: /vi/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình ảnh sang HTML với Aspose OCR Java – hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **convert image to HTML** để một bức ảnh đã quét có thể được hiển thị trực tiếp trong trình duyệt chưa? Có thể bạn đang xây dựng một cổng quản lý tài liệu và muốn trình duyệt hiển thị bố cục đã trích xuất mà không cần tạo PDF trước. Theo kinh nghiệm của tôi, cách nhanh nhất là để engine OCR của Aspose thực hiện công việc nặng và yêu cầu nó xuất ra HTML.  
@@ -337,10 +333,3 @@ Nếu bạn gặp bất kỳ khó khăn nào—có thể là thiếu gói ngôn 
 - [Chuyển đổi hình ảnh thành văn bản với Aspose Ocr Java – Hướng dẫn từng bước](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Hướng dẫn trích xuất văn bản từ hình ảnh với Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Ví dụ Aspose Ocr Java: Chuyển đổi hình ảnh thành văn bản nhanh](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

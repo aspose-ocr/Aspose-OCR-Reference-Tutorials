@@ -60,10 +60,6 @@ title: เพิ่มความแม่นยำของ OCR ด้วย A
 url: /th/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ด้วย Aspose OCR & AI Post‑Processor
 
 ต้องการ **ปรับปรุงความแม่นยำของ OCR** โดยไม่ต้องเสียเงินมากกับบริการคลาวด์ราคาแพง? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนการ **โหลดภาพสำหรับ OCR**, รัน Aspose OCR, และ **ดึงตาราง OCR** พร้อมใช้ AI spell‑check post‑processor เพื่อทำความสะอาดผลลัพธ์.  
@@ -84,7 +80,7 @@ url: /th/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## ปรับปรุงความแม่นยำของ OCR – กระบวนการทำงานเต็มรูปแบบ
 
-ด้านล่างเป็นสคริปต์ที่สมบูรณ์และสามารถรันได้ คัดลอก‑วางลงในไฟล์ชื่อ `ocr_enhance.py` แล้วรันหลังจากติดตั้งแพคเกจ Aspose (`pip install aspose-ocr aspose-ai`). โค้ดนี้ตั้งใจให้ละเอียด: ทุกบรรทัดมีคอมเมนต์เพื่อให้คุณเข้าใจ *ทำไม* เราถึงทำเช่นนั้น ไม่ใช่แค่ *อะไร* ที่เราทำ.
+ด้านล่างเป็นสคริปต์ที่สมบูรณ์และสามารถรันได้ คัดลอก‑วางลงในไฟล์ชื่อ `ocr_enhance.py` แล้วรันหลังจากติดตั้งแพคเกจ Aspose (`pip install aspose-ocr-python-net aspose-ai`). โค้ดนี้ตั้งใจให้ละเอียด: ทุกบรรทัดมีคอมเมนต์เพื่อให้คุณเข้าใจ *ทำไม* เราถึงทำเช่นนั้น ไม่ใช่แค่ *อะไร* ที่เราทำ.
 
 ```python
 # ocr_enhance.py
@@ -298,8 +294,3 @@ ai_processor.set_dictionary(custom_dict)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [ปรับปรุงความแม่นยำของ OCR – โหมดตรวจจับพื้นที่ใน OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

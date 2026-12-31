@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extrahera text från en handskriven bild med Python OCR. Lär dig hur du
   snabbt och pålitligt konverterar en handskriven bild till text.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -29,17 +29,11 @@ title: Extrahera text från handskriven bild med Python OCR – Steg‑för‑st
 url: /sv/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från handskriven bild med Python OCR – steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man känner igen handskriven text** i ett foto du tog med din telefon? Du är inte ensam. I många projekt—oavsett om det handlar om att digitalisera föreläsningsanteckningar eller hämta data från undertecknade formulär—behöver du **extrahera text från handskriven bild** snabbt och utan huvudvärk.  
 
 I den här handledningen går vi igenom ett komplett, färdigt‑att‑köra exempel som visar exakt hur du **konverterar handskriven foto till text** med ett populärt Python‑OCR‑bibliotek. Inga vaga referenser, bara konkret kod, förklaringar och tips du kan kopiera‑klistra idag.
-
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
 
 ## Vad du behöver
 
@@ -208,8 +202,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Extrahera text från bild med Aspose OCR – steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man förbereder rektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Hur man använder OCR – känna igen bild utan textområdesdetektering](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีรัน OCR บนภาพ TIFF หลายหน้า�
 url: /th/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการทำ OCR บนภาพ TIFF หลายหน้า ด้วย Aspose OCR
 
 เคยสงสัย **วิธีการทำ OCR** บนไฟล์ TIFF ที่สแกนซึ่งมีหลายหน้าไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อพวกเขาต้องดึงข้อความที่ค้นหาได้ออกจากเอกสารเก่า ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถจดจำข้อความจากไฟล์รูปภาพได้ด้วยเพียงไม่กี่บรรทัดของโค้ด C# และคุณจะได้ข้อความธรรมดาที่ต่อเนื่องพร้อมสำหรับการทำดัชนีหรือการประมวลผลต่อไป
@@ -239,8 +235,3 @@ A: ตั้งค่า `OutputFormat = OcrOutputFormat.Pdf` แล้ว `ocrR
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองผสานวิธีนี้กับบริการ folder‑watcher เพื่อ **perform OCR on image** ไฟล์โดยอัตโนมัติเมื่อไฟล์เข้ามาในโฟลเดอร์ปลายทาง หรือรวมผลลัพธ์เข้ากับดัชนีการค้นหาเพื่อการค้นหาเต็มข้อความทันที ความเป็นไปได้ไม่มีที่สิ้นสุด และโค้ดที่คุณเพิ่งเห็นเป็นพื้นฐานที่มั่นคง
 
 หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างหรือทักมาที่ GitHub ของฉัน ขอให้สนุกกับการเขียนโค้ดและแปลง TIFF ที่ยากต่อการจัดการให้เป็นข้อความที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: ดึงข้อความจากภาพและแปลงเ�
 url: /th/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพและแปลงเป็น JSONL – คอร์สสอน C# ฉบับสมบูรณ์
 
 เคยต้อง **สกัดข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าคลังไหนจะให้ผลลัพธ์ที่สะอาดและเป็นโครงสร้างหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ต้องประมวลผลใบเสร็จหรือดิจิไทซ์เอกสาร ปัญหาสำคัญคือการเปลี่ยนบิตแมปให้เป็นข้อความที่ค้นหาได้ *และ* รูปแบบที่เครื่องอ่านได้  
@@ -47,8 +43,6 @@ url: /th/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - IDE หรือ editor ที่คุณชอบ—Visual Studio, VS Code, Rider ฯลฯ
 
 ไม่มีการตั้งค่าซับซ้อน ไม่มีบริการภายนอก เพียงแค่ NuGet package ไม่กี่ตัว
-
-![สกัดข้อความจากรูปภาพโดยใช้ C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: สกัดข้อความจากรูปภาพโดยใช้ C# กับ Aspose OCR*
 
@@ -251,8 +245,3 @@ namespace OcrToJsonlDemo
 ลองใช้กับใบเสร็จ, ใบแจ้งหนี้, หรือแบบฟอร์มสแกนของคุณเอง—ดู OCR engine แปลงพิกเซลเป็นข้อมูลที่ค้นหาได้และจัดเป็นบรรทัดในไม่กี่วินาที หากเจอกรณีขอบ (เช่น การสแกนเอียงหรือข้อความหลายภาษา) ให้กลับไปตรวจสอบส่วน *RecognitionOptions* และปรับค่า language หรือขั้นตอนพรี‑โปรเซสตามต้องการ  
 
 ขอให้เขียนโค้ดสนุกและ pipeline ของคุณสะอาดตาเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

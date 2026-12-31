@@ -26,10 +26,6 @@ title: Aspose OCR ile GPU bellek sınırını ayarlama – C# GPU Rehberi
 url: /tr/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile GPU bellek sınırı ayarlama – Tam C# Öğreticisi
 
 Hiç **GPU bellek sınırını ayarlama** ihtiyacı duydunuz mu ve nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—çok sayıda geliştirici, yüksek çözünürlüklü makbuz veya fatura işlerken GPU’ları belleği tükenince sorun yaşıyor. İyi haber şu ki, Aspose OCR’ın GPU desteği, birkaç satır kodla bellek kullanımını sınırlamanıza olanak tanıyor, böylece uygulamanız kararlı kalıyor ve donanım hızlandırmanın sağladığı performans artışından faydalanabiliyorsunuz.
@@ -216,10 +212,3 @@ Aspose OCR’ın GPU motorunu C# üzerinden kullanırken **GPU bellek sınırın
 Sırada ne var? Daha büyük görüntüler, farklı diller ya da birden fazla `OcrEngine` örneğini paralel çalıştırmayı deneyin—her örneğin `MaxMemory` değerinin toplam VRAM bütçesi içinde kaldığından emin olun. Bu rehberi faydalı bulduysanız ekip arkadaşlarınızla paylaşın veya bir sorunla karşılaşırsanız yorum bırakın.
 
 Kodlamanın tadını çıkarın, GPU’nuz serin kalsın! 
-
-![GPU bellek sınırı ayarlama örneği](placeholder-image.png "GPU bellek sınırı ayarlama örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

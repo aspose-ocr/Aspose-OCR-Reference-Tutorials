@@ -35,10 +35,6 @@ title: Aspose AI के साथ इमेज पर OCR चलाएँ – �
 url: /hi/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ इमेज पर OCR चलाएँ – पूर्ण Python ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **run OCR on image** फ़ाइलों को लो‑लेवल API के साथ झंझट किए बिना कैसे चलाया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस प्रोसेसिंग, रसीद स्कैनिंग, या पुराने दस्तावेज़ों को डिजिटल बनाना—में एक तस्वीर से साफ़, खोज योग्य टेक्स्ट प्राप्त करना पहला, और अक्सर सबसे कठिन, कदम होता है।
@@ -61,7 +57,7 @@ url: /hi/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 टर्मिनल खोलें और चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 पैकेज कोर OCR इंजन के साथ हल्का `aspose.ocr` नेमस्पेस भी लाता है जिसे हम पूरे ट्यूटोरियल में उपयोग करेंगे।
@@ -245,11 +241,5 @@ ai.free_resources()
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

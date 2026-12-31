@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Come utilizzare l'OCR in Python per convertire rapidamente i file TIFF
   in testo. Scopri i passaggi della libreria OCR per Python per estrarre testo dalle
   immagini TIFF e creare un motore OCR in Python.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python
@@ -49,10 +49,6 @@ tags:
 title: Come utilizzare l'OCR in Python – Estrarre testo da TIFF
 url: /it/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come usare OCR in Python – Estrarre testo da TIFF
 
@@ -244,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come estrarre testo da tiff con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Come eseguire l'estrazione di testo da immagine da stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

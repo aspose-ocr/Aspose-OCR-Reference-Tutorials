@@ -33,10 +33,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java Sử Dụng Aspo
 url: /vi/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java Sử Dụng Aspose OCR – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert image to text** mà không phải vật lộn với các thủ thuật xử lý ảnh mức thấp? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ các tệp scan hoặc tài liệu TIFF lớn, đặc biệt khi nguồn dữ liệu đến từ một stream thay vì một đường dẫn tệp đơn giản.  
@@ -223,8 +219,6 @@ Tiếp theo gì? Hãy thử đưa các tệp PDF vào engine OCR, thử nghiệm
 
 Có câu hỏi hoặc hình ảnh khó xử lý? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ! 
 
-![Sơ đồ hiển thị luồng từ tệp hình ảnh → InputStream → OcrEngine → Đầu ra văn bản – convert image to text](https://example.com/convert-image-to-text-diagram.png "sơ đồ luồng convert image to text")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -232,8 +226,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java sử dụng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

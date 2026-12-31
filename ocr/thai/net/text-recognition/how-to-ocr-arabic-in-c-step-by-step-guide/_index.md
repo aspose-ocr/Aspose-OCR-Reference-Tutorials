@@ -23,10 +23,6 @@ title: วิธีทำ OCR ภาษาอาหรับใน C# – คู
 url: /th/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ภาษาอารบิกใน C# – คู่มือการเขียนโปรแกรมฉบับเต็ม
 
 เคยสงสัย **วิธีทำ OCR ภาษาอารบิก** ในแอปพลิเคชัน .NET หรือไม่? ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อ **ดึงข้อความภาษาอารบิก** จากรูปภาพโดยใช้ Aspose OCR ไม่ว่าคุณจะสร้างสแกนเนอร์หลายภาษา หรือแค่ต้องการดึงข้อความป้ายอารบิกเข้าสู่ฐานข้อมูล กระบวนการก็ง่ายมากเมื่อคุณมีส่วนประกอบที่ถูกต้อง
@@ -217,8 +213,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *เขียนโค้ดให้สนุก! หากเจออุปสรรคใด ๆ แสดงความคิดเห็นด้านล่างหรือดูเอกสาร Aspose.OCR เพื่อเรียนรู้การตั้งค่าขั้นสูงเพิ่มเติม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,17 +22,11 @@ title: Skapa sökbar PDF i C# – Fullständig guide
 url: /sv/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF i C# – Fullständig guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad bok men varit osäker på var du ska börja? Du är inte ensam. I många projekt—juridiska arkiv, forskningsbibliotek eller bara personliga anteckningar—är det en nödvändig färdighet att omvandla en raster‑PDF till en sökbar.
 
 I den här handledningen går vi igenom ett komplett, körbart exempel som visar hur du **konverterar PDF till sökbar**, **kör OCR på PDF**, och till och med **extraherar text från PDF** med Aspose OCR för .NET. I slutet har du en sökbar PDF lagrad på disk, redo för indexering eller delning.
-
-![Exempel på skapad sökbar PDF](https://example.com/image.png "Exempel på skapad sökbar PDF")
 
 ## Vad du kommer att lära dig
 
@@ -203,8 +197,3 @@ Vi har just visat hur du **skapar sökbara PDF**‑filer i C# från början till
 Nästa steg? Prova att lägga till anpassade teckensnitt för att förbättra OCR‑noggrannheten, eller integrera arbetsflödet i ett web‑API så att användare kan ladda upp skanningar och få sökbara PDF‑filer direkt. Du kan också utforska andra Aspose‑komponenter som `Aspose.PDF` för att slå ihop, dela eller stämpla PDF‑filer efter OCR.
 
 Lycka till med kodningen, och må dina PDF‑filer alltid vara sökbara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

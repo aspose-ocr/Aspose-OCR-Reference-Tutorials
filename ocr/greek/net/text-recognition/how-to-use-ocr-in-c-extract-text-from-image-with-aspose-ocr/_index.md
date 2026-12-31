@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε C# – Εξαγωγή Κειμένου από Εικόνα
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε κείμενο από μια εικόνα χωρίς να το πληκτρολογήσετε χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν πρέπει να *εξάγουν κείμενο από εικόνα* αρχείων όπως PNG, και η συνηθισμένη μέθοδος αντιγραφής‑επικόλλησης δεν αρκεί.  
@@ -255,8 +251,3 @@ Console.WriteLine("✅ PDF created with extracted text.");
 ---
 
 *Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του ένα αστέρι στο GitHub, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο παρακάτω με τις δικές σας τεχνικές OCR. Καλό κώδισμα!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

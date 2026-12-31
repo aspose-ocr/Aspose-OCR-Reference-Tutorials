@@ -46,10 +46,6 @@ title: ASP.NET Core'ta görüntüden metin tanıma – OCR için yükleme
 url: /tr/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core’da Görüntüden Metin Tanıma – Tam Kılavuz
 
 Hiç web API içinde **görüntüden metin tanıma** yapmanız gerekti ve nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok projede—fatura tarayıcıları, fiş takipçileri ya da basit bir “read‑me” özelliği gibi—güvenilir OCR sonuçları elde etmek vazgeçilmez bir beceridir.
@@ -64,8 +60,6 @@ Bu kılavuzda, **OCR için görüntü yükleme**, bu yüklemeyi **akıştan OCR 
 - Çözümü genişletme (çoklu diller, görüntü ön işleme vb.) hakkında bir bakış.
 
 **Önkoşullar**: .NET 6 veya üzeri, Visual Studio 2022 (veya VS Code) ve bir Aspose.OCR lisansı (ücretsiz deneme sürümü test için yeterlidir). Bunlara sahipseniz, başlayalım.
-
-![görüntüden metin tanıma iş akışı diyagramı](https://example.com/ocr-workflow.png "görüntüden metin tanıma iş akışı")
 
 ## ASP.NET Core’da Görüntüden Metin Tanıma Nasıl Yapılır
 
@@ -214,8 +208,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

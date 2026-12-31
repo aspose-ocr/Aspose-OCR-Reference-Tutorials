@@ -20,10 +20,6 @@ title: 如何在 Aspose OCR 中使用過濾器 – 提升文字擷取
 url: /zh-hant/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR 中使用過濾器 – 提升文字擷取
 
 有沒有想過 **如何使用過濾器** 來在讀取影像文字時取得更乾淨的結果？你並不孤單——許多開發者在面對噪點收據或傾斜掃描時，會讓 OCR 輸出出錯。好消息是 Aspose OCR 為你提供多種前置處理過濾器，能在不編寫任何自訂影像處理程式碼的情況下，大幅 **提升 OCR 準確度**。
@@ -163,8 +159,6 @@ Total         $4.45
 
 ## 視覺摘要
 
-![套用過濾器後 OCR 引擎輸出之擷取文字的螢幕截圖](https://example.com/ocr-output.png "使用過濾器後的 OCR 輸出")
-
 *Alt text: 套用過濾器後 OCR 引擎輸出之擷取文字的螢幕截圖。*
 
 ---
@@ -215,8 +209,3 @@ Aspose OCR 能處理 PDF 或多頁 TIFF。只要對每一頁呼叫 `RecognizeF
 ---
 
 *快樂編程！如果你遇到問題或有巧妙的過濾器組合想分享，歡迎在下方留言。讓我們持續交流。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

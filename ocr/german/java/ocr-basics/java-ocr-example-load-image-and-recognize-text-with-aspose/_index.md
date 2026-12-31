@@ -28,10 +28,8 @@ schemas:
   - answer: Check the image resolution (≥300 dpi is ideal) and consider enabling binarization.
       Also, verify that the correct language is set.
     question: What if the OCR returns garbled characters?
-  - answer: 'Yes. `result.getWords()` returns a collection where each `OcrWord` has
-      a `getConfidence()` method. ## Conclusion You now have a solid **java ocr example**
-      that demonstrates how to **load image ocr**, **recognize text java**, and **extract
-      text aspose** from a JPEG file. The snippet runs out‑of‑the‑b'
+  - answer: Yes. `result.getWords()` returns a collection where each `OcrWord` has
+      a `getConfidence()` method.
     question: Is there a way to get confidence scores for each word?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: Java OCR‑Beispiel – Bild laden und Text mit Aspose erkennen
 url: /de/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR Beispiel – Bild laden und Text erkennen mit Aspose
 
@@ -231,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Text aus Bild Java extrahieren mit Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bild in Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

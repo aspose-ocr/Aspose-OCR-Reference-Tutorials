@@ -57,10 +57,6 @@ title: OCR multilingue en Java – Guide complet étape par étape
 url: /fr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaissance optique de caractères multilingue en Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **mixed language OCR** mais vous ne saviez pas comment le réaliser en Java ? Vous n'êtes pas le seul. Que vous numérisiez d'anciens documents qui alternent entre l'anglais et le malayalam, ou que vous construisiez une application de numérisation prenant en charge plusieurs scripts, le défi est réel. Dans ce tutoriel, nous vous montrerons exactement comment **get OCR text** à partir d'un bitmap contenant les deux langues, en utilisant un flux de travail concis **image to text Java**.
@@ -236,8 +232,6 @@ mixed-ocr-demo/
 
 Avoir la totalité de la structure du projet dans l'article facilite la copie de la structure dans leur IDE et son exécution immédiate.
 
-![mixed language OCR example output](https://example.com/assets/mixed-ocr-output.png "mixed language OCR example output")
-
 *Texte alternatif de l'image :* mixed language OCR example output – montre le texte anglais et malayalam extrait de la même image.
 
 ## Récapitulatif et prochaines étapes
@@ -263,8 +257,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte des images – Notions de base OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Comment OCR le texte d'une image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Reconnaître le texte d'une image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

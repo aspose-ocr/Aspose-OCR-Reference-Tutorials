@@ -23,10 +23,6 @@ title: Afbeelding omzetten naar tabel – Complete Python‑gids
 url: /nl/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar tabel converteren – Complete Python-gids
 
 Heb je ooit **convert image to table** moeten doen maar zat je vast starend naar een wazige screenshot? Je bent niet de enige. In veel data‑gedreven projecten is de snelste manier om getallen in een dataframe te krijgen een foto maken van een afgedrukte tabel en een script het zware werk laten doen. Het goede nieuws? Met een moderne OCR‑engine gecombineerd met een kleine AI‑post‑processor kun je een schone, gestructureerde tabel uit bijna elke afbeelding halen.
@@ -176,8 +172,3 @@ Neem een screenshot van een willekeurige spreadsheet, richt het script erop, en 
 Klaar voor de volgende uitdaging? Probeer de pipeline live videoframes te voeren, of experimenteer met op taalmodellen gebaseerde post‑processors die ontbrekende kolomnamen kunnen afleiden. De mogelijkheden zijn eindeloos, en nu heb je een solide basis om op te bouwen.
 
 Veel plezier met coderen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

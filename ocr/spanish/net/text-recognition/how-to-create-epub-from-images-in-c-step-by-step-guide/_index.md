@@ -25,10 +25,6 @@ title: Cómo crear un ePub a partir de imágenes en C# – Guía paso a paso
 url: /es/net/text-recognition/how-to-create-epub-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear ePub a partir de imágenes en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo crear ePub** a partir de una colección de páginas escaneadas? Tal vez tengas un puñado de PNG de una novela clásica y quieras convertirlos en un ePub ordenado que puedas leer en cualquier dispositivo. La buena noticia es que con Aspose OCR puedes **load image for OCR**, extraer el texto y luego **convert image to ePub** en solo unas pocas líneas de C#.
@@ -227,8 +223,3 @@ Ahora sabes **how to create ePub** a partir de una imagen escaneada usando Aspos
 ¿Listo para el próximo desafío? Prueba convertir un PDF a ePub, o experimenta con los umbrales de confianza del OCR para mejorar la precisión en escaneos ruidosos. El cielo es el límite cuando combinas un OCR potente con una generación flexible de ePub.
 
 ¡Feliz codificación y disfruta leyendo tu ePub recién creado!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

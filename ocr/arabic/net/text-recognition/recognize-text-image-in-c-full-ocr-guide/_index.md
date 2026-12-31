@@ -30,10 +30,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -43,10 +41,6 @@ tags:
 title: التعرف على صورة النص في C# – دليل OCR الكامل
 url: /ar/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص في الصورة باستخدام C# – دليل OCR كامل
 
@@ -203,8 +197,6 @@ Console.WriteLine(text);
 
 ---
 
-![مثال على التعرف على نص الصورة](https://example.com/ocr-demo.png "لقطة شاشة لإخراج وحدة التحكم في OCR تُظهر نتيجة التعرف على نص الصورة")
-
 *نص بديل:* **إخراج التعرف على نص الصورة** من تطبيق وحدة تحكم OCR مكتوب بـ C#.
 
 ---
@@ -237,8 +229,3 @@ Console.WriteLine(text);
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

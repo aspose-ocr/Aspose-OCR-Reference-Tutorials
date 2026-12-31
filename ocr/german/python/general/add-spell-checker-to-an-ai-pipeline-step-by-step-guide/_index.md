@@ -55,10 +55,6 @@ title: Rechtschreibprüfung zur KI‑Pipeline hinzufügen – Schritt‑für‑S
 url: /de/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rechtschreibprüfung zu einer KI‑Pipeline hinzufügen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **eine Rechtschreibprüfung** zu einer KI‑Pipeline hinzufügen möchten, zeigt Ihnen dieses Tutorial genau, wie das geht. Sie sehen, wie man einen Post‑Processor setzt, Nachbearbeitung hinzufügt und die Rechtschreibprüfung mit minimalem Code anwendet.
@@ -207,14 +203,8 @@ Experimentieren Sie mit verschiedenen Konfigurationen und teilen Sie Ihre Erkenn
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

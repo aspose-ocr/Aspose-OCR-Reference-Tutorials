@@ -23,10 +23,6 @@ title: Jak spustit OCR v PDF – krok za krokem průvodce s režimem ručně psa
 url: /cs/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na PDF – Kompletní tutoriál
 
 Už jste se někdy zamysleli **jak spustit OCR** na vícejazykovém PDF, který obsahuje nečitelné rukopisy? Nejste sami. V mnoha reálných projektech — například digitalizace faktur nebo archivace historických dopisů — vytažení prostého textu prostě nestačí. Tento průvodce vám ukáže přesně, jak spustit OCR na PDF, načíst PDF OCR, přepnout do režimu rukopisného OCR a poté vylepšit výsledky pomocí **modelu Hugging Face OCR** pro opravy pravopisu a gramatiky.
@@ -52,8 +48,6 @@ Provedeme vás vším, co potřebujete: od instalace Aspose OCR Cloud SDK, přes
 Pokud jste někdy zkusili běžný OCR engine a na rukopisných poznámkách vám vrátil nesmysly, přepínač „režim rukopisného OCR“ je tím, co vám chybělo. A díky modelu Hugging Face získáte profesionální úpravu bez opuštění Python prostředí.
 
 ---
-
-![diagram průběhu OCR](https://example.com/ocr-workflow.png "jak spustit OCR")
 
 *Popisek obrázku: diagram průběhu OCR*
 
@@ -219,8 +213,3 @@ Vyzkoušejte to na svých dokumentech, experimentujte s různými modely nebo in
 - Ponořte se hlouběji do technik kvantizace Hugging Face, abyste model ještě více zmenšili.
 
 Šťastné OCRování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

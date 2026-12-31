@@ -48,10 +48,6 @@ title: Dávkové zpracování OCR v C# – Rychle převádějte obrázky na text
 url: /cs/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hromadné zpracování OCR v C# – Rychlé převádění obrázků na text
 
 Už jste se někdy zamysleli, jak **hromadně zpracovávat OCR** celou složku skenů, aniž byste museli psát samostatnou smyčku pro každý soubor? Nejste v tom sami. V mnoha projektech—například automatizace faktur, archivace starých dokumentů nebo i jednoduchý osobní nástroj foto‑na‑text—potřebujete **převádět obrázky na text** hromadně.  
@@ -293,8 +289,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak hromadně OCR obrázky pomocí seznamu v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

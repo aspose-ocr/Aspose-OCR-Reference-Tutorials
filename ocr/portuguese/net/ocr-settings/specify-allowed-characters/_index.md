@@ -63,10 +63,6 @@ url: /pt/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como melhorar OCR – Definir caracteres permitidos com Aspose.OCR para .NET
 
 Neste tutorial você descobrirá **como melhorar os resultados de OCR** ao **especificar caracteres permitidos** ao usar Aspose.OCR para .NET. Restringir o motor de OCR a uma lista branca conhecida — como apenas dígitos — aumenta a precisão, reduz o tempo de processamento e elimina símbolos indesejados. Seja extraindo números de série, IDs de faturas ou leituras de medidores, os passos abaixo permitirão aplicar essa técnica em minutos.
@@ -195,20 +191,12 @@ Seguindo esses passos, você aprendeu **como melhorar a precisão do OCR** limit
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Última atualização:** 2026-05-24  
+**Testado com:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 
 - [Configurações de Reconhecimento de Imagem OCR - Especificar Caracteres Ignorados](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Pré‑processar Imagem OCR com Filtros Aspose.OCR para .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Como Definir Valor de Limiar no Reconhecimento de Imagem OCR](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

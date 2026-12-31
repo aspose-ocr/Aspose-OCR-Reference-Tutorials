@@ -23,10 +23,6 @@ title: كيفية التعرف على النص في C# باستخدام Aspose O
 url: /ar/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على النص في C# باستخدام Aspose OCR – دليل كامل
 
 هل تساءلت يومًا **كيف تتعرف على النص** من صورة دون أن تشعر بالإحباط؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج السلاسل من الإيصالات الممسوحة ضوئيًا، بطاقات الهوية، أو لقطات الشاشة، ولا يعرفون أي API يجب اختيارها أو كيف يبقون ضمن حدود التقييم.  
@@ -191,8 +187,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 هل أنت مستعد للخطوة التالية؟ جرّب معالجة ملفات PDF (حوّل كل صفحة إلى صورة أولًا)، جرب لغات أخرى، أو دمج هذا المقتطف في API ASP.NET Core يُعيد استجابات JSON. السماء هي الحد—فقط راقب رصيد التقييم.
 
 برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: 如何使用 AsposeAI 處理 OCR 結果，並自動下載模型及自訂後處理器。透過完整程式碼學習每一步。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -32,10 +32,6 @@ tags:
 title: 如何在 Python 中使用 AsposeAI 進行 OCR 後處理
 url: /zh-hant/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中使用 AsposeAI 進行 OCR 後處理
 
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose AI 執行 OCR – 步驟指南](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [如何使用 Aspose OCR 與 Hugging Face 校正 OCR 結果 – 步驟指南](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [如何在 Python 中釋放 OCR 資源 – 步驟指南](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

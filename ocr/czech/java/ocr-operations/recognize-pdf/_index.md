@@ -49,10 +49,6 @@ url: /cs/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod PDF na text pomocí Aspose.OCR pro Java
 
 ## Úvod
@@ -204,11 +200,3 @@ A: Ano, stáhněte si zkušební verzi z [zde](https://releases.aspose.com/) pro
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/java/ocr-basics/)
 - [Jak nastavit licenci Aspose OCR a ověřit ji v Java](/ocr/java/ocr-basics/set-license/)
 - [Extrahovat text z obrázku v Java pomocí Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

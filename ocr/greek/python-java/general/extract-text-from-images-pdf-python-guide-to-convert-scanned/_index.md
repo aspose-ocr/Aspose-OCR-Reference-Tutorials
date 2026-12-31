@@ -33,10 +33,6 @@ title: Εξαγωγή κειμένου από εικόνες PDF – Οδηγό�
 url: /el/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PDF Εικόνων – Οδηγός Python για τη Μετατροπή Σαρωμένων Εγγράφων σε Κείμενο
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από pdf εικόνων** χωρίς να ξοδεύετε ώρες ξαναπληκτρολόγηση; Σε αυτόν τον οδηγό θα σας δείξουμε πώς να **μετατρέψετε σαρωμένα έγγραφα σε κείμενο** χρησιμοποιώντας μια απλή ασύγχρονη ροή εργασίας OCR σε Python.  
@@ -51,8 +47,6 @@ url: /el/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - Την ανάκτηση των αποτελεσμάτων, τη συσχέτισή τους με τα αρχικά αρχεία και την εκτύπωση καθαρού αποτελέσματος.  
 
 **Προαπαιτούμενα**: Python 3.8+, βασική κατανόηση του `asyncio` ή του `concurrent.futures`, και μια βιβλιοθήκη OCR που εκθέτει μια κλάση `OcrEngine` παρόμοια με το παράδειγμα (π.χ., Aspose.OCR, περιτύλιγμα Tesseract, ή προσαρμοσμένο wrapper). Δεν απαιτείται βαριά εγκατάσταση—απλώς εγκαταστήστε τη βιβλιοθήκη και είστε έτοιμοι.
-
-![εξαγωγή κειμένου από pdf εικόνων](https://example.com/placeholder.png "Στιγμιότυπο εξόδου OCR – εξαγωγή κειμένου από pdf εικόνων")
 
 ## Εξαγωγή Κειμένου από PDF Εικόνων – Ρύθμιση της Μηχανής OCR
 
@@ -208,11 +202,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Λειτουργία OCR σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Aspose.OCR – Επιτρεπόμενοι Χαρακτήρες](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

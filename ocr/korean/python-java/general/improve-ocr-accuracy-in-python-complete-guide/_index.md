@@ -60,10 +60,6 @@ title: Python에서 OCR 정확도 향상 – 완전 가이드
 url: /ko/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 OCR 정확도 향상 – 완전 가이드
 
 스캔하는 텍스트에 특수 기호, 제품 코드, 브랜드명이 섞여 있을 때 **OCR 정확도를 향상**시키는 방법이 궁금하셨나요? 혼자만 그런 것이 아닙니다. 많은 프로젝트에서 기본 엔진이 엉뚱한 결과를 내놓아 생산성이 크게 떨어집니다.
@@ -80,7 +76,7 @@ url: /ko/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### 사전 요구 사항
 
 - Python 3.8 이상 설치  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr` 로 설치)  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-java` 로 설치)  
 - 읽고자 하는 텍스트가 포함된 샘플 이미지 (`technical_doc.png`)  
 - Python에 대한 기본 지식 – 별다른 사전 지식은 필요 없습니다.
 
@@ -94,7 +90,7 @@ url: /ko/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -302,7 +298,6 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장·심화할 수 있는 관련 주제들을 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -310,8 +305,3 @@ python improve_ocr_accuracy.py
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [다중 언어 이미지 텍스트 인식 – Aspose OCR for .NET](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

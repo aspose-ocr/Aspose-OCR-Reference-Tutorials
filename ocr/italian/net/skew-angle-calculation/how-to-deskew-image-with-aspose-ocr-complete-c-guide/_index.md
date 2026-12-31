@@ -26,10 +26,6 @@ title: Come raddrizzare un'immagine con Aspose OCR – Guida completa C#
 url: /it/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine con Aspose OCR – Guida completa C#  
 
 Correggere l'inclinazione di un'immagine è un ostacolo comune quando si cerca di estrarre testo da una foto inclinata. Se hai mai faticato a **preprocess image for OCR**, apprezzerai un file pulito e raddrizzato che inoltre **reduces noise** prima di **recognize text from image**.  
@@ -209,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Di seguito è un'illustrazione segnaposto che mostra l'immagine originale inclinata a sinistra e la versione corretta e denoizzata a destra.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Testo alternativo:* how to deskew image – confronto visivo dell'immagine originale vs. quella elaborata.
 
 ## Conclusione
@@ -218,8 +212,3 @@ Di seguito è un'illustrazione segnaposto che mostra l'immagine originale inclin
 Abbiamo coperto **how to deskew image** usando Aspose OCR, illustrato **preprocess image for OCR** con riduzione del rumore, e dimostrato un modo pulito per **recognize text from image** in C#. Collegando `AdaptiveDeskewFilter`, `NoiseReductionFilter` e un opzionale `ColorChannelFilter`, ottieni una pipeline robusta che funziona sulla maggior parte delle foto del mondo reale.  
 
 Cosa fare dopo? Prova a sostituire il filtro del canale rosso con
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

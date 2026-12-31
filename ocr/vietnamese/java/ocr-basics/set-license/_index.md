@@ -56,10 +56,6 @@ url: /vi/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép OCR và xác minh nó trong Java
 
 ## Giới thiệu
@@ -202,19 +198,12 @@ A: Chắc chắn. Tích hợp SLF4J, Log4j hoặc java.util.logging và ghi lạ
 **Q: Giấy phép có hoạt động trên container Docker không?**  
 A: Có, miễn là tệp giấy phép được sao chép vào image container hoặc mount dưới dạng volume và đường dẫn được cung cấp cho `setLicense`. Đảm bảo người dùng trong container có quyền đọc tệp.
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.OCR 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 
 - [Trích xuất văn bản hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

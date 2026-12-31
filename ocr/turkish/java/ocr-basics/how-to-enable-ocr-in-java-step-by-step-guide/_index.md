@@ -50,10 +50,6 @@ title: Java'da OCR'yi Nasıl Etkinleştirirsiniz – Tam Kılavuz
 url: /tr/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR'yi Nasıl Etkinleştirirsiniz – Tam Kılavuz
 
 Saçınızı yolmak zorunda kalmadan bir Java projesinde **how to enable OCR**'yi merak ettiniz mi? Tek başınıza değilsiniz. Fatura‑işleme hatları veya tarama uygulamaları geliştiren geliştiriciler sürekli aynı duvara çarpıyor: OCR motoru çalışıyor, ancak metin özellikle İngilizce dışı dillerde çok sayıda yazım hatası içeriyor.  
@@ -242,10 +238,3 @@ Sorularınız mı var ya da kendi ayarlamalarınızı paylaşmak mı istiyorsunu
 - [Aspose OCR Tam Java OCR Öğreticisi ile Metin Görüntüsü Tanıma](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java'da Görüntüden Metin Okuma Tam Aspose OCR Rehberi](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java'da OCR için GPU'yu Nasıl Etkinleştiririz – Görüntüden Metin Tanıma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

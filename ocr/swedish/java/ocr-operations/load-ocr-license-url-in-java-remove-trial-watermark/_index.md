@@ -53,10 +53,6 @@ title: Läs in OCR‑licens‑URL i Java – Ta bort provvattenstämpel
 url: /sv/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda OCR-licens-URL i Java – Ta bort provvattenstämpel
 
 Har du någonsin behövt **ladda OCR-licens-URL** i ett Java‑projekt men fortsatte att se den irriterande provvattenstämpeln på varje resultat? Du är inte ensam. I många företagsmiljöer ser vattenstämpeln inte bara oprofessionell ut – den kan till och med bryta nedströms arbetsflöden.  
@@ -234,8 +230,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

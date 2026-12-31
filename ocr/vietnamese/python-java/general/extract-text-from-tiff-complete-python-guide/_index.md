@@ -19,10 +19,6 @@ title: Trích xuất văn bản từ TIFF – Hướng dẫn Python toàn diện
 url: /vi/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ TIFF – Hướng dẫn Python đầy đủ
 
 Cần **trích xuất văn bản từ ảnh TIFF** trong dự án Python của bạn? Hướng dẫn này sẽ chỉ cho bạn cách **chuyển TIFF sang văn bản** bằng thư viện Aspose OCR, và thực hiện theo cách mà ngay cả người mới bắt đầu cũng có thể theo dõi.  
@@ -53,7 +49,7 @@ Khi kết thúc, bạn sẽ có một script sẵn sàng chạy, biến bất k�
 Đầu tiên, bạn cần gói `aspose-ocr`. Nó được lưu trữ trên PyPI, vì vậy một lệnh `pip` đơn giản là đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc riêng biệt. Điều này ngăn ngừa xung đột phiên bản với các dự án khác mà bạn có thể đang làm việc đồng thời.  
@@ -256,11 +252,4 @@ Có câu hỏi về mở rộng quy mô, giấy phép, hoặc tích hợp với 
 
 ---
 
-![Sơ đồ mô tả luồng OCR từ tệp TIFF đến văn bản đã trích xuất](https://example.com/placeholder-image.png "Trích xuất văn bản từ TIFF bằng Python")
-
 *Văn bản thay thế: Trích xuất văn bản từ TIFF bằng Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

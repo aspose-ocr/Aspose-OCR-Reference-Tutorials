@@ -22,10 +22,6 @@ title: 如何在 C# 中使用 OCR – 使用 GPU 从图像中提取文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 使用 GPU 从图像中提取文本
 
 有没有想过 **如何使用 OCR** 在不费力的情况下从扫描文档中提取文本？你并不是唯一有这种疑问的人——开发者经常会问：“如何高效地从图像文件中提取文本？”好消息是，使用 Aspose.OCR 你完全可以做到，而且还能 **启用 GPU 处理**，在支持的硬件上显著提升速度。
@@ -181,8 +177,3 @@ ocrEngine.DetectOrientation = true;
 - 将 OCR 与 **翻译 API** 结合，实现对扫描的外文文档自动翻译。  
 
 还有其他问题吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

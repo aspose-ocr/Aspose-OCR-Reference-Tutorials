@@ -23,10 +23,6 @@ title: كيفية التعرف الضوئي على النص في ملفات PDF 
 url: /ar/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في PDF – دليل Aspose OCR الكامل للغة C#
 
 هل تساءلت يومًا **كيفية التعرف الضوئي على النص في PDF** عندما تكون طبقة النص المدمجة مفقودة أو تالفة؟ ربما لديك كتاب إلكتروني ضخم وتحتاج إلى **استخراج النص من PDF** دون الحاجة إلى النسخ اليدوي صفحة بصفحة. في هذا الدليل سنستعرض حلًا عمليًا يحقق ذلك تمامًا، باستخدام Aspose OCR للغة C#. في النهاية ستتمكن من **تشغيل OCR PDF** على أي مستند—كبيرًا كان أم صغيرًا—واسترجاع نص نظيف وقابل للبحث.
@@ -221,8 +217,3 @@ dotnet run > extracted_text.txt
 جرّبه على ملفات PDF الخاصة بك، عدّل قائمة الصفحات، وسترى مدى السرعة التي يمكنك بها تحويل المسحات غير القابلة للقراءة إلى نص قابل للبحث. برمجة سعيدة!
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

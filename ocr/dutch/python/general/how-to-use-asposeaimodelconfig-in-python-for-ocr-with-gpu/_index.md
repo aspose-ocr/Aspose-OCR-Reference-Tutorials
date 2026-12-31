@@ -66,10 +66,6 @@ title: Hoe gebruik je AsposeAIModelConfig in Python voor OCR met GPU
 url: /nl/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe AsposeAIModelConfig te gebruiken in Python voor OCR met GPU
 
 Als je **how to use asposeaimodelconfig** nodig hebt om de nauwkeurigheid van je OCR‑pipeline te verbeteren, laat deze gids je een volledig, uitvoerbaar voorbeeld zien. Je ziet hoe je een HuggingFace‑model configureert, een deel ervan op de GPU laat draaien, een eenvoudige post‑processor toevoegt en AI‑verbeterde tekst ophaalt — alles met de Aspose OCR Python SDK.
@@ -211,17 +207,9 @@ Je weet nu **how to use asposeaimodelconfig** om GPU‑lagen te configureren, ee
 
 Verken vervolgens gerelateerde onderwerpen zoals **Aspose OCR Python**‑beeldvoorbewerking, **GPU layers OCR**‑prestatie‑benchmarking, en het bouwen van een **post processor AsposeAI** die taalmodellen benut voor domeinspecifieke correcties. Experimenteer met grotere modellen, batchverwerking en asynchrone uitvoering om de oplossing te schalen voor productie‑workloads.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [How to use AsposeAI for OCR post‑processing in Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

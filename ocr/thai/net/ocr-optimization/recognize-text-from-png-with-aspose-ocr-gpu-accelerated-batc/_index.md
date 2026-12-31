@@ -23,10 +23,6 @@ title: แยกข้อความจาก PNG ด้วย Aspose OCR – �
 url: /th/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความจาก png – คำแนะนำเต็ม C# ที่เร่งด้วย GPU (Batch)
 
 เคยต้อง **รับรู้ข้อความจาก png** ภาพแล้วรู้สึกว่ากระบวนการช้าเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเริ่มด้วยการเรียก OCR แบบง่าย ๆ แล้วต้องมองคอนโซลที่ทำงานช้าเหมือนหอยทากเมื่อโฟลเดอร์มีภาพหน้าจอหลายสิบไฟล์  
@@ -202,10 +198,3 @@ class GpuBatchDemo
 ขั้นตอนต่อไป? ลองเปลี่ยนการเรียก `Recognize` เป็น `ocrEngine.RecognizeAsync` หากต้องการประมวลผลแบบไม่บล็อก, หรือทดลองตัวเลือกการเตรียมภาพล่วงหน้า (เช่น การทำไบนารี) ที่ Aspose มีให้ คุณอาจส่งผลลัพธ์ OCR ไปยังฐานข้อมูลหรือดัชนีการค้นหาเพื่อสร้างระบบค้นหาเต็มข้อความได้  
 
 มีคำถามเกี่ยวกับการจัดการ PDF หลายหน้า หรืออยากเปรียบเทียบ Aspose OCR กับ Tesseract? แสดงความคิดเห็นหรือสำรวจบทเรียนอื่น ๆ ของเราเกี่ยวกับ **batch OCR C#**, **เคล็ดลับประสิทธิภาพ OCR**, และ **การประมวลผลภาพด้วย GPU** ขอให้สนุกกับการเขียนโค้ด!  
-
-![Console output showing recognised character counts for PNG files – recognize text from png using GPU acceleration](image-placeholder.png "ตัวอย่างผลลัพธ์การรับรู้ข้อความจาก png ด้วยการเร่ง GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

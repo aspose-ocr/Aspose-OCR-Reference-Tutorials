@@ -25,10 +25,6 @@ title: Jak korzystać z Aspose – wyodrębniać dane z paragonów z obrazów w 
 url: /pl/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose – wyodrębniać dane z paragonu z obrazów w C#
 
 Zastanawiałeś się kiedyś **jak używać Aspose**, aby wyciągnąć ustrukturyzowane informacje ze zdjęcia paragonu? Nie jesteś sam. Niezależnie od tego, czy tworzysz aplikację do śledzenia wydatków, czy automatyzujesz wprowadzanie faktur, problem jest ten sam: masz plik PNG lub JPEG i potrzebujesz nazwy sklepu, daty oraz kwoty całkowitej bez ręcznego wpisywania.
@@ -245,8 +241,3 @@ W tym przewodniku omówiliśmy **jak używać Aspose** do **ładowania obrazu pa
 Co dalej? Spróbuj zapisać wyodrębnione wartości w bazie danych, wygenerować podsumowanie PDF paragonu lub przekazać je do modelu uczenia maszynowego w celu klasyfikacji wydatków. Możesz także eksperymentować z innymi typami dokumentów strukturalnych, takimi jak faktury czy etykiety wysyłkowe — `ExtractInvoiceData` w Aspose działa w bardzo podobny sposób.
 
 Masz pytania dotyczące przypadków brzegowych lub chcesz zobaczyć, jak obsługiwać wielostronicowe PDF‑y? zostaw komentarz lub sprawdź oficjalną dokumentację Aspose.OCR dla zaawansowanych scenariuszy. Szczęśliwego kodowania i ciesz się prostotą **jak używać Aspose** w automatyzacji paragonów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

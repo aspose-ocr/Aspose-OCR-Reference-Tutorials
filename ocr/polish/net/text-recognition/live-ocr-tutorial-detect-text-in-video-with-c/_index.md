@@ -24,10 +24,6 @@ title: 'Samouczek OCR na żywo: wykrywanie tekstu w wideo w C#'
 url: /pl/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR Tutorial: Detect Text in Video with C#
 
 Czy kiedykolwiek potrzebowałeś **samouczka live OCR**, który naprawdę działa na strumieniu wideo? Być może tworzysz aplikację smart‑camera lub nakładkę tłumaczenia w czasie rzeczywistym i utknąłeś przy pytaniu „jak pobrać tekst z każdej klatki?”. Dobra wiadomość – nie musisz wymyślać koła od nowa. W tym przewodniku przejdziemy przez kompletny, gotowy do uruchomienia przykład, który **ustawia język OCR**, pobiera klatki z kamery i **wykrywa tekst w strumieniu wideo** w locie.
@@ -268,8 +264,3 @@ Każde z tych rozszerzeń opiera się na podstawowych koncepcjach, które omówi
 - Pełny program powyżej jest gotowy do uruchomienia i stanowi solidną bazę dla każdego projektu wykrywania tekstu w czasie rzeczywistym.
 
 Spróbuj, dostosuj potok wstępnego przetwarzania i zobacz, jak Twoja aplikacja zaczyna czytać świat klatka po klatce. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

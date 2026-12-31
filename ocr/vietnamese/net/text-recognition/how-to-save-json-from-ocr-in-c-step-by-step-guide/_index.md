@@ -22,10 +22,6 @@ title: Cách Lưu JSON Từ OCR trong C# – Hướng Dẫn Từng Bước
 url: /vi/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu JSON từ OCR trong C# – Hướng Dẫn Toàn Diện
 
 Cách lưu json từ kết quả OCR trong C# là một nhu cầu phổ biến khi bạn chuyển đổi giấy tờ đã quét thành dữ liệu có cấu trúc. Trong hướng dẫn này, bạn sẽ thấy chính xác cách trích xuất văn bản từ hình ảnh, chuyển nó thành json, và cuối cùng ghi file json theo phong cách C#—không có lời vòng vo, chỉ có giải pháp hoạt động.
@@ -248,8 +244,3 @@ Những kiểm tra nhanh này giữ cho quy trình **ghi file json c#** của b�
 Bây giờ bạn đã biết **cách lưu json**, bạn có thể muốn:
 
 - **Lưu** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

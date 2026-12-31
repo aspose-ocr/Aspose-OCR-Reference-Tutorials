@@ -26,10 +26,6 @@ title: Extrair texto de PNG – OCR rápido e paralelo com Python e Aspose
 url: /pt/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PNG – OCR Paralelo Rápido com Python
 
 Já precisou **extrair texto de PNG** arquivos mas achou o OCR de thread única dolorosamente lento? Você não está sozinho. Seja digitalizando uma pilha de recibos escaneados ou transformando slides de aula em PDFs pesquisáveis, o gargalo costuma ser a própria etapa de OCR.  
@@ -53,7 +49,7 @@ Neste tutorial, mostraremos uma solução completa, pronta‑para‑executar, qu
 Você pode instalar as bibliotecas Aspose com:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Dica profissional:** Mantenha seus pacotes atualizados (`pip list --outdated`) para se beneficiar das mais recentes melhorias de desempenho.
@@ -244,8 +240,3 @@ Se você está pronto para avançar, experimente:
 Lembre‑se, a chave para um OCR de alto desempenho não é apenas um motor mais rápido—é também sobre alimentar esse motor com trabalho de forma que maximize a concorrência. Com o padrão mostrado aqui, você pode lidar com dezenas ou até centenas de digitalizações PNG com mudanças mínimas no código.
 
 Feliz codificação, e que seus PDFs estejam sempre pesquisáveis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

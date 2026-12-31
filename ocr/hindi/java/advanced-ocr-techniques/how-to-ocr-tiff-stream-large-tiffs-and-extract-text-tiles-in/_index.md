@@ -22,10 +22,6 @@ title: TIFF को OCR कैसे करें – बड़े TIFF फ़ा
 url: /hi/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr tiff – बड़े TIFFs को स्ट्रीम करें और जावा में टेक्स्ट टाइल्स निकालें
 
 क्या आपने कभी सोचा है कि **how to ocr tiff** फ़ाइलों को जो एक बार में मेमोरी में लोड करने के लिए बहुत बड़ी हैं, कैसे प्रोसेस किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उनके TIFF इमेज कई टाइल्स में विभाजित होते हैं, और सामान्य `ocrEngine.recognize()` कॉल बस फेल हो जाता है।  
@@ -228,8 +224,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 अगला कदम? `"en"` को किसी अन्य भाषा से बदलें, या विभिन्न इमेज फ़ॉर्मैट्स (`.png`, `.jpg`) के साथ प्रयोग करें। आप OCR रिज़ल्ट को सीधे सर्च इंडेक्स या PDF जेनरेटर में भी फीड कर सकते हैं। पैटर्न वही रहता है: स्ट्रीम, स्टिच, रेकग्नाइज़।
 
 सैकड़ों टाइल्स को स्केल करने या एरर हैंडलिंग में मदद चाहिए? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

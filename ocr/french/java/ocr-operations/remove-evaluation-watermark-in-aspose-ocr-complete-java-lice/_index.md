@@ -25,10 +25,6 @@ title: Supprimer le filigrane d'évaluation dans Aspose OCR – Guide complet de
 url: /fr/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer le filigrane d'évaluation – Tutoriel complet sur la licence Java
 
 Vous vous êtes déjà demandé comment **supprimer le filigrane d'évaluation** de la sortie Aspose OCR sans lutter contre un écran de démarrage sans fin ? Vous n'êtes pas le seul. Dans de nombreux projets Java, la première chose qui apparaît après un essai est ce filigrane tenace, et cela peut rendre une démo rapidement peu professionnelle.  
@@ -205,8 +201,3 @@ Vous savez maintenant comment **supprimer le filigrane d'évaluation** d'Aspose 
 Ensuite, pensez à explorer **how to load license** pour d’autres produits Aspose (PDF, Words, Slides) en suivant le même modèle, ou à plonger dans les paramètres OCR avancés comme les packs de langues et les pré‑processeurs personnalisés. Ces deux sujets prolongent naturellement les concepts que vous venez de maîtriser.
 
 Bon codage, et profitez de résultats OCR sans filigrane !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# ile Aspose OCR kullanarak Aranabilir PDF Oluştur
 url: /tr/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile C#’ta Aranabilir PDF Oluşturma
 
 Hiç **aranabilir PDF** dosyalarını taranmış belgeler yığını üzerinden oluşturmanız gerekti mi? Tek başınıza değilsiniz—birçok ekip, yalnızca görüntü içeren PDF’leri metin‑aranabilir varlıklara dönüştürmekle uğraşıyor. İyi haber? Aspose OCR sayesinde **taranmış PDF**’yi sadece birkaç satır C# kodu ile tamamen aranabilir bir sürüme dönüştürebilirsiniz. Bu rehberde, OCR’yi PDF’e eklemekten **GPU hızlandırmayı etkinleştirmeye** kadar tüm süreci adım adım inceleyeceğiz.
@@ -226,8 +222,6 @@ Bu kod parçacığı, **pdf’yi aranabilir** formata dönüştürdüğünüzü,
 
 ## Görsel Örnek
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alt metin:* **aranabilir pdf** örneği, öncesi (taranmış) ve sonrası (aranabilir) görünümü gösterir.
 
 ---
@@ -238,8 +232,3 @@ Bu kod parçacığı, **pdf’yi aranabilir** formata dönüştürdüğünüzü,
 - **Gelişmiş dil desteği:** Karmaşık betik içeren belgeler için `ocrEngine.Language = Language.Multilingual` keşfedin.
 - **OCR sonrası temizlik:** Aspose.PDF’nin `TextFragmentAbsorber` özelliğiyle yaygın OCR hatalarını (ör. “0” vs “O”) düzeltin.
 - **Güvenlik
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

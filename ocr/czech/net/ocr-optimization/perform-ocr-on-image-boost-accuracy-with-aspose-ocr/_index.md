@@ -22,10 +22,6 @@ title: Proveďte OCR na obrázku – zvyšte přesnost s Aspose OCR
 url: /cs/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provést OCR na obrázku – Zvýšit přesnost s Aspose OCR
 
 Už jste někdy potřebovali **perform OCR on image** soubory, ale stále jste dostávali nečitelný výstup? Nejste v tom sami. V mnoha reálných projektech může špinavý, nakloněný sken zmást i ty nejlepší OCR enginy, takže vám zůstane text, který vypadá, jako by ho psala kočka po klávesnici.
@@ -171,8 +167,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Níže je rychlá ilustrace před‑a‑po (váš skutečný výstup se může lišit).
 
-![Provést OCR na obrázku výsledek](https://example.com/ocr-before-after.png "Provést OCR na obrázku – předzpracované vs originál")
-
 *Alt text:* „Provést OCR na obrázku – srovnání původního špinavého skenu a předzpracované verze připravené pro OCR“.
 
 ---
@@ -237,8 +231,3 @@ Právě jsme ukázali, jak **perform OCR on image** soubory pomocí Aspose OCR, 
 Klidně experimentujte s nastavením síly filtrů, vyzkoušejte různé formáty obrázků nebo tento kód začleňte do větší služby pro zpracování dokumentů. Možnosti jsou neomezené, jakmile je OCR pipeline pevná.
 
 Máte otázky nebo zajímavý případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

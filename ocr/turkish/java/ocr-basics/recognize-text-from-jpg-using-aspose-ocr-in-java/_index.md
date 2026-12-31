@@ -51,10 +51,6 @@ title: Java'da Aspose OCR ile jpg'den metin tanıma
 url: /tr/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jpg'den metin tanıma Aspose OCR ile Java’da – Tam Kılavuz
 
 Hiç **recognize text from jpg** ihtiyacı duydunuz ama hangi kütüphanenin sorunsuz çalışacağını bilemediniz mi? Yalnız değilsiniz. İster eski faturaları dijitalleştiriyor olun, taranmış formlardan veri çekiyor olun, ya da sadece resimleri aranabilir metinlere dönüştürmekle merak ediyor olun, bu öğretici Aspose OCR ile Java’da **load image for OCR**, **extract text from image**, ve **convert image to text** işlemlerinin tam olarak nasıl yapılacağını gösteriyor.
@@ -246,8 +242,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (same as the earlier snippet, with optional tweaks)
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -255,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#로 이미지에서 텍스트 추출 – 완전한 OCR 가이드
 url: /ko/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 C# – 완전한 OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 했지만 결과가 의미 없는 문자처럼 보였던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캔, 메모 디지털화, 혹은 레거시 문서 마이그레이션과 같은 실제 애플리케이션에서는 사진에서 깨끗한 텍스트를 얻는 것이 첫 번째이자 가장 어려운 장벽인 경우가 많습니다.
@@ -234,8 +230,3 @@ Hello world, this is a test 123
 ## 결론
 
 우리는 Aspose OCR을 사용해 C#에서 **이미지에서 텍스트를 추출**하는 실용적인 방법을 보여주었으며, **OCR용 이미지 로드**, **OCR 정확도 향상**, 그리고 내장 맞춤법 검사기와 간단한 정규식 정리를 활용한 **OCR 오류 수정** 방법도 함께 소개했습니다. 전체 예제는 바로 실행 가능하고, 단일 NuGet 패키지만 필요하며, 거의 모든 문서 디지털화 시나리오에 맞게 확장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

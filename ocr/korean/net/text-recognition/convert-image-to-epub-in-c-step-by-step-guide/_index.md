@@ -23,10 +23,6 @@ title: C#에서 이미지를 ePub으로 변환하기 – 단계별 가이드
 url: /ko/net/text-recognition/convert-image-to-epub-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 를 ePub으로 변환하기 – 완전 프로그래밍 가이드
 
 C# 프로젝트를 떠나지 않고 **convert image to epub** 하고 싶으신가요? 이 튜토리얼에서는 JPG에서 OCR을 사용해 텍스트를 추출하고 **convert image to epub** 하는 방법을 보여드립니다. 전자책을 위해 **extract text from image** 해야 할 일이 있었다면, 바로 여기입니다.
@@ -153,8 +149,3 @@ Aspose.OCR 은 다수의 언어를 지원합니다. `ocrEngine.Language = Langua
 다음 과제로는 스캔된 챕터가 들어 있는 전체 폴더를 일괄 처리하고, 챕터 제목을 추가해 다중 챕터 ePub을 생성해 보세요. 혹은 OCR 설정을 조정해 역사 문서의 인식 정확도를 높이는 실험도 가능합니다. 가능성은 무한하고, 도구는 이미 여러분 손에 있습니다.
 
 행복한 코딩 되시고, 고정된 이미지를 깔끔한 ePub 책으로 변환하는 즐거움을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

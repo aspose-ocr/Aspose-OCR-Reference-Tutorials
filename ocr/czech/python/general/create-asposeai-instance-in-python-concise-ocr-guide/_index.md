@@ -56,10 +56,6 @@ title: Vytvořte instanci AsposeAI v Pythonu – stručný průvodce OCR
 url: /cs/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření instance AsposeAI v Pythonu – stručný průvodce OCR
 
 Pokud potřebujete **vytvořit instanci AsposeAI** v Pythonu, tento tutoriál vás provede přesnými kroky. Ať už budujete pipeline pro zpracování dokumentů nebo experimentujete s OCR, uvidíte, jak spustit objekt jak s výchozími nastaveními, tak s vlastním callbackem pro logování.
@@ -81,7 +77,7 @@ Mít tyto předpoklady zajišťuje, že kód poběží bez další konfigurace.
 Prvním krokem je přidat oficiální Aspose OCR SDK do vašeho prostředí. Balíček se jmenuje `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Proč je to důležité:** Kolo `aspose-ocr` obsahuje třídu `AsposeAI` a všechny nativní závislosti potřebné pro OCR na zařízení. Vynechání tohoto kroku vede k `ImportError`, když se pokusíte importovat `AsposeAI`.
@@ -202,11 +198,4 @@ Pokud soubor chybí nebo je obrázek nepodporovaný, logger vypíše varování 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Jak logovat AI s Aspose OCR – Příklad vlastního loggeru](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

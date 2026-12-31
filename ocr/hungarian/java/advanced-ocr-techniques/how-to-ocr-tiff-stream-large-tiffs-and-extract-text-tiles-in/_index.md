@@ -22,10 +22,6 @@ title: hogyan OCR-eljünk TIFF-et – Nagy TIFF fájlok streamelése és szöveg
 url: /hu/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR-eljünk TIFF – Nagy TIFF fájlok streamelése és szöveges csempék kinyerése Java-ban
 
 Valaha is elgondolkodtál már azon, **hogyan OCR-eljünk TIFF** fájlokon, amelyek túl nagyok ahhoz, hogy egyszerre a memóriába betöltsük? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a TIFF képeik tucatnyi csempére vannak bontva, és a szokásos `ocrEngine.recognize()` hívás egyszerűen elakad.  
@@ -212,8 +208,3 @@ Most már alaposan érted, **hogyan OCR-eljünk TIFF** fájlokat az Aspose OCR s
 Következő lépések? Próbáld megcserélni a `"en"`-t egy másik nyelvre, vagy kísérletezz különböző képformátumokkal (`.png`, `.jpg`). Az OCR eredményt közvetlenül egy kereső indexbe vagy PDF generátorba is betáplálhatod. A minta ugyanaz marad: stream, stitch, recognize.
 
 Van kérdésed a több száz csempe skálázásával kapcsolatban, vagy segítségre van szükséged a hibakezelésben? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

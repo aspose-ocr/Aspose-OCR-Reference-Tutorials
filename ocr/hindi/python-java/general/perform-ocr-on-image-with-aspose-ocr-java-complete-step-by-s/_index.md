@@ -63,10 +63,6 @@ title: Aspose OCR Java के साथ इमेज पर OCR करें –
 url: /hi/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java के साथ इमेज पर OCR करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** फ़ाइलों पर OCR करना पड़ा लेकिन आप सुनिश्चित नहीं थे कि कौन‑सी लाइब्रेरी बिना अधिक कॉन्फ़िगरेशन के भरोसेमंद परिणाम देगी? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे पासपोर्ट स्कैन करना, इनवॉइस को डिजिटल बनाना, या स्क्रीनशॉट से टेक्स्ट निकालना—टेक्स्ट इमेज डेटा को जल्दी पहचानने की क्षमता एक गेम‑चेंजर है।
@@ -264,8 +260,3 @@ engine.getRecognitionOptions().setExtractAreas(true);   // get bounding boxes
 - [Aspose.OCR for Java का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलना](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालना](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

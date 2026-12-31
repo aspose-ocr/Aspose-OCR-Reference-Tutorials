@@ -23,10 +23,6 @@ title: C# में इमेज से टेक्स्ट निकाले
 url: /hi/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट निकालें – पूर्ण प्रोग्रामिंग मार्गदर्शन
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं, “क्लाउड को डेटा भेजे बिना JPG को टेक्स्ट में कैसे बदलें?” अच्छी खबर यह है कि Aspose OCR आपको एक पूरी तरह ऑफ़लाइन समाधान देता है जो सीधे आपके .NET एप्लिकेशन में काम करता है।
@@ -62,8 +58,6 @@ url: /hi/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 4. **Print** the extracted string to the console or pipe it into your own workflow.
 
 नीचे एक त्वरित डायग्राम है जो डेटा फ्लो को दर्शाता है:
-
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="Aspose OCR का उपयोग करके C# में इमेज से टेक्स्ट निकालना"}
 
 *डायग्राम केवल दर्शनीय है; वास्तविक कार्य कोड करता है।*
 
@@ -226,8 +220,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

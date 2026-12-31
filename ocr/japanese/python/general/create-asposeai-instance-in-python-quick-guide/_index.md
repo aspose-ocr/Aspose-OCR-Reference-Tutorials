@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: Pythonで簡単にAsposeAIインスタンスを作成します。デフォルト設定とオプションのロギングコールバックを使用したAspose AIライブラリのセットアップ方法を学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -53,10 +53,6 @@ tags:
 title: PythonでAsposeAIインスタンスを作成する – クイックガイド
 url: /ja/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python で AsposeAI インスタンスを作成 – クイックガイド
 
@@ -263,8 +259,3 @@ Python で **AsposeAI インスタンスを作成** する方法を学びまし�
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

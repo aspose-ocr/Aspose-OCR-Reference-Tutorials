@@ -23,10 +23,6 @@ title: C# में इमेज से टेक्स्ट निकाले
 url: /hi/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें – पूर्ण ऑफ़लाइन OCR गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन नेटवर्क लेटेंसी या लाइसेंस प्रतिबंधों को लेकर चिंतित थे? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उनका ऐप सैंडबॉक्स्ड वातावरण में काम करना चाहिए, फिर भी विश्वसनीय OCR की आवश्यकता होती है। अच्छी खबर? Aspose OCR के साथ आप पूरी पाइपलाइन स्थानीय रूप से चला सकते हैं, **इमेज से टेक्स्ट निकालें** बिना इंटरनेट के छुए।
@@ -200,8 +196,3 @@ NuGet पैकेज सेटअप करने से लेकर भाष
 अगला क्या? PDFs को फ़ीड करने की कोशिश करें, कई पेज स्कैन करें, या आउटपुट को सर्च इंडेक्स के साथ इंटीग्रेट करें। एक बार जब आप ऑफ़लाइन OCR में महारत हासिल कर लेते हैं, तो संभावनाएँ असीमित हैं।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

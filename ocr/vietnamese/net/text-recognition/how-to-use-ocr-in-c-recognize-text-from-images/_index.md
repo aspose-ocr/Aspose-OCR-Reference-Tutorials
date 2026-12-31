@@ -24,10 +24,6 @@ title: Cách sử dụng OCR trong C# – Nhận dạng văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Nhận dạng văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để chuyển một ảnh chụp màn hình thành văn bản có thể chỉnh sửa chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần *recognize text from image* nhưng lại không có một ví dụ rõ ràng, sẵn sàng chạy.
@@ -234,10 +230,3 @@ Bao bọc logic nhận dạng trong một vòng lặp và tái sử dụng cùng
 Chúng ta đã đề cập **cách sử dụng OCR** trong C# từ việc tải giấy phép đến việc trích xuất văn bản sạch, có thể tìm kiếm. Bằng cách làm theo các bước trên, bạn có thể **recognize text from image**, **extract text from image**, và dễ dàng **convert image to text** đồng thời nắm vững mẫu **load image stream** giúp mã của bạn linh hoạt cho các nguồn dữ liệu trong tương lai.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm cắt vùng quan tâm, tích hợp với Azure Blob storage, hoặc đưa đầu ra OCR vào quy trình xử lý ngôn ngữ tự nhiên. Không gì là không thể, và bây giờ bạn đã có nền tảng vững chắc để xây dựng.
-
-![Sơ đồ mô tả luồng OCR: tải giấy phép → tạo engine → tải luồng ảnh → nhận dạng → xuất văn bản](image-placeholder.png "cách sử dụng OCR để nhận dạng văn bản từ hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

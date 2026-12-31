@@ -49,10 +49,9 @@ schemas:
   - answer: Absolutely—any CUDA‑compatible GPU, even the integrated RTX 3050, will
       accelerate the pixel‑processing stage.
     question: Can I use a laptop GPU?
-  - answer: 'Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
+  - answer: Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
       (if you have multiple GPUs) or use a thread‑pool that re‑uses a single engine
-      to avoid GPU context thrashing. --- ## Conclusion We’ve covered **how to enable
-      GPU OCR** in a C# application using Aspose.OCR, and we’ve show'
+      to avoid GPU context thrashing.
     question: What if I need to process dozens of images in parallel?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: GPU OCR engedélyezése C#-ban – Teljes útmutató a gyorsabb szövegkinyeréshez
 url: /hu/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # GPU OCR engedélyezése C#-ban – Teljes útmutató a gyorsabb szövegkinyeréshez
 
@@ -292,8 +287,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép szövegének kinyerése Aspose.OCR .NET használatával](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

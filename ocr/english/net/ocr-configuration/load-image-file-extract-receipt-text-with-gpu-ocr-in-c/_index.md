@@ -23,10 +23,6 @@ title: Load Image File & Extract Receipt Text with GPU OCR in C#
 url: /net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Image File & Extract Receipt Text with GPU OCR in C#
 
 Ever needed to **load image file** and pull the exact text from a receipt but felt stuck at the OCR step? You're not the only one. In many real‑world apps—expense trackers, inventory systems, or even simple receipt‑scanning bots—the ability to quickly read a receipt image can be a game‑changer.  
@@ -231,8 +227,3 @@ The engine will then apply the appropriate character set.
 Now that you’ve mastered the basics, consider exploring:
 
 * **Fine‑tuning OCR accuracy** – experiment with `gpuEngine.RecognitionOptions` such as `EnableDeskew` or `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

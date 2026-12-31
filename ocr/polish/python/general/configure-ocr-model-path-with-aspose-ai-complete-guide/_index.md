@@ -35,10 +35,6 @@ title: Skonfiguruj ścieżkę modelu OCR przy użyciu Aspose AI – Kompletny pr
 url: /pl/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skonfiguruj ścieżkę modelu OCR przy użyciu Aspose AI – Kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **skonfigurować ścieżkę modelu OCR**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu projektach lokalizacja modelu jest ukrytym źródłem błędów, szczególnie gdy chcesz automatyczne pobieranie i własne przetwarzanie po‑rozpoznaniu. Ten poradnik pokaże Ci krok po kroku, jak ustawić katalog modelu, włączyć pobieranie na żądanie oraz podłączyć post‑processor w stylu sprawdzania pisowni przy użyciu pomocnika **Aspose AI OCR**.
@@ -48,7 +44,7 @@ Przejdziemy przez rzeczywisty przykład w Pythonie, wyjaśnimy, dlaczego każda 
 ## Czego będziesz potrzebować
 
 - Python 3.8+ (kod działa na 3.9, 3.10 i nowszych)
-- pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr`
+- pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr-python-net`
 - folder, w którym chcesz buforować pliki modelu (np. `./models`)
 - Opcjonalnie, instancja silnika OCR (`ocr`), która może zwrócić surowy obiekt wyniku
 - Podstawowa znajomość funkcji i słowników w Pythonie
@@ -56,12 +52,10 @@ Przejdziemy przez rzeczywisty przykład w Pythonie, wyjaśnimy, dlaczego każda 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, zatrzymaj się i najpierw zainstaluj pakiet — to nic trudnego, po prostu uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teraz zanurzmy się w temat.
-
-![Fragment kodu Python pokazujący konfigurację ścieżki modelu OCR i rejestrację post‑processora](https://example.com/placeholder-image.png){.align-center width=600 alt="Skonfiguruj ścieżkę modelu OCR w Pythonie przy użyciu Aspose AI OCR"}
 
 ## Krok 1: Importuj pomocnika Aspose AI OCR – Przygotowanie sceny
 
@@ -204,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak rozpoznać tekst na obrazie z uwzględnieniem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR – Dozwolone znaki](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Jak wyodrębnić tekst z obrazu podanego pod URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

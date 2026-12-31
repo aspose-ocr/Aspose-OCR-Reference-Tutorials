@@ -65,10 +65,6 @@ title: Wie man die OCR-Genauigkeit in Java verbessert – deskew image und prepr
 url: /de/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die OCR‑Genauigkeit in Java verbessert – Bild entzerren und Vorverarbeitung
 
 Wenn Sie die **OCR‑Genauigkeit in Java**‑Projekte verbessern müssen, die gescannte Rechnungen, handschriftliche Formulare oder archivierte Zeitungen verarbeiten, ist das erste, was Sie angehen sollten, die Bildschrägstellung. Ein schräger Scan verwirrt Zeilen‑Segmentierungs‑Algorithmen, was zu fehlenden Zeichen und kostenintensiver manueller Korrektur führt. In diesem Tutorial lernen Sie, wie Sie Bilder mit Aspose OCR für Java begradigen, säubern und binarisieren und anschließend zuverlässig Text aus Formularen extrahieren – und das mit nur wenigen Code‑Zeilen.
@@ -206,7 +202,6 @@ Wenn Sie das bereinigte Bild vor der OCR sehen möchten, können Sie es exportie
                  .save("cleaned_form.png");
 ```
 
-![wie man Bild entzieht Beispiel](https://example.com/cleaned_form.png "Ergebnis des Bild‑Entziehens mit Aspose OCR")
 [wie man Bild entzieht Beispiel](https://example.com/cleaned_form.png "Ergebnis des Bild‑Entziehens mit Aspose OCR")
 
 Der **Alt‑Text** enthält das Haupt‑Keyword, erfüllt die SEO‑Anforderung und unterstützt Screen‑Reader.
@@ -265,10 +260,3 @@ A: Ja, sie unterstützt **mehr als 50 Sprachen**, darunter Arabisch, Chinesisch 
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Jak zvýšit kontrast v Java OCR pomocí Aspose
 url: /cs/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zvýšit kontrast v Java OCR pomocí Aspose
 
 Už jste se někdy zamysleli **jak zvýšit kontrast** při spouštění OCR na roztřesené, šumivé fotografii? Nejste v tom sami. V mnoha reálných projektech—například skenování účtenek na mobilním telefonu nebo extrakce dat ze skenovaných formulářů—je surový obrázek vše jen ne dokonalý. Naštěstí Aspose OCR pro Java vám poskytuje úhlednou předzpracovatelskou pipeline, která může **rozpoznat text z obrázku** i když zdroj vypadá jako špatný selfie.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [rozpoznat text z obrázku pomocí Aspose OCR – kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Jak vypočítat úhel zkosení v Java pomocí Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Extrahovat text z obrázku v Java s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

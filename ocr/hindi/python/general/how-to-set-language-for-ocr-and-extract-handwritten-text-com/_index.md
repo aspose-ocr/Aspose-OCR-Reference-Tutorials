@@ -22,10 +22,6 @@ title: OCR के लिए भाषा कैसे सेट करें औ
 url: /hi/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए भाषा कैसे सेट करें और हस्तलेखित टेक्स्ट निकालें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **भाषा कैसे सेट करें** अपने OCR इंजन में ताकि वह वास्तव में उन अक्षरों को समझे जो आपको चाहिए? शायद आपके पास किराने की सूची, मीटिंग नोट, या एक स्केची‑लुकिंग डायग्राम की फोटो है और आप टेक्स्ट नहीं निकाल पा रहे। अच्छी खबर? आपको कंप्यूटर विज़न में पीएचडी की ज़रूरत नहीं—सिर्फ कुछ पायथन लाइन्स और सही फ्लैग्स।
@@ -218,8 +214,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 अब विभिन्न भाषा पैक्स के साथ प्रयोग करें, इमेज की फ़ोल्डर को बैच‑प्रोसेस करें, या इस लॉजिक को वेब सर्विस में इंटीग्रेट करें जो JSON रिज़ल्ट रिटर्न करे। मूल बातें वही रहती हैं, और `ocr` लाइब्रेरी की लचीलापन आपको लगभग किसी भी यूज़‑केस के लिए अनुकूल बनाता है।
 
 एज केस, परफ़ॉर्मेंस, या स्क्रिप्ट को अन्य भाषाओं में एक्सटेंड करने के बारे में सवाल हैं? कमेंट करें या GitHub पर मुझे पिंग करें – हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

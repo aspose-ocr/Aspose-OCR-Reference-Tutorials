@@ -25,10 +25,6 @@ title: wyodrębnij rosyjski tekst i ustaw ścieżkę zasobów w C# – przewodni
 url: /pl/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wyodrębnianie rosyjskiego tekstu i ustawianie ścieżki zasobów w C# – przewodnik Aspose OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić rosyjski tekst** ze skanowanego paszportu, ale nie wiedziałeś od czego zacząć? W tym samouczku przeprowadzimy Cię przez cały proces — jak wyodrębnić rosyjski tekst przy użyciu Aspose OCR, jak ustawić ścieżkę zasobów oraz jak poprawnie załadować obraz, aby w mgnieniu oka odczytać dane z rosyjskiego paszportu.
@@ -243,8 +239,3 @@ Każda z tych koncepcji opiera się na tych samych podstawowych krokach, które 
 W tym przewodniku pokazaliśmy, jak **wyodrębnić rosyjski tekst** z obrazu paszportu przy użyciu Aspose OCR, krok po kroku — od **ustawienia ścieżki zasobów**, przez **załadowanie obrazu OCR**, aż po **odczyt danych rosyjskiego paszportu**. Kompletny, gotowy do skopiowania kod pozwala uruchomić rozwiązanie w kilka minut, a wskazówki diagnostyczne chronią przed typowymi problemami.
 
 Śmiało modyfikuj przykład, eksperymentuj z różnymi jakością obrazów lub integruj wynik z większym pipeline'em weryfikacji tożsamości. Jeśli napotkasz trudności, wróć do listy kontrolnej lub zostaw komentarz poniżej — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

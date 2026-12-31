@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből C#-ban – C# képből szöveg Aspose OCR has
 url: /hu/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#‑ban – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő szembesül ezzel, amikor PNG képernyőképpel, beolvasott számlával vagy többnyelvű táblával rendelkezik, és a pixeleket kereshető szöveggé szeretné átalakítani.  
@@ -50,8 +46,6 @@ Külső dokumentációra nincs szükség; minden, amire szükséged van, az alá
 - NuGet csomag **Aspose.OCR** (telepítsd a `dotnet add package Aspose.OCR` paranccsal)  
 
 Ha ezek megvannak, merüljünk el benne.
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## 1. lépés – Kép betöltése OCR‑hez
 
@@ -222,8 +216,3 @@ Most megtanultad, hogyan **kép szövegének kinyerése** C#‑ban az Aspose O
 Készen állsz a következő kihívásra? Próbáld meg a kinyert karakterláncot keresőindexbe betáplálni, lefordítani az Azure Cognitive Services‑szel, vagy generálj kereshető PDF‑et ugyanazzal a szövegréteggel. A lehetőségek végtelenek, és most már szilárd alapod van bármely **c# image to text** projekthez.
 
 Nyugodtan kísérletezz, finomítsd a nyelvi beállításokat, vagy integráld ezt a kódrészletet egy nagyobb alkalmazásba. Ha bármilyen problémába ütközöl, írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

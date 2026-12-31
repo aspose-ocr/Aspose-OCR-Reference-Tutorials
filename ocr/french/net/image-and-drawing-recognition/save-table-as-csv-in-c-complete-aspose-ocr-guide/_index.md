@@ -25,10 +25,6 @@ title: Enregistrer le tableau au format CSV en C# – Guide complet Aspose OCR
 url: /fr/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer une table au format CSV en C# – Guide complet Aspose OCR
 
 Vous êtes‑vous déjà demandé comment **enregistrer une table au format CSV** lorsque tout ce que vous avez est une facture numérisée ou une capture d’écran d’une feuille de calcul ? Vous n’êtes pas le seul. Dans de nombreux projets réels, les données sources se trouvent dans des images, et extraire ces données vers un format lisible par machine ressemble à arracher des dents.  
@@ -52,8 +48,6 @@ La bonne nouvelle ? Avec Aspose.OCR, vous pouvez **extraire la table**, la tra
 | Basic C# knowledge | Pour ajuster l’exemple à votre propre scénario |
 
 Si l’un de ces éléments vous est inconnu, récupérez simplement le dernier SDK .NET de Microsoft et installez le package NuGet avec `dotnet add package Aspose.OCR`. Aucune autre bibliothèque externe n’est requise.
-
-![Diagramme montrant comment enregistrer une table au format csv avec Aspose OCR](image-placeholder.png "diagramme d'enregistrement de table au format csv")
 
 ## Étape 1 : Charger l’image contenant la table
 
@@ -262,8 +256,3 @@ Nous venons de démontrer **comment extraire les données d’une table** à par
 N’hésitez pas à expérimenter—remplacez le délimiteur, ajoutez des journaux, ou intégrez une API web qui reçoit les images à la volée. Le ciel est la limite, et vous disposez maintenant d’une base solide pour tout flux de travail **enregistrement de table au format CSV**.
 
 Bon codage, et que vos CSV soient toujours parfaitement alignés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

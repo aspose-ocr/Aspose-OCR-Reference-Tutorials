@@ -30,10 +30,6 @@ title: สร้าง PDF ที่ค้นหาได้ด้วย Aspose 
 url: /th/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้ด้วย Aspose OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF ที่สามารถค้นหาได้** จากภาพสแกนแต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำโปรเจกต์ OCR ครั้งแรก ข่าวดีคือ Aspose OCR ทำให้กระบวนการทั้งหมด—การโหลดภาพ, การปรับปรุงภาพเพื่อผลลัพธ์ที่ดีกว่า, และสุดท้ายการบันทึกเป็น PDF ที่สามารถค้นหาได้—เป็นเรื่องง่ายมาก
@@ -196,8 +192,3 @@ Console.WriteLine(ocrEngine.GetResultAsJson());
 - [วิธีทำ OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [วิธีดึงตารางจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [วิธีทำ OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

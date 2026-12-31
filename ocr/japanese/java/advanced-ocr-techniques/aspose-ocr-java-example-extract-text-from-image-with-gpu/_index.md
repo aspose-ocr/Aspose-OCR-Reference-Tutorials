@@ -27,10 +27,6 @@ title: Aspose OCR Java の例 – GPU を使用して画像からテキストを
 url: /ja/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – 画像からテキストを抽出（GPU使用）
 
 CPUをフル稼働させずに **extract text from image Java** アプリケーションでテキストを抽出する方法を考えたことはありませんか？ あなただけではありません。実際のシナリオでは、レシートのスキャン、IDの検証、または大量の文書アーカイブなど、ボトルネックはOCRエンジンそのものです。  
@@ -211,9 +207,6 @@ Total          $5.85
 
 ハードウェア固有のメモリ設定でお困りの場合や質問があれば、下のコメント欄に書き込んでください。Happy coding!
 
-![Aspose OCR Java Example のフローダイアグラム（画像入力 → GPU 加速 OCR → テキスト出力）](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example ダイアグラム")
-
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを扱っています。各リソースは完全な動作コード例とステップバイステップの解説を含み、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -221,8 +214,3 @@ Total          $5.85
 - [JavaでAspose.OCRライセンスを設定し検証する方法](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR Detect AreasモードでJavaの画像からテキストを抽出する](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR BufferedImageを使用したJavaでの画像からテキストへの変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

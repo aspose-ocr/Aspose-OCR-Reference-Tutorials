@@ -26,10 +26,6 @@ title: c# OCR tutorial – извлечение текста из изображ
 url: /ru/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Извлечение текста из изображений и экспорт в отформатированный JSON
 
 Когда‑нибудь вам нужен был **c# ocr tutorial**, который переводит изображение текста сразу в красиво отформатированный файл JSON? Вы не одиноки. Во многих проектах — подумайте о сканировании счетов, разборе чеков или даже простом извлечении текста из мемов — вы получаете PNG‑файл и задаётесь вопросом, как извлечь слова без написания собственного распознавателя.  
@@ -243,8 +239,3 @@ class JsonExportExample
 ---  
 
 ![c# ocr tutorial diagram](image.png "Диаграмма, иллюстрирующая поток OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,10 @@ schemas:
       text from every page, with line breaks preserved as they appeared in the source
       PDF. **Expected output:** The console prints one continuous string'
   - name: handle special scenarios
-    text: '#### How does the engine deal with password‑protected PDFs? Supply the
-      password when adding the file to `OcrInput`: The `add` method overload that
-      accepts a password decrypts the document on the fly, allowing seamless OCR without
-      manual decryption.'
+    text: 'How does the engine deal with password‑protected PDFs? Supply the password
+      when adding the file to `OcrInput`: The `add` method overload that accepts a
+      password decrypts the document on the fly, allowing seamless OCR without manual
+      decryption.'
   type: HowTo
 - questions:
   - answer: Yes, the Aspose OCR free trial works for development and testing; a commercial
@@ -86,10 +86,6 @@ tags:
 title: 'Aspose OCR Java példa: szöveg gyors kinyerése PDF-ből'
 url: /hu/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR Java példa: szöveg kinyerése PDF-ből gyorsan
 
@@ -280,9 +276,9 @@ Készen áll a következő lépésre? Próbálja meg az kinyert szöveget az Ela
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-10-24  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose  
 
 ## Gyakran ismételt kérdések
 
@@ -319,10 +315,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Hogyan használjuk az OCR‑t Java párhuzamos feldolgozásban az Aspose‑szal](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Kereshető PDF létrehozása Aspose OCR Java útmutatóval](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Hogyan használjuk az OCR‑t Java‑ban szöveg kinyeréséhez PDF‑ből Aspose OCR‑val](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

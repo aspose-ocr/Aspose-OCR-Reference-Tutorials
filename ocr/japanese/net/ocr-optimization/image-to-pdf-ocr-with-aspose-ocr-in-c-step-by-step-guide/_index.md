@@ -34,10 +34,6 @@ title: C#でAspose OCRを使用した画像からPDFへのOCR：ステップバ�
 url: /ja/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した C# の画像から PDF への OCR: ステップバイステップ ガイド
 
 .NET アプリケーションで **image to PDF OCR** が必要な場合、本ガイドでは OCR 用に画像をロードし、前処理を行い、認識されたテキストを検索可能な PDF としてエクスポートする方法を詳しく解説します。画像からキリル文字テキストを抽出し、結果を PDF ファイルとして保存する完全な *Aspose OCR C# example* が示されます。
@@ -231,8 +227,3 @@ namespace ImageToPdfOcrDemo
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [C# で OCR を実行する方法 – Aspose OCR を使用した画像からのテキスト抽出](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [.NET 用 Aspose.OCR を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

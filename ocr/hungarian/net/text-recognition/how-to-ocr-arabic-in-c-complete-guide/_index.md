@@ -24,10 +24,6 @@ title: Hogyan OCR-eljünk arab nyelven C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk arab nyelven C#-ban – Teljes útmutató
 
 Valaha szükséged volt **hogyan OCR-eljünk arab nyelven**, de elakadtál a „hol kezdjem?” kérdésnél? Nem vagy egyedül. Az arab OCR-je trükkösnek tűnhet a jobbról balra írás, a ligatúrák és a gazdag karakterkészlet miatt. A jó hír? Az Aspose OCR-rel néhány C# sorral ki tudod nyerni az arab szöveget egy képből.
@@ -204,8 +200,3 @@ ocrEngine.RightToLeft = true;
 Próbáld ki a saját képeiddel – legyen az utcai tábla, nyugta vagy beolvasott szerződés. Amint látod, hogy az arab karakterek megjelennek a konzolon, tudni fogod, hogy elsajátítottad az **arab nyelvű OCR** alapvető elemeit.
 
 Van kérdésed, vagy találtál egy okos trükköt? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

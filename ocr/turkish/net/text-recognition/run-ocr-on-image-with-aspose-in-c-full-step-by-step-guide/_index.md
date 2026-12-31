@@ -24,10 +24,6 @@ title: Aspose ile C#'ta Görüntüde OCR Çalıştırma – Tam Adım Adım Kıl
 url: /tr/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile C#’ta Görüntü Üzerinde OCR Çalıştırma – Tam Kılavuz
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerektiğinde, hangi kütüphanenin anında sonuç vereceğinden emin olmadınız mı? Tek başınıza değilsiniz—geliştiriciler sürekli görüntü ön işleme, dil paketleri ve ara sıra eksik kaynaklarla uğraşıyor.  
@@ -207,8 +203,3 @@ C: Kesinlikle—`System.Drawing.Common` paketinin Windows dışı platformlarda 
 ---
 
 **Yeni OCR becerilerinizi kullanmaya hazır mısınız?** Birkaç çok dilli işaret alın, `Language` özelliğini ayarlayın ve Aspose’un resimleri saniyeler içinde aranabilir metne dönüştürmesini izleyin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

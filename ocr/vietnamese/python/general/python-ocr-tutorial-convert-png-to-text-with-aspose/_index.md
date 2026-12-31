@@ -55,10 +55,6 @@ title: 'Hướng dẫn OCR Python: chuyển đổi PNG sang văn bản với Asp
 url: /vi/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn OCR Python: chuyển PNG sang văn bản với Aspose
 
 Nếu bạn cần một **python OCR tutorial** chuyển ảnh PNG thành văn bản có thể chỉnh sửa, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách cài đặt thư viện Aspose OCR, tải ảnh, chạy engine nhận dạng và in kết quả — tất cả trong vài bước ngắn gọn.
@@ -80,7 +76,7 @@ Bạn **không** cần một engine OCR riêng hay các binary bên ngoài — A
 Bước đầu tiên là thêm thư viện vào môi trường của bạn. Aspose cung cấp một gói pure‑Python có thể cài đặt qua pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để giữ các phụ thuộc tách biệt khỏi các dự án khác.
@@ -208,7 +204,7 @@ Kết hợp mọi bước lại với nhau tạo ra một chương trình tự c
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -259,10 +255,4 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến ảnh thành văn 
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

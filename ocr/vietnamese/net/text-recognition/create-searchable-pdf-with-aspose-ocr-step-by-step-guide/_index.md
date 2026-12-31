@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm bằng Aspose OCR – Hướng dẫn từ
 url: /vi/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tệp TIFF đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình văn phòng, khả năng **nhận dạng văn bản từ hình ảnh** và nhúng phông chữ vào PDF là tính năng quyết định, đặc biệt khi bạn phải đáp ứng tiêu chuẩn PDF/A‑2b cho việc lưu trữ.
@@ -201,8 +197,6 @@ Each of these ideas builds on the core concepts of **ocr image to pdf**, **recog
 
 ---
 
-![Sơ đồ cho thấy luồng từ hình ảnh quét → engine OCR → PDF/A‑2b với phông chữ được nhúng](https://example.com/flow-diagram.png "luồng tạo PDF có thể tìm kiếm")
-
 *Image alt text: sơ đồ luồng tạo PDF có thể tìm kiếm minh họa OCR, nhúng phông chữ và đầu ra PDF/A‑2b.*
 
 ---
@@ -216,8 +210,3 @@ Each of these ideas builds on the core concepts of **ocr image to pdf**, **recog
 - Kiểm tra việc nhúng phông chữ và tuân thủ nếu cần.
 
 Đó là toàn bộ câu chuyện. Bạn giờ đã có một cách đáng tin cậy, sẵn sàng cho môi trường sản xuất để **convert scanned image to pdf**, đảm bảo văn bản có thể tìm kiếm và tài liệu vẫn bền vững trong tương lai. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

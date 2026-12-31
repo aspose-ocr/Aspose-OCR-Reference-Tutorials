@@ -28,10 +28,6 @@ title: PythonでPDFテキストをOCR抽出する完全ステップバイステ�
 url: /ja/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでPDFテキストOCRを抽出 – 完全ステップバイステップガイド
 
 PDFのテキストを **extract pdf text OCR** したいと思ったことはありませんか？でも、マルチページPDFを手間なく処理できるライブラリが分からずに困ったことは…？ あなただけではありません。実務では、法的契約書やスキャンされた請求書、アーカイブされたレポートなど、PDFからクリーンで検索可能なテキストを取得することが必須スキルです。
@@ -58,7 +54,7 @@ PDFのテキストを **extract pdf text OCR** したいと思ったことはあ
 コードを実行する前に、Aspose.OCR パッケージを入手する必要があります。PyPI で配布されているので、pip コマンド一つで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境内で作業している場合（強く推奨）、まず仮想環境を有効化して依存関係を分離してください。
@@ -153,7 +149,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -211,11 +207,5 @@ python extract_pdf_text_ocr.py
 
 以下のチュートリアルは、本ガイドで示した手法を応用・拡張するための関連トピックです。各リソースには、ステップバイステップの解説と動作するコード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
 
-- [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Extraire du texte d’une image avec Aspose OCR – guide Python
 url: /fr/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extraire du texte d'une image avec Aspose OCR – guide Python
 
 Vous avez déjà eu besoin d'**extraire du texte d'une image** mais vous n'étiez pas sûr de la bibliothèque qui vous donnerait des résultats fiables sur un scan PNG ? Vous n'êtes pas seul—beaucoup de développeurs rencontrent ce problème lorsqu'ils traitent des PDF numérisés ou des photos de reçus. La bonne nouvelle ? Avec Aspose OCR pour Python, vous pouvez reconnaître du texte à partir de fichiers PNG, convertir une image en texte de style python, et charger l'image pour l'OCR en quelques lignes seulement.
@@ -47,7 +43,7 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 
 - Python 3.8 + installé sur votre machine.
 - Une licence Aspose OCR pour Python (ou une clé d'essai gratuite) – vous pouvez l'obtenir sur le site web d'Aspose.
-- Les packages `aspose-ocr` et `aspose-storage` installés via `pip install aspose-ocr aspose-storage`.
+- Les packages `aspose-ocr` et `aspose-storage` installés via `pip install aspose-ocr-python-java aspose-storage`.
 - Un fichier PNG ou tout autre image prise en charge que vous souhaitez traiter.
 
 Maintenant, plongeons‑y.
@@ -217,8 +213,3 @@ Vous savez maintenant comment **extraire du texte d'une image** à l'aide d'Aspo
 Prochaines étapes ? Essayez d'alimenter le script avec un lot de reçus numérisés, exportez les résultats vers un CSV, ou intégrez l'étape OCR dans un flux de traitement de documents plus large (par ex., remplissage automatique d'une base de données). Vous pouvez également explorer la bibliothèque Aspose PDF pour transformer des PDF numérisés en documents recherchables—une extension évidente si vous traitez des PDF **lire le texte à partir d'une image numérisée**.
 
 Bon codage, et n'hésitez pas à expérimenter avec différents paramètres de langue, astuces de pré‑traitement d'image, ou même à combiner Aspose OCR avec Tesseract pour une approche hybride. Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—résolvons-les ensemble !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

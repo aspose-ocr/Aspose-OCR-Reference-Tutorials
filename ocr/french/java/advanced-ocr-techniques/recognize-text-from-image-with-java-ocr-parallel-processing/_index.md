@@ -25,10 +25,6 @@ title: Reconnaître du texte à partir d'une image avec Java OCR – Guide de tr
 url: /fr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image avec Java OCR – Guide de traitement parallèle
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir d'une image** mais vous êtes bloqué par un goulot de performance ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à la limite lorsqu'un moteur OCR mono‑thread parcourt des TIFF multi‑pages, transformant une tâche rapide en marathon.  
@@ -183,8 +179,6 @@ OcrResult part1 = engine.recognize();
 
 ## Résumé visuel
 
-![exemple de reconnaissance de texte à partir d'une image](image-placeholder.png "reconnaissance de texte à partir d'image")
-
 *Texte alternatif :* “Diagramme montrant le flux de reconnaissance de texte à partir d'une image avec Java OCR et traitement parallèle”
 
 ---
@@ -200,8 +194,3 @@ Ensuite, vous pourriez explorer :
 - Déployer la solution comme micro‑service derrière un endpoint REST pour un OCR à la demande.
 
 Testez-le, ajustez le nombre de threads, et observez à quel point votre pipeline devient plus rapide. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

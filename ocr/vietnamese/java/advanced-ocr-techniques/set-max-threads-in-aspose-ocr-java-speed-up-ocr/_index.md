@@ -21,10 +21,6 @@ title: Đặt số luồng tối đa trong Aspose OCR Java – Tăng tốc OCR
 url: /vi/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt số luồng tối đa trong Aspose OCR Java – Tăng tốc OCR
 
 Bạn đã bao giờ tự hỏi cách **đặt số luồng tối đa** khi sử dụng Aspose OCR trong Java chưa? Đặt số luồng tối đa cho phép bạn **tăng tốc OCR** và **trích xuất văn bản từ ảnh** nhanh hơn nhiều trên các máy đa lõi. Trong tutorial này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy cách cấu hình xử lý song song, tại sao nó quan trọng, và bạn có thể mong đợi kết quả như thế nào.
@@ -182,8 +178,6 @@ public class ParallelOcrDemo {
 
 ## Tổng quan trực quan
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *Ảnh chụp màn hình cho thấy bảng `ProcessingSettings` nơi bạn có thể điều chỉnh số luồng và bật/tắt tiling.*
 
 ---
@@ -212,8 +206,3 @@ Nếu bạn vượt quá số lõi vật lý một cách đáng kể, hệ đi�
 
 1. **Đánh giá trước** – Chạy một baseline không bật bất kỳ cài đặt song song nào, sau đó bật `setMaxParallelThreads` và so sánh thời gian.  
 2. **Xử lý batch** – Nếu bạn có hàng chục ảnh, hãy đưa chúng vào tuần tự qua cùng một `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

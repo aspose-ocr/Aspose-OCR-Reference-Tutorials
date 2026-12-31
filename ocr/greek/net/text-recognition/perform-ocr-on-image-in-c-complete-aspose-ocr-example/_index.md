@@ -46,10 +46,6 @@ title: Εκτέλεση OCR σε εικόνα με C# – Πλήρες παρά�
 url: /el/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με C# – Πλήρες παράδειγμα Aspose OCR
 
 Ever needed to **perform OCR on image** files from a C# console app but weren’t sure how to get the text out and store it nicely? You’re not the only one. In many automation pipelines—think invoice digitization or multilingual document archiving—the ability to turn a picture into searchable text and then **c# write json file** is a real productivity booster.
@@ -326,8 +322,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Πώς να χρησιμοποιήσετε το Aspose OCR για αποτέλεσμα JSON στην αναγνώριση εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να εκτελέσετε εξαγωγή κειμένου εικόνας από ροή χρησιμοποιώντας το Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

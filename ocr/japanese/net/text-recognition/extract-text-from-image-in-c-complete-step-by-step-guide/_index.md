@@ -22,10 +22,6 @@ title: C#で画像からテキストを抽出する – 完全ステップバイ
 url: /ja/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全 C# チュートリアル
 
 画像から **テキストを抽出** したいけど「実際にどうやるの？」で詰まったことはありませんか？レシート、スキャンした契約書、ロシア語の看板のスクリーンショットなど、視覚データを編集可能なテキストに変換するのはまるで魔法のように感じられます。  
@@ -207,8 +203,3 @@ Aspose OCR は JPEG、PNG、BMP、TIFF、GIF を標準でサポートします
 C# で画像からテキストを抽出する全工程を解説しました：OCR エンジンの作成、ロシア語言語パックのダウンロード、言語設定、レシート画像からのテキスト認識、結果のコンソール出力。このコンパクトな例は **画像をテキストに変換**、**レシート画像を読み取り**、**ロシア語テキストを認識**、そして **ファイルからテキストを認識** を外部サービスや複雑な設定なしで実現します。
 
 ぜひ試してみてください。自分の画像を差し替えたり、別言語で実験したりすれば、OCR が .NET ツールボックスの強力な一部になるのがすぐに分かります。問題が発生したらトラブルシューティングセクションを再確認するか、コメントで質問をどうぞ。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

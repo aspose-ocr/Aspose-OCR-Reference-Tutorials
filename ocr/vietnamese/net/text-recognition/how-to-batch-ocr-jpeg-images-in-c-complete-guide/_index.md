@@ -25,10 +25,6 @@ title: Cách thực hiện OCR hàng loạt ảnh JPEG trong C# – Hướng d�
 url: /vi/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Batch OCR Ảnh JPEG trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách batch OCR** một thư mục đầy ảnh mà không cần viết một chương trình riêng cho mỗi tệp chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách batch OCR** các tệp JPEG bằng Aspose.OCR, để bạn có thể **trích xuất văn bản từ jpg** và **chuyển đổi jpg sang txt** chỉ với vài dòng mã.
@@ -258,8 +254,3 @@ Nếu bạn muốn tiến xa hơn, hãy cân nhắc các bước tiếp theo:
 Hãy thoải mái thử nghiệm—đổi ngôn ngữ, tắt GPU, hoặc đưa văn bản vào cơ sở dữ liệu. Mẫu code cơ bản vẫn giữ nguyên, và giờ bạn đã có nền tảng vững chắc để xây dựng tiếp.
 
 Chúc lập trình vui vẻ, và mong các pipeline OCR của bạn luôn nhanh và chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

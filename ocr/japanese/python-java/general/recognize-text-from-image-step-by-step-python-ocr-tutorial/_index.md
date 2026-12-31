@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 画像からテキストを素早く認識するには、OCR用に画像を読み込む方法と特定領域からデータを抽出する方法を学びましょう。この実践的なガイドに従ってください。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -20,10 +20,6 @@ tags:
 title: 画像からテキストを認識する – ステップバイステップ Python OCR チュートリアル
 url: /ja/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像からテキストを認識する – 完全な Python OCR チュートリアル
 
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - 大規模・高信頼性が必要な場合は、Google Vision や Azure Computer Vision といったクラウド OCR サービスに切り替える。
 
 座標を自分のフォームに合わせて調整し、オートメーションの効果を体感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

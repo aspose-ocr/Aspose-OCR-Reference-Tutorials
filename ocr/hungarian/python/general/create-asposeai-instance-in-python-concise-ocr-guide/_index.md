@@ -56,10 +56,6 @@ title: AsposeAI példány létrehozása Pythonban – tömör OCR útmutató
 url: /hu/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AsposeAI példány létrehozása Pythonban – rövid OCR útmutató
 
 Ha **AsposeAI példányt** kell létrehoznod Pythonban, ez az útmutató lépésről lépésre végigvezet a szükséges teendőkön. Akár dokumentumfeldolgozó csővezetéket építesz, akár OCR-rel kísérletezel, megmutatjuk, hogyan hozhatod létre az objektumot alapértelmezett beállításokkal és egy egyedi naplózási visszahívással.
@@ -81,7 +77,7 @@ Ezeknek a feltételeknek a megléte biztosítja, hogy a kód további konfigurá
 Az első teendő, hogy hozzáadd a hivatalos Aspose OCR SDK-t a környezetedhez. A csomag neve `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Miért fontos:** A `aspose-ocr` wheel tartalmazza az `AsposeAI` osztályt és minden natív függőséget, amely az eszközön történő OCR-hez szükséges. Ennek a lépésnek a kihagyása `ImportError`-t eredményez, amikor megpróbálod importálni az `AsposeAI`-t.
@@ -202,11 +198,4 @@ Ha a fájl hiányzik vagy a kép nem támogatott, a naplózó figyelmeztetést a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szöveggé konvertálása: Szöveg kinyerése képből az Aspose OCR (Python) segítségével](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

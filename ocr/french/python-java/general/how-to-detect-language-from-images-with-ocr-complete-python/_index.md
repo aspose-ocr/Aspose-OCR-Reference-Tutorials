@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Apprenez à détecter la langue à partir d’une image et à extraire le texte
   à l’aide de l’OCR en Python. Tutoriel pas à pas couvrant la détection automatique
   de la langue et l’extraction du texte.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -52,10 +52,6 @@ tags:
 title: Comment détecter la langue à partir d'images avec OCR – Guide complet Python
 url: /fr/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment détecter la langue à partir d'images avec OCR – Guide complet Python
 
@@ -288,17 +284,10 @@ Des questions sur des cas particuliers, ou envie de partager un cas d’usage in
 
 ![comment détecter la langue à partir d'une image](ocr-demo.png "Capture d'écran montrant comment détecter la langue à partir d'une image en utilisant Python OCR")
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code fonctionnels complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Extraire du texte d’une image avec Aspose OCR – Guide pas à pas](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraire du texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment utiliser AspOCR : filtres de pré‑traitement d’image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

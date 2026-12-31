@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة في جافا – دليل
 url: /ar/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة في Java – دليل OCR كامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة Java ستقوم بالعمل الشاق؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عندما يحاولون استخراج البيانات من الفواتير أو الإيصالات الممسوحة ضوئيًا.  
@@ -232,8 +228,3 @@ for (OcrWord word : ocrResult.getWords()) {
 ما الخطوة التالية؟ جرّب توسيع الحل:
 
 - تحليل النص المتعرف عليه إلى حقول منظمة (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Como melhorar OCR – Extrair texto de imagens com Aspose
 url: /pt/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como melhorar OCR – Extrair texto de imagens com Aspose
 
 Já se perguntou **como melhorar os resultados de OCR** quando a imagem de origem está granulada, inclinada ou simplesmente ruidosa? Você não está sozinho. Em muitos projetos reais, um recibo borrado ou um documento de identidade inclinado podem fazer um motor OCR padrão falhar completamente.  
@@ -195,8 +191,3 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum problema, ou
 ---  
 
 ![exemplo de como melhorar OCR](/images/aspose-ocr-example.png "exemplo de como melhorar OCR – antes e depois da aplicação do filtro")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

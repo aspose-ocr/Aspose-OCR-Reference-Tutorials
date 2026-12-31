@@ -57,10 +57,6 @@ title: Hoe lokale AI-modellen te tonen en de modelcache te beheren
 url: /nl/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lokale AI-modellen weergeven en de modelcache beheren
 
 Als je **lokale AI-modellen wilt weergeven**, laat deze gids je een betrouwbare manier zien om de cache te inspecteren, de map te vinden waar modellen worden opgeslagen, en te bevestigen dat de AI‑engine klaar is om te draaien. Of je nu een ontwikkelomgeving debugt of een tool bouwt die de beschikbaarheid van modellen rapporteert, de onderstaande stappen behandelen alles wat je nodig hebt.
@@ -274,17 +270,9 @@ Volgende stappen kunnen zijn:
 
 Voel je vrij het script aan te passen aan jouw omgeving, extra SDK‑functies te verkennen, en je verbeteringen met de community te delen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Hoe info weergeven – Lijst lokale modellen, naam, grootte, laatst gebruikt](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [lijst gecachte modellen – hoe cache‑map bekijken en cache‑directory tonen](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [hoe bestanden verwijderen in Python – tutorial cache‑model wissen](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

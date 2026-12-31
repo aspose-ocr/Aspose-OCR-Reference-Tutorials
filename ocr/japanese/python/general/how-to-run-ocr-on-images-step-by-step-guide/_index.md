@@ -20,10 +20,6 @@ title: 画像でOCRを実行する方法 – ステップバイステップガ�
 url: /ja/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の実行方法 – 正確なテキスト抽出のための完全チュートリアル
 
 スクリーンショットに多数のタイプミスがある状態で **OCR の実行方法** を疑問に思ったことはありませんか？ あなたは一人ではありません。多くのプロジェクトで、開発者はスキャンした文書、領収書、あるいはミームからクリーンで検索可能なテキストを抽出する必要がありますが、生の出力は乱雑になることがあります。良いニュースは？ Python の数行で画像を読み込み、OCR エンジンを実行し、さらに AI 強化のポストプロセッサで結果を向上させることができます。  
@@ -196,10 +192,3 @@ python ocr_demo.py
 次のチャレンジに挑みますか？ **画像からテキストを抽出** して検索可能なデータベースに統合したり、ドメイン固有のカスタムポストプロセッシングルールを実験したりしてみてください。可能性は無限大です。適切なパイプラインがあれば、タイプミスが通り抜けることはほとんどなくなります。
 
 コーディングを楽しんでください！ 🚀
-
-![OCR 実行例](https://example.com/ocr-demo.png "OCR 実行例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

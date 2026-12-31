@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Procesa notas manuscritas en Python usando Aspose OCR – aprende cómo
   extraer texto de imágenes jpg rápidamente.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -22,10 +22,6 @@ title: Procesar notas manuscritas con Python – Guía de OCR manuscrita
 url: /es/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesar notas manuscritas con Python – Guía de OCR manuscrito
 
 Si necesitas **procesar notas manuscritas** en Python, esta guía te muestra exactamente cómo hacerlo. Ya sea que las notas estén en un recibo escaneado, una foto de la pizarra del aula o una selfie rápida de una lista de tareas, aprenderás **cómo extraer texto** de esas imágenes sin sudar.
@@ -42,8 +38,6 @@ Recorreremos cada paso: importar la biblioteca Aspose OCR, cargar un JPG, ejecut
 *Requisitos previos*: Python 3.8+ instalado, una licencia válida de Aspose OCR (o una prueba gratuita), y un archivo de imagen llamado `handwritten_notes.jpg` en la carpeta de tu proyecto.
 
 ---
-
-![Ejemplo de procesamiento de notas manuscritas](https://example.com/handwritten-notes.png "procesar notas manuscritas")
 
 *Texto alternativo: procesar notas manuscritas – imagen de ejemplo que muestra texto manuscrito listo para OCR.*
 
@@ -202,8 +196,3 @@ Ahora dispones de una solución sólida, de extremo a extremo, para **procesar n
 Desde aquí, experimenta con diferentes técnicas de preprocesamiento de imágenes, eleva el umbral de confianza o escala la solución para procesar por lotes cientos de notas. El cielo es el límite, y el código que acabas de aprender es tu plataforma de lanzamiento.
 
 *¡Feliz codificación, y que tus notas manuscritas finalmente se conviertan en texto buscable!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

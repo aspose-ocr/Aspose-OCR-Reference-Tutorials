@@ -39,12 +39,6 @@ url: /es/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Página Específica Java – Tutorial de Reconocimiento Óptico de Caracteres en Java
 
 Si necesitas **extraer texto de una imagen en Java**, especialmente cuando solo te importa una sola página, este tutorial te muestra exactamente cómo hacerlo con Aspose.OCR. Recorreremos la configuración del entorno, la importación de los paquetes correctos y la escritura del código Java que realiza **ocr specific page java** al instante. Al final comprenderás por qué enfocarse en una sola página puede **improve OCR performance**, y tendrás un fragmento reutilizable para cualquier proyecto que necesite una extracción de texto precisa.
@@ -145,8 +139,6 @@ R: La biblioteca funciona con Java 8 y posteriores, incluyendo Java 11, 17 y
 **P: ¿Algún consejo de rendimiento?**  
 R: Pre‑escalado de imágenes grandes a alrededor de 300 DPI y eliminación de canales de color innecesarios; esto puede reducir el tiempo de CPU aproximadamente un 40 % por imagen.
 
-## Preguntas frecuentes (Adicional)
-
 **P: ¿Aspose.OCR admite texto manuscrito?**  
 R: Sí, el motor incluye modelos para reconocimiento de escritura a mano en varios idiomas, ofreciendo una precisión comparable al texto impreso.
 
@@ -171,10 +163,3 @@ Ahora dominas **cómo realizar OCR specific page java usando Aspose.OCR**. Este 
 - [Extraer texto de una imagen Java con Aspose.OCR Modo Detectar áreas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cómo reconocer rectángulos de página para el reconocimiento de texto OCR en Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Ejemplo de Aspose OCR Java – Reconociendo líneas en imágenes](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

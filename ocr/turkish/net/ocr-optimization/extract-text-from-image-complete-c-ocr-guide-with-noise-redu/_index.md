@@ -24,10 +24,6 @@ title: Görüntüden Metin Çıkarma – Gürültü Azaltmalı Tam C# OCR Rehber
 url: /tr/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam C# OCR Rehberi
 
 Görüntüden **metin çıkarmak** istediğinizde sonuçların hatalarla dolu olduğunu mu gördünüz? Belki fotoğraf biraz titrekti, arka plan gürültülüydü ya da metin hafifçe eğimliydi. Benim deneyimime göre, bu küçük kusurlar düşük OCR sonuçlarının en büyük sorumlularıdır. İyi haber? Birkaç ön işleme adımı—örneğin gürültü azaltma ve eğim düzeltme uygulayarak—tanıma kodunda tek bir satırı değiştirmeden **OCR doğruluğunu büyük ölçüde artırabilirsiniz**.
@@ -250,8 +246,3 @@ Bir sonraki adıma hazır mısınız? Farklı bir dil deneyin, özel filtrelerle
 Sorularınız mı var, ya da garip bir kenar durumu mu fark ettiniz? Aşağıya bir yorum bırakın; iş akışını ince ayarlamanıza yardımcı olmaktan memnuniyet duyarım. Kodlamanız keyifli olsun ve OCR'ınız her zaman kristal gibi net olsun!
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Python Aspose OCR 提取標題文字 – 逐步指南
 url: /zh-hant/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取標題文字 OCR – 完整 Python Aspose OCR 教程
 
 是否曾需要從掃描的發票中 **extract header text OCR**，但又不想處理整頁？你並非唯一遇到此情況的人。在許多實務流程中，標題通常包含最關鍵的資訊——發票號碼、日期、供應商名稱——快速抽取它可以節省大量後續工作。
@@ -56,7 +52,7 @@ url: /zh-hant/python-java/general/extract-header-text-ocr-with-python-aspose-ocr
 首先，將函式庫加入您的環境。官方套件名稱為 `aspose-ocr`。執行一次以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 若使用虛擬環境（強烈建議），請在安裝前先啟動它。這可確保套件不會與其他專案衝突。
@@ -236,8 +232,3 @@ A: 試用版每月最多可處理 10 頁。若投入正式環境，請購買授�
 接下來，您可以探索 **extract specific area text** 用於頁腳或項目列等其他區域，或將此方法與 PDF 轉影像的轉換器結合，以自動化完整文件的流水線。可能性無窮——只要記得保持 ROI 座標精確，且影像具高解析度。
 
 遇到複雜版面嗎？在留言區分享，我們會一起調整 ROI。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

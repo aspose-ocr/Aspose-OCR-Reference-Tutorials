@@ -24,10 +24,6 @@ title: Mengenali teks dari gambar dengan Aspose OCR – Tutorial C# yang Diperce
 url: /id/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar – Panduan C# Berakselerasi GPU Lengkap
 
 Pernah perlu **recognize text from image** tetapi menemukan versi CPU sangat lambat? Mungkin Anda mencoba **extract text from receipt** dan latensi mengganggu pengalaman pengguna Anda. Kabar baiknya, Anda tidak perlu puas dengan kinerja lambat—paket GPU Aspose OCR dapat mempercepat proses, dan kodenya hanya beberapa baris.
@@ -178,10 +174,3 @@ Anda kini memiliki **contoh lengkap yang dapat dijalankan** yang menunjukkan car
 Siap untuk tantangan berikutnya? Cobalah memasukkan aliran video langsung ke `GpuOcrEngine` untuk pemindaian kwitansi real‑time, atau integrasikan hasilnya ke API pembukuan. Tidak ada batasnya ketika Anda menggabungkan OCR GPU cepat dengan desain C# yang bersih.
 
 *Selamat coding, semoga OCR Anda selalu cepat!*
-
-![mengenali teks dari gambar demo screenshot](placeholder-image.png "contoh mengenali teks dari gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

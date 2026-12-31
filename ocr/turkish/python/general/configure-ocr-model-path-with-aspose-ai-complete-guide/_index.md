@@ -34,10 +34,6 @@ title: Aspose AI ile OCR Model Yolu'nu Yapılandırma – Tam Kılavuz
 url: /tr/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI ile OCR Model Yolu Yapılandırma – Tam Kılavuz
 
 Hiç **configure OCR model path** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok projede model konumu, özellikle otomatik indirme ve özel post‑processing istediğinizde gizli bir hata kaynağıdır. Bu öğreticide, adım adım model dizinini nasıl ayarlayacağınızı, isteğe bağlı indirmeyi nasıl etkinleştireceğinizi ve **Aspose AI OCR** yardımcı sınıfını kullanarak bir imla‑denetleyici‑stilinde post‑processor nasıl ekleyeceğinizi göstereceğiz.
@@ -47,7 +43,7 @@ Gerçek bir Python örneği üzerinden ilerleyecek, her satırın neden önemli 
 ## Gereksinimler
 
 - Python 3.8+ (kod 3.9, 3.10 ve daha yeni sürümlerde de çalışır)
-- `aspose-ocr` paketi, `pip install aspose-ocr` ile kurulmuş
+- `aspose-ocr` paketi, `pip install aspose-ocr-python-net` ile kurulmuş
 - Model dosyalarını önbelleğe almak istediğiniz bir klasör (ör. `./models`)
 - İsteğe bağlı olarak, ham sonuç nesnesi üretebilen bir OCR motoru örneği (`ocr`)
 - Python’da fonksiyonlar ve sözlükler hakkında temel bilgi
@@ -55,12 +51,10 @@ Gerçek bir Python örneği üzerinden ilerleyecek, her satırın neden önemli 
 Eğer bunlardan biri size yabancı geliyorsa, önce paketi kurun—hiç sorun değil, sadece çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Şimdi başlayalım.
-
-![Python kod parçacığı, OCR model yolu yapılandırmasını ve post‑processor kaydını gösteriyor](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR kullanarak Python’da OCR model yolunu yapılandırma"}
 
 ## Adım 1: Aspose AI OCR Yardımcısını İçe Aktarın – Sahneyi Hazırlama
 
@@ -203,8 +197,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

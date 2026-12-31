@@ -28,10 +28,6 @@ title: التعرف على النص في منطقة الاهتمام باستخ�
 url: /ar/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص في منطقة الاهتمام باستخدام Aspose OCR – دليل Java
 
 هل احتجت يومًا إلى **التعرف على النص في منطقة الاهتمام** لكنك لم تكن متأكدًا من كيفية عزل الجزء الذي يهمك فقط؟ لست وحدك. سواء كنت تستخرج حقل الاسم من نموذج ممسوح ضوئيًا أو تلتقط الرقم التسلسلي من ملصق، فإن تركيز OCR على منطقة محددة يوفر الوقت ويزيد الدقة.
@@ -204,8 +200,3 @@ System.out.println(testEngine.recognize());
 - [كيفية التعرف على مستطيلات الصفحات لتعرف النص باستخدام OCR في Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [تحويل الصورة إلى نص – التعرف على النص من الصورة واسترجاع مستطيلات مناطق النص](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Узнайте, как выполнять OCR в Python и распознавать текст из файлов изображений.
   Это руководство показывает, как быстро извлекать текст из PNG и преобразовывать
   изображение в текст.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Как выполнить OCR в Python — Полный пошаговы
 url: /ru/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR в Python – Полный пошаговый учебник  
 
 Когда‑нибудь задавались вопросом **как выполнять OCR** на фотографии, которую вы только что сделали на телефоне? Вы не одиноки — разработчики повсюду нуждаются в надёжном способе распознавать текст из файлов изображений, не возясь со сложными нативными библиотеками.  
@@ -44,8 +40,6 @@ url: /ru/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 **Требования** — вам нужен Python 3.8+ и пакет `ocr` (устанавливается через `pip install ocr`). Другие внешние инструменты не требуются.
 
 ---  
-
-![пример выполнения OCR](https://example.com/ocr-demo.png "как выполнить OCR в Python — отображённый распознанный текст")  
 
 *Текст alt изображения: как выполнить OCR в Python — пример вывода*  
 
@@ -178,8 +172,3 @@ python run_ocr.py
 Мы рассмотрели всё, что нужно знать, чтобы **how to perform OCR** в Python: активировать пробную лицензию, создать движок, загрузить PNG, запустить распознавание и вывести результат. Всего лишь несколькими строками кода вы можете **recognize text from image**, **extract text from PNG** и **convert image to text** для любой последующей задачи.  
 
 Попробуйте, поиграйте с настройками DPI или языка, и позвольте движку выполнить тяжёлую работу. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

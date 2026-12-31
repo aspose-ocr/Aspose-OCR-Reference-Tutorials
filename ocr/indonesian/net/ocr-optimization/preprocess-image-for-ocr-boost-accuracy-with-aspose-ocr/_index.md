@@ -24,10 +24,6 @@ title: Pra-proses Gambar untuk OCR – Tingkatkan Akurasi dengan Aspose OCR
 url: /id/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR – Tutorial Lengkap C#
 
 Pernah perlu **preprocess image for OCR** tapi tidak yakin filter mana yang benar‑benar berpengaruh? Anda tidak sendirian—halaman yang dipindai sering miring, berbutir, atau berisik, dan itu mengganggu mesin OCR apa pun.  
@@ -142,8 +138,6 @@ Jika teks terlihat berantakan, periksa kembali resolusi scan asli (300 dpi ada
 
 ---
 
-![contoh preprocess image for OCR](https://example.com/images/preprocess-ocr.png "contoh preprocess image for OCR")
-
 *Gambar di atas menggambarkan tampilan sebelum‑dan‑sesudah halaman yang dipindai setelah menerapkan tiga filter.*
 
 ## Tips Tambahan untuk Remove Noise from Scan Files
@@ -174,8 +168,3 @@ Anda kini memiliki contoh lengkap yang siap dijalankan untuk **preprocess image 
 Siap melangkah ke tahap berikutnya? Cobalah mengirim output ke penulis CSV, masukkan ke indeks pencarian, atau bereksperimen dengan filter Aspose lainnya seperti `ContrastFilter` atau `SharpenFilter`. Langit adalah batasnya ketika Anda menggabungkan pra‑pemrosesan yang solid dengan mesin OCR yang kuat.
 
 Selamat coding, semoga scan Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

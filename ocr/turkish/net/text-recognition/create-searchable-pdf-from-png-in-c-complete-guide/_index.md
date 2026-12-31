@@ -23,10 +23,6 @@ title: C#'ta PNG'den Aranabilir PDF Oluşturma – Tam Rehber
 url: /tr/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Aranabilir PDF Oluşturma C# – Tam Kılavuz
 
 C#'ta bir PNG dosyasından **aranabilir pdf** oluşturmanız mı gerekiyor? Yalnız değilsiniz—birçok geliştirici, taranmış görüntülerinin hem görüntülenebilir **hem** metin‑aranabilir olmasını istediğinde bu engelle karşılaşıyor. Bu öğreticide tüm süreci adım adım inceleyeceğiz: **görüntüyü pdf'ye dönüştür**, OCR çalıştırarak **png'den metin çıkar**, ve son olarak her şeyi **PDF/A‑2b** uyumlu aranabilir bir belge olarak kaydet.  
@@ -39,8 +35,6 @@ Sonunda, herhangi bir .NET projesine ekleyebileceğiniz tek bir yeniden kullanı
 > * A valid Aspose OCR license (or a free trial).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="C# kullanarak PNG'den aranabilir PDF oluşturma"}
 
 ## Adım 1 – Aspose OCR'yi C# için Yükleyin ve Referans Verin
 
@@ -218,8 +212,3 @@ Aspose OCR kullanarak C#'ta bir PNG'den **aranabilir pdf** oluşturmayı size 
 4. Dosyayı kaydedin ve aranabilir katmanı doğrulayın.
 
 Deneyin, seçenekleri ayarlayın ve yakında herhangi bir taranmış görüntüyü arşiv‑hazır, aranabilir bir PDF'ye dönüştüren sağlam bir iş akışına sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Aspose OCR を使用して GPU でモデルを実行します。Hugging Face リポジトリのダウンロード方法、GPU レイヤーの設定、Aspose
   OCR のインポート、そして数分で Qwen2.5 モデルをロードする方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCRでGPU上でモデルを実行する – ステップバイステップガイド
 url: /ja/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # GPUでモデルを実行する – Aspose OCR 完全チュートリアル
 
@@ -157,8 +153,3 @@ GPU の高度なチューニングに興味がある方は、公式 Aspose OCR �
 ---
 
 *Happy coding! If this tutorial helped you get a model running on GPU, let me know in the comments or share your own tweaks. The more we experiment together, the faster the community learns.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

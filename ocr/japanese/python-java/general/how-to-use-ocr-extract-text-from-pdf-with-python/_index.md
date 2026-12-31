@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: スキャンしたPDFにOCRを使用し、テキストを抽出し、PDFにOCRを実行し、数ステップで検索可能なファイルに変換する方法。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -20,10 +20,6 @@ tags:
 title: OCRの使い方 – PythonでPDFからテキストを抽出する
 url: /ja/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR の使い方 – Python で PDF からテキストを抽出する
 
@@ -222,8 +218,3 @@ Happy coding, and may your PDFs always be searchable!
 ![OCR の使い方例](/images/ocr_workflow.png "OCR の使い方")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

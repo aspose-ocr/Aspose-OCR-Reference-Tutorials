@@ -23,10 +23,6 @@ title: Zoekbare PDF maken van gescande bestanden – Stapsgewijze C#‑gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorzoekbare PDF maken – Complete C# Tutorial
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een stapel gescande pagina’s? Misschien digitaliseer je oude contracten, of wil je gewoon dat je PDF’s doorzoekbaar zijn in Windows Verkenner. Hoe dan ook, je vraagt je waarschijnlijk af hoe je **gescande pdf** kunt **omzetten** naar iets waar je daadwerkelijk in kunt zoeken.  
@@ -252,8 +248,3 @@ Al deze uitbreidingen bouwen voort op het kernconcept van **how to run OCR** eff
 Je beschikt nu over een compleet, productie‑klaar recept om elk gescand document om te zetten in een **create searchable pdf** meesterwerk. Door de OCR‑engine te configureren, de bron te laden, herkenning uit te voeren en het resultaat op te slaan, heb je de volledige pijplijn doorlopen—from ruwe afbeelding tot doorzoekbare, tekst‑extracteerbare PDF.  
 
 Probeer het met je eigen bestanden, pas de DPI‑ of taalinstellingen aan, en je zult
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

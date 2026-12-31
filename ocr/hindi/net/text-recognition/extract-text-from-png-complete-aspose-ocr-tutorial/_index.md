@@ -22,10 +22,6 @@ title: PNG से टेक्स्ट निकालें – पूर्�
 url: /hi/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट निकालें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **PNG से टेक्स्ट निकालना** पड़ा है लेकिन परिणाम बेतुके अक्षरों से भरे हुए थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के प्रोजेक्ट्स – इनवॉइस, रसीदें, या स्कैन किए गए फॉर्म – में OCR आउटपुट की गुणवत्ता ऑटोमेशन पाइपलाइन को सफल या विफल कर सकती है।
@@ -216,8 +212,3 @@ Thank you for your business!
 हैप्पी कोडिंग, और आपका OCR हमेशा स्पॉट‑ऑन रहे! 
 
 ![PNG से टेक्स्ट निकालने का उदाहरण](/images/extract-text-from-png.png "PNG से टेक्स्ट निकालें – Aspose OCR डेमो")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

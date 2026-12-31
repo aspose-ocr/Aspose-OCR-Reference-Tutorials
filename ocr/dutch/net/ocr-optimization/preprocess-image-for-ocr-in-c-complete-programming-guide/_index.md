@@ -60,9 +60,7 @@ schemas:
       implementations (e.g., `DeskewFilter` from Aspose OCR).
     question: Can I add more filters, like skew correction?
   - answer: '`OcrImage.FromFile` supports most common formats—PNG, JPEG, BMP, TIFF—so
-      no extra code is needed. ## Conclusion We’ve just **preprocess image for OCR**
-      in C# from the ground up: a custom binary threshold filter, a built‑in image
-      denoise step, and the final recognition call using Aspose OCR. The appr'
+      no extra code is needed.'
     question: What if my image is in TIFF format?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: Afbeelding voor OCR pre-processen in C# – Complete programmeergids
 url: /nl/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Voorverwerken van afbeelding voor OCR in C# – Complete programmeergids
 
@@ -335,7 +329,6 @@ We hebben zojuist **preprocess image for OCR** in C# van de grond af opgebouwd: 
 
 Volg je de bovenstaande stappen, dan zie je merkbaar hogere nauwkeurigheid bij ruisende of low‑contrast documenten. Probeer vervolgens te experimenteren met verschillende drempels
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -343,8 +336,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: Preprocess Image OCR Filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe de drempelwaarde in OCR‑beeldherkenning in te stellen](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Hoe tekst uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

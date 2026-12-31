@@ -19,10 +19,6 @@ title: 使用 Aspose OCR 與 HuggingFace 校正 OCR 錯誤 – 完整指南
 url: /zh-hant/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修正 OCR 錯誤 – 完整 Aspose OCR 與 HuggingFace 教程
 
 是否曾經需要**修正 OCR 錯誤**，但在取得原始輸出後感到卡住？你並不孤單。許多開發者在從掃描文件提取文字時會遇到亂碼，尤其是來源包含手寫或低對比度字體時。
@@ -140,8 +136,6 @@ ai_processor.free_resources()
 
 如果你打算處理整個影像資料夾，請將整個流程包在 `for` 迴圈中，並在每個檔案處理完畢後呼叫 `free_resources()`，以避免記憶體洩漏。
 
-![修正 OCR 錯誤流程圖](https://example.com/diagram.png "顯示從載入影像到 AI 後處理的修正 OCR 錯誤流程圖")
-
 *圖片替代文字：「修正 OCR 錯誤流程概覽」*
 
 ## 常見問題與特殊情況
@@ -172,8 +166,3 @@ ai_processor.free_resources()
 - 將修正後的文字結合下游 NLP 任務（摘要、實體抽取）。
 
 祝編程愉快，願你的 OCR 結果完美無瑕！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

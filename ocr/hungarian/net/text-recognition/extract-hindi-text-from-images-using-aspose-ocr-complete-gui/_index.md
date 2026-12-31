@@ -61,10 +61,6 @@ title: Hindi szöveg kinyerése képekből az Aspose OCR használatával – Tel
 url: /hu/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi szöveg kinyerése képekből az Aspose OCR segítségével – Teljes útmutató
 
 Valaha szükséged volt **Hindi szöveg** kinyerésére egy fényképről, de nem tudtad, melyik könyvtárban bízhatsz? Az Aspose OCR segítségével **Hindi szöveget** tudsz kinyerni néhány C# sorral, miközben az SDK végzi a nehéz munkát.  
@@ -208,8 +204,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [szöveg felismerése képen az Aspose OCR több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

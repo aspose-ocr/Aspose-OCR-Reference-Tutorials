@@ -24,10 +24,6 @@ title: Voer OCR uit op afbeelding met Aspose in C# – Volledige stapsgewijze ha
 url: /nl/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met Aspose in C# – Complete tutorial
 
 Heb je ooit **OCR op afbeelding** bestanden moeten uitvoeren maar wist je niet welke bibliotheek je directe resultaten zou geven? Je bent niet de enige—ontwikkelaars moeten voortdurend omgaan met beeldvoorverwerking, taalpakketten en af en toe een ontbrekende bron.
@@ -164,7 +160,7 @@ Nu heb je niet alleen **OCR op afbeelding** uitgevoerd, maar ook een herbruikbar
 
 ## Visuele referentie
 
-Hieronder staat een placeholder‑screenshot van de console‑output. De alt‑tekst bevat opzettelijk het primaire trefwoord voor SEO‑doeleinden.
+Hieronder staat een placeholder‑screenshot van de console‑output.
 
 ![Voorbeeldoutput van OCR op afbeelding](example.png "OCR op afbeelding – console‑resultaat met herkende Hindi‑tekst")
 
@@ -205,8 +201,3 @@ A: Stel `ocrEngine.Language = OcrLanguage.MultiLanguage;` in en geef optioneel e
 A: Zeker—zorg er alleen voor dat het `libgdiplus`‑pakket is geïnstalleerd, omdat `System.Drawing.Common` hierop afhankelijk is voor niet‑Windows platforms.
 
 **Klaar om je nieuwe OCR‑vaardigheden in de praktijk te brengen?** Pak een handvol meertalige borden, pas de `Language`‑eigenschap aan, en zie hoe Aspose afbeeldingen in enkele seconden omzet in doorzoekbare tekst. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

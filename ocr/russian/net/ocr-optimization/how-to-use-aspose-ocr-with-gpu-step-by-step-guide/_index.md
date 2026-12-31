@@ -24,10 +24,6 @@ title: Как использовать Aspose OCR с GPU – пошаговое
 url: /ru/net/ocr-optimization/how-to-use-aspose-ocr-with-gpu-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose OCR с GPU – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было быстро обработать стопку отсканированных счетов, но процессор не справлялся? Это классическая проблема, когда вы пытаетесь **как использовать aspose** для OCR в масштабе. В этом руководстве мы пройдем реальный пример, который показывает **как использовать aspose** для распознавания текста из JPG‑файлов, извлечения текста из изображения и максимального использования вашего GPU.
@@ -206,8 +202,3 @@ class GpuExample
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже или напишите на форумы сообщества Aspose. GPU готов — сделаем OCR молниеносным.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

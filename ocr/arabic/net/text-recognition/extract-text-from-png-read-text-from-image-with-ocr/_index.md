@@ -22,10 +22,6 @@ title: استخراج النص من PNG – قراءة النص من الصور�
 url: /ar/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من PNG – قراءة النص من الصورة باستخدام OCR
 
 هل احتجت يومًا إلى **استخراج النص من PNG** لكن لم تكن متأكدًا أي مكتبة ستعطيك نتائج موثوقة؟ لست وحدك—المطورون يسألون باستمرار، “كيف يمكنني قراءة النص من ملفات الصور مثل الإيصالات دون كتابة شبكة عصبية مخصصة؟” الخبر السار هو أن Aspose OCR يقوم بالعمل الشاق نيابةً عنك، ويمكنك حتى تشغيل وحدة معالجة الرسومات (GPU) للحصول على تسريع في السرعة.
@@ -250,8 +246,3 @@ namespace ReceiptOcrDemo
 لا تتردد في التجربة—OCR أداة مرنة بشكل مدهش بمجرد معرفة المفاتيح الصحيحة. إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع مرجع Aspose OCR API لمزيد من التفاصيل.
 
 برمجة سعيدة، واستمتع بتحويل تلك إيصالات PNG العنيدة إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose OCR ile görüntüden metin tanıma – Tam Python Rehberi
 url: /tr/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin tanıma Aspose OCR ile – Tam Python Rehberi
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama hangi kütüphanenin hem hız hem de doğruluk sağlayacağını bilemediniz mi? Yalnız değilsiniz. Belge otomasyonu dünyasında, **görüntüde OCR gerçekleştirme** dosyaları günlük bir gereksinim—makbuzları dijitalleştiriyor, pasaportları tarıyor ya da çok dilli işaretlerden veri çıkarıyor olun.
@@ -61,7 +57,7 @@ Bu öğreticide, Aspose OCR for Python kullanarak **görüntüden metin tanıma*
 ## Gereksinimler
 
 - **Python 3.8+** (kod herhangi bir yeni sürümde çalışır)
-- **Aspose.OCR for Python via Java** paketi – `pip install aspose-ocr` komutuyla kurun
+- **Aspose.OCR for Python via Java** paketi – `pip install aspose-ocr-python-java` komutuyla kurun
 - Metni çıkarmak istediğiniz metni içeren bir görüntü dosyası (ör. `mixed_script.png`)
 - Temel bir IDE veya editör—VS Code, PyCharm ya da basit bir metin editörü yeterli
 
@@ -73,7 +69,7 @@ Ağır bağımlılıklar yok, derlenecek yerel ikili dosyalar yok. Sadece bir pi
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -257,16 +253,9 @@ Olasılıklar, dijitalleştirmeniz gereken belgeler kadar geniştir. İş birli�
 
 ![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR ile Çoklu Dillerde Görüntü Metni Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR Görüntü Tanımasında Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

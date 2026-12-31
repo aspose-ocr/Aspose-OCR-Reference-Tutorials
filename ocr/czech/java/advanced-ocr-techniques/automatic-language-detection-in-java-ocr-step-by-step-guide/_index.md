@@ -64,10 +64,6 @@ title: Přidejte závislost java ocr maven pro automatické rozpoznávání
 url: /cs/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidejte java ocr maven závislost pro automatické rozpoznávání
 
 Automatické rozpoznávání jazyka je průlomové, když potřebujete získat text z obrázků, které obsahují více než jeden skript – například účtenky, které kombinují angličtinu a ruštinu, nebo meme na sociálních sítích, které mísí latinské a cyrilické znaky. V Javě může Aspose OCR for Java automaticky rozpoznat jazyk(y) přítomné na obrázku, takže nikdy nemusíte ručně nastavit jazyk. Tento tutoriál ukazuje **java ocr example**, který demonstruje, jak přidat **java ocr maven dependency**, povolit **automatic language detection**, zpracovat PNG s více jazyky a vytisknout extrahovaný text do konzole. Na konci budete schopni **convert png to text** během několika řádků kódu.
@@ -259,14 +255,9 @@ Pokud narazíte na problémy s detekcí, ověřte, že je obrázek čistý, má 
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
-
-
-
-
-
+**Poslední aktualizace:** 2026-10-08  
+**Testováno s:** Aspose OCR for Java 24.12  
+**Autor:** Aspose  
 
 ```xml
 <dependency>
@@ -281,11 +272,3 @@ Pokud narazíte na problémy s detekcí, ověřte, že je obrázek čistý, má 
 - [Detekce jazyka na obrázku s Aspose Ocr Java tutoriál](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extrahování textu z obrázku v Javě – kompletní OCR příklad](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Dávkové OCR obrázků v Javě – rychlé extrahování textu z PNG souborů fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

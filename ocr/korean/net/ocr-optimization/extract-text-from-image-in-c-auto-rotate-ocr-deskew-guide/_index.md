@@ -23,10 +23,6 @@ title: C#로 이미지에서 텍스트 추출 – 자동 회전 OCR 및 디스�
 url: /ko/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에서 텍스트 추출 – 자동 회전 OCR 및 디스큐 가이드
 
 이미지가 이상한 각도로 들어왔을 때 **이미지에서 텍스트 추출**이 필요했던 적이 있나요? 스캔한 청구서, 사진으로 찍은 영수증, 혹은 비뚤어진 PDF를 다룰 때 흔히 겪는 골칫거리입니다. 좋은 소식은 직접 회전 알고리즘을 구현할 필요가 없다는 점입니다. Aspose OCR의 내장 *auto rotate OCR* 기능을 사용하면 엔진이 사진을 바로 잡아 주고 **이미지에서 텍스트 추출**을 한 번에 수행할 수 있습니다.  
@@ -206,8 +202,3 @@ class Program
 더 큰 배치, 다양한 언어, 혹은 검색 가능한 PDF와의 통합을 자유롭게 실험해 보세요. OCR 엔진이 무거운 작업을 담당하면 여러분의 문서 파이프라인은 무한히 확장될 수 있습니다.
 
 **Ready to level up your document pipeline?** 코드를 가져가 직접 스캔에 적용해 보세요. 회전 각도가 사라지는 것을 확인할 수 있을 겁니다. 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

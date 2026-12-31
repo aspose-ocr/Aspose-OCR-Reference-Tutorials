@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: 아랍어 PNG 이미지에서 OCR을 실행하고 아랍어 텍스트를 빠르게 추출하는 방법을 배워보세요. 이 가이드는 단계별 파이썬 코드를
   통해 이미지를 텍스트로 변환하는 방법을 보여줍니다.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text
@@ -21,10 +21,6 @@ tags:
 title: 아랍어 PNG에 OCR 적용 방법 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Arabic PNG에서 OCR 실행 방법 – 이미지에서 텍스트 추출
 
@@ -222,8 +218,3 @@ A: Yes. `ocr_result` 는 종종 `get_confidences()` 메서드를 제공하며, �
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

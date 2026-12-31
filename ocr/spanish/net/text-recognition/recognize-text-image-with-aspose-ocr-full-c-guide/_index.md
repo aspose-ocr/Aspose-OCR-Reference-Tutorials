@@ -31,10 +31,6 @@ title: Reconocer texto en imagen con Aspose OCR – Guía completa de C#
 url: /es/net/text-recognition/recognize-text-image-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto en imagen con Aspose OCR – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **reconocer texto en una imagen** pero no estabas seguro de qué biblioteca te daría resultados limpios sin una montaña de configuración? No estás solo. En muchos proyectos—procesamiento de facturas, archivado de libros escaneados o entrada rápida de datos—poder extraer texto de una foto es un punto de dolor diario.  
@@ -203,17 +199,10 @@ En esta guía mostramos cómo **reconocer texto en imagen** usando Aspose OCR, l
 
 Siéntete libre de experimentar: prueba diferentes formatos de imagen, ajusta la configuración de idioma o encadena las salidas (p. ej., alimenta el TXT a una API de traducción). ¡Feliz codificación, y que tus resultados OCR sean siempre cristalinos!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

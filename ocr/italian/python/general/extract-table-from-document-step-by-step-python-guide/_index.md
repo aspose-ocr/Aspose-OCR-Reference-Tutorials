@@ -22,10 +22,6 @@ title: Estrai tabella da documento – Guida Python passo passo
 url: /it/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre tabella da documento – Tutorial Python Completo
 
 Hai mai dovuto **estrarre tabella da documento** ma non sapevi da dove cominciare? Non sei l'unico: molti sviluppatori si trovano davanti allo stesso ostacolo quando devono gestire PDF che nascondono dati all'interno di tabelle. In questo tutorial percorreremo una soluzione pratica, end‑to‑end, che non solo mostra **come leggere tabelle da pdf**, ma dimostra anche **come iterare le righe della tabella** così da poter indirizzare i dati dove ti servono.
@@ -212,8 +208,3 @@ Passi successivi che potresti esplorare:
 - Usare la stessa pipeline per **scrivere tabelle** in un nuovo PDF (flusso inverso).  
 
 Prova lo script con alcuni dei tuoi PDF e vedrai quanto rapidamente puoi trasformare tabelle statiche in dati azionabili. Buona estrazione!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

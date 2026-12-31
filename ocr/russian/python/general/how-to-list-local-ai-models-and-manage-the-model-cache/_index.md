@@ -56,10 +56,6 @@ title: Как вывести список локальных AI‑моделей
 url: /ru/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вывести список локальных AI‑моделей и управлять кэшем моделей
 
 Если вам нужно **вывести список локальных AI‑моделей**, это руководство покажет надёжный способ проверить кэш, найти папку, где хранятся модели, и убедиться, что AI‑движок готов к работе. Независимо от того, отлаживаете ли вы среду разработки или создаёте инструмент, который сообщает о доступных моделях, нижеописанные шаги охватывают всё необходимое.
@@ -277,11 +273,5 @@ INFO:root:AI engine ready for inference.
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

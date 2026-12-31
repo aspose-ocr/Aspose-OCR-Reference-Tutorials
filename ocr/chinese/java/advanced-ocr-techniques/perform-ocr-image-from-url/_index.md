@@ -39,12 +39,6 @@ url: /zh/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for Java 从 URL 提取文本
 
 在本实战 **Aspose OCR Java tutorial** 中，您将学习如何仅用几行代码 **从 URL 提取文本** 并处理托管在 URL 上的图像。完成本指南后，您将拥有一个可直接运行的 Java 代码片段，能够直接从网页地址下载图像，调用 Aspose.OCR 的高精度引擎，并返回纯文本以及详细的 JSON 元数据。此工作流非常适合网络爬虫、自动化文档流水线或任何需要将在线图片转化为可搜索文本的系统。
@@ -191,10 +185,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

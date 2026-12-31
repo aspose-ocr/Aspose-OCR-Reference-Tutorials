@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása C#-ban – TIFF konvertálása PDF-be
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ban – TIFF konvertálása PDF‑be
 
 Valaha szükséged volt **create searchable PDF** létrehozására egy beolvasott dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok irodai automatizálási projektben az a követelmény, hogy egy többoldalas TIFF‑et PDF‑vé alakítsunk, amelyben kereshetünk, másolhatunk és indexelhetünk.  
@@ -53,8 +49,6 @@ Nincs külső szolgáltatás, nincs bonyolult parancssori eszköz – csak tiszt
 - Egy többoldalas TIFF fájl (`multi_page.tif`) egy ismert mappában.
 
 Ennyi. További konfiguráció nem szükséges.
-
-![Kereshető PDF példa](https://example.com/create-searchable-pdf.png){: .align-center alt="Kereshető PDF példa"}
 
 ## 1. lépés – Az OCR motor inicializálása (ocr engine c#)
 
@@ -200,8 +194,3 @@ class SearchablePdfDemo
 Nyugodtan kísérletezz – cseréld le a bemeneti formátumot, próbálj ki különböző OCR nyelveket, vagy irányítsd a PDF‑et egy dokumentumkezelő rendszerbe. A lehetőségek határtalanok, ha már tudod, hogyan **convert tiff to pdf** és **write pdf to file** programozottan.
 
 Boldog kódolást, és legyenek mindig kereshetőek a PDF‑jeid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

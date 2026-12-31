@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Εξάγετε κείμενο από εικόνα με Python χρησιμοποιώντας το Aspose OCR. Μάθετε
   έναν βήμα‑βήμα οδηγό OCR σε Python με υποστήριξη μεικτών λατινικών‑κυριλλικών.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -21,10 +21,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα με Python – Πλήρης οδηγός Aspose OCR
 url: /el/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extract Text from Image Python – Complete Aspose OCR Guide
 
@@ -216,8 +212,3 @@ Got a different use case or ran into an issue? Drop a comment, share your experi
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

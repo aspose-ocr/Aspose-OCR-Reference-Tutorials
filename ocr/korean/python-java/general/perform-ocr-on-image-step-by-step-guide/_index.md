@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: 이미지에서 텍스트를 빠르게 추출하기 위해 OCR을 수행합니다. OCR을 위한 이미지 로드 방법, OCR 엔진 생성 방법, 언어
   옵션을 활용한 OCR 정확도 향상 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: 이미지에서 OCR 수행 – 단계별 가이드
 url: /ko/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 OCR 수행 – 완전 프로그래밍 튜토리얼
 
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **Wrong language** | 기본 언어가 영어가 아닌 다른 언어로 설정될 수 있음 | `recognize()` 호출 전에 `engine.setLanguage("eng")` 호출 |
 | **Missing dictionary terms** | 도메인 특화 단어가 깨짐 | Step 3에서 보여준 대로 `setDictionary` 로 추가 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

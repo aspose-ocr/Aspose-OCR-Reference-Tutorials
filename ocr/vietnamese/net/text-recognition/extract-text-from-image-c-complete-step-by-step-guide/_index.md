@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh C# – Hướng dẫn chi tiế
 url: /vi/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh C# – Hướng dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi cách **trích xuất văn bản từ hình ảnh C#** mà không phải vật lộn với việc xử lý pixel mức thấp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—quét hoá đơn, số hoá biên lai, hoặc chỉ đơn giản là chuyển ảnh chụp màn hình thành văn bản có thể tìm kiếm—việc lấy từ ngữ ra khỏi một bức ảnh là một kỹ năng không thể thiếu.
@@ -43,8 +39,6 @@ Trong tutorial này, chúng ta sẽ đi qua một giải pháp thực tế sử 
 * Cách kiểm tra đầu ra và tích hợp vào quy trình làm việc lớn hơn.
 
 **Yêu cầu trước** – bạn cần .NET 6 hoặc mới hơn, Visual Studio 2022 (hoặc bất kỳ trình soạn thảo nào bạn thích), và một file hình ảnh bạn muốn xử lý. Không cần kinh nghiệm OCR trước đó.
-
-![ví dụ trích xuất văn bản từ hình ảnh c#](https://example.com/placeholder.png "ảnh chụp màn hình trích xuất văn bản từ hình ảnh c#")
 
 ## Bước 1: Cài đặt Gói NuGet Aspose.OCR
 
@@ -189,8 +183,3 @@ Mỗi mở rộng này dựa trên các khái niệm cốt lõi đã được tr
 ---
 
 *Chúc bạn lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc tham khảo tài liệu Aspose.OCR để biết các tùy chọn cấu hình nâng cao.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

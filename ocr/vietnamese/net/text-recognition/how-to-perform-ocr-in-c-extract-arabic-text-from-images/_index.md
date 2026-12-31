@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong C# – Trích xuất văn bản tiếng Ả
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Trích Xuất Văn Bản Ả Rập Từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một hoá đơn tiếng Ả Rập hoặc tài liệu đã quét chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần lấy các ký tự tiếng Ả Rập từ bitmap. Tin tốt là chỉ với vài dòng C# bạn có thể nhận dạng văn bản từ tệp hình ảnh, chuyển đổi hình ảnh thành văn bản, và cuối cùng **trích xuất văn bản tiếng Ả Rập** để xử lý tiếp theo.
@@ -231,8 +227,3 @@ Hãy thử ngay—đổi đường dẫn hình ảnh, chuyển ngôn ngữ sang 
 Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cách bạn đã tùy biến mẫu này cho dự án của mình. Chúc bạn lập trình vui vẻ!  
 
 ![ví dụ về cách thực hiện OCR](images/ocr_flow.png "ví dụ về cách thực hiện OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

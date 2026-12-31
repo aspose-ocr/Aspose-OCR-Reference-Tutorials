@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Wie man OCR schnell und genau durchführt. Lernen Sie, OCR auf Dokumenten
   auszuführen, Text aus TIFF zu extrahieren, ein Bild für OCR zu laden und die OCR‑Sprache
   in Python festzulegen.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -23,10 +23,6 @@ tags:
 title: Wie man OCR auf einem TIFF-Dokument durchführt – Schritt‑für‑Schritt‑Anleitung
 url: /de/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man OCR auf einem TIFF-Dokument durchführt – Vollständige Anleitung
 
@@ -220,8 +216,3 @@ Damit haben Sie – ein kompakter, voll funktionsfähiger Leitfaden, wie man **O
 Fühlen Sie sich frei zu experimentieren: Passen Sie die Thread‑Anzahl an, wechseln Sie die Sprache oder leiten Sie die OCR‑Ausgabe in eine Natural‑Language‑Pipeline weiter. Der Himmel ist die Grenze, sobald Sie die Grundlagen beherrschen.
 
 Haben Sie weitere Fragen? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

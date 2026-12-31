@@ -35,10 +35,6 @@ title: Konfigurasikan Jalur Model OCR dengan Aspose AI – Panduan Lengkap
 url: /id/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurasikan Jalur Model OCR dengan Aspose AI – Panduan Lengkap
 
 Pernah perlu **mengonfigurasi jalur model OCR** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek, lokasi model menjadi sumber bug tersembunyi, terutama ketika Anda menginginkan pengunduhan otomatis dan pasca‑pemrosesan khusus. Tutorial ini menunjukkan, langkah demi langkah, cara menetapkan direktori model, mengaktifkan pengunduhan on‑demand, dan menyambungkan post‑processor bergaya pemeriksa ejaan menggunakan helper **Aspose AI OCR**.
@@ -48,7 +44,7 @@ Kami akan menelusuri contoh Python dunia nyata, menjelaskan mengapa setiap baris
 ## Apa yang Anda Butuhkan
 
 - Python 3.8+ (kode berfungsi pada 3.9, 3.10, dan yang lebih baru)
-- Paket `aspose-ocr` terpasang via `pip install aspose-ocr`
+- Paket `aspose-ocr` terpasang via `pip install aspose-ocr-python-net`
 - Sebuah folder tempat Anda ingin menyimpan cache berkas model (misalnya, `./models`)
 - Opsional, sebuah instance mesin OCR (`ocr`) yang dapat menghasilkan objek hasil mentah
 - Familiaritas dasar dengan fungsi dan kamus di Python
@@ -56,12 +52,10 @@ Kami akan menelusuri contoh Python dunia nyata, menjelaskan mengapa setiap baris
 Jika ada yang belum Anda kenal, jeda sejenak dan pasang paketnya dulu—tidak sulit, cukup jalankan:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Sekarang, mari kita mulai.
-
-![Cuplikan kode Python yang menunjukkan konfigurasi jalur model OCR dan pendaftaran post‑processor](https://example.com/placeholder-image.png){.align-center width=600 alt="Konfigurasikan jalur model OCR dalam Python menggunakan Aspose AI OCR"}
 
 ## Langkah 1: Impor Aspose AI OCR Helper – Menyiapkan Lingkungan
 
@@ -204,8 +198,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

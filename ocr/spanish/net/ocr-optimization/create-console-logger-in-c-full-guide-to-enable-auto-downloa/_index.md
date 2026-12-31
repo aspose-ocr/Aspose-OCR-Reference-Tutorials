@@ -64,10 +64,6 @@ title: Crear registrador de consola en C# – Guía completa para habilitar la d
 url: /es/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un registrador de consola en C# – Guía completa para habilitar la descarga automática y corregir texto OCR
 
 ¿Alguna vez te has preguntado cómo **crear un registrador de consola** en una aplicación .NET console mientras dejas que el motor de IA de Aspose descargue su modelo automáticamente? Si estás lidiando con resultados de OCR inestables, no estás solo. En este tutorial configuraremos un registrador sencillo, activaremos **enable auto download** para el modelo de IA y, finalmente, **correct OCR text** con el post‑procesador de corrección ortográfica de Aspose. Al final tendrás un ejemplo listo para ejecutar que hace las tres cosas sin pasos misteriosos.
@@ -354,10 +350,4 @@ Ahora que dominas lo básico, considera los siguientes pasos:
 Los tutoriales siguientes cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

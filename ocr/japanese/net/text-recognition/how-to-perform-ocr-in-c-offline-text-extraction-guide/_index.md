@@ -21,10 +21,6 @@ title: C#でOCRを実行する方法 – オフラインテキスト抽出ガイ
 url: /ja/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を実行する方法 – オフラインテキスト抽出ガイド
 
 クラウドにデータを送信せずに C# アプリケーションで **OCR を実行する方法** を考えたことはありますか？あなただけではありません。多くの開発者は、機密文書を扱う際に特に、すべてをオンプレミスで保ちつつ、*画像からテキストを抽出*する信頼できる方法を必要としています。
@@ -178,8 +174,3 @@ class OfflineDemo
 成功する OCR の鍵は、適切なリソース、正しい前処理、そしてマルチページ文書などのエッジケースへの対応です。他の言語を試したり、エンジン設定を調整したり、コードを大規模なワークフローに統合したりしてみてください。
 
 コーディングを楽しんで、テキストが常に読みやすくありますように！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

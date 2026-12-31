@@ -25,10 +25,6 @@ title: Wie man OCR‑Ressourcen herunterlädt und Text aus einem Bild in C# erke
 url: /de/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR‑Ressourcen herunterlädt und Text aus einem Bild in C# erkennt
 
 Haben Sie sich jemals gefragt, **wie man OCR**‑Module herunterlädt, damit Sie OCR ohne Internetverbindung ausführen können? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie Bilder auf einem Laptop an einem abgelegenen Ort verarbeiten müssen. Die gute Nachricht: Aspose OCR macht es kinderleicht, die benötigten Sprachpakete zu holen, die Engine auf einen lokalen Ordner zu verweisen und dann **Text aus Bild**‑Dateien zu **erkennen**.  
@@ -194,8 +190,3 @@ Wir haben **wie man OCR‑Sprachpakete herunterlädt**, Aspose OCR für die Of
 Als Nächstes könnten Sie **Hindi‑Text aus Bildern in PDFs** extrahieren oder die OCR‑Ausgabe mit einer Übersetzungs‑API integrieren. So oder so werden die offline heruntergeladenen Ressourcen Ihre Anwendung schnell und zuverlässig halten, selbst wenn das Internet nicht verfügbar ist.
 
 Fragen oder Probleme? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

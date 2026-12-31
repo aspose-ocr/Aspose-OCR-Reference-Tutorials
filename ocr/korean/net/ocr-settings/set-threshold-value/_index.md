@@ -67,12 +67,6 @@ url: /ko/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 이미지 인식에서 임계값 설정
 
 Aspose.OCR for .NET의 흥미로운 세계에 오신 것을 환영합니다! 이 튜토리얼에서는 OCR 이미지 인식에서 **임계값을 설정하는 방법**을 배우고, Aspose.OCR의 강력한 기능을 깊이 탐구합니다. .NET 애플리케이션에서 광학 문자 인식을 손쉽게 구현할 수 있는 도구입니다. 경험이 풍부한 개발자든 이제 시작하는 개발자든, OCR 정확도를 향상시키고 이미지 OCR 결과를 자신 있게 인식할 수 있도록 모든 단계를 안내합니다.
@@ -200,22 +194,25 @@ A4: [Aspose.OCR 포럼](https://forum.aspose.com/c/ocr/16)에서 커뮤니티와
 
 A5: 전체 기능을 사용하려면 [여기](https://purchase.aspose.com/buy)에서 구매 페이지로 이동하세요.
 
-## Frequently Asked Questions
+### Q6: 임계값을 변경하면 언어 지원에 영향을 줍니까?
 
-**Q: 임계값을 변경하면 언어 지원에 영향을 줍니까?**  
-A: 아닙니다. 임계값은 이미지 이진화에만 영향을 미치며, 언어 인식에는 변함이 없습니다.
+A6: 아닙니다. 임계값은 이미지 이진화에만 영향을 미치며, 언어 인식에는 변함이 없습니다.
 
-**Q: 이미지 분석을 기반으로 임계값을 동적으로 설정할 수 있나요?**  
-A: 가능합니다. Otsu 방법 등으로 최적값을 계산한 뒤 `ThresholdValue`에 할당하면 됩니다.
+### Q7: 이미지 분석을 기반으로 임계값을 동적으로 설정할 수 있나요?
 
-**Q: 클라우드 API에서도 임계값 설정이 지원되나요?**  
-A: 클라우드 버전 역시 JSON 요청 페이로드에 `ThresholdValue`를 포함해 사용할 수 있습니다.
+A7: 가능합니다. Otsu 방법 등으로 최적값을 계산한 뒤 `ThresholdValue`에 할당하면 됩니다.
 
-**Q: 임계값을 지정하지 않으면 기본값은 무엇인가요?**  
-A: Aspose.OCR은 자동으로 적절한 임계값을 선택하는 적응형 알고리즘을 사용합니다.
+### Q8: 클라우드 API에서도 임계값 설정이 지원되나요?
 
-**Q: 높은 임계값이 항상 결과를 개선하나요?**  
-A: 반드시 그렇지는 않습니다. 값이 너무 높으면 희미한 문자가 사라질 수 있으니 이미지마다 여러 값을 테스트해 보세요.
+A8: 클라우드 버전 역시 JSON 요청 페이로드에 `ThresholdValue`를 포함해 사용할 수 있습니다.
+
+### Q9: 임계값을 지정하지 않으면 기본값은 무엇인가요?
+
+A9: Aspose.OCR은 자동으로 적절한 임계값을 선택하는 적응형 알고리즘을 사용합니다.
+
+### Q10: 높은 임계값이 항상 결과를 개선하나요?
+
+A10: 반드시 그렇지는 않습니다. 값이 너무 높으면 희미한 문자가 사라질 수 있으니 이미지마다 여러 값을 테스트해 보세요.
 
 ## 결론
 
@@ -223,19 +220,12 @@ Aspose.OCR for .NET에 대한 포괄적인 튜토리얼을 마친 것을 축하�
 
 ---
 
-**Last Updated:** 2026-06-24  
-**Tested With:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-24  
+**테스트 환경:** Aspose.OCR for .NET 24.11 (latest at time of writing)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 
 - [OCR 이미지 인식 설정 - 무시할 문자 지정](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [다중 언어에 대한 Aspose OCR로 텍스트 이미지 인식](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

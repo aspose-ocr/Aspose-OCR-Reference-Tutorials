@@ -20,10 +20,6 @@ title: 如何使用 OCR 检测混合文本的语言
 url: /zh/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 OCR 检测混合文本的语言
 
 在处理多语言文档时，使用 Aspose OCR 检测图像中的语言是一个常见难题。是否曾想过 **如何从图像中提取文本**，而该图像在同一页面上同时包含英文和法文？在本教程中，我们将逐步演示一个完整、可运行的示例，向您展示如何使用 OCR 识别语言、提取文本，并轻松处理混合语言场景。
@@ -136,8 +132,3 @@ Total: $1,250.00
 - 深入更复杂的 **混合语言 OCR** 场景，如文档在三种或更多语言之间切换。
 
 随意修改代码，在自己的图像上进行测试，让引擎承担繁重的工作。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

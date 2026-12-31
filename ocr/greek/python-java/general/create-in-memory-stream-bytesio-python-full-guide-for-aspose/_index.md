@@ -54,10 +54,6 @@ title: Δημιουργία ροής μνήμης BytesIO σε Python – Πλή
 url: /el/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία In‑Memory Stream BytesIO Python – Πλήρης Οδηγός για την Άδεια Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **create in‑memory stream BytesIO Python** ώστε να τροφοδοτήσετε μια άδεια απευθείας σε μια βιβλιοθήκη χωρίς να αγγίξετε το σύστημα αρχείων; Δεν είστε οι μόνοι. Όταν εργάζεστε με το Aspose OCR Python SDK, πολλοί προγραμματιστές συναντούν το σφάλμα “license file not found” επειδή προσπαθούν να φορτώσουν μια άδεια από δίσκο αντί από πηγή in‑memory.
@@ -230,10 +226,4 @@ WordsLicense().setLicenseFromStream(license_stream)
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Stream Χρησιμοποιώντας το Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

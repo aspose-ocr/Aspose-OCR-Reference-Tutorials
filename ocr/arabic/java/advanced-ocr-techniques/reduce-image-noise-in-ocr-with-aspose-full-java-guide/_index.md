@@ -54,10 +54,6 @@ title: معالجة الصور المسبقة لتقنية OCR باستخدام 
 url: /ar/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور للـ OCR باستخدام Aspose في Java – دليل
 
 إذا حاولت يومًا استخراج النص من مسح ضوضائي، فأنت تعلم مدى سرعة انخفاض دقة الـ OCR. **Image preprocessing for OCR** هو مجموعة الخطوات التي تنظف الصورة قبل تشغيل محرك التعرف – إزالة البقع، تسوية الصفحات المائلة، وتعزيز التباين. في هذا الدرس سنستعرض مثالًا كاملاً وقابلًا للتنفيذ بلغة Java يوضح بالضبط كيفية تطبيق تلك الفلاتر باستخدام Aspose OCR، ولماذا كل فلتر مهم، وما النتائج التي يمكنك توقعها.
@@ -174,8 +170,6 @@ Thank you for your business!
 
 ## ملخص بصري
 
-![صورة إدخال نموذجية تُظهر الضوضاء قبل المعالجة – مثال تقليل ضوضاء الصورة](https://example.com/images/noisy-scan.png "تقليل ضوضاء الصورة")
-
 [صورة إدخال نموذجية تُظهر الضوضاء قبل المعالجة – مثال تقليل ضوضاء الصورة](https://example.com/images/noisy-scan.png "تقليل ضوضاء الصورة")
 
 نص alt أعلاه يحتوي على **الكلمة المفتاحية الأساسية**، مما يلبي متطلبات SEO ويصف الصورة أيضًا لتسهيل الوصول.
@@ -219,8 +213,3 @@ Thank you for your business!
 - [التعرف على نص الصورة باستخدام Aspose OCR دليل Java كامل](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [تقليل ضوضاء الصورة في OCR باستخدام Aspose دليل Java كامل](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

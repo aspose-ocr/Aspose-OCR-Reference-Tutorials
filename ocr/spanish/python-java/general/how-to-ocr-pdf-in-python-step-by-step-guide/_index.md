@@ -24,10 +24,6 @@ title: Cómo hacer OCR a PDF en Python – Guía paso a paso
 url: /es/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR de PDF en Python – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de PDF** cuando el archivo es solo una imagen de una página? No eres el único. En este tutorial recorreremos los pasos exactos para hacer OCR de archivos PDF, extraer texto de PDF y convertir un PDF escaneado en texto buscable, todo con código Python puro.
@@ -49,7 +45,7 @@ Si ya tienes todo eso, genial—comencemos. Si no, la instalación del paquete e
 Lo primero que debes hacer es obtener el módulo Aspose OCR en tu máquina. El paquete se llama `aspose-ocr`, y puedes instalarlo vía pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para que tus dependencias se mantengan ordenadas.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Esa salida demuestra que has **extract text from PDF** y **recognize text from PDF** con éxito usando Aspose OCR. Ahora puedes canalizar esas cadenas a una base de datos, un índice de búsqueda o cualquier pipeline de NLP posterior.
-
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 
 *Texto alternativo de la imagen:* **ejemplo de cómo OCR PDF** – muestra la salida de consola del texto reconocido por página.
 
@@ -210,8 +204,3 @@ Deberías ver en la consola una salida que confirma el texto de cada página y l
 ## Conclusión
 
 Hemos cubierto **cómo hacer OCR de PDF** usando Python, demostrado una forma limpia de **ocr pdf with python**, mostrado cómo **extract text from PDF**, explicado la mecánica detrás de **recognize text from PDF**, y finalmente entregado un fragmento listo para usar que **convert scanned PDF to text**. Todo el proceso está envuelto
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cách trích xuất văn bản từ PNG trong Java bằng parallel OCR
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ PNG trong Java bằng OCR song song
 
 Nếu bạn cần **trích xuất văn bản từ PNG** một cách nhanh chóng và đáng tin cậy, bạn đã đến đúng nơi. Dù bạn đang số hoá hoá đơn, chuyển ảnh chụp màn hình thành các bản ghi có thể tìm kiếm, hoặc xây dựng một kho lưu trữ quy mô lớn, việc chuyển đổi hình ảnh thành văn bản là một bước quan trọng. Trong hướng dẫn này, bạn sẽ nhận được một ví dụ Java hoàn chỉnh, sẵn sàng chạy, sử dụng engine song song tích hợp của Aspose OCR để **trích xuất văn bản từ PNG** ở quy mô.
@@ -294,11 +290,3 @@ Nếu bạn gặp bất kỳ vấn đề nào hoặc có ý tưởng mở rộng
 - [Ví dụ Aspose OCR Java Chuyển Đổi Hình Ảnh Thành Văn Bản Nhanh](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Hướng Dẫn Xử Lý Hàng Loạt OCR Chuyển Đổi Hình Ảnh Thành Văn Bản Trong Java](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Ví dụ Aspose OCR Java Trích Xuất Văn Bản Từ Hình Ảnh Bằng GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

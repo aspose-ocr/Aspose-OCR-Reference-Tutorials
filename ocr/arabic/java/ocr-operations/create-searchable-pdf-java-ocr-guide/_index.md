@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث – دليل Java OCR
 url: /ar/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل Java OCR
 
 هل احتجت يوماً إلى **create searchable PDF** من مجموعة من الكتب الممسوحة ضوئياً وشعرت بالعقبة الأولى؟ لست وحدك. يواجه معظم المطورين نفس المشكلة عندما تكون ملفات PDF عبارة عن صور ثابتة ولا يمكن فهرستها بأدوات البحث. الخبر السار؟ ببضع أسطر من Java ومحرك OCR يستطيع الاستفادة من وحدة معالجة الرسومات (GPU)، يمكنك تحويل تلك الـ PDFs التي تحتوي على صور فقط إلى مستندات قابلة للبحث في لحظات.
@@ -239,10 +235,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 جرّبها، عدّل الإعدادات لتناسب عتادك، ودع ملفات PDF القابلة للبحث تقوم بالعمل الشاق نيابةً عنك. برمجة سعيدة!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="مخطط إنشاء PDF قابل للبحث"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε OCR στη Java – Εξαγω
 url: /el/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε Java – Εξαγωγή Κειμένου από PDF με Aspose.OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να μετατρέψετε ένα σκαναρισμένο PDF σε κείμενο που μπορεί να αναζητηθεί; Δεν είστε οι μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν ένα PDF εμφανίζεται ως μια σειρά εικόνων, και οι συνήθεις εξαγωγείς κειμένου δεν επιστρέφουν τίποτα. Τα καλά νέα; Με λίγες γραμμές Java και Aspose.OCR μπορείτε να **εξάγετε κείμενο από PDF**, **μετατρέψετε PDF σε εικόνες**, και **αναγνωρίσετε σκαναρισμένο PDF** σε μια ενιαία, χωρίς κόπο διαδικασία.
@@ -43,8 +39,6 @@ url: /el/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 - Ένα IDE ή απλός επεξεργαστής κειμένου συν τερματικό.
 
 Αυτό είναι όλο. Χωρίς Maven, χωρίς Gradle, χωρίς επιπλέον εξαρτήσεις — μόνο το Aspose.OCR JAR στο classpath σας.
-
-![πώς να χρησιμοποιήσετε OCR παράδειγμα](image-placeholder.png "πώς να χρησιμοποιήσετε OCR παράδειγμα")
 
 ## Βήμα 1 – Φορτώστε την Άδεια Aspose.OCR (Γιατί Είναι Σημαντικό)
 
@@ -227,8 +221,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε προβλήματα — όπως σφάλματα άδειας ή απροσδόκητα null αποτελέσματα — αφήστε ένα σχόλιο παρακάτω. Είμαι πάντα διαθέσιμος για μια συνεδρία αποσφαλμάτωσης.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

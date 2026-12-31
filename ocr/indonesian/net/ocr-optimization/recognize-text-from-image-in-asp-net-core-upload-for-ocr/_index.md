@@ -46,10 +46,6 @@ title: Mengenali teks dari gambar di ASP.NET Core – unggah untuk OCR
 url: /id/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dari Gambar di ASP.NET Core – Tutorial Lengkap
 
 Pernah membutuhkan untuk **mengenali teks dari gambar** di dalam sebuah web API dan tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek—pikirkan pemindai faktur, pelacak kwitansi, atau bahkan fitur sederhana “baca‑saya”—mendapatkan hasil OCR yang dapat diandalkan adalah keterampilan yang wajib dimiliki.
@@ -64,8 +60,6 @@ Dalam panduan ini kami akan membahas contoh lengkap yang siap dijalankan yang me
 - Sekilas tentang cara memperluas solusi (banyak bahasa, pra‑pemrosesan gambar, dll.).  
 
 **Prasyarat**: .NET 6 atau lebih baru, Visual Studio 2022 (atau VS Code), dan lisensi Aspose.OCR (versi percobaan gratis dapat digunakan untuk pengujian). Jika Anda sudah memiliki semuanya, mari kita mulai.
-
-![diagram alur mengenali teks dari gambar](https://example.com/ocr-workflow.png "alur mengenali teks dari gambar")
 
 ## Cara Mengenali Teks dari Gambar di ASP.NET Core
 
@@ -207,7 +201,6 @@ Jika Anda lupa mengirim file, Anda akan mendapatkan:
 | **Pemilihan bahasa** | Akurasi OCR meningkat ketika Anda memberi tahu engine bahasa yang diharapkan. | `_ocrEngine.Language = OcrLanguage.English;` |
 | **Pra‑pemrosesan gambar** | Penyesuaian kecerahan/kontras dapat menyelamatkan pemindaian ber kualitas rendah. | `ocrImage = OcrImage.FromBitmap(ImageProcessor`
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -215,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

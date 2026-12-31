@@ -56,10 +56,6 @@ url: /el/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την άδεια OCR και να την επαληθεύσετε σε Java
 
 ## Εισαγωγή
@@ -215,10 +211,3 @@ A: Ναι, εφόσον το αρχείο άδειας αντιγραφεί στ
 - [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/java/ocr-basics/)
 - [Αναγνώριση κειμένου σε εικόνα με πλήρες εκπαιδευτικό υλικό Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

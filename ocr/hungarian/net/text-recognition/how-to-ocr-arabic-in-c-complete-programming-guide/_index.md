@@ -25,10 +25,6 @@ title: Hogyan OCR-eljük az arab nyelvet C#‑ban – Teljes programozási útmu
 url: /hu/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR-eljünk arab nyelven C#-ban – Teljes programozási útmutató
 
 Gondoltad már valaha, hogy **hogyan OCR-eljünk arab nyelven** egy beolvasott dokumentumból anélkül, hogy órákat töltenél a beállítások finomhangolásával? Nem vagy egyedül – a fejlesztők gyakran ütköznek akadályba, amikor az arab karakterek összekuszálódnak vagy egyszerűen eltűnnek. A jó hír? Az Aspose OCR segítségével egy arab képet néhány sor kóddal tiszta, kereshető szöveggé alakíthatsz.
@@ -211,8 +207,3 @@ Készen állsz a következő kihívásra? Próbáld ki:
 - A munkafolyamat integrálása egy ASP.NET Core API-ba, hogy az ügyfelek képeket tölthessenek fel és JSON‑kódolt szöveget kapjanak.
 
 Próbáld ki őket, és hamarosan te leszel a csapatod első számú szakértője az arab OCR terén. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Cách nhập OCR trong Python bằng Aspose OCR Cloud SDK. Tìm hiểu cách cài
   đặt SDK và hiển thị phiên bản của nó nhanh chóng.
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK
@@ -30,10 +30,9 @@ schemas:
   - answer: Use `pip install asposeocrcloud==23.5.0` to lock to a particular **OCR
       SDK version**. Pinning versions helps with reproducible builds.
     question: What if I need a specific version of the SDK?
-  - answer: 'The cloud SDK sends images to Aspose’s servers for processing, so an
-      internet connection is required for OCR operations. Importing and version checking,
-      however, are purely local. ## Next Steps – Extending Your OCR Workflow Now that
-      you know **how to import OCR** and verify the library, you might wa'
+  - answer: The cloud SDK sends images to Aspose’s servers for processing, so an internet
+      connection is required for OCR operations. Importing and version checking, however,
+      are purely local.
     question: Can I use this SDK offline?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Cách nhập OCR trong Python – Hướng dẫn SDK Aspose OCR Cloud
 url: /vi/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách import OCR trong Python – Hướng dẫn chi tiết từng bước
 
@@ -172,17 +167,10 @@ Tất cả các chủ đề này đều sử dụng **Aspose OCR Cloud SDK** mà
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

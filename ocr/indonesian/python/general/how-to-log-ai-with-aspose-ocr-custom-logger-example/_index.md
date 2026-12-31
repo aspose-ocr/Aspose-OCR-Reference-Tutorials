@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Pelajari cara mencatat AI menggunakan Aspose OCR dengan logger khusus.
   Panduan ini mencakup contoh logger khusus, cara mengimpor Aspose OCR, dan mengatur
   logger khusus.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Cara Mencatat AI dengan Aspose OCR – Contoh Logger Kustom
 url: /id/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mencatat AI dengan Aspose OCR – Contoh Logger Kustom
 
@@ -232,8 +228,3 @@ Selamat coding, semoga log Anda selalu sejelas hasil OCR Anda!
 ---
 
 ![tangkapan layar cara mencatat ai](image.png "contoh cara mencatat ai")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

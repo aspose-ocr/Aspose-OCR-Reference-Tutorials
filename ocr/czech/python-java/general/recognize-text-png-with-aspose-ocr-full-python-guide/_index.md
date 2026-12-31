@@ -24,10 +24,6 @@ title: Rozpoznat text v PNG pomocí Aspose OCR – Kompletní průvodce Pythonem
 url: /cs/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu png pomocí Aspose OCR – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **recognize text png** soubory, ale nebyli jste si jisti, která knihovna skutečně přečte cyrilické písmena? Nejste sami – mnoho vývojářů narazí na tento problém, když se snaží získat text z obrázkových souborů obsahujících ne‑latinské skripty.  
@@ -50,7 +46,7 @@ V tomto tutoriálu vás provedeme kompletním, spustitelným příkladem v Pytho
 - `aspose-ocr` a `aspose-storage` balíčky, které můžete nainstalovat pomocí pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Tip:** Pokud používáte virtuální prostředí, nejprve jej aktivujte – tím udržíte své závislosti přehledné.
@@ -161,7 +157,7 @@ Dávkové zpracování je běžný reálný scénář, když potřebujete **extr
 
 ## Ilustrace obrázku
 
-Níže je malý snímek obrazovky výstupu v konzoli. Alt text obsahuje hlavní klíčové slovo, splňující SEO požadavek.
+Níže je malý snímek obrazovky výstupu v konzoli.
 
 ![příklad rozpoznání textu png](path/to/console_screenshot.png "Výstup v konzoli po spuštění OCR skriptu – recognize text png")
 
@@ -184,8 +180,3 @@ Níže je malý snímek obrazovky výstupu v konzoli. Alt text obsahuje hlavní 
 Nyní máte robustní, end‑to‑end řešení pro **recognize text png** soubory s Aspose OCR, automaticky **detect cyrillic characters** a **extract text from image** pro následné zpracování. Skript je připraven k spuštění, snadno rozšiřitelný a obsahuje rychlý ověřovací krok, který zajistí, že můžete **read cyrillic letters** správně.
 
 Co dál? Zkuste předat výstup OCR do překladového API, nebo jej zkombinovat s generátorem PDF pro vytvoření prohledávatelných dokumentů. Můžete také prozkoumat další moduly Aspose – například `aspose.pdf` – pro vložení extrahovaného textu přímo do PDF. Pokračujte v experimentování a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

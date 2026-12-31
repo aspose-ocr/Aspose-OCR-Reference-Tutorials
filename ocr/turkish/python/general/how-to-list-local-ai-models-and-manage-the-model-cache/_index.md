@@ -56,10 +56,6 @@ title: Yerel AI modellerini listeleme ve model önbelleğini yönetme
 url: /tr/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yerel AI modellerini listeleme ve model önbelleğini yönetme
 
 Eğer **yerel AI modellerini listelemeniz** gerekiyorsa, bu kılavuz önbelleği incelemenin, modellerin saklandığı klasörü bulmanın ve AI motorunun çalışmaya hazır olduğunu doğrulamanın güvenilir bir yolunu gösterir. Geliştirme ortamını hata ayıklıyor olun ya da model kullanılabilirliğini raporlayan bir araç geliştiriyor olun, aşağıdaki adımlar ihtiyacınız olan her şeyi kapsar.
@@ -277,11 +273,5 @@ Betik'i ortamınıza göre uyarlamaktan, ek SDK özelliklerini denemekten ve top
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
-- [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

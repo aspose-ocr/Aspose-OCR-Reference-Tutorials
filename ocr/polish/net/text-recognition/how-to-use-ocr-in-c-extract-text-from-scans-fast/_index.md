@@ -24,10 +24,6 @@ title: Jak korzystać z OCR w C# – Szybko wyodrębniaj tekst ze skanów
 url: /pl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w C# – szybkie wyodrębnianie tekstu ze skanów
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby wyciągnąć czytelny tekst ze stosu zeskanowanych plików TIFF? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o cyfryzacji faktur, archiwizacji dokumentów historycznych lub po prostu udostępnianiu PDF‑ów do wyszukiwania — programiści potrzebują niezawodnego sposobu na **wyodrębnianie tekstu ze skanów** bez zbędnego wysiłku.
@@ -260,8 +256,3 @@ class Program
 | **GPU nie wykryte**, ale `UseGpu = true` | Silnik cicho przełącza się na CPU, ale możesz sprawdzić `ocrEngine.IsGpuAvailable` po konstrukcji. |
 | **Zły pakiet językowy** powoduje nieczytelny wynik | Zawsze ustaw `ocrEngine.Language` jawnie; domyślnie może to być `Language.Unknown`. |
 | **Ścieżka pliku zawiera znaki Unicode** | Użyj `Path.GetFullPath` do normalizacji lub poprzedź `@"\\?\"` w Windows, jeśli ścieżki przekraczają limit. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

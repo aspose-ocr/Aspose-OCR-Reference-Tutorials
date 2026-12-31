@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Узнайте, как исправлять наклон изображения, распознавать текст на изображении
   и создавать конвейер предварительной обработки изображений для удаления шума со
   скана и преобразования отсканированного изображения в текст.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Как выпрямить изображение — Полное руководство с OCR
 url: /ru/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как исправить наклон изображения – Полное руководство с OCR
 
@@ -202,8 +198,3 @@ print(recognized_text)
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставляйте комментарий ниже — с радостью помогу настроить конвейер.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

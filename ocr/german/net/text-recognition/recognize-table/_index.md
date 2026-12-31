@@ -52,12 +52,6 @@ url: /de/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkennen von Tabellen in der OCR-Bilderkennung
 
 ## Einführung
@@ -180,22 +174,23 @@ A4: Treten Sie dem [Aspose.OCR‑Forum](https://forum.aspose.com/c/ocr/16) bei, 
 
 A5: Ja, Sie können die kostenlose Testversion [hier](https://releases.aspose.com/) nutzen, um die Funktionen vor einem Kauf zu testen.
 
-## Häufig gestellte Fragen
+### Q6: Funktioniert die API mit .NET Core?
 
-**Q: Funktioniert die API mit .NET Core?**  
-A: Absolut. Aspose.OCR ist vollständig kompatibel mit .NET Core, .NET 5 und neueren Versionen.
+A6: Absolut. Aspose.OCR ist vollständig kompatibel mit .NET Core, .NET 5 und neueren Versionen.
 
-**Q: Kann ich mehrere Tabellen in einem einzigen Bild verarbeiten?**  
-A: Ja. Durch Iteration über das `RecognitionResult` können Sie jede erkannte Tabelle einzeln extrahieren.
+### Q7: Kann ich mehrere Tabellen in einem einzigen Bild verarbeiten?
 
-**Q: Ist es möglich, die erkannte Tabelle nach CSV zu exportieren?**  
-A: Nachdem Sie `result.RecognitionText` erhalten haben, können Sie die Zeilen und Spalten parsen und mit den Standard‑.NET‑I/O‑Klassen in eine CSV‑Datei schreiben.
+A7: Ja. Durch Iteration über das `RecognitionResult` können Sie jede erkannte Tabelle einzeln extrahieren.
+
+### Q8: Ist es möglich, die erkannte Tabelle nach CSV zu exportieren?
+
+A8: Nachdem Sie `result.RecognitionText` erhalten haben, können Sie die Zeilen und Spalten parsen und mit den Standard‑.NET‑I/O‑Klassen in eine CSV‑Datei schreiben.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-19  
+**Getestet mit:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ---
 
@@ -204,10 +199,3 @@ A: Nachdem Sie `result.RecognitionText` erhalten haben, können Sie die Zeilen u
 - [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/net/text-recognition/get-recognition-result/)
 - [Wie man Text aus einem Bild durch Vorbereiten von Rechtecken in OCR extrahiert](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Wie man ein Bild OCR‑t – OCR auf Bild in OCR‑Bilderkennung durchführen](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

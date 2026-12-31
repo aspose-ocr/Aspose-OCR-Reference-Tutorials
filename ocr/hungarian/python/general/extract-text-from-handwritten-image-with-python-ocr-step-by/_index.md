@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Szöveg kinyerése kézírásos képből Python OCR segítségével. Tanulja meg,
   hogyan alakíthatja át a kézírásos fotót szöveggé gyorsan és megbízhatóan.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -29,17 +29,11 @@ title: Szöveg kinyerése kézírásos képből Python OCR-rel – Lépésről l
 url: /hu/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kézzel írott kép szövegének kinyerése Python OCR‑val – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan ismerjünk fel kézzel írott szöveget** egy telefonoddal készített fényképen? Nem vagy egyedül. Sok projektben – legyen szó előadások jegyzeteinek digitalizálásáról vagy aláírt űrlapok adatainak kinyeréséről – szükség van arra, hogy **kézzel írott képből szöveget nyerjünk ki** gyorsan és problémamentesen.  
 
 Ebben a tutorialban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **alakítsd át a kézzel írott fotót szöveggé** egy népszerű Python OCR könyvtár segítségével. Nincs homályos hivatkozás, csak konkrét kód, magyarázatok és tippek, amelyeket már ma másolhatsz‑beilleszthetsz.
-
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
 
 ## Amire szükséged lesz
 
@@ -208,8 +202,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

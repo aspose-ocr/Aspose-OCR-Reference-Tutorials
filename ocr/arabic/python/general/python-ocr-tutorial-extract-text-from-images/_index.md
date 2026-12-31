@@ -4,7 +4,7 @@ date: 2026-03-28
 description: دروس OCR بلغة Python توضح كيفية استخراج النص من الصورة باستخدام Aspose
   OCR Cloud. تعلم كيفية تحميل الصورة للتعرف الضوئي على الأحرف وتحويل الصورة إلى نص
   عادي في دقائق.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -22,10 +22,6 @@ tags:
 title: دورة بايثون للتعرف الضوئي على الأحرف – استخراج النص من الصور
 url: /ar/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR Tutorial – استخراج النص من الصور
 
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 لا تتردد في التجربة: جرّب صيغ صور مختلفة، عدّل التباين، أو غيّر اللغات. مجال OCR واسع، والمهارات التي اكتسبتها الآن تشكل أساسًا قويًا لأي مشروع أتمتة مستندات.
 
 برمجة سعيدة، ولتكن نصوصك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Görüntüyü Eğriliğinden Düzeltme – Tam OCR Ön İşleme Reh
 url: /tr/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Eğriltmeyi Düzeltme – Tam OCR Ön‑İşleme Rehberi
 
 Hiç **görüntüyü eğriltmeyi düzeltme** (deskew) işlemini, sarsak bir kameradan çekilmiş gibi görünen dosyalar üzerinde denediniz mi? Belki eğik bir taramayı bir OCR motoruna verdiniz ve sadece karışık bir çıktı aldınız. Bu, özellikle kaynak resim hem eğik *hem* gürültülüyse sıkça karşılaşılan bir sorundur.  
@@ -229,8 +225,3 @@ Tüm bunlar, **OCR için görüntü ön işleme** temeline doğrudan dayanır.
 C# ile **görüntüyü eğriltmeyi düzeltme**, **görüntüden gürültüyü kaldırma**, **resmi dosyadan yükleme** ve sonunda **Aspose.OCR kullanarak görüntüden metin çıkarma** konularını kapsayan eksiksiz bir çözüm sunduk. Kod kendi içinde açıklamalı, her işlemin “neden”ini anlatıyor – SEO‑dostu ve AI asistanları için alıntı yapılabilir bir içerik.
 
 Deneyin, filtreleri ayarlayın ve OCR motorunun ağır işini yapmasına izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

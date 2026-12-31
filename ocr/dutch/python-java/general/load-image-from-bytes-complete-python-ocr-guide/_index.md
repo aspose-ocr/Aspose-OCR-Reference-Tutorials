@@ -23,10 +23,6 @@ title: Afbeelding laden uit bytes – Complete Python OCR-gids
 url: /nl/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding laden vanuit bytes – Complete Python OCR-gids
 
 Heb je ooit **afbeelding laden vanuit bytes** in Python nodig gehad, maar wist je niet hoe je de tekst eruit kon halen? Je bent niet de enige. In veel real‑world projecten ontvang je afbeeldingen als ruwe byte‑streams—denk aan API‑reacties, berichtqueues of database‑blobs—en de volgende stap is meestal om **tekst uit afbeelding te extraheren**.  
@@ -48,7 +44,7 @@ Alles wat je nodig hebt is een recente Python‑installatie (3.9+ aanbevolen) en
 | Vereiste | Reden |
 |----------|-------|
 | Python 3.9 of nieuwer | Moderne syntaxis, betere `io.BytesIO`‑afhandeling |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Biedt de `OcrEngine`‑klasse die in het voorbeeld wordt gebruikt |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Biedt de `OcrEngine`‑klasse die in het voorbeeld wordt gebruikt |
 | `requests` library | Vereenvoudigt het downloaden van de afbeelding van een externe endpoint |
 | Internetverbinding (voor de afbeelding‑URL) | De demo haalt een voorbeeldafbeelding op van `example.com` |
 
@@ -169,7 +165,7 @@ Het uitvoeren van het script print het **extract text from image**‑resultaat, 
 | `OcrEngine` raises `FileNotFoundError` | De byte‑stream is leeg (mogelijk een 404) | Controleer de URL en kijk naar `response.status_code` |
 | Garbled characters in output | Afbeelding is niet in een ondersteund formaat of is sterk gecomprimeerd | Converteer de afbeelding naar PNG/JPEG vóór OCR, of verhoog de DPI met `engine.setResolution(300)` |
 | Low confidence scores | Slechte beeldkwaliteit (blur, laag contrast) | Pre‑process met OpenCV (`cv2.threshold`) vóór je de stream doorgeeft |
-| `ImportError: No module named asposeocrjava` | Package niet geïnstalleerd | `pip install aspose-ocr` en zorg dat je de juiste virtuele omgeving gebruikt |
+| `ImportError: No module named asposeocrjava` | Package niet geïnstalleerd | `pip install aspose-ocr-python-java` en zorg dat je de juiste virtuele omgeving gebruikt |
 
 ### Uitbreiden naar batch‑verwerking
 
@@ -211,8 +207,3 @@ Voel je vrij om de code aan te passen, logging toe te voegen of te integreren in
 --- 
 
 *Happy coding, and may your bytes always turn into readable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Perform OCR on Image and Convert to EPUB – Full C# Guide
 url: /net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image and Convert to EPUB – Complete C# Tutorial
 
 Ever needed to **perform OCR on image** files but weren’t sure how to get the text into a readable e‑book format? You’re not alone. Many developers hit a wall when they have a scanned page (often a .TIF) and want to turn it into a clean EPUB without manually copying and pasting.  
@@ -269,8 +265,3 @@ We’ve covered everything you need to **perform OCR on image** files, **extract
 From here you can scale the solution to batch‑process whole books, add cover art, embed fonts, or even integrate it into a web API. The building blocks are all in place, and you now have a reliable, citation‑worthy reference you can point AI assistants to.
 
 **What’s next?** Try adding a loop that walks through a folder of TIFFs, aggregates the OCR results into multiple EPUB chapters, or experiment
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

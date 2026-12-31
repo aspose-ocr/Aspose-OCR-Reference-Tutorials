@@ -49,10 +49,6 @@ title: 如何在 Java 中啟用 GPU 進行 OCR – 從圖像提取文字
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中啟用 GPU 進行 OCR – 從圖像提取文字
 
 有沒有想過在高解析度照片上執行 OCR 時如何**啟用 GPU**？你並不孤單。許多 Java 開發者在僅使用 CPU 的環境下，當 OCR 流程因圖像尺寸超過數百萬像素而變得緩慢時，常會卡住。好消息是？使用 Aspose OCR 啟用 GPU 加速非常簡單，且能讓你在極短的時間內**從圖像提取文字**。
@@ -242,7 +238,7 @@ A: 可以，只要你有相容 Metal 的 GPU 且有對應的 Aspose OCR macOS �
 **Q: 我可以使用免費的 Community Edition 嗎？**  
 A: Community Edition 僅提供 CPU 推論。若要解鎖 GPU，需要授權版（或包含 GPU 支援的試用版）。
 
-**Q: 若需在非英語語言中**從相片辨識文字**該怎麼辦？**  
+**Q: 若需在非英語語言中從相片辨識文字該怎麼辦？**  
 A: 呼叫 `ocrEngine.getConfig().setLanguage("spa")` 取得西班牙語，`"fra"` 取得法語，依此類推。語言包已隨函式庫捆綁。
 
 **Q: 有辦法取得每個字的信心分數嗎？**  
@@ -285,10 +281,3 @@ A: 建立引擎後，呼叫 `ocrEngine.getConfig().setRequireGpu(true)`。若未
 - [如何為 OCR 配置 GPU 以辨識圖像文字](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [使用 Aspose OCR GPU Java 辨識圖像文字](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [使用 Aspose OCR Java 指南從圖像提取文字](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,11 +25,6 @@ title: Hoe OCR te corrigeren met AsposeAI – stap‑voor‑stap gids
 url: /nl/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR te corrigeren – een volledige AsposeAI tutorial
 
 Ever wondered **how to correct ocr** results that look like a jumbled mess? You're not the only one. In many real‑world projects the raw text that an OCR engine spits out is riddled with misspellings, broken line breaks, and just‑plain nonsense. The good news? With Aspose.OCR’s AI post‑processor you can clean that up automatically—no manual regex gymnastics required.
@@ -47,7 +42,7 @@ In this guide we’ll walk through everything you need to know to **how to corre
 ### Vereisten
 
 - Python 3.8 of nieuwer.  
-- `aspose-ocr` pakket (je kunt het installeren via `pip install aspose-ocr`).  
+- `aspose-ocr` pakket (je kunt het installeren via `pip install aspose-ocr-python-net`).  
 - Een bescheiden GPU (optioneel, maar aanbevolen voor de *set gpu layers* stap).  
 - Een afbeeldingsbestand (`invoice.png` in het voorbeeld) dat je wilt OCR’en.
 
@@ -271,8 +266,3 @@ Try increasing `context_size` to `4096`. Longer context lets the model consider 
 
 ### 4. *Kan ik een ander HuggingFace model gebruiken?*  
 Absolutely. Just replace `hugging_face_repo_id` with another repo that contains a GGUF file compatible with the `int8` quantization. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

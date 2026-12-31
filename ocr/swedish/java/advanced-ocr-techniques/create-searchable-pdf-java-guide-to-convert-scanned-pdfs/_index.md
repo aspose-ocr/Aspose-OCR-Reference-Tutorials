@@ -73,10 +73,6 @@ title: Skapa sökbar PDF – Java‑guide för att konvertera skannade PDF-filer
 url: /sv/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF – Java‑guide för att konvertera skannade PDF‑filer
 
 Har du någonsin behövt **skapa sökbar PDF** från en hög med skannade dokument? Det är ett vanligt huvudvärk—dina PDF‑filer ser bra ut, men du kan inte trycka *Ctrl + F* för att hitta något. Den goda nyheten? Med några rader Java och Aspose OCR kan du förvandla dessa enbart bild‑PDF‑filer till fullt sökbara dokument, **konvertera skannad PDF** till text, och till och med minska resultatet genom att **komprimera PDF‑bilder**.  
@@ -112,8 +108,6 @@ Aspose OCR stödjer **50+ språk**, kan bearbeta **upp till 500 sidor per mi
 - En IDE eller textredigerare du är bekväm med (IntelliJ, VS Code, Eclipse…)  
 
 Inga tunga ramverk, inga externa tjänster—bara ren Java och en enda tredjeparts‑JAR.
-
-![exempel på sökbar pdf](placeholder-image.png "Illustration av en sökbar PDF skapad från ett skannat dokument")
 
 [exempel på sökbar pdf](placeholder-image.png "Illustration av en sökbar PDF skapad från ett skannat dokument")
 
@@ -286,11 +280,3 @@ A: En gratis utvärderingslicens räcker för testning; en kommersiell licens kr
 - [Extrahera och känna igen PDF‑text med Aspose.OCR Java‑API](/ocr/java/ocr-operations/)
 - [Komprimera PDF‑bilder med Java Full Batch OCR till PDF‑guide](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Skapa OCR‑motor Java för att känna igen text från stora bilder](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

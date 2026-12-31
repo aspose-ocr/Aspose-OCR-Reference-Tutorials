@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 使用 Aspose OCR 在 Python 中從圖片提取文字。了解如何提取文字、將圖片轉換為文字，以及載入圖片進行 OCR，支援多語言。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -19,10 +19,6 @@ tags:
 title: 使用 Python 從圖像提取文字 – 多語言 OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python 從圖像中提取文字 – 多語言 OCR 指南
 
@@ -204,10 +200,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 祝程式開發順利，願你的 OCR 流程永遠精確！  
 
 ---  
-
-![提取多語言文字的螢幕截圖 – 從圖像提取文字範例](image-placeholder.png "從圖像提取文字範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

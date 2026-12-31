@@ -30,10 +30,6 @@ title: Vytvořte objekt OCRConfig v Javě – Kompletní průvodce nastavením A
 url: /cs/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření objektu OCRConfig v Javě – Kompletní průvodce nastavením Aspose OCR
 
 Už jste někdy potřebovali **vytvořit OCRConfig objekt** v Javě, ale nebyli jste si jisti, které vlastnosti nastavit jako první? Nejste sami. Mnoho vývojářů narazí na problém, když se snaží povolit režim hodnocení Aspose OCR a zároveň udržet rozpočet zpracování pod kontrolou.
@@ -206,8 +202,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR režimem Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

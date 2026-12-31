@@ -30,10 +30,6 @@ title: Lakukan OCR pada Gambar di Python – Panduan Lengkap
 url: /id/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar di Python – Panduan Lengkap
 
 Pernah perlu **melakukan OCR pada file gambar** tapi terhenti di baris kode pertama? Anda tidak sendirian. Dalam panduan ini kami akan menunjukkan cara **memuat gambar untuk OCR**, menyiapkan **mesin OCR** yang ringan, dan akhirnya **mengenali teks dari PNG** hanya dengan beberapa perintah.
@@ -191,19 +187,10 @@ Apa selanjutnya? Coba ganti whitelist dengan huruf kecil, bereksperimen dengan f
 
 Punya pertanyaan atau gambar aneh yang menolak bekerja? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

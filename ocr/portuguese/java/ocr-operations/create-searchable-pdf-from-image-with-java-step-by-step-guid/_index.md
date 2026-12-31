@@ -22,10 +22,6 @@ title: Criar PDF pesquisável a partir de imagem com Java – Guia passo a passo
 url: /pt/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de imagem com Java – Tutorial de Programação Completo
 
 Já precisou **criar PDF pesquisável** a partir de uma imagem escaneada, mas não sabia por onde começar? Você não está sozinho—desenvolvedores perguntam constantemente como transformar um PNG em um PDF que realmente possa ser pesquisado. Neste guia, vamos percorrer os passos exatos, usando Aspose OCR para Java, para converter uma foto em um documento PDF totalmente pesquisável. Ao final, você terá uma solução pronta‑para‑uso que lida com a conversão *imagem para PDF pesquisável*, e entenderá por que cada configuração importa.
@@ -46,8 +42,6 @@ Cobriremos tudo: bibliotecas necessárias, detalhamento linha a linha do código
 > - Uma imagem PNG que você deseja transformar em PDF (qualquer resolução serve, mas 300 dpi é o ideal).  
 
 Se você tem isso, vamos mergulhar.
-
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF from PNG using Aspose OCR")
 
 ## Etapa 1: Adicionar Aspose OCR para Java ao seu projeto
 
@@ -196,8 +190,3 @@ Acabamos de **criar PDFs pesquisáveis** a partir de imagens PNG usando Java, co
 Próximos passos? Tente converter uma pasta inteira de imagens com um simples loop `for‑each`, ou experimente recursos de *java ocr pdf* como detecção de código de barras. Você também pode explorar Aspose PDF para adicionar marcas d'água ou mesclar vários PDFs pesquisáveis em um único relatório.  
 
 Tem dúvidas sobre nuances de *png to pdf java* ou detalhes de licenciamento do Aspose OCR? Deixe um comentário abaixo, e boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

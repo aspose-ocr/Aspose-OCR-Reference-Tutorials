@@ -24,10 +24,6 @@ title: जावा में OCR का उपयोग कैसे करे�
 url: /hi/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR का उपयोग कैसे करें – इमेज से टेक्स्ट निकालें और स्पेल करेक्शन के साथ
 
 क्या आपने कभी **OCR का उपयोग कैसे करें** को एक धुंधली रसीद की फोटो को साफ, खोज योग्य टेक्स्ट में बदलने के लिए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—खर्च‑ट्रैकिंग ऐप्स, इनवॉइस डिजिटाइज़ेशन पाइपलाइन, या यहाँ तक कि एक त्वरित नोट‑लेने वाला स्क्रिप्ट—एक इमेज से विश्वसनीय टेक्स्ट प्राप्त करना पहला बाधा है।  
@@ -212,8 +208,3 @@ A: बिल्कुल—यदि आपको डाउनस्ट्री
 कोडिंग का आनंद लें, और आपकी OCR परिणाम हमेशा आपके कॉफ़ी‑दाग़ वाले रसीदों से भी साफ़ रहें! 
 
 ![इमेज → OCR इंजन → सुधरा हुआ टेक्स्ट प्रवाह दिखाने वाला OCR उपयोग डायग्राम]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

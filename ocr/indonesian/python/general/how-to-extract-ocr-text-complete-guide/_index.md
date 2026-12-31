@@ -23,12 +23,6 @@ title: Cara Mengekstrak Teks OCR – Panduan Lengkap
 url: /id/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Teks OCR – Tutorial Pemrograman Lengkap
 
 Pernah bertanya‑tanya **bagaimana mengekstrak OCR** dari dokumen yang dipindai tanpa berakhir dengan sekumpulan typo dan baris yang rusak? Anda tidak sendirian. Dalam banyak proyek dunia nyata, output mentah dari mesin OCR terlihat seperti paragraf yang berantakan, dan membersihkannya terasa seperti pekerjaan rumah.
@@ -275,8 +269,4 @@ def final_cleanup(structured: StructuredResult) -> str:
         for line in block.lines:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

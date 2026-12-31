@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Cách thiết lập ngôn ngữ trong Aspose OCR Python và trích xuất văn bản
   từ hình ảnh bằng từ điển tùy chỉnh. Hướng dẫn từng bước cho các nhà phát triển.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Cách thiết lập ngôn ngữ trong Aspose OCR Python – Hướng dẫn đầy đủ
 url: /vi/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cách thiết lập ngôn ngữ trong Aspose OCR Python – Hướng dẫn đầy đủ
 
@@ -173,8 +169,3 @@ Bạn đã biết **cách thiết lập ngôn ngữ** trong Aspose OCR Python, c
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thay `ocr.Language.ENGLISH` bằng `ocr.Language.FRENCH` và quan sát sự cải thiện độ chính xác trên các nhãn tiếng Pháp. Hoặc thử nghiệm phương pháp `set_user_defined_words` để bao gồm toàn bộ danh mục sản phẩm—engine OCR của bạn sẽ coi mỗi mục là một khớp có độ tin cậy cao.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

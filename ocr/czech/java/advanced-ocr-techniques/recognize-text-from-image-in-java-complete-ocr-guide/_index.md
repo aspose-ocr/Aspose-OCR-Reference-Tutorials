@@ -52,10 +52,6 @@ title: Rozpoznání textu z obrázku v Javě – kompletní průvodce OCR
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z obrázku v Javě – kompletní průvodce OCR
 
 Pokud potřebujete **rozpoznat text z obrázku** v Java aplikaci, tento tutoriál vám přesně ukáže jak. Na konci průvodce budete schopni extrahovat text ze souborů obrázků, zlepšit přesnost OCR a spouštět OCR na PNG souborech s podporou více jader a GPU.
@@ -217,8 +213,6 @@ Protože engine je již nakonfigurován pro více jader a GPU, tato smyčka mů�
 
 Spojením všeho dohromady, zde je samostatná třída, kterou můžete zkopírovat‑vložit do IDE, přidat správnou Maven závislost a spustit okamžitě:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -226,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak OCR Text z Obrázku s Jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat Text z Obrázku v Javě s Aspose.OCR Detekcí Oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [obrázek na text java: Převést Obrázek na Text pomocí Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

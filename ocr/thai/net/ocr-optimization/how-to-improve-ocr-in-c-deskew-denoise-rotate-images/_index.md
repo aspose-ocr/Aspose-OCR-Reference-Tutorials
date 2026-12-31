@@ -22,10 +22,6 @@ title: วิธีปรับปรุง OCR ใน C# – แก้เอี
 url: /th/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุง OCR ใน C# – Deskew, Denoise & Rotate Images
 
 เคยสงสัยไหมว่า **วิธีปรับปรุง OCR** เมื่อจัดการกับสแกนที่หยาบและมีเม็ดฝุ่น? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่เจออุปสรรคเมื่อเครื่อง OCR คืนค่าข้อความไร้สาระเพราะภาพต้นฉบับเอียงหรือเต็มไปด้วยจุดรบกวน ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถจัดหน้าให้ตรงอัตโนมัติ ลบสัญญาณรบกวน และเพิ่มความแม่นยำของการจดจำได้
@@ -178,8 +174,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 ด้านล่างเป็นแผนภาพสั้นที่แสดงกระบวนการจากภาพดิบไปยังข้อความที่ทำความสะอาดแล้ว.
 
-![how to improve OCR example – แผนภาพการทำ preprocessing แสดงขั้นตอน deskew และ denoise](https://example.com/ocr-flowchart.png)
-
 ## คำถามที่พบบ่อย
 
 **Q: ทำงานกับ JPEG หรือ PNG ได้หรือไม่?**  
@@ -206,8 +200,3 @@ A: มี, ไลบรารีอย่าง Tesseract สามารถร�
 ---
 
 เท่านี้! ตอนนี้คุณมีวิธีที่มั่นคงและพร้อมใช้งานในระดับผลิตภัณฑ์เพื่อ **วิธีปรับปรุง OCR** ใน C#. ลองปรับตั้งค่า เพิ่มภาพอีกหลายภาพ แล้วคุณจะเห็นคุณภาพการจดจำดีขึ้น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

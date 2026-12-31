@@ -30,10 +30,6 @@ title: คู่มือการใช้งานไลเซนส์ Aspose
 url: /th/java/ocr-operations/aspose-ocr-license-tutorial-java-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือการตั้งค่าใบอนุญาต Aspose OCR – Java
 
 เคยสงสัยไหมว่าจะแนบ **Aspose OCR License Tutorial** ให้ทำงานได้โดยไม่เจออุปสรรคในขณะรันไทม์? คุณไม่ได้เป็นคนเดียว—นักพัฒนา Java จำนวนมากเจอปัญหาในครั้งแรกที่พยายามใช้ไฟล์ใบอนุญาต Aspose OCR ของพวกเขา  
@@ -207,8 +203,3 @@ License problem: License file is invalid or not found.
 - [วิธีตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [การจดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [วิธีดึงข้อความจากไฟล์ tiff ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

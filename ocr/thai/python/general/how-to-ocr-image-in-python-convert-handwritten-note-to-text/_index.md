@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: วิธีทำ OCR รูปภาพใน Python และดึงข้อความจากรูปภาพ เรียนรู้การแปลงบันทึกเป็นข้อความด้วยตัวอย่าง
   OCR ใน Python โดยใช้ Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: วิธีทำ OCR รูปภาพใน Python – แปลงบันทึกมือเป็นข้อความ
 url: /th/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ OCR รูปภาพใน Python – แปลงบันทึกมือเป็นข้อความ
 
@@ -284,8 +280,3 @@ A: ลองทำการ pre‑process รูปภาพ: เพิ่มค
 ## สรุป
 
 เราได้ตอบคำถามหลักของ **how to OCR image** ใน Python, แสดงวิธี **extract text from image**, และนำเสนอวิธี **convert note to text** อย่างเป็นรูปธรรมด้วย **python OCR example** ที่สั้นกระชับ โดยการสลับ engine ไปยังโหมดลายมือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

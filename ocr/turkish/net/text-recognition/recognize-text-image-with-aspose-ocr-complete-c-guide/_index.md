@@ -57,10 +57,6 @@ title: Aspose OCR ile Metin Görüntüsünü Tanıma – Tam C# Kılavuzu
 url: /tr/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile metin görüntüsü tanıma – Tam C# Kılavuzu
 
 Hiç **recognize text image** yapmanız gerekti, ancak sonuçlar bulanık ya da ağrılı derecede yavaş mıydı? Tek başınıza değilsiniz. Yüksek çözünürlüklü bir faturayı tarıyor olun ya da taranmış bir sözleşmeden veri çekiyor olun, temiz ve güvenilir bir çıktı almak çok önemlidir. Bu öğreticide, yüksek çözünürlüklü bir dosyadan **recognize text image**, **extract text image** yapacak ve en iyi doğruluk için **set OCR language** bilecek tam, çalıştırmaya hazır bir örnek üzerinden ilerleyeceğiz—hepsi GPU hızlandırması kullanılarak.
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Birden fazla dil için Aspose OCR ile metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

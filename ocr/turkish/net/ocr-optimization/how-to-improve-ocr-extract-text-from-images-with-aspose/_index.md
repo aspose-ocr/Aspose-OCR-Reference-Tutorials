@@ -24,10 +24,6 @@ title: OCR'ı Nasıl Geliştiririz – Aspose ile Görsellerden Metin Çıkarma
 url: /tr/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'ı Nasıl İyileştirirsiniz – Aspose ile Görüntülerden Metin Çıkarma
 
 Kaynak resim grenli, eğik ya da sadece gürültülü olduğunda **OCR sonuçlarını nasıl iyileştirebileceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede, bulanık bir makbuz ya da eğik bir kimlik kartı standart bir OCR motorunu tamamen başarısız kılabilir.  
@@ -197,8 +193,3 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın ya da OCR'dan en iyi v
 ---  
 
 ![how to improve OCR example](/images/aspose-ocr-example.png "OCR'ı nasıl iyileştirirsiniz – filtre uygulaması öncesi ve sonrası")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

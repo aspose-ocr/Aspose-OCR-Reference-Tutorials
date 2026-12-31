@@ -35,10 +35,6 @@ title: วิธีทำ OCR บนรูปภาพโดยใช้ Aspose 
 url: /th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนรูปภาพโดยใช้ Aspose OCR และ AI post‑processor ใน Python
 
 หากคุณต้องการ **perform OCR on image** ไฟล์ใน Python, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้วิธี **load image for OCR**, เรียกใช้ Aspose OCR engine, และ **recognize text from receipt** เอกสารพร้อมการประมวลผลหลังจาก AI ที่เป็นตัวเลือก
@@ -48,7 +44,7 @@ url: /th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## ข้อกำหนดเบื้องต้น
 
 - Python 3.8+ ติดตั้งแล้ว  
-- Aspose OCR สำหรับ Python ผ่าน pip (`pip install aspose-ocr`)  
+- Aspose OCR สำหรับ Python ผ่าน pip (`pip install aspose-ocr-python-net`)  
 - การเข้าถึงอินเทอร์เน็ตสำหรับการดาวน์โหลดโมเดล AI ที่เป็นตัวเลือก  
 - ภาพใบเสร็จตัวอย่าง (`receipt.png`) วางไว้ในไดเรกทอรีที่รู้จัก  
 
@@ -57,7 +53,7 @@ url: /th/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## ขั้นตอนที่ 1: ติดตั้งแพคเกจที่จำเป็น
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 แพคเกจ `aspose-ocr` มีทั้งคลาส `OcrEngine` และ `AsposeAI` post‑processor ที่เราจะใช้เพื่อ **perform OCR on image** ไฟล์
@@ -221,11 +217,5 @@ python ocr_receipt.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการนำไปใช้ทางเลือกในโครงการของคุณ  
 
-- [แปลงรูปภาพเป็นข้อความ: ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)  
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)  
 - [วิธีทำ OCR ใน C# – ดึงข้อความจากรูปภาพโดยใช้ Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

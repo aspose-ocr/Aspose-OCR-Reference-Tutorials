@@ -29,10 +29,6 @@ title: تصحيح الميل التلقائي للصورة في جافا – د�
 url: /ar/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصحيح الميل التلقائي للصور في Java – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا كيف تقوم بـ **auto deskew image** للملفات قبل تشغيل OCR؟ ربما التقطت إيصالًا على طاولة مائلة، أو وصل نموذجًا ممسوحًا ضوئيًا بميل طفيف، وانتهى استخراج النص إلى تشويه. هذه مشكلة شائعة، خاصة عندما تحتاج إلى نتائج **extract text OCR** موثوقة للمعالجة اللاحقة.
@@ -221,8 +217,3 @@ Thank you for your business!
 - [كيفية حساب زاوية الميل في Java باستخدام Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضع اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

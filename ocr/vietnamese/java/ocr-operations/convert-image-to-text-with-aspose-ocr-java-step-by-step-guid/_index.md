@@ -24,10 +24,6 @@ title: Chuyển đổi hình ảnh sang văn bản với Aspose OCR Java – Hư
 url: /vi/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản với Aspose OCR Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **chuyển đổi hình ảnh thành văn bản** nhưng kết quả lại rối tung? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp cùng một vấn đề khi đầu ra OCR chứa lỗi chính tả, ký tự thiếu hoặc thậm chí là vô nghĩa.  
@@ -244,10 +240,3 @@ Muốn khám phá sâu hơn? Hãy thử:
 - Tích hợp đầu ra với công cụ tìm kiếm như Elasticsearch để truy xuất tài liệu nhanh chóng  
 
 Nếu gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến hình ảnh thành văn bản có thể tìm kiếm!
-
-![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

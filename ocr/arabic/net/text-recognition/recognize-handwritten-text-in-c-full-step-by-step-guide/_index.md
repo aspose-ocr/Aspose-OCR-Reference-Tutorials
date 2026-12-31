@@ -32,10 +32,6 @@ title: التعرف على النص المكتوب بخط اليد في C# – �
 url: /ar/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص المكتوب بخط اليد في C# – دليل كامل خطوة بخطوة
 
 هل احتجت يوماً إلى **recognize handwritten text** لكن لم تكن متأكدًا أي API تختار؟ لست وحدك—الملاحظات المكتوبة بخط اليد موجودة في كل مكان، من رسومات الاجتماعات إلى ألواح الصفوف، وتحويلها إلى سلاسل قابلة للبحث قد يبدو كالسحر.  
@@ -225,8 +221,3 @@ class Program
 - [استخراج النص من الصورة – التعرف على السطر باستخدام Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [استخراج نص صورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

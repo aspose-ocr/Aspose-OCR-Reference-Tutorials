@@ -25,10 +25,6 @@ title: Распознать текст с изображения с помощь
 url: /ru/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения с GPU Aspose OCR (Java)
 
 Когда‑нибудь вам нужно было быстро **распознавать текст с изображения** на Java‑бэкенде? С ускорением GPU в Aspose OCR вы можете сэкономить секунды на каждом сканировании — больше не нужно ждать, пока CPU будет обрабатывать мегабайты пикселей. В этом руководстве мы пройдёмся по включению GPU, при желании **установим ограничение памяти GPU**, и, наконец, **загрузим изображение для OCR**, чтобы получить чистую строку текста всего в несколько строк кода.
@@ -148,8 +144,3 @@ Total          $3.75
 | **Низкая производительность при первом запуске** | Накладные расходы инициализации контекста GPU | «Разогрейте» движок, обработав крошечное тестовое изображение перед основной нагрузкой |
 
 Помните, **установить ограничение памяти GPU** является необязательным, но
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

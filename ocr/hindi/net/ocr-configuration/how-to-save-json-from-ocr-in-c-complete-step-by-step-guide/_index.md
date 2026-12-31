@@ -24,10 +24,6 @@ title: C# में OCR से JSON कैसे सहेजें – पू�
 url: /hi/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR से JSON कैसे सहेजें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **JSON कैसे सहेजें** जिसमें वह टेक्स्ट हो जो आपने अभी-अभी एक तस्वीर से निकाला है? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें *छवि से टेक्स्ट निकालना* पड़ता है और फिर उस जानकारी को एक सुन्दर फ़ॉर्मेटेड JSON फ़ाइल में सहेजना होता है। अच्छी खबर? सही टूल्स होने पर समाधान बहुत सरल है।
@@ -304,8 +300,3 @@ class JsonExportExample
 - फ़ाइल लिखने के बजाय JSON को सीधे वेब API में स्ट्रीम करना (`HttpClient` का उपयोग करके)।
 
 इसे आज़माएँ, विकल्पों को समायोजित करें, और OCR डेटा को अपनी एप्लिकेशन को शक्ति दें। प्रश्न हैं? टिप्पणी छोड़ें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

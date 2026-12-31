@@ -22,10 +22,6 @@ title: Create Searchable PDF in C# – Full Guide
 url: /net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF in C# – Full Guide
 
 Ever needed to **create searchable PDF** from a scanned book but weren’t sure where to start? You’re not alone. In many projects—legal archives, research libraries, or just personal note‑taking—turning a raster PDF into a searchable one is a must‑have skill.  
@@ -40,8 +36,6 @@ In this tutorial we’ll walk through a complete, runnable example that shows ho
 - Tips for handling multi‑language documents and common pitfalls.  
 
 No fancy prerequisites—just .NET 6 (or later) and an Aspose OCR license (the free trial works for testing). Let’s dive in.
-
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
 
 ## Prerequisites
 
@@ -203,8 +197,3 @@ We’ve just shown how to **create searchable PDF** files in C# from start to fi
 Next steps? Try adding custom fonts to improve OCR accuracy, or integrate the workflow into a web API so users can upload scans and receive searchable PDFs instantly. You might also explore other Aspose components like `Aspose.PDF` for merging, splitting, or stamping PDFs after OCR.
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

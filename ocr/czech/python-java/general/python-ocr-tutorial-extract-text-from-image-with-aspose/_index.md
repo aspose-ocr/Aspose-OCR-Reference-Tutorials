@@ -22,10 +22,6 @@ title: Python OCR tutoriál – Extrahování textu z obrázku pomocí Aspose
 url: /cs/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál – Extrahování textu z obrázku pomocí Aspose
 
 Už jste se někdy zamysleli, jak vytáhnout text z rozmazané účtenky nebo naskenovaného formuláře, aniž byste strávili hodiny psaním vlastních regulárních výrazů? Nejste v tom sami. V tomto **python ocr tutorial** vás provedeme načtením obrázku pro OCR, provedením OCR v Pythonu a nakonec rozpoznáním textu z souborů s účtenkami pomocí knihovny Aspose OCR.  
@@ -35,7 +31,7 @@ Na konci tohoto průvodce budete mít připravený skript, který načte jakýko
 ## Co budete potřebovat
 
 - Python 3.8 nebo novější (kód používá typové nápovědy, takže je nejlepší použít aktuální interpret)
-- `asposeocrjava` balíček nainstalovaný pomocí `pip install aspose-ocr`
+- `asposeocrjava` balíček nainstalovaný pomocí `pip install aspose-ocr-python-java`
 - Ukázkový obrázek — například `receipt_noisy.jpg`, který obsahuje typickou účtenku z obchodu
 - (Volitelně) Virtuální prostředí pro udržení závislostí v pořádku
 
@@ -47,7 +43,7 @@ Nejprve se ujistěte, že je balíček Aspose OCR k dispozici. Pak importujte t�
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -168,7 +164,7 @@ Níže je kompletní skript, který spojuje vše dohromady. Zkopírujte jej do s
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -205,8 +201,6 @@ if __name__ == "__main__":
 
 Spuštění skriptu by mělo zobrazit obsah účtenky ve vaší konzoli a také vytvořit `receipt_output.txt` se stejnými daty.
 
-![Python OCR tutoriál – ukázkový výstup účtenky](https://example.com/receipt_output.png "příklad python ocr tutoriálu")
-
 *Text alternativního obrázku:* **python ocr tutorial – sample receipt output**
 
 ## Shrnutí a další kroky
@@ -222,8 +216,3 @@ Co dál? Zvažte řetězení filtrů Aspose Imaging pro zlepšení nízkokontras
 Máte otázky ohledně zpracování vícestránkových PDF nebo ne‑latinských skriptů? Zanechte komentář — rád pomohu!  
 
 **Připraveni posunout automatizaci dokumentů na vyšší úroveň?** Vezměte si kód, experimentujte s různými obrázky a nechte OCR engine udělat těžkou práci. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

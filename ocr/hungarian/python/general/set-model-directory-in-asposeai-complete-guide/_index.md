@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Állítsa be a modellkönyvtárat, és töltse le a modelleket automatikusan
   az AsposeAI-val. Tanulja meg, hogyan gyorsíthatja fel a modellek gyorsítótárazását
   néhány lépésben.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -47,10 +47,6 @@ tags:
 title: Modellkönyvtár beállítása az AsposeAI-ban – Teljes útmutató
 url: /hu/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Modellkönyvtár beállítása az AsposeAI‑ban – Teljes útmutató
 
@@ -255,8 +251,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

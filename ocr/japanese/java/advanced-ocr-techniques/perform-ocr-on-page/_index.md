@@ -37,12 +37,6 @@ url: /ja/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 特定ページ Java – Java 光学文字認識チュートリアル
 
 Javaで画像からテキストを抽出する必要がある場合、特に単一ページだけが対象の場合、このチュートリアルでは Aspose.OCR を使用して正確に行う方法を示します。環境設定、適切なパッケージのインポート、**ocr specific page java** を即座に実行する Java コードの記述手順を解説します。最後まで読むと、単一ページを対象にすることで **OCR パフォーマンスが向上する** 理由が理解でき、正確なテキスト抽出が必要なあらゆるプロジェクトで再利用可能なスニペットを手に入れられます。
@@ -143,8 +137,6 @@ A: ライブラリは Java 8 以降、Java 11、17、その他の新しい L
 **Q: パフォーマンス向上のヒントはありますか？**  
 A: 大きな画像は約 300 DPI に事前スケーリングし、不要なカラーチャンネルを除去すると、画像ごとに CPU 時間を約 40 % 短縮できます。
 
-## FAQ（追加）
-
 **Q: Aspose.OCR は手書きテキストをサポートしていますか？**  
 A: はい、エンジンには複数言語の手書き認識モデルが含まれており、印刷テキストと同等の精度を提供します。
 
@@ -169,10 +161,3 @@ A: 現在の Java API はプレーンテキストのみを返します。信頼�
 - [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR で OCR テキスト認識用ページ矩形を認識する方法](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java サンプル – 画像内の行を認識](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

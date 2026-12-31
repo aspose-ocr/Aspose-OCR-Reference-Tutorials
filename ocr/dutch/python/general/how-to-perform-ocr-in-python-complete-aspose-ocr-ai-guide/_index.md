@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Leer hoe je OCR in Python uitvoert, ontdek de beste manier om een afbeelding
   te laden voor OCR en verhoog vervolgens de nauwkeurigheid met Aspose AI‑postverwerking.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -55,10 +55,6 @@ title: Hoe OCR uit te voeren in Python – Complete Aspose OCR‑ en AI‑gids
 url: /nl/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in Python – Complete Aspose OCR & AI‑gids
 
 Heb je je ooit afgevraagd **hoe OCR uit te voeren** in Python zonder te worstelen met low‑level beeldtrucs? Je bent niet de enige. In deze tutorial lopen we stap voor stap door het laden van een afbeelding voor OCR, het uitvoeren van eenvoudige tekstanalyse, en vervolgens het verfijnen van de output met Aspose’s AI‑post‑processor. Aan het einde heb je een kant‑klaar script dat ruisende scans omzet in schone, doorzoekbare tekst—zonder extra services.
@@ -81,7 +77,7 @@ Als een van deze punten onbekend klinkt, geen paniek—het installeren van de SD
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -288,8 +284,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

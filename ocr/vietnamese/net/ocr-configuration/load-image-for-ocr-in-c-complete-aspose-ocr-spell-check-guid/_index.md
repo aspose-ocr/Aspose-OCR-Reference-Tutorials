@@ -24,10 +24,6 @@ title: Tải ảnh cho OCR trong C# – Hướng dẫn đầy đủ Aspose OCR &
 url: /vi/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 Bạn đã bao giờ tự hỏi làm thế nào để **load image for ocr** trong một ứng dụng console C# mà không phải đau đầu không? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp khó khăn khi cố gắng kết hợp kết quả OCR thô với việc kiểm tra chính tả thông minh, đặc biệt là khi sử dụng các thư viện bên thứ ba như **Aspose OCR**.
@@ -44,8 +40,6 @@ Thực tế là: giải pháp khá đơn giản một khi bạn hiểu hai thàn
 - Một tệp ảnh chứa văn bản (hóa đơn, trang quét, v.v.)
 
 Đó là tất cả. Không cần SDK bổ sung, không cần khóa cloud — chỉ cần hai gói NuGet và một bức ảnh.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: ví dụ load image for ocr hiển thị một bức ảnh hóa đơn đang được xử lý.*
 
@@ -242,8 +236,3 @@ Khi bạn chạy chương trình với một ảnh hóa đơn điển hình, b�
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

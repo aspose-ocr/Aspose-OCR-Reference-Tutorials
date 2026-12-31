@@ -24,10 +24,6 @@ title: Jak provést OCR PDF pomocí Aspose OCR – Kompletní průvodce krok za 
 url: /cs/python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR PDF pomocí Aspose OCR – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak provést OCR PDF** soubory bez boje s nástroji příkazové řádky nebo placenými SaaS řešeními? Nejste v tom sami. V mnoha projektech – automatizace faktur, archivace naskenovaných smluv nebo tvorba prohledávatelné znalostní báze – narazíte na potřebu rychle a spolehlivě extrahovat text z PDF.
@@ -178,8 +174,3 @@ Nyní máte kompletní, produkčně připravené řešení pro **jak provést OC
 Vyzkoušejte to, upravte DPI nebo jazyková nastavení a sledujte, jak se vaše dříve neprůhledné PDF mění v prohledávatelné zdroje. Potřebujete jít dál? Zkuste indexovat JSON do Elasticsearch, nebo post‑processovat XML pomocí XSLT pro generování vlastních reportů.
 
 Šťastné kódování a ať jsou vaše PDF vždy čitelné! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

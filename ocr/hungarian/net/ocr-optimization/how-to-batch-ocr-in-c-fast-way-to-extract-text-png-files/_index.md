@@ -25,10 +25,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Gyors módszer PNG-fájlok 
 url: /hu/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#‑ban – Gyors mód PNG fájlok szövegének kinyerésére
 
 Valaha is elgondolkodtál már azon, **hogyan végezzünk kötegelt OCR-t** egy egész mappában lévő képernyőképeken anélkül, hogy minden fájlhoz ciklust írnál? Nem vagy egyedül. Sok projektben – gondolj a számlák digitalizálására vagy a beolvasott nyugták archiválására – tucatnyi, néha akár száz PNG fájlra van szükség, amelyből szöveget kell kinyerni. A jó hír? Az Aspose.OCR segítségével **extract text PNG** képeket párhuzamosan tudsz feldolgozni, és az egész folyamatot csak néhány C# sorba sűrítheted.
@@ -243,8 +239,3 @@ Most már egy stabil, termelés‑kész recepted van arra, hogyan **how to batch
 Készen állsz a következő lépésre? Próbáld meg a visszahívást úgy módosítani, hogy az eredményeket adatbázisba küldje, vagy adj hozzá képelő‑feldolgozást (pl. kiegyenesítés) az OCR előtt. A minta szépen skálázható, így bármilyen kötegelt feldolgozási helyzethez alkalmazható.
 
 Boldog kódolást, és legyenek az OCR csővezetékek gyorsak és hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

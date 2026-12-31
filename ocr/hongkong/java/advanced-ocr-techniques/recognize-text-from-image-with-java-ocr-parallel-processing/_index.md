@@ -21,10 +21,6 @@ title: 使用 Java OCR 從圖像辨識文字 – 平行處理指南
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java OCR 辨識影像文字 – 平行處理指南
 
 是否曾需要 **辨識影像文字**，卻卡在效能瓶頸？你並不孤單。許多開發者在單執行緒的 OCR 引擎處理多頁 TIFF 時，會把本來快速的任務變成馬拉松。
@@ -179,8 +175,6 @@ OcrResult part1 = engine.recognize();
 
 ## 視覺摘要
 
-![辨識影像文字範例](image-placeholder.png "辨識影像文字")
-
 *替代文字：*「示意圖說明使用 Java OCR 進行平行處理的辨識影像文字流程」
 
 ---
@@ -196,8 +190,3 @@ OcrResult part1 = engine.recognize();
 - 將解決方案部署為 REST 微服務，提供即時 OCR 功能。
 
 試著執行、調整執行緒數量，看看你的工作流程快了多少。若遇到任何問題，歡迎在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

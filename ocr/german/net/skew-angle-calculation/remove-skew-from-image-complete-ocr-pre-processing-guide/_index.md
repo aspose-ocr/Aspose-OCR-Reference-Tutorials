@@ -24,10 +24,6 @@ title: Schräglage aus Bild entfernen – Vollständiger OCR‑Vorverarbeitungsl
 url: /de/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schräglage aus Bild entfernen – Vollständiger OCR‑Vorverarbeitungsleitfaden
 
 Haben Sie jemals **Schräglage aus Bild entfernen** müssen, bevor Sie es an eine OCR‑Engine übergeben? Sie sind nicht der Einzige – gescannte Dokumente, Fotos von Quittungen oder Screenshots kommen oft schräg an, und dieser kleine Winkel kann die Texterkennung sabotieren.  
@@ -241,8 +237,3 @@ Wir haben gezeigt, wie man **Schräglage aus Bild entfernen**, **Rauschen im Bil
 Bereit für den nächsten Schritt? Versuchen Sie, einen `BinarizeFilter` hinzuzufügen, um Schwarz‑Weiß‑Ausgabe zu erzwingen, oder experimentieren Sie mit verschiedenen `ContrastBoostFilter`‑Stufen, um zu sehen, wie sie die Erkennungsgenauigkeit beeinflussen. Je mehr Sie mit der Pipeline spielen, desto besser verstehen Sie, wie jeder Filter zu einem sauberen OCR‑Ergebnis beiträgt.
 
 Viel Spaß beim Programmieren, und mögen Ihre Bilder immer gerade bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

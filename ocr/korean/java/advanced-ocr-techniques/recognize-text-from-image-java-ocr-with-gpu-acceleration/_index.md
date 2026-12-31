@@ -23,10 +23,6 @@ title: 이미지에서 텍스트 인식 – GPU 가속 Java OCR
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – Java OCR GPU 가속
 
 이미지에서 텍스트를 인식하려고 시도했지만 엉뚱한 결과가 나왔던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증을 디지털화하거나, 여권을 스캔하거나, 제품 라벨에서 데이터를 추출하는 등 많은 프로젝트에서 OCR의 품질은 전체 파이프라인의 성공을 좌우할 수 있습니다.  
@@ -202,8 +198,3 @@ public class GpuExample {
 다음 도전에 준비가 되셨나요? 이 OCR 파이프라인을 데이터베이스 삽입과 연결하거나, 결과를 자연어 처리 모델에 전달해 자동 분류에 활용해 보세요. 가능성은 무한하며, 핵심 패턴—**load image for OCR → enable GPU → recognize → extract**—은 그대로 유지됩니다.
 
 문제가 발생하면 CUDA 드라이버 버전을 다시 확인하고, Aspose OCR JAR가 사용 중인 JDK와 일치하는지 확인한 뒤, 각 배치 처리 후 엔진을 반드시 dispose하는 것을 기억하세요. 즐거운 코딩 되시고, OCR이 언제나 정확하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

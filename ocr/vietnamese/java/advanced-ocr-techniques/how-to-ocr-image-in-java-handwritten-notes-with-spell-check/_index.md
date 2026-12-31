@@ -71,10 +71,6 @@ title: Cách OCR ảnh sang văn bản trong Java với ghi chú viết tay
 url: /vi/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR hình ảnh thành văn bản trong Java với ghi chú viết tay
 
 Bạn đã bao giờ tự hỏi **cách OCR hình ảnh thành văn bản** khi nguồn là danh sách mua sắm viết vội hay bản phác thảo biên bản họp? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, các nhà phát triển cần đọc ghi chú viết tay và chuyển chúng thành văn bản có thể tìm kiếm—không cần nhập lại thủ công.  
@@ -329,11 +325,3 @@ Có câu hỏi về trường hợp đặc biệt nào, hoặc muốn chia sẻ 
 - [How To Ocr Image In Java Handwritten Notes With Spell Check](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

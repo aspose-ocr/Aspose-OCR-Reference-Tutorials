@@ -71,10 +71,6 @@ title: Hogyan OCR-eljünk képet szöveggé Java-ban kézírásos jegyzetekkel
 url: /hu/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet szöveggé Java-ban kézírásos jegyzetekkel
 
 Gondoltad már, **hogyan OCR-eljünk képet szöveggé**, ha a forrás egy karcolt bevásárlólista vagy egy megbeszélés‑jegyzet? Nem vagy egyedül. Sok valós alkalmazásban a fejlesztőknek kézírásos jegyzeteket kell olvasniuk és kereshető szöveggé alakítaniuk — manuális újra‑írás nélkül.
@@ -312,10 +308,3 @@ Van kérdésed egy konkrét szélhelyzettel kapcsolatban, vagy szeretnéd megosz
 - [Hogyan OCR-eljünk képet Java-ban kézírásos jegyzetekkel helyesírás‑ellenőrzéssel](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Kép előfeldolgozás OCR Java-ban a pontosság növeléséért és szöveg kinyeréséhez](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Szöveg kinyerése képből Aspose OCR Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

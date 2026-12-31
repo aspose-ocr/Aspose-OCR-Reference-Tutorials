@@ -20,10 +20,6 @@ title: 如何在高分辨率图像上进行 OCR – 完整 Java 指南
 url: /zh/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在高分辨率图像上运行 OCR – 完整 Java 指南
 
 有没有想过 **如何运行 OCR** 在一个巨大的扫描文档上而不让你的应用卡死？你并不孤单。在许多真实项目中，输入是一张多兆字节的 TIFF，需要快速处理，而普通的单线程方式根本不够。  
@@ -211,8 +207,3 @@ public class ParallelOcrDemo {
 - **微调** 引擎的置信阈值，以过滤低质量的识别结果。
 
 如果你对 **从 TIFF 识别文本** 有任何疑问或想分享自己的性能技巧，请在下方留言。祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

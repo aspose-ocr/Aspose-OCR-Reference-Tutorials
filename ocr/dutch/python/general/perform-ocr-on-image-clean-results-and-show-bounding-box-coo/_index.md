@@ -25,10 +25,6 @@ title: Voer OCR uit op afbeelding – schone resultaten en toon de coördinaten 
 url: /nl/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding – schone resultaten en coördinaten van begrenzende vakken tonen
 
 Heb je ooit **OCR op afbeelding** moeten uitvoeren, maar kreeg je rommelige tekst en wist je niet waar elk woord zich op de foto bevond? Je bent niet de enige. In veel projecten—factuurdigitalisatie, kassabon‑scannen of eenvoudige tekste‑extractie—is het verkrijgen van ruwe OCR‑output slechts de eerste hindernis. Het goede nieuws? Je kunt die output opschonen en direct de coördinaten van de begrenzende vakken van elke regio zien, zonder een hoop boilerplate‑code te schrijven.
@@ -45,8 +41,6 @@ In deze gids lopen we stap voor stap door **hoe OCR te extraheren**, een **hoe O
 > **Pro tip:** Als je Tesseract gebruikt, geeft de functie `pytesseract.image_to_data` al begrenzende vakken terug. Je kunt het resultaat in een kleine adapter wikkelen die de `engine.recognize`‑API nabootst zoals hieronder getoond.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
 
 *Alt‑tekst: diagram dat laat zien hoe OCR op een afbeelding wordt uitgevoerd en hoe de coördinaten van begrenzende vakken worden gevisualiseerd*
 
@@ -180,8 +174,3 @@ Je hebt zojuist geleerd **hoe OCR op afbeelding** uit te voeren, de ruwe output 
 Als je tegen eigenaardigheden aanloopt, onthoud dan dat de grootste winst voortkomt uit een solide post‑processing stap; een schone string is veel makkelijker mee te werken dan een ruwe dump van tekens.
 
 Happy coding, and may your OCR pipelines be ever tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

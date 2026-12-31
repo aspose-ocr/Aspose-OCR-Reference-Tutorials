@@ -27,10 +27,6 @@ title: OCR‑licentie laden in Python – Volledige stap‑voor‑stap gids
 url: /nl/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑licentie laden in Python – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **OCR‑licentie** kunt laden zonder je applicatie opnieuw te starten? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer het licentiebestand halverwege de uitvoering verandert, en ze eindigen met foutmeldingen die vermeden hadden kunnen worden. In deze tutorial lopen we stap voor stap door de exacte code die je nodig hebt om een OCR‑licentie te laden, vervolgens **bijgewerkte licentie** direct toe te passen, en tenslotte **licentiebestand** correct in te stellen zodat je OCR‑engine tevreden blijft.
@@ -185,8 +181,6 @@ Nu heb je een herbruikbare helper die **set license file** kan uitvoeren op basi
 
 ## Visual Summary
 
-![Diagram dat laat zien hoe je OCR‑licentie laadt in Python en een bijgewerkte licentie toepast zonder te herstarten](https://example.com/images/load-ocr-license-diagram.png "Workflow voor het laden van OCR‑licentie")
-
 *Alt‑tekst:* **Diagram dat laat zien hoe je OCR‑licentie laadt in Python** – de afbeelding schetst de stroom van de initiële `set_license`‑aanroep tot het toepassen van een bijgewerkte licentie en het verifiëren van de geldigheid.
 
 ---
@@ -206,8 +200,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose OCR‑licentie instellen en verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Hoe tekst uit een afbeelding OCR‑en met taalkeuze met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe tekst uit een tiff extraheren met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

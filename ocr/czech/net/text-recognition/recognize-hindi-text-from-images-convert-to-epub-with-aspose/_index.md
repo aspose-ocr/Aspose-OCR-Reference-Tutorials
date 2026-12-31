@@ -26,10 +26,6 @@ title: Rozpoznat hindský text z obrázků – převést do ePub pomocí Aspose 
 url: /cs/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání hindského textu – z obrázku do ePub v C#
 
 Už jste někdy potřebovali **rozpoznat hindský text** na naskenované stránce, ale nechtěli jste trávit hodiny ručním psaním? Nejste v tom sami. V mnoha lokalizačních projektech vývojáři čelí právě takovému scénáři: bitmapa plná znaků Devanagari, která musí být převedena na prohledávatelný text nebo přenosný e‑book.  
@@ -226,8 +222,3 @@ Nyní víte, jak **rozpoznat hindský text** z obrázku, **extrahovat text z obr
 Další kroky? Zkuste do stejné pipeline vložit vícestránkový PDF, experimentujte s různými exportními formáty (PDF, DOCX) nebo integrujte krok OCR do webového API, aby uživatelé mohli nahrávat obrázky za běhu. Možnosti jsou neomezené a základní vzorec – načíst → rozpoznat → exportovat – zůstává stejný.
 
 Šťastné programování a ať jsou vaše výsledky OCR vždy naprosto čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

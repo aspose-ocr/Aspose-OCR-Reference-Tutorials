@@ -31,10 +31,6 @@ title: Trích xuất văn bản PDF bằng OCR trong Python – Hướng dẫn c
 url: /vi/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản PDF OCR trong Python – Hướng dẫn Bước‑bước Hoàn chỉnh
 
 Bạn đã bao giờ cần **extract pdf text OCR** nhưng không chắc thư viện nào có thể xử lý các PDF đa trang mà không gặp rắc rối? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như hợp đồng pháp lý, hoá đơn đã quét, hoặc báo cáo lưu trữ—việc lấy được văn bản sạch, có thể tìm kiếm từ một PDF là một kỹ năng cần thiết.
@@ -61,7 +57,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một **python ocr example** m
 Trước khi chạy bất kỳ mã nào, bạn cần gói Aspose.OCR. Nó được phân phối qua PyPI, vì vậy một lệnh pip duy nhất đã đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Nếu bạn đang làm việc trong một môi trường ảo (được khuyến nghị mạnh mẽ), hãy kích hoạt nó trước để giữ các phụ thuộc được cô lập.
@@ -156,7 +152,7 @@ Kết hợp mọi thứ lại, đây là script đầy đủ, tự chứa mà b�
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -214,11 +210,5 @@ Nếu gặp vấn đề, hãy kiểm tra lại PDF thực sự chứa hình ản
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Bước‑bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

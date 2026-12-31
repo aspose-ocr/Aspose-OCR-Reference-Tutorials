@@ -72,10 +72,6 @@ title: searchable PDF 만들기 – Java guide to convert scanned PDFs
 url: /ko/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 검색 가능한 PDF 만들기 – 스캔된 PDF 변환을 위한 Java 가이드
 
 스캔된 문서가 많이 있을 때 **검색 가능한 PDF 만들기**가 필요했던 적이 있나요? 흔히 겪는 문제인데, PDF는 보기엔 괜찮지만 *Ctrl + F* 로 검색할 수 없습니다. 좋은 소식은? Java와 Aspose OCR 몇 줄만으로 이미지 전용 PDF를 완전한 검색 가능한 파일로 바꿀 수 있고, **스캔된 PDF를** 텍스트로 변환하며, **PDF 이미지 압축**으로 결과를 더욱 작게 만들 수 있습니다.  
@@ -104,8 +100,6 @@ Aspose OCR은 **50개 이상의 언어**를 지원하고, 표준 3.2 GHz 서
 - 익숙한 IDE 또는 텍스트 편집기(IntelliJ, VS Code, Eclipse…)  
 
 무거운 프레임워크나 외부 서비스 없이 순수 Java와 단일 서드파티 JAR만으로 가능합니다.
-
-![검색 가능한 pdf 예시](placeholder-image.png "스캔된 문서에서 생성된 검색 가능한 PDF의 일러스트")
 
 [검색 가능한 pdf 예시](placeholder-image.png "스캔된 문서에서 생성된 검색 가능한 PDF의 일러스트")
 
@@ -256,10 +250,3 @@ A: 테스트에는 무료 평가 라이선스로 충분하며, 프로덕션 배�
 - [Aspose.OCR Java API를 사용한 PDF 텍스트 추출 및 인식](/ocr/java/ocr-operations/)
 - [Java 전체 배치 OCR로 PDF 이미지 압축 가이드](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [대형 이미지에서 텍스트 인식을 위한 OCR 엔진 Java 생성](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

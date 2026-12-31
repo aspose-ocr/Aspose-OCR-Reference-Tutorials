@@ -23,10 +23,6 @@ title: Hogyan végezzünk OCR-t számlákon – Szöveg kinyerése képből Pyth
 url: /hu/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t számlákon – Szöveg kinyerése képből Python segítségével
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy beolvasott számlán, és kapjunk tiszta, kereshető szöveget? Nem vagy egyedül. Sok fejlesztő akad el, amikor a nyers OCR kimenet tele van helyesírási hibákkal, törött sortörésekkel és hiányzó írásjelekkel. Ebben az útmutatóban egy teljes körű megoldáson keresztül vezetünk, amely nem csak **kivonja a szöveget a képből**, hanem **javítja az OCR pontosságát** egy Aspose AI modell utófeldolgozásával.
@@ -47,7 +43,7 @@ Mielőtt **betölthetnénk a képet OCR-hez**, biztosítanunk kell, hogy a szük
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Ha GPU gyorsítást tervezel, telepítsd a `torch`‑ot CUDA támogatással (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -303,8 +299,3 @@ Az output először helyesírás‑ellenőrzésen, majd összeg‑kivonáson meg
 Próbáld ki néhány különböző számla elrendezéssel – akár kézzel írt blokkot vagy beolvasott szerződést. Ugyanaz a pipeline minimális módosítással alkalmazkodik, bizonyítva, hogy egy jól felépített OCR + AI kombináció sokoldalú eszköz bármely dokumentum‑automatizálási projekthez.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg a csapatoddal, vagy csillagozd a repót, amely az Aspose csomagokat tartalmazza
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

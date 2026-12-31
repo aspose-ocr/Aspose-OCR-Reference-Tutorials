@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extrahiere Text aus handgeschriebenen Bildern mit Python‑OCR. Erfahre,
   wie du handgeschriebene Fotos schnell und zuverlässig in Text umwandelst.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -29,17 +29,11 @@ title: Text aus handschriftlichem Bild mit Python‑OCR extrahieren – Schritt�
 url: /de/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus handgeschriebenem Bild mit Python OCR extrahieren – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man handgeschriebenen Text** in einem Foto erkennt, das Sie mit Ihrem Handy aufgenommen haben? Sie sind nicht allein. In vielen Projekten – sei es beim Digitalisieren von Vorlesungsnotizen oder beim Auslesen von unterschriebenen Formularen – müssen Sie **Text aus handgeschriebenem Bild** schnell und problemlos extrahieren.  
 
 In diesem Tutorial gehen wir Schritt für Schritt durch ein vollständiges, sofort ausführbares Beispiel, das Ihnen genau zeigt, **wie man ein handgeschriebenes Foto in Text umwandelt** mithilfe einer populären Python‑OCR‑Bibliothek. Keine vagen Verweise, sondern konkreter Code, Erklärungen und Tipps, die Sie noch heute copy‑pasten können.
-
-![extract text from handwritten image](https://example.com/placeholder-handwritten.jpg "extract text from handwritten image")
 
 ## Was Sie benötigen
 
@@ -208,8 +202,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

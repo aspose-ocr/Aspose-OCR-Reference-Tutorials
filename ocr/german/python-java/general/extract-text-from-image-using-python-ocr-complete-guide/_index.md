@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extrahiere Text aus Bildern mit Python‑OCR in wenigen Minuten. Entdecke
   mehrsprachige Bild‑OCR, automatische Spracherkennung und wie man OCR‑Text präzise
   extrahiert.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Text aus Bild mit Python OCR extrahieren – Komplettanleitung
 url: /de/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Text aus Bild mit Python OCR extrahieren – Komplettanleitung
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Ersetzen Sie `multilang_page.png` gern durch ein beliebiges Bild, das Text in anderen Sprachen enthält – dank **auto detect language OCR** liefert das Skript weiterhin einen sinnvollen Sprach‑Tag und den zugehörigen Text.
 
-![Beispiel für Textauszug aus Bild](https://example.com/ocr-sample.png "Text aus Bild extrahieren")
-
 ## Fazit
 
 Sie wissen jetzt genau, **wie man OCR‑Text aus einem Bild extrahiert**, wie man **auto detect language OCR** aktiviert und wie man **mehrsprachige Bild‑OCR**‑Szenarien mit minimalem Code handhabt. Durch das Erstellen einer OCR‑Engine‑Instanz, das Einschalten der automatischen Spracherkennung und das Aufrufen von `recognize_image` können Sie zuverlässig sowohl den Sprach‑Identifier als auch den Rohtext erhalten.
@@ -206,14 +200,8 @@ Wenn Sie auf Eigenheiten stoßen, werfen Sie einen Blick zurück auf den Abschni
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Bild in Text umwandeln – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Textbild mit Aspose OCR für mehrere Sprachen erkennen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

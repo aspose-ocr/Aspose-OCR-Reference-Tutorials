@@ -22,10 +22,6 @@ title: स्कैन किए गए दस्तावेज़ से ख�
 url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए दस्तावेज़ से खोज योग्य PDF बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी कागज़ की स्कैन से **create searchable PDF** बनाने की ज़रूरत पड़ी लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं; कई डेवलपर्स को पहली बार इमेज‑ओनली PDFs के ढेर से निपटते समय यही समस्या आती है। अच्छी खबर यह है कि कुछ ही C# लाइनों और Aspose OCR के साथ आप **convert scanned PDF** कर सकते हैं, छिपा हुआ टेक्स्ट निकाल सकते हैं, और एक ऐसी फ़ाइल प्राप्त कर सकते हैं जो किसी भी मूल PDF की तरह व्यवहार करती है।  
@@ -40,8 +36,6 @@ url: /hi/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 - आपका पसंदीदा IDE (Visual Studio, Rider, या VS Code)  
 
 बस इतना ही—कोई बाहरी सर्विस नहीं, कोई गंदा कमांड‑लाइन टूल नहीं। चलिए शुरू करते हैं।
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
 
 ## चरण 1 – अपना प्रोजेक्ट सेट अप करें और Aspose.OCR इंस्टॉल करें
 
@@ -242,8 +236,3 @@ Console.WriteLine("✅ Plain text saved to extracted_text.txt");
 आगे क्या? बैकग्राउंड सर्विस में बैच प्रोसेसिंग आज़माएँ, कस्टम इमेज प्री‑प्रोसेसिंग के साथ प्रयोग करें, या निकाले गए टेक्स्ट को फुल‑टेक्स्ट सर्च इंजन में फीड करें। एक बार जब आप **how to OCR PDF** की बुनियादें समझ लेते हैं, तो संभावनाएँ असीमित हैं।  
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे शेयर करें, अपने उपयोग‑केस के साथ कमेंट डालें, या PDF मैनीपुलेशन और डॉक्यूमेंट ऑटोमेशन पर हमारे अन्य ट्यूटोरियल देखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

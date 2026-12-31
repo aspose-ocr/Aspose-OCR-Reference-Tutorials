@@ -30,10 +30,6 @@ title: Tutorial de Licença Aspose OCR – Guia de Configuração Java
 url: /pt/java/ocr-operations/aspose-ocr-license-tutorial-java-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Licença Aspose OCR – Guia de Configuração Java
 
 Já se perguntou como colocar o **Aspose OCR License Tutorial** em funcionamento sem encontrar obstáculos em tempo de execução? Você não está sozinho—muitos desenvolvedores Java enfrentam um problema na primeira vez que tentam aplicar seu arquivo de licença Aspose OCR.  
@@ -207,8 +203,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como definir a licença Aspose OCR e verificá‑la em Java](/ocr/english/java/ocr-basics/set-license/)
 - [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Como extrair texto de tiff com Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

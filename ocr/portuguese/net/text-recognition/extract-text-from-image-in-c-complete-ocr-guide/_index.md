@@ -24,10 +24,6 @@ title: Extrair Texto de Imagem em C# – Guia Completo de OCR
 url: /pt/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem em C# – Guia Completo de OCR
 
 Já precisou **extrair texto de imagem** mas não tinha certeza de qual biblioteca lidaria com um TIFF gigantesco sem travar? Você não está sozinho. Em muitos projetos reais — pense em digitalização de notas fiscais ou arquivamento de livros escaneados — a capacidade de carregar a imagem para OCR e então reconhecer texto de um TIFF rapidamente se torna um recurso decisivo.
@@ -44,8 +40,6 @@ Neste guia vamos percorrer uma solução prática que faz exatamente isso usando
 - (Opcional) Uma GPU que suporte CUDA 11+ – se você não tiver, a biblioteca mudará automaticamente para modo CPU.
 
 É só isso. Vamos começar.
-
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
 
 ## Etapa 1: Extrair Texto de Imagem – Inicializar o Motor OCR
 
@@ -175,8 +169,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Agora você tem um exemplo completo, de ponta a ponta, que **extrai texto de imagem** usando Aspose OCR em C#. Ao carregar a imagem para OCR, invocar o motor para reconhecer texto de TIFF e lidar com cenários de GPU vs. CPU, este tutorial fornece uma base pronta para produção que pode ser adaptada a notas fiscais, passaportes ou qualquer documento escaneado.
 
 Qual o próximo passo? Experimente trocar o TIFF por um PDF de múltiplas páginas, teste pacotes de idioma personalizados ou direcione a saída para um pipeline de processamento de linguagem natural para extração automática de dados. O céu é o limite — feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

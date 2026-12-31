@@ -23,10 +23,6 @@ title: เตรียมภาพสำหรับ OCR – เพิ่มค�
 url: /th/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR – คู่มือ Java ฉบับสมบูรณ์
 
 เคยลอง **preprocess image for OCR** แล้วผลลัพธ์ออกมาดูเหมือนอักขระผสมกันหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการจริง ๆ การสแกนดิบหรือภาพถ่ายจากสมาร์ทโฟนมักมีการเอียง, สัญญาณรบกวน, หรือคอนทราสต์ต่ำ ซึ่งทำให้แม้แต่เครื่องมือจดจำที่ฉลาดที่สุดก็สับสน ข่าวดีคือ การใช้ pipeline การเตรียมภาพสั้น ๆ — de‑skew, denoise, binarize — สามารถ **improve OCR accuracy preprocessing** ได้อย่างมหาศาล
@@ -215,8 +211,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *พร้อมเพิ่มประสิทธิภาพให้ pipeline OCR ของคุณหรือยัง? ดึงโค้ด, ปรับฟิลเตอร์, แล้วดูความแม่นยำพุ่งสูงขึ้น หากเจออุปสรรคใด ๆ คอมเมนต์ไว้ด้านล่าง — Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

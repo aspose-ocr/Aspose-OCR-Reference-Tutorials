@@ -23,10 +23,6 @@ title: Hogyan OCR-eljünk képet C#-ban – JPG konvertálása ePub-ba
 url: /hu/net/text-recognition/how-to-ocr-image-in-c-convert-jpg-to-epub/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk képet C#‑ban – JPG konvertálása ePub‑ba
 
 Gondolkodtál már azon, **hogyan OCR-eljünk képet** közvetlenül egy C# konzolalkalmazásból? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy fényképről kell szöveget kinyerni, majd azt egy olvasható ePub könyvbe csomagolni.  
@@ -180,8 +176,3 @@ Ha kíváncsi vagy a következő logikus lépésre, próbáld meg az ePub kimene
 Van kérdésed egy adott képfájlformátummal kapcsolatban, vagy szeretnél egy többoldalas ePub példát látni? Írj egy megjegyzést, és szívesen segítek. Boldog kódolást, és élvezd a képek könyvekké alakítását!  
 
 ![how to OCR image example](/images/ocr-image-to-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

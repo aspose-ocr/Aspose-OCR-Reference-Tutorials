@@ -24,10 +24,6 @@ title: Wykrywanie języka obrazu w C# – Kompletny przewodnik po OCR i ekstrakc
 url: /pl/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wykrywanie języka obrazu w C# – Kompletny przewodnik po OCR i ekstrakcji tekstu
 
 Czy kiedykolwiek potrzebowałeś wykryć język obrazu przed wyciągnięciem z niego tekstu? Nie jesteś w tym sam. W wielu rzeczywistych aplikacjach — pomyśl o skanerach paragonów czy czytnikach wielojęzycznych znaków — najpierw musisz wiedzieć, *jaki* język zawiera obraz, a dopiero potem możesz bezpiecznie wyodrębnić znaki.
@@ -42,8 +38,6 @@ W tym samouczku pokażemy dokładnie, jak wykrywać język obrazu **i** wyodręb
 - Ulubione IDE (Visual Studio, Rider, VS Code — wybierz to, które jest dla Ciebie najwygodniejsze).
 
 To wszystko. Jeśli już masz te elementy, możesz od razu przejść do kodu.
-
-![wykrywanie języka obrazu przy użyciu Aspose OCR w C#](https://example.com/aspose-ocr-demo.png "wykrywanie języka obrazu przy użyciu Aspose OCR w C#")
 
 ## Krok 1: Konfiguracja silnika OCR (wykrywanie języka obrazu)
 
@@ -241,8 +235,3 @@ Masz teraz solidny, kompleksowy przykład, który **wykrywa język obrazu**, **r
 Następnie spróbuj zamienić `Language.Ukrainian` na inne obsługiwane języki lub przekazać wynik OCR do API tłumaczeń. Chcesz przetwarzać PDF‑y lub zeskanowane dokumenty? Ten sam wzorzec ma zastosowanie — po prostu podaj bitmapę wyodrębnioną ze strony PDF.
 
 Śmiało eksperymentuj, dziel się swoimi odkryciami lub zadawaj pytania w komentarzach. Szczęśliwego kodowania i niech Twoje projekty OCR będą zawsze precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

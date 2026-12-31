@@ -24,10 +24,6 @@ title: Povolení akcelerace GPU pro OCR v C# – Extrahování textu z účtenek
 url: /cs/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení akcelerace GPU pro OCR v C# – Extrahování textu z účtenek
 
 Už jste se někdy zamýšleli, jak **povolit akceleraci GPU** při spouštění OCR na obrázku účtenky? Nejste jediní. Mnoho vývojářů narazí na problém, když jejich CPU‑závislé OCR pipeline běží pomalu, zejména u skenů ve vysokém rozlišení.  
@@ -224,10 +220,3 @@ Všechny tyto kroky staví na stejném základu – **načíst obrázek pro OC
 Prošli jsme kompletní C# konzolovou aplikaci, která **povolí akceleraci GPU** pro Aspose.OCR, **načte obrázek pro OCR**, **vybere GPU zařízení** a nakonec **extrahuje text z účtenky** pomocí **rozpoznání textu z obrázku**. Kód je připravený ke spuštění, koncepty jsou vysvětlené a máte jasnou cestu, jak rozšířit řešení pro dávkové zpracování nebo hlubší extrakci dat.
 
 Vyzkoušejte to na svých účtenkách, pohrňte nastavení jazyka a sledujte skok výkonu. Pokud narazíte na problémy, neváhejte zanechat komentář – šťastné kódování! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: herken tekst png met Aspose OCR – volledige Python-gids
 url: /nl/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png met Aspose OCR – Volledige Python-gids
 
 Heb je ooit **recognize text png** bestanden moeten herkennen maar wist je niet welke bibliotheek daadwerkelijk Cyrillische letters kon lezen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze tekst uit afbeeldingsbestanden proberen te extraheren die niet‑Latijnse scripts bevatten.  
@@ -52,7 +48,7 @@ Ervaring met Aspose is niet vereist—alleen een basis Python‑installatie en e
 - `aspose-ocr` en `aspose-storage` pakketten, die je via pip kunt installeren:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Als je een virtuele omgeving gebruikt, activeer deze eerst—dit houdt je afhankelijkheden netjes.
@@ -200,8 +196,3 @@ Hieronder staat een klein screenshot van de console‑output. De alt‑tekst bev
 Je hebt nu een solide, end‑to‑end oplossing om **recognize text png** bestanden te verwerken met Aspose OCR, automatisch **detect cyrillic characters**, en **extract text from image** voor downstream verwerking. Het script is klaar om te draaien, gemakkelijk uit te breiden, en bevat een snelle verificatiestap om te garanderen dat je **read cyrillic letters** correct kunt lezen.
 
 Wat is de volgende stap? Probeer de OCR‑output aan een vertaal‑API te voeren, of combineer het met een PDF‑generator om doorzoekbare documenten te maken. Je kunt ook de andere modules van Aspose verkennen—zoals `aspose.pdf`—om de geëxtraheerde tekst direct in PDF’s in te sluiten. Blijf experimenteren, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

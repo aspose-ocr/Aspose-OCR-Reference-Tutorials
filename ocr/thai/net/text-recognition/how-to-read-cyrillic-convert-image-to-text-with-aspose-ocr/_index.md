@@ -22,10 +22,6 @@ title: 'วิธีอ่านอักษรซีริลลิก: แป�
 url: /th/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่าน Cyrillic: แปลงรูปภาพเป็นข้อความด้วย Aspose OCR
 
 เคยสงสัย **วิธีอ่าน Cyrillic** โดยตรงจากภาพหน้าจอหรือเอกสารสแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องดึงข้อความรัสเซียออกจากรูปภาพสำหรับการป้อนข้อมูล, การแปล, หรือการฝึกสอน chatbot อยู่เสมอ ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ C# และ Aspose OCR คุณสามารถ **แปลงรูปภาพเป็นข้อความ** ได้อย่างรวดเร็ว
@@ -177,8 +173,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 คุณสามารถเปลี่ยนรหัสภาษาเป็น `"uk"` สำหรับ Ukrainian หรือ `"bg"` สำหรับ Bulgarian—Aspose OCR รองรับตระกูล Cyrillic ทั้งหมด  
 
 มีคำถามเกี่ยวกับกรณีขอบหรือการปรับประสิทธิภาพ? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένη
 url: /el/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένη Εικόνα – Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμα PDF** από συμβόλαια χαρτιού, αποδείξεις ή παλιά αρχεία; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν ένας πελάτης παραδίδει μια στοίβα σάρωσης TIFF και αναμένει ένα αναζητήσιμο PDF ως τελικό προϊόν.  
@@ -185,8 +181,3 @@ namespace SearchablePdfDemo
 ### TL;DR
 
 Τώρα ξέρετε πώς να **δημιουργήσετε αναζητήσιμα PDF** από σαρωμένες εικόνες χρησιμοποιώντας το Aspose OCR σε C#. Η διαδικασία είναι: αρχικοποίηση της μηχανής, φόρτωση της εικόνας, εκτέλεση OCR και αποθήκευση με `PdfSearchable`. Ρυθμίστε τις γλώσσες, DPI και συμπίεση για ειδικές περιπτώσεις, και είστε έτοιμοι να **μετατρέψετε σαρωμένη εικόνα**, **εξάγετε κείμενο από εικόνα**, και ακόμη **μετατρέψετε TIFF σε PDF** σε κλίμακα. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

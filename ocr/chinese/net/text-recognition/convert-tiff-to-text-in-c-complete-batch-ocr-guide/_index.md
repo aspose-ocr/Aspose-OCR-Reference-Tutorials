@@ -45,10 +45,6 @@ title: 在 C# 中将 TIFF 转换为文本 – 完整批量 OCR 指南
 url: /zh/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 TIFF 转换为文本（C#）– 完整批量 OCR 指南
 
 是否曾需要 **将 TIFF 转换为文本**，却不知从何入手？你并不孤单——许多开发者在处理扫描文档时都会卡在批量 OCR 上。本文将手把手演示一个 **从 TIFF 文件提取文本** 的解决方案，使用 Aspose.OCR，并通过并行处理让大型文件夹在几秒钟内完成。
@@ -189,14 +185,8 @@ Aspose.OCR 支持数十种语言。如果你的扫描件是多语言的，只需
 
 ---
 
-
 ## 相关教程
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

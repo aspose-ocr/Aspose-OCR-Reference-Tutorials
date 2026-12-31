@@ -53,10 +53,6 @@ title: إجراء التعرف الضوئي على الحروف (OCR) في ال�
 url: /ar/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على صورة باستخدام C# – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يوماً كيف **تنفّذ OCR على ملفات الصورة** دون الحاجة إلى واجهات رسومية ثقيلة؟ لست وحدك. سواءً كنت تقوم برقمنة الإيصالات، استخراج البيانات من النماذج الممسوحة، أو مجرد تحويل PNG إلى نص قابل للبحث، بضع أسطر من C# يمكنها إنجاز المهمة.
@@ -236,8 +232,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: इमेज को टेक्स्ट में बदलें Pytho
 url: /hi/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को टेक्स्ट में बदलें Python – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **convert images to text python** कैसे किया जाए बिना दर्जनों लाइब्रेरीज़ की तलाश किए? आप अकेले नहीं हैं। चाहे आप पुराने रसीदों को डिजिटल बना रहे हों, स्कैन किए गए इनवॉइस से डेटा निकाल रहे हों, या PDFs का खोज योग्य आर्काइव बना रहे हों, तस्वीरों को साधारण‑टेक्स्ट फ़ाइलों में बदलना कई डेवलपर्स के लिए रोज़मर्रा का काम है।
@@ -97,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR एक कमर्शियल लाइब्रेरी है, लेकिन यह PyPI से एक फ्री NuGet‑स्टाइल व्हील के साथ आती है। सक्रिय वर्चुअल एनवायरनमेंट में नीचे दिया गया कमांड चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 यदि आपको परमिशन एरर मिलता है, तो `--user` फ़्लैग जोड़ें या `sudo` के साथ कमांड चलाएँ (Linux/macOS के लिए)। इंस्टॉलेशन के बाद आपको कुछ इस तरह दिखना चाहिए:
@@ -251,11 +247,5 @@ deactivate
 
 ## What Should You Learn Next?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

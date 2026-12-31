@@ -55,10 +55,6 @@ title: 在 Java 中使用所有 CPU 核心 – 高效設定執行緒池大小
 url: /zh-hant/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用所有 CPU 核心 – 執行緒池配置完整指南
 
 有沒有想過如何在 Java 應用程式中 **使用所有 CPU 核心**，而不需要過度設計解決方案？你並不是唯一有此疑問的人。當你啟動背景工作者或資料處理管線時，預設的執行緒數量常常讓大量的運算資源閒置。
@@ -256,8 +252,3 @@ Fork/Join 池同樣預設使用 `availableProcessors()`。如果你已經使用�
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

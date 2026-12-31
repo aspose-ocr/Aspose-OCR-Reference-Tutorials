@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Lär dig hur du kör OCR på en bild och extraherar text med koordinater
   med strukturerad OCR‑igenkänning. Steg‑för‑steg Python‑kod inkluderad.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Kör OCR på bild – Komplett guide till strukturerad textutvinning
 url: /sv/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Alt‑texten ovan innehåller **primary keyword**, vilket uppfyller SEO‑kravet för bild‑alt‑attribut.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ Du har nu en solid, självständig lösning för att **run OCR on image** och **
 Vad blir nästa steg? Prova att byta ut `aocr`‑motorn mot ett annat bibliotek (Tesseract, EasyOCR) och se hur deras strukturerade utskrifter skiljer sig. Experimentera med olika efterbearbetningsstrategier, såsom stavningskontroll eller anpassade regex‑filter, för att öka noggrannheten för ditt område. Och om du bygger en större pipeline, överväg att lagra `(text, bounds)`‑par i en databas för senare analys.
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

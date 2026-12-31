@@ -51,10 +51,6 @@ title: How to enable forms c# and extract tables with OCR in C#
 url: /net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to enable forms c# and extract tables with OCR in C#
 
 If you need to **enable forms c#** while processing invoices, receipts, or any structured scan, this guide shows you exactly how to do it. You’ll also learn **how to extract tables c#** from the same image and run OCR on the picture in a single call. By the end of the tutorial you’ll have a ready‑to‑run C# console program that detects tables, pulls out key‑value pairs, and prints everything to the console.
@@ -332,11 +328,3 @@ public class OcrDemo
 - [How To Apply License In Aspose Ocr Step By Step C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [How To Enable Gpu For Aspose Ocr Step By Step Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

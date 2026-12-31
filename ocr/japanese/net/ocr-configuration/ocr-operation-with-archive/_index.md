@@ -46,10 +46,6 @@ url: /ja/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET を使用した ZIP アーカイブから OCR でテキストを抽出する方法
 
 ## はじめに
@@ -227,7 +223,7 @@ A: 各 `RecognitionResult` には `Confidence` プロパティ（0‑100 %）�
 
 ---
 
-**Last Updated:** 2026-08-17  
+**最終更新日:** 2026-08-17  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose
 
@@ -236,10 +232,3 @@ A: 各 `RecognitionResult` には `Confidence` プロパティ（0‑100 %）�
 - [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET でリストを使用したバッチ OCR 画像処理](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [画像からテキスト抽出 – Aspose.OCR の OCR 設定](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

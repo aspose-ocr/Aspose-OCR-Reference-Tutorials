@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF in C# – Converteer TIFF naar PDF
 url: /nl/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in C# – TIFF naar PDF converteren
 
 Heb je ooit een **create searchable PDF** nodig gehad van een gescand document maar wist je niet waar te beginnen? Je bent niet alleen. In veel kantoor‑automatiseringsprojecten is de eis om een multi‑page TIFF om te zetten naar een PDF die je kunt doorzoeken, kopiëren en indexeren.  
@@ -53,8 +49,6 @@ Geen externe services, geen ingewikkelde command‑line tools—gewoon pure C#�
 - Een multi‑page TIFF‑bestand (`multi_page.tif`) geplaatst in een bekende map.
 
 Dat is alles. Geen extra configuratie vereist.
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
 
 ## Stap 1 – Initialiseer de OCR‑engine (ocr engine c#)
 
@@ -198,8 +192,3 @@ We hebben alles behandeld wat je nodig hebt om **create searchable PDF** te make
 Voel je vrij om te experimenteren—verwissel het invoerformaat, probeer verschillende OCR‑talen, of stuur de PDF naar een document‑beheersysteem. De mogelijkheden zijn eindeloos als je weet hoe je **convert tiff to pdf** en **write pdf to file** programmatically kunt uitvoeren.
 
 Veel programmeerplezier, en moge je PDF's altijd doorzoekbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

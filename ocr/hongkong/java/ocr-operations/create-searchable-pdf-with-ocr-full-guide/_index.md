@@ -41,10 +41,6 @@ title: 使用 OCR 製作可搜尋的 PDF – 完整指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OCR 建立可搜尋 PDF – 完整指南
 
 是否曾需要從一批掃描圖像 **建立可搜尋 PDF**，卻不確定要調整哪些設定？你並非唯一遇到此問題的人——大多數開發者在輸出變成龐大且無法閱讀的檔案時，都會卡在同一個障礙。  
@@ -61,8 +57,6 @@ url: /zh-hant/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **Prerequisites** – 已安裝 Java 8 以上、相容的 OCR SDK（範例使用 ABBYY FineReader Engine API，但概念同樣適用於任何提供 `setOutputFormat` 與 `setPdfCompression` 的函式庫）。使用 IntelliJ IDEA 或 Eclipse 等 IDE 會更方便，但簡易文字編輯器亦可。
 
 ---
-
-![建立可搜尋 PDF 工作流程](image-placeholder.png "示意圖顯示從掃描圖像到最終 PDF 的建立可搜尋 PDF 流程")
 
 ## 步驟 1：將 OCR 引擎設定為 **建立可搜尋 PDF**
 
@@ -212,8 +206,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [辨識 PDF 文字 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [在 Aspose.OCR for Java 中 OCR 辨識 PDF 文件](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [將影像轉換為 PDF (C#) – 儲存多頁 OCR 結果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

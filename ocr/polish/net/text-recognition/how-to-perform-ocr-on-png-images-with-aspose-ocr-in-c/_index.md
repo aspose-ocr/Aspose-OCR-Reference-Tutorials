@@ -54,10 +54,6 @@ title: Jak wykonać OCR na obrazach PNG przy użyciu Aspose.OCR w C#
 url: /pl/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR na obrazach PNG przy użyciu Aspose.OCR w C#
 
 Jeśli potrzebujesz **jak wykonać OCR** na pliku PNG, ten przewodnik pokazuje dokładne kroki konwersji PNG na tekst przy użyciu Aspose.OCR. Niezależnie od tego, czy wyodrębniasz tekst cyrylicą ze skanowanych dokumentów, czy po prostu rozpoznajesz tekst ze zrzutów ekranu PNG, rozwiązanie działa od razu i wymaga tylko kilku linii kodu C#.
@@ -310,14 +306,8 @@ W tym samouczku nauczyłeś się, **jak wykonać OCR** na plikach PNG przy użyc
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i poznać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to Download Aspose.OCR Model and Extract Text from PNG in C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [How to Perform OCR in C# – Recognize Cyrillic Text with Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [How to Batch OCR in C# – Fast Way to Extract Text PNG Files](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

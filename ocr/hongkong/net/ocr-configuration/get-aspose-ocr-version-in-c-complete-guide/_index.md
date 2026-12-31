@@ -57,10 +57,6 @@ title: 取得 Aspose OCR 版本於 C# – 完整指南
 url: /zh-hant/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 Aspose OCR 版本（C#） – 完整指南
 
 有沒有想過如何在 .NET 專案中 **取得 Aspose OCR 版本**？也許你在排除版本不符的問題，或只是想記錄在生產環境中執行的確切函式庫版本。無論原因為何，你已經來到正確的地方。
@@ -285,8 +281,3 @@ namespace OcrVersionDemo
 - [如何使用 Aspose.OCR for .NET 取得 OCR 結果](/ocr/english/net/text-recognition/get-recognition-result/)
 - [使用 Aspose.OCR 以語言選擇擷取影像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何在 Aspose.OCR for .NET 中使用 List 批次 OCR 影像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

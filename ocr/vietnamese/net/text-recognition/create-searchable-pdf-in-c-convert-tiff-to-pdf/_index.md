@@ -22,10 +22,6 @@ title: Tạo PDF có thể tìm kiếm trong C# – Chuyển đổi TIFF sang PD
 url: /vi/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong C# – Chuyển TIFF sang PDF
 
 Bạn đã bao giờ cần **create searchable PDF** từ một tài liệu đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá văn phòng, yêu cầu là chuyển một tệp TIFF đa trang thành PDF mà bạn có thể tìm kiếm, sao chép và lập chỉ mục.  
@@ -51,8 +47,6 @@ Không có dịch vụ bên ngoài, không có công cụ dòng lệnh phức t�
 - Tệp TIFF đa trang (`multi_page.tif`) được đặt trong thư mục đã biết.
 
 Đó là tất cả. Không cần cấu hình thêm.
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
 
 ## Bước 1 – Khởi tạo OCR Engine (ocr engine c#)
 
@@ -198,8 +192,3 @@ Chúng tôi đã đề cập mọi thứ bạn cần để **create searchable P
 Hãy thoải mái thử nghiệm—thay đổi định dạng đầu vào, thử các ngôn ngữ OCR khác nhau, hoặc truyền PDF vào hệ thống quản lý tài liệu. Không gì là không thể khi bạn biết cách **convert tiff to pdf** và **write pdf to file** một cách lập trình.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

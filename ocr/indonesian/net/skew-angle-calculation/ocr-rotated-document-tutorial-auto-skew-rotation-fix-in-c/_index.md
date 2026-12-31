@@ -33,10 +33,6 @@ title: Tutorial OCR Dokumen Diputar – Perbaikan Skew dan Rotasi Otomatis di C#
 url: /id/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Dokumen OCR yang Diputar – Panduan Lengkap untuk Pengembang C#  
 
 Pernah menemukan **ocr rotated document tutorial** ketika formulir yang dipindai datang dalam posisi miring atau condong? Anda tidak sendirian. Gambar-gambar yang tidak rata itu dapat merusak ekstraksi teks yang bersih, tetapi kabar baiknya adalah Aspose OCR dapat meluruskan semuanya secara otomatis.  
@@ -262,8 +258,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [mode dokumen ocr – Deteksi Mode Area dalam Pengenalan Gambar OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

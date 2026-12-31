@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากรูป�
 url: /th/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากรูปภาพ – การสอน Java ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง PDF ที่ค้นหาได้** จากรูปสแกนแต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการอัตโนมัติรายงานค่าใช้จ่ายหรือการจัดเก็บดิจิทัล—ความสามารถในการแปลงภาพธรรมดาเป็น PDF ที่คุณสามารถค้นหาได้เป็นการเปลี่ยนเกม
@@ -189,10 +185,3 @@ Searchable PDF created.
 พร้อมก้าวต่อไปหรือยัง? ลองประมวลผลเป็นชุดของใบเสร็จสแกนหลาย ๆ ฉบับ, หรือผสานเวิร์กโฟลว์นี้กับทริกเกอร์คลาวด์สตอเรจ (AWS Lambda, Azure Functions) เพื่ออัตโนมัติการไหลของเอกสาร โอกาสไม่มีที่สิ้นสุด—ลองทดลองดู!
 
 หากเจออุปสรรคหรือมีไอเดียปรับปรุง แสดงความคิดเห็นด้านล่างได้เลย Happy coding!  
-
-![แผนภาพแสดงกระบวนการ: รูปภาพ → เครื่องมือ OCR → PDF ที่ค้นหาได้](image-placeholder.png "แผนผังการสร้าง searchable pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

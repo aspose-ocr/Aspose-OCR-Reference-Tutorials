@@ -7,10 +7,6 @@ weight: 21
 url: /ar/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص
 
 ## مقدمة
@@ -38,7 +34,6 @@ url: /ar/net/text-recognition/
 أطلق العنان لإمكانات التعرف الضوئي على الحروف في .NET باستخدام Aspose.OCR. قم باستخراج النص من ملفات PDF بسهولة ودمجها بسلاسة في تطبيقاتك. يوفر هذا البرنامج التعليمي دليلاً شاملاً للتعرف على النص في ملفات PDF، مما يضمن تجربة تكامل سلسة وفعالة.
 
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [How to perform OCR in C# – extract text from images](./how-to-perform-ocr-in-c-extract-text-from-images/)
 ### [كيفية التعرف الضوئي على PDF في C# – دليل كامل لاستخراج النص من ملفات PDF](./how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/)
@@ -615,10 +610,3 @@ url: /ar/net/text-recognition/
 
 ### [كيفية التعرف الضوئي على النص العربي في C# – دليل كامل](./how-to-ocr-arabic-in-c-complete-guide/)
 تعلم خطوة بخطوة كيفية التعرف على النص العربي باستخدام Aspose.OCR في تطبيقات C# لتحقيق دقة عالية وسهولة التكامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

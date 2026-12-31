@@ -32,10 +32,6 @@ title: Hur man OCR:ar handskrift i Python – Känn igen handskriven text
 url: /sv/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här OCR:ar du handskrift i Python – Känn igen handskriven text
 
 Har du någonsin funderat **hur man OCR:ar handskrift** direkt från ett foto av din anteckningsbok? Du är inte ensam. I många projekt—oavsett om du digitaliserar mötesprotokoll eller bygger en anteckningsapp—så är **att känna igen handskriven text** den saknade länken som förvandlar en rörig bild till sökbara data.
@@ -56,7 +52,7 @@ Innan vi dyker ner i koden, se till att du har:
 Du kan installera Aspose OCR‑biblioteket med pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Proffstips:** Om du arbetar i en virtuell miljö, aktivera den först (`python -m venv venv && source venv/bin/activate`) för att undvika att förorena dina globala site‑packages.
@@ -227,8 +223,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

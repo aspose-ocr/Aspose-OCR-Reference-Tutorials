@@ -24,10 +24,6 @@ title: Crear PDF buscable a partir de archivos escaneados usando Aspose OCR
 url: /es/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de archivos escaneados usando Aspose OCR
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de una pila de documentos escaneados pero no sabías por dónde empezar? No estás solo: muchos desarrolladores se topan con este obstáculo al construir pipelines de gestión documental. ¿La buena noticia? Con Aspose OCR puedes **convertir PDF escaneado**, añadir OCR y ajustar la calidad de imagen en solo unas pocas líneas de C#.
@@ -231,8 +227,3 @@ Acabamos de cubrir **cómo usar OCR** con Aspose para **crear PDF buscable** a p
 No dudes en dejar un comentario si encuentras algún obstáculo o descubres un ajuste ingenioso. ¡Feliz codificación y que disfrutes de esos PDFs instantáneamente buscables!
 
 ![Crear diagrama de flujo de PDF buscable que muestra motor OCR → configuración de idioma → opciones de guardado PDF → salida PDF buscable](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

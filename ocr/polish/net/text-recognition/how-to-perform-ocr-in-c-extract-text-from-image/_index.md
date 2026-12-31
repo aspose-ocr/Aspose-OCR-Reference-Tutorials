@@ -24,10 +24,6 @@ title: Jak wykonać OCR w C# – wyodrębnić tekst z obrazu
 url: /pl/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR w C# – wyodrębnić tekst z obrazu
 
 Jak wykonać OCR w C# to częste pytanie wśród programistów, którzy muszą **odczytywać tekst z obrazów**. W tym przewodniku przeprowadzimy Cię przez proces wyodrębniania tekstu z obrazu przy użyciu biblioteki `OcrEngine`, zamieniając obrazy w przeszukiwalne ciągi znaków w kilku linijkach kodu.  
@@ -248,8 +244,3 @@ Gotowy na kolejne wyzwanie? Spróbuj zamienić język na angielski, podać stron
 Masz pytania lub trudny obraz, który nie współpracuje? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![przykład wykonania OCR](images/ocr-example.png "przykład wykonania OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

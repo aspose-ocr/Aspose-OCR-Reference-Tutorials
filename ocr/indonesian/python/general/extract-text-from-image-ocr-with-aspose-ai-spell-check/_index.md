@@ -25,10 +25,6 @@ title: Ekstrak teks dari gambar – OCR dengan Aspose AI Spell‑Check
 url: /id/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks dari gambar – Panduan Lengkap OCR & Pemeriksaan Ejaan
 
 Pernah perlu **ekstrak teks dari gambar** tetapi tidak yakin perpustakaan mana yang memberikan kecepatan dan akurasi? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemrosesan faktur, digitalisasi struk, atau pemindaian kontrak—mendapatkan teks bersih yang dapat dicari dari sebuah gambar adalah tantangan pertama.
@@ -42,7 +38,7 @@ Pada akhir panduan ini Anda akan dapat **mengenali teks dari gambar faktur**, me
 ## Apa yang Anda Butuhkan
 
 - Python 3.9 atau lebih baru (kode menggunakan type hints tetapi bekerja pada versi 3.x sebelumnya)
-- Paket `aspose-ocr` dan `aspose-ai` (pasang via `pip install aspose-ocr aspose-ai`)
+- Paket `aspose-ocr` dan `aspose-ai` (pasang via `pip install aspose-ocr-python-net aspose-ai`)
 - GPU yang mendukung CUDA bersifat opsional; skrip akan beralih ke CPU jika tidak ada.
 - Contoh gambar, misalnya `sample_invoice.png`, ditempatkan di folder yang dapat Anda referensikan.
 
@@ -223,8 +219,3 @@ A: Sekitar 1,5 GB untuk versi terkuantisasi `q4_k_m`. Model ini di‑cache set
 Dalam tutorial ini kami menunjukkan cara **mengekstrak teks dari gambar** menggunakan Aspose OCR, mengonfigurasi model AI kecil, menerapkan post‑processor pemeriksaan ejaan, dan dengan aman **melepaskan sumber daya GPU**. Alur kerja mencakup semua hal mulai dari memuat gambar hingga membersihkan setelah selesai, memberi Anda pipeline yang handal untuk skenario **mengenali teks dari faktur**.
 
 Langkah selanjutnya? Coba ganti pemeriksaan ejaan dengan model ekstraksi entitas khusus
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

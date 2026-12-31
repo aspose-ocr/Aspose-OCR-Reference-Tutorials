@@ -56,10 +56,6 @@ title: إجراء التعرف الضوئي على الأحرف على صورة 
 url: /ar/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على صورة في جافا – استخراج النص من JPG
 
 هل تحتاج إلى **إجراء OCR على صورة** باستخدام جافا؟ أنت في المكان الصحيح. خلال الدقائق القليلة القادمة سترى كيف **تحمّل صورة للـ OCR**، وتضبط محركًا حديثًا، وأخيرًا **تستخرج النص من الصورة** ببضع أسطر فقط. لا مكتبات غامضة، لا إعدادات ثقيلة—فقط شفرة نظيفة قابلة للتنفيذ.
@@ -242,8 +238,6 @@ if (m.find()) {
 
 إليك البرنامج الكامل الذي يمكنك نسخه‑ولصقه في `OcrDemo.java`. يترجم ويعمل كما هو، بشرط أن يكون SDK الخاص بـ OCR في مسار الفئات الخاص بك.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -251,8 +245,3 @@ if (m.find()) {
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل بجافا](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة جافا باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何在 Java 中使用 OCR – 从多页 PDF 中提取文本
 url: /zh/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 从多页 PDF 中提取文本
 
 **如何使用 OCR** 在 Java 项目中？如果你曾经需要从 PDF 文件中提取文本，而不依赖 PDF 的内部文本层，那么你来对地方了。本教程将手把手演示一个完整、可直接运行的解决方案，**从 PDF 识别文本**、将 PDF 转换为文本，甚至只需一次调用即可处理 **OCR 多页 PDF**。
@@ -49,8 +45,6 @@ url: /zh/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 就这些——不需要额外的 OCR 引擎、无需本地二进制文件，只要一个 JAR 和许可证。
 
 ---
-
-![如何在 Java 中使用 OCR 示例](https://example.com/ocr-demo.png "如何在 Java 中使用 OCR – 过程的可视化概览")
 
 *图片 alt 文本：如何在 Java 中使用 OCR 示例 – 加载、识别、输出文本的可视化概览。*
 
@@ -213,8 +207,3 @@ System.out.println(json);
 如果遇到问题，Aspose 论坛是求助的好去处，API 参考文档也提供了本教程中使用的每个方法的详尽说明。
 
 祝编码愉快，尽情将顽固的扫描件转化为可搜索的文本吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 新增 java ocr maven 依賴以自動偵測
 url: /zh-hant/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新增 Java OCR Maven 依賴以實現自動偵測
 
 自動語言偵測在需要從包含多種文字腳本的影像中擷取文字時，可說是顛覆性技術——想像收據同時混合英文與俄文，或社群媒體迷因同時混用拉丁字母與西里爾字母。在 Java 中，Aspose OCR for Java 能自動辨識影像中出現的語言，讓你不必自行硬編語言設定。本教學示範一個 **java ocr example**，說明如何加入 **java ocr maven dependency**、啟用 **automatic language detection**、處理混合語言的 PNG，並將擷取的文字印出至主控台。完成後，你只需幾行程式碼即可 **convert png to text**。
@@ -273,10 +269,3 @@ A: 一份商業授權即可覆蓋所有環境（開發、測試、正式），�
 - [使用 Aspose Ocr Java 教學偵測影像語言](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Java 完整 OCR 範例：從影像擷取文字](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Java 批次影像 OCR：快速擷取 PNG 文字](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

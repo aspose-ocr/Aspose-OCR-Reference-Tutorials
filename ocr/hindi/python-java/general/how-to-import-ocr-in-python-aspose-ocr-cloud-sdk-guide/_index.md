@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Aspose OCR Cloud SDK का उपयोग करके Python में OCR को कैसे इम्पोर्ट करें।
   SDK को इंस्टॉल करना और उसका संस्करण जल्दी से दिखाना सीखें।
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK
@@ -30,10 +30,9 @@ schemas:
   - answer: Use `pip install asposeocrcloud==23.5.0` to lock to a particular **OCR
       SDK version**. Pinning versions helps with reproducible builds.
     question: What if I need a specific version of the SDK?
-  - answer: 'The cloud SDK sends images to Aspose’s servers for processing, so an
-      internet connection is required for OCR operations. Importing and version checking,
-      however, are purely local. ## Next Steps – Extending Your OCR Workflow Now that
-      you know **how to import OCR** and verify the library, you might wa'
+  - answer: The cloud SDK sends images to Aspose’s servers for processing, so an internet
+      connection is required for OCR operations. Importing and version checking, however,
+      are purely local.
     question: Can I use this SDK offline?
   type: FAQPage
 tags:
@@ -44,10 +43,6 @@ tags:
 title: Python में OCR को कैसे इम्पोर्ट करें – Aspose OCR क्लाउड SDK गाइड
 url: /hi/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR को कैसे इम्पोर्ट करें – पूर्ण चरण‑दर‑चरण गाइड
 
@@ -179,8 +174,3 @@ A: क्लाउड SDK छवियों को प्रोसेसिं�
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

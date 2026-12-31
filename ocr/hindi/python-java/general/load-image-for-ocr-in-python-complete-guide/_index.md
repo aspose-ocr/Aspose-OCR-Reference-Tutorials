@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python में OCR के लिए छवि कैसे लोड करें और Python शैली में छवि से टेक्स्ट
   निकालें, यह सीखें। यह चरण‑दर‑चरण ट्यूटोरियल दिखाता है कि OCR लाइब्रेरी को प्रभावी
   ढंग से कैसे उपयोग किया जाए।
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python
@@ -30,10 +30,6 @@ tags:
 title: Python में OCR के लिए इमेज लोड करना – पूर्ण मार्गदर्शिका
 url: /hi/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR के लिए इमेज लोड करना – पूर्ण गाइड
 
@@ -252,8 +248,3 @@ python ocr_demo.py
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

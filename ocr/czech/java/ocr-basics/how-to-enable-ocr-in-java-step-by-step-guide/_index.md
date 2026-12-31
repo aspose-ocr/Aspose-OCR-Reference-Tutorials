@@ -49,10 +49,6 @@ title: Jak povolit OCR v Javě – Kompletní tutoriál
 url: /cs/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit OCR v Javě – Kompletní tutoriál
 
 Už jste se někdy zamysleli **jak povolit OCR** v Java projektu, aniž byste si trhali vlasy? Nejste jediní. Vývojáři, kteří staví pipeline pro zpracování faktur nebo skenovací aplikace, neustále narazí na stejný problém: OCR engine funguje, ale text je plný překlepů, zejména u jazyků, které nejsou angličtina.  
@@ -243,11 +239,3 @@ Máte otázky nebo chcete sdílet své úpravy? Zanechte komentář níže a š�
 - [Rozpoznat text z obrázku s Aspose OCR kompletní Java OCR tutoriál](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Číst text z obrázku v Javě kompletní Aspose OCR průvodce](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Jak povolit GPU pro OCR v Javě rozpoznat text z obrázku](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

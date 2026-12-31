@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: mengenali teks tulisan tangan di Python menggunakan aocr – panduan langkah
   demi langkah untuk mengonversi catatan tulisan tangan dan melakukan OCR pada gambar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -46,10 +46,6 @@ tags:
 title: Mengenali Teks Tulisan Tangan di Python – Panduan OCR Lengkap
 url: /id/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # mengenali teks tulisan tangan di Python – Panduan OCR Lengkap
 
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

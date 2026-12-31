@@ -60,10 +60,6 @@ title: Sử dụng tất cả các lõi CPU trong Java – Đặt kích thước
 url: /vi/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử Dụng Tất Cả Các Nhân CPU Trong Java – Hướng Dẫn Toàn Diện Cấu Hình Thread Pool
 
 Bạn đã bao giờ tự hỏi làm thế nào để **sử dụng tất cả các nhân CPU** trong một ứng dụng Java mà không phải thiết kế phức tạp quá mức? Bạn không phải là người duy nhất. Khi bạn khởi chạy một worker nền hoặc một pipeline xử lý dữ liệu, số lượng thread mặc định thường để lại rất nhiều sức mạnh chưa được khai thác.  
@@ -261,8 +257,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

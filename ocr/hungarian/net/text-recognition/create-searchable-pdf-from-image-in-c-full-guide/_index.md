@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása képből C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása képből C#‑ban – Teljes útmutató
 
 Valaha szükséged volt már **kereshető PDF** fájlok létrehozására néhány beolvasott képből? Nem vagy egyedül – jogi csapatok, könyvelők és fejlesztők is szembesülnek ezzel a problémával, amikor papír szerződéseket akarnak olyan formába alakítani, amit Ctrl‑F‑el kereshetsz.  
@@ -228,8 +224,3 @@ Mindezt lefedtük, ami ahhoz szükséges, hogy **kereshető PDF** fájlokat hozz
 Próbáld ki a saját szerződéseiddel, számláiddal vagy bármely beolvasott dokumentummal. Ha már elsajátítottad ezt a folyamatot, könnyedén **konvertálhatsz beolvasott dokumentum** kötegeket, **kinyerheted a szöveget a beolvasásból**, és **végrehajthatod az OCR‑t a képen** bármilyen további adatfeldolgozási feladathoz.
 
 Ha elakadsz vagy ötleteid vannak a további automatizáláshoz, hagyj egy megjegyzést alább. Boldog kódolást, és élvezd a papírhalmok kereshető digitális eszközökké alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

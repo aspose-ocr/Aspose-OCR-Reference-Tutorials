@@ -49,10 +49,6 @@ title: Ekstrak teks dari gambar – konversi PNG ke teks dalam Java
 url: /id/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari gambar – konversi PNG ke teks dalam Java
 
 Pernah membutuhkan **extract text from image** tetapi tidak yakin pustaka mana yang memungkinkan Anda melakukannya tanpa banyak kerumitan? Anda bukan satu-satunya—para pengembang terus menanyakan, “Bagaimana cara mengonversi PNG ke teks dalam Java?” Kabar baiknya, Aspose OCR membuat seluruh proses terasa seperti berjalan di taman. Dalam panduan ini kami akan membahas **java ocr tutorial** lengkap, menunjukkan cara **load image for OCR**, dan menghasilkan teks yang bersih serta dapat dicari.
@@ -271,10 +267,3 @@ Selamat coding, dan semoga proyek Anda berikutnya penuh dengan teks bersih yang 
 - [Ekstrak Teks Dari Gambar Java Muat Gambar Untuk OCR](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Contoh Aspose OCR Java Mengonversi Gambar Ke Teks Cepat](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [OCR Gambar Batch Dalam Java Ekstrak Teks Dari File PNG Cepat](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

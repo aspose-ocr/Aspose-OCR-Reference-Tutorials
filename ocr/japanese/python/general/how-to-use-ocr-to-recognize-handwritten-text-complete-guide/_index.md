@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-28
 description: 画像内の手書きテキストを認識するためのOCRの使い方。手書きテキストの抽出、手書き画像の変換、そして迅速にきれいな結果を得る方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -19,10 +19,6 @@ tags:
 title: OCRを使って手書き文字を認識する方法 – 完全ガイド
 url: /ja/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 手書きテキストを認識するための OCR の使い方 – 完全ガイド
 
@@ -132,7 +128,7 @@ else:
 
 ## ビジュアル概要
 
-以下は、撮影したノートからクリーンなテキストへと変換するワークフローを示すプレースホルダー画像です。alt テキストには主要キーワードが含まれており、画像の SEO に有利です。
+以下は、撮影したノートからクリーンなテキストへと変換するワークフローを示すプレースホルダー画像です。
 
 ![手書きノート画像で OCR を使用する方法](/images/handwritten_ocr_flow.png "手書きノート画像で OCR を使用する方法")
 
@@ -214,8 +210,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 私たちは **how to use OCR**（OCR の使い方）で手書きテキストを認識し、抽出し、結果を使える文字列に整形する方法を示しました。完全なスクリプトはすぐに実行可能で、ワークフローはステップバイステップで説明され、一般的なエッジケースのチェックリストも用意しました。次の会議ノートの写真を撮り、スクリプトに投入すれば、機械が代わりに入力してくれます。  
 
 コーディングを楽しんで、ノートが常に読めますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Osadź czcionki w PDF – Twórz przeszukiwalne PDF-y z JPEG
 url: /pl/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w PDF – Tworzenie przeszukiwalnych PDF‑ów z JPEG
 
 Czy kiedykolwiek potrzebowałeś **osadzić czcionki w PDF** wygenerowanych ze skanowanych obrazów? Nie jesteś jedyny. Większość programistów napotyka problem, gdy powstały PDF wygląda dobrze na ich komputerze, ale po otwarciu gdzie indziej brakuje tekstu, ponieważ czcionki nie zostały osadzone.  
@@ -241,8 +237,3 @@ Omówiliśmy cały proces **osadzania czcionek w PDF** przy **rozpoznawaniu teks
 5. Zapisz przy użyciu skonfigurowanych opcji.
 
 Teraz możesz zintegrować ten przepływ z usługami webowymi, narzędziami desktopowymi lub zadaniami wsadowymi, które potrzebują **przekształcić obraz w przeszukiwalny PDF** w locie. Następnie możesz zbadać **jak tworzyć przeszukiwalne PDF** z wielostronicowych PDF‑ów lub PDF‑ów generowanych
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

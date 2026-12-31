@@ -21,10 +21,6 @@ title: C#에서 이미지의 텍스트를 인식하기 – 완전한 Aspose OCR 
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 텍스트 인식 – 완전한 Aspose OCR 튜토리얼
 
 이미지에서 텍스트를 **인식**하고 싶었지만, 속도와 정확성을 모두 제공하는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 끊임없이 “맞춤형 신경망을 작성하지 않고 스캔에서 텍스트를 추출하려면 어떻게 해야 할까?”라고 묻습니다. 좋은 소식은 Aspose OCR가 무거운 작업을 처리해 주며, GPU 확장을 사용하면 프로세스를 터보‑차징할 수 있다는 것입니다.
@@ -203,8 +199,3 @@ A: In most benchmarks Aspose OCR matches or exceeds Tesseract’s accuracy, espe
 다음 도전에 준비되셨나요? 이미지를 병렬로 배치 처리해 보거나, 언어 팩을 실험하거나, OCR 출력을 자연어 처리와 결합해 청구서를 자동 분류해 보세요. 가능성은 무한합니다—행복한 코딩 되세요!
 
 ![이미지에서 텍스트 인식](/images/ocr-sample.png "이미지에서 텍스트 인식 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

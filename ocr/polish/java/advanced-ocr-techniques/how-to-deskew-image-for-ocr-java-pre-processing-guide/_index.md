@@ -23,10 +23,6 @@ title: Jak prostować obraz do OCR – przewodnik przetwarzania wstępnego w Jav
 url: /pl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz dla OCR – przewodnik po przetwarzaniu wstępnym w Javie
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** pliki, które wychodzą ze skanera pod dziwnym kątem? Nie jesteś jedyny — wielu programistów napotyka ten problem, gdy próbują wyodrębnić tekst z dokumentów pełnych obrazów. Dobra wiadomość? Kilka linijek Javy i Aspose OCR pozwoli Ci wyprostować, odszumieć i uzyskać czysty tekst bez wysiłku.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Dlaczego to ważne:** `DeskewFilter` analizuje geometrię obrazu, szacuje kąt obrotu i obraca bitmapę z powrotem do poziomego horyzontu. Bez tego kroku większość silników OCR traktuje pochyłe litery jako zupełnie inne glify, co utrudnia twoje **poprawianie dokładności OCR**.
 
 > **Wskazówka:** Jeśli masz do czynienia z dokumentami, które mogą być do góry nogami, włącz flagę `setAutoRotate` w `DeskewFilter` (dostępną w nowszych wersjach Aspose). Automatycznie odwróci obraz o 180°, gdy będzie to potrzebne.
-
-![Diagram pokazujący przed i po obrocie – jak prostować obraz](https://example.com/deskew-diagram.png "przykład jak prostować obraz")
 
 *Tekst alternatywny obrazu: przykład jak prostować obraz*
 
@@ -176,8 +170,3 @@ Co dalej? Rozważ następujące rozszerzenia:
 Wypróbuj te pomysły, eksperymentuj z różnymi siłami filtrów i wkrótce będziesz miał solidny potok przetwarzania dla każdego projektu digitalizacji dokumentów.
 
 *Szczęśliwego kodowania! Jeśli napotkasz problem, zostaw komentarz poniżej — pomogę Ci dopasować parametry prostowania i odszumiania.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: OCR के साथ खोज योग्य PDF बनाएं – �
 url: /hi/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के साथ खोज योग्य PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **खोज योग्य PDF** बनाना पड़ा हो स्कैन की गई छवियों के बैच से, लेकिन सही सेटिंग्स नहीं पता थीं? आप अकेले नहीं हैं—अधिकांश डेवलपर्स वही समस्या का सामना करते हैं जब आउटपुट एक बड़ा, अपठनीय ब्लॉब बन जाता है।  
@@ -64,8 +60,6 @@ url: /hi/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **Prerequisites** – Java 8+ स्थापित, एक संगत OCR SDK (कोड ABBYY FineReader Engine API का उपयोग करता है, लेकिन अवधारणाएँ किसी भी लाइब्रेरी पर लागू होती हैं जो `setOutputFormat` और `setPdfCompression` प्रदान करती है)। IntelliJ IDEA या Eclipse जैसे IDE से काम आसान होगा, लेकिन साधारण टेक्स्ट एडिटर भी चल जाएगा।
 
 ---
-
-![खोज योग्य PDF वर्कफ़्लो बनाएं](image-placeholder.png "स्कैन की गई छवियों से अंतिम PDF तक खोज योग्य PDF प्रक्रिया दिखाने वाला डायग्राम")
 
 ## चरण 1: OCR इंजन को **Create Searchable PDF** पर सेट करें
 
@@ -215,8 +209,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [PDF टेक्स्ट पहचानें – Aspose.OCR for Java के साथ OCR ऑपरेशन्स](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java में PDF डॉक्यूमेंट्स की OCR पहचान](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Images को PDF C# में कन्वर्ट करें – मल्टी‑पेज OCR रिज़ल्ट सहेजें](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

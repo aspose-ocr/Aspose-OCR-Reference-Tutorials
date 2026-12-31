@@ -41,10 +41,6 @@ title: วิธีเปิดใช้งาน GPU ใน Java Inference Engi
 url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU ใน Java Inference Engine – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** สำหรับ Java inference engine ของคุณแต่ติดขัดที่ขั้นตอนการตั้งค่าหรือไม่? คุณไม่ได้เป็นคนเดียวในเรื่องนี้ ในหลายโครงการแมชชีนเลิร์นนิ่ง คอขวดมักเป็น CPU และการสลับไปใช้ GPU สามารถลดเวลาในการพยากรณ์ได้หลายวินาที—หรือแม้แต่หลายนาที  
@@ -209,8 +205,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

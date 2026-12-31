@@ -24,10 +24,6 @@ title: Spusťte OCR na obrázku pomocí Aspose v C# – Kompletní krok za kroke
 url: /cs/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku s Aspose v C# – Kompletní tutoriál
 
 Už jste někdy potřebovali **spustit OCR na obrázku**, ale nebyli jste si jisti, která knihovna vám poskytne okamžité výsledky? Nejste v tom sami – vývojáři neustále balancují předzpracování obrázků, jazykové balíčky a občas chybějící zdroje.  
@@ -164,7 +160,7 @@ Nyní jste nejen **spustili OCR na obrázku**, ale také vytvořili znovupoužit
 
 ## Vizuální reference
 
-Níže je zástupný snímek výstupu konzole. Alt text úmyslně obsahuje hlavní klíčové slovo pro SEO účely.
+Níže je zástupný snímek výstupu konzole.
 
 ![Spuštění OCR na obrázku – ukázkový výstup](example.png "Spuštění OCR na obrázku – výsledek v konzoli zobrazující rozpoznaný hindský text")
 
@@ -207,8 +203,3 @@ A: Rozhodně – jen se ujistěte, že je nainstalován balíček `libgdiplus`
 ---
 
 **Jste připraveni využít své nové OCR dovednosti?** Pořiďte si několik vícejazyčných značek, upravte vlastnost `Language` a sledujte, jak Aspose převádí obrázky na prohledávatelný text během několika sekund. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

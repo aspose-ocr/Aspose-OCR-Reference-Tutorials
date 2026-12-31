@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten en OCR uitvoeren in C# – Complete gids
 url: /nl/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten en OCR uitvoeren in C# – Complete gids
 
 Als je je ooit hebt afgevraagd **hoe een afbeelding rechtzetten** voordat je OCR uitvoert, ben je hier op de juiste plek. In deze tutorial lopen we door het verhogen van contrast, het laden van een afbeelding voor OCR, en uiteindelijk **tekst extraheren uit een scan** met Aspose OCR.  
@@ -214,8 +210,3 @@ Al deze bouwen voort op de kernconcepten die we hebben behandeld: **how to deske
 We hebben zojuist een complete, productie‑klare manier getoond om **how to deskew image** uit te voeren en OCR in C# te gebruiken. Door een deskew‑filter, een denoise‑stap, een contrast‑boost en een binarisator te combineren, krijg je een schone invoer die Aspose OCR betrouwbaar **extract text from scan** laat uitvoeren.  
 
 Probeer de code, pas de filterparameters aan voor je eigen documenten, en je zult zien hoe snel de herkenningsnauwkeurigheid verbetert. Vragen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

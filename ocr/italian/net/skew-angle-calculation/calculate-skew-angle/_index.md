@@ -57,10 +57,6 @@ url: /it/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Calcolare l'angolo di inclinazione per OCR
 
 Benvenuti nel mondo di Aspose.OCR per .NET, una potente libreria che consente di aggiungere **ocr image preprocessing** direttamente nei vostri progetti C#. In questo tutorial mostreremo **come correggere l'inclinazione di un'immagine** calcolando il suo angolo di inclinazione, un passaggio cruciale che migliora notevolmente **l'accuratezza dell'OCR**. Alla fine comprenderete l'intero flusso di lavoro, dal caricamento di un'immagine al recupero del valore di rotazione e alla sua applicazione al documento.
@@ -186,11 +182,10 @@ Congratulazioni! Ora sai **come correggere l'inclinazione di un'immagine** calco
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-05-24  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -201,8 +196,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [Tutorial di riconoscimento immagini C# – Calcolare l'angolo di inclinazione dallo stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Come usare OCR – Calcolare l'angolo di inclinazione da URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Preelaborare immagini OCR con i filtri Aspose.OCR per .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

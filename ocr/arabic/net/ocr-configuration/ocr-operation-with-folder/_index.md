@@ -69,12 +69,6 @@ url: /ar/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصور باستخدام عملية OCR على المجلدات
 
 ## مقدمة
@@ -230,10 +224,3 @@ Console.WriteLine("OCROperationWithFolder executed successfully");
 - [كيفية معالجة مجموعة من الصور باستخدام OCR مع List في Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [استخراج النص من الصور – إعدادات OCR مع Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

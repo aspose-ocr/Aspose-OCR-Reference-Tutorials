@@ -57,10 +57,6 @@ title: 'Aspose Nasıl Kullanılır: Görüntüyü OCR ile HTML''ye Dönüştürm
 url: /tr/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Nasıl Kullanılır: Görüntüyü OCR ile HTML'ye Dönüştürme
 
 Hiç **Aspose nasıl kullanılır** sorusunu aklınıza getirip taranmış bir resmi düzenli HTML'e dönüştürmeyi düşündünüz mü? Belki bir dergi sayfası, bir fiş ya da el yazısı bir notunuz var ve metni ve düzeni web yayıncılığı için korumanız gerekiyor. İyi haber şu ki, özel bir ayrıştırıcı yazmanıza ya da düşük‑seviye görüntü işleme ile uğraşmanıza gerek yok—Aspose.OCR bu işi sizin yerinize yapıyor.
@@ -263,17 +259,10 @@ Deneyin, ayarları ince ayarlayın ve Aspose'un resimleri web‑hazır içeriğe
 
 ---
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

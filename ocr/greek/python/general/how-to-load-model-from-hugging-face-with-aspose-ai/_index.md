@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μάθετε πώς να φορτώνετε μοντέλο από το Hugging Face με το Aspose AI και
   να ορίζετε επίπεδα GPU για ταχύτερη εκτέλεση. Πλήρες παράδειγμα Python με εξήγηση
   βήμα‑βήμα.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -52,10 +52,6 @@ tags:
 title: Πώς να φορτώσετε μοντέλο από το Hugging Face με το Aspose AI
 url: /el/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Φορτώσετε Μοντέλο από το Hugging Face με το Aspose AI
 
@@ -260,8 +256,3 @@ Model response:
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Ρυθμίσετε την Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας το Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

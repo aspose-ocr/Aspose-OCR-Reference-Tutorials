@@ -29,10 +29,6 @@ title: แปลงข้อความจากภาพด้วย Java OCR 
 url: /th/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Java OCR – คู่มือเต็ม
 
 เคยต้องการ **จดจำข้อความจากภาพ** แต่ไม่แน่ใจว่า Java API ตัวไหนจะจัดการกับรูปภาพหลายภาษาได้? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอการสแกนหลายภาษา, ใบเสร็จ, หรือป้ายที่ไม่สามารถกำหนดภาษาเดียวได้.
@@ -212,8 +208,3 @@ Bonjour le monde!
 - [วิธีทำ OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [จดจำข้อความในภาพด้วย Aspose OCR – คำแนะนำเต็มสำหรับ Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

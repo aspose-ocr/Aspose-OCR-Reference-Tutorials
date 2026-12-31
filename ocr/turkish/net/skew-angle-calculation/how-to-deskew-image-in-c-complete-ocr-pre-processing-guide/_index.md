@@ -24,10 +24,6 @@ title: C#'ta Görüntüyü Düzleştirme – Tam OCR Ön İşleme Rehberi
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Nasıl Düzeltiriz – Tam OCR Ön İşleme Kılavuzu
 
 Bir OCR motoruna vermeden önce **how to deskew image** dosyalarını nasıl düzelteceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Tarama belgeleri genellikle eğik, gürültülü veya düşük‑kontrastlıdır ve bu, herhangi bir metin‑tanıma girişimini bozar.  
@@ -240,8 +236,3 @@ Aspose.OCR kullanarak **how to deskew image** konusunu ele aldık, tam bir **pre
 Sonraki adımlar? Farklı filtre güçleriyle denemeler yapın, saf siyah‑beyaz çıktı için bir `BinarizationFilter` ekleyin veya temizlenmiş görüntüyü sonraki bir NLP boru hattına besleyin. Aynı desen makbuzlar, pasaportlar ve tarihi belgeler için de işe yarar.  
 
 Diğer dillerde veya çerçevelerde **how to use OCR** hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

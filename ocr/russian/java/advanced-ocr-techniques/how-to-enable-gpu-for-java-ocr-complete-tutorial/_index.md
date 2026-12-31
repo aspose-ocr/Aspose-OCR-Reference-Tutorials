@@ -23,10 +23,6 @@ title: как включить GPU для Java OCR — Полный учебни
 url: /ru/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как включить gpu для Java OCR – Полный учебник
 
 Когда‑то задавались вопросом **how to enable gpu**, пытаясь извлечь текст из изображения? Если вам приходилось запускать OCR на сканах высокого разрешения и наблюдать, как процессор «запирается», вы не одиноки. В этом руководстве мы пройдём **java ocr tutorial**, который не только покажет, как извлечь текст, но и продемонстрирует самый быстрый способ **recognize text image java**‑стиля, включив экспериментальную поддержку GPU.
@@ -230,8 +226,3 @@ Aspose OCR работает с потоками изображений, поэт
 Что дальше? Попробуйте обработать пакет изображений в цикле, поэкспериментируйте с разными языками или объедините это с Apache Tika для автоматической индексации извлечённого текста. Возможности безграничны, когда вы сочетаете ускоренный GPU OCR с другими Java‑библиотеками.
 
 Есть вопросы о **how to extract text** из сложных изображений или хотите узнать больше о трюках **recognize text image java**? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

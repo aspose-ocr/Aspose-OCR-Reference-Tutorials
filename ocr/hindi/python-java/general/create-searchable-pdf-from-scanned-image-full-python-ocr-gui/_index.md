@@ -31,10 +31,6 @@ title: स्कैन की गई छवि से खोज योग्य 
 url: /hi/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए इमेज से सर्चेबल PDF बनाएं – पूर्ण Python OCR गाइड
 
 क्या आपने कभी सोचा है कि **सर्चेबल PDF** कैसे बनाएं स्कैन की गई तस्वीर से, बिना महंगे सॉफ़्टवेयर के भुगतान किए? आप अकेले नहीं हैं। कई कार्यालयों में, PDFs केवल फ्लैट इमेज के रूप में आते हैं—खोजने में कठिन, कॉपी‑पेस्ट असंभव, और अनुपालन ऑडिट के लिए एक दुःस्वप्न। अच्छी खबर? कुछ ही पंक्तियों के Python कोड से आप उस स्थिर PNG को पूरी तरह सर्चेबल PDF में बदल सकते हैं, और प्रक्रिया उतनी ही आसान है जितनी आप सोचते हैं।
@@ -56,8 +52,6 @@ OCR का कोई पूर्व अनुभव आवश्यक नह�
 ## सर्चेबल PDF – अवलोकन
 
 नीचे उन चरणों का एक हाई‑लेवल फ्लोचार्ट है जिन्हें हम लागू करेंगे।  
-
-![सर्चेबल PDF वर्कफ़्लो डायग्राम](https://example.com/flowchart.png "सर्चेबल PDF वर्कफ़्लो डायग्राम")
 
 *Alt text: सर्चेबल PDF वर्कफ़्लो डायग्राम जिसमें इंजन इनिशियलाइज़ेशन, इमेज लोड, OCR रिकग्निशन, PDF कन्वर्ज़न, और फ़ाइल राइट शामिल हैं।*
 
@@ -276,8 +270,3 @@ python create_searchable_pdf.py
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

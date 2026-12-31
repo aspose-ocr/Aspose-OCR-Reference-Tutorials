@@ -24,10 +24,6 @@ title: كيفية قراءة الإيصال في C# – دليل كامل لاس
 url: /ar/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الإيصال في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تقرأ صور الإيصالات** برمجيًا؟ ربما تبني تطبيقًا لتتبع النفقات وتحتاج إلى استخراج بنود الفاتورة من صورة إيصال بقالة. في تجربتي، أكبر نقطة ألم هي تحويل صورة JPEG الضبابية إلى بيانات منظمة يمكنك استخدامها فعليًا. الخبر السار؟ ببضع أسطر من C# و Aspose OCR يمكنك **استخراج النص من الصورة**، ثم **تحويل الصورة إلى JSON** بطريقة تبدو تقريبًا سحرية.
@@ -269,8 +265,3 @@ namespace ReceiptReaderDemo
 - **استبدال Aspose OCR** بمحرك آخر (Tesseract، Microsoft Azure OCR) إذا كانت الرخصة تشكل عائقًا—فقط حافظ على نمط “تحميل ملف صورة C#”.
 
 لا تتردد في التجربة، وكسر الأشياء، ثم العودة إلى هنا لتحديث معلوماتك. إذا واجهت أي عائق، المجتمع (ومنتديات Aspose) مكان رائع لطرح الأسئلة. برمجة سعيدة، واستمتع بتحويل تلك الإيصالات الورقية إلى بيانات نظيفة قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

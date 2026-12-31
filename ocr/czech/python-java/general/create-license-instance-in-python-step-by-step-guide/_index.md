@@ -45,10 +45,6 @@ title: Vytvoření licenční instance v Pythonu – krok za krokem
 url: /cs/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření instance licence v Pythonu – Kompletní průvodce nastavením
 
 Potřebujete **vytvořit instanci licence** pro Aspose OCR v Pythonu? Jste na správném místě. V tomto tutoriálu vám také ukážeme, jak **nastavit cestu k licenci** tak, aby SDK vědělo, kde najít váš soubor `.lic`.
@@ -71,7 +67,7 @@ Předchozí zkušenost s Aspose OCR není vyžadována, stačí funkční instal
 Než budeme moci **vytvořit instanci licence**, musí být knihovna nainstalována. Otevřete terminál a spusťte:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Tip:** Pokud používáte virtuální prostředí (vysoce doporučeno), nejprve jej aktivujte. To udrží vaše závislosti přehledné a zabrání konfliktům verzí.
@@ -235,8 +231,3 @@ Máte otázky ohledně nasazení, Dockeru nebo správy více licencí? Zanechte 
 - [Aspose OCR tutoriál – optické rozpoznávání znaků](/ocr/english/)
 - [Jak nastavit licenci a ověřit Aspose.OCR licenci v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

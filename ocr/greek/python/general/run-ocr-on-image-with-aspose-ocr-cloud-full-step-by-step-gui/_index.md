@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Μάθετε πώς να εκτελείτε OCR σε εικόνα, να κατεβάζετε αυτόματα το μοντέλο
   Hugging Face, να καθαρίζετε το κείμενο OCR και να διαμορφώνετε το μοντέλο LLM σε
   Python χρησιμοποιώντας το Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - download hugging face model
@@ -23,10 +23,6 @@ tags:
 title: Εκτελέστε OCR σε εικόνα με το Aspose OCR Cloud – Πλήρης οδηγός βήμα‑προς‑βήμα
 url: /el/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε εικόνα – Πλήρης οδηγός Aspose OCR Cloud
 
@@ -214,8 +210,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 Αλλάξτε την τιμή `gpu_layers`, αντικαταστήστε το μοντέλο ή προσθέστε το δικό σας prompt. Ο ουρανός είναι το όριο, και ο κώδικας που έχετε τώρα είναι η πλατφόρμα εκτόξευσης.
 
 Καλό προγραμματισμό, και οι έξοδοι OCR σας να είναι πάντα καθαροί! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C# OCR 教學：從圖像（WebP、相片）提取文字 – 快速指南
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 從圖片 (WebP、相片) 提取文字
 
 有沒有需要 **從圖片檔案提取文字**，卻不知道在 C# 該從哪裡開始？也許你手上有 WebP 截圖、收據的 JPEG，或是掃描的 PDF 頁面，只想取得裡面的文字。這篇 **c# OCR 教學** 會一步步示範完整、可直接執行的範例，讀取相片中的文字、處理 WebP 及其他現代格式，並將圖片轉換成純文字——只需幾行程式碼。
@@ -238,8 +234,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - 使用 **Tesseract** 進行 **將圖片轉換成文字** 的跨平台方案。
 - 先將 **PDF 轉成圖片**，再 **從 PDF 提取文字**。
 - **批次 OCR** 實作
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

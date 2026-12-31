@@ -56,10 +56,6 @@ url: /hu/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az OCR licencet és ellenőrizzük Java-ban
 
 ## Bevezetés
@@ -206,19 +202,12 @@ A: Igen, amennyiben a licencfájl be van másolva a konténer képfájlba vagy k
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR 24.11 for Java  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java használatával](/ocr/java/ocr-basics/)
 - [Szövegkép felismerése Aspose OCR teljes Java OCR oktatóval](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

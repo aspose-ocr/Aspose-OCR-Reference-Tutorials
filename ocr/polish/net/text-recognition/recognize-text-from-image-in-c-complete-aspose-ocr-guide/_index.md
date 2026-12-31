@@ -24,10 +24,6 @@ title: Rozpoznawanie tekstu z obrazu w C# – Kompletny przewodnik po Aspose OCR
 url: /pl/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Pełny samouczek C# Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawania tekstu z obrazu**, ale nie byłeś pewien, która biblioteka zapewni wiarygodne wyniki? Nie jesteś sam. Niezależnie od tego, czy masz do czynienia ze skanowanymi fakturami, historycznymi plikami DJVU, czy prostym zrzutem ekranu PNG, wyodrębnienie dokładnych znaków może przypominać odszyfrowywanie starożytnego pisma.
@@ -220,8 +216,3 @@ Następnie możesz zbadać:
 - Użycie konwersji PDF od Aspose do przekształcenia wyodrębnionego tekstu w przeszukiwalne PDFy.
 
 Spróbuj, dostosuj DPI, eksperymentuj z różnymi formatami obrazów i pozwól silnikowi OCR wykonać ciężką pracę za Ciebie. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

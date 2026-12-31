@@ -20,10 +20,6 @@ title: 在 C# 中從圖像提取文字 – 離線 OCR 範例
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 離線 OCR 範例
 
 是否曾需要 **從圖像中提取文字**，卻被依賴網路的 API 卡住？你並不孤單。許多開發者在 OCR 服務嘗試於執行時下載語言包時會碰壁，尤其在受限環境中。
@@ -214,8 +210,3 @@ dotnet run
 歡迎自行調整程式碼、加入更多語言，或將輸出寫入資料庫。只要掌握了載入圖像以進行 OCR 以及辨識護照樣式照片文字的基礎，便可無限發揮。
 
 有任何問題或想分享自己的調整嗎？歡迎在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

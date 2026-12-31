@@ -23,10 +23,6 @@ title: c# OCR-handledning – Extrahera hindi‑text från PNG‑kvitton
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extrahera Hindi-text från PNG-kvitton
 
 Har du någonsin undrat hur man **läser text från PNG**-filer i en C#-applikation? Kanske har du en massa Hindi-kvitton och behöver hämta beloppen automatiskt. Det är precis vad den här c# ocr‑tutorialen handlar om—att omvandla en bild till sökbar text med bara några rader kod.
@@ -182,8 +178,6 @@ if (amountMatch.Success)
 
 ## Bildillustration
 
-![c# ocr tutorial läser Hindi-text från PNG‑kvitto](https://example.com/placeholder-image.png "c# ocr tutorial – läs text från png‑kvitto")
-
 *Skärmbilden visar ett Hindi‑kvitto före och efter OCR‑konvertering.*
 
 ## Sammanfattning: Vad vi gick igenom
@@ -206,8 +200,3 @@ Om du är nyfiken på någon av dessa, kolla in våra guider om **convert image 
 ### Lycka till med kodandet!
 
 Känn dig fri att lämna en kommentar om du stöter på problem, eller dela hur du har utökat denna **c# ocr tutorial** i dina egna projekt. Kom ihåg, OCR är bara första steget—ren data är där den verkliga magin händer. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

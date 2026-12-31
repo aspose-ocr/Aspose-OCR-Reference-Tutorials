@@ -24,10 +24,6 @@ title: كيفية تمكين OCR في جافا باستخدام Aspose – دل�
 url: /ar/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين OCR في Java – دليل خطوة‑بخطوة كامل
 
 هل تساءلت يومًا **كيف تمكّن OCR** في تطبيق Java الخاص بك دون قضاء أيام في البحث عبر وثائق الـ API؟ أنت لست الوحيد. يواجه معظم المطورين عقبة عندما يحتاجون إلى **التعرف على النص من صورة** — خاصةً ملفات PNG الكبيرة — مع الحفاظ على أداء مقبول.  
@@ -226,12 +222,3 @@ Hello World
 هل أنت مستعد للخطوة التالية؟ جرّب معالجة مجلد كامل من PNGs، جرب حزم لغات مختلفة، أو صلّ ناتج OCR إلى فهرس بحث. السماء هي الحد عندما تتقن الأساسيات.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا، وسنساعدك على حلها معًا. برمجة سعيدة!  
-
-
-
-![كيفية تمكين OCR illustration](https://example.com/placeholder-image.png "كيفية تمكين OCR في Java باستخدام Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

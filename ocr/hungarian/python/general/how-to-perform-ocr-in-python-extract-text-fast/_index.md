@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan végezhet OCR-t Pythonban, és egyszerűen kinyerheti
   a szöveget képből, beolvashatja a szöveget szkennelésből, vagy kinyerheti a szöveget
   számláról egy egyszerű OcrEngine segítségével.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Hogyan hajtsunk végre OCR-t Pythonban – Gyors szövegkivonás
 url: /hu/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan végezzünk OCR-t Pythonban – Szöveg gyors kinyerése
 
@@ -227,8 +223,3 @@ Most már van egy szilárd, vég‑től‑végig megoldásod arra, **hogyan vég
 Mi a következő? Próbálj meg egy fájlkészletet egy ciklusba betáplálni, kísérletezz különböző nyelvekkel, vagy csatlakoztasd a kimenetet egy PDF‑generáló könyvtárhoz, hogy kereshető PDF‑eket hozz létre. A lehetőségek végtelenek, és a most látott kód egy stabil kiindulópont.
 
 Van kérdésed egy konkrét fájlformátummal kapcsolatban, vagy segítségre van szükséged a biztonsági küszöbök finomhangolásához? Írj egy megjegyzést alább – szívesen segítek finomhangolni az OCR‑csővezetékedet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

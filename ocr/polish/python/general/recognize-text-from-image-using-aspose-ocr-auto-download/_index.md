@@ -34,10 +34,6 @@ title: Rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR – automatyczne po
 url: /pl/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR – kompletny przewodnik
 
 Kiedykolwiek potrzebowałeś **rozpoznawać tekst z obrazu**, ale wyniki OCR wyglądają jak chaotyczny bałagan? Nie jesteś jedyny. W wielu rzeczywistych projektach surowy wynik pomija interpunkcję, miesza liczby lub po prostu nie radzi sobie z niskiej jakości skanami.  
@@ -60,7 +56,7 @@ Nie wymagana jest wcześniejsza znajomość modeli uczenia maszynowego; wystarcz
 Na początek potrzebujesz biblioteki, która komunikuje się z silnikiem OCR. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 To pojedyncze polecenie pobiera podstawowe pliki binarne OCR **oraz** opcjonalny runtime inferencji AI. Jeśli używasz systemu Windows, możesz potrzebować pakietu Visual C++ redistributable — zazwyczaj już obecnego na większości maszyn deweloperskich.
@@ -100,17 +96,9 @@ Jeśli ścieżka do pliku jest nieprawidłowa, otrzymasz wyraźny błąd `FileNo
 
 Tutaj dzieje się magia. Przełączając kilka właściwości, instruujesz Aspose, aby pobrał najnowszy model Qwen2.5‑3B‑Instruct z Hugging Face przy pierwszym uruchomieniu. Kolejne uruchomienia będą korzystać z zapisanej kopii, więc po początkowym pobraniu nie ma dodatkowego obciążenia sieci.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

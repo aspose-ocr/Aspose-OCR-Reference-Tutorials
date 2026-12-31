@@ -25,10 +25,6 @@ title: Cara Mengaktifkan OCR di Java dengan Aspose – Panduan Lengkap Langkah d
 url: /id/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan OCR di Java – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan OCR** di aplikasi Java Anda tanpa menghabiskan hari menggali dokumentasi API? Anda bukan satu-satunya. Kebanyakan pengembang menemui kebuntuan ketika mereka perlu **mengenali teks dari gambar**—terutama PNG berukuran besar—sementara tetap menjaga kinerja yang dapat diterima.  
@@ -211,10 +207,3 @@ Kami telah membahas **bagaimana cara mengaktifkan OCR** di Java menggunakan Aspo
 Siap untuk langkah selanjutnya? Coba proses seluruh folder PNG, bereksperimen dengan paket bahasa yang berbeda, atau alirkan output OCR ke indeks pencarian. Tidak ada batasan setelah Anda menguasai dasar-dasarnya.
 
 Ada pertanyaan atau mengalami masalah? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!  
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

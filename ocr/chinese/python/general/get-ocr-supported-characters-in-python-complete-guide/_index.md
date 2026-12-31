@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 aocr 库快速获取 OCR 支持的字符。了解如何列出 OCR 字符、设置语言以及在 Python 中调试 OCR 引擎。
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python
@@ -43,10 +43,8 @@ schemas:
   - answer: 'Absolutely. Use `ord(ch)` inside a list comprehension: ```python code_points
       = [hex(ord(ch)) for ch in supported_chars] ```'
     question: Can I get the Unicode code point for each character?
-  - answer: 'aocr includes an `ARABIC` enum. The character list will contain Arabic
-      glyphs, but you may need to enable RTL rendering in your downstream UI. ---
-      ## Conclusion You now know **how to get OCR supported characters** using the
-      aocr library in Python, how to switch between **supported OCR languages**, a'
+  - answer: aocr includes an `ARABIC` enum. The character list will contain Arabic
+      glyphs, but you may need to enable RTL rendering in your downstream UI.
     question: What about right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: 在 Python 中获取 OCR 支持的字符 – 完整指南
 url: /zh/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 获取 Python 中 OCR 支持的字符 – 完整指南
 
@@ -282,8 +276,3 @@ A: aocr 包含 `ARABIC` 枚举。字符列表会包含阿拉伯字形，但在�
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

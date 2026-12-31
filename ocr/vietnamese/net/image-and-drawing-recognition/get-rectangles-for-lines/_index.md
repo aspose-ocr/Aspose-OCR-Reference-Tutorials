@@ -10,10 +10,6 @@ url: /vi/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích bố cục OCR – Lấy các hình chữ nhật dòng từ hình ảnh
 
 ## Giới thiệu
@@ -151,10 +147,3 @@ Chúc mừng! Bạn đã thành công **lấy các hình chữ nhật dòng OCR*
 **Cập nhật lần cuối:** 2026-02-22  
 **Kiểm tra với:** Aspose.OCR 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Rozpoznání textu v ROI pomocí Aspose OCR – Java tutoriál
 url: /cs/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu v ROI pomocí Aspose OCR – Java tutoriál
 
 Už jste někdy potřebovali **rozpoznat text v ROI**, ale nebyli jste si jisti, jak izolovat jen tu část, na kterou vám záleží? Nejste v tom sami. Ať už vytahujete pole jména ze skenovaného formuláře nebo sériové číslo z etikety, zaměření OCR na konkrétní oblast šetří čas a zvyšuje přesnost.
@@ -184,8 +180,3 @@ Vyzkoušejte to s vlastními formuláři, upravte souřadnice a brzy budete auto
 - [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extrahovat text z obrázku Java pomocí Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Převést obrázek na text – rozpoznat text z obrázku a získat obdélníky oblastí textu](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

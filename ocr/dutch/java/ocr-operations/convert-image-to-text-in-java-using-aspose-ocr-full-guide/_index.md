@@ -30,10 +30,6 @@ title: Afbeelding naar tekst converteren in Java met Aspose OCR – volledige gi
 url: /nl/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren in Java met Aspose OCR – Volledige Gids
 
 Heb je je ooit afgevraagd hoe je **afbeelding naar tekst** kunt **converteren** zonder te worstelen met low‑level beeldverwerkingstrucs? Je bent niet de enige. Veel ontwikkelaars komen vast te zitten wanneer ze tekst moeten extraheren uit gescande bestanden of grote TIFF‑documenten, vooral wanneer de bron afkomstig is van een stream in plaats van een simpel bestandspad.  
@@ -222,18 +218,10 @@ Wat nu? Probeer de OCR‑engine te voeden met PDF’s, experimenteer met taalins
 
 Heb je vragen of een lastige afbeelding die niet wil meewerken? Laat een reactie achter hieronder, en happy coding! 
 
-![Diagram dat de stroom van afbeeldingsbestand → InputStream → OcrEngine → Tekstoutput laat zien – afbeelding naar tekst converteren](https://example.com/convert-image-to-text-diagram.png "diagram van afbeelding naar tekst stroom")
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe tekst uit tiff extraheren met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Afbeelding naar Tekst Converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

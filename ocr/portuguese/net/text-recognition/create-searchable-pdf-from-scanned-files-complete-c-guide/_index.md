@@ -64,10 +64,6 @@ title: Criar PDF pesquisável a partir de arquivos escaneados – Guia completo 
 url: /pt/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie PDF pesquisável a partir de arquivos escaneados – Guia completo em C#
 
 Já precisou **criar PDF pesquisável** a partir de uma pilha de documentos escaneados, mas não sabia por onde começar? Você não está sozinho. Em muitos fluxos de trabalho de escritório, converter um PDF escaneado em um pesquisável é o elo que transforma imagens estáticas em texto editável e indexável.  
@@ -259,19 +255,10 @@ Teste, ajuste o DPI, troque os pacotes de idioma ou canalize o texto extraído p
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo ou quiser compartilhar suas próprias melhorias. Boa codificação!  
 
-![Diagrama de fluxo para criar PDF pesquisável](https://example.com/images/searchable-pdf-flow.png "Diagrama de fluxo para criar PDF pesquisável")
-
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como fazer OCR de PDF em .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Converter imagens em PDF C# – Salvar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Reconhecer texto de PDF – Operações OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

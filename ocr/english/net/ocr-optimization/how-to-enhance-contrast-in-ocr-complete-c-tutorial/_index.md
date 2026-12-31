@@ -22,10 +22,6 @@ title: How to Enhance Contrast in OCR – Complete C# Tutorial
 url: /net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enhance Contrast in OCR – Complete C# Tutorial
 
 Ever wondered **how to enhance contrast** in OCR so that a blurry scan suddenly becomes crystal‑clear? You're not alone. In many real‑world projects, a modest contrast boost can be the difference between a garbled string and perfectly readable text.  
@@ -233,8 +229,3 @@ We’ve walked through **how to enhance contrast** in an OCR pipeline, demonstra
 Feel free to experiment—tweak the filter parameters, swap in other Aspose filters, or integrate this code into a larger document‑ingestion service. The concepts you’ve learned here are portable to any .NET OCR scenario, whether you’re scanning receipts, processing passports, or building a searchable archive.
 
 Got more questions? Drop a comment, try the next tutorial on “Batch OCR with Aspose”, or explore the official Aspose.OCR documentation for advanced features like language packs and custom dictionaries. Happy coding, and enjoy the newfound clarity in your OCR results!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

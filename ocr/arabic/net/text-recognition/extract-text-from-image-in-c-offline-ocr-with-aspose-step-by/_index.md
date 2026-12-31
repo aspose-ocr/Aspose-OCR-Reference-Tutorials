@@ -24,10 +24,6 @@ title: استخراج النص من صورة في C# – OCR غير متصل ب�
 url: /ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة في C# – OCR دون اتصال باستخدام Aspose
 
 هل احتجت يومًا إلى **استخراج النص من صورة** لكنك كنت قلقًا من تأخر الشبكة أو قيود الترخيص؟ لست وحدك. يواجه العديد من المطورين جدارًا عندما يحاولون تشغيل OCR على خادم لا يتوفر على اتصال بالإنترنت، خاصةً عندما يحتوي المصدر على أحرف إنجليزية وعربية.
@@ -247,8 +243,3 @@ class Program
 - دمج ناتج OCR مع **Entity Framework** لتخزين البيانات المستخرجة في قاعدة بيانات.
 
 برمجة سعيدة، وتذكر: أفضل نتائج OCR تبدأ بصور نظيفة والموارد اللغوية المناسبة. إذا واجهت أي مشكلة، اترك تعليقًا أدناه—أنا سعيد بالمساعدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

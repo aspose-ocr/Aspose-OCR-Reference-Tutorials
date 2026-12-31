@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: حمّل نموذج GGUF في بايثون بسرعة باستخدام Aspose AI، وتعرّف على كيفية
   زيادة حجم سياق النموذج أثناء تكوين نموذج Hugging Face لتحقيق الأداء الأمثل.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size
@@ -54,17 +54,11 @@ title: تحميل نموذج GGUF في بايثون – تكوين نموذج Hu
 url: /ar/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل نموذج GGUF في بايثون – تكوين نموذج Hugging Face
 
 هل تساءلت يوماً كيف **load GGUF model python** دون الحاجة إلى أدوات سطر أوامر غامضة؟ لست وحدك. في كثير من المشاريع، العقبة الأكبر هي تشغيل ملف GGUF مضغوط بكفاءة على جهاز محلي، خاصة عندما تحتاج إلى نافذة سياق أكبر للمطالبات الطويلة.  
 
 في هذا الدرس سنستعرض الخطوات الدقيقة لتحميل نموذج GGUF في بايثون باستخدام Aspose AI SDK، **increase model context size**، ونوضح لك **how to configure hugging face model** بحيث تستخرج كل توكن ممكن من وحدة معالجة الرسومات الخاصة بك. لا إطالة، مجرد مثال كامل قابل للتنفيذ يمكنك نسخه‑ولصقه اليوم.
-
-![Load GGUF model python diagram](placeholder.png "Load GGUF model python diagram")
 
 ## ما ستبنيه
 
@@ -216,8 +210,3 @@ scattering, gives the sky its characteristic blue hue during daylight.
 - [كيفية ضبط الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية استخراج نص الصورة باستخدام لغة معينة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

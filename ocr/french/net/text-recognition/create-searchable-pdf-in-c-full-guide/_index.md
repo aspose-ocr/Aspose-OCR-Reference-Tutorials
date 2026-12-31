@@ -24,10 +24,6 @@ title: Créer un PDF consultable en C# – Guide complet
 url: /fr/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable en C# – Guide complet
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'un livre numérisé mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Dans de nombreux projets — archives juridiques, bibliothèques de recherche, ou simplement la prise de notes personnelle — transformer un PDF raster en un PDF consultable est une compétence indispensable.  
@@ -42,8 +38,6 @@ Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre 
 - Conseils pour gérer les documents multilingues et les pièges courants.  
 
 Pas de prérequis compliqués — juste .NET 6 (ou ultérieur) et une licence Aspose OCR (l'essai gratuit suffit pour les tests). Plongeons‑y.
-
-![Exemple de création de PDF consultable](https://example.com/image.png "Exemple de création de PDF consultable")
 
 ## Prérequis
 
@@ -205,8 +199,3 @@ Nous venons de montrer comment **créer des PDF consultables** en C# de bout en 
 Etapes suivantes ? Essayez d'ajouter des polices personnalisées pour améliorer la précision de l'OCR, ou intégrez le flux de travail dans une API web afin que les utilisateurs puissent télécharger des scans et recevoir instantanément des PDF consultables. Vous pouvez également explorer d'autres composants Aspose comme `Aspose.PDF` pour fusionner, scinder ou tamponner des PDF après l'OCR.
 
 Bon codage, et que vos PDF soient toujours consultables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak używać OCR w C# – szybko wyodrębniaj tekst z paragonów
 url: /pl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak używać OCR w C# – Szybko wyodrębniaj tekst z paragonów
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby wyciągnąć dane prosto ze zdjęcia paragonu spożywczego? Nie jesteś jedyny. W wielu aplikacjach małych firm wąskim gardłem jest przekształcenie rozmytego PNG w ustrukturyzowany tekst, z którym naprawdę można pracować.  
@@ -52,8 +48,6 @@ Po zakończeniu będziesz mieć samodzielny program, który wyodrębnia tekst z 
 * Przykładowy obraz paragonu – `receipt.png` działa, ale każdy popularny format rastrowy się sprawdzi.  
 
 Jeśli już je masz, świetnie – zanurzmy się.
-
-![przykład użycia OCR](https://example.com/ocr-receipt.png "przykład użycia OCR")
 
 ## Krok 1: Zainstaluj Aspose.OCR i utwórz nowy projekt
 
@@ -229,8 +223,3 @@ A: Uruchom pętlę `Parallel.ForEach` i używaj jednego obiektu `OcrEngine` – 
 
 **Q: Czy to działa z mobilnymi zdjęciami zrobionymi pod kątem?**  
 A: Silnik zawiera podstawowe prostowanie, ale przy mocno nachylonych obrazach warto najpierw przetworzyć je przy użyciu biblioteki do przetwarzania obrazów (np. OpenCV), aby wyprostować paragon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

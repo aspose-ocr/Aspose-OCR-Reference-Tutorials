@@ -44,10 +44,6 @@ title: OCR‑regio van belang – Tekst extraheren uit een rechthoek in Python
 url: /nl/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Tekst extraheren uit rechthoek in Python
 
 Heb je je ooit afgevraagd hoe je **ocr region of interest** een specifiek deel van een gescande factuur kunt verwerken zonder de hele pagina aan de engine te voeren? Je bent niet de eerste die naar een wazige bon staart en zich afvraagt: “Hoe haal ik het bedrag eruit dat ergens rechtsonder staat?” Het goede nieuws is dat je de OCR‑bibliotheek precies kunt vertellen waar hij moet kijken, waardoor zowel snelheid als nauwkeurigheid enorm toenemen.
@@ -224,16 +220,8 @@ Nu je de basis onder de knie hebt, overweeg het uitbreiden van de workflow: voeg
 
 Als je tegen een probleem aanloopt, laat dan een reactie achter—veel succes met OCRen!
 
-![ocr region of interest voorbeeld](https://example.com/ocr_roi_example.png "ocr region of interest voorbeeld")
-
-
 ## Wat kun je hierna leren?
 
 - [Hoe tekst uit afbeelding te extraheren door rechthoeken voor OCR voor te bereiden](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Tekst uit afbeelding extraheren Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

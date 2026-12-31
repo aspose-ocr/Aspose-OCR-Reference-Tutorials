@@ -24,10 +24,6 @@ title: Cách Sử Dụng Aspose – Trích Xuất Văn Bản Từ PDF Bằng C# 
 url: /vi/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose – Trích Xuất Văn Bản Từ PDF trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **how to use Aspose** để lấy văn bản ra từ một PDF nhưng không biết bắt đầu từ đâu? Theo kinh nghiệm của tôi, rào cản lớn nhất không phải là thư viện mà là việc xác định đúng thứ tự các lời gọi để có được văn bản sạch, có thể tìm kiếm được từ mọi trang. Hướng dẫn này sẽ cho bạn thấy cách sử dụng engine OCR của Aspose để **extract text from PDF**, sau đó **convert PDF to txt** chỉ với vài dòng C#.
@@ -218,10 +214,3 @@ Chúng ta đã đề cập **how to use Aspose** để đọc một PDF đa tran
 Từ đây bạn có thể thử nghiệm xử lý theo lô, cài đặt ngôn ngữ, hoặc truyền chuỗi đã trích xuất vào các phân tích downstream. Mẫu này có thể mở rộng, và vì mã tự chứa, bạn có thể copy‑paste nó vào bất kỳ ứng dụng console .NET hoặc dịch vụ nền nào.
 
 Có câu hỏi về việc xử lý PDF được mã hoá hoặc tích hợp với Aspose.PDF cho các tệp nội dung hỗn hợp? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

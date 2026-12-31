@@ -52,10 +52,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Tutorial – Uitgebreide Gidsen & Voorbeelden
 
 ## Inleiding
@@ -146,11 +142,3 @@ A: Pre‑process het beeld (binarisatie, ruisverwijdering), bereken en corrigeer
 - [Tekst herkennen in afbeelding met Aspose Ocr volledige Java Ocr tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe licentie instellen en Aspose.OCR-licentie verifiëren in Java](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

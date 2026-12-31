@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何在扫描的PDF上使用OCR，提取PDF文本，运行PDF的OCR，并在几步内将扫描的PDF转换为可搜索的文件。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -20,10 +20,6 @@ tags:
 title: 如何使用 OCR – 用 Python 从 PDF 中提取文本
 url: /zh/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 OCR – 使用 Python 从 PDF 中提取文本
 
@@ -222,8 +218,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![如何使用 OCR 示例](/images/ocr_workflow.png "如何使用 OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

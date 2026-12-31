@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Futtassa a modellt CPU-n, és tanulja meg csökkenteni a GPU memóriahasználatot
   az Aspose AI GPU rétegeinek konfigurálásával. Lépésről lépésre útmutató kódrészletekkel.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -42,10 +42,6 @@ tags:
 title: Modell futtatása CPU-n – GPU memóriahasználat csökkentése az Aspose AI-val
 url: /hu/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Modell futtatása CPU-n – GPU memóriahasználat csökkentése az Aspose AI-val
 
@@ -206,8 +202,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Aspose OCR útmutató – optikai karakterfelismerés](/ocr/english/)
 - [Szöveg kinyerése képből Aspose OCR-rel – lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR-elj képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

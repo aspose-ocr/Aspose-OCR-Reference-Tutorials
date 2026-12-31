@@ -43,10 +43,6 @@ title: Étapes de prétraitement OCR en C# – Améliorez la précision avec Asp
 url: /fr/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Étapes de prétraitement OCR en C# – Améliorez la précision avec Aspose.OCR
 
 Vous êtes‑vous déjà demandé comment obtenir les **étapes de prétraitement OCR** correctement du premier coup ? Si vous avez déjà fixé un texte illisible après avoir fourni une photo inclinée à un moteur OCR, vous connaissez la douleur. La bonne nouvelle ? Une poignée d'astuces de prétraitement peut **améliorer la précision OCR** de façon spectaculaire, et vous pouvez les implémenter en quelques lignes de C#.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'une image C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Définir le nombre de threads pour améliorer la précision OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Calculer l'angle d'inclinaison pour le prétraitement d'image OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

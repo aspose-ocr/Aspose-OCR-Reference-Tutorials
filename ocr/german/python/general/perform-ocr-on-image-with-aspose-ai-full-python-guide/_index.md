@@ -50,10 +50,6 @@ title: OCR auf Bild mit Aspose AI durchführen – Vollständiger Python‑Leitf
 url: /de/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Vollständiges Python‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **OCR auf Bild**‑Dateien ausführen kann, ohne sich mit Dutzenden von Bibliotheken herumzuschlagen? Meiner Erfahrung nach besteht das Hauptproblem meist darin, eine rohe OCR‑Engine zu jonglieren und dann den verrauschten Output zu bereinigen. Zum Glück macht Aspose OCR für Python in Kombination mit seinem KI‑Post‑Processor die gesamte Pipeline zum Kinderspiel.
@@ -77,7 +73,7 @@ Keine externen Dienste, keine API‑Schlüssel – nur ein paar Zeilen Python un
 - Python 3.8 oder neuer (der Code verwendet Typ‑Hints, diese sind jedoch optional).  
 - `aspose-ocr` und `aspose-ai` Pakete über `pip` installiert.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - Ein Beispielbild (PNG, JPG oder TIFF), das Sie irgendwo referenzieren können, z. B. `sample_invoice.png`.  
 - (Optional) Eine CUDA‑fähige GPU und die entsprechenden Treiber, wenn Sie **GPU‑Beschleunigung** wünschen.
@@ -262,16 +258,9 @@ Sie sollten die rohen und bereinigten Ausgaben in der Konsole sehen.
 
 ## Conclusion
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild extrahieren mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

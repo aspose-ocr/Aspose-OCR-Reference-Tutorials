@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF z obrázku s OCR – průvodce C#
 url: /cs/net/text-recognition/create-searchable-pdf-from-image-with-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku s OCR – C# průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného obrázku? S Aspose OCR to můžete udělat během několika řádků, bez nutnosti těžkých knihoven. V tomto tutoriálu **převedeme obrázek na PDF**, přidáme **vrstvu OCR textu** a nakonec **zapíšeme PDF bajty do souboru**, takže získáte standardem vyhovující dokument PDF/A‑2b, který uživatelé skutečně mohou prohledávat.
@@ -188,8 +184,3 @@ Všechny tyto možnosti staví na stejném základním vzoru, který jsme probí
 *Připraveni převést své naskenované archivy na prohledávatelná PDF? Vezměte kód, nasměrujte jej na své obrázky a nechte Aspose udělat těžkou práci. Šťastné programování!*
 
 ![Příklad vytvoření prohledávatelného PDF](/images/create-searchable-pdf.png "Ilustrace prohledávatelného PDF vygenerovaného z obrázku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

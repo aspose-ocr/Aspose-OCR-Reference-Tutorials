@@ -10,12 +10,6 @@ url: /cs/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu PDF pomocí Aspose.OCR pro Java
 
 ## Úvod

@@ -24,10 +24,6 @@ title: Προεπεξεργασία εικόνας για OCR – Βελτιώσ
 url: /el/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία Εικόνας για OCR – Ένα Πλήρες Tutorial σε C#
 
 Έχετε ποτέ χρειαστεί να **προεπεξεργαστείτε εικόνα για OCR** αλλά δεν ήσασταν σίγουροι ποια φίλτρα κάνουν πραγματική διαφορά; Δεν είστε μόνοι—οι σαρωμένες σελίδες είναι συχνά στραβές, με κηλίδες ή απλώς πολύ θορυβώδεις, και αυτό επηρεάζει οποιαδήποτε μηχανή OCR.  
@@ -138,8 +134,6 @@ Thank you for your business!
 
 Αν το κείμενο φαίνεται ακατάληπτο, ελέγξτε ξανά την ανάλυση της αρχικής σάρωσης (300 dpi είναι ένα καλό σημείο εκκίνησης) και σκεφτείτε να ρυθμίσετε τη δύναμη του `DenoiseFilter`.
 
-![προεπεξεργασία εικόνας για OCR παράδειγμα](https://example.com/images/preprocess-ocr.png "προεπεξεργασία εικόνας για OCR παράδειγμα")
-
 *Η παραπάνω εικόνα απεικονίζει μια προβολή πριν‑και‑μετά μιας σαρωμένης σελίδας μετά την εφαρμογή των τριών φίλτρων.*
 
 ## Πρόσθετες Συμβουλές για Αφαίρεση Θορύβου από Αρχεία Σάρωσης
@@ -170,8 +164,3 @@ Thank you for your business!
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να τροφοδοτήσετε την έξοδο σε έναν CSV writer, να την σπρώξετε σε ευρετήριο αναζήτησης, ή πειραματιστείτε με άλλα φίλτρα Aspose όπως `ContrastFilter` ή `SharpenFilter`. Ο ουρανός είναι το όριο όταν συνδυάζετε αξιόπιστη προεπεξεργασία με μια ισχυρή μηχανή OCR.
 
 Καλό κώδικα, και εύχομαι οι σαρώσεις σας να είναι πάντα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

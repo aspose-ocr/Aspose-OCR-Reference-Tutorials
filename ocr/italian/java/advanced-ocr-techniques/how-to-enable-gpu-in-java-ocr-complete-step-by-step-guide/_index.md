@@ -56,10 +56,6 @@ title: Come abilitare la GPU in Java OCR – Guida completa passo passo
 url: /it/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU in Java OCR – Guida completa passo‑passo
 
 Ti sei mai chiesto **come abilitare la GPU** per il riconoscimento ottico dei caratteri in Java? Non sei l'unico—gli sviluppatori chiedono continuamente, “Posso rendere l'OCR più veloce senza riscrivere tutto?” La risposta breve è sì, e quella lunga è proprio qui. In questo tutorial percorreremo un **java ocr example** che **estrae testo da file JPEG**, **converte l'immagine in testo**, e sfrutta **GPU accelerated OCR** per risultati rapidissimi.
@@ -238,8 +234,6 @@ Cosa fare dopo? Prova ad aggiungere pacchetti linguistici, sperimenta con divers
 
 Hai altre domande sull'OCR accelerato da GPU o hai bisogno di aiuto per regolare le impostazioni? Lascia un commento, e buona programmazione! 
 
-![Come abilitare la GPU in un esempio OCR Java](https://example.com/images/gpu-ocr-java.png "Come abilitare la GPU in OCR Java")
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -247,8 +241,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo dalle immagini – Nozioni di base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Converti immagine in testo in Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Come eseguire OCR su testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

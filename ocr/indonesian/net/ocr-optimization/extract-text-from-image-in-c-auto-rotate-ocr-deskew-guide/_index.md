@@ -23,10 +23,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan OCR Auto‑Rotate & Deskew
 url: /id/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Panduan Auto‑Rotate OCR & Deskew
 
 Pernahkah Anda perlu **ekstrak teks dari gambar** tetapi file-nya datang dengan sudut yang aneh? Ini adalah masalah umum—terutama ketika Anda menangani faktur yang dipindai, kwitansi yang difoto, atau PDF yang miring. Kabar baiknya, Anda tidak perlu menulis algoritma rotasi khusus sendiri. Dengan menggunakan fitur *auto rotate OCR* bawaan Aspose OCR, Anda dapat membiarkan mesin meluruskan gambar dan kemudian **ekstrak teks dari gambar** dalam satu langkah mulus.  
@@ -212,8 +208,3 @@ Kami baru saja mendemonstrasikan cara **ekstrak teks dari gambar** di C# sambil 
 Silakan bereksperimen dengan batch yang lebih besar, bahasa yang berbeda, atau bahkan mengintegrasikan output ke PDF yang dapat dicari. Langit adalah batasnya setelah mesin OCR menangani pekerjaan berat untuk Anda.
 
 **Siap meningkatkan alur dokumen Anda?** Ambil kode, arahkan ke pemindaian Anda sendiri, dan saksikan sudut rotasi menghilang. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 使用 Java 对图像进行 OCR – GPU 加速的文本提取
 url: /zh/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 GPU 加速进行图像 OCR
 
 是否曾需要 **对图像文件进行 OCR**，却不知从何入手？你并不孤单——许多开发者在第一次尝试从扫描的收据或 PNG 截图中提取文字时都会遇到同样的难题。
@@ -204,8 +200,3 @@ TOTAL           $8.30
 祝编码愉快，愿你的收据永远可读！  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

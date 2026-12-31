@@ -20,10 +20,6 @@ title: 如何使用 Aspose 與 Hugging Face 執行 OCR – 完整指南
 url: /zh-hant/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 與 Hugging Face 執行 OCR – 完整指南
 
 有沒有想過 **如何在一堆掃描文件上執行 OCR**，卻不需要花上數小時調整設定？你並不孤單。在許多專案中，開發者需要快速 **從掃描中辨識文字**，卻常因模型下載與後處理卡關。
@@ -33,13 +29,11 @@ url: /zh-hant/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-gu
 ## 需要的環境
 
 - Python 3.8+（程式碼使用 f‑string，較舊版本無法執行）
-- `aspose-ocr` 套件（透過 `pip install aspose-ocr` 安裝）
+- `aspose-ocr` 套件（透過 `pip install aspose-ocr-python-net` 安裝）
 - 首次下載模型時需要網路連線  
 - 一個放置影像掃描檔的資料夾（`.png`、`.jpg` 或 `.tif`）
 
 就這些——不需要額外的二進位檔，也不需要手動調整模型。現在就開始吧。
-
-![如何執行 OCR 示例](https://example.com/ocr-demo.png "如何執行 OCR 示例")
 
 ## 步驟 1：匯入 Aspose OCR 類別並設定環境
 
@@ -171,8 +165,3 @@ ocr_engine.dispose()
 ---
 
 *祝開發順利！若遇到問題，歡迎在下方留言或查閱 Aspose OCR 文件，了解更深入的設定選項。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

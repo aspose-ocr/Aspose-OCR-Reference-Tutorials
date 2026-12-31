@@ -53,10 +53,6 @@ title: Hogyan hajtsuk végre az image to text műveletet Java-ban az Aspose OCR 
 url: /hu/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre képből szöveg konvertálást Java-ban az Aspose OCR segítségével
 
 Ha **image to text java** funkcióra van szükséged, és szeretnéd megtudni, milyen nyelvet tartalmaz a kép, az Aspose OCR egyszerűvé teszi a feladatot. Ebben az útmutatóban megtanulod, hogyan konfiguráld a motort, engedélyezd az automatikus nyelvfelismerést, nyerj ki kereshető szöveget egy PNG‑ből, és szerezd meg a felismert nyelvkódot – mindezt anélkül, hogy saját gépi tanulási modellt írnál.
@@ -157,9 +153,9 @@ Boldog kódolást, és legyenek az OCR csővezetékeid mindig pontosak!
 ![detect language image example](detect-language-image.png "detect language image example")
 [detect language image example](detect-language-image.png "detect language image example")
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-29  
+**Tesztelve:** Aspose OCR for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
@@ -328,10 +324,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

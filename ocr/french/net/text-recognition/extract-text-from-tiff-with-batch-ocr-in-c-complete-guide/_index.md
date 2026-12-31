@@ -25,10 +25,6 @@ title: Extraire du texte d’un TIFF avec OCR par lots en C# – Guide complet
 url: /fr/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir de TIFF – Guide complet du traitement par lots OCR
 
 Vous avez déjà eu besoin d'**extraire du texte à partir de fichiers TIFF** mais vous êtes resté bloqué au niveau du traitement par lots ? Vous n'êtes pas seul. Dans de nombreux projets d'automatisation de documents, gérer des dizaines d'images TIF haute résolution peut rapidement devenir un goulot d'étranglement—surtout lorsque vous souhaitez un retour en temps réel sur la progression.  
@@ -247,8 +243,3 @@ Nous venons de démontrer comment **extraire du texte à partir de fichiers TIFF
 À partir d’ici, vous pouvez intégrer la sortie dans des bases de données, générer des PDF recherchables, ou alimenter des pipelines NLP en aval. Le ciel est la limite—expérimentez avec les paramètres de langue, les réglages DPI et l’exécution parallèle pour adapter la solution à votre charge de travail spécifique.
 
 Des questions ou des retours sur votre personnalisation du lot ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: تحميل ملف الصورة واستخراج نص الإيصال با�
 url: /ar/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف الصورة واستخراج نص الإيصال باستخدام OCR على وحدة معالجة الرسومات (GPU) في C#
 
 هل احتجت يوماً إلى **تحميل ملف الصورة** واستخراج النص الدقيق من إيصال ولكن شعرت بأنك عالق في خطوة الـ OCR؟ لست وحدك. في العديد من التطبيقات الواقعية—متتبعات النفقات، أنظمة الجرد، أو حتى الروبوتات البسيطة التي تمسح الإيصالات—يمكن أن تكون القدرة على قراءة صورة الإيصال بسرعة عاملاً مغيراً للعبة.  
@@ -234,8 +230,3 @@ gpuEngine.Language = OcrLanguage.French;
 الآن بعد أن أتقنت الأساسيات، فكر في استكشاف:
 
 * **تحسين دقة OCR** – جرّب `gpuEngine.RecognitionOptions` مثل `EnableDeskew` أو `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

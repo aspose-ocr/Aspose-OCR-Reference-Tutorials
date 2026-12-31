@@ -48,10 +48,6 @@ title: 使用 C# 對圖像執行 OCR – 完整逐步指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像執行 OCR – 完整逐步指南
 
 有沒有想過如何在不使用笨重 GUI 的情況下 **對圖像執行 OCR**？你並不是唯一有此需求的人。無論是數位化收據、從掃描表單中提取資料，或只是需要將 PNG 轉換為可搜尋的文字，幾行 C# 程式碼就能完成工作。
@@ -230,8 +226,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [透過在 OCR 中準備矩形來提取圖像文字的方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [提取圖像文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

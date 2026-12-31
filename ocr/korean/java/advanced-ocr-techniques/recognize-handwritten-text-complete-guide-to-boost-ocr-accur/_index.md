@@ -49,10 +49,6 @@ title: 이미지에서 OCR을 실행하고 손글씨 텍스트를 인식하는 �
 url: /ko/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 실행 및 손글씨 텍스트 인식 방법
 
 사진에서 **손글씨 텍스트를 인식**해야 했지만 계속 의미 없는 결과가 나왔던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 수집 앱, 메모 앱, 혹은 아카이브 도구와 같은 많은 프로젝트에서 손글씨 OCR은 움직이는 표적을 쫓는 느낌일 수 있습니다.  
@@ -297,11 +293,6 @@ A: 생산 환경 배포에는 OCR 공급업체의 상용 라이선스가 필요�
 **테스트 환경:** Example OCR Library 3.2.1 (Java)  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -320,11 +311,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java 예제 이미지에서 텍스트 인식 Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Java에서 이미지 전처리 OCR 정확도 향상 텍스트 추출](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Java에서 OCR을 위한 GPU 활성화 방법 이미지에서 텍스트 인식](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

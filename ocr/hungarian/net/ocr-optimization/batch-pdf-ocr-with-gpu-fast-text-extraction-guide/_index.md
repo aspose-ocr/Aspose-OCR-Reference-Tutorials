@@ -23,10 +23,6 @@ title: Kötegelt PDF OCR GPU-val – Gyors szövegkivonási útmutató
 url: /hu/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch PDF OCR GPU-val – Gyors szövegkinyerési útmutató
 
 Szükséged van **batch PDF OCR GPU-val** futtatására, hogy felgyorsítsd a nagyméretű dokumentumfeldolgozást? Ebben az útmutatóban megmutatjuk, hogyan **nyerheted ki a szöveget PDF** fájlokból az Aspose.OCR **GPU‑gyorsított OCR** motorjával. Akár több ezer számlát kezelsz, akár jogi archívumokat szkennelsz, az OCR nyelv beállítása és a GPU aktiválása perceket – vagy akár órákat – takaríthat meg a munkádból.
@@ -224,8 +220,6 @@ dotnet run
 
 A karakterek számát és a generált `.txt` fájlokat a PDF‑ek mellett kell látnod.
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *Kép alt szöveg: **Batch PDF OCR GPU-val** feldolgozási diagram, amely a PDF → GPU OCR → Szöveg kimenetet mutatja.*
 
 ## Következő lépések és kapcsolódó témák
@@ -243,8 +237,3 @@ Most már elsajátítottad a **batch PDF OCR GPU-val** használatát, megtanulta
 Próbáld ki a saját adathalmazodon – finomítsd a nyelvi listát, kísérletezz különböző GPU eszközökkel, vagy csomagold a logikát egy háttérszolgáltatásba. A határ a csillagos ég, ha a nagy teljesítményű OCR‑t a modern .NET eszközökkel kombinálod.
 
 Van kérdésed, vagy olyan szélsőséges esetbe ütköztél, amit itt nem tárgyaltunk? Hagyj megjegyzést vagy nyiss egy hibajegyet az Aspose fórumon. Boldog kódolást, és legyen az OCR futtatásod gyors és hibamentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

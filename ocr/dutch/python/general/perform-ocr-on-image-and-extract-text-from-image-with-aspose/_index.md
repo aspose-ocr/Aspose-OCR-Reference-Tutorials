@@ -33,10 +33,6 @@ title: Voer OCR uit op afbeelding en extraheer tekst uit afbeelding met Aspose
 url: /nl/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on image and extract text from image with Aspose
 
 Als je **perform OCR on image** bestanden in Python moet verwerken, toont deze gids een complete end‑to‑end oplossing. Met Aspose OCR samen met de Aspose AI post‑processor kun je betrouwbaar **extract text from image** bestanden extraheren en de ruwe OCR‑output verbeteren met een lichtgewicht taalmodel.
@@ -65,7 +61,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Installeer de SDK met:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Stap 1: Perform OCR on image
@@ -241,16 +237,3 @@ Je weet nu hoe je **perform OCR on image** bestanden kunt verwerken met Aspose�
 * OCR uitvoeren om ruwe tekst te verkrijgen.
 * (Optioneel) een lichtgewicht Hugging Face‑model configureren.
 * Een
-
-## Wat moet je hierna leren?
-
-De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

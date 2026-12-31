@@ -47,10 +47,6 @@ title: Tworzenie przeszukiwalnego PDF w Pythonie – Kompletny przewodnik krok p
 url: /pl/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF w Pythonie – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego paragonu, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka tę samą przeszkodę, gdy po raz pierwszy próbują zamienić zdjęcie tekstu w PDF, który naprawdę można przeszukiwać.  
@@ -285,11 +281,5 @@ Masz własny pomysł, którym chciałbyś się podzielić? Dodaj komentarz, fork
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Ekstrak teks dari PNG – Panduan OCR Paralel untuk Pengakuan Gambar Batc
 url: /id/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari PNG – Panduan OCR Paralel untuk Pengolahan Gambar Batch
 
 Pernahkah Anda perlu **mengekstrak teks dari PNG** tetapi terjebak pada titik di mana satu gambar membutuhkan waktu lama untuk diproses? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemindai faktur, digitalisasi struk, atau alat arsip—kecepatan sangat penting, dan memproses setiap PNG satu per satu tidak cukup.  
@@ -58,7 +54,7 @@ Dengan membuat thread untuk setiap file, kita membiarkan sistem operasi menjadwa
 Langkah pertama—mari kita pasang pustaka OCR ke sistem Anda.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Baris tunggal itu mengunduh biner Aspose OCR terbaru beserta binding Python-nya. Jika Anda mengalami kesalahan izin, coba tambahkan `--user` atau gunakan lingkungan virtual.
@@ -273,8 +269,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -20,10 +20,6 @@ title: Asposeの使い方：画像から手書き文字を認識する
 url: /ja/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方: 画像から手書き文字を認識する方法
 
 写真の中にある**手書きのメモ**を読み取りたくても、どこから始めればよいか分からないことはありませんか？あなたは一人ではありません—開発者は常に、ぼやけた会議のスケッチを検索可能なテキストに変換しようと格闘しています。良いニュースは？この作業に**Aspose の使い方**はかなりシンプルで、特に Python 用の Aspose OCR ライブラリを使えば簡単です。
@@ -34,7 +30,7 @@ url: /ja/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 以上（コードは f‑strings を使用しているため、古いバージョンでは動作しません）
 - 有効な Aspose OCR ライセンスまたは一時的な評価キー（Handwritten パッケージは別途アドオンです）
-- `pip install aspose-ocr` でインストールした `aspose-ocr` パッケージ
+- `pip install aspose-ocr-python-net` でインストールした `aspose-ocr` パッケージ
 - 手書きメモがはっきり写っているサンプル画像（`meeting.jpg`）
 
 これらに心当たりがなくても慌てないでください—パッケージのインストールと体験キーの取得はわずか1分で完了します。
@@ -47,7 +43,7 @@ url: /ja/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -176,8 +172,3 @@ if __name__ == "__main__":
 ---
 
 ![Aspose OCR の使用例](/images/aspose-ocr-handwriting.png "Aspose OCR を使って手書きメモを読み取る方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

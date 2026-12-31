@@ -50,10 +50,6 @@ title: C#로 이미지 OCR 수행 – 완전 단계별 가이드
 url: /ko/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 이미지 OCR 수행 – 완전 단계별 가이드
 
 무거운 GUI 없이 **이미지에서 OCR 수행**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 영수증을 디지털화하거나 스캔된 양식에서 데이터를 추출하거나 단순히 PNG를 검색 가능한 텍스트로 바꾸고 싶을 때, 몇 줄의 C# 코드만으로 작업을 마칠 수 있습니다.
@@ -233,8 +229,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tạo Excel từ Hình ảnh với Aspose OCR – Hướng dẫn từng b
 url: /vi/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ Hình ảnh với Aspose OCR – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo Excel từ hình ảnh** nhưng không chắc thư viện nào có thể xử lý bảng một cách đáng tin cậy? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng chuyển một biên lai đã quét hoặc biểu đồ xuất từ PDF thành một bảng tính gọn gàng.  
@@ -243,8 +239,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử nối quy trình này với
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *Chú thích hình ảnh: Tệp Excel được tạo ra phản ánh chính xác bảng gốc được chụp trong PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

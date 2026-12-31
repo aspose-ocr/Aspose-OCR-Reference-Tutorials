@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Ismerje fel a kézírásos szöveget a Python OCR motorjával. Tanulja meg,
   hogyan lehet szöveget kinyerni a képből, bekapcsolni a kézírási módot, és gyorsan
   elolvasni a kézírásos jegyzeteket.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Kézírásos szöveg felismerése Pythonban – OCR motor útmutató
 url: /hu/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # kézírásos szöveg felismerése Pythonban – OCR Motor Bemutató
 
@@ -153,8 +149,6 @@ Hogy ha több száz jegyzetet dolgozol fel egy kötegben, hívd meg a `ocr_engin
 
 ## Gyors vizuális összefoglaló
 
-![kézírásos szöveg felismerése példa](https://example.com/handwritten-note.png "kézírásos szöveg felismerése példa")
-
 *The image above shows a typical handwritten note that our script can turn into plain text.*
 
 ## Teljes működő példa (egyfájlos szkript)
@@ -199,8 +193,3 @@ Egyetlen, önálló szkriptben egy homályos fényképről a megbeszélés vázl
 - **UI integráció:** Kombináld Flask vagy FastAPI-vel, hogy webes feltöltő szolgáltatást nyújts.
 
 Van kérdésed egy adott képfájlformátummal kapcsolatban, vagy segítségre van szükséged a modell finomhangolásához? Hagyj megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

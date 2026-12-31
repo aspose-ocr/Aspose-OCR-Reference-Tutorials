@@ -24,10 +24,6 @@ title: Riconoscere il testo cinese usando Aspose OCR in C#
 url: /it/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo cinese usando Aspose OCR in C#
 
 Mai avuto bisogno di **recognize chinese text** da una foto ma non eri sicuro quale libreria scegliere? Non sei solo—molti sviluppatori incontrano questo ostacolo quando si imbattono per la prima volta in segnaletica, ricevute o documenti scansionati in mandarino. La buona notizia? Con Aspose OCR puoi **recognize chinese text** completamente offline, e l'intero processo si adatta perfettamente a poche righe di C#.
@@ -257,8 +253,3 @@ Buon coding, e se incontri un intoppo, ricorda di ricontrollare che il language 
 --- 
 
 ![Diagram showing OCR flow to recognize chinese text](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

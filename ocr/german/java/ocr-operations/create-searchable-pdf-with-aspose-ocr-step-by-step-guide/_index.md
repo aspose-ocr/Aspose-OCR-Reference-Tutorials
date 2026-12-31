@@ -50,10 +50,6 @@ title: Durchsuchbare PDF mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung
 url: /de/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle durchsuchbare PDF – vollständiges Programmier‑Tutorial
 
 Haben Sie jemals **durchsuchbare PDF**‑Dateien aus gescannten Bildern erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen dokumentenintensiven Workflows ist ein reines Bild‑PDF ein Sackgasse für Suche und Indexierung.  
@@ -236,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Der obige Screenshot (Platzhalter) würde typischerweise den PDF‑Viewer mit auswählbarem Text über einer gescannten Seite zeigen.*
@@ -287,20 +281,12 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, und viel 
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-03  
+**Getestet mit:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Erstelle durchsuchbare PDF aus PNG – vollständiger Java‑Leitfaden](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Wie man PDF‑Dokumente mit Aspose.OCR für Java OCR‑t](/ocr/java/ocr-operations/recognize-pdf/)
 - [Wie man Bildtext mit Sprache unter Verwendung von Aspose.OCR OCR‑t](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

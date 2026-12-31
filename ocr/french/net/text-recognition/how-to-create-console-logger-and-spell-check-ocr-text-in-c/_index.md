@@ -34,10 +34,6 @@ title: Comment créer un logger console et vérifier l'orthographe du texte OCR 
 url: /fr/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un logger console et vérifier l'orthographe du texte OCR en C#
 
 Si vous devez **créer un logger console** pour la sortie de diagnostic lors du traitement de documents numérisés, ce guide vous présente une solution complète. À la fin du tutoriel, vous serez capable de **corriger le texte OCR** avec un post‑processus de vérification orthographique intégré utilisant le SDK Aspose AI.
@@ -184,8 +180,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extraire le texte d'image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment créer un PDF recherchable avec le traitement par lots d'Aspose OCR – Guide C#](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

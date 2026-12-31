@@ -31,10 +31,6 @@ title: OCRConfig objektum létrehozása Java-ban – Teljes Aspose OCR beállít
 url: /hu/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRConfig objektum létrehozása Java-ban – Teljes Aspose OCR beállítási útmutató
 
 Valaha szükséged volt már **create OCRConfig object**-ra Java-ban, de nem tudtad, mely tulajdonságokat kell először beállítani? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja engedélyezni az Aspose OCR értékelési módját, miközben a feldolgozási költségvetést is kordában tartja.
@@ -209,8 +205,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Jak wyświetlić listę modeli w Aspose OCR AI przy użyciu Pythona – dowiedz
   się, jak uzyskać ścieżkę modelu, sprawdzić zainstalowane modele i w kilka sekund
   pobrać listę modeli w Pythonie.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -22,10 +22,6 @@ tags:
 title: Jak wyświetlić modele w Aspose OCR AI – przewodnik w Pythonie
 url: /pl/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak wyświetlić listę modeli w Aspose OCR AI – Przewodnik Python
 
@@ -242,11 +238,4 @@ Miłego kodowania i niech Twoja lista modeli zawsze będzie aktualna!
 
 ---
 
-![How to list models screenshot](https://example.com/images/how-to-list-models.png "How to list models")
-
 *Image alt text:* **how to list models screenshot** (fulfills primary keyword requirement).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

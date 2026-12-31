@@ -22,10 +22,6 @@ title: Aspose OCR를 사용하여 PNG에서 아랍어 텍스트 인식 – C# �
 url: /ko/net/text-recognition/recognize-arabic-text-from-png-using-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 Aspose OCR을 사용하여 아랍어 텍스트 인식 – 완전한 C# 가이드
 
 스크린샷이나 스캔된 양식에 **아랍어 텍스트**가 숨어 있는 경우가 있나요? 이런 상황에 혼자 고민하고 있는 것이 아닙니다. 청구서, 여권 스캐너, 소셜 미디어 이미지 봇 등 지역 애플리케이션에서는 PNG 파일에 아랍어 문자가 자주 나타나며, 이를 안정적으로 추출하는 일은 마치 신기루를 잡는 듯한 느낌일 수 있습니다.
@@ -225,8 +221,3 @@ dotnet run --project MyApp.csproj -- -downloadLanguage Arabic
 다음 단계가 궁금하신가요? `Language.Arabic`을 `Language.French`이나 `Language.ChineseSimplified`로 바꿔 다른 스크립트를 시험해 보세요. 혹은 OCR 호출을 ASP.NET Core API에 통합해 클라이언트가 이미지를 업로드하고 추출된 텍스트를 바로 받을 수 있도록 구현해 보세요. 가능성은 무궁무진하며, 이제 **아랍어 텍스트 인식** 프로젝트를 위한 탄탄한 기반을 갖추셨습니다.
 
 행복한 코딩 되시길, 그리고 OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: OCR oblast zájmu – extrahovat text z obdélníku v Pythonu
 url: /cs/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR oblast zájmu – Extrahování textu z obdélníku v Pythonu
 
 Už jste se někdy zamýšleli, jak **ocr region of interest** konkrétní část naskenované faktury, aniž byste do enginu nahrávali celou stránku? Nejste první, kdo se dívá na rozmazaný účtenku a přemýšlí: “Jak získat částku, která je někde v pravém dolním rohu?” Dobrou zprávou je, že můžete OCR knihovně přesně říct, kde má hledat, což dramaticky zvyšuje jak rychlost, tak přesnost.
@@ -206,16 +202,8 @@ Nyní, když ovládáte základy, zvažte rozšíření workflow: přidejte sken
 
 Pokud narazíte na problém, zanechte komentář níže – šťastné OCRování!
 
-![příklad oblasti zájmu OCR](https://example.com/ocr_roi_example.png "příklad oblasti zájmu OCR")
-
-
 ## Co byste se měli naučit dál?
 
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extrahování textu z obrázku – OCR optimalizace s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 从图像中提取文本 – 步骤演示
 url: /zh/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从图像中提取文本 – 步骤演示
 
 是否曾需要 **从图像中提取文本** 却不知从何入手？你并不孤单——许多开发者在首次处理收据扫描或身份证验证时都会遇到这个难题。好消息是，使用 Aspose OCR，你可以加载图像，定义文本所在的精确区域，然后在几行代码内提取字符。
@@ -205,8 +201,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **后处理** – 使用正则或模糊匹配清理 OCR 产生的异常字符。
 
 尝试这些思路，调整矩形以适配自己的文档，你将拥有一个强大的文本提取流水线。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

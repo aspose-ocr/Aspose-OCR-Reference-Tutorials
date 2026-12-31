@@ -53,10 +53,6 @@ title: Cách thực hiện OCR hàng loạt với Aspose OCR GPU trong C# sử d
 url: /vi/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt với Aspose OCR GPU trong C# sử dụng .NET
 
 Nếu bạn cần **batch OCR** hàng trăm trang quét một cách nhanh chóng, engine Aspose OCR GPU cung cấp cho bạn một cách nhanh, đáng tin cậy để nhận dạng văn bản từ hình ảnh và tệp TIFF trong một lần chạy duy nhất. Trong hướng dẫn này, bạn sẽ thấy cách thiết lập dự án .NET, bật tăng tốc GPU, và xử lý toàn bộ thư mục hình ảnh mà không cần viết một dòng mã boiler‑plate nào.
@@ -279,9 +275,3 @@ class GpuBatchDemo
 
 - [Cách sử dụng OCR trong C để trích xuất văn bản từ hình ảnh với tăng tốc GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Nhận dạng văn bản từ hình ảnh với Aspose OCR GPU tăng tốc C](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

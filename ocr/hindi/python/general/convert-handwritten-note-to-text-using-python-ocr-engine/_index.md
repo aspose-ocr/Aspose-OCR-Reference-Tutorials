@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python के साथ हाथ से लिखे नोट को जल्दी टेक्स्ट में बदलें। OCR का उपयोग
   करके छवि से टेक्स्ट निकालना सीखें और कुछ चरणों में हस्तलेख पहचान सक्षम करें।
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -50,8 +50,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: पायथन OCR इंजन का उपयोग करके हस्तलिखित नोट को टेक्स्ट में बदलें
 url: /hi/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # हाथ से लिखे नोट को टेक्स्ट में बदलें Python OCR इंजन का उपयोग करके
 
@@ -258,8 +253,3 @@ A: `pytesseract` प्रिंटेड टेक्स्ट में उत
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

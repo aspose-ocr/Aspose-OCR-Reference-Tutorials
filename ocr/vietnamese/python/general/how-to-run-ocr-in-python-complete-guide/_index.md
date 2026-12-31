@@ -45,10 +45,6 @@ title: Cách chạy OCR trong Python – Hướng dẫn toàn diện
 url: /vi/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chạy OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một loạt file PDF đã quét mà không phải tốn hàng giờ chỉnh sửa cài đặt? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản đầu tiên chỉ là lấy được văn bản đáng tin cậy từ một hình ảnh, và sự khác biệt giữa một kết quả lỏng lẻo và một trích xuất sạch sẽ thường phụ thuộc vào một vài bước thông minh.
@@ -286,14 +282,8 @@ Nếu bạn muốn khám phá các bước tiếp theo, hãy cân nhắc các c�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây liên quan chặt chẽ tới các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoàn chỉnh và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

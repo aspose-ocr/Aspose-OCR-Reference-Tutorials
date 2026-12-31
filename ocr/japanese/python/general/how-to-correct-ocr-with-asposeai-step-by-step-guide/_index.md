@@ -22,10 +22,6 @@ title: AsposeAIでOCRを修正する方法 – ステップバイステップガ
 url: /ja/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to correct ocr – a complete AsposeAI tutorial
 
 OCR エンジンが出力したテキストが文字化けしたように見えること、ありませんか？ 実際のプロジェクトでは、生の OCR 結果にスペルミスや改行の乱れ、意味不明な文字列が多数含まれていることがよくあります。 良いニュースは、Aspose.OCR の AI ポストプロセッサを使えば、手動で正規表現を書かなくても自動的にクリーンアップできるということです。
@@ -43,7 +39,7 @@ OCR エンジンが出力したテキストが文字化けしたように見え�
 ### Prerequisites
 
 - Python 3.8 以上。  
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）。  
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-net` でインストール）。  
 - ほどほどの GPU（任意、*set gpu layers* 手順で推奨）。  
 - OCR をかけたい画像ファイル（例: `invoice.png`）。
 
@@ -267,8 +263,3 @@ python correct_ocr.py
 
 ### 4. *Can I use a different HuggingFace model?*  
 もちろんです。`hugging_face_repo_id` を別の GGUF ファイルを含むリポジトリに置き換えるだけで利用できます。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

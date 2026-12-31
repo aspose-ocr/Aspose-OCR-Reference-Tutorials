@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Wykonaj OCR na obrazie przy użyciu Aspose OCR i modelu Hugging Face.
   Dowiedz się, jak pobrać model Hugging Face, wyodrębnić tekst z faktury i zwolnić
   zasoby GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -32,10 +32,6 @@ tags:
 title: Wykonaj OCR na obrazie przy użyciu Aspose OCR i LLM – Kompletny przewodnik
 url: /pl/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wykonaj OCR na obrazie przy użyciu Aspose OCR & LLM – Kompletny przewodnik
 
@@ -249,8 +245,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

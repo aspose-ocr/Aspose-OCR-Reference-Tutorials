@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hogyan futtassunk OCR-t egy PNG fájlon, és nyerjünk ki szöveget a képből
   egy egyéni szótárral a jobb OCR pontosság érdekében. Tanulja meg, hogyan töltsön
   be képet gyorsan az OCR-hez.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Hogyan futtassunk OCR-t – Szöveg kinyerése képből Pythonban
 url: /hu/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan futtassunk OCR – Szöveg kinyerése képből Pythonban
 
@@ -252,8 +248,3 @@ Ha érdekelnek a haladóbb témák, nézd meg a **load image for OCR** tutorialo
 Próbáld ki a `invoice_terms.txt` helyett egy orvosi terminológiai listát, adj hozzá görög karaktereket, vagy tápláld a motort alacsony felbontású fotóval, hogy lásd, meddig tudja nyújtani a pontosságot. Minél többet kísérletezel, annál jobban megérted a előfeldolgozás, egyedi szókészletek és motorbeállítások közti kompromisszumokat.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

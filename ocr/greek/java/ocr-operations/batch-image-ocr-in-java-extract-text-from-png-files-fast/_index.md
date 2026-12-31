@@ -23,10 +23,6 @@ title: Ομαδική OCR εικόνων σε Java – Γρήγορη εξαγω
 url: /el/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ομαδική OCR Εικόνας σε Java – Γρήγορη Εξαγωγή Κειμένου από Αρχεία PNG
 
 Έχετε ποτέ χρειαστεί να εκτελέσετε **batch image OCR** σε έναν φάκελο με σάρωση PNG αλλά να ανησυχείτε για την ταχύτητα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—ψηφιοποίηση τιμολογίων, αρχειοθέτηση σαρωμένων βιβλίων ή επεξεργασία αποδείξεων—οι προγραμματιστές πρέπει να **εξάγουν κείμενο από PNG** εικόνες γρήγορα και αξιόπιστα.  
@@ -225,8 +221,3 @@ A: Ναι—απλώς πακετάρετε το JAR με τη βιβλιοθή�
 Καλό κώδικα, και η εξαγωγή κειμένου σας να είναι γρήγορη και ακριβής! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Διάγραμμα επεξεργασίας παράλληλου OCR για πολλαπλά αρχεία PNG"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

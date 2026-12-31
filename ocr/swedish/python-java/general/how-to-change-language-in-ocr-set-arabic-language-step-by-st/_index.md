@@ -44,10 +44,6 @@ title: Hur man ändrar språk i OCR – Ställ in arabiska språket steg för st
 url: /sv/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar språk i OCR – Komplett programmeringsguide
 
 Att ändra språk i OCR-motorer är ett vanligt hinder när du börjar hantera flerspråkiga dokument. I den här handledningen går vi igenom de exakta stegen för att ställa in OCR-språket till arabiska, komplett med ett körbart kodexempel och förklaringar för varje rad. Om du någonsin har undrat *"hur man ställer in OCR* till ett annat skript utan att bryta pipeline* är du på rätt plats*.
@@ -70,8 +66,6 @@ Att byta språk är i princip en trestegs‑dans:
 3. **Ställ in språk‑koden** – för arabiska är ISO‑639‑2‑koden `"ar"`.
 
 Nedan är ett minimalt, fullt körbart skript som demonstrerar dessa steg.
-
-![Skärmbild som visar hur man ändrar språk i OCR](image-placeholder.png "Exempel på hur man ändrar språk i OCR")
 
 ## Steg 1: Skapa eller hämta OCR-motorn
 
@@ -279,8 +273,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man extraherar OCR – OCR‑konfiguration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Python으로 머신러닝 모델 목록 – 빠른 가이드
 url: /ko/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list machine learning models – A Complete Python Tutorial
 
 워크스테이션에 이미 설치된 **머신러닝 모델을 나열**하는 방법이 궁금하셨나요? 파이프라인을 디버깅하거나, 학습을 시작하기 전에 올바른 버전의 모델이 있는지 확인하고 싶을 때가 있죠. 좋은 소식은 폴더를 뒤지거나 명령줄 트릭을 추측할 필요 없이, 파이썬 스크립트만으로 바로 사용 가능한 모델을 확인할 수 있다는 점입니다.
@@ -185,8 +181,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *Happy coding! If this guide helped you list your models, feel free to share your own tweaks in the comments. The more we know about handling AI model inventories, the smoother our projects will run.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

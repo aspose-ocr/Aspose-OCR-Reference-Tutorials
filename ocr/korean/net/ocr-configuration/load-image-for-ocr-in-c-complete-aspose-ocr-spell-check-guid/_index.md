@@ -23,10 +23,6 @@ title: C#에서 OCR을 위한 이미지 로드 – 완전한 Aspose OCR 및 맞�
 url: /ko/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 OCR용 이미지를 **로드**하는 방법을 C# 콘솔 앱에서 머리카락을 뽑지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 **Aspose OCR** 같은 서드파티 라이브러리를 사용할 때 원시 OCR 출력과 지능형 맞춤법 검사기를 결합하는 데 벽에 부딪히게 됩니다.
@@ -43,8 +39,6 @@ OCR용 이미지를 **로드**하는 방법을 C# 콘솔 앱에서 머리카락�
 - 텍스트가 포함된 이미지 파일 (영수증, 스캔된 페이지 등)
 
 그게 전부입니다. 추가 SDK나 클라우드 키는 필요 없으며, 두 개의 NuGet 패키지와 이미지 파일만 있으면 됩니다.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: OCR용 이미지를 로드하는 예시로, 영수증 사진이 처리되는 모습을 보여줍니다.*
 
@@ -241,8 +235,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

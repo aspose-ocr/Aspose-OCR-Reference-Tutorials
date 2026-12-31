@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsünk képet és nyerjünk ki szöveget C#‑ban – T
 url: /hu/net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését és vonjunk ki szöveget C#‑ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan korrigáljuk a kép dőlését** a fájloknál, mielőtt egy OCR motorba adnád őket? Nem vagy egyedül. Egy ferde szkennelés tökéletes szövegkinyerési feladatot is találgatós játékká változtathat, különösen ha a kép zajos vagy alacsony kontrasztú is. Ebben az útmutatóban lépésről‑lépésre végigvezetünk a kép kiegyenesítésén, tisztításán és fényerőn növelésén, hogy **megbízhatóan kivonhass szöveget a képből**. Útközben kitérünk arra is, **hogyan távolítsuk el a zajt**, **hogyan növeljük a kontrasztot**, és végül **hogyan vonjuk ki a szöveget** az Aspose.OCR segítségével.
@@ -42,8 +38,6 @@ A végére egy kész, futtatható C# programod lesz, amely egy ferde, foltos PNG
 - Bármelyik kedvenc IDE – Visual Studio, Rider vagy VS Code megfelel.
 
 Ennyi. Nincs extra natív könyvtár, nincs külső szolgáltatás.
-
-![hogyan korrigáljuk a kép dőlését példa](image-placeholder.png)
 
 *(Kép alternatív szöveg: hogyan korrigáljuk a kép dőlését példa – feldolgozás előtti és utáni állapot)*
 
@@ -242,8 +236,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,12 +58,6 @@ url: /ar/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة جافا إلى نص باستخدام Aspose.OCR وضع اكتشاف المناطق
 
 ## مقدمة
@@ -215,10 +209,3 @@ A: نعم، يمكنك العثور على الدعم والتفاعل مع ال
 - [التعرف على نص الصورة باستخدام Aspose Ocr دليل Java OCR كامل](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [تحويل الصورة إلى نص – التعرف على النص من الصورة واسترجاع مستطيلات مناطق النص](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在图像上执行 OCR – 使用 Aspose OCR 提升准确率
 url: /zh/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 对图像执行 OCR – 使用 Aspose OCR 提升准确率
 
 是否曾经需要 **对图像执行 OCR**，却总是得到乱码输出？你并不孤单。在许多真实项目中，噪声多、倾斜的扫描件会让即使是最好的 OCR 引擎也束手无策，导致文本看起来像是猫在键盘上走了一圈后留下的。
@@ -169,8 +165,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 下面是一张前后对比示意图（实际输出可能有所不同）。
 
-![对图像执行 OCR 结果](https://example.com/ocr-before-after.png "对图像执行 OCR – 预处理前后对比")
-
 *Alt text:* “Perform OCR on Image – 原始噪声扫描与预处理后准备进行 OCR 的版本对比”。
 
 ---
@@ -235,8 +229,3 @@ class Program
 欢迎尝试不同的过滤强度、图像格式，或将此代码集成到更大的文档处理服务中。只要 OCR 流水线稳固，可能性无限。
 
 有问题或酷炫的使用案例？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-15
 description: Cấu hình mô hình OCR Aspose và tìm hiểu cách bật tự động tải mô hình
   trong Python. Hướng dẫn từng bước với mã đầy đủ và các mẹo.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -53,10 +53,6 @@ tags:
 title: Cấu hình mô hình OCR Aspose – Hướng dẫn Python đầy đủ
 url: /vi/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cấu hình mô hình Aspose OCR – Hướng dẫn Python đầy đủ
 
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

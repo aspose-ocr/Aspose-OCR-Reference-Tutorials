@@ -36,10 +36,6 @@ title: Hogyan konvertáljunk képet szöveggé Java-ban az Aspose OCR használat
 url: /hu/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk képet szöveggé Java-ban az Aspose OCR-rel
 
 Ha gyorsan **képet szöveggé konvertálni** szeretnél, ez a bemutató megmutatja a pontos kódot, amelyet bármely Java projektbe másolhatsz‑beilleszthetsz. Megtanulod, hogyan **szöveget olvasni a képről** fájlok segítségével az Aspose OCR könyvtárral, hogyan állítsd be a képet OCR-hez, és hogyan kapd meg a felismert karakterláncot – mindezt tíz sor kódban.
@@ -231,8 +227,6 @@ public class SimpleOcrExample {
 
 A program futtatása kiírja a kinyert karakterláncot a konzolra, befejezve a **képet szöveggé konvertálás** munkafolyamatát.
 
-![convert image to text workflow in Java](image-placeholder.png){: .align-center alt="képből szöveg konvertálási munkafolyamat Java-ban"}
-
 ## Következtetés
 
 Most már tudod, hogyan **képet szöveggé konvertálni** Java-ban az Aspose OCR segítségével, a kép beállításától (`set image OCR`) a `recognize()` meghívásáig, majd végül a **szöveg olvasása a képről**. A példa bemutatja a fő lépéseket – a motor létrehozását, a kép betöltését, a felismerési paraméterek finomhangolását és az eredmény kezelését – miközben lefedi a leggyakoribb szélsőséges eseteket is.
@@ -250,8 +244,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java: Kép szöveggé konvertálása Aspose.OCR-rel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

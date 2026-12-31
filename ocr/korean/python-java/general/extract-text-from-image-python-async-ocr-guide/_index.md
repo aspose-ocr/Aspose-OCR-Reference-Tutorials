@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR을 사용하여 Python으로 이미지에서 텍스트를 추출합니다. 비동기 코드를 사용해 스캔한 이미지를 몇 분
   안에 텍스트로 변환하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -18,10 +18,6 @@ tags:
 title: 이미지에서 텍스트 추출 파이썬 – 비동기 OCR 가이드
 url: /ko/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 추출 Python – 비동기 OCR 가이드
 
@@ -39,8 +35,6 @@ url: /ko/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - `asyncio`에 대한 기본적인 이해 (없어도 괜찮습니다 – 각 단계를 설명합니다)
 
 추가 시스템 종속성은 필요하지 않습니다; Aspose OCR이 필요한 모든 것을 포함하고 있습니다.
-
-![async OCR 흐름을 보여주는 다이어그램 – 이미지에서 텍스트 추출 python](https://example.com/async-ocr-diagram.png "async OCR 흐름 – 이미지에서 텍스트 추출 python")
 
 ## 1단계 – 비동기 헬퍼 함수 설정  
 
@@ -187,8 +181,3 @@ if __name__ == "__main__":
 - FastAPI와 같은 웹 프레임워크와 통합해 RESTful OCR 서비스 제공.
 
 코딩을 즐기시고, 스캔 이미지가 검색 가능하고 편집 가능한 텍스트로 변환되는 경험을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

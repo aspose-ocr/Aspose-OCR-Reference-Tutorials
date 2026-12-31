@@ -59,10 +59,6 @@ title: Rozpoznat text z obrázků pomocí Aspose OCR – Průvodce paralelním d
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázků – Aspose OCR Java Parallel Batch Tutorial
 
 Už jste se někdy zamysleli, jak **rozpoznat text z obrázků** způsobem, který neblokuje vaše UI? Možná máte složku plnou skenů, snímků obrazovky nebo dokonce směs PNG a JPEG souborů a potřebujete text co nejdříve. Dobrá zpráva? S Aspose OCR pro Java můžete spustit vícevláknové dávkové zpracování, které **extrahuje text z png** (a dalších formátů), zatímco si pijete kávu.
@@ -322,8 +318,3 @@ Máte složitý scénář—například OCR na PDF nebo na obrázcích uložený
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [rozpoznat text z obrázku s Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

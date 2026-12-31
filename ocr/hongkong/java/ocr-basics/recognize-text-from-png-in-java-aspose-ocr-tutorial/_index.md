@@ -21,10 +21,6 @@ title: 在 Java 中從 PNG 辨識文字 – Aspose OCR 教學
 url: /zh-hant/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中辨識 PNG 文字 – 完整 Aspose OCR 指南
 
 是否曾經需要**辨識 PNG 文字**，卻不確定該選擇哪個函式庫？你並不孤單——許多 Java 開發者在首次處理基於影像的資料擷取時都會碰到這個問題。好消息是 Aspose OCR 讓整個流程幾乎毫不費力，在本指南中，你將會看到如何在**從 image java 中擷取文字**的專案中，**使用 OCR 處理影像**，且具備執行緒安全性。
@@ -39,8 +35,6 @@ url: /zh-hant/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutoria
 - 你慣用的 IDE，或簡易的文字編輯器加上終端機。
 
 就這樣。如果你已備妥上述項目，我們即可直接進入解決方案。
-
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "recognize text from png Java example"){alt="Java code to recognize text from png using Aspose OCR"}
 
 ## 步驟說明：辨識 PNG 文字
 
@@ -209,8 +203,3 @@ Aspose 內建數十種語言套件，只需挑選與影像內容相符的即可�
 隨意嘗試——更換影像、調整執行緒數量，或切換語言。OCR 引擎足夠彈性以因應大多數情境，且有了現在的基礎，擴充功能輕而易舉。
 
 有任何問題，或發現巧妙的最佳化方式？在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

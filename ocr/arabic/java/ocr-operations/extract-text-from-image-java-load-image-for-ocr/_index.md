@@ -22,10 +22,6 @@ title: استخراج النص من صورة جافا – تحميل الصور�
 url: /ar/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة java – دليل كامل
 
 هل احتجت يومًا إلى **extract text from image java** لكن لم تكن متأكدًا من المكتبة التي تختارها؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **load image for OCR** ثم يحصلون على النص الخام في صيغة يصعب التعامل معها.  
@@ -215,11 +211,4 @@ public class JsonExportExample {
 
 جرّبه، عدّل الإعدادات لتتناسب مع مستنداتك الخاصة، ودع الآلة تقوم بالعمل الشاق بينما تركز أنت على إضافة القيمة.
 
-![استخراج النص من صورة java](placeholder-image.png "استخراج النص من صورة java")
-
 *الشكل: تمثيل بصري لأنبوب OCR – من ملف الصورة إلى إخراج JSON.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /hi/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR का उपयोग कैसे करें – Aspose.OCR के साथ छवियों से टेक्स्ट निकालें
 
 आधुनिक Java अनुप्रयोगों में **OCR का उपयोग कैसे करें** अक्सर पूछे जाने वाला प्रश्न है, विशेष रूप से जब आपको स्कैन किए गए इनवॉइस, रसीदें या प्रिंटेड फॉर्म को खोज योग्य टेक्स्ट में बदलना हो। यह ट्यूटोरियल आपको एक पूर्ण **Aspose.OCR for Java** उदाहरण के माध्यम से ले जाता है: छवियों से टेक्स्ट निकालना, आउटपुट को कस्टम कैरेक्टर सेट तक सीमित करना, और तेज़ मूल्यांकन के लिए अस्थायी लाइसेंस लागू करना।
@@ -188,15 +184,8 @@ try {
 **परीक्षित संस्करण:** Aspose.OCR for Java 24.11  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में लाइसेंस सेट करें और Aspose.OCR लाइसेंस सत्यापित करें](/ocr/java/ocr-basics/set-license/)
 - [Java में BufferedImage के साथ Aspose.OCR का उपयोग करके इमेज को टेक्स्ट में बदलें](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java उदाहरण – छवियों में लाइनों की पहचान](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

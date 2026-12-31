@@ -24,10 +24,6 @@ title: Konvertera bild till ePub i C# – Komplett guide för att skapa ePub-fil
 url: /sv/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bild till ePub i C# – Komplett guide för att generera ePub‑fil
 
 Har du någonsin behövt **convert image to ePub** men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på samma problem när de har skannade boksidor (ofta TIF‑filer) och vill ha en prydlig ePub för e‑läsare.  
@@ -44,8 +40,6 @@ I den här handledningen går vi igenom en praktisk, helhetslösning som inte ba
 Inga externa verktyg, ingen manuell kopiering‑och‑klistring, bara några rader C#.
 
 > **Proffstips:** Håll dina bilder under 5 MB styck; Aspose OCR klarar större filer, men minnesanvändningen ökar snabbt.
-
-![Arbetsflödesdiagram för att konvertera bild till ePub med Aspose OCR](https://example.com/workflow.png "Arbetsflöde för att konvertera bild till ePub med Aspose OCR")
 
 *Alt‑text: Arbetsflöde för att konvertera bild till ePub med Aspose OCR*
 
@@ -208,8 +202,3 @@ Du har nu ett stabilt, produktionsklart recept för att **convert image to ePub*
 Nästa steg kan vara att utforska **adding cover images**, **styling the ePub with CSS**, eller **batch‑processing an entire scanned book**. Alla dessa tillägg bygger på samma grundsteg som vi just gått igenom.
 
 Har du frågor om ett specifikt edge case? Lämna en kommentar, och lycka till med e‑publicering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

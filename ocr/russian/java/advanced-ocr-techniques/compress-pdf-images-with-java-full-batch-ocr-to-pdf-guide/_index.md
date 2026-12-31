@@ -53,10 +53,6 @@ title: Сжатие изображений PDF с помощью Java – По�
 url: /ru/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сжатие изображений PDF с помощью Java – Полное руководство по пакетному OCR в PDF
 
 Когда‑то вам нужно было **сжать изображения PDF**, одновременно преобразуя папку PNG‑файлов в поисковые PDF? Вы не одиноки. Во многих автоматизационных конвейерах самая большая боль – это балансировать между качеством изображения, точностью OCR и конечным размером PDF — всё одновременно.  
@@ -295,8 +291,3 @@ name.toLowerCase().endsWith(".bmp")
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

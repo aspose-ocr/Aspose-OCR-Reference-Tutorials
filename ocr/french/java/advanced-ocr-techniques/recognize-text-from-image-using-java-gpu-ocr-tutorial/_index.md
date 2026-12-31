@@ -49,10 +49,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: Reconnaître du texte à partir d'une image avec Java – Tutoriel OCR GPU
 url: /fr/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconnaître du texte à partir d'une image avec Java – tutoriel OCR GPU
 
@@ -244,14 +239,16 @@ Si le moteur OCR ne parvient pas à localiser le GPU, vous verrez un avertisseme
 
 ## Questions fréquemment posées  
 
-**Q : Puis‑je utiliser cela pour **extraire du texte d'un tiff** contenant plusieurs pages ?**  
-**R :** Oui. Chargez chaque page avec `new OcrImage("file.tif", pageIndex)` dans une boucle, puis concaténez les résultats.  
+**Puis‑je utiliser cela pour**  
+extraire du texte d'un tiff** contenant plusieurs pages ?**
 
-**Q : Et si je n’ai pas de GPU ?**  
-**R :** Remplacez simplement `ocrEngine.setDevice(OcrDevice.GPU);` par `OcrDevice.CPU`. L'API reste la même, et vous pourrez toujours **reconnaître du texte à partir d'une image**, simplement à une vitesse moindre.  
+**Oui. Chargez chaque page avec `new OcrImage("file.tif", pageIndex)` dans une boucle, puis concaténez les résultats.**
 
-**Q : Quelle est la précision de l'OCR sur les documents numérisés ?**  
-**R :** Aspose OCR indique une précision >95 % sur des scans propres de 300 DPI. Pour les images bruyantes, pré‑traitez avec des filtres (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`) avant d'appeler `recognize()`.  
+**Et si je n’ai pas de GPU ?**  
+Remplacez simplement `ocrEngine.setDevice(OcrDevice.GPU);` par `OcrDevice.CPU`. L'API reste la même, et vous pourrez toujours **reconnaître du texte à partir d'une image**, simplement à une vitesse moindre.  
+
+**Quelle est la précision de l'OCR sur les documents numérisés ?**  
+Aspose OCR indique une précision >95 % sur des scans propres de 300 DPI. Pour les images bruyantes, pré‑traitez avec des filtres (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`) avant d'appeler `recognize()`.  
 
 ---
 
@@ -266,14 +263,8 @@ Si le moteur OCR ne parvient pas à localiser le GPU, vous verrez un avertisseme
 
 ## Conclusion
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 - [Extraire du texte d'images – Bases de l'OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-basics/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones d'Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

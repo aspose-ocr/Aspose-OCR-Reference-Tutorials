@@ -24,10 +24,6 @@ title: Görüntüden Aranabilir PDF Oluşturma – Adım Adım Java Rehberi
 url: /tr/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Aranabilir PDF Oluşturma – Tam Java Öğreticisi
 
 Tarayıcıdan bir fotoğrafla **create searchable PDF** oluşturmanız gerektiğinde ama hangi kütüphaneyi seçeceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok projede—gider raporu otomasyonu ya da dijital arşivleme gibi—düz bir görüntüyü gerçekten arayabileceğiniz bir PDF'ye dönüştürme yeteneği oyunu değiştiren bir özelliktir.
@@ -190,10 +186,3 @@ Aspose OCR kullanarak Java'da görüntülerden **create searchable PDF** dosyala
 Bir sonraki adıma hazır mısınız? Tar scanned receipt'lerin bulunduğu bir klasörü toplu işleyin ya da bu iş akışını bir bulut depolama tetikleyicisi (AWS Lambda, Azure Functions) ile birleştirerek belge alım hatlarını otomatikleştirin. Olasılıklar sonsuz—devam edin ve deneyin!
 
 Eğer herhangi bir sorunla karşılaşırsanız veya geliştirme önerileriniz varsa, aşağıya yorum bırakın. Mutlu kodlamalar!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

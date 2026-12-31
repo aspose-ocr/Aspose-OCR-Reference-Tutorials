@@ -24,10 +24,6 @@ title: Εξαγωγή Πίνακα από Εικόνα με Aspose OCR – Πλ�
 url: /el/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα από Εικόνα – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **extract table from image** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς ένα βουνό χειροκίνητης ανάλυσης; Δεν είστε μόνοι. Σε πολλά έργα επεξεργασίας τιμολογίων ή σάρωσης αποδείξεων, το πραγματικό πρόβλημα είναι η μετατροπή ενός θορυβώδους bitmap σε έναν δομημένο πίνακα που το σύστημα σας μπορεί να καταναλώσει.  
@@ -271,8 +267,3 @@ First cell value: Item
 ### Συμπέρασμα
 
 Μόλις σας δείξαμε πώς να **extract table from image** χρησιμοποιώντας το Aspose OCR, να μετατρέψετε αυτόν τον πίνακα σε καθαρό JSON, και ακόμη να το αποσειριοποιήσετε σε αντικείμενα C#. Το ίδιο μοτίβο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: สร้าง PDF ที่ค้นหาได้จากไฟล�
 url: /th/java/ocr-operations/create-searchable-pdf-from-tiff-with-aspose-ocr-java-full-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จาก TIFF ด้วย Aspose OCR (Java) – คู่มือเต็ม
 
 เคยสงสัยไหมว่า จะ **create searchable PDF** จาก TIFF ที่สแกนโดยไม่ต้องใช้เวลาหลายชั่วโมงกับเครื่องมือของบุคคลที่สาม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องการวิธีที่เชื่อถือได้ในการแปลงไฟล์ภาพขนาดใหญ่ให้เป็น PDF ที่คุณสามารถค้นหาได้จริง
@@ -236,8 +232,3 @@ Searchable PDF generated at YOUR_DIRECTORY/searchable.pdf
 - [จดจำข้อความ PDF – การทำงาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
 - [OCR การจดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

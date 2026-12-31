@@ -48,10 +48,6 @@ title: Logger für Aspose OCR erstellen – Vollständige Schritt‑für‑Schri
 url: /de/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Logger Aspose OCR erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **Logger Aspose OCR erstellen** benötigt, waren sich aber nicht sicher, wo der Logger in die KI‑Pipeline passt? Sie sind nicht allein. In vielen realen Projekten übernimmt die OCR‑Engine die schwere Arbeit, doch ohne einen ordentlichen Logger fehlen Ihnen wertvolle Diagnosen, besonders wenn Sie den **Aspose OCR AI** Rechtschreib‑Check‑Post‑Processor hinzufügen.
@@ -284,8 +280,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Aspose OCR Tutorial – Optische Zeichenerkennung](/ocr/english/)
 - [Wie man Bildtext mit Sprache OCR‑t mit Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

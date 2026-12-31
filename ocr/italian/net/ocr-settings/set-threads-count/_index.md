@@ -13,10 +13,6 @@ url: /it/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come impostare il conteggio dei thread per migliorare l'accuratezza OCR
 
 ## Introduzione
@@ -128,10 +124,3 @@ Impostare il **conteggio dei thread** è un modo semplice ma potente per **migli
 **Ultimo aggiornamento:** 2026-04-29  
 **Testato con:** Aspose.OCR 24.11 for .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

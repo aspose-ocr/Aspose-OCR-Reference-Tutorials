@@ -59,10 +59,6 @@ title: 画像からアラビア文字を認識する – Aspose OCR を使用し
 url: /ja/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からアラビア語テキストを認識 – Aspose OCR を使用した完全な C# ガイド
 
 画像からアラビア語テキストを認識する必要があったが、コードの最初の行で行き詰まったことはありませんか？ あなただけではありません。レシートスキャナー、看板翻訳、マルチリンガルチャットボットなど、実際のアプリケーションではアラビア文字を正確に抽出することが必須機能です。
@@ -78,8 +74,6 @@ url: /ja/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 - バッチ処理や UI 統合などの次のステップのアイデア。
 
 OCR の経験は不要です。C# の基本的な理解と .NET 開発環境（Visual Studio、Rider、または CLI）があれば始められます。さっそく始めましょう。
-
-![Aspose OCR を使用した画像からアラビア語テキストを認識](https://example.com/images/arabic-ocr.png "Aspose OCR を使用した画像からアラビア語テキストを認識")
 
 ## 前提条件
 
@@ -291,8 +285,3 @@ Vietnamese: Hoá đơn: 12345
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [複数言語向け Aspose OCR で画像テキストを認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Java 中的 OCR 邊框 – 從圖像提取文字
 url: /zh-hant/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box in Java – Extract Text from Image
 
 有沒有想過如何在 Java 圖片中取得每段文字的 **ocr bounding box**？在本教學中，我們將示範如何 **extract text from image** 檔案、**read text from image**，以及在 **recognize text from jpg** 時查看 **ocr confidence score**。簡短的答案是：只要幾行程式碼搭配現代 OCR 函式庫，並說明每個呼叫的意義即可。
@@ -179,7 +175,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## 接下來該學什麼？
 
@@ -188,8 +184,3 @@ public class OcrBoundingBoxDemo {
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

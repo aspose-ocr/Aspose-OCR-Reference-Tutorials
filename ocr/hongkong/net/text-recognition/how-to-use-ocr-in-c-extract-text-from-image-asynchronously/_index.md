@@ -19,10 +19,6 @@ title: 如何在 C# 中使用 OCR – 非同步從圖片提取文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 非同步從圖像提取文字
 
 是否曾經需要在收據、發票或掃描表格上 **how to use OCR**，卻發現找到的程式碼範例要麼不完整，要麼仍停留在同步的世界？你並非唯一遇到這種情況的人。在許多實際應用中，你希望 **extract text from image** 而不凍結使用者介面，同時也想靈活選擇適合的辨識語言。  
@@ -42,7 +38,7 @@ url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-a
 
 ## How to Use OCR：逐步實作
 
-以下我們將流程分為四個邏輯步驟。每個步驟都有自己的 H2 標題，且第一個標題會重複主要關鍵字以符合 SEO。
+以下我們將流程分為四個邏輯步驟。
 
 ### Step 1 – 初始化 OCR 引擎 (How to Use OCR)
 
@@ -214,8 +210,3 @@ Your extracted text appears here, line by line.
 準備好下一步了嗎？試著將 `OcrLanguage.English` 換成其他語言、測試不同的影像格式，或將輸出連結至簡易資料庫。可能性與你需要閱讀的文件一樣廣闊。
 
 有任何問題或卡住了嗎？在下方留下評論，我們祝你寫程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

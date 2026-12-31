@@ -22,10 +22,6 @@ title: C# में OCR का उपयोग कैसे करें – छ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे उपयोग करें – इमेज से तेज़ी से टेक्स्ट पहचानें
 
 क्या आपने कभी सोचा है **how to use OCR** को .NET प्रोजेक्ट में तस्वीर से टेक्स्ट निकालने के लिए कैसे उपयोग किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को जब *recognize text from image* फ़ाइलों, विशेषकर JPEGs, से टेक्स्ट निकालना पड़ता है, तो वे अक्सर एक “जादुई” स्निपेट की तलाश में फंस जाते हैं जो बस काम करे।
@@ -264,10 +260,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 - OCR को नेचुरल‑लैंग्वेज प्रोसेसिंग के साथ मिलाकर स्कैन किए गए दस्तावेज़ों को इंडेक्स करें।
 
 तो आगे बढ़ें—कोड आज़माएँ, विभिन्न इमेज क्वालिटी के साथ प्रयोग करें, और इंजन को भारी काम करने दें। यदि आपको कोई समस्या आती है, तो समुदाय (और Aspose की डॉक्यूमेंटेशन) बस एक खोज दूर है। कोडिंग का आनंद लें!
-
-![OCR उपयोग का उदाहरण स्क्रीनशॉट](placeholder-image.png "C# में OCR उपयोग का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

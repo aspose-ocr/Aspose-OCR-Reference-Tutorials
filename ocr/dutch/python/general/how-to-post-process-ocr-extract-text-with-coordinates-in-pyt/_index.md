@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hoe OCR‑resultaten post‑processen en tekst met coördinaten extraheren.
   Leer een stapsgewijze oplossing met gestructureerde output en AI‑correctie.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Hoe OCR nabewerken – Tekst met coördinaten extraheren in Python
 url: /nl/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR na‑verwerken – Tekst met coördinaten extraheren in Python
 
@@ -265,8 +261,3 @@ Als je de echte bibliotheken geïnstalleerd hebt, verwerkt het script je `input.
 Je hebt nu een solide, end‑to‑end recept voor **hoe OCR na‑verwerken** en betrouwbaar **tekst met coördinaten extraheren**. Door gestructureerde output in te schakelen, het resultaat door een AI‑correctielaag te voeren, en de oorspronkelijke bounding boxes te behouden, kun je ruisige OCR‑scans omzetten in schone, ruimtelijk‑bewuste tekst die klaar is voor downstream‑taken zoals PDF‑generatie, data‑invoer‑automatisering, of augmented‑reality overlays.
 
 Klaar voor de volgende stap? Probeer de stub‑AI te vervangen door een OpenAI `gpt‑4o‑mini`‑call, of integreer de pipeline in een FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

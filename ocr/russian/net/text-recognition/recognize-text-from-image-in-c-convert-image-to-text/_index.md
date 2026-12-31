@@ -46,10 +46,6 @@ title: Распознавание текста на изображении в C#
 url: /ru/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения в C# – Преобразование изображения в текст
 
 Когда‑нибудь вам нужно было **распознать текст с изображения**, но вы не знали, какая библиотека позволит сделать это без дорогой лицензии? Вы не одиноки. В этом руководстве мы пройдемся по использованию бесплатного Community‑режима Aspose OCR для **преобразования изображения в текст**, извлечения текста из файлов jpg и даже **установки языка OCR** для многоязычных сценариев.
@@ -64,8 +60,6 @@ url: /ru/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 - Доступ в Интернет для загрузки пакета NuGet `Aspose.OCR`
 
 И всё — без дополнительных DLL, без внешних сервисов, только чистый C#.
-
-![пример распознавания текста с изображения](https://example.com/ocr-screenshot.png "пример распознавания текста с изображения")
 
 *(Скриншот показывает вывод консоли после распознавания образца JPG.)*
 
@@ -237,8 +231,3 @@ Hello World!
 - [Извлечение текста из изображения C# с выбором языка с использованием Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [распознавание текста с изображением с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Comment reconnaître une image texte avec OCR et GPU en Java
 url: /fr/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment reconnaître du texte d'image avec OCR et GPU en Java
 
 Vous vous êtes déjà demandé **comment utiliser l'OCR** pour extraire du texte d'une image sans écrire des millions de lignes de code ? Vous n'êtes pas seul. Dans de nombreux projets — numérisation de factures, traitement de reçus, ou simplement la digitalisation d'anciens documents — les développeurs ont besoin d'une méthode fiable pour **reconnaître le texte d'image** des fichiers, en particulier les PNG qui contiennent souvent des graphiques nets et haute résolution.  
@@ -170,8 +166,6 @@ Maintenant que vous avez maîtrisé **reconnaître le texte d'image** et **extra
 
 Des questions supplémentaires sur l'OCR, l'accélération GPU ou les fonctionnalités Aspose ? N'hésitez pas à laisser un commentaire ou à explorer la documentation officielle d'Aspose OCR pour des options de personnalisation avancées. Bon codage ! 🚀
 
-![diagramme d'utilisation de l'OCR](https://example.com/images/ocr-gpu-diagram.png "diagramme d'utilisation de l'OCR")
-
 ---
 
 **Dernière mise à jour :** 2026-09-18  
@@ -251,10 +245,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Extraire du texte d'une image Java avec Aspose.OCR Mode Détection des Zones](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Prétraiter l'image OCR en Java pour améliorer la précision de l'extraction de texte](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

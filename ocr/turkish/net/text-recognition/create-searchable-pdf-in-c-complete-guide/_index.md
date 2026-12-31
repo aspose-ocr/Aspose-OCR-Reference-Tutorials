@@ -24,10 +24,6 @@ title: C# ile Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tar scanned bir belgeden **aranabilir PDF oluşturma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz; birçok geliştirici TIFF dosyaları ve OCR ile çalışırken aynı duvara çarpıyor. Bu öğreticide, **görüntüden PDF oluşturma**, mükemmel aranabilirlik için orijinal resmi gömmeyi ve temiz bir **OCR to PDF C#** iş akışını tamamlayan uygulamalı bir çözümü adım adım inceleyeceğiz.  
@@ -261,8 +257,3 @@ C#’ta tam bir **create searchable pdf** iş akışını adım adım inceledik.
 Binlerce dosyayı ölçeklendirme ya da bir ASP.NET API’sine entegrasyon konularında sorularınız varsa aşağıya yorum bırakın ya da GitHub’da bana ulaşın—mutlu kodlamalar!  
 
 ![Aranabilir PDF örneği](/images/searchable-pdf.png "Aranabilir PDF örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

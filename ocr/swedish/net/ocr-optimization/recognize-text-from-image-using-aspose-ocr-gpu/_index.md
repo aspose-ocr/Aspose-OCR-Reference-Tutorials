@@ -54,10 +54,6 @@ title: igenkänna text från bild med Aspose OCR GPU
 url: /sv/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild med Aspose OCR GPU
 
 Har du någonsin undrat hur man **känner igen text från bild** utan att skriva tusentals rader kod? Du är inte ensam. Oavsett om du skannar kvitton för utgiftsrapporter eller omvandlar handskrivna anteckningar till sökbara PDF‑filer, är det ett vanligt behov att få ren rentext från en bild.
@@ -253,8 +249,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

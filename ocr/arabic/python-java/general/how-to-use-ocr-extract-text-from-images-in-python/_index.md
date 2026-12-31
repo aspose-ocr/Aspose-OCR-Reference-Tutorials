@@ -22,10 +22,6 @@ title: 'كيفية استخدام OCR: استخراج النص من الصور �
 url: /ar/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR: استخراج النص من الصور في بايثون
 
 هل تساءلت يومًا **how to use OCR** عندما يكون لديك لقطة شاشة فوضوية أو إيصال ممسوح ضوئيًا؟ لست وحدك—المطورون يحتاجون باستمرار إلى استخراج نص قابل للقراءة من الصور، خاصة ملفات PNG التي تأتي من تطبيقات الهواتف المحمولة أو التحميلات على الويب. في هذا الدرس سنستعرض مثالًا كاملًا وقابلًا للتنفيذ يوضح لك كيفية **extract text from image**، **recognize text from PNG**، وحتى **load image for OCR** باستخدام بضع أسطر فقط من بايثون.
@@ -45,8 +41,6 @@ url: /ar/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 إذا كنت مرتاحًا مع بايثون الأساسي، فأنت جاهز. لا تحتاج إلى خبرة سابقة في OCR، رغم أن إلقاء نظرة سريعة على توثيق المكتبة لا يضر.
 
 ---
-
-![كيفية استخدام OCR على صورة PNG](placeholder.png "كيفية استخدام OCR على صورة PNG – دليل خطوة بخطوة")
 
 ## كيفية استخدام OCR – تحميل الصورة والتعرف على النص {#how-to-use-ocr}
 
@@ -268,8 +262,3 @@ if __name__ == "__main__":
 - إضافة معالجة لاحقة (مثل تنظيف regex، التدقيق الإملائي) لتحسين الدقة.
 
 تذكر، جودة OCR تعتمد على وضوح الصورة، حزم اللغة المناسبة، وأحيانًا قليل من المعالجة المسبقة—لذا جرب
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

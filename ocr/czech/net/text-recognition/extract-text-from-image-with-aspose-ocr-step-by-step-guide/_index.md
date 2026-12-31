@@ -24,10 +24,6 @@ title: Extrahujte text z obrázku pomocí Aspose OCR – krok za krokem průvodc
 url: /cs/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem průvodce
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, kterou knihovnu použít? V mém nedávném projektu jsem potřeboval spolehlivý způsob, jak získat ručně psané poznámky z špinavých JPEGů, a Aspose OCR se ukázal jako solidní volba. V tomto tutoriálu uvidíte přesně, jak **vytvořit OCR engine**, **načíst obrázek pro OCR**, **aplikovat mediánový filtr** a nakonec **spustit OCR rozpoznávání**, abyste získali čistý textový výstup.
@@ -194,8 +190,3 @@ Pokud chcete jít dál, zkuste:
 - Kombinovat s `Tesseract` pro hybridní přístup, když Aspose má problémy s určitými fonty.
 
 Neváhejte experimentovat, ladit parametry filtrů a sdílet své výsledky v komentářích. Šťastné programování a ať jsou vaše obrázky vždy čitelné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

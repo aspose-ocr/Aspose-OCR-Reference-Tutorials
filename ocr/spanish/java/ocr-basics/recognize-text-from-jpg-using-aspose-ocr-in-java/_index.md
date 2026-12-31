@@ -50,10 +50,6 @@ title: reconocer texto de jpg usando Aspose OCR en Java
 url: /es/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto de jpg usando Aspose OCR en Java – Guía completa
 
 ¿Alguna vez necesitaste **reconocer texto de jpg** pero no estabas seguro de qué biblioteca lo haría sin complicaciones? No estás solo. Ya sea que estés digitalizando facturas antiguas, extrayendo datos de formularios escaneados, o simplemente tengas curiosidad por convertir imágenes en cadenas buscables, este tutorial muestra exactamente cómo **cargar imagen para OCR**, **extraer texto de la imagen**, y **convertir imagen a texto** con Aspose OCR en Java.
@@ -245,8 +241,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (igual que el fragmento anterior, con ajustes opcionales)
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -254,8 +248,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [reconocer texto en imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cómo hacer OCR de texto en imágenes con selección de idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extraer texto de imagen Java con Aspose.OCR Modo de detección de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

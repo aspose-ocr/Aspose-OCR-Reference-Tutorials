@@ -63,10 +63,6 @@ title: إضافة اعتماد Maven لـ java ocr للكشف التلقائي
 url: /ar/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تبعية Maven لـ java ocr للكشف التلقائي
 
 الكشف التلقائي عن اللغة يُغيّر قواعد اللعبة عندما تحتاج إلى استخراج النص من صور تحتوي على أكثر من نظام كتابة — فكر في الإيصالات التي تمزج بين الإنجليزية والروسية، أو ميمات وسائل التواصل التي تجمع بين الأحرف اللاتينية والسيريلية. في Java، يمكن لـ Aspose OCR for Java التعرف تلقائيًا على اللغة (اللغات) الموجودة في الصورة، لذا لن تحتاج أبدًا إلى تعيين لغة يدويًا. يوضح هذا الدرس **java ocr example** كيفية إضافة **java ocr maven dependency**، وتمكين **automatic language detection**، ومعالجة صورة PNG متعددة اللغات، وطباعة النص المستخرج إلى وحدة التحكم. في النهاية ستتمكن من **convert png to text** في بضع أسطر من الشيفرة فقط.
@@ -257,9 +253,9 @@ mvn compile exec:java -Dexec.mainClass=MixedLanguageDemo
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-10-08  
+**تم الاختبار مع:** Aspose OCR for Java 24.12  
+**المؤلف:** Aspose  
 
 ```xml
 <dependency>
@@ -274,11 +270,3 @@ mvn compile exec:java -Dexec.mainClass=MixedLanguageDemo
 - [كشف لغة الصورة باستخدام Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [استخراج النص من صورة في Java مثال OCR كامل](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [معالجة دفعة من صور OCR في Java استخراج النص من ملفات PNG بسرعة](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

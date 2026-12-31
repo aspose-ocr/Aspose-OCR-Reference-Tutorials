@@ -50,10 +50,6 @@ title: Tamil 텍스트 추출 – Aspose OCR을 사용한 이미지‑텍스트 
 url: /ko/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 타밀어 텍스트 추출 – 이미지에서 텍스트로 변환 튜토리얼 (Aspose OCR 사용)
 
 이 튜토리얼에서는 Aspose OCR for Java를 사용하여 사진에서 **타밀어 텍스트**를 추출합니다. 가이드가 끝날 때쯤에는 외부 클라우드 서비스를 호출하지 않고도 선명한 타밀어 표지판 이미지를 편집 가능한 유니코드 문자로 변환하는 실행 가능한 프로그램을 갖게 됩니다.  
@@ -259,11 +255,3 @@ A: 엔진은 **200 MB**까지의 이미지를 처리할 수 있으며, 그보�
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Java에서 OCR 텍스트 가져오기 전체 Aspose OCR 예제](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Aspose.OCR을 사용한 이미지 텍스트 추출 – 허용 문자](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

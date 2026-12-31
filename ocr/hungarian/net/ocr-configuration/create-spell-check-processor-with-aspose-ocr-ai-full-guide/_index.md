@@ -66,10 +66,6 @@ title: Spell Check Processzor létrehozása az Aspose OCR AI-val – Teljes útm
 url: /hu/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyesírás-ellenőrző feldolgozó létrehozása az Aspose OCR AI-val – Teljes útmutató
 
 Valaha szükséged volt már **helyesírás-ellenőrző feldolgozó** létrehozására az OCR folyamatodban, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok dokumentum‑automatizálási projektben a nyers OCR kimenet tele van elírásokkal, és a kézi javításuk aláássa az automatizálás célját.
@@ -301,8 +297,6 @@ This is an example
 
 Ha a modellnek le kell töltenie, egy rövid naplóbejegyzést látsz, például:
 
-
-
 ## Mit érdemes még megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhass.
@@ -310,8 +304,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [OCR pontosságának javítása helyesírás-ellenőrzéssel képeken](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

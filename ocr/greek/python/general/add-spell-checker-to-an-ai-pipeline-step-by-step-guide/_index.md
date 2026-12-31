@@ -54,10 +54,6 @@ title: Προσθήκη ελέγχου ορθογραφίας σε μια αλυ
 url: /el/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ελέγχου ορθογραφίας σε AI pipeline – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **add spell checker** σε ένα AI pipeline, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε πώς να ορίσετε έναν post processor, να προσθέσετε post processing, και να εφαρμόσετε spell checking με ελάχιστο κώδικα.
@@ -209,8 +205,3 @@ if __name__ == "__main__":
 - [Βελτίωση της ακρίβειας OCR με Spell Checking σε Εικόνες](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων OCR Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

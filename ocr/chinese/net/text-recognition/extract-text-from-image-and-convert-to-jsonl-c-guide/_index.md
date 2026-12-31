@@ -18,10 +18,6 @@ title: 从图像提取文本并转换为 JSONL – C# 指南
 url: /zh/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像提取文本并转换为 JSONL – 完整 C# 教程
 
 是否曾需要 **从图像提取文本**，却不确定哪个库能提供干净、结构化的输出？你并不孤单。在许多收据处理或文档数字化项目中，瓶颈在于将位图转换为可搜索的文本 *以及* 机器可读的格式。
@@ -45,8 +41,6 @@ url: /zh/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - 你喜欢的 IDE 或编辑器——Visual Studio、VS Code、Rider 等。
 
 无需繁重的搭建，也不依赖外部服务，只需几个 NuGet 包。
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: 使用 Aspose OCR 的 C# 提取图像文本*
 
@@ -249,8 +243,3 @@ namespace OcrToJsonlDemo
 使用自己的收据、发票或扫描表单试一试——让 OCR 引擎在几秒钟内把像素转化为可搜索、行结构化的数据。如果遇到边缘情况（如倾斜扫描或多语言文本），回到 *RecognitionOptions* 部分，调整语言或预处理步骤。
 
 祝编码愉快，愿你的数据管道永远保持洁净！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Zoekbare PDF maken – Afbeelding naar EPUB converteren & tekst toevoegen
 url: /nl/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF – Converteer afbeelding naar EPUB & voeg tekst toe
 
 Wil je **doorzoekbare PDF** maken van een gescande bon of een willekeurige afbeelding? In deze tutorial laten we je zien hoe je een doorzoekbare PDF maakt met Aspose OCR terwijl je ook **afbeelding naar EPUB converteert** en **doorzoekbare tekstlagen** toevoegt — allemaal in één C#‑project.  
@@ -179,8 +175,3 @@ Als je de PDF opent in Adobe Acrobat en **Bestand → Eigenschappen → 
 ## Veelgestelde vragen & randgevallen
 
 **V: Werkt dit met niet‑Engelse talen?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

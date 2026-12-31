@@ -37,12 +37,6 @@ url: /sv/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Specifik Sida Java – Java Optisk Teckenigenkänning Handledning
 
 Om du behöver **extrahera text från en bild i Java**, särskilt när du bara bryr dig om en enda sida, visar den här handledningen exakt hur du gör det med Aspose.OCR. Vi går igenom att sätta upp miljön, importera rätt paket och skriva Java‑koden som utför **ocr specific page java** omedelbart. I slutet kommer du att förstå varför målning av en enda sida kan **förbättra OCR-prestanda**, och du får ett återanvändbart kodsnutt för alla projekt som behöver exakt textutdragning.
@@ -132,7 +126,6 @@ A: Biblioteket fungerar med Java 8 och senare, inklusive Java 11, 17 och nya
 **Q: Några prestandatips?**  
 A: För‑skala stora bilder till cirka 300 DPI och ta bort onödiga färgkanaler; detta kan minska CPU‑tiden med ungefär 40 % per bild.
 
-## FAQ (Ytterligare)
 **Q: Stöder Aspose.OCR handskriven text?**  
 A: Ja, motorn inkluderar modeller för handskriven igenkänning på flera språk, vilket ger jämförbar noggrannhet med tryckt text.
 
@@ -155,10 +148,3 @@ Du har nu bemästrat **hur man utför OCR specific page java med Aspose.OCR**. D
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man känner igen sidrektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java‑exempel – Känna igen linjer i bilder](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

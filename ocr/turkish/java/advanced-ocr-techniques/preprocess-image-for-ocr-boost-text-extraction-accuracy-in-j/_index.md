@@ -25,10 +25,6 @@ title: OCR için Görüntüyü Ön İşleme – Java’da Metin Çıkarma Doğru
 url: /tr/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü OCR için Ön İşleme – Tam Bir Java Rehberi
 
 Görüntüyü OCR için **preprocess image for OCR** yapmayı hiç denediniz mi ve hâlâ bozuk çıktı mı aldınız? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde, ham bir tarama ya da akıllı telefon fotoğrafı eğim, gürültü veya düşük kontrast içerir ve bu da en akıllı tanıma motorunu bile şaşırtır. İyi haber? Kısa bir ön işleme hattı—de‑skew, denoise, binarize—**improve OCR accuracy preprocessing** büyük ölçüde artırabilir.
@@ -217,8 +213,3 @@ Her filtre belirli bir görsel gürültü tipini azaltır. De‑skew metin satı
 ---
 
 *OCR hattınızı güçlendirmeye hazır mısınız? Kodu alın, filtreleri ayarlayın ve doğruluğun yükselişini izleyin. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

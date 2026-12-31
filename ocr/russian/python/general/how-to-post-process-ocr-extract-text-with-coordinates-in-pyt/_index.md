@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Как постобрабатывать результаты OCR и извлекать текст с координатами.
   Узнайте пошаговое решение с использованием структурированного вывода и AI‑коррекции.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Как постобработать OCR – извлечь текст с координатами в Python
 url: /ru/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как пост‑обработать OCR – извлечь текст с координатами в Python
 
@@ -265,8 +261,3 @@ python ocr_postprocess_demo.py
 Теперь у вас есть надёжный сквозной рецепт для **пост‑обработки OCR** и надёжного **извлечения текста с координатами**. Включив структурированный вывод, пропустив результат через слой AI‑коррекции и сохранив оригинальные ограничивающие рамки, вы превращаете шумные OCR‑сканы в чистый, пространственно‑осведомлённый текст, готовый к дальнейшим задачам вроде генерации PDF, автоматизации ввода данных или наложения дополненной реальности.
 
 Готовы к следующему шагу? Попробуйте заменить заглушку AI на вызов OpenAI `gpt‑4o‑mini`, либо интегрировать конвейер в FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

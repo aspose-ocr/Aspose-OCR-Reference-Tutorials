@@ -25,10 +25,6 @@ title: Tiền xử lý hình ảnh cho OCR – Tăng độ chính xác trích xu
 url: /vi/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý ảnh cho OCR – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ **tiền xử lý ảnh cho OCR** mà vẫn nhận được kết quả rối rắm chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, một bản scan thô hoặc một bức ảnh chụp bằng điện thoại chứa độ nghiêng, nhiễu hoặc độ tương phản thấp khiến ngay cả những engine nhận dạng thông minh nhất cũng gặp khó khăn. Tin tốt là gì? Một pipeline tiền xử lý ngắn gọn—giảm nghiêng, giảm nhiễu, nhị phân hoá—có thể cải thiện đáng kể **độ chính xác OCR khi tiền xử lý**.
@@ -217,8 +213,3 @@ Bằng cách nắm vững workflow **tiền xử lý ảnh cho OCR**, bạn sẽ
 ---
 
 *Bạn đã sẵn sàng nâng cao pipeline OCR của mình? Tải mã nguồn, tùy chỉnh các bộ lọc, và quan sát độ chính xác tăng lên. Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc bạn lập trình vui!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

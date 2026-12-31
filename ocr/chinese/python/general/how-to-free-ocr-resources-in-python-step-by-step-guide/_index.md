@@ -2,7 +2,7 @@
 category: general
 date: 2026-02-09
 description: 学习如何在 Python 中使用 Aspose OCR AI 释放 OCR 资源以及列出磁盘上的 AI 模型。为开发者提供快速、完整的指南。
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -18,17 +18,6 @@ tags:
 title: 如何在 Python 中释放 OCR 资源——一步一步指南
 url: /zh/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中释放 OCR 资源 – 完整指南
 
@@ -262,8 +251,3 @@ if __name__ == "__main__":
 有问题或想分享自己的技巧？留下评论，分享你的经验，让 OCR 社区一起进步。祝编码愉快！
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

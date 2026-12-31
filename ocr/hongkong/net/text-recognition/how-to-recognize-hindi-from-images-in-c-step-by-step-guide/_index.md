@@ -20,10 +20,6 @@ title: 如何在 C# 中從圖像辨識印地語 – 步驟指南
 url: /zh-hant/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中辨識圖片內的印地語 – 完整教學
 
 有沒有想過 **如何在圖片中辨識印地語**？你並不是唯一遇到這個問題的開發者——當需要從掃描文件或螢幕截圖中擷取印地文字時，許多人都卡在這裡。  
@@ -244,8 +240,3 @@ A: 重複使用同一個 `OcrEngine` 實例；它會快取語言資料並降低�
 ---  
 
 ![如何辨識印地語範例](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

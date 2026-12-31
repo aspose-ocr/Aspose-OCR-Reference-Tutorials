@@ -26,10 +26,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας σε C#
 url: /el/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας σε C# – Ολοκληρωμένος Οδηγός Προεπεξεργασίας OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε οι μόνοι. Τα σαρωμένα έγγραφα είναι συχνά κεκλιμένα, θορυβώδη ή χαμηλής αντίθεσης, και αυτό επηρεάζει οποιαδήποτε προσπάθεια αναγνώρισης κειμένου.  
@@ -260,8 +256,3 @@ and the OCR engine has correctly read them.
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε διαφορετικές εντάσεις φίλτρων, προσθέστε ένα `BinarizationFilter` για καθαρό μαύρο‑άσπρο αποτέλεσμα, ή δώστε την καθαρή εικόνα σε μια επόμενη NLP αλυσίδα. Το ίδιο μοτίβο λειτουργεί για αποδείξεις, διαβατήρια και ιστορικά έγγραφα.
 
 Έχετε περισσότερες ερωτήσεις για **πώς να χρησιμοποιήσετε OCR** σε άλλες γλώσσες ή πλατφόρμες; Αφήστε ένα σχόλιο, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

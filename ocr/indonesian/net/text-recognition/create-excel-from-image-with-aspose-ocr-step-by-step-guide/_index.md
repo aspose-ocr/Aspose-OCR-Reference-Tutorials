@@ -25,10 +25,6 @@ title: Buat Excel dari Gambar dengan Aspose OCR – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel dari Gambar dengan Aspose OCR – Tutorial Lengkap
 
 Pernah membutuhkan untuk **create Excel from image** tetapi tidak yakin perpustakaan mana yang dapat menangani tabel dengan andal? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika mereka mencoba mengubah kwitansi yang dipindai atau grafik yang diekspor dari PDF menjadi spreadsheet yang rapi.  
@@ -243,8 +239,3 @@ Siap untuk tantangan berikutnya? Coba rangkaikan alur kerja ini dengan pemroses 
 ![Create Excel from Image example](image.png "Create Excel from image - Aspose OCR output")
 
 *Keterangan gambar: File Excel yang dihasilkan mencerminkan tabel asli yang diambil dalam PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

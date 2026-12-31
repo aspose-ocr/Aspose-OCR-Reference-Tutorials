@@ -50,10 +50,6 @@ title: Εκτέλεση OCR σε εικόνα με Java – Πλήρης οδη�
 url: /el/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτελέστε OCR σε Εικόνα με Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **εκτελέσετε OCR σε αρχείο εικόνας** αλλά δεν ήξερες ποια βιβλιοθήκη Java να επιλέξεις; Δεν είστε μόνοι. Είτε χτίζετε έναν σαρωτή αποδείξεων, έναν αρχειοθέτη εγγράφων, είτε απλώς θέλετε να μετατρέψετε εικόνες σε αναζητήσιμο κείμενο, η εκμάθηση του **πώς να εκτελέσετε OCR σε εικόνα** με Java είναι μια χρήσιμη δεξιότητα.
@@ -310,9 +306,6 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 Πειραματιστείτε, ρυθμίστε τις παραμέτρους και μοιραστείτε τα ευρήματά σας. Καλό προγραμματισμό, και εύχομαι οι εικόνες σας να μετατρέπονται πάντα σε καθαρό, αναζητήσιμο κείμενο!
 
-![Διάγραμμα που δείχνει τη ροή εργασίας OCR για εκτέλεση OCR σε εικόνα](https://example.com/ocr-workflow.png "παράδειγμα εκτέλεσης OCR σε εικόνα")
-
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -320,8 +313,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

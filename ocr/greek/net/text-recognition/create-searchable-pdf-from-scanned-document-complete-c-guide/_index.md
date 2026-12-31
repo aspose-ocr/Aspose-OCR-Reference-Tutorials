@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένο
 url: /el/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένο Έγγραφο – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από μια σάρωση εγγράφου αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αντιμετωπίζουν μια στοίβα PDF μόνο με εικόνες. Τα καλά νέα είναι ότι με λίγες γραμμές C# και Aspose OCR μπορείτε να **μετατρέψετε σαρωμένο PDF**, να εξάγετε το κρυφό κείμενο και να έχετε ένα αρχείο που συμπεριφέρεται όπως οποιοδήποτε εγγενές PDF.  
@@ -42,8 +38,6 @@ url: /el/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 - Ένα αγαπημένο IDE (Visual Studio, Rider ή VS Code)  
 
 Αυτό είναι όλο—χωρίς εξωτερικές υπηρεσίες, χωρίς χροβαριστά εργαλεία γραμμής εντολών. Ας βουτήξουμε.
-
-![Δημιουργία παραδείγματος αναζητήσιμου PDF](https://example.com/create-searchable-pdf.png "δημιουργία παραδείγματος αναζητήσιμου pdf")
 
 ## Βήμα 1 – Ρύθμιση του Έργου και Εγκατάσταση του Aspose.OCR
 
@@ -244,8 +238,3 @@ Console.WriteLine("✅ Plain text saved to extracted_text.txt");
 Τι ακολουθεί; Δοκιμάστε επεξεργασία παρτίδων σε υπηρεσία background, πειραματιστείτε με προσαρμοσμένη προεπεξεργασία εικόνας, ή τροφοδοτήστε το εξαγόμενο κείμενο σε έναν πλήρη μηχανισμό αναζήτησης. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τα βασικά του **πώς να OCR PDF**.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, αφήστε ένα σχόλιο με την περίπτωση χρήσης σας, ή εξερευνήστε τα άλλα tutorials μας για διαχείριση PDF και αυτοματοποίηση εγγράφων. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

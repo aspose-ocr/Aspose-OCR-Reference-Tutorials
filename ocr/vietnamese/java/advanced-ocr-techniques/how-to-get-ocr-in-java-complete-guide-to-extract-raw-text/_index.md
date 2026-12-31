@@ -44,10 +44,6 @@ title: Cách sử dụng OCR trong Java – Hướng dẫn đầy đủ để tr
 url: /vi/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy OCR trong Java – Hướng dẫn đầy đủ để Trích xuất Văn bản Thô
 
 Bạn đã bao giờ tự hỏi **cách lấy OCR** kết quả mà không có việc làm sạch tự động của thư viện? Có thể bạn đang xử lý một ghi chú viết tay và cần các ký tự chính xác mà engine đã thấy, không phải phiên bản “được in đẹp”. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực hành cho thấy chính xác **cách lấy OCR** đầu ra, cách **trích xuất văn bản thô**, và lý do tại sao bạn có thể muốn **tắt tính năng sửa lỗi chính tả** khi nhận dạng văn bản viết tay. Khi kết thúc, bạn cũng sẽ biết **cách tải ảnh** vào engine Aspose OCR mà không gặp rắc rối.
@@ -262,8 +258,3 @@ Hãy thử những điều trên, và đừng ngại để lại câu hỏi tron
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Khu vực của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [nhận dạng hình ảnh văn bản với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

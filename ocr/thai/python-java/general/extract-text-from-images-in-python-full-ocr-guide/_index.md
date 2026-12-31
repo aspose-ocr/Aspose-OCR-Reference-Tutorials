@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: ดึงข้อความจากรูปภาพด้วย Python OCR. เรียนรู้การตรวจจับภาษาที่อัตโนมัติ
   การประมวลผลแบบขนาน และการรับรู้แบบชุดในบทเรียนสั้น ๆ.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -43,10 +43,6 @@ title: สกัดข้อความจากรูปภาพใน Python
 url: /th/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพใน Python – คู่มือ OCR ฉบับเต็ม
 
 เคยสงสัยไหมว่าจะแยก **extract text from images** อย่างไรโดยไม่ต้องพิมพ์ทุกคำด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์ใบเสร็จเก่า, สร้างคลังเอกสารที่ค้นหาได้, หรือแค่เล่นกับเทคนิค AI ที่เจ๋ง ความสามารถในการดึงข้อความจากรูปภาพเป็นทักษะที่จำเป็นสำหรับนักพัฒนา Python ทุกคนในวันนี้.
@@ -73,8 +69,6 @@ url: /th/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. ความคุ้นเคยพื้นฐานกับฟังก์ชันและลูปของ Python
 
 เท่านี้—ไม่มีการพึ่งพาที่ซับซ้อน, ไม่มีการใช้ GPU, เพียงแค่ Python ธรรมดา.
-
-![ตัวอย่างการดึงข้อความจากรูปภาพ](https://example.com/ocr-demo.png "ภาพหน้าจอแสดงผลลัพธ์การดึงข้อความจากรูปภาพ")
 
 *ข้อความแทน: ภาพสาธิตการดึงข้อความจากรูปภาพ*
 
@@ -269,8 +263,3 @@ python batch_ocr.py ./my_images 4
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพโดยใช้การทำงาน OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

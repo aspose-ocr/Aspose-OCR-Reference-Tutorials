@@ -10,10 +10,6 @@ url: /cs/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textových obrázků – Základy OCR
 
 ## Úvod
@@ -156,13 +152,6 @@ Kompletní krok‑za‑krokem průvodce, jak provést OCR na obrázku v Javě a 
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2025-12-08  
+**Testováno s:** Aspose.OCR for Java 24.11  
+**Autor:** Aspose

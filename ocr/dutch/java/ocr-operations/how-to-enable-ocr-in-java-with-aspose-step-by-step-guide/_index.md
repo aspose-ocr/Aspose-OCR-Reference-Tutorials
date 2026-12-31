@@ -25,10 +25,6 @@ title: Hoe OCR in Java met Aspose in te schakelen – Stapsgewijze gids
 url: /nl/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR in Java met Aspose in te schakelen – Complete tutorial
 
 Heb je je ooit afgevraagd **hoe OCR in te schakelen** in een Java‑project zonder een berg aan afhankelijkheden te hoeven toevoegen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een ruisachtig beeld moeten scannen, tekst moeten extraheren en toch een behoorlijke spelling willen behouden. In deze gids lopen we precies uit hoe **OCR in te schakelen** met de Aspose OCR‑bibliotheek, een afbeelding voor OCR te laden en de ingebouwde spellingscorrector zijn magie te laten doen.
@@ -196,8 +192,6 @@ System.out.println(fullText);
 
 ## Visueel overzicht
 
-![voorbeeldscreenshot hoe OCR in te schakelen](image-placeholder.png "voorbeeld hoe OCR in te schakelen")
-
 *De bovenstaande afbeelding illustreert de stroom: afbeelding laden → spell‑corrector inschakelen → herkennen → output.*
 
 ## Samenvatting: wat we hebben behandeld
@@ -220,8 +214,3 @@ Nu je de basis onder de knie hebt, overweeg dan om te verkennen:
 Voel je vrij om te experimenteren—wissel talen, voer handgeschreven notities in, of combineer met een taal‑vertalings‑API. De mogelijkheden zijn eindeloos wanneer je **hoe OCR in te schakelen** goed kent.
 
 *Veel plezier met coderen! Als je tegen een probleem aanloopt, laat dan een reactie achter en we lossen het samen op.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

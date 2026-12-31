@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Convert image to text with Python OCR – a step‑by‑step python ocr example
   that shows how to extract text from image and recognize text from jpg.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -29,10 +29,6 @@ tags:
 title: Convert Image to Text in Python – Complete OCR Engine Python Tutorial
 url: /python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Convert Image to Text in Python – Complete OCR Engine Python Tutorial
 
@@ -227,18 +223,12 @@ print(result.text)
 
 # Clean up
 image
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

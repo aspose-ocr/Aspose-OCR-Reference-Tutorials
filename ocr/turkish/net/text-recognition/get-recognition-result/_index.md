@@ -48,10 +48,6 @@ url: /tr/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin çıkarma Aspose.OCR for .NET kullanarak
 
 ## Giriş
@@ -196,11 +192,3 @@ Bu rehberde Aspose.OCR for .NET kullanarak **görüntüden metin çıkarma** kon
 - [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR ile OCR Ayarları](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

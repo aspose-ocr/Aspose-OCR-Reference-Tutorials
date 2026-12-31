@@ -52,10 +52,6 @@ title: Dávkové zpracování OCR v C# – Kompletní průvodce extrakcí textu 
 url: /cs/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dávkové zpracování OCR v C# – Kompletní průvodce extrakcí textu z obrázků
 
 Už jste se někdy zamysleli, jak provést **dávkové zpracování OCR** v C# bez psaní samostatné smyčky pro každý obrázek? Nejste v tom sami. Když máte desítky – nebo dokonce stovky – naskenovaných účtenek, faktur nebo ručně psaných poznámek, ruční předávání každého souboru OCR enginu se rychle stane noční můrou.  
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

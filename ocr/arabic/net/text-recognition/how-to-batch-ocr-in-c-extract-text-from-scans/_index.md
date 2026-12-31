@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – استخراج الن�
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في C# – استخراج النص من المستندات الممسوحة
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** عندما يكون لديك مجلد مليء بملفات PDF أو JPEG الممسوحة؟ لست وحدك الذي يواجه جبلًا من الصور ويفكر، “يجب أن تكون هناك طريقة أسرع لاستخراج النص.” في هذا الدرس سنستعرض حلًا عمليًا لا يتيح لك **استخراج النص من المستندات الممسوحة** فحسب، بل يسرّع العملية باستخدام تسريع GPU والتوازي.
@@ -241,8 +237,3 @@ Batch completed.
 - **تحويل تطبيق Console إلى خدمة Windows** لمراقبة مجلد الإدخال باستمرار.
 
 لا تتردد في التجربة، تعديل مستوى التوازي، أو تغيير نموذج اللغة. إذا واجهت أي صعوبات، اترك تعليقًا أدناه—نتمنى لك تجربة OCR موفقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: วิธีทำ OCR แบบชุดใน Python – คู่ม�
 url: /th/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน Python – คู่มือครบถ้วนสำหรับการดึงข้อความจากรูปภาพ
 
 หากคุณกำลังสงสัย **วิธีทำ batch OCR ใน Python** คุณมาถูกที่แล้ว บทแนะนำนี้จะแสดงวิธีที่รวดเร็วในการ **ดึงข้อความจากรูปภาพ** และ **แปลงหน้าสแกนเป็นข้อความ** ด้วยการใช้อินสแตนซ์ของ OCR engine เพียงหนึ่งตัว ไม่ต้องคัดลอก‑วางไฟล์ทีละไฟล์อีกต่อไป—ให้โค้ดทำงานหนักแทน
@@ -43,7 +39,7 @@ url: /th/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * Python 3.9+ ที่ติดตั้งแล้ว (โค้ดทำงานบน 3.8 ได้เช่นกัน แต่ 3.9+ จะให้คุณสมบัติ typing ที่ใหม่ที่สุด).
 * ไลบรารี OCR สมัยใหม่—ที่นี่เราใช้ **Aspose.OCR for Python via .NET** ซึ่งเปิดเผยคลาส `OcrEngine` ตามที่แสดงในโค้ดตัวอย่างเดิม.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * โฟลเดอร์ที่มีหน้าสแกน (`page1.png`, `page2.png`, …). สิ่งใดที่ Pillow เปิดได้ก็ทำงานได้, ดังนั้น PDF, TIFF หรือ BMP ก็ใช้ได้เช่นกัน.
 * ความอยากรู้อยากเห็นเล็กน้อย—หากคุณยังไม่เคยทำอัตโนมัติ image‑to‑text มาก่อน คุณกำลังจะเห็นว่าทำไม batch OCR ถึงเป็นการเปลี่ยนเกม.
@@ -195,11 +191,5 @@ A: แน่นอน. แปลงแต่ละหน้าของ PDF เ�
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง.
 
-- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพโดยใช้การทำ OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [วิธีดึงข้อความจากไฟล์ ZIP โดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

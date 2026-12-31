@@ -60,10 +60,6 @@ title: كيفية تعيين رخصة Aspose في C# – دليل خطوة بخ�
 url: /ar/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين رخصة Aspose في C# – دليل خطوة بخطوة
 
 ## إجابات سريعة
@@ -289,8 +285,3 @@ License active: True
 - [قراءة المورد المضمن في .NET دليل كامل لتعيين Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [كيفية تطبيق الرخصة في Aspose OCR خطوة بخطوة دليل C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [كيفية تنفيذ OCR دفعي في C باستخدام محرك Aspose OCR](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

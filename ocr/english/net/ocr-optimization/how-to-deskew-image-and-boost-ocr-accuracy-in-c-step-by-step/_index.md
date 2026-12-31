@@ -22,10 +22,6 @@ title: How to Deskew Image and Boost OCR Accuracy in C# – Step‑by‑Step Gui
 url: /net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Boost OCR Accuracy in C#
 
 **How to deskew image** is a common hurdle whenever you need to pull text from a photo that isn’t perfectly aligned. In this guide we’ll walk through loading the image, preprocessing it, and finally **recognize text image** using Aspose.OCR’s powerful filter chain.
@@ -189,8 +185,3 @@ We’ve shown **how to deskew image** programmatically, walked through the **loa
 Ready for the next challenge? Try integrating this pipeline into a web API, or experiment with handwritten‑note recognition by adding the `new BinarizationFilter()` before deskewing. The possibilities are endless—happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

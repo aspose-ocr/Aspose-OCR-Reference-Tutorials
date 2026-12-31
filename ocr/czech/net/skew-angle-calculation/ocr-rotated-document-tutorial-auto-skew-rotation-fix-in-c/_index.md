@@ -33,10 +33,6 @@ title: Návod na OCR otočených dokumentů – Automatické vyrovnání a oprav
 url: /cs/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Rotated Document Tutorial – Kompletní průvodce pro vývojáře C#
 
 Už jste někdy narazili na **ocr rotated document tutorial**, když byl naskenovaný formulář otočený nebo šikmý? Nejste v tom sami. Tyto podivné obrázky mohou zkazit čistý výstup textu, ale dobrá zpráva je, že Aspose OCR může vše automaticky narovnat.  
@@ -264,8 +260,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [ocr document mode – Detekce oblastí v OCR rozpoznávání obrazu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

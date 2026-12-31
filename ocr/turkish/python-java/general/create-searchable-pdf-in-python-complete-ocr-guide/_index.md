@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: OCR kullanarak Python’da aranabilir PDF oluşturun – görüntüyü PDF’ye
   dönüştürmeyi, metin PDF’sini tanımayı öğrenin ve iş akışınızı otomatikleştirin.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -54,10 +54,6 @@ tags:
 title: Python'da Aranabilir PDF Oluşturma – Tam OCR Rehberi
 url: /tr/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da aranabilir PDF oluşturma – Tam OCR Rehberi
 
@@ -285,8 +281,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [PDF Metni Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [.NET'te Aspose.OCR ile PDF'yi OCR Yapma](/ocr/english/net/text-recognition/recognize-pdf/)
 - [C# ile Görüntüleri PDF'ye Dönüştürme – Çok Sayfalı OCR Sonucunu Kaydet](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

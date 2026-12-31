@@ -31,10 +31,6 @@ title: Hộp giới hạn OCR trong Java – Trích xuất văn bản từ hình
 url: /vi/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box trong Java – Extract Text from Image
 
 Bạn đã bao giờ tự hỏi làm thế nào để lấy **ocr bounding box** cho mỗi đoạn văn bản trong một hình ảnh Java chưa? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **extract text from image** files, **read text from image**, và thậm chí xem **ocr confidence score** khi bạn **recognize text from jpg** files. Câu trả lời ngắn gọn? Một vài dòng mã sử dụng một thư viện OCR hiện đại, cộng với một chút giải thích tại sao mỗi lời gọi lại quan trọng.
@@ -182,7 +178,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Bạn nên học gì tiếp theo?
 
@@ -191,8 +187,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Trích xuất Văn bản Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

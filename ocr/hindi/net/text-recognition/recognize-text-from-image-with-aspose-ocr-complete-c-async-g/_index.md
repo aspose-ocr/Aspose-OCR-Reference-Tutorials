@@ -24,10 +24,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट को
 url: /hi/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट पहचानें – पूर्ण C# असिंक्रोनस गाइड
 
 क्या आपको कभी **छवि से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कौन सा API चुनें? आप अकेले नहीं हैं। कई डेवलपर्स को बड़ी TIFF या स्कैन किए गए PDF के साथ समस्या आती है और वे शब्दों को जल्दी निकालना चाहते हैं। अच्छी खबर? Aspose OCR के साथ आप कुछ ही C# लाइनों में **छवि से टेक्स्ट पहचान** सकते हैं—और आप इसे असिंक्रोनस रूप से कर सकते हैं ताकि आपका UI प्रतिक्रियाशील बना रहे।
@@ -202,8 +198,3 @@ THIS AGREEMENT is made on the 1st day of January 2026...
 - सीखें कि Aspose.PDF के साथ **दस्तावेज़ से टेक्स्ट निकालें** PDFs कैसे करें।  
 - मल्टी‑लैंग्वेज स्कैन के लिए भाषा‑विशिष्ट OCR सेटिंग्स का अन्वेषण करें।  
 - असिंक्रोनस OCR फ्लो को ASP.NET Core Web API में इंटीग्रेट करें ताकि ऑन‑द‑फ्लाई डॉक्यूमेंट प्रोसेसिंग हो सके।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

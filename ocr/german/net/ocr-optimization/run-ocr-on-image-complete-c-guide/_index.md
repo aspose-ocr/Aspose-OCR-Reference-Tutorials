@@ -53,10 +53,6 @@ title: OCR auf Bild ausführen – Vollständiger C#‑Leitfaden
 url: /de/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Vollständige C#‑Anleitung
 
 Hast du jemals **OCR auf Bild**‑Dateien ausführen müssen, warst dir aber nicht sicher, wo du anfangen sollst? Du bist nicht allein; viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal versuchen, Text aus Bilddaten zu lesen. Die gute Nachricht: Mit nur wenigen Zeilen C# kannst du Text aus Kassenbon‑Scans, PDFs oder jedem beliebigen Bild extrahieren. In diesem Leitfaden gehen wir Schritt für Schritt durch ein vollständiges, sofort ausführbares Beispiel, das zeigt, wie man **ein Bild für OCR lädt**, GPU‑Beschleunigung nutzt und den Speicherverbrauch sicher begrenzt.
@@ -85,8 +81,6 @@ Keine externen Dienste nötig – nur eine lokale Bibliothek und ein Beispiel‑
 Falls du keine GPU hast, fällt der Code einfach in den CPU‑Modus zurück – kein Problem.
 
 ---
-
-![Beispielausgabe der OCR auf Bild](https://example.com/ocr-output.png "Beispielausgabe der OCR auf Bild – Konsolenausgabe")
 
 *Alt‑Text: Beispielausgabe der OCR auf Bild, die den erkannten Kassenbon‑Text zeigt.*
 
@@ -225,8 +219,3 @@ Probiere es mit verschiedenen Kassenbon‑Layouts, passe die Konfiguration an un
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

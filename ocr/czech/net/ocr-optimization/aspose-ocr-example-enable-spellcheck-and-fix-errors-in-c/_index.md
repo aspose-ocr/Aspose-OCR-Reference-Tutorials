@@ -23,10 +23,6 @@ title: Příklad Aspose OCR – Povolit kontrolu pravopisu a opravit chyby v C#
 url: /cs/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Example – Enable Spellcheck and Fix Errors in C#
 
 Už jste někdy potřebovali **Aspose OCR example**, který nejen načte text z obrázku, ale také odstraní ty otravné pravopisné chyby? Nejste v tom sami. V mnoha reálných projektech je surový výstup OCR posetý překlepy, zejména když zdrojový obrázek obsahuje nízkokontrastní písmo nebo ručně psané poznámky.  
@@ -211,8 +207,3 @@ Nyní máte **complete Aspose OCR example**, který ukazuje **how to enable spel
 Jste připraveni na další krok? Zkuste změnit jazyk na španělštinu, načíst vícestránkový PDF nebo integrovat výstup do vyhledávatelného indexu Azure Cognitive Search. Stejný vzor platí – jen upravte jazykový příznak a možná rozšiřte vlastní slovník.
 
 Pokud vám tento průvodce přišel užitečný, dejte mu hvězdičku na GitHubu, sdílejte ho s kolegy nebo zanechte komentář níže. Šťastné programování a ať jsou vaše OCR výsledky vždy bez chyb!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

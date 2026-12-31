@@ -22,10 +22,6 @@ title: Cara OCR ROI di Python – Cara mengatur pra‑pemrosesan
 url: /id/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR ROI di Python – Cara Mengatur Pra‑pemrosesan
 
 Pernah bertanya‑tanya **bagaimana cara OCR ROI** pada gambar faktur yang berisik tanpa harus memuat seluruh halaman ke memori? Anda tidak sendirian. Dalam banyak proyek dunia nyata kami hanya membutuhkan beberapa bidang—nama pelanggan, alamat, total—sehingga memindai seluruh dokumen menjadi berlebihan.  
@@ -39,7 +35,7 @@ Pada akhir panduan ini Anda akan memiliki skrip siap‑jalankan yang mengekstrak
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (kode ini bekerja pada versi terbaru apa pun)  
-- **Aspose OCR for Python via .NET** – instal dengan `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-java`  
 - Sebuah gambar contoh (misalnya `invoice.png`) yang ditempatkan di folder yang dapat Anda referensikan  
 - Pengetahuan dasar tentang fungsi Python dan sintaks berorientasi objek  
 
@@ -210,8 +206,3 @@ Anda kini memiliki contoh lengkap yang dapat dijalankan yang menunjukkan **cara 
 Siap untuk langkah selanjutnya? Cobalah menyesuaikan koordinat ROI untuk tipe dokumen lain, atau bereksperimen dengan flag pra‑pemrosesan tambahan seperti `sharpen` atau `noise_reduction`. Fleksibilitas Aspose OCR memungkinkan Anda menyesuaikan pipeline untuk hampir semua kualitas gambar.
 
 Jika Anda menemui kendala, periksa output konsol untuk region kosong dan tinjau kembali pengaturan pra‑pemrosesan. Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

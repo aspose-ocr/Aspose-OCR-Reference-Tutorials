@@ -76,10 +76,6 @@ url: /hu/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR ferde korrekciót és nyelvválasztást az Aspose.OCR-rel
 
 ## Bevezetés
@@ -291,11 +287,3 @@ Most már látta, hogyan **nyerhet ki szöveget képből** az Aspose.OCR for Jav
 - [Hogyan számítsuk ki a ferde szöget Java-ban az Aspose.OCR használatával](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Hogyan OCR-eljünk képszöveget nyelvválasztással az Aspose.OCR használatával](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/java/ocr-operations/recognize-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

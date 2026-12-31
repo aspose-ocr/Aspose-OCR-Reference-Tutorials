@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'cách sử dụng OCR trong Python: Học cách trích xuất văn bản từ hình ảnh
   và đọc tệp TIFF bằng Python bằng một ví dụ OCR cơ bản. Bao gồm mã nhanh, có thể
   chạy ngay.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: cách sử dụng OCR trong Python – Ví dụ OCR cơ bản để trích xuất văn bản
 url: /vi/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cách ocr python – Ví dụ OCR Cơ bản để Trích xuất Văn bản
 
@@ -186,8 +182,3 @@ Hãy thoải mái thử nghiệm — thay đổi backend OCR, tinh chỉnh tiề
 Có câu hỏi về các trường hợp đặc biệt, gói ngôn ngữ, hay tối ưu hiệu năng? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

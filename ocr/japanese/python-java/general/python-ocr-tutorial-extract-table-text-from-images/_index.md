@@ -21,10 +21,6 @@ title: Python OCRチュートリアル：画像から表のテキストを抽出
 url: /ja/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR チュートリアル：画像からテーブルテキストを抽出する
 
 スキャンしたフォームからテーブルを抽出する方法を実際に示す **python ocr tutorial** が欲しかったことはありませんか？ あなただけではありません。ほとんどのチュートリアルは汎用的なテキスト抽出で止まり、欲しいデータのきれいなグリッドをどのように分離すれば良いか分からないままです。
@@ -53,7 +49,7 @@ url: /ja/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 まず最初に、Aspose OCR ライブラリが必要です。パッケージは PyPI にあるので、`pip` コマンド一つでインストールできます。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 次に、必要なモジュールとヘルパーをインポートします。
@@ -152,7 +148,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -227,8 +223,3 @@ Aspose OCR は `region_result.words` を返し、各単語にバウンディン�
 これらの拡張はすべて、本チュートリアルで扱ったコア概念に基づいているため、スケールアップもスムーズに行えます。
 
 *ハッピーコーディング！問題があれば下にコメントを残してください—抽出の微調整を喜んでお手伝いします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

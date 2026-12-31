@@ -22,10 +22,6 @@ title: extrahovat text z obrázku v Javě – načíst obrázek pro OCR
 url: /cs/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahovat text z obrázku java – Kompletní průvodce
 
 Už jste někdy potřebovali **extract text from image java**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží **load image for OCR** a pak získají surový text v formátu, který je těžko použivatelný.  
@@ -219,11 +215,4 @@ Vyzkoušejte to, dolaďte nastavení podle konkrétních dokumentů a nechte str
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Obrázek: Vizualizace OCR pipeline – od souboru s obrázkem po JSON výstup.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

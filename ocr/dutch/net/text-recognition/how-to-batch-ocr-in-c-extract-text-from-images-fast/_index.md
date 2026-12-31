@@ -24,10 +24,6 @@ title: Hoe batch‑OCR in C# uit te voeren – Haal snel tekst uit afbeeldingen
 url: /nl/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch‑OCR uit te voeren in C# – Tekst snel uit afbeeldingen halen
 
 Heb je je ooit afgevraagd **hoe je batch‑OCR kunt doen** wanneer je honderden afbeeldingen in een map hebt staan? Je bent niet de enige—ontwikkelaars vragen constant hoe ze tekst uit afbeeldingen kunnen halen zonder voor elk bestand een lus te schrijven. Het goede nieuws is dat Aspose.OCR je een nette, parallel‑klare manier biedt om **afbeeldingen naar tekst te converteren** in slechts een paar regels C#.
@@ -44,8 +40,6 @@ In deze tutorial lopen we stap voor stap door een compleet, kant‑klaar voorbee
 Geen extra services, geen cloud‑sleutels—alleen pure C#‑code die lokaal draait.
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="diagram van workflow voor batch‑OCR"}
 
 ## Stap 1: Het project opzetten en Aspose.OCR installeren
 
@@ -259,8 +253,3 @@ We hebben net behandeld **hoe je batch‑OCR uitvoert** in C# met Aspose.OCR, en
 Klaar voor de volgende stap? Probeer `OcrOutputFormat.PlainText` te vervangen door `SearchablePdf` en zie hoe eenvoudig het is om doorzoekbare PDF’s te genereren. Of experimenteer met verschillende `MaxDegreeOfParallelism`‑waarden om elke milliseconde op een multi‑core machine eruit te persen.
 
 Als je tegen problemen aanloopt, controleer dan de map‑paden, zorg dat de afbeeldingen leesbaar zijn, en verifieer dat de taal‑enum overeenkomt met de tekst in je afbeeldingen. Veel programmeerplezier, en moge je OCR‑batches snel en nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar – Tutorial Lengkap C#
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi terjebak pada masalah “bagaimana‑saya‑melakukannya?”? Anda tidak sendirian. Baik itu struk belanja, kontrak yang dipindai, atau tangkapan layar tanda berbahasa Rusia, mengubah data visual menjadi teks yang dapat diedit terasa seperti sihir.  
@@ -210,8 +206,3 @@ Masing‑masing topik ini membangun di atas konsep inti yang telah kami bahas, s
 Kami telah menelusuri seluruh alur kerja untuk mengekstrak teks dari gambar menggunakan C#: membuat OCR engine, mengunduh paket bahasa Rusia, memilih bahasa, mengenali teks dari gambar struk, dan akhirnya mencetak hasilnya. Contoh ringkas ini menunjukkan cara **mengonversi gambar ke teks**, **membaca gambar struk**, **mengenali teks berbahasa Rusia**, dan **mengenali teks dari file** tanpa layanan eksternal atau pengaturan yang rumit.
 
 Cobalah—ganti dengan gambar Anda sendiri, mainkan dengan bahasa lain, dan lihat seberapa cepat OCR dapat menjadi bagian kuat dari toolbox .NET Anda. Jika mengalami kendala, tinjau kembali bagian pemecahan masalah atau tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

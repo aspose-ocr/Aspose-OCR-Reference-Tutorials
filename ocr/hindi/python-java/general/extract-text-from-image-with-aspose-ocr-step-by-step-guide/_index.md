@@ -24,10 +24,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट नि
 url: /hi/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image with Aspose OCR – Step‑by‑Step Guide
 
 क्या आपको **छवि से टेक्स्ट निकालना** जल्दी है? आप अकेले नहीं हैं—डेवलपर्स लगातार शोरयुक्त स्कैन, रसीदें और इनवॉइस से जूझते रहते हैं। इस ट्यूटोरियल में हम एक पूर्ण समाधान के माध्यम से चलेंगे जो न केवल *छवि से टेक्स्ट निकालना* दिखाता है बल्कि **परिभाषित क्षेत्र (ROI)**, **OCR के लिए छवि लोड करना**, और इनवॉइस से आवश्यक लाइन को निकालने का प्रदर्शन भी करता है।  
@@ -197,8 +193,3 @@ ocr_engine.language = ocr.Language.French  # Example for French invoices
 Happy coding, and may your extracted text always be clean!  
 
 ![Workflow diagram showing how to extract text from image using Aspose OCR](workflow.png){: .center-image alt="Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालने की कार्यप्रवाह"}  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: How to Detect Language with OCR for Mixed Text
 url: /python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Detect Language with OCR for Mixed Text
 
 How to detect language in images using Aspose OCR is a common challenge when dealing with multilingual documents. Ever wondered **how to extract text from image** that contains both English and French on the same page? In this tutorial we’ll walk through a complete, runnable example that shows you exactly how to use OCR to identify the language, pull the text out, and handle mixed‑language scenarios without breaking a sweat.
@@ -138,8 +134,3 @@ You now know **how to detect language** in a mixed‑language image using Aspose
 - Dive into more complex **mixed language OCR** cases, like documents that switch between three or more languages.
 
 Feel free to tweak the code, test it on your own images, and let the engine do the heavy lifting. If you hit any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

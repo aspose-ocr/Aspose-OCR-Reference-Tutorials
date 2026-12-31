@@ -20,10 +20,6 @@ title: 在圖像上執行 OCR – 完整 Python OCR 範例
 url: /zh-hant/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 執行影像 OCR – 完整 Python OCR 範例
 
 有沒有需要 **在影像上執行 OCR** 卻不知從何下手？你並不孤單；許多開發者在第一次處理掃描文件的文字抽取時，都會卡在這裡。在本教學中，我們將一步步示範一個 **Python OCR 範例**，讓你能 **從 PNG 檔案辨識文字**、**載入影像以供 OCR**，以及 **從影像中抽取單字並取得信心分數**，全部只需幾行程式碼。
@@ -232,8 +228,3 @@ print(full_text)
 ### TL;DR
 
 我們示範了一個簡潔的 **python OCR example**，說明如何 **載入影像以供 OCR**、**在影像上執行 OCR**，以及 **從影像抽取單字** 同時回報信心分數。完整腳本已備妥，你現在也能把它套用到任何需要 **從 PNG 辨識文字**（或其他格式）的專案。快試試看，調整信心門檻，讓你的應用在幾分鐘內變得具備文字感知能力。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

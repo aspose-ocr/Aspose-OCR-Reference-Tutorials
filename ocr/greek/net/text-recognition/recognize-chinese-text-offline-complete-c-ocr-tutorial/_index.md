@@ -23,10 +23,6 @@ title: Αναγνώριση κινέζικου κειμένου εκτός σύ�
 url: /el/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κινεζικού κειμένου offline – Πλήρης Οδηγός OCR C#
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κινεζικό κείμενο** από ένα σκαναρισμένο PNG αλλά η εφαρμογή σας τρέχει σε μηχάνημα χωρίς internet; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές καταστάσεις—σκεφτείτε διακοπές δικτύου ή συσκευές πεδίου—η εξάρτηση από υπηρεσίες cloud απλώς δεν είναι εφικτή.  
@@ -203,8 +199,3 @@ class OfflineExample
 ![παράδειγμα αναγνώρισης κινεζικού κειμένου](/images/recognize-chinese-text.png "Στιγμιότυπο οθόνης που δείχνει την έξοδο της αναγνώρισης κινεζικού κειμένου στην κονσόλα")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

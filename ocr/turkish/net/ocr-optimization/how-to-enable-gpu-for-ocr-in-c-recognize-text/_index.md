@@ -25,10 +25,6 @@ title: C#'ta OCR için GPU'yu Nasıl Etkinleştirirsiniz – Metin Tanıma
 url: /tr/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR için GPU Nasıl Etkinleştirilir – Metin Tanıma
 
 Görüntü dosyalarından metin tanımanız gerektiğinde **GPU’nun nasıl etkinleştirileceğini** hiç merak ettiniz mi? Tek değilsiniz—geliştiriciler büyük fişlerde ya da yüksek çözünürlüklü taramalarda yavaş CPU‑tabanlı tanımanın duvarına çarpıyor. İyi haber? Birkaç satır C# kodu ile anahtarı çevirip motoru GPU’da çalıştırabilir ve hatta bellek kullanımını sınırlayabilirsiniz.
@@ -264,8 +260,3 @@ C#’ta OCR için **GPU’nun nasıl etkinleştirileceğini** öğrendiniz, **g�
 Deneyin, donanımınıza göre bellek sınırını ayarlayın ve hız artışını izleyin. Hazır olduğunuzda ön‑işleme veya toplu işleme geçerek tek‑görüntü demosunu kurumsal bir çözüme dönüştürün.
 
 İyi kodlamalar, ve...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

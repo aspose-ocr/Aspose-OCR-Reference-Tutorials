@@ -25,10 +25,6 @@ title: Tworzenie przeszukiwalnego PDF z obrazu – Przewodnik po Aspose OCR w C#
 url: /pl/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazu – Przewodnik C# Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego obrazu, ale nie wiedziałeś od czego zacząć? Może masz paragon w formacie PNG, JPEG umowy lub dowolny bitmap, który chcesz przekształcić w PDF, w którym naprawdę można wyszukiwać. To częsty problem, szczególnie gdy masz do czynienia z archiwalnymi skanami leżącymi bezczynnie w folderze.
@@ -220,8 +216,6 @@ Te poprawki zapewniają, że **extract text from image** działa niezawodnie w r
 
 ## Wynik wizualny
 
-![Przeszukiwalny PDF utworzony przy użyciu Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Powyższy zrzut ekranu pokazuje PDF, w którym obraz jest widoczny, ale warstwa tekstowa może być przeszukiwana.*
 
 ## Podsumowanie
@@ -231,8 +225,3 @@ Masz teraz kompletny, gotowy do produkcji przepis na **create searchable PDF** z
 Co dalej? Spróbuj dodać znak wodny, zaszyfrować PDF lub przekazać wyodrębniony tekst do indeksu wyszukiwania, takiego jak Elasticsearch. Możliwości są nieograniczone, a ten sam schemat — load → recognize → save — będzie Ci służył w każdym procesie opartym na OCR.
 
 Jeśli napotkasz problemy lub masz ciekawy przypadek użycia do podzielenia się, zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się przekształcaniem uciążliwych skanów w przeszukiwalne złoto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

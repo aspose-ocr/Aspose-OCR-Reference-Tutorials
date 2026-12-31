@@ -4,7 +4,7 @@ date: 2026-01-12
 description: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) وتحويل الصورة إلى نص بسرعة.
   تعلم التعرف على الأحرف الخاصة، استخراج النص من الصورة، وتحميل الصورة للتعرف الضوئي
   على الأحرف مع مثال كامل بلغة بايثون.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -22,10 +22,6 @@ tags:
 title: كيفية تنفيذ OCR في بايثون – دليل خطوة بخطوة
 url: /ar/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيف تقوم بإجراء OCR في بايثون – دليل خطوة بخطوة
 
@@ -228,8 +224,3 @@ python ocr_demo.py path/to/multilingual.png
 - دمج خطوة OCR في واجهة Flask API ليتمكن الخدمات الأخرى من استدعائها.  
 
 إذا صادفت أي صعوبات، فإن مجتمع معظم مكتبات OCR نشط—ابحث عن “ocr library language pack installation” أو اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل الصور إلى نص قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 21
 url: /zh-hant/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字識別
 
 ## 介紹
@@ -45,7 +41,6 @@ url: /zh-hant/net/text-recognition/
 ## 文字辨識教程
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 ### [How to perform OCR on PNG images with Aspose.OCR in C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
 
 ### [How to perform OCR in C# – extract text from images](./how-to-perform-ocr-in-c-extract-text-from-images/)
 ### [How to extract text from image using Aspose.OCR in C#](./how-to-extract-text-from-image-using-aspose-ocr-in-c/)
@@ -191,16 +186,11 @@ url: /zh-hant/net/text-recognition/
 ### [C# 批次 OCR 圖像 – 完整文字提取指南](./batch-ocr-images-in-c-full-guide-to-extract-text/)
 使用 Aspose.OCR 在 C# 中批次處理圖像，提供完整的文字提取步驟指南。
 
-
-
-
 ### [C# OCR 教學 – 在數分鐘內從 JPG 識別文字](./c-ocr-tutorial-recognize-text-from-jpg-in-minutes/)
 使用 Aspose.OCR，快速在 .NET 中從 JPG 圖像提取文字，簡單步驟即可完成。
 
 ### [如何下載 OCR 模型並使用 Aspose.OCR 在 C# 中從 PNG 提取文字](./how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 學習下載 OCR 模型並在 C# 中使用 Aspose.OCR 從 PNG 圖像提取文字。
-
-
 
 ### [在 C# 中從 PNG 建立可搜尋 PDF – 完整指南](./create-searchable-pdf-from-png-in-c-complete-guide/)
 使用 Aspose.OCR 在 C# 中將 PNG 圖像轉換為可搜尋的 PDF，提供完整步驟與範例說明。
@@ -292,8 +282,6 @@ url: /zh-hant/net/text-recognition/
 
 ### [如何使用 Aspose.OCR 在 C# 中辨識圖像文字](./how-to-recognize-text-from-image-with-aspose-ocr-in-c/)
 使用 Aspose.OCR 在 C# 中快速辨識圖像文字，簡易步驟教學。
-
-
 
 ### [如何在 C# 中執行 OCR – 使用 Aspose 識別西里爾文字](./how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 ### [從 TIFF 建立可搜尋 PDF – 完整 C# 指南](./create-searchable-pdf-from-tiff-complete-c-guide/)
@@ -700,9 +688,3 @@ url: /zh-hant/net/text-recognition/
 
 ### [如何在 C# 中使用 Aspose OCR 進行影像 OCR](./how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/)
 使用 Aspose.OCR 在 C# 中對影像執行文字辨識的完整步驟指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

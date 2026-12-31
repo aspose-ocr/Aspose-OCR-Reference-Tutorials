@@ -46,10 +46,6 @@ title: Konvertera bilder till text med Python – Komplett steg‑för‑steg‑
 url: /sv/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bilder till text med Python – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **convert images to text python** utan att leta igenom dussintals bibliotek? Du är inte ensam. Oavsett om du digitaliserar gamla kvitton, extraherar data från skannade fakturor, eller bygger ett sökbart arkiv av PDF‑filer, är det en daglig rutin för många utvecklare att omvandla bilder till rena textfiler.
@@ -97,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR är ett kommersiellt bibliotek, men det levereras med ett gratis NuGet‑liknande wheel som du kan hämta från PyPI. Kör följande kommando i den aktiverade virtuella miljön:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Om du får ett behörighetsfel, lägg till flaggan `--user` eller kör kommandot med `sudo` (endast Linux/macOS). Efter installationen bör du se något liknande:
@@ -251,11 +247,5 @@ Har du frågor, eller har du stött på ett problem med en viss filtyp? Lämna e
 
 ## Vad bör du lära dig härnäst?
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 如何在Python中进行手写文字OCR——识别手写文本
 url: /zh/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中进行手写文字 OCR – 识别手写文本
 
 有没有想过 **如何直接从笔记本的照片中进行手写文字 OCR**？你并不孤单。无论是数字化会议纪要，还是构建记笔记的应用，**识别手写文本**都是把凌乱图像转化为可搜索数据的关键环节。
@@ -52,7 +48,7 @@ url: /zh/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 你可以使用 pip 安装 Aspose OCR 库：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **小贴士：** 如果你在虚拟环境中工作，请先激活它（`python -m venv venv && source venv/bin/activate`），以免污染全局 site‑packages。
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

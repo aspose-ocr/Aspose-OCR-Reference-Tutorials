@@ -25,10 +25,6 @@ title: OCR Motoru C# ile JSON Nasıl Ayrıştırılır – Tam Adım Adım Kıla
 url: /tr/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Engine C# ile JSON Nasıl Ayrıştırılır – Tam Adım‑Adım Kılavuz
 
 Bir OCR motorundan doğrudan gelen **how to parse json**'ı merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici aynı sorunu yaşıyor—ham JSON alıp, güven puanları ya da gerçek metin gibi faydalı parçaları nasıl çıkaracağını belirlemek. Bu kılavuzda bir görüntüyü OCR için yüklemeyi, OCR tanımasını çalıştırmayı ve sonunda **how to parse json**'ı temiz ve sürdürülebilir bir şekilde nasıl yapacağımızı adım adım göstereceğiz.
@@ -274,8 +270,3 @@ C: Evet. `engine.Recognize()` ifadesini `await engine.RecognizeAsync()` ile değ
 C: `result.Text` alındıktan sonra `File.WriteAllText(@"output.json", result.Text);` çağırın. Ardından `JObject.Parse(File.ReadAllText(...))` ile yeniden yükleyebilirsiniz.
 
 ## Sonraki
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

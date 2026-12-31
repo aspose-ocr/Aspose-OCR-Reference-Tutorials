@@ -23,10 +23,6 @@ title: Execute OCR em Imagem em C# – Tutorial Completo de OCR da Aspose
 url: /pt/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Execute OCR em Imagem em C# – Tutorial Completo do Aspose OCR
 
 Já precisou **executar OCR em imagem** mas não sabia por onde começar? Você não está sozinho — desenvolvedores frequentemente esbarram nessa barreira ao lidar com documentos escaneados, recibos ou sinalizações multilíngues. A boa notícia? Com o Aspose OCR você pode **executar OCR em imagem** em apenas algumas linhas e obter texto limpo e pesquisável de volta.
@@ -213,8 +209,3 @@ Você acabou de aprender como **executar OCR em imagem** usando Aspose OCR em C#
 Sinta‑se à vontade para experimentar — troque o idioma Hindi por Inglês, ajuste o pré‑processamento ou encapsule o código em um microserviço. Se encontrar algum obstáculo, os fóruns da Aspose e a documentação oficial são excelentes recursos para aprofundar.
 
 Boa codificação, e que suas imagens estejam sempre cristalinas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

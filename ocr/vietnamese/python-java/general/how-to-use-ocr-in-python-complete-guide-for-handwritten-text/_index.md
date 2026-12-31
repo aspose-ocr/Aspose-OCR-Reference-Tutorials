@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Cách sử dụng OCR để trích xuất văn bản viết tay từ hình ảnh. Học từng
   bước cách nhận dạng văn bản viết tay, chạy OCR trên các tệp hình ảnh và lọc các
   kết quả có độ tin cậy cao.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Cách sử dụng OCR trong Python – Hướng dẫn toàn diện cho văn bản viết tay
 url: /vi/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Sử Dụng OCR trong Python – Hướng Dẫn Toàn Diện cho Văn Bản Viết Tay
 
@@ -260,8 +256,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Sử Dụng AspOCR: Bộ Lọc Tiền Xử Lý Ảnh OCR cho .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách Trích Xuất Văn Bản từ Ảnh Bằng Cách Chuẩn Bị Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích Xuất Văn Bản Ảnh C# với Lựa Chọn Ngôn Ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

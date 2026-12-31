@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extraire du texte d’une image manuscrite à l’aide de l’OCR Python. Apprenez
   comment convertir une photo manuscrite en texte rapidement et de manière fiable.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -30,17 +30,11 @@ title: Extraire du texte d’une image manuscrite avec OCR Python – Guide éta
 url: /fr/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d’une image manuscrite avec Python OCR – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment reconnaître du texte manuscrit** sur une photo prise avec votre téléphone ? Vous n’êtes pas seul. Dans de nombreux projets—que ce soit pour numériser des notes de cours ou extraire des données de formulaires signés—vous avez besoin d’**extraire du texte d’une image manuscrite** rapidement et sans prise de tête.  
 
 Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l’emploi, qui vous montre exactement comment **convertir une photo manuscrite en texte** à l’aide d’une bibliothèque OCR Python populaire. Pas de références vagues, seulement du code concret, des explications et des astuces que vous pouvez copier‑coller dès aujourd’hui.
-
-![extraire du texte à partir d'une image manuscrite](https://example.com/placeholder-handwritten.jpg "extraire du texte à partir d'une image manuscrite")
 
 ## Ce dont vous avez besoin
 
@@ -209,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire du texte d’une image avec Aspose OCR – Guide étape par étape](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR dans Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Comment utiliser OCR - Reconnaître une image sans détection de zone de texte](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

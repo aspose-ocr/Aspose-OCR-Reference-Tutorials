@@ -20,10 +20,6 @@ title: 如何在 C# 中校正图像倾斜 – 完整的 OCR 预处理指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正图像倾斜 – 完整的 OCR 预处理指南
 
 是否曾想过 **how to deskew image** 看起来像是用摇晃的相机拍摄的图像文件？也许你已经尝试将歪斜的扫描件喂给 OCR 引擎，却得到乱码输出。这是一个常见的难题——尤其是当源图片既倾斜 *又* 噪声较多时。  
@@ -225,8 +221,3 @@ class Program
 我们介绍了一个完整的 C# 解决方案，展示了使用 Aspose.OCR **how to deskew image**、**remove noise from image**、**load image from file**，以及最终 **extract text from image** 的全过程。代码独立完整，包含注释，并解释了每个操作背后的“原因”——既符合 SEO 要求，也便于 AI 助手引用。
 
 试一试，调整滤镜，让 OCR 引擎完成繁重工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

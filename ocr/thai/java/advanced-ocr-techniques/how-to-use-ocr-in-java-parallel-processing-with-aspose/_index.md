@@ -49,10 +49,6 @@ title: วิธีทำ OCR บน PDF ด้วย Java พร้อมกา
 url: /th/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บน PDF ด้วย Java พร้อมการประมวลผลแบบขนาน
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อดึงข้อความจากเอกสารสแกนโดยไม่ต้องเหนื่อยไหม? ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **ทำ OCR PDF** ด้วย Java โดยใช้การประมวลผลแบบขนานในตัวของ Aspose OCR วิธีนี้ทำงานได้ทั้งแหล่ง PDF และ TIFF ลดเวลาในการประมวลผลอย่างมาก และให้คุณควบคุมการใช้เธรดได้อย่างละเอียด เมื่อเสร็จคุณจะมีคลาส Java ที่พร้อมรันซึ่งสามารถดึงข้อความจากรูปภาพของ PDF ที่สแกนหรือ TIFF หลายหน้าได้ในส่วนหนึ่งของเวลาที่โซลูชันแบบใช้เธรดเดียวต้องใช้
@@ -242,11 +238,6 @@ A: ใช่, ไลเซนส์ Aspose ที่ถูกต้องจะ�
 **ทดสอบด้วย:** Aspose.OCR 24.10 for Java  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -344,11 +335,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [วิธีใช้ OCR ใน Java ดึงข้อความจาก PDF ด้วย Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [จดจำข้อความ PDF ด้วย Aspose OCR ใน Java คู่มือเต็ม](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java ดึงข้อความจากรูปภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

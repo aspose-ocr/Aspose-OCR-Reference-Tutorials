@@ -31,10 +31,6 @@ title: OCR megbízhatósági pontszámok C#-ban – Teljes útmutató
 url: /hu/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR megbízhatósági pontszámok C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **OCR megbízhatósági pontszámokat** kaphatsz, amikor *képből kell szöveget kinyerni*? Lehet, hogy **nyugtaki kép** fájlokat próbálsz beolvasni költségkövetéshez, és szeretnéd tudni, mely karakterekkel nem biztos a motor. A jó hír? Az Aspose.OCR segítségével néhány C#‑os sorral lekérheted a megbízhatósági százalékokat, a határoló dobozokat és a sima szöveget egy JPG‑ből.
@@ -256,8 +252,3 @@ Boldog kódolást, és legyenek a megbízhatósági pontszámaid mindig magasak!
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan kapjunk OCR karakterválasztásokat a felismert karakterekhez képfelismerésben](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

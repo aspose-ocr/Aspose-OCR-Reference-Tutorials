@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Lär dig hur du ställer in licens i Aspose OCR och hur du validerar licensen
   med ett koncist Python‑skript. Följ steg‑för‑steg‑instruktioner för problemfri aktivering.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license
@@ -21,10 +21,6 @@ tags:
 title: Hur man ställer in licens i Aspose OCR – Snabb Python‑guide
 url: /sv/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man anger licens i Aspose OCR – Snabb Python‑guide
 
@@ -190,8 +186,3 @@ Var och en av dessa ämnen bygger på en framgångsrikt licensierad motor, så d
 Vi har gått igenom hela processen för **hur man anger licens** för Aspose OCR, demonstrerat **hur man validerar licens**, och gett dig ett komplett, körbart skript som skriver ut “License OK”. Genom att hantera fel i förväg och använda miljövariabler håller du din applikation både säker och robust.
 
 Har du fler frågor om OCR, licensiering eller att integrera Aspose i en större pipeline? Lämna en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: JavaでOCRを有効にする方法 – 完全チュートリアル
 url: /ja/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRを有効にする方法 – 完全チュートリアル
 
 Javaプロジェクトで **OCRを有効にする方法** を、髪の毛を抜かずに知りたくありませんか？ あなただけではありません。請求書処理パイプラインやスキャンアプリを構築する開発者は、同じ壁にぶつかります。OCRエンジンは動作しますが、テキストに誤字が多く、特に英語以外の言語では顕著です。  
@@ -240,11 +236,3 @@ Java アプリで **OCRを有効にする方法** を網羅しました：エン
 - [Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Read Text From Image In Java Complete Aspose Ocr Guide](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How To Enable Gpu For Ocr In Java Recognize Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

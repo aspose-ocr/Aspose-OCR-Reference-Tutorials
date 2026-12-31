@@ -48,10 +48,9 @@ schemas:
   - answer: Absolutely—any CUDA‑compatible GPU, even the integrated RTX 3050, will
       accelerate the pixel‑processing stage.
     question: Can I use a laptop GPU?
-  - answer: 'Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
+  - answer: Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
       (if you have multiple GPUs) or use a thread‑pool that re‑uses a single engine
-      to avoid GPU context thrashing. --- ## Conclusion We’ve covered **how to enable
-      GPU OCR** in a C# application using Aspose.OCR, and we’ve show'
+      to avoid GPU context thrashing.
     question: What if I need to process dozens of images in parallel?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: تمكين OCR باستخدام GPU في C# – دليل كامل لاستخراج النصوص بسرعة أكبر
 url: /ar/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تمكين GPU OCR في C# – دليل كامل لاستخراج النص بسرعة أعلى
 
@@ -291,8 +286,3 @@ Total: $1,250.00
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من صورة باستخدام Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

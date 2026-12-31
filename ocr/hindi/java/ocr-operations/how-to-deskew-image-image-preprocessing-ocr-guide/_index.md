@@ -28,10 +28,6 @@ title: इमेज का झुकाव हटाना कैसे कर�
 url: /hi/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – इमेज प्रीप्रोसेसिंग OCR गाइड
 
 क्या आप कभी सोचा है **how to deskew image** ताकि आपका OCR इंजन वास्तव में टेक्स्ट पढ़ सके? आप अकेले नहीं हैं। एक झुका हुआ स्कैन एक परिपूर्ण दस्तावेज़ को बिखरे हुए गड़बड़ में बदल सकता है, और अधिकांश डेवलपर्स कम से कम एक बार इस समस्या का सामना करते हैं।
@@ -220,8 +216,3 @@ Please remit payment within 30 days.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Как вывести список моделей с помощью Aspose AI, включить автоматическую
   загрузку и скачать модель Hugging Face в Python. Следуйте этому пошаговому руководству,
   чтобы настроить кэш и начать использовать Aspose AI уже сегодня.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -50,10 +50,6 @@ tags:
 title: Как перечислить модели с помощью Aspose AI – Полное руководство
 url: /ru/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как перечислить модели с Aspose AI – Полное руководство
 
@@ -281,8 +277,3 @@ if __name__ == "__main__":
 - [Как пакетно обрабатывать изображения OCR со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/english/java/ocr-basics/set-license/)
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

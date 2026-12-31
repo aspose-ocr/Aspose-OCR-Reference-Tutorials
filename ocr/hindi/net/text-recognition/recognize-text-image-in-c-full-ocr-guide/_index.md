@@ -31,10 +31,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: C# में टेक्स्ट इमेज को पहचानें – पूर्ण OCR गाइड
 url: /hi/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C# में टेक्स्ट इमेज को पहचानें – पूर्ण OCR ट्यूटोरियल
 
@@ -202,8 +196,6 @@ Console.WriteLine(text);
 
 **Why you’ll love this:** हेल्पर OCR की जटिलताओं को अलग करता है, जिससे आप बिजनेस लॉजिक पर ध्यान दे सकते हैं—एक **c# ocr example** के लिए परफेक्ट जो प्रोजेक्ट्स में पुन: उपयोग होगा।
 
-![recognize text image उदाहरण](https://example.com/ocr-demo.png "OCR कंसोल आउटपुट का स्क्रीनशॉट जिसमें recognize text image परिणाम दिखाया गया है")
-
 *Alt text:* **recognize text image** आउटपुट एक C# OCR कंसोल एप्लिकेशन से।
 
 ## अक्सर पूछे जाने वाले प्रश्न
@@ -232,8 +224,3 @@ A: डिफ़ॉल्ट रूप से नहीं। पहले प्
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

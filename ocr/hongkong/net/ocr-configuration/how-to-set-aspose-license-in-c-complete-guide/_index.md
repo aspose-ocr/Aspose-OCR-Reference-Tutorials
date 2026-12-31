@@ -59,10 +59,6 @@ title: 如何在 C# 中設定 Aspose 授權 – 步驟指南
 url: /zh-hant/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中設定 Aspose 授權 – 步驟指南
 
 如果您需要 **set Aspose license in C#** 而不在可執行檔旁留下獨立的 `.lic` 檔案，您來對地方了。將授權嵌入組件可使部署更整潔，防止授權意外遺失，並確保 OCR 引擎每次都以完整授權模式運行。在本教學中，您將學習如何嵌入授權檔案、取得 manifest 資源串流，並將授權套用至 `OcrEngine` – 全部使用純 C#。
@@ -301,8 +297,3 @@ License active: True
 - [閱讀 .NET 中嵌入資源的完整指南以設定 Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [如何在 Aspose OCR 中逐步套用授權（C 語言指南）](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [如何在 C 中使用 Aspose OCR 引擎批次 OCR](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

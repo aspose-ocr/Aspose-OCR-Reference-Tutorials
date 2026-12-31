@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Bearbeta handskrivna anteckningar i Python med Aspose OCR – lär dig hur
   du snabbt extraherar text från jpg‑bilder.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Bearbeta handskrivna anteckningar med Python – Guide för handskriven O
 url: /sv/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeta handskrivna anteckningar med Python – Handwritten OCR Guide
 
 Om du behöver **bearbeta handskrivna anteckningar** i Python visar den här guiden exakt hur du gör. Oavsett om anteckningarna finns på ett skannat kvitto, ett foto av en klassrumsvit, eller ett snabbt selfie‑foto av en att‑göra‑lista, kommer du att lära dig **hur du extraherar text** från dessa bilder utan att svettas.
@@ -43,8 +39,6 @@ Vi går igenom varje steg – import av Aspose OCR‑biblioteket, laddning av en
 *Förutsättningar*: Python 3.8+ installerat, en giltig Aspose OCR‑licens (eller en gratis provversion) och en bildfil som heter `handwritten_notes.jpg` i din projektmapp.
 
 ---
-
-![Process handwritten notes example](https://example.com/handwritten-notes.png "processa handskrivna anteckningar")
 
 *Alt‑text: process handwritten notes – exempelbild som visar handskriven text redo för OCR.*
 
@@ -203,8 +197,3 @@ Du har nu en solid, end‑to‑end‑lösning för **process handwritten notes**
 Från och med nu kan du experimentera med olika bild‑förbehandlingstekniker, höja förtroendegränsen eller skala lösningen för att batch‑processa hundratals anteckningar. Himlen är gränsen, och koden du just lärt dig är din startplatta.
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

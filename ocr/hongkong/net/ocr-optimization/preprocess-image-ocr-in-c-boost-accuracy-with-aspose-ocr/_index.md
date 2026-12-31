@@ -21,10 +21,6 @@ title: 在 C# 中預處理圖像 OCR – 使用 Aspose OCR 提升準確度
 url: /zh-hant/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – 使用 Aspose OCR 提升準確度
 
 有沒有想過如何 **preprocess image ocr**，讓引擎真的能讀取頁面上的內容？你並不孤單——大多數開發者在面對雜訊多、傾斜的掃描圖時都會卡住。好消息是，只要採取幾個聰明的前處理步驟，就能把災難級的影像變成乾淨、可讀的文字。
@@ -249,8 +245,3 @@ Invoice #12345 Date: 01/15/2026 Total: $1,250.00
 
 **問：如何處理多頁 PDF？**  
 **答：** 先將每頁轉為影像（可使用 Aspose.PDF），再逐一送入同一個 `OcrEngine` 實例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

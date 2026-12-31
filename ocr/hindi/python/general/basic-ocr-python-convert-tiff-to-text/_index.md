@@ -25,10 +25,6 @@ title: बेसिक OCR पायथन – TIFF को टेक्स्ट
 url: /hi/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – TIFF को टेक्स्ट में बदलें AI पोस्ट‑प्रोसेसिंग के साथ
 
 क्या आप अपने स्कैन किए गए दस्तावेज़ों पर **basic ocr python** करने का तरीका ढूँढ़ रहे हैं? इस गाइड में हम Aspose OCR और एक AI पोस्ट‑प्रोसेसर का उपयोग करके TIFF फ़ाइल को साफ़, खोज योग्य टेक्स्ट में बदलने की प्रक्रिया दिखाएंगे।  
@@ -48,7 +44,7 @@ url: /hi/python/general/basic-ocr-python-convert-tiff-to-text/
 ### आवश्यकताएँ
 
 - आपके मशीन पर Python 3.8+ स्थापित हो।  
-- `aspose-ocr` पैकेज (`pip install aspose-ocr`)।  
+- `aspose-ocr` पैकेज (`pip install aspose-ocr-python-net`)।  
 - वैकल्पिक: कम से कम 4 GB VRAM वाला GPU यदि आप **set GPU layers** चाहते हैं; अन्यथा कोड स्वचालित रूप से CPU पर वापस जाता है।  
 
 ---
@@ -197,8 +193,3 @@ ocr_ai.free_resources()
 - Flask या FastAPI के साथ एक UI जोड़ना ताकि गैर‑तकनीकी उपयोगकर्ता फ़ाइलें अपलोड कर सकें और तुरंत साफ़ टेक्स्ट प्राप्त कर सकें।  
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा स्पष्ट और शून्य‑मुक्त रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: recognize handwritten text using Python's OCR engine. Learn how to extract
   text from image, turn on handwritten mode, and read handwritten notes quickly.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: recognize handwritten text in Python – OCR Engine Tutorial
 url: /python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # recognize handwritten text in Python – OCR Engine Tutorial
 
@@ -152,8 +148,6 @@ If you’re processing hundreds of notes in a batch, call `ocr_engine.dispose()`
 
 ## Quick Visual Recap
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *The image above shows a typical handwritten note that our script can turn into plain text.*
 
 ## Full Working Example (One‑File Script)
@@ -198,8 +192,3 @@ In a single, self‑contained script you can go from a blurry photo of a meeting
 - **UI integration:** Combine with Flask or FastAPI to offer a web‑based upload service.
 
 Got questions about a particular image format or need help tuning the model? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: カスタムOCRポストプロセッサでOCRテキストをクリーン�
 url: /ja/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム OCR ポストプロセッサで OCR テキストをクリーンにする – 完全 Python ガイド
 
 生の OCR 出力が改行や余分なスペース、低信頼度の文字でつまずいて **OCR テキストをクリーンに** したいと思ったことはありませんか？あなただけではありません。多くの実務パイプラインでは、OCR エンジンがテキストの塊と信頼度スコアを渡してくるので、それを有用な形に変換する方法を自分で考える必要があります。  
@@ -257,11 +253,5 @@ print("Structured JSON:", structured_result.text)
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
 
-- [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR で言語を指定して画像テキストを OCR する方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR で OCR テキスト認識用にページ矩形を認識する方法](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

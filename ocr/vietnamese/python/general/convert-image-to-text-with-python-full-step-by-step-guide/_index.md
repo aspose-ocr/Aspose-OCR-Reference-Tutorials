@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Chuyển đổi hình ảnh thành văn bản bằng Aspose OCR và làm sạch văn bản
   OCR theo cách Python. Tìm hiểu cách trích xuất văn bản từ hình ảnh và xử lý hậu
   kỳ trong một script duy nhất.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Chuyển Đổi Hình Ảnh Thành Văn Bản bằng Python – Hướng Dẫn Chi Tiết Từng Bước
 url: /vi/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Chuyển Đổi Hình Ảnh Thành Văn Bản – Hướng Dẫn Python Đầy Đủ
 
@@ -267,8 +263,3 @@ Nếu bạn muốn bước tiếp, hãy cân nhắc:
 * Lưu kết quả vào cơ sở dữ liệu vector để tìm kiếm ngữ nghĩa.
 
 Hãy thử, tùy chỉnh các tham số mô hình, và để pipeline OCR‑to‑text trở thành công cụ không thể thiếu trong hộp công cụ thu thập dữ liệu của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

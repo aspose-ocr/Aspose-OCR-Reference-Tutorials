@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python'da aocr kullanarak el yazısı metni tanıma – el yazısı notları
   dönüştürmek ve görüntüde OCR gerçekleştirmek için adım adım rehber.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -45,10 +45,6 @@ tags:
 title: Python'da el yazısı metni tanıma – Tam OCR Rehberi
 url: /tr/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da el yazısı metni tanıma – Tam OCR Rehberi
 
@@ -242,8 +238,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Aspose OCR ile Görselden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görseli URL'den OCR Yap – Performans İpuçları](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR'da Dikdörtgenler Hazırlayarak Görselden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

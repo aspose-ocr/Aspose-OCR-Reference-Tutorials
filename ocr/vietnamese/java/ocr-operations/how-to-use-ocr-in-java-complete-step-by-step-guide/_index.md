@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong Java – Hướng dẫn chi tiết từng bư
 url: /vi/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong Java – Hướng Dẫn Toàn Diện Từng Bước
 
 Bạn đã bao giờ cần **cách sử dụng OCR** trên một ảnh chụp màn hình bị nghiêng và tự hỏi tại sao kết quả lại giống như một mớ hỗn độn? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—quét biên lai, số hoá biểu mẫu, hoặc lấy văn bản từ meme—đạt được kết quả đáng tin cậy phụ thuộc vào một vài cài đặt đơn giản.
@@ -198,8 +194,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi hình chữ nhật R
 Có thêm câu hỏi nào về OCR, tiền xử lý hình ảnh, hoặc tích hợp Java không? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ! 
 
 ![Ví dụ cách sử dụng OCR](/images/ocr-demo.png "cách sử dụng OCR – Ví dụ Java hiển thị tiền xử lý và kết quả")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

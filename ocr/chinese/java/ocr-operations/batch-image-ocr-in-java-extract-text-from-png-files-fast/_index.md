@@ -21,10 +21,6 @@ title: Java 批量图像 OCR——快速提取 PNG 文件中的文本
 url: /zh/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的批量图像 OCR – 快速从 PNG 文件提取文本
 
 是否曾需要对一个文件夹中的 PNG 扫描件进行 **批量图像 OCR**，但又担心速度？你并不孤单。在许多真实项目中——发票数字化、扫描书籍归档或收据处理——开发者必须 **从 PNG 中提取文本**，且要求快速且可靠。
@@ -225,8 +221,3 @@ lic.setLicense("Aspose.OCR.Java.lic");
 祝编码愉快，愿你的文本提取又快又准！
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="批量图像 OCR 处理示意图"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

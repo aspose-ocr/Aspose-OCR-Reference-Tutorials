@@ -54,10 +54,6 @@ title: Чтение OCR‑текста в Java – Полное руковод�
 url: /ru/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение OCR текста в Java – Полное руководство по параллельной обработке изображений
 
 Когда‑нибудь вам нужно было **читать OCR текст** из папки, полной фотографий, но процесс казался бесконечно медленным? Вы не первый, кто задаётся вопросом, может ли Java обработать десятки изображений одновременно. Хорошие новости? С Aspose OCR вы можете **извлекать текст из изображений**, **преобразовывать изображения в текст**, и даже запускать **параллельную OCR обработку** всего несколькими строками кода.  
@@ -313,8 +309,3 @@ public class BatchOcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

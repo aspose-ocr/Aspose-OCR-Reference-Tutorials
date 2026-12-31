@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพ – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้องการ **extract text from image** แต่รู้สึกติดขัดที่คำถาม “ทำอย่างไรจริง ๆ?” หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นใบเสร็จจากร้านขายของชำ, สัญญาที่สแกน, หรือภาพหน้าป้ายภาษารัสเซีย การแปลงข้อมูลภาพให้เป็นข้อความที่แก้ไขได้อาจรู้สึกเหมือนเวทมนตร์  
@@ -208,8 +204,3 @@ Aspose OCR รองรับ JPEG, PNG, BMP, TIFF, และ GIF โดยต
 เราได้เดินผ่านขั้นตอนทั้งหมดสำหรับการดึงข้อความจากภาพด้วย C#: สร้าง OCR engine, ดาวน์โหลด Russian language pack, เลือกภาษา, จดจำข้อความจากภาพใบเสร็จ, และสุดท้ายพิมพ์ผลลัพธ์ ตัวอย่างสั้นนี้แสดงให้เห็นว่าเราสามารถ **convert image to text**, **read receipt image**, **recognize russian text**, และ **recognize text from file** ได้โดยไม่ต้องพึ่งบริการภายนอกหรือการตั้งค่าที่ซับซ้อน
 
 ลองทำดู—เปลี่ยนเป็นภาพของคุณเอง, เล่นกับภาษาต่าง ๆ, แล้วดูว่า OCR จะกลายเป็นส่วนที่ทรงพลังของเครื่องมือ .NET ของคุณได้เร็วแค่ไหน หากเจออุปสรรค, กลับไปอ่านส่วนการแก้ไขปัญหาหรือแสดงความคิดเห็นด้านล่าง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

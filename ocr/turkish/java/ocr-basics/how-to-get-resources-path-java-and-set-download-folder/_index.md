@@ -32,10 +32,6 @@ title: Java’da kaynak yolunu nasıl alır ve indirme klasörünü nasıl ayarl
 url: /tr/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da kaynak yolu nasıl alınır ve indirme klasörü nasıl ayarlanır
 
 Dosya indiren bir proje için **get resources path java**'a ihtiyacınız varsa, bu rehber size eksiksiz, hemen çalıştırılabilir bir çözüm sunar. İndirme klasörünü nasıl yapılandıracağınızı ve indirilen dosyaların konumunu nasıl saklayacağınızı, hiçbir eksik adım bırakmadan öğreneceksiniz.
@@ -179,8 +175,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

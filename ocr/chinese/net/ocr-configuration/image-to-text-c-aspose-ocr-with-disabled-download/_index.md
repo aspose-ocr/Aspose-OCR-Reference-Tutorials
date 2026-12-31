@@ -46,10 +46,6 @@ title: 图像转文本 C# – Aspose OCR（禁用下载）
 url: /zh/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – 完整的 Aspose OCR 指南
 
 有没有尝试过使用 **image to text c#** 将扫描图片转换为可编辑文本，却在库尝试即时下载语言包时碰壁？你并不是唯一遇到这种情况的人。在许多生产环境中，你会希望保持离线——没有意外的网络调用，没有隐藏的延迟。正因如此，本指南将准确展示如何 **load image OCR**、关闭 **disable automatic download** 功能，最终使用 Aspose OCR **extract Cyrillic text**。
@@ -229,8 +225,3 @@ Aspose 提供了 **Language Pack Downloader** 工具，你可以在有网络的�
 - [使用 Aspose.OCR 进行语言选择的图像文本提取 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

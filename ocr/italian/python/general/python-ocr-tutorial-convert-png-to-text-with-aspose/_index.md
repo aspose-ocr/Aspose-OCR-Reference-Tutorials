@@ -55,10 +55,6 @@ title: 'Tutorial OCR Python: converti PNG in testo con Aspose'
 url: /it/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python: converti PNG in testo con Aspose
 
 Se ti serve un **tutorial OCR Python** che trasforma un'immagine PNG in testo modificabile, questa guida ti offre una soluzione completa, pronta all'uso. Vedrai come installare la libreria Aspose OCR, caricare un'immagine, eseguire il motore di riconoscimento e stampare i risultati—tutto in pochi passaggi concisi.
@@ -82,7 +78,7 @@ Non è necessario un motore OCR separato o binari esterni—Aspose OCR include t
 Il primo passo è aggiungere la libreria al tuo ambiente. Aspose fornisce un pacchetto puro‑Python che può essere installato tramite pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Suggerimento professionale:** Usa un ambiente virtuale (`python -m venv venv`) per mantenere le dipendenze isolate dagli altri progetti.
@@ -210,7 +206,7 @@ Unire tutti i passaggi produce un programma autonomo che puoi copiare, incollare
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -261,10 +257,4 @@ Buona programmazione e divertiti a trasformare le immagini in testo ricercabile 
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti immagine in testo: estrai testo da immagine usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Tutorial OCR Python: estrai testo da tabelle nelle immagini](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

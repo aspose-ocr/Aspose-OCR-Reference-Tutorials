@@ -23,10 +23,6 @@ title: 'Hướng dẫn OCR bằng C#: Trích xuất văn bản từ ảnh JPG'
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Chuyển Hình Ảnh thành Văn Bản Có Thể Chỉnh Sửa
 
 Bạn đã bao giờ cần **c# OCR tutorial** cho một bằng chứng khái niệm nhanh, nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một máy quét biên lai, một kho lưu trữ tài liệu, hay chỉ đang thử nghiệm chuyển đổi hình ảnh sang văn bản, khả năng *extract text from image* file là một kỹ năng hữu ích cho bất kỳ nhà phát triển .NET nào.
@@ -174,8 +170,3 @@ Mọi thứ được trình bày ở đây đều tự chứa; bạn có thể s
 - Kết hợp đầu ra OCR với **Natural Language Processing** để tự động gắn thẻ tài liệu hoặc điền vào cơ sở dữ liệu.
 
 Có câu hỏi về một kịch bản cụ thể, hoặc muốn chia sẻ cách bạn tinh chỉnh pipeline? Để lại bình luận bên dưới—rất vui được giúp bạn tận dụng tối đa hành trình *c# OCR tutorial* của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

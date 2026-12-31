@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python'da AI SDK'sını kullanarak önbelleğe alınmış AI modellerini nasıl
   listeleyeceğinizi öğrenin. Model önbellek dizinini almayı ve yerel AI modellerini
   verimli bir şekilde yönetmeyi içeren adımları içerir.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: Python'da Önbelleğe Alınmış AI Modellerini Listeleme – Tam Rehber
 url: /tr/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da Önbelleğe Alınmış AI Modellerini Listeleme – Tam Kılavuz
 
@@ -165,8 +160,6 @@ Windows’ta ise `C:\Users\you\AppData\Local\ai\models` gibi bir şey görebilir
 ---
 
 ## Görsel Özet
-
-![Önbelleğe alınmış AI modellerini listeleme, adlarını alma ve önbellek dizinini bulma sürecini gösteren diyagram](https://example.com/images/list-cached-ai-models.png)
 
 *Alt metin:* AI SDK kullanarak Python’da **önbelleğe alınmış AI modellerini listeleme** sürecini gösteren diyagram.
 
@@ -312,8 +305,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konular�
 - [Aspose.OCR for .NET ile List Kullanarak OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

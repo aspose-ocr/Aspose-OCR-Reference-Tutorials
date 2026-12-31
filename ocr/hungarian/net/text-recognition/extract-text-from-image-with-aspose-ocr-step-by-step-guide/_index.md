@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből az Aspose OCR-rel – Lépésről lépésre �
 url: /hu/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató
 
 Volt már, amikor **szöveget kellett kinyerni egy képből**, de nem tudtad, melyik könyvtárra bízhatod a feladatot? Egy legutóbbi projektemben megbízható módra volt szükségem, hogy kézírásos jegyzeteket nyerjek ki zajos JPEG‑ekből, és az Aspose OCR egy szilárd választásnak bizonyult. Ebben a tutorialban pontosan megmutatom, hogyan **hozd létre az OCR motorját**, **tölts be képet az OCR‑hez**, **alkalmazz medián szűrőt**, és végül **futtasd az OCR felismerést**, hogy tiszta szöveget kapj.
@@ -194,8 +190,3 @@ Ha tovább szeretnél menni, próbáld ki:
 - A `Tesseract` kombinálását hibrid megközelítésként, ha az Aspose bizonyos betűtípusokkal nehézségekbe ütközik.
 
 Kísérletezz, finomítsd a szűrő paramétereket, és oszd meg az eredményeidet a hozzászólásokban. Boldog kódolást, és legyenek mindig olvashatóak a képeid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

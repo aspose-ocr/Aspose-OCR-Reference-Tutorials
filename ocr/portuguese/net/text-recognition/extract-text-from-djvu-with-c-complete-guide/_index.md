@@ -55,10 +55,6 @@ title: Extrair Texto de DjVu com C# – Guia Completo
 url: /pt/net/text-recognition/extract-text-from-djvu-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de DjVu com C# – Guia Completo
 
 Precisa **extrair texto de arquivos DjVu** em uma aplicação .NET? Este guia mostra como extrair texto de DjVu usando Aspose OCR e também aborda como **converter DjVu para texto** de forma eficiente. Seja digitalizando manuais antigos ou extraindo strings pesquisáveis de livros escaneados, o código abaixo faz o trabalho em segundos.
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

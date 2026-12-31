@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Ekstrak teks dari gambar tulisan tangan menggunakan Python OCR. Pelajari
   cara mengubah foto tulisan tangan menjadi teks dengan cepat dan andal.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -30,17 +30,11 @@ title: Ekstrak Teks dari Gambar Tulisan Tangan dengan Python OCR – Panduan Lan
 url: /id/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar Tulisan Tangan dengan Python OCR – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara mengenali teks tulisan tangan** dalam foto yang Anda ambil dengan ponsel? Anda tidak sendirian. Dalam banyak proyek—baik itu mendigitalkan catatan kuliah atau mengambil data dari formulir yang ditandatangani—Anda perlu **mengekstrak teks dari gambar tulisan tangan** dengan cepat dan tanpa masalah.  
 
 Dalam tutorial ini kami akan membimbing Anda melalui contoh lengkap yang siap dijalankan yang menunjukkan secara tepat cara **mengubah foto tulisan tangan menjadi teks** menggunakan pustaka Python OCR yang populer. Tanpa referensi yang samar, hanya kode konkret, penjelasan, dan tip yang dapat Anda salin‑tempel hari ini.
-
-![ekstrak teks dari gambar tulisan tangan](https://example.com/placeholder-handwritten.jpg "ekstrak teks dari gambar tulisan tangan")
 
 ## Apa yang Anda Butuhkan
 
@@ -209,8 +203,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Cara Menggunakan OCR - Mengenali Gambar tanpa Deteksi Area Teks](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

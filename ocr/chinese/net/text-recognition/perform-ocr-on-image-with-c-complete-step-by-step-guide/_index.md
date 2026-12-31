@@ -48,10 +48,6 @@ title: 使用 C# 对图像进行 OCR – 完整的逐步指南
 url: /zh/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 对图像执行 OCR – 完整分步指南
 
 是否曾想过在不使用笨重 GUI 的情况下 **对图像执行 OCR**？你并不是唯一有此想法的人。无论是数字化收据、从扫描表单中提取数据，还是仅仅需要将 PNG 转换为可搜索的文本，几行 C# 代码即可完成任务。
@@ -231,8 +227,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

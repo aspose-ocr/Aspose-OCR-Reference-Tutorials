@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'Hướng dẫn bộ ký tự OCR: học cách sử dụng công cụ OCR để liệt kê các
   ký tự được hỗ trợ cho các bảng chữ Latin và Cyrillic với các ví dụ Python đầy đủ.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -28,10 +28,6 @@ tags:
 title: Bộ ký tự OCR – Truy xuất và sử dụng Engine OCR trong Python
 url: /vi/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bộ ký tự OCR – Truy xuất và Sử dụng Engine OCR trong Python
 
@@ -239,18 +235,12 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Hướng dẫn Aspose OCR – Nhận dạng ký tự quang học](/ocr/english/)
 - [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cách Đặt Giá Trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

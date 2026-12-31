@@ -24,10 +24,6 @@ title: Muat gambar untuk OCR di C# – Panduan Lengkap Aspose OCR & Pemeriksaan 
 url: /id/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # memuat gambar untuk ocr di C# – Tutorial Lengkap Aspose OCR & Spell‑Check
 
 Pernah bertanya-tanya bagaimana cara **load image for ocr** dalam aplikasi console C# tanpa membuat frustasi? Anda bukan satu-satunya. Kebanyakan pengembang menemui kebuntuan ketika mencoba menggabungkan output OCR mentah dengan pemeriksaan ejaan cerdas, terutama saat menggunakan perpustakaan pihak ketiga seperti **Aspose OCR**.
@@ -44,8 +40,6 @@ Berikut faktanya: solusi sebenarnya cukup sederhana setelah Anda memahami dua ko
 - File gambar yang berisi teks (seperti struk, halaman yang dipindai, dll.)
 
 Itu saja. Tidak ada SDK tambahan, tidak ada kunci cloud—hanya dua paket NuGet dan sebuah gambar.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: contoh load image for ocr menampilkan gambar struk yang sedang diproses.*
 
@@ -242,8 +236,3 @@ Saat Anda menjalankan program terhadap gambar struk tipikal, Anda akan melihat b
 |----------|--------|
 | **Bagaimana jika gambar berada dalam stream bukan file?** | Gunakan `OcrImage.FromStream(yourStream)` – sisanya dari pipeline tetap sama. |
 | **Bisakah saya memproses banyak gambar dalam loop?** | Tentu saja. Create one `OcrEngine` and one `Asp |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

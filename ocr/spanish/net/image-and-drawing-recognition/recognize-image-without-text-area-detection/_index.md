@@ -9,10 +9,6 @@ url: /es/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer texto de png usando OCR sin detección de áreas de texto
 
 ## Introducción
@@ -150,19 +146,18 @@ A4: Visita el [foro de Aspose.OCR](https://forum.aspose.com/c/ocr/16) para hacer
 
 A5: Sí, puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) para pruebas o evaluaciones a corto plazo.
 
-## Preguntas frecuentes adicionales
-
-**Q: ¿Cómo puedo **reconocer texto** de un PDF de varias páginas?**  
+### Q6: ¿Cómo puedo reconocer texto de un PDF de varias páginas?
 A: Convierte cada página del PDF a una imagen (p. ej., PNG) y ejecuta el mismo método `RecognizeImage` en cada página.
 
-**Q: ¿Aspose.OCR soporta **extracción de texto .net** para notas manuscritas?**  
+### Q7: ¿Aspose.OCR soporta extracción de texto .net para notas manuscritas?
 A: El motor incluye reconocimiento de escritura a mano, pero los resultados dependen de la calidad de la imagen y la claridad de la escritura.
 
-**Q: ¿Cuál es la mejor manera de **extraer texto de png** en bloque?**  
+### Q8: ¿Cuál es la mejor manera de extraer texto de png en bloque?
 A: Escribe un bucle que enumere todos los archivos PNG en una carpeta, llame a `RecognizeImage` para cada uno y almacene la salida en un CSV o base de datos.
 
-**Q: ¿Puedo personalizar el motor OCR para mejorar la precisión con una fuente específica?**  
-A: Sí, puedes afinar el reconocimiento configurando las propiedades `Language` y `RecognitionOptions` en la instancia `AsposeOcr`.
+### Q9: ¿Puedo personalizar el motor OCR para mejorar la precisión con una fuente específica?
+
+A9: Sí, puedes afinar el reconocimiento configurando las propiedades `Language` y `RecognitionOptions` en la instancia `AsposeOcr`.
 
 ## Conclusión
 
@@ -173,10 +168,3 @@ Al seguir estos pasos ahora sabes **cómo usar OCR** en un entorno .NET para **e
 **Última actualización:** 2026-02-22  
 **Probado con:** Aspose.OCR para .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

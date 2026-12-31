@@ -44,10 +44,6 @@ title: แยกข้อความจากภาพใน C# – แปล�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# – แปลงรูปภาพเป็นข้อความ
 
 เคยต้องการ **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะทำได้โดยไม่ต้องเสียค่าลิขสิทธิ์สูงหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะพาคุณผ่านการใช้โหมด Community ฟรีของ Aspose OCR เพื่อ **แปลงรูปภาพเป็นข้อความ**, ดึงข้อความจากไฟล์ jpg, และแม้กระทั่ง **ตั้งค่าภาษา OCR** สำหรับสถานการณ์หลายภาษา
@@ -62,8 +58,6 @@ url: /th/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 - การเชื่อมต่ออินเทอร์เน็ตเพื่อดึงแพ็กเกจ `Aspose.OCR` NuGet  
 
 เท่านี้—ไม่มี DLL เพิ่มเติม ไม่มีบริการภายนอก เพียงแค่ C# แท้ๆ
-
-![ตัวอย่างการจดจำข้อความจากรูปภาพ](https://example.com/ocr-screenshot.png "ตัวอย่างการจดจำข้อความจากรูปภาพ")
 
 *(ภาพหน้าจอแสดงผลลัพธ์คอนโซลหลังจากจดจำ JPG ตัวอย่าง)*
 
@@ -237,8 +231,3 @@ Hello World!
 - [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [ดึงข้อความจากรูปภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Tutorial OCR asincrono – Python asyncio con Aspose OCR
 url: /it/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR asincrono – Python asyncio con Aspose OCR
 
 Ti sei mai chiesto come eseguire il riconoscimento ottico dei caratteri senza bloccare la tua app? In un **tutorial OCR asincrono** vedrai esattamente questo—estrazione di testo non bloccante usando `asyncio` di Python e la libreria Aspose OCR.  
@@ -70,7 +66,7 @@ Nessun altro strumento esterno è necessario; tutto funziona in puro Python.
 Prima di tutto, ottieni il pacchetto Aspose OCR da PyPI. Apri un terminale ed esegui:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Suggerimento:** Se lavori all'interno di un ambiente virtuale (altamente consigliato), attivalo prima. Questo mantiene le dipendenze isolate ed evita conflitti di versione.
@@ -230,11 +226,5 @@ Buon coding, e che la tua estrazione di testo sia sempre veloce!
 
 ## Cosa dovresti imparare dopo?
 
-- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tutorial Aspose OCR – Riconoscimento ottico dei caratteri](/ocr/english/)
 - [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

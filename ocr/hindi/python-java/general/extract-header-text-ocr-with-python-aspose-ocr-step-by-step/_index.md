@@ -23,10 +23,6 @@ title: Python Aspose OCR के साथ हेडर टेक्स्ट न
 url: /hi/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # हेडर टेक्स्ट OCR निकालें – पूर्ण Python Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी स्कैन किए गए इनवॉइस से **हेडर टेक्स्ट OCR निकालने** की जरूरत पड़ी है लेकिन पूरे पेज को प्रोसेस नहीं करना चाहते थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के पाइपलाइन में हेडर में सबसे महत्वपूर्ण जानकारी होती है—इनवॉइस नंबर, तारीख, विक्रेता का नाम—और इसे जल्दी निकालना नीचे के काम में काफी बचत कर सकता है।
@@ -59,7 +55,7 @@ url: /hi/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 पहले, लाइब्रेरी को अपने वातावरण में जोड़ें। आधिकारिक पैकेज `aspose-ocr` है। इसे एक बार चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 यदि आप वर्चुअल एनवायरनमेंट (बहुत अनुशंसित) का उपयोग कर रहे हैं, तो इंस्टॉल करने से पहले उसे एक्टिवेट करें। इससे पैकेज अन्य प्रोजेक्ट्स के साथ टकराएगा नहीं।
@@ -241,8 +237,3 @@ A: ट्रायल में महीने में अधिकतम 10 
 अगला कदम: **फ़ुटर** या **लाइन‑आइटम** जैसे अन्य क्षेत्रों के लिए **विशिष्ट क्षेत्र टेक्स्ट निकालना** एक्सप्लोर करें, या इस अप्रोच को PDF‑से‑इमेज कन्वर्टर के साथ मिलाकर पूरी‑डॉक्यूमेंट पाइपलाइन ऑटोमेट करें। संभावनाएँ अनंत हैं—बस ROI कोऑर्डिनेट्स सटीक रखें और इमेज हाई‑रिज़ॉल्यूशन रखें।
 
 कोई जटिल लेआउट है? कमेंट में शेयर करें, हम मिलकर ROI को एडजस्ट करेंगे। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

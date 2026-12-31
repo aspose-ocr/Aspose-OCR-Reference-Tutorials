@@ -23,10 +23,6 @@ title: วิธีใช้ Aspose OCR ใน C# – คู่มือฉบ�
 url: /th/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose OCR ใน C# – คู่มือเต็ม
 
 เคยต้องการดึงข้อความออกจากรูปภาพแต่ไม่แน่ใจว่าห้องสมุดใดจะทำงานได้จริงหรือไม่? คุณไม่ได้เป็นคนเดียว **How to use Aspose** สำหรับการจดจำอักขระด้วยแสง (OCR) เป็นคำถามที่มักปรากฏในฟอรั่ม, กระทู้ Stack Overflow, และแม้กระทั่งในช่วงดีบักดึกดื่น ข่าวดีคือ Aspose ทำให้ทุกอย่างง่ายขึ้นอย่างน่าประหลาดใจ โดยเฉพาะเมื่อคุณผสานกับบรรทัดโค้ด C# เพียงไม่กี่บรรทัด.
@@ -176,10 +172,3 @@ class Program
 อย่าลังเลที่จะทดลอง: เปลี่ยนแพ็คเกจภาษา, ป้อนหน้า PDF, หรือเชื่อมโค้ดเข้ากับบริการที่ใหญ่ขึ้น รูปแบบหลักยังคงเหมือนเดิม—สร้างเอนจิน, ตั้งค่าเป็นออฟไลน์, เลือกภาษาที่เหมาะ, ทำการจดจำ, และอ่านผลลัพธ์
 
 มีคำถามเกี่ยวกับการจัดการสคริปต์อื่นหรือการขยายให้รองรับหลายร้อยภาพ? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-![how to use aspose OCR example](https://example.com/placeholder-image.png "how to use aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

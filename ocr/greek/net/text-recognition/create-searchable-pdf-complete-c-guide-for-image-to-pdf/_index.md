@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF – Πλήρης Οδη
 url: /el/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Πλήρης Οδηγός C#
 
 Χρειάζεστε **να δημιουργήσετε searchable pdf** από μια σαρωμένη εικόνα; Δεν είστε οι μόνοι που έχετε κολλήσει σε ένα τεράστιο PNG και αναρωτηθήκατε πώς να το μετατρέψετε σε ένα ελαφρύ, κειμενικά‑αναζητήσιμο έγγραφο. Τα καλά νέα είναι ότι με το Aspose.OCR μπορείτε να το κάνετε σε λίγες γραμμές, και θα μάθετε επίσης πώς να **compress PDF images**, **embed fonts PDF**, και **recognize text image** χωρίς καμία δυσκολία.
@@ -210,8 +206,3 @@ class Program
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε υδατογράφημα, να συγχωνεύσετε πολλαπλά searchable PDFs, ή να ενσωματώσετε αυτή τη ρουτίνα σε ένα web API ώστε οι χρήστες να ανεβάζουν σάρωσες και να λαμβάνουν αμέσως searchable PDFs. Οι δυνατότητες είναι ατελείωτες, και με τα θεμέλια στη θέση τους θα βρείτε εύκολο να επεκτείνετε τη ροή εργασίας.
 
 Καλή προγραμματιστική, και εύχομαι τα PDFs σας να παραμείνουν μικρά, αναζητήσιμα και τέλεια αποδοτικά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /sv/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR – Extrahera text från bilder med Aspose.OCR
 
 I moderna Java‑applikationer är **how to use OCR** en vanlig fråga, särskilt när du behöver omvandla skannade fakturor, kvitton eller utskrivna formulär till sökbar text. Denna handledning guidar dig genom ett komplett **Aspose.OCR for Java**‑exempel: extrahera text från bilder, begränsa resultatet till en anpassad teckenuppsättning och tillämpa en temporär licens för snabb utvärdering.
@@ -183,19 +179,12 @@ Genom att följa denna **Aspose OCR Java‑handledning** vet du nu **how to use 
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-05-24  
+**Testad med:** Aspose.OCR for Java 24.11  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 
 - [Hur man ställer in licens och verifierar Aspose.OCR‑licens i Java](/ocr/java/ocr-basics/set-license/)
 - [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java‑exempel – känna igen rader i bilder](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

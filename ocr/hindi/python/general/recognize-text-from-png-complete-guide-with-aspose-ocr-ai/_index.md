@@ -57,10 +57,6 @@ title: png से टेक्स्ट पहचानें – Aspose OCR औ
 url: /hi/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png से टेक्स्ट पहचानें – पूर्ण‑विशेषता Aspose OCR & AI ट्यूटोरियल
 
 क्या आपको कभी **png से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन सेटअप विवरणों में उलझन महसूस हुई? आप अकेले नहीं हैं। चाहे आप रसीदों को डिजिटल बना रहे हों, फॉर्म स्कैन कर रहे हों, या स्क्रीनशॉट को सर्चेबल टेक्स्ट में बदल रहे हों, Python में बैच OCR इमेजेज को महारत हासिल करना आपके कई घंटे बचा सकता है।  
@@ -98,7 +94,7 @@ url: /hi/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-a
 पहले, लाइब्रेरीज़ को PyPI से प्राप्त करें। नीचे दिया गया कमांड OCR इंजन और AI हेल्पर दोनों को एक साथ खींचता है।
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* एक वर्चुअल एन्वायरनमेंट (`python -m venv .venv`) का उपयोग करें ताकि पैकेज आपके ग्लोबल Python इंस्टॉल से अलग रहें।
@@ -306,14 +302,8 @@ python recognize_text_from_png_batch.py
 
 ## आपको आगे क्या सीखना चाहिए?
 
-
 निम्नलिखित ट्यूटोरियल्स निकट‑संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
 
 - [Aspose.OCR for .NET में List के साथ बैच OCR इमेजेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [फ़ोल्डर्स पर OCR ऑपरेशन के साथ इमेजेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR में भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

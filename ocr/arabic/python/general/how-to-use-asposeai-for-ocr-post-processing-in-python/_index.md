@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: كيفية استخدام AsposeAI لمعالجة نتائج OCR مع تنزيل النموذج تلقائيًا ومعالج
   لاحق مخصص. تعلم كل خطوة مع الكود الكامل.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -35,10 +35,6 @@ tags:
 title: كيفية استخدام AsposeAI لمعالجة ما بعد OCR في بايثون
 url: /ar/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخدام AsposeAI لمعالجة ما بعد OCR في بايثون
 
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [كيفية تشغيل OCR باستخدام Aspose AI – دليل خطوة بخطوة](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [كيفية تصحيح نتائج OCR باستخدام Aspose OCR و Hugging Face – خطوة بخطوة](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [كيفية تحرير موارد OCR في بايثون – دليل خطوة بخطوة](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

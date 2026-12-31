@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบกลุ่มใน C# – ดึงข
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน C# – คู่มือเต็มขั้นตอน
 
 เคยสงสัย **วิธีทำ batch OCR** โฟลเดอร์รูปภาพทั้งหมดโดยไม่ต้องเขียนโปรแกรมแยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องดึงข้อความจากหลายสิบหรือแม้แต่หลายพันหน้าเอกสารสแกน ใบเสร็จ หรือภาพหน้าจอ ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถอัตโนมัติกระบวนการทั้งหมด, **ดึงข้อความจากรูปภาพ**, และ **แปลงรูปภาพเป็น txt** เพียงไม่กี่บรรทัด
@@ -220,8 +216,3 @@ Aspose.OCR รองรับ GPU ผ่านการตั้งค่า `Oc
 ---
 
 **Happy coding!** ปรับค่าการทำงานแบบขนาน, เพิ่มขั้นตอนการเตรียมข้อมูลล่วงหน้า, หรือห่อหุ้มทั้งหมดใน Windows service เพื่อการตรวจสอบอย่างต่อเนื่องได้เลย ท้องฟ้าเป็นขีดจำกัดเมื่อคุณผสานความสามารถ batch ของ Aspose.OCR กับความคิดสร้างสรรค์ของ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

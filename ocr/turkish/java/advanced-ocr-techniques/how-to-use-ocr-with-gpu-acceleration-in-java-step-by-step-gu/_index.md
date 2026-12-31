@@ -52,10 +52,6 @@ title: Java'da OCR ve GPU ile metin görüntüsünü tanıma
 url: /tr/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR ve GPU ile Metin Görüntüsünü Tanıma
 
 Ever wondered **how to use OCR** to pull text out of a picture without writing a million lines of code? You're not alone. In many projects—invoice scanning, receipt processing, or just digitizing old documents—developers need a reliable way to **recognize text image** files, especially PNGs that often contain clean, high‑resolution graphics.  
@@ -169,8 +165,6 @@ Artık **recognize text image** ve **extract text from PNG** konularında uzmanl
 
 OCR, GPU hızlandırma veya Aspose özellikleri hakkında daha fazla sorunuz mu var? Yorum bırakmaktan çekinmeyin veya daha derin özelleştirme seçenekleri için resmi Aspose OCR belgelerini inceleyin. Kodlamanın keyfini çıkarın! 🚀
 
-![ocr kullanım diyagramı](https://example.com/images/ocr-gpu-diagram.png "ocr kullanım diyagramı")
-
 ---
 
 **Son Güncelleme:** 2026-09-18  
@@ -250,11 +244,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCRlama](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Java'da Görüntü OCR Ön İşleme ile Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

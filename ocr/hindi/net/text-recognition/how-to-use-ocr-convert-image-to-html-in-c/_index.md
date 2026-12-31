@@ -23,10 +23,6 @@ title: 'OCR का उपयोग कैसे करें: C# में छ�
 url: /hi/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR: Convert Image to HTML in C#
 
 क्या आपने कभी सोचा है **OCR का उपयोग कैसे करें** ताकि मेनू की फोटो को साफ़, खोज योग्य HTML में बदला जा सके? आप अकेले नहीं हैं—डेवलपर्स को लगातार **इमेज से टेक्स्ट निकालना** पड़ता है, खासकर रसीदें, फ़्लायर्स, या स्कैन किए गए PDFs के साथ काम करते समय। अच्छी खबर? कुछ ही लाइनों के C# कोड से आप JPG से टेक्स्ट पहचान सकते हैं, कच्ची स्ट्रिंग्स प्राप्त कर सकते हैं, और तुरंत एक स्टाइल्ड HTML पेज लिख सकते हैं।
@@ -215,8 +211,3 @@ A: आमतौर पर हाँ, लेकिन यदि स्रोत �
 * इस कोड को ASP.NET Core API में इंटीग्रेट करना ताकि क्लाइंट इमेज अपलोड कर सकें और तुरंत HTML प्राप्त कर सकें।
 
 बिना हिचकिचाए प्रयोग करें, चीज़ें तोड़ें, और कमेंट्स में सवाल पूछें। Happy coding, और आपकी OCR यात्राएँ हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

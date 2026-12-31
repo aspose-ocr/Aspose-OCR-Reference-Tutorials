@@ -23,10 +23,6 @@ title: OCR futtatása képen C#-ban – Teljes Aspose OCR útmutató
 url: /hu/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen C#‑ban – Teljes Aspose OCR útmutató
 
 Szükséged volt már **OCR futtatása képen** fájlokra, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába beolvasott dokumentumok, nyugták vagy többnyelvű táblák kezelésekor. A jó hír? Az Aspose OCR‑rel **OCR futtatása képen** néhány sor kóddal megoldható, és tiszta, kereshető szöveget kapsz vissza.
@@ -213,8 +209,3 @@ Most már tudod, hogyan **OCR futtatása képen** fájlokkal az Aspose OCR‑rel
 Nyugodtan kísérletezz – cseréld le a hindi nyelvet angolra, módosítsd az előfeldolgozást, vagy csomagold a kódot egy mikro‑szolgáltatásba. Ha elakadnál, az Aspose fórumok és a hivatalos dokumentáció remek helyek a mélyebb tudás megszerzéséhez.
 
 Boldog kódolást, és legyenek a képeid mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

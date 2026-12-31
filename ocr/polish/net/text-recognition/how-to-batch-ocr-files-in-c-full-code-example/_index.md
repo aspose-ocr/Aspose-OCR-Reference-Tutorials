@@ -26,10 +26,6 @@ title: Jak przetwarzać pliki OCR wsadowo w C# – Pełny przykład kodu
 url: /pl/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetwarzać wsadowo pliki OCR w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak przetwarzać wsadowo OCR** stos PDF‑ów i skanów obrazów, nie pisząc osobnej pętli dla każdego pliku? Nie jesteś sam. Większość programistów napotyka ten problem, gdy musi wyciągnąć tekst z dziesiątek stron jednocześnie. Dobra wiadomość? Dzięki Aspose OCR możesz przekazać kolekcję plików jednemu silnikowi i pozwolić mu wykonać ciężką pracę.  
@@ -217,8 +213,3 @@ Uruchom `dotnet run` z folderu projektu i obserwuj, jak konsola wypełnia się w
 - **Alternatywne biblioteki**: porównaj Aspose OCR z Tesseract.NET, jeśli szukasz rozwiązania open‑source – oba potrafią **wyodrębnić tekst ze skanowanego pdf**, ale różnią się licencjonowaniem i gotowością „out‑of‑the‑box”.  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

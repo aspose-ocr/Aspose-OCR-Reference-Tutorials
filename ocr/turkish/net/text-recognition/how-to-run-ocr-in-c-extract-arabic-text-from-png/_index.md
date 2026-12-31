@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Çalıştırılır – PNG'den Arapça Metin Çıkarma
 url: /tr/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'de OCR Nasıl Çalıştırılır – PNG'den Arapça Metin Çıkarma
 
 Arapça karakterler içeren bir resimde **OCR nasıl çalıştırılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, bir PNG'den **Arapça metin çıkarmak** gerektiğinde, sağ‑dan‑sol scriptleri sorunsuz şekilde işleyebilecek kütüphaneyi bilmedikleri için bir duvara çarpar.  
@@ -220,8 +216,3 @@ C#'de **OCR nasıl çalıştırılır** konusunu baştan sona ele aldık, **Arap
 Sonraki adımlar? `OcrLanguage.Arabic`'i Korece ya da Sırp Kiril alfabesiyle değiştirerek kütüphanenin çok dilli gücünü görün. Gürültülü taramalarda doğruluğu artırmak için ön işleme bayraklarıyla deneyler yapın ya da OCR rutinini bir web API'ye entegre edin, böylece kullanıcılar görüntü yükleyip anında metin sonuçları alabilir.
 
 Kodlamaktan keyif alın ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ลบการเอียงจากภาพ – คู่มือ�
 url: /th/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบการเอียงของภาพ – คู่มือการเตรียมการ OCR อย่างครบถ้วน
 
 เคยต้องการ **remove skew from image** ก่อนส่งให้เครื่อง OCR หรือไม่? คุณไม่ได้เป็นคนเดียว—เอกสารที่สแกน, ภาพถ่ายใบเสร็จ, หรือสกรีนช็อตมักจะมาพร้อมการเอียง, และมุมเล็กน้อยนั้นสามารถทำให้การจดจำข้อความล้มเหลวได้.  
@@ -239,8 +235,3 @@ foreach (var path in Directory.GetFiles("batch_folder", "*.jpg"))
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเพิ่ม `BinarizeFilter` เพื่อบังคับให้ผลลัพธ์เป็นสีขาว‑ดำ, หรือทดลองระดับต่าง ๆ ของ `ContrastBoostFilter` เพื่อดูว่ามันส่งผลต่อความแม่นยำของการจดจำอย่างไร. ยิ่งคุณทดลองกับ pipeline มากเท่าไหร่, คุณก็จะเข้าใจว่าฟิลเตอร์แต่ละตัวมีส่วนช่วยให้ได้ผล OCR ที่สะอาดแค่ไหน.  
 
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ภาพของคุณอยู่ตรงเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

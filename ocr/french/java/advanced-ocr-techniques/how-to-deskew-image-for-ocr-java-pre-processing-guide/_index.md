@@ -23,10 +23,6 @@ title: Comment redresser une image pour l’OCR – Guide de prétraitement Java
 url: /fr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image pour l'OCR – Guide de pré‑traitement Java
 
 Vous vous êtes déjà demandé **comment redresser une image** qui provient d’un scanner avec un angle étrange ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils essaient d’extraire du texte de documents très illustrés. Bonne nouvelle : avec quelques lignes de Java et Aspose OCR, vous pouvez aligner, débruiter et extraire du texte propre sans effort.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Pourquoi c’est important :** Le `DeskewFilter` analyse la géométrie de l’image, estime l’angle de rotation et pivote le bitmap pour le remettre à l’horizontale. Sans cette étape, la plupart des moteurs OCR considèrent les lettres inclinées comme des glyphes totalement différents, ce qui fait chuter vos efforts pour **améliorer la précision de l’OCR**.
 
 > **Astuce :** Si vous traitez des documents qui peuvent être à l’envers, activez le drapeau `setAutoRotate` sur le `DeskewFilter` (disponible dans les versions récentes d’Aspose). Il retourne automatiquement de 180° quand c’est nécessaire.
-
-![Diagram showing before and after rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
 
 *Image alt text: how to deskew image example*
 
@@ -178,8 +172,3 @@ Testez ces idées, expérimentez avec différentes forces de filtre, et vous dis
 ---
 
 *Bon codage ! Si vous rencontrez un problème, laissez un commentaire ci‑dessous—je vous aiderai à affiner les paramètres de redressement et de débruitage.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

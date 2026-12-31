@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsük a képet – Aspose OCR előfeldolgozási útmuta
 url: /hu/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan korrigáljuk a kép dőlését – Teljes Aspose OCR útmutató
 
 Valaha is elgondolkodtál **hogyan korrigáljuk a kép dőlését** a fájlok OCR motorba való betáplálása előtt? Nem vagy egyedül. Egy ferde beolvasás vagy egy szögeletben készített fénykép megzavarhatja a szövegfelismerést, és összezavaró kimenetet eredményezhet.  
@@ -218,8 +214,3 @@ Készen állsz a következő kihívásra? Próbáld meg ugyanazzal a csővezeté
 Van kérdésed vagy egy furcsa edge case‑ed? Hagyj egy megjegyzést, és oldjuk meg együtt. Boldog kódolást!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

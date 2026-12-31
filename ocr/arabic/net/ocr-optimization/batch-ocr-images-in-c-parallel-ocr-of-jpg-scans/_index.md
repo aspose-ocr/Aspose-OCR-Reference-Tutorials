@@ -25,10 +25,6 @@ title: معالجة OCR دفعية للصور في C# – OCR متوازي لم�
 url: /ar/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة دفعة صور OCR في C# – OCR متوازي لملفات JPG
 
 هل احتجت يوماً إلى **معالجة دفعة صور OCR** لكنك لم تكن متأكدًا من كيفية توسيع العمل عبر ملفات متعددة؟ لست وحدك—غالبًا ما يواجه المطورون عقبة عندما يحاولون قراءة النص من المسحات واحدةً تلو الأخرى. الخبر السار هو أنه باستخدام Aspose OCR يمكنك **استخراج النص من jpg**، **قراءة النص من المسحات**، و**معالجة قائمة الصور** بشكل متوازي ببضع أسطر من C# فقط.
@@ -214,10 +210,3 @@ class BatchDemo
 هل أنت مستعد للخطوة التالية؟ جرّب تغيير اللغة إلى الفرنسية، أضف تحويل PDF إلى صورة، أو خزن نص OCR في قاعدة بيانات. النمط يبقى نفسه: تهيئة مرة واحدة، إمداد القائمة، ودع Aspose يتولى العمل الشاق بشكل متوازي.
 
 هل لديك أسئلة أو تريد مشاركة تعديلاتك؟ اترك تعليقًا أدناه، وبرمجة سعيدة! 
-
-![معالجة دفعة صور OCR](https://example.com/placeholder.png "مخطط يوضح سير عمل دفعة صور OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

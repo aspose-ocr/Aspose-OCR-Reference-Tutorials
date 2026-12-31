@@ -61,10 +61,6 @@ title: Hoe GPU voor Aspose OCR in te schakelen – volledige tutorial
 url: /nl/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe GPU in te schakelen voor Aspose OCR – volledige tutorial
 
 Heb je je ooit afgevraagd **hoe je GPU kunt inschakelen** bij het gebruik van Aspose OCR? Je bent niet de enige—ontwikkelaars die enorme documentvolumes verwerken, lopen vaak tegen prestatiebeperkingen aan omdat de OCR-engine op de CPU blijft hangen. Het goede nieuws? Het inschakelen van GPU-versnelling is vrij eenvoudig, en het kan seconden per pagina besparen. In deze gids lopen we **hoe je GPU inschakelt**, **batch OCR-verwerking** uitvoert, de herkende tekst extraheert, en zelfs het juiste GPU-apparaat kiest. Aan het einde weet je **hoe je Aspose** kunt gebruiken voor bliksemsnelle OCR-tekstekstractie.
@@ -319,9 +315,3 @@ A: De engine streamt afbeeldingsdata, dus je kunt afbeeldingen tot 10.000 ×�
 - [Hoe Ocr in C te gebruiken om tekst uit afbeeldingen te extraheren met GPU-versnelling](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Tekst extraheren uit afbeelding met Aspose Ocr GPU C gids](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Achtergrond verwijderen Ocr met Aspose Ocr volledige GPU-gids](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

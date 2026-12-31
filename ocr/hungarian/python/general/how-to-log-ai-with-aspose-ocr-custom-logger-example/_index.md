@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Tanulja meg, hogyan naplózhatja az AI-t az Aspose OCR-rel egy egyéni
   naplózó segítségével. Ez az útmutató egy egyéni naplózó példát, az Aspose OCR importálását
   és az egyéni naplózó beállítását mutatja be.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa
 url: /hu/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan naplózzuk az AI-t az Aspose OCR-rel – Egyedi naplózó példa
 
@@ -230,8 +226,3 @@ Boldog kódolást, és legyenek a naplóid mindig olyan tiszták, mint az OCR er
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

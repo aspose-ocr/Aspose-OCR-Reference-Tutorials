@@ -23,10 +23,6 @@ title: Hur du inaktiverar OCR i C# – Offline Aspose OCR‑guide
 url: /sv/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man inaktiverar OCR i C# – Offline Aspose OCR‑guide
 
 Har du någonsin funderat **hur man inaktiverar OCR** när du behöver en riktigt offline‑lösning? Kanske bygger du en säker skrivbordsapp som inte kan förlita sig på en nätverksanslutning, eller så vill du bara undvika oväntade nedladdningar. Oavsett är den goda nyheten att Aspose OCR låter dig stänga av sin automatiska resurshämtning, peka den mot en lokal mapp och hålla allt på‑premises. I den här handledningen får du också se hur du **extraherar text från bild**‑filer och korrekt **laddar bild för OCR** utan några problem.
@@ -161,8 +157,3 @@ Du vet nu **hur man inaktiverar OCR** i Aspose OCR för C# och kör den helt off
 Redo för nästa steg? Prova att bearbeta en hel mapp med skannade PDF‑filer, experimentera med olika språkpaket, eller integrera OCR‑resultatet i en sökbar databas. Den offline‑konfiguration du byggt idag är en solid grund för alla on‑premises dokument‑bearbetningsarbetsflöden.
 
 Lycka till med kodandet, och lämna gärna en kommentar om du stöter på några problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

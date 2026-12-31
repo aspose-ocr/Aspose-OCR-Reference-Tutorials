@@ -25,10 +25,6 @@ title: Cara Menghilangkan Kemiringan Gambar – Panduan Lengkap C# untuk Pra‑p
 url: /id/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap C# untuk Pra‑pemrosesan OCR
 
 Pernah bertanya‑tanya **cara mengoreksi kemiringan gambar** yang keluar dari scanner seperti kartu pos miring? Anda tidak sendirian. Dalam banyak proyek dunia nyata, foto sumber miring, berisik, atau memiliki latar belakang berwarna‑warni, dan hal itu membuat OCR terhambat.  
@@ -210,8 +206,3 @@ Kami telah membahas **cara mengoreksi kemiringan gambar** langkah demi langkah, 
 Siap untuk tantangan berikutnya? Cobalah memproses seluruh folder PDF yang dipindai dengan pipeline ini, atau bereksperimen dengan pengaturan denoise yang berbeda untuk melihat bagaimana mereka memengaruhi skor kepercayaan. Semakin banyak Anda bermain dengan parameter, semakin baik Anda memahami trade‑off antara kecepatan dan akurasi.
 
 Punya pertanyaan atau gambar sulit yang masih belum bisa diproses? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

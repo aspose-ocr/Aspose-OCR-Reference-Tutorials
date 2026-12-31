@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik po OCR
 url: /pl/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale wyniki wyglądały jak bełkot? Nie jesteś sam. W wielu rzeczywistych aplikacjach — myśl o skanowaniu paragonów, digitalizacji notatek czy migracji starszych dokumentów — uzyskanie czystego tekstu z obrazka to pierwszy, a często najtrudniejszy, krok.
@@ -253,8 +249,3 @@ Jeśli interesuje Cię przekształcenie wyodrębnionych łańcuchów w przeszuki
 ## Zakończenie
 
 Pokazaliśmy praktyczną metodę **wyodrębniania tekstu z obrazu** w C# przy użyciu Aspose OCR, jednocześnie demonstrując, jak **załadować obraz do OCR**, **poprawić dokładność OCR** i **naprawić błędy OCR** przy pomocy wbudowanego sprawdzacza pisowni oraz niewielkiego czyszczenia regexem. Pełny przykład działa od razu, wymaga tylko jednego pakietu NuGet i może być rozbudowany, aby pasował do praktycznie każdego scenariusza digitalizacji dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

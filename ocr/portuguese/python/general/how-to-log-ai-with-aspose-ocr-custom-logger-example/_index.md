@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aprenda a registrar IA usando o Aspose OCR com um logger personalizado.
   Este guia aborda um exemplo de logger personalizado, como importar o Aspose OCR
   e definir um logger personalizado.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Como registrar IA com Aspose OCR – Exemplo de Registrador Personalizado
 url: /pt/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como registrar IA com Aspose OCR – Exemplo de Logger Personalizado
 
@@ -210,8 +206,3 @@ Se você está pronto para avançar, experimente substituir o logger baseado em 
 Feliz codificação, e que seus logs sejam sempre tão claros quanto os resultados do seu OCR!
 
 ![captura de tela de como registrar IA](image.png "exemplo de como registrar IA")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

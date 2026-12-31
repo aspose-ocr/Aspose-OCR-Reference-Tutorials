@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Elabora appunti scritti a mano in Python usando Aspose OCR – scopri come
   estrarre rapidamente il testo da immagini jpg.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Elabora note scritte a mano con Python – Guida all'OCR per la scrittura
 url: /it/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elabora Note Scritte a Mano con Python – Guida OCR per Note Scritte a Mano
 
 Se hai bisogno di **processare note scritte a mano** in Python, questa guida ti mostra esattamente come fare. Che le note siano su una ricevuta scansionata, una foto della lavagna di una classe, o un rapido selfie di una lista di cose da fare, imparerai **come estrarre testo** da quelle immagini senza sforzo.
@@ -43,8 +39,6 @@ Passeremo in rassegna ogni passaggio—importare la libreria Aspose OCR, caricar
 *Prerequisiti*: Python 3.8+ installato, una licenza valida di Aspose OCR (o una prova gratuita) e un file immagine chiamato `handwritten_notes.jpg` nella cartella del tuo progetto.
 
 ---
-
-![Esempio di note scritte a mano](https://example.com/handwritten-notes.png "note scritte a mano")
 
 *Testo alternativo: note scritte a mano – immagine di esempio che mostra testo scritto a mano pronto per OCR.*
 
@@ -203,8 +197,3 @@ Ora disponi di una soluzione solida, end‑to‑end, per **processare note scrit
 Da qui, sperimenta diverse tecniche di pre‑processing dell'immagine, alza la soglia di fiducia o scala la soluzione per elaborare centinaia di note in batch. Il cielo è il limite, e il codice che hai appena imparato è il tuo trampolino di lancio.
 
 *Buon coding, e che le tue note scritte a mano diventino finalmente testo ricercabile!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

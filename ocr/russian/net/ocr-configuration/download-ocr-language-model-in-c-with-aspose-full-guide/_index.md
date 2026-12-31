@@ -23,10 +23,6 @@ title: Скачать модель OCR‑языка в C# с Aspose – Пол�
 url: /ru/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скачать модель языка OCR – Полное руководство по Aspose OCR
 
 Когда‑то вам нужно было **скачать файлы модели языка OCR** «на лету», но вы не знали, как автоматизировать процесс? Вы не одиноки. Многие разработчики сталкиваются с проблемой, пытаясь поддержать арабский, хинди, русский или любой другой скрипт без ручного поиска пакетов ресурсов.  
@@ -43,8 +39,6 @@ url: /ru/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full
 - Интернет‑соединение для первой загрузки каждой модели языка  
 
 Если у вас всё это есть, можно пропустить часть «что‑если‑у‑меня‑нет‑это» и сразу переходить к делу.
-
-![Схема загрузки модели OCR языка](https://example.com/ocr-download-diagram.png "Иллюстрация автоматической загрузки модели OCR языка")
 
 ## Шаг 1 – Установить Aspose.OCR через NuGet
 
@@ -237,8 +231,3 @@ namespace AsposeOcrDemo
 - **Интеграцию с Azure Blob Storage** для совместного использования кэшированных моделей между несколькими серверами.  
 
 Экспериментируйте, добавляйте собственную обработку ошибок или даже создайте обёртку‑библиотеку, абстрагирующую логику загрузки‑и‑кэширования для всей команды. Приятного кодинга и наслаждайтесь плавным опытом OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

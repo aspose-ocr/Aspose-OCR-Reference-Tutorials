@@ -22,10 +22,6 @@ title: كيفية استخدام OCR في جافا – استخراج النص �
 url: /ar/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في Java – استخراج النص من الصورة مع تصحيح الإملاء
 
 هل تساءلت يومًا **كيفية استخدام OCR** لتحويل صورة إيصال غير واضحة إلى نص نظيف وقابل للبحث؟ لست وحدك. في العديد من المشاريع—تطبيقات تتبع النفقات، خطوط تحويل الفواتير إلى رقمية، أو حتى سكريبت سريع لتدوين الملاحظات—الحصول على نص موثوق من صورة هو العائق الأول.  
@@ -210,8 +206,3 @@ ocrEngine.getSettings().setEnableAutoSkewCorrection(true);
 برمجة سعيدة، ولتكن نتائج OCR دائمًا أنظف من إيصالاتك الملطخة بالقهوة! 
 
 ![مخطط كيفية استخدام OCR يُظهر الصورة → محرك OCR → النص المصحح]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

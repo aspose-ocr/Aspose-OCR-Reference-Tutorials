@@ -26,10 +26,6 @@ title: Cómo procesar por lotes archivos OCR en C# – Ejemplo completo de códi
 url: /es/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo procesar OCR por lotes en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo procesar OCR por lotes** una pila de PDFs y escaneos de imágenes sin escribir un bucle separado para cada archivo? No estás solo. La mayoría de los desarrolladores se topan con este obstáculo cuando necesitan extraer texto de decenas de páginas de una sola vez. ¿La buena noticia? Con Aspose OCR puedes alimentar una colección de archivos a un único motor y dejar que haga el trabajo pesado.  
@@ -217,8 +213,3 @@ Ejecuta `dotnet run` desde la carpeta del proyecto y observa cómo la consola se
 - **Bibliotecas alternativas**: Compara Aspose OCR con Tesseract.NET si buscas una opción de código abierto—ambas pueden **extraer texto de pdf escaneado** pero difieren en licenciamiento y precisión out‑of‑the‑box.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

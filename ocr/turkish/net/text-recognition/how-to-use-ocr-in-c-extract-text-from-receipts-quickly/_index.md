@@ -23,10 +23,6 @@ title: C#'ta OCR nasıl kullanılır – Makbuzlardan Metni Hızlıca Çıkarın
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Makbuzlardan Metni Hızlıca Çıkarın
 
 Bir market makbuzunun fotoğrafından verileri doğrudan çekmek için **OCR nasıl kullanılır**ı merak ettiniz mi? Tek başınıza değilsiniz. Birçok küçük‑işletme uygulamasında darboğaz, bulanık bir PNG'yi gerçekten çalışabileceğiniz yapılandırılmış metne dönüştürmektir.  
@@ -52,8 +48,6 @@ Sonunda, bir klasöre bıraktığınız herhangi bir makbuzdan metni çıkaran, 
 * Örnek bir makbuz görüntüsü – `receipt.png` işinizi görecektir, ancak herhangi bir yaygın raster formatı da kullanılabilir.  
 
 Bu öğelere sahipseniz, harika – hemen başlayalım.
-
-![OCR nasıl kullanılır örneği](https://example.com/ocr-receipt.png "how to use OCR example")
 
 ## Adım 1: Aspose.OCR'ı Kurun ve Yeni Bir Proje Oluşturun
 
@@ -224,8 +218,3 @@ C: Bir `Parallel.ForEach` döngüsü başlatın ve tek bir `OcrEngine` örneğin
 
 **S: Açılı bir açıyla çekilmiş mobil fotoğraflarla çalışır mı?**  
 C: Motor temel deskew (eğri düzeltme) içerir, ancak çok eğik görüntüler için önce bir görüntü işleme kütüphanesi (ör. OpenCV) ile düzeltme yapmanız önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

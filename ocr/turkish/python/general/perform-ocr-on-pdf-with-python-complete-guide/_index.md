@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python kullanarak PDF üzerinde OCR yapın—OCR için PDF'yi nasıl yükleyeceğinizi,
   PDF sayfalarından metin nasıl çıkaracağınızı ve tanınan metni verimli bir şekilde
   önizleyeceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -51,10 +51,6 @@ tags:
 title: Python ile PDF'de OCR Yapın – Tam Rehber
 url: /tr/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF üzerinde OCR İşlemi Yapma – Python ile Tam Kılavuz
 
@@ -304,8 +300,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR ile .NET'te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Java için Aspose.OCR ile URL'den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Perform OCR on image and extract text from image with Aspose
 url: /python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on image and extract text from image with Aspose
 
 If you need to **perform OCR on image** files in Python, this guide shows you a complete end‑to‑end solution. Using Aspose OCR together with the Aspose AI post‑processor, you can reliably **extract text from image** files and improve raw OCR output with a lightweight language model.
@@ -64,7 +60,7 @@ Before you start, ensure you have:
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Step 1: Perform OCR on image
@@ -240,18 +236,3 @@ You now know how to **perform OCR on image** files with Aspose OCR, then **ext
 * Running OCR to obtain raw text.
 * (Optionally) configuring a lightweight Hugging Face model.
 * Adding a
-
-
-## What Should You Learn Next?
-
-
-The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 為 AI 管線加入拼字檢查器 – 步驟指南
 url: /zh-hant/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 AI 流程中加入拼字檢查器 – 步驟指南
 
 如果你需要 **add spell checker** 到 AI 流程中，本教學會精確示範如何操作。你將會看到如何設定 post processor、加入 post processing，並以最少的程式碼套用拼字檢查。
@@ -205,8 +201,3 @@ if __name__ == "__main__":
 - [提升影像 OCR 準確度：使用拼字檢查](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR 後處理 – 取得字元選項](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [如何使用 AspOCR：為 .NET 影像 OCR 進行前置過濾](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

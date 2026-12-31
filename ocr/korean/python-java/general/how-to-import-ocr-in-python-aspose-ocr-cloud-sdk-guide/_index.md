@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Aspose OCR Cloud SDK를 사용하여 Python에서 OCR을 가져오는 방법. SDK를 설치하고 버전을 빠르게 표시하는
   방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK
@@ -29,10 +29,9 @@ schemas:
   - answer: Use `pip install asposeocrcloud==23.5.0` to lock to a particular **OCR
       SDK version**. Pinning versions helps with reproducible builds.
     question: What if I need a specific version of the SDK?
-  - answer: 'The cloud SDK sends images to Aspose’s servers for processing, so an
-      internet connection is required for OCR operations. Importing and version checking,
-      however, are purely local. ## Next Steps – Extending Your OCR Workflow Now that
-      you know **how to import OCR** and verify the library, you might wa'
+  - answer: The cloud SDK sends images to Aspose’s servers for processing, so an internet
+      connection is required for OCR operations. Importing and version checking, however,
+      are purely local.
     question: Can I use this SDK offline?
   type: FAQPage
 tags:
@@ -43,10 +42,6 @@ tags:
 title: Python에서 OCR 가져오기 방법 – Aspose OCR Cloud SDK 가이드
 url: /ko/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 OCR 가져오기 – 완전 단계별 가이드
 
@@ -178,8 +173,3 @@ A: The cloud SDK sends images to Aspose’s servers for processing, so an intern
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

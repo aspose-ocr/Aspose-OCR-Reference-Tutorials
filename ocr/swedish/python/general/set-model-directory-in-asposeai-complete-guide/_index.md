@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Ställ in modellkatalog och ladda ner modeller automatiskt med AsposeAI.
   Lär dig hur du cachelagrar modeller effektivt på bara några steg.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -45,10 +45,6 @@ tags:
 title: Ange modellkatalog i AsposeAI – Komplett guide
 url: /sv/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ställ in modellkatalog i AsposeAI – Komplett guide
 
@@ -255,8 +251,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

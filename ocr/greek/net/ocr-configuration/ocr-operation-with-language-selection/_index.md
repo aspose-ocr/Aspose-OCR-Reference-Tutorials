@@ -49,12 +49,6 @@ url: /el/net/ocr-configuration/ocr-operation-with-language-selection/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR
 
 ## Εισαγωγή
@@ -185,19 +179,12 @@ A: Για αγορά, επισκεφθείτε τη [purchase page](https://purc
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-07-23  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Tutorials
 
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/net/ocr-settings/working-with-different-languages/)
 - [Εξαγωγή Κειμένου από Εικόνες – Ρυθμίσεις OCR με Aspose.OCR](/ocr/net/ocr-settings/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

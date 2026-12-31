@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Εξάγετε κείμενο από χειρόγραφη εικόνα χρησιμοποιώντας Python OCR. Μάθετε
   πώς να μετατρέψετε μια χειρόγραφη φωτογραφία σε κείμενο γρήγορα και αξιόπιστα.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -29,17 +29,11 @@ title: Εξαγωγή κειμένου από χειρόγραφη εικόνα 
 url: /el/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπαση Κειμένου από Χειρόγραφη Εικόνα με Python OCR – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αναγνωρίσετε χειρόγραφο κείμενο** σε μια φωτογραφία που τραβήξατε με το τηλέφωνό σας; Δεν είστε μόνοι. Σε πολλά έργα—είτε πρόκειται για ψηφιοποίηση σημειώσεων διαλέξεων είτε για εξαγωγή δεδομένων από υπογεγραμμένες φόρμες—χρειάζεστε να **αποκτήσετε κείμενο από χειρόγραφη εικόνα** γρήγορα και χωρίς προβλήματα.  
 
 Σε αυτό το tutorial θα περάσουμε από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που δείχνει ακριβώς πώς να **μετατρέψετε χειρόγραφη φωτογραφία σε κείμενο** χρησιμοποιώντας μια δημοφιλής βιβλιοθήκη Python OCR. Χωρίς ασαφείς αναφορές, μόνο συγκεκριμένος κώδικας, εξηγήσεις και συμβουλές που μπορείτε να αντιγράψετε‑και‑επικολλήσετε σήμερα.
-
-![Απόσπαση κειμένου από χειρόγραφη εικόνα](https://example.com/placeholder-handwritten.jpg "Απόσπαση κειμένου από χειρόγραφη εικόνα")
 
 ## Τι Θα Χρειαστεί
 
@@ -208,8 +202,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Απόσπαση Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για Αναγνώριση Κειμένου OCR στο Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Πώς να Χρησιμοποιήσετε OCR - Αναγνώριση Εικόνας χωρίς Ανίχνευση Περιοχής Κειμένου](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

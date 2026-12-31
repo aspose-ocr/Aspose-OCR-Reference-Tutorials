@@ -75,10 +75,6 @@ url: /pl/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać korekcję pochylenia OCR i wybór języka przy użyciu Aspose.OCR
 
 ## Wprowadzenie
@@ -290,11 +286,3 @@ Widzisz teraz, jak **wyodrębnić tekst z obrazu** przy użyciu Aspose.OCR dla J
 - [Jak obliczyć kąt pochylenia w Javie przy użyciu Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR rozpoznawanie dokumentów PDF w Aspose.OCR dla Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

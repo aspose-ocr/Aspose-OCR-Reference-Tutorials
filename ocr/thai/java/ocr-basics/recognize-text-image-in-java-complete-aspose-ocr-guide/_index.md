@@ -50,10 +50,6 @@ title: จดจำข้อความจากภาพใน Java – คู
 url: /th/java/ocr-basics/recognize-text-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความในรูปภาพด้วย Java – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **recognize text image** สามารถทำได้โดยตรงจากแอปพลิเคชัน Java ของคุณอย่างไร? บางทีคุณอาจมีบิลสแกนหลายใบ, ภาพ PNG จำนวนมาก, หรือ PDF ที่แปลงเป็นรูปภาพและต้องการตัวอักษรดิบโดยไม่ต้องคัดลอก‑วางด้วยตนเอง นี่เป็นปัญหาที่พบบ่อยโดยเฉพาะเมื่อคุณต้องการอัตโนมัติการป้อนข้อมูลหรือสร้างคลังข้อมูลที่ค้นหาได้
@@ -287,8 +283,3 @@ public class SimpleOcr {
 - [สกัดข้อความจากรูปภาพด้วย Java และ Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [image to text java: แปลงรูปภาพเป็นข้อความด้วย Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

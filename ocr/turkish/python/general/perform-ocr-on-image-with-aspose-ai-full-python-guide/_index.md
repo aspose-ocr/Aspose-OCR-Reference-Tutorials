@@ -49,10 +49,6 @@ title: Aspose AI ile görüntüde OCR gerçekleştir – Tam Python Rehberi
 url: /tr/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görselde OCR Gerçekleştirme – Tam Python Öğreticisi
 
 Hiç **görselde OCR gerçekleştirme** dosyalarıyla kütüphane karmaşası yaşamadan nasıl yapılır diye merak ettiniz mi? Deneyimlerime göre sorun genellikle ham bir OCR motoru ile uğraşmak ve ardından gürültülü çıktıyı temizlemeye çalışmaktır. Neyse ki, Aspose OCR for Python ve AI post‑processor’ı bütün süreci çok kolaylaştırıyor.
@@ -78,7 +74,7 @@ Harici hizmetler, API anahtarları yok—sadece birkaç satır Python ve Aspose�
 - Python 3.8 ve üzeri (kod tip ipuçları içeriyor, ancak isteğe bağlı).  
 - `aspose-ocr` ve `aspose-ai` paketleri `pip` ile kurulmuş olmalı.  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - `sample_invoice.png` gibi bir örnek görsel (PNG, JPG veya TIFF) erişilebilir bir konumda bulunmalı.  
 - (İsteğe bağlı) **GPU hızlandırması** istiyorsanız CUDA‑destekli bir GPU ve uygun sürücüler.
@@ -263,17 +259,9 @@ Ham ve temizlenmiş çıktıları konsolda göreceksiniz.
 
 ## Sonuç
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları daha derinlemesine ele alan örnekler sunar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece API özelliklerini daha iyi kavrayabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
-- [Aspose OCR ile Görselden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR ile Dil Seçimi Yaparak C#’ta Görsel Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görseli Metne Dönüştür – URL’den Görselde OCR Gerçekleştirme](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

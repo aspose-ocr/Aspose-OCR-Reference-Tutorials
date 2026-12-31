@@ -32,10 +32,6 @@ title: Python में हाथ से लिखी हुई लिखाव�
 url: /hi/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में हस्तलेख OCR कैसे करें – हस्तलेखित टेक्स्ट को पहचानें
 
 क्या आपने कभी **how to OCR handwriting** को सीधे अपने नोटबुक की फोटो से निकालने के बारे में सोचा है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—चाहे आप मीटिंग मिनट्स को डिजिटल बनाना चाहते हों या नोट‑टेकिंग ऐप बनाना—**recognize handwritten text** वह गुप्त हिस्सा है जो गंदे इमेज को सर्चेबल डेटा में बदल देता है।
@@ -56,7 +52,7 @@ url: /hi/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 आप pip के ज़रिए Aspose OCR लाइब्रेरी इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** यदि आप वर्चुअल एनवायरनमेंट के अंदर काम कर रहे हैं, तो पहले उसे एक्टिवेट करें (`python -m venv venv && source venv/bin/activate`) ताकि आपके ग्लोबल site‑packages गंदे न हों।
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

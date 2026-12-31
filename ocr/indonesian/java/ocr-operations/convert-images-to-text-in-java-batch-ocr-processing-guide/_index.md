@@ -55,15 +55,9 @@ title: Cara mengekstrak teks dari png di Java – panduan batch OCR
 url: /id/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari png di Java – panduan batch OCR
 
 Jika Anda pernah perlu **mengekstrak teks dari png** tetapi tidak yakin bagaimana memperluas operasi di luar beberapa gambar, Anda berada di tempat yang tepat. Banyak pengembang memulai dengan panggilan OCR satu‑gambar dan cepat menemui batas kinerja ketika folder tumbuh menjadi puluhan atau ratusan file. Dengan Aspose OCR untuk Java Anda dapat membuat pipeline batch OCR yang kuat yang menelusuri direktori, menyaring hanya tipe gambar yang Anda inginkan, menjalankan pengenalan secara paralel, dan mengembalikan hasil dalam urutan yang sama dengan file sumber. Pada akhir panduan ini Anda akan memiliki potongan kode Java siap pakai yang menangani **pemrosesan batch OCR** secara andal dan efisien.
-
-![Contoh mengonversi gambar menjadi teks](https://example.com/convert-images-to-text.png "Tangkapan layar output konsol Java yang menunjukkan teks yang dikonversi dari file PNG")
 
 ## Jawaban Cepat
 - **Perpustakaan apa yang menangani OCR?** Aspose OCR for Java.
@@ -277,11 +271,6 @@ A: Ya. Saat membuat `ParallelRecognizer`, berikan jumlah maksimum thread yang di
 **Diuji dengan:** Aspose OCR for Java 24.10  
 **Penulis:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -438,11 +427,3 @@ public class BatchParallelExample {
 - [Mengonversi Gambar Menjadi Teks di Java Panduan Pemrosesan Batch OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Membaca Teks Dari Gambar di Java Panduan Lengkap Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR – Karakter yang Diizinkan](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

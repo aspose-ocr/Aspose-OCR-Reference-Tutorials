@@ -58,10 +58,6 @@ title: Szöveg kinyerése képből Java-ban – Szöveg lekérése OCR-rel
 url: /hu/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Java‑val – Szöveg lekérése OCR‑rel
 
 Volt már, hogy **szöveget kellett kinyerni egy képből**, de nem tudtad, melyik Java‑könyvtárat válaszd? Nem vagy egyedül. Legyen szó nyugták digitalizálásáról, sorozatszámok kinyeréséről termékfotókból, vagy csak egy szórakoztató mellékprojekt kipróbálásáról, a kép szerkeszthető szöveggé alakítása gyakori akadály.
@@ -291,14 +287,8 @@ A program futtatása ugyanazt a konzolkimenetet adja, mint korábban. Nyugodtan 
 
 Áttekintettük mindazt, amire szükséged van a **kép szöveggé alakításához** Java‑val: az OCR‑függőség hozzáadásától a **kép betöltéséig OCR‑hez**,
 
-
 ## Kapcsolódó oktatóanyagok
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

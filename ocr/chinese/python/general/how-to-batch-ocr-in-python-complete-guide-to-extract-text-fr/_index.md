@@ -26,10 +26,6 @@ title: 如何在 Python 中批量 OCR – 提取图像文字的完整指南
 url: /zh/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中批量 OCR – 完整指南：从图像提取文本
 
 如果你在想 **how to batch OCR in Python**，你来对地方了。本教程向你展示一种快速的方式来 **extract text from images** 并 **convert scanned pages to text**，使用单个 OCR 引擎实例。无需再一次又一次地复制粘贴文件——让代码来完成繁重的工作。
@@ -41,7 +37,7 @@ url: /zh/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * 已安装 Python 3.9+（代码在 3.8 也能运行，但 3.9+ 提供最新的类型特性）。
 * 一个现代的 OCR 库——这里我们使用 **Aspose.OCR for Python via .NET**，它公开了原始代码片段中展示的 `OcrEngine` 类。  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * 一个包含扫描页的文件夹（`page1.png`、`page2.png`，…）。只要 Pillow 能打开的格式都可以，因此 PDF、TIFF 或 BMP 也可以。
 * 一点点好奇心——如果你从未自动化过 image‑to‑text，你即将看到批量 OCR 为什么是游戏规则的改变者。
@@ -195,11 +191,5 @@ A: 当然可以。先将每页 PDF 转换为图像（例如，使用 `pdf2image`
 
 以下教程涵盖与本指南紧密相关的主题，基于其中展示的技术。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
 
-- [使用 Aspose OCR 提取图像文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用文件夹的 OCR 操作提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何使用 Aspose.OCR for .NET 从 ZIP 存档中提取文本](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

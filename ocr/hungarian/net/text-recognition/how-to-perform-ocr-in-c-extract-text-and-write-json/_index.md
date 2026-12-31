@@ -23,10 +23,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Szöveg kinyerése és JSON írása
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#-ban – Teljes útmutató
 
 Az OCR végrehajtása C#-ban gyakori akadály, amikor **extract text from image** fájlokból kell szöveget kinyerni. Ebben az útmutatóban végigvezetünk a PNG-ből történő szövegfelismerésen, a részletes eredmény JSON karakterláncba exportálásán, és végül a **write JSON file C#** stílusú íráson. Valaha is bámultál egy beolvasott űrlapra, és azon tűnődtél, hogyan lehet a göröngyöket kereshető szöveggé alakítani? Nem vagy egyedül; sok fejlesztő már korán szembesül ezzel a problémával.
@@ -217,8 +213,3 @@ Végigvezettük a **how to perform OCR** folyamatot C#-ban az elejétől a vég�
 Továbbiakban felfedezheted a batch OCR csővezetékeket, integrálhatod a JSON kimenetet az Azure Cognitive Search-szel, vagy kísérletezhetsz egyedi nyelvi modellekkel. A lehetőségek határtalanok, ha már elsajátítottad az OCR alapjait C#-ban.
 
 Ha bármilyen problémába ütköztél vagy van ötleted további kiterjesztésekre, hagyj egy megjegyzést alább. Boldog kódolást, és élvezd a pixeles beolvasások tiszta, kereshető adatokká alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Hur man korrigerar OCR-fel med Aspose OCR AI i Python – snabb int8-modell
   och exakt Qwen2.5-korrigering förklarad för utvecklare.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Hur du rättar OCR‑fel med Aspose OCR AI i Python – Steg‑för‑ste
 url: /sv/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man korrigerar OCR-fel med Aspose OCR AI i Python
 
 Har du någonsin undrat **hur man korrigerar OCR**-utdata utan att spendera timmar på manuell redigering? Du är inte ensam. Enligt min erfarenhet stöter de flesta utvecklare på samma hinder: OCR-motorn spottar ut text fylld med stavfel, och den efterföljande logiken stannar upp.  
@@ -34,8 +30,6 @@ Har du någonsin undrat **hur man korrigerar OCR**-utdata utan att spendera timm
 I den här handledningen går vi igenom en komplett, körbar lösning som visar **hur man korrigerar OCR** med Aspose OCR AI Python SDK. Vi börjar med en lättviktig **int8‑kvantisering**‑modell för snabba, minneslätta korrigeringar, och byter sedan till en kraftfullare **Qwen2.5**‑modell för längre, brusiga stycken. På vägen täcker vi **OCR‑efterbehandling**, GPU‑accelerationstips och vanliga fallgropar du kan stöta på.
 
 > **Proffstips:** Om du bara behöver rensa upp några ord sparar den snabba modellen vanligtvis både tid och GPU‑minne. Spara den tunga modellen för massbearbetning.
-
-![Arbetsflödesdiagram som visar hur man korrigerar OCR med Aspose OCR AI-modeller](https://example.com/ocr-correction-workflow.png "Diagram som visar hur man korrigerar OCR med Aspose AI-modeller")
 
 ## Vad du kommer att lära dig
 
@@ -224,8 +218,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

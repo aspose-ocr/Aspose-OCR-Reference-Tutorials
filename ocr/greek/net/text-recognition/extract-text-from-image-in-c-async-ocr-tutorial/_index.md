@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – Οδηγ�
 url: /el/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα – Πλήρης Οδηγός C# Async OCR
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποιο API να επιλέξετε; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωτές τιμολογίων, εφαρμογές αποδείξεων ή βοηθητικά εργαλεία γρήγορης προβολής—η δυνατότητα να εξάγετε κείμενο από μια εικόνα είναι καθημερινή απαίτηση.  
@@ -50,8 +46,6 @@ url: /el/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 - Ένα δείγμα εικόνας PNG/JPG (`input.png`) τοποθετημένο σε φάκελο που μπορείτε να αναφέρετε.
 
 Δεν απαιτούνται πρόσθετες βιβλιοθήκες—η Aspose αναλαμβάνει τη βαριά δουλειά.
-
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
 
 ## Βήμα 1 – Εγκατάσταση Aspose.OCR και Ρύθμιση του Έργου
 
@@ -222,8 +216,3 @@ else
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το αρχείο με PDF, πειραματιστείτε με διαφορετικές γλώσσες ή διοχετεύστε το αποτέλεσμα OCR σε ένα ευρετήριο αναζήτησης. Οι δυνατότητες είναι σχεδόν απεριόριστες, και με το async pattern δεν θα μπλοκάρετε το κύριο νήμα ενώ η βαριά δουλειά εκτελείται στο παρασκήνιο.
 
 Καλή προγραμματιστική, και εύχομαι οι εικόνες σας να είναι πάντα αρκετά καθαρές για ακριβή OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

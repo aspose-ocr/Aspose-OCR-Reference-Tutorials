@@ -18,10 +18,6 @@ title: 如何对 TIFF 进行 OCR – 在 Java 中流式处理大型 TIFF 并提�
 url: /zh/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR TIFF – 在 Java 中流式处理大型 TIFF 并提取文字块
 
 是否曾经想过 **如何 OCR TIFF** 文件，但它们太大，无法一次性加载到内存中？你并不孤单。许多开发者在 TIFF 图像被拆分成数十个块时卡住了，常规的 `ocrEngine.recognize()` 调用会直接崩溃。
@@ -224,8 +220,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 接下来可以尝试将 `"en"` 替换为其他语言，或实验不同的图像格式（`.png`、`.jpg`）。你甚至可以把 OCR 结果直接写入搜索索引或 PDF 生成器。模式保持不变：流式 → 拼接 → 识别。
 
 对上百个瓦片的扩展有疑问，或需要错误处理方面的帮助？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

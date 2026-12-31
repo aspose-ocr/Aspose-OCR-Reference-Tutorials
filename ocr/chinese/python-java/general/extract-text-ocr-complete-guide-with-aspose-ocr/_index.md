@@ -22,10 +22,6 @@ title: 提取文本 OCR – Aspose OCR 完整指南
 url: /zh/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Aspose OCR 完整指南
 
 是否曾经需要从倾斜的扫描件中 **extract text ocr**，却不明白为什么结果像乱码？你并不孤单——很多开发者在图像倾斜、噪声大或对比度低时都会遇到这种情况。好消息是，只需少量配置调整，就能把混乱的图片转化为干净、可搜索的文本。在本教程中，我们将完整演示一个端到端的示例，展示如何 **improve ocr accuracy**、**load image ocr**、**preprocess image ocr**，以及最终使用 Aspose OCR for Python 进行 OCR 扫描。
@@ -35,7 +31,7 @@ url: /zh/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ## 你需要的环境
 
 - **Python 3.8+**（建议使用最新的稳定版本）
-- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr` 安装
+- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr-python-java` 安装
 - 一个 **license file** (`Aspose.OCR.Java.lic`)，如果已购买（免费试用可用于测试）
 - 你想要处理的图像（例如 `skewed_scanned_doc.jpg`）
 
@@ -168,8 +164,3 @@ processed_image.save("processed_debug.png")
 - **探索批量处理** 数百个扫描件——将步骤封装为函数并传入图像文件夹。
 
 随意修改代码，添加自己的日志，或将其嵌入更大的文档管理流水线。如果遇到任何问题，欢迎在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

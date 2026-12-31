@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Aspose OCR kullanarak bir görüntüde OCR çalıştırma ve OCR çıktısını düzeltme,
   ardından hataları gidermek için bir Hugging Face modeli kullanma. Metni tanımayı
   ve OCR için görüntüyü yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -24,10 +24,6 @@ tags:
 title: Aspose OCR ve Hugging Face ile OCR Sonuçlarını Düzeltme – Adım Adım Rehber
 url: /tr/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR ve Hugging Face ile OCR Sonuçlarını Düzeltme – Adım Adım Kılavuz
 
@@ -234,8 +230,3 @@ Bu rehberde, Aspose OCR'yi **use hugging face model** ile zincirleyerek akıll
 Artık el yazısı notları, makbuzları veya herhangi bir düşük kaliteli taramayı manuel olarak satır satır düzenlemeden güvenle temizleyebilirsiniz. Daha ileri gitmek mi istiyorsunuz? Qwen modelini daha büyük bir LLaMA varyantıyla değiştirin ya da betiği bir Flask API'ye entegre edin, böylece web uygulamanız OCR'yi anında düzeltebilir.  
 
 `load image for OCR`, istemi ayarlama veya çözümü ölçeklendirme hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

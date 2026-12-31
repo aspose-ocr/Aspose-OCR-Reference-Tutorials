@@ -21,10 +21,6 @@ title: 在 C# 中从图像提取文本 – Aspose OCR 逐步教程
 url: /zh/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像提取文本 – 完整 Aspose OCR 指南
 
 是否曾经需要**从图像中提取文本**却不确定使用哪个库才能得到可靠的结果？也许你手头有一批 DJVU 扫描文件，只想直接得到纯文本而不想使用第三方工具。本文将在几分钟内使用 Aspose OCR for .NET 为你解决这个问题。
@@ -241,8 +237,3 @@ dotnet run
 欢迎尝试不同的图像格式，调节预处理设置，或将此代码与其他 Aspose 库链式调用。如果遇到问题，欢迎在下方留言——祝编码愉快！  
 
 ![从图像提取文本示例](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

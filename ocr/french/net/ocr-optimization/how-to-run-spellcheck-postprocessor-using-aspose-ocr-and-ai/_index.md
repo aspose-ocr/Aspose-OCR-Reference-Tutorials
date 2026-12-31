@@ -53,10 +53,6 @@ title: Comment exécuter le post‑traitement de vérification orthographique av
 url: /fr/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter le post‑processeur de vérification orthographique avec Aspose OCR et AI
 
 Si vous devez **exécuter le post‑processeur de vérification orthographique** sur la sortie OCR, ce guide vous montre une solution complète, prête à l’emploi. Que vous nettoyiez des factures numérisées, traitiez des formulaires ou amélioriez le texte extrait de photos, les étapes ci‑dessous vous permettent d’attacher le processeur de vérification orthographique alimenté par l’AI d’Aspose à n’importe quel objet `OcrResult`.
@@ -82,8 +78,6 @@ Vous verrez comment configurer le modèle AI, activer les téléchargements auto
 * Libérer correctement le moteur AI pour libérer les ressources natives  
 
 Vous terminerez avec une application console exécutable qui affiche le texte OCR corrigé dans la console.
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagramme montrant comment exécuter le post‑processeur de vérification orthographique sur les résultats OCR à l’aide d’Aspose OCR"}
 
 ## Étape 1 : Installer les packages NuGet requis
 
@@ -298,8 +292,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un processeur de vérification orthographique avec Aspose OCR AI – Guide complet](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Comment exécuter l’OCR avec Aspose – Guide complet pour ajouter un post‑processeur](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [Comment exécuter l’OCR avec Aspose AI – Guide étape par étape](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: กำหนดค่าเส้นทางโมเดล OCR ด้�
 url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดเส้นทางโมเดล OCR ด้วย Aspose AI – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **กำหนดเส้นทางโมเดล OCR** แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการตำแหน่งของโมเดลเป็นแหล่งที่มาของบั๊กที่ซ่อนอยู่ โดยเฉพาะเมื่อคุณต้องการการดาวน์โหลดอัตโนมัติและการประมวลผลหลังการทำงานแบบกำหนดเอง บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนโดยละเอียดว่าอย่างไรตั้งค่าไดเรกทอรีโมเดล, เปิดใช้งานการดาวน์โหลดตามความต้องการ, และเชื่อมต่อ post‑processor แบบตรวจสอบการสะกดโดยใช้ **Aspose AI OCR** helper.
@@ -46,7 +42,7 @@ url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## สิ่งที่คุณต้องมี
 
 - Python 3.8+ (โค้ดทำงานบน 3.9, 3.10, และรุ่นใหม่กว่า)
-- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr`
+- แพ็กเกจ `aspose-ocr` ติดตั้งผ่าน `pip install aspose-ocr-python-net`
 - โฟลเดอร์ที่คุณต้องการเก็บแคชไฟล์โมเดล (เช่น `./models`)
 - ตัวเลือก: อินสแตนซ์ OCR engine (`ocr`) ที่สามารถสร้างอ็อบเจ็กต์ผลลัพธ์ดิบได้
 - ความคุ้นเคยพื้นฐานกับฟังก์ชันและดิกชันนารีใน Python
@@ -54,12 +50,10 @@ url: /th/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 หากมีรายการใดที่คุณไม่คุ้นเคย, ให้หยุดและติดตั้งแพ็กเกจก่อน—ไม่ยากเลย, เพียงรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ตอนนี้, มาเริ่มกันเลย.
-
-![ตัวอย่างโค้ด Python ที่แสดงการกำหนดเส้นทางโมเดล OCR และการลงทะเบียน post‑processor](https://example.com/placeholder-image.png){.align-center width=600 alt="กำหนดเส้นทางโมเดล OCR ใน Python ด้วย Aspose AI OCR"}
 
 ## ขั้นตอนที่ 1: นำเข้า Aspose AI OCR Helper – การตั้งค่าเบื้องต้น
 
@@ -202,8 +196,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

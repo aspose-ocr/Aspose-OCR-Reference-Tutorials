@@ -20,10 +20,6 @@ title: 如何在 C# 中執行 OCR – 使用 Aspose 識別西里爾文字
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 使用 Aspose 識別西里爾文字
 
 有沒有想過 **如何執行 OCR** 於包含西里爾字母的圖片上？你並不孤單。許多開發者在需要從圖像檔案中擷取文字時會卡關，尤其當語言不是拉丁字母時。好消息是？使用 Aspose OCR，你只需幾行 C# 程式碼即可 **process image with OCR**，並取得乾淨、可搜尋的文字。
@@ -211,8 +207,3 @@ class Program
 接下來的步驟？嘗試將語言模型換成 **recognize cyrillic text** 搭配英文，測試不同圖像格式，或將輸出串接至翻譯 API。只要能可靠地 **convert image to text**，就沒有做不到的。
 
 對於邊緣案例（例如低解析度掃描或雜訊背景）有疑問嗎？在下方留言，我們祝你編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

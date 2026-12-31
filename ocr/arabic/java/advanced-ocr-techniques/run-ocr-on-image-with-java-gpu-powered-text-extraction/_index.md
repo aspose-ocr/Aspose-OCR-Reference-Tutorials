@@ -24,10 +24,6 @@ title: تشغيل OCR على الصورة باستخدام Java – استخرا
 url: /ar/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على صورة باستخدام Java – استخراج نص مدعوم بالـ GPU
 
 هل احتجت يومًا إلى **run OCR on image** ملفات ولكن لم تكن متأكدًا من أين تبدأ في Java؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون استخراج النص من إيصال ممسوح ضوئيًا أو لقطة شاشة PNG.  
@@ -205,8 +201,3 @@ TOTAL           $8.30
 برمجة سعيدة، ولتكن إيصالاتك دائمًا قابلة للقراءة!  
 
 ![مثال تشغيل OCR على صورة](/images/run-ocr-on-image.png "تشغيل OCR على صورة – مثال Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

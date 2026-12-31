@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Utför OCR på PDF med Python—lär dig hur du laddar PDF för OCR, extraherar
   text från PDF‑sidor och förhandsgranskar erkänd text effektivt.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -49,10 +49,6 @@ tags:
 title: Utför OCR på PDF med Python – Komplett guide
 url: /sv/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Utför OCR på PDF med Python – Komplett guide
 
@@ -304,8 +300,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hur man utför bildtextutdragning från ström med Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: .NET’te Gömülü Kaynağı Okuma – Aspose Lisansını Ayarlama İçi
 url: /tr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gömülü Kaynağı Okuma – Aspose Lisansını Ayarlama Tam Kılavuzu
 
 Çalışma zamanında **gömülü kaynağı** okumak ve Aspose OCR kütüphanenizi yolları sabit kodlamadan lisanslamak gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz. Birçok kurumsal uygulamada lisans dosyası derlemenin içinde bulunur, böylece ekstra dosyalar göndermenize ya da eksik izinler konusunda endişelenmenize gerek kalmaz. Bu öğreticide, gömülü bir kaynağı nasıl okuyacağınızı ve .NET `GetManifestResourceStream` yöntemiyle Aspose lisansını nasıl ayarlayacağınızı adım adım göstereceğiz.
@@ -231,8 +227,3 @@ Deney yapmaktan çekinmeyin—belki farklı modüller için birden fazla lisans 
 ---
 
 *Kodlamanın tadını çıkarın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha fazla örnek için Aspose forumlarını kontrol edin.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

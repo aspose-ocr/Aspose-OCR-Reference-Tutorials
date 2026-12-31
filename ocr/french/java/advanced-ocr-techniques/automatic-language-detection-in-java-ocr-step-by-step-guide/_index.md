@@ -64,10 +64,6 @@ title: Ajouter la java ocr maven dependency pour la détection automatique
 url: /fr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter la dépendance Maven java ocr pour la détection automatique
 
 La détection automatique de la langue est un véritable changement de jeu lorsque vous devez extraire du texte d'images contenant plusieurs scripts — pensez aux reçus qui mélangent anglais et russe, ou aux mèmes sur les réseaux sociaux qui combinent caractères latins et cyrilliques. En Java, Aspose OCR for Java peut reconnaître automatiquement les langues présentes dans une image, vous évitant ainsi d'avoir à coder en dur un paramètre de langue. Ce tutoriel montre un **exemple java ocr** qui démontre comment ajouter la **dépendance Maven java ocr**, activer la **détection automatique de la langue**, traiter un PNG multilingue, et afficher le texte extrait dans la console. À la fin, vous pourrez **convertir png en texte** en quelques lignes de code seulement.
@@ -259,14 +255,9 @@ Si vous rencontrez des problèmes de détection, vérifiez que l'image est nette
 
 ---
 
-**Last Updated:** 2026-10-08  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose  
-
-
-
-
-
+**Dernière mise à jour :** 2026-10-08  
+**Testé avec :** Aspose OCR for Java 24.12  
+**Auteur :** Aspose  
 
 ```xml
 <dependency>
@@ -281,11 +272,3 @@ Si vous rencontrez des problèmes de détection, vérifiez que l'image est nette
 - [Détecter la langue d'une image avec le tutoriel Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extraire du texte d'une image en Java Exemple complet d'OCR](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [OCR d'images en lot en Java Extraire du texte de fichiers PNG rapidement](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

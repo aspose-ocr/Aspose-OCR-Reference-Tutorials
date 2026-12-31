@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Készíts kereshető PDF-et Pythonban OCR-rel – tanuld meg, hogyan konvertálj
   képet PDF-be, hogyan ismerj fel szöveget PDF-ben, és automatizáld a munkafolyamatodat.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -54,10 +54,6 @@ tags:
 title: Kereshető PDF létrehozása Pythonban – Teljes OCR útmutató
 url: /hu/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kereshető PDF létrehozása Pythonban – Teljes OCR útmutató
 
@@ -297,8 +293,3 @@ A következő oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bem
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

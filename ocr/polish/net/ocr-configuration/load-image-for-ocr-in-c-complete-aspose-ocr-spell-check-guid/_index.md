@@ -25,10 +25,6 @@ title: Wczytaj obraz do OCR w C# – Kompletny przewodnik po Aspose OCR i sprawd
 url: /pl/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ładowanie obrazu do OCR w C# – Pełny poradnik Aspose OCR i sprawdzania pisowni
 
 Zastanawiałeś się kiedyś, jak **ładować obraz do OCR** w aplikacji konsolowej C# bez utraty włosów? Nie jesteś sam. Większość programistów napotyka problem, gdy próbuje połączyć surowy wynik OCR ze inteligentnym sprawdzaniem pisowni, szczególnie przy użyciu bibliotek firm trzecich, takich jak **Aspose OCR**.
@@ -45,8 +41,6 @@ Otóż rozwiązanie jest w rzeczywistości dość proste, gdy zrozumiesz dwa ele
 - Plik obrazu zawierający tekst (paragon, zeskanowana strona itp.)
 
 To wszystko. Żadnych dodatkowych SDK, żadnych kluczy do chmury – tylko dwa pakiety NuGet i obraz.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: przykład ładowania obrazu do OCR pokazujący zdjęcie paragonu poddawanego przetwarzaniu.*
 
@@ -243,8 +237,3 @@ Po uruchomieniu programu na typowym obrazie paragonu powinieneś zobaczyć schlu
 |----------|-----------|
 | **Co zrobić, jeśli obraz znajduje się w strumieniu zamiast w pliku?** | Użyj `OcrImage.FromStream(yourStream)` – reszta pipeline pozostaje identyczna. |
 | **Czy mogę przetwarzać wiele obrazów w pętli?** | Oczywiście. Utwórz jedną instancję `OcrEngine` i jedną `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

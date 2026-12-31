@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية إجراء OCR في بايثون واستخراج النص بسهولة من الصورة، قراءة
   النص من الماسح، أو استخراج النص من الفاتورة باستخدام OcrEngine بسيط.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: كيفية تنفيذ OCR في بايثون – استخراج النص بسرعة
 url: /ar/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تنفيذ OCR في بايثون – استخراج النص بسرعة
 
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 ما الخطوة التالية؟ جرّب معالجة مجموعة من الملفات داخل حلقة، جرب لغات مختلفة، أو اربط الناتج بمكتبة إنشاء PDF لإنشاء ملفات PDF قابلة للبحث. السماء هي الحد، والكود الذي رأيته للتو هو منصة انطلاق قوية.
 
 هل لديك أسئلة حول صيغة ملف معينة أو تحتاج مساعدة في ضبط عتبات الثقة؟ اترك تعليقًا أدناه — سعيد بمساعدتك على تحسين خط أنابيب OCR الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

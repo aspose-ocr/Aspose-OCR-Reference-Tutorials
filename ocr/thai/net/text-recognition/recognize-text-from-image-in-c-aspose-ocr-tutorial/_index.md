@@ -22,10 +22,6 @@ title: แปลงข้อความจากรูปภาพใน C# –
 url: /th/net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าจะใช้ไลบรารีใดดีหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อรูปเอกสารมาถึงในกล่องจดหมายของพวกเขา ข่าวดีคือ ด้วย Aspose OCR คุณสามารถแปลงรูปภาพนั้นเป็นข้อความที่แก้ไขได้เพียงไม่กี่บรรทัดของโค้ด C# และยังได้ผลลัพธ์ที่ตรวจสอบการสะกดคำโดยอัตโนมัติอีกด้วย
@@ -180,8 +176,3 @@ Aspose OCR ยังสามารถดึงรูปภาพจาก PDF
 ลองเปลี่ยนรูปแบบไฟล์ภาพต่าง ๆ ปรับตั้งค่าภาษา หรือเชื่อมโค้ดนี้เข้ากับ workflow ที่ใหญ่ขึ้น หากเจออุปสรรคใด ๆ เอกสาร Aspose OCR จะเป็นคู่มือที่ดี แต่โค้ดข้างต้นควรทำงานได้ทันทีในสถานการณ์ส่วนใหญ่
 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ภาพของคุณคมชัดพอที่จะ **recognize text from image** อย่างไม่มีอุปสรรค!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

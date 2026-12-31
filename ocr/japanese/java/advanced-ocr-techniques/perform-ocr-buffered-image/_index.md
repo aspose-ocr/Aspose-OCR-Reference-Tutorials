@@ -66,10 +66,6 @@ url: /ja/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像をテキストに変換: BufferedImageを使用したAspose.OCRのOCR
 
 ## はじめに
@@ -169,29 +165,12 @@ System.out.println("Extracted text: " + result);
 | 文字化け | 言語設定が間違っている | `RecognizePage` の前に `api.setLanguage(Language.<desired>)` を使用してください。 |
 | 大きな画像での処理が遅い | 画像解像度が高すぎる | 画像をリサイズするか、スケールされた `BufferedImage` を API に渡してください。 |
 
-## よくある質問 (追加)
-
-**Q1: Aspose.OCR は複数言語に対応していますか？**  
-A: はい – 70 以上の言語を標準でサポートしています。`api.setLanguage(Language.English)`（または他のサポート言語）で対象言語を設定してください。
-
-**Q2: Aspose.OCR はさまざまな画像形式に対応していますか？**  
-A: 完全に対応しています。PNG、JPEG、BMP、TIFF、GIF がすべてサポートされています。
-
-**Q3: Aspose.OCR の更新頻度はどれくらいですか？**  
-A: Aspose は定期的にアップデートをリリースしています。最新のリリースノートは[ドキュメントページ](https://reference.aspose.com/ocr/java/)で確認してください。
-
-**Q4: 購入前に Aspose.OCR を試すことはできますか？**  
-A: はい – 無料トライアルが[こちら](https://releases.aspose.com/)で利用可能です。
-
-**Q5: Aspose.OCR のコミュニティサポートはどこで得られますか？**  
-A: [Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16)でディスカッションに参加してください。
-
 ## FAQ – Java OCR チュートリアルのクイックリファレンス
 
-**Q: **java ocr tutorial** を開始する最も簡単な方法は何ですか？**  
+**Q: java ocr tutorial を開始する最も簡単な方法は何ですか？**  
 A: JDK をインストールし、Aspose.OCR JAR をプロジェクトに追加し、上記の3ステップコードパターンに従ってください。
 
-**Q: このアプローチを使用して大量の **scanned documents** を処理できますか？**  
+**Q: このアプローチを使用して大量の scanned documents を処理できますか？**  
 A: はい。ディレクトリ内のファイルをループし、同じ `AsposeOCR` インスタンスを再利用して各結果を収集します。
 
 **Q: 英文テキストに言語を設定する必要がありますか？**  
@@ -203,22 +182,30 @@ A: エンジンは軽量で、標準的な画像（<2 MB）は1秒未満で処
 **Q: 本番環境でのライセンス管理はどうすればよいですか？**  
 A: `AsposeOCR` インスタンスを作成する前に、`License license = new License(); license.setLicense("Aspose.OCR.lic");` でライセンスファイルをロードしてください。
 
+**Q: Aspose.OCR は複数言語に対応していますか？**  
+はい – 70 以上の言語を標準でサポートしています。`api.setLanguage(Language.English)`（または他のサポート言語）で対象言語を設定してください。
+
+**Q: Aspose.OCR はさまざまな画像形式に対応していますか？**  
+完全に対応しています。PNG、JPEG、BMP、TIFF、GIF がすべてサポートされています。
+
+**Q: Aspose.OCR の更新頻度はどれくらいですか？**  
+Aspose は定期的にアップデートをリリースしています。最新のリリースノートは[ドキュメントページ](https://reference.aspose.com/ocr/java/)で確認してください。
+
+**Q: 購入前に Aspose.OCR を試すことはできますか？**  
+はい – 無料トライアルが[こちら](https://releases.aspose.com/)で利用可能です。
+
+**Q: Aspose.OCR のコミュニティサポートはどこで得られますか？**  
+[Aspose.OCR フォーラム](https://forum.aspose.com/c/ocr/16)でディスカッションに参加してください。
+
 **最終更新日:** 2026-07-18  
 **テスト環境:** Aspose.OCR for Java 24.11 (執筆時点での最新)  
 **作者:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 関連チュートリアル
 
 - [画像からテキスト抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/java/ocr-basics/)
 - [Aspose.OCR の検出領域モードで Java 画像からテキスト抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

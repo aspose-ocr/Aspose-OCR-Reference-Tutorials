@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Pythonで画像からOCRを抽出する方法 – OCR用に画像を読み込み、レシートからテキストを抽出するPython OCRの例
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -19,10 +19,6 @@ tags:
 title: PythonでOCRを抽出する方法 – ステップバイステップチュートリアル
 url: /ja/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでOCRを抽出する方法 – 完全ガイド
 
@@ -199,8 +195,3 @@ python ocr_receipt.py
 ここでは、レシート画像から **how to extract ocr** テキストを抽出し、低信頼度シンボルを除去してクリーンな結果を出力する完全な **python ocr example** を一通り解説しました。手順はシンプルで、コードは自己完結しており、規模の大きなプロジェクトにも柔軟に適応できます。
 
 ぜひ自分のレシートで試し、信頼度閾値を調整し、バッチ処理へと拡張してみてください。ロゴが薄い、フォントが特殊などの問題に直面したら、上記のエッジケース対策を思い出しましょう。コーディングを楽しんで、OCR パイプラインが常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

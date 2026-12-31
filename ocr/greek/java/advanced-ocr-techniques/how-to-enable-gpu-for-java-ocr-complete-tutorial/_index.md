@@ -24,10 +24,6 @@ title: πώς να ενεργοποιήσετε το GPU για Java OCR – Π�
 url: /el/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ενεργοποιήσετε το gpu για Java OCR – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε το gpu** όταν προσπαθείτε να εξάγετε κείμενο από μια εικόνα; Αν έχετε χρειαστεί ποτέ να τρέξετε OCR σε μια υψηλής ανάλυσης σάρωση και νιώσατε τον CPU να «κολλά», δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από ένα **java ocr tutorial** που όχι μόνο δείχνει πώς να εξάγετε κείμενο αλλά επίσης παρουσιάζει τον πιο γρήγορο τρόπο για **recognize text image java**‑style ενεργοποιώντας την πειραματική υποστήριξη GPU.
@@ -213,8 +209,3 @@ ocrEngine.getLanguage().setSpanish(true);
 Τι ακολουθεί; Δοκιμάστε να τροφοδοτήσετε μια δέσμη εικόνων μέσα από βρόχο, πειραματιστείτε με διαφορετικές γλώσσες, ή συνδυάστε το με το Apache Tika για αυτόματη ευρετηρίαση του εξαγόμενου κειμένου. Ο ουρανός είναι το όριο όταν συνδυάζετε OCR με επιτάχυνση GPU και άλλες βιβλιοθήκες Java.
 
 Έχετε ερωτήσεις σχετικά με **πώς να εξάγετε κείμενο** από δύσκολες εικόνες, ή θέλετε να μάθετε περισσότερα για τα κόλπα του **recognize text image java**; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική διασκέδαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

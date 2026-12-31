@@ -59,10 +59,8 @@ schemas:
   - answer: You can, as long as the Java process has read/write access to the UNC
       path. Keep in mind network latency and potential path length issues.
     question: Can I store OCR resources on a network drive?
-  - answer: 'Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
+  - answer: Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
       for methods with the same naming pattern; the underlying logic is identical.
-      ## Pro tip Always log the resolved **absolute path Java** value at application
-      startup. This single line of output becomes invaluable when troubleshootin'
     question: What if I need the path for a different SDK component?
   type: FAQPage
 tags:
@@ -73,10 +71,6 @@ tags:
 title: Absoluten Pfad in Java – komplette Anleitung
 url: /de/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Absoluten Pfad in Java erhalten – vollständige Anleitung
 
@@ -254,17 +248,10 @@ Sie wissen nun, wie Sie **absoluten Pfad java** für OCR‑Ressourcen mithilfe d
 
 Viel Spaß beim Coden!
 
-
 ## Was Sie als Nächstes lernen sollten
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser Anleitung gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Wie man die Aspose OCR‑Lizenz setzt und in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man PDF‑Dokumente mit Aspose.OCR für Java OCR‑t](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

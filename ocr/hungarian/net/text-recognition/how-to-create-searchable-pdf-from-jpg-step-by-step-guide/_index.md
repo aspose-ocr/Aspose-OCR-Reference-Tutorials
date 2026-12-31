@@ -25,10 +25,6 @@ title: Hogyan készítsünk kereshető PDF-et JPG-ből – Lépésről lépésre
 url: /hu/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk kereshető PDF-et JPG-ből – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan készítsünk kereshető pdf** egy dokumentum képből? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van arra, hogy beolvasott képeket szöveg‑kereshető PDF‑ekké alakítsanak anélkül, hogy izzadnának. Ebben az útmutatóban pontosan ezt mutatjuk be, valamint a további előnyöket, ha megtanulod a **convert jpg to pdf with ocr**, **create pdf from scanned image**, és a **generate pdf from ocr** használatát az Aspose.OCR segítségével.
@@ -175,8 +171,3 @@ Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz – cseréld ki a konzo
 ---
 
 *Boldog kódolást! Ha bármilyen akadályba ütközöl, hagyj egy megjegyzést alább, és segítek a hibaelhárításban.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

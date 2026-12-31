@@ -53,22 +53,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -78,10 +63,6 @@ tags:
 title: 在 Java OCR 中提升图像对比度 – 完整编程指南
 url: /zh/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Java OCR 中提升图像对比度 – 完整编程指南
 
@@ -104,8 +85,6 @@ url: /zh/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 - 一张你想要进行 OCR 的噪声 JPEG/PNG 示例。  
 
 如果你已经准备好这些，让我们开始吧。
-
-![提升图像对比度 Java OCR 示例](https://example.com/ocr-contrast.png "提升图像对比度")
 
 *图片说明文字: 提升图像对比度 Java OCR 示例*
 
@@ -333,8 +312,3 @@ Aspose 的构建器支持 `addGrayscale()` —— 将其紧随 `addDenoise` 添�
 
 **问：去噪和锐化有什么区别？**  
 **答：** 去噪平滑随机像素噪点，而锐化增强边缘。按此顺序运行（去
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Nyugtafeldolgozás OCR Pythonban – Teljes lépésről‑lépésre útmu
 url: /hu/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számla Feldolgozó OCR Pythonban – Teljes Lépésről‑Lépésre Útmutató
 
 Valaha is elgondolkodtál, hogyan lehet egy homályos szupermarket számlát tiszta, kereshető JSON‑ná alakítani? **Receipt parsing OCR** a megoldás, és nem kell PhD‑nek lenned a számítógépes látás területén, hogy működjön. Ebben az oktatóanyagban egy gyakorlati **python ocr example**‑t mutatunk be, amely betölt egy képet, strukturált szövegfelismerést hajt végre, és szépen formázott JSON‑sztringet ad vissza – tökéletes a könyvelő szoftverekbe vagy elemzési csővezetékekbe való betápláláshoz.
@@ -196,11 +192,5 @@ Boldog kódolást!
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből az Aspose OCR‑rel – Lépésről‑Lépésre Útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR‑eljünk képet – OCR képfelismerés végrehajtása](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Hogyan használjuk az AspOCR‑t: Kép OCR szűrők előfeldolgozása .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

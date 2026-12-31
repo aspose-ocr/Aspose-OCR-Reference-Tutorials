@@ -22,10 +22,6 @@ title: โหลดภาพสำหรับ OCR ใน Java – คู่ม�
 url: /th/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดรูปภาพสำหรับ OCR ใน Java – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้อง **โหลดรูปภาพสำหรับ OCR** แต่ไม่แน่ใจว่าจะเรียกใช้ฟังก์ชันอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อต้องรับรูปภาพแรกและเครื่องมือ OCR ดูสับสน ข่าวดีคือวิธีแก้ไขค่อนข้างตรงไปตรงมาถ้าคุณรู้ขั้นตอนที่ถูกต้อง
@@ -201,8 +197,3 @@ Total: $1,250.00
 ต่อไปลองทดลองกับรูปแบบไฟล์ต่าง ๆ (TIFF, BMP) หรือเพิ่มขั้นตอนพรี‑โปรเซสซิงด้วย OpenCV เพื่อเพิ่มความแม่นยำบนสแกนที่มีนอยส์ หากคุณสนใจการจัดการหลายหน้า ให้ขยายลูปใน `RoiOcrExample` เพื่อวนดัชนีหน้า
 
 ขอให้เขียนโค้ดสนุกและผลลัพธ์ OCR ของคุณใสสะอาดเหมือนคริสตัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR في C# – دليل كامل مع Aspose OCR
 url: /ar/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR في C# – دليل كامل مع Aspose OCR
 
 هل تساءلت يومًا **كيف تشغّل OCR** على صورة وتستخرج النص دون أن تفقد أعصابك؟ لست وحدك. سواءً كنت تقوم برقمنة الفواتير، أو مسح الإيصالات، أو مجرد محاولة لإنشاء ملف PDF قابل للبحث، فإن القدرة على استخراج النص من الصورة هي حاجة يومية للعديد من المطورين.  
@@ -242,8 +238,3 @@ class Program
 ما الخطوة التالية؟ جرّب معالجة صفحات PDF، جرب لغات مختلفة (اضبط `ocrEngine.Config.Language = "spa"` للإسبانية)، أو دمج هذا التدفق في واجهة ويب API تعالج التحميلات مباشرة. السماء هي الحد، ومع الأدوات التي ناقشناها، أنت مجهز تمامًا لمواجهة أي تحدي OCR.
 
 برمجة سعيدة، ولتكن نصوصك دائمًا نظيفة وOCR سريعًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

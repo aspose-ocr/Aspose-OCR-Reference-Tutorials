@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pra‑Pemrose
 url: /id/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Pra‑Pemrosesan OCR
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** sebelum memasukkannya ke mesin OCR? Anda bukan satu-satunya. Dokumen yang dipindai sering miring, berisik, atau kontras rendah, dan itu mengganggu setiap upaya pengenalan teks.  
@@ -259,8 +255,3 @@ Kami telah membahas **cara mengoreksi kemiringan gambar** menggunakan Aspose.OCR
 Langkah selanjutnya? Cobalah bereksperimen dengan kekuatan filter yang berbeda, tambahkan `BinarizationFilter` untuk output hitam‑putih murni, atau masukkan gambar yang telah dibersihkan ke dalam pipeline NLP selanjutnya. Pola yang sama berlaku untuk kwitansi, paspor, dan dokumen bersejarah.  
 
 Ada pertanyaan lebih lanjut tentang **cara menggunakan OCR** dalam bahasa atau kerangka kerja lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

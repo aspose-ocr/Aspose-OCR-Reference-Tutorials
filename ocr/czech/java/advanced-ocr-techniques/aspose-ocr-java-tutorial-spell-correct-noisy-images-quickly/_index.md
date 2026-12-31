@@ -29,10 +29,6 @@ title: aspose ocr java tutorial – rychle opravte pravopis v šumových obrázc
 url: /cs/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Rychle opravte pravopis v šumivých obrázcích
 
 Už jste se někdy zamýšleli, jak pomocí Javy převést rozmazaný, plný škváry sken na ostrý, čitelný text? Nejste v tom sami. V tomto **aspose ocr java tutorial** projdeme přesně kroky, jak načíst licenci, zapnout opravu pravopisu a získat čisté řetězce z šumivého obrázku.  
@@ -197,7 +193,6 @@ Vyzkoušejte kód, experimentujte s různými obrázky a nechte engine pro oprav
 
 ![Snímek obrazovky výstupu OCR v konzoli – aspose ocr java tutorial](/images/ocr-console-output.png "výstup aspose ocr java tutorial")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -205,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Extrahování textu z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční režim oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

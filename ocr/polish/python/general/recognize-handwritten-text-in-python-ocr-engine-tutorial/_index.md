@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Rozpoznawaj odręczny tekst za pomocą silnika OCR w Pythonie. Dowiedz
   się, jak wyodrębnić tekst z obrazu, włączyć tryb odręczny i szybko odczytywać notatki
   odręczne.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Rozpoznawanie odręcznego tekstu w Pythonie – samouczek silnika OCR
 url: /pl/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # rozpoznawanie odręcznego tekstu w Pythonie – samouczek silnika OCR
 
@@ -153,8 +149,6 @@ Jeśli przetwarzasz setki notatek w partii, wywołaj `ocr_engine.dispose()` po z
 
 ## Szybkie podsumowanie wizualne
 
-![przykład rozpoznawania odręcznego tekstu](https://example.com/handwritten-note.png "przykład rozpoznawania odręcznego tekstu")
-
 *Powyższy obraz pokazuje typową odręczną notatkę, którą nasz skrypt może przekształcić w zwykły tekst.*
 
 ## Pełny działający przykład (skrypt jednoplikowy)
@@ -199,8 +193,3 @@ W jednym, samodzielnym skrypcie możesz przejść od rozmytego zdjęcia szkicu z
 - **UI integration:** Połącz z Flask lub FastAPI, aby udostępnić usługę przesyłania plików przez internet.  
 
 Masz pytania dotyczące konkretnego formatu obrazu lub potrzebujesz pomocy w dostrojeniu modelu? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

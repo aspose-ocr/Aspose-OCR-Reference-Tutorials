@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Naučte se, jak provádět OCR PDF souborů v Pythonu, extrahovat text z
   PDF a převádět PDF na text pomocí streamového přístupu. Jednoduché kroky pro zpracování
   naskenovaných PDF.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -48,10 +48,6 @@ tags:
 title: Jak provést OCR PDF v Pythonu – Kompletní průvodce extrakcí textu z PDF
 url: /cs/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provést OCR PDF v Pythonu – Kompletní průvodce extrakcí textu z PDF
 
@@ -254,7 +250,6 @@ Máte otázky ohledně zpracování šifrovaných PDF nebo integrace s cloudový
 
 ![Diagram ukazující workflow OCR PDF – how to OCR PDF, load PDF from stream, recognize pages, and extract text](ocr-pdf-workflow.png "diagram workflow OCR PDF")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -262,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Jak extrahovat text ze ZIP archivů pomocí Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

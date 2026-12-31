@@ -52,10 +52,6 @@ url: /vi/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose OCR Java – Hướng dẫn toàn diện & Ví dụ
 
 ## Giới thiệu
@@ -149,11 +145,3 @@ A: Tiền xử lý ảnh (nhị phân hoá, loại bỏ nhiễu), tính và ch�
 - [Nhận dạng văn bản hình ảnh với Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách thiết lập giấy phép và xác minh giấy phép Aspose.OCR trong Java](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Extrahujte text z obrázku v Pythonu pomocí Aspose OCR. Naučte se, jak
   převést naskenovaný obrázek na text pomocí asynchronního kódu během několika minut.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -18,10 +18,6 @@ tags:
 title: Extrahování textu z obrázku v Pythonu – Průvodce asynchronním OCR
 url: /cs/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahování textu z obrázku v Pythonu – průvodce asynchronním OCR
 
@@ -39,8 +35,6 @@ Než se pustíme do kódu, ujistěte se, že máte:
 - Základní znalosti `asyncio` (pokud ne, nebojte se – vše vám vysvětlíme)
 
 Žádné další systémové závislosti nejsou potřeba; Aspose OCR obsahuje vše, co je nutné.
-
-![Diagram zobrazující asynchronní OCR tok – extrahování textu z obrázku v Pythonu](https://example.com/async-ocr-diagram.png "asynchronní OCR tok – extrahování textu z obrázku v Pythonu")
 
 ## Krok 1 – Nastavení asynchronní pomocné funkce  
 
@@ -187,8 +181,3 @@ Klidně upravte kód podle vlastních pipeline – ať už budujete systém pro 
 - Integraci s webovým frameworkem jako FastAPI pro RESTful OCR službu.
 
 Šťastné programování a užívejte si převod naskenovaných obrázků na prohledávatelný, editovatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

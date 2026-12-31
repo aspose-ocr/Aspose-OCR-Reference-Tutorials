@@ -25,10 +25,6 @@ title: التعرف على النص الصيني دون اتصال – دليل 
 url: /ar/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص الصيني دون اتصال – دليل C# كامل
 
 هل احتجت يومًا إلى **التعرف على النص الصيني** من مستند ممسوح ضوئيًا لكن تطبيقك يعمل على جهاز بدون إنترنت؟ لست الوحيد الذي يواجه هذه المشكلة. في العديد من سيناريوهات الشركات أو الأجهزة الطرفية يكون الشبكة إما محجوبة بجدار ناري أو غير متاحة ببساطة، لذا عليك جعل محرك OCR يعمل بالكامل دون اتصال.  
@@ -207,8 +203,3 @@ class OfflineSetup
 ---  
 
 ![Screenshot of console output showing recognized Chinese text](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

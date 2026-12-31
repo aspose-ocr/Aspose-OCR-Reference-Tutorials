@@ -53,10 +53,6 @@ title: Java'da OCR Lisans URL'sini Yükle – Deneme Filigranını Kaldır
 url: /tr/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Lisans URL’si Yükleme – Deneme Filigranını Kaldırma
 
 Ever needed to **load OCR license URL** in a Java project but kept seeing that annoying trial watermark on every output? You're not the only one. In many enterprise scenarios the watermark not only looks unprofessional—it can even break downstream workflows.  
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Java için Aspose.OCR kullanarak URL’den görüntüden metin çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR Java ile Eğim Açısını Hesaplama – Tam Kılavuz](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

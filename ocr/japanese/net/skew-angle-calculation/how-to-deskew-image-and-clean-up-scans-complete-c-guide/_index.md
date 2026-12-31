@@ -22,10 +22,6 @@ title: 画像の傾き補正とスキャンのクリーニング方法 – 完�
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のデスキュー方法 – 完全な C# OCR チュートリアル
 
 スキャナーが揺れて撮影したような **画像のデスキュー** 方法に興味がありますか？ あなたは一人ではありません。ソースの TIFF が少し歪んでいると、ほとんどの開発者がこの問題に直面し、OCR の結果がめちゃくちゃになります。朗報です！数行の C# コードで画像を真っ直ぐにし、ざらざらした背景を除去し、ファイルからクリーンで検索可能なテキストを直接抽出できます。
@@ -205,8 +201,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image example")
-
 *画像の代替テキスト:* **how to deskew image example** – AutoDeskewFilter によって回転した TIFF が補正された前後の比較を示しています。
 
 ---
@@ -218,8 +212,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 次のステップに挑戦してみませんか？ 文書が逆さまの場合は `AutoDeskewFilter` を `AutoRotateFilter` に置き換えるか、薄く印刷されたものには `ContrastEnhancementFilter` を試してみてください。同じパターン（エンジン → フィルタ → 読み込み → 認識）はすべての Aspose OCR シナリオで有効なので、PDF、PNG、カメラ写真にもこの雛形を再利用できます。
 
 Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

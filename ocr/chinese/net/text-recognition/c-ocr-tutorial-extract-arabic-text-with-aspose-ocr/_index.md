@@ -21,10 +21,6 @@ title: C# OCR 教程 – 使用 Aspose OCR 提取阿拉伯文文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 使用 Aspose OCR 提取 Arabic 文本
 
 是否曾经需要一个 **c# ocr 教程**，能够真正从照片中提取 Arabic 标志而不让人抓狂？你并不孤单。在许多项目中，最大的障碍并不是库本身，而是让图像足够干净，以便引擎能够读取从右到左的脚本。本指南为你提供一个可直接运行的解决方案，解释每个设置为何重要，并展示如何可靠地 **extract arabic text**。
@@ -216,8 +212,3 @@ class ArabicDemo
 欢迎尝试不同的去噪级别、使用高分辨率扫描，或结合翻译 API。初始化、预处理、识别、显示的核心模式在任何语言或来源下都是相同的。
 
 对混合脚本文档有疑问，或需要许可证方面的建议？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

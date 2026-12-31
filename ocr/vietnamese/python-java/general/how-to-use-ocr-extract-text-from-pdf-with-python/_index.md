@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: cách sử dụng OCR trên PDF đã quét, trích xuất văn bản từ PDF, chạy OCR
   trên PDF và chuyển PDF đã quét thành các tệp có thể tìm kiếm trong vài bước.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: Cách sử dụng OCR – Trích xuất văn bản từ PDF bằng Python
 url: /vi/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cách sử dụng OCR – Trích xuất Văn bản từ PDF với Python
 
@@ -224,8 +220,3 @@ Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn có thể tìm
 ![ví dụ cách sử dụng OCR](/images/ocr_workflow.png "cách sử dụng OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

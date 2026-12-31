@@ -25,10 +25,6 @@ title: OCR Çıktısındaki Kredi Kartı Numaralarını Maskele – Tam Python R
 url: /tr/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kredi Kartı Numaralarını Maskeleme – Tam Python Rehberi
 
 OCR motorundan doğrudan gelen metinde **kredi kartı numaralarını maskelemeye** hiç ihtiyaç duydunuz mu? Tek başınıza değilsiniz. Düzenlenmiş sektörlerde, tam bir PAN (Primary Account Number) ifşa etmek, PCI uyumluluk denetçileriyle başınızı belaya sokabilir. İyi haber? Birkaç satır Python ve AsposeAI’nin post‑processing kancasıyla, orta sekiz rakamı otomatik olarak gizleyebilir ve güvende kalabilirsiniz.
@@ -43,7 +39,7 @@ Bu öğreticide gerçek bir senaryoyu adım adım inceleyeceğiz: bir fiş gör�
 - Birden fazla kart formatı veya uluslararası numaralar için deseni genişletme yolları.
 - Beklenen çıktı ve maskenin doğru çalıştığını nasıl doğrulayacağınız.
 
-> **Önkoşullar** – Çalışan bir Python 3 ortamına, Aspose.AI for OCR paketinin kurulmuş olmasına (`pip install aspose-ocr`), ve içinde bir kredi kartı numarası bulunan örnek bir görüntüye (ör. `receipt.png`) sahip olmalısınız. Başka bir dış hizmete ihtiyaç yok.
+> **Önkoşullar** – Çalışan bir Python 3 ortamına, Aspose.AI for OCR paketinin kurulmuş olmasına (`pip install aspose-ocr-python-net`), ve içinde bir kredi kartı numarası bulunan örnek bir görüntüye (ör. `receipt.png`) sahip olmalısınız. Başka bir dış hizmete ihtiyaç yok.
 
 ---
 
@@ -260,10 +256,3 @@ AsposeAI’nin post‑processing kancasını, kısa bir regular‑expression rut
 Bir sonraki adıma hazır mısınız? Bu maskeyi yalnızca son dört rakamı saklayan bir **veritabanı ekleme** rutinine bağlamayı deneyin veya bir **toplu işlemci** entegre ederek bir klasördeki tüm fişleri gece boyunca tarayın. Ayrıca adres standartlaştırma veya dil algılama gibi diğer **OCR post‑processing** görevlerini de keşfedebilirsiniz—her biri burada kullandığımız aynı deseni izler.
 
 Kenar durumları, performans veya kodu farklı bir OCR kütüphanesine uyarlama hakkında sorularınız mı var? Aşağıya bir yorum bırakın, sohbeti devam ettirelim. Mutlu kodlamalar ve güvende kalın!  
-
-![OCR işlem hattında kredi kartı numaralarının nasıl maskelendiğini gösteren diyagram](https://example.com/images/ocr-mask-flow.png "OCR post‑processing maskleme akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

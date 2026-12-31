@@ -22,10 +22,6 @@ title: TIFFから検索可能なPDFを作成する – Aspose OCR ステップ�
 url: /ja/net/text-recognition/create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF から検索可能な PDF を作成 – Aspose OCR ステップバイステップ ガイド
 
 スキャンした TIFF から **検索可能な PDF** を作成したいが、どのライブラリが重い処理を担うか分からないことはありませんか？ あなたは一人ではありません。多くのオフィス自動化プロジェクトでは、画像のように見える TIFF ファイルが山のように積み上がります。良いニュースは、Aspose OCR を使えば **convert tiff to pdf** ができ、画像に OCR を実行し、完全に検索可能な PDF/A‑2b を作成できることです。
@@ -228,8 +224,3 @@ A: Yes. Use `ocrEngine.Options.PdfOptions.Font = PdfFont.CreateFont("path/to/fon
 ## Conclusion
 
 We’ve covered everything you need to **create searchable PDF** files from TIFF images using Aspose OCR. From installing the NuGet package, loading the right language model, to generating a PDF/A‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

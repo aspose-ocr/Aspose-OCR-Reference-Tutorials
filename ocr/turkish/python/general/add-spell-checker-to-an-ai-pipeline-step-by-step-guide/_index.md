@@ -54,10 +54,6 @@ title: AI boru hattına yazım denetleyicisi ekleyin – adım adım rehber
 url: /tr/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AI pipeline'ına yazım denetleyicisi ekleme – adım adım rehber
 
 Bir AI pipeline'ına **yazım denetleyicisi eklemeniz** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Bir post işlemci ayarlamayı, post işlem eklemeyi ve minimum kodla yazım denetimini uygulamayı göreceksiniz.
@@ -211,8 +207,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

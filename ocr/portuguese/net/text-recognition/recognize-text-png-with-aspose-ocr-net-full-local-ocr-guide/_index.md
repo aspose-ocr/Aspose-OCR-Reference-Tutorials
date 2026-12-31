@@ -25,10 +25,6 @@ title: Reconhecer texto PNG com Aspose OCR .NET – Guia completo de OCR local
 url: /pt/net/text-recognition/recognize-text-png-with-aspose-ocr-net-full-local-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto png – Tutorial Completo Aspose OCR .NET
 
 Já precisou **reconhecer texto png** e ficou preso a serviços apenas na nuvem? Você não está sozinho. Em muitos ambientes regulados não é permitido enviar imagens para uma API externa, então executar OCR localmente se torna uma habilidade indispensável.  
@@ -235,8 +231,3 @@ Agora você tem uma solução completa e autônoma que pode **reconhecer texto p
 Pronto para o próximo passo? Experimente integrar o motor OCR em uma API simples ASP.NET Core para que você possa fazer upload de PNGs via HTTP e receber o texto extraído instantaneamente. Ou experimente o processamento em lote — percorra uma pasta de imagens e grave cada resultado em um arquivo CSV. O céu é o limite, e você tem os fundamentos para ir longe.
 
 Boa codificação, e que seus resultados de OCR sejam sempre cristalinos! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

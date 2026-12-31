@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Автоматическое определение языка в OCR стало простым. Узнайте, как загрузить
   изображение для OCR, включить автоматическое определение языка и распознать текст
   на изображении всего за несколько шагов.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Автоматическое определение языка с помощью OCR – Полное руководство по Python
 url: /ru/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Автоматическое определение языка с помощью OCR – Полное руководство на Python
 
@@ -215,8 +211,6 @@ python automatic_language_detection_ocr.py
 
 ## Визуальный обзор
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* пример вывода автоматического определения языка, показывающий код обнаруженного языка и извлечённый многоязычный текст.
 
 ---
@@ -238,8 +232,3 @@ python automatic_language_detection_ocr.py
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Kép OCR előfeldolgozása C#-ban – Teljes útmutató a tiszta, kontras
 url: /hu/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek OCR előfeldolgozása – Tiszta, kontrasztfokozott szövegkinyerés C#-ban
 
 Volt már szükséged **preprocess image OCR**-ra, mert a forráskép ferde, zajos, vagy egyszerűen csak nehezen olvasható? Nem vagy egyedül. Sok valós projektben—gondolj a nyugták beolvasására, régi dokumentumok digitalizálására vagy adatok gépi tanulási csővezetékbe való betáplálására—a nyers kép ritkán jön ki tökéletesen csiszolva.  
@@ -216,9 +212,3 @@ Következő lépések? Próbáld ki a `DenoiseFilter` helyett a `GaussianBlurFil
 Boldog kódolást, és legyen az OCR eredményed kristálytiszta!  
 
 *Image illustrating the preprocessing pipeline*  
-![preprocess image OCR munkafolyamat](https://example.com/ocr-workflow.png "preprocess image OCR munkafolyamat")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

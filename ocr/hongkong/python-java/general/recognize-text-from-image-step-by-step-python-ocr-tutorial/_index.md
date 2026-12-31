@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 快速辨識圖像文字，學習如何載入圖像進行 OCR，並從特定區域提取資料。請跟隨此實作指南。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -20,10 +20,6 @@ tags:
 title: 從圖像辨識文字 – 步驟式 Python OCR 教學
 url: /zh-hant/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從圖像辨識文字 – 完整 Python OCR 教學
 
@@ -196,8 +192,3 @@ if __name__ == "__main__":
 - 當需要更高可靠性與規模時，改用雲端 OCR 服務（Google Vision、Azure Computer Vision）。
 
 試著調整矩形座標以符合自己的表單，讓自動化為你工作。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

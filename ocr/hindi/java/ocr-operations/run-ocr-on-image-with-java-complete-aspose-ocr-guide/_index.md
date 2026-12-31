@@ -24,11 +24,6 @@ title: जावा के साथ इमेज पर OCR चलाएँ –
 url: /hi/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ इमेज पर OCR चलाएँ – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **इमेज पर OCR चलाने** की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? शायद आपके पास कुछ PNG स्क्रीनशॉट हैं जिनमें हिंदी टेक्स्ट है, और आप सोच रहे हैं कि क्या जावा बिना बड़े मशीन‑लर्निंग सेटअप के शब्द निकाल सकता है। अच्छी खबर यह है: आप कर सकते हैं, और यह Aspose OCR के साथ आश्चर्यजनक रूप से सरल है।
@@ -202,8 +197,3 @@ java -Dfile.encoding=UTF-8 -cp "libs/*" LanguageExample
 अगली चुनौती के लिए तैयार हैं? `Language.HINDI` को `Language.AUTO` से बदलें और मिश्रित‑स्क्रिप्ट दस्तावेज़ फीड करें, या PDF इनपुट के साथ प्रयोग करें (Aspose OCR PDF को भी सपोर्ट करता है)। आप इस स्निपेट को Spring Boot REST एंडपॉइंट में इंटीग्रेट करके OCR को वेब सर्विस के रूप में भी एक्सपोज़ कर सकते हैं।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा पठनीय रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

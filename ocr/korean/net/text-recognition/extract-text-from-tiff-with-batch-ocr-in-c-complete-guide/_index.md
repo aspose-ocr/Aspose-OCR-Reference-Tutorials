@@ -23,10 +23,6 @@ title: C#를 사용한 배치 OCR로 TIFF에서 텍스트 추출 – 완전 가�
 url: /ko/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF에서 텍스트 추출 – 배치 OCR 완전 가이드
 
 TIFF 파일에서 **텍스트를 추출**해야 했지만 배치 처리 부분에서 막힌 적이 있나요? 당신만 그런 것이 아닙니다. 많은 문서 자동화 프로젝트에서 수십 개의 고해상도 TIF 이미지를 다루는 것은 진행 상황에 대한 실시간 피드백을 원할 때 특히 병목 현상이 될 수 있습니다.  
@@ -245,8 +241,3 @@ class BatchDemo
 여기서부터는 출력을 데이터베이스에 통합하거나, 검색 가능한 PDF를 생성하거나, 텍스트를 하위 NLP 파이프라인에 전달할 수 있습니다. 가능성은 무한합니다—언어 설정, DPI 조정, 병렬 실행 등을 실험해 특정 작업량에 맞추세요.
 
 질문이 있거나 배치를 어떻게 커스터마이징했는지 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

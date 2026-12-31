@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Изучите, как вести журнал AI с помощью Aspose OCR, используя пользовательский
   логгер. В этом руководстве рассматривается пример пользовательского логгера, импорт
   Aspose OCR и настройка пользовательского логгера.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Как вести журнал AI с помощью Aspose OCR – пример пользовательского логгера
 url: /ru/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как вести журнал AI с Aspose OCR – пример пользовательского логгера
 
@@ -232,8 +228,3 @@ def file_logger(message: str):
 ---
 
 ![скриншот как вести журнал AI](image.png "пример как вести журнал AI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 將影像轉換為文字 – C# 開發者完整批次 OCR 指南
 url: /zh-hant/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將影像轉換為文字 – C# 開發者完整批次 OCR 指南
 
 是否曾經需要**將影像轉換為文字**，卻卡在「如何一次處理整個資料夾？」的問題上？你並不孤單。在許多實務專案中——例如發票數位化、收據歸檔，或甚至掃描手寫筆記——開發者必須**大量擷取影像中的文字**，而不是一次只處理單一檔案。  
@@ -204,8 +200,3 @@ A: 可以。Aspose.OCR 為跨平台套件，只要安裝相應的 .NET 執行環
 接下來的步驟？可嘗試將產生的 `.txt` 檔案串接至完整文字搜尋引擎，例如 **Lucene.NET**，或餵入機器學習管線進行情感分析。你也可以探索以其他格式（CSV、JSON）**將 OCR 以文字儲存**，以更符合下游資料模型。
 
 祝開發順利，願你的影像總能轉換成乾淨、可搜尋的文字！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

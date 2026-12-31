@@ -30,10 +30,6 @@ title: OCR‑avgränsningsruta i Java – Extrahera text från bild
 url: /sv/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑ram i Java – Extrahera text från bild
 
 Har du någonsin funderat på hur du får **ocr bounding box** för varje textstycke i en Java‑bild? I den här handledningen visar vi hur du **extraherar text från bild**‑filer, **läser text från bild**, och även ser **ocr confidence score** medan du **läser text från jpg**‑filer. Det korta svaret? Några rader kod med ett modernt OCR‑bibliotek, plus en kort förklaring till varför varje anrop är viktigt.
@@ -181,7 +177,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Vad bör du lära dig härnäst?
 
@@ -190,8 +186,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extrahera textbilder – OCR‑grunder med Aspose.OCR för Java](/ocr/english/java/ocr-basics/)
 - [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

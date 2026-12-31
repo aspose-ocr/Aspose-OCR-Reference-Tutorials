@@ -26,10 +26,6 @@ title: Создание поискового PDF из изображения —
 url: /ru/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из изображения – руководство C# Aspose OCR
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного изображения, но вы не знали, с чего начать? Возможно, у вас есть PNG‑квитанция, JPEG‑контракт или любой битмап, который вы хотите превратить в PDF, по которому действительно можно искать. Это распространённая проблема, особенно когда вы работаете со старыми сканами, лежащими без дела в папке.
@@ -221,8 +217,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## Визуальный результат
 
-![Поисковый PDF, созданный с помощью Aspose OCR – создать поисковый PDF](https://example.com/images/searchable-pdf.png)
-
 *На скриншоте выше показан PDF, где изображение видно, но текстовый слой можно искать.*
 
 ## Заключение
@@ -232,8 +226,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 Что дальше? Попробуйте добавить водяной знак, зашифровать PDF или передать извлечённый текст в поисковый индекс, например Elasticsearch. Возможности безграничны, и тот же шаблон — загрузить → распознать → сохранить — будет полезен для любого OCR‑ориентированного рабочего процесса.
 
 Если столкнётесь с проблемами или хотите поделиться интересным кейсом, оставьте комментарий ниже. Счастливого кодинга и наслаждайтесь превращением упорных сканов в поисковое золото!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

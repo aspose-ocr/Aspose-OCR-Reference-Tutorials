@@ -55,10 +55,6 @@ url: /ja/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のデスクューイング – OCR 用スキュー角度の計算
 
 Aspose.OCR for .NET の世界へようこそ。この強力なライブラリを使用すると、**ocr image preprocessing** を C# プロジェクトに直接追加できます。このチュートリアルでは、スキュー角度を計算して **画像のデスクューイング** を行う方法を示します。これは OCR 精度を劇的に **向上させる** 重要なステップです。最後まで読むと、画像の読み込みから回転角度の取得、そしてドキュメントへの適用までの全体的なワークフローが理解できるようになります。
@@ -178,7 +174,6 @@ A: もちろんです！[free trial version](https://releases.aspose.com/) か�
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -189,8 +184,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# 画像認識チュートリアル – ストリームからスキュー角度を計算](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [OCR の使用方法 – URI からスキュー角度を計算](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Aspose.OCR フィルターで画像 OCR を前処理 (.NET 用)](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: 'Hogyan OCR-elj PDF-et az Aspose-szal: konvertálás, exportálás és ke
 url: /hu/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR PDF-et használjunk az Aspose-szal: Konvertálás, Exportálás és Keresés
 
 Valaha is elgondolkodtál **hogyan OCR PDF** fájlokat készíteni anélkül, hogy hatalmas összeget költenél harmadik fél szolgáltatásokra? Nem vagy egyedül. Sok projektben—gondolj csak a számlázási automatizálásra, a régi dokumentumok archiválására, vagy egyszerűen egy beolvasott szerződés kereshetővé tételére—szükséged van egy megbízható módra, hogy szöveget nyerj ki a PDF-ekben rejtőző képekből.  
@@ -268,8 +264,3 @@ A következő lépéseket érdemes megfontolni:
 - Kombináld az OCR-t AI összegző API-kkal, hogy gyors összefoglalókat generálj hosszú szerződésekről.
 
 Próbáld ki, finomítsd a beállításokat a saját szituációdhoz, és hagyd, hogy az automatizálás végezze a nehéz munkát. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

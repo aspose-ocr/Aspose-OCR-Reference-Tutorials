@@ -57,10 +57,6 @@ url: /id/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Menghitung Sudut Kemiringan untuk OCR
 
 Selamat datang di dunia Aspose.OCR untuk .NET, sebuah perpustakaan kuat yang memungkinkan Anda menambahkan **ocr image preprocessing** secara langsung ke dalam proyek C# Anda. Dalam tutorial ini kami akan menunjukkan **cara mengoreksi kemiringan gambar** dengan menghitung sudut kemiringannya, langkah penting yang secara dramatis **meningkatkan akurasi OCR**. Pada akhir tutorial Anda akan memahami seluruh alur kerja, mulai dari memuat gambar hingga mengambil nilai rotasi dan menerapkannya ke dokumen Anda.
@@ -191,7 +187,6 @@ Selamat! Anda kini mengetahui **cara mengoreksi kemiringan gambar** dengan mengh
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [Tutorial Pengakuan Gambar C# – Hitung Sudut Kemiringan dari Stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Cara Menggunakan OCR – Hitung Sudut Kemiringan dari URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Pra‑proses Gambar OCR dengan Filter Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

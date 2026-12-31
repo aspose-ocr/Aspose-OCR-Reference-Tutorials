@@ -25,10 +25,6 @@ title: Jak wykonać OCR PDF w C# – Kompletny przewodnik po wyodrębnianiu teks
 url: /pl/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR PDF w C# – Kompletny przewodnik po wyodrębnianiu tekstu z PDFów
 
 Zastanawiałeś się kiedyś **jak wykonać OCR PDF w C#**, gdy masz zeskanowaną umowę, której nie da się kopiować‑wklejać? Nie jesteś jedyny; wielu programistów napotyka ten problem, próbując przekształcić PDF‑y oparte na obrazach w tekst przeszukiwalny. W tym przewodniku przeprowadzimy Cię przez cały proces — bez niejasnych odniesień, tylko konkretny kod, który możesz od razu wkleić do projektu .NET. Niezależnie od tego, czy chcesz **wyodrębnić tekst z pdf**, **przekonwertować pdf na tekst**, czy po prostu **rozpoznać strony pdf**, mamy Cię pokryte.
@@ -43,8 +39,6 @@ Zastanawiałeś się kiedyś **jak wykonać OCR PDF w C#**, gdy masz zeskanowan�
 - Ulubione IDE (Visual Studio, Rider lub VS Code) – dowolne będzie odpowiednie.
 
 No additional libraries are required; Aspose handles both PDF parsing and OCR under the hood.  
-
-![Diagram showing how a scanned PDF is turned into plain text – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
 
 ## Krok 1: Inicjalizacja silnika OCR — Ustaw język i opcje  
 
@@ -210,8 +204,3 @@ Wszystkie te pomysły powiązane są z naszymi kluczowymi frazami — **extract 
 ### TL;DR
 
 Masz teraz przejrzysty, kompleksowy przykład **jak wykonać OCR PDF w C#** przy użyciu Aspose OCR. Kod rozpoznaje każdą stronę, wyodrębnia tekst i zapisuje go do schludnego pliku `.txt` — idealny do archiwizacji, indeksowania lub przekazywania do silnika wyszukiwania. Śmiało dostosuj ustawienia języka, obsługuj hasła lub skaluj podejście do przetwarzania hurtowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

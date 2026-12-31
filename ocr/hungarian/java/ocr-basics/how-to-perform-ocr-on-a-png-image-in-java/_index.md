@@ -52,10 +52,6 @@ title: Hogyan hajtsunk végre OCR-t egy PNG képen Java-ban
 url: /hu/java/ocr-basics/how-to-perform-ocr-on-a-png-image-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t egy PNG képen Java-ban
 
 Ha **OCR-t kell végrehajtani** egy képfájlon, akkor a **hogyan kell OCR-t végrehajtani** Java-ban elsajátítása elengedhetetlen számos automatizálási feladathoz. Akár nyugtákat digitalizálsz, beolvasott dokumentumokat indexelsz, vagy kereshető fényképarchívumot építesz, a **szöveg kinyerése a képből** fájlokból rengeteg manuális órát takarít meg.
@@ -303,8 +299,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

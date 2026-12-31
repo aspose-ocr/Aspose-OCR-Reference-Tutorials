@@ -26,10 +26,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar Arab – Panduan Lengkap
 url: /id/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar Arab – Panduan Lengkap
 
 Pernahkah Anda perlu **create searchable PDF** dari faktur Arab yang dipindai tetapi tidak yakin bagaimana menjaga tampilan asli sambil tetap membuat teks dapat dipilih? Anda tidak sendirian. Dalam banyak proyek otomatisasi dokumen tantangannya bukan hanya mengonversi gambar ke PDF, tetapi juga mempertahankan tata letak visual dan menambahkan lapisan teks tersembunyi yang dapat diindeks oleh mesin pencari.
@@ -257,8 +253,3 @@ Sekarang Anda tahu cara **create searchable PDF** dari gambar Arab, Anda mungkin
 - **Integrating with Azure Blob Storage** – simpan PDF yang dihasilkan langsung di cloud untuk alur kerja selanjutnya.
 
 Each of those topics naturally involves the secondary keywords **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

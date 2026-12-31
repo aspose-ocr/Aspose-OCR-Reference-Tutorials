@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: تعلم كيفية تشغيل OCR على الصورة، تنزيل نموذج Hugging Face تلقائيًا، تنظيف
   نص OCR وتكوين نموذج LLM في بايثون باستخدام Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - download hugging face model
@@ -21,10 +21,6 @@ tags:
 title: تشغيل OCR على الصورة باستخدام Aspose OCR Cloud – دليل كامل خطوة بخطوة
 url: /ar/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تشغيل OCR على الصورة – دليل Aspose OCR Cloud الكامل
 
@@ -212,8 +208,3 @@ with open("cleaned_note.txt", "w", encoding="utf-8") as f:
 لا تتردد في تعديل قيمة `gpu_layers`، أو استبدال النموذج، أو إدخال موجهك الخاص. السماء هي الحد، والكود الموجود الآن هو منصة الإطلاق.
 
 برمجة سعيدة، ولتكن مخرجات OCR دائمًا نظيفة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

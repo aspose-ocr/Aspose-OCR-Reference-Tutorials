@@ -24,10 +24,6 @@ title: Spusťte OCR na PNG s GPU – kompletní průvodce C#
 url: /cs/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # spuštění OCR na PNG s GPU – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **spustit OCR na PNG** souborech, ale uvízli jste na výkonnostní hranici? Nejste v tom sami. V mnoha reálných pipelinech může jediný vysoce rozlišený PNG zpomalit OCR engine běžící jen na CPU, což z rychlé kontroly udělá minutové čekání.  
@@ -268,8 +264,3 @@ Od sem můžete:
 Pamatujte, že klíč není jen kód, ale pochopení, proč každé nastavení má smysl. Když víte, jak **nastavit limit paměti GPU** a kdy přejít na CPU, vytvoříte OCR řešení, která škálují elegantně.
 
 Máte otázky ohledně konkrétní velikosti PNG, více‑stránkových TIFF nebo ladění GPU chyb? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Använd alla CPU‑kärnor i Java – Ställ in trådpoolsstorleken effek
 url: /sv/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd alla CPU‑kärnor i Java – Komplett guide till konfiguration av trådpool
 
 Har du någonsin funderat på hur du **använder alla CPU‑kärnor** i en Java‑applikation utan att över‑engineera lösningen? Du är inte ensam. När du startar en bakgrundsarbetare eller en databehandlings‑pipeline lämnar standardantalet trådar ofta mycket rå kraft oanvänd.  
@@ -260,8 +256,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

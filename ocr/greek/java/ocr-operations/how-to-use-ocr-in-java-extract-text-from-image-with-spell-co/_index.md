@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε OCR στη Java – Εξαγω
 url: /el/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε Java – Εξαγωγή Κειμένου από Εικόνα με Διόρθωση Ορθογραφίας
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να μετατρέψετε μια θολή φωτογραφία από απόδειξη σε καθαρό, αναζητήσιμο κείμενο; Δεν είστε μόνοι. Σε πολλά έργα—εφαρμογές παρακολούθησης εξόδων, δίκτυα ψηφιοποίησης τιμολογίων ή ακόμη και ένα γρήγορο σενάριο λήψης σημειώσεων—η απόκτηση αξιόπιστου κειμένου από μια εικόνα είναι το πρώτο εμπόδιο.  
@@ -213,8 +209,3 @@ ocrEngine.getSettings().setEnableAutoSkewCorrection(true);
 Καλό κώδικα, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα πιο καθαρά από τις αποδείξεις που λεκιάστηκαν από καφέ!
 
 ![διάγραμμα πώς να χρησιμοποιήσετε OCR που δείχνει εικόνα → μηχανή OCR → ροή διορθωμένου κειμένου]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να εκτελέσετε OCR με το Aspose AI – Οδηγός
 url: /el/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να εκτελέσετε OCR με Aspose AI – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια σαρωμένη απόδειξη και να λάβετε τέλεια καθαρούς αριθμούς χωρίς να ξοδεύετε ώρες διορθώνοντας τυπογραφικά λάθη; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα το ακατέργαστο κείμενο που προέρχεται από μια κλασική μηχανή OCR περιέχει ακόμη αχρείαστους χαρακτήρες, σπασμένα σύμβολα νομισμάτων ή παραμορφωμένους αριθμούς — ειδικά όταν η πηγή εικόνας είναι θορυβώδης.  
@@ -233,8 +229,3 @@ ai.free_resources()
 Καλύψαμε **πώς να εκτελέσετε OCR** με το Aspose, να κατεβάσετε ένα μοντέλο Hugging Face κατ’ απαίτηση, να δημιουργήσετε ένα prompt που **corrects OCR errors**, και τέλος να **free gpu memory** ώστε ο σταθμός εργασίας σας να παραμένει ανταποκρινόμενος. Ολόκληρη η ροή εργασίας χωράει σε ένα μόνο, αυτόνομο αρχείο Python — χωρίς εξωτερικά scripts, χωρίς χειροκίνητη διαχείριση μοντέλων, και χωρίς εναπομείναντες πόροι GPU.
 
 Επόμενα βήματα; Δοκιμάστε να αντικαταστήσετε το `financial_prompt` με ένα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

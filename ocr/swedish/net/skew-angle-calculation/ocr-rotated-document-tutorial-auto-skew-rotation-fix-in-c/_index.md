@@ -33,10 +33,6 @@ title: OCR-handledning för roterade dokument – Automatisk snedjustering och r
 url: /sv/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-roterad dokumenthandledning – Fullständig guide för C#-utvecklare  
 
 Har du någonsin stött på en **ocr rotated document tutorial** när ett skannat formulär kom in sidledes eller snett? Du är inte ensam. De där sneda bilderna kan förstöra en ren textutvinning, men den goda nyheten är att Aspose OCR kan räta upp dem automatiskt för dig.  
@@ -264,8 +260,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [ocr-dokumentläge – Detektera områdesläge i OCR‑bildigenkänning](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR‑handledning – Optisk teckenigenkänning](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

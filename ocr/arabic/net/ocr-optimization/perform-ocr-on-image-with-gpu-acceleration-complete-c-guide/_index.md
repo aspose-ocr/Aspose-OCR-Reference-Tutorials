@@ -24,10 +24,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء التعرف الضوئي على الحروف (OCR) على الصورة باستخدام تسريع GPU – دليل C# كامل
 
 هل احتجت يومًا إلى **perform OCR on image** لكن معالجك كان يواجه صعوبة مع ملفات TIFF الضخمة؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن أن يتحول معالجة المستندات الكبيرة من بضع ثوانٍ إلى دقائق، وهذا البطء يؤثر سلبًا على كل من المستخدمين والميزانيات.  
@@ -199,8 +195,3 @@ namespace GpuOcrDemo
 لا تتردد في التجربة—استبدل `OcrLanguage.English` بلغة أخرى، جرّب صيغ صور مختلفة، أو دمج المحرك في API ASP.NET. السماء هي الحد عندما **use GPU OCR** بمسؤولية.
 
 برمجة سعيدة، ولتعمل مهام OCR الخاصة بك بسرعة البرق!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

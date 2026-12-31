@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: 如何使用 Python 对 PDF 进行 OCR，提取 PDF 文本，转换扫描版 PDF 文本，并在几行代码内更改 OCR 语言。
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -27,10 +27,6 @@ tags:
 title: 如何在 Python 中对 PDF 进行 OCR – 完整分步指南
 url: /zh/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中进行 PDF OCR – 完整分步指南
 
@@ -211,8 +207,3 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 - [识别 PDF 文本 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [使用 Aspose.OCR 进行图像文本 OCR 并选择语言](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

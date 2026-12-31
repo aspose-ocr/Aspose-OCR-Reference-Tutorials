@@ -23,10 +23,6 @@ title: C#'de OCR Nasıl Etkinleştirilir – PDF'yi Kolayca Metne Dönüştür
 url: /tr/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Nasıl Etkinleştirilir – PDF’yi Kolayca Metne Dönüştürme
 
 C#’ta OCR nasıl etkinleştirilir sorusu, PDF’lerden metin çekmek zorunda kalan birçok geliştiricinin sorduğu bir sorudur. Eğer taranmış bir faturaya bakıp *“Bu metni yeniden yazmadan nasıl çıkarabilirim?”* diye düşündüyseniz doğru yerdesiniz. Bu öğreticide **OCR nasıl etkinleştirilir** gösteren, **PDF’yi metne nasıl dönüştürülür**, **çok dilli belgelerden metin nasıl çıkarılır** ve **PDF içeriği C# ile nasıl tanınır** konularını adım adım anlatan, çalıştırmaya hazır bir çözüm üzerinden ilerleyeceğiz.
@@ -219,8 +215,3 @@ Programı çalıştırın, PDF’nizi gösterin ve konsolda hem tam çok dilli m
 Sonraki adımlar? Dil bayraklarını Çin veya Korece ekleyecek şekilde değiştirin, gürültülü taramalar için `ImageProcessingOptions` ile deneyler yapın ya da çıkarılan metni bir doğal dil işleme hattına yönlendirin. Tüm bu uzantılar aynı temel ilkeye dayanır: **OCR nasıl etkinleştirilir** başlangıçta doğru yapılmalı.
 
 Keyifli kodlamalar, PDF’leriniz her zaman aranabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

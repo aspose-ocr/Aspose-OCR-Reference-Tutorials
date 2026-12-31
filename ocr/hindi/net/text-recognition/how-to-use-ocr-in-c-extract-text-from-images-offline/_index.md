@@ -22,10 +22,6 @@ title: C# में OCR का उपयोग कैसे करें – ऑ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें – इमेज से टेक्स्ट ऑफ़लाइन निकालें
 
 क्या आपने कभी सोचा है **how to use OCR** को .NET प्रोजेक्ट में क्लाउड पर डेटा भेजे बिना? आप अकेले नहीं हैं। कई डेवलपर्स को सुरक्षित वर्कस्टेशन पर *extract text from image* फ़ाइलों की आवश्यकता होती है, और उन्हें डर होता है कि नेटवर्क ट्रैफ़िक संवेदनशील जानकारी को उजागर कर सकता है।  
@@ -234,10 +230,3 @@ class Program
 ऊपर दिया गया कोड लें, अपने इमेज पाथ बदलें, और सर्चेबल PDFs, डेटा एंट्री ऑटोमेशन, या एक्सेसिबिलिटी टूल्स जैसी सुविधाएँ बनाना शुरू करें। आगे आप **recognize text from PNG** को बैच में एक्सप्लोर कर सकते हैं, या इंजन को ASP.NET Core API में इंटीग्रेट करके OCR परिणाम फ्रंट‑एंड एप्लिकेशन को सर्व कर सकते हैं।  
 
 कोडिंग का आनंद लें, और प्रयोग करने में संकोच न करें—इंजन सही सेटअप होने पर OCR आश्चर्यजनक रूप से सहनशील होता है!
-
-![ऑफ़लाइन OCR वर्कफ़्लो दिखाता डायग्राम – सुरक्षित वातावरण में how to use OCR](https://example.com/ocr-workflow.png "how to use OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

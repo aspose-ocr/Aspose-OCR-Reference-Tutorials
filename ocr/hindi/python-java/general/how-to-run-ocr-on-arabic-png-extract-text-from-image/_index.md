@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: जानें कि अरबी PNG छवियों पर OCR कैसे चलाएँ और जल्दी से अरबी टेक्स्ट निकालें।
   यह गाइड चरण‑दर‑चरण Python कोड के साथ छवि को टेक्स्ट में बदलने को दर्शाता है।
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text
@@ -22,10 +22,6 @@ tags:
 title: अरबी PNG पर OCR कैसे चलाएँ – छवि से टेक्स्ट निकालें
 url: /hi/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # अरबी PNG पर OCR चलाएँ – छवि से टेक्स्ट निकालें
 
@@ -223,7 +219,3 @@ Each of these topics builds on the fundamentals covered here, and they’ll help
 ---
 
 ![अरबी PNG पर OCR चलाने का तरीका](
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

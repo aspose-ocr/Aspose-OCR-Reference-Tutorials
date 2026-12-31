@@ -50,10 +50,6 @@ title: Maak doorzoekbare PDF met Aspose OCR – Stapsgewijze handleiding
 url: /nl/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF – volledige programmeertutorial
 
 Heb je ooit **doorzoekbare PDF** bestanden moeten maken van gescande afbeeldingen maar wist je niet waar te beginnen? Je bent niet de enige. In veel document‑intensieve workflows is een gewone afbeelding‑enkel PDF een dood punt voor zoeken en indexeren.  
@@ -236,8 +232,6 @@ Open `searchable.pdf` in een PDF‑viewer, probeer tekst te selecteren, en je zu
 
 ---
 
-![voorbeeld van doorzoekbare pdf](image-placeholder.png "voorbeeld van doorzoekbare pdf")
-
 [voorbeeld van doorzoekbare pdf](image-placeholder.png "voorbeeld van doorzoekbare pdf")
 
 *De bovenstaande schermafbeelding (placeholder) zou normaal een PDF‑viewer tonen met selecteerbare tekst over een gescande pagina.*
@@ -294,10 +288,3 @@ Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, en hap
 - [Maak doorzoekbare PDF van PNG volledige Java-gids](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Hoe PDF‑documenten OCR‑en met Aspose.OCR voor Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Hoe afbeeldings­tekst OCR‑en met taal met Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

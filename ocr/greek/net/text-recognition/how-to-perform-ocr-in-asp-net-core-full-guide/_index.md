@@ -32,10 +32,6 @@ title: Πώς να εκτελέσετε OCR σε ASP.NET Core – Πλήρης �
 url: /el/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε ASP.NET Core – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** μέσα σε ένα σύγχρονο web API χωρίς να τρελαίνεστε; Δεν είστε οι μόνοι. Οι προγραμματιστές χρειάζεται συνεχώς να επιτρέπουν στους χρήστες να ανεβάζουν μια εικόνα—ίσως μια απόδειξη, ένα σκανάρισμα διαβατηρίου ή ένα χειρόγραφο σημείωμα—και να λαμβάνουν το ακατέργαστο κείμενο σε JSON.  
@@ -239,8 +235,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [Πώς να Κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Πώς να Χρησιμοποιήσετε το Aspose για Αναγνώριση Εικόνας από Stream στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

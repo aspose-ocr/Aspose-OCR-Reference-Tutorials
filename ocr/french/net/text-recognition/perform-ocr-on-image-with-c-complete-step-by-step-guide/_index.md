@@ -54,10 +54,6 @@ title: Effectuer la reconnaissance optique de caractères (OCR) sur une image av
 url: /fr/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image avec C# – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **effectuer une OCR sur des fichiers image** sans vous embourber dans des interfaces lourdes ? Vous n'êtes pas seul. Que vous numérisiez des reçus, extrayiez des données de formulaires scannés, ou que vous ayez simplement besoin de transformer un PNG en texte recherchable, quelques lignes de C# suffisent.
@@ -232,14 +228,8 @@ Ensuite, essayez de remplacer la langue anglaise par une autre locale, expérime
 
 Des questions sur la gestion des TIFF multi‑pages, ou envie de savoir comment intégrer cela dans une API ASP.NET Core ? Laissez un commentaire ci‑dessous, et bon codage !
 
-
 ## Tutoriels associés
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

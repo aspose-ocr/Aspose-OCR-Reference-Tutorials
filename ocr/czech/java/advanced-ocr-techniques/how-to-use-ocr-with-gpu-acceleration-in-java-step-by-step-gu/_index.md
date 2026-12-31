@@ -52,10 +52,6 @@ title: Jak rozpoznat textový obrázek pomocí OCR a GPU v Javě
 url: /cs/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat textový obrázek pomocí OCR a GPU v Javě
 
 Už jste se někdy zamysleli, **jak použít OCR** k získání textu z obrázku, aniž byste museli psát milion řádků kódu? Nejste v tom sami. V mnoha projektech—skenování faktur, zpracování účtenek nebo jen digitalizace starých dokumentů—potřebují vývojáři spolehlivý způsob, jak **rozpoznat textový obrázek** soubory, zejména PNG, které často obsahují čistou, vysoce rozlišenou grafiku.  
@@ -172,8 +168,6 @@ Nyní, když jste zvládli **rozpoznat textový obrázek** a **extrahovat text z
 
 Máte další otázky ohledně OCR, akcelerace GPU nebo funkcí Aspose? Neváhejte zanechat komentář nebo prozkoumat oficiální dokumentaci Aspose OCR pro podrobnější možnosti přizpůsobení. Šťastné kódování! 🚀
 
-![jak použít OCR diagram](https://example.com/images/ocr-gpu-diagram.png "jak použít OCR diagram")
-
 ---
 
 **Poslední aktualizace:** 2026-09-18  
@@ -253,11 +247,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Extrahovat text z obrázku Java s Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Předzpracování obrázku OCR v Javě pro zvýšení přesnosti a extrakci textu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Hogyan használjunk OCR-t: Kép konvertálása HTML-re C#-ban'
 url: /hu/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t: Kép konvertálása HTML-re C#-ban
 
 Valaha is elgondolkodtál **hogyan használjunk OCR-t**, hogy egy étlap fotót tiszta, kereshető HTML‑é alakítsunk? Nem vagy egyedül – a fejlesztők folyamatosan **szöveget kell kinyerniük képfájlokból**, különösen számlák, szórólapok vagy beolvasott PDF‑ek esetén. A jó hír? Néhány C# sorral felismerheted a szöveget JPG‑ből, lekérheted a nyers karakterláncokat, és azonnal egy stílusos HTML oldalt írhatsz.
@@ -214,8 +210,3 @@ Szeretnél tovább menni? Próbáld ki:
 * Ennek a kódnak az integrálását egy ASP.NET Core API‑ba, hogy a kliensek képeket tölthessenek fel, és azonnal HTML‑t kapjanak vissza.
 
 Nyugodtan kísérletezz, törj el dolgokat, és tegyél fel kérdéseket a megjegyzésekben. Boldog kódolást, és legyen az OCR kalandod mindig pontos!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Jak przeprowadzić OCR PDF w Pythonie – Kompletny przewodnik
 url: /pl/python-java/general/how-to-ocr-pdf-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR PDF w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wykonać OCR PDF** bez większego wysiłku? Nie jesteś sam; niezliczeni programiści napotykają ten sam problem, próbując przekształcić zeskanowane strony w przeszukiwalny tekst. Dobra wiadomość? Kilka linijek Pythona pozwoli Ci załadować PDF do OCR, wykonać OCR na stronach PDF i wyciągnąć czyste, edytowalne ciągi znaków w kilka sekund.
@@ -207,8 +203,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wykonać OCR PDF w .NET przy użyciu Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/)
 - [Konwersja obrazów do PDF w C# – zapis wielostronicowego wyniku OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

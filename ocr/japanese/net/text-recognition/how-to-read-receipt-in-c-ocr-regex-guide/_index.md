@@ -20,10 +20,6 @@ title: C#で領収書を読み取る方法 – OCRと正規表現ガイド
 url: /ja/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で領収書を読み取る方法 – OCR + 正規表現ガイド
 
 領収書画像を **手入力せずに読み取る** 方法を考えたことはありませんか？ 多くの小規模ビジネスアプリでは、領収書の写真から合計金額を取得する必要がありますが、手作業で入力すると自動化の意味がなくなります。朗報です！ Aspose OCR を使えばエンジンに重い処理を任せ、シンプルな正規表現で合計金額を抽出できます。このチュートリアルでは **process receipt with OCR** の流れを解説し、正規表現で金額を抽出し、すぐに使える合計値を取得するまでを実演します。
@@ -303,8 +299,3 @@ C# で Aspose OCR を使い **領収書画像を読み取る方法** と、**e
 次のステップに進みませんか？ 個別の明細項目を抽出したり、税額を自動計算したり、経費管理 API と統合したりしてみましょう。パターンに合わない領収書に遭遇した場合は、**regex find total** アプローチは出発点に過ぎません—ロケールに合わせてパターンを調整すれば対応可能です。
 
 Happy coding, and may your receipt‑processing be fast, accurate, and completely automated!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

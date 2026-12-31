@@ -38,10 +38,6 @@ title: Předzpracování obrázku pro OCR – Zvyšte přesnost pomocí předzpr
 url: /cs/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR – Zvýšení přesnosti pomocí předzpracování
 
 Už jste se někdy ptali, proč vaše výsledky OCR vypadají jako chaotický zmatek, i když zdrojový obrázek vypadá v pořádku? Ve většině případů je viníkem něco skrytého v obrázku – šikmost, šum, nízký kontrast – věci, které zmátou i nejnáročnější rozpoznávač. **Preprocess image for OCR** a uvidíte dramatický nárůst kvality.  
@@ -230,15 +226,8 @@ public class PreprocessDemo {
 
 Uložte jako `PreprocessDemo.java`, přidejte Aspose OCR JAR do classpath (nebo deklarujte v Maven) a spusťte:
 
-
-
 ## Co byste se měli naučit dál?
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

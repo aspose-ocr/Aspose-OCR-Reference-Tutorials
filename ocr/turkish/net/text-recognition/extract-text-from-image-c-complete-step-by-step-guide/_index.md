@@ -25,10 +25,6 @@ title: Görüntüden Metin Çıkarma C# – Tam Adım Adım Kılavuz
 url: /tr/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Tam Adım‑Adım Kılavuz
 
 Düşük seviyeli piksel işleme ile uğraşmadan **görüntüden metin çıkarma C#** nasıl yapılır merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—fatura tarama, fiş dijitalleştirme veya sadece ekran görüntülerini aranabilir metne dönüştürme—bir resimden kelimeleri çıkarabilmek vazgeçilmez bir beceridir.
@@ -44,8 +40,6 @@ Bu öğreticide Aspose.OCR kütüphanesini kullanarak pratik bir çözüm üzeri
 * Çıktıyı doğrulama ve daha büyük iş akışlarına entegrasyon.
 
 **Önkoşullar** – .NET 6 veya üzeri, Visual Studio 2022 (veya tercih ettiğiniz herhangi bir editör) ve işlemek istediğiniz bir görüntü dosyasına ihtiyacınız var. Önceden OCR deneyimi gerekli değil.
-
-![görüntüden metin çıkarma c# örneği](https://example.com/placeholder.png "görüntüden metin çıkarma c# ekran görüntüsü")
 
 ## Adım 1: Aspose.OCR NuGet Paketini Yükleyin
 
@@ -190,8 +184,3 @@ Bu uzantıların her biri burada ele alınan temel kavramlar üzerine inşa edil
 ---
 
 *Keyifli kodlamalar! Herhangi bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da gelişmiş yapılandırma seçenekleri için Aspose.OCR belgelerine göz atın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

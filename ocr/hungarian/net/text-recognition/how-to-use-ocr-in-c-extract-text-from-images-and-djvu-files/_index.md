@@ -23,10 +23,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg kinyerése képekből és DJ
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t C#-ban – Szöveg kinyerése képekből és DJVU fájlokból
 
 Gondolkodtál már azon, **hogyan használjuk az OCR-t**, hogy egy beolvasott oldalról szavakat nyerjünk ki anélkül, hogy kézzel gépelnénk? Nem vagy egyedül. Sok projektben – legyen szó régi könyvek digitalizálásáról vagy bizonylatok adatainak kinyeréséről – a képből szöveg kinyerése mindennapi kihívás. A jó hír? Az Aspose.OCR-rel néhány sor kóddal megoldható, még akkor is, ha a forrás egy DJVU fájl.
@@ -195,8 +191,3 @@ Mindez ugyanazon az alapokon nyugszik, amelyet most felállítottál, és minden
 ## Összegzés
 
 Alaposan körbejártuk, **hogyan használjuk az OCR-t** C#‑ban az Aspose‑szal, a kép betöltésétől, a **szöveg kinyerését képből**, a **DJVU fájlok** kezelésétől a gyakori hibák megoldásáig. A fenti teljes, futtatható példa szilárd kiindulási pontot ad, a szövegben elhelyezett tippek pedig segítenek a megoldás valós projektekhez való igazításában. Próbáld ki, finomítsd a beállításokat a saját dokumentumaidhoz, és már hamarosan a beolvasott oldalak kereshető szöveggé válnak. Van kérdésed vagy egy makacs fájl, amely nem akar együttműködni? Hagyj kommentet – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Tạo cấu hình mô hình AsposeAI – Hướng dẫn từng bước
 url: /vi/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Cấu Hình Mô Hình AsposeAI – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create AsposeAI model config** mà không phải đào sâu vào vô vàn tài liệu? Bạn không phải là người duy nhất. Trong nhiều dự án OCR, các tệp mô hình thường bị thiếu hoặc bạn phải sao chép chúng thủ công, điều này nhanh chóng trở thành một điểm đau.  
@@ -299,8 +295,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

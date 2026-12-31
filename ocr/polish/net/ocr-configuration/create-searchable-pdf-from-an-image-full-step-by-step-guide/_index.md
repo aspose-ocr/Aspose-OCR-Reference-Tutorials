@@ -48,10 +48,6 @@ title: Utwórz przeszukiwalny PDF z obrazu – pełny przewodnik krok po kroku
 url: /pl/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś, jak **utworzyć przeszukiwalny PDF** ze zeskanowanej faktury bez spędzania godzin w narzędziu GUI? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zamienić obraz na PDF, który wygląda jak oryginał i pozwala użytkownikom kopiować lub wyszukiwać tekst.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konwertuj obrazy do PDF C# – Zapisz wynik OCR wielostronicowy](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazów OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

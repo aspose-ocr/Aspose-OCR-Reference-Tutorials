@@ -10,10 +10,6 @@ url: /hu/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR optimalizálás
 
 ## Bevezetés
@@ -343,10 +339,3 @@ A: Az Aspose örökös és előfizetéses licenceket kínál. Válassza ki a tel
 **Utolsó frissítés:** 2025-12-22  
 **Tesztelve ezzel:** Aspose.OCR for .NET (latest stable release)  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

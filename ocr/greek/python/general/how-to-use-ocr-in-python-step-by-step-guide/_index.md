@@ -50,10 +50,6 @@ title: Πώς να χρησιμοποιήσετε OCR στην Python – βήμ
 url: /el/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε OCR σε Python – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε OCR** για να μετατρέψετε σαρωμένα έγγραφα ή στιγμιότυπα οθόνης σε επεξεργάσιμο κείμενο, αυτό το tutorial παρουσιάζει μια πλήρη λύση σε Python. Θα μάθετε να αναγνωρίζετε κείμενο από εικόνα, να εξάγετε κείμενο από εικόνα, να μετατρέπετε εικόνα σε κείμενο και να καθαρίζετε το κείμενο OCR με έναν ελαφρύ AI post‑processor.
@@ -233,11 +229,4 @@ This is a sample text from an image.
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

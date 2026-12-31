@@ -42,10 +42,6 @@ title: C#で画像からテキストを認識 – 画像をテキストに変換
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像からテキストを認識 – 画像をテキストに変換
 
 画像からテキストを **認識したい** が、高額なライセンス料がかからないライブラリがどれか分からない、ということはありませんか？ あなたは一人ではありません。このチュートリアルでは、Aspose OCR の無料 Community モードを使って **画像をテキストに変換** し、jpg ファイルからテキストを抽出し、さらに **OCR 言語を設定** して多言語シナリオに対応する方法を解説します。
@@ -60,8 +56,6 @@ NuGet パッケージのインストールから、マルチページ PDF や低
 - `Aspose.OCR` NuGet パッケージを取得できるインターネット接続  
 
 以上です — 余計な DLL や外部サービスは不要、純粋に C# だけです。
-
-![画像からテキストを認識する例](https://example.com/ocr-screenshot.png "画像からテキストを認識する例")
 
 *(このスクリーンショットは、サンプル JPG を認識した後のコンソール出力を示しています。)*
 
@@ -235,8 +229,3 @@ Happy coding, and may your images always be legible!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Alınır – Akıştan Metin Tanıma
 url: /tr/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Alınır – Akıştan Metin Tanıma
 
 Bir .NET uygulamasında resmi diske kaydetmeden **OCR'yi nasıl çalıştırabileceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici **akıştan metin tanıma** ihtiyacı duyuyor — örneğin ağ üzerinden gelen, bir kamera akışı ya da bulut depolama API'si aracılığıyla gelen görüntüleri işlerken.  
@@ -271,8 +267,3 @@ Deneyin—`sample.jpg` yerine canlı bir kamera akışı, bulutta depolanan bir 
 - Bunu Azure Functions veya AWS Lambda ile birleştirerek sunucusuz metin çıkarma hatları oluşturun.
 
 Kodlamaktan keyif alın, akışlarınız her zaman net, OCR sonuçlarınız kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

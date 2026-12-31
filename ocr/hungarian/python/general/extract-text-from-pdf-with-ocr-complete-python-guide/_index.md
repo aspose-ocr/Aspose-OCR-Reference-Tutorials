@@ -23,10 +23,6 @@ title: Szöveg kinyerése PDF-ből OCR-rel – Teljes Python útmutató
 url: /hu/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PDF-ből OCR-rel – Teljes Python útmutató
 
 Valaha is szükséged volt **szöveg kinyerésére PDF-ből**, de a fájl csak beolvasott kép? Nem vagy egyedül ezzel a problémával. Sok valós projektben a kapott PDF-ek csak képek, így egy egyszerű „read PDF” hívás sem ad eredményt. Itt jön képbe az OCR, és ma pontosan megmutatjuk, **hogyan nyerhetünk ki PDF-szöveget** az Aspose OCR for Python segítségével.
@@ -43,8 +39,6 @@ Miért fontos ez? Mert a bizalmi pontszámok lehetővé teszik az alacsony minő
 
 ---
 
-![Szöveg kinyerése PDF-ből Aspose OCR használatával](https://example.com/placeholder-image.jpg "szöveg kinyerése pdf-ből")
-
 *Kép alternatív szöveg: “szöveg kinyerése pdf-ből Aspose OCR motor használatával Pythonban”*
 
 ## 1. lépés – Aspose OCR telepítése és importálása
@@ -52,7 +46,7 @@ Miért fontos ez? Mert a bizalmi pontszámok lehetővé teszik az alacsony minő
 Mielőtt bármilyen kód futna, szükséged van a könyvtárra. Az Aspose OCR egy tiszta Python wheel-ként érkezik, így egyetlen `pip` parancs elvégzi a feladatot.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Most importáld a modult. Az import sor kissé furcsán nézhet ki (`aspose.ocr as aocr`), de így tisztán tartja a névtér struktúráját.
@@ -205,7 +199,7 @@ A szkript futtatása kiír egy minta szót a bizalmi értékével és az összes
 |----------|--------|
 | *Mi van, ha a PDF jelszóval védett?* | `ocr_engine.load_image("file.pdf", password="secret")` hívásával. A motor a rasterizálás előtt feloldja a titkosítást. |
 | *Feldolgozhatok több PDF-et egyszerre?* | Természetesen. A `extract_words` hívást egy ciklusba kell helyezni, amely egy fájlútvonalak listáján iterál. |
-| *Szükség van további nyelvi csomagok telepítésére?* | Nem‑angol PDF-ek esetén telepítsd a megfelelő nyelvi csomagot (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Szükség van további nyelvi csomagok telepítésére?* | Nem‑angol PDF-ek esetén telepítsd a megfelelő nyelvi csomagot (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Hogyan javíthatom az alacsony bizalmi pontszámokat?* | A PDF oldalakat előfeldolgozd (növeld a DPI-t, alkalmazz binarizálást) a betöltés előtt, vagy engedélyezd a `ocr_engine.image_preprocessing = True` beállítást. |
 
 ## Következő lépések – Alapvető kinyerésen túl
@@ -224,8 +218,3 @@ Ezek a kiterjesztések mind ugyanazon a központi kódon alapulnak, amelyet most
 Végigvezettünk egy teljes, vég-végi megoldáson, amely lehetővé teszi a **szöveg kinyerését PDF-ből** az Aspose OCR Python-ban való használatával. A PDF OCR-hez való betöltésével, a strukturált felismerés végrehajtásával és az oldalak, blokkok, sorok és szavak bejárásával nem csak a nyers szöveget kapod meg, hanem szónkénti bizalmi értéket is – ami elengedhetetlen a minőség-ellenőrzéshez.  
 
 Nyugodtan módosítsd a szkriptet, adj hozzá előfeldolgozást, vagy integráld egy nagyobb dokumentum-feldolgozó munkafolyamatba. Ha problémába ütközöl, hagyj megjegyzést alul; jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

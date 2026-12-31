@@ -16,10 +16,6 @@ url: /tr/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri PDF C#'a Dönüştür – Çok Sayfalı OCR Sonucunu Kaydet
 
 ## Giriş
@@ -148,10 +144,3 @@ Artık **görüntüleri PDF C#'a dönüştürmek**, aranabilir metin çıkarmak 
 **Son Güncelleme:** 2026-04-29  
 **Test Edilen:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

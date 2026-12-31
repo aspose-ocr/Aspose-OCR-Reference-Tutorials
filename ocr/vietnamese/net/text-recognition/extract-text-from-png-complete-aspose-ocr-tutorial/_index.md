@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ PNG – Hướng dẫn đầy đủ Aspose 
 url: /vi/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PNG – Hướng dẫn Toàn diện Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ các tệp PNG** nhưng kết quả lại đầy những ký tự vô nghĩa? Bạn không đơn độc. Trong nhiều dự án thực tế – hoá đơn, biên lai, hoặc mẫu quét – chất lượng đầu ra OCR có thể quyết định thành công hay thất bại của quy trình tự động.  
@@ -218,8 +214,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay PNG bằng một biên lai 
 Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn “spot‑on”!
 
 ![Ví dụ trích xuất văn bản từ png](/images/extract-text-from-png.png "trích xuất văn bản từ png – demo Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

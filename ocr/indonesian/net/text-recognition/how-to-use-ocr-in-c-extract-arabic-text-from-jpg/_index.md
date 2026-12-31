@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks Arab dari JPG
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks Arab dari JPG
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** ketika Anda memiliki gambar teks Arab yang tersimpan di hard drive Anda? Anda bukan satu-satunya. Banyak pengembang mengalami hal yang sama: mereka memiliki file JPEG, mereka membutuhkan kata‑kata di dalamnya, dan mereka tidak ingin menulis kode jaringan saraf dari nol.  
@@ -185,8 +181,3 @@ Jika Anda penasaran dengan bahasa lain, cukup ganti nilai enum `Language`. Ingin
 ### TL;DR
 
 Anda sekarang tahu **cara menggunakan OCR** di C# untuk **mengekstrak teks Arab** dari JPEG, secara efektif **mengenali teks dari gambar** file dan **mengonversi JPG ke teks**. Contoh lengkap yang dapat dijalankan di atas menunjukkan setiap langkah, mulai dari menginstal paket NuGet hingga mencetak string akhir. Ambil gambar contoh, tempelkan kode, dan saksikan keajaibannya—tanpa layanan eksternal diperlukan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

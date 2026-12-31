@@ -50,10 +50,6 @@ url: /id/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks menggunakan OCR dari arsip ZIP dengan Aspose.OCR untuk .NET
 
 Di tutorial ini Anda akan menemukan **cara mengekstrak teks menggunakan OCR dari arsip ZIP** dengan Aspose.OCR untuk .NET. Apakah Anda perlu mengubah gambar yang dipindai menjadi string yang dapat dicari, membangun pipeline ingest gambar massal, atau membuat penyimpanan dokumen yang dapat dicari, langkah-langkah di bawah ini mencakup semuanya—dari menginstal perpustakaan hingga mencetak teks yang dikenali untuk setiap gambar di dalam file ZIP.
@@ -242,11 +238,3 @@ A: Setiap `RecognitionResult` menyertakan properti `Confidence` (0‑100 %). A
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cara Batch OCR Gambar dengan List di Aspose.OCR untuk .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Ekstrak Teks dari Gambar – Pengaturan OCR dengan Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

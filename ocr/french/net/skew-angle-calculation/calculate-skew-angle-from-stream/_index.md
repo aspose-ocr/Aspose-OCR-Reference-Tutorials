@@ -67,10 +67,6 @@ url: /fr/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer l'angle d'inclinaison à partir d'un flux en C# – Tutoriel de reconnaissance d'images
 
 ## Introduction
@@ -184,20 +180,12 @@ R : Le forum communautaire Aspose.OCR [forum](https://forum.aspose.com/c/ocr/1
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.OCR for .NET (latest release)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-02  
+**Testé avec :** Aspose.OCR for .NET (latest release)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Calculer l'angle d'inclinaison pour le prétraitement d'images OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Comment utiliser l'OCR – Calculer l'angle d'inclinaison à partir d'une URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Comment utiliser AspOCR : filtres de prétraitement d'image OCR pour .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

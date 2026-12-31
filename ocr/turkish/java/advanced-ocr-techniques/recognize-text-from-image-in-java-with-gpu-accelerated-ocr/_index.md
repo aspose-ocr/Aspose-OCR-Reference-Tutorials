@@ -50,10 +50,6 @@ title: Java'da GPU hızlandırmalı OCR ile görüntüden metin tanıma
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da GPU‑accelerated OCR ile görüntüden metin tanıma
 
 Binlerce satır kod yazmadan **görüntüden metin tanıma** dosyalarını nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak *“bir resimde metni nasıl etkili bir şekilde tanıyabilirim?”* sorusunu soruyor. İyi haber şu ki Aspose OCR, GPU’nuzu bile kullanabilen hazır bir motor sunuyor ve yavaş bir CPU görevini ışık hızında bir işleme dönüştürüyor.  
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

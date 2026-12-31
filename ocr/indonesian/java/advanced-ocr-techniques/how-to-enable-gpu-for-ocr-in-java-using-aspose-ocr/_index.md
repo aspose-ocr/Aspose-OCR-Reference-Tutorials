@@ -48,10 +48,6 @@ title: Cara mengaktifkan GPU untuk OCR di Java menggunakan Aspose.OCR
 url: /id/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU untuk OCR di Java menggunakan Aspose.OCR
 
 Jika Anda perlu **cara mengaktifkan GPU** untuk OCR di Java, panduan ini akan memandu Anda melalui langkah‑langkah yang tepat. Mengaktifkan akselerasi GPU memungkinkan Anda **mengenali teks gambar** hingga beberapa kali lebih cepat, yang penting ketika Anda harus **mengekstrak teks JPG** secara massal. Kami juga akan membahas **cara menambahkan filter**, **cara mengatur bahasa**, dan cara mengambil hasil akhir.
@@ -316,8 +312,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

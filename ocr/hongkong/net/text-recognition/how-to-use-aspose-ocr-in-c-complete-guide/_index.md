@@ -22,10 +22,6 @@ title: 如何在 C# 中使用 Aspose OCR – 完整指南
 url: /zh-hant/net/text-recognition/how-to-use-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR – 完整指南
 
 是否曾需要從圖片中擷取文字，但不確定哪個函式庫真的能「做到」？你並不孤單。**如何使用 Aspose** 進行光學字符辨識（OCR）是論壇、Stack Overflow 以及深夜除錯時常見的問題。好消息是？Aspose 讓這件事變得相當簡單，尤其只需幾行 C# 程式碼即可。
@@ -191,10 +187,3 @@ class Program
 盡情玩味吧：換個語言套件、嘗試 PDF 頁面，或將程式碼掛接到更大的服務中。核心流程不變——建立引擎、設為離線、選擇語言、辨識、讀取輸出。
 
 對其他文字或大規模影像處理有疑問嗎？歡迎留言，祝開發順利！  
-
-![如何使用 aspose OCR 範例](https://example.com/placeholder-image.png "如何使用 aspose OCR 範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

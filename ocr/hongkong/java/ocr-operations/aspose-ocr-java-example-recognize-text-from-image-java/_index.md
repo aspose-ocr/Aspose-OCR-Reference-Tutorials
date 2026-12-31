@@ -27,10 +27,6 @@ title: Aspose OCR Java 範例：使用 Java 從圖像識別文字
 url: /zh-hant/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example：recognize text from image java
 
 有沒有想過如何使用 Java 從雜訊圖片中提取乾淨、校正過的文字？**aspose ocr java example** 正是你一直在尋找的捷徑。本指南將逐步說明一段完整可運作的程式碼範例，除了讀取圖片外，還會對英文內容執行拼寫校正。
@@ -182,8 +178,3 @@ The quick brown fox jumps over the lazy dog.
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

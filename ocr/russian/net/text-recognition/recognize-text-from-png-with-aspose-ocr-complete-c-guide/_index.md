@@ -68,10 +68,6 @@ title: Распознавание текста из PNG с помощью Aspose
 url: /ru/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста из png с Aspose OCR – Полное руководство C#  
 
 Когда‑то вам нужно **распознать текст из png**‑файлов в .NET‑приложении? С Aspose OCR вы можете быстро **извлекать текст из отсканированных страниц** и **выполнять OCR на изображениях**, не вдаваясь в низкоуровневую обработку изображений. В этом руководстве мы пройдем готовый пример на C#, объясним, почему важна каждая строка, и покажем, как адаптировать его под реальные проекты.
@@ -210,7 +206,6 @@ Thank you for your purchase!
 Если получаете пустую строку, проверьте, что изображения действительно содержат **распознаваемый текст** (чёткий контраст, а не фотография размытого знака). Aspose OCR лучше всего работает с качественными сканами — примерно 300 dpi и выше.
 
 > **Пример изображения**  
-> ![пример вывода распознавания текста из png](https://example.com/ocr-output.png "распознавание текста из png – вывод в консоли")
 
 ---
 
@@ -304,8 +299,3 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

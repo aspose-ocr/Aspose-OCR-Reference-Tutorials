@@ -26,10 +26,6 @@ title: Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap Pra‑Pemrosesan C#
 url: /id/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengoreksi kemiringan gambar – Panduan Lengkap Pra‑pemrosesan C# untuk OCR
 
 Pernah bertanya-tanya **how to deskew image** file sebelum memasukkannya ke mesin OCR? Anda tidak sendirian. Dalam banyak skenario dunia nyata—kontrak yang dipindai, kwitansi, atau fotokopi lama—teks berada pada sudut sedikit, gambar tampak berbutir, dan kontrasnya tidak merata. Kabar baik? Beberapa baris kode C# dapat meluruskan kemiringan itu, menghilangkan noise gambar, dan meningkatkan kontras, memberikan dasar yang kuat untuk OCR Anda.
@@ -224,8 +220,3 @@ Kami baru saja membahas **how to deskew image** file dalam C# sambil sekaligus *
 Siap untuk langkah selanjutnya? Coba ganti `ContrastFilter` dengan `BinarizeFilter` untuk melihat bagaimana konversi biner (hitam‑putih) memengaruhi hasil Anda, atau bereksperimen dengan `ResizeFilter` untuk memasukkan gambar beresolusi lebih tinggi ke dalam mesin. Pola yang sama berlaku apa pun filter yang Anda pilih, sehingga Anda memiliki fondasi fleksibel untuk semua proyek OCR Anda di masa depan.
 
 Ada pertanyaan tentang penanganan PDF, OCR multi‑bahasa, atau mengintegrasikan ini ke dalam API ASP.NET? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

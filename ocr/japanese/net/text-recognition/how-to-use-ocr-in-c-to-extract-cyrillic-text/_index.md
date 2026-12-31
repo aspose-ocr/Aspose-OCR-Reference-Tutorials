@@ -34,10 +34,6 @@ title: C#でOCRを使用してキリル文字テキストを抽出する方法
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを使用してキリル文字を抽出する方法
 
 スキャンしたドキュメントからキリル文字を抽出するためにC#で **OCRの使用方法** が必要な場合、本ガイドでは完全で実行可能なソリューションを示します。また、**OCR用の画像前処理** の方法や、テキストが認識された後に **画像をPDFに変換** または **画像をHTMLに変換** する方法も学べます。
@@ -176,8 +172,3 @@ class Program
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak povolit GPU pro OCR v Javě – Extrahovat text z obrázku
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro OCR v Javě – extrahovat text z obrázku
 
 Už jste se někdy zamysleli **jak povolit GPU** při spouštění OCR na vysoce rozlišené fotografii? Nejste v tom sami. Mnoho vývojářů v Javě narazí na problém, když jejich OCR pipeline běží na čistě CPU nastavení, zejména když velikost obrázku přesáhne několik megapixelů. Dobrá zpráva? Povolení GPU akcelerace s Aspose OCR je hračka a umožní vám **extrahovat text z obrázku** souborů během zlomku času.
@@ -242,7 +238,7 @@ A: Ano, pokud máte GPU kompatibilní s Metal a odpovídající binární soubor
 **Q: Můžu použít zdarma Community Edition?**  
 A: Community Edition zahrnuje pouze CPU inference. Pro odemknutí GPU potřebujete licencovanou verzi (nebo trial, který zahrnuje podporu GPU).
 
-**Q: Co když potřebuji **rozpoznat text z fotografie** v jiném jazyce než angličtině?**  
+**Q: Co když potřebuji rozpoznat text z fotografie v jiném jazyce než angličtině?**  
 A: Zavolejte `ocrEngine.getConfig().setLanguage("spa")` pro španělštinu, `"fra"` pro francouzštinu atd. Jazykové balíčky jsou součástí knihovny.
 
 **Q: Existuje způsob, jak získat skóre důvěry pro každé slovo?**  
@@ -283,10 +279,3 @@ Jste připraveni na další krok? Zkuste předat výstup OCR do pipeline pro zpr
 - [Jak nakonfigurovat GPU pro OCR rozpoznání textu z obrázku](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Rozpoznat textový obrázek pomocí Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Extrahovat text z obrázku s Aspose OCR Java průvodcem](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

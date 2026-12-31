@@ -21,10 +21,6 @@ title: 如何對 PDF 進行 OCR – 手寫模式逐步指南
 url: /zh-hant/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 上執行 OCR – 完整教學
 
 有沒有想過 **如何在包含雜亂手寫文字的多語言 PDF** 上執行 OCR？你並不孤單。在許多真實世界的專案中——例如發票數位化或歷史信件的保存——單純的文字抽取根本不夠。本指南將完整說明如何在 PDF 上執行 OCR、載入 PDF OCR、切換至手寫 OCR 模式，並使用 **Hugging Face OCR 模型** 進行拼寫與文法修正。
@@ -50,8 +46,6 @@ url: /zh-hant/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-hand
 如果你曾使用過一般的 OCR 引擎，結果在手寫筆記上變成亂碼，那麼「手寫 OCR 模式」的旗標就是你缺少的關鍵。再加上 Hugging Face 模型，你還能在不離開 Python 環境的情況下，得到專業級的潤飾。
 
 ---
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *圖片說明：如何執行 OCR 工作流程圖示*
 
@@ -217,8 +211,3 @@ spell_corrector.free_resources()
 - 深入研究 Hugging Face 的量化技術，進一步縮小模型尺寸。
 
 祝 OCR 開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

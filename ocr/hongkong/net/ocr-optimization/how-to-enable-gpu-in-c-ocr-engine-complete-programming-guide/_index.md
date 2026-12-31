@@ -28,10 +28,6 @@ title: 如何在 C# OCR 引擎中啟用 GPU – 完整程式設計指南
 url: /zh-hant/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# OCR 引擎中啟用 GPU – 完整程式指南
 
 有沒有想過在 C# 中執行 OCR 工作負載時 **如何啟用 GPU**？你並不是唯一遇到這個問題的人——開發者常常因為只有 CPU 的慢速處理而受阻，尤其是面對高解析度的掃描檔。  
@@ -221,8 +217,3 @@ Console.ReadKey();
 - [如何 OCR 影像 – 在 OCR 影像辨識中執行 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 Aspose 從串流辨識影像於 OCR 影像辨識](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何設定閾值於 OCR 影像辨識](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

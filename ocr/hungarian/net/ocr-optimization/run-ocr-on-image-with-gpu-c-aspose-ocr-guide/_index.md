@@ -24,10 +24,6 @@ title: OCR futtatása képen GPU-val – C# Aspose OCR útmutató
 url: /hu/net/ocr-optimization/run-ocr-on-image-with-gpu-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR futtatása – Teljes C# oktatóprogram GPU gyorsítással
 
 Valaha szükséged volt **run OCR on image** fájlok feldolgozására, de úgy érezted, hogy a folyamat lassú? Lehet, hogy egy csak CPU‑os könyvtárat próbáltál, és a késleltetés elviselhetetlen volt, különösen a nagy felbontású számlák vagy beolvasott szerződések esetén.  
@@ -271,8 +267,3 @@ A fő tanulságok:
 Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy természetes nyelvfeldolgozó csővezetékbe továbbítani, vagy kísérletezz a többnyelvű támogatással. A kódrészletet be is illesztheted egy ASP.NET Core API-ba, hogy OCR szolgáltatást nyújtson.
 
 További kérdéseid vannak az Aspose-ról, a GPU beállításról vagy az OCR legjobb gyakorlatairól? Hagyj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

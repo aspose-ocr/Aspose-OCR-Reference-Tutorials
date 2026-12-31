@@ -22,10 +22,6 @@ title: Hur du använder OCR i Java – känna igen text från en bild snabbt
 url: /sv/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR i Java – Känn igen text från bild snabbt
 
 Har du någonsin funderat **hur man använder OCR** för att dra ut text från ett foto på ett kvitto? Kanske har du provat några onlinetjänster, bara för att få en massa felaktiga tecken eller ett format du inte kan bearbeta. Den goda nyheten är att med några få rader Java‑kod kan du **känna igen text från bild**‑filer, **extrahera text från PNG**‑kvitton, och till och med **konvertera kvitto till JSON** för vidare bearbetning.  
@@ -239,8 +235,3 @@ Vi har gått igenom **hur man använder OCR** i Java för att **känna igen text
 Nästa steg kan vara att utforska mer avancerade scenarier: skicka JSON‑en till Apache Kafka för real‑tids‑bearbetning, applicera regex‑mönster för att plocka ut totalsummor, eller integrera med en molnbaserad OCR‑tjänst för skalbarhet. Oavsett vad du väljer, kommer grunderna du just lärt dig att förbli desamma.
 
 Har du frågor, eller stötte du på ett problem när du provade detta? Lämna en kommentar nedan så hjälper vi varandra. Lycka till med kodandet, och njut av att förvandla röriga kvitto‑bilder till ren, sökbar data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

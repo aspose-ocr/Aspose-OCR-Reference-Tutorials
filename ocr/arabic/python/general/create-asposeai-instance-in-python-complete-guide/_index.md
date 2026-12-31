@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: إنشاء كائن AsposeAI في بايثون بسرعة، مع تغطية تكوين النموذج الافتراضي
   واستدعاء رد اتصال تسجيل مخصص للحصول على رؤى أفضل.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -47,10 +47,6 @@ tags:
 title: إنشاء كائن AsposeAI في بايثون – دليل كامل
 url: /ar/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إنشاء مثيل AsposeAI في بايثون – دليل كامل
 
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

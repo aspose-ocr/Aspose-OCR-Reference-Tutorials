@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Habilita capas de GPU para acelerar Aspose AI OCR. Aprende cómo descargar
   el modelo de HuggingFace, configurar el modelo LLM y mejorar la precisión del OCR
   con post‑procesamiento.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -30,10 +30,6 @@ tags:
 title: Habilitar capas GPU en Aspose AI OCR – Guía completa de programación
 url: /es/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Habilitar capas GPU en Aspose AI OCR – Guía completa de programación
 
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

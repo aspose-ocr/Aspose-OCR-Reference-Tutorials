@@ -44,10 +44,6 @@ title: Zlepšete přesnost OCR v Pythonu – Kompletní krok‑za‑krokem prův
 url: /cs/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy pokusili **zlepšit přesnost OCR**, ale výstup byl jen nesrozumitelný? Nejste v tom sami. Většina vývojářů narazí na problém, když je surový obrázek šumivý, nakřivo nebo prostě jen málo kontrastní. Dobrá zpráva? Několik triků pro předzpracování může proměnit rozmazaný snímek obrazovky v čistý, strojově čitelný text.
@@ -247,11 +243,5 @@ Máte otázky ohledně konkrétního typu obrázku nebo chcete vědět, jak to i
 
 ## Co byste se měli naučit dál?
 
-- [Extrahovat text z obrázku s Aspose OCR – Krok‑za‑krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

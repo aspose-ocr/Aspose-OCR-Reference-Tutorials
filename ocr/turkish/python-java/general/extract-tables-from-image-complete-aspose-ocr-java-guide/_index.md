@@ -24,10 +24,6 @@ title: Görüntüden tabloları çıkar – Tam Aspose OCR Java Kılavuzu
 url: /tr/python-java/general/extract-tables-from-image-complete-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden tablo çıkarma – Tam Aspose OCR Java Rehberi
 
 Hiç **görüntü dosyalarından tablo çıkarma** ihtiyacı duydunuz mu, ama bir duvara çarptınız mı? Belki taranmış bir fişiniz ya da fotoğrafı çekilmiş bir faturanız var ve tablo verileri bir PNG içinde gömülü. Bu öğreticide tam olarak *görüntüyü OCR için yükleme*, resmi yapılandırılmış satırlara dönüştürme ve **görüntü tablo metnini** Java’da kullanabileceğiniz bir forma **dönüştürme** adımlarını göreceksiniz.  
@@ -242,11 +238,4 @@ Artık Aspose OCR for Java kullanarak **görüntüden tablo çıkarma** dosyalar
 
 Düşük çözünürlüklü fişleri nasıl ele alacağınız ya da toplu işleme nasıl ölçeklendireceğiniz hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!  
 
-![Görüntüden tablo çıkarma örneği](https://example.com/assets/extract-tables-from-image.png "Görüntüden tablo çıkarma – örnek çıktı")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man räta upp bild – Komplett C#‑guide för OCR‑förbehandling
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så korrigerar du sned bild – Komplett C#‑guide för OCR‑förbehandling
 
 Har du någonsin undrat **how to deskew image** filer som kom ut från en skanner och ser ut som ett snett vykort? Du är inte ensam. I många verkliga projekt är källbilderna lutade, brusiga eller drabbade av en fläckig bakgrund, och det får OCR att snubbla.  
@@ -209,8 +205,3 @@ Vi har gått igenom **how to deskew image** steg för steg, visat **how to remov
 Redo för nästa utmaning? Prova att mata in en mapp med skannade PDF‑filer i denna pipeline, eller experimentera med olika denoise‑inställningar för att se hur de påverkar förtroendesiffrorna. Ju mer du leker med parametrarna, desto bättre förstår du avvägningarna mellan hastighet och noggrannhet.
 
 Har du frågor eller en knepig bild som fortfarande inte samarbetar? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

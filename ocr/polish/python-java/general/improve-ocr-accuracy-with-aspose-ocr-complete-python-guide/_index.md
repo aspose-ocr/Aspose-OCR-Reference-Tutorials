@@ -62,10 +62,6 @@ title: Popraw dokładność OCR przy użyciu Aspose OCR – Kompletny przewodnik
 url: /pl/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popraw dokładność OCR przy użyciu Aspose OCR – Kompletny przewodnik w Pythonie
 
 Czy kiedykolwiek potrzebowałeś **poprawić dokładność OCR**, ale wyniki wyglądały jak bełkot? Nie jesteś jedyny. Niezależnie od tego, czy digitalizujesz stare faktury, czy wyciągasz dane z wielojęzycznych paragonów, niestabilny silnik OCR może zamienić prostą czynność w koszmar.
@@ -282,11 +278,5 @@ Masz pytania o przypadki brzegowe lub chcesz podzielić się własnymi usprawnie
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnij tekst z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

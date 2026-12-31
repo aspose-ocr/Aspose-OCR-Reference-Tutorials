@@ -21,10 +21,6 @@ title: C#에서 배치 OCR 수행 방법 – 다중 페이지 TIFF를 텍스트�
 url: /ko/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 수행하기 – 다중 페이지 TIFF를 텍스트로 변환
 
 스캔한 페이지들을 각각 루프를 돌려가며 OCR을 수행하는 것이 번거롭다고 생각해 본 적 있나요? 여러분만 그런 것이 아닙니다. 인보이스 처리나 아카이브 디지털화와 같은 많은 프로젝트에서 **TIFF를 텍스트로 변환**해야 하는 상황이 매일 발생하고, 한 페이지씩 처리하면 곧 악몽이 됩니다.
@@ -252,8 +248,3 @@ Aspose OCR과 C#을 활용해 다중 페이지 TIFF를 **배치 OCR**하는 �
 다음 단계가 궁금하신가요? 이 방식을 PDF 생성 라이브러리와 결합해 검색 가능한 PDF를 만들거나, 데이터베이스에 저장해 아카이브를 구축해 보세요. `Image.FromMultiPageFile`을 `Image.FromFile`로 바꾸면 PNG, JPEG 등 다른 이미지 포맷도 손쉽게 처리할 수 있습니다.
 
 OCR, 라이선스, 성능 튜닝 등에 대해 더 궁금한 점이 있으면 아래 댓글로 남겨 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /ko/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 최적화
 
 ## 소개
@@ -117,23 +113,15 @@ GPU 가속을 활용해 이미지 OCR 속도를 크게 높이고 텍스트를 �
 ### [C#에서 이미지를 PDF로 변환 – 완전한 OCR 가이드](./convert-image-to-pdf-in-c-complete-ocr-guide/)
 .NET용 Aspose.OCR을 사용해 이미지를 PDF로 변환하고 OCR을 적용하는 전체 가이드를 확인하세요.
 
-
-
 ### [C#에서 이미지 전처리 OCR – Aspose OCR으로 정확도 향상](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 C#에서 Aspose OCR을 사용해 이미지 전처리로 정확도를 높이는 방법을 단계별로 안내합니다.
 ### [C#에서 Aspose OCR 엔진으로 배치 OCR 수행 방법](./how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
 .NET용 Aspose.OCR 엔진을 사용해 C#에서 배치 OCR을 구현하는 방법을 단계별로 안내합니다.
 
-
-
 ### [c# OCR 튜토리얼 – GPU 가속을 통한 이미지에서 텍스트 인식](./c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/)
 .NET용 Aspose.OCR의 GPU 가속 기능을 활용해 이미지에서 텍스트를 빠르고 정확하게 인식하는 방법을 안내합니다.
 ### [OCR을 위한 이미지 전처리 – Aspose OCR로 정확도 향상](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 .NET용 Aspose OCR을 사용해 이미지 전처리로 OCR 정확도를 높이는 방법을 안내합니다.
-
-
-
-
 
 ### [GPU 가속 OCR을 사용한 C# 이미지 텍스트 인식](./recognize-text-from-image-using-gpu-accelerated-ocr-in-c/)
 GPU 가속 OCR을 활용해 C#에서 이미지 텍스트를 빠르고 정확하게 추출하는 방법을 단계별로 안내합니다.
@@ -279,13 +267,6 @@ A: Aspose는 영구 라이선스와 구독 라이선스를 제공하며, 배포 
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.OCR for .NET (latest stable release)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**마지막 업데이트:** 2025-12-22  
+**테스트 환경:** Aspose.OCR for .NET (latest stable release)  
+**작성자:** Aspose

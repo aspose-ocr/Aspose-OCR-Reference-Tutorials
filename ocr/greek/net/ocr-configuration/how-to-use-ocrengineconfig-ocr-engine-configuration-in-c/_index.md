@@ -56,10 +56,6 @@ title: Πώς να χρησιμοποιήσετε το OcrEngineConfig – Δι�
 url: /el/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το OcrEngineConfig – Διαμόρφωση Μηχανής OCR σε C#
 
 Η χρήση του OcrEngineConfig είναι μια συχνή ερώτηση για προγραμματιστές που χρειάζονται λεπτομερή έλεγχο πάνω στις OCR αλυσίδες τους. Είτε επεξεργάζεστε σαρωμένα τιμολόγια, είτε ψηφιοποιείτε ιστορικά αραβικά χειρόγραφα, είτε δημιουργείτε έναν πολυγλωσσικό σαρωτή, η καλή διαχείριση της διαμόρφωσης της μηχανής OCR μπορεί να σας εξοικονομήσει χρόνο και προβλήματα.
@@ -226,8 +222,3 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

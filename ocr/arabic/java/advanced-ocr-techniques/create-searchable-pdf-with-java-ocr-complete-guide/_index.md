@@ -42,10 +42,6 @@ title: إنشاء PDF قابل للبحث باستخدام Java OCR – دليل
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام Java OCR – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من المستندات الممسوحة ضوئياً لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين نفس المشكلة عند محاولة تحويل ملفات PDF التي تحتوي على صور فقط إلى أصول قابلة للبحث بالنص، خاصة عندما تكون الأداء مهمة.
@@ -67,8 +63,6 @@ url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-comple
 * ملف PDF يحتوي على صفحات ممسوحة ضوئيًا (المثال يستخدم `mixed_lang.pdf`).  
 
 إذا كان أي من هذه غير مألوف لك، لا تقلق – الخطوات أدناه تتضمن الأوامر الدقيقة لتجهيز البيئة.
-
-![إنشاء PDF قابل للبحث باستخدام Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "إنشاء PDF قابل للبحث باستخدام Aspose OCR Java")
 
 ## الخطوة 1: إعداد المشروع و **إنشاء PDF قابل للبحث** – تهيئة المشروع
 
@@ -241,8 +235,3 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [OCR للتعرف على مستندات PDF في Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [كيفية OCR PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

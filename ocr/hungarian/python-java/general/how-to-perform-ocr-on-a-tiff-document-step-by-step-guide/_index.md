@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan végezzünk OCR-t gyorsan és pontosan. Tanulja meg, hogyan futtasson
   OCR-t dokumentumon, hogyan nyerjen ki szöveget TIFF-ből, hogyan töltsön be képet
   OCR-hez, és hogyan állítsa be az OCR nyelvet Pythonban.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -23,10 +23,6 @@ tags:
 title: Hogyan végezzünk OCR-t egy TIFF dokumentumon – Lépésről lépésre útmutató
 url: /hu/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan végezzünk OCR-t egy TIFF dokumentumon – Teljes útmutató
 
@@ -204,8 +200,3 @@ Ezzel elkészült egy tömör, teljesen működő útmutató a **how to perform 
 Nyugodtan kísérletezz: állítsd be a szálak számát, válts nyelvet, vagy irányítsd az OCR kimenetet egy természetes nyelvi feldolgozási csővezetékbe. A lehetőségek határtalanok, ha már elsajátítottad az alapokat.
 
 Van még kérdésed? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

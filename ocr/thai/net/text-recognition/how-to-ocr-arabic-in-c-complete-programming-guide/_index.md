@@ -23,10 +23,6 @@ title: วิธีทำ OCR ภาษาอาหรับใน C# – คู
 url: /th/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ภาษาอาหรับใน C# – คู่มือการเขียนโปรแกรมเต็ม
 
 เคยสงสัย **how to ocr arabic** จากเอกสารสแกนโดยไม่ต้องเสียเวลาปรับตั้งค่าหลายชั่วโมงหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่ออักขระภาษาอาหรับแสดงผลเป็นอักขระพังหรือหายไป ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถแปลงภาพภาษาอาหรับให้เป็นข้อความที่สะอาดและค้นหาได้ในไม่กี่บรรทัด
@@ -209,8 +205,3 @@ class ArabicDemo
 - ผสานกระบวนการนี้เข้าไปใน ASP.NET Core API เพื่อให้ลูกค้าสามารถอัปโหลดภาพและรับข้อความในรูปแบบ JSON
 
 ลองทำตามดู แล้วคุณจะกลายเป็นผู้เชี่ยวชาญ OCR ภาษาอาหรับในทีมของคุณอย่างรวดเร็ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

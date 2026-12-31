@@ -22,10 +22,6 @@ title: C#에서 배치 OCR 수행하기 – 이미지를 빠르게 텍스트로 
 url: /ko/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 수행 방법 – 전체 단계별 가이드
 
 각 파일마다 별도의 프로그램을 작성하지 않고 전체 폴더의 사진을 **배치 OCR** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 수십 개, 심지어 수천 개에 달하는 스캔 페이지, 영수증 또는 스크린샷에서 텍스트를 추출해야 할 때 많은 개발자들이 난관에 봉착합니다. 좋은 소식은? Aspose.OCR을 사용하면 전체 파이프라인을 자동화하고, **이미지에서 텍스트 추출** 및 **이미지를 txt로 변환**을 몇 줄의 코드만으로 수행할 수 있습니다.
@@ -220,8 +216,3 @@ Aspose.OCR은 `OcrEngine` 설정을 통해 GPU를 지원하지만, 배치 프로
 ---
 
 **코딩 즐겁게!** 병렬 처리 수준을 조정하고, 전처리 단계를 추가하거나, 전체를 Windows 서비스로 감싸 연속 모니터링을 구현해 보세요. Aspose.OCR의 배치 기능과 .NET의 약간의 기발함을 결합하면 가능성은 무한합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

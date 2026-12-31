@@ -20,10 +20,6 @@ title: Ekstrak Teks dari Gambar dan Konversi ke JSONL – Panduan C#
 url: /id/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dan Konversi ke JSONL – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **extract text from image** tetapi tidak yakin perpustakaan mana yang akan memberikan output yang bersih dan terstruktur? Anda tidak sendirian. Dalam banyak proyek pemrosesan kwitansi atau digitalisasi dokumen, kendala utamanya adalah mengubah bitmap menjadi teks yang dapat dicari *dan* format yang dapat dibaca mesin.  
@@ -47,8 +43,6 @@ Berita baiknya? Dengan Aspose OCR Anda dapat **extract text from image** dan, 
 - IDE atau editor pilihan Anda—Visual Studio, VS Code, Rider, dll.
 
 Tidak ada pengaturan berat, tidak ada layanan eksternal, hanya beberapa paket NuGet.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: extract text from image using C# dengan Aspose OCR*
 
@@ -251,8 +245,3 @@ Anda kini memiliki solusi menyeluruh, ujung‑ke‑ujung untuk **extracting text
 Cobalah dengan kwitansi, faktur, atau formulir yang dipindai milik Anda—saksikan mesin OCR mengubah piksel menjadi data yang dapat dicari dan terstruktur per baris dalam hitungan detik. Jika Anda menemukan kasus tepi (mis., pemindaian miring atau teks multibahasa), tinjau kembali bagian *RecognitionOptions* dan sesuaikan bahasa atau langkah pra‑pemrosesan.  
 
 Selamat coding, semoga pipeline data Anda selalu bersih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

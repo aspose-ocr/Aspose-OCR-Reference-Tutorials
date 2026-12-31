@@ -49,10 +49,6 @@ title: Hogyan OCR-elj PDF-et Pythonban – Kereshető PDF létrehozása képekb�
 url: /hu/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR PDF – Szkennelt képek átalakítása kereshető PDF‑ekké
 
 Valaha is elgondolkodtál **hogyan OCR PDF-et** készíthetsz, ha csak egy szkennelt számla‑ vagy nyugta‑kép áll rendelkezésedre? Nem vagy egyedül. Sok irodában a beérkező papírok PNG‑ként vagy JPEG‑ként érkeznek, és a következő lépés – a tartalom kereshetővé tétele – gyakran fekete dobozként jelenik meg.  
@@ -278,8 +274,6 @@ Röviden, most már tudod, **hogyan OCR PDF-et** készíthetsz úgy, hogy egy eg
 
 Próbáld ki a saját számláiddal, nyugtáiddal vagy szkennelt szerződéseiddel. Ha elakadsz, írj egy megjegyzést alább, vagy nézd meg az SDK hivatalos dokumentációját – általában rengeteg további példát tartalmaz. Boldog kódolást, és élvezd az új képességet, hogy bármely képet azonnal kereshetővé tegyél! 
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is felfedezhess.
@@ -287,8 +281,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

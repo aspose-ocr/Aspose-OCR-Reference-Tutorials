@@ -24,10 +24,6 @@ title: Java’da Görüntüden Metin Çıkarma – Tam OCR Örneği
 url: /tr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Java’da – Tam OCR Örneği
 
 Saçınızı yolmadan **görüntüden metin çıkarma** dosyalarını nasıl yapacağınızı hiç merak ettiniz mi? Belki taranmış faturalar yığınına sahipsiniz ve numaraları hızlıca ihtiyacınız var. Benim deneyimime göre, en kolay yol, özel bir OCR kütüphanesinin ağır işi yapmasına izin vermektir. Bu öğretici, Aspose OCR for Java kullanarak tipik bir fatura görüntüsünden *metin nasıl çıkarılır* gösterir ve hatta **java ocr example** örneğiyle OCR metnini alttaki sisteminize aktarabileceğiniz bir çıktı verir.
@@ -219,8 +215,3 @@ Aspose OCR kullanarak Java’da **görüntüden metin çıkarma** dosyalarını,
 Sonraki adımlar? ROI'yi satır‑satır tablo içerecek şekilde genişletmeyi deneyin, farklı dil ayarlarıyla deney yapın veya çıkarılan string'leri aranabilir belgeler için bir PDF‑oluşturma kütüphanesine besleyin. OCR'ı modern Java araçlarıyla birleştirdiğinizde sınır yoktur.
 
 **how to extract text**'i diğer belge türlerinden çıkarmak hakkında daha fazla sorunuz varsa ya da alışılmadık düzenler için ROI'yi ayarlamakta yardıma ihtiyacınız varsa, aşağıya bir yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

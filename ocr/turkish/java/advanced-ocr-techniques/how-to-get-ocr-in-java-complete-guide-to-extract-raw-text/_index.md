@@ -44,10 +44,6 @@ title: Java'da OCR Nasıl Alınır – Ham Metni Çıkarma İçin Tam Rehber
 url: /tr/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR Nasıl Alınır – Ham Metni Çıkarma İçin Tam Kılavuz
 
 Kütüphanenin otomatik temizlemesi olmadan **how to get OCR** sonuçlarını merak ettiniz mi? Belki el yazısı bir notla uğraşıyorsunuz ve motorun gördüğü tam karakterlere, “güzel biçimlendirilmiş” bir versiyona değil, ihtiyacınız var. Bu öğreticide, **how to get OCR** çıktısını, **extract raw text** nasıl yapılacağını ve el yazısı metni tanırken **turn off spell correction** neden isteyebileceğinizi gösteren uygulamalı bir örnek üzerinden ilerleyeceğiz. Sonunda **how to load image** dosyalarını Aspose OCR motoruna sorunsuz bir şekilde nasıl yükleyeceğinizi de öğreneceksiniz.
@@ -280,8 +276,3 @@ Bunları deneyin ve sorularınızı yorumlarda paylaşmaktan çekinmeyin. İyi k
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

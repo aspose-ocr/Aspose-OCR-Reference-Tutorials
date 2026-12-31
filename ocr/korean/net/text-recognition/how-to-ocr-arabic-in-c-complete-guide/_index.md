@@ -22,10 +22,6 @@ title: C#에서 아랍어 OCR 하는 방법 – 완전 가이드
 url: /ko/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 아랍어 OCR 하는 방법 – 완전 가이드
 
 Ever needed to **아랍어 OCR 방법** but felt stuck at the “where do I start?” You’re not the only one. OCR for Arabic can feel tricky because of right‑to‑left script, ligatures, and a rich character set. The good news? With Aspose OCR you can extract Arabic text from an image in just a few lines of C# code.
@@ -204,8 +200,3 @@ We’ve covered the complete **아랍어 OCR 방법** workflow in C#: install As
 Give it a try with your own pictures—whether it’s a street sign, a receipt, or a scanned contract. Once you see the Arabic characters appear in the console, you’ll know you’ve mastered the essential pieces of **아랍어 OCR**.
 
 Got questions, or discovered a clever tweak? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

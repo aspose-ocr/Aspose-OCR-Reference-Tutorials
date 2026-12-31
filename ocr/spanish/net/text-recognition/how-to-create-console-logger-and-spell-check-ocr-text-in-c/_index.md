@@ -35,10 +35,6 @@ title: Cómo crear un registrador de consola y corregir la ortografía del texto
 url: /es/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un registrador de consola y corregir texto OCR con corrector ortográfico en C#
 
 Si necesitas **crear un registrador de consola** para la salida de diagnóstico mientras procesas documentos escaneados, esta guía te muestra una solución completa. Al final del tutorial podrás **corregir texto OCR** con un post‑procesador de corrección ortográfica incorporado usando el Aspose AI SDK.
@@ -187,8 +183,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

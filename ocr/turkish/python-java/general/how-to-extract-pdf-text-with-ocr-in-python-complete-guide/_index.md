@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python'da OCR kullanarak PDF'den metin nasıl çıkarılır – PDF'den metin
   çıkarma, görüntüden metin tanıma ve bir OCR Python örneği kapsayan adım adım öğretici.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -51,10 +51,6 @@ tags:
 title: Python’da OCR ile PDF Metni Nasıl Çıkarılır – Tam Kılavuz
 url: /tr/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF Metnini OCR ile Python’da Nasıl Çıkarılır – Tam Kılavuz
 
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [PDF Metnini Tanıma – Aspose.OCR ile Java için OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR kullanarak C# ile görüntü metni çıkarma ve dil seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

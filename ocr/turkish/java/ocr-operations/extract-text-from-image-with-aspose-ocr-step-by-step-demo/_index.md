@@ -23,10 +23,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Demo
 url: /tr/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Demo
 
 Hiç **extract text from image** yapmak zorunda kaldınız mı, ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, makbuz tarama veya kimlik doğrulama gibi konulara ilk kez yaklaştığında bu engelle karşılaşıyor. İyi haber? Aspose OCR ile bir görüntüyü yükleyebilir, metnin bulunduğu tam bölgeyi tanımlayabilir ve birkaç satır kodla karakterleri çıkarabilirsiniz.
@@ -204,8 +200,3 @@ Tam bir **aspose ocr tutorial** üzerinden **extract text from image**, **load i
 * **Post‑processing** – OCR hatalarını temizlemek için regex veya bulanık eşleşme uygulayın.
 
 Bu fikirleri deneyin, dikdörtgeni kendi belgelerinize göre ayarlayın ve kısa sürede sağlam bir metin‑çıkarma hattına sahip olun. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

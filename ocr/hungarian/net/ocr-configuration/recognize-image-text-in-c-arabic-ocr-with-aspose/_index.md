@@ -24,10 +24,6 @@ title: Képszöveg felismerése C#-ban – arab OCR az Aspose-szal
 url: /hu/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # képek szövegének felismerése C#‑ban – arab OCR az Aspose‑szal
 
 Valaha is szükséged volt **képek szövegének felismerésére** egy arab nyelven írt nyugtán, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába a jobbról balra író írásrendszerek kezelésekor. Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható C# OCR példán, amely kinyeri az arab szöveget, automatikusan letölti a szükséges nyelvi modellt, és kiírja az eredményt a konzolra.
@@ -217,8 +213,3 @@ Innen tovább felfedezheted:
 - A megoldás kiterjesztése más jobbról balra író nyelvekre, például hébre vagy perzsire.
 
 Próbáld ki, finomítsd az előfeldolgozási beállításokat, és hagyd, hogy az OCR végezze a nehéz munkát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Activer l'accélération GPU pour OCR, reconnaître le texte à partir d'
 url: /fr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activer l'accélération GPU pour l'OCR, reconnaître du texte à partir d'images
 
 Si vous devez **activer l'accélération GPU** pour votre pipeline OCR, vous êtes au bon endroit. Ce guide vous montre, étape par étape, comment activer le support GPU dans Aspose OCR pour Java, définir une limite de mémoire sûre, et extraire du texte à partir de fichiers PNG ou JPEG en une fraction du temps nécessaire avec le CPU seul.
@@ -90,7 +86,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -250,8 +245,3 @@ Bon codage, et que votre GPU reste frais tandis que votre OCR reste rapide !
 - [Reconnaître du texte à partir d’une image Java OCR avec accélération GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Exemple Aspose OCR Java extraire du texte d’une image avec GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Exécuter OCR sur une image avec extraction de texte alimentée par GPU Java](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /cs/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose.OCR .NET
 
 ## Úvod
@@ -100,13 +96,6 @@ A: Ne, jedna licence Aspose.OCR pokrývá všechny podporované .NET platformy.
 
 ---
 
-**Last Updated:** 2025-12-17  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Poslední aktualizace:** 2025-12-17  
+**Testováno s:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose

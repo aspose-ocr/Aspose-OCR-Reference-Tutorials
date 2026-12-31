@@ -23,10 +23,6 @@ title: Aspose AI로 OCR 실행하기 – 단계별 가이드
 url: /ko/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI로 OCR 실행하기 – 완전 가이드
 
 스캔한 청구서에서 **OCR을 실행하는 방법**을 궁금해 본 적이 있나요? 오타를 고치는 데 몇 시간을 들이지 않고도 완벽하게 깨끗한 숫자를 얻고 싶으신가요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 기존 OCR 엔진이 출력하는 원시 텍스트는 여전히 잡다한 문자, 깨진 통화 기호, 혹은 뒤섞인 숫자를 포함하고 있습니다—특히 원본 이미지가 노이즈가 많을 때 더욱 그렇습니다.  
@@ -231,8 +227,3 @@ ai.free_resources()
 우리는 Aspose와 함께 **how to run OCR**를 수행하고, 필요 시 Hugging Face 모델을 다운로드하며, **corrects OCR errors**를 수행하는 프롬프트를 만들고, 마지막으로 **free gpu memory**를 통해 워크스테이션이 반응성을 유지하도록 했습니다. 전체 워크플로는 단일 독립형 Python 파일에 들어가며—외부 스크립트 없이, 모델을 수동으로 다루지 않고, GPU 할당이 남지 않습니다.
 
 다음 단계는? `financial_prompt`를 다른 것으로 교체해 보세요:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: 如何在 C# 中校正圖像傾斜 – 完整的 OCR 前處理指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正圖像傾斜 – 完整 OCR 前處理指南
 
 有沒有想過在將圖像檔案送入 OCR 引擎之前，**如何校正圖像傾斜**？也許你曾嘗試從圖像中辨識文字，卻因為照片是斜拍而得到亂碼輸出。這是常見的痛點，尤其是處理掃描的收據、表格或任何不是完全平整的文件時。
@@ -225,8 +221,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [使用 Aspose.OCR 濾鏡為 .NET 前處理影像 OCR](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [如何透過在 OCR 中準備矩形來從影像擷取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [如何設定 OCR 影像辨識的閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

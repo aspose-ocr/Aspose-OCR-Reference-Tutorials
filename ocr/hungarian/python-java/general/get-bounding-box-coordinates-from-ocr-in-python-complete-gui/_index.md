@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -62,10 +62,6 @@ title: Bounding box koordináták lekérése OCR‑ből Pythonban – Teljes út
 url: /hu/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerezze meg a határoló keret koordinátáit OCR-rel Pythonban – Teljes útmutató
 
 Valaha szüksége volt **határoló keret koordináták** lekérésére minden egyes szóhoz egy beolvasott számlán, de nem tudta, hol kezdje? Ön nem egyedül van. Sok automatizálási projektben meg kell határozni a szöveget egy képen, hogy kiemeljük, elhomályosítsuk vagy továbbadjuk az elemzéseknek. A jó hír? Néhány Python sorral és az Aspose.OCR-rel egyszerre kinyerheti a szöveget **és** a pontos pozícióját.
@@ -89,7 +85,7 @@ Emellett megmutatjuk, hogyan lehet a kódot többoldalas PDF-ekhez, különböz�
 
 - Python 3.8+ telepítve a gépén.  
 - Aktív Aspose.OCR for Python licenc vagy ingyenes próba (a könyvtár licenc nélkül is működik, de vízjelet ad hozzá).  
-- `pip install aspose-ocr` (a csomag neve a PyPI-n).  
+- `pip install aspose-ocr-python-java` (a csomag neve a PyPI-n).  
 - Egy `invoice.png` nevű mintakép, amelyet egy elérhető mappában helyez el.
 
 Ennyi—nincs nehéz keretrendszer, nincs külső szolgáltatás. Merüljünk bele.
@@ -101,7 +97,7 @@ Ennyi—nincs nehéz keretrendszer, nincs külső szolgáltatás. Merüljünk be
 Először győződjön meg róla, hogy az Aspose OCR csomag és a beépített `json` modul elérhető. A `json` modul a Python része, így csak az Aspose telepítésére van szükség.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Most importálja őket a szkriptben:
@@ -298,18 +294,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## Mit érdemes következőként tanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak używać OCR w Javie – wyodrębnianie tekstu z PDF przy użyciu Asp
 url: /pl/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – wyodrębnić tekst z PDF za pomocą Aspose.OCR
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby zamienić zeskanowany PDF na przeszukiwalny tekst? Nie jesteś sam. Większość programistów napotyka problem, gdy PDF przychodzi jako zbiór obrazów, a tradycyjne ekstraktory tekstu po prostu nic nie zwracają. Dobre wieści? Kilka linii Javy i Aspose.OCR pozwala **wyodrębnić tekst z PDF**, **przekonwertować PDF na obrazy** oraz **rozpoznać zeskanowany PDF** w jednym, prostym procesie.
@@ -41,8 +37,6 @@ W tym tutorialu przejdziemy krok po kroku przez wszystko, co musisz wiedzieć �
 - IDE lub prosty edytor tekstu oraz terminal.
 
 To wszystko. Bez Maven, bez Gradle, bez dodatkowych zależności – tylko JAR Aspose.OCR w classpath.
-
-![przykład użycia OCR](image-placeholder.png "przykład użycia OCR")
 
 ## Krok 1 – Załaduj licencję Aspose.OCR (Dlaczego to ważne)
 
@@ -225,8 +219,3 @@ Każdy z tych tematów bazuje na podstawowych koncepcjach, które omówiliśmy, 
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy – np. błędy licencji lub nieoczekiwane wyniki null – zostaw komentarz poniżej. Chętnie pomogę w debugowaniu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

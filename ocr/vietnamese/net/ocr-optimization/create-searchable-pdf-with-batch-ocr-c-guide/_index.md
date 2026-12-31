@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm với OCR hàng loạt – Hướng dẫn
 url: /vi/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với OCR hàng loạt – Hướng dẫn C#
 
 Bạn đã bao giờ **tạo file PDF có thể tìm kiếm** từ một đống ảnh quét nhưng lại bị kẹt ở bước đầu tiên chưa? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi phải xử lý các bản quét lộn xộn, các trang không đồng đều, hoặc chỉ đơn giản là chuyển đổi hàng loạt.  
@@ -226,8 +222,3 @@ Bạn đã có một giải pháp **đầy đủ, sẵn sàng cho môi trường
 Bước tiếp theo? Thử thêm quy tắc đặt tên tùy chỉnh, gắn một framework logging để ghi lại điểm tin cậy OCR, hoặc thử các `ImageFilters` khác như `Sharpen()` cho văn bản mờ. API Aspose OCR đủ linh hoạt để phát triển cùng nhu cầu của bạn.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

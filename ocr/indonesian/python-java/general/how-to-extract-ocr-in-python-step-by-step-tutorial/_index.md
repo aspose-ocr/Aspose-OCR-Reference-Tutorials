@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: cara mengekstrak OCR dari gambar menggunakan Python – contoh OCR Python
   yang menunjukkan cara memuat gambar untuk OCR dan mengekstrak teks dari struk.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: Cara mengekstrak OCR di Python – Tutorial Langkah demi Langkah
 url: /id/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cara mengekstrak ocr di Python – Panduan Lengkap
 
@@ -203,8 +199,3 @@ Setiap topik ini secara alami menggabungkan kata kunci sekunder kami: *python oc
 Kami baru saja menelusuri contoh **python ocr** lengkap yang menunjukkan **cara mengekstrak ocr** teks dari gambar kwitansi, menyaring simbol kepercayaan rendah, dan menghasilkan hasil bersih. Langkah‑langkahnya sederhana, kodenya mandiri, dan pendekatannya cukup fleksibel untuk disesuaikan dengan proyek yang lebih besar.
 
 Cobalah dengan kwitansi Anda sendiri, sesuaikan ambang kepercayaan, dan kemudian skala ke pemrosesan batch. Jika Anda menemukan keanehan—seperti logo yang pudar atau font yang tidak biasa—ingat tips kasus pinggir di atas. Selamat coding, semoga pipeline OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable – Convertir un PDF numérisé avec Aspose O
 url: /fr/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable – Guide étape par étape  
 
 Vous avez déjà eu besoin de **create searchable PDF** à partir d’une pile de pages numérisées mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème dès que la première numérisation arrive sur leur serveur.  
@@ -47,7 +43,7 @@ Pas de services externes, pas de magie cachée — juste du Python pur et l’AP
 ## Prérequis  
 
 * Python 3.8 ou plus récent.  
-* Package `aspose-ocr` – installer avec `pip install aspose-ocr`.  
+* Package `aspose-ocr` – installer avec `pip install aspose-ocr-python-java`.  
 * Un fichier PDF numérisé (ou un PDF qui ne contient que des images).  
 * Familiarité de base avec le scripting Python.  
 
@@ -235,8 +231,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **cre
 Ensuite, vous voudrez peut‑être explorer les scénarios de **convert image pdf** où la source est une série de JPEG empaquetés dans un PDF, ou approfondir l’OCR spécifique à une langue pour améliorer la précision des documents multilingues. Dans tous les cas, le schéma reste le même : définir les options, exécuter `recognize()`, et enregistrer.  
 
 N’hésitez pas à expérimenter — modifiez la plage de pages, ajustez le DPI, ou branchez un dictionnaire personnalisé. Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation officielle d’Aspose pour les dernières nuances de l’API. Bon OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

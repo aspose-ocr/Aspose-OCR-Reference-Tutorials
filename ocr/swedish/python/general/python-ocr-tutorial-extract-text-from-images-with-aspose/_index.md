@@ -22,10 +22,6 @@ title: 'Python OCR-handledning: Extrahera text från bilder med Aspose'
 url: /sv/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Gör om bilder till redigerbar text
 
 Letar du efter en **python ocr tutorial** som faktiskt fungerar? I den här guiden går vi igenom hur du extraherar text från en bild med Aspose OCR, så att du kan **convert image to text python** stil på bara några rader. Oavsett om källan är en JPEG, en BMP eller en knepig PNG med kyrilliska tecken, förblir stegen desamma.
@@ -46,7 +42,7 @@ Innan vi dyker ner, se till att du har:
 * `aspose-ocr`‑paketet installerat via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Om du använder en virtuell miljö (starkt rekommenderat), aktivera den först. Det håller dina beroenden organiserade och undviker versionskonflikter.
@@ -189,8 +185,3 @@ Vi har gått igenom en **python ocr tutorial** från början till slut: installa
 Vad blir nästa steg? Prova att byta ut Aspose mot ett open‑source‑alternativ som Tesseract för att jämföra noggrannhet, eller kedja OCR‑steget med naturlig språkbehandling (NLTK, spaCy) för att extrahera entiteter från skannade dokument. Himlen är gränsen, och med den här tutorialen i bagaget är du redo att utforska.
 
 Har du frågor eller stöter på en knepig bild? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

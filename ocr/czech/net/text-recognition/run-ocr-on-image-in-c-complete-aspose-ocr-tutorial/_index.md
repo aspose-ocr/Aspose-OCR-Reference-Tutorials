@@ -23,10 +23,6 @@ title: Spusťte OCR na obrázku v C# – Kompletní tutoriál Aspose OCR
 url: /cs/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku v C# – Kompletní tutoriál Aspose OCR
 
 Už jste někdy potřebovali **run OCR on image** soubory, ale nebyli jste si jisti, kde začít? Nejste v tom sami — vývojáři často narazí na tento problém při práci s naskenovanými dokumenty, účtenkami nebo vícejazyčnými značkami. Dobrá zpráva? S Aspose OCR můžete **run OCR on image** soubory během několika řádků a získáte čistý, prohledávatelný text.
@@ -197,8 +193,3 @@ Právě jste se naučili, jak **run OCR on image** soubory pomocí Aspose OCR v 
 Nebojte se experimentovat — vyměňte hindštinu za angličtinu, upravte předzpracování nebo zabalte kód do mikroservisu. Pokud narazíte na problémy, fóra Aspose a oficiální dokumentace jsou výborná místa, kde můžete získat další informace.
 
 Šťastné kódování a ať jsou vaše obrázky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

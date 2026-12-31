@@ -3,7 +3,7 @@ category: general
 date: 2026-02-27
 description: Aspose OCR を Python で使用して OCR エラーを修正し、画像からテキストを抽出する方法を学びましょう。このガイドでは、OCR
   用に画像を読み込み、結果をクリーンアップする方法を示します。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -20,16 +20,6 @@ tags:
 title: OCRエラーの修正方法 – Aspose OCRで画像からテキストを抽出する – ステップバイステップガイド
 url: /ja/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-Quick Answers" section.
-
-Translate bullet headings but keep bold.
-
-Let's do it.
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCRエラーの修正方法 – Aspose OCRで画像からテキスト抽出 – ステップバイステップガイド
 
@@ -58,7 +48,7 @@ Aspose OCRは高速で高精度な認識エンジンと、スペルチェック�
 
 ### Step 1: Install Aspose OCR and the AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -205,13 +195,8 @@ A: Yes. Use `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])`
 
 ![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose OCR 23.12, Aspose OCR AI 23.12  
-**Author:** Aspose
+**最終更新日:** 2026-02-27  
+**テスト環境:** Aspose OCR 23.12, Aspose OCR AI 23.12  
+**作者:** Aspose

@@ -34,10 +34,6 @@ title: Hogyan lehet lekérni a resources útvonalát Java-ban és beállítani a
 url: /hu/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjuk meg a resources path java-t és állítsuk be a letöltési mappát
 
 Ha egy olyan projekthez van szükséged, amely fájlokat tölt le, **get resources path java**-ra, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan konfiguráld a letöltési mappát és tárold a letöltött fájlok helyét anélkül, hogy laza végeket hagynál.
@@ -181,8 +177,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan olvassunk szöveget egy képről Java-ban az Aspose OCR használatával – Teljes útmutató](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Hogyan engedélyezzük az OCR-t Java-ban – Lépésről‑lépésre útmutató](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

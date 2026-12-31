@@ -25,10 +25,6 @@ title: كيفية معالجة ملفات OCR دفعيًا في C# – مثال 
 url: /ar/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعي للملفات في C# – دليل كامل
 
 هل تساءلت يومًا **كيفية تنفيذ OCR دفعي** لمجموعة من ملفات PDF والمسحات الضوئية دون كتابة حلقة منفصلة لكل ملف؟ لست وحدك. يواجه معظم المطورين هذه المشكلة عندما يحتاجون إلى استخراج النص من عشرات الصفحات دفعة واحدة. الخبر السار؟ مع Aspose OCR يمكنك تمرير مجموعة من الملفات إلى محرك واحد ودعه يتولى العمل الشاق.  
@@ -216,8 +212,3 @@ class Program
 - **مكتبات بديلة**: قارن بين Aspose OCR و Tesseract.NET إذا كنت تبحث عن خيار مفتوح المصدر—كلاهما يستطيع **استخراج نص من pdf ممسوح** لكن يختلفان في الترخيص والدقة الجاهزة.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

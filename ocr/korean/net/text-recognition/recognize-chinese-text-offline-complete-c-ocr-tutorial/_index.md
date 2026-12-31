@@ -21,10 +21,6 @@ title: 오프라인에서 중국어 텍스트 인식 – 완전 C# OCR 튜토리
 url: /ko/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 오프라인에서 중국어 텍스트 인식 – 완전한 C# OCR 튜토리얼
 
 스캔한 PNG에서 **중국어 텍스트를 인식**해야 하는데, 앱이 인터넷이 없는 머신에서 실행돼야 한다면? 이런 상황은 혼자가 아닙니다. 많은 기업 환경—예를 들어 에어갭 서버나 현장 장치—에서는 클라우드 서비스에 의존할 수 없습니다.  
@@ -201,8 +197,3 @@ class OfflineExample
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Aspose OCR ロガーの作成 – 完全ステップバイステップガ
 url: /ja/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ロガー Aspose OCR の作成 – 完全ステップバイステップガイド
 
 **create logger Aspose OCR** が必要だったことはありますか？しかし、ロガーが AI パイプラインのどこに位置するのか分からなかったことはありませんか？あなたは一人ではありません。多くの実務プロジェクトでは OCR エンジンが主要な処理を担いますが、適切なロガーがないと貴重な診断情報を得られません。特に **Aspose OCR AI** のスペルチェックポストプロセッサを追加する場合はなおさらです。
@@ -283,8 +279,3 @@ class Program
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

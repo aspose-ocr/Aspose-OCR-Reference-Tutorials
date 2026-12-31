@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **ดึงข้อความจากภาพ** แต่ไม่แน่ใจว่าจะใช้ไลบรารีใด? ในโครงการล่าสุดของฉัน ฉันต้องการวิธีที่เชื่อถือได้ในการดึงบันทึกมือจากไฟล์ JPEG ที่มีสัญญาณรบกวน และ Aspose OCR กลายเป็นตัวเลือกที่ดี ในบทแนะนำนี้คุณจะได้เห็นวิธี **สร้าง OCR engine**, **โหลดภาพสำหรับ OCR**, **ใช้ median filter**, และสุดท้าย **เรียกใช้การจดจำ OCR** เพื่อให้ได้ผลลัพธ์ข้อความที่สะอาด
@@ -192,8 +188,3 @@ The quick brown fox jumps over the lazy dog.
 - ผสานกับ `Tesseract` เพื่อสร้างแนวทางผสมเมื่อ Aspose มีปัญหากับฟอนต์บางประเภท
 
 ทดลองปรับพารามิเตอร์ฟิลเตอร์, แบ่งปันผลลัพธ์ในคอมเมนต์ได้เลย ขอให้เขียนโค้ดสนุกและภาพของคุณอ่านออกได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

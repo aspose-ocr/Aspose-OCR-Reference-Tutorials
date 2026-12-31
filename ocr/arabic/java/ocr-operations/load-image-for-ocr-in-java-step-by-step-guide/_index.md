@@ -24,10 +24,6 @@ title: تحميل صورة للتعرف الضوئي على الأحرف في ج
 url: /ar/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة للتعرف الضوئي على الحروف في جافا – دليل برمجة كامل
 
 هل احتجت يوماً إلى **تحميل صورة للتعرف الضوئي على الحروف** لكن لم تكن متأكدًا من الاستدعاءات التي يجب استخدامها؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما تصل الصورة الأولى ويظهر محرك التعرف الضوئي على الحروف مشوشًا. الخبر السار هو أن الحل بسيط جدًا بمجرد معرفة الخطوات الصحيحة.
@@ -203,8 +199,3 @@ Total: $1,250.00
 في الخطوة التالية، جرّب تجربة صيغ صور مختلفة (TIFF، BMP) أو أضف خطوة ما قبل المعالجة باستخدام OpenCV لتحسين الدقة على المسحات الضوضائية. وإذا كنت مهتمًا بالتعامل مع صفحات متعددة، وسّع الحلقة في `RoiOcrExample` لتكرار فهارس الصفحات.
 
 برمجة سعيدة، ونتمنى أن تكون نتائج التعرف الضوئي واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

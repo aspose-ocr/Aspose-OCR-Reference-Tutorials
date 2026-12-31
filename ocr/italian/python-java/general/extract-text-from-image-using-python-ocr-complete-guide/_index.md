@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Estrai testo da un'immagine con OCR in Python in pochi minuti. Scopri
   l'OCR multilingue per immagini, il rilevamento automatico della lingua e come estrarre
   il testo OCR con precisione.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Estrai il testo da un'immagine usando OCR Python – Guida completa
 url: /it/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Estrai testo da immagine usando Python OCR – Guida completa
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Sentiti libero di sostituire `multilang_page.png` con qualsiasi immagine che contenga testo in altre lingue—grazie al **auto detect language OCR**, lo script ti fornirà comunque un tag lingua sensato e il testo corrispondente.
 
-![Esempio di estrazione di testo da immagine](https://example.com/ocr-sample.png "Estrai testo da immagine")
-
 ## Conclusione
 
 Ora sai esattamente **come estrarre testo OCR** da un'immagine, come abilitare **auto detect language OCR** e come gestire scenari **OCR multilingue per immagini** con un codice minimo. Creando un'istanza del motore OCR, attivando il rilevamento automatico della lingua e chiamando `recognize_image`, puoi estrarre in modo affidabile sia l'identificatore della lingua sia il testo grezzo.
@@ -211,8 +205,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

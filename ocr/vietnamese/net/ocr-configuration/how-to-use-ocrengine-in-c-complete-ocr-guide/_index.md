@@ -51,10 +51,6 @@ title: Cách sử dụng OcrEngine trong C# – Hướng dẫn OCR toàn diện
 url: /vi/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OcrEngine trong C# – Hướng Dẫn OCR Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OcrEngine** khi cần trích xuất văn bản từ một PDF đã quét hoặc một tệp TIFF đa trang chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi tự động hoá việc số hoá tài liệu. Tin tốt là chỉ với vài dòng C# bạn có thể khởi tạo một engine OCR, chỉ định nó tới một tệp, và nhận lại văn bản của mọi trang trong chớp mắt.
@@ -312,14 +308,8 @@ Có ý tưởng nào bạn muốn thử—như xử lý ghi chú viết tay ho�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

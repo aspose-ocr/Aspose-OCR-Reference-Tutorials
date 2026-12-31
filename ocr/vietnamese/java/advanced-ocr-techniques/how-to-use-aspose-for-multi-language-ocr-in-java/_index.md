@@ -50,10 +50,6 @@ title: Cách trích xuất văn bản từ hình ảnh bằng Aspose OCR trong J
 url: /vi/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ hình ảnh bằng Aspose OCR trong Java
 
 Nếu bạn cần **trích xuất văn bản từ hình ảnh** chứa hỗn hợp các ký tự tiếng Anh, tiếng Ukraina và tiếng Ả Rập, Aspose OCR giúp thực hiện một cách đơn giản. Trong hướng dẫn này, bạn sẽ thấy một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy cách **tải hình ảnh cho OCR**, bật *OCR đa ngôn ngữ*, và cuối cùng **chạy OCR trên hình ảnh** để lấy văn bản sạch, dễ đọc. Các bước được giải thích bằng ngôn ngữ đơn giản, để bạn hiểu cả *cái gì* cần làm và *tại sao* nó quan trọng.
@@ -287,20 +283,12 @@ Hãy thoải mái thử nghiệm, phá vỡ và sau đó sửa lại—đó là 
 
 [cách sử dụng aspose OCR screenshot](/images/aspose-ocr-demo.png)
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose OCR 24.11 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-24  
+**Kiểm tra với:** Aspose OCR 24.11 for Java  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Hướng dẫn tải hình ảnh cho OCR trong Java từng bước](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Hướng dẫn phát hiện ngôn ngữ tự động trong OCR Java từng bước](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Cách bật GPU cho OCR trong Java để trích xuất văn bản từ hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: Jak používat AsposeAI k zpracování výsledků OCR s automatickým stažením
   modelu a vlastním postprocesorem. Naučte se každý krok s kompletním kódem.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -34,10 +34,6 @@ tags:
 title: Jak použít AsposeAI pro post‑zpracování OCR v Pythonu
 url: /cs/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak používat AsposeAI pro post‑zpracování OCR v Pythonu
 
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak spustit OCR s Aspose AI – krok‑za‑krokem průvodce](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [Jak opravit výsledky OCR pomocí Aspose OCR a Hugging Face – krok‑za‑krokem](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Jak uvolnit OCR prostředky v Pythonu – krok‑za‑krokem průvodce](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

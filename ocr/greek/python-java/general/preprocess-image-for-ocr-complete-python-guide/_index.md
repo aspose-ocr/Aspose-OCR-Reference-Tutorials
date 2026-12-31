@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Προεπεξεργασία εικόνας για OCR με Python ώστε να αυξήσετε την ακρίβεια.
   Μάθετε μια πλήρη αλυσίδα προεπεξεργασίας εικόνας, βελτιώστε τα αποτελέσματα του
   OCR και εξάγετε κείμενο από κυριλλικές εικόνες.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: Προεπεξεργασία εικόνας για OCR – Πλήρης οδηγός Python
 url: /el/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Προεπεξεργασία Εικόνας για OCR – Πλήρης Οδηγός Python
 
@@ -286,8 +282,3 @@ def batch_extract(folder: str):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

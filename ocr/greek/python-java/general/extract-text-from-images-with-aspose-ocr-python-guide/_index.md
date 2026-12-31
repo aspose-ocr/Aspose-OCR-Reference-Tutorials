@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνες με το Aspose OC
 url: /el/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνες με Aspose OCR – Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνες** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε ο μόνος—οι προγραμματιστές αντιμετωπίζουν συνεχώς το πρόβλημα του να μετατρέπουν σαρωμένα PDF, θορυβώδεις στιγμιότυπα οθόνης ή φωτογραφημένα αποδείξεις σε αναζητήσιμες, επεξεργάσιμες συμβολοσειρές.  
@@ -69,7 +65,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Η Aspose διανέμει τη μηχανή OCR μέσω PyPI, έτσι μια εντολή `pip` κάνει τη δουλειά:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Συμβουλή:** Καθορίστε την έκδοση (π.χ., `aspose-ocr==22.12`) για να αποφύγετε απρόσμενες αλλαγές που σπάζουν τη λειτουργία αργότερα.
@@ -259,8 +255,3 @@ python batch_ocr.py
 Έτοιμοι για το επόμενο βήμα; Σκεφτείτε να συνδυάσετε αυτή τη ροή OCR με έναν συγχωνευτή PDF για να δημιουργήσετε αναζητήσιμα PDF, ή να το ενσωματώσετε σε ένα trigger αποθήκευσης στο cloud ώστε κάθε ανεβασμένη σάρωση να επεξεργάζεται άμεσα. Ο ουρανός είναι το όριο, και τώρα έχετε μια σταθερή βάση για να χτίσετε.
 
 Έχετε ερωτήσεις ή ιδέες για βελτίωση; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

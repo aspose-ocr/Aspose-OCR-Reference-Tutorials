@@ -23,10 +23,6 @@ title: 'Tutorial OCR C#: Ekstrak Teks dari Gambar JPG'
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# OCR – Mengubah Gambar menjadi Teks yang Dapat Diedit
 
 Pernah membutuhkan **tutorial c# OCR** untuk proof‑of‑concept cepat, tapi tidak tahu harus mulai dari mana? Anda bukan satu‑satunya. Baik Anda membangun pemindai struk, arsip dokumen, atau sekadar bermain dengan konversi gambar‑ke‑teks, kemampuan *mengekstrak teks dari file gambar* adalah keterampilan berguna bagi setiap pengembang .NET.
@@ -176,8 +172,3 @@ Semua yang disajikan di sini berdiri sendiri; Anda dapat menyalin potongan kode,
 - Gabungkan output OCR dengan **Natural Language Processing** untuk menandai dokumen secara otomatis atau mengisi basis data.
 
 Punya pertanyaan tentang skenario tertentu, atau ingin berbagi bagaimana Anda menyesuaikan pipeline? Tinggalkan komentar di bawah—senang membantu Anda memaksimalkan *tutorial c# OCR* Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

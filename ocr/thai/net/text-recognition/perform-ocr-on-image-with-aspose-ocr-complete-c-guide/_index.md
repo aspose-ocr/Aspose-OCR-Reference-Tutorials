@@ -30,10 +30,6 @@ title: ทำ OCR บนภาพด้วย Aspose.OCR – คู่มือ 
 url: /th/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Aspose.OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าการ **perform OCR on image** ไฟล์ทำอย่างไรโดยไม่ต้องเสียเวลาหาไลบรารีที่เหมาะสม? จากประสบการณ์ของผม, Aspose.OCR ทำให้กระบวนการทั้งหมดรู้สึกง่ายเหมือนเดินในสวนสาธารณะ, โดยเฉพาะเมื่อคุณต้อง **extract text from png** ไฟล์ที่เขียนด้วยอักษร Cyrillic.  
@@ -41,8 +37,6 @@ url: /th/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 ในบทเรียนนี้เราจะเดินผ่านตัวอย่างจากโลกจริงที่ไม่เพียงแต่ **convert image to text** แต่ยังแสดงให้คุณเห็นวิธี **recognize text from png** และ **read Russian text** อย่างเชื่อถือได้. เมื่อจบคุณจะมีแอปคอนโซลที่พร้อมรันซึ่งพิมพ์ผลลัพธ์ OCR ตรงไปยังคอนโซล.
 
 ---
-
-![แผนผังการทำ OCR บนรูปภาพ](image-placeholder.png "แผนผังการทำ OCR บนรูปภาพ")
 
 ## ทำ OCR บนรูปภาพ – การดำเนินการแบบขั้นตอน
 
@@ -189,8 +183,3 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 - [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [จดจำข้อความจากรูปภาพด้วย Aspose OCR สำหรับหลายภาษา](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

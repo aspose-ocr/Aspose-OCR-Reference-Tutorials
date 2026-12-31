@@ -22,10 +22,6 @@ title: Java에서 OCR 사용 방법 – 완전한 단계별 가이드
 url: /ko/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – 완전 단계별 가이드
 
 흔들리는 스크린샷에 **how to use OCR**을 적용해야 했던 적이 있나요? 그리고 출력이 엉망진창처럼 보인 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 영수증 스캔, 양식 디지털화, 혹은 밈에서 텍스트를 추출하는 실제 애플리케이션에서는 신뢰할 수 있는 결과를 얻기 위해 몇 가지 간단한 설정이 핵심입니다.
@@ -197,8 +193,3 @@ public class OcrDemo {
 OCR, 이미지 전처리, 혹은 Java 통합에 대해 더 궁금한 점이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![OCR 사용 예시](/images/ocr-demo.png "how to use OCR – 전처리와 결과를 보여주는 Java 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR Java ile Görüntüyü Metne Dönüştür – Adım Adım Rehb
 url: /tr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görseli Metne Dönüştürme Aspose OCR Java – Tam Kılavuz
 
 Görseli **metne dönüştürmek** gerektiğinde sonuçların karışık bir karmaşa gibi göründüğü zamanlar oldu mu? Tek başınıza değilsiniz—birçok geliştirici, OCR çıktısında yazım hataları, eksik karakterler veya tamamen anlamsız şeyler olduğunda aynı duvara çarpıyor.  
@@ -245,10 +241,3 @@ Daha derine inmek ister misiniz? Şunları deneyin:
 - Çıktıyı Elasticsearch gibi bir arama indeksine entegre ederek hızlı belge getirme  
 
 Herhangi bir sorunla karşılaşırsanız veya genişletme fikirleriniz varsa, aşağıya yorum bırakın. Kodlamaktan keyif alın ve resimleri aranabilir metne dönüştürmenin tadını çıkarın! 
-
-![convert image to text example](image-placeholder.png "convert image to text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

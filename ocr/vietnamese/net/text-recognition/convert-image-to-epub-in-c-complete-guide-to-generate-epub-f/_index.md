@@ -24,10 +24,6 @@ title: Chuyển Đổi Hình Ảnh Sang ePub trong C# – Hướng Dẫn Toàn D
 url: /vi/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh sang ePub trong C# – Hướng Dẫn Toàn Diện để Tạo File ePub
 
 Bạn đã bao giờ cần **convert image to ePub** nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn khi họ có các trang sách đã quét (thường là file TIF) và muốn một file ePub gọn gàng cho các thiết bị đọc điện tử.  
@@ -44,8 +40,6 @@ Trong tutorial này, chúng tôi sẽ hướng dẫn một giải pháp thực t
 Không cần công cụ bên ngoài, không cần sao chép‑dán thủ công, chỉ vài dòng C#.
 
 > **Mẹo:** Giữ mỗi hình ảnh dưới 5 MB; Aspose OCR có thể xử lý các file lớn hơn, nhưng việc sử dụng bộ nhớ sẽ tăng nhanh.
-
-![Sơ đồ quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR](https://example.com/workflow.png "Quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR")
 
 *Văn bản thay thế: Quy trình chuyển đổi hình ảnh sang ePub bằng Aspose OCR*
 
@@ -208,8 +202,3 @@ Bây giờ bạn đã có một công thức vững chắc, sẵn sàng cho môi
 Tiếp theo, bạn có thể muốn khám phá **thêm ảnh bìa**, **định dạng ePub bằng CSS**, hoặc **xử lý hàng loạt một cuốn sách đã quét**. Tất cả các mở rộng này dựa trên cùng các bước cốt lõi mà chúng ta vừa đề cập.
 
 Có câu hỏi về một trường hợp đặc biệt nào không? Hãy để lại bình luận, và chúc bạn xuất bản e‑book vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

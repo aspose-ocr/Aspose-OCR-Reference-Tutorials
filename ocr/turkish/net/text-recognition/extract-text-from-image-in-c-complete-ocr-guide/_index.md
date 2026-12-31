@@ -26,10 +26,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam OCR Rehberi
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Tam OCR Rehberi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama devasa bir TIFF dosyasını sorunsuz işleyebilecek kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—örneğin fatura dijitalleştirme ya da taranmış kitapların arşivlenmesi—OCR için görüntüyü yükleyip TIFF'ten metin tanıma yeteneği, projenin başarısını belirleyen bir özellik haline geliyor.
@@ -46,8 +42,6 @@ Bu rehberde, Aspose OCR for .NET kullanarak tam olarak bunu yapan uygulamalı 
 - (İsteğe bağlı) CUDA 11+ destekleyen bir GPU – eğer yoksa, kütüphane otomatik olarak CPU moduna geçecektir.
 
 Hepsi bu. Hadi başlayalım.
-
-![C#'ta Aspose OCR kullanarak görüntüden metin çıkarma](image-placeholder.png "C#'ta Aspose OCR kullanarak görüntüden metin çıkarma")
 
 ## Adım 1: Görüntüden Metin Çıkarma – OCR Motorunu Başlatma
 
@@ -177,8 +171,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Artık Aspose OCR kullanarak C# içinde **görüntüden metin çıkarma** dosyalarını tamamen uçtan uca işleyen bir örneğe sahipsiniz. Görüntüyü OCR için yükleyip, TIFF'ten metin tanıma motorunu çalıştırarak ve GPU vs. CPU senaryolarını yöneterek, bu öğretici size fatura, pasaport ya da herhangi bir taranmış belge için üretime hazır bir temel sunuyor.
 
 Sırada ne var? TIFF'i çok sayfalı bir PDF ile değiştirin, özel dil paketleriyle deney yapın ya da çıktıyı otomatik veri çıkarımı için bir doğal dil işleme hattına yönlendirin. Hayal gücünüz sınırsız—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

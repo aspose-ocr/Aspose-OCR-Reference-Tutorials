@@ -65,10 +65,6 @@ title: Utwórz procesor sprawdzania pisowni z Aspose OCR AI – pełny przewodni
 url: /pl/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz procesor sprawdzania pisowni z Aspose OCR AI – Pełny przewodnik
 
 Kiedykolwiek potrzebowałeś **utworzyć procesor sprawdzania pisowni** dla swojego potoku OCR, ale nie wiedziałeś od czego zacząć? Nie jesteś jedyny. W wielu projektach automatyzacji dokumentów surowe wyniki OCR są pełne literówek, a ręczne ich poprawianie podważa sens automatyzacji.
@@ -300,8 +296,6 @@ This is an example
 
 Jeśli model musiał zostać pobrany, zobaczysz krótką linię logu, taką jak:
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -309,8 +303,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

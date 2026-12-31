@@ -48,10 +48,6 @@ title: GPU kullanarak OCR Java'da tiff dosyasından metin çıkarma
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU kullanarak OCR Java'da tiff dosyasından metin çıkarma
 
 tiff dosyasından **metin çıkarmak** istiyorsanız, Aspose OCR for Java'da GPU hızlandırmasını etkinleştirmek en hızlı yoldur. İlk 100 kelimede GPU'nun neden önemli olduğunu açıklayacağız, ardından bir TIFF dosyasını yükleme, GPU'yu etkinleştirme, isteğe bağlı olarak belirli bir cihaz seçme, OCR çalıştırma ve sonunda çıkarılan metni okuma adımlarını göstereceğiz. Sonunda sadece birkaç satır kodla TIFF'i metne dönüştürebileceksiniz.
@@ -229,11 +225,3 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Kodlaman�
 - [Java OCR için GPU'yu Etkinleştirme Adım Adım Kılavuzu](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Aspose OCR ile Görüntüden Metin Tanıma Tam Java Kılavuzu](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Java'da Görüntü OCR Ön İşleme ile Doğruluğu Artırma ve Metin Çıkarma](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

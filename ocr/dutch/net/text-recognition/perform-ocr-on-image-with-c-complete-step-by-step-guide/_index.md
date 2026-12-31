@@ -52,10 +52,6 @@ title: Voer OCR uit op een afbeelding met C# – Complete stap‑voor‑stap gid
 url: /nl/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met C# – Complete stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je **OCR op afbeelding** kunt uitvoeren zonder te worstelen met zware GUI's? Je bent niet de enige. Of je nu bonnen digitaliseert, gegevens uit gescande formulieren haalt, of gewoon een PNG wilt omzetten naar doorzoekbare tekst, een paar regels C# kunnen de klus klaren.
@@ -235,8 +231,3 @@ Heb je vragen over het verwerken van multi‑page TIFF's, of wil je weten hoe je
 - [Afbeeldingstekst extraheren met C# en taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe tekst uit afbeelding extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Tekst uit afbeelding extraheren – Regel herkennen met Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

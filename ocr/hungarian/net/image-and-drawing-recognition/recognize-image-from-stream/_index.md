@@ -70,10 +70,6 @@ url: /hu/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk képről szövegre konverziót adatfolyamból az Aspose OCR segítségével
 
 Ebben az útmutatóban megtanulja, hogyan alakítsa át a nyers képadatfolyamot kereshető, szerkeszthető szöveggé a **Aspose.OCR for .NET** használatával. Akár dokumentumfeldolgozó csővezetéket épít, adatbevitel automatizálásán dolgozik, vagy csak kísérletezik az OCR-rel, az alábbi lépések egy PNG adatfolyamból tiszta karakterláncra vezetnek néhány C# sorban.
@@ -190,14 +186,8 @@ Most már elsajátította a **képről szövegre konverziót** adatfolyamból az
 **Tesztelve ezzel:** Aspose.OCR 24.12 for .NET  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL-ből](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan OCR-eljünk képet – OCR végrehajtása képen OCR Képfelismerésben](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Szöveg kinyerése képből – OCR optimalizálás az Aspose.OCR for .NET segítségével](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

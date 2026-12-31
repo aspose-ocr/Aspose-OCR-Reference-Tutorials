@@ -22,10 +22,6 @@ title: 在 C# 中將 OCR 圖像轉換為 JSON – 完整逐步指南
 url: /zh-hant/net/text-recognition/ocr-image-to-json-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 OCR 圖像轉 JSON – 完整逐步指南
 
 是否曾經需要 **ocr image to json**，卻不確定該選擇哪個函式庫或如何取得格式良好的結果？你並不孤單。在許多實務應用中——收據掃描、身分驗證或簡單的文件歸檔——你會想從圖像中擷取文字，並得到一個乾淨的 JSON 負載，供下游服務使用。
@@ -219,8 +215,3 @@ class Program
 未來你可以探索 **extract text from image** 的其他檔案類型（PDF、多頁 TIFF），嘗試不同語言，或將 JSON 匯入 NoSQL 資料庫進行分析。只要妥善處理錯誤、留意授權問題，即可讓 OCR 流程穩定擴展。
 
 祝開發順利，願你的 OCR 管線永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

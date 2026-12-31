@@ -23,10 +23,6 @@ title: C#'ta Aranabilir PDF Oluştur – TIFF'i PDF'ye Dönüştür
 url: /tr/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Aranabilir PDF Oluşturma – TIFF'i PDF'e Dönüştürme
 
 Tarayıcıdan taranmış bir belgeden **aranabilir PDF oluşturma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Birçok ofis‑otomasyon projesinde gereksinim, çok sayfalı bir TIFF'i arama, kopyalama ve indeksleme yapabileceğiniz bir PDF'e dönüştürmektir.  
@@ -52,8 +48,6 @@ Harici hizmetler, karmaşık komut satırı araçları yok—herhangi bir .NET k
 - Bilinen bir klasöre yerleştirilmiş çok sayfalı bir TIFF dosyası (`multi_page.tif`).  
 
 Hepsi bu. Ek bir yapılandırma gerekmez.
-
-![Aranabilir PDF örneği](https://example.com/create-searchable-pdf.png){: .align-center alt="Aranabilir PDF örneği"}
 
 ## Adım 1 – OCR Motorunu Başlatma (ocr engine c#)
 
@@ -199,8 +193,3 @@ class SearchablePdfDemo
 Denemeler yapmaktan çekinmeyin—giriş formatını değiştirin, farklı OCR dilleri deneyin ya da PDF'i bir belge yönetim sistemine yönlendirin. **convert tiff to pdf** ve **write pdf to file** konularında programatik olarak ne kadar çok şey yapabileceğinizi gördükçe sınırlarınız genişleyecek.
 
 Kodlamanın tadını çıkarın, PDF'leriniz her zaman aranabilir olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

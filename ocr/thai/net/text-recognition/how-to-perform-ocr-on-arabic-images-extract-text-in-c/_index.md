@@ -23,10 +23,6 @@ title: วิธีทำ OCR บนภาพอาหรับ – ดึงข
 url: /th/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนภาพภาษาอารบิก – ดึงข้อความใน C#
 
 เคยสงสัย **วิธีทำ OCR** บนภาพภาษาอารบิกโดยไม่ต้องบิดผมไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อจำเป็นต้องอ่านข้อความในภาพที่เขียนด้วยสคริปต์จากขวาไปซ้าย  
@@ -221,8 +217,3 @@ dotnet run --project ArabicOcrDemo.csproj
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสลับภาษาเป็นอังกฤษ, ป้อน PDF, หรือรวมผลลัพธ์กับ API แปลภาษา คุณอาจสำรวจการ **ดึงข้อความ jpg** แบบขนานโดยใช้ `Parallel.ForEach` สำหรับชุดข้อมูลขนาดมหาศาล  
 
 มีคำถามเกี่ยวกับกรณีขอบ, การปรับประสิทธิภาพ, หรือไลบรารีทางเลือก? แสดงความคิดเห็นด้านล่าง—ขอให้เขียนโค้ดอย่างสนุก!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

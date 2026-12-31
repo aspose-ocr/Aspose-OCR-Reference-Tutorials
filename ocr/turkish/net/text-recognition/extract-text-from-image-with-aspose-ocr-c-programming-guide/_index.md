@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – C# Programlama Rehberi
 url: /tr/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Aspose OCR ile – C# Programlama Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi kütüphanenin Kiril karakterlerini sorunsuz bir şekilde işleyeceğinden emin değildiniz? Yalnız değilsiniz. Birçok projede—fatura tarama, pasaport doğrulama veya hızlı not alma—bir resimden güvenilir metin elde etmek çok önemlidir.  
@@ -190,8 +186,3 @@ Aspose OCR ile **görüntüden metin çıkarma** nasıl yapılır gösterdik; 
 Kendi ekran görüntülerinizde deneyin, dil paketini Arapça ya da Çince ile değiştirin ve aynı desenin dünya çapında nasıl çalıştığını görün. Mutlu kodlamalar, ve OCR sonuçlarınız her zaman kristal gibi berrak olsun! 
 
 ![Görüntüden metin çıkarma örneği](extract-text-from-image.png "Görüntüden metin çıkarma örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

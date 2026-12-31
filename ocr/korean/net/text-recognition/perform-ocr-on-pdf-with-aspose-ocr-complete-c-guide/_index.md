@@ -51,10 +51,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -65,10 +64,6 @@ tags:
 title: Aspose.OCR를 사용하여 PDF에서 OCR 수행 – 완전한 C# 가이드
 url: /ko/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF에서 Aspose.OCR을 사용한 OCR 수행 – 완전한 C# 가이드
 
@@ -167,8 +162,6 @@ Console.WriteLine("Searchable PDF created.");
 `Binary` 속성은 원시 PDF 바이트를 보유합니다. API를 구축 중이라면 웹 응답 스트림으로 직접 전달할 수도 있습니다.
 
 ---
-
-![Diagram showing the OCR conversion flow to create searchable PDF](https://example.com/ocr-flow.png "Perform OCR on PDF flow diagram")
 
 *이미지 대체 텍스트: 스캔된 PDF가 검색 가능한 PDF로 변환되는 과정을 보여주는 OCR 변환 흐름도.*
 
@@ -296,8 +289,3 @@ A: 정확도는 원본 품질에 좌우됩니다. 깨끗하고 고해상도(>300
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

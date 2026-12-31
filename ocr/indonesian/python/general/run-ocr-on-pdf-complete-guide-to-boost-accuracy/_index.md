@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Pelajari cara menjalankan OCR pada PDF dan meningkatkan akurasi OCR menggunakan
   model Hugging Face. Penyiapan langkah demi langkah, memuat PDF untuk OCR, dan mengonfigurasi
   model Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -43,10 +43,6 @@ tags:
 title: Jalankan OCR pada PDF – Panduan Lengkap untuk Meningkatkan Akurasi
 url: /id/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jalankan OCR pada PDF – Panduan Lengkap untuk Meningkatkan Akurasi
 
@@ -190,7 +186,7 @@ Perhatikan bagaimana versi yang ditingkatkan AI memperbaiki kesalahan huruf nol 
 
 ## Opsional: Memvisualisasikan Proses
 
-Di bawah ini diagram sederhana yang menggambarkan alur. Teks alt berisi kata kunci utama untuk memenuhi SEO.
+Di bawah ini diagram sederhana yang menggambarkan alur.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

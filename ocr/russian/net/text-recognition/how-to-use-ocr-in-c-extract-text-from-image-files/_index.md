@@ -24,10 +24,6 @@ title: Как использовать OCR в C# — извлекать текс
 url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать OCR в C# – Извлечение текста из файлов изображений
 
 Когда‑нибудь задавались вопросом **how to use OCR**, как извлечь текст из отсканированного чека или сфотографированного документа? Вы не одиноки — разработчики постоянно спрашивают: «Могу ли я прочитать текст из JPG, не отправляя его в облачный сервис?»
@@ -203,8 +199,3 @@ class Program
 Если у вас есть вопросы о производительности, поддержке языков или обработке ошибок, оставляйте комментарий ниже. Приятного кодинга и удачного превращения картинок в обычный текст!  
 
 ![диаграмма использования OCR](ocr-process.png "Диаграмма, показывающая процесс OCR от загрузки изображения до извлечения текста")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

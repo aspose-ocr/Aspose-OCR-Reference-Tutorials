@@ -25,10 +25,6 @@ title: ओसीआर मल्टी पेज पीडीएफ – C# Aspos
 url: /hi/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr मल्टी पेज pdf – C# Aspose OCR के साथ HTML में कन्वर्ट करें
 
 क्या आपको कभी **ocr multi page pdf** फ़ाइलों की ज़रूरत पड़ी है लेकिन मूल लेआउट को बनाए रखने के बारे में निश्चित नहीं थे? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब वे PDF से टेक्स्ट निकालते हैं जबकि कॉलम, टेबल और इमेजेज़ को संरक्षित रखते हैं।  
@@ -203,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## विज़ुअल ओवरव्यू
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![ocr multi page pdf conversion flow diagram](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf conversion flow")
 
 *डायग्राम दिखाता है: PDF लोड करें → HTML आउटपुट सेट करें → Recognize → प्रति‑पेज HTML सेव करें.*
@@ -231,8 +225,3 @@ Chrome में किसी भी फ़ाइल को खोलने प�
 अब आपके पास Aspose OCR का उपयोग करके C# में **ocr multi page pdf** फ़ाइलों, **convert pdf to html**, और **extract text from pdf** के लिए एक पूर्ण, प्रोडक्शन‑रेडी समाधान है। यह तरीका पासवर्ड‑प्रोटेक्टेड डॉक्यूमेंट्स, बड़े बैचेज़ को संभालता है, और वेब APIs में भी सहजता से इंटीग्रेट हो जाता है, जिससे आपको किसी भी डॉक्यूमेंट‑प्रोसेसिंग पाइपलाइन के लिए एक लचीला आधार मिलता है।
 
 अगला क्या? अनावश्यक CSS को हटाने वाला पोस्ट‑प्रोसेसिंग स्टेप जोड़ें, या HTML को सर्च इंजन इंडेक्सर में फ़ीड करें। आप इसके साथ प्रयोग भी कर सकते हैं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

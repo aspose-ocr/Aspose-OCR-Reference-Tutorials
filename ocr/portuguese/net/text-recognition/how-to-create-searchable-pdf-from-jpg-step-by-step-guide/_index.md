@@ -25,10 +25,6 @@ title: Como Criar PDF Pesquisável a partir de JPG – Guia Passo a Passo
 url: /pt/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar PDF Pesquisável a partir de JPG – Tutorial Completo em C#
 
 Já se perguntou **como criar pdf pesquisável** a partir de uma foto de um documento? Você não está sozinho—desenvolvedores precisam constantemente transformar imagens escaneadas em PDFs pesquisáveis por texto sem esforço. Neste guia mostraremos exatamente isso, além dos benefícios adicionais de aprender a **convert jpg to pdf with ocr**, **create pdf from scanned image**, e **generate pdf from ocr** usando Aspose.OCR.
@@ -175,8 +171,3 @@ Sinta-se à vontade para adaptar o código ao seu fluxo de trabalho—talvez sub
 ---
 
 *Feliz codificação! Se encontrar algum problema, deixe um comentário abaixo e eu ajudarei a solucionar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

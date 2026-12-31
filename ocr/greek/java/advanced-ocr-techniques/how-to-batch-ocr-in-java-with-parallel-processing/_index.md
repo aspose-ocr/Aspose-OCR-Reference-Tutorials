@@ -25,10 +25,6 @@ title: Πώς να κάνετε ομαδική OCR σε Java με παράλλη
 url: /el/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε Java – Ένας Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** όταν έχετε δεκάδες PNG στιγμιότυπα που σας κοιτάζουν; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα μόλις η επίδειξη με μία εικόνα λειτουργεί και το πραγματικό φορτίο εργασίας — εκατοντάδες αρχεία — αρχίζει να κατακλύζει την CPU.  
@@ -236,8 +232,3 @@ public class ParallelOcrDemo {
 ---
 
 ![Διάγραμμα που δείχνει τη ροή παράλληλου OCR – πώς να κάνετε batch OCR σε πολλαπλούς πυρήνες CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Python으로 이미지 OCR 수행 – 완전 가이드
 url: /ko/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with Python – Complete Guide
 
 이미지 파일에 **OCR을 수행**해야 하는데 파이썬에서 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 영수증을 디지털화하거나, 잡음이 많은 설문지에서 데이터를 추출하거나, 스캔한 PDF를 검색 가능한 텍스트로 변환하는 등, 스캔된 양식에서 텍스트를 추출하는 작업은 많은 개발자에게 일상적인 고통 포인트입니다.
@@ -213,17 +209,9 @@ if __name__ == "__main__":
 
 ![Perform OCR on image example](example.png "Perform OCR on image")
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여, 추가적인 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

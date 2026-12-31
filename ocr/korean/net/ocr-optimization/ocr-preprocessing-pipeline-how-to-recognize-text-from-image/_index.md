@@ -22,10 +22,6 @@ title: OCR 전처리 파이프라인 – C#에서 이미지의 텍스트 인식 
 url: /ko/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr 전처리 파이프라인 – 완전한 C# 가이드
 
 이미지 파일에서 **이미지에서 텍스트 인식**하는 것이 비스듬하거나, 잡음이 많거나, 그냥 읽기 어려운 경우가 있나요? 혼자가 아닙니다. 많은 실제 프로젝트에서 스캐너나 휴대폰 카메라로 얻은 원본 사진은 OCR 엔진이 작업을 수행하기 전에 약간의 관리가 필요합니다.  
@@ -217,8 +213,3 @@ class PreprocessExample
 ---
 
 ![ocr 전처리 파이프라인 다이어그램: 이미지 로드 → 스마트 교정 → 노이즈 감소 → OCR → 텍스트 출력](ocr-preprocessing-pipeline.png "ocr 전처리 파이프라인 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

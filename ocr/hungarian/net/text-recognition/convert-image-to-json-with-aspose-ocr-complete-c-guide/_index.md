@@ -24,10 +24,6 @@ title: Kép konvertálása JSON-re az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép JSON formátumba konvertálása Aspose OCR-rel – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **képet JSON-né konvertálni** anélkül, hogy saját elemzőt írnál? Nem vagy egyedül. Számos fejlesztőnek kell szöveget kinyernie a képekből, majd azt közvetlenül olyan downstream szolgáltatásokba továbbítania, amelyek JSON terhelést várnak. A jó hír? Az Aspose OCR-rel mindezt csak néhány C# sorral megteheted.
@@ -42,8 +38,6 @@ Ebben az útmutatóban végigvezetünk a teljes folyamaton: a képek OCR-hez tö
 - Kedvenc IDE‑d – Visual Studio, Rider, vagy akár VS Code is megfelel  
 
 További könyvtárak nem szükségesek; az Aspose a nehéz munkát a háttérben végzi.
-
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
 
 ## 1. lépés – Aspose OCR telepítése és hivatkozása
 
@@ -228,8 +222,3 @@ A következő lépések lehetnek:
 - Az OCR kimenet kombinálása egy fordítási API‑val többnyelvű csővezetékek építéséhez.
 
 Nyugodtan kísérletezz—cseréld le a bemeneti formátumot, finomítsd a nyelvi beállításokat, vagy irányítsd a JSON‑t közvetlenül a saját adat‑tavakba. Ha elakadsz, hagyj egy megjegyzést alább, és együtt megoldjuk a problémát. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

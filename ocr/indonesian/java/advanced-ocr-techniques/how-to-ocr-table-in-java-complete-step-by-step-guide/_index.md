@@ -57,10 +57,6 @@ title: Cara OCR Tabel di Java – Panduan Lengkap Langkah demi Langkah
 url: /id/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara melakukan ocr tabel di Java – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **how to ocr table** dari dokumen yang dipindai tanpa harus memuat seluruh halaman ke memori? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemrosesan faktur atau migrasi data dari PDF lama—hanya wilayah tabel yang penting, dan sisanya hanya noise.  
@@ -238,7 +234,6 @@ Selamat coding, dan jangan ragu untuk mengirim pertanyaan atau cerita sukses And
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -246,8 +241,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengenali Persegi Panjang Halaman untuk Pengenalan Teks OCR di Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Mengenali Gambar Teks dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

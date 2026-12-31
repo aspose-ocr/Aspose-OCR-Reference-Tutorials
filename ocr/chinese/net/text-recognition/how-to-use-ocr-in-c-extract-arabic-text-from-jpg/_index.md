@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 OCR – 从 JPG 中提取阿拉伯文文本
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 从 JPG 中提取阿拉伯文文本
 
 有没有想过 **如何使用 OCR**，当你手头有一张存放在硬盘上的阿拉伯文字图片时？你并不是唯一的遇到这种情况的人。许多开发者都会碰到同样的难题：他们有一张 JPEG，需要获取其中的文字，却不想从头手写神经网络。
@@ -182,8 +178,3 @@ class Program
 ### TL;DR
 
 你现在已经了解 **如何在 C# 中使用 OCR** 来 **从 JPEG 中提取阿拉伯文文本**，即 **从图像识别文本** 并 **将 JPG 转换为文本**。上面的完整可运行示例演示了从安装 NuGet 包到打印最终字符串的每一步。拿一张示例图片，粘贴代码，观看魔法发生——无需外部服务。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Como habilitar GPU em um mecanismo OCR Python com aceleração por GPU.
   Aprenda a converter digitalizações em texto e extrair texto de digitalizações de
   forma eficiente.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: Como habilitar GPU para o motor OCR Python – Guia completo
 url: /pt/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como habilitar GPU para o mecanismo OCR Python – Guia completo
 
@@ -243,8 +239,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Extrair texto de imagem com Aspose OCR – Guia passo a passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair imagens de texto – Conceitos básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Converter imagem em texto – Executar OCR em imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

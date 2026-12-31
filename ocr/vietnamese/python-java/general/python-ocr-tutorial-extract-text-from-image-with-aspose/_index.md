@@ -22,10 +22,6 @@ title: Hướng dẫn OCR bằng Python – Trích xuất văn bản từ hình 
 url: /vi/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn OCR Python – Trích xuất Văn bản từ Hình ảnh với Aspose
 
 Bạn đã bao giờ tự hỏi làm sao để lấy văn bản ra từ một hoá đơn mờ hoặc một mẫu quét mà không phải tốn hàng giờ viết các biểu thức chính quy tùy chỉnh? Bạn không đơn độc. Trong **python ocr tutorial** này, chúng ta sẽ đi qua các bước tải ảnh để OCR, thực hiện OCR trong Python, và cuối cùng nhận dạng văn bản từ các tệp hoá đơn bằng thư viện Aspose OCR.  
@@ -35,7 +31,7 @@ Khi hoàn thành hướng dẫn này, bạn sẽ có một script sẵn sàng ch
 ## Những gì bạn cần
 
 - Python 3.8 hoặc mới hơn (code sử dụng type hints, vì vậy phiên bản interpreter mới nhất là tốt nhất)
-- Gói `asposeocrjava` được cài đặt qua `pip install aspose-ocr`
+- Gói `asposeocrjava` được cài đặt qua `pip install aspose-ocr-python-java`
 - Một ảnh mẫu — ví dụ `receipt_noisy.jpg` chứa một hoá đơn cửa hàng điển hình
 - (Tùy chọn) Môi trường ảo để quản lý các phụ thuộc một cách gọn gàng
 
@@ -47,7 +43,7 @@ Nếu bạn đã có đầy đủ các mục trên, chúng ta có thể ngay l�
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -168,7 +164,7 @@ Dưới đây là script đầy đủ kết nối mọi thành phần. Sao chép
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -205,8 +201,6 @@ if __name__ == "__main__":
 
 Chạy script sẽ hiển thị nội dung hoá đơn trong console và đồng thời tạo file `receipt_output.txt` với cùng dữ liệu.
 
-![Hướng dẫn OCR Python – mẫu kết quả biên lai](https://example.com/receipt_output.png "ví dụ hướng dẫn OCR python")
-
 *Văn bản thay thế hình ảnh:* **hướng dẫn OCR python – mẫu kết quả biên lai**
 
 ## Tổng kết & Các Bước Tiếp Theo
@@ -222,8 +216,3 @@ Tiếp theo bạn có thể: kết hợp các bộ lọc Aspose Imaging để c�
 Có câu hỏi về xử lý PDF đa trang hoặc các script không phải Latin? Hãy để lại bình luận — mình sẵn sàng hỗ trợ!  
 
 **Sẵn sàng nâng tầm tự động hoá tài liệu?** Lấy code, thử nghiệm với các ảnh khác nhau, và để engine OCR làm phần việc nặng. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

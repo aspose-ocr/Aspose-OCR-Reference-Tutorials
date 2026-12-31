@@ -23,10 +23,6 @@ title: Jak povolit GPU pro OCR v C# – krok za krokem průvodce
 url: /cs/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro OCR v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak povolit GPU** při používání Aspose OCR? Možná jste narazili na výkonnostní limit při zpracování stovek účtenek a CPU už nestačí. Dobrou zprávou je, že zapnutí akcelerace GPU je hračka a jakmile je zapnutá, uvidíte, jak OCR engine projíždí obrázky jako drak.
@@ -200,8 +196,3 @@ Jste připraveni na další krok? Zkuste propojit tento OCR pipeline s databáz�
 ---
 
 ![ilustrace jak povolit GPU](gpu-ocr-diagram.png "ilustrace jak povolit GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

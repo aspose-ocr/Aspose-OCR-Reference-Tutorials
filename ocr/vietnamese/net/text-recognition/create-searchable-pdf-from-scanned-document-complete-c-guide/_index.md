@@ -22,10 +22,6 @@ title: Tạo PDF có thể tìm kiếm từ tài liệu quét – Hướng dẫn
 url: /vi/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ tài liệu đã quét – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **create searchable PDF** từ một bản quét giấy nhưng không biết bắt đầu từ đâu chưa? Bạn không cô đơn; nhiều nhà phát triển gặp khó khăn này khi lần đầu đối mặt với một đống các PDF chỉ có hình ảnh. Tin tốt là với vài dòng C# và Aspose OCR, bạn có thể **convert scanned PDF**, lấy ra văn bản ẩn, và có được một tệp hoạt động như bất kỳ PDF gốc nào.  
@@ -40,8 +36,6 @@ Trong hướng dẫn này, chúng tôi sẽ đi qua toàn bộ quy trình — c�
 - Một IDE yêu thích (Visual Studio, Rider, hoặc VS Code)  
 
 Chỉ vậy thôi — không dịch vụ bên ngoài, không công cụ dòng lệnh rắc rối. Hãy bắt đầu.
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
 
 ## Bước 1 – Thiết lập dự án và cài đặt Aspose.OCR
 
@@ -242,8 +236,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **create searchable PDF
 Tiếp theo? Hãy thử xử lý batch trong một dịch vụ nền, thử nghiệm tiền xử lý hình ảnh tùy chỉnh, hoặc đưa văn bản đã trích xuất vào công cụ tìm kiếm toàn văn. Không gì là giới hạn khi bạn đã nắm vững các kiến thức cơ bản của **how to OCR PDF**.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, để lại bình luận với trường hợp sử dụng của bạn, hoặc khám phá các hướng dẫn khác của chúng tôi về thao tác PDF và tự động hoá tài liệu. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

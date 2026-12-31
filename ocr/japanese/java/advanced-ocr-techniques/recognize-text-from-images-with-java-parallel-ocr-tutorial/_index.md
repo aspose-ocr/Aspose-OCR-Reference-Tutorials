@@ -45,10 +45,6 @@ title: Javaで並列OCRを使用してPNGからテキストを抽出する方法
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで並列OCRを使用してPNGからテキストを抽出する方法
 
 PNGファイルから**extract text from PNG**を迅速かつ確実に行いたい場合、ここが適切な場所です。請求書のデジタル化、スクリーンショットを検索可能な記録に変換、または大規模なアーカイブを構築する際など、画像をテキストに変換することは重要なステップです。このチュートリアルでは、Aspose OCRの組み込み並列エンジンを使用してスケールで**extract text from PNG**ファイルを実行できる、完全な実行可能Javaサンプルを提供します。
@@ -294,11 +290,3 @@ A: はい。`ParallelOptions` の設定により、複数のOCR呼び出しで�
 - [Aspose Ocr Java 例 画像をテキストに高速変換](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Javaで画像をテキストに変換するバッチOCR処理ガイド](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java 例 GPUで画像からテキスト抽出](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

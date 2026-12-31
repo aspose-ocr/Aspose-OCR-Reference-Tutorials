@@ -22,10 +22,6 @@ title: C#'ta OCR'dan JSON Nasıl Kaydedilir – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR’dan JSON Nasıl Kaydedilir – Tam Kılavuz
 
 C#’ta OCR sonuçlarından json kaydetmek, taranmış belgeleri yapılandırılmış verilere dönüştürdüğünüzde yaygın bir ihtiyaçtır. Bu rehberde, görüntüden metni nasıl çıkaracağınızı, json’a nasıl dönüştüreceğinizi ve sonunda json dosyasını C# tarzında nasıl yazacağınızı tam olarak göreceksiniz—gereksiz ayrıntı yok, sadece çalışan bir çözüm.
@@ -248,8 +244,3 @@ Bu hızlı kontroller, **write json file c#** iş akışınızı sorunsuz tutar 
 Şimdi **json nasıl kaydedilir** bildiğinize göre, şunları da yapmak isteyebilirsiniz:
 
 - **Depolayın** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

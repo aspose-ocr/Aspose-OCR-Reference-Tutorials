@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Extraire des tableaux d’une image et convertir l’image en feuille de
   calcul à l’aide de l’OCR Python. Apprenez comment charger une image pour l’OCR,
   lire les tableaux et extraire les données du tableau.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Extraire des tableaux d’une image – Guide OCR étape par étape
 url: /fr/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extraire des tableaux à partir d’une image – Tutoriel OCR complet
 
@@ -257,8 +253,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **ext
 Et après ? Essayez de fournir au moteur OCR une page PDF rendue en image, ou expérimentez avec différentes langues et polices. Vous pouvez également acheminer les DataFrames directement vers une base de données ou un outil de reporting—votre imagination est la seule limite.
 
 Si ce guide vous a été utile, n’hésitez pas à le partager, à étoiler le dépôt qui héberge le SDK, ou à laisser un commentaire avec vos propres astuces. Bon codage, et que vos tableaux soient toujours parfaitement analysés !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

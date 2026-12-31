@@ -22,10 +22,6 @@ title: 在 C# 中从图像识别文本 – 完整的 Aspose OCR 指南
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中识别文本 – 完整 C# Aspose OCR 教程
 
 是否曾经需要**从图像中识别文本**却不确定哪个库能提供可靠的结果？你并不孤单。无论是处理扫描的发票、历史 DJVU 文件，还是一张普通的 PNG 截图，提取准确的字符往往像在破译古代文字一样困难。
@@ -219,8 +215,3 @@ for (int i = 0; i < stream.PageCount; i++)
 - 使用 Aspose 的 PDF 转换功能，将提取的文本生成可搜索的 PDF。
 
 动手试试，调节 DPI，尝试不同的图像格式，让 OCR 引擎为你完成繁重的工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

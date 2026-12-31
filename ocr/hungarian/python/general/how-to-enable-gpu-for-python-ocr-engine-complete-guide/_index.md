@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hogyan engedélyezzük a GPU-t egy Python OCR motorban GPU gyorsítással.
   Tanulja meg, hogyan konvertáljon beolvasást szöveggé, és hogyan nyerjen ki szöveget
   a beolvasásból hatékonyan.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: Hogyan engedélyezzük a GPU-t a Python OCR motorhoz – Teljes útmutató
 url: /hu/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan engedélyezzük a GPU-t a Python OCR motorhoz – Teljes útmutató
 
@@ -245,8 +241,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

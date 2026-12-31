@@ -23,10 +23,6 @@ title: Reconheça texto PDF com Aspose OCR em Java – Guia Completo
 url: /pt/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de PDF com Aspose OCR em Java – Guia Completo
 
 Já precisou **reconhecer texto de PDF** mas não sabia qual biblioteca ofereceria velocidade e precisão? Você não está sozinho. Em muitos projetos—como processamento de notas fiscais, arquivos pesquisáveis ou mineração de dados—obter texto limpo e pesquisável de um PDF é uma habilidade indispensável.  
@@ -41,8 +37,6 @@ A boa notícia é que o Aspose OCR para Java torna **reconhecer texto de PDF** m
 - Uma IDE ou editor de texto com o qual se sinta confortável (IntelliJ, Eclipse, VS Code…).
 
 É só isso. Sem motores de OCR pesados, sem binários nativos, apenas Java puro.
-
-![Diagrama do processo OCR reconhecendo texto PDF](https://example.com/ocr-flow.png "Diagrama do processo OCR reconhecendo texto PDF")
 
 *Texto alternativo da imagem: diagrama mostrando como o Aspose OCR reconhece texto de PDF a partir de páginas escaneadas.*
 
@@ -210,8 +204,3 @@ Acabamos de percorrer um **exemplo completo de OCR em Java** que demonstra como 
 Qual o próximo passo? Experimente alimentar o texto extraído a um índice de busca, a um pipeline de processamento de linguagem natural ou a um realçador de palavras‑chave. Você também pode testar diferentes idiomas, ajustar as configurações de DPI ou integrar o código a um microserviço Spring Boot para OCR sob demanda.
 
 Se encontrar algum problema—talvez memória insuficiente em PDFs enormes ou um idioma não reconhecido—deixe um comentário abaixo. Boa codificação e aproveite para transformar aqueles PDFs escaneados teimosos em ouro pesquisável!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr kütüphanesiyle görüntülerden metin çıkarın – toplu OCR öğrenin,
   tanıma modunu basılı olarak ayarlayın ve bir AI sonrası işleyici ekleyin.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch
@@ -46,10 +46,9 @@ schemas:
   - answer: Absolutely—just replace `aocr.RecognitionMode.PRINTED` with `aocr.RecognitionMode.HANDWRITTEN`.
       Expect a slower run time but better results on cursive notes.
     question: Can I change the recognition mode to handwritten?
-  - answer: 'The library ships with language packs. Install the desired language module
+  - answer: The library ships with language packs. Install the desired language module
       (`pip install aocr-lang-fr` for French, etc.) and set `ocr_batch.language =
-      "fr"` before running. ## Next Steps and Related Topics - **Parallel processing:**
-      Wrap the batch execution in a `concurrent.futures.ThreadPoolExecuto'
+      "fr"` before running.
     question: What if I need multilingual support?
   type: FAQPage
 tags:
@@ -59,10 +58,6 @@ tags:
 title: Python ile aocr OCR Batch kullanarak Görsellerden Metin Çıkar
 url: /tr/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntülerden Metin Çıkarma Python ile aocr OCR Batch Kullanarak
 
@@ -320,17 +315,10 @@ C: Kütüphane dil paketleriyle gelir. İstediğiniz dil modülünü kurun (`pip
 
 Bu kadar—artık sağlam bir temele sahipsiniz
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

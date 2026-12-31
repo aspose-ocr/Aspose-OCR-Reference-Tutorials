@@ -75,10 +75,6 @@ url: /el/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε διόρθωση κλίσης OCR και επιλογή γλώσσας με το Aspose.OCR
 
 ## Εισαγωγή
@@ -288,10 +284,3 @@ System.out.println("OCROperationWithLanguageSelection: execution complete");
 - [Πώς να υπολογίσετε τη γωνία κλίσης java χρησιμοποιώντας το Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας το Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR αναγνώριση εγγράφων PDF στο Aspose.OCR για Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: Pythonで画像から言語を検出し、OCRを使ってテキストを抽出する方法を学びましょう。自動言語検出とテキスト抽出をカバーしたステップバイステップのチュートリアルです。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -47,10 +47,6 @@ tags:
 title: OCRで画像から言語を検出する方法 – 完全なPythonガイド
 url: /ja/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像から言語を検出する OCR 完全ガイド（Python）
 
@@ -283,7 +279,6 @@ if __name__ == "__main__":
 
 ![画像から言語を検出する方法](ocr-demo.png "Python OCR を使用して画像から言語を検出する様子を示すスクリーンショット")
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連テーマを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や別実装アプローチの探求に役立ちます。
@@ -291,8 +286,3 @@ if __name__ == "__main__":
 - [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR を使用した C# の画像テキスト抽出と語彙選択](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR の使い方：.NET 向け画像前処理 OCR フィルタ](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

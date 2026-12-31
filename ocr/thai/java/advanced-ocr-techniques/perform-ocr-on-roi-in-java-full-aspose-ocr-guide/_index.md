@@ -50,10 +50,6 @@ title: ทำ OCR บน ROI ใน Java – คู่มือ Aspose OCR ฉ�
 url: /th/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บน ROI ใน Java – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยหรือไม่ว่า **perform OCR on ROI** ใน Java ทำอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามบ่อยว่า *“ฉันจะดึงเฉพาะส่วนตารางของใบแจ้งหนี้โดยไม่ต้องสแกนภาพทั้งหมดได้อย่างไร?”* ในคู่มือนี้เราจะอธิบายขั้นตอนการ **perform OCR on ROI** ด้วย Aspose OCR อย่างละเอียด และเรายังจะแสดงวิธี **recognize text in region** เมื่อมีหลายภาษาอยู่เคียงข้างกัน
@@ -253,8 +249,3 @@ public class RoiDemo {
 - [วิธีการจดจำสี่เหลี่ยมหน้ากระดาษสำหรับการจดจำข้อความ OCR ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

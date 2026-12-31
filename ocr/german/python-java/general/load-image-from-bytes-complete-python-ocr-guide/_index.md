@@ -23,10 +23,6 @@ title: Bild aus Bytes laden – Vollständiger Python‑OCR‑Leitfaden
 url: /de/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild aus Bytes laden – Vollständiger Python OCR Leitfaden
 
 Haben Sie jemals **load image from bytes** in Python benötigt, waren sich aber nicht sicher, wie Sie den Text daraus erhalten? Sie sind nicht allein. In vielen realen Projekten erhalten Sie Bilder als rohe Byte‑Streams – denken Sie an API‑Antworten, Nachrichtenwarteschlangen oder Datenbank‑Blobs – und der nächste Schritt ist normalerweise, **extract text from image**.  
@@ -48,7 +44,7 @@ Alles, was Sie benötigen, ist eine aktuelle Python‑Installation (empfohlen 3.
 | Anforderung | Grund |
 |-------------|-------|
 | Python 3.9 oder neuer | Moderne Syntax, bessere Handhabung von `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Stellt die im Beispiel verwendete `OcrEngine`‑Klasse bereit |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Stellt die im Beispiel verwendete `OcrEngine`‑Klasse bereit |
 | `requests` library | Vereinfacht das Herunterladen des Bildes von einem entfernten Endpunkt |
 | Internet connection (for the image URL) | Das Demo lädt ein Beispielbild von `example.com` |
 
@@ -169,7 +165,7 @@ Das Ausführen des Skripts gibt das Ergebnis von **extract text from image** aus
 | `OcrEngine` raises `FileNotFoundError` | Der Byte‑Stream ist leer (möglicherweise ein 404) | Überprüfen Sie die URL und prüfen Sie `response.status_code` |
 | Verzerrte Zeichen in der Ausgabe | Bild ist nicht in einem unterstützten Format oder stark komprimiert | Konvertieren Sie das Bild vor dem OCR in PNG/JPEG oder erhöhen Sie die DPI mit `engine.setResolution(300)` |
 | Niedrige Konfidenzwerte | Schlechte Bildqualität (Unschärfe, geringer Kontrast) | Vorverarbeiten mit OpenCV (`cv2.threshold`) bevor Sie den Stream übergeben |
-| `ImportError: No module named asposeocrjava` | Paket nicht installiert | `pip install aspose-ocr` und stellen Sie sicher, dass Sie die richtige virtuelle Umgebung verwenden |
+| `ImportError: No module named asposeocrjava` | Paket nicht installiert | `pip install aspose-ocr-python-java` und stellen Sie sicher, dass Sie die richtige virtuelle Umgebung verwenden |
 
 ### Erweiterung zur Batch‑Verarbeitung
 
@@ -211,8 +207,3 @@ Fühlen Sie sich frei, den Code anzupassen, Logging hinzuzufügen oder ihn in ei
 --- 
 
 *Viel Spaß beim Coden, und mögen Ihre Bytes stets in lesbaren Text verwandelt werden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

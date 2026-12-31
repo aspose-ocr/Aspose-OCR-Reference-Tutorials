@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Lernen Sie, wie man ein Bild begradigt, Text aus einem Bild erkennt und
   eine Bildvorverarbeitungspipeline erstellt, um Rauschen aus dem Scan zu entfernen
   und das gescannte Bild in Text zu konvertieren.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Wie man ein Bild entzerrt – Vollständiger Leitfaden mit OCR
 url: /de/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man ein Bild entneigt – Vollständiger Leitfaden mit OCR
 
@@ -202,8 +198,3 @@ Fühlen Sie sich frei, mit verschiedenen Schwellenwerten, Entrausch‑Radien zu 
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – ich helfe Ihnen gern, die Pipeline zu optimieren.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

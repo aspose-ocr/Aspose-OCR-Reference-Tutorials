@@ -74,10 +74,6 @@ title: Buat PDF yang dapat dicari – Panduan Java untuk mengonversi PDF yang di
 url: /id/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Panduan Java untuk Mengonversi PDF yang Dipindai
 
 Pernah perlu **create searchable PDF** dari tumpukan dokumen yang dipindai? Itu masalah umum—PDF Anda terlihat baik, tetapi Anda tidak dapat menekan *Ctrl + F* untuk menemukan apa pun. Kabar baik? Dengan beberapa baris Java dan Aspose OCR Anda dapat mengubah PDF yang hanya berisi gambar menjadi file yang sepenuhnya dapat dicari, **convert scanned PDF** ke teks, dan bahkan memperkecil hasilnya dengan **compressing PDF images**.  
@@ -115,8 +111,6 @@ Aspose OCR mendukung **50+ bahasa**, dapat memproses **hingga 500 halaman pe
 Tidak ada kerangka kerja berat, tidak ada layanan eksternal—hanya Java murni dan satu JAR pihak ketiga.
 
 ---
-
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 [create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
@@ -291,11 +285,3 @@ A: Lisensi evaluasi gratis sudah cukup untuk pengujian; lisensi komersial diperl
 - [Ekstrak dan Kenali Teks PDF Menggunakan Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [Kompres Gambar PDF dengan Java Panduan OCR Batch Penuh ke PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Buat Mesin OCR Java Kenali Teks dari Gambar Besar](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

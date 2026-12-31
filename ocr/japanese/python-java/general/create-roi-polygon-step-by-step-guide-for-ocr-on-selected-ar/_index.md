@@ -20,10 +20,6 @@ title: ROIポリゴンを作成 – 選択領域でのOCRステップバイス�
 url: /ja/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI ポリゴンの作成 – 選択領域での OCR 完全チュートリアル
 
 画像の中で重要な部分だけに OCR を実行できるように **ROI ポリゴンを作成** したことはありませんか？たとえば領収書をスキャンして合計金額だけが必要だったり、フォームで署名欄だけを読み取る必要がある場合です。そのようなケースでは、**選択領域での OCR** が時間を節約し、精度を向上させます。  
@@ -213,8 +209,3 @@ print(result)
 自分の画像で試してみてください—座標を調整したり、ポリゴンを増やしたり、出力をデータベースに連携したりしてみましょう。領域ベースの OCR をマスターすれば、可能性は無限に広がります。  
 
 質問や面白い活用例があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

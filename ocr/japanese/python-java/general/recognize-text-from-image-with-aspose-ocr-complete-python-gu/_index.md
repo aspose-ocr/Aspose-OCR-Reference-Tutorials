@@ -44,10 +44,6 @@ title: Aspose OCRで画像からテキストを認識する – 完全Pythonガ�
 url: /ja/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像からのテキスト認識 – 完全な Python ガイド
 
 画像からテキストを **recognize text from image** したいと思ったことはありませんか？しかし、速度と精度の両方を兼ね備えたライブラリがどれか分からない…という方は多いです。ドキュメント自動化の世界では、**perform OCR on image** が日常的な要件です。領収書のデジタル化、パスポートのスキャン、あるいは多言語サインからのデータ抽出など、シーンはさまざまです。
@@ -57,7 +53,7 @@ url: /ja/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 ## 必要な環境
 
 - **Python 3.8+**（最新バージョンで動作します）
-- **Aspose.OCR for Python via Java** パッケージ – `pip install aspose-ocr` でインストール
+- **Aspose.OCR for Python via Java** パッケージ – `pip install aspose-ocr-python-java` でインストール
 - テキスト抽出対象の画像ファイル（例: `mixed_script.png`）
 - 基本的な IDE またはエディタ – VS Code、PyCharm、あるいはシンプルなテキストエディタで構いません
 
@@ -69,7 +65,7 @@ url: /ja/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -257,11 +253,5 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装アプローチの探求に役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

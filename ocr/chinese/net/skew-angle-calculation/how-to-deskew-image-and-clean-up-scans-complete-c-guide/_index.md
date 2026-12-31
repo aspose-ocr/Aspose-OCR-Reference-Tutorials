@@ -20,10 +20,6 @@ title: 如何校正图像倾斜并清理扫描 – 完整 C# 指南
 url: /zh/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何去倾斜图像 – 完整 C# OCR 教程
 
 是否曾经好奇 **如何去倾斜图像** 文件，看起来像是从摇晃的扫描仪中拍摄的？你并不孤单。大多数开发者在源 TIFF 有点歪斜时都会遇到这个问题，导致 OCR 结果一团糟。好消息是，只需几行 C# 代码，就能把图片拉正，压制颗粒状背景，并直接从文件中提取干净、可搜索的文本。
@@ -203,8 +199,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![如何去倾斜图像示例](https://example.com/deskew-demo.png "如何去倾斜图像示例")
-
 *图片替代文字：* **如何去倾斜图像示例** – 展示了使用 AutoDeskewFilter 将倾斜的 TIFF 校正前后的对比。
 
 ---
@@ -216,8 +210,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 准备好进一步探索了吗？可以尝试将 `AutoDeskewFilter` 替换为 `AutoRotateFilter`（适用于上下颠倒的文档），或使用 `ContrastEnhancementFilter` 处理褪色的打印件。同样的模式——引擎 → 过滤器 → 加载 → 识别——适用于所有 Aspose OCR 场景，帮助你复用此骨架处理 PDF、PNG，甚至相机拍摄的照片。
 
 祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

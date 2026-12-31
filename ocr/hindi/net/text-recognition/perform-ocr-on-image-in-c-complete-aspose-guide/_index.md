@@ -51,10 +51,6 @@ title: C# में इमेज पर OCR करें – पूर्ण Asp
 url: /hi/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image in C# – Complete Aspose Guide
 
 क्या आपको कभी **इमेज पर OCR करने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा .NET लाइब्रेरी साफ़, संरचित परिणाम देगा? आप अकेले नहीं हैं—डेवलपर्स अक्सर पूछते हैं कि **इमेज से टेक्स्ट कैसे पहचानें**, विशेषकर जब इनवॉइस या रसीदों से निपटना हो। इस ट्यूटोरियल में हम एक हैंड‑ऑन उदाहरण के माध्यम से दिखाएंगे कि कैसे **इमेज को OCR के लिए लोड करें**, **इनवॉइस डेटा से टेक्स्ट निकालें** और **JSON को फ़ाइल में लिखें** ताकि आगे की प्रोसेसिंग की जा सके।
@@ -258,8 +254,3 @@ Happy coding, और आशा है आपके OCR परिणाम हम
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Perform OCR on Image in C# with Aspose – Complete Programming Guide
 url: /net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image in C# – Complete Programming Guide
 
 Ever needed to **perform OCR on image** files but weren't sure how to turn the raw pixels into usable text? You're not alone. Whether you're scanning receipts, extracting data from passports, or digitizing old documents, the ability to **perform OCR on image** data programmatically is a game‑changer for any .NET developer.
@@ -223,8 +219,6 @@ class JsonResultDemo
 
 Below is a quick diagram that visualizes the data flow from image file → OCR engine → JSON output → storage. It helps you see where each step fits in a larger pipeline.
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Alt text: Diagram showing how to perform OCR on image using Aspose OCR, converting to JSON and saving to file.*
 
 ## Extending the Example
@@ -246,17 +240,10 @@ From here, experiment with different languages (`ocrEngine.Settings.Language`), 
 
 If you found this guide helpful, consider starring the Aspose.OCR GitHub repo, sharing the article with teammates, or leaving a comment with your own tips. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

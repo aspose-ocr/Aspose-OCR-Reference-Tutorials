@@ -26,10 +26,6 @@ title: 'OCR Koreaanse Afbeelding: Complete Gids voor het Extraheren van Tekst ui
 url: /nl/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Koreaanse Afbeelding – Complete Gids om Tekst uit Foto's te Extraheren
 
 Heb je ooit een **OCR Korean image** nodig gehad maar wist je niet welke bibliotheek Hangul betrouwbaar kon verwerken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen **how to extract text** uit Koreaanse bewegwijzering, menu's of gescande documenten.  
@@ -213,8 +209,3 @@ Nu kun je **how to extract text** uit Koreaanse bewegwijzering, menu's of gescan
 **Klaar om een stap hoger te gaan?** Probeer `Language.Korean` te vervangen door `Language.Arabic` of `Language.Tamil` om te zien hoe dezelfde pijplijn **recognize text from image** in andere scripts werkt. Of experimenteer met de `ocrEngine.Config`‑eigenschappen om de prestaties voor ruisende scans fijn af te stemmen.
 
 Veel plezier met coderen, en moge je OCR‑resultaten altijd scherp en nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Aspose AI के साथ OCR मॉडल पाथ कॉन्फ़�
 url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI के साथ OCR मॉडल पाथ कॉन्फ़िगर करें – पूर्ण गाइड
 
 क्या आपको कभी **OCR मॉडल पाथ कॉन्फ़िगर** करने की ज़रूरत पड़ी लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में मॉडल का स्थान बग्स का छिपा स्रोत बन जाता है, ख़ासकर जब आप ऑटोमैटिक डाउनलोड और कस्टम पोस्ट‑प्रोसेसिंग चाहते हैं। यह ट्यूटोरियल आपको चरण‑दर‑चरण दिखाता है कि मॉडल डायरेक्टरी कैसे सेट करें, ऑन‑डिमांड डाउनलोड कैसे सक्षम करें, और **Aspose AI OCR** हेल्पर का उपयोग करके स्पेल‑चेक‑स्टाइल पोस्ट‑प्रोसेसर कैसे जोड़ें।
@@ -47,7 +43,7 @@ url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## आपको क्या चाहिए
 
 - Python 3.8+ (कोड 3.9, 3.10 और नए संस्करणों पर भी काम करता है)
-- `aspose-ocr` पैकेज `pip install aspose-ocr` के ज़रिए इंस्टॉल किया हुआ
+- `aspose-ocr` पैकेज `pip install aspose-ocr-python-net` के ज़रिए इंस्टॉल किया हुआ
 - एक फ़ोल्डर जहाँ आप मॉडल फ़ाइलों को कैश करना चाहते हैं (उदा., `./models`)
 - वैकल्पिक रूप से, एक OCR इंजन इंस्टेंस (`ocr`) जो रॉ रिज़ल्ट ऑब्जेक्ट बना सके
 - Python में फ़ंक्शन्स और डिक्शनरीज़ की बेसिक समझ
@@ -55,12 +51,10 @@ url: /hi/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 यदि इनमें से कोई भी चीज़ अपरिचित लग रही है, तो पहले पैकेज इंस्टॉल कर लें—कोई बड़ी बात नहीं, बस चलाएँ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 अब, चलिए आगे बढ़ते हैं।
-
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR का उपयोग करके Python में OCR मॉडल पाथ कॉन्फ़िगर करना"}
 
 ## चरण 1: Aspose AI OCR हेल्पर इम्पोर्ट करें – सेटअप तैयार करें
 
@@ -203,8 +197,3 @@ ai.free_resources()
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज़ टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR से इमेज़ से टेक्स्ट एक्सट्रैक्ट करें – अनुमति वाले कैरेक्टर्स](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज़ से टेक्स्ट कैसे एक्सट्रैक्ट करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

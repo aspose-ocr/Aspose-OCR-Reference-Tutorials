@@ -25,10 +25,6 @@ title: Cara Melakukan OCR dan Membuat PDF yang Dapat Dicari di C#
 url: /id/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR dan Membuat PDF yang Dapat Dicari di C#
 
 Pernah membutuhkan **perform OCR** pada dokumen yang dipindai tetapi tidak yakin bagaimana mengubah hasilnya menjadi **searchable PDF**? Anda tidak sendirian—banyak pengembang mengalami kendala tersebut saat menangani arsip TIFF lama atau PDF yang hanya berisi gambar. Kabar baiknya? Dengan beberapa baris C# dan pustaka Aspose.OCR, Anda dapat mengonversi TIFF atau gambar apa pun menjadi PDF yang sepenuhnya dapat dicari dalam hitungan detik.
@@ -195,8 +191,3 @@ Kami telah membahas **how to perform OCR** pada TIFF (atau gambar apa pun) dan s
 Dari sana Anda dapat bereksperimen dengan pengaturan bahasa, pemrosesan batch besar, atau menggabungkan output dengan tugas manipulasi PDF lainnya. Pola yang sama berlaku untuk **tiff to searchable pdf**, **searchable pdf from image**, dan bahkan PDF yang dipindai.
 
 Siap untuk tantangan berikutnya? Coba sematkan OCR ke dalam API web sehingga pengguna dapat mengunggah pemindaian dan menerima **searchable PDFs** secara instan, atau jelajahi OCR pada catatan tulisan tangan menggunakan pengaturan lanjutan `OcrEngine`. Kemungkinannya tidak terbatas—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: C# ile OCR Görüntüyü HTML'ye Dönüştürme – Tam Programlama Rehbe
 url: /tr/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Görüntüyü HTML’ye – Tam Programlama Rehberi
 
 Saçınızı çekmeden **OCR image to HTML** nasıl yapılır diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici **extract text from PNG** dosyalarından metin çıkarmak ve ardından bu metni web‑görünümü veya sonraki işlemler için güzel‑yapılandırılmış HTML’ye dönüştürmek istiyor.  
@@ -285,8 +281,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metnini C#’ta Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

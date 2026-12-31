@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Pulisci istantaneamente il testo generato dall'IA con il correttore ortografico
   integrato. Scopri come attivare il correttore ortografico, applicare il post‑processore
   e correggere automaticamente il testo IA in pochi minuti.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -25,10 +25,6 @@ tags:
 title: Pulisci il testo generato dall'IA – Attiva il controllo ortografico e l'autocorrezione
 url: /it/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Testo AI Pulito – Abilita Controllo Ortografico e Correzione Automatica
 
@@ -173,8 +169,6 @@ Questo mantiene basso l'uso della memoria e fornisce comunque la stessa qualità
 
 Di seguito è riportato un semplice diagramma di flusso che illustra il processo dall'output grezzo al testo pulito.
 
-![flusso di lavoro del clean ai generated text](https://example.com/images/clean-ai-text-workflow.png "Diagramma che mostra come l'output grezzo dell'AI passa attraverso il post‑processor di controllo ortografico per diventare clean ai generated text")
-
 *Testo alternativo:* flusso di lavoro del clean ai generated text
 
 ## Riepilogo: Perché è Importante
@@ -196,8 +190,3 @@ Senti libero di sperimentare: sostituisci il controllo ortografico integrato con
 ---
 
 *Buon coding! Se incontri qualche strano problema durante il **cleaning AI generated text**, lascia un commento qui sotto o contattami su Twitter. Manteniamo quegli output scintillanti.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

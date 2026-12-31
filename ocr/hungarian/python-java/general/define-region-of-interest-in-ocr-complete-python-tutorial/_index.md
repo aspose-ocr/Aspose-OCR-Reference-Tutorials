@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Határozza meg az érdeklődési területet az OCR-ben a spanyol szöveg kinyeréséhez
   a személyi igazolványokról. Tanulja meg, hogyan töltsön be képet az OCR-hez, és
   hatékonyan adja meg az ROI-t.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Érdeklődési terület meghatározása az OCR-ben – Teljes Python útm
 url: /hu/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiálja az érdeklődési területet az OCR-ben – Teljes Python útmutató
 
 Gondolta már, hogyan **definiálja az érdeklődési területet az OCR-ben**, hogy csak a képből a szükséges részt olvassa? Ebben az útmutatóban lépésről lépésre végigvezetjük ezen, valamint megmutatjuk, hogyan **töltsön be képet az OCR-hez** és hogyan nyerjen ki spanyol szöveget egy személyi igazolványról néhány Python sorral.  
@@ -52,8 +48,6 @@ Ha már unott már egy zajos szkennel, és azt gondolta: „Biztos van tisztább
 Előzetes OCR tudás nem szükséges – csak egy működő Python 3 környezet és egy JPEG a tesztelni kívánt személyi igazolványról.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Érdeklődési terület példája, amely egy kiemelt téglalapot mutat egy személyi igazolvány képen"}
 
 ## 1. lépés: Az OCR könyvtár telepítése és importálása
 
@@ -202,7 +196,6 @@ Megmutattuk, hogyan **definiálja az érdeklődési területet az OCR-ben**, **b
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
@@ -210,8 +203,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

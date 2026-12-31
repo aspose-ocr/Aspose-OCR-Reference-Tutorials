@@ -48,10 +48,6 @@ title: Przykład OCR Aspose – Przewodnik krok po kroku dla C#
 url: /pl/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR – Pełny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak działa **aspose ocr example**, gdy potrzebujesz wyodrębnić tekst ze zeskanowanej faktury? Nie jesteś jedyny. W wielu projektach rzeczywistych programiści napotykają ten sam problem: przekształcenie zdjęcia dokumentu w przeszukiwalny, edytowalny tekst bez pisania własnego silnika rozpoznawania.  
@@ -84,8 +80,6 @@ Na wysokim poziomie proces wygląda następująco:
 5. **Zapisz** JSON na dysku do późniejszego wykorzystania.
 
 Below is a diagram that visualizes the flow.  
-
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
 
 *Image alt text: przepływ przykładu aspose ocr pokazujący tworzenie silnika, ładowanie obrazu, rozpoznawanie, konwersję do JSON i zapisywanie pliku.*
 
@@ -258,8 +252,3 @@ Masz pytania dotyczące dostosowywania ustawień rozpoznawania lub integracji wy
 - [Jak wyodrębnić tabelę z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Jak używać Aspose OCR do uzyskania wyniku JSON w rozpoznawaniu obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

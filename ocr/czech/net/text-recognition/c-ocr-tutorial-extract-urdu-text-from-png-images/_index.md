@@ -23,10 +23,6 @@ title: c# OCR tutoriál – Extrahovat urdský text z PNG obrázků
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-urdu-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutoriál – Extrahování urdského textu z PNG obrázků
 
 Už jste někdy potřebovali **c# OCR tutoriál**, který skutečně vytáhne urdský text z PNG souboru? Nejste v tom sami. V mnoha projektech — zpracování faktur, archivace dokumentů nebo dokonce rychlý překladový nástroj — narazíte na situaci, kdy musíte rozpoznat text z obrázku a jazyk je důležitý.  
@@ -223,8 +219,3 @@ Právě jste dokončili **c# OCR tutoriál**, který ukazuje, jak **extrahovat u
 Dále můžete experimentovat s **recognize text image** na vícestránkových PDF (nejprve převést každou stránku na PNG) nebo integrovat překladové API, které automaticky převede extrahovaný urdštinu do angličtiny. Možnosti jsou neomezené, jakmile zvládnete tento základní workflow.
 
 Šťastné programování a ať jsou vaše OCR výsledky krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

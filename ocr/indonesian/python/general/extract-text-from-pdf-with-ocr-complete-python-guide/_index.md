@@ -23,10 +23,6 @@ title: Ekstrak Teks dari PDF dengan OCR – Panduan Python Lengkap
 url: /id/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PDF dengan OCR – Panduan Python Lengkap
 
 Pernah perlu **mengekstrak teks dari PDF** tetapi file tersebut hanya berupa gambar yang dipindai? Anda bukan satu‑satunya yang mengalami hal itu. Dalam banyak proyek dunia nyata, PDF yang Anda terima hanya berupa gambar, sehingga panggilan “baca PDF” biasa tidak menghasilkan apa‑apa. Di sinilah OCR berperan, dan hari ini kami akan menunjukkan **cara mengekstrak teks PDF** menggunakan Aspose OCR untuk Python.
@@ -43,8 +39,6 @@ Mengapa ini penting? Karena skor kepercayaan memungkinkan Anda menyaring hasil b
 
 ---
 
-![Ekstrak teks dari PDF menggunakan Aspose OCR](https://example.com/placeholder-image.jpg "ekstrak teks dari pdf")
-
 *Teks alt gambar: “ekstrak teks dari pdf menggunakan mesin Aspose OCR di Python”*
 
 ## Langkah 1 – Instal dan Impor Aspose OCR
@@ -52,7 +46,7 @@ Mengapa ini penting? Karena skor kepercayaan memungkinkan Anda menyaring hasil b
 Sebelum kode apa pun dijalankan, Anda memerlukan pustaka tersebut. Aspose OCR tersedia sebagai wheel murni‑Python, sehingga satu perintah `pip` sudah cukup.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Sekarang impor modulnya. Baris impor mungkin terlihat aneh (`aspose.ocr as aocr`) tetapi itu menjaga namespace tetap rapi.
@@ -205,7 +199,7 @@ Menjalankan skrip ini akan mencetak contoh kata dengan kepercayaannya serta tota
 |------------|---------|
 | *Bagaimana jika PDF saya dilindungi password?* | Panggil `ocr_engine.load_image("file.pdf", password="secret")`. Mesin akan mendekripsi sebelum meraster. |
 | *Bisakah saya memproses banyak PDF sekaligus?* | Tentu saja. Bungkus pemanggilan `extract_words` dalam loop yang iterasi daftar path file. |
-| *Apakah saya perlu menginstal paket bahasa tambahan?* | Untuk PDF non‑English, instal paket bahasa yang sesuai (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Apakah saya perlu menginstal paket bahasa tambahan?* | Untuk PDF non‑English, instal paket bahasa yang sesuai (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Bagaimana cara meningkatkan skor kepercayaan yang rendah?* | Pra‑proses halaman PDF (tingkatkan DPI, terapkan binarisasi) sebelum memuat, atau aktifkan `ocr_engine.image_preprocessing = True`. |
 
 ## Langkah Selanjutnya – Melampaui Ekstraksi Dasar
@@ -226,8 +220,3 @@ Setiap ekstensi ini dibangun di atas kode inti yang baru saja kita bahas, sehing
 Kami telah menelusuri solusi lengkap‑end‑to‑end yang memungkinkan Anda **mengekstrak teks dari PDF** menggunakan Aspose OCR di Python. Dengan memuat PDF untuk OCR, melakukan pengenalan terstruktur, dan mengiterasi melalui halaman, blok, baris, serta kata, Anda tidak hanya mendapatkan teks mentah tetapi juga kepercayaan per‑kata—penting untuk kontrol kualitas.  
 
 Silakan sesuaikan skrip, tambahkan pra‑pemrosesan, atau hubungkan ke alur kerja pemrosesan dokumen yang lebih besar. Jika menemukan kendala, tinggalkan komentar di bawah; selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

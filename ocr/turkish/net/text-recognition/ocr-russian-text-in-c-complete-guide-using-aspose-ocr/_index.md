@@ -50,10 +50,6 @@ title: C#'da Rus Metin OCR – Aspose OCR Kullanarak Tam Kılavuz
 url: /tr/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Rus Metin OCR – Aspose OCR Kullanarak Tam Kılavuz
 
 C#'ta Rus metni OCR'lamak gerektiğinde, hangi kütüphaneye güveneceğinizi bilemediniz mi? Yalnız değilsiniz. Kiril alfabesinden temiz, okunabilir karakterler elde etmek, doğru dil modelini ayarlamadıysanız, gizli mesajları çözmek gibi hissettirebilir.  
@@ -298,8 +294,3 @@ Sorularınız veya işbirliği yapmayan zor bir görüntünüz var mı? Aşağı
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu dillerde metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR .NET kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

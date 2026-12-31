@@ -24,10 +24,6 @@ title: Python Asenkron OCR ile Görüntüden Metin Çıkarma – Tam Kılavuz
 url: /tr/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Python Async OCR Tam Kılavuzu
 
 Metni **görüntüden hızlıca çıkarmak** mı istiyorsunuz? Python'un async OCR özelliğiyle bunu sadece birkaç satır kodla yapabilirsiniz. İster devasa bir .tif taraması, ister birkaç JPEG dosyasıyla çalışıyor olun, bu öğreticide tif’i metne dönüştürmeyi, OCR için görüntüyü yüklemeyi ve sonunda görüntüden metni tanımayı, olay döngünüzü engellemeden nasıl yapacağınızı göstereceğiz.
@@ -248,8 +244,3 @@ Aspose 60’tan fazla dili destekler; kesin tanımlayıcılar için dokümantasy
 Artık Python’un `asyncio` ve Aspose OCR Cloud’un asenkron API’sini kullanan sağlam bir **görüntüden metin çıkarma** çözümünüz var. Yukarıdaki adımları izleyerek **tif’i metne dönüştürme**, **OCR için görüntü yükleme** ve **görüntüden metni tanıma** işlemlerini bloklamayan bir şekilde gerçekleştirebilirsiniz—komut satırı araçları ve yüksek trafikli web servisleri için ideal.
 
 Sırada ne var? Bir klasördeki taramaları toplu işleyin, dil ayarlarıyla deney yapın ya da OCR çıktısını bir sonraki NLP hattına yönlendirin. Ufuklar geniş...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

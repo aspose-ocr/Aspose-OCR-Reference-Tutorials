@@ -20,10 +20,6 @@ title: c# OCR 教學 – 批次 OCR 處理掃描的 TIFF 檔案
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 批次 OCR 處理掃描 TIFF
 
 有沒有想過如何 **從掃描文件中擷取文字**，而不必手動逐字輸入？這正是 **c# OCR 教學** 能解決的問題。在本指南中，我們將示範如何將多頁 TIFF 轉換為可搜尋的文字，只需一次簡潔的呼叫——非常適合批次 OCR 處理。
@@ -187,8 +183,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 盡情實驗吧——換上自己的影像檔、調整輸出格式，或將結果寫入資料庫。掌握了 C# 中 OCR 的基礎後，未來的可能性無限。
 
 祝程式開發順利，願你的掃描檔始終清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,15 +55,9 @@ title: Java में png से टेक्स्ट निकालने क
 url: /hi/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में PNG से टेक्स्ट निकालने का तरीका – बैच OCR गाइड
 
 यदि आपको कभी **PNG से टेक्स्ट निकालने** की आवश्यकता पड़ी है लेकिन आप यह नहीं जानते थे कि इस ऑपरेशन को कई चित्रों तक कैसे स्केल करें, तो आप सही जगह पर हैं। कई डेवलपर्स एकल‑इमेज OCR कॉल से शुरू करते हैं और जल्दी ही प्रदर्शन की सीमाओं का सामना करते हैं जब फ़ोल्डर कई या सैकड़ों फ़ाइलों तक बढ़ जाता है। Aspose OCR for Java के साथ आप एक मजबूत बैच OCR पाइपलाइन बना सकते हैं जो डायरेक्टरी को चलाती है, केवल उन इमेज प्रकारों को फ़िल्टर करती है जिनकी आपको ज़रूरत है, समानांतर में पहचान चलाती है, और परिणामों को स्रोत फ़ाइलों के समान क्रम में लौटाती है। इस गाइड के अंत तक आपके पास एक तैयार‑ड्रॉप Java स्निपेट होगा जो **batch OCR processing** को विश्वसनीय और कुशलता से संभालता है।
-
-![इमेज को टेक्स्ट में बदलने का उदाहरण](https://example.com/convert-images-to-text.png "जावा कंसोल आउटपुट का स्क्रीनशॉट जो PNG फ़ाइलों से परिवर्तित टेक्स्ट दिखाता है")
 
 ## त्वरित उत्तर
 - **OCR को संभालने वाली लाइब्रेरी कौन सी है?** Aspose OCR for Java.
@@ -406,8 +400,3 @@ public class BatchParallelExample {
 - [जावा बैच OCR प्रोसेसिंग गाइड में इमेज को टेक्स्ट में बदलें](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [जावा में इमेज से टेक्स्ट पढ़ें – पूर्ण Aspose OCR गाइड](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose.OCR का उपयोग करके इमेज से टेक्स्ट निकालें – अनुमत अक्षर](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

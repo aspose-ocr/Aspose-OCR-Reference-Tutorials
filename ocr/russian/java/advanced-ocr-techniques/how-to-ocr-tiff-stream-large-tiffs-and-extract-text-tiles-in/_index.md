@@ -22,10 +22,6 @@ title: как выполнить OCR TIFF – потоковая обработ
 url: /ru/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как выполнять OCR TIFF – потоковая обработка больших TIFF и извлечение текстовых плиток в Java
 
 Когда‑нибудь задумывались **how to ocr tiff** файлы, которые слишком велики, чтобы загрузить их в память целиком? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их TIFF‑изображения разбиты на десятки плиток, и обычный вызов `ocrEngine.recognize()` просто не справляется.  
@@ -228,8 +224,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 Следующие шаги? Попробуйте заменить `"en"` на другой язык или поэкспериментировать с различными форматами изображений (`.png`, `.jpg`). Вы также можете передать результат OCR напрямую в поисковый индекс или генератор PDF. Схема остаётся той же: поток, сшивание, распознавание.
 
 Есть вопросы о масштабировании до сотен плиток или нужна помощь с обработкой ошибок? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

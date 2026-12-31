@@ -24,10 +24,6 @@ title: c# OCR-tutorial – Tekst extraheren uit afbeelding met Aspose OCR
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Tekst extraheren uit afbeelding met Aspose OCR
 
 Heb je je ooit afgevraagd hoe je **tekst uit afbeelding**‑bestanden kunt halen zonder je haar te trekken? In veel real‑world apps moet je een gescande factuur lezen, een serienummer uit een foto halen, of gewoon een JPG omzetten naar doorzoekbare tekst. Deze **c# ocr tutorial** laat je precies zien hoe je dat doet, met de Aspose OCR‑bibliotheek, en behandelt zelfs de subtiele verschillen tussen *tekst herkennen uit jpg* en *afbeelding omzetten naar tekst*.
@@ -259,8 +255,3 @@ A: Aspose biedt een volledig functionele evaluatiemodus met een watermerk. Voor 
 ## Conclusie
 
 Je hebt zojuist een **c# OCR tutorial** afgerond die je stap voor stap door het installeren van Aspose OCR, het initialiseren van de engine, en **tekst extraheren uit afbeelding**‑bestanden leidt – inclusief JPEG’s – zodat je kunt *omzetten
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

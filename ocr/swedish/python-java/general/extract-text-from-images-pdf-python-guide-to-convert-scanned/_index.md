@@ -32,10 +32,6 @@ title: Extrahera text från bild‑PDF – Python‑guide för att konvertera sk
 url: /sv/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild‑PDF – Python‑guide för att konvertera skannade dokument till text
 
 Har du någonsin behövt **extrahera text från bild‑pdf** utan att spendera timmar på att skriva om? I den här guiden visar vi hur du **konverterar skannade dokument till text** med ett enkelt asynkront OCR‑arbetsflöde i Python.  
@@ -50,8 +46,6 @@ Om du någonsin har stirrat på en hög med skannade PDF‑filer och tänkt, “
 - Hämtar resultaten, parar dem med sina källfiler och skriver ut ren output.  
 
 **Förutsättningar**: Python 3.8+, en grundläggande förståelse för `asyncio` eller `concurrent.futures`, och ett OCR‑bibliotek som exponerar en `OcrEngine`‑klass liknande den i exemplet (t.ex. Aspose.OCR, Tesseract‑wrapper eller en egen wrapper). Ingen tung installation krävs – installera bara biblioteket så är du redo att köra.
-
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
 
 ## Extrahera text från bild‑PDF – Konfigurera OCR‑motorn
 
@@ -207,11 +201,5 @@ Har du ett eget twist du vill dela – kanske OCR på handskrivna anteckningar e
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extrahera text från bilder med Aspose.OCR – Tillåtna tecken](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

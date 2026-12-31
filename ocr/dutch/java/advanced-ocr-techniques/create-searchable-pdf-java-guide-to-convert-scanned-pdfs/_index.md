@@ -74,10 +74,6 @@ title: Doorzoekbare PDF maken – Java-gids voor het converteren van gescande PD
 url: /nl/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF – Java-gids om gescande PDF's te converteren
 
 Heb je ooit een **create searchable PDF** moeten maken van een stapel gescande documenten? Het is een veelvoorkomend probleem—je PDF's zien er goed uit, maar je kunt *Ctrl + F* niet gebruiken om iets te vinden. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je die alleen‑afbeelding PDF's omzetten in volledig doorzoekbare bestanden, **convert scanned PDF** naar tekst, en zelfs het resultaat verkleinen door **compressing PDF images**.  
@@ -113,8 +109,6 @@ Aspose OCR ondersteunt **50+ languages**, kan **tot 500 pages per minute** v
 - Een IDE of teksteditor waar je mee vertrouwd bent (IntelliJ, VS Code, Eclipse…)  
 
 Geen zware frameworks, geen externe services—alleen pure Java en één derde‑partij JAR.
-
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 [voorbeeld van doorzoekbare pdf](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
@@ -276,19 +270,12 @@ A: Een gratis evaluatielicentie is voldoende voor testen; een commerciële licen
 
 ---
 
-**Last Updated:** 2026-12-07  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-12-07  
+**Getest met:** Aspose.OCR for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [PDF-tekst extraheren en herkennen met Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [PDF-afbeeldingen comprimeren met Java volledige batch OCR naar PDF gids](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [OCR-engine maken Java tekst herkennen van grote afbeeldingen](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

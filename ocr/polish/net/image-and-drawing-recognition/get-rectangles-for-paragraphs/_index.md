@@ -10,10 +10,6 @@ url: /pl/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić prostokąty dla akapitów w rozpoznawaniu obrazu OCR
 
 ## Wprowadzenie
@@ -128,10 +124,3 @@ W tym samouczku pokazaliśmy **jak wyodrębnić prostokąty** dla akapitów przy
 **Ostatnia aktualizacja:** 2025-12-17  
 **Testowano z:** Aspose.OCR 24.11 dla .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

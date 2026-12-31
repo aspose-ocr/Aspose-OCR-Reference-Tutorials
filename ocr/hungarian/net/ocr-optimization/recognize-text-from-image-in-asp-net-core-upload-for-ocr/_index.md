@@ -46,10 +46,6 @@ title: Képről szöveg felismerése ASP.NET Core-ban – feltöltés OCR-hez
 url: /hu/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről ASP.NET Core-ban – Teljes útmutató
 
 Valaha is szükséged volt **szöveg felismerésére képről** egy web API-n belül, és nem tudtad, hol kezdjed? Nem vagy egyedül. Sok projektben—gondolj csak a számlaszkennerre, a nyugták nyomon követésére, vagy akár egy egyszerű „olvasd‑el” funkcióra—megbízható OCR eredmények elérése alapvető készség.
@@ -64,8 +60,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutat
 - Egy rövid áttekintés arról, hogyan bővítheted a megoldást (több nyelv, kép‑előfeldolgozás stb.).  
 
 **Prerequisites**: .NET 6 vagy újabb, Visual Studio 2022 (vagy VS Code), és egy Aspose.OCR licenc (az ingyenes próba verzió teszteléshez is megfelelő). Ha ezek megvannak, vágjunk bele.
-
-![recognize text from image workflow diagram](https://example.com/ocr-workflow.png "recognize text from image workflow")
 
 ## Hogyan ismerjünk fel szöveget képről ASP.NET Core-ban
 
@@ -214,8 +208,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan végezzünk képszöveg‑kivonást folyamatról Aspose OCR használatával](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

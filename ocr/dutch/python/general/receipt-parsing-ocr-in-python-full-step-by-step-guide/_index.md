@@ -32,10 +32,6 @@ title: Bonverwerking OCR in Python – Volledige stapsgewijze handleiding
 url: /nl/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bon Parsing OCR in Python – Volledige Stapsgewijze Gids
 
 Heb je je ooit afgevraagd hoe je een wazige supermarktbon kunt omzetten in een schone, doorzoekbare JSON? **Receipt parsing OCR** is het antwoord, en je hebt geen PhD in computer vision nodig om het werkend te krijgen. In deze tutorial lopen we een praktisch **python ocr example** door dat een afbeelding laadt, gestructureerde teksterkenning uitvoert en een mooi opgemaakte JSON‑string oplevert — perfect om te voeden in boekhoudsoftware of analytische pipelines.
@@ -204,11 +200,5 @@ Veel plezier met coderen!
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe OCR op afbeelding – OCR uitvoeren op afbeelding in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Hoe AspOCR te gebruiken: Preprocess Image OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Erstelle ein durchsuchbares PDF aus einem gescannten Bild – Vollständi
 url: /de/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF aus gescanntem Bild erstellen – Vollständige Python OCR Anleitung
 
 Haben Sie sich schon einmal gefragt, wie man **durchsuchbare PDFs** aus einem gescannten Bild erstellt, ohne teure Software zu bezahlen? Sie sind nicht allein. In vielen Büros kommen PDFs als flache Bilder – schwer zu durchsuchen, unmöglich zu kopieren‑einzufügen und ein Albtraum für Compliance‑Audits. Die gute Nachricht? Mit ein paar Zeilen Python können Sie dieses statische PNG in ein voll durchsuchbares PDF verwandeln, und der Prozess ist einfacher, als Sie denken.
@@ -57,8 +53,6 @@ Vorkenntnisse in OCR sind nicht erforderlich – nur eine funktionierende Python
 ## Durchsuchbares PDF erstellen – Überblick
 
 Unten sehen Sie ein hoch‑level Diagramm der Schritte, die wir implementieren werden.  
-
-![Create searchable PDF workflow diagram](https://example.com/flowchart.png "Create searchable PDF workflow diagram")
 
 *Alt‑Text: Diagramm des Workflows zum Erstellen eines durchsuchbaren PDFs, das Engine‑Initialisierung, Bild‑Laden, OCR‑Erkennung, PDF‑Konvertierung und Dateischreiben zeigt.*
 
@@ -270,17 +264,10 @@ python create_searchable_pdf.py
 
 Sie sollten ein
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

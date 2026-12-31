@@ -60,10 +60,6 @@ title: C# で Aspose ライセンスを設定する方法 – ステップバイ
 url: /ja/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でAsposeライセンスを設定する方法 – ステップバイステップガイド
 
 ## クイック回答
@@ -161,9 +157,9 @@ A: 問題なく動作します。ライセンスは関数自身のアセンブ�
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最終更新日:** 2026-09-08  
+**テスト環境:** Aspose.OCR 24.11 for .NET  
+**作者:** Aspose  
 
 ```csharp
 using System;
@@ -292,9 +288,3 @@ License active: True
 - [Read Embedded Resource In Net Complete Guide To Set Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [How To Apply License In Aspose Ocr Step By Step C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [How To Batch Ocr In C With Aspose Ocr Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

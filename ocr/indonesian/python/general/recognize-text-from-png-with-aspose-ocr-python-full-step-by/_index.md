@@ -4,7 +4,7 @@ date: 2026-06-22
 description: mengenali teks dari png menggunakan Aspose OCR Python – pelajari cara
   memuat gambar untuk OCR, mengonversi gambar menjadi teks, dan membaca teks dari
   gambar dengan cepat.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -57,10 +57,6 @@ title: Mengenali teks dari PNG dengan Aspose OCR Python – Panduan Langkah-demi
   Lengkap
 url: /id/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengenali teks dari PNG dengan Aspose OCR Python – Panduan Lengkap
 
@@ -276,8 +272,6 @@ Punya pertanyaan tentang penanganan latar belakang berwarna atau dokumen multiba
 
 ---
 
-![contoh mengenali teks dari png](https://example.com/ocr-png-screenshot.png "mengenali teks dari png")
-
 *Gambar menunjukkan jendela terminal di mana skrip mencetak teks yang diekstrak dari file PNG.*
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
@@ -287,8 +281,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

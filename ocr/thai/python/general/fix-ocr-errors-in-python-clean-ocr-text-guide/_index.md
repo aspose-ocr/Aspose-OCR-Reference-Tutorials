@@ -23,10 +23,6 @@ title: แก้ไขข้อผิดพลาด OCR ใน Python – ค�
 url: /th/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แก้ไขข้อผิดพลาด OCR ใน Python – คู่มือทำความสะอาดข้อความ OCR
 
 เคยจ้องมองใบแจ้งหนี้สแกนแล้วคิดว่า, *“ฉันจะแก้ไขข้อผิดพลาด OCR อย่างไรก่อนจะใส่ลงในฐานข้อมูล?”* คุณไม่ได้เป็นคนเดียว ในโลกของการอัตโนมัติเอกสาร ตัวอักษรที่อ่านผิดเพียงหนึ่งตัวอาจทำให้ทั้ง pipeline พังได้ ดังนั้นการเรียนรู้ **วิธีทำความสะอาด OCR** output จึงเป็นสิ่งสำคัญ.  
@@ -200,8 +196,6 @@ test_correct_ocr_errors()
 
 ## ภาพประกอบ
 
-ด้านล่างเป็นภาพสเก็ตช์ของ pipeline (คีย์เวิร์ดหลักปรากฏในข้อความ alt สำหรับ SEO).
-
 ![แผนภาพไหลของการแก้ไขข้อผิดพลาด OCR – แสดง OCR ดิบที่ป้อนเข้าสู่ post‑processor ที่แทนที่ศูนย์ด้วย O]()
 
 ## สรุป – สิ่งที่เราบรรลุ
@@ -213,8 +207,3 @@ test_correct_ocr_errors()
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ pipeline OCR ของคุณปราศจากข้อผิดพลาด!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 免費 AI 資源：使用 Aspose Python 從 PNG 文字進行 OCR
 url: /zh-hant/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 免費 AI 資源：使用 Aspose Python 從 PNG 文字辨識
 
 有沒有想過在不付費使用雲端服務的情況下，從 PNG 中擷取文字？**免費 AI 資源**讓這成為可能，搭配 Aspose OCR Python，只需幾行程式碼即可在本機完成。本指南將帶你走完整個流程——從 PNG 辨識文字、下載 Hugging Face 模型，最後釋放 AI 資源。
@@ -33,7 +29,7 @@ url: /zh-hant/python/general/free-ai-resources-ocr-text-from-png-using-aspose-py
 ## 你需要的環境
 
 - **Python 3.9+** – 程式碼使用型別提示，但在較早的 3.x 版本亦可執行。  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – 核心 OCR 引擎。  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – 核心 OCR 引擎。  
 - **Internet access** 第一次執行腳本時需要 – 會從 Hugging Face 下載模型。  
 - **GPU**（可選） – 若有 CUDA，我們會設定 `gpu_layers=20` 讓模型跑得更快。
 
@@ -205,8 +201,3 @@ This is a simple text from a PNG image.
 - **整合 FastAPI：** 將 OCR 端點以微服務方式公開，仍然只使用免費 AI 資源。  
 
 如果你想了解 **如何從 PDF 抽取文字** 而非 PNG
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

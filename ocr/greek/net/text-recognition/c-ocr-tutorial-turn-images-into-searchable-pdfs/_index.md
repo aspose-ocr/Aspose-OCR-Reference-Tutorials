@@ -24,10 +24,6 @@ title: c# OCR οδηγός – Μετατροπή εικόνων σε αναζη
 url: /el/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Μετατροπή Εικόνων σε Αναζητήσιμα PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε εικόνες κειμένου** σε ένα έργο C# χωρίς να ψάχνετε για υπηρεσίες τρίτων; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε σαρωτές τιμολογίων, παρακολούθηση αποδείξεων ή αρχεία πολυγλωσσικών εγγράφων—οι προγραμματιστές χρειάζονται μια αξιόπιστη, τοπική μηχανή OCR που επίσης παρέχει βαθμούς εμπιστοσύνης.
@@ -218,10 +214,3 @@ dotnet run
 - Προαιρετικά να γράψετε ένα αναζητήσιμο PDF (**image to pdf ocr**).  
 
 Όλα αυτά είναι εφικτά με λίγες γραμμές κώδικα, μια δωρεάν δοκιμή του Aspose.OCR και τον παραπάνω κώδικα. Δοκιμάστε το, προσαρμόστε τη λίστα γλωσσών και θα έχετε μια παραγωγική γραμμή OCR σε λίγα λεπτά.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

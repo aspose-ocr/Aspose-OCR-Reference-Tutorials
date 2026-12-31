@@ -60,10 +60,6 @@ title: ปรับปรุงความแม่นยำของ OCR ด�
 url: /th/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ด้วย Aspose OCR – คู่มือ Python ฉบับสมบูรณ์
 
 เคยต้องการ **ปรับปรุงความแม่นยำของ OCR** แต่ผลลัพธ์กลับดูเหมือนเป็นอักขระไร้สาระหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์ใบแจ้งหนี้เก่าหรือดึงข้อมูลจากใบเสร็จหลายภาษา เครื่อง OCR ที่ไม่เสถียรอาจทำให้งานง่าย ๆ กลายเป็นฝันร้าย
@@ -282,11 +278,5 @@ jython improve_ocr_accuracy.py
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

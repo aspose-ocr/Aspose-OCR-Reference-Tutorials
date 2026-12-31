@@ -25,10 +25,6 @@ title: Cách phân tích JSON bằng OCR Engine C# – Hướng dẫn chi tiết
 url: /vi/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Phân Tích JSON với OCR Engine C# – Hướng Dẫn Toàn Diện Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách phân tích json** mà nhận được trực tiếp từ một OCR engine chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp phải vấn đề này—nhận được JSON thô, rồi phải tìm cách trích xuất những phần hữu ích như điểm tin cậy hoặc văn bản thực tế. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải ảnh cho OCR, chạy nhận dạng OCR, và cuối cùng **cách phân tích json** một cách sạch sẽ, dễ bảo trì.
@@ -274,8 +270,3 @@ Nếu ảnh không đọc được, SDK sẽ ném một ngoại lệ mà chúng 
 Đ: Sau khi lấy `result.Text`, gọi `File.WriteAllText(@"output.json", result.Text);`. Sau đó bạn có thể tải lại bằng `JObject.Parse(File.ReadAllText(...))`.
 
 ## Tiếp Theo
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -14,10 +14,6 @@ keywords:
 - generate pdf from tiff
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Images to PDF C# – Save Multipage OCR Result
 
 ## Introduction
@@ -159,10 +155,3 @@ You now have a complete, production‑ready workflow to **convert images to PDF 
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

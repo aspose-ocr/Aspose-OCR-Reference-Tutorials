@@ -22,10 +22,6 @@ title: C#에서 OCR 실행 방법 – Aspose OCR을 활용한 완벽 가이드
 url: /ko/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 실행 방법 – Aspose OCR 완전 가이드
 
 사진에서 OCR을 실행하고 텍스트를 추출하는 것이 머리카락을 뽑게 만들 정도로 어려운 일이라고 생각한 적 있나요? 당신만 그런 것이 아닙니다. 청구서를 디지털화하거나 영수증을 스캔하거나 검색 가능한 PDF를 만들고자 할 때, 이미지에서 텍스트를 추출하는 것은 많은 개발자에게 일상적인 필요입니다.  
@@ -242,8 +238,3 @@ class Program
 다음 단계는? PDF 페이지를 입력으로 사용해 보거나, `ocrEngine.Config.Language = "spa"` 로 스페인어 등 다른 언어를 실험해 보세요. 혹은 업로드된 파일을 실시간으로 처리하는 웹 API에 이 흐름을 통합해 보세요. 가능성은 무한하며, 오늘 배운 도구들로 어떤 OCR 과제도 자신 있게 해결할 수 있습니다.
 
 행복한 코딩 되시고, 텍스트는 언제나 깨끗하게, OCR은 빠르게 작동하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

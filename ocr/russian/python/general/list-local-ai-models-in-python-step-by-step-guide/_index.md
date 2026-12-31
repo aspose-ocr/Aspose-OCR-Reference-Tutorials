@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Быстро перечислите локальные AI‑модели в Python. Узнайте, как проверить
   инициализацию, запустить автоматическую загрузку модели и проверить каталог модели
   с помощью понятных примеров кода.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Список локальных AI‑моделей в Python — пошаговое руководство
 url: /ru/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Список локальных AI‑моделей в Python – пошаговое руководство
 
@@ -253,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

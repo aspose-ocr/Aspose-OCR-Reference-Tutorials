@@ -22,10 +22,6 @@ title: C#で領収書を読み取る方法 – 画像からテキストを抽出
 url: /ja/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でレシートを読み取る方法 – 完全ガイド
 
 レシート画像をプログラムで **読み取る方法** を考えたことはありませんか？たとえば、家計簿アプリを作っていて、レシートの写真から項目ごとの金額を抽出したいときなどです。実際に経験した中で最大の痛点は、ぼやけた JPEG を実際に使える構造化データに変換することです。朗報です！C# と Aspose OCR を数行書くだけで **画像からテキストを抽出** し、**画像を JSON に変換** でき、ほぼ魔法のように感じられます。
@@ -267,8 +263,3 @@ namespace ReceiptReaderDemo
 - **Aspose OCR を別エンジンに置き換え**（Tesseract、Microsoft Azure OCR など）してライセンスコストを調整。ただし、同じ “load image file C#” パターンは維持してください。
 
 ぜひ実験し、失敗し、そしてここに戻ってリフレッシュしてください。問題が発生したら、コミュニティ（および Aspose フォーラム）で質問すると良いでしょう。コーディングを楽しみながら、紙のレシートをクリーンで検索可能なデータに変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

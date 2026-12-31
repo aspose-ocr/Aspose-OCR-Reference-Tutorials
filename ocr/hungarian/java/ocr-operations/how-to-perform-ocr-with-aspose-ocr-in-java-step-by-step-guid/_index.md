@@ -72,10 +72,6 @@ title: Hogyan végezzünk OCR-t az Aspose OCR-rel Java-ban – Lépésről lép�
 url: /hu/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t az Aspose OCR-rel Java‑ban – Teljes útmutató
 
 Gondolt már arra, **hogyan végezzen OCR‑t** egy telefonjával mostanában készített képen? Lehet, hogy egy szkennelt blokk hindi mondatainak kinyerésére vagy egy kézzel írott jegyzet digitalizálására van szüksége. A jó hír, hogy nem kell nulláról neurális hálózatot írni. Az Aspose OCR for Java‑val **szöveget nyerhet ki képfájlokból** néhány sor kóddal.
@@ -282,8 +278,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

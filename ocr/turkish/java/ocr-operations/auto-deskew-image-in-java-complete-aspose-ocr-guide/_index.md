@@ -30,10 +30,6 @@ title: Java'da Görüntüyü Otomatik Düzle – Tam Aspose OCR Kılavuzu
 url: /tr/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Otomatik Çarpıtma Düzeltme – Tam Aspose OCR Kılavuzu
 
 OCR çalıştırmadan önce **auto deskew image** dosyalarını nasıl otomatik olarak düzeltileceğini hiç merak ettiniz mi? Belki kaydırılmış bir masada bir makbuz fotoğrafı çektiniz ya da taranmış bir form hafif bir eğimle geldi ve metin çıkarımı bozulmuş oldu. Bu, özellikle sonraki işlemler için güvenilir **extract text OCR** sonuçlarına ihtiyacınız olduğunda yaygın bir sorun.
@@ -199,14 +195,8 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya en so
 
 ![OCR çıkarımı öncesinde eğik bir görüntünün otomatik deskew işlemini gösteren diyagram – auto deskew image süreci](auto-deskew-diagram.png "auto deskew image iş akışı")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Aspose.OCR kullanarak Java'da çarpıtma açısını nasıl hesaplarım](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

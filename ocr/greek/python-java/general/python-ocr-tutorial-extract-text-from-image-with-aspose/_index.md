@@ -23,10 +23,6 @@ title: Python OCR tutorial – Εξαγωγή κειμένου από εικόν
 url: /el/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – Extract Text from Image with Aspose
 
 Έχετε αναρωτηθεί ποτέ πώς να εξάγετε το κείμενο από μια θολή απόδειξη ή μια σαρωμένη φόρμα χωρίς να περνάτε ώρες γράφοντας προσαρμοσμένα regex; Δεν είστε μόνοι. Σε αυτό το **python ocr tutorial** θα περάσουμε από τη φόρτωση μιας εικόνας για OCR, την εκτέλεση OCR σε Python και, τέλος, την αναγνώριση κειμένου από αρχεία απόδειξης χρησιμοποιώντας τη βιβλιοθήκη Aspose OCR.  
@@ -36,7 +32,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## What You’ll Need
 
 - Python 3.8 ή νεότερη (ο κώδικας χρησιμοποιεί type hints, οπότε ένας πρόσφατος διερμηνέας είναι καλύτερος)
-- Πακέτο `asposeocrjava` εγκατεστημένο μέσω `pip install aspose-ocr`
+- Πακέτο `asposeocrjava` εγκατεστημένο μέσω `pip install aspose-ocr-python-java`
 - Ένα δείγμα εικόνας – για παράδειγμα `receipt_noisy.jpg` που περιέχει μια τυπική απόδειξη καταστήματος
 - (Προαιρετικά) Ένα εικονικό περιβάλλον για να διατηρήσετε τις εξαρτήσεις οργανωμένες
 
@@ -48,7 +44,7 @@ url: /el/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Η εκτέλεση του script θα πρέπει να εμφανίσει το περιεχόμενο της απόδειξης στην κονσόλα και επίσης να δημιουργήσει το `receipt_output.txt` με τα ίδια δεδομένα.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *Κείμενο alt εικόνας:* **python ocr tutorial – sample receipt output**
 
 ## Recap & Next Steps
@@ -223,8 +217,3 @@ if __name__ == "__main__":
 Έχετε ερωτήσεις για επεξεργασία πολυ‑σελίδων PDF ή μη‑λατινικών γραφών; Αφήστε ένα σχόλιο—χάρηκα να βοηθήσω!  
 
 **Ready to level up your document automation?** Πάρτε τον κώδικα, πειραματιστείτε με διαφορετικές εικόνες, και αφήστε το OCR engine να κάνει τη βαριά δουλειά. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

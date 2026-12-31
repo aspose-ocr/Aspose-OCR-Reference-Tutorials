@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása TIFF‑ből – Teljes C# útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása TIFF‑ből – Teljes C# útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott TIFF‑ből, de nem tudtad, hol kezdj? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával, amikor archiváláshoz vagy megfelelőséghez kereshető PDF‑eket igényel, és a jó hír, hogy a megoldás meglepően egyszerű az Aspose OCR‑rel.
@@ -42,8 +38,6 @@ Ebben az útmutatóban végigvezetünk a kép PDF‑re konvertálásán, a szöv
 - Fejlesztői környezet (Visual Studio, VS Code, Rider… bármelyik megfelel).  
 
 Ez minden. Nincs extra SDK, nincs külső szolgáltatás, és nincsenek rejtett konfigurációs lépések.
-
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
 
 ## 1. lépés – Az OCR motor inicializálása és az angol modell betöltése
 
@@ -241,8 +235,3 @@ Nyugodtan kísérletezz különböző nyelvi modellekkel, DPI beállításokkal 
 ---
 
 *Boldog kódolást, és legyenek a PDF‑jeid mindig kereshetők!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

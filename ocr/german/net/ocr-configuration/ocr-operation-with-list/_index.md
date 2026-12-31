@@ -72,12 +72,6 @@ url: /de/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text stapelweise aus Bildern extrahieren mit Aspose.OCR für .NET
 
 ## Einführung
@@ -207,19 +201,12 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, **wie man Bilder stapelw
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-23  
+**Getestet mit:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/net/text-recognition/get-recognition-result/)
 - [Text aus Bildern extrahieren – OCR‑Einstellungen mit Aspose.OCR](/ocr/net/ocr-settings/)
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter vorverarbeiten für .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: تعلم كيفية عرض المعلومات من AsposeAI عن طريق سرد النماذج المحلية، مع
   إظهار اسم النموذج وحجمه وتاريخ ووقت الاستخدام الأخير في مثال بايثون واضح.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -21,10 +21,6 @@ tags:
 title: كيفية عرض المعلومات – قائمة النماذج المحلية، الاسم، الحجم، آخر استخدام
 url: /ar/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية عرض المعلومات – قائمة النماذج المحلية، الاسم، الحجم، آخر استخدام
 
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 تذكر، الرؤية الواضحة لمخزون نماذجك توفر الوقت، تقلل من تراكم التخزين، وتُبقي خدمات الذكاء الاصطناعي تعمل بسلاسة. جرّب السكريبت، عدّل التنسيق حسب رغبتك، واجعله جزءًا أساسيًا من أدواتك.
 
 برمجة سعيدة، ولتظل نماذجك دائمًا محدثة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

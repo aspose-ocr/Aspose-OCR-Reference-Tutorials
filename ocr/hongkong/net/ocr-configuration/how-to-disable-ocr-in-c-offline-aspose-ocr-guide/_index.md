@@ -21,10 +21,6 @@ title: 如何在 C# 中停用 OCR – 離線 Aspose OCR 指南
 url: /zh-hant/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中停用 OCR – 離線 Aspose OCR 指南
 
 有沒有想過在需要徹底離線的情況下**如何停用 OCR**？也許你正在開發一個無法依賴網路連線的安全桌面應用程式，或只是想避免意外的下載。無論哪種情況，好消息是 Aspose OCR 允許你關閉自動資源下載，指向本機資料夾，讓所有資源都保留在本地。在本教學中，你還會看到如何**從影像檔案中擷取文字**以及正確**載入影像以進行 OCR**，全程不會出現問題。
@@ -159,8 +155,3 @@ class OfflineDemo
 準備好下一步了嗎？試著處理整個掃描 PDF 資料夾、實驗不同的語言套件，或將 OCR 結果整合至可搜尋的資料庫。你今天建立的離線設定，是任何本地文件處理工作流程的堅實基礎。
 
 祝程式開發順利，如有任何問題，歡迎留下評論！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

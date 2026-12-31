@@ -25,10 +25,6 @@ title: παράδειγμα aspose ocr – Μετατροπή κειμένου �
 url: /el/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # παράδειγμα aspose ocr – Μετατροπή κειμένου εικόνας σε JSON σε C#
 
 Χρειάζεστε ποτέ ένα **aspose ocr example** που όχι μόνο διαβάζει μια εικόνα αλλά και παράγει καθαρό JSON για επεξεργασία downstream; Δεν είστε μόνοι. Σε πολλά έργα—αυτοματοποίηση τιμολογίων, σάρωση αποδείξεων ή ακόμη και απλή αρχειοθέτηση εγγράφων—οι προγραμματιστές αντιμετωπίζουν το ίδιο εμπόδιο: «Πώς θα πάρω το αποτέλεσμα OCR σε μορφή που αγαπά το API μου;»
@@ -221,8 +217,6 @@ string plainJson = JsonSerializer.Serialize(
 - **Μέγεθος JSON:** Αν χρειάζεστε μόνο το κείμενο, αφαιρέστε την ιδιότητα `Regions` για να κρατήσετε το payload μικρό.  
 - **Έλεγχος έκδοσης:** Αυτός ο οδηγός δοκιμάστηκε με Aspose.OCR 23.9.0· νεότερες εκδόσεις διατηρούν το ίδιο API, αλλά ελέγξτε πάντα τις σημειώσεις έκδοσης για breaking changes.
 
-![Sample OCR JSON output – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Συμπέρασμα
 
 Διασχίσαμε ένα πλήρες **aspose ocr example** που διαβάζει μια εικόνα, εξάγει το κείμενό της και γράφει το αποτέλεσμα σε αρχείο JSON χρησιμοποιώντας καθαρό C#. Η λύση είναι αυτόνομη, έτοιμη για παραγωγή και εύκολη στην επέκταση—είτε θέλετε να προσθέσετε υποστήριξη γλώσσας, να ρυθμίσετε όρια εμπιστοσύνης ή να τροφοδοτήσετε το JSON σε downstream υπηρεσία.
@@ -230,8 +224,3 @@ string plainJson = JsonSerializer.Serialize(
 Αν ψάχνετε το επόμενο βήμα, δοκιμάστε να συνδέσετε αυτόν τον οδηγό με ένα **C# OCR tutorial** που ανεβάζει το JSON στο Azure Cognitive Search, ή πειραματιστείτε με εξαγωγή πινάκων από τιμολόγια. Ο ουρανός είναι το όριο μόλις έχετε το JSON στα χέρια σας.
 
 Έχετε κάποια ιδέα που θέλετε να μοιραστείτε; Αφήστε σχόλιο, κάντε fork το repo ή στείλτε μου μήνυμα στο GitHub. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

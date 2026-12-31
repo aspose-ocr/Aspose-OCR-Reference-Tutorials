@@ -46,10 +46,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar dengan OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-image-with-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar dengan OCR – Panduan Lengkap C#
 
 Pernah perlu **membuat PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—para pengembang sering menemui kendala ini ketika mencoba mengubah struk receipt PNG, flyer multibahasa, atau PDF lama menjadi dokumen yang dapat dicari teksnya.  
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

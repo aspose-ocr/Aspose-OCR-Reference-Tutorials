@@ -23,10 +23,6 @@ title: استخراج النص من الصورة باستخدام بايثون O
 url: /ar/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Python Async OCR – دليل كامل
 
 هل تحتاج إلى **استخراج النص من الصورة** بسرعة؟ باستخدام Python Async OCR يمكنك القيام بذلك في بضع أسطر من الشيفرة فقط. سواء كنت تتعامل مع مسح .tif ضخم أو مجموعة من ملفات JPEG، يوضح لك هذا الدليل كيفية تحويل tif إلى نص، **تحميل الصورة لـ OCR**، وأخيرًا التعرف على النص من الصورة دون حجب حلقة الأحداث الخاصة بك.
@@ -245,8 +241,3 @@ Aspose يدعم أكثر من 60 لغة؛ راجع الوثائق للحصول �
 الآن لديك حل قوي **استخراج النص من الصورة** يستفيد من `asyncio` في بايثون وAspose OCR Cloud API غير المتزامن. باتباع الخطوات أعلاه يمكنك **تحويل tif إلى نص**، **تحميل الصورة لـ OCR**، و**التعرف على النص من الصورة** بطريقة غير حابسة—مثالي لكل من أدوات سطر الأوامر وخدمات الويب عالية الحركة.
 
 ما التالي؟ جرّب تجميع مجلد من المسحات، جرب إعدادات اللغة، أو قم بتمرير ناتج OCR إلى خط أنابيب معالجة اللغة الطبيعية اللاحق. السماء هي
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Maak doorzoekbare PDF van TIFF – Volledige C#‑gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken van TIFF – Volledige C#‑gids
 
 Heb je ooit **een doorzoekbare PDF** moeten maken van een gescande TIFF, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze een PDF/A‑2b‑document nodig hebben dat door zoekmachines geïndexeerd kan worden. In deze tutorial lopen we stap voor stap de exacte code door die je nodig hebt, leggen we uit waarom elke regel belangrijk is, en laten we zien hoe je **tiff naar pdf kunt converteren** zonder tekst te verliezen.
@@ -182,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visueel overzicht
 
-![Zoekbare PDF maken van TIFF‑voorbeeld](https://example.com/images/create-searchable-pdf.png "Zoekbare PDF maken van TIFF‑voorbeeld")
-
 *De screenshot toont de PDF geopend in Acrobat met de zoekbalk die gevonden tekst markeert.*
 
 ---
@@ -222,8 +216,3 @@ We hebben zojuist **een doorzoekbare PDF** gemaakt van een multi‑page TIFF met
 Volgende stappen? Probeer een batch facturen te verwerken, experimenteer met verschillende taalinstellingen, of combineer deze workflow met een document‑beheersysteem. De mogelijkheden zijn eindeloos zodra je weet hoe je **zoekbare pdf** op schaal kunt **creëren**.
 
 Als je tegen problemen aanloopt of ideeën hebt voor verbeteringen, laat dan gerust een reactie achter. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

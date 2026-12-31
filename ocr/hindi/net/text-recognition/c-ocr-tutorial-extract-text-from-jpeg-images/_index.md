@@ -22,10 +22,6 @@ title: c# OCR ट्यूटोरियल – JPEG छवियों से 
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR ट्यूटोरियल – JPEG इमेजेज से टेक्स्ट निकालें
 
 क्या आपको कभी **c# OCR ट्यूटोरियल** की ज़रूरत पड़ी है ताकि स्कैन किए हुए रसीद या दस्तावेज़ की फोटो से टेक्स्ट निकाला जा सके? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे खर्च ट्रैकर, स्वचालित डेटा एंट्री, या यहाँ तक कि एक त्वरित नोट‑लेने वाला टूल—में आपको **JPEG से टेक्स्ट निकालना** पड़ता है।
@@ -40,8 +36,6 @@ url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 - एक सैंपल JPEG इमेज, उदाहरण के लिए `receipt.jpg`, जिसे आप किसी फ़ोल्डर में रख सकते हैं।
 
 बस इतना ही। यदि आपके पास पहले से Visual Studio है, तो एक नया कंसोल प्रोजेक्ट खोलें और आप कॉपी‑पेस्ट करने के लिए तैयार हैं।
-
-![c# OCR ट्यूटोरियल उदाहरण जिसमें रसीद इमेज प्रोसेस हो रही है](https://example.com/placeholder.jpg "c# OCR ट्यूटोरियल उदाहरण")
 
 *(Alt text: c# OCR ट्यूटोरियल – रसीद इमेज प्रोसेसिंग का स्क्रीनशॉट)*
 
@@ -163,8 +157,3 @@ Total          $7.57
 - **किसी अलग OCR प्रोवाइडर पर स्विच करें** – अधिकांश कमर्शियल SDK समान क्लासेस (`Engine`, `Config`, `Result`) एक्सपोज़ करते हैं, इसलिए आपने जो पैटर्न सीखा है वह आसानी से ट्रांसफ़र हो जाता है।
 
 इसे चलाएँ, सेटिंग्स को ट्यून करें, और आप देखेंगे कि OCR कितनी जल्दी आपके C# टूलबॉक्स का भरोसेमंद हिस्सा बन सकता है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как выпрямить изображение для OCR – пош�
 url: /ru/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – Полный учебник по OCR на C#
 
 Когда‑нибудь задавались вопросом **how to deskew image**, чтобы ваш OCR‑движок действительно читал текст? Вы не одиноки. Во многих реальных проектах — от отсканированных чеков и сфотографированных контрактов до размытых снимков с телефона — изображение не идеально выровнено. Наклонённая страница сбивает распознавание символов, и результатом становится набор бессмыслицы.
@@ -251,8 +247,3 @@ Meeting Minutes
 ## Заключение
 
 Мы рассмотрели всё, что вам нужно знать о **how to deskew image** для OCR, почему настройка контраста — недорогой, но мощный способ **improve OCR accuracy**, и как **recognize text from image** с использованием чистого, переиспользуемого
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

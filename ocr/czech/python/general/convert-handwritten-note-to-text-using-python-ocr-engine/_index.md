@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Rychle převádějte ručně psané poznámky na text pomocí Pythonu. Naučte
   se, jak z obrázku získat text pomocí OCR a povolit rozpoznávání rukopisu během několika
   kroků.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -51,8 +51,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Převod ručně psané poznámky na text pomocí OCR enginu v Pythonu
 url: /cs/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Převod ručně psané poznámky na text pomocí Python OCR Engine
 
@@ -213,8 +208,6 @@ Pokud chcete vidět výstup OCR překrytý na originálním obrázku, mnoho knih
 
 ![Výsledek ručně psaného OCR zobrazující ohraničující rámečky kolem rozpoznaných slov – převod ručně psané poznámky na text](/images/handwritten_ocr_result.png)
 
-*Alt text obsahuje hlavní klíčové slovo pro SEO.*
-
 ## Často kladené otázky
 
 **Q: Funguje to na tabletech nebo fotografiích pořízených telefonem?**  
@@ -257,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku s Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

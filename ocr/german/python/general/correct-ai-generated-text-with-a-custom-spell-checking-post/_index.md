@@ -50,10 +50,6 @@ title: KI-generierten Text mit einem benutzerdefinierten Rechtschreib‑Nachbear
 url: /de/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korrektur von KI-generiertem Text mit einem benutzerdefinierten Rechtschreib‑Prüf‑Post‑Processor
 
 Wenn Sie **KI-generierten Text korrigieren** müssen, zeigt Ihnen dieser Leitfaden eine prägnante Methode dafür in Python. Durch **Anwenden von Rechtschreibprüfungstext** als Post‑Processor können Sie automatisch Tippfehler oder grammatikalische Fehler bereinigen, die das Sprachmodell erzeugen könnte.
@@ -225,11 +221,4 @@ Fühlen Sie sich frei, mit den optionalen Einstellungen zu experimentieren und I
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Bild zu Text konvertieren: Text aus Bild mit Aspose OCR extrahieren (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑verarbeitet](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

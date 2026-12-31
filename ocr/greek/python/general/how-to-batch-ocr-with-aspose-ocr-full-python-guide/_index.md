@@ -5,7 +5,7 @@ description: Πώς να επεξεργαστείτε μαζικά εικόνε�
   OCR και τον AI ορθογραφικό έλεγχο. Μάθετε να εξάγετε κείμενο από εικόνες, να εφαρμόζετε
   ορθογραφικό έλεγχο, να χρησιμοποιείτε δωρεάν πόρους AI και να διορθώνετε σφάλματα
   OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -26,10 +26,6 @@ tags:
 title: Πώς να κάνετε ομαδική OCR με το Aspose OCR – Πλήρης οδηγός Python
 url: /el/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Εκτελέσετε OCR σε Παρτίδες με Aspose OCR – Πλήρης Οδηγός Python
 
@@ -210,8 +206,3 @@ ai_processor.free_resources()
 Η παρτίδα OCR δεν χρειάζεται να είναι κουραστική. Εκμεταλλευόμενοι το Aspose OCR μαζί με ένα ελαφρύ μοντέλο AI, αποκτάτε μια **ολοκληρωμένη λύση** που **εξάγει κείμενο από εικόνες**, **εφαρμόζει έλεγχο ορθογραφίας**, **διορθώνει σφάλματα OCR**, και **απελευθερώνει πόρους AI** με καθαρό τρόπο. Δοκιμάστε το script σε έναν δοκιμαστικό φάκελο, ρυθμίστε τον αριθμό επιπέδων GPU ώστε να ταιριάζει στο υλικό σας, και θα έχετε μια παραγωγική pipeline σε λίγα λεπτά.
 
 Έχετε ερωτήσεις για την προσαρμογή του μοντέλου, τη διαχείριση PDF, ή την ενσωμάτωση σε web service; Αφήστε ένα σχόλιο παρακάτω ή επικοινωνήστε μαζί μου στο GitHub. Καλό κώδικα, και να είναι το OCR σας πάντα ακριβές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

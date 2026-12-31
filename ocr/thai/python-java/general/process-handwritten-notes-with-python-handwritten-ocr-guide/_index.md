@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: ประมวลผลบันทึกมือใน Python ด้วย Aspose OCR – เรียนรู้วิธีดึงข้อความจากภาพ
   jpg อย่างรวดเร็ว
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -22,10 +22,6 @@ title: ประมวลผลบันทึกมือด้วย Python �
 url: /th/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ประมวลผลบันทึกมือด้วย Python – คู่มือ Handwritten OCR
 
 หากคุณต้อง **ประมวลผลบันทึกมือ** ด้วย Python คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนทั้งหมด ไม่ว่าบันทึกจะอยู่บนใบเสร็จสแกน ภาพกระดานไวท์บอร์ดในห้องเรียน หรือเซลฟี่ของรายการสิ่งที่ต้องทำ คุณจะได้เรียนรู้ **วิธีดึงข้อความ** จากภาพเหล่านั้นอย่างง่ายดายโดยไม่ต้องเสียเวลา
@@ -43,7 +39,6 @@ url: /th/python-java/general/process-handwritten-notes-with-python-handwritten-o
 
 ---
 
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")  
 *Alt text: process handwritten notes – ตัวอย่างภาพแสดงข้อความลายมือพร้อมสำหรับ OCR.*
 
 ## Process Handwritten Notes: Setting Up the OCR Engine
@@ -201,8 +196,3 @@ Aspose OCR ตรวจจับรูปแบบโดยอัตโนมั
 ต่อจากนี้ลองทดลองเทคนิคพรีโปรเซสภาพต่าง ๆ ปรับเกณฑ์ความเชื่อมั่น หรือขยายให้ประมวลผลเป็นชุดหลายร้อยโน้ตได้ ไม่จำกัดอะไรเลย และโค้ดที่คุณเรียนรู้ตอนนี้คือจุดเริ่มต้นของคุณ
 
 *Happy coding, and may your handwritten notes finally become searchable text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

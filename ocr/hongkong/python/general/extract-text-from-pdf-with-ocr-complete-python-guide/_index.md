@@ -21,10 +21,6 @@ title: 使用 OCR 從 PDF 提取文字 – 完整 Python 指南
 url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 OCR 從 PDF 提取文字 – 完整 Python 教學
 
 曾經需要 **從 PDF 提取文字**，但檔案只是掃描圖像嗎？你並不是唯一遇到這種情況的人。在許多實務專案中，收到的 PDF 只有影像，直接呼叫「讀取 PDF」會什麼都得不到。這時就需要 OCR，而今天我們將示範如何使用 Aspose OCR for Python **從 PDF 提取文字**。
@@ -41,8 +37,6 @@ url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-complete-python-guid
 
 ---
 
-![使用 Aspose OCR 引擎在 Python 中提取 PDF 文字](https://example.com/placeholder-image.jpg "提取 PDF 文字")
-
 *Image alt text: “使用 Aspose OCR 引擎在 Python 中提取 PDF 文字”*
 
 ## 步驟 1 – 安裝與匯入 Aspose OCR
@@ -50,7 +44,7 @@ url: /zh-hant/python/general/extract-text-from-pdf-with-ocr-complete-python-guid
 在撰寫任何程式碼之前，你必須先安裝套件。Aspose OCR 以純 Python wheel 形式提供，只要執行一條 `pip` 指令即可完成。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 接著匯入模組。匯入語句看起來可能有點怪（`aspose.ocr as aocr`），但這樣可以保持命名空間整潔。
@@ -203,7 +197,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *我的 PDF 有密碼保護怎麼辦？* | 呼叫 `ocr_engine.load_image("file.pdf", password="secret")`。引擎會在點陣化前先解密。 |
 | *可以一次批次處理多個 PDF 嗎？* | 當然可以。把 `extract_words` 包在遍歷檔案路徑清單的迴圈中即可。 |
-| *需要額外安裝語言套件嗎？* | 若處理非英文 PDF，請安裝相應語言套件（`pip install aspose-ocr‑lang‑<lang>`）。 |
+| *需要額外安裝語言套件嗎？* | 若處理非英文 PDF，請安裝相應語言套件（`pip install aspose-ocr-python-net‑lang‑<lang>`）。 |
 | *如何提升低信心分數？* | 在載入前先對 PDF 頁面做前處理（提高 DPI、二值化），或啟用 `ocr_engine.image_preprocessing = True`。 |
 
 ## 往後的方向 – 超越基本抽取
@@ -224,8 +218,3 @@ if __name__ == "__main__":
 我們完整示範了如何使用 Aspose OCR 在 Python 中 **從 PDF 提取文字**。透過載入 PDF、執行結構化辨識，並遍歷頁面、區塊、行與單字，你不只得到原始文字，還能取得每個單字的信心分數——這對品質管控相當重要。
 
 歡迎自行調整腳本、加入前處理，或將其嵌入更大的文件處理工作流。若有任何疑問，請在下方留言討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

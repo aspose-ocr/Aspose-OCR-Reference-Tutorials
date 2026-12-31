@@ -23,10 +23,6 @@ title: Realize OCR em Imagem – Aumente a Precisão com Aspose OCR
 url: /pt/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realize OCR em Imagem – Aumente a Precisão com Aspose OCR
 
 Já precisou **realizar OCR em arquivos de imagem** mas continuava obtendo resultados confusos? Você não está sozinho. Em muitos projetos reais, uma digitalização ruidosa e inclinada pode atrapalhar até os melhores motores de OCR, deixando um texto que parece ter sido digitado por um gato caminhando sobre o teclado.
@@ -172,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Abaixo está uma ilustração rápida de antes‑e‑depois (seu resultado real pode variar).
 
-![Resultado da realização de OCR em imagem](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Texto alternativo:* “Realização de OCR em Imagem – comparação da digitalização ruidosa original e da versão pré‑processada pronta para OCR”.
 
 ---
@@ -238,8 +232,3 @@ Acabamos de demonstrar como **realizar OCR em arquivos de imagem** usando Aspose
 Sinta‑se à vontade para experimentar diferentes forças de filtro, testar formatos de imagem variados ou integrar este código a um serviço maior de processamento de documentos. O céu é o limite quando o pipeline OCR está sólido.
 
 Tem perguntas ou um caso de uso interessante? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

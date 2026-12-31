@@ -23,10 +23,6 @@ title: Jak poprawić OCR przy użyciu Aspose OCR – Kompletny przewodnik C#
 url: /pl/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić OCR przy użyciu Aspose OCR – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak poprawić OCR**, gdy silnik ciągle błędnie odczytuje medyczny żargon lub kody produktów? Nie jesteś jedyny. W wielu rzeczywistych projektach domyślny model pomija słowa specyficzne dla domeny, co prowadzi do frustrującego spadku **poprawy dokładności OCR**.  
@@ -43,8 +39,6 @@ W tym samouczku przeprowadzimy praktyczny przykład, który dokładnie pokazuje 
 - Visual Studio, VS Code lub dowolny edytor, który lubisz
 
 Bez dodatkowych modeli OCR, bez zewnętrznych API — tylko Aspose OCR i kilka linii C#.
-
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
 
 *Tekst alternatywny obrazu: “przykład jak poprawić OCR pokazujący użycie własnego słownika w Aspose OCR.”*
 
@@ -252,8 +246,3 @@ Uruchomienie tego na odpowiednio przygotowanym obrazie wygeneruje czysty tekst u
 Masz teraz konkretną odpowiedź na **jak poprawić OCR** przy użyciu funkcji własnego słownika w Aspose OCR. Dostarczając silnikowi brakujące słownictwo, **poprawiasz dokładność OCR** bez wymiany silnika czy płacenia za usługi w chmurze.  
 
 Wypróbuj to na własnych zestawach danych — zamień terminy medyczne na żargon prawny, SKU produktów lub dowolny niszowy leksykon, którego potrzebujesz. Ten sam wzorzec działa, a Ty zobaczysz natychmiastowe
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

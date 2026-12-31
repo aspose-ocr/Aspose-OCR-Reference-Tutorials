@@ -20,10 +20,6 @@ title: 如何 OCR 阿拉伯文 – 完整 C# 指南：提取阿拉伯文字
 url: /zh-hant/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR 阿拉伯文 – 完整 C# 指南，提取阿拉伯文字
 
 Ever wondered **如何 OCR 阿拉伯文** text from a street‑sign photo without spending hours fiddling with settings? You're not alone. Many developers hit a wall when the language direction flips right‑to‑left and the character set isn’t Latin. The good news? With Aspose.OCR you can **load image for OCR**, **convert image arabic text**, and **recognize arabic characters** in just a few lines of C#.
@@ -209,8 +205,3 @@ namespace ArabicOcrSample
 *圖片說明文字：如何 OCR 阿拉伯文控制台輸出範例*
 
 如果遇到任何問題或發現巧妙的前處理技巧，歡迎留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

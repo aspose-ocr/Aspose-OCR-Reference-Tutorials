@@ -23,10 +23,6 @@ title: Erstelle durchsuchbare PDF mit Aspose OCR in C#
 url: /de/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von durchsuchbaren PDFs mit Aspose OCR in C#
 
 Haben Sie jemals **durchsuchbare PDF**‑Dateien aus einem Stapel gescannter Dokumente erstellen müssen? Sie sind nicht allein – viele Teams kämpfen damit, bild‑nur PDFs in text‑durchsuchbare Assets zu verwandeln. Die gute Nachricht? Mit Aspose OCR können Sie **gescannte PDFs** in nur wenigen Zeilen C#‑Code in eine vollständig durchsuchbare Version konvertieren. In diesem Leitfaden führen wir Sie durch den gesamten Prozess, vom Hinzufügen von OCR zu PDF bis hin zur optionalen **Aktivierung der GPU‑Beschleunigung** für einen Geschwindigkeitsboost.
@@ -225,8 +221,6 @@ Dieses Snippet beweist, dass Sie wirklich **PDF in ein durchsuchbares** Format k
 
 ## Bildbeispiel
 
-![Beispiel für durchsuchbare PDF-Ausgabe](https://example.com/images/searchable-pdf.png "Durchsuchbare PDF mit Aspose OCR erstellen")
-
 *Alt‑Text:* **Durchsuchbares PDF**‑Beispiel, das Vorher (gescannt) und Nachher (durchsuchbar) Ansicht zeigt.
 
 ---
@@ -237,8 +231,3 @@ Dieses Snippet beweist, dass Sie wirklich **PDF in ein durchsuchbares** Format k
 - **Erweiterte Sprachunterstützung:** Erkunden Sie `ocrEngine.Language = Language.Multilingual` für Dokumente mit gemischten Schriftsystemen.
 - **Post‑OCR‑Bereinigung:** Verwenden Sie Aspose.PDF’s `TextFragmentAbsorber`, um häufige OCR‑Fehler zu korrigieren (z. B. „0“ vs. „O“).
 - **Sicherheit**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

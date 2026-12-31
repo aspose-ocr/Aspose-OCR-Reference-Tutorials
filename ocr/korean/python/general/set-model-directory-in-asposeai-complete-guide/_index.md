@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: AsposeAI를 사용하여 모델 디렉터리를 설정하고 모델을 자동으로 다운로드하세요. 몇 단계만으로 모델을 효율적으로 캐시하는
   방법을 배우세요.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -45,10 +45,6 @@ tags:
 title: AsposeAI에서 모델 디렉터리 설정 – 완전 가이드
 url: /ko/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # AsposeAI에서 모델 디렉터리 설정 – 완전 가이드
 
@@ -253,8 +249,3 @@ except Exception as e:
 - [Java에서 Aspose.OCR 라이선스 설정 및 확인 방법](/ocr/english/java/ocr-basics/set-license/)
 - [.NET에서 OCR 정확도 향상을 위한 스레드 수 설정](/ocr/english/net/ocr-settings/set-threads-count/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

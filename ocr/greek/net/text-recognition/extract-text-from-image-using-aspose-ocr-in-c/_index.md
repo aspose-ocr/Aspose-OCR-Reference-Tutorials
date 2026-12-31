@@ -83,10 +83,6 @@ title: Εξαγωγή κειμένου από εικόνα χρησιμοποι�
 url: /el/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR σε C#
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα μέσα από μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **φορτώνετε εικόνα για OCR**, να επιλέξετε το κατάλληλο πακέτο γλώσσας, να εκτελέσετε τη μηχανή OCR και τελικά να **μετατρέψετε την εικόνα σε κείμενο** με λίγες μόνο γραμμές C#.
@@ -265,8 +261,3 @@ string cleaned = result.Text
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου Εικόνας από Ροή Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

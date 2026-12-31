@@ -51,10 +51,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java チュートリアル – 包括的ガイドと例
 
 ## はじめに
@@ -142,19 +138,12 @@ A: 画像を前処理（二値化、ノイズ除去）し、スキューを計�
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-07-04  
+**テスト環境:** Aspose.OCR for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Aspose OCR 完全 Java OCR チュートリアルで画像テキストを認識](./ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode を使用した Java で画像からテキストを抽出](./ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java で Aspose.OCR ライセンスを設定および検証する方法](./ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

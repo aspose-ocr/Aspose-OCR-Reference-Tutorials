@@ -24,10 +24,6 @@ title: Bildsprache in C# erkennen – Vollständiger Leitfaden zu OCR und Textex
 url: /de/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildsprache in C# erkennen – Vollständiger Leitfaden zu OCR & Textextraktion
 
 Haben Sie schon einmal die Bildsprache bestimmen müssen, bevor Sie den Text extrahieren? Sie sind nicht allein. In vielen realen Anwendungen – denken Sie an Kassenzettel‑Scanner oder mehrsprachige Schildleser – muss man zuerst wissen, *welche* Sprache das Bild enthält, bevor man die Zeichen sicher auslesen kann.  
@@ -42,8 +38,6 @@ In diesem Tutorial zeigen wir Ihnen genau, wie Sie die Bildsprache **erkennen** 
 - Eine bevorzugte IDE (Visual Studio, Rider, VS Code – wählen Sie, was Ihnen am besten liegt).
 
 Das war’s. Wenn Sie diese Bausteine bereits haben, können Sie direkt zum Code springen.
-
-![Bildsprache mit Aspose OCR in C# erkennen](https://example.com/aspose-ocr-demo.png "Bildsprache mit Aspose OCR in C# erkennen")
 
 ## Schritt 1: OCR‑Engine einrichten (Bildsprache erkennen)
 
@@ -241,8 +235,3 @@ Sie besitzen nun ein solides End‑to‑End‑Beispiel, das **die Bildsprache er
 Als Nächstes können Sie `Language.Ukrainian` durch andere unterstützte Sprachen ersetzen oder die OCR‑Ausgabe an eine Übersetzungs‑API weitergeben. Möchten Sie PDFs oder gescannte Dokumente verarbeiten? Das gleiche Muster gilt – einfach ein Bitmap aus der PDF‑Seite extrahieren und weitergeben.
 
 Experimentieren Sie gern, teilen Sie Ihre Ergebnisse oder stellen Sie Fragen in den Kommentaren. Viel Spaß beim Coden und möge Ihre OCR‑Arbeit stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 学习如何校正图像倾斜并提升图像对比度，以快速获取纯文本。包括逐步的 Python 代码和提取文本的技巧。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -19,10 +19,6 @@ tags:
 title: 如何对图像进行去倾斜 – GPU 加速的 OCR 指南
 url: /zh/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何校正图像倾斜 – GPU 加速 OCR 指南
 
@@ -198,8 +194,3 @@ python deskew_and_ocr.py
 使用你自己的几张收据试一试，调整对比度水平，让 OCR 完成繁重的工作。如果遇到问题，回顾上面的边缘情况表——大多数问题只需微调即可解决。
 
 祝编码愉快，愿你的图像永远保持正直且明亮！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

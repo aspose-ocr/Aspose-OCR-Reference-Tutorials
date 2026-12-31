@@ -23,10 +23,6 @@ title: كيفية تصحيح OCR باستخدام AsposeAI – دليل خطوة
 url: /ar/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح OCR – دليل كامل لـ AsposeAI
 
 هل تساءلت يومًا **كيف تصحح OCR** النتائج التي تبدو فوضىً مشوشة؟ لست الوحيد. في العديد من المشاريع الواقعية النص الخام الذي ينتجه محرك OCR مليء بالأخطاء الإملائية، وانقطاع السطور، وأحيانًا لا معنى له. الخبر السار؟ باستخدام معالج ما بعد المعالجة الذكي في Aspose.OCR يمكنك تنظيف ذلك تلقائيًا—دون الحاجة إلى تعقيدات regex يدوية.
@@ -44,7 +40,7 @@ url: /ar/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### المتطلبات المسبقة
 
 - Python 3.8 أو أحدث.  
-- حزمة `aspose-ocr` (يمكنك تثبيتها عبر `pip install aspose-ocr`).  
+- حزمة `aspose-ocr` (يمكنك تثبيتها عبر `pip install aspose-ocr-python-net`).  
 - بطاقة GPU متوسطة (اختياري، لكن يُنصح به لخطوة *set gpu layers*).  
 - ملف صورة (`invoice.png` في المثال) تريد تطبيق OCR عليه.
 
@@ -268,8 +264,3 @@ python correct_ocr.py
 
 ### 4. *هل يمكنني استخدام نموذج HuggingFace مختلف؟*  
 بالتأكيد. فقط استبدل `hugging_face_repo_id` بمستودع آخر يحتوي على ملف GGUF متوافق مع التكميم `int8`. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

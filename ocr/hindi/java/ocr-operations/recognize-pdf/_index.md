@@ -50,10 +50,6 @@ url: /hi/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for Java के साथ PDF को टेक्स्ट में बदलें
 
 ## परिचय
@@ -203,11 +199,3 @@ static void printResult(RecognitionResult result) {
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR मूल बातें](/ocr/java/ocr-basics/)
 - [Java में Aspose OCR लाइसेंस सेट करने और सत्यापित करने का तरीका](/ocr/java/ocr-basics/set-license/)
 - [Aspose.OCR Detect Areas Mode के साथ Java में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

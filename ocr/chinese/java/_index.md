@@ -51,10 +51,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 教程 – 综合指南与示例
 
 ## 介绍
@@ -142,19 +138,12 @@ A: Pre‑process the image (binarization, noise removal), calculate and correct 
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**最后更新：** 2026-07-04  
+**测试环境：** Aspose.OCR for Java 24.12  
+**作者：** Aspose
 
 ## 相关教程
 
 - [使用 Aspose Ocr 完整 Java OCR 教程识别文本图像](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 检测区域模式从 Java 图像中提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何在 Java 中设置许可证并验证 Aspose.OCR 许可证](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

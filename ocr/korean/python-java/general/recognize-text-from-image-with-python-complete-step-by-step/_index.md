@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR을 사용하여 이미지에서 텍스트를 인식합니다. OCR을 위한 이미지 로드 방법, 고정밀 모드 설정, 그리고
   OCR 인식을 실행하여 이미지를 텍스트로 변환하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -42,10 +42,6 @@ tags:
 title: Python으로 이미지에서 텍스트 인식하기 – 완전한 단계별 가이드
 url: /ko/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 인식 – 전체 Python OCR 튜토리얼
 
@@ -258,8 +254,3 @@ if __name__ == "__main__":
 - [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

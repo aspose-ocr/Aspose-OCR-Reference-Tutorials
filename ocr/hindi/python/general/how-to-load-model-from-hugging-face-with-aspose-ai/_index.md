@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: हगिंग फेस से मॉडल को Aspose AI के साथ लोड करना और तेज़ इनफ़रेंस के लिए
   GPU लेयर्स सेट करना सीखें। चरण‑दर‑चरण व्याख्या के साथ पूर्ण Python उदाहरण।
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -50,10 +50,6 @@ tags:
 title: हगिंग फेस से मॉडल को Aspose AI के साथ कैसे लोड करें
 url: /hi/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose AI के साथ Hugging Face से मॉडल कैसे लोड करें
 
@@ -254,8 +250,3 @@ Aspose AI वर्तमान में GGUF और ONNX फ़ॉर्मे
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Java में Aspose OCR लाइसेंस सेट करना और सत्यापित करना](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

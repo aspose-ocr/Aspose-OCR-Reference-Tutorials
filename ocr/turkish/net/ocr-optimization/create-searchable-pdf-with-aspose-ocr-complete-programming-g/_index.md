@@ -30,10 +30,6 @@ title: Aspose OCR ile Aranabilir PDF Oluşturma – Tam Programlama Rehberi
 url: /tr/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Aranabilir PDF Oluşturma – Tam Programlama Rehberi
 
 Tarama görüntüsünden **searchable PDF** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici OCR projelerine ilk kez başladıklarında bu engelle karşılaşıyor. İyi haber şu ki Aspose OCR, tüm süreci—görüntüyü yükleme, daha iyi sonuçlar için resmi iyileştirme ve sonunda aranabilir bir PDF kaydetme—oldukça basit hale getiriyor.
@@ -198,8 +194,3 @@ Sorularınız mı var ya da bir sorunla mı karşılaştınız? Yorum bırakın,
 - [Aspose.OCR ile .NET’te PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR for .NET ile görüntüden tablo nasıl çıkarılır](/ocr/english/net/text-recognition/recognize-table/)
 - [Aspose.OCR ile Dil Kullanarak Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

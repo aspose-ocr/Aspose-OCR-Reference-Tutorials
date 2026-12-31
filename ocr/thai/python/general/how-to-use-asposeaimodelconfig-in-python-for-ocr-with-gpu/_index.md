@@ -65,10 +65,6 @@ title: วิธีใช้ AsposeAIModelConfig ใน Python สำหรั�
 url: /th/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ AsposeAIModelConfig ใน Python สำหรับ OCR ด้วย GPU
 
 หากคุณต้องการ **วิธีใช้ asposeaimodelconfig** เพื่อเพิ่มความแม่นยำของ pipeline OCR ของคุณ คู่มือนี้จะแสดงตัวอย่างที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีการกำหนดค่าโมเดล HuggingFace, รันบางส่วนบน GPU, เพิ่ม post‑processor อย่างง่าย, และดึงข้อความที่ได้รับการปรับปรุงด้วย AI — ทั้งหมดนี้ด้วย Aspose OCR Python SDK
@@ -214,11 +210,5 @@ finally:
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่ใกล้เคียงและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑โดย‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [How to use AsposeAI for OCR post‑processing in Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

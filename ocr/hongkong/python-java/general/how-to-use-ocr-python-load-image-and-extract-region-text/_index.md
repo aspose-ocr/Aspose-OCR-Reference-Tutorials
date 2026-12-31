@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 如何在 Python 中使用 OCR – 學習如何載入圖像進行 OCR、辨識區域文字，並快速提取該區域文字。
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -26,10 +26,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -39,10 +37,6 @@ tags:
 title: 如何使用 OCR Python：載入圖像並提取區域文字
 url: /zh-hant/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中使用 OCR：載入影像並擷取區域文字
 
@@ -234,8 +228,3 @@ A: 先將每頁轉成影像（使用 `pdf2image` 或類似套件），再對每�
 - [使用 Aspose OCR 從影像擷取文字 – 步驟教學](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [透過 OCR 準備矩形以擷取影像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [使用 AspOCR：.NET 影像前處理 OCR 濾鏡](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

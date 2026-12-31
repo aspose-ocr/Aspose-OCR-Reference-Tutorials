@@ -52,10 +52,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Aspose OCR –
 url: /ar/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام Aspose OCR – تشغيل OCR على PDF
 
 هل احتجت يوماً إلى **إنشاء ملفات PDF قابلة للبحث** من مجموعة من المستندات الممسوحة ضوئياً؟ لست وحدك. في العديد من سير عمل المكاتب، الشيء الوحيد الذي يمنعك من أرشيف كامل القابل للبحث هو بضع أسطر من الشيفرة التي تُجري OCR على صفحات PDF.  
@@ -292,8 +288,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

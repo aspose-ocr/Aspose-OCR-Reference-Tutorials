@@ -34,10 +34,6 @@ title: Aspose OCR을 사용하여 Java에서 이미지를 텍스트로 변환하
 url: /ko/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose OCR을 사용하여 이미지에서 텍스트로 변환하는 방법
 
 이미지를 **텍스트로 변환**해야 할 때, 이 튜토리얼에서는 Java 프로젝트에 바로 복사‑붙여넣기 할 수 있는 정확한 코드를 보여줍니다. Aspose OCR 라이브러리를 사용해 **이미지에서 텍스트 읽기** 방법, OCR용 이미지 설정, 인식된 문자열 가져오기 등을 10줄 이하의 코드로 배울 수 있습니다.
@@ -229,8 +225,6 @@ public class SimpleOcrExample {
 
 Running the program prints the extracted string to the console, completing the **convert image to text** workflow.
 
-![Java에서 이미지에서 텍스트로 변환 워크플로우](image-placeholder.png){: .align-center alt="Java에서 이미지에서 텍스트로 변환 워크플로우"}
-
 ## Conclusion
 
 You now know how to **convert image to text** in Java using Aspose OCR, from setting the image (`set image OCR`) to invoking `recognize()` and finally **reading text from image**. The example demonstrates the core steps—creating the engine, loading the image, tweaking recognition parameters, and handling the result—while also covering the most common edge cases.
@@ -241,7 +235,6 @@ Ready to go further? Consider:
 * Processing multi‑page PDFs by converting each page to an image first.
 *
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -249,8 +242,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Ekstrak Teks dari PDF Gambar – Panduan Python untuk Mengonversi Dokumen
 url: /id/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PDF Gambar – Panduan Python untuk Mengonversi Dokumen Pindai menjadi Teks
 
 Pernah membutuhkan untuk **extract text from images pdf** tanpa menghabiskan berjam‑jam mengetik ulang? Dalam panduan ini kami akan menunjukkan cara **convert scanned documents to text** menggunakan alur kerja OCR asynchronous yang sederhana di Python.  
@@ -51,8 +47,6 @@ Jika Anda pernah menatap tumpukan PDF yang dipindai dan berpikir, “Harusnya ad
 - Mengambil kembali hasilnya, memadukannya dengan file sumber, dan mencetak output yang bersih.  
 
 **Prerequisites**: Python 3.8+, pemahaman dasar tentang `asyncio` atau `concurrent.futures`, dan perpustakaan OCR yang menyediakan kelas `OcrEngine` serupa dengan contoh (misalnya, Aspose.OCR, wrapper Tesseract, atau wrapper khusus). Tidak memerlukan pengaturan berat—cukup instal perpustakaan dan Anda siap.
-
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
 
 ## Ekstrak Teks dari PDF Gambar – Menyiapkan Mesin OCR
 
@@ -208,11 +202,5 @@ Ada variasi yang ingin Anda bagikan—mungkin OCR pada catatan tulisan tangan at
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar Menggunakan Operasi OCR pada Folder](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR – Karakter yang Diizinkan](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

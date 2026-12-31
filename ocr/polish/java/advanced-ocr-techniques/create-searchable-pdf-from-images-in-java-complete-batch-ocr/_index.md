@@ -32,10 +32,6 @@ title: Utwórz przeszukiwalny PDF z obrazów w Javie – Kompletny przewodnik po
 url: /pl/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF z obrazów w Javie – Kompletny przewodnik po przetwarzaniu wsadowym OCR
 
 Czy kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z sterty zeskanowanych zdjęć? Nie jesteś jedyny — firmy nieustannie przekształcają archiwa papierowe w przeszukiwalne PDF‑y, aby ich dane stały się natychmiast odnajdywalne.  
@@ -209,8 +205,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

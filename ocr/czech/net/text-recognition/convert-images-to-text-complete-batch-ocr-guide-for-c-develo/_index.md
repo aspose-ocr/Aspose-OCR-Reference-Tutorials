@@ -24,10 +24,6 @@ title: Převod obrázků na text – Kompletní průvodce dávkovým OCR pro vý
 url: /cs/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázků na text – Kompletní průvodce hromadným OCR pro vývojáře C#
 
 Už jste někdy potřebovali **převést obrázky na text**, ale uvízli jste u otázky „jak zpracovat celý adresář?“? Nejste sami. V mnoha reálných projektech – například digitalizace faktur, archivace účtenek nebo skenování ručně psaných poznámek – vývojáři musí **extrahovat text z obrázků** hromadně, ne po jednom souboru.  
@@ -208,8 +204,3 @@ Pokrývali jsme vše, co potřebujete k **převodu obrázků na text** pomocí h
 Další kroky? Zkuste propojit vygenerované soubory `.txt` s full‑textovým vyhledávačem jako **Lucene.NET**, nebo je nasadit do pipeline strojového učení pro analýzu sentimentu. Můžete také prozkoumat **uložení OCR jako text** v jiných formátech (CSV, JSON), aby lépe vyhovovaly následným datovým modelům.
 
 Šťastné programování a ať se vaše obrázky vždy promění v čistý, prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

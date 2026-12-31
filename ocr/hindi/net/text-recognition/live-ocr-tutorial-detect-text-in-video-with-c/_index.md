@@ -24,10 +24,6 @@ title: 'लाइव OCR ट्यूटोरियल: C# के साथ व
 url: /hi/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR ट्यूटोरियल: वीडियो में टेक्स्ट का पता लगाएँ C# के साथ
 
 क्या आपको कभी एक **live OCR tutorial** की ज़रूरत पड़ी है जो वास्तव में वीडियो फ़ीड पर काम करे? शायद आप एक स्मार्ट‑कैमरा ऐप या रियल‑टाइम ट्रांसलेशन ओवरले बना रहे हैं और आप “हर फ्रेम से टेक्स्ट कैसे प्राप्त करें?” में अटक गए हैं। अच्छी खबर यह है कि आपको फिर से पहिया बनाने की ज़रूरत नहीं है। इस गाइड में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से चलेंगे जो **sets OCR language**, कैमरे से फ्रेम लेता है, और **detects text video** स्ट्रीम को रीयल‑टाइम में प्रोसेस करता है।
@@ -266,8 +262,3 @@ Live OCR session ended.
 - ऊपर दिया गया पूरा प्रोग्राम चलाने के लिए तैयार है और किसी भी रीयल‑टाइम टेक्स्ट‑डिटेक्शन प्रोजेक्ट के लिए एक ठोस आधार प्रदान करता है।
 
 इसे आज़माएँ, प्री‑प्रोसेसिंग पाइपलाइन को ट्यून करें, और देखें आपका ऐप एक समय में एक फ्रेम पढ़ना शुरू करता है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

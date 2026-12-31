@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 学习如何使用 Aspose AI 从 Hugging Face 加载模型并设置 GPU 层以加速推理。完整的 Python 示例以及逐步说明。
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -48,10 +48,6 @@ tags:
 title: 如何使用 Aspose AI 从 Hugging Face 加载模型
 url: /zh/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Aspose AI 从 Hugging Face 加载模型
 
@@ -252,8 +248,3 @@ Aspose AI 目前支持 GGUF 和 ONNX 格式。对于其他格式，请先转换�
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/english/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 按语言进行图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 在 C# 中偵測圖像語言 – OCR 與文字擷取完整指南
 url: /zh-hant/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 偵測影像語言於 C# – 完整的 OCR 與文字擷取指南
 
 有沒有曾經需要先偵測影像語言再擷取文字？你並不是唯一有此需求的人。在許多實際應用中——例如收據掃描器或多語言標誌閱讀器——你必須先了解圖片中使用的是*哪種*語言，才能安全地擷取文字。
@@ -38,8 +34,6 @@ url: /zh-hant/net/text-recognition/detect-image-language-in-c-complete-guide-to-
 - 一個喜愛的 IDE（Visual Studio、Rider、VS Code——選擇最舒適的即可）。
 
 就這樣。如果你已經具備上述條件，即可直接進入程式碼部分。
-
-![使用 Aspose OCR 偵測影像語言（C#）](https://example.com/aspose-ocr-demo.png "使用 Aspose OCR 偵測影像語言（C#）")
 
 ## 步驟 1：設定 OCR 引擎（偵測影像語言）
 
@@ -237,8 +231,3 @@ All done! You've successfully detected image language and extracted text.
 接下來，嘗試將 `Language.Ukrainian` 換成其他支援的語言，或將 OCR 輸出送入翻譯 API。想處理 PDF 或掃描文件嗎？同樣的模式亦適用——只要將 PDF 頁面轉換出的 bitmap 傳入即可。
 
 歡迎自行實驗、分享發現，或在留言區提出問題。祝開發順利，願你的 OCR 專案永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

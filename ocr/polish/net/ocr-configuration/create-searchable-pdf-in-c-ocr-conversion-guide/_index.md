@@ -25,10 +25,6 @@ title: Tworzenie przeszukiwalnego PDF w C# – przewodnik konwersji OCR
 url: /pl/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie przeszukiwalnego PDF w C# – Kompletny przewodnik konwersji OCR
 
 Kiedykolwiek potrzebowałeś **create searchable pdf** z zeskanowanego dokumentu, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy mają stos PDF‑ów lub obrazów wyglądających jak zdjęcia, a nie prawdziwy tekst.  
@@ -206,8 +202,3 @@ Teraz, gdy wiesz, jak **create searchable pdf** przy użyciu Aspose OCR, możesz
 
 - **Extracting text programmatically** z wygenerowanego PDF przy użyciu `Aspose.Pdf` – idealne do budowania indeksów przeszukiwalnych.  
 - **Batch conversion pipelines** które monitorują folder pod kątem
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

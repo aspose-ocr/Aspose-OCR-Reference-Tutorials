@@ -82,10 +82,6 @@ title: วิธีทำ OCR บนภาพด้วย Aspose OCR ใน Java
 url: /th/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนภาพ – การสอน Java ฉบับสมบูรณ์
 
 หากคุณกำลังมองหาวิธีที่เชื่อถือได้ในการ **how to perform OCR** บนไฟล์ภาพด้วย Java คุณมาถูกที่แล้ว ด้วย Aspose OCR for Java คุณสามารถดึงข้อความจากไฟล์ภาพได้ด้วยเพียงไม่กี่บรรทัดของโค้ด เพิ่มความแม่นยำด้วยพจนานุกรมกำหนดเอง และเปิดใช้งานการแก้ไขการสะกดเพื่อทำความสะอาดสแกนที่มีเสียงรบกวน การสอนนี้จะพาคุณผ่านทุกขั้นตอน—from loading the image for OCR to printing the corrected text—เพื่อให้คุณสามารถรวมการแปลงภาพเป็นข้อความเข้ากับแอปพลิเคชันของคุณได้ทันที
@@ -297,11 +293,3 @@ public class SpellCorrectDemo {
 - [ทำ OCR บนภาพด้วย Aspose OCR Java คู่มือขั้นตอนต่อขั้นตอน](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [ประมวลผลล่วงหน้าภาพ OCR ใน Java เพิ่มความแม่นยำการสกัดข้อความ](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java จดจำข้อความจากภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

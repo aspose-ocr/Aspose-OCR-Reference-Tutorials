@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Load image OCR quickly with Python. Learn how to create OCR engine, handle
   errors, and extract text in a step‑by‑step tutorial.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Load Image OCR – Create OCR Engine in Python – Full Guide
 url: /python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Load Image OCR – Create OCR Engine in Python
 
@@ -245,8 +241,3 @@ Remember: robust OCR isn’t just about the library you pick; it’s about grace
 - Integrate the OCR output into a database or a search index for document‑retrieval use cases.
 
 Got questions or a quirky edge case you ran into? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

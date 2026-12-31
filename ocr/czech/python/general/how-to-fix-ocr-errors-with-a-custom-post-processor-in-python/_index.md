@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Jak opravit chyby OCR pomocí vlastního post‑procesoru v Pythonu. Naučte
   se registrovat, čistit OCR text, pracovat se strukturovaným výstupem a uvolňovat
   zdroje modelu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Jak opravit chyby OCR pomocí vlastního postprocesoru v Pythonu
 url: /cs/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak opravit chyby OCR pomocí vlastního post‑processoru v Pythonu
 
@@ -276,7 +272,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -285,8 +281,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte vlastní OCR post‑processor v Pythonu s Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Vyčistěte OCR Text pomocí vlastního OCR Post Processor – Kompletní průvodce v Pythonu](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Jak zlepšit přesnost OCR s Aspose AI post‑processorem](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

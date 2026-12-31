@@ -51,12 +51,6 @@ url: /zh/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别 OCR 图像识别中的表格
 
 ## 介绍
@@ -179,16 +173,17 @@ A4: 加入 [Aspose.OCR 论坛](https://forum.aspose.com/c/ocr/16) 与社区交�
 
 A5: 是的，您可以在[此处](https://releases.aspose.com/)获取免费试用，以在购买前体验功能。
 
-## 常见问答
+### Q6: API 是否支持 .NET Core？
 
-**Q: API 是否支持 .NET Core？**  
-A: 当然。Aspose.OCR 完全兼容 .NET Core、.NET 5 以及更高版本。
+A6: 当然。Aspose.OCR 完全兼容 .NET Core、.NET 5 以及更高版本。
 
-**Q: 我可以在单张图像中处理多个表格吗？**  
-A: 可以。通过遍历 `RecognitionResult`，您可以分别提取每个检测到的表格。
+### Q7: 我可以在单张图像中处理多个表格吗？
 
-**Q: 能否将识别的表格导出为 CSV？**  
-A: 在获取 `result.RecognitionText` 后，您可以解析行列并使用标准的 .NET I/O 类将其写入 CSV 文件。
+A7: 可以。通过遍历 `RecognitionResult`，您可以分别提取每个检测到的表格。
+
+### Q8: 能否将识别的表格导出为 CSV？
+
+A8: 在获取 `result.RecognitionText` 后，您可以解析行列并使用标准的 .NET I/O 类将其写入 CSV 文件。
 
 ---
 
@@ -203,10 +198,3 @@ A: 在获取 `result.RecognitionText` 后，您可以解析行列并使用标准
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/net/text-recognition/get-recognition-result/)
 - [如何通过在 OCR 中准备矩形从图像中提取文本](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [如何 OCR 图像 – 在 OCR 图像识别中对图像执行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

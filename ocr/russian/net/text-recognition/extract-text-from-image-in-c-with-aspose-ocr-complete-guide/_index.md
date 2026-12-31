@@ -42,10 +42,6 @@ title: Извлечение текста из изображения в C# с п
 url: /ru/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# с помощью Aspose OCR – Полное руководство
 
 Когда‑то задумывались, как **извлечь текст из изображения** без написания собственной нейронной сети? Вы не одиноки. Будь то отсканированный счёт, скриншот или размытая фотография доски, преобразование её в редактируемый текст — распространённая потребность. В этом руководстве мы покажем, как **читать текст из bmp**‑файлов и **выполнять OCR на фото**‑файлах, используя асинхронный API Aspose OCR.
@@ -264,19 +260,10 @@ Extract Text from Image
 
 Если столкнётесь с проблемами или у вас есть идеи по улучшению, оставляйте комментарий ниже. Счастливого кодинга! 
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
-
 ## Что изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

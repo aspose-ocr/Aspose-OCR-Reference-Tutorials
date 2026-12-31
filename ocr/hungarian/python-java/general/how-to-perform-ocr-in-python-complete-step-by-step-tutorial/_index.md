@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tanulja meg, hogyan hajthat végre OCR-t Pythonban, és hogyan ismerhet
   fel szöveget képfájlokból. Ez az útmutató bemutatja, hogyan lehet szöveget kinyerni
   PNG-ből, és gyorsan képet szöveggé konvertálni.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t Pythonban – Teljes lépésről‑lépésre út
 url: /hu/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Pythonban – Teljes lépésről‑lépésre útmutató  
 
 Gondoltad már, **hogyan végezzünk OCR-t** egy képen, amit épp a telefonoddal készítettél? Nem vagy egyedül – a fejlesztők világszerte megbízható módra vágynak, hogy szöveget ismerjenek fel képfájlokból anélkül, hogy bonyolult natív könyvtárakkal küzdenének.  
@@ -44,8 +40,6 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **
 **Prerequisites** – szükséged van Python 3.8+ és az `ocr` csomagra (telepíthető a `pip install ocr` paranccsal). Más külső eszközre nincs szükség.  
 
 ---  
-
-![hogyan végezzünk OCR példát](https://example.com/ocr-demo.png "hogyan végezzünk OCR Pythonban – felismert szöveg megjelenítve")  
 
 *Kép alt szöveg: hogyan végezzünk OCR Pythonban – minta kimenet*  
 
@@ -178,8 +172,3 @@ Ezek mind a **convert image to text** alapgondolatára épülnek, és kibővíti
 Mindezt lefedtük, amit a **hogyan végezzünk OCR** Pythonban tudni kell: aktiváld a próba licencet, hozd létre a motort, tölts be egy PNG‑t, futtasd a felismerést, és nyomtasd ki az eredményt. Néhány sor kóddal képes vagy **recognize text from image**, **extract text from PNG**, és **convert image to text** bármely downstream alkalmazáshoz.  
 
 Próbáld ki, finomhangold a DPI vagy nyelvi beállításokat, és hagyd, hogy a motor végezze a nehéz munkát. Boldog kódolást!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

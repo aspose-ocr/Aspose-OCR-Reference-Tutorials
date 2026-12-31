@@ -56,10 +56,6 @@ title: Cách liệt kê các mô hình AI cục bộ và quản lý bộ nhớ �
 url: /vi/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách liệt kê các mô hình AI cục bộ và quản lý bộ nhớ đệm mô hình
 
 Nếu bạn cần **liệt kê các mô hình AI cục bộ**, hướng dẫn này sẽ cho bạn cách đáng tin cậy để kiểm tra bộ nhớ đệm, xác định thư mục lưu trữ mô hình, và xác nhận rằng engine AI đã sẵn sàng chạy. Dù bạn đang gỡ lỗi môi trường phát triển hay xây dựng công cụ báo cáo tình trạng mô hình, các bước dưới đây bao gồm mọi thứ bạn cần.
@@ -277,11 +273,5 @@ Bạn có thể tự do điều chỉnh script cho môi trường của mình, t
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, hoạt động được kèm theo giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

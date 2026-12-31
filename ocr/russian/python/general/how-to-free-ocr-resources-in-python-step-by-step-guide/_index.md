@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Узнайте, как освобождать ресурсы OCR и как выводить список моделей ИИ
   на диске с помощью Aspose OCR AI в Python. Быстрое, полное руководство для разработчиков.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,10 +20,6 @@ tags:
 title: Как освободить ресурсы OCR в Python — пошаговое руководство
 url: /ru/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как освободить ресурсы OCR в Python – Полное руководство
 
@@ -257,8 +253,3 @@ Ready for the next challenge? Try swapping the default Aspose model with a custo
 Got questions or a clever tip of your own? Drop a comment, share your experience, and let’s keep the OCR community humming. Happy coding! 
 
 ![Диаграмма, показывающая, как освободить ресурсы OCR после обработки](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

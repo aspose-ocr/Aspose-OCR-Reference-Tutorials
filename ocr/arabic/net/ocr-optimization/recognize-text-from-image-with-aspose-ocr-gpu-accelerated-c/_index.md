@@ -21,10 +21,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل C# الكامل مع تسريع GPU
 
 هل احتجت يوماً إلى **التعرف على النص من الصورة** لكن وجدت نسخة المعالج المركزي بطيئة جداً؟ ربما تحاول **استخراج النص من إيصالات** والكمون يفسد تجربة المستخدم. الخبر السار هو أنك لست مضطراً للرضوخ إلى الأداء البطيء—حزمة Aspose OCR للـ GPU يمكنها تسريع العملية، والكود لا يتعدى بضع أسطر.
@@ -181,10 +177,3 @@ catch (GpuDeviceNotFoundException)
 هل أنت مستعد للتحدي التالي؟ جرّب تغذية تدفق فيديو مباشر إلى `GpuOcrEngine` للمسح الضوئي الفوري للإيصالات، أو دمج النتيجة مع واجهة برمجة تطبيقات المحاسبة. السماء هي الحد عندما تجمع بين OCR سريع على الـ GPU وتصميم C# نظيف.
 
 *برمجة سعيدة، ولتكن OCR دائمًا سريعة!*
-
-![التعرف على النص من الصورة توضيح تجريبي](placeholder-image.png "مثال على التعرف على النص من الصورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

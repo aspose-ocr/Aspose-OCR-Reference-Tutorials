@@ -24,10 +24,6 @@ title: Extraction de texte OCR – Guide complet avec Aspose OCR
 url: /fr/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extraire du texte ocr – Guide complet avec Aspose OCR
 
 Vous avez déjà eu besoin d'**extraire du texte ocr** d'un scan incliné sans comprendre pourquoi le résultat ressemblait à du charabia ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsque l'image est penchée, bruitée ou simplement à faible contraste. La bonne nouvelle, c'est que quelques ajustements de configuration peuvent transformer une image désordonnée en texte propre et interrogeable. Dans ce tutoriel, nous parcourrons un exemple complet, de bout en bout, qui montre comment **améliorer la précision de l'ocr**, charger une image ocr, pré‑traiter une image ocr, puis exécuter une analyse OCR avec Aspose OCR pour Python.
@@ -37,7 +33,7 @@ Vous avez déjà eu besoin d'**extraire du texte ocr** d'un scan incliné sans c
 ## Ce dont vous avez besoin
 
 - **Python 3.8+** (la dernière version stable fonctionne le mieux)
-- **Aspose.OCR for Python via .NET** – installez-le avec `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – installez-le avec `pip install aspose-ocr-python-java`
 - Un **fichier de licence** (`Aspose.OCR.Java.lic`) si vous en avez acheté un (l'essai gratuit suffit pour les tests)
 - Une image à traiter (par ex. `skewed_scanned_doc.jpg`)
 
@@ -170,8 +166,3 @@ Nous avons vu comment **extraire du texte ocr** avec Aspose OCR pour Python, dep
 - **Explorez le traitement par lots** pour des centaines de scans — encapsulez les étapes dans une fonction et alimentez‑la avec un dossier d'images.
 
 N'hésitez pas à ajuster le code, ajouter vos propres logs, ou l'intégrer à une chaîne de gestion documentaire plus large. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous—bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

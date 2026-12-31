@@ -54,10 +54,6 @@ title: قراءة نص OCR في جافا – دليل شامل لمعالجة ا
 url: /ar/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة نص OCR في Java – دليل كامل لمعالجة الصور المتوازية
 
 هل احتجت يوماً إلى **قراءة نص OCR** من مجلد مليء بالصور وشعرت أن العملية ستستغرق إلى الأبد؟ لست الأول الذي يتساءل عما إذا كان بإمكان Java معالجة عشرات الصور في آنٍ واحد. الخبر السار؟ مع Aspose OCR يمكنك **استخراج النص من الصور**، **تحويل الصور إلى نص**، وحتى تشغيل **معالجة OCR متوازية** ببضع أسطر من الشيفرة.
@@ -313,8 +309,3 @@ public class BatchOcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

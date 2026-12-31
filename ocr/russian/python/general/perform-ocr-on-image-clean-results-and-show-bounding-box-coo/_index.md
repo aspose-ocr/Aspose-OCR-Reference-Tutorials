@@ -24,10 +24,6 @@ title: Выполнить OCR на изображении — очистить �
 url: /ru/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении – Очистить результаты и показать координаты ограничивающих рамок
 
 Когда‑то вам нужно **выполнить OCR на изображении**, но вы получаете беспорядочный текст и не знаете, где каждое слово расположено на картинке? Вы не одиноки. Во многих проектах — оцифровка счетов, сканирование чеков или простое извлечение текста — получение «сырого» вывода OCR — лишь первая преграда. Хорошая новость: вы можете очистить этот вывод и мгновенно увидеть координаты ограничивающих рамок каждого региона без написания кучи шаблонного кода.
@@ -44,8 +40,6 @@ url: /ru/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 > **Pro tip:** Если вы используете Tesseract, функция `pytesseract.image_to_data` уже возвращает ограничивающие рамки. Вы можете обернуть её результат в небольшой адаптер, имитирующий API `engine.recognize`, показанный ниже.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
 
 *Alt text: диаграмма, показывающая, как выполнить OCR на изображении и визуализировать координаты ограничивающих рамок*
 
@@ -179,8 +173,3 @@ python perform_ocr.py sample_invoice.jpg
 Если столкнётесь с нюансами, помните, что главный выигрыш приходит от надёжного шага пост‑обработки; чистая строка гораздо проще в работе, чем «сырой» набор символов.
 
 Счастливого кодинга, и пусть ваши OCR‑конвейеры всегда остаются аккуратными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

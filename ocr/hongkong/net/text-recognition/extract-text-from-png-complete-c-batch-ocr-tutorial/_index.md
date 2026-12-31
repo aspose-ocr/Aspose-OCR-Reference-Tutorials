@@ -20,10 +20,6 @@ title: 從 PNG 擷取文字 – 完整 C# 批次 OCR 教學
 url: /zh-hant/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 取出文字 – 完整 C# 批次 OCR 教學
 
 有沒有需要 **從 PNG 檔案取出文字**，卻不知道從哪裡開始？你並不孤單——許多開發者在第一次嘗試對一整資料夾的螢幕截圖做 OCR 時，都會卡在這裡。好消息是，只要寫幾行 C# 程式結合 Aspose OCR，就能把影像轉成文字、讀取 PNG 檔、遍歷影像，並一次批次處理全部。
@@ -270,8 +266,3 @@ class Program
 如果想進一步探索，可以嘗試：
 
 - **將影像轉成文字** 的其他格式（JPG、BMP）
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

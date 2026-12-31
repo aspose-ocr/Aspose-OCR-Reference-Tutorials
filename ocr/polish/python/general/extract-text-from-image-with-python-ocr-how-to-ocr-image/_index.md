@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Wyodrębnij tekst z obrazu przy użyciu biblioteki aocr w Pythonie. Dowiedz
   się, jak wykonać OCR obrazu, załadować obraz do OCR i rozpoznawać znaki specjalne
   w kilku linijkach.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Wyodrębnianie tekstu z obrazu przy użyciu Pythona OCR – Jak wykonać OCR obrazu
 url: /pl/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wyodrębnianie tekstu z obrazu przy użyciu Python OCR – Jak zrobić OCR obrazu
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Przykład obrazu:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Uwaga:** Wywołanie `print` używa domyślnie kodowania UTF‑8 w nowoczesnym Pythonie, więc w większości terminali powinieneś zobaczyć specjalne znaki poprawnie. Jeśli otrzymasz zniekształcone wyjście, ustaw konsolę na UTF‑8 lub zapisz ciąg do pliku z `encoding='utf-8'`.
 
@@ -292,8 +285,3 @@ Wypróbuj to, dostosuj ustawienia językowe i zobacz, jak twoje dane stają się
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

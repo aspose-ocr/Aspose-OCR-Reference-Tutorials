@@ -35,10 +35,6 @@ title: Cách nhận dạng văn bản từ PNG trong Java bằng Aspose OCR
 url: /vi/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhận dạng văn bản từ PNG trong Java với Aspose OCR
 
 Nếu bạn cần **nhận dạng văn bản từ PNG** trong một ứng dụng Java, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Khi kết thúc hướng dẫn, bạn sẽ có thể **trích xuất văn bản từ hình ảnh**, chuyển đổi hình ảnh đã quét thành văn bản, và **tải hình ảnh cho OCR** bằng thư viện Aspose OCR.
@@ -194,8 +190,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Ví dụ OCR Java – Tải hình ảnh và nhận dạng văn bản với Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [OCR Hình ảnh Hàng loạt trong Java – Trích xuất văn bản từ tệp PNG nhanh](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Trích xuất văn bản từ hình ảnh java bằng Aspose OCR – hướng dẫn](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

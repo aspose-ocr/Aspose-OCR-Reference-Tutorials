@@ -63,10 +63,6 @@ title: Aspose OCR Java ile Görüntüde OCR Yapın – Tam Adım Adım Kılavuz
 url: /tr/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java ile Görüntü Üzerinde OCR Yapma – Adım Adım Tam Kılavuz
 
 Hiç **görüntü dosyaları üzerinde OCR** yapmanız gerekti ama hangi kütüphanenin çok fazla yapılandırma gerektirmeden güvenilir sonuçlar vereceğinden emin olamadınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—pasaport tarama, fatura dijitalleştirme ya da ekran görüntülerinden metin çekme gibi—metin görüntü verisini hızlıca tanıma yeteneği oyunu değiştiren bir özelliktir.
@@ -264,8 +260,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

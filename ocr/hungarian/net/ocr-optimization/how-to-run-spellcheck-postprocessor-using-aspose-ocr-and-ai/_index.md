@@ -52,10 +52,6 @@ title: Hogyan futtassuk a helyesírás-ellenőrző utófeldolgozót az Aspose OC
 url: /hu/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassuk a spellcheck postprocesszort az Aspose OCR és AI segítségével
 
 Ha **run spellcheck postprocessor**-t kell végrehajtania OCR kimeneten, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Akár beolvasott számlákat tisztít, űrlapokat dolgoz fel, vagy a fényképekről kinyert szöveget javítja, az alábbi lépések lehetővé teszik, hogy az Aspose AI‑alapú helyesírás‑ellenőrző processzort bármely `OcrResult` objektumhoz csatolja.
@@ -81,8 +77,6 @@ Megmutatjuk, hogyan konfigurálja az AI modellt, engedélyezi az automatikus let
 * Az AI motor megfelelő felszabadítása a natív erőforrások felszabadításához  
 
 A végén egy futtatható konzolalkalmazást kap, amely kiírja a javított OCR szöveget a konzolra.
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram, amely bemutatja, hogyan futtassuk a spellcheck postprocesszort OCR eredményeken az Aspose OCR használatával"}
 
 ## 1. lépés: A szükséges NuGet csomagok telepítése
 
@@ -297,8 +291,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Helyesírás‑ellenőrző processzor létrehozása Aspose OCR AI‑val – Teljes útmutató](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Hogyan futtassuk az OCR-t az Aspose‑szal – Teljes útmutató a postprocesszor hozzáadásához](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [hogyan futtassuk az OCR-t az Aspose AI‑val – Lépésről‑lépésre útmutató](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

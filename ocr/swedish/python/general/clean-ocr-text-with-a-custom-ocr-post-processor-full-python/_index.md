@@ -30,10 +30,6 @@ title: Rensa OCR‑text med en anpassad OCR‑efterprocessor – Fullständig Py
 url: /sv/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa OCR‑text med en anpassad OCR‑postprocessor – Fullständig Python‑guide
 
 Har du någonsin behövt **clean OCR text** men den råa utskriften fortsatte att krångla med radbrytningar, oönskade mellanslag och tecken med låg förtroendegrad? Du är inte ensam. I många verkliga pipelines levererar OCR‑motorn en textmassa plus en förtroendescore, och du får reda på hur du ska omvandla det till något användbart.  
@@ -260,11 +256,5 @@ Känn dig fri att justera koden, experimentera med olika förtroendetrösklar el
 
 Följande handledningar täcker nära besläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man känner igen sidrektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

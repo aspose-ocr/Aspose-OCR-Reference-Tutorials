@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Ekstrak tabel dari gambar menggunakan Python OCR. Pelajari cara mengekstrak
   tabel, mengonversi gambar ke TSV, dan kuasai teknik OCR tabel gambar dengan Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -45,10 +45,6 @@ tags:
 title: Ekstrak Tabel dari Gambar – Konversi Gambar ke TSV dengan Python
 url: /id/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ekstrak Tabel dari Gambar – Konversi Gambar ke TSV dengan Python
 
@@ -260,7 +256,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
@@ -269,8 +265,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara mengekstrak tabel dari gambar menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

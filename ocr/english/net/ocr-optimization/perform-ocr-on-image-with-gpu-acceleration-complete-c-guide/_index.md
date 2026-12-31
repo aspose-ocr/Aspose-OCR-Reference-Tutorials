@@ -23,10 +23,6 @@ title: Perform OCR on Image with GPU Acceleration – Complete C# Guide
 url: /net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image with GPU Acceleration – Complete C# Guide
 
 Ever needed to **perform OCR on image** but your CPU was choking on huge TIFF files? You're not alone. In many real‑world projects, processing large documents can turn a few seconds into minutes, and that slowdown hurts both users and budgets.  
@@ -198,8 +194,3 @@ We’ve just shown you **how to perform OCR on image** using Aspose’s GPU‑ac
 Feel free to experiment—swap `OcrLanguage.English` for another language, try different image formats, or integrate the engine into an ASP.NET API. The sky’s the limit when you **use GPU OCR** responsibly.
 
 Happy coding, and may your OCR jobs run at lightning speed!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

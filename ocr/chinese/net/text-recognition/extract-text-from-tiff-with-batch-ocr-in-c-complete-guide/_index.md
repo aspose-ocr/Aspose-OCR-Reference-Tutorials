@@ -21,10 +21,6 @@ title: 在 C# 中使用批量 OCR 从 TIFF 提取文本 – 完整指南
 url: /zh/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 TIFF 中提取文本 – 批量 OCR 完整指南
 
 是否曾需要**从 TIFF**文件中提取文本，但在批处理阶段卡住了？你并不是唯一遇到这种情况的人。在许多文档自动化项目中，处理数十个高分辨率的 TIF 图像很快会成为瓶颈——尤其是当你想要实时的进度反馈时。  
@@ -241,8 +237,3 @@ class BatchDemo
 从这里你可以将输出集成到数据库，生成可搜索的 PDF，或将文本输入下游的 NLP 流水线。可能性无限——可以尝试语言设置、 DPI 调整和并行执行，以适应你的特定工作负载。  
 
 有问题或想分享你如何自定义批处理？在下方留言吧，祝编码愉快！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

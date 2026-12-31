@@ -22,10 +22,6 @@ title: كيفية التعرف على الصور – أتمتة خط أنابي�
 url: /ar/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تتعرف على الصور – أتمتة خط أنابيب التعرف على الصور
 
 هل تساءلت يومًا **كيف تتعرف على الصور** دون كتابة آلاف الأسطر من الشيفرة؟ لست وحدك—الكثير من المطورين يواجهون نفس المشكلة عندما يحتاجون لأول مرة إلى معالجة العشرات أو المئات من الصور. الخبر السار؟ بخطوات بسيطة يمكنك إنشاء خط أنابيب كامل للتعرف على الصور يقوم بالتجميع، التنفيذ، والتنظيف تلقائيًا.
@@ -238,8 +234,3 @@ free_resources()
 - اربط كاتب CSV بدلو تخزين سحابي لتتمكن من **أتمتة التعرف على الصور** عبر عمال موزعين.  
 
 لا تتردد في التجربة، وكسر الأشياء، ثم إصلاحها—فهذه هي الطريقة لتصبح خبيرًا حقيقيًا في خطوط أنابيب التعرف على الصور. إذا واجهت أي صعوبات أو كان لديك أفكار لتحسين المحتوى، اترك تعليقًا أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

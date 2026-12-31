@@ -23,10 +23,6 @@ title: Görüntüyü Eğrilikten Düzeltme – OCR Ön İşleme İçin Tam C# Re
 url: /tr/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Nasıl Düzeltiriz – OCR Ön İşleme için Tam C# Kılavuzu
 
 Bir tarayıcıdan garip bir açıyla çıkan **görüntüyü nasıl düzeltiriz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz; birçok geliştirici bir fotoğrafı OCR motoruna beslemeye çalışırken aynı sorunu yaşıyor. İyi haber şu ki, birkaç satır C# ve Aspose OCR ile bir temiz pipeline içinde görüntüyü düzleştirebilir, gürültüyü azaltabilir ve kontrastı artırabilirsiniz—Photoshop’a gerek yok.
@@ -215,8 +211,3 @@ Bir sonraki meydan okumaya hazır mısınız? Pipeline’ı çok sayfalı PDF’
 Sorularınız mı var ya da hâlâ işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya bir yorum bırakın, birlikte sorun giderelim. İyi kodlamalar!
 
 ![görüntüyü düzeltme örneği](/images/deskew-example.png "Aspose OCR kullanarak görüntüyü nasıl düzeltileceğinin illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

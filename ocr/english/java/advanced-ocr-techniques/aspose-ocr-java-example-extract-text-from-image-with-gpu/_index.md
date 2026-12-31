@@ -29,10 +29,6 @@ title: Aspose OCR Java Example – Extract Text from Image with GPU
 url: /java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Extract Text from Image with GPU
 
 Ever wondered how to **extract text from image Java** applications without grinding your CPU to a halt? You’re not alone. In many real‑world scenarios—think receipt scanning, ID verification, or bulk document archiving—the bottleneck is the OCR engine itself.  
@@ -215,19 +211,10 @@ Got questions or need help tweaking the memory settings for your specific hardwa
 
 ---
 
-![Aspose OCR Java Example diagram showing flow from image input → GPU‑accelerated OCR → text output](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

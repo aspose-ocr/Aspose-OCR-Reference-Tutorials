@@ -29,10 +29,6 @@ title: Contoh OCR Aspose Java – Ekstrak Teks dari Gambar dengan GPU
 url: /id/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Aspose OCR Java – Ekstrak Teks dari Gambar dengan GPU
 
 Pernah bertanya-tanya bagaimana cara **extract text from image Java** aplikasi tanpa membuat CPU Anda melambat? Anda tidak sendirian. Dalam banyak skenario dunia nyata—seperti pemindaian struk, verifikasi ID, atau pengarsipan dokumen massal—bottlenecknya adalah mesin OCR itu sendiri.  
@@ -199,8 +195,6 @@ Mulai dari sini, silakan bereksperimen dengan nilai `GpuEngineOptions` yang berb
 
 Ada pertanyaan atau butuh bantuan menyesuaikan pengaturan memori untuk perangkat keras spesifik Anda? Tinggalkan komentar di bawah, dan selamat coding!
 
-![Diagram Contoh Aspose OCR Java yang menunjukkan alur dari input gambar → OCR dipercepat GPU → output teks](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram contoh aspose ocr java")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -208,8 +202,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

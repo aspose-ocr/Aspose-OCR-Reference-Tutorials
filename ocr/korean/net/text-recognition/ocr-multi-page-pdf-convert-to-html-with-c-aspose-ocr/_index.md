@@ -23,10 +23,6 @@ title: OCR 다중 페이지 PDF – C# Aspose OCR로 HTML 변환
 url: /ko/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr multi page pdf – C# Aspose OCR로 HTML 변환
 
 원본 레이아웃을 유지하면서 **ocr multi page pdf** 파일을 처리해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 PDF에서 텍스트를 추출하면서 열, 표, 이미지 등을 보존하려 할 때 이 문제에 부딪힙니다.  
@@ -203,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## 시각적 개요
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![ocr multi page pdf 변환 흐름도](/images/ocr-multi-page-pdf-flow.png "ocr multi page pdf 변환 흐름")
 
 *다이어그램은 다음 과정을 보여줍니다: PDF 로드 → HTML 출력 설정 → Recognize → 페이지별 HTML 저장.*
@@ -231,8 +225,3 @@ Chrome에서 파일을 열면 원본 페이지와 동일한 복제본이 렌더�
 이제 Aspose OCR을 사용한 C#으로 **ocr multi page pdf** 파일, **convert pdf to html**, **extract text from pdf**에 대한 완전하고 프로덕션 준비된 솔루션을 보유하게 되었습니다. 이 접근 방식은 비밀번호 보호 문서, 대용량 배치 처리 및 웹 API와의 원활한 통합까지 지원하여 모든 문서 처리 파이프라인에 유연한 기반을 제공합니다.
 
 다음 단계는? 불필요한 CSS를 제거하는 후처리 단계를 추가하거나 HTML을 검색 엔진 인덱서에 전달해 보세요. 또한 다음을 실험해 볼 수 있습니다:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

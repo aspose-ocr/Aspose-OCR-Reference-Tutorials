@@ -8,10 +8,6 @@ url: /zh-hant/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 JSON 取得 OCR 圖像辨識結果
 
 ## 簡介
@@ -119,15 +115,8 @@ A: 是的，您可在[此處](https://purchase.aspose.com/buy)購買授權。
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**最後更新：** 2026-01-02  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

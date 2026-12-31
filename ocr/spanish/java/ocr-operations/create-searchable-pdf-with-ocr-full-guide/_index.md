@@ -43,10 +43,6 @@ title: Crear PDF buscable con OCR – Guía completa
 url: /es/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable con OCR – Guía completa
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de un lote de imágenes escaneadas pero no estabas seguro de qué configuraciones cambiar? No eres el único—la mayoría de los desarrolladores se topan con el mismo problema cuando el resultado termina siendo un enorme bloque ilegible.  
@@ -63,8 +59,6 @@ En este tutorial recorreremos un ejemplo limpio, de extremo a extremo, que te mu
 **Prerequisitos** – Java 8+ instalado, un SDK OCR compatible (el código usa la API ABBYY FineReader Engine, pero los conceptos se aplican a cualquier biblioteca que ofrezca `setOutputFormat` y `setPdfCompression`). Un IDE como IntelliJ IDEA o Eclipse facilitará el trabajo, pero también funciona un editor de texto simple.
 
 ---
-
-![Crear flujo de trabajo de PDF buscable](image-placeholder.png "Diagrama que muestra el proceso de crear PDF buscable desde imágenes escaneadas hasta el PDF final")
 
 ## Paso 1: Configurar el motor OCR para **Crear PDF buscable**
 
@@ -214,8 +208,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [OCR reconociendo documentos PDF en Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

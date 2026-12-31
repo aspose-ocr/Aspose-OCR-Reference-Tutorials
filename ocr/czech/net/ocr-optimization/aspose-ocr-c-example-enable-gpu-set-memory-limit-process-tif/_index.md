@@ -60,10 +60,6 @@ title: Aspose OCR C# příklad – povolit GPU, nastavit limit paměti a zpracov
 url: /cs/net/ocr-optimization/aspose-ocr-c-example-enable-gpu-set-memory-limit-process-tif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# příklad – povolení GPU, nastavení limitu paměti a zpracování TIF obrázků
 
 Už jste se někdy zamýšleli, jak získat maximální výkon z **Aspose OCR C# příkladu** při práci s obrovskými TIFF skeny? Nejste sami. V mnoha reálných projektech — například digitalizace archivů nebo extrakce dat z vysoce rozlišených účtenek — úzkým místem není samotný OCR algoritmus, ale využití hardwaru.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

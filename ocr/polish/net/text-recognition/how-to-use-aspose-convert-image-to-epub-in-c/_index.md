@@ -26,10 +26,6 @@ title: Jak używać Aspose – konwertuj obraz na ePub w C#
 url: /pl/net/text-recognition/how-to-use-aspose-convert-image-to-epub-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose – konwersja obrazu do ePub w C#
 
 Zastanawiałeś się kiedyś **jak używać Aspose**, aby zamienić zeskanowaną stronę w schludny plik ePub? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą *wyodrębnić tekst z PNG* i następnie spakować ten tekst w czytelny format e‑booka. W tym samouczku przeprowadzimy Cię krok po kroku przez **konwersję obrazu do epub** przy użyciu Aspose.OCR, omawiając wszystko od wczytania PNG po zapisanie finalnego ePub. Po zakończeniu będziesz w stanie **tworzyć epub z plików obrazu** oraz **konwertować zeskanowane książki epub** bez problemu.
@@ -211,8 +207,3 @@ Właśnie omówiliśmy **jak używać Aspose** do **konwersji obrazu do epub**, 
 Gotowy na kolejny wyzwanie? Spróbuj dodać wykrywanie języka OCR lub zintegrować ten przepływ z API webowym, aby użytkownicy mogli przesyłać obrazy i otrzymywać pliki ePub w locie. Szczęśliwego kodowania i przyjemności z przekształcania starych skanów w eleganckie książki cyfrowe!
 
 ![jak używać Aspose OCR do tworzenia pliku ePub](/images/aspose-ocr-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

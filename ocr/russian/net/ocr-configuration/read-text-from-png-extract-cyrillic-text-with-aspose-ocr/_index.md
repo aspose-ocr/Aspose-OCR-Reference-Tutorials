@@ -24,10 +24,6 @@ title: Чтение текста из PNG – извлечение кирилл
 url: /ru/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # чтение текста из png – извлечение кириллического текста с помощью Aspose OCR
 
 Нужно **прочитать текст из png**‑файлов и получить кириллические символы? В этом руководстве мы покажем, как читать текст из png с помощью Aspose OCR, извлекать кириллический текст и **преобразовать изображение в текст** всего за несколько строк C#.
@@ -197,8 +193,3 @@ class Program
 Попробуйте с разными изображениями, экспериментируйте с параметрами `Settings` и наблюдайте, как ваши приложения становятся поисковыми, многоязычными и гораздо умнее.  
 
 Счастливого кодинга, и оставляйте комментарии, если столкнётесь с проблемами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

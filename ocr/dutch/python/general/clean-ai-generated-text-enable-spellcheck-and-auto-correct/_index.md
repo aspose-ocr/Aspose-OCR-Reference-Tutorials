@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Maak AI‑gegenereerde tekst direct schoon met ingebouwde spellingscontrole.
   Leer hoe je spellingscontrole inschakelt, een postprocessor toepast en AI‑tekst
   automatisch corrigeert in enkele minuten.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -25,10 +25,6 @@ tags:
 title: Schoon AI‑gegenereerde tekst – Schakel spellingcontrole en autocorrectie in
 url: /nl/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Spellingscontrole en automatisch corrigeren inschakelen
 
@@ -173,8 +169,6 @@ Dit houdt het geheugenverbruik laag en levert nog steeds dezelfde **clean ai gen
 
 Hieronder staat een eenvoudig stroomdiagram dat het proces van ruwe output naar opgeschoonde tekst illustreert.
 
-![workflow voor clean ai generated text](https://example.com/images/clean-ai-text-workflow.png "Diagram dat laat zien hoe ruwe AI-output door de spell‑check post‑processor gaat om clean ai generated text te worden")
-
 *Alt‑tekst:* workflow voor clean ai generated text
 
 ## Samenvatting: waarom dit belangrijk is
@@ -196,8 +190,3 @@ Voel je vrij om te experimenteren: vervang de ingebouwde spell‑check door een 
 ---
 
 *Veel plezier met coderen!* Als je tegen vreemde problemen aanloopt tijdens het **cleaning AI generated text**, laat dan een reactie achter of ping me op Twitter. Laten we die outputs sprankelend houden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Verbessern Sie die OCR‑Genauigkeit in Python – Komplettanleitung
 url: /de/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Genauigkeit in Python verbessern – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie Sie die **OCR-Genauigkeit** verbessern können, wenn der gescannte Text seltsame Symbole, Produktcodes oder Markennamen enthält? Sie sind nicht allein. In vielen Projekten liefert die Standard‑Engine nur Kauderwelsch, was ein echter Produktivitätskiller ist.
@@ -82,7 +78,7 @@ In diesem Tutorial führen wir Sie durch ein praktisches End‑to‑End‑Beispi
 ### Voraussetzungen
 
 - Python 3.8 oder neuer auf Ihrem Rechner installiert.  
-- `aspose-ocr`‑Paket (Installation über `pip install aspose-ocr`).  
+- `aspose-ocr`‑Paket (Installation über `pip install aspose-ocr-python-java`).  
 - Ein Beispielbild (`technical_doc.png`), das den zu lesenden Text enthält.  
 - Grundlegende Kenntnisse in Python – nichts Besonderes erforderlich.
 
@@ -96,7 +92,7 @@ Zuerst einmal – wir holen die Bibliothek in unsere Umgebung und importieren di
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -304,7 +300,6 @@ Haben Sie Fragen oder einen ungewöhnlichen Sonderfall? Hinterlassen Sie einen K
 
 ![improve OCR accuracy
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -312,8 +307,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild extrahieren – OCR-Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Textbild erkennen mit Aspose OCR für mehrere Sprachen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Wie man den Schwellenwert in der OCR-Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

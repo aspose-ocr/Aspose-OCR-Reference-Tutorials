@@ -46,10 +46,6 @@ title: GPU를 사용한 OCR Java에서 TIFF 파일에서 텍스트 추출하는 
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU를 사용한 OCR Java에서 TIFF 파일에서 텍스트 추출하는 방법
 
 If you need to **tiff 파일에서 텍스트 추출** quickly, turning on GPU acceleration in Aspose OCR for Java is the fastest way. In the first 100 words we’ll explain why GPU matters, then walk you through loading a TIFF, enabling the GPU, optionally picking a specific device, running OCR, and finally reading the extracted text. By the end you’ll be able to convert TIFF to text in just a few lines of code.
@@ -229,11 +225,3 @@ A: 이 라이브러리는 TIFF, JPEG, PNG, BMP, PDF, GIF 등을 포함한 30가�
 - [Java OCR을 위한 GPU 활성화 단계별 가이드](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [Aspose OCR을 사용한 이미지 텍스트 인식 전체 Java 가이드](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Java에서 이미지 OCR 전처리로 정확도 향상 및 텍스트 추출](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

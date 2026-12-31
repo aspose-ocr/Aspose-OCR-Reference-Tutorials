@@ -50,10 +50,6 @@ title: ทำ OCR บนรูปภาพด้วย C# – คู่มือ
 url: /th/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **perform OCR on image** อย่างไรโดยไม่ต้องต่อสู้กับ GUI ที่หนักหน่วง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังแปลงใบเสร็จเป็นดิจิทัล ดึงข้อมูลจากแบบฟอร์มสแกน หรือแค่ต้องการเปลี่ยน PNG ให้เป็นข้อความที่ค้นหาได้ เพียงไม่กี่บรรทัดของ C# ก็ทำได้
@@ -233,8 +229,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Chạy OCR trên hình ảnh với Aspose OCR – Hướng dẫn C# đầ
 url: /vi/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh với Aspose OCR – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ cần **chạy OCR trên hình ảnh** nhưng không biết bắt đầu từ đâu? Trong nhiều ứng dụng thực tế – như máy quét hoá đơn hoặc theo dõi biên lai – rào cản đầu tiên là lấy được văn bản đáng tin cậy từ một tệp JPEG. Tin tốt là gì? Với Aspose OCR, bạn có thể **chạy OCR trên hình ảnh** chỉ với vài dòng mã C#, và bạn cũng sẽ học cách **trích xuất văn bản từ jpg**, **tiền xử lý hình ảnh cho OCR**, và **tải hình ảnh cho OCR** mà không phải lục lọi tài liệu rải rác.
@@ -227,8 +223,3 @@ Bạn có thể thử nghiệm với các kết hợp bộ lọc khác nhau, gó
 ---
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu Aspose OCR để biết các cài đặt nâng cao. Chúc lập trình vui vẻ, và tận hưởng việc biến ảnh thành văn bản có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

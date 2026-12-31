@@ -30,10 +30,6 @@ title: Πώς να κάνετε μαζική OCR σε Python – Πλήρης ο
 url: /el/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε Batch OCR σε Python – Πλήρης Οδηγός για την Εξαγωγή Κειμένου από Εικόνες
 
 Αν αναρωτιέστε **πώς να κάνετε batch OCR σε Python**, βρίσκεστε στο σωστό μέρος. Αυτό το tutorial σας δείχνει έναν γρήγορο τρόπο για **να εξάγετε κείμενο από εικόνες** και **να μετατρέψετε σαρωμένες σελίδες σε κείμενο** χρησιμοποιώντας μια μόνο παρουσία του OCR engine. Τέλος με την αντιγραφή‑επικόλληση ενός αρχείου μετά το άλλο—αφήστε τον κώδικα να κάνει το βαρέως έργο.
@@ -45,7 +41,7 @@ url: /el/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-tex
 * Εγκατεστημένο Python 3.9+ (ο κώδικας λειτουργεί και σε 3.8, αλλά το 3.9+ προσφέρει τις πιο πρόσφατες δυνατότητες typing).
 * Μια σύγχρονη βιβλιοθήκη OCR—εδώ χρησιμοποιούμε **Aspose.OCR for Python via .NET**, η οποία εκθέτει την κλάση `OcrEngine` που φαίνεται στο αρχικό απόσπασμα.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Ένα φάκελο με σαρωμένες σελίδες (`page1.png`, `page2.png`, …). Οποιοδήποτε αρχείο μπορεί να ανοίξει το Pillow θα λειτουργήσει, έτσι και PDFs, TIFFs ή BMPs είναι εντάξει.
 * Μια μικρή δόση περιέργειας—αν δεν έχετε ποτέ αυτοματοποιήσει τη μετατροπή εικόνας‑σε‑κείμενο, πρόκειται να δείτε γιατί το batch OCR είναι μια αλλαγή παιχνιδιού.
@@ -195,16 +191,9 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco…
 **Q: Μπορώ να το χρησιμοποιήσω απευθείας με PDFs;**  
 A: Απόλυτα. Μετατρέψτε κάθε σελίδα PDF σε εικόνα πρώτα (π.χ., χρησιμοποιώντας το `pdf2image`) και δώστε τη λίστα που προκύπτει στο `recognize_batch`. Το υπόλοιπο pipeline παραμένει αμετάβλητο
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Πώς να Εξάγετε Κείμενο από Αρχεία ZIP Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

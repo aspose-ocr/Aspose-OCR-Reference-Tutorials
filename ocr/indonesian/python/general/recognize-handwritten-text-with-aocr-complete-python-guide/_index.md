@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Mengenali teks tulisan tangan dengan cepat menggunakan Aocr. Pelajari
   cara mengaktifkan add‑on tulisan tangan, memuat gambar untuk OCR, dan mengekstrak
   teks dari gambar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -50,10 +50,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: Mengenali teks tulisan tangan dengan Aocr – Panduan Python Lengkap
 url: /id/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # mengenali teks tulisan tangan dengan Aocr – Panduan Python Lengkap
 
@@ -267,14 +262,8 @@ Selanjutnya, coba proses batch catatan, bereksperimen dengan pra‑pemrosesan ga
 
 Punya pertanyaan lebih lanjut atau ingin berbagi hasil? Tinggalkan komentar di bawah, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Text aus Bild erkennen – Vollständiges Aspose OCR Java‑Tutorial
 url: /de/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild erkennen – Vollständiges Aspose OCR Java Tutorial
 
 Haben Sie jemals **Text aus Bild erkennen** müssen, waren aber beim „wie‑mache‑ich‑es‑eigentlich“ Teil festgefahren? Sie sind nicht der Einzige. In vielen Projekten – denken Sie an Rechnungsscan, ID‑Verifizierung oder einfach das Extrahieren von Bildunterschriften – zuverlässigen Text aus einem JPEG zu erhalten, kann sich anfühlen, als würde man einem Einhorn nachjagen.  
@@ -188,8 +184,3 @@ Wenn Sie neugierig auf die nächsten Schritte sind, sollten Sie Folgendes erkund
 - **Post‑Processing** mittels regulärer Ausdrücke, um häufige OCR‑Fehler zu bereinigen (z. B. „0“ vs „O“).
 
 Viel Spaß beim Coden, und möge Ihre OCR‑Ergebnisse stets kristallklar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

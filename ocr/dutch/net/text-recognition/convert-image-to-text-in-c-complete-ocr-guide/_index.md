@@ -24,10 +24,6 @@ title: Afbeelding omzetten naar tekst in C# – Complete OCR-gids
 url: /nl/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren in C# – Complete OCR Gids
 
 Heb je ooit **afbeelding naar tekst converteren** moeten doen in een .NET‑project, maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars worstelen met het halen van tekens uit screenshots, gescande PDF‑s of handgeschreven notities, en eindigen met het wiel opnieuw uitvinden.  
@@ -216,8 +212,3 @@ Al deze onderwerpen bouwen direct voort op de stappen **create OCR engine**, **l
 Je weet nu hoe je **afbeelding naar tekst converteren** in C# kunt doen met Aspose OCR. Door te leren **create OCR engine**, **load image file C#**, **read image stream C#**, en **extract image text C#**, kun je elke foto van tekst omzetten in een doorzoekbare string in enkele seconden.  
 
 Probeer het met verschillende talen, grotere batches, of zelfs realtime webcam‑feeds – hetzelfde patroon geldt. Als je ergens vastloopt, raadpleeg dan de bovenstaande foutopsporingstabel of bezoek de Aspose‑communityforums. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

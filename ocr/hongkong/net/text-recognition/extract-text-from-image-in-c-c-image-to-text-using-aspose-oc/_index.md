@@ -20,10 +20,6 @@ title: 在 C# 中從圖像提取文字 – 使用 Aspose OCR 的 C# 圖像轉文
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 完整 Aspose OCR 指南
 
 有沒有曾經需要**從圖像中提取文字**，卻不確定該選哪個函式庫？你並不孤單。許多開發者在面對 PNG 截圖、掃描發票或多語言標示，想把像素轉換成可搜尋的文字時，都會卡在這裡。  
@@ -46,8 +42,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-
 - NuGet 套件 **Aspose.OCR**（使用 `dotnet add package Aspose.OCR` 安裝）  
 
 如果你已備妥，讓我們開始吧。
-
-![使用 Aspose OCR 在 C# 中提取圖像文字](https://example.com/aspsoe-ocr-demo.png "使用 Aspose OCR 提取圖像文字")
 
 ## 步驟 1 – 載入圖像以進行 OCR
 
@@ -218,8 +212,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 準備好接受下一個挑戰了嗎？試著將提取的字串輸入搜尋索引、使用 Azure Cognitive Services 進行翻譯，或以相同文字層產生可搜尋的 PDF。可能性無窮，而你現在已具備任何 **c# image to text** 專案的堅實基礎。
 
 歡迎自行實驗、調整語言設定，或將此程式碼片段整合至更大的應用程式中。若遇到任何問題，請在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

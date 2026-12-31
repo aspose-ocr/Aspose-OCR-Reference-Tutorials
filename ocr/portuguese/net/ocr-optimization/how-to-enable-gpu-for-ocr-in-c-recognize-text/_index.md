@@ -25,10 +25,6 @@ title: Como habilitar GPU para OCR em C# – Reconhecer texto
 url: /pt/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar GPU para OCR em C# – Reconhecer Texto
 
 Já se perguntou **como habilitar GPU** para OCR quando precisa reconhecer texto a partir de arquivos de imagem? Você não está sozinho — desenvolvedores constantemente esbarram na lentidão do reconhecimento baseado em CPU, especialmente em recibos grandes ou digitalizações de alta resolução. A boa notícia? Com algumas linhas de C# você pode mudar a configuração, dizer ao motor para rodar na GPU e ainda limitar o uso de memória.
@@ -264,8 +260,3 @@ Você acabou de dominar **como habilitar GPU** para OCR em C# e aprendeu a **rec
 Dê uma testada, ajuste o limite de memória para o seu hardware e veja a velocidade disparar. Quando estiver pronto, mergulhe em pré‑processamento ou processamento em lote para transformar uma demonstração de imagem única em uma solução de nível empresarial.
 
 Happy coding, and may
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

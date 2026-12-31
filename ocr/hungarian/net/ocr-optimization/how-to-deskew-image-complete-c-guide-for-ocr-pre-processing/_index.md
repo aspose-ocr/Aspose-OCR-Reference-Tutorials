@@ -23,10 +23,6 @@ title: Hogyan kiegyenesítsünk képet – Teljes C# útmutató az OCR előfeldo
 url: /hu/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a ferde képet – Teljes C# útmutató OCR előfeldolgozáshoz
 
 Gondolkodtál már azon, **hogyan korrigáljuk a ferde képet**, amely egy szkennerből furcsa szögben jött ki? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor egy fotót akar betáplálni egy OCR motorba. A jó hír, hogy néhány C# sor és az Aspose OCR segítségével egy rendezett pipeline-ban kiegyenesítheted, zajtalaníthatod és kontrasztot növelheted a képet – Photoshop nélkül.
@@ -215,8 +211,3 @@ Készen állsz a következő kihívásra? Próbáld meg kiterjeszteni a pipeline
 Van kérdésed, vagy egy makacs kép, ami még mindig nem működik? Írj egy megjegyzést alább, és együtt megoldjuk. Boldog kódolást! 
 
 ![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

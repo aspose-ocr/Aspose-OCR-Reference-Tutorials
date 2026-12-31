@@ -43,10 +43,6 @@ title: OCR 圖像前處理 – 完整 Aspose C# 指南
 url: /zh-hant/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像前處理以進行 OCR – 完整 Aspose C# 指南
 
 有沒有想過如何 **preprocess image for OCR**，讓文字每次都能乾淨地辨識？你並非唯一面對這問題的人——開發者常常要與雜訊掃描、低對比度 JPEG 以及不穩定的光線作戰。好消息是，只要做幾個聰明的調整，就能大幅 **improve OCR accuracy**，而且 Aspose 讓這過程變得輕鬆。
@@ -214,8 +210,3 @@ class Program
 - [使用 Aspose.OCR 濾鏡的圖像前處理（.NET）](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [從圖像抽取文字 – Aspose.OCR 的 OCR 最佳化（.NET）](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 以 C# 抽取圖像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

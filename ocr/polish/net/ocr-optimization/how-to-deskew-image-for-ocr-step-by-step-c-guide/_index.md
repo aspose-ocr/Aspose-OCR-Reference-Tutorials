@@ -23,10 +23,6 @@ title: Jak wyprostować obraz do OCR – przewodnik krok po kroku w C#
 url: /pl/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Kompletny samouczek OCR w C#
 
 Zastanawiałeś się kiedyś **jak prostować obraz**, aby Twój silnik OCR faktycznie odczytywał tekst? Nie jesteś jedyny. W wielu rzeczywistych projektach — zeskanowane paragony, sfotografowane umowy lub rozmyte paragony z aparatu telefonu — obraz nie jest idealnie pionowy. Pochylona strona zaburza rozpoznawanie znaków, a wynik to garść nonsensu.
@@ -250,8 +246,3 @@ Każdy z tych elementów można wstawić do tego samego łańcucha `FilterBuilde
 ## Zakończenie
 
 Omówiliśmy wszystko, co musisz wiedzieć o **jak prostować obraz** dla OCR, dlaczego regulacja kontrastu jest tanim, a jednocześnie potężnym sposobem na **poprawę dokładności OCR**, oraz jak **rozpoznawać tekst z obrazu** przy użyciu czystego, wielokrotnego użytku pipeline.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

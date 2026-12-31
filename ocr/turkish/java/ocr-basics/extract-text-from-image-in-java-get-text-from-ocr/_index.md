@@ -58,10 +58,6 @@ title: Java’da Görüntüden Metin Çıkar – OCR’dan Metin Al
 url: /tr/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Java’da – OCR’dan Metin Al
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi Java kütüphanesini seçeceğinize karar veremediniz mi? Yalnız değilsiniz. İster makbuzları dijitalleştiriyor, ürün fotoğraflarından seri numaralarını alıyor, ister sadece eğlenceli bir yan proje ile oynuyor olun, bir resmi düzenlenebilir metne dönüştürmek yaygın bir engel.
@@ -296,8 +292,3 @@ Java kullanarak **extract text from image** işlemi için ihtiyacınız olan her
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

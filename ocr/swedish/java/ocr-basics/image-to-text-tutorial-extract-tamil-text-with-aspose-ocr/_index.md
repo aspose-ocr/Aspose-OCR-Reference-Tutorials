@@ -52,10 +52,6 @@ title: Extrahera tamilsk text – bild till text‑handledning med Aspose OCR
 url: /sv/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera tamiltext – bild till text handledning med Aspose OCR
 
 I den här handledningen kommer du att **extrahera tamiltext** från en bild med hjälp av Aspose OCR för Java. I slutet av guiden har du ett körbart program som omvandlar vilken tydlig tamilskyltbild som helst till redigerbara Unicode‑tecken, helt utan att anropa externa molntjänster.  
@@ -259,11 +255,3 @@ Lycka till med kodningen, och må dina bilder alltid förvandlas till perfekt s�
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Hämta OCR‑text i Java – komplett Aspose OCR‑exempel](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Extrahera text från bilder med Aspose.OCR – tillåtna tecken](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

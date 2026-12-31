@@ -47,10 +47,6 @@ title: Aspose OCR-voorbeeld – Stapsgewijze handleiding voor C#
 url: /nl/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-voorbeeld – Volledige C#-stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe **aspose ocr example** werkt wanneer je tekst uit een gescande factuur moet extraheren? Je bent niet de enige. In veel real‑world projecten lopen ontwikkelaars tegen dezelfde hindernis aan: een foto van een document omzetten in doorzoekbare, bewerkbare tekst zonder een eigen herkenningsengine te schrijven.  
@@ -85,8 +81,6 @@ Op een hoog niveau ziet het proces er als volgt uit:
 5. **Write** de JSON naar schijf voor later gebruik.
 
 Hieronder staat een diagram dat de stroom visualiseert.  
-
-![aspose ocr voorbeeld workflow diagram](https://example.com/ocr-workflow.png "aspose ocr voorbeeld workflow")
 
 *Afbeeldingsbeschrijving: aspose ocr voorbeeld workflow die enginecreatie, afbeelding laden, herkenning, JSON‑conversie en bestandssaving toont.*
 
@@ -259,8 +253,3 @@ Heb je vragen over het aanpassen van herkenningsinstellingen of het integreren v
 - [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Hoe Aspose OCR te gebruiken voor JSON‑resultaat bij afbeeldingherkenning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

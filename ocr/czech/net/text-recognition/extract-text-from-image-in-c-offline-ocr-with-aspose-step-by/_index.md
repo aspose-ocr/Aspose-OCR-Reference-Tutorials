@@ -22,10 +22,6 @@ title: Extrahovat text z obrázku v C# – Offline OCR s Aspose (průvodce krok 
 url: /cs/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v C# – Offline OCR s Aspose
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale obávali se latence sítě nebo licenčních omezení? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží spustit OCR na serveru bez přístupu k internetu, zejména když zdroj obsahuje jak anglické, tak arabské znaky.  
@@ -245,8 +241,3 @@ Vyzkoušejte to, upravte seznam jazyků, pokud potřebujete čínštinu nebo hin
 - Kombinujte OCR výstup s **Entity Framework** pro uložení extrahovaných dat do databáze.
 
 Šťastné programování a pamatujte: nejlepší OCR výsledky začínají čistými obrázky a správnými jazykovými zdroji. Pokud narazíte na problém, zanechte komentář níže — rád pomohu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

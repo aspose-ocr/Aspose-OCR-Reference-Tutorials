@@ -23,10 +23,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR GPU
 url: /ar/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR GPU – دليل C# كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن شعرت بأن الأداء هو العائق؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يصبح OCR عنق زجاجة. في هذا البرنامج التعليمي سنوضح لك بالضبط كيفية استخراج النص من الصورة باستخدام محرك Aspose OCR GPU، تحميل الصورة من ملف، وحتى ضبط حد الذاكرة على الـ GPU للتحكم الأفضل في الموارد.
@@ -261,8 +257,3 @@ image you supplied.
 لا تتردد في تعديل الكود ليتناسب مع سيناريوك—سواء كنت تبني خط أنابيب رقمية للوثائق، أو تطبيق ترجمة فوري، أو خدمة مسح فواتير. الأساسيات تبقى نفسها: تهيئة محرك الـ GPU، إدارة الذاكرة بحكمة، دائمًا التحقق من درجة الثقة.
 
 هل لديك أسئلة أو واجهت مشكلة؟ اترك تعليقًا أدناه، ولنحلها معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

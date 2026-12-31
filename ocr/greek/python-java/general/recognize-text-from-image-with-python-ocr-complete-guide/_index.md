@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Αναγνωρίστε κείμενο από εικόνα χρησιμοποιώντας μια μηχανή OCR σε Python
   – μάθετε πώς να εξάγετε κείμενο από απόδειξη και να βελτιώσετε την ακρίβεια του
   OCR σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -48,10 +48,6 @@ tags:
 title: Αναγνώριση κειμένου από εικόνα με Python OCR – Πλήρης Οδηγός
 url: /el/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αναγνώριση Κειμένου από Εικόνα με Python OCR – Πλήρης Οδηγός
 
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

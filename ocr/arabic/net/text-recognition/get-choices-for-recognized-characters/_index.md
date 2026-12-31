@@ -49,10 +49,6 @@ url: /ar/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ما بعد OCR – الحصول على خيارات الأحرف
 
 ## مقدمة
@@ -207,15 +203,8 @@ Console.WriteLine("GetChoiceForRecognizedCharacters executed successfully");
 **تم الاختبار مع:** Aspose.OCR 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [تحديد الأحرف المسموح بها في OCR – باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

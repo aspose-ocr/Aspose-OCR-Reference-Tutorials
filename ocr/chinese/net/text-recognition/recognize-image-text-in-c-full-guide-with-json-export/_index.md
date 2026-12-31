@@ -19,10 +19,6 @@ title: 在 C# 中识别图像文字 – 完整指南与 JSON 导出
 url: /zh/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别图像文字 – 完整分步指南
 
 是否曾经需要从扫描的收据中**recognize image text**，但不确定该选哪个库？你并不是唯一的遇到这种情况的人。在许多实际应用中——费用跟踪器、发票处理器，甚至辅助工具——从图片中提取文字是第一道难关。  
@@ -228,10 +224,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 关于扩展、错误处理或与 Azure Functions 集成有疑问？在评论区留言或在 GitHub 上联系我。祝编码愉快，愿您的 OCR 始终清晰！
 
 ---
-
-![OCR JSON 输出截图 – recognize image text 示例](https://example.com/ocr-example.png "recognize image text 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

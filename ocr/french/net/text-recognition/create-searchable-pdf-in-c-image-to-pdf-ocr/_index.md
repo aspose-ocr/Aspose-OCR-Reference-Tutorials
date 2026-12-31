@@ -24,10 +24,6 @@ title: Créer un PDF recherchable en C# – Image vers PDF OCR
 url: /fr/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable en C# – Image vers PDF OCR
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'un document numérisé mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul. Dans de nombreux flux de travail de bureau, un PDF consultable fait la différence entre un fichier sans issue et une archive consultable.  
@@ -185,8 +181,6 @@ Ouvrez `output.pdf` et vous devriez pouvoir taper n’importe quel mot du TIFF o
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="exemple de création de PDF consultable"}
-
 *La capture d’écran ci‑dessus montre un PDF consultable ouvert dans un lecteur avec la couche de texte cachée activée.*
 
 ---
@@ -240,8 +234,3 @@ Si vous êtes prêt à aller plus loin, essayez :
 
 * **Convertir TIFF en PDF** pour des archives non consultables (il suffit d’ignorer l’étape OCR).  
 * Expérimenter avec **image vers PDF consultable**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

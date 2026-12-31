@@ -34,10 +34,6 @@ title: Cách thực hiện OCR ảnh hoá đơn bằng Python và cải thiện 
 url: /vi/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR ảnh hoá đơn trong Python và cải thiện độ chính xác OCR
 
 Nếu bạn cần **ocr invoice image** trong một dự án Python, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bằng cách gắn một bộ xử lý hậu AI nhẹ, bạn sẽ **improve OCR accuracy** mà không phải trả phí dịch vụ đám mây, nhờ vào **free AI resources**.  
@@ -58,7 +54,7 @@ Trong các phần sau, bạn sẽ học cách cài đặt các thư viện cần
 Aspose OCR cho Python được phân phối qua PyPI. Cài đặt nó cùng với `torch` (cần cho mô hình AI) bằng pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Gói `torch` sẽ tự động chọn bản build chỉ dùng CPU, phù hợp với cài đặt `gpu_layers=0` của chúng ta. Không cần driver GPU, giúp thiết lập nhẹ nhàng và hoàn toàn thân thiện với **free AI resources**.
@@ -230,17 +226,9 @@ Từ đây bạn có thể khám phá:
 
 Chúc lập trình vui vẻ, và tận hưởng sự cải thiện độ tin cậy trong xử lý hoá đơn!
 
-![Sơ đồ mô tả quy trình xử lý ảnh hoá đơn OCR với bộ xử lý hậu AI](placeholder.png){: .center-image alt="Sơ đồ mô tả quy trình xử lý ảnh hoá đơn OCR với bộ xử lý hậu AI"}
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh, kèm giải thích từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách nhận dạng văn bản từ ảnh python với Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Chuyển Đổi Ảnh Thành Văn Bản: Trích Xuất Văn Bản Từ Ảnh Bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Cách Trích Xuất Văn Bản Từ Ảnh Bằng Engine OCR](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: PythonでOCRを使用する方法 – OCR用に画像を読み込む方法、領域内のテキストを認識する方法、そして領域のテキストを素早く抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -26,10 +26,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -39,10 +37,6 @@ tags:
 title: OCR Pythonの使い方：画像を読み込んで領域のテキストを抽出する
 url: /ja/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Python の使い方: 画像を読み込み、領域テキストを抽出する
 
@@ -234,8 +228,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR で矩形を準備して画像からテキスト抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR の使用方法: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากรูป�
 url: /th/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากรูปภาพใน C# – บทเรียนเต็ม
 
 เคยต้องการ **generate searchable PDF** จากรูปสแกนแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อต้องทำงานกับ OCR ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถ **extract text from image**, **output plain text**, และ **convert image to PDF** เพียงไม่กี่บรรทัดของ C#.
@@ -42,8 +38,6 @@ url: /th/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-s
 - เคล็ดลับการจัดการแบตช์ขนาดใหญ่, ปัญหาที่พบบ่อย, และจุดที่ควรปรับตั้งค่าเพื่อความแม่นยำที่ดียิ่งขึ้น
 
 > **Prerequisites** – คุณต้องมี .NET 6+ (หรือ .NET Framework 4.7+), Visual Studio 2022 (หรือโปรแกรมแก้ไขใดก็ได้) และใบอนุญาต Aspose OCR (หรือทดลองใช้ฟรี) ไม่จำเป็นต้องใช้ไลบรารีของบุคคลที่สามอื่นใด
-
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose OCR และสร้าง Engine
 
@@ -215,8 +209,3 @@ else
 ---
 
 **Happy coding!** หากคุณพบปัญหาใด ๆ โปรดแสดงความคิดเห็นด้านล่างหรือดูเอกสาร Aspose OCR เพื่อศึกษาเพิ่มเติม โครงการต่อไปของคุณ—ไม่ว่าจะเป็นการออกใบแจ้งหนี้, การเก็บถาวร, หรือการสร้างฐานความรู้ที่ค้นหาได้—จะง่ายขึ้นมาก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

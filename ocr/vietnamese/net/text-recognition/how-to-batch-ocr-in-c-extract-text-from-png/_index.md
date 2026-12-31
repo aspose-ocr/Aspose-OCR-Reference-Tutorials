@@ -24,10 +24,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bả
 url: /vi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bản từ PNG
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** một đống ảnh chụp màn hình mà không cần viết một chương trình riêng cho mỗi tệp chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng ta thường có hàng chục tệp PNG cần trích xuất văn bản, và việc làm từng tệp một thật là phiền phức.  
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Thay `YOUR_DIRECTORY` bằng đường dẫn thư mục thực tế. Nếu bạn có một tập hợp động, bạn cũng có thể dùng `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` và đưa kết quả vào danh sách. Điểm quan trọng là **extract text from PNG** chỉ là việc cung cấp đúng tên tệp cho hàng đợi.
-
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
 
 *Văn bản thay thế hình ảnh: sơ đồ quy trình OCR hàng loạt*
 
@@ -223,8 +217,3 @@ Bạn giờ đã có một giải pháp **how to batch OCR** hoàn chỉnh trong
 Bạn có thể tự do điều chỉnh mức song song, thay đổi nguồn ảnh của mình, hoặc đưa kết quả vào chỉ mục tìm kiếm. Khi bạn thành thạo **how to batch OCR** trong C#, không gì là không thể.
 
 Chúc lập trình vui vẻ, và chúc các lần chạy OCR của bạn nhanh chóng và không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

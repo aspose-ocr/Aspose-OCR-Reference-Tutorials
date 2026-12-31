@@ -51,10 +51,6 @@ title: Hogyan lehet szöveget kinyerni képből az Aspose OCR GPU segítségéve
 url: /hu/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni képből az Aspose OCR GPU-val Java-ban
 
 Ha valaha is megpróbált **szöveget kinyerni képből** egy Java alkalmazásban, és azt tapasztalta, hogy a CPU elakad a nagy felbontású beolvasásoknál, nem egyedül van. Sok fejlesztő teljesítménybeli szűk keresztmetszetbe ütközik nagy dokumentumok feldolgozásakor. Az Aspose OCR for Java ezt a problémát megszünteti, mivel lehetővé teszi az OCR futtatását a GPU-n, drámaian csökkentve a feldolgozási időt. Ebben az útmutatóban egy teljes, azonnal futtatható példát láthat, amely bemutatja, hogyan állítsa be a licencet, engedélyezze a GPU gyorsítást, és **állítsa be a gpu eszköz azonosítót**, ha több grafikus kártya van jelen.
@@ -284,10 +280,3 @@ V: Igen – a `OcrResult` elrendezési információkat ad, beleértve a szó‑s
 - [Szöveg felismerése képből Java OCR GPU gyorsítással](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Hogyan engedélyezzük a GPU-t OCR-hez Java-ban a képből szöveg kinyeréséhez](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Szöveg kinyerése képből Aspose OCR Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

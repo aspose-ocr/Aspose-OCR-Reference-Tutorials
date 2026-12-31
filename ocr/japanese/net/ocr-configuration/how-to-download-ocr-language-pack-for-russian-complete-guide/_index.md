@@ -22,10 +22,6 @@ title: ロシア語用OCR言語パックのダウンロード方法 – 完全�
 url: /ja/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ロシア語 OCR 言語パックのダウンロード方法 – 完全ガイド
 
 アプリがキリル文字を読み取れるように **OCR 言語データをダウンロードする方法** を疑問に思ったことはありませんか？ あなただけではありません。多くのプロジェクトで最初のハードルは、適切な言語パックを導入することです。特に、毎回インターネット接続せずに **ロシア語** の文字を認識する必要がある場合はなおさらです。
@@ -182,8 +178,3 @@ class Program
 大規模展開向けの **言語パックのダウンロード** 戦略に興味がある場合は、CI パイプラインで必要なすべてのパックを事前にロードすることを検討してください。これにより、本番コンテナはリソースがすでに配置された状態で起動し、1 回限りのダウンロード負荷が完全に排除されます。
 
 *コーディングを楽しんでください！ **OCR** 言語パックのダウンロードで問題が発生したり、特定の画像について助けが必要な場合は、下にコメントを残してください。ニューラルネットワークがラベルを推論するよりも速く返信します。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 Java 中使用并行处理批量 OCR
 url: /zh/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中批量 OCR – 完整指南
 
 有没有想过在面对数十张 PNG 截图时**如何批量 OCR**？你并不孤单。当单张图片的示例能够运行后，真正的工作负载——数百个文件——开始让 CPU 捉襟见肘时，大多数开发者都会卡住。  
@@ -233,8 +229,3 @@ public class ParallelOcrDemo {
 ---
 
 ![展示并行 OCR 工作流的示意图 – 如何在多个 CPU 核心上批量 OCR]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

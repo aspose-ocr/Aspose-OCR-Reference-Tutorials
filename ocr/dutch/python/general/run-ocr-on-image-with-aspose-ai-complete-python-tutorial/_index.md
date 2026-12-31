@@ -36,10 +36,6 @@ title: Voer OCR uit op afbeelding met Aspose AI – Complete Python‑tutorial
 url: /nl/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met Aspose AI – Complete Python‑tutorial
 
 Heb je je ooit afgevraagd hoe je **OCR op afbeelding** kunt uitvoeren zonder te worstelen met low‑level API’s? Je bent niet de enige. In veel projecten—factuurverwerking, bonnen scannen of oude documenten digitaliseren—het verkrijgen van schone, doorzoekbare tekst uit een foto is de eerste, en vaak de moeilijkste, stap.
@@ -64,7 +60,7 @@ Dat is alles—geen zware OCR‑engines, geen externe cloud‑calls, alleen een 
 Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Het pakket haalt de core OCR‑engine op plus de lichte `aspose.ocr`‑namespace die we door de hele tutorial heen gebruiken.
@@ -248,11 +244,5 @@ We hebben met succes **OCR op afbeelding** uitgevoerd met Aspose OCR, laten zien
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

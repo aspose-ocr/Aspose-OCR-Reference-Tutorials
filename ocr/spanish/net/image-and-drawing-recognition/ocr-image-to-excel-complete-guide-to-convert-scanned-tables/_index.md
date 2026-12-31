@@ -32,10 +32,6 @@ title: OCR de Imagen a Excel – Guía Completa para Convertir Tablas Escaneadas
 url: /es/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – Guía completa para convertir tablas escaneadas a Excel
 
 ¿Alguna vez te has preguntado cómo **OCR image to Excel** sin pasar horas escribiendo datos manualmente? No eres el único—muchos desarrolladores se topan con el mismo problema cuando un cliente entrega una tabla escaneada y espera una hoja de cálculo ordenada. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.OCR puedes convertir esa imagen en un libro de Excel limpio en segundos.
@@ -230,8 +226,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo extraer tabla de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Cómo extraer texto de una imagen usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

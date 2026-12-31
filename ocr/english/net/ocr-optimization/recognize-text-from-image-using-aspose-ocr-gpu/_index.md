@@ -53,10 +53,6 @@ title: recognize text from image using Aspose OCR GPU
 url: /net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image using Aspose OCR GPU
 
 Ever wondered how to **recognize text from image** without writing a thousand lines of code? You're not the only one. Whether you're scanning receipts for expense reports or turning handwritten notes into searchable PDFs, getting clean plain‑text out of a picture is a common need.
@@ -247,17 +243,10 @@ Next steps? Try swapping the receipt for a handwritten note, experiment with the
 
 Happy coding, and may your OCR be ever accurate!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

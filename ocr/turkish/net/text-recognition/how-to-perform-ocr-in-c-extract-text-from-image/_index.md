@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Yapılır – Görüntüden Metin Çıkarma
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Görüntüden Metin Çıkarma
 
 C#'ta OCR yapmak, resim dosyalarından **metin okuması** gereken geliştiriciler için yaygın bir sorudur. Bu rehberde `OcrEngine` kütüphanesini kullanarak görüntüden metin çıkarmayı, birkaç satır kodla resimleri aranabilir string'lere dönüştürmeyi adım adım göstereceğiz.  
@@ -250,8 +246,3 @@ Bir sonraki meydan okumaya hazır mısınız? Dili İngilizceye değiştirin, bi
 Sorularınız veya işbirliği yapmayan zor bir görüntünüz mü var? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!  
 
 ![OCR nasıl yapılır örneği](images/ocr-example.png "OCR nasıl yapılır örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

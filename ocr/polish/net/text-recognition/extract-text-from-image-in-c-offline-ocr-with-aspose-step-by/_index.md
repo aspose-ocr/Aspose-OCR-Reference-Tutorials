@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Offline OCR z Aspose (przewodnik 
 url: /pl/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – OCR offline z Aspose
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale obawiałeś się opóźnień sieciowych lub ograniczeń licencyjnych? Nie jesteś sam. Wielu programistów napotyka problem, gdy próbują uruchomić OCR na serwerze bez dostępu do internetu, szczególnie gdy źródło zawiera zarówno znaki angielskie, jak i arabskie.
@@ -227,8 +223,3 @@ Wypróbuj to, dostosuj listę języków, jeśli potrzebujesz chińskiego lub hin
 - Połącz wynik OCR z **Entity Framework**, aby przechowywać wyodrębnione dane w bazie danych.
 
 Miłego kodowania i pamiętaj: najlepsze wyniki OCR zaczynają się od czystych obrazów i odpowiednich zasobów językowych. Jeśli napotkasz problem, zostaw komentarz poniżej — chętnie pomogę!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

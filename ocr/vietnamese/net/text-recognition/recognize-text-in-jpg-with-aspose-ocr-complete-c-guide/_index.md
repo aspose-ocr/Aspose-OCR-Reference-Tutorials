@@ -24,10 +24,6 @@ title: Nhận dạng văn bản trong jpg bằng Aspose OCR – Hướng dẫn C
 url: /vi/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản trong jpg – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **recognize text in jpg** trong các tệp jpg nhưng không chắc nên chọn thư viện nào? Bạn không cô đơn. Nhiều nhà phát triển gặp cùng một rào cản khi họ lần đầu cố gắng lấy các từ ra khỏi một bức ảnh hoặc tài liệu đã quét.  
@@ -231,10 +227,3 @@ Từ đây bạn có thể:
 Hãy thử nghiệm, khám phá các chất lượng ảnh khác nhau, và để engine OCR thực hiện công việc nặng. Chúc lập trình vui vẻ!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

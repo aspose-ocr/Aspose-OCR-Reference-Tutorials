@@ -51,10 +51,6 @@ url: /hu/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF konvertálása szöveggé az Aspose.OCR for Java segítségével
 
 ## Bevezetés
@@ -211,11 +207,3 @@ V: Igen, tölts le egy próbaverziót [innen](https://releases.aspose.com/), hog
 - [Szöveg kinyerése képekből – OCR alapok az Aspose.OCR for Java-val](/ocr/java/ocr-basics/)
 - [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képből Java-ban az Aspose.OCR Detect Areas móddal](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

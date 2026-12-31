@@ -25,10 +25,6 @@ title: Durchsuchbares PDF aus gescannten Dateien erstellen – Schritt‑für‑
 url: /de/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF erstellen – Komplettes C#‑Tutorial
 
 Haben Sie jemals **durchsuchbare PDFs erstellen** aus einem Stapel gescannter Seiten? Vielleicht digitalisieren Sie alte Verträge, oder Sie möchten einfach, dass Ihre PDFs in Windows Explorer durchsuchbar sind. So oder so fragen Sie sich wahrscheinlich, wie Sie **gescannte PDFs konvertieren** in etwas, das Sie tatsächlich durchsuchen können.  
@@ -254,8 +250,3 @@ All dies baut auf dem Kernkonzept auf, **wie man OCR effizient ausführt**, wäh
 Sie haben nun ein komplettes, produktionsreifes Rezept, um jedes gescannte Dokument in ein **durchsuchbares PDF** zu verwandeln. Durch das Konfigurieren der OCR‑Engine, das Laden der Quelle, das Ausführen der Erkennung und das Speichern des Ergebnisses haben Sie die gesamte Pipeline abgedeckt – vom Rohbild bis zum durchsuchbaren, text‑extrahierbaren PDF.  
 
 Probieren Sie es mit Ihren eigenen Dateien aus, passen Sie DPI‑ oder Spracheinstellungen an, und Sie werden
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

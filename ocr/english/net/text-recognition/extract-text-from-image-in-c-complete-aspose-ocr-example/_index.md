@@ -22,10 +22,6 @@ title: Extract Text from Image in C# – Complete Aspose OCR Example
 url: /net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Complete Aspose OCR Example
 
 Ever needed to **extract text from image** but weren’t sure which library would keep your UI responsive? You’re not alone. In many desktop or web apps the moment you call a heavy OCR routine the whole thread freezes—until you discover the async capabilities of Aspose OCR.  
@@ -222,8 +218,6 @@ class AsyncOcrExample
 
 If you like visual aids, here’s a quick diagram (just for illustration). The alt text is deliberately optimized for SEO:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *Alt text includes the primary keyword, helping both search engines and AI assistants understand the image.*
 
 ## Recap – Why This Approach Rocks
@@ -246,8 +240,3 @@ Each of these topics builds on the same core concepts we covered, so you’re we
 ---
 
 *Happy coding! If you ran into any quirks while trying to extract text from image, drop a comment below—let’s troubleshoot together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

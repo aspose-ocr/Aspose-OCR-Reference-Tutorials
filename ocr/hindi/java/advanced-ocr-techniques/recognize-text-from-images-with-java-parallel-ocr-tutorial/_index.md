@@ -47,10 +47,6 @@ title: जावा में parallel OCR का उपयोग करके P
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में समानांतर OCR का उपयोग करके PNG से टेक्स्ट निकालने का तरीका
 
 यदि आपको **PNG से टेक्स्ट निकालना** फ़ाइलों को तेज़ी और विश्वसनीयता के साथ चाहिए, तो आप सही जगह पर आए हैं। चाहे आप इनवॉइस को डिजिटल बना रहे हों, स्क्रीनशॉट को खोजने योग्य रिकॉर्ड में बदल रहे हों, या बड़े‑स्तर के अभिलेख बना रहे हों, छवियों को टेक्स्ट में बदलना एक महत्वपूर्ण कदम है। इस ट्यूटोरियल में आपको एक पूर्ण, तैयार‑चलाने योग्य जावा उदाहरण मिलेगा जो Aspose OCR के अंतर्निहित समानांतर इंजन का उपयोग करके **PNG फ़ाइलों से टेक्स्ट निकालता** है।
@@ -284,10 +280,3 @@ public class ParallelOcrExample {
 - [Aspose OCR जावा उदाहरण तेज़ इमेज को टेक्स्ट में बदलें](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [जावा बैच OCR प्रोसेसिंग गाइड में इमेज को टेक्स्ट में बदलें](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose OCR जावा उदाहरण GPU के साथ इमेज से टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

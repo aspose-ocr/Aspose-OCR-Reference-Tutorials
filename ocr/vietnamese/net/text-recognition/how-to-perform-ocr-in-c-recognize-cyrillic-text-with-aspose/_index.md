@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic v�
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic với Aspose
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh chứa các ký tự Cyrillic chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản từ các tệp hình ảnh, đặc biệt khi ngôn ngữ không phải dựa trên chữ Latin. Tin tốt? Với Aspose OCR, bạn có thể **xử lý hình ảnh bằng OCR** chỉ trong vài dòng mã C#, và bạn sẽ nhận được văn bản sạch, có thể tìm kiếm được.
@@ -217,8 +213,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **cách thực hiện O
 Bước tiếp theo? Hãy thử thay đổi mô hình ngôn ngữ để **nhận dạng văn bản Cyrillic** cùng với tiếng Anh, thử nghiệm các định dạng ảnh khác nhau, hoặc đưa đầu ra vào API dịch thuật. Không gì là không thể khi bạn có thể **chuyển đổi hình ảnh thành văn bản** một cách đáng tin cậy.
 
 Có câu hỏi về các trường hợp đặc biệt—như quét độ phân giải thấp hoặc nền nhiễu? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

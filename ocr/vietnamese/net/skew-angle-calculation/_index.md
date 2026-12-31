@@ -7,10 +7,6 @@ weight: 20
 url: /vi/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính góc nghiêng
 
 ## Giới thiệu
@@ -61,10 +57,3 @@ Khám phá cách sử dụng Aspose OCR cho .NET để loại bỏ nghiêng ản
 Khám phá cách sử dụng Aspose OCR trong C# để tự động chỉnh nghiêng ảnh, nâng cao độ chính xác nhận dạng văn bản.
 ### [Hướng dẫn tài liệu OCR đã xoay – Tự động chỉnh góc nghiêng & sửa xoay trong C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Khám phá cách tự động chỉnh góc nghiêng và sửa xoay tài liệu OCR trong C# bằng Aspose.OCR cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

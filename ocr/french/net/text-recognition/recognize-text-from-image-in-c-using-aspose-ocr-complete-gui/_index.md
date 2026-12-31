@@ -54,10 +54,6 @@ title: Reconnaître du texte à partir d'une image en C# avec Aspose OCR – Gui
 url: /fr/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image en C# avec Aspose OCR – Guide complet
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir d'une image** mais vous n'étiez pas sûr de quelle bibliothèque pouvait gérer le russe ou d'autres scripts cyrilliques ? Vous n'êtes pas seul. Dans de nombreux projets d'automatisation, la source est un simple fichier PNG, pourtant extraire les bons caractères ressemble à arracher des dents.  
@@ -255,8 +251,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [reconnaître le texte d'une image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extraire du texte à partir d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

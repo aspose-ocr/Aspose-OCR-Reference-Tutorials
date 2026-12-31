@@ -24,10 +24,6 @@ title: Tutorial de OCR en Python – Extraer texto de una imagen con Aspose
 url: /es/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR en Python – Extraer texto de una imagen con Aspose
 
 ¿Alguna vez te has preguntado cómo extraer el texto de un recibo borroso o de un formulario escaneado sin pasar horas escribiendo expresiones regulares personalizadas? No estás solo. En este **python ocr tutorial** recorreremos la carga de una imagen para OCR, la realización de OCR en Python y, finalmente, el reconocimiento de texto de archivos de recibos usando la biblioteca Aspose OCR.  
@@ -37,7 +33,7 @@ Al final de esta guía tendrás un script listo‑para‑ejecutar que lee cualqu
 ## What You’ll Need
 
 - Python 3.8 o superior (el código usa anotaciones de tipo, por lo que un intérprete reciente es lo mejor)
-- Paquete `asposeocrjava` instalado vía `pip install aspose-ocr`
+- Paquete `asposeocrjava` instalado vía `pip install aspose-ocr-python-java`
 - Una imagen de ejemplo – por ejemplo `receipt_noisy.jpg` que contenga un recibo típico de tienda
 - (Opcional) Un entorno virtual para mantener las dependencias ordenadas
 
@@ -49,7 +45,7 @@ First up, make sure the Aspose OCR package is available. Then import the classes
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -170,7 +166,7 @@ Below is the complete script that ties everything together. Copy‑paste it into
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -207,8 +203,6 @@ if __name__ == "__main__":
 
 Running the script should display the receipt’s contents in your console and also create `receipt_output.txt` with the same data.
 
-![Tutorial de OCR en Python – ejemplo de salida del recibo](https://example.com/receipt_output.png "ejemplo de tutorial de OCR en python")
-
 *Image alt text:* **tutorial de OCR en Python – ejemplo de salida del recibo**
 
 ## Recap & Next Steps
@@ -224,8 +218,3 @@ What’s next? Consider chaining Aspose Imaging filters to improve low‑contras
 Got questions about handling multi‑page PDFs or non‑Latin scripts? Drop a comment—happy to help!  
 
 **Ready to level up your document automation?** Grab the code, experiment with different images, and let the OCR engine do the heavy lifting. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

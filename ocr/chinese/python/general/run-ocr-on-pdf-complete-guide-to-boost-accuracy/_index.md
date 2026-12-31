@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 学习如何在 PDF 上运行 OCR，并使用 Hugging Face 模型提升 OCR 准确率。一步一步的设置，加载 PDF 进行 OCR，并配置
   Hugging Face 模型。
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -41,10 +41,6 @@ tags:
 title: 在 PDF 上运行 OCR – 提升准确性的完整指南
 url: /zh/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 PDF 上运行 OCR – 提升准确性的完整指南
 
@@ -188,7 +184,7 @@ Total Amount: $1,234.56
 
 ## 可选：可视化流程
 
-下面是一张简易示意图，展示了整体流程。图中 alt 文本包含主要关键词，以满足 SEO 要求。
+下面是一张简易示意图，展示了整体流程。
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -255,8 +251,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

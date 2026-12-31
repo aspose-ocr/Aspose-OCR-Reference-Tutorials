@@ -46,10 +46,6 @@ title: 如何使用 aspose ocr java example 建立可搜尋的 PDF
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose ocr java 範例建立可搜尋的 PDF
 
 有沒有想過要如何從一堆掃描圖像 **create searchable pdf** 成檔案？你並不孤單——許多開發者在需要可文字搜尋的文件以作保存或合規時，都會碰到這個難題。好消息是，只要幾行 Java 程式碼加上 Aspose OCR，就能在數秒內把任何掃描的 PDF 轉換成完整可搜尋的 PDF。本教學示範一個 **aspose ocr java example**，帶你完成環境設定、DPI 與語言調校，以及最終的轉換呼叫。
@@ -77,7 +73,6 @@ url: /zh-hant/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-gui
 
 ---
 
-![建立可搜尋 PDF 範例](image-placeholder.png "建立可搜尋 PDF 範例")
 [建立可搜尋 PDF 範例](image-placeholder.png "建立可搜尋 PDF 範例")
 
 ## 建立可搜尋 PDF – 概觀
@@ -236,11 +231,3 @@ A: 其他工具確實存在，但 Aspose OCR 提供最完整的 Java API，支
 - [如何使用 Aspose.OCR for Java 進行 PDF 文件 OCR](/ocr/java/ocr-operations/recognize-pdf/)
 - [在 Java 中取得 OCR 文字的完整 Aspose OCR 範例](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [使用 OCR Java 教程從圖像建立可搜尋 PDF](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

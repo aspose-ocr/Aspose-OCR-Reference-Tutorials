@@ -22,10 +22,6 @@ title: تحميل الصورة من البايتات – دليل OCR الكام
 url: /ar/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة من بايتات – دليل OCR كامل للبايثون
 
 هل احتجت يومًا إلى **load image from bytes** في بايثون لكن لم تكن متأكدًا من كيفية استخراج النص منها؟ لست وحدك. في العديد من المشاريع الواقعية تتلقى صورًا كتيارات بايت خام — فكر في استجابات API أو قوائم الرسائل أو كتل البيانات في قاعدة البيانات — والخطوة التالية عادةً هي **extract text from image**.  
@@ -47,7 +43,7 @@ url: /ar/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 | المتطلبات | السبب |
 |-------------|--------|
 | Python 3.9 أو أحدث | صsyntax حديث، معالجة أفضل لـ `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | توفر فئة `OcrEngine` المستخدمة في المثال |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | توفر فئة `OcrEngine` المستخدمة في المثال |
 | `requests` library | تبسط تنزيل الصورة من نقطة نهاية عن بُعد |
 | Internet connection (for the image URL) | العرض التجريبي يجلب صورة عينة من `example.com` |
 
@@ -168,7 +164,7 @@ if __name__ == "__main__":
 | `OcrEngine` يرفع `FileNotFoundError` | تدفق البايت فارغ (ربما 404) | تحقق من الرابط وتفقد `response.status_code` |
 | أحرف مشوهة في الناتج | الصورة ليست بتنسيق مدعوم أو مضغوطة بشدة | حوّل الصورة إلى PNG/JPEG قبل OCR، أو زد DPI باستخدام `engine.setResolution(300)` |
 | درجات ثقة منخفضة | جودة صورة سيئة (ضبابية، تباين منخفض) | عالج مسبقًا باستخدام OpenCV (`cv2.threshold`) قبل تمرير التدفق |
-| `ImportError: No module named asposeocrjava` | الحزمة غير مثبتة | `pip install aspose-ocr` وتأكد من أنك تستخدم البيئة الافتراضية الصحيحة |
+| `ImportError: No module named asposeocrjava` | الحزمة غير مثبتة | `pip install aspose-ocr-python-java` وتأكد من أنك تستخدم البيئة الافتراضية الصحيحة |
 
 ### توسيع المعالجة للدفعات
 
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *برمجة سعيدة، ولتتحول بايتاتك دائمًا إلى نص قابل للقراءة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

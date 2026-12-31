@@ -20,10 +20,6 @@ title: 如何在 C# 中进行 OCR – 从图像提取文本
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 从图像提取文本
 
 在 C# 中执行 OCR 是需要 **从图片读取文本** 的开发者常见的问题。在本指南中，我们将带您使用 `OcrEngine` 库从图像中提取文本，只需几行代码即可将图片转换为可搜索的字符串。
@@ -246,8 +242,3 @@ class Program
 有问题或遇到顽固的图像无法识别？在下方留言，让我们一起排查。祝编码愉快！  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

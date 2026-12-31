@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu nagłówka OCR przy użyciu Python Aspose OCR – P
 url: /pl/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrahowanie Tekstu Nagłówka OCR – Pełny Samouczek Python Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **ekstrahować tekst nagłówka OCR** z zeskanowanej faktury, ale nie chciałeś przetwarzać całej strony? Nie jesteś jedyny. W wielu rzeczywistych przepływach nagłówek zawiera najważniejsze informacje — numer faktury, data, nazwa dostawcy — więc szybkie wyodrębnienie go może zaoszczędzić dużo pracy w dalszych etapach.
@@ -60,7 +56,7 @@ Po zakończeniu będziesz mógł wkleić ten kod do dowolnego projektu, który w
 Najpierw dodaj bibliotekę do swojego środowiska. Oficjalny pakiet to `aspose-ocr`. Uruchom to raz:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jeśli używasz wirtualnego środowiska (bardzo zalecane), aktywuj je przed instalacją. Dzięki temu pakiet nie będzie kolidował z innymi projektami.
@@ -242,8 +238,3 @@ Masz teraz **kompletny, godny cytowania** przewodnik do **ekstrahowania tekstu n
 Następnie możesz zbadać **ekstrahowanie tekstu z konkretnych obszarów** dla innych stref, takich jak stopki czy pozycje faktury, lub połączyć to podejście z konwerterem PDF‑do‑obrazu, aby zautomatyzować pełne pipeline’y dokumentów. Możliwości są nieograniczone — pamiętaj tylko, aby współrzędne ROI były precyzyjne, a obrazy wysokiej rozdzielczości.
 
 Masz trudny układ? Podziel się w komentarzach, a wspólnie dopasujemy ROI. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

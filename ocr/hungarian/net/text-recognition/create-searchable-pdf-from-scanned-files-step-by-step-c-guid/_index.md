@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása beolvasott fájlokból – Lépésről lép�
 url: /hu/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – Teljes C# útmutató
 
 Volt már szükséged **kereshető PDF** létrehozására egy rakás beolvasott oldalból? Lehet, hogy régi szerződéseket digitalizálsz, vagy egyszerűen csak azt szeretnéd, hogy a PDF-jeid kereshetők legyenek a Windows Explorerben. Akármi is legyen az ok, valószínűleg azon tűnődsz, hogyan **convert scanned pdf**‑t olyan formátummá alakíts, amit tényleg kereshetsz.  
@@ -254,8 +250,3 @@ Mindez a **how to run OCR** hatékony végrehajtására épül, miközben **crea
 Most már egy komplett, termelés‑kész recepted van arra, hogyan alakíts bármely beolvasott dokumentumot **create searchable pdf** mesterművé. Az OCR motor konfigurálásával, a forrás betöltésével, a felismerés futtatásával és az eredmény mentésével lefedtük az egész folyamatot – a nyers képtől a kereshető, szöveg‑kivonható PDF‑ig.  
 
 Próbáld ki a saját fájljaiddal, finomítsd a DPI‑t vagy a nyelvi beállításokat, és máris…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

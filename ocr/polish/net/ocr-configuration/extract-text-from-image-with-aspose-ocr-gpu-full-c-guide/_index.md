@@ -27,10 +27,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR GPU – Pełny prz
 url: /pl/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR GPU – pełny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale utknąłeś w miejscu, gdzie liczy się wydajność? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy OCR staje się wąskim gardłem. W tym tutorialu pokażemy dokładnie, jak wyodrębnić tekst z obrazu przy użyciu silnika GPU Aspose OCR, wczytać obraz z pliku i nawet ustawić limit pamięci GPU dla lepszej kontroli zasobów.
@@ -265,8 +261,3 @@ Co dalej? Rozważ:
 Śmiało dostosuj kod do własnych potrzeb — niezależnie od tego, czy budujesz pipeline digitalizacji dokumentów, aplikację do tłumaczenia w czasie rzeczywistym, czy usługę skanowania paragonów. Fundamenty pozostają takie same: inicjalizuj silnik GPU, zarządzaj pamięcią rozsądnie i zawsze weryfikuj pewność.
 
 Masz pytania lub napotkałeś problem? zostaw komentarz poniżej, a wspólnie znajdziemy rozwiązanie. Powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

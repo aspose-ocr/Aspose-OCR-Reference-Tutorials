@@ -28,10 +28,6 @@ title: Effectuer une OCR sur une image en C# – Guide complet Aspose OCR
 url: /fr/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer l'OCR sur une image en C# – Guide complet Aspose OCR
 
 Vous avez déjà eu besoin d'**effectuer l'OCR sur une image** mais vous ne saviez pas quelle bibliothèque choisir pour un projet C# ? Vous n'êtes pas seul. Dans de nombreuses applications réelles — pensez aux scanners de reçus, aux lecteurs de panneaux multilingues ou à la numérisation d'archives — pouvoir **extraire du texte d'une image** rapidement est un véritable atout.  
@@ -46,8 +42,6 @@ Dans ce tutoriel, nous parcourrons un exemple pratique qui montre exactement com
 - Comment **extraire du texte d'une image** et l'afficher, vous fournissant une chaîne prête à l'emploi pour un traitement ultérieur.  
 
 > **Pré-requis :** .NET 6.0 ou supérieur, Visual Studio (ou tout IDE C#), et le package NuGet Aspose OCR. Aucune expérience préalable en OCR n'est requise.
-
-![exemple d'OCR sur image](https://example.com/placeholder-image.png "exemple d'OCR sur image")
 
 ## Étape 1 : Installer le package NuGet Aspose OCR
 
@@ -200,8 +194,3 @@ Nous venons de démontrer comment **effectuer l'OCR sur une image** en utilisant
 À partir d'ici, vous pourriez explorer le traitement par lots, intégrer la sortie OCR à une API de traduction, ou stocker les résultats dans une base de données consultable. Quelle que soit votre prochaine étape, le schéma de base reste le même : initialiser le moteur, configurer la langue, lui fournir une image, et lire le texte.
 
 Vous avez d'autres questions sur l'OCR, la prise en charge multilingue ou l'optimisation des performances ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

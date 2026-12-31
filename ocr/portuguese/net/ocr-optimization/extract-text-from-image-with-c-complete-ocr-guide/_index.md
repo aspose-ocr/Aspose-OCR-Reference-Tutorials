@@ -24,10 +24,6 @@ title: Extrair Texto de Imagem com C# – Guia Completo de OCR
 url: /pt/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem – Guia Completo de OCR
 
 Já precisou **extrair texto de imagem** mas os resultados estavam repletos de erros? Você não está sozinho; uma foto ruidosa e inclinada pode transformar até o melhor motor de OCR em um jogo de adivinhação. A boa notícia? Com alguns passos de pré‑processamento você pode melhorar drasticamente a precisão e finalmente obter texto limpo e pesquisável.
@@ -44,8 +40,6 @@ Neste tutorial, percorreremos o carregamento de uma imagem para OCR, a aplicaç�
 É isso. Sem bibliotecas extras, sem frameworks pesados de processamento de imagem. Aspose.OCR vem com filtros integrados que cobrem os problemas mais comuns.
 
 ---
-
-![Diagrama mostrando o pipeline de OCR – carregar imagem, pré‑processar, reconhecer, saída de texto](https://example.com/ocr-pipeline.png "extrair texto de imagem usando Aspose OCR")
 
 *Texto alternativo da imagem: extrair texto de imagem usando ilustração do pipeline Aspose OCR.*
 
@@ -228,8 +222,3 @@ Cobrimos tudo o que você precisa para **extract text from image** usando C#: ca
 Pronto para o próximo desafio? Tente alimentar o texto extraído em um índice de busca full‑text, ou experimente notas manuscritas ajustando a força do denoise. O céu é o limite depois que você dominar o básico do pré‑processamento de OCR.
 
 Se você achou este tutorial útil, dê uma estrela no GitHub, compartilhe com um colega ou deixe um comentário abaixo. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

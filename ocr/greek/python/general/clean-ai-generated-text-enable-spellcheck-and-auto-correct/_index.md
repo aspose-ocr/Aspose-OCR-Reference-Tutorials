@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Καθαρίστε αμέσως το κείμενο που δημιουργήθηκε από AI με ενσωματωμένο
   ορθογραφικό έλεγχο. Μάθετε πώς να ενεργοποιήσετε τον ορθογραφικό έλεγχο, να εφαρμόσετε
   επεξεργαστή μετά-επεξεργασίας και να διορθώσετε αυτόματα το κείμενο AI σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -26,10 +26,6 @@ title: Καθαρό κείμενο που δημιουργήθηκε από AI �
   και αυτόματης διόρθωσης
 url: /el/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Καθαρό Κείμενο που Παράγεται από AI – Ενεργοποίηση Ορθογραφικού Ελέγχου και Αυτόματης Διόρθωσης
 
@@ -174,8 +170,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 Παρακάτω υπάρχει ένα απλό διάγραμμα ροής που απεικονίζει τη διαδικασία από ακατέργαστη έξοδο σε καθαρό κείμενο.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Διάγραμμα που δείχνει πώς η ακατέργαστη έξοδος AI περνάει μέσω του post‑processor ορθογραφικού ελέγχου για να γίνει clean ai generated text")
-
 *Alt text:* ροή εργασίας καθαρού κειμένου που παράγεται από AI
 
 ## Σύνοψη: Γιατί Είναι Σημαντικό
@@ -197,8 +191,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Καλή προγραμματιστική! Αν συναντήσετε οποιεσδήποτε ιδιομορφίες ενώ **cleaning AI generated text**, αφήστε ένα σχόλιο παρακάτω ή στείλτε μου μήνυμα στο Twitter. Ας κρατήσουμε αυτά τα αποτελέσματα λαμπερά.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment améliorer l’OCR avec Aspose OCR – Guide complet C#
 url: /fr/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer l'OCR avec Aspose OCR – Guide complet C# 
 
 Vous vous êtes déjà demandé **how to improve OCR** les résultats lorsque le moteur continue de mal lire le jargon médical ou les codes produit ? Vous n'êtes pas le seul. Dans de nombreux projets réels, le modèle prêt à l'emploi ne reconnaît pas les mots spécifiques au domaine, entraînant une chute frustrante de **improve OCR accuracy**.  
@@ -45,8 +41,6 @@ Dans ce tutoriel, nous parcourrons un exemple pratique qui montre exactement **h
 - Visual Studio, VS Code, ou tout éditeur de votre choix
 
 Pas de modèles OCR supplémentaires, pas d'API externes — juste Aspose OCR et quelques lignes de C#.
-
-![exemple d'amélioration OCR](https://example.com/placeholder.png "exemple d'amélioration OCR – dictionnaire personnalisé en action")
 
 *Texte alternatif de l'image : « exemple d'amélioration OCR montrant l'utilisation d'un dictionnaire personnalisé dans Aspose OCR. »*
 
@@ -254,8 +248,3 @@ L’exécution de cela sur une image correctement préparée produira un texte p
 Vous avez maintenant une réponse concrète à **how to improve OCR** en utilisant la fonctionnalité de dictionnaire personnalisé d’Aspose OCR. En alimentant le moteur avec le vocabulaire qui lui manque, vous **improve OCR accuracy** sans remplacer le moteur ni payer pour des services cloud.  
 
 Essayez-le sur vos propres jeux de données — remplacez les termes médicaux par du jargon juridique, des SKU de produits, ou tout lexique de niche dont vous avez besoin. Le même schéma s’applique, et vous verrez immédiatement
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

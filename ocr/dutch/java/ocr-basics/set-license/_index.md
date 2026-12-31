@@ -55,10 +55,6 @@ url: /nl/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-licentie instellen en verifiëren in Java
 
 ## Inleiding
@@ -212,10 +208,3 @@ A: Ja, zolang het licentiebestand wordt gekopieerd naar de container‑image of 
 - [Tekst uit afbeeldingen extraheren – OCR-basisprincipes met Aspose.OCR voor Java](/ocr/java/ocr-basics/)
 - [Tekst in afbeelding herkennen met Aspose OCR volledige Java OCR‑tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR herkent PDF‑documenten in Aspose.OCR voor Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

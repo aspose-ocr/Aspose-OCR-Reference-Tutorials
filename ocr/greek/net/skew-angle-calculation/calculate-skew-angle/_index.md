@@ -57,10 +57,6 @@ url: /el/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας – Υπολογισμός γωνίας κλίσης για OCR
 
 Καλώς ήρθατε στον κόσμο του Aspose.OCR για .NET, μιας ισχυρής βιβλιοθήκης που σας επιτρέπει να προσθέσετε **ocr image preprocessing** απευθείας στα έργα C# σας. Σε αυτό το tutorial θα δείξουμε **πώς να διορθώσετε την κλίση εικόνας** υπολογίζοντας τη γωνία κλίσης της, ένα κρίσιμο βήμα που βελτιώνει δραστικά την **ακρίβεια του OCR**. Στο τέλος θα κατανοήσετε ολόκληρη τη ροή εργασίας, από τη φόρτωση μιας εικόνας μέχρι την ανάκτηση της τιμής περιστροφής και την εφαρμογή της στο έγγραφό σας.
@@ -187,11 +183,10 @@ A: Φυσικά! Κατεβάστε τα δοκιμαστικά binaries από 
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-05-24  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Tutorial Αναγνώρισης Εικόνας – Υπολογισμός Γωνίας Κλίσης από Ροή](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Πώς να χρησιμοποιήσετε OCR – Υπολογισμός Γωνίας Κλίσης από URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Προεπεξεργασία Εικόνας OCR με Φίλτρα Aspose.OCR για .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

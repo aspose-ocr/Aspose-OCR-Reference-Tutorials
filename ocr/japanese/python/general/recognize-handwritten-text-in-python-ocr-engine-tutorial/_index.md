@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Python の OCR エンジンを使用して手書き文字を認識します。画像からテキストを抽出する方法、手書きモードをオンにする方法、そして手書きメモを素早く読む方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: Pythonで手書き文字を認識する – OCRエンジンチュートリアル
 url: /ja/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Pythonで手書き文字を認識する – OCRエンジンチュートリアル
 
@@ -147,8 +143,6 @@ OCRエンジンが文字を検出できない場合、`text` フィールドは�
 
 ## クイックビジュアルまとめ
 
-![手書き文字認識例](https://example.com/handwritten-note.png "手書き文字認識例")
-
 *上の画像は、スクリプトがプレーンテキストに変換できる典型的な手書きノートを示しています。*
 
 ## 完全動作例（単一ファイルスクリプト）
@@ -193,8 +187,3 @@ python handwriting_ocr.py
 - **UI統合:** Flask や FastAPI と組み合わせて、ウェブベースのアップロードサービスを提供します。  
 
 特定の画像フォーマットについて質問がある、またはモデルのチューニングが必要ですか？下にコメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

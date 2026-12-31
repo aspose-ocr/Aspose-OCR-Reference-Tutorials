@@ -22,10 +22,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Többoldalas TIFF konvertá
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR‑t C#‑ban – Többoldalas TIFF konvertálása szöveggé
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t** egy halom beolvasott oldalon anélkül, hogy minden képhez külön ciklust írnál? Nem vagy egyedül. Sok projektben – gondolj csak a számlafeldolgozásra vagy az archiválás digitalizálására – naponta felmerül a **TIFF szöveggé konvertálása** igénye, és ha egyesével dolgozod fel az oldalakat, az gyorsan rémálommá válik.
@@ -253,8 +249,3 @@ Ezeket a beállításokat **a** `RecognizeBatch` **hívása előtt** kell alkalm
 Készen állsz a következő lépésre? Próbáld meg kombinálni ezt a megközelítést egy PDF‑generáló könyvtárral, hogy kereshető PDF‑eket hozz létre, vagy csatlakoztasd a kimenetet egy adatbázishoz a kereshető archívumokért. Kísérletezhetsz más képformátumokkal (PNG, JPEG) is, ha az `Image.FromMultiPageFile`‑t `Image.FromFile`‑ra cseréled.
 
 További kérdéseid vannak OCR‑rel, licenceléssel vagy teljesítményhangolással kapcsolatban? Írj egy megjegyzést alább, és jó kódolást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

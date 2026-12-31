@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: ทำ OCR บนรูปภาพเพื่อดึงข้อความจากรูปภาพอย่างรวดเร็ว เรียนรู้วิธีโหลดรูปภาพสำหรับ
   OCR สร้างเครื่องมือ OCR และปรับปรุงความแม่นยำของ OCR ด้วยตัวเลือกภาษา
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: ทำ OCR บนรูปภาพ – คู่มือขั้นตอนโดยละเอียด
 url: /th/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพ – การสอนเขียนโปรแกรมแบบครบถ้วน
 
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **ภาษาไม่ตรง** | ภาษาเริ่มต้นอาจตั้งเป็นอื่นที่ไม่ใช่อังกฤษ | เรียก `engine.setLanguage("eng")` ก่อน `recognize()` |
 | **พจนานุกรมขาดคำ** | คำเฉพาะด้านกลายเป็นอักขระผิด | เพิ่มคำผ่าน `setDictionary` ตามขั้นตอนที่ 3 |
 | **อักขระใน blacklist ทำให้** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

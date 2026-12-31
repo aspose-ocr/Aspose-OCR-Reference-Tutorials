@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: ทำ OCR บนรูปภาพด้วย Python เรียนรู้วิธีแปลงรูปภาพเป็นข้อความด้วย Python
   โหลดรูปภาพสำหรับ OCR และสกัดข้อความซีริลลิกจากรูปภาพในไม่กี่นาที
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -28,10 +28,6 @@ tags:
 title: ทำ OCR บนภาพด้วย Python – คู่มือขั้นตอนเต็มแบบครบถ้วน
 url: /th/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพด้วย Python – คู่มือขั้นตอนเต็ม
 
@@ -235,8 +231,3 @@ Happy coding, and may your images always be legible!
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนเต็ม](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [สกัดข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

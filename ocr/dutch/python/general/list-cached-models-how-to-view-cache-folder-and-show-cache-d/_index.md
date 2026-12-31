@@ -26,10 +26,6 @@ title: lijst van gecachte modellen – hoe de cachemap te bekijken en de cachema
 url: /nl/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lijst gecachte modellen – snelle gids om cache‑map te bekijken
 
 Heb je je ooit afgevraagd hoe je **gecachte modellen** op je werkstation kunt **lijsten** zonder door obscure mappen te graven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze moeten verifiëren welke AI‑modellen al lokaal zijn opgeslagen, vooral wanneer schijfruimte schaars is. Het goede nieuws? Met slechts een handvol regels kun je zowel **gecachte modellen** **lijsten** als de **cache‑map tonen**, waardoor je volledige zichtbaarheid krijgt op je cache‑folder.
@@ -203,8 +199,6 @@ Voer het uit en je ziet onmiddellijk zowel de lijst van gecachte modellen **als*
 
 ## Visueel overzicht
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt‑tekst:* *list cached models – console‑output die namen van gecachte modellen en het pad van de cache‑directory toont.*
 
 ## Conclusie
@@ -214,8 +208,3 @@ We hebben alles behandeld wat je nodig hebt om **gecachte modellen** te **lijste
 Vervolgens kun je **hoe je de cache programmeermatig kunt wissen** verkennen, of deze aanroepen integreren in een grotere deployment‑pipeline die modelbeschikbaarheid valideert vóór het starten van inference‑taken. Hoe dan ook, je hebt nu de basis om lokale AI‑modelopslag met vertrouwen te beheren.
 
 Heb je vragen over een specifieke AI‑SDK? Laat een reactie achter hieronder, en happy caching!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

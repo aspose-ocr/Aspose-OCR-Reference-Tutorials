@@ -46,10 +46,6 @@ title: Utwórz instancję licencji w Pythonie – Przewodnik krok po kroku
 url: /pl/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz instancję licencji w Pythonie – Kompletny przewodnik konfiguracji
 
 Potrzebujesz **utworzyć instancję licencji** dla Aspose OCR w Pythonie? Jesteś we właściwym miejscu. W tym samouczku pokażemy również, jak **skonfigurować ścieżkę licencji**, aby SDK wiedziało, gdzie znajduje się Twój plik `.lic`.
@@ -72,7 +68,7 @@ Nie wymagana jest wcześniejsza znajomość Aspose OCR, wystarczy działająca i
 Zanim będziemy mogli **utworzyć instancję licencji**, biblioteka musi być zainstalowana. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Porada:** Jeśli używasz wirtualnego środowiska (bardzo zalecane), najpierw je aktywuj. Dzięki temu Twoje zależności będą uporządkowane i unikniesz konfliktów wersji.
@@ -236,8 +232,3 @@ Masz pytania dotyczące wdrożenia, Dockera lub obsługi wielu licencji? Zostaw 
 - [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: 如何在 Java 推理引擎中启用 GPU – 完整指南
 url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 推理引擎中启用 GPU – 完整指南
 
 是否曾经想过 **如何启用 GPU** 来加速你的 Java 推理引擎，却在配置阶段卡住了？你并不是唯一的遇到这种情况的人。在许多机器学习项目中，瓶颈往往是 CPU，而切换到 GPU 可以为每次预测节省数秒甚至数分钟。
@@ -207,8 +203,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

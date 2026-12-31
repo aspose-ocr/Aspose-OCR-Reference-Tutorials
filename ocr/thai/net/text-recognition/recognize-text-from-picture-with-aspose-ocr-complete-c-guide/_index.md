@@ -22,10 +22,6 @@ title: แปลงข้อความจากรูปภาพด้วย 
 url: /th/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพ – คำแนะนำเต็ม C# Aspose OCR
 
 เคยต้องการจดจำข้อความจากรูปภาพแต่ไม่รู้ว่าคลังใดจะทำงานหนักได้จริงหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันหลาย ๆ ตัวในโลกจริง—เช่น เครื่องสแกนใบแจ้งหนี้, ตัวอ่านใบเสร็จ, หรือเครื่องมือแปลป้ายหลายภาษา—ความสามารถในการดึงอักขระออกจากไฟล์ JPEG หรือ PNG เป็นสิ่งสำคัญอย่างยิ่ง  
@@ -217,8 +213,3 @@ Console.WriteLine("Annotated image saved as hindi_sample_annotated.png");
 > **Next steps** – ลองเปลี่ยน `OcrLanguage.Hindi` เป็น `OcrLanguage.Multilingual` เพื่อรองรับเอกสารที่มีหลายสคริปต์ หรือผสานเมธอดนี้เข้าใน API ASP.NET Core เพื่อให้ผู้ใช้อัปโหลดรูปภาพได้แบบเรียลไทม์ คุณยังสามารถสำรวจเมตาดาต้า `OcrResult` เพื่อสร้าง PDF ที่ค้นหาได้หรือส่งข้อความไปยังบริการแปลภาษา
 
 หากคุณเจอปัญหาใด ๆ คอมเมนต์ด้านล่างหรือเยี่ยมชมฟอรั่ม Aspose OCR ได้เลย ขอให้เขียนโค้ดสนุกและรูปภาพของคุณอ่านออกได้ชัดเจนเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

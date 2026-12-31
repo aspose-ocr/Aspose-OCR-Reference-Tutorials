@@ -22,10 +22,6 @@ title: วิธีทำ OCR ภาษาอาหรับ – คู่มื
 url: /th/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ภาษาอารบิก – คู่มือ C# ครบสำหรับการสกัดข้อความภาษาอารบิก
 
 เคยสงสัยไหมว่า **how to OCR Arabic** จากรูปถ่ายป้ายถนนโดยไม่ต้องเสียเวลาหลายชั่วโมงปรับตั้งค่า? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อทิศทางของภาษาเปลี่ยนเป็นจากขวาไปซ้ายและชุดอักขระไม่ใช่ละติน ข่าวดีคือ ด้วย Aspose.OCR คุณสามารถ **load image for OCR**, **convert image arabic text**, และ **recognize arabic characters** ได้ในไม่กี่บรรทัดของ C#.
@@ -211,8 +207,3 @@ namespace ArabicOcrSample
 *ข้อความแทนภาพ: ตัวอย่างผลลัพธ์คอนโซลของการทำ OCR ภาษาอารบิก*
 
 หากคุณเจอปัญหาใดหรือค้นพบเทคนิคการประมวลผลล่วงหน้าที่ฉลาด, อย่าลังเลที่จะคอมเมนต์. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

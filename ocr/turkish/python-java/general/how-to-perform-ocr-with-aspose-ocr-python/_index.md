@@ -58,10 +58,6 @@ title: Aspose OCR Python ile OCR Nasıl Yapılır
 url: /tr/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Python ile OCR Nasıl Yapılır
 
 Hiç **OCR nasıl yapılır** diye bir makbuz, fatura ya da taranmış bir belgeyi Python kullanarak merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde, görüntülerden metin çıkarmak otomasyon, analiz veya arşivleme yolunda ilk adımdır.  
@@ -83,7 +79,7 @@ Aspose ile ilgili önceden bir deneyime ihtiyacınız yok; sadece çalışan bir
 | Gereksinim | Neden Önemli |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR'nin tekerlekleri modern yorumlayıcıları hedefler |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Ağır işi yapan çekirdek kütüphane |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Ağır işi yapan çekirdek kütüphane |
 | A sample image (e.g., `receipt.tif`) | Motorun beslemesi için bir şeye ihtiyacımız var |
 | Basic `json` knowledge | OCR çıktısını bir Python sözlüğüne ayrıştıracağız |
 
@@ -272,11 +268,5 @@ Bunu çalıştırmak, önceki gibi aynı özlü çıktıyı verir,
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntü Tanıma'da JSON Sonucu için Aspose OCR Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose OCR Kullanarak Akıştan Görüntü Metni Çıkarma Nasıl Yapılır](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

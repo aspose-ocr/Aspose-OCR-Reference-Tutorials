@@ -34,10 +34,6 @@ title: C#'ta konsol logger oluşturma ve OCR metnini imla denetimi yapma
 url: /tr/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta konsol günlüğü oluşturma ve OCR metnini yazım denetimi ile düzeltme
 
 Eğer taranmış belgeleri işlerken tanı teşhis çıktısı için **konsol günlüğü oluşturmanız** gerekiyorsa, bu kılavuz eksiksiz bir çözüm sunar. Eğitim sonunda **OCR metnini** yerleşik bir yazım denetimi sonrası işlemcisiyle **düzeltmeyi** Aspose AI SDK kullanarak yapabileceksiniz.
@@ -186,8 +182,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

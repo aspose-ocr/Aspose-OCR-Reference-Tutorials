@@ -24,10 +24,6 @@ title: Kích hoạt tăng tốc GPU cho OCR trong C# – Trích xuất văn bả
 url: /vi/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable GPU Acceleration for OCR in C# – Extract Text from Receipts
 
 Bạn đã bao giờ tự hỏi làm thế nào để **enable GPU acceleration** khi chạy OCR trên ảnh hóa đơn chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các pipeline OCR phụ thuộc CPU chậm chạp, đặc biệt với các bản quét độ phân giải cao.  
@@ -222,10 +218,3 @@ Mỗi mục trên đều dựa trên nền tảng chung—**load image for OCR**
 Chúng tôi đã hướng dẫn một ứng dụng console C# hoàn chỉnh mà **enables GPU acceleration** cho Aspose.OCR, **loads image for OCR**, **selects GPU device**, và cuối cùng **extracts text from receipt** bằng cách **recognizing text from image**. Mã đã sẵn sàng chạy, các khái niệm đã được giải thích, và bạn có lộ trình rõ ràng để mở rộng giải pháp cho xử lý batch hoặc trích xuất dữ liệu sâu hơn.
 
 Hãy thử với các hóa đơn của bạn, điều chỉnh cài đặt ngôn ngữ, và quan sát sự tăng tốc hiệu năng. Nếu gặp bất kỳ vấn đề nào, đừng ngần ngại để lại bình luận—chúc lập trình vui vẻ! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

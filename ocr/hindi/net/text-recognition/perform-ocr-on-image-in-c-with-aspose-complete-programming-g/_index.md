@@ -48,10 +48,6 @@ title: Aspose के साथ C# में इमेज पर OCR करें
 url: /hi/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज पर OCR करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **इमेज पर OCR करना** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कच्चे पिक्सेल को उपयोगी टेक्स्ट में कैसे बदला जाए? आप अकेले नहीं हैं। चाहे आप रसीदें स्कैन कर रहे हों, पासपोर्ट से डेटा निकाल रहे हों, या पुराने दस्तावेज़ों को डिजिटल बना रहे हों, प्रोग्रामेटिक रूप से **इमेज पर OCR करना** की क्षमता किसी भी .NET डेवलपर के लिए गेम‑चेंजर है।
@@ -222,8 +218,6 @@ class JsonResultDemo
 
 नीचे एक त्वरित डायग्राम है जो इमेज फ़ाइल → OCR इंजन → JSON आउटपुट → स्टोरेज के डेटा फ्लो को विज़ुअलाइज़ करता है। यह आपको दिखाता है कि प्रत्येक चरण बड़े पाइपलाइन में कहाँ फिट होता है।
 
-![इमेज पर OCR करने का वर्कफ़्लो डायग्राम](https://example.com/ocr-workflow.png "इमेज पर OCR करने का वर्कफ़्लो")
-
 *Alt text: Aspose OCR का उपयोग करके इमेज पर OCR करने, JSON में बदलने और फ़ाइल में सहेजने का डायग्राम.*
 
 ## उदाहरण का विस्तार
@@ -252,8 +246,3 @@ class JsonResultDemo
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Szöveg kinyerése képek PDF-ből – Python útmutató a beolvasott dok
 url: /hu/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek PDF-ből szöveg kinyerése – Python útmutató a beolvasott dokumentumok szöveggé konvertálásához
 
 Valaha is szükséged volt **szöveg kinyerésére képek PDF-ből** anélkül, hogy órákat töltenél a gépeléssel? Ebben az útmutatóban megmutatjuk, hogyan **konvertálhatod a beolvasott dokumentumokat szöveggé** egy egyszerű aszinkron OCR munkafolyamat segítségével Pythonban.  
@@ -51,8 +47,6 @@ Ha már valaha is egy csomó beolvasott PDF-et néztél, és azt gondoltad: „B
 - Az eredmények visszakeresése, párosítása a forrásfájlokkal, és tiszta kimenet nyomtatása.  
 
 **Előfeltételek**: Python 3.8+, alapvető ismeretek az `asyncio`‑ról vagy a `concurrent.futures`‑ről, valamint egy OCR könyvtár, amely egy példához hasonló `OcrEngine` osztályt biztosít (pl. Aspose.OCR, Tesseract wrapper, vagy egy egyedi wrapper). Nehéz beállításra nincs szükség – csak telepítsd a könyvtárat, és már indulhatsz.
-
-![szöveg kinyerése képek PDF-ből](https://example.com/placeholder.png "OCR kimenet képernyőképe – szöveg kinyerése képek PDF-ből")
 
 ## Képek PDF-ből szöveg kinyerése – OCR motor beállítása
 
@@ -208,11 +202,5 @@ Van egy saját ötleted – például OCR kézírásos jegyzeteken vagy felhőal
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Szöveg kinyerése képekből Aspose.OCR-rel – Engedélyezett karakterek](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

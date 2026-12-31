@@ -48,10 +48,6 @@ title: 'Samouczek OCR w C#: wyodrębnianie tekstu z paragonów PNG przy użyciu 
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Wyodrębnianie tekstu z paragonów PNG przy użyciu Aspose
 
 Kiedykolwiek potrzebowałeś **c# OCR tutorial**, który naprawdę wykonuje zadanie bez niekończącego się Googlowania? Jesteś we właściwym miejscu. W tym przewodniku **load image file c#**, **recognize png text** i **read receipt OCR** wyniki, jednocześnie pokazując, jak **perform OCR image** przetwarzanie przy użyciu Aspose OCR.
@@ -211,8 +207,3 @@ Szczęśliwego kodowania i niech Twoje paragony zawsze będą czytelne!
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak używać OCR – rozpoznawanie obrazu bez wykrywania obszaru tekstowego](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

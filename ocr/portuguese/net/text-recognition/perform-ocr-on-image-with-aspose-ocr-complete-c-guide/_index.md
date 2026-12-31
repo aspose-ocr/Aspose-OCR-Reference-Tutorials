@@ -31,10 +31,6 @@ title: Realize OCR em Imagem com Aspose.OCR – Guia Completo em C#
 url: /pt/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR em Imagem com Aspose.OCR – Guia Completo em C#
 
 Já se perguntou como **perform OCR on image** arquivos sem passar horas procurando a biblioteca certa? Na minha experiência, o Aspose.OCR faz todo o processo parecer um passeio no parque, especialmente quando você precisa **extract text from png** arquivos escritos em cirílico.  
@@ -42,8 +38,6 @@ Já se perguntou como **perform OCR on image** arquivos sem passar horas procura
 Neste tutorial vamos percorrer um exemplo do mundo real que não só **convert image to text** mas também mostra como **recognize text from png** e **read Russian text** de forma confiável. Ao final você terá um aplicativo console pronto‑para‑executar que imprime o resultado do OCR direto no console.
 
 ---
-
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
 
 ## Realizar OCR em Imagem – Implementação Passo a Passo
 
@@ -190,8 +184,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Reconhecer texto em imagem com Aspose OCR para múltiplos idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Converter Imagem em Texto – Realizar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

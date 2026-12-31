@@ -23,10 +23,6 @@ title: Extrahování textu hlavičky pomocí OCR v Pythonu s Aspose OCR – krok
 url: /cs/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu hlavičky OCR – Kompletní tutoriál Python Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text hlavičky OCR** ze skenované faktury, ale nechtěli zpracovávat celou stránku? Nejste v tom sami. V mnoha reálných pipelinech hlavička obsahuje nejdůležitější informace—číslo faktury, datum, název dodavatele—takže její rychlé vytažení může ušetřit spoustu následné práce.
@@ -59,7 +55,7 @@ Na konci budete schopni vložit tento kód do jakéhokoli projektu, který potř
 Nejprve přidejte knihovnu do svého prostředí. Oficiální balíček je `aspose-ocr`. Spusťte to jednou:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Pokud používáte virtuální prostředí (vysoce doporučeno), aktivujte jej před instalací. Tím zajistíte, že balíček nebude kolidovat s jinými projekty.
@@ -241,8 +237,3 @@ Nyní máte **kompletní, citovatelný** návod pro **extrahování textu hlavi�
 Dále můžete zkoumat **extrahování textu konkrétní oblasti** pro jiné zóny, jako jsou patičky nebo řádky položek, nebo zkombinovat tento přístup s konvertorem PDF‑na‑obrázek pro automatizaci celých dokumentových pipeline. Možnosti jsou nekonečné—jen si pamatujte, aby vaše souřadnice ROI byly přesné a obrázky vysokého rozlišení.
 
 Máte složité rozložení? Sdílejte ho v komentářích a společně upravíme ROI. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

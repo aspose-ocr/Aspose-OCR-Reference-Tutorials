@@ -22,10 +22,6 @@ title: C#에서 이미지에서 텍스트 추출 – Aspose OCR을 사용한 C# 
 url: /ko/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에서 텍스트 추출 – Aspose OCR 완전 가이드
 
 이미지에서 **텍스트를 추출**해야 하는데 어떤 라이브러리를 골라야 할지 고민되셨나요? 혼자만 그런 것이 아닙니다. PNG 스크린샷, 스캔한 청구서, 다국어 표지판 등을 가지고 픽셀을 검색 가능한 텍스트로 바꾸고 싶어 하는 개발자들이 많이 있습니다.  
@@ -48,8 +44,6 @@ url: /ko/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 - NuGet 패키지 **Aspose.OCR** (`dotnet add package Aspose.OCR` 명령으로 설치)  
 
 위 항목을 갖췄다면 바로 시작해 보세요.
-
-![Aspose OCR을 사용해 C#에서 이미지에서 텍스트 추출](https://example.com/aspsoe-ocr-demo.png "Aspose OCR을 사용해 이미지에서 텍스트 추출")
 
 ## 1단계 – OCR용 이미지 로드
 
@@ -220,8 +214,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 다음 과제로는 추출한 문자열을 검색 인덱스에 넣어보거나 Azure Cognitive Services로 번역해 보세요. 혹은 같은 텍스트 레이어를 가진 검색 가능한 PDF를 생성해도 좋습니다. 가능성은 무궁무진하며, 이제 **c# image to text** 프로젝트를 위한 탄탄한 기반을 갖추었습니다.
 
 실험하고, 언어 설정을 조정하고, 이 스니펫을 더 큰 애플리케이션에 통합해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

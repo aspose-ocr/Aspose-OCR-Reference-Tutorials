@@ -22,10 +22,6 @@ title: Odstranit zkušební vodoznak v Aspose OCR – Kompletní průvodce licen
 url: /cs/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranit vodotisk hodnocení – Kompletní Java tutoriál o licenci
 
 Už jste se někdy zamýšleli, jak **odstranit vodotisk hodnocení** z výstupu Aspose OCR bez boje s nekonečnou úvodní obrazovkou? Nejste v tom sami. V mnoha Java projektech je první věc, která se po zkušebním spuštění objeví, ten neústupný vodotisk, a může rychle učinit demo neprofesionálním.  
@@ -186,8 +182,3 @@ Nyní víte, jak **odstranit vodotisk hodnocení** z Aspose OCR Java tím, že *
 Dále zvažte prozkoumání **jak načíst licenci** pro další produkty Aspose (PDF, Words, Slides) pomocí stejného vzoru, nebo se ponořte do pokročilých nastavení OCR, jako jsou jazykové balíčky a vlastní předzpracování. Obě témata přirozeně rozšiřují koncepty, které jste právě zvládli.
 
 Šťastné kódování a užívejte si OCR výsledky bez vodotisku!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

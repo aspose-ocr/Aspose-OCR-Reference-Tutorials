@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aprende a enderezar imágenes, reconocer texto a partir de una imagen
   y crear una cadena de preprocesamiento para eliminar el ruido del escaneo y convertir
   la imagen escaneada en texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Cómo enderezar una imagen – Guía completa con OCR
 url: /es/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cómo Enderezar una Imagen – Guía Completa con OCR
 
@@ -202,8 +198,3 @@ Siéntete libre de experimentar con diferentes umbrales, radios de eliminación 
 ---
 
 *¡Feliz codificación! Si tienes problemas, deja un comentario abajo—estaré encantado de ayudarte a afinar la pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

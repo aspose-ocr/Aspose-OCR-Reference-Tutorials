@@ -16,10 +16,6 @@ url: /el/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την ακρίβεια OCR με ορθογραφικό έλεγχο σε εικόνες
 
 Όταν εργάζεστε με Optical Character Recognition (OCR), ο τελικός στόχος είναι να **βελτιώσετε την ακρίβεια OCR** ώστε το εξαγόμενο κείμενο να ταιριάζει τέλεια με την αρχική εικόνα. Οι λανθασμένες λέξεις είναι κοινή πηγή σφαλμάτων, ειδικά όταν η πηγή εικόνας είναι θορυβώδης ή περιέχει ασυνήθιστες γραμματοσειρές. Το Aspose.OCR for .NET προσφέρει ενσωματωμένες δυνατότητες ορθογραφικού ελέγχου που όχι μόνο διορθώνουν αυτά τα λάθη αλλά και σας επιτρέπουν να επεκτείνετε τη μηχανή με προσαρμοσμένα λεξικά. Σε αυτό το tutorial θα μάθετε πώς να χρησιμοποιήσετε τον ορθογραφικό έλεγχο για να ενισχύσετε τα αποτελέσματα OCR, να δείτε το αποτέλεσμα πριν‑και‑μετά, και να ανακαλύψετε πώς να προσαρμόσετε τη διαδικασία διόρθωσης στις συγκεκριμένες γλωσσικές σας ανάγκες.
@@ -169,10 +165,3 @@ A5: Επισκεφθείτε το [Aspose.OCR forum](https://forum.aspose.com/c/
 **Τελευταία Ενημέρωση:** 2026-04-29  
 **Δοκιμή με:** Aspose.OCR for .NET latest version  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как установить язык в Aspose OCR с помощью Pyth
 url: /ru/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить язык в Aspose OCR с помощью Python – Полное руководство
 
 Установка языка в Aspose OCR с помощью Python часто является первым шагом к получению точных результатов. В этом руководстве мы пройдемся по тому, как установить язык, как использовать OCR и как извлечь текст из PNG‑изображения — всё в одном исполняемом скрипте.
@@ -76,7 +72,7 @@ url: /ru/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-
 Сначала нужно установить библиотеку на ваш компьютер. Откройте терминал и выполните:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Если у вас есть лицензия, разместите `Aspose.OCR.Java.lic` (да, лицензия Java работает и для Python) в безопасном месте и загрузите её так:
@@ -260,11 +256,5 @@ print(f"Text saved to {output_path}")
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 如何使用批量 OCR 在 Java 中提取图像文本
 url: /zh/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中通过批量 OCR 提取图像中的文本
 
 如果您需要**快速从图像中提取文本**，且不想为每个文件编写循环，批量 OCR 就是答案。在许多实际项目中，您会收到一个装满扫描件的文件夹——PNG 收据、JPG 截图或多页 TIFF——并且必须将它们转换为可搜索的文本。Aspose OCR 让您只需一次方法调用即可同时处理 PNG、JPG 和 TIFF 文件，节省开发时间和 CPU 资源。
@@ -299,11 +295,3 @@ ocrProcessor.setResolution(300); // increase DPI for better accuracy
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

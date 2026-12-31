@@ -22,10 +22,6 @@ title: 如何在 C# 中读取收据 – 完整的图像文字提取指南
 url: /zh/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中读取收据 – 完整指南
 
 你是否曾经想过**如何读取收据**图像？也许你正在构建一个费用跟踪应用，需要从超市收据的照片中提取项目行。根据我的经验，最大的问题是把模糊的 JPEG 转换为可用的结构化数据。好消息是？只需几行 C# 代码和 Aspose OCR，你就可以**从图像中提取文本**，然后**将图像转换为 JSON**，几乎像魔法一样。
@@ -253,8 +249,3 @@ namespace ReceiptReaderDemo
 - **将 Aspose OCR 替换**为其他引擎（Tesseract、Microsoft Azure OCR），如果许可证是问题——只需保持相同的“加载图像文件 C#”模式。
 
 随意尝试、打破常规，然后回来这里复习。如果遇到困难，社区（以及 Aspose 论坛）是提问的好地方。祝编码愉快，享受将纸质收据转化为干净、可搜索数据的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

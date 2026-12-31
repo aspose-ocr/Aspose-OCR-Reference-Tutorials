@@ -23,10 +23,6 @@ title: Ekstrak Teks dari Gambar di C# – Tutorial OCR Asinkron
 url: /id/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar – Panduan Lengkap OCR Asinkron C#
 
 Pernahkah Anda perlu **mengekstrak teks dari gambar** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti pemindai faktur, aplikasi struk, atau utilitas tampilan cepat—kemampuan untuk mengambil teks dari sebuah gambar adalah kebutuhan harian.  
@@ -49,8 +45,6 @@ Dalam tutorial ini kami akan menunjukkan secara tepat cara **mengekstrak teks da
 - Sebuah contoh gambar PNG/JPG (`input.png`) yang ditempatkan di folder yang dapat Anda referensikan.
 
 Tidak ada pustaka tambahan yang diperlukan—Aspose menangani semua pekerjaan berat.
-
-![Contoh ekstrak teks dari gambar](https://example.com/ocr-result.png "Tangkapan layar yang menampilkan teks yang diekstrak – ekstrak teks dari gambar")
 
 ## Langkah 1 – Instal Aspose.OCR dan Siapkan Proyek
 
@@ -221,8 +215,3 @@ Anda kini memiliki contoh solid end‑to‑end yang menunjukkan cara **mengekstr
 Siap untuk langkah berikutnya? Cobalah mengganti dengan PDF, bereksperimen dengan bahasa berbeda, atau alirkan output OCR ke indeks pencarian. Kemungkinannya hampir tak terbatas, dan dengan pola async Anda tidak akan memblokir thread utama sementara pekerjaan berat berlangsung di belakang layar.
 
 Selamat coding, semoga gambar Anda selalu cukup tajam untuk OCR yang akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

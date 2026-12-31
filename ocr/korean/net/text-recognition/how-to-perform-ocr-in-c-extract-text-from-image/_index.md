@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – 이미지에서 텍스트 추출
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행하기 – 이미지에서 텍스트 추출
 
 C#에서 OCR을 수행하는 방법은 **그림 파일에서 텍스트를 읽어야** 하는 개발자들에게 흔히 묻는 질문입니다. 이 가이드에서는 `OcrEngine` 라이브러리를 사용해 이미지를 검색 가능한 문자열로 변환하는 과정을 몇 줄의 코드만으로 설명합니다.  
@@ -248,8 +244,3 @@ class Program
 궁금한 점이나 협조가 필요한 이미지가 있나요? 아래 댓글로 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
 
 ![이미지에서 OCR 수행 예시](images/ocr-example.png "이미지에서 OCR 수행 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

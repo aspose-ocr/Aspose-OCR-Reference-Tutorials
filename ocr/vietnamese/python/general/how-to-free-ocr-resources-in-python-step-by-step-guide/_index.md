@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Tìm hiểu cách giải phóng tài nguyên OCR và cách liệt kê các mô hình AI
   trên đĩa bằng Aspose OCR AI trong Python. Hướng dẫn nhanh, đầy đủ cho các nhà phát
   triển.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -21,10 +21,6 @@ tags:
 title: Cách Giải Phóng Tài Nguyên OCR trong Python – Hướng Dẫn Từng Bước
 url: /vi/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Giải Phóng Tài Nguyên OCR trong Python – Hướng Dẫn Toàn Diện
 
@@ -258,8 +254,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thay thế mô hình Aspose
 Có câu hỏi hoặc mẹo thông minh của bạn? Để lại bình luận, chia sẻ kinh nghiệm, và hãy cùng duy trì cộng đồng OCR sôi động. Chúc lập trình vui vẻ! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Bild für OCR mit automatischer Drehung, Binarisierung und Rauschunterdrückung
   in Python vorverarbeiten. Strukturierte JSON‑Ausgabe mit einer OCR‑Engine erhalten.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -53,10 +53,6 @@ tags:
 title: Bild für OCR vorverarbeiten – Vollständiger Python‑Leitfaden
 url: /de/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bild für OCR vorverarbeiten – Vollständiger Python‑Leitfaden
 
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
 - [Wie man den Schwellenwert in der OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

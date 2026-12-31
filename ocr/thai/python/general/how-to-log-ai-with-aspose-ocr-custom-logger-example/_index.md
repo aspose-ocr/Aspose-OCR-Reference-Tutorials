@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: เรียนรู้วิธีบันทึก AI ด้วย Aspose OCR พร้อมตัวบันทึกแบบกำหนดเอง คู่มือนี้ครอบคลุมตัวอย่างตัวบันทึกแบบกำหนดเอง
   วิธีการนำเข้า Aspose OCR และตั้งค่าตัวบันทึกแบบกำหนดเอง
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -21,10 +21,6 @@ tags:
 title: วิธีบันทึก AI ด้วย Aspose OCR – ตัวอย่าง Logger แบบกำหนดเอง
 url: /th/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีบันทึก AI ด้วย Aspose OCR – ตัวอย่าง Logger แบบกำหนดเอง
 
@@ -230,8 +226,3 @@ Happy coding, and may your logs always be as clear as your OCR results!
 ---
 
 ![วิธีบันทึก ai screenshot](image.png "ตัวอย่างวิธีบันทึก ai")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

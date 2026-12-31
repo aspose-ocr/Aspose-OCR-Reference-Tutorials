@@ -50,10 +50,6 @@ title: Převod obrázku na prohledávatelný PDF pomocí Aspose OCR – Kompletn
 url: /cs/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na prohledávatelný PDF pomocí Aspose OCR – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **převést obrázek na prohledávatelný PDF**, ale nebyli jste si jisti, která knihovna zvládne jak OCR, tak standardy PDF/A‑2b? Nejste v tom sami. V mnoha podnikových pracovních postupech – například archivace smluv nebo digitalizace faktur – je schopnost převést naskenovaný obrázek na PDF s textovým vyhledáváním a zároveň zachovat soulad s předpisy skutečným průlomem.
@@ -285,8 +281,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků do PDF v C# – Uložit vícestránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

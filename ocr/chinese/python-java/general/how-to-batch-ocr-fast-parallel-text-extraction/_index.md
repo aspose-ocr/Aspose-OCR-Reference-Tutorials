@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 如何使用 Python 高效批量 OCR——学习从图像和 PDF 中提取文本并进行并行处理的 OCR 转换。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -19,10 +19,6 @@ tags:
 title: 如何批量 OCR：快速并行文本提取
 url: /zh/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何批量 OCR：快速并行文本提取
 
@@ -160,8 +156,6 @@ Batch result:
 
 ## 可视化概览（可选）
 
-![如何批量 OCR 工作流图示](https://example.com/ocr-workflow.png "如何批量 OCR 工作流")
-
 *该图展示了从文件发现 → 批次创建 → 并行执行 → 结果聚合的整个流程。*
 
 ## 完整脚本，复制粘贴即用
@@ -239,8 +233,3 @@ if __name__ == "__main__":
 * 若 OCR 库提供异步 API，可将内置线程池替换为 `asyncio`。  
 
 继续实验——换用 Tesseract、Azure Cognitive Services 或 Google Vision，你会发现同样的模式同样适用。祝你 OCR 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

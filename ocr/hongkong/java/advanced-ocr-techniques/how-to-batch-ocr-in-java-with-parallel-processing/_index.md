@@ -22,10 +22,6 @@ title: 如何在 Java 中使用平行處理批次 OCR
 url: /zh-hant/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中批次 OCR – 完整指南
 
 有沒有想過 **how to batch OCR**，當你面前擺著數十張 PNG 截圖時？你並不孤單。大多數開發者在單張圖片示範成功後，真正的工作負載——數百個檔案——開始卡住 CPU 時，會卡在牆上。
@@ -231,8 +227,3 @@ public class ParallelOcrDemo {
 祝程式開發順利，願你的 OCR 流程如咖啡機般快速！🚀
 
 ![顯示平行 OCR 工作流程的圖示 – 如何在多個 CPU 核心上批次 OCR]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

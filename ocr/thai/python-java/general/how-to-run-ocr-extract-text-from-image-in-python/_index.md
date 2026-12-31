@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: วิธีรัน OCR บนไฟล์ PNG และดึงข้อความจากภาพด้วยพจนานุกรมกำหนดเองเพื่อเพิ่มความแม่นยำของ
   OCR เรียนรู้การโหลดภาพสำหรับ OCR อย่างรวดเร็ว
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: วิธีเรียกใช้ OCR – ดึงข้อความจากรูปภาพด้วย Python
 url: /th/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการรัน OCR – แยกข้อความจากรูปภาพใน Python
 
@@ -251,8 +247,3 @@ python run_ocr.py
 ลองเปลี่ยน `invoice_terms.txt` เป็นรายการคำศัพท์ทางการแพทย์ เพิ่มอักขระกรีก หรือใส่ภาพความละเอียดต่ำเพื่อดูว่าความแม่นยำจะยืดหยุ่นได้แค่ไหน การทดลองมากเท่าไหร่ คุณจะเข้าใจการแลกเปลี่ยนระหว่างการเตรียมภาพ, พจนานุกรมกำหนดเอง, และการตั้งค่าเอนจินได้ดียิ่งขึ้น
 
 ขอให้เขียนโค้ดสนุกและ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

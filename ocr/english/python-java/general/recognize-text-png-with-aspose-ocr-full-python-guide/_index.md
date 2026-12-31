@@ -22,10 +22,6 @@ title: recognize text png with Aspose OCR – Full Python Guide
 url: /python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png with Aspose OCR – Full Python Guide
 
 Ever needed to **recognize text png** files but weren’t sure which library would actually read Cyrillic letters? You’re not alone—many developers hit that wall when they try to extract text from image files that contain non‑Latin scripts.  
@@ -50,7 +46,7 @@ No prior experience with Aspose is required—just a basic Python installation a
 - `aspose-ocr` and `aspose-storage` packages, which you can install via pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** If you’re using a virtual environment, activate it first—this keeps your dependencies tidy.
@@ -171,7 +167,7 @@ Batch processing is a common real‑world scenario when you need to **extract te
 
 ## Image illustration
 
-Below is a tiny screenshot of the console output. The alt text contains the primary keyword, satisfying the SEO requirement.
+Below is a tiny screenshot of the console output.
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 
@@ -198,8 +194,3 @@ Below is a tiny screenshot of the console output. The alt text contains the prim
 You now have a solid, end‑to‑end solution to **recognize text png** files with Aspose OCR, automatically **detect cyrillic characters**, and **extract text from image** for downstream processing. The script is ready to run, easy to extend, and includes a quick verification step to ensure you can **read cyrillic letters** correctly.
 
 What’s next? Try feeding the OCR output into a translation API, or combine it with a PDF generator to create searchable documents. You might also explore Aspose’s other modules—like `aspose.pdf`—to embed the extracted text directly into PDFs. Keep experimenting, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

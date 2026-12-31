@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 從圖像中提取文字 – Python 指南
 url: /zh-hant/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – Aspose OCR Python 指南
 
 曾經需要**從圖像提取文字**卻不知從何入手嗎？你並不孤單——開發人員經常面臨將掃描的 PDF、雜訊截圖或拍攝的收據轉換成可搜尋、可編輯字串的困擾。  
@@ -67,7 +63,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Aspose 透過 PyPI 發佈 OCR 引擎，只需一條 `pip` 指令即可完成安裝：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **專業提示：** 鎖定版本（例如 `aspose-ocr==22.12`）以避免之後出現意外的破壞性變更。
@@ -257,8 +253,3 @@ python batch_ocr.py
 準備好進一步了嗎？可將此 OCR 流程與 PDF 合併工具結合，產生可搜尋的 PDF，或接入雲端儲存觸發器，讓每次上傳的掃描檔即時處理。可能性無限，而你已擁有堅實的基礎可供構建。
 
 有任何問題或改進建議嗎？歡迎在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

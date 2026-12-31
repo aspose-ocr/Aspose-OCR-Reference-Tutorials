@@ -24,10 +24,6 @@ title: Förbehandla bild för OCR – Öka noggrannheten med Aspose OCR
 url: /sv/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR – En komplett C#-handledning
 
 Har du någonsin behövt **preprocess image for OCR** men varit osäker på vilka filter som faktiskt gör skillnad? Du är inte ensam—skannade sidor är ofta sneda, prickiga eller bara rena brusiga, och det stör alla OCR-motorer.  
@@ -140,8 +136,6 @@ Thank you for your business!
 
 Om texten ser förvrängd ut, dubbelkolla den ursprungliga skanningens upplösning (300 dpi är en bra baslinje) och överväg att justera `DenoiseFilter`‑styrkan.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *Bilden ovan illustrerar en före‑och‑efter‑vy av en skannad sida efter att de tre filtren har tillämpats.*
 
 ## Ytterligare tips för att ta bort brus från skanningsfiler
@@ -172,8 +166,3 @@ Du har nu ett komplett, färdigt‑att‑köra exempel som **preprocess image fo
 Redo för nästa steg? Prova att mata utdata till en CSV‑skrivare, skicka den till ett sökindex, eller experimentera med andra Aspose‑filter som `ContrastFilter` eller `SharpenFilter`. Himlen är gränsen när du kombinerar solid förbehandling med en kraftfull OCR‑motor.
 
 Lycka till med kodandet, och må dina skanningar alltid vara skarpa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

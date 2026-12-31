@@ -57,10 +57,6 @@ url: /hi/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि को डेस्क्यू कैसे करें – OCR के लिए स्क्यू एंगल की गणना
 
 Aspose.OCR for .NET की दुनिया में आपका स्वागत है, एक शक्तिशाली लाइब्रेरी जो आपको **ocr image preprocessing** को सीधे अपने C# प्रोजेक्ट्स में जोड़ने देती है। इस ट्यूटोरियल में हम **छवि को डेस्क्यू कैसे करें** को स्क्यू एंगल की गणना करके दिखाएंगे, एक महत्वपूर्ण कदम जो **OCR सटीकता को नाटकीय रूप से सुधारता** है। अंत तक आप पूरी वर्कफ़्लो को समझेंगे, छवि लोड करने से लेकर रोटेशन वैल्यू प्राप्त करने और उसे अपने दस्तावेज़ में लागू करने तक।
@@ -177,11 +173,10 @@ A: बिल्कुल! [फ्री ट्रायल संस्करण
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-24  
+**परीक्षित संस्करण:** Aspose.OCR 24.11 for .NET  
+**लेखक:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -192,8 +187,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# इमेज रिकग्निशन ट्यूटोरियल – स्ट्रीम से स्क्यू एंगल की गणना](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [OCR कैसे उपयोग करें – URI से स्क्यू एंगल की गणना](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Aspose.OCR फ़िल्टर के साथ .NET के लिए इमेज OCR प्रीप्रोसेस करें](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

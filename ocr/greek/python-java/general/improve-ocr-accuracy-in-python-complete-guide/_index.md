@@ -61,10 +61,6 @@ title: Βελτιώστε την ακρίβεια OCR σε Python – Πλήρη
 url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την Ακρίβεια OCR σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **βελτιώσετε την ακρίβεια OCR** όταν το κείμενο που σαρώνετε περιέχει παράξενα σύμβολα, κωδικούς προϊόντων ή ονόματα εμπορικών σημάτων; Δεν είστε μόνοι. Σε πολλά έργα η προεπιλεγμένη μηχανή παράγει ακατανόητο κείμενο, και αυτό είναι πραγματικός περιορισμός παραγωγικότητας.
@@ -81,7 +77,7 @@ url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ### Προαπαιτούμενα
 
 - Python 3.8 ή νεότερο εγκατεστημένο στο μηχάνημά σας.  
-- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr`).  
+- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr-python-java`).  
 - Ένα δείγμα εικόνας (`technical_doc.png`) που περιέχει το κείμενο που θέλετε να διαβάσετε.  
 - Βασική εξοικείωση με την Python — δεν απαιτείται τίποτα περίπλοκο.
 
@@ -93,7 +89,7 @@ url: /el/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -283,7 +279,6 @@ python improve_ocr_accuracy.py
 
 ![improve OCR accuracy
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -291,8 +286,3 @@ python improve_ocr_accuracy.py
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

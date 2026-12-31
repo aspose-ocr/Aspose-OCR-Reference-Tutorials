@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Конвертировать PDF в текст с помощью Python OCR. Узнайте, как извлекать
   текст из PDF, выполнять пакетную обработку OCR и загружать PDF для OCR в несколько
   простых шагов.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -56,10 +56,6 @@ title: Преобразовать PDF в текст с помощью Python OCR
 url: /ru/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация PDF в текст с помощью Python OCR – Полное руководство
 
 Когда‑нибудь задавались вопросом, как **конвертировать PDF в текст** без особых усилий? Возможно, у вас есть стопка отсканированных контрактов, счетов или научных статей, и вам нужна версия в виде обычного текста для индексации или анализа. Хорошая новость — несколько строк кода на Python справятся с этой задачей.
@@ -74,8 +70,6 @@ url: /ru/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 - Обрабатывать типичные крайние случаи, такие как большие файлы, зашифрованные PDF и документы с несколькими языками.  
 
 Никаких тяжёлых GUI‑инструментов, без ручного копирования — только чистый код, который можно вставить в CI‑конвейер или настольную утилиту.
-
-![Конвертация PDF в текст с помощью Python OCR](https://example.com/images/convert-pdf-to-text.png "Конвертация PDF в текст с помощью Python OCR")
 
 ## Необходимые условия
 
@@ -274,8 +268,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

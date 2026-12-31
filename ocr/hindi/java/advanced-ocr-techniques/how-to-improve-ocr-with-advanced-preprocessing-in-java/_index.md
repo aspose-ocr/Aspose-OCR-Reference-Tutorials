@@ -22,10 +22,6 @@ title: जावा में उन्नत पूर्व-प्रसंस
 url: /hi/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में उन्नत प्रीप्रोसेसिंग के साथ OCR को कैसे सुधारें
 
 क्या आपने कभी सोचा है **how to improve OCR** परिणामों के बारे में जब आपके स्कैन गड़बड़ दिखते हैं? शायद दस्तावेज़ घुमाया हुआ है, दानेदार कलाकृतियों से भरा है, या पढ़ने के लिए बहुत कम कंट्रास्ट है। अच्छी खबर यह है कि कुछ प्रीप्रोसेसिंग चरण एक अस्थिर छवि को साफ, मशीन‑पठनीय टेक्स्ट में बदल सकते हैं—कोई जादू नहीं चाहिए।
@@ -201,8 +197,3 @@ public class PreprocessDemo {
 ![How to improve OCR preprocessing](/images/ocr-preprocess-example.png "how to improve ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

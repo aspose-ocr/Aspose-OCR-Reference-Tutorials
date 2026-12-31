@@ -47,10 +47,6 @@ title: aspose ocr java 예제를 사용하여 검색 가능한 PDF를 만드는 
 url: /ko/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java 예제를 사용하여 검색 가능한 PDF 만들기
 
 스캔된 이미지 여러 장으로부터 **검색 가능한 PDF** 파일을 만드는 방법이 궁금하셨나요? 혼자가 아닙니다—아카이브나 규정 준수를 위해 텍스트 검색이 가능한 문서가 필요할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은 Java와 Aspose OCR 몇 줄만으로 스캔된 PDF를 몇 초 만에 완전한 검색 가능한 PDF로 변환할 수 있다는 것입니다. 이 튜토리얼은 **aspose ocr java example**을 보여주며 설정, DPI 및 언어 조정, 최종 변환 호출 과정을 안내합니다.
@@ -76,7 +72,6 @@ url: /ko/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 > **Prerequisites:** Java 17 이상, Maven 또는 Gradle, 그리고 Aspose OCR for Java 라이선스(무료 체험판으로 테스트 가능). 다른 서드파티 라이브러리는 필요하지 않습니다.
 
-![검색 가능한 PDF 예제 만들기](image-placeholder.png "검색 가능한 PDF 예제 만들기")
 [검색 가능한 PDF 예제 만들기](image-placeholder.png "검색 가능한 PDF 예제 만들기")
 
 ## 검색 가능한 PDF 만들기 – 개요
@@ -235,10 +230,3 @@ A: 다른 도구도 있지만, Aspose OCR는 **60개 이상의 언어** 지원
 - [Aspose.OCR for Java를 사용한 PDF 문서 OCR 방법](/ocr/java/ocr-operations/recognize-pdf/)
 - [Java에서 OCR 텍스트 가져오기 전체 Aspose OCR 예제](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [OCR Java 튜토리얼로 이미지에서 검색 가능한 PDF 만들기](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

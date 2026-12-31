@@ -20,10 +20,6 @@ title: 使用 Python 非同步 OCR 從圖像提取文字 – 完整指南
 url: /zh-hant/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python Async OCR 從圖像提取文字 – 完整指南
 
 需要 **快速從圖像提取文字** 嗎？使用 Python 的 async OCR，只需幾行程式碼即可完成。無論你面對的是巨大的 .tif 掃描檔，還是少量的 JPEG，本教學都會示範如何將 tif 轉換成文字、載入圖像進行 OCR，最後在不阻塞事件迴圈的情況下辨識圖像文字。
@@ -244,8 +240,3 @@ Aspose 支援超過 60 種語言，請參考文件取得正確的語言代碼。
 現在你已擁有一套完整的 **從圖像提取文字** 解決方案，結合 Python 的 `asyncio` 與 Aspose OCR Cloud 的非同步 API。依照上述步驟，你可以 **將 tif 轉換成文字**、**載入圖像進行 OCR**，以及 **非阻塞地辨識圖像文字**——無論是命令列工具或高流量的 Web 服務，都相當適用。
 
 接下來要做什麼？試著批次處理整個資料夾的掃描檔、調整語言設定，或將 OCR 輸出串接至下游的 NLP 流程。未來的可能性無限。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

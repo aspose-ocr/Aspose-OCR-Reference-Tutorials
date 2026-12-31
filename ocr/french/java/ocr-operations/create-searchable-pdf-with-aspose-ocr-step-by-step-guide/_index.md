@@ -50,10 +50,6 @@ title: Créer un searchable PDF avec Aspose OCR – Guide étape par étape
 url: /fr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable – tutoriel complet de programmation
 
 Ever needed to **create searchable PDF** files from scanned images but weren’t sure where to start? You’re not alone. In many document‑heavy workflows, a plain image‑only PDF is a dead‑end for search and indexing.  
@@ -236,8 +232,6 @@ Ouvrez `searchable.pdf` dans n'importe quel visualiseur PDF, essayez de sélecti
 
 ---
 
-![exemple de création de PDF consultable](image-placeholder.png "exemple de création de PDF consultable")
-
 [exemple de création de PDF consultable](image-placeholder.png "exemple de création de PDF consultable")
 
 *La capture d'écran ci‑dessus (espace réservé) montrerait généralement le visualiseur PDF avec du texte sélectionnable sur une page numérisée.*
@@ -296,11 +290,3 @@ Feel free to drop a comment if you hit any snags, and happy coding!
 - [Créer un PDF consultable à partir de PNG – Guide complet Java](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Comment OCR des documents PDF avec Aspose.OCR pour Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Comment OCR du texte d'image avec langue en utilisant Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

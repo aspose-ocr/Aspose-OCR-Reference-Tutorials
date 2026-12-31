@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تحويل الصورة إلى نص باستخدام Python OCR – مثال خطوة بخطوة يوضح كيفية
   استخراج النص من الصورة والتعرف على النص من ملف JPG.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -29,10 +29,6 @@ tags:
 title: تحويل الصورة إلى نص في بايثون – دليل كامل لمحرك OCR بايثون
 url: /ar/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل الصورة إلى نص في بايثون – دليل كامل لمحرك OCR في بايثون
 
@@ -172,8 +168,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 فيما يلي البرنامج الكامل الجاهز للتنفيذ الذي يجمع جميع الأجزاء معًا. احفظه باسم `convert_image_to_text.py` وشغّله باستخدام `python convert_image_to_text.py`.
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -181,8 +175,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

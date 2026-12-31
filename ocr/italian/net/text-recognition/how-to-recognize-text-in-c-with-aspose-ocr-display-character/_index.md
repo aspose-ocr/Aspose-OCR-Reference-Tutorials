@@ -26,10 +26,6 @@ title: Come riconoscere il testo in C# con Aspose OCR – Visualizzare il conteg
 url: /it/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riconoscere il testo in C# con Aspose OCR – Guida completa
 
 Ti sei mai chiesto **come riconoscere il testo** da una foto senza impazzire? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono estrarre stringhe da ricevute scannerizzate, carte d'identità o screenshot, e non sanno quale API scegliere o come rimanere entro i limiti di valutazione.  
@@ -194,8 +190,3 @@ Abbiamo illustrato **come riconoscere il testo** usando Aspose OCR, mostrato esa
 Pronto per il passo successivo? Prova a fornire PDF (convertendo prima ogni pagina in immagine), sperimenta con altre lingue, o integra questo snippet in un'API ASP.NET Core che restituisce risposte JSON. Il cielo è il limite—basta tenere d'occhio quella quota di valutazione.
 
 Buon coding, e che il tuo OCR sia sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

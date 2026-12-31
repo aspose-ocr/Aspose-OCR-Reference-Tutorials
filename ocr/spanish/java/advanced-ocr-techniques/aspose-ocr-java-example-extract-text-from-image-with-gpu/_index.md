@@ -32,10 +32,6 @@ title: Ejemplo de Aspose OCR en Java – Extraer texto de una imagen con GPU
 url: /es/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejemplo de Aspose OCR Java – Extraer texto de una imagen con GPU
 
 ¿Alguna vez te has preguntado cómo **extract text from image Java** sin sobrecargar tu CPU? No estás solo. En muchos escenarios reales—piensa en escaneo de recibos, verificación de identificación o archivado masivo de documentos—el cuello de botella es el propio motor OCR.  
@@ -216,8 +212,6 @@ Desde aquí, siéntete libre de experimentar con diferentes valores de `GpuEngin
 
 ¿Tienes preguntas o necesitas ayuda para ajustar la configuración de memoria para tu hardware específico? Deja un comentario abajo, ¡y feliz codificación!
 
-![Diagrama del ejemplo Aspose OCR Java que muestra el flujo desde la entrada de imagen → GPU‑accelerated OCR → salida de texto](https://example.com/images/aspose-ocr-java-example-diagram.png "diagrama del ejemplo aspose ocr java")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -225,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer la licencia y verificar la licencia Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extraer texto de una imagen Java con el modo Detect Areas de Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convertir imagen a texto en Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

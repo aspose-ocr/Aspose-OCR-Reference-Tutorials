@@ -10,10 +10,6 @@ url: /el/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιστοποίηση OCR
 
 ## Εισαγωγή
@@ -94,8 +90,6 @@ weight: 25
 Μάθετε πώς να εκμεταλλευτείτε το GPU με Aspose OCR σε C# για ταχύτερη εξαγωγή κειμένου από εικόνες.
 ### [Πώς να βελτιώσετε το OCR σε C# – Διόρθωση κλίσης, Αφαίρεση θορύβου & Περιστροφή εικόνων](./how-to-improve-ocr-in-c-deskew-denoise-rotate-images/)
 Μάθετε πώς να βελτιώσετε την ακρίβεια OCR σε C# με τεχνικές διόρθωσης κλίσης, αποθορύβωσης και περιστροφής εικόνων.
-
-
 
 ### [Πώς να χρησιμοποιήσετε το OCR σε C# – Εξαγωγή κειμένου από εικόνες με επιτάχυνση GPU](./how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 Μάθετε πώς να εκμεταλλευτείτε την επιτάχυνση GPU για γρήγορη εξαγωγή κειμένου από εικόνες χρησιμοποιώντας Aspose.OCR σε C#.
@@ -301,13 +295,6 @@ A: Η Aspose προσφέρει διαρκείς και συνδρομητικέ
 
 ---
 
-**Last Updated:** 2025-12-22  
-**Tested With:** Aspose.OCR for .NET (latest stable release)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Τελευταία ενημέρωση:** 2025-12-22  
+**Δοκιμή με:** Aspose.OCR for .NET (latest stable release)  
+**Συγγραφέας:** Aspose

@@ -25,10 +25,6 @@ title: C#'ta görüntüden metin çıkarma – JSON ve XML'e dönüştürme
 url: /tr/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüden Metin Çıkarma – JSON ve XML'e Dönüştürme
 
 Hiç .NET projesinde **görüntüden metin çıkarma** ihtiyacı duydunuz ama “verileri nasıl alırım?” sorusunda takıldınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—fatura işleme, fiş tarama veya kimlik doğrulama gibi—bir resimden ham karakterleri çekmek ilk ve kritik adımdır.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Daha geniş dil setlerinin ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

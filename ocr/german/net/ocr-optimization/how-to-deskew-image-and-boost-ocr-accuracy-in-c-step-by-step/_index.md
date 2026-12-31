@@ -23,10 +23,6 @@ title: Wie man ein Bild entzerrt und die OCR‑Genauigkeit in C# steigert – Sc
 url: /de/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt und die OCR‑Genauigkeit in C# verbessert
 
 **Wie man ein Bild entneigt** ist ein häufiges Hindernis, sobald Sie Text aus einem Foto extrahieren müssen, das nicht perfekt ausgerichtet ist. In diesem Leitfaden gehen wir Schritt für Schritt durch das Laden des Bildes, die Vorverarbeitung und schließlich die **Texterkennung im Bild** mithilfe der leistungsstarken Filterkette von Aspose.OCR.
@@ -190,8 +186,3 @@ Wir haben gezeigt, **wie man ein Bild entneigt** programmgesteuert, den **Bild�
 Bereit für die nächste Herausforderung? Integrieren Sie diese Pipeline in eine Web‑API oder experimentieren Sie mit der Erkennung handgeschriebener Notizen, indem Sie vor dem Entneigen `new BinarizationFilter()` hinzufügen. Die Möglichkeiten sind endlos – happy coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

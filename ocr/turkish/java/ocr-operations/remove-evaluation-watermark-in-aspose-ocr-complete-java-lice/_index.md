@@ -24,10 +24,6 @@ title: Aspose OCR'de Değerlendirme Filigranını Kaldır – Tam Java Lisans Re
 url: /tr/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Değerlendirme Filigranını Kaldır – Tam Java Lisans Öğreticisi
 
 Aspose OCR çıktısındaki **değerlendirme filigranını** sonsuz bir açılış ekranı ile mücadele etmeden nasıl kaldıracağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok Java projesinde deneme çalıştırmasından sonra ilk ortaya çıkan şey o inatçı filigran olur ve bir demoyu hızlıca profesyonel olmayan bir hâle getirebilir.
@@ -188,8 +184,3 @@ Artık Aspose OCR Java'dan **değerlendirme filigranını kaldır**mayı, **sunu
 Sonra, aynı desenle diğer Aspose ürünleri (PDF, Words, Slides) için **lisansın nasıl yükleneceğini** keşfetmeyi veya dil paketleri ve özel ön işleyiciler gibi gelişmiş OCR ayarlarına dalmayı düşünebilirsiniz. Bu iki konu, yeni öğrendiğiniz kavramları doğal olarak genişletir.
 
 Kodlamaktan keyif alın ve filigransız OCR sonuçlarının tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

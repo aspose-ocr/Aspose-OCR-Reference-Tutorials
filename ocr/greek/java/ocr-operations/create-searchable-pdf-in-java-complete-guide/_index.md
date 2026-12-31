@@ -31,10 +31,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε Java – Πλήρ�
 url: /el/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο έγγραφο αλλά να νιώσατε κολλημένοι στο κομμάτι “πώς το κάνω”; Δεν είστε μόνοι. Σε πολλά έργα, η μετατροπή ενός TIFF ή JPEG σε PDF που μπορείτε πραγματικά να αναζητήσετε είναι μια *απαραίτητη* λειτουργία, ειδικά όταν θέλετε επίσης να **συμπιέσετε εικόνες σε PDF** για να διατηρήσετε τα μεγέθη αρχείων διαχειρίσιμα.
@@ -227,8 +223,3 @@ public class PdfOcrDemo {
 - [Αναγνώριση Κειμένου PDF – Λειτουργίες OCR με Aspose.OCR για Java](/ocr/english/java/ocr-operations/)
 - [OCR Αναγνώριση Εγγράφων PDF σε Aspose.OCR για Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

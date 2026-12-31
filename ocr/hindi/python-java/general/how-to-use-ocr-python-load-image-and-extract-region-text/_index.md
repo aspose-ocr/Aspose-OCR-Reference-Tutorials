@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python में OCR का उपयोग कैसे करें – जानें कि OCR के लिए छवि कैसे लोड
   करें, क्षेत्र में टेक्स्ट को पहचानें, और क्षेत्र के टेक्स्ट को जल्दी निकालें।
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -28,10 +28,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: 'OCR Python का उपयोग कैसे करें: छवि लोड करें और क्षेत्र का टेक्स्ट निकालें'
 url: /hi/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Python का उपयोग कैसे करें: इमेज लोड करें और क्षेत्र का टेक्स्ट निकालें
 
@@ -236,8 +230,3 @@ python extract_invoice.py
 - [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR का उपयोग: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेस](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

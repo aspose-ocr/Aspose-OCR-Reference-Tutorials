@@ -10,10 +10,6 @@ url: /hu/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layout Analysis OCR – Sorok téglalapjainak lekérése képekből
 
 ## Bevezetés
@@ -148,13 +144,6 @@ Gratulálunk! Sikeresen **lekérte az OCR sorok téglalapjait** egy képre az As
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-02-22  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  

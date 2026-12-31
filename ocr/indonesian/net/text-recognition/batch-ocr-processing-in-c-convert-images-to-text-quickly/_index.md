@@ -49,10 +49,6 @@ title: Pemrosesan OCR Batch di C# – Mengonversi Gambar ke Teks dengan Cepat
 url: /id/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan OCR Batch di C# – Mengonversi Gambar ke Teks dengan Cepat
 
 Pernah bertanya-tanya bagaimana cara **pemrosesan OCR batch** seluruh folder pemindaian tanpa menulis loop terpisah untuk setiap file? Anda tidak sendirian. Dalam banyak proyek—misalnya otomatisasi faktur, pengarsipan dokumen lama, atau bahkan utilitas pribadi foto‑ke‑teks sederhana—Anda perlu **mengonversi gambar ke teks** secara massal.  
@@ -287,17 +283,10 @@ Apa selanjutnya? Coba tingkatkan `Parallelism` pada server multi‑core, bereksp
 
 Punya variasi yang ingin dibagikan—misalnya OCR PDF atau menangani TIFF multi‑halaman? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

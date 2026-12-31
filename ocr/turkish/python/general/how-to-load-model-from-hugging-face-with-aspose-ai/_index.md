@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Aspose AI ile Hugging Face'ten modeli nasıl yükleyeceğinizi ve daha hızlı
   çıkarım için GPU katmanlarını nasıl ayarlayacağınızı öğrenin. Adım adım açıklamalı
   tam Python örneği.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -51,10 +51,6 @@ tags:
 title: Aspose AI ile Hugging Face'den Model Nasıl Yüklenir
 url: /tr/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hugging Face'den Model Yükleme ve Aspose AI
 
@@ -255,8 +251,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

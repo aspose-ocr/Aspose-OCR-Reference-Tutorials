@@ -23,10 +23,6 @@ title: 'Jak provést OCR obrázku: zvýšit kontrast, odstranit šum'
 url: /cs/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak provést OCR obrázku – zvýšení kontrastu a odstranění šumu v C#
 
 Už jste se někdy zamýšleli, **jak provést OCR obrázku** souborů, které jsou nakřivené, zrnitěné nebo prostě těžko čitelné? Nejste v tom sami. V mnoha reálných projektech — například při skenování účtenek nebo digitalizaci starých dokumentů — surový obrázek zřídka kdy je dokonalý. Dobrá zpráva? S několika řádky C# a Aspose OCR můžete **odstranit šum obrázku**, **zvýšit kontrast obrázku** a nakonec **extrahovat text z obrázku** bez zbytečného úsilí.
@@ -143,8 +139,3 @@ Načtěte obrázek v nižším rozlišení (`Image.Load(path, new LoadOptions { 
 
 ### Můžu to spustit ve webovém API?  
 Určitě. Zabalte stejnou logiku do ASP.NET Core kontroleru, přijměte `IFormFile` a vraťte výsledek OCR jako JSON. Nezapomeňte uvolnit objekty `Image` pomocí
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

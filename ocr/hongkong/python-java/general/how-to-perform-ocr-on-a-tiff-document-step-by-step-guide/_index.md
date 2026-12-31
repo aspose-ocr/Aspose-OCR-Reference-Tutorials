@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: 如何快速且準確地執行 OCR。學習在文件上執行 OCR、從 TIFF 提取文字、載入影像進行 OCR，以及在 Python 中設定 OCR
   語言。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -21,10 +21,6 @@ tags:
 title: 如何對 TIFF 文件執行 OCR – 步驟指南
 url: /zh-hant/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 TIFF 文件上執行 OCR – 完整指南
 
@@ -202,8 +198,3 @@ python ocr_tiff_example.py
 歡迎自行實驗：調整執行緒數量、切換語言，或將 OCR 輸出導入自然語言處理管線。掌握基礎後，想做什麼都沒有限制。
 
 還有其他問題嗎？在下方留言，我們祝你編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

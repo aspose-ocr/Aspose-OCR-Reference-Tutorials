@@ -21,10 +21,6 @@ title: 如何在 C# 中從掃描圖像建立 PDF/A – 逐步指引
 url: /zh-hant/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 從掃描圖像建立 PDF/A – 完整教學
 
 有沒有想過 **如何從掃描圖片建立 PDF/A**，而不必四處搜尋難以找的命令列工具？你並不孤單。在許多文件管理專案中，常會需要 **將影像轉換成 PDF** 同時保持檔案可搜尋，而合規需求 (PDF/A‑2b) 又常讓人感到棘手。  
@@ -141,8 +137,6 @@ class Program
 }
 ```
 
-![使用 Aspose OCR 從掃描影像建立 PDF/A 的 C# 程式碼](https://example.com/placeholder-image.png "使用 Aspose OCR 從掃描影像建立 PDF/A 的 C# 程式碼")
-
 ### 預期輸出
 
 執行程式會印出確認訊息，並產生 `archived-document.pdf`：
@@ -217,8 +211,3 @@ plainPdf.Save(@"C:\Output\preview.pdf");
 歡迎嘗試不同的語言設定、前處理選項，甚至嵌入自訂中繼資料。唯一的限制只有 PDF 規範——以及你的想像力。  
 
 有任何想法想分享嗎？留下評論，或在 GitHub 上私訊我。祝開發愉快，享受全新保存的 PDF！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

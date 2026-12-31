@@ -35,10 +35,6 @@ title: Configure o caminho do modelo OCR com Aspose AI – Guia completo
 url: /pt/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar o Caminho do Modelo OCR com Aspose AI – Guia Completo
 
 Já precisou **configurar o caminho do modelo OCR** mas não sabia por onde começar? Você não está sozinho. Em muitos projetos a localização do modelo é uma fonte oculta de bugs, especialmente quando se deseja download automático e pós‑processamento customizado. Este tutorial mostra, passo a passo, como definir o diretório do modelo, habilitar o download sob demanda e conectar um pós‑processador estilo corretor ortográfico usando o helper **Aspose AI OCR**.
@@ -48,7 +44,7 @@ Vamos percorrer um exemplo real em Python, explicar por que cada linha importa e
 ## O que você precisará
 
 - Python 3.8+ (o código funciona em 3.9, 3.10 e versões mais recentes)
-- Pacote `aspose-ocr` instalado via `pip install aspose-ocr`
+- Pacote `aspose-ocr` instalado via `pip install aspose-ocr-python-net`
 - Uma pasta onde você deseja armazenar em cache os arquivos do modelo (ex.: `./models`)
 - Opcionalmente, uma instância do motor OCR (`ocr`) que possa produzir um objeto de resultado bruto
 - Familiaridade básica com funções e dicionários em Python
@@ -56,12 +52,10 @@ Vamos percorrer um exemplo real em Python, explicar por que cada linha importa e
 Se algum desses itens lhe for desconhecido, pause e instale o pacote primeiro—não há problema, basta executar:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Agora, vamos mergulhar.
-
-![Trecho de código Python mostrando a configuração do caminho do modelo OCR e o registro do pós‑processador](https://example.com/placeholder-image.png){.align-center width=600 alt="Configurar caminho do modelo OCR em Python usando Aspose AI OCR"}
 
 ## Etapa 1: Importar o Helper Aspose AI OCR – Preparando o Cenário
 
@@ -197,17 +191,10 @@ Próximos passos? Experimente substituir o resultado simulado por uma chamada re
 
 Feliz codificação, e que seus pipelines OCR sejam sempre precisos!
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Buat Mesin OCR di C# – Panduan Lengkap
 url: /id/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Mesin OCR di C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create OCR engine** objek di C# tanpa harus mencari melalui dokumentasi yang tak berujung? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka perlu membuat mesin OCR, memverifikasi apakah ia berjalan dalam mode percobaan, dan menampilkan status lisensi kepada pengguna.  
@@ -259,8 +255,3 @@ Cobalah hal tersebut, dan Anda akan memiliki fondasi OCR yang kuat siap untuk ap
 - [Cara Mengekstrak OCR – Konfigurasi OCR](/ocr/english/net/ocr-configuration/)
 - [Cara Mendapatkan Hasil OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

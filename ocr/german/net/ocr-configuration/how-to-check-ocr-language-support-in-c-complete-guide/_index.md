@@ -86,10 +86,6 @@ title: Überprüfen der OCR-Sprachunterstützung in C# – Schritt‑für‑Schr
 url: /de/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überprüfen der OCR-Sprachunterstützung in C# – Vollständiger Leitfaden
 
 In vielen realen Projekten arbeitet die OCR‑Engine im Hintergrund und wandelt gescannte Bilder in durchsuchbaren Text um. Bevor Sie eine Lösung ausliefern, benötigen Sie eine zuverlässige Methode, um **check OCR language**‑Module zu überprüfen, damit die Funktion zur Laufzeit nie fehlschlägt. Dieser Leitfaden zeigt Ihnen Schritt für Schritt, wie Sie die OCR‑Sprachunterstützung in C# mit Aspose.OCR prüfen, warum die Verifizierung wichtig ist und wie Sie reagieren, wenn ein erforderliches Sprachpaket fehlt.
@@ -268,14 +264,9 @@ Viel Spaß beim Coden, und möge Ihre OCR immer die richtigen Zeichen lesen!
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
-
-
-
-
-
+**Zuletzt aktualisiert:** 2026-09-08  
+**Getestet mit:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example
@@ -340,11 +331,3 @@ Press any key to exit...
 - [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man Lizenz in Aspose OCR Schritt für Schritt in C anwendet](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Wie man GPU für Aspose OCR Schritt für Schritt aktiviert](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

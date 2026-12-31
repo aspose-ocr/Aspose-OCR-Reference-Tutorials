@@ -23,10 +23,6 @@ title: Crear PDF buscable – Guía completa de C# para convertir imágenes a PD
 url: /es/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF Buscable – Guía Completa en C#
 
 ¿Necesitas **crear un pdf buscable** a partir de una imagen escaneada? No eres el único que ha mirado un enorme PNG y se ha preguntado cómo convertirlo en un documento ligero y con búsqueda de texto. La buena noticia es que con Aspose.OCR puedes hacerlo en unas pocas líneas, y también aprenderás a **comprimir imágenes PDF**, **incrustar fuentes PDF**, y **reconocer texto en imágenes** sin sudar.
@@ -209,8 +205,3 @@ Hemos cubierto todo lo necesario para **crear pdf buscable** a partir de imágen
 ¿Listo para el siguiente paso? Prueba a añadir una marca de agua, combinar varios PDFs buscables, o integrar esta rutina en una API web para que los usuarios suban escaneos y reciban instantáneamente PDFs buscables. Las posibilidades son infinitas, y con los fundamentos ya en su lugar te resultará fácil ampliar el flujo de trabajo.
 
 ¡Feliz codificación, y que tus PDFs sigan siendo pequeños, buscables y perfectamente renderizados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

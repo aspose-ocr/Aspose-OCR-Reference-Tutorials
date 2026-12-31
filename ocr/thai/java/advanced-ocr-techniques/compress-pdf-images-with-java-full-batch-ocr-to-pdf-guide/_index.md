@@ -49,10 +49,6 @@ title: บีบอัดภาพ PDF ด้วย Java – คู่มือ 
 url: /th/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บีบอัดรูปภาพ PDF ด้วย Java – คู่มือ Full Batch OCR to PDF
 
 เคยต้อง **บีบอัดรูปภาพ PDF** พร้อมแปลงโฟลเดอร์ของ PNG ให้เป็น PDF ที่ค้นหาได้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ pipeline ของการทำอัตโนมัติ จุดเจ็บปวดที่ใหญ่ที่สุดคือการจัดการคุณภาพของรูปภาพ, ความแม่นยำของ OCR, และขนาดสุดท้ายของ PDF – ทั้งหมดนี้พร้อมกัน  
@@ -284,17 +280,10 @@ Pipeline การ preprocessing เดียวกันทำงานได�
 
 ![Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output](alt="Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output")
 
-
 ## What Should You Learn Next?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

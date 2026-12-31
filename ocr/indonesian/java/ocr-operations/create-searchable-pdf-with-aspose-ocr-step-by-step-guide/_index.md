@@ -50,10 +50,6 @@ title: Buat PDF yang dapat dicari dengan Aspose OCR – Panduan Langkah‑demi�
 url: /id/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat dicari – tutorial pemrograman lengkap
 
 Pernah membutuhkan untuk **membuat PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak alur kerja yang berfokus pada dokumen, PDF yang hanya berisi gambar saja adalah jalan buntu untuk pencarian dan pengindeksan.  
@@ -236,8 +232,6 @@ Buka `searchable.pdf` di penampil PDF apa pun, coba pilih teks, dan Anda akan me
 
 ---
 
-![contoh create searchable pdf](image-placeholder.png "contoh create searchable pdf")
-
 [contoh create searchable pdf](image-placeholder.png "contoh create searchable pdf")
 
 *Tangkapan layar di atas (placeholder) biasanya akan menampilkan penampil PDF dengan teks yang dapat dipilih di atas halaman yang dipindai.*
@@ -294,10 +288,3 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, dan selamat codin
 - [Buat Searchable Pdf Dari Png Panduan Java Lengkap](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hur man OCR:ar arabiska i C# – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här OCR:ar du arabiska i C# – Komplett programmeringsguide
 
 Har du någonsin undrat **hur man OCR:ar arabiska** i en .NET‑applikation? I den här handledningen går vi igenom de exakta stegen för att **extrahera arabisk text** från en bild med hjälp av Aspose OCR. Oavsett om du bygger en flerspråkig skanner eller bara behöver hämta arabisk skyltning till en databas, är processen ganska enkel när du har rätt komponenter på plats.
@@ -218,8 +214,3 @@ Varje av dessa ämnen bygger på samma grundkoncept: **ladda bild för OCR**, **
 ---
 
 *Lycka till med kodandet! Om du stöter på problem, lämna en kommentar nedan eller kolla Aspose.OCR‑dokumentationen för djupare konfigurationsalternativ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Végezz OCR-t képen Python segítségével. Tanuld meg, hogyan konvertálj
   képet szöveggé Pythonban, hogyan tölts be képet OCR-hez, és hogyan nyerj ki cirill
   szöveget a képből percek alatt.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: OCR végrehajtása képen Python segítségével – Teljes lépésről‑lépésre útmutató
 url: /hu/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Perform OCR on Image with Python – Complete Step‑by‑Step Guide
 
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL‑ről](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Conversion d'image en texte C# – Guide complet avec Aspose OCR
 url: /fr/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image en texte C# – Guide complet avec Aspose OCR
 
 Vous vous êtes déjà demandé comment faire une conversion **image to text C#** sans vous battre avec une analyse de pixels bas‑niveau ? Vous n'êtes pas seul. De nombreux développeurs doivent extraire du texte à partir de PNG ou PDF numérisés, et la solution habituelle « écrire un réseau de neurones » est excessive. Dans ce tutoriel, nous vous montrerons une méthode propre, prête pour la production, pour extraire le texte des fichiers PNG, définir la langue OCR et lire les pages numérisées à l'aide d'Aspose.OCR.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: ضغط صور PDF باستخدام Java – دليل شامل لتحوي�
 url: /ar/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضغط صور PDF باستخدام Java – دليل كامل لتحويل دفعات OCR إلى PDF
 
 هل احتجت يومًا إلى **ضغط صور PDF** أثناء تحويل مجلد من ملفات PNG إلى ملفات PDF قابلة للبحث؟ لست وحدك. في العديد من خطوط الأتمتة، النقطة الأكثر إزعاجًا هي موازنة جودة الصورة، دقة OCR، وحجم PDF النهائي—كل ذلك في آن واحد.  
@@ -293,8 +289,3 @@ name.toLowerCase().endsWith(".bmp")
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل بلغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

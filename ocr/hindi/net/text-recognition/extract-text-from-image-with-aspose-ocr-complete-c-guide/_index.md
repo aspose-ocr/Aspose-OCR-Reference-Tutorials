@@ -23,10 +23,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट नि
 url: /hi/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें Aspose OCR के साथ – पूर्ण C# गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट निकालना** पड़ा है लेकिन “वास्तव में पिक्सेल को कोड में कैसे लाएँ?” सवाल पर अटक गए थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स में—जैसे रसीद स्कैनर, आईडी वेरिफिकेशन, या बस हस्तलिखित नोट्स को डिजिटल बनाना—विश्वसनीय OCR परिणाम प्राप्त करना एक महत्वपूर्ण फीचर है।
@@ -221,8 +217,3 @@ class Program
 अगले कदम के लिए तैयार हैं? तमिल पैक को किसी अन्य भाषा से बदलें, या कई फ़ाइलों को समानांतर में बैच प्रोसेस करने का प्रयोग करें। आप Aspose की **image preprocessing utilities** भी एक्सप्लोर कर सकते हैं ताकि कठिन स्कैन से और अधिक सटीकता निकाली जा सके।
 
 यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

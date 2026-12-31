@@ -23,10 +23,6 @@ title: Cách OCR PDF trong C# – Hướng dẫn đầy đủ Aspose OCR
 url: /vi/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF – Hướng dẫn đầy đủ Aspose OCR cho C#
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** khi lớp văn bản tích hợp bị thiếu hoặc hỏng? Có thể bạn có một cuốn e‑book khổng lồ và cần **trích xuất văn bản từ PDF** mà không phải sao chép thủ công từng trang. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế thực hiện đúng như vậy, sử dụng Aspose OCR cho C#. Khi kết thúc, bạn sẽ có thể **chạy OCR PDF** trên bất kỳ tài liệu nào—dù lớn hay nhỏ—và nhận lại văn bản sạch, có thể tìm kiếm.
@@ -225,8 +221,3 @@ Chúng tôi đã hướng dẫn một **hướng dẫn Aspose OCR C#** đầy đ
 Hãy thử trên các PDF của bạn, điều chỉnh danh sách trang, và xem bạn có thể nhanh chóng biến các bản quét không đọc được thành văn bản có thể tìm kiếm như thế nào. Chúc lập trình vui vẻ!
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Extract Table from Image with Aspose OCR – Complete C# Guide
 url: /net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Table from Image – Complete C# Guide
 
 Ever needed to **extract table from image** but weren't sure which library could do it without a mountain of manual parsing? You're not alone. In many invoice‑processing or receipt‑scanning projects, the real pain point is turning a noisy bitmap into a structured table that your downstream system can consume.  
@@ -273,8 +269,3 @@ Each of those topics naturally brings in the other secondary keywords like **con
 ### Conclusion
 
 We’ve just shown you how to **extract table from image** using Aspose OCR, turn that table into clean JSON, and even deserialize it into C# objects. The same pattern
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

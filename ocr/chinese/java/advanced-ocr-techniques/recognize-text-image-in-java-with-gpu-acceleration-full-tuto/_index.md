@@ -50,10 +50,6 @@ title: 在 Java 中使用 GPU 加速识别文本图像 – 完整教程
 url: /zh/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acceleration-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 GPU 加速识别文本图像 – 完整教程
 
 有没有想过如何 **recognize text image** 快到可以实时处理？也许你已经尝试过纯 CPU 的 OCR 库，却在高分辨率扫描时感受到卡顿。好消息是：使用 Aspose.OCR for Java，只需一行代码即可开启 GPU 支持，速度会显著提升。
@@ -71,8 +67,6 @@ url: /zh/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 只需要 Java 17（或更高）运行时和兼容 CUDA 的 GPU；如果没有 GPU，代码会自动回退到 CPU 模式，仍然可以看到 **extract text example** 的运行效果。
 
 ---
-
-![recognize text image using Aspose OCR Java](image-placeholder.png "recognize text image example")
 
 *Alt text: 使用 Aspose OCR Java 进行文本图像识别*
 
@@ -259,8 +253,3 @@ Aspose.OCR 同样支持 OpenCL，许多 AMD 卡都兼容。调用 `setUseGpu(tru
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

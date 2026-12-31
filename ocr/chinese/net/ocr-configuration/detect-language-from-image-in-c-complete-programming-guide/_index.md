@@ -49,10 +49,8 @@ schemas:
   - answer: Not with Aspose.OCR alone. Convert PDF pages to images first (e.g., using
       Aspose.PDF) then feed them to the OCR engine.
     question: Can I process PDFs directly?
-  - answer: 'For clean, high‑resolution images the accuracy is >95% for supported
-      languages. Noise, skew, or mixed scripts can lower it. ## Conclusion We’ve just
-      built a tiny yet powerful tool that **detect language from image** and **recognize
-      text from image C#** using Aspose.OCR. The steps are straightforward'
+  - answer: For clean, high‑resolution images the accuracy is >95% for supported languages.
+      Noise, skew, or mixed scripts can lower it.
     question: How accurate is the automatic detection?
   type: FAQPage
 tags:
@@ -62,10 +60,6 @@ tags:
 title: 在 C# 中从图像检测语言 – 完整编程指南
 url: /zh/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 从图像中检测语言（C#）– 完整编程指南
 
@@ -302,8 +296,3 @@ class AutoLangDemo
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言图像文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Εξαγωγή κειμένου από εικόνα με το Aspose OCR 
 url: /el/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόσπασμα Κειμένου από Εικόνα με Aspose OCR – Πλήρης Java Tutorial
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταυτόχρονα ταχύτητα και ακρίβεια; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε σάρωση τιμολογίων, ψηφιοποίηση αποδείξεων ή πολυγλωσσική αρχειοθέτηση εγγράφων—η δυνατότητα να εξάγετε χαρακτήρες απευθείας από μια εικόνα είναι καθοριστική.
@@ -298,8 +294,3 @@ ocrEngine.setLanguage(detected);
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

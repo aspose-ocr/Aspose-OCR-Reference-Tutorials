@@ -38,10 +38,6 @@ url: /ja/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NETでAspose.OCRを使用してPDFをOCRする方法 (PDFのOCR方法)
 
 ## はじめに
@@ -175,15 +171,8 @@ A: Aspose.PDF を使用して抽出した OCR テキストを元ページにオ�
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.OCRを使用した言語選択付きC#画像テキスト抽出](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像をテキストに変換 – URLから画像にOCRを実行](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR for .NETを使用して画像から表を抽出する方法](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

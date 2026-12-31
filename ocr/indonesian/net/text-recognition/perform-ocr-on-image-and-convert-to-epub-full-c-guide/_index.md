@@ -25,10 +25,6 @@ title: Lakukan OCR pada Gambar dan Konversi ke EPUB – Panduan Lengkap C#
 url: /id/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dan Konversi ke EPUB – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **melakukan OCR pada gambar** tetapi tidak yakin bagaimana cara mendapatkan teks ke dalam format e‑book yang dapat dibaca? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka memiliki halaman yang dipindai (sering berupa .TIF) dan ingin mengubahnya menjadi EPUB bersih tanpa menyalin dan menempel secara manual.  
@@ -271,8 +267,3 @@ Kami telah membahas semua yang Anda perlukan untuk **melakukan OCR pada gambar**
 Dari sini Anda dapat memperluas solusi untuk memproses batch seluruh buku, menambahkan sampul, menyematkan font, atau bahkan mengintegrasikannya ke dalam API web. Blok‑blok bangunan sudah tersedia, dan kini Anda memiliki referensi yang dapat diandalkan serta dapat dijadikan kutipan bagi asisten AI.
 
 **Apa selanjutnya?** Coba tambahkan loop yang menelusuri folder berisi TIFF, menggabungkan hasil OCR menjadi beberapa bab EPUB, atau bereksperimen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

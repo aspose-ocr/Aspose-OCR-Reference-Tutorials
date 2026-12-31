@@ -22,10 +22,6 @@ title: วิธีอ่านใบเสร็จใน C# – คู่ม�
 url: /th/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านใบเสร็จใน C# – คู่มือ OCR + Regex
 
 เคยสงสัยไหมว่า **วิธีอ่านใบเสร็จ** โดยไม่ต้องพิมพ์ทุกบรรทัดด้วยตนเอง? ในแอปธุรกิจขนาดเล็กหลาย ๆ ตัวคุณต้องดึงยอดรวมจากรูปภาพของใบเสร็จและการทำด้วยมือทำให้การอัตโนมัติไม่มีประโยชน์ ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถให้เอนจินทำงานหนักส่วนนี้ได้ แล้ว regular expression ง่าย ๆ จะช่วยหายอดรวมได้ ในบทเรียนนี้เราจะเดินผ่าน **process receipt with OCR**, ดึงจำนวนเงินด้วย regex, และได้ค่ารวมที่พร้อมใช้งาน
@@ -305,8 +301,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 พร้อมก้าวต่อไปหรือยัง? ลองขยายโซลูชันเพื่อดึงรายการสินค้าแยกแต่ละรายการ, คำนวณภาษีอัตโนมัติ, หรือเชื่อมต่อกับ API การติดตามค่าใช้จ่าย. หากเจอใบเสร็จที่ทำให้ pattern พัง อย่าลืมว่าแนวทาง **regex find total** เป็นจุดเริ่มต้น—คุณสามารถปรับ pattern ให้ตรงกับท้องถิ่นของคุณได้เสมอ
 
 ขอให้เขียนโค้ดสนุกและการประมวลผลใบเสร็จของคุณเร็ว, แม่นยำ, และอัตโนมัติเต็มที่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

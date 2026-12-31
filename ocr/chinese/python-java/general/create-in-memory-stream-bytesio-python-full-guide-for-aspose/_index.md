@@ -50,10 +50,6 @@ title: 在 Python 中创建内存流 BytesIO – Aspose OCR 许可完整指南
 url: /zh/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建内存流 BytesIO Python – Aspose OCR 许可完整指南
 
 是否曾需要 **创建内存流 BytesIO Python**，以便直接将许可证加载到库中而不触及文件系统？你并不是唯一遇到这种情况的人。在使用 Aspose OCR Python SDK 时，许多开发者会因为尝试从磁盘加载许可证而碰到 “license file not found” 错误。
@@ -226,10 +222,4 @@ WordsLicense().setLicenseFromStream(license_stream)
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式。
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

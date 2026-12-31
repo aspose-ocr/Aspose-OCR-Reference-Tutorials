@@ -30,10 +30,6 @@ title: درجات الثقة في OCR باستخدام C# – دليل شامل
 url: /ar/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # درجات ثقة OCR في C# – دليل شامل
 
 هل تساءلت يومًا كيف تحصل على **درجات ثقة OCR** عندما تحتاج إلى *استخراج النص من صورة*؟ ربما تحاول **قراءة صورة إيصال** لتتبع النفقات وتريد معرفة الأحرف التي لا يكون المحرك متأكدًا منها. الخبر السار؟ مع Aspose.OCR يمكنك سحب نسب الثقة، ومربعات الإحاطة، والنص العادي من ملف JPG في بضع أسطر من C#.
@@ -256,8 +252,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية الحصول على خيارات أحرف OCR للأحرف المعترف بها في التعرف على الصور](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

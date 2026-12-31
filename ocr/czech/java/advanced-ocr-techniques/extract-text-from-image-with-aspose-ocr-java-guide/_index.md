@@ -45,10 +45,6 @@ title: Extrahování textu z image java pomocí Aspose OCR – průvodce
 url: /cs/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Javě pomocí Aspose OCR – průvodce
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale skončili tím, že parsujete celý obrázek, plýtváte cykly CPU a získáváte šumivé výsledky? Nejste v tom sami. V mnoha reálných aplikacích—např. skenery faktur, čtečky pasů nebo formuláře pro zadávání dat—vás zajímá jen několik polí, ne celé plátno.  
@@ -299,9 +295,3 @@ A: Ano. Aspose OCR nabízí bezplatnou zkušební verzi, ale pro nasazení je po
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

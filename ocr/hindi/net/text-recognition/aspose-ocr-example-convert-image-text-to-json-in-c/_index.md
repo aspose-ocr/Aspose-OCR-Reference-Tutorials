@@ -24,10 +24,6 @@ title: Aspose OCR उदाहरण – C# में इमेज टेक्�
 url: /hi/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Convert Image Text to JSON in C#
 
 क्या आपको कभी **aspose ocr example** की जरूरत पड़ी है जो न सिर्फ़ इमेज पढ़ता है बल्कि डाउनस्ट्रीम प्रोसेसिंग के लिए साफ़‑सुथरा JSON भी निकालता है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस ऑटोमेशन, रसीद स्कैनिंग, या साधारण दस्तावेज़ आर्काइविंग—में डेवलपर्स एक ही समस्या का सामना करते हैं: “OCR परिणाम को ऐसे फ़ॉर्मेट में कैसे लाऊँ जो मेरे API को पसंद आए?”  
@@ -220,8 +216,6 @@ string plainJson = JsonSerializer.Serialize(
 - **JSON size:** अगर आपको सिर्फ़ टेक्स्ट चाहिए, तो `Regions` प्रॉपर्टी को हटाएँ ताकि पेलोड छोटा रहे।  
 - **Version check:** इस ट्यूटोरियल को Aspose.OCR 23.9.0 के साथ टेस्ट किया गया है; नए वर्ज़न समान API प्रदान करते हैं, लेकिन हमेशा रिलीज़ नोट्स में ब्रेकिंग चेंजेज़ चेक करें।
 
-![Sample OCR JSON output – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Conclusion
 
 हमने एक पूर्ण **aspose ocr example** को कवर किया जो इमेज पढ़ता है, उसका टेक्स्ट निकालता है, और परिणाम को शुद्ध C# के साथ JSON फ़ाइल में लिखता है। समाधान सेल्फ‑कंटेन्ड, प्रोडक्शन‑रेडी, और आसानी से एक्सटेंडेबल है—चाहे आप भाषा सपोर्ट जोड़ना चाहें, कॉन्फिडेंस थ्रेशोल्ड ट्यून करना चाहें, या JSON को डाउनस्ट्रीम सर्विस में फीड करना चाहें।
@@ -229,8 +223,3 @@ string plainJson = JsonSerializer.Serialize(
 अगर आप अगला कदम देख रहे हैं, तो इस ट्यूटोरियल को **C# OCR tutorial** के साथ जोड़ें जो JSON को Azure Cognitive Search में अपलोड करता है, या इनवॉइस से टेबल एक्सट्रैक्ट करने की कोशिश करें। JSON हाथ में होने पर संभावनाएँ अनंत हैं।
 
 कोई ट्विस्ट शेयर करना चाहते हैं? कमेंट करें, रेपो फ़ोर्क करें, या GitHub पर मुझे पिंग करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

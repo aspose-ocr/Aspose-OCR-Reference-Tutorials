@@ -23,10 +23,6 @@ title: Hur man räta upp bild för OCR – Java‑förbehandlingsguide
 url: /sv/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här räta upp bild för OCR – Java-förbehandlingsguide
 
 Har du någonsin undrat **how to deskew image** filer som kommer ut från en scanner i en konstig vinkel? Du är inte ensam—många utvecklare stöter på samma problem när de försöker extrahera text från bildtunga dokument. Den goda nyheten? Med några rader Java och Aspose OCR kan du räta upp, ta bort brus och hämta ren text utan ansträngning.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Why this matters:** `DeskewFilter` analyserar bildens geometri, uppskattar rotationsvinkeln och roterar bitmapen tillbaka till en jämn horisont. Utan detta steg behandlar de flesta OCR‑motorer snedställda bokstäver som helt andra tecken, vilket drar ner dina **improve OCR accuracy**‑insatser i ett mörkt hål.
 
 > **Pro tip:** Om du hanterar dokument som kan vara upp och ner, aktivera `setAutoRotate`‑flaggan på `DeskewFilter` (tillgänglig i nyare Aspose‑utgåvor). Den vänder automatiskt 180° vid behov.
-
-![Diagram som visar före och efter rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
 
 *Bildtext: how to deskew image example*
 
@@ -172,8 +166,3 @@ Prova dessa idéer, experimentera med olika filterstyrkor, så kommer du snart h
 ---
 
 *Lycka till med kodandet! Om du stöter på problem, lämna en kommentar nedan—jag hjälper dig att finjustera deskew‑ och denoise‑parametrarna.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

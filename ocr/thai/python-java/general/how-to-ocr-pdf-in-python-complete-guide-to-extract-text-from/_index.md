@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: เรียนรู้วิธีทำ OCR ไฟล์ PDF ด้วย Python, ดึงข้อความจาก PDF, และแปลง PDF
   เป็นข้อความโดยใช้วิธีการแบบสตรีม ขั้นตอนง่าย ๆ สำหรับการประมวลผล PDF ที่สแกน.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -46,10 +46,6 @@ tags:
 title: วิธีทำ OCR PDF ด้วย Python – คู่มือครบวงจรสำหรับการดึงข้อความจาก PDF
 url: /th/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ OCR PDF ด้วย Python – คู่มือครบวงจรสำหรับการสกัดข้อความจาก PDF
 
@@ -276,8 +272,3 @@ python ocr_pdf.py > extracted_text.txt
 - [วิธีทำ OCR PDF ด้วย .NET กับ Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [วิธีสกัดข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: วิธีแสดงรายการโมเดลด้วย Aspose AI, เปิดใช้งานการดาวน์โหลดอัตโนมัติ, และดาวน์โหลดโมเดลจาก
   Hugging Face ด้วย Python. ทำตามบทแนะนำขั้นตอนต่อขั้นตอนนี้เพื่อกำหนดค่าแคชและเริ่มใช้
   Aspose AI วันนี้.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -49,10 +49,6 @@ tags:
 title: วิธีแสดงรายการโมเดลด้วย Aspose AI – คู่มือฉบับสมบูรณ์
 url: /th/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการแสดงรายการโมเดลด้วย Aspose AI – คู่มือฉบับเต็ม
 
@@ -282,8 +278,3 @@ if __name__ == "__main__":
 - [วิธีการประมวลผลภาพ OCR เป็นชุดด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [วิธีการตั้งค่าใบอนุญาต Aspose OCR และตรวจสอบใน Java](/ocr/english/java/ocr-basics/set-license/)
 - [วิธีการดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

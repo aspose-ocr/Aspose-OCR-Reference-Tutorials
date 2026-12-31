@@ -24,10 +24,6 @@ title: Text in C# mit Aspose OCR erkennen – Zeichenanzahl anzeigen & Bild lade
 url: /de/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Text in C# mit Aspose OCR erkennt – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Text** aus einem Foto erkennt, ohne sich die Haare zu raufen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie Zeichenketten aus gescannten Quittungen, Ausweisen oder Screenshots extrahieren müssen, und sie wissen nicht, welche API sie wählen sollen oder wie sie innerhalb der Evaluationslimits bleiben.
@@ -192,8 +188,3 @@ Wir haben **wie man Text erkennt** mit Aspose OCR durchgegangen, Ihnen genau **w
 Bereit für den nächsten Schritt? Versuchen Sie, PDFs zu verarbeiten (konvertieren Sie jede Seite zuerst in ein Bild), experimentieren Sie mit anderen Sprachen oder integrieren Sie diesen Code‑Snippet in eine ASP.NET Core‑API, die JSON‑Antworten zurückgibt. Der Himmel ist das Limit – behalten Sie einfach die Evaluationsquote im Auge.
 
 Viel Spaß beim Coden, und möge Ihr OCR stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

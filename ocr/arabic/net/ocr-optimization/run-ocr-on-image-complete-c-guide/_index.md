@@ -52,10 +52,6 @@ title: تشغيل OCR على الصورة – دليل C# الكامل
 url: /ar/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على الصورة – دليل C# كامل
 
 هل احتجت يوماً إلى **run OCR on image** للملفات لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة قراءة النص من بيانات الصورة. الخبر السار هو أنه ببضع أسطر من C# يمكنك استخراج النص من مسح الفواتير، ملفات PDF، أو أي صورة تُلقِيها. في هذا الدليل سنستعرض مثالًا كاملاً جاهزًا للتنفيذ يوضح أيضًا كيفية **load image for OCR**، الاستفادة من تسريع GPU، وتحديد استخدام الذاكرة بأمان.
@@ -82,8 +78,6 @@ url: /ar/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 | أي بيئة تطوير C# (Visual Studio, Rider, VS Code) | للتجميع السريع وتصحيح الأخطاء |
 
 إذا لم يكن لديك GPU، سيعود الكود ببساطة إلى وضع CPU — لا تقلق.
-
-![مثال إخراج تشغيل OCR على الصورة](https://example.com/ocr-output.png "تشغيل OCR على الصورة – مثال إخراج وحدة التحكم")
 
 *نص بديل: مثال إخراج تشغيل OCR على الصورة يُظهر النص المعترف به من الفاتورة.*
 
@@ -224,8 +218,3 @@ Thank you!
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

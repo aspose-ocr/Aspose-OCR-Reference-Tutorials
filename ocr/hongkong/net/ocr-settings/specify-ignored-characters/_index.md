@@ -7,10 +7,6 @@ weight: 14
 url: /zh-hant/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指定 OCR 影像辨識中忽略的字符
 
 ## 介紹
@@ -106,9 +102,3 @@ A4：Aspose.OCR 支援多種語言，使其成為 OCR 任務的多功能選擇�
 ### Q5：我可以購買 Aspose.OCR 的臨時許可證嗎？
 
  A5: 是的，如果您需要臨時許可證，您可以獲得它[這裡](https://purchase.aspose.com/temporary-license/)供短期使用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

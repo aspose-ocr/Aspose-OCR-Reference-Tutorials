@@ -35,10 +35,6 @@ title: Πώς να κάνετε OCR σε εικόνα τιμολογίου με 
 url: /el/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR σε εικόνα τιμολογίου σε Python και να βελτιώσετε την ακρίβεια του OCR
 
 Αν χρειάζεστε **ocr invoice image** σε ένα έργο Python, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Συνδέοντας έναν ελαφρύ AI post‑processor, θα **βελτιώσετε την ακρίβεια του OCR** χωρίς να πληρώνετε για υπηρεσίες cloud, χάρη σε **free AI resources**.  
@@ -61,7 +57,7 @@ url: /el/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Το Aspose OCR για Python διανέμεται μέσω PyPI. Εγκαταστήστε το μαζί με το `torch` (απαιτείται για το μοντέλο AI) χρησιμοποιώντας pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Το `torch` wheel θα επιλέξει αυτόματα την έκδοση μόνο για CPU, η οποία ταιριάζει με τη ρύθμιση `gpu_layers=0`. Δεν απαιτείται οδηγός GPU, διατηρώντας την εγκατάσταση ελαφριά και πλήρως φιλική προς τις **free AI resources**.
@@ -233,17 +229,9 @@ Total Amount: $1,250.00
 
 Καλό κώδικα, και απολαύστε τη βελτίωση στην αξιοπιστία επεξεργασίας τιμολογίων!  
 
-![Διάγραμμα της ροής επεξεργασίας εικόνας τιμολογίου OCR με AI post‑processor](placeholder.png){: .center-image alt="Διάγραμμα που δείχνει τη ροή επεξεργασίας εικόνας τιμολογίου OCR με AI post‑processor"}
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Πώς να αναγνωρίσετε κείμενο από εικόνα python με Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Μετατροπή εικόνας σε κείμενο: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Πώς να εξαγάγετε κείμενο από μια εικόνα με μηχανή OCR σε](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

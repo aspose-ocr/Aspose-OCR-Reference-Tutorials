@@ -28,10 +28,6 @@ title: Jak prostować obraz – Przewodnik po przetwarzaniu obrazu w OCR
 url: /pl/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Przewodnik po przetwarzaniu obrazu OCR
 
 Zastanawiałeś się kiedyś **jak prostować obraz**, aby Twój silnik OCR naprawdę odczytywał tekst? Nie jesteś jedyny. Przechylony skan może zamienić idealny dokument w zniekształcony bałagan, a większość programistów natrafia na ten problem przynajmniej raz.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać AspOCR: Filtry przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Obliczanie kąta przechylenia dla przetwarzania obrazu OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

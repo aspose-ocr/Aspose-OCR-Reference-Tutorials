@@ -24,10 +24,6 @@ title: كيفية تحسين OCR باستخدام Aspose OCR والذكاء ال
 url: /ar/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR – دليل Aspose OCR و AI الكامل
 
 هل تساءلت يومًا **كيف تحسن نتائج OCR** عند مسح الفواتير الضوضائية أو الإيصالات منخفضة الدقة؟ لست وحدك. في العديد من المشاريع الواقعية النص الخام الذي ينتجه OCR مليء بالأخطاء، وحروف مفقودة، أو حتى هراء كامل. الخبر السار؟ من خلال دمج Aspose OCR مع معالج AI اللاحق يمكنك رفع الدقة بشكل كبير دون استبدال خط الأنابيب الحالي.
@@ -45,7 +41,7 @@ url: /ar/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **المتطلبات المسبقة** – تحتاج إلى Python 3.8+ ورخصة Aspose OCR نشطة (أو تجربة مجانية). ثبّت الحزمة باستخدام:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 هذا كل شيء. لنبدأ.
@@ -177,8 +173,3 @@ ai_engine.free_resources()
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال الفاتورة النموذجية بنموذج مكتوب يدويًا، جرب نموذجًا أكبر، أو دمج هذا التدفق في خدمة ويب تعالج التحميلات مباشرة. الاحتمالات لا حصر لها، والنمط الأساسي—OCR الخام ➜ تصحيح AI—يبقى هو نفسه.
 
 برمجة سعيدة، ولتقرأ OCR دائمًا كما يقرأها الإنسان!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

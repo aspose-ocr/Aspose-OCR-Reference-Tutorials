@@ -24,10 +24,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Teljes útmutató a képek 
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR‑t C#‑ban – Teljes útmutató a képek szövegének kinyeréséhez
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t** egy tucat beolvasott nyugtán anélkül, hogy minden fájlhoz külön programot írnál? Nem vagy egyedül. Sok valós projektben a **képek szövegének kinyerése** gyorsan és megbízhatóan napi fájdalomforrás.  
@@ -192,8 +188,3 @@ Mindezek a kiterjesztések továbbra is ugyanarra a **c# OCR engine**‑re táma
 Most tanultad meg, hogyan **batch OCR**-t végezz C#‑ban az Aspose `OcrEngine`‑jével. A motor egyszeri létrehozásával, egy képfájl-lista előkészítésével és a `RecognizeBatch` egyszerű előnézet visszahívással történő meghívásával hatékonyan **extract text from images** nagy méretekben. Állítsd be a motor beállításait a magasabb pontosságért, adj hozzá hibakezelést, és már van egy termelés‑kész csővezeték a **batch text extraction**‑hez.
 
 Boldog kódolást, és legyen az OCR futtatásod gyors és hibamentes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

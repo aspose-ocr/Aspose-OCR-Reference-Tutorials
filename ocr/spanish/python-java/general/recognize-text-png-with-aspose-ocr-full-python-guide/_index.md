@@ -24,10 +24,6 @@ title: reconocer texto png con Aspose OCR – Guía completa de Python
 url: /es/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto png con Aspose OCR – Guía completa en Python
 
 ¿Alguna vez necesitaste **reconocer texto png** pero no estabas seguro de qué biblioteca leería correctamente letras cirílicas? No estás solo: muchos desarrolladores se topan con ese obstáculo al intentar extraer texto de archivos de imagen que contienen escrituras no latinas.  
@@ -52,7 +48,7 @@ No se requiere experiencia previa con Aspose, solo una instalación básica de P
 - Los paquetes `aspose-ocr` y `aspose-storage`, que puedes instalar con pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Consejo profesional:** Si usas un entorno virtual, actívalo primero; así mantienes tus dependencias ordenadas.
@@ -173,7 +169,7 @@ El procesamiento por lotes es un escenario real muy común cuando necesitas **ex
 
 ## Ilustración de imagen
 
-A continuación se muestra una pequeña captura de pantalla de la salida de la consola. El texto alternativo contiene la palabra clave principal, cumpliendo con el requisito SEO.
+A continuación se muestra una pequeña captura de pantalla de la salida de la consola.
 
 ![ejemplo de reconocer texto png](path/to/console_screenshot.png "Salida de consola después de ejecutar el script OCR – reconocer texto png")
 
@@ -200,8 +196,3 @@ A continuación se muestra una pequeña captura de pantalla de la salida de la c
 Ahora dispones de una solución sólida, de extremo a extremo, para **reconocer texto png** con Aspose OCR, detectar automáticamente **caracteres cirílicos** y **extraer texto de imagen** para procesamiento posterior. El script está listo para ejecutarse, es fácil de ampliar e incluye un paso rápido de verificación para asegurarte de que puedes **leer letras cirílicas** correctamente.
 
 ¿Qué sigue? Prueba a enviar la salida del OCR a una API de traducción, o combínala con un generador de PDF para crear documentos buscables. También puedes explorar otros módulos de Aspose—como `aspose.pdf`—para incrustar el texto extraído directamente en PDFs. Sigue experimentando y ¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /tr/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR lisansını nasıl ayarlayacağınız ve doğrulayacağınız
 
 ## Giriş
@@ -210,10 +206,3 @@ C: Evet, lisans dosyası konteyner imajına kopyalandığı veya bir hacim olara
 - [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/java/ocr-basics/)
 - [Aspose OCR Tam Java OCR Öğreticisi ile Metin Görüntüsü Tanıma](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

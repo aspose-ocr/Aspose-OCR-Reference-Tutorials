@@ -24,10 +24,6 @@ title: Hoe batch-OCR in C# uit te voeren – Complete gids voor het extraheren v
 url: /nl/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch‑OCR uit te voeren in C# – Complete gids voor het extraheren van tekst uit afbeeldingen
 
 Heb je je ooit afgevraagd **hoe je batch‑OCR** kunt uitvoeren op een tiental gescande pagina's zonder voor elk bestand een aparte aanroep te schrijven? Je bent niet de enige. In veel projecten—factuurautomatisering, archiefdigitalisering, of simpelweg gegevens uit screenshots halen—hebben ontwikkelaars een betrouwbare manier nodig om **tekst uit afbeeldingen** in massa **te extraheren**.
@@ -244,8 +240,3 @@ Al deze scenario's hergebruiken hetzelfde kernpatroon dat we net hebben behandel
 We hebben zojuist **hoe je batch‑OCR** in C# met Aspose.OCR gedemystificeerd. De tutorial liet zien hoe je **tekst uit afbeeldingen** kunt **extraheren**, specifiek **tekst uit PNG**‑bestanden kunt **herkennen**, en de **batch‑OCR‑verwerking** kunt afstemmen voor snelheid en betrouwbaarheid. Met de volledige code, uitleg over elke instelling en een reeks praktische tips, ben je klaar om dit in je eigen projecten te integreren—of je nu bonnetjes digitaliseert, oude handleidingen archiveert, of een doorzoekbare afbeeldingsrepository bouwt.
 
 Probeer het, pas het parallelisme aan, wissel de taal, en zie je tekst‑extractiepijplijn tot leven komen. Als je tegen problemen aanloopt of ideeën hebt voor verdere optimalisatie, laat dan gerust een reactie achter. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

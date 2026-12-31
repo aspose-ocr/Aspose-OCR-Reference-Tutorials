@@ -20,10 +20,6 @@ title: C#でロシア語テキストを抽出し、リソースパスを設定�
 url: /ja/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でロシア語テキストを抽出しリソースパスを設定 – Aspose OCR ガイド
 
 スキャンしたパスポートから **ロシア語テキストを抽出** したいけど、どこから手を付ければいいか分からないことはありませんか？本チュートリアルでは、Aspose OCR を使ってロシア語テキストを抽出する方法、リソースパスの設定方法、画像の正しい読み込み方を一歩ずつ解説します。実行可能なサンプルコードを通して、各行が何を意味するのかを理解し、よくある落とし穴を回避する実践的なコツも紹介します。曖昧な「ドキュメント参照」リンクは一切なく、すぐにコピー＆ペーストして動かせる自己完結型のソリューションです。
@@ -234,8 +230,3 @@ class Program
 ## conclusion
 
 本ガイドでは、Aspose OCR を用いてパスポート画像から **ロシア語テキストを抽出** する手順を、**リソースパスの設定** から **画像の読み込み**、そして **認識結果の取得** まで段階的に解説しました。コピー＆ペーストだけで数分で動作するコードと、よくある問題への対処法を提供していますので、すぐに実装に移せます。例をカスタマイズしたり、画像品質を変えて実験したり、より大規模な本人確認パイプラインに組み込んだりしてみてください。問題が発生したらチェックリストを再確認するか、コメントで質問してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

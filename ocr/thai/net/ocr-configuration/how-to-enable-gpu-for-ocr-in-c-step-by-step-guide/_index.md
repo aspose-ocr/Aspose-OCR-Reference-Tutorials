@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับ OCR ใ
 url: /th/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ OCR ใน C# – คู่มือเต็ม
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** เมื่อใช้ Aspose OCR หรือไม่? บางทีคุณอาจเจอปัญหาประสิทธิภาพเมื่อต้องประมวลผลใบเสร็จหลายร้อยใบ และ CPU ไม่สามารถตามได้ ข่าวดีคือการเปิดใช้งานการเร่งความเร็วด้วย GPU ทำได้ง่ายมาก และเมื่อเปิดแล้วคุณจะเห็นว่าเครื่อง OCR ทำงานผ่านภาพได้อย่างรวดเร็ว
@@ -199,8 +195,3 @@ ocrEngine.Image = ImageHelper.Resize(
 ---
 
 ![ภาพอธิบายการเปิดใช้งาน GPU](gpu-ocr-diagram.png "ภาพอธิบายการเปิดใช้งาน GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

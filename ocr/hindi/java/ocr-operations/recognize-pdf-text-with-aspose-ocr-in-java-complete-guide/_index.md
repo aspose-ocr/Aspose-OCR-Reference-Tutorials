@@ -23,10 +23,6 @@ title: जावा में Aspose OCR के साथ PDF टेक्स्
 url: /hi/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ Java में PDF टेक्स्ट को पहचानें – पूर्ण गाइड
 
 क्या आपको कभी **recognize pdf text** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपको गति और सटीकता दोनों देगी? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस प्रोसेसिंग, सर्चेबल आर्काइव्स, या डेटा माइनिंग—PDF से साफ़, सर्चेबल टेक्स्ट निकालना एक आवश्यक कौशल है।  
@@ -41,8 +37,6 @@ url: /hi/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 - वह IDE या टेक्स्ट एडिटर जिसमें आप सहज हों (IntelliJ, Eclipse, VS Code…)।  
 
 बस इतना ही। कोई भारी OCR इंजन नहीं, कोई नेटिव बाइनरी नहीं, सिर्फ शुद्ध Java।
-
-![Diagram of OCR process recognizing pdf text](https://example.com/ocr-flow.png "Diagram of OCR process recognizing pdf text")
 
 *छवि वैकल्पिक पाठ: एक आरेख जो दिखाता है कि Aspose OCR स्कैन किए गए पृष्ठों से pdf टेक्स्ट को कैसे पहचानता है।*
 
@@ -210,8 +204,3 @@ public class MultiCoreExample {
 अब आगे क्या? निकाले गए टेक्स्ट को सर्च इंडेक्स, नेचुरल‑लैंग्वेज‑प्रोसेसिंग पाइपलाइन, या एक साधारण कीवर्ड‑हाइलाइटर में फीड करें। आप विभिन्न भाषाओं के साथ प्रयोग कर सकते हैं, DPI सेटिंग्स को ट्यून कर सकते हैं, या कोड को Spring Boot माइक्रोसर्विस में इंटीग्रेट करके ऑन‑डिमांड OCR बना सकते हैं।
 
 यदि आपको कोई समस्या आती है—शायद बड़े PDFs पर मेमोरी इश्यू या कोई भाषा पहचान नहीं हो रही हो—तो नीचे कमेंट करें। खुशहाल कोडिंग, और उन जिद्दी स्कैन किए गए PDFs को सर्चेबल सोने में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

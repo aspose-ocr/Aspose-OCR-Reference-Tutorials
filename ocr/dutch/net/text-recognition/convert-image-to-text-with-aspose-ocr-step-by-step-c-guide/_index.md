@@ -24,10 +24,6 @@ title: Afbeelding omzetten naar tekst met Aspose OCR – Stapsgewijze C#‑gids
 url: /nl/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar Tekst Converteren met Aspose OCR – Stapsgewijze C#‑gids
 
 Heb je ooit **een afbeelding naar tekst moeten converteren** maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen vast wanneer de afbeelding niet‑Latijnse tekens bevat, zoals Cyrillisch. In deze tutorial lopen we een complete, kant‑klaar werkende oplossing door die laat zien hoe je een taalmodule registreert, een afbeelding laadt voor OCR, en uiteindelijk tekst uit de afbeelding haalt met Aspose OCR voor .NET.
@@ -239,11 +235,4 @@ Klaar voor de volgende stap? Experimenteer met multi‑page PDF‑conversie, int
 
 ---
 
-![convert image to text example](image-placeholder.png "convert image to text")
-
 *Happy coding! Als je ergens vastloopt, laat dan een reactie achter en we lossen het samen op.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

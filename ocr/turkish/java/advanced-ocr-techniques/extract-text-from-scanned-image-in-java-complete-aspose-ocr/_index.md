@@ -46,10 +46,9 @@ schemas:
   - answer: You could, but remember other services may need CPU cycles. A good rule
       of thumb is “total cores – 1” for dedicated OCR workers.
     question: My server has 8 cores—should I set `setMaxThreads(8)`?
-  - answer: 'Check that the image isn’t completely white, that you set the correct
+  - answer: Check that the image isn’t completely white, that you set the correct
       language, and that the resolution is at least 200 DPI. Low‑quality scans often
       need pre‑processing (deskew, contrast boost) before feeding them to Aspose OCR.
-      --- ## Wrap‑Up We’ve just **extracted text from scanned image** files u'
     question: What if the OCR result is empty?
   type: FAQPage
 tags:
@@ -60,10 +59,6 @@ tags:
 title: Java'da Taralı Görüntüden Metin Çıkarma – Tam Aspose OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tarama Görüntüsünden Metin Çıkarma – Tam Aspose OCR Kılavuzu
 
@@ -257,8 +252,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.OCR for Java ile tiff nasıl tanınır](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR Detect Areas Mode ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara OCR PDF di C# – Mengonversi PDF yang Dipindai
 url: /id/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di C# – Mengonversi PDF yang Dipindai
 
 Pernah membutuhkan **cara OCR PDF** tetapi terhambat oleh file hasil pemindaian yang tidak mau bekerja? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan laporan bersejarah—Anda berakhir dengan tumpukan gambar yang tersembunyi di dalam PDF, dan satu‑satunya cara agar dapat dicari adalah menjalankan OCR pada mereka.  
@@ -202,10 +198,3 @@ Anda kini memiliki solusi lengkap end‑to‑end untuk **cara OCR PDF** di C#. D
 Langkah selanjutnya? Coba rangkai alur kerja ini dengan sistem manajemen dokumen, atau bereksperimen dengan bahasa lain (`engine.Language = OcrLanguage.French;`). Anda juga dapat menjelajahi pemrosesan batch banyak file dalam sebuah folder—cukup lakukan perulangan langkah-langkah dengan instance `engine` baru setiap kali.  
 
 Selamat coding, semoga PDF Anda selalu dapat dicari! 
-
-![Contoh Cara OCR PDF menampilkan file input dan output](https://example.com/ocr-pdf-demo.png "cara OCR PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

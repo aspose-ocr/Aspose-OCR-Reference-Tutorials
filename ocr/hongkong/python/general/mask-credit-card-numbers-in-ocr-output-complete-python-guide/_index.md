@@ -21,10 +21,6 @@ title: 在 OCR 輸出中遮蔽信用卡號碼 – 完整 Python 指南
 url: /zh-hant/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 遮蔽信用卡號碼 – 完整 Python 指南
 
 是否曾需要在直接來自 OCR 引擎的文字中**遮蔽信用卡號碼**？你並非唯一遇到此情況的人。在受規管的行業中，暴露完整的 PAN（Primary Account Number）可能會讓你在 PCI 合規審核員面前陷入麻煩。好消息是？只需幾行 Python 以及 AsposeAI 的後處理掛鉤，即可自動隱藏中間八位數，確保安全。
@@ -39,7 +35,7 @@ url: /zh-hant/python/general/mask-credit-card-numbers-in-ocr-output-complete-pyt
 - 如何擴充模式以支援多種卡片格式或國際卡號。
 - 預期的輸出以及如何驗證遮蔽是否成功。
 
-> **先決條件** – 你應該具備可運作的 Python 3 環境，已安裝 Aspose.AI for OCR 套件 (`pip install aspose-ocr`)，以及包含信用卡號碼的範例影像（例如 `receipt.png`）。不需要其他外部服務。
+> **先決條件** – 你應該具備可運作的 Python 3 環境，已安裝 Aspose.AI for OCR 套件 (`pip install aspose-ocr-python-net`)，以及包含信用卡號碼的範例影像（例如 `receipt.png`）。不需要其他外部服務。
 
 ---
 
@@ -240,10 +236,3 @@ Date: 2026-04-26
 準備好下一步了嗎？可將此遮蔽與 **資料庫插入** 程式結合，只儲存最後四位作為參考，或整合 **批次處理器**，於夜間掃描整個收據資料夾。你亦可探索其他 **OCR 後處理** 任務，如地址標準化或語言偵測——皆遵循我們此處使用的相同模式。
 
 對於邊緣案例、效能，或如何將程式碼套用至其他 OCR 函式庫有任何疑問嗎？在下方留言，我們一起討論。祝程式開發愉快，保持安全！
-
-![說明在 OCR 流程中遮蔽信用卡號碼運作方式的圖示](https://example.com/images/ocr-mask-flow.png "OCR 後處理遮蔽流程圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

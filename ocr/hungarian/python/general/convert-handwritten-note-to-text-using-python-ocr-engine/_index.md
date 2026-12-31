@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Konvertálja a kézírásos jegyzetet gyorsan szöveggé Python segítségével.
   Tanulja meg, hogyan lehet szöveget kinyerni a képből OCR-rel, és néhány lépésben
   engedélyezni a kézírás felismerését.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -51,8 +51,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Kézírásos jegyzet konvertálása szöveggé Python OCR motor segítségével
 url: /hu/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kézírásos jegyzet szöveggé konvertálása Python OCR motorral
 
@@ -259,8 +254,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑Lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

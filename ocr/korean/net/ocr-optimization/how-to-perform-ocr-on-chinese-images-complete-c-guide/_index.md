@@ -22,10 +22,6 @@ title: 중국어 이미지에서 OCR 수행 방법 – 완전 C# 가이드
 url: /ko/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 중국 이미지에 대한 OCR 수행 방법 – 완전한 C# 가이드  
 
 중국어 문자가 포함된 사진에서 **OCR을 수행하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 영수증 스캔, 교과서 디지털화, 다국어 검색 엔진 구축 등 많은 앱에서 이미지에서 깨끗한 텍스트를 추출하는 것은 성공 여부를 가르는 핵심 기능입니다.  
@@ -259,8 +255,3 @@ Contains only Simplified Chinese? True
 ## 결론  
 
 시작부터 끝까지 **중국 이미지에 대한 OCR 수행 방법**을 다루었으며, **중국어 텍스트 추출**, **결과를 ePub으로 변환**, 그리고 몇 가지 실용적인 팁을 적용하는 과정을 보여드렸습니다.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

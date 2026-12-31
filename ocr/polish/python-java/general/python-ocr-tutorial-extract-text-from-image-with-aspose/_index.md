@@ -23,10 +23,6 @@ title: Poradnik OCR w Pythonie – wyodrębnianie tekstu z obrazu przy użyciu A
 url: /pl/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek OCR w Pythonie – Wyodrębnianie tekstu z obrazu przy użyciu Aspose
 
 Zastanawiałeś się kiedyś, jak wyciągnąć tekst z rozmazanego paragonu lub zeskanowanego formularza bez spędzania godzin na pisaniu własnych wyrażeń regularnych? Nie jesteś sam. W tym **python ocr tutorial** przeprowadzimy Cię przez ładowanie obrazu do OCR, wykonywanie OCR w Pythonie oraz ostateczne rozpoznawanie tekstu z plików paragonów przy użyciu biblioteki Aspose OCR.  
@@ -36,7 +32,7 @@ Po zakończeniu tego przewodnika będziesz mieć gotowy do uruchomienia skrypt, 
 ## Czego będziesz potrzebować
 
 - Python 3.8 lub nowszy (kod używa podpowiedzi typów, więc najlepszy jest aktualny interpreter)
-- pakiet `asposeocrjava` zainstalowany przez `pip install aspose-ocr`
+- pakiet `asposeocrjava` zainstalowany przez `pip install aspose-ocr-python-java`
 - Przykładowy obraz — na przykład `receipt_noisy.jpg` zawierający typowy paragon sklepu
 - (Opcjonalnie) Wirtualne środowisko, aby utrzymać zależności w porządku
 
@@ -48,7 +44,7 @@ Na początek upewnij się, że pakiet Aspose OCR jest dostępny. Następnie zaim
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ Poniżej znajduje się kompletny skrypt, który łączy wszystkie elementy. Skop
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Uruchomienie skryptu powinno wyświetlić zawartość paragonu w konsoli oraz utworzyć plik `receipt_output.txt` z tymi samymi danymi.
 
-![Samouczek OCR w Pythonie – przykładowy wynik paragonu](https://example.com/receipt_output.png "przykład samouczka OCR w Pythonie")
-
 *Image alt text:* **samouczek OCR w Pythonie – przykładowy wynik paragonu**
 
 ## Podsumowanie i dalsze kroki
@@ -223,8 +217,3 @@ Co dalej? Rozważ połączenie filtrów Aspose Imaging w celu poprawy skanów o 
 Masz pytania dotyczące obsługi wielostronicowych PDF‑ów lub skryptów niełacińskich? Zostaw komentarz — chętnie pomogę!
 
 **Gotowy, aby podnieść poziom automatyzacji dokumentów?** Pobierz kod, eksperymentuj z różnymi obrazami i pozwól silnikowi OCR wykonać ciężką pracę. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

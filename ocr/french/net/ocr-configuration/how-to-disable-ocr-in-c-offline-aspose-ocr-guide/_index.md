@@ -25,10 +25,6 @@ title: Comment désactiver l’OCR en C# – Guide hors ligne d’Aspose OCR
 url: /fr/net/ocr-configuration/how-to-disable-ocr-in-c-offline-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment désactiver l'OCR en C# – Guide hors ligne Aspose OCR
 
 Vous vous êtes déjà demandé **comment désactiver l'OCR** lorsque vous avez besoin d'une solution réellement hors ligne ? Peut‑être que vous créez une application de bureau sécurisée qui ne peut pas dépendre d'une connexion réseau, ou que vous voulez simplement éviter les téléchargements inattendus. Quoi qu'il en soit, la bonne nouvelle est qu'Aspose OCR vous permet de désactiver la récupération automatique des ressources, de la pointer vers un dossier local, et de tout garder sur site. Dans ce tutoriel, vous verrez également comment **extraire du texte d'une image** et correctement **charger l'image pour l'OCR** sans aucun problème.
@@ -163,8 +159,3 @@ Vous savez maintenant **comment désactiver l'OCR** dans Aspose OCR pour C# et l
 Prêt pour l'étape suivante ? Essayez de traiter un dossier complet de PDF numérisés, expérimentez avec différents packs de langues, ou intégrez le résultat OCR dans une base de données consultable. La configuration hors ligne que vous avez créée aujourd'hui constitue une base solide pour tout flux de travail de traitement de documents sur site.
 
 Bon codage, et n'hésitez pas à laisser un commentaire si vous rencontrez des problèmes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

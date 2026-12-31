@@ -20,10 +20,6 @@ title: C# OCR 教學：從 JPG 圖片提取文字
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 將圖片轉換為可編輯文字
 
 是否曾需要 **c# OCR tutorial** 來快速做概念驗證，但不知從何開始？你並非唯一遇到這種情況的人。無論你是在打造收據掃描器、文件歸檔系統，或只是玩弄影像轉文字的功能，能夠 *extract text from image* 檔案是每位 .NET 開發者的實用技能。
@@ -171,8 +167,3 @@ public class OcrController : ControllerBase
 - 將 OCR 輸出結合 **Natural Language Processing**，自動為文件加標籤或填入資料庫。
 
 對特定情境有疑問，或想分享你如何調整流程？在下方留言——我們很樂意協助你在 *c# OCR tutorial* 的旅程中獲得最大效益！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

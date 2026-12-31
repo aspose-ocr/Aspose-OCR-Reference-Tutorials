@@ -51,10 +51,6 @@ title: 使用 Aspose OCR 在圖像上執行 OCR – 印地語指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在圖像上執行 OCR – 印地語指南
 
 有沒有曾經需要**在圖像上執行 OCR**，卻不知道如何取得印地語字元？你並不孤單——許多開發者在首次嘗試讀取非拉丁文字時都會碰到這個問題。好消息是 Aspose OCR 讓這個過程相當簡單，而且甚至可以完全離線執行。
@@ -260,8 +256,3 @@ Recognized text:
 - [使用 Aspose.OCR 於 C# 進行圖像文字擷取與語言選擇](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 進行多語言圖像文字辨識](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [從圖像擷取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

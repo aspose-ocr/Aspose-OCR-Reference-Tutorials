@@ -22,10 +22,6 @@ title: 如何在 Java 中使用 OCR – 從多頁 PDF 提取文字
 url: /zh-hant/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 從多頁 PDF 中提取文字
 
 **如何在 Java 專案中使用 OCR**？如果你曾需要從 PDF 檔案中提取文字，而不依賴 PDF 內部的文字層，這裡就是你的答案。此教學將帶你完成一個完整、可執行的解決方案，**從 PDF 識別文字**、將 PDF 轉換為文字，甚至只需一次呼叫即可處理**OCR 多頁 PDF**。
@@ -44,8 +40,6 @@ url: /zh-hant/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi
 * 一個有效的 **Aspose OCR 授權檔**（`Aspose.OCR.Java.lic`）。若未提供授權，函式庫會以評估模式執行，雖適合快速測試，但會加上浮水印。
 
 就這樣 — 不需要額外的 OCR 引擎、也不需要本機二進位檔，只要一個 JAR 與授權檔即可。
-
-![how to use ocr example](https://example.com/ocr-demo.png "在 Java 中使用 OCR – 流程的視覺概覽")
 
 *Image alt text: 在 Java 中使用 OCR – 載入、辨識與輸出文字的視覺概覽.*
 
@@ -192,8 +186,3 @@ System.out.println(json);
 如果遇到任何問題，Aspose 論壇是求助的好去處，且 API 參考文件提供了此處所有方法的完整說明。
 
 祝開發順利，盡情將那些頑固的掃描檔轉換為可搜尋的文字！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: 使用 Aspose OCR 識別文字圖像 – 完整 C# 指南
 url: /zh-hant/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 識別文字圖像 – 完整 C# 指南
 
 有沒有曾經需要 **recognize text image**，但結果模糊或極度緩慢？你並不是唯一遇到這種情況的人。無論是掃描高解析度的發票，還是從掃描的合約中提取資料，取得乾淨且可靠的輸出都至關重要。在本教學中，我們將逐步示範一個完整、可直接執行的範例，從高解析度檔案 **recognize text image**，**extract text image**，甚至 **set OCR language** 以獲得最佳準確度——同時利用 GPU 加速。
@@ -280,8 +276,3 @@ Amount Due: $2,340.00
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

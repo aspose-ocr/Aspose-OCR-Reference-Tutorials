@@ -25,10 +25,6 @@ title: Preelaborazione OCR di immagini in C# – Migliora l'accuratezza con Aspo
 url: /it/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Boost Accuracy with Aspose OCR
 
 Ti sei mai chiesto come **preprocessare l'OCR delle immagini** in modo che il motore legga davvero ciò che è sulla pagina? Non sei solo: la maggior parte degli sviluppatori si blocca quando una scansione rumorosa e inclinata rifiuta di collaborare. La buona notizia è che alcuni passaggi intelligenti di pre‑elaborazione possono trasformare un’immagine caotica in testo pulito e leggibile.
@@ -263,8 +259,3 @@ A: Yes—simply set `ocrEngine.Settings.Language = OcrLanguage.Spanish;` (or any
 
 **Q: How do I handle multi‑page PDFs?**  
 A: Convert each page to an image (Aspose.PDF can do that) and feed them one‑by‑one to the same `OcrEngine` instance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

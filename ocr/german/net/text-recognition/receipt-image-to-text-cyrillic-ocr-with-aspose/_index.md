@@ -25,10 +25,6 @@ title: Belegbild zu Text – Kyrillische OCR mit Aspose
 url: /de/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belegbild zu Text – Kyrillisches OCR mit Aspose
 
 Haben Sie schon einmal versucht, ein **Belegbild zu Text** zu konvertieren, aber alle Zeichen sind kyrillisch? Sie sind nicht der Einzige, der darüber rätselt. In vielen Einzelhandels‑ oder Buchhaltungs‑Apps erscheinen Quittungen in russischer, bulgarischer oder serbischer Schrift, und Sie möchten dennoch einen sauberen, durchsuchbaren String erhalten.  
@@ -218,8 +214,3 @@ Führen Sie das Programm (`dotnet run` aus dem Projektordner) aus und Sie erhalt
 Sie haben nun eine solide End‑zu‑End‑Lösung, um ein **Belegbild zu Text** zu konvertieren – speziell für kyrillische Schriften – mithilfe von Aspose OCR. Wir haben gezeigt, wie man **OCR‑Engine erstellt**, **Bild für OCR lädt**, **kyrillischen Text extrahiert** und **kyrillische Zeichen** in nur wenigen Zeilen C# erkennt.  
 
 Nächste Schritte? Versuchen Sie, einen Ordner mit Quittungen zu verarbeiten, experimentieren Sie mit dem `ImagePreprocessor`, um die Genauigkeit zu steigern, oder kombinieren Sie die OCR‑Ausgabe mit einer Datenbank für automatisierte Buchhaltung. Wenn Sie andere Alphabete verarbeiten müssen, tauschen Sie `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

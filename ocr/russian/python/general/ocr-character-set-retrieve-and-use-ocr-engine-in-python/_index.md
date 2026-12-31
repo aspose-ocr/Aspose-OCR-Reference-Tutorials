@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Руководство по набору символов OCR: узнайте, как использовать OCR‑движок
   для вывода поддерживаемых символов латинского и кириллического алфавитов с полными
   примерами на Python.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Набор символов OCR – Получение и использование OCR‑движка в Python
 url: /ru/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Набор символов OCR – Получение и использование OCR Engine в Python
 
@@ -241,18 +237,12 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

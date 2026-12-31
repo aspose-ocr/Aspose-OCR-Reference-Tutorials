@@ -24,10 +24,6 @@ title: Kereshető PDF készítése beolvasott fájlokból – Java útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása beolvasott fájlokból – Java útmutató
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy csomó beolvasott képből, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor a dokumentumfolyamatuk szövegkeresést igényel. A jó hír? Néhány Java sorral és az Aspose OCR-rel egy egyszerű beolvasott PDF-et teljesen kereshető dokumentummá alakíthatsz néhány másodperc alatt.
@@ -191,8 +187,3 @@ Azzal kezdtük, hogy egy egyszerű beolvasott dokumentumot olyan formába hoztun
 * **Kombináld szövegelemzéssel** – az kinyert szöveget tápláld NLP csővezetékekbe automatikus osztályozás vagy adatvédelmi maszkolás céljából.
 
 Nyugodtan kísérletezz különböző nyelvekkel, finomítsd a GPU beállításokat, vagy illeszd be a kódot a meglévő dokumentumcsővezetékedbe. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább – jó OCR‑olást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

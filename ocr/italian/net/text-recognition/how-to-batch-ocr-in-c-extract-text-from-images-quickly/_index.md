@@ -23,10 +23,6 @@ title: Come eseguire OCR in batch con C# – Estrarre rapidamente testo dalle im
 url: /it/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR batch in C# – Guida completa passo‑passo
 
 Ti sei mai chiesto **come eseguire OCR batch** su un’intera cartella di immagini senza scrivere un programma separato per ogni file? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando devono estrarre testo da decine—o addirittura migliaia—di pagine scansionate, ricevute o screenshot. La buona notizia? Con Aspose.OCR puoi automatizzare l’intero flusso, **estrarre testo dalle immagini** e **convertire immagini in txt** con poche righe di codice.
@@ -221,8 +217,3 @@ Se sei curioso del post‑processing, dai un’occhiata ai tutorial “Parsing O
 ---
 
 **Buon coding!** Sentiti libero di regolare il parallelismo, aggiungere altri passaggi di preprocessing o racchiudere il tutto in un servizio Windows per monitoraggio continuo. Il cielo è il limite quando combini le capacità batch di Aspose.OCR con un po’ di ingegnosità .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

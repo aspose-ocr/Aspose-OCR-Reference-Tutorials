@@ -23,10 +23,6 @@ title: Konvertera bild till JSON – C# OCR-handledning för kvitton
 url: /sv/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bild till JSON – C# OCR‑handledning för kvitton
 
 Har du någonsin behövt **convert image to JSON** men varit osäker på var du ska börja? I den här guiden går vi igenom en komplett, end‑to‑end C# OCR‑handledning som tar ett foto av ett kvitto, känner igen texten och levererar en prydlig JSON‑payload.  
@@ -184,8 +180,6 @@ Om du får ett fel som *401 Unauthorized*, dubbelkolla att din API‑nyckel är 
 
 ## Visuell översikt
 
-![Diagram som visar flödet från bildfil → OCR‑klient → JSON‑svar → anpassad parsning → slutligt JSON‑output](https://example.com/ocr-flow-diagram.png "konvertera bild till json")
-
 *Alt‑text:* *konvertera bild till json‑flödesdiagram som illustrerar stegen som täcks i den här handledningen.*
 
 ## Sammanfattning
@@ -207,8 +201,3 @@ De viktigaste slutsatserna är:
 Känn dig fri att experimentera med olika bildformat (PNG, TIFF) eller prova **process receipt with OCR**‑flödet på mobilfångade foton. Himlen är gränsen när du har ett pålitligt sätt att **convert image to JSON**.
 
 Har du frågor eller stött på problem? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

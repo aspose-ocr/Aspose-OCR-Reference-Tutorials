@@ -24,10 +24,6 @@ title: pipeline pra‑pemrosesan OCR – Cara Mengenali Teks dari Gambar dalam C
 url: /id/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Panduan Lengkap C#
 
 Pernah kesulitan **mengenali teks dari gambar** yang miring, berisik, atau sulit dibaca? Anda tidak sendirian. Dalam banyak proyek dunia nyata, foto mentah yang Anda dapatkan dari pemindai atau kamera ponsel membutuhkan sedikit perawatan sebelum mesin OCR dapat bekerja.  
@@ -221,8 +217,3 @@ Selamat coding, semoga hasil OCR Anda selalu akurat! 🚀
 ---
 
 ![Diagram pipeline ocr preprocessing yang menunjukkan langkah-langkah: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "diagram pipeline ocr preprocessing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

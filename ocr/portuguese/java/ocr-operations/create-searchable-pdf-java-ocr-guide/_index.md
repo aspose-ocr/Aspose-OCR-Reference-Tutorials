@@ -24,10 +24,6 @@ title: Criar PDF pesquisável – Guia de OCR Java
 url: /pt/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável – Guia Java OCR
 
 Já precisou **create searchable PDF** a partir de uma pilha de livros escaneados e ficou travado no primeiro obstáculo? Você não está sozinho. A maioria dos desenvolvedores bate na mesma parede quando seus PDFs parecem imagens estáticas e não podem ser indexados por ferramentas de busca. A boa notícia? Com algumas linhas de Java e um motor OCR que pode usar sua GPU, você transforma esses PDFs apenas de imagem em documentos totalmente pesquisáveis em um instante.
@@ -240,10 +236,3 @@ A partir daqui você pode explorar:
 Experimente, ajuste as configurações ao seu hardware e deixe os PDFs pesquisáveis fazerem o trabalho pesado por você. Feliz codificação!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Exemplo de Create searchable PDF"){: alt="diagrama de fluxo de pdf pesquisável"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

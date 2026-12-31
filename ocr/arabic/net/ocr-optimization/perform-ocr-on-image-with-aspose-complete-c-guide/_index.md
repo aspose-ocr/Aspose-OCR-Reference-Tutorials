@@ -61,10 +61,6 @@ title: إجراء OCR على الصورة باستخدام Aspose – دليل C
 url: /ar/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على الصورة باستخدام Aspose – دليل C# كامل
 
 هل احتجت يومًا إلى **perform OCR on image** للملفات لكن النتائج كانت غير واضحة، أو فقدت أحرفًا، أو كانت خاطئة تمامًا؟ لست وحدك—مسح الإيصالات، الفواتير، أو الملاحظات المكتوبة بخط اليد غالبًا ما يتحول إلى لعبة تخمين. في هذا الدليل سنستعرض طريقة عملية لـ **load image for OCR**، تنظيفها، وأخيرًا **extract text from receipt** مع تحسين ملحوظ في **improve OCR accuracy**.
@@ -280,8 +276,3 @@ namespace ReceiptOcrDemo
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخدام AspOCR: فلاتر ما قبل معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

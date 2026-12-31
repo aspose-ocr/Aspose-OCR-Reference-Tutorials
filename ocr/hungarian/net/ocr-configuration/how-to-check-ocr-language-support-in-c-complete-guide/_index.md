@@ -86,10 +86,6 @@ title: Ellenőrizze az OCR nyelvtámogatást C#‑ban – Lépésről‑lépésr
 url: /hu/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR nyelvtámogatás ellenőrzése C#‑ban – Teljes útmutató
 
 Sok valós projektben az OCR motor a háttérben dolgozik, a beolvasott képeket kereshető szöveggé alakítja. Mielőtt kiadnád a megoldást, szükséged van egy megbízható módra, hogy **ellenőrizd az OCR nyelvi** modulokat, így a funkció soha nem hibázik futásidőben. Ez az útmutató lépésről lépésre bemutatja, hogyan ellenőrizhető az OCR nyelvtámogatás C#‑ban az Aspose.OCR segítségével, miért fontos az ellenőrzés, és hogyan reagálj, ha egy szükséges nyelvi csomag hiányzik.
@@ -270,9 +266,9 @@ Boldog kódolást, és legyen az OCR‑od mindig a megfelelő karaktereket olvas
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR 24.10 for .NET  
+**Szerző:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example
@@ -337,10 +333,3 @@ Press any key to exit...
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Licenc alkalmazása Aspose OCR‑ban lépésről lépésre C útmutató](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [GPU engedélyezése Aspose OCR‑ban lépésről lépésre útmutató](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

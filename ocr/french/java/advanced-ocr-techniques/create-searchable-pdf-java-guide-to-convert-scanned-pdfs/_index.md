@@ -74,10 +74,6 @@ title: Créer un PDF consultable – guide Java pour convertir les PDF numéris�
 url: /fr/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable – Guide Java pour convertir les PDF numérisés
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une pile de documents numérisés ? C’est un problème fréquent — vos PDF ont l’air correct, mais vous ne pouvez pas utiliser *Ctrl + F* pour rien trouver. Bonne nouvelle ? En quelques lignes de Java et Aspose OCR, vous pouvez transformer ces PDF uniquement image en fichiers entièrement consultables, **convertir un PDF numérisé** en texte, et même réduire le résultat en **compressant les images du PDF**.  
@@ -113,8 +109,6 @@ Aspose OCR prend en charge **plus de 50 langues**, peut traiter **jusqu’à
 - Un IDE ou éditeur de texte avec lequel vous êtes à l’aise (IntelliJ, VS Code, Eclipse…)  
 
 Pas de frameworks lourds, pas de services externes—juste du Java pur et un seul JAR tiers.
-
-![exemple de pdf consultable](placeholder-image.png "Illustration d'un PDF consultable créé à partir d'un document numérisé")
 
 [exemple de pdf consultable](placeholder-image.png "Illustration d'un PDF consultable créé à partir d'un document numérisé")
 
@@ -289,11 +283,3 @@ Résoudre ces problèmes garantit que votre pipeline **créer un PDF consultable
 - [Extraire et reconnaître le texte PDF avec l’API Java Aspose.OCR](/ocr/java/ocr-operations/)
 - [Compresser les images PDF avec Java – Guide complet OCR par lot vers PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Créer un moteur OCR Java – Reconnaître du texte à partir de grandes images](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

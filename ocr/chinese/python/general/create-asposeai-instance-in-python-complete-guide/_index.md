@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 在 Python 中快速创建 AsposeAI 实例，涵盖默认模型配置和自定义日志回调，以获得更好的洞察。
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -45,10 +45,6 @@ tags:
 title: 在 Python 中创建 AsposeAI 实例 – 完整指南
 url: /zh/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中创建 AsposeAI 实例 – 完整指南
 
@@ -217,7 +213,6 @@ if __name__ == "__main__":
 
 *祝编码愉快！如果在 **create AsposeAI instance** 时遇到任何问题，欢迎在下方留言，我会尽力帮助。*
 
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，进一步扩展了本篇演示的技术。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并在项目中探索不同实现方式。
@@ -225,8 +220,3 @@ if __name__ == "__main__":
 - [如何提取 OCR – OCR 配置](/ocr/english/net/ocr-configuration/)
 - [使用 Aspose.OCR 的 C# 图像文字提取并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [在文件夹上使用 OCR 操作提取图像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

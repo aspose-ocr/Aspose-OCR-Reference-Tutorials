@@ -23,10 +23,6 @@ title: rozpoznawanie tekstu z obrazu w C# – Kompletny przewodnik po OCR i JSON
 url: /pl/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Pełny samouczek OCR w C#
 
 Kiedykolwiek potrzebowałeś rozpoznać tekst z obrazu, ale nie wiedziałeś, której biblioteki użyć? Nie jesteś sam. W wielu rzeczywistych aplikacjach — monitorach wydatków, skanerach paragonów czy archiwizatorach dokumentów — wyodrębnienie tekstu w sposób niezawodny jest pierwszą przeszkodą.  
@@ -291,8 +287,3 @@ Co dalej? Spróbuj podać JSON do front‑endu, który rysuje prostokąty, lub p
 Masz więcej pytań o OCR, Aspose lub obsługę JSON? Zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
 ![Przykład obrazu paragonu dla rozpoznawania tekstu z obrazu](receipt.jpg "Przykład obrazu paragonu dla rozpoznawania tekstu z obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

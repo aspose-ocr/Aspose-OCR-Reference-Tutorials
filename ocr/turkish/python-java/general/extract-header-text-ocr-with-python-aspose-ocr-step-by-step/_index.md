@@ -23,10 +23,6 @@ title: Python Aspose OCR ile Başlık Metnini Çıkarma – Adım Adım Rehber
 url: /tr/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başlık Metnini OCR ile Çıkarma – Tam Python Aspose OCR Öğreticisi
 
 Hiç taranmış bir faturadan **başlık metnini OCR** ile çıkarmak istediniz ama tüm sayfayı işlemek istemediniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok işlem hattında başlık, fatura numarası, tarih, satıcı adı gibi en kritik bilgileri içerir—bu bölümü hızlıca çıkarmak, sonraki işleri büyük ölçüde azaltabilir.
@@ -59,7 +55,7 @@ Bu bölümü tamamladığınızda, faturalar, makbuzlar veya öngörülebilir bi
 İlk olarak, kütüphaneyi ortamınıza ekleyin. Resmi paket `aspose-ocr`. Bunu bir kez çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Sanal ortam (virtual environment) kullanıyorsanız (şiddetle tavsiye edilir), kurulumdan önce onu etkinleştirin. Böylece paket diğer projelerle çakışmaz.
@@ -241,8 +237,3 @@ Artık **Python Aspose OCR** kullanarak **başlık metnini OCR** ile çıkarmak 
 Sonraki adım olarak, alt bilgi veya satır‑kalemleri gibi diğer bölgeler için **belirli alan metni çıkarma** işlemini keşfedebilir ya da bu yaklaşımı bir PDF‑to‑image dönüştürücüyle birleştirerek tam‑belge otomasyon hatları oluşturabilirsiniz. Olasılıklar sınırsız—sadece ROI koordinatlarınızı doğru tutun ve görüntülerinizin yüksek çözünürlükte olduğundan emin olun.
 
 Zor bir düzen mi var? Yorumlarda paylaşın, ROI’yi birlikte ayarlayalım. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

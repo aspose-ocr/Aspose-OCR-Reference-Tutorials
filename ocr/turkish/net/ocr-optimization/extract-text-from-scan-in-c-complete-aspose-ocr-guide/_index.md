@@ -20,10 +20,6 @@ title: C#'ta Tarama'dan Metin Çıkarma – Tam Aspose OCR Rehberi
 url: /tr/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taramadan Metin Çıkarma – Tam Aspose OCR Kılavuzu
 
 Hiç **extract text from scan** dosyalarından metin çıkarmak zorunda kaldınız mı ama hep bozuk çıktı mı alıyorsunuz? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde—fatura dijitalleştirme ya da eski belgelerin arşivlenmesi gibi—tarama görüntüsünden temiz metin elde etmek ilk engeldir. İyi haber? Birkaç C# satırı ve Aspose OCR ile gürültülü bir JPEG'i okunabilir karakterlere dönüştürebilirsiniz ve biraz ön işleme “meh” ile “wow” arasındaki farkı yaratır.
@@ -190,8 +186,3 @@ Bu yapı taşlarıyla OCR'ı fatura işleyicilere, belge arşivleyicilere veya k
 - OCR çıktısını Doğal Dil İşleme (NLP) ile birleştirerek ana alanları otomatik olarak çıkarın.
 
 Herhangi bir sorunla karşılaşırsanız ya da akıllı bir ayar keşfederseniz yorum bırakın. İyi kodlamalar, ve taramalarınız her zaman kristal‑net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

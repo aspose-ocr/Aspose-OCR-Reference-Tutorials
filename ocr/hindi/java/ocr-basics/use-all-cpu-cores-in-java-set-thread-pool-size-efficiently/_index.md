@@ -59,10 +59,6 @@ title: Java में सभी CPU कोर का उपयोग करे�
 url: /hi/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में सभी CPU कोर का उपयोग – थ्रेड पूल कॉन्फ़िगरेशन का पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **सभी CPU कोर** को Java एप्लिकेशन में बिना अधिक जटिलता के कैसे उपयोग किया जाए? आप अकेले नहीं हैं। जब आप एक बैकग्राउंड वर्कर या डेटा‑प्रोसेसिंग पाइपलाइन शुरू करते हैं, तो डिफ़ॉल्ट थ्रेड काउंट अक्सर बहुत सारी प्रोसेसिंग शक्ति को निष्क्रिय छोड़ देता है।  
@@ -260,8 +256,3 @@ Fork/Join पूल भी डिफ़ॉल्ट रूप से `availableP
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

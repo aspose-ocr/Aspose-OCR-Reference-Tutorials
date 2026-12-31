@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Naučte se, jak provádět OCR v Pythonu a rozpoznávat text z obrazových
   souborů. Tento průvodce ukazuje, jak rychle extrahovat text z PNG a převést obrázek
   na text.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Jak provést OCR v Pythonu – Kompletní krok za krokem tutoriál
 url: /cs/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v Pythonu – Kompletní krok‑za‑krokem tutoriál  
 
 Už jste se někdy zamysleli **jak provést OCR** na obrázku, který jste právě pořízili telefonem? Nejste sami — vývojáři po celém světě potřebují spolehlivý způsob, jak rozpoznat text z obrazových souborů, aniž by se museli potýkat se složitými nativními knihovnami.  
@@ -44,8 +40,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který ukazuje **jak prové
 **Požadavky** – potřebujete Python 3.8+ a balíček `ocr` (instalovatelný pomocí `pip install ocr`). Žádné další externí nástroje nejsou vyžadovány.
 
 ---  
-
-![příklad provedení OCR](https://example.com/ocr-demo.png "jak provést OCR v Pythonu – zobrazený rozpoznaný text")  
 
 *Alternativní text obrázku: jak provést OCR v Pythonu – ukázkový výstup*  
 
@@ -178,8 +172,3 @@ Každý z těchto kroků staví na základní myšlence **převést obrázek na 
 Probrali jsme vše, co potřebujete vědět k **jak provést OCR** v Pythonu: aktivovat zkušební licenci, vytvořit engine, načíst PNG, spustit rozpoznání a vytisknout výsledek. Pouze s několika řádky kódu můžete **rozpoznat text z obrázku**, **extrahovat text z PNG** a **převést obrázek na text** pro jakoukoli následnou aplikaci.  
 
 Vyzkoušejte to, upravte nastavení DPI nebo jazyka a nechte engine udělat těžkou práci. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

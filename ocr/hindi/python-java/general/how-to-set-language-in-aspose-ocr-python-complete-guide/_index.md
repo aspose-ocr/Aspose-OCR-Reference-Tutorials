@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR Python में भाषा कैसे सेट करें और कस्टम शब्दकोश का उपयोग करके
   छवि से टेक्स्ट निकालें। डेवलपर्स के लिए चरण‑दर‑चरण ट्यूटोरियल।
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCR Python में भाषा कैसे सेट करें – पूर्ण गाइड
 url: /hi/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR Python में भाषा कैसे सेट करें – पूर्ण गाइड
 
@@ -173,8 +169,3 @@ SKU: SKU-001
 अगली चुनौती के लिए तैयार हैं? `ocr.Language.ENGLISH` को `ocr.Language.FRENCH` से बदलें और फ़्रेंच‑भाषी लेबल्स पर सटीकता में सुधार देखें। या `set_user_defined_words` मेथड के साथ पूरे प्रोडक्ट कैटलॉग को शामिल करने का प्रयोग करें—आपका OCR इंजन हर एंट्री को हाई‑कॉन्फिडेंस मैच मान लेगा।
 
 हैप्पी कोडिंग, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

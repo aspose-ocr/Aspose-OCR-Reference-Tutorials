@@ -24,10 +24,6 @@ title: 'Tài Nguyên AI Miễn Phí: OCR Văn Bản Từ PNG Bằng Aspose Pytho
 url: /vi/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tài Nguyên AI Miễn Phí: Trích Xuất Văn Bản OCR từ PNG bằng Aspose Python
 
 Bạn đã bao giờ tự hỏi làm thế nào để trích xuất văn bản từ một tệp PNG mà không phải trả phí cho dịch vụ đám mây? **Free AI resources** giúp điều đó trở thành hiện thực, và với Aspose OCR Python bạn có thể thực hiện cục bộ chỉ trong vài dòng mã. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình—nhận dạng văn bản từ PNG, tải mô hình Hugging Face, và giải phóng tài nguyên AI khi hoàn thành.
@@ -37,7 +33,7 @@ Chúng tôi sẽ đề cập đến mọi thứ bạn cần biết: các gói c�
 ## Những Gì Bạn Cần
 
 - **Python 3.9+** – mã sử dụng type hints nhưng vẫn hoạt động trên các phiên bản 3.x trước đó.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – động cơ OCR cốt lõi.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – động cơ OCR cốt lõi.  
 - **Internet access** lần đầu chạy script – nó sẽ tải mô hình từ Hugging Face.  
 - A **GPU** (optional) – chúng tôi sẽ đặt `gpu_layers=20` để mô hình chạy nhanh hơn nếu bạn có CUDA.
 
@@ -209,8 +205,3 @@ Chú ý cách cụm từ “recognize text from PNG” trở nên dễ đọc ho
 - **Integrate with FastAPI:** Phơi bày endpoint OCR như một micro‑service, vẫn chỉ sử dụng tài nguyên AI miễn phí.  
 
 Nếu bạn tò mò về **how to extract text** từ PDF thay vì PNG
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 使用 Aspose OCR C# 将图像转换为 JSON 指南
 url: /zh/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR C# 将图像转换为 JSON 的指南
 
 是否曾经需要 **将图像转换为 JSON**，但不确定哪个库既能提供原始文本又能提供精确的单词坐标？你并不孤单。许多开发者在尝试从图像文件（尤其是收据）中提取文本，同时需要机器可读的 JSON 负载用于下游处理时，都会遇到这个难题。
@@ -269,8 +265,3 @@ System.IO.File.WriteAllText("receipt.json", ocrResult.Json);
 接下来可以尝试将 JSON 输入前端查看器，实现单词高亮；或将数据送入机器学习模型，对收据的项目进行分类。你也可以探索其他语言、更高 DPI 设置，或在循环中批量处理多张图像。
 
 如果遇到问题，请记得检查文件路径、DPI 设置以及语言数组等细节。欢迎在你为此演示创建的 GitHub 仓库中留言或提交 Issue。祝编码愉快，玩转图片到结构化 JSON 的转换！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

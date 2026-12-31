@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: ดึงตารางจากภาพและแปลงภาพเป็นสเปรดชีตโดยใช้ Python OCR. เรียนรู้วิธีโหลดภาพสำหรับ
   OCR, อ่านตารางและดึงข้อมูลตาราง.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -21,10 +21,6 @@ tags:
 title: ดึงตารางจากภาพ – คู่มือ OCR ทีละขั้นตอน
 url: /th/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # สกัดตารางจากรูปภาพ – คู่มือ OCR ฉบับสมบูรณ์
 
@@ -255,8 +251,3 @@ Row2Col1   Row2Col2   Row2Col3
 ต่อไปคุณจะลองใช้ OCR กับหน้า PDF ที่แปลงเป็นรูปภาพ, ทดลองกับภาษาและฟอนต์ต่าง ๆ หรือแม้กระทั่งส่ง DataFrames ตรงเข้าสู่ฐานข้อมูลหรือเครื่องมือรายงาน—จินตนาการของคุณคือขีดจำกัด
 
 หากคุณพบว่าคู่มือนี้เป็นประโยชน์ อย่าลืมแชร์, กดดาวที่รีโพซิทอรีของ SDK, หรือแสดงความคิดเห็นพร้อมเทคนิคของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนานและตารางของคุณถูกแยกข้อมูลอย่างสมบูรณ์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

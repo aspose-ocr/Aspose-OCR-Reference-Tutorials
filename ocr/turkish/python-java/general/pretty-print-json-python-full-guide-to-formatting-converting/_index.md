@@ -29,10 +29,6 @@ title: Python ile JSON'ı Güzel Yazdırma – Biçimlendirme ve Dönüştürme 
 url: /tr/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON Python'ı Güzel Yazdırma – Biçimlendirme ve Dönüştürme İçin Tam Kılavuz
 
 Hiç **pretty print JSON Python** yapmanız gerektiğinde çıktının neden her zaman tek, okunaksız bir satır gibi göründüğünü merak ettiniz mi? Yalnız değilsiniz. Birçok projede ham JSON dizesi karışık bir karmaşa halindedir ve hata ayıklama, samanlıkta iğne aramak gibi hissettirir.
@@ -288,8 +284,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın konuları ka
 - [Aspose OCR'ı Görüntü Tanıma'da JSON Sonucu İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları Almak İçin Nasıl Kullanılır](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Aspose OCR'ı Görüntü Tanıma'da JSON Sonuçları İçin Nasıl Kullanılır](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

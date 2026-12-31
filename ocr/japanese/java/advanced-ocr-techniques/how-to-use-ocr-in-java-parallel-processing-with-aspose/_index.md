@@ -47,10 +47,6 @@ title: JavaでPDFに対してparallel processingでOCRを実行する方法
 url: /ja/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで並列処理を使用してPDFのOCRを実行する方法
 
 スキャンしたドキュメントからテキストを楽に抽出するために、**OCRの使い方**を疑問に思ったことはありませんか？このチュートリアルでは、Aspose OCR の組み込み並列処理を使用して、Javaで**OCR PDFを実行する**方法を学びます。このアプローチは PDF と TIFF の両方のソースで機能し、処理時間を大幅に短縮し、スレッド使用量を細かく制御できます。最後までに、単一スレッドのソリューションが必要とする時間のごく一部で、任意のスキャン PDF またはマルチページ TIFF から画像テキストを抽出できる、すぐに実行可能な Java クラスが手に入ります。
@@ -255,11 +251,6 @@ A: はい、有効な Aspose ライセンスは評価制限を解除し、並列
 **テスト対象:** Aspose.OCR 24.10 for Java  
 **作者:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -357,11 +348,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [JavaでOCRを使用してPDFからテキストを抽出する方法 Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [JavaでAspose OCRを使用してPDFテキストを認識する完全ガイド](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [JavaでOCRのGPUを有効にして画像からテキストを抽出する方法](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

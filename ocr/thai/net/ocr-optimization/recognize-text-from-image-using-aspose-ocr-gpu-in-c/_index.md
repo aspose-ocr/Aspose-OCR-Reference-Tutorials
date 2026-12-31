@@ -23,10 +23,6 @@ title: แยกข้อความจากภาพโดยใช้ Aspose
 url: /th/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพโดยใช้ Aspose OCR GPU ใน C#
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ไฟล์ใหญ่จน CPU ทำงานช้าไหม? บางทีคุณอาจลองใช้ไลบรารี OCR ธรรมดาแล้วต้องรอนาน หรือผลลัพธ์ออกมาขาดตกบกพร่อง ข่าวดีคืออะไร? ด้วยการเร่งความเร็วด้วย GPU ของ Aspose OCR คุณสามารถแปลงไฟล์ TIFF สแกนขนาดใหญ่ให้เป็นข้อความที่ค้นหาได้ในไม่กี่วินาที
@@ -213,8 +209,3 @@ class GpuOcrDemo
 Happy coding! 🚀
 
 ![recognize text from image example](/images/ocr-gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

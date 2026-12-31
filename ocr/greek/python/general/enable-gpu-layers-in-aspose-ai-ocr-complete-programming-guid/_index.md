@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Ενεργοποιήστε τα επίπεδα GPU για να επιταχύνετε το Aspose AI OCR. Μάθετε
   πώς να κατεβάσετε το μοντέλο από το HuggingFace, να ρυθμίσετε το μοντέλο LLM και
   να βελτιώσετε την ακρίβεια του OCR με μεταεπεξεργασία.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -31,10 +31,6 @@ tags:
 title: Ενεργοποίηση Στρωμάτων GPU στο Aspose AI OCR – Πλήρης Οδηγός Προγραμματισμού
 url: /el/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ενεργοποίηση Στρωμάτων GPU στο Aspose AI OCR – Πλήρης Οδηγός Προγραμματισμού
 
@@ -243,8 +239,3 @@ print("AI‑enhanced OCR:", ai_result.text)
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

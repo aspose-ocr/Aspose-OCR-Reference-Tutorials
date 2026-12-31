@@ -21,10 +21,6 @@ title: OCR用に画像を読み込む際のスレッド活用方法
 url: /ja/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スレッドを使って OCR 用画像を読み込む方法
 
 アプリがフリーズせずに **スレッドを使って** OCR 用の画像を読み込む方法を知りたくありませんか？ デスクトップスキャナを作るときでも、ウェブサービスでも、膨大な画像を処理するシンプルなスクリプトでも、同じシナリオが出てきます。 良いニュースは、数行の Python と適切なスレッドパターンさえあれば、OCR エンジンが魔法をかけている間も UI をサクサク動かせるということです。
@@ -201,8 +197,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

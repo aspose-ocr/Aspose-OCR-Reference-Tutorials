@@ -34,10 +34,6 @@ title: Cara mengekstrak teks dari gambar JPG menggunakan OCR Python
 url: /id/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari gambar JPG menggunakan Python OCR
 
 Jika Anda perlu **mengekstrak teks dari gambar JPG** dengan cepat, panduan ini menunjukkan alur kerja Python lengkap yang menggabungkan OCR dasar dengan koreksi berbasis AI. Pada akhir tutorial Anda akan memiliki skrip siap‑jalankan yang menghasilkan teks bersih dan dapat dicari dari foto JPG apa pun.
@@ -217,10 +213,4 @@ Selamat coding, dan nikmati mengubah gambar menjadi teks yang dapat dicari!
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: C#'te forms c#'yi etkinleştirme ve OCR ile tabloları çıkarma
 url: /tr/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta formları etkinleştirme ve OCR ile tabloları çıkarma
 
 Faturalar, makbuzlar veya herhangi bir yapılandırılmış tarama işlemi sırasında **enable forms c#**'a ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Aynı görüntüden **how to extract tables c#**'ı da öğrenerek tek bir çağrıda OCR çalıştıracaksınız. Öğreticinin sonunda, tabloları algılayan, anahtar‑değer çiftlerini çıkaran ve her şeyi konsola yazdıran hazır‑çalıştır C# konsol programına sahip olacaksınız.
@@ -322,10 +318,3 @@ public class OcrDemo
 - [Aspose OCR'da Lisans Uygulama Adım Adım C Rehberi](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR için GPU'yu Etkinleştirme Adım Adım Rehberi](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR kullanarak dil seçimiyle görüntü metnini C#'ta çıkarma](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

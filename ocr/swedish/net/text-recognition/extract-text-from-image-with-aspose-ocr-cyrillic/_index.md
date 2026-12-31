@@ -51,10 +51,6 @@ title: Extrahera text från bild med Aspose OCR – Kyrilliska
 url: /sv/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild med Aspose OCR – Kyrilliska
 
 Har du någonsin funderat på hur du **extract text from image** när bilden innehåller kyrilliska tecken? Du är inte ensam. I många projekt—oavsett om du skannar pass, digitaliserar gamla arkiv eller bygger en flerspråkig chatbot—ställer du dig snart inför att behöva hämta kyrillisk text ur en bild utan manuellt copy‑pasting.  
@@ -197,8 +193,6 @@ public static class CyrillicOcrDemo
 
 Kör `CyrillicOcrDemo.RecognizeCyrillic();` från `Main()` så bör du se de extraherade kyrilliska tecknen skrivas ut i konsolen.
 
-![Extrahera text från bild exempel](https://example.com/ocr-screenshot.png "Skärmbild som visar extrahera text från bild med Aspose OCR")
-
 *Bild‑alt‑text: “Skärmbild som visar extrahera text från bild med Aspose OCR”* – detta uppfyller alt‑kravet för huvud‑nyckelordet.
 
 ## Hantera vanliga edge‑cases
@@ -254,8 +248,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [igenkänna text bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

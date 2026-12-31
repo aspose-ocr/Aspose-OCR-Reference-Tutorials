@@ -23,10 +23,6 @@ title: تحويل الصورة إلى نص باستخدام Aspose OCR – دل�
 url: /ar/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص باستخدام Aspose OCR – دليل C#
 
 هل تريد **تحويل الصورة إلى نص** في تطبيق C#؟ تحويل الصورة إلى نص مهمة شائعة، خاصة عندما تحتاج إلى **استخراج النص من صورة** تحتوي على نصوص غير لاتينية. في هذا الدرس سنستعرض مثالًا كاملاً جاهزًا للتنفيذ يوضح **كيفية استخراج النص العربي**، وكيفية **تحميل الصورة للـ OCR**، والخطوات الدقيقة التي تحتاجها **لتعرف الأحرف العربية** باستخدام مكتبة Aspose.OCR.
@@ -227,8 +223,3 @@ class ConvertImageToText
 - استخدم الخاصية `ocrResult.Confidence` لتصفية الأسطر ذات الثقة المنخفضة قبل حفظها.
 
 هل لديك أسئلة حول حالات خاصة أو تحسين الأداء؟ اترك تعليقًا أو شارك في موضوع النقاش. برمجة سعيدة، ولتُنتج صورك دائمًا نصًا نظيفًا وقابلًا للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

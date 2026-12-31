@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Cách sử dụng OCR trong Python để chuyển đổi TIFF sang văn bản nhanh chóng.
   Tìm hiểu các bước của thư viện OCR Python để trích xuất văn bản từ hình ảnh TIFF
   và xây dựng một công cụ OCR Python.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - ocr library python
@@ -49,10 +49,6 @@ tags:
 title: Cách sử dụng OCR trong Python – Trích xuất văn bản từ TIFF
 url: /vi/python-java/general/how-to-use-ocr-in-python-extract-text-from-tiff/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Sử Dụng OCR trong Python – Trích Xuất Văn Bản từ TIFF
 
@@ -244,8 +240,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích Xuất Văn Bản từ Hình Ảnh với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Cách Thực Hiện Trích Xuất Văn Bản Hình Ảnh từ Luồng Sử Dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

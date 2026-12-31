@@ -23,10 +23,6 @@ title: Tải ảnh để OCR trong Java – Hướng dẫn từng bước
 url: /vi/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Ảnh cho OCR trong Java – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **tải ảnh cho OCR** nhưng không biết phải gọi hàm nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi ảnh đầu tiên được đưa vào và engine OCR trông bối rối. Tin tốt là giải pháp khá đơn giản một khi bạn nắm rõ các bước cần thiết.
@@ -202,8 +198,3 @@ Bạn đã có một ví dụ hoàn chỉnh, có thể chạy được, minh h�
 Tiếp theo, hãy thử nghiệm với các định dạng ảnh khác nhau (TIFF, BMP) hoặc thêm bước tiền xử lý bằng OpenCV để cải thiện độ chính xác trên các bản quét nhiễu. Nếu bạn muốn xử lý nhiều trang, mở rộng vòng lặp trong `RoiOcrExample` để lặp qua các chỉ số trang.
 
 Chúc bạn lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong sáng như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hoe batch-OCR in Java met parallelle verwerking.
 url: /nl/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch‑OCR in Java uit te voeren – Een volledige gids
 
 Heb je je ooit afgevraagd **hoe je batch‑OCR** kunt doen wanneer je tientallen PNG‑screenshots voor je ziet? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan zodra de demo met één afbeelding werkt en de echte werklast—honderden bestanden—de CPU begint te overbelasten.  
@@ -220,8 +216,3 @@ Happy coding, en moge je OCR‑pipelines net zo snel lopen als je koffiemachine!
 ---
 
 ![Diagram die parallel OCR-werkstroom toont – hoe batch-OCR over meerdere CPU-cores]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

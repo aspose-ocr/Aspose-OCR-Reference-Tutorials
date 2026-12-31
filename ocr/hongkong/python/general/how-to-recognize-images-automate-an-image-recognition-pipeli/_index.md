@@ -20,10 +20,6 @@ title: 如何辨識圖像 – 自動化圖像辨識流程
 url: /zh-hant/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何辨識影像 – 自動化影像辨識流程
 
 有沒有想過 **如何辨識影像** 而不需要寫上千行程式碼？你並不孤單——許多開發者在第一次需要處理數十或數百張圖片時都會碰到同樣的障礙。好消息是？只要幾個簡潔的步驟，你就能建立一個完整的影像辨識流程，能自動批次處理、執行並清理。
@@ -236,8 +232,3 @@ free_resources()
 - 將 CSV 寫入器掛接至雲端儲存桶，以 **自動化影像辨識** 在分散式工作者之間。  
 
 盡情實驗、敢於破壞再修復——這才是真正精通影像辨識流程的關鍵。若遇到任何問題或有改進想法，歡迎在下方留言。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

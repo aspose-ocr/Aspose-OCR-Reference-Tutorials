@@ -22,10 +22,6 @@ title: Jak číst účtenku v C# – Průvodce OCR + Regex
 url: /cs/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst účtenku v C# – OCR + Regex průvodce
 
 Už jste se někdy zamysleli nad tím, **jak číst receipt** na obrázcích, aniž byste ručně přepisovali každý řádek? V mnoha aplikacích pro malé podniky potřebujete získat celkovou částku z fotografie účtenky a ruční zadávání ruší smysl automatizace. Dobrá zpráva? S Aspose OCR můžete nechat motor udělat těžkou práci a jednoduchý regulární výraz najde celkovou částku. V tomto tutoriálu projdeme **process receipt with OCR**, extrahovat částku pomocí regexu a získáme připravenou hodnotu celku.
@@ -305,8 +301,3 @@ Probrali jsme **how to read receipt** obrázky v C# pomocí Aspose OCR a poté
 Jste připraveni na další krok? Zkuste rozšířit řešení tak, aby získávalo jednotlivé položky, automaticky počítalo daň nebo se integrovalo s API pro sledování výdajů. A pokud narazíte na účtenku, která vzor rozbije, pamatujte, že přístup **regex find total** je jen výchozí – můžete vzor vždy upravit tak, aby odpovídal vašemu konkrétnímu prostředí.
 
 Šťastné programování a ať je vaše zpracování účtenek rychlé, přesné a zcela automatizované!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

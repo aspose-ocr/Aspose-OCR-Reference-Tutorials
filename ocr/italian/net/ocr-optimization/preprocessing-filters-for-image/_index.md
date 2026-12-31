@@ -50,10 +50,6 @@ url: /it/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preelabora OCR di immagini con i filtri Aspose.OCR per .NET
 
 ## Introduzione
@@ -192,11 +188,3 @@ A5: Certamente! Segui i passaggi descritti nel tutorial e integrerai senza probl
 - [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/net/ocr-optimization/)
 - [Calcola l'angolo di inclinazione per la preelaborazione delle immagini OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Come impostare il conteggio dei thread per migliorare l'accuratezza OCR in .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

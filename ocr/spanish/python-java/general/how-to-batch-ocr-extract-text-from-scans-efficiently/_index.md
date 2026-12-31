@@ -23,10 +23,6 @@ title: Cómo hacer OCR por lotes – Extraer texto de escaneos de manera eficien
 url: /es/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR por lotes – Extraer texto de escaneos de forma eficiente
 
 ¿Alguna vez te has preguntado **cómo hacer OCR por lotes** a una montaña de PDFs escaneados sin perder la cordura? No eres el único—los desarrolladores preguntan constantemente, *“¿Cómo puedo extraer texto de escaneos de una sola vez?”* La buena noticia es que unas pocas líneas de Python pueden convertir esa tarea tediosa en una canalización automatizada y fluida.
@@ -50,8 +46,6 @@ En este tutorial recorreremos una solución completa, lista‑para‑ejecutar qu
 | Write permissions for the output folder | Permisos de escritura para la carpeta de salida |
 
 Si ya tienes esto, genial—¡vamos al grano!
-
-![how to batch OCR workflow](image-placeholder.png){alt="how to batch OCR workflow"}
 
 ## Paso 1 – Inicializar el motor OCR (cómo hacer OCR por lotes)
 
@@ -227,8 +221,3 @@ Deberías ver el texto extraído por OCR impreso en la consola.
 Acabamos de cubrir **cómo hacer OCR por lotes** en todo un directorio de imágenes escaneadas y **extraer texto de escaneos** en archivos JSON limpios y legibles por máquinas. El enfoque es deliberadamente simple: configurar el motor una vez, apuntarlo a una carpeta y dejar que la biblioteca haga el trabajo pesado. Desde aquí puedes:
 
 - Conectar el JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

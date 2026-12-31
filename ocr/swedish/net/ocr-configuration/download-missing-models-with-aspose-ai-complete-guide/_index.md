@@ -36,10 +36,6 @@ title: Ladda ner saknade modeller med Aspose AI – komplett guide
 url: /sv/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda ner saknade modeller med Aspose AI – komplett guide
 
 Om du behöver **ladda ner saknade modeller** för Aspose AI, visar den här handledningen exakt hur du aktiverar automatisk modellhämtning och bifogar en post‑processor i C#. Du kommer att se hur SDK:n kan automatiskt ladda ner AI‑modeller, konfigurera en stavningskontrollprocessor och köra den mot vilken text som helst.
@@ -262,8 +258,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [OCR‑efterbehandling – Hämta teckenval](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man beräknar OCR med Aspose.OCR för .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

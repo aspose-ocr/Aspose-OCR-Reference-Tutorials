@@ -22,10 +22,6 @@ title: 如何在 C# 中對 PDF 進行 OCR – 步驟指南
 url: /zh-hant/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR PDF – 步驟說明指南
 
 有沒有想過 **如何在 C# 應用程式中 OCR PDF** 檔案？或許你手頭有一堆掃描過的發票，需要在不手動複製貼上的情況下擷取文字。這是常見的痛點，尤其是當 PDF 為影像型且傳統文字擷取失效時。
@@ -246,10 +242,3 @@ foreach (var region in ocrResult.Regions)
 準備好下一步了嗎？試著將 OCR 輸出送入全文搜尋引擎（如 Lucene.NET），或透過在原始影像上覆蓋辨識文字來產生可搜尋的 PDF。未來的可能性無限，而你已擁有實現它的工具。
 
 ---
-
-![如何 OCR PDF 範例](image-placeholder.png "PDF 頁面 OCR 處理示意圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

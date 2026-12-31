@@ -8,10 +8,6 @@ url: /zh/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对图像进行 OCR – 在 OCR 图像识别中执行图像 OCR
 
 ## 介绍
@@ -138,10 +134,3 @@ Console.WriteLine("PerformOCROnImage executed successfully");
 **最后更新：** 2026-02-22  
 **测试环境：** Aspose.OCR for .NET 24.12（撰写时的最新版本）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

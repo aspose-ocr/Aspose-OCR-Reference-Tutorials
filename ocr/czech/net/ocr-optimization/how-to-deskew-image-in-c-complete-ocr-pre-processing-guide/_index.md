@@ -44,10 +44,6 @@ title: Jak odstranit šikmost obrázku v C# – Kompletní průvodce předzpraco
 url: /cs/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrázku v C# – Kompletní průvodce předzpracováním OCR
 
 Už jste se někdy zamýšleli **jak opravit zkosení obrázku** před tím, než jej předáte OCR enginu? Možná jste se pokoušeli rozpoznat text z obrázku a získali jste nesrozumitelný výstup, protože fotka byla pořízena pod úhlem. To je častý problém, zejména když pracujete se skenovanými účtenkami, formuláři nebo jakýmkoli dokumentem, který není dokonale rovný.
@@ -229,8 +225,3 @@ Neváhejte ladit kombinaci filtrů, pohrát si s rozlišením obrázků nebo dok
 - [Předzpracování obrázku OCR s filtry Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Jak nastavit prahovou hodnotu v OCR rozpoznávání obrázku](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

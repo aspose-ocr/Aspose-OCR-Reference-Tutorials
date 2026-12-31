@@ -24,10 +24,6 @@ title: C# में OCR का उपयोग कैसे करें – छ
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे उपयोग करें – इमेज से तेज़ी से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **how to use OCR** जब आपको तस्वीर से शब्द निकालने हों? शायद आपके पास स्कैन किया हुआ रसीद, साइन का स्क्रीनशॉट, या एक हिंदी समाचारपत्र का पेज है और आप टेक्स्ट को कॉपी‑पेस्ट नहीं कर पा रहे हैं। यह एक क्लासिक *extract text from image* परिदृश्य है, और अच्छी खबर यह है कि आपको क्लाउड सेवा या कंप्यूटर विज़न में पीएचडी की जरूरत नहीं है।
@@ -224,10 +220,3 @@ namespace OcrDemo
 हमने C# में **how to use OCR** को लाइब्रेरी इंस्टॉल करने से लेकर साफ़ **image to text conversion** करने तक कवर किया। अब आप जानते हैं कि **extract text from image** फ़ाइलों से कैसे टेक्स्ट निकालें, **read text from JPG** एसेट्स को कैसे पढ़ें, और **convert image to string** को डाउनस्ट्रीम प्रोसेसिंग के लिए कैसे उपयोग करें—ऑफ़लाइन मोड की वजह से बिना इंटरनेट के।
 
 इसे किसी अलग भाषा पैक के साथ आज़माएँ, उच्च‑रिज़ॉल्यूशन फोटो का प्रयोग करें, या लॉजिक को वेब सर्विस में रैप करें। संभावनाएँ असीमित हैं, और आपके पास निर्माण के लिए एक ठोस, उद्धरण‑योग्य आधार है।
-
-![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

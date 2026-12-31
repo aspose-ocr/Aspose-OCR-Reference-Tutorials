@@ -35,10 +35,6 @@ title: Effectuer l'OCR sur une image et extraire le texte de l'image avec Aspose
 url: /fr/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image et extraire le texte d’une image avec Aspose
 
 Si vous devez **effectuer une OCR sur des fichiers image** en Python, ce guide vous montre une solution complète de bout en bout. En utilisant Aspose OCR conjointement avec le post‑processeur AI d’Aspose, vous pouvez **extraire le texte d’une image** de façon fiable et améliorer la sortie brute de l’OCR grâce à un modèle de langage léger.
@@ -67,7 +63,7 @@ Avant de commencer, assurez‑vous d’avoir :
 Installez le SDK avec :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Étape 1 : Effectuer une OCR sur l’image
@@ -243,16 +239,3 @@ Vous savez maintenant comment **effectuer une OCR sur des fichiers image** avec 
 * L’exécution de l’OCR pour obtenir le texte brut.
 * (Optionnellement) la configuration d’un modèle Hugging Face léger.
 * L’ajout d’une fonction de post‑traitement personnalisée.
-
-## Que devez‑vous apprendre ensuite ?
-
-Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में छवि से पाठ पहचान – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको **छवि से पाठ पहचान** की ज़रूरत रही है लेकिन नहीं जानते थे कि कौन‑सी लाइब्रेरी चुनें? शायद आपके पास स्कैन किए हुए रसीदों का एक बैच, एक PNG स्क्रीनशॉट, या हाथ से लिखा नोट है जिसे आप खोज योग्य डेटा में बदलना चाहते हैं। अच्छी खबर: Aspose.OCR के साथ आप यह कुछ ही पंक्तियों के C# कोड में कर सकते हैं, और आपको एक साफ़ JSON फ़ाइल भी मिल जाएगी जिसे आप अन्य सिस्टम में फीड कर सकते हैं।
@@ -177,8 +173,3 @@ foreach (var file in pngFiles)
 एज केस या परफ़ॉर्मेंस ट्यूनिंग के बारे में प्रश्न हैं? नीचे कमेंट करें—हैप्पी कोडिंग! 
 
 ![छवि से पाठ पहचान डेमो](/images/ocr-demo.png "डायग्राम जो दिखाता है कि Aspose OCR छवि से पाठ कैसे पहचानता है")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

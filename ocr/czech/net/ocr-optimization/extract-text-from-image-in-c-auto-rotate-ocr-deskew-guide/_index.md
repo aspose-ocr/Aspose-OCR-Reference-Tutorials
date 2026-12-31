@@ -23,10 +23,6 @@ title: Extrahovat text z obrázku v C# – Průvodce automatickým otáčením O
 url: /cs/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# – Automatické otáčení OCR a vyrovnání
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale soubor přišel v podivném úhlu? Je to častý problém – zejména když pracujete s naskenovanými fakturami, vyfocenými účtenkami nebo šikmými PDF. Dobrou zprávou je, že nemusíte psát vlastní algoritmus pro otáčení. Pomocí vestavěné funkce *auto rotate OCR* v Aspose OCR můžete nechat motor narovnat obrázek a poté **extrahovat text z obrázku** v jednom plynulém kroku.  
@@ -210,8 +206,3 @@ Právě jsme ukázali, jak **extrahovat text z obrázku** v C# a nechat Aspose�
 Neváhejte experimentovat s většími dávkami, různými jazyky nebo dokonce integrovat výstup do prohledávatelného PDF. Možnosti jsou neomezené, jakmile OCR engine převezme těžkou práci.
 
 **Připravení posunout svůj dokumentový tok na vyšší úroveň?** Vezměte kód, nasměrujte ho na své skeny a sledujte, jak úhly otáčení mizí. Pokud narazíte na problémy, zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

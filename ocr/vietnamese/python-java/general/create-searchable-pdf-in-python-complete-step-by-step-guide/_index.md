@@ -47,10 +47,6 @@ title: Tạo PDF có thể tìm kiếm bằng Python – Hướng dẫn chi ti�
 url: /vi/python-java/general/create-searchable-pdf-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong Python – Hướng dẫn đầy đủ từng bước
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một biên lai đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi họ lần đầu cố gắng chuyển một bức ảnh chứa văn bản thành một PDF mà bạn thực sự có thể tìm kiếm.  
@@ -285,11 +281,5 @@ Bạn có một cách tiếp cận mới muốn chia sẻ? Hãy để lại bìn
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển Đổi Hình ảnh sang PDF C# – Lưu Kết quả OCR Đa Trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cách OCR Hình ảnh – Thực hiện OCR trên Hình ảnh trong Nhận dạng Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

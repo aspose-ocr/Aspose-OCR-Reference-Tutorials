@@ -8,10 +8,6 @@ url: /zh/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR .NET 从图像中提取文本
 
 ## 介绍
@@ -109,10 +105,3 @@ A: 不需要，单一的 Aspose.OCR 许可证覆盖所有受支持的 .NET 平�
 **最后更新：** 2025-12-17  
 **测试环境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

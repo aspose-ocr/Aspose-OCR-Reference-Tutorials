@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar – Panduan Java Langkah demi Lang
 url: /id/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar – Tutorial Java Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari foto yang dipindai tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Dalam banyak proyek—misalnya otomatisasi laporan pengeluaran atau pengarsipan digital—kemampuan mengubah gambar biasa menjadi PDF yang dapat Anda cari adalah pengubah permainan.
@@ -191,10 +187,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **membuat PDF yang dapat 
 Siap untuk langkah berikutnya? Coba proses batch folder berisi kwitansi yang dipindai, atau gabungkan alur kerja ini dengan pemicu penyimpanan cloud (AWS Lambda, Azure Functions) untuk mengotomatiskan pipeline ingest dokumen. Kemungkinannya tak terbatas—silakan bereksperimen!
 
 Jika Anda menemukan kendala atau memiliki ide perbaikan, tinggalkan komentar di bawah. Selamat coding!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python’da görüntüyü OCR ile nasıl işleyip metni çıkarabilirsiniz. Aspose
   OCR Cloud kullanarak bir Python OCR örneğiyle notu metne dönüştürmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python'da Görüntüyü OCR Nasıl Yapılır – El Yazısı Notu Metne Dönüştürme
 url: /tr/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da Görüntüden OCR – El Yazısı Notu Metne Dönüştürme
 
@@ -284,8 +280,3 @@ C: Görüntüyü ön‑işleme yapın: kontrastı artırın, median filtre uygul
 ## Sonuç
 
 Python’da **görüntüden OCR** sorusunun temel cevabını verdik, **görüntüden metin çıkarma** sürecini gösterdik ve kısa bir **python OCR örneği** ile **notu metne dönüştürme** yolunu pratik bir şekilde sunduk. Motoru şu şekilde ayarlayarak:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

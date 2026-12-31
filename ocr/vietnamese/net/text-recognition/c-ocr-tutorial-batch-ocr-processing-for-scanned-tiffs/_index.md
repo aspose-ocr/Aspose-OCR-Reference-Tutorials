@@ -23,10 +23,6 @@ title: hướng dẫn OCR c# – Xử lý OCR hàng loạt cho các tệp TIFF �
 url: /vi/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn c# OCR – Xử lý OCR hàng loạt cho TIFF đã quét
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ tài liệu đã quét** mà không phải gõ lại mọi thứ? Đó chính là những gì một **hướng dẫn c# OCR** có thể giải quyết. Trong hướng dẫn này, chúng ta sẽ đi qua cách chuyển đổi một tệp TIFF đa trang thành văn bản có thể tìm kiếm bằng một lời gọi duy nhất, sạch sẽ—hoàn hảo cho việc xử lý OCR hàng loạt.
@@ -190,8 +186,3 @@ Những khối xây dựng này cho phép bạn tự động hoá nhập liệu,
 Hãy thoải mái thử nghiệm—thay đổi các tệp ảnh của bạn, điều chỉnh định dạng đầu ra, hoặc đưa kết quả vào cơ sở dữ liệu. Khi bạn đã nắm vững nền tảng OCR trong C#, không gì là không thể.
 
 Chúc lập trình vui vẻ, và hy vọng các bản quét của bạn luôn sắc nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

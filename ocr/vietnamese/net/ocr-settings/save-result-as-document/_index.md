@@ -57,12 +57,6 @@ url: /vi/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu kết quả OCR dưới dạng tài liệu
 
 ## Giới thiệu
@@ -172,10 +166,3 @@ A5: Tham gia cộng đồng Aspose.OCR tại **[Aspose Forum](https://forum.aspo
 - [Trích xuất văn bản từ hình ảnh bằng Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Trích xuất văn bản hình ảnh – Cài đặt OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

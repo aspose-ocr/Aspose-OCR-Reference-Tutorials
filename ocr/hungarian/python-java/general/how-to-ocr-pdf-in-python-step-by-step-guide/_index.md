@@ -25,10 +25,6 @@ title: Hogyan OCR-eljünk PDF-et Pythonban – Lépésről lépésre útmutató
 url: /hu/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR PDF-et Pythonban – Lépésről‑Lépésre Útmutató
 
 Valaha is elgondolkodtál már **hogyan OCR PDF-et** készíteni, amikor a fájl csak egy oldal képe? Nem vagy egyedül. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan OCR‑ozzunk PDF fájlokat, **extract text from PDF**, és hogyan alakítsunk egy beolvasott PDF-et kereshető szöveggé – mindezt egyszerű Python kóddal.
@@ -48,7 +44,7 @@ Ha már megvannak, nagyszerű—kezdjünk bele. Ha még nincs, a csomag telepít
 Az első dolog, amit meg kell tenned, hogy az Aspose OCR modult a gépedre telepítsd. A csomag neve `aspose-ocr`, és pip‑pel telepítheted:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségeid rendezettek maradjanak.
@@ -107,8 +103,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Ez a kimenet bizonyítja, hogy sikeresen **extract text from PDF** és **recognize text from PDF** hajtottál végre az Aspose OCR segítségével. Most már a sztringeket adatbázisba, keresőindexbe vagy bármilyen downstream NLP folyamatba irányíthatod.
-
-![hogyan OCR PDF példája](placeholder-image.png "hogyan OCR PDF példája")
 
 *Kép alternatív szövege:* **hogyan OCR PDF példája** – a felismert szöveg oldalankénti konzolkimenetét mutatja.
 
@@ -209,8 +203,3 @@ A konzolon látnod kell a kimenetet, amely megerősíti minden oldal szövegét 
 ## Összegzés
 
 Áttekintettük, hogyan **how to OCR PDF** Python használatával, bemutattuk a tiszta módot a **ocr pdf with python** végrehajtására, megmutattuk, hogyan **extract text from PDF**, elmagyaráztuk a **recognize text from PDF** mechanikáját, és végül egy kész snippetet adtunk, amely **convert scanned PDF to text**. Az egész folyamat be van csomagolva
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

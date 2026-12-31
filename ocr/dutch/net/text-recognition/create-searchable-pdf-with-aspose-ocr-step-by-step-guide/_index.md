@@ -26,10 +26,6 @@ title: Maak doorzoekbare PDF met Aspose OCR – Stapsgewijze handleiding
 url: /nl/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken – Complete Aspose OCR Tutorial
 
 Heb je ooit **create searchable PDF** nodig gehad van een gescande TIFF maar wist je niet waar te beginnen? Je bent niet de enige. In veel kantoorprocessen is de mogelijkheid om **recognize text from image** en lettertypen in PDF in te sluiten een cruciale functie, vooral wanneer je moet voldoen aan PDF/A‑2b compliance voor archivering.  
@@ -200,8 +196,6 @@ Nu je **create searchable pdf** bestanden kunt maken, overweeg deze uitbreidinge
 
 Elk van deze ideeën bouwt voort op de kernconcepten van **ocr image to pdf**, **recognize text from image**, en **embed fonts in pdf**, waardoor je een robuuste document‑automatiseringspipeline krijgt.
 
-![Diagram dat de stroom toont van gescande afbeelding → OCR‑engine → PDF/A‑2b met ingesloten lettertypen](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Afbeeldings‑alt‑tekst: create searchable pdf workflow‑diagram dat OCR, het insluiten van lettertypen en PDF/A‑2b‑output illustreert.*
 
 ### TL;DR
@@ -213,8 +207,3 @@ Elk van deze ideeën bouwt voort op de kernconcepten van **ocr image to pdf**, *
 - Verifieer het insluiten van lettertypen en de compliance indien nodig.
 
 Dat is het volledige verhaal. Je hebt nu een betrouwbare, productie‑klare manier om **convert scanned image to pdf** te doen, waardoor de tekst doorzoekbaar is en het document toekomstbestendig blijft. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

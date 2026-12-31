@@ -55,10 +55,6 @@ title: 'Python OCR tutorial: μετατροπή PNG σε κείμενο με τ�
 url: /el/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial: μετατροπή PNG σε κείμενο με Aspose
 
 Αν χρειάζεστε ένα **python OCR tutorial** που μετατρέπει μια εικόνα PNG σε επεξεργάσιμο κείμενο, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να εγκαταστήσετε τη βιβλιοθήκη Aspose OCR, να φορτώσετε μια εικόνα, να εκτελέσετε τη μηχανή αναγνώρισης και να εκτυπώσετε τα αποτελέσματα — όλα σε λίγα σύντομα βήματα.
@@ -82,7 +78,7 @@ url: /el/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 Το πρώτο βήμα είναι η προσθήκη της βιβλιοθήκης στο περιβάλλον σας. Η Aspose παρέχει ένα καθαρά Python πακέτο που μπορεί να εγκατασταθεί μέσω pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) για να διατηρήσετε τις εξαρτήσεις απομονωμένες από άλλα έργα.
@@ -210,7 +206,7 @@ for page_path in ["page1.png", "page2.png", "page3.png"]:
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -261,10 +257,4 @@ python python_ocr_tutorial.py
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Μετατροπή Εικόνας σε Κείμενο: Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Εξαγωγή Κειμένου Πίνακα από Εικόνες](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

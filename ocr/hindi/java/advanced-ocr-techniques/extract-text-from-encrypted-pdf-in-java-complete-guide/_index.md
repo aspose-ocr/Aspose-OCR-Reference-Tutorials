@@ -43,10 +43,6 @@ title: जावा में एन्क्रिप्टेड पीडी�
 url: /hi/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Encrypted PDF in Java – Complete Guide
 
 क्या आपने कभी सोचा है कि **encrypted PDF से टेक्स्ट निकालना** कितना आसान हो सकता है? शायद आपको कोई पासवर्ड‑प्रोटेक्टेड रिपोर्ट मिली है और आपको उसका कच्चा कंटेंट इंडेक्सिंग, एनालिटिक्स या सिर्फ जल्दी पढ़ने के लिए चाहिए। अच्छी खबर? आप इसे Java में—बिना मैन्युअल डिक्रिप्शन—Aspose OCR की मदद से कर सकते हैं।
@@ -231,8 +227,3 @@ Net Profit: $1,111,111
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

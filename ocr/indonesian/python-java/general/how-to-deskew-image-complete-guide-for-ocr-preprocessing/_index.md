@@ -31,10 +31,6 @@ title: Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap untuk Pra‑pemrose
 url: /id/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap untuk Pra‑pemrosesan OCR
 
 Pernah bertanya‑tanya **bagaimana cara mengoreksi kemiringan gambar** yang tampak diambil dari pemindai miring? Anda bukan satu‑satunya. Dalam banyak proyek dunia nyata, hal pertama yang harus dilakukan sebelum **mengekstrak teks dari gambar** adalah meluruskan kemiringan tersebut.  
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk Gambar di .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Ekstrak teks gambar dengan C# menggunakan pemilihan bahasa melalui Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

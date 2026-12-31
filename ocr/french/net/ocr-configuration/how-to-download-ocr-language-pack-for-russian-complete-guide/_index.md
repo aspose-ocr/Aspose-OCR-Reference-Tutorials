@@ -25,10 +25,6 @@ title: Comment télécharger le pack de langue OCR pour le russe – Guide compl
 url: /fr/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment télécharger le pack de langue OCR pour le russe – Guide complet
 
 Vous vous êtes déjà demandé **comment télécharger OCR** les données de langue afin que votre application puisse lire le texte cyrillique ? Vous n'êtes pas le seul. Dans de nombreux projets, le premier obstacle est d'obtenir le bon pack de langue, surtout lorsque vous devez **reconnaître le russe** sans connexion Internet à chaque fois.  
@@ -185,8 +181,3 @@ Si vous êtes curieux des stratégies de **téléchargement de packs de langue**
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes en essayant de **télécharger des packs de langue OCR** ou avez besoin d'aide avec une image spécifique, laissez un commentaire ci‑dessus. Je vous répondrai plus vite qu'un réseau de neurones ne peut inférer une étiquette.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

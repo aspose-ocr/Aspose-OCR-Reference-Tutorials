@@ -23,10 +23,6 @@ title: C#에서 이미지로 검색 가능한 PDF 생성 – 단계별 가이드
 url: /ko/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지로 검색 가능한 PDF 생성 – 완전 튜토리얼
 
 스캔한 사진에서 **검색 가능한 PDF**를 생성해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 OCR을 처음 접할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 **이미지에서 텍스트 추출**, **플레인 텍스트 출력**, 그리고 **이미지를 PDF로 변환**을 C# 몇 줄만으로 할 수 있습니다.
@@ -42,8 +38,6 @@ url: /ko/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-s
 - 대용량 배치 처리, 흔히 발생하는 함정, 정확도 향상을 위한 설정 조정 팁.
 
 > **Prerequisites** – .NET 6+ (또는 .NET Framework 4.7+), Visual Studio 2022 (또는 다른 편집기), 그리고 Aspose OCR 라이선스(또는 무료 체험판)가 필요합니다. 다른 서드파티 라이브러리는 필요하지 않습니다.
-
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
 
 ## Step 1: Install Aspose OCR and Create the Engine
 
@@ -215,8 +209,3 @@ else
 ---
 
 **Happy coding!** 문제가 발생하면 아래에 댓글을 남기거나 Aspose OCR 문서를 참고해 더 깊이 파고들어 보세요. 청구서 처리, 아카이빙, 검색 가능한 지식 베이스 구축 등 다음 프로젝트가 훨씬 쉬워졌습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

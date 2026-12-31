@@ -23,10 +23,6 @@ title: 'aspose ocr gpu Kılavuzu: PNG Görüntülerinden Metin Çıkarma İşlem
 url: /tr/java/advanced-ocr-techniques/aspose-ocr-gpu-guide-accelerate-text-extraction-from-png-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr gpu – PNG Görsellerinden Hızlı ve Güvenilir Metin Çıkarma
 
 **aspose ocr gpu** ile OCR performansınızı artırmak mı istiyorsunuz? Aspose OCR GPU sayesinde **görüntüden metin tanıma** işlemini CUDA‑destekli bir grafik kartı kullanarak çok daha hızlı gerçekleştirebilirsiniz. Yüksek çözünürlüklü bir PNG dosyasını dakikalar yerine saniyeler içinde işlediğinizi hayal edin—artık sonuçları beklemek zorunda kalmayacaksınız.  
@@ -242,8 +238,3 @@ Bu genişletmeler, **gpu accelerated ocr** konusundaki uzmanlığınızı derinl
 ---
 
 *Kodlamanın tadını çıkarın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—size yardımcı olmaktan memnuniyet duyarım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

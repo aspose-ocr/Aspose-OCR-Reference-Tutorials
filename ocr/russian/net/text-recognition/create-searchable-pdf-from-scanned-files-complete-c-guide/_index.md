@@ -65,10 +65,6 @@ title: Создание PDF с возможностью поиска из отс
 url: /ru/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из отсканированных файлов – Полное руководство на C#
 
 Когда‑то вам нужно **создать поисковый PDF** из стопки отсканированных документов, но вы не знаете, с чего начать? Вы не одиноки. Во многих офисных процессах преобразование отсканированного PDF в поисковый — это недостающая связь, превращающая статичные изображения в редактируемый, индексируемый текст.  
@@ -260,19 +256,10 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 Не стесняйтесь оставлять комментарий, если столкнётесь с проблемами или захотите поделиться своими улучшениями. Приятного кодинга!  
 
-![Диаграмма потока создания поискового PDF](https://example.com/images/searchable-pdf-flow.png "Диаграмма потока создания поискового PDF")
-
-
 ## Что изучать дальше?
-
 
 Следующие учебные материалы охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Конвертация изображений в PDF C# – Сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Распознавание текста PDF – OCR‑операции с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

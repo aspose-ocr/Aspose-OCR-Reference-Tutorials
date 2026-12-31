@@ -31,10 +31,6 @@ title: OCR ohraničující rámeček v Javě – Extrahování textu z obrázku
 url: /cs/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box v Javě – Extrahování textu z obrázku
 
 Už jste se někdy ptali, jak získat **ocr bounding box** pro každý kus textu v Java obrázku? V tomto tutoriálu vám ukážeme, jak **extrahovat text z obrázku** souborů, **číst text z obrázku**, a dokonce zobrazit **ocr confidence score**, zatímco **rozpoznáváte text z jpg** souborů. Krátká odpověď? Několik řádků kódu s moderní OCR knihovnou a trochu vysvětlení, proč je každé volání důležité.
@@ -182,7 +178,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -191,8 +187,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v Javě s Aspose.OCR – režim Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extrahovat textové obrázky – Základy OCR s Aspose.OCR pro Javu](/ocr/english/java/ocr-basics/)
 - [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

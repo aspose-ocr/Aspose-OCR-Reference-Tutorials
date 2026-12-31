@@ -21,10 +21,6 @@ title: การทำ OCR PDF แบบชุดด้วย GPU – คู่�
 url: /th/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ OCR PDF แบบกลุ่มด้วย GPU – คู่มือการสกัดข้อความอย่างเร็ว
 
 ต้องการรัน **batch PDF OCR with GPU** เพื่อเร่งการประมวลผลเอกสารจำนวนมากหรือไม่? ในคู่มือนี้เราจะสาธิตวิธี **extract text from PDF** ด้วย **GPU‑accelerated OCR** engine ของ Aspose.OCR ไม่ว่าคุณจะต้องจัดการกับใบแจ้งหนี้นับพันฉบับหรือสแกนคลังเอกสารกฎหมาย ความสามารถในการตั้งค่า OCR language และเปิดใช้ GPU สามารถลดเวลาการทำงานได้หลายนาที—หรือหลายชั่วโมง
@@ -231,8 +227,6 @@ dotnet run
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "การทำ OCR PDF แบบกลุ่มด้วย GPU")
-
 *Image alt text: **การทำ OCR PDF แบบกลุ่มด้วย GPU** แสดงกระบวนการ PDF → GPU OCR → ผลลัพธ์เป็นข้อความ*
 
 ---
@@ -254,8 +248,3 @@ dotnet run
 ลองใช้กับชุดข้อมูลของคุณเอง—ปรับรายการภาษา, ทดลองกับ GPU ตัวอื่น, หรือห่อหุ้มตรรกะใน background service ไม่ว่าคุณจะทำอะไร การผสาน OCR ความเร็วสูงกับ .NET สมัยใหม่ทำให้ขอบเขตของคุณกว้างไกล
 
 มีคำถามหรือเจอกรณีขอบที่ไม่ได้กล่าวถึง? แสดงความคิดเห็นหรือเปิด issue ในฟอรั่มของ Aspose ขอให้โค้ดของคุณทำงานเร็วและปราศจากข้อผิดพลาด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

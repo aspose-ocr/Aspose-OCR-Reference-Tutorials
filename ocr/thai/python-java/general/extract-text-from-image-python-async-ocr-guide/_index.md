@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: ดึงข้อความจากรูปภาพด้วย Python โดยใช้ Aspose OCR. เรียนรู้วิธีแปลงภาพสแกนเป็นข้อความด้วยโค้ดแบบอะซิงโครนัสในเวลาเพียงไม่กี่นาที.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -16,10 +16,6 @@ tags:
 title: ดึงข้อความจากภาพด้วย Python – คู่มือ OCR แบบอะซิงค์
 url: /th/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # สกัดข้อความจากรูปภาพด้วย Python – คู่มือ Async OCR
 
@@ -35,8 +31,6 @@ url: /th/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - ความคุ้นเคยพื้นฐานกับ `asyncio` (ถ้ายังไม่รู้ก็ไม่ต้องกังวล – เราจะอธิบายทุกขั้นตอน)
 
 ไม่มีการพึ่งพาระบบเพิ่มเติม; Aspose OCR รวมทุกอย่างที่คุณต้องการไว้แล้ว
-
-![แผนภาพแสดงกระบวนการ async OCR – สกัดข้อความจากรูปภาพด้วย Python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## ขั้นตอนที่ 1 – ตั้งค่า Asynchronous Helper Function  
 
@@ -183,8 +177,3 @@ if __name__ == "__main__":
 - ผสานกับเว็บเฟรมเวิร์กอย่าง FastAPI เพื่อสร้างบริการ OCR แบบ RESTful  
 
 ขอให้เขียนโค้ดอย่างสนุกและเพลิดเพลินกับการแปลงรูปสแกนให้เป็นข้อความที่ค้นหาและแก้ไขได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

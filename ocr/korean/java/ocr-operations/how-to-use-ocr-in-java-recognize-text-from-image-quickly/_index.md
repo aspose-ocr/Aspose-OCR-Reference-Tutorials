@@ -22,10 +22,6 @@ title: Java에서 OCR 사용 방법 – 이미지에서 텍스트를 빠르게 �
 url: /ko/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 사용 방법 – 이미지에서 텍스트를 빠르게 인식하기
 
 영수증 사진에서 텍스트를 추출하는 **how to use OCR**가 궁금하셨나요? 몇몇 온라인 도구를 사용해 보았지만 문자 깨짐이나 파싱할 수 없는 형식이 나왔을 수도 있습니다. 좋은 소식은 몇 줄의 Java 코드만으로 이미지 파일에서 **recognize text from image**를 수행하고, PNG 영수증에서 **extract text from PNG**를 추출하며, 심지어 **convert receipt to JSON**까지 할 수 있다는 것입니다.  
@@ -239,8 +235,3 @@ Aspose OCR은 가벼운 회전을 자동으로 감지하고 보정합니다. 심
 다음 단계로는 JSON을 Apache Kafka 로 스트리밍하거나 정규식으로 라인 아이템 합계를 추출하거나, 클라우드 OCR 서비스와 연동해 확장성을 높이는 시나리오를 탐색해 볼 수 있습니다. 어떤 길을 선택하든 지금 배운 기본 원리는 변함없이 적용됩니다.
 
 궁금한 점이나 진행 중 문제가 발생했다면 아래에 댓글을 남겨 주세요. 함께 해결해 봅시다. 즐거운 코딩 되시고, 지저분한 영수증 이미지를 깨끗하고 검색 가능한 데이터로 바꾸는 경험을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python OCR Eğitimi – Toplu OCR İşlemi Kolaylaştırıldı
 url: /tr/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Eğitimi – Toplu OCR İşleme Kolaylaştırıldı
 
 Hiç **python ocr tutorial** gibi, saçınızı yolmak zorunda kalmadan onlarca PNG dosyasında OCR çalıştırmanıza izin veren bir şey aradınız mı? Yalnız değilsiniz. Birçok gerçek‑dünyada projede **load png image** dosyalarını yüklemeniz, bir motorun içine vermeniz ve işiniz bittiğinde AI kaynaklarını temizlemeniz gerekir.  
@@ -292,8 +288,3 @@ Bu klasörleri `batch_ocr.py`'nin yanına yerleştirin, script çalışacak ve t
 Artık **python ocr tutorial**'ı, **load png image** dosyalarını nasıl yükleyeceğinizi, **batch OCR processing**'i nasıl gerçekleştireceğinizi ve **free AI resources**'ı sorumlu bir şekilde nasıl yöneteceğinizi gösteren bir örneğe sahipsiniz. Tam, çalıştırılabilir örnek, **recognize text from image** nesnelerinden metin tanımanın ve sonrasında temizlemenin tam olarak nasıl yapılacağını gösterir, böylece eksik parçaları aramadan kendi projelerinize kopyala‑yapıştır yapabilirsiniz.
 
 Bir sonraki adıma hazır mısınız? Stub'lanmış `aocr` ve `ai` modüllerini gerçek kütüphanelerle, örneğin `pytesseract` ve `torchvision` ile değiştirin. Scripti JSON çıktı vermek, sonuçları bir veritabanına itmek ya da bir bulut depolama kovasına entegre etmek için de genişletebilirsiniz. Gökyüzü sınır—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Créer un PDF recherchable avec Aspose OCR – Guide complet Java
 url: /fr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable avec Aspose OCR – Guide complet Java
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'un reçu numérisé mais vous n'étiez pas sûr quelle bibliothèque pouvait le gérer ? Vous n'êtes pas seul—de nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient de transformer une simple image en un PDF que vous pouvez réellement rechercher.  
@@ -255,8 +251,6 @@ Vous pouvez désormais automatiser le traitement des reçus, archiver des contra
 
 Vous avez d'autres questions sur **aspose ocr pdf** ou souhaitez approfondir la personnalisation des PDF ? Laissez un commentaire, et bon codage !  
 
-![exemple de création de PDF consultable](https://example.com/images/create-searchable-pdf.png "Capture d'écran montrant un PDF consultable généré par Aspose OCR")
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l'API et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -264,8 +258,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
 - [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconnaissance OCR de documents PDF en Aspose.OCR pour Java (espagnol)](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

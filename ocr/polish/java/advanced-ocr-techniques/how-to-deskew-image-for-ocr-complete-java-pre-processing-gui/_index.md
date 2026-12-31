@@ -65,10 +65,6 @@ title: Jak poprawić dokładność OCR w Javie – przewodnik po prostowaniu obr
 url: /pl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić dokładność OCR w Javie – prostowanie obrazu i przewodnik po przetwarzaniu wstępnym
 
 Jeśli potrzebujesz **poprawić dokładność OCR w Javie** w projektach zajmujących się skanowanymi fakturami, odręcznymi formularzami lub archiwalnymi gazetami, pierwszą rzeczą, którą należy rozwiązać, jest pochylenie obrazu. Przechylony skan myli algorytmy segmentacji linii, prowadząc do pominiętych znaków i kosztownych ręcznych poprawek. W tym samouczku nauczysz się prostować, czyścić i binaryzować obrazy przy użyciu Aspose OCR dla Javy, a następnie wyodrębniać wiarygodny tekst z formularzy w kilku linijkach kodu.
@@ -206,10 +202,7 @@ Jeśli chcesz zobaczyć wyczyszczony obraz przed OCR, możesz go wyeksportować:
                  .save("cleaned_form.png");
 ```
 
-![przykład prostowania obrazu](https://example.com/cleaned_form.png "Wynik prostowania obrazu przy użyciu Aspose OCR")
 [przykład prostowania obrazu](https://example.com/cleaned_form.png "Wynik prostowania obrazu przy użyciu Aspose OCR")
-
-**Alt text** zawiera główne słowo kluczowe, spełniając wymagania SEO i pomagając czytnikom ekranu.
 
 ## Podsumowanie – co omówiliśmy  
 
@@ -265,10 +258,3 @@ Każdy z tych tematów buduje na fundamentach, które właśnie stworzyłeś, i 
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

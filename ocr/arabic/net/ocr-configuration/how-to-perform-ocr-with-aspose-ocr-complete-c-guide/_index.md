@@ -51,10 +51,6 @@ title: كيفية تنفيذ OCR باستخدام Aspose.OCR – دليل C# ا�
 url: /ar/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR باستخدام Aspose.OCR – دليل C# كامل
 
 هل تساءلت يومًا **كيف تقوم بإجراء OCR** على فاتورة ممسوحة ضوئيًا دون كتابة الكثير من الشيفرة المتكررة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من الصور، خاصةً عندما يجب أن يكون التنسيق اللاحق JSON لتسهيل الاستهلاك.
@@ -244,8 +240,3 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

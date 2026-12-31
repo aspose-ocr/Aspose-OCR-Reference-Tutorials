@@ -53,10 +53,6 @@ title: إضافة تبعية Aspose OCR Maven لاستخراج نص الصورة
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تبعية Aspose OCR Maven لاستخراج نص الصورة في Java
 
 إذا كنت بحاجة إلى **استخراج نص الصورة في Java** بسرعة وموثوقية، فإن إضافة تبعية Aspose OCR Maven هي الطريقة الأكثر بساطة للبدء. سواء كنت تبني خط أنابيب لمعالجة الفواتير، أو أرشيفًا قابلاً للبحث، أو خلفية تطبيق جوال يقرأ النماذج المكتوبة يدويًا، فإن المكتبة توفر لك محرك OCR جاهزًا مع تدقيق إملائي مدمج، واختيار لغة، ودعم القاموس المخصص. في هذا الدرس ستتعرف على كيفية إضافة تبعية Maven، تكوين المحرك، واسترجاع نص نظيف ومصحح من أي صيغة صورة مدعومة.
@@ -223,11 +219,6 @@ Files.write(Paths.get("output.txt"), correctedText.getBytes(StandardCharsets.UTF
 **تم الاختبار مع:** Aspose OCR 24.10 for Java  
 **المؤلف:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -315,11 +306,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [استخراج النص من الصور – أساسيات OCR للـ Java](/ocr/java/ocr-basics/)
 - [image to text java: تحويل الصورة إلى نص باستخدام Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [تشغيل OCR على صورة باستخدام Java دليل Aspose Ocr الكامل](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

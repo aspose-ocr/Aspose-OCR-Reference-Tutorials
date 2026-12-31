@@ -24,10 +24,6 @@ title: Fatura Görüntülerinde OCR Nasıl Çalıştırılır – Tam Adım‑Ad
 url: /tr/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fatura Görsellerinde OCR Çalıştırma – Tam Adım‑Adım Kılavuz
 
 Hiç **OCR nasıl çalıştırılır** sorusunu taranmış bir faturada sormuş ve temiz, aranabilir metni saatler harcamadan elde etmek istemiş miydiniz? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede ham OCR çıktısı hatalarla doludur—örneğin “O” yerine “0”, “l” yerine “1” ya da hatta bütün kelimeler karışık. İyi haber? Birkaç Python satırıyla sadece **perform OCR on image** dosyalarını çalıştırmakla kalmaz, aynı zamanda Hugging Face'ten hafif bir model kullanarak **correct OCR errors** otomatik olarak düzeltebilirsiniz.
@@ -47,7 +43,7 @@ Bu öğreticide, bilmeniz gereken her şeyi adım adım göstereceğiz: bir fatu
 Gerekli kütüphaneleri şu şekilde kurabilirsiniz:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro ipucu:** LLM'yi GPU'da çalıştırmayı planlıyorsanız, CUDA desteğiyle `torch` kurun (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -260,8 +256,3 @@ Sonraki adımlar? Düzeltmiş metin üzerinde düzenli ifadeler kullanarak **ext
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal‑temiz olsun! 
 
 ![fatura görüntüsünde OCR nasıl çalıştırılır](ocr_invoice_example.png "faturada OCR nasıl çalıştırılır")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

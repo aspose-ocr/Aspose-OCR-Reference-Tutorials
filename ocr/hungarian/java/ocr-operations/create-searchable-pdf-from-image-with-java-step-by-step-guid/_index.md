@@ -22,10 +22,6 @@ title: Kereshető PDF létrehozása képből Java-val – Lépésről lépésre 
 url: /hu/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása képből Java‑val – Teljes programozási útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott képről, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan lehet egy PNG‑t PDF‑vé alakítani, amelyben tényleg keresni lehet. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan használjuk az Aspose OCR for Java‑t a kép teljesen kereshető PDF dokumentummá konvertálásához. A végére egy kész megoldást kapsz az *image to searchable PDF* átalakításhoz, és megérted, miért fontos minden beállítás.
@@ -46,8 +42,6 @@ Mindent lefedünk: a szükséges könyvtárakat, a kódrészletek magyarázatát
 > - Egy PNG kép, amelyet PDF‑vé szeretnél alakítani (bármilyen felbontás működik, de a 300 dpi ideális).  
 
 Ha ezek megvannak, vágjunk bele.
-
-![Kereshető PDF példa](image-placeholder.png "Kereshető PDF létrehozása PNG‑ből az Aspose OCR segítségével")
 
 ## 1. lépés: Add hozzá az Aspose OCR for Java‑t a projekthez
 
@@ -196,8 +190,3 @@ Futtasd az osztályt, és a konzol üzenetek megerősítik a létrehozást, vala
 Mi a következő lépés? Próbáld meg egy egész mappát konvertálni egy egyszerű `for‑each` ciklussal, vagy kísérletezz a *java ocr pdf* funkciókkal, például vonalkód‑felismeréssel. Érdemes lehet az Aspose PDF‑t is felfedezni, hogy vízjelet adj hozzá, vagy több kereshető PDF‑et egyetlen jelentésbe egyesíts.  
 
 Van kérdésed a *png to pdf java* finomságairól vagy az Aspose OCR licenceléséről? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

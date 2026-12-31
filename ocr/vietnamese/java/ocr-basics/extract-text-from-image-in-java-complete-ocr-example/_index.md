@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong Java – Ví dụ OCR ho�
 url: /vi/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong Java – Ví dụ OCR hoàn chỉnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ hình ảnh** mà không phải đau đầu không? Có thể bạn đang có một đống hoá đơn đã quét và cần nhanh chóng lấy ra các con số. Theo kinh nghiệm của tôi, cách dễ nhất là để một thư viện OCR chuyên dụng thực hiện công việc nặng. Hướng dẫn này sẽ chỉ cho bạn *cách trích xuất văn bản* từ một hình ảnh hoá đơn điển hình bằng Aspose OCR cho Java, và thậm chí còn trình bày một **java ocr example** mà xuất ra văn bản OCR mà bạn có thể truyền vào hệ thống downstream của mình.
@@ -241,8 +237,3 @@ Chúng ta vừa tìm hiểu cách **trích xuất văn bản từ hình ảnh** 
 Bước tiếp theo? Hãy mở rộng ROI để bao gồm bảng mục chi tiết, thử nghiệm các cài đặt ngôn ngữ khác nhau, hoặc đưa các chuỗi đã trích xuất vào thư viện tạo PDF để có tài liệu có thể tìm kiếm. Khi kết hợp OCR với các công cụ Java hiện đại, khả năng là vô hạn.
 
 Bạn còn câu hỏi nào về **cách trích xuất văn bản** từ các loại tài liệu khác, hoặc cần trợ giúp tinh chỉnh ROI cho bố cục lạ? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

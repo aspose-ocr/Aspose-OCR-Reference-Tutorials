@@ -26,10 +26,6 @@ title: PNG से टेक्स्ट निकालें – बैच इ�
 url: /hi/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट निकालें – बैच इमेज रिकग्निशन के लिए Parallel OCR गाइड
 
 क्या आपको कभी **PNG फ़ाइलों से टेक्स्ट निकालना** पड़ा है लेकिन एक ही इमेज को प्रोसेस करने में बहुत समय लग रहा था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे इनवॉइस स्कैनर, रसीद डिजिटलाइज़र, या आर्काइव टूल्स—में गति महत्वपूर्ण होती है, और प्रत्येक PNG को एक‑एक करके प्रोसेस करना काम नहीं करता।  
@@ -58,7 +54,7 @@ PNG को प्रोसेस करना CPU‑बाउंड होता
 सबसे पहले—आइए OCR लाइब्रेरी को आपके सिस्टम पर स्थापित करें।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 यह एक ही लाइन नवीनतम Aspose OCR बाइनरीज़ और उसके Python बाइंडिंग्स को खींचती है। यदि आपको परमिशन एरर मिलता है, तो `--user` जोड़ें या वर्चुअल एनवायरनमेंट का उपयोग करें।
@@ -273,8 +269,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -24,17 +24,11 @@ title: Jak smazat soubory v Pythonu – tutoriál pro vymazání cache modelu
 url: /cs/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak smazat soubory v Pythonu – návod na vyčištění mezipaměti modelu
 
 Už jste se někdy zamýšleli **jak smazat soubory**, které už nepotřebujete, zejména když zaplňují adresář mezipaměti modelu? Nejste v tom sami; mnoho vývojářů narazí na tento problém při experimentování s velkými jazykovými modely a skončí s horou souborů *.gguf*.  
 
 V tomto průvodci vám ukážeme stručné, připravené řešení, které nejen učí **jak smazat soubory**, ale také vysvětluje **clear model cache**, **list directory files python**, **filter files by extension** a **delete file python** bezpečným, multiplatformním způsobem. Na konci budete mít jednorázový skript, který můžete vložit do jakéhokoli projektu, plus několik tipů pro řešení okrajových případů.
-
-![ilustrace jak smazat soubory](https://example.com/clear-cache.png "jak smazat soubory v Pythonu")
 
 ## Jak smazat soubory v Pythonu – vyčištění mezipaměti modelu
 
@@ -203,8 +197,3 @@ Prošli jsme **jak smazat soubory** v Pythonu s důrazem na vyčištění mezipa
 Další kroky? Zkuste přizpůsobit skript pro jiné přípony (např. `.bin` nebo `.ckpt`) nebo jej začleňte do většího úklidového procesu, který běží po každém stažení modelu. Můžete také prozkoumat `pathlib` pro objektově orientovanější přístup, nebo naplánovat skript pomocí `cron`/`Task Scheduler`, aby váš pracovní prostor zůstal automaticky uklizený.
 
 Máte otázky ohledně okrajových případů, nebo chcete vidět, jak to funguje na Windows vs. Linux? Zanechte komentář níže a šťastný úklid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

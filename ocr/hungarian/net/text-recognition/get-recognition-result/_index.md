@@ -49,10 +49,6 @@ url: /hu/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni a képből az Aspose.OCR for .NET használatával
 
 ## Bevezetés
@@ -197,10 +193,3 @@ Ebben az útmutatóban bemutattuk, hogyan **szöveget nyerhet ki a képből** az
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése a képből – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/net/ocr-optimization/)
 - [Szöveg kinyerése képekből – OCR beállítások az Aspose.OCR-rel](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

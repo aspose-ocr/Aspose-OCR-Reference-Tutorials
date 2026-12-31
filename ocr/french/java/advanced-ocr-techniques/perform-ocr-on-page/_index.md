@@ -39,12 +39,6 @@ url: /fr/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Page Spécifique Java – Tutoriel de Reconnaissance Optique de Caractères Java
 
 Si vous devez **extraire du texte d'une image en Java**, surtout lorsque vous ne vous intéressez qu'à une seule page, ce tutoriel vous montre exactement comment le faire avec Aspose.OCR. Nous parcourrons la configuration de l'environnement, l'importation des bons packages, et l'écriture du code Java qui exécute **ocr specific page java** instantanément. À la fin, vous comprendrez pourquoi cibler une seule page peut **améliorer les performances OCR**, et vous disposerez d'un extrait réutilisable pour tout projet nécessitant une extraction de texte précise.
@@ -134,15 +128,14 @@ R : La bibliothèque fonctionne avec Java 8 et ultérieures, y compris Java�
 **Q : Des conseils de performance ?**  
 R : Redimensionnez les grandes images à environ 300 DPI et supprimez les canaux de couleur inutiles ; cela peut réduire le temps CPU d'environ 40 % par image.
 
-## FAQ (Supplémentaire)
-**Q : Aspose.OCR prend‑il en charge le texte manuscrit ?**  
-R : Oui, le moteur comprend des modèles de reconnaissance manuscrite dans plusieurs langues, offrant une précision comparable à celle du texte imprimé.
+**Q: Aspose.OCR prend‑il en charge le texte manuscrit ?**  
+R: Oui, le moteur comprend des modèles de reconnaissance manuscrite dans plusieurs langues, offrant une précision comparable à celle du texte imprimé.
 
-**Q : Comment extraire uniquement les chiffres du résultat OCR ?**  
-R : Appliquez une expression régulière telle que `result.replaceAll("[^0-9]", "")` après avoir reçu le texte.
+**Q: Comment extraire uniquement les chiffres du résultat OCR ?**  
+R: Appliquez une expression régulière telle que `result.replaceAll("[^0-9]", "")` après avoir reçu le texte.
 
-**Q : Existe‑t‑il un moyen d'obtenir les scores de confiance pour chaque mot reconnu ?**  
-R : L'API Java actuelle renvoie du texte brut ; les données de confiance sont disponibles via l'API .NET mais ne sont pas encore exposées en Java.
+**Q: Existe‑t‑il un moyen d'obtenir les scores de confiance pour chaque mot reconnu ?**  
+R: L'API Java actuelle renvoie du texte brut ; les données de confiance sont disponibles via l'API .NET mais ne sont pas encore exposées en Java.
 
 ## Conclusion
 Vous avez maintenant maîtrisé **comment effectuer l'OCR page spécifique Java avec Aspose.OCR**. Cette approche vous offre un contrôle précis, **améliore les performances OCR**, et s'intègre parfaitement à toute application Java qui doit **extraire du texte d'image Java**. Expérimentez avec différentes qualités d'image, langues et étapes de prétraitement pour tirer le meilleur parti de la bibliothèque.
@@ -157,10 +150,3 @@ Vous avez maintenant maîtrisé **comment effectuer l'OCR page spécifique Java 
 - [Extraire du texte d'une image Java avec le mode Détection de zones Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment reconnaître les rectangles de page pour la reconnaissance de texte OCR dans Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Exemple Aspose OCR Java – Reconnaissance de lignes dans les images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

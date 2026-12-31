@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python OCR을 사용하여 이미지에서 표를 추출하고 이미지를 스프레드시트로 변환합니다. OCR을 위해 이미지를 로드하고,
   표를 읽으며, 표 데이터를 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -21,10 +21,6 @@ tags:
 title: 이미지에서 표 추출 – 단계별 OCR 가이드
 url: /ko/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 표 추출 – 완전 OCR 튜토리얼
 
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 다음 단계는? OCR 엔진에 PDF 페이지를 이미지로 렌더링해서 입력해 보거나, 다양한 언어와 폰트를 실험해 보세요. DataFrame을 바로 데이터베이스나 보고서 도구에 파이프라인으로 연결할 수도 있습니다—가능성은 무한합니다.
 
 이 가이드가 도움이 되었다면 공유하거나, SDK를 호스팅하는 저장소에 별표를 달고, 여러분만의 팁을 댓글로 남겨 주세요. 즐거운 코딩 되시고, 표가 언제나 완벽히 파싱되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

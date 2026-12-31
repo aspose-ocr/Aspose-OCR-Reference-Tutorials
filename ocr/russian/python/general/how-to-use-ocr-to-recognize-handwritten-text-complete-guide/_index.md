@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Как использовать OCR для распознавания рукописного текста на изображениях.
   Узнайте, как извлекать рукописный текст, преобразовывать изображение с рукописным
   текстом и быстро получать чистый результат.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: Как использовать OCR для распознавания рукописного текста — полное руководство
 url: /ru/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как использовать OCR для распознавания рукописного текста – Полное руководство
 
@@ -218,8 +214,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 Мы показали, как **how to use OCR** для распознавания рукописного текста, его извлечения и полировки результата в пригодную строку. Полный скрипт готов к запуску, процесс объяснён шаг за шагом, и у вас есть чек‑лист для типичных граничных случаев. Возьмите фото следующей заметки встречи, запустите скрипт и позвольте машине выполнить набор текста за вас.  
 
 Счастливого кодинга, и пусть ваши заметки всегда остаются разборчивыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

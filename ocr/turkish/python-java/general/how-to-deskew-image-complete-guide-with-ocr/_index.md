@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Görüntünün eğriliğini nasıl düzelteceğinizi, görüntüden metni nasıl tanıyacağınızı
   öğrenin ve taramadan gelen gürültüyü kaldırmak ve taranmış görüntüyü metne dönüştürmek
   için bir görüntü ön işleme hattı oluşturun.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Görüntüyü Düzeltme – OCR ile Tam Rehber
 url: /tr/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüyü Eğikliği Giderme – OCR ile Tam Kılavuz
 
@@ -202,8 +198,3 @@ Farklı eşik değerleri, gürültü azaltma yarıçaplarıyla denemeler yapmakt
 ---
 
 *Kodlamaktan keyif alın! Sorun yaşarsanız, aşağıya yorum bırakın—pipeline'ı ince ayar yapmanızda memnuniyetle yardımcı olurum.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

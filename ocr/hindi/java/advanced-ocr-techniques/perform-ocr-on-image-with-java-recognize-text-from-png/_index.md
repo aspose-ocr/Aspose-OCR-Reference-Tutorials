@@ -24,10 +24,6 @@ title: जावा के साथ इमेज पर OCR करें – PN
 url: /hi/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें जावा के साथ – PNG से टेक्स्ट पहचानें
 
 क्या आपको कभी **इमेज पर OCR करने** की ज़रूरत पड़ी लेकिन परिणाम गड़बड़ मिलते रहे? आप अकेले नहीं हैं—शोरयुक्त स्कैन, कम कंट्रास्ट वाले PNG, और अजीब फ़ॉन्ट्स एक साफ़ दस्तावेज़ को अक्षरों के गड़बड़ ढेर में बदल सकते हैं।  
@@ -231,8 +227,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## निष्कर्ष
 
 हमने अभी-अभी Aspose OCR for Java का उपयोग करके **इमेज पर OCR करने** की पूरी, एंड‑टू‑एंड समाधान को देखा। बिल्ट‑इन स्पेल‑करेक्शन फ़्लैग को सक्षम करके, आप **सुधार**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

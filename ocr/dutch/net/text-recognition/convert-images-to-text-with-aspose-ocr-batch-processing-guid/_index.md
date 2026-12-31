@@ -53,17 +53,11 @@ title: Afbeeldingen converteren naar tekst met Aspose OCR – Batchverwerkingsgi
 url: /nl/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen naar Tekst Converteren met Aspose OCR – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **afbeeldingen naar tekst** kunt **converteren** zonder elke bestand handmatig te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **afbeeldingen met OCR** op schaal moeten **verwerken**, vooral wanneer de output alleen de eerste regel van elk document moet zijn.  
 
 In deze tutorial lopen we een praktische, end‑to‑end oplossing door die Aspose OCR’s `BatchRecognizer` gebruikt om **batch OCR‑verwerking** uit te voeren, zich te abonneren op voortgangs‑events, en uiteindelijk **de eerste regel tekst** voor elke afbeelding **uit te geven**. Geen poespas, alleen de code die je vandaag in een console‑app kunt plaatsen en uitvoeren.
-
-> ![afbeeldingen naar tekst converteren met Aspose OCR](https://example.com/convert-images-to-text.png "Illustratie van het converteren van afbeeldingen naar tekst met Aspose OCR")
 
 ## Wat je zult leren
 
@@ -205,8 +199,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe afbeeldingen batch‑OCR’en met een lijst in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

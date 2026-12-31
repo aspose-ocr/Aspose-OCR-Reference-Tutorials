@@ -22,10 +22,6 @@ title: 이미지 기울기 보정 방법 – Aspose OCR 전처리 가이드
 url: /ko/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – 완전한 Aspose OCR 가이드
 
 OCR 엔진에 넣기 전에 이미지 파일을 **how to deskew image** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 비스듬히 스캔된 이미지나 각도에서 촬영된 사진은 텍스트 인식을 방해해 엉뚱한 결과를 초래할 수 있습니다.  
@@ -216,8 +212,3 @@ class PreprocessDemo
 질문이나 특이한 사례가 있나요? 댓글을 남겨 주세요, 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

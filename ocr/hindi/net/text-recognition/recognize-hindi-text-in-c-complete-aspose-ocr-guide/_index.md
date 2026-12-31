@@ -22,10 +22,6 @@ title: C# में हिंदी टेक्स्ट को पहचान
 url: /hi/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में हिंदी टेक्स्ट की पहचान – Complete Aspose OCR Guide
 
 क्या आपको कभी स्कैन किए हुए रसीद से **हिंदी टेक्स्ट की पहचान** करनी पड़ी और नहीं पता था कि कौन‑सी लाइब्रेरी इसे संभाल सकती है? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम दिखाएंगे कि इमेज फ़ाइलों से टेक्स्ट कैसे निकालें, आवश्यक भाषा पैक्स कैसे डाउनलोड करें, और एक ही साफ़ कोड सैंपल से **उर्दू टेक्स्ट भी पढ़ें**।
@@ -193,8 +189,3 @@ Detected language: Hindi
 हमने Aspose OCR का उपयोग करके **हिंदी टेक्स्ट की पहचान** करने के सभी आवश्यक कदमों को कवर किया, पैकेज इंस्टॉल करने और **download language packs** से लेकर इमेज लोड करने और **extract plain text** तक। पूरा उदाहरण बॉक्स से बाहर चलता है, और व्याख्याएँ आपको *क्यों* प्रत्येक कदम महत्वपूर्ण है, न कि सिर्फ *कैसे* टाइप करना है, समझाती हैं।
 
 अपनी खुद की दस्तावेज़ों के साथ इसे आज़माएँ, भाषा सूची को ट्यून करें, और देखें कि इंजन पिक्सेल डेटा से सीधे Unicode अक्षर निकालता है। यदि कोई समस्या आती है, तो “Common Pitfalls” तालिका देखें या नीचे कमेंट छोड़ें – हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

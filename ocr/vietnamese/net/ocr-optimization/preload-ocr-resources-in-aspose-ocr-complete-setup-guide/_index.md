@@ -33,10 +33,9 @@ schemas:
       grow quickly if you support dozens of languages, so monitor disk usage on constrained
       devices.
     question: How much disk space does each language pack consume?
-  - answer: 'Yes, the engine implements `IDisposable`. In a real application wrap
-      it in a `using` block or call `ocrEngine.Dispose()` when you’re done to free
-      native resources. --- ## Conclusion We’ve covered everything you need to **preload
-      OCR resources** with Aspose.OCR, from installing the NuGet package to v'
+  - answer: Yes, the engine implements `IDisposable`. In a real application wrap it
+      in a `using` block or call `ocrEngine.Dispose()` when you’re done to free native
+      resources.
     question: Do I need to call `Dispose` on `OcrEngine`?
   type: FAQPage
 tags:
@@ -46,10 +45,6 @@ tags:
 title: Tiền tải tài nguyên OCR trong Aspose.OCR – Hướng dẫn cài đặt hoàn chỉnh
 url: /vi/net/ocr-optimization/preload-ocr-resources-in-aspose-ocr-complete-setup-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tải trước tài nguyên OCR trong Aspose.OCR – Hướng dẫn cài đặt đầy đủ
 
@@ -278,8 +273,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách trích xuất văn bản từ hình ảnh qua URL sử dụng Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Cách thực hiện trích xuất Văn bản Hình ảnh từ Stream sử dụng Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara menghilangkan kemiringan gambar dengan Aspose OCR – Panduan Lengka
 url: /id/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dengan Aspose OCR – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** sebelum memberikannya ke mesin OCR? Anda bukan satu-satunya—pemindaian miring, foto yang diambil dengan sudut, atau bahkan PDF yang sedikit miring dapat mengacaukan pustaka pengenalan teks apa pun.
@@ -209,8 +205,3 @@ Siap untuk tantangan berikutnya? Cobalah menghubungkan beberapa gambar bersama u
 Ada pertanyaan tentang tipe file tertentu atau membutuhkan bantuan menyesuaikan nilai `ContrastBoost`? Tinggalkan komentar di bawah atau kunjungi forum Aspose. Selamat coding, dan semoga OCR Anda selalu tepat!
 
 ![Diagram showing original skewed image on the left and the deskewed, cleaned result on the right](deskew-diagram.png "Diagram showing original skewed image and deskewed result – how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

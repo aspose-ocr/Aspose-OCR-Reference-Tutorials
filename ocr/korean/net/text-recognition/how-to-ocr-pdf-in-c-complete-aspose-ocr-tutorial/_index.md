@@ -22,10 +22,6 @@ title: C#에서 PDF OCR하는 방법 – 완전한 Aspose OCR 튜토리얼
 url: /ko/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF OCR 방법 – C#용 Aspose OCR 전체 튜토리얼
 
 내장 텍스트 레이어가 없거나 손상된 **PDF OCR 방법**을 궁금해 본 적 있나요? 대용량 전자책이 있고 페이지를 일일이 복사하지 않고 **PDF에서 텍스트 추출**이 필요할 수도 있습니다. 이 튜토리얼에서는 Aspose OCR for C#를 사용하여 정확히 그 작업을 수행하는 실용적인 솔루션을 단계별로 안내합니다. 끝까지 따라오면 크든 작든 모든 문서에 **OCR PDF 실행**이 가능해지고 깔끔하고 검색 가능한 텍스트를 얻을 수 있습니다.
@@ -220,8 +216,3 @@ Now that you’ve mastered **how to OCR PDF** with Aspose OCR, you might explore
 직접 PDF에 적용해 보고 페이지 목록을 조정해 보세요. 읽을 수 없는 스캔을 얼마나 빠르게 검색 가능한 텍스트로 변환할 수 있는지 확인해 보세요. 즐거운 코딩 되세요!
 
 ![PDF OCR 방법](/images/how-to-ocr-pdf.png "PDF OCR 방법 – Aspose OCR 예제")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

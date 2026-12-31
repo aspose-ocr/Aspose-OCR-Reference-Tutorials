@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용해 PDF를 텍스트로 변환합니다. PDF에서 텍스트를 추출하고, 배치 OCR 처리를 수행하며, 몇
   단계만으로 PDF를 OCR에 로드하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -54,10 +54,6 @@ title: Python OCR로 PDF를 텍스트로 변환하기 – 완전 가이드
 url: /ko/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR으로 PDF를 텍스트로 변환 – 완전 가이드
 
 PDF를 **텍스트로 변환**하는 방법이 궁금하셨나요? 스캔한 계약서, 청구서, 연구 논문이 쌓여 있고 인덱싱이나 분석을 위해 순수 텍스트 버전이 필요할 때가 있죠. 좋은 소식은 몇 줄의 Python 코드만으로 무거운 작업을 처리할 수 있다는 것입니다.
@@ -72,8 +68,6 @@ PDF를 **텍스트로 변환**하는 방법이 궁금하셨나요? 스캔한 계
 - 대용량 파일, 암호화된 PDF, 다국어 문서 등 일반적인 예외 상황 처리  
 
 GUI 도구 없이, 수동 복사 없이—CI 파이프라인이나 데스크톱 유틸리티에 바로 넣을 수 있는 순수 코드만 제공합니다.
-
-![Python OCR으로 PDF를 텍스트로 변환](https://example.com/images/convert-pdf-to-text.png "Python OCR으로 PDF를 텍스트로 변환")
 
 ## 사전 요구 사항
 
@@ -270,8 +264,3 @@ if __name__ == "__main__":
 - [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR를 사용한 .NET에서 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR for .NET을 이용해 ZIP 아카이브에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

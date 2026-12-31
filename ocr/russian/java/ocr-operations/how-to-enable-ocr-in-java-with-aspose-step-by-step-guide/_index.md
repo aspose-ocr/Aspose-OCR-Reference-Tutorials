@@ -25,10 +25,6 @@ title: Как включить OCR в Java с Aspose – пошаговое р�
 url: /ru/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить OCR в Java с Aspose – Полный учебник
 
 Когда‑нибудь задумывались **как включить OCR** в Java‑проекте без того, чтобы тянуть кучу зависимостей? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно отсканировать шумное изображение, извлечь текст и при этом получить приемлемую орфографию. В этом руководстве мы подробно покажем **как включить OCR** с помощью библиотеки Aspose OCR, загрузим изображение для OCR и задействуем встроенный корректор орфографии.
@@ -200,8 +196,6 @@ System.out.println(fullText);
 
 ## Визуальный обзор
 
-![пример включения OCR](image-placeholder.png "пример включения OCR")
-
 *На изображении выше показан поток: загрузка изображения → включение корректора орфографии → распознавание → вывод.*
 
 ## Итоги: Что мы рассмотрели
@@ -226,8 +220,3 @@ System.out.println(fullText);
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставьте комментарий ниже — разберём вместе.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

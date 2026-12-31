@@ -24,10 +24,6 @@ title: Wie man ein Bild entzerrt und den Kontrast erhöht, um die OCR‑Genauigk
 url: /de/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt und den Kontrast erhöht für bessere OCR‑Genauigkeit
 
 Haben Sie sich schon einmal gefragt, **wie man Bilddateien** entneigt, die von einem Scanner oder Smartphone stammen?  
@@ -255,8 +251,3 @@ Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse stets kristallklar sein!
 --- 
 
 ![wie man Bild entneigt Beispiel](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

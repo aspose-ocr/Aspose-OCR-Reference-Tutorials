@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – دليل كامل لا
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تقوم بعملية OCR دفعة في C# – دليل كامل لاستخراج النص من الصور
 
 هل تساءلت يومًا **كيف تقوم بعملية OCR دفعة** لعشرات الإيصالات الممسوحة ضوئيًا دون كتابة برنامج منفصل لكل ملف؟ لست وحدك. في العديد من المشاريع الواقعية الحاجة إلى **استخراج النص من الصور** بسرعة وبشكل موثوق هي نقطة ألم يومية.  
@@ -190,8 +186,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 لقد تعلمت الآن **كيف تقوم بعملية OCR دفعة** في C# باستخدام `OcrEngine` من Aspose. بإنشاء المحرك مرة واحدة، وإعداد قائمة بملفات الصور، واستدعاء `RecognizeBatch` مع callback بسيط للمعاينة، يمكنك استخراج **النص من الصور** بكفاءة على نطاق واسع. اضبط إعدادات المحرك للحصول على دقة أعلى، أضف معالجة الأخطاء، وستحصل على خط أنابيب جاهز للإنتاج لـ **batch text extraction**.
 
 برمجة سعيدة، ونتمنى أن تكون عمليات OCR سريعة وخالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

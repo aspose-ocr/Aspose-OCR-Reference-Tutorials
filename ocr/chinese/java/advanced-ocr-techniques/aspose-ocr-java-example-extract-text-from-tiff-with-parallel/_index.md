@@ -40,10 +40,6 @@ title: Aspose OCR Java 示例 – 使用并行处理从 TIFF 提取文本
 url: /zh/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 示例 – 使用并行处理从 TIFF 提取文本
 
 有没有想过 **如何从海量扫描文档中提取文本**，而又不让你的应用卡死？你并不孤单。在本 **Aspose OCR Java 示例** 中，我们将演示如何配置 OCR 引擎、启动并行处理，并从多兆字节的 TIFF 文件中提取干净的 Unicode 文本——全部只需几行代码。
@@ -116,7 +112,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **图片示例**  
-> ![Aspose OCR Java example processing image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt text:* Aspose OCR Java 示例展示了对 TIFF 图像的并行处理。
 
@@ -228,7 +223,6 @@ String cleaned = result.getText().trim();
 
 动手试一试，调节设置，让 OCR 引擎承担繁重工作，而你专注于构建下一个文档智能功能。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你在已有技术之上进一步深化：
@@ -236,8 +230,3 @@ String cleaned = result.getText().trim();
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

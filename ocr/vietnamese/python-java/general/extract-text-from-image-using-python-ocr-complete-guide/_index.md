@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR trong vài phút. Khám phá
   OCR hình ảnh đa ngôn ngữ, tự động phát hiện ngôn ngữ OCR và cách trích xuất văn
   bản OCR một cách chính xác.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Trích xuất văn bản từ hình ảnh bằng Python OCR – Hướng dẫn đầy đủ
 url: /vi/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Trích xuất văn bản từ hình ảnh bằng Python OCR – Hướng dẫn đầy đủ
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Bạn có thể thay `multilang_page.png` bằng bất kỳ bức ảnh nào chứa văn bản ở các ngôn ngữ khác—nhờ **auto detect language OCR**, script vẫn sẽ cung cấp thẻ ngôn ngữ hợp lý và văn bản tương ứng.
 
-![Trích xuất văn bản từ hình ảnh ví dụ](https://example.com/ocr-sample.png "Trích xuất văn bản từ hình ảnh")
-
 ## Kết luận
 
 Bây giờ bạn đã biết **cách trích xuất văn bản OCR** từ một hình ảnh, cách bật **auto detect language OCR**, và cách xử lý các tình huống **OCR hình ảnh đa ngôn ngữ** chỉ với một vài dòng code. Bằng cách tạo một OCR engine instance, bật tính năng phát hiện ngôn ngữ tự động, và gọi `recognize_image`, bạn có thể tin cậy để lấy cả định danh ngôn ngữ và văn bản thô.
@@ -211,8 +205,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Hogyan használjuk az OCR-t C#-ban – PNG képek kötegelt feldolgozása
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t C#-ban – PNG képek kötegelt feldolgozása az Aspose OCR-rel
 
 Gondoltad már valaha, **hogyan használjuk az OCR-t**, hogy szöveget nyerjünk ki egy csomó PNG fájlból anélkül, hogy minden egyeshez külön rutint írnánk? Nem vagy egyedül. Sok fejlesztő akad el, amikor nagy mennyiségben kell **PNG szöveget kinyerni**, különösen, ha a képek egy mappában vannak, és minden fájlhoz el kell indítani az OCR motorját.  
@@ -219,8 +215,3 @@ Most már tudod, **hogyan használjuk az OCR-t** C#-ban **PNG fájlok szövegén
 Készen állsz a következő lépésre? Próbáld meg a konzolkimenetet CSV jelentésre cserélni, kísérletezz a GPU gyorsítással, vagy tápláld az OCR szöveget egy keresőindexbe. A lehetőségek végtelenek, és az alapminta – egyszeri inicializálás, párhuzamos futtatás, hibák elegáns kezelése – jól fog szolgálni minden képfeldolgozó csővezetékben.
 
 Boldog kódolást, és legyenek az OCR feladataid gyorsak és hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

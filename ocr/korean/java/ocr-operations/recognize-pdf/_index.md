@@ -49,10 +49,6 @@ url: /ko/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 텍스트로 변환하기 - Aspose.OCR for Java
 
 ## 소개
@@ -201,11 +197,3 @@ A: 예, [here](https://releases.aspose.com/)에서 라이선스 없이 모든 �
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/java/ocr-basics/)
 - [Aspose OCR 라이선스 설정 및 Java에서 확인하는 방법](/ocr/java/ocr-basics/set-license/)
 - [이미지에서 텍스트 추출 Java – Aspose.OCR 감지 영역 모드](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

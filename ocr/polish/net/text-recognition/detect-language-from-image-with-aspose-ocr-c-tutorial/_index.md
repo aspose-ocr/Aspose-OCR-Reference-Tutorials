@@ -24,10 +24,6 @@ title: Wykrywanie języka z obrazu przy użyciu Aspose OCR – samouczek C#
 url: /pl/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wykrywanie języka z obrazu – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **wykrywać język z obrazu** i zastanawiałeś się, dlaczego wyniki OCR są zniekształcone? Nie jesteś sam; zrzuty ekranu z mieszanymi językami to częsty problem programistów pracujących nad automatyzacją dokumentów. W tym samouczku przeprowadzimy Cię przez praktyczne rozwiązanie, które nie tylko **wykrywa język z obrazu**, ale także **wyodrębnia tekst z obrazu** przy użyciu Aspose OCR, zachowując kod przejrzysty i wielokrotnego użytku.
@@ -156,8 +152,3 @@ Przeszliśmy właśnie przez kompletny, gotowy do uruchomienia przykład, który
 Wypróbuj go na własnych zrzutach ekranu, eksperymentuj z różną jakością obrazów i pozwól silnikowi wykonać ciężką pracę. Jeśli napotkasz jakiekolwiek problemy, powyższe wskazówki pomogą Ci iść naprzód bez większych przeszkód.
 
 Miłego kodowania i niech wyniki OCR zawsze będą perfekcyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

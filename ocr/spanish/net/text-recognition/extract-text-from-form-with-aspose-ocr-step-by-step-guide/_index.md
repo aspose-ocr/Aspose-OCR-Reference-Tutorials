@@ -24,10 +24,6 @@ title: Extraer texto de un formulario con Aspose OCR – Guía paso a paso
 url: /es/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de un formulario con Aspose OCR – Guía paso a paso
 
 ¿Alguna vez necesitaste **extraer texto de un formulario** pero toda la página era un caos ruidoso? No eres el único—los desarrolladores luchan constantemente con PDFs, facturas escaneadas o encuestas manuscritas donde solo importa un campo. ¿La buena noticia? Puedes indicarle a Aspose OCR que mire solo la parte que te interesa, ignorando el resto.  
@@ -255,8 +251,3 @@ Si planeas ejecutar esto como un servicio en segundo plano, envuelve la lógica 
 ## Conclusión
 
 Ahora tienes una forma sólida y lista para producción de **extraer texto de formularios** usando Aspose OCR. Al enfocarte en un rectángulo específico
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

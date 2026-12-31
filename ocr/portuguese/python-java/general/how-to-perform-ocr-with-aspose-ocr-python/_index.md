@@ -57,10 +57,6 @@ title: Como executar OCR com Aspose OCR Python
 url: /pt/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR com Aspose OCR Python
 
 Já se perguntou **como realizar OCR** em um recibo, nota fiscal ou qualquer documento escaneado usando Python? Você não está sozinho. Em muitos projetos do mundo real, extrair texto de imagens é o primeiro passo rumo à automação, análise ou arquivamento.  
@@ -82,7 +78,7 @@ Nenhuma experiência prévia com Aspose é necessária; apenas um ambiente Pytho
 | Requisito | Por que é importante |
 |-------------|----------------|
 | Python 3.8+ | As rodas do Aspose OCR visam interpretadores modernos |
-| `aspose-ocr` package (`pip install aspose-ocr`) | A biblioteca central que realiza o trabalho pesado |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | A biblioteca central que realiza o trabalho pesado |
 | Uma imagem de exemplo (ex.: `receipt.tif`) | Precisamos de algo para alimentar o motor |
 | Conhecimento básico de `json` | Vamos analisar a saída do OCR em um dict Python |
 
@@ -271,11 +267,5 @@ Executar isso fornece a mesma saída concisa mostrada anteriormente,
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como Usar Aspose OCR para Resultado JSON em Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Como Realizar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

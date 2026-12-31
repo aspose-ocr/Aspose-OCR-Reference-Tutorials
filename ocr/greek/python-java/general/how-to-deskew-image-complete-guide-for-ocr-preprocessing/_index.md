@@ -32,10 +32,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Διορθώσετε την Κλίση Εικόνας – Πλήρης Οδηγός για Προεπεξεργασία OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** σε αρχεία που φαίνονται σαν να έχουν ληφθεί από μια στραβή σαρωτική μηχανή; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, το πρώτο που πρέπει να κάνετε πριν μπορέσετε να **εξάγετε κείμενο από εικόνα** είναι να ευθυγραμμίσετε αυτήν την κλίση.
@@ -221,8 +217,3 @@ show_comparison(raw_image, preprocessed)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα OCR Προεπεξεργασίας Εικόνας για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

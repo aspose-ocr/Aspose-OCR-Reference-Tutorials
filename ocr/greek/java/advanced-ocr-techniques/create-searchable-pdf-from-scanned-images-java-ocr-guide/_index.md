@@ -54,10 +54,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένε
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένες Εικόνες – Οδηγός OCR για Java
 
 Αναρωτηθήκατε ποτέ πώς να **δημιουργήσετε αναζητήσιμο PDF** από μια στοίβα σαρωμένων σελίδων χωρίς να ξοδέψετε μια περιουσία σε υπηρεσίες τρίτων; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν χρειάζεται να **μετατρέψουν σαρωμένα PDF** σε κάτι που οι χρήστες τους μπορούν πραγματικά να αναζητήσουν.  
@@ -248,8 +244,3 @@ searchablePdf.getInfo().setAuthor(original.getInfo().getAuthor());
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

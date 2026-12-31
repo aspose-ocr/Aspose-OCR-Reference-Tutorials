@@ -51,10 +51,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνα και να ανα
 url: /el/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε εικόνα και να αναγνωρίσετε χειρόγραφο κείμενο
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε χειρόγραφο κείμενο** από μια φωτογραφία αλλά να λαμβάνετε ακατανόητο κείμενο; Δεν είστε μόνοι. Σε πολλά έργα—εφαρμογές λήψης αποδείξεων, εφαρμογές λήψης σημειώσεων ή εργαλεία αρχειοθέτησης—το χειρόγραφο OCR μπορεί να μοιάζει με κυνήγι ενός κινούμενου στόχου.  
@@ -313,10 +309,3 @@ for (String path : imagePaths) {
 - [Aspose Ocr Java Example Recognize Text From Image Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How To Enable Gpu For Ocr In Java Recognize Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

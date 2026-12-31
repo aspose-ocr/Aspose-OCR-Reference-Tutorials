@@ -23,10 +23,6 @@ title: Comment redresser une image – Guide complet C# pour le prétraitement O
 url: /fr/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Guide complet C# pour le pré‑traitement OCR
 
 Vous vous êtes déjà demandé **comment redresser une image** qui provient d'un scanner avec un angle étrange ? Vous n'êtes pas le seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils essaient d'alimenter une photo dans un moteur OCR. La bonne nouvelle, c'est qu'avec quelques lignes de C# et Aspose OCR, vous pouvez redresser, débruiter et augmenter le contraste en une seule pipeline propre — sans Photoshop.
@@ -215,8 +211,3 @@ Prêt pour le prochain défi ? Essayez d'étendre la pipeline pour gérer les 
 Des questions ou une image récalcitrante qui ne coopère toujours pas ? Laissez un commentaire ci‑dessous, et nous résoudrons le problème ensemble. Bon codage !
 
 ![exemple de comment redresser une image](/images/deskew-example.png "Illustration de comment redresser une image avec Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tekst extraheren uit afbeelding in C# – Complete offline OCR-gids
 url: /nl/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeelding – Complete Offline OCR-gids
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** en was je bang voor netwerk‑latentie of licentiebeperkingen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur wanneer hun app in een sandbox‑omgeving moet werken, maar toch betrouwbare OCR nodig heeft. Het goede nieuws? Met Aspose OCR kun je de volledige pipeline lokaal uitvoeren, **tekst uit een afbeelding extraheren** zonder ooit het internet aan te raken.
@@ -202,8 +198,3 @@ Van het installeren van het NuGet‑pakket tot het afhandelen van randgevallen z
 Wat nu? Probeer PDF’s te verwerken, meerdere pagina’s te scannen, of de output te integreren met een zoekindex. De mogelijkheden zijn eindeloos zodra je offline OCR onder de knie hebt.
 
 Happy coding, en moge je afbeeldingen altijd kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

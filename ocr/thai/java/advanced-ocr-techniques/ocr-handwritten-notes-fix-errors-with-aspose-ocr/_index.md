@@ -48,10 +48,6 @@ title: แปลงบันทึกเป็นข้อความ – แ�
 url: /th/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงบันทึกเป็นข้อความ – แก้ไขข้อผิดพลาดด้วย Aspose OCR
 
 หากคุณต้องการ **แปลงบันทึกเป็นข้อความ** และเบื่อกับการแก้ไขข้อผิดพลาดของ OCR ด้วยตนเอง คุณมาถูกที่แล้ว กระบวนการแปลงมือเป็นข้อความมักจะตีความตัวอักษรผิด, ลบอักขระ, หรือสลับสัญลักษณ์ที่คล้ายกัน ทำให้ผลลัพธ์เต็มไปด้วยเสียงรบกวนและต้องทำความสะอาดอย่างเหน็ดเหนื่อย Aspose OCR มีเครื่องตรวจสอบการสะกดในตัวที่สามารถ **สกัดข้อความที่สะอาด** ได้โดยอัตโนมัติและสามารถขยายด้วย **พจนานุกรมกำหนดเอง** สำหรับคำศัพท์เฉพาะด้าน ใน **Java OCR tutorial** นี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งโหลดภาพสแกนของบันทึกของคุณ, รัน OCR, และคืนข้อความที่เรียบหรูและค้นหาได้
@@ -267,10 +263,3 @@ public class SpellCheckDemo {
 - [วิธี OCR รูปภาพใน Java บันทึกมือพร้อมการตรวจสอบการสะกด](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [ตรวจจับภาษาภาพด้วย Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [สกัดข้อความจากรูปภาพ Java คู่มือ OCR ครบด้วยการตรวจสอบการสะกด](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

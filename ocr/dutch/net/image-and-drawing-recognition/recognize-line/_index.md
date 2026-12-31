@@ -10,10 +10,6 @@ url: /nl/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Regel herkennen met Aspose.OCR
 
 ## Introductie
@@ -154,10 +150,3 @@ Door deze stappen te volgen heeft u geleerd hoe u **tekst uit afbeelding** besta
 **Laatst bijgewerkt:** 2026-02-22  
 **Getest met:** Aspose.OCR 24.12 for .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

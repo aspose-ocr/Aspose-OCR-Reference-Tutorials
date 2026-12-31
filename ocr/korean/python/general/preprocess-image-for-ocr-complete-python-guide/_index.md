@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python에서 자동 회전, 이진화 및 노이즈 제거를 통해 OCR용 이미지를 전처리합니다. OCR 엔진을 사용하여 구조화된
   JSON 출력을 얻습니다.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -52,10 +52,6 @@ tags:
 title: OCR을 위한 이미지 전처리 – 완전한 파이썬 가이드
 url: /ko/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR용 이미지 전처리 – 완전 Python 가이드
 
@@ -221,8 +217,3 @@ Python으로 **preprocess image for OCR**—자동 회전, 이진화, 노이즈 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

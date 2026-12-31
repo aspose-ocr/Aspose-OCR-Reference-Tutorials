@@ -21,10 +21,6 @@ title: Aspose OCR와 HuggingFace로 OCR 오류 수정 – 전체 가이드
 url: /ko/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 오류 수정 – 완전한 Aspose OCR 및 HuggingFace 튜토리얼
 
 원시 출력 후에 **OCR 오류를 수정**해야 할 필요를 느낀 적이 있나요? 혼자가 아닙니다. 많은 개발자들이 스캔한 문서에서 텍스트를 추출할 때, 특히 원본에 손글씨나 저대비 글꼴이 포함된 경우, 깨진 문자에 직면합니다.
@@ -140,8 +136,6 @@ ai_processor.free_resources()
 
 이미지 폴더를 처리하려면 전체 흐름을 `for` 루프로 감싸고 각 파일 후에 `free_resources()`를 호출하여 메모리 누수를 방지하세요.
 
-![OCR 오류 수정 흐름도](https://example.com/diagram.png "이미지 로드부터 AI 후처리까지 OCR 오류 수정 파이프라인을 보여주는 다이어그램")
-
 *Image alt text: "OCR 오류 수정 파이프라인 개요"*
 
 ## 자주 묻는 질문 및 엣지 케이스
@@ -172,8 +166,3 @@ ai_processor.free_resources()
 - 수정된 텍스트를 후속 NLP 작업(요약, 엔터티 추출)과 결합
 
 코딩 즐겁게 하시고, OCR 결과가 완벽하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

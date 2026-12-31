@@ -34,10 +34,6 @@ title: Wie man einen Konsolen‑Logger erstellt und OCR‑Text rechtschreibprüf
 url: /de/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Konsolen‑Logger erstellt und OCR‑Text in C# rechtschreibprüft
 
 Wenn Sie einen **Konsolen‑Logger** für Diagnoseausgaben beim Verarbeiten gescannter Dokumente benötigen, zeigt Ihnen diese Anleitung eine vollständige Lösung. Am Ende des Tutorials können Sie **OCR‑Text** mit einem integrierten Rechtschreib‑Check‑Nachbearbeiter mithilfe des Aspose AI SDK **korrigieren**.
@@ -186,8 +182,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Text aus einem Bild mit Aspose.OCR für .NET extrahiert](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Bildtext in C# mit Sprachauswahl mithilfe von Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wie man ein durchsuchbares PDF mit Aspose OCR Batch Processing erstellt – C#‑Leitfaden](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

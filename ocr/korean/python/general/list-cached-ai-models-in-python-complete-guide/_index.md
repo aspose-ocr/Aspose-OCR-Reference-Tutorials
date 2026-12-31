@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Python에서 AI SDK를 사용해 캐시된 AI 모델을 나열하는 방법을 배웁니다. 모델 캐시 디렉터리를 가져오는 단계와 로컬
   AI 모델을 효율적으로 관리하는 방법을 포함합니다.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -57,10 +57,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -70,10 +69,6 @@ tags:
 title: Python에서 캐시된 AI 모델 목록 – 완전 가이드
 url: /ko/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 캐시된 AI 모델 목록 보기 – 완전 가이드
 
@@ -163,8 +158,6 @@ Windows에서는 `C:\Users\you\AppData\Local\ai\models` 와 같은 형태가 나
 ---
 
 ## Visual Summary
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Diagram illustrating the process to **list cached AI models** using the AI SDK in Python.
 
@@ -310,8 +303,3 @@ A: import 라인을 실제 패키지 이름으로 바꾸면 됩니다. 예: `imp
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

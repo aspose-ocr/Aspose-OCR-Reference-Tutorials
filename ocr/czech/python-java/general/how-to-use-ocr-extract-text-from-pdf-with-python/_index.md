@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak používat OCR na naskenovaných PDF, extrahovat text z PDF, spustit
   OCR na PDF a převést naskenované PDF na prohledávatelné soubory během několika kroků
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: jak použít OCR – extrahovat text z PDF pomocí Pythonu
 url: /cs/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak použít OCR – Extrahovat text z PDF pomocí Pythonu
 
@@ -224,8 +220,3 @@ Co dál? Zkuste předat extrahovaný text do pipeline pro zpracování přirozen
 ![příklad jak použít OCR](/images/ocr_workflow.png "jak použít OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

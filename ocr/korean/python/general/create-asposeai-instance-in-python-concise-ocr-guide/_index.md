@@ -54,10 +54,6 @@ title: Python에서 AsposeAI 인스턴스 만들기 – 간결한 OCR 가이드
 url: /ko/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 AsposeAI 인스턴스 만들기 – 간결한 OCR 가이드
 
 Python에서 **AsposeAI 인스턴스 생성**이 필요하다면, 이 튜토리얼이 정확한 단계들을 안내합니다. 문서 처리 파이프라인을 구축하든 OCR을 실험하든, 기본 설정과 사용자 정의 로깅 콜백을 사용하여 객체를 초기화하는 방법을 확인할 수 있습니다.
@@ -81,7 +77,7 @@ Aspose AI OCR Python 라이브러리는 OCR 통합을 간단하게 만들지만,
 먼저 공식 Aspose OCR SDK를 환경에 추가합니다. 패키지 이름은 `aspose-ocr`입니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Why this matters:** `aspose-ocr` 휠에는 `AsposeAI` 클래스와 장치 내 OCR에 필요한 모든 네이티브 종속성이 포함되어 있습니다. 이 단계를 건너뛰면 `AsposeAI`를 import하려 할 때 `ImportError`가 발생합니다.
@@ -202,11 +198,4 @@ OCR succeeded, detected text length: 42
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
-- [이미지를 텍스트로 변환: Aspose OCR (Python)으로 이미지에서 텍스트 추출](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR로 AI 로깅하기 – 커스텀 로거 예제](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Aspose.OCR을 사용하여 언어별 이미지 텍스트 OCR 수행 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

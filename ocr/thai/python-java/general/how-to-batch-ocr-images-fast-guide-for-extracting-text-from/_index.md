@@ -19,10 +19,6 @@ title: วิธีทำ OCR รูปภาพเป็นชุด – คู
 url: /th/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปภาพเป็นชุด – คู่มือเร็วสำหรับการสกัดข้อความจากไฟล์ JPEG
 
 เคยสงสัย **วิธีทำ OCR รูปภาพเป็นชุด** โดยไม่ต้องเขียนสคริปต์แยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—การสแกนใบแจ้งหนี้, การดิจิไทซ์เอกสารเก่า, หรือการตรวจสอบเนื้อหา—เราต้องดึงข้อความจากรูป JPEG หลายสิบหรือหลายร้อยไฟล์ในครั้งเดียว ข่าวดีคือคุณสามารถทำได้ด้วยเพียงไม่กี่บรรทัดของ Python และคุณจะได้เอ็นจิ้นที่นำกลับมาใช้ใหม่ได้ซึ่งสามารถใส่ลงในไพพ์ไลน์ใดก็ได้
@@ -207,8 +203,3 @@ for path, res in zip(jpeg_paths, results):
 พร้อมก้าวต่อไปหรือยัง? ลองสลับไลบรารี `ocr` ไปใช้ Tesseract, ทดลองพรี‑โปรเซสภาพ (thresholding, resizing) ต่าง ๆ, หรือส่งข้อความที่สกัดไปยังโมเดลการประมวลผลภาษาธรรมชาติสำหรับการจัดประเภทอัตโนมัติ ไม่จำกัดแค่ฟังก์ชันที่คุณทำได้—คุณมีพื้นฐานที่แข็งแรงเพื่อสร้างต่อไป
 
 Happy coding, and may your OCR batches always be error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

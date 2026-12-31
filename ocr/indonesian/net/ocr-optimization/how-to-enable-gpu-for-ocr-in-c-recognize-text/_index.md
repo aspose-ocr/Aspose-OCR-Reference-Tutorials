@@ -25,10 +25,6 @@ title: Cara Mengaktifkan GPU untuk OCR di C# – Mengenali Teks
 url: /id/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU untuk OCR di C# – Mengenali Teks
 
 Pernah bertanya‑tanya **bagaimana cara mengaktifkan GPU** untuk OCR ketika Anda perlu mengenali teks dari file gambar? Anda tidak sendirian—para pengembang sering terhambat oleh pengenalan berbasis CPU yang lambat, terutama pada struk besar atau pemindaian resolusi tinggi. Kabar baiknya? Dengan beberapa baris C# Anda dapat mengaktifkan opsi tersebut, memberi tahu mesin untuk berjalan di GPU, dan bahkan membatasi penggunaan memorinya.
@@ -264,8 +260,3 @@ Anda baru saja menguasai **cara mengaktifkan GPU** untuk OCR di C# dan belajar *
 Cobalah, sesuaikan batas memori untuk perangkat keras Anda, dan saksikan peningkatan kecepatan. Saat siap, selami pra‑pemrosesan atau pemrosesan batch untuk mengubah demo satu gambar menjadi solusi tingkat perusahaan.
 
 Selamat coding, dan semoga
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

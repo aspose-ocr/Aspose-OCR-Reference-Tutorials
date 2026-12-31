@@ -31,10 +31,6 @@ title: Ekstrak Teks PDF OCR dengan Python – Panduan Lengkap Langkah demi Langk
 url: /id/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks PDF OCR dengan Python – Panduan Langkah‑ demi‑Langkah Lengkap
 
 Pernah membutuhkan **extract pdf text OCR** tetapi tidak yakin perpustakaan mana yang dapat menangani PDF multi‑halaman tanpa masalah? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti kontrak hukum, faktur yang dipindai, atau laporan arsip—mendapatkan teks bersih yang dapat dicari dari PDF adalah keterampilan yang wajib dimiliki.
@@ -61,7 +57,7 @@ Dalam tutorial ini kita akan membahas **python ocr example** yang **convert pdf 
 Sebelum kode apa pun dijalankan, Anda memerlukan paket Aspose.OCR. Paket ini didistribusikan melalui PyPI, jadi satu perintah pip sudah cukup.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Jika Anda bekerja di dalam lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu untuk menjaga ketergantungan tetap terisolasi.
@@ -156,7 +152,7 @@ Menggabungkan semuanya, berikut skrip lengkap yang dapat Anda salin‑tempel ke 
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -214,11 +210,5 @@ Jika Anda mengalami masalah, pastikan PDF memang berisi gambar raster (OCR beker
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑ demi‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Gambar Teks – Dasar-dasar OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-basics/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

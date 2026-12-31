@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR を使用して画像から表を抽出する。表の抽出方法、画像を TSV に変換する方法、そして OCR 表画像の Python
   テクニックをマスターしよう。
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -43,10 +43,6 @@ tags:
 title: 画像から表を抽出 – Pythonで画像をTSVに変換
 url: /ja/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像から表を抽出 – Pythonで画像をTSVに変換
 
@@ -258,7 +254,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## 次に学ぶべきことは？
 
@@ -267,8 +263,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [Aspose OCR を使用した画像からのテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET 用 Aspose.OCR を使用した画像から表を抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

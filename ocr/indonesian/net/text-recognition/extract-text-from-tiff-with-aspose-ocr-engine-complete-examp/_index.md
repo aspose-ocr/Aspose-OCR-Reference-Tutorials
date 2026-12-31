@@ -23,10 +23,6 @@ title: Ekstrak Teks dari TIFF dengan Mesin OCR Aspose – Contoh Lengkap
 url: /id/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari TIFF – Contoh Lengkap Mesin OCR dalam C#
 
 Pernahkah Anda perlu **mengekstrak teks dari TIFF** gambar tetapi tidak yakin perpustakaan mana yang dapat menangani file multi‑halaman tanpa serangkaian solusi rumit? Anda tidak sendirian. Dalam banyak sistem legacy, dokumen datang sebagai pemindaian TIFF multi‑halaman, dan mengekstrak teks mentah adalah fitur yang wajib dimiliki untuk pencarian, kepatuhan, atau otomatisasi entri data.
@@ -255,8 +251,3 @@ Jika Anda penasaran dengan format gambar lain, pola yang sama berlaku untuk PDF 
 ## Kesimpulan
 
 Kami telah menelusuri **contoh lengkap mesin OCR** yang memungkinkan Anda **mengekstrak teks dari TIFF** menggunakan Aspose OCR, menghasilkan JSON bersih dan XML opsional untuk alur kerja downstream apa pun. Kode ini berdiri sendiri, penjelasannya mencakup “mengapa” di balik setiap langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

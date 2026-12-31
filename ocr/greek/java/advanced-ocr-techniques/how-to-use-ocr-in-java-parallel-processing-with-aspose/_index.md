@@ -50,10 +50,6 @@ title: Πώς να πραγματοποιήσετε OCR σε PDF με Java κα�
 url: /el/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε PDF σε Java με παράλληλη επεξεργασία
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε κείμενο από ένα σαρωμένο έγγραφο χωρίς καμία δυσκολία; Σε αυτό το tutorial θα μάθετε πώς να **εκτελείτε OCR PDF** εργασίες σε Java χρησιμοποιώντας την ενσωματωμένη παράλληλη επεξεργασία του Aspose OCR. Η προσέγγιση λειτουργεί τόσο για πηγές PDF όσο και TIFF, μειώνει δραστικά το χρόνο επεξεργασίας και σας δίνει λεπτομερή έλεγχο της χρήσης νημάτων. Στο τέλος θα έχετε μια έτοιμη προς εκτέλεση κλάση Java που μπορεί να εξάγει κείμενο εικόνας από οποιοδήποτε σαρωμένο PDF ή πολυ‑σελίδα TIFF σε κλάσμα του χρόνου που απαιτεί μια λύση μονόνημα.
@@ -246,11 +242,6 @@ Files.list(Paths.get("input-folder"))
 **Δοκιμή με:** Aspose.OCR 24.10 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -348,11 +339,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Πώς να χρησιμοποιήσετε OCR σε Java για εξαγωγή κειμένου από PDF Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [Αναγνώριση κειμένου PDF με Aspose OCR σε Java – Πλήρης Οδηγός](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Πώς να ενεργοποιήσετε GPU για OCR σε Java για εξαγωγή κειμένου από εικόνα](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

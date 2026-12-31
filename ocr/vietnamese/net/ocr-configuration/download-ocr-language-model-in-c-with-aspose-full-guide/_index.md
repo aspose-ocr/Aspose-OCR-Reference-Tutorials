@@ -22,10 +22,6 @@ title: Tải mô hình ngôn ngữ OCR trong C# với Aspose – Hướng dẫn 
 url: /vi/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải xuống mô hình ngôn ngữ OCR – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **download OCR language model** một cách nhanh chóng nhưng không biết cách tự động hoá quá trình này? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn hỗ trợ tiếng Ả Rập, Hindi, Nga hoặc bất kỳ script nào khác mà không phải tự mình tìm kiếm các gói tài nguyên.
@@ -42,8 +38,6 @@ Trong tutorial này, chúng ta sẽ đi qua một giải pháp sạch sẽ, từ
 - Kết nối Internet để tải lần đầu mỗi mô hình ngôn ngữ  
 
 Nếu bạn đã có những thứ trên, chúng ta có thể bỏ qua phần “nếu tôi không có chúng” và bắt đầu ngay.
-
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
 
 ## Bước 1 – Cài đặt Aspose.OCR qua NuGet
 
@@ -236,8 +230,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Tích hợp với Azure Blob Storage** để chia sẻ các mô hình đã cache giữa nhiều server.  
 
 Hãy thoải mái thử nghiệm, thêm các xử lý lỗi của riêng bạn, hoặc thậm chí đóng góp một thư viện wrapper trừu tượng hoá logic tải‑và‑cache cho toàn bộ team. Chúc lập trình vui vẻ và tận hưởng trải nghiệm OCR mượt mà!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

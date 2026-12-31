@@ -23,10 +23,6 @@ title: OCR auf Bild ausführen – Genauigkeit mit Aspose OCR steigern
 url: /de/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild ausführen – Genauigkeit mit Aspose OCR steigern
 
 Haben Sie schon einmal versucht, **OCR auf Bild**‑Dateien anzuwenden, und nur wirre Ausgaben erhalten? Sie sind nicht allein. In vielen realen Projekten kann ein verrauschter, schiefer Scan selbst die besten OCR‑Engines aus dem Gleichgewicht bringen, sodass der Text aussieht, als hätte eine Katze über die Tastatur getippt.
@@ -172,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Unten sehen Sie eine schnelle Vorher‑Nachher‑Darstellung (Ihr tatsächliches Ergebnis kann variieren).
 
-![Ergebnis von OCR auf Bild](https://example.com/ocr-before-after.png "OCR auf Bild – vorverarbeitet vs. Original")
-
 *Alt‑Text:* „OCR auf Bild – Vergleich zwischen originalem verrauschten Scan und vorverarbeiteter Version, bereit für OCR“.
 
 ---
@@ -238,8 +232,3 @@ Wir haben gezeigt, wie man **OCR auf Bild**‑Dateien mit Aspose OCR ausführt, 
 Probieren Sie verschiedene Filterstärken aus, testen Sie unterschiedliche Bildformate oder integrieren Sie diesen Code in einen größeren Dokumenten‑Verarbeitungs‑Service. Sobald die OCR‑Pipeline steht, sind Ihrer Kreativität keine Grenzen gesetzt.
 
 Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen Kommentar unten und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

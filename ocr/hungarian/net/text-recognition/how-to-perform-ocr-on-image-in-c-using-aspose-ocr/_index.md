@@ -35,10 +35,6 @@ title: Hogyan végezzünk OCR-t egy képen C#-ban az Aspose.OCR használatával
 url: /hu/net/text-recognition/how-to-perform-ocr-on-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t képen C#‑ban az Aspose.OCR használatával
 
 Ha .NET alkalmazásban **OCR‑t kell végezni képfájlokon**, ez az útmutató egy komplett megoldást mutat be. Az Aspose.OCR segítségével gyorsan **szöveget ismerhet fel a képről** olyan fájlokban, mint a JPG, és megjelenítheti az eredményt egy konzolablakban.
@@ -232,8 +228,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

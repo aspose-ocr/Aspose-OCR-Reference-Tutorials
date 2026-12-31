@@ -51,10 +51,6 @@ url: /pl/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst przy użyciu OCR z archiwów ZIP przy pomocy Aspose.OCR dla .NET
 
 W tym tutorialu dowiesz się **jak wyodrębnić tekst przy użyciu OCR z archiwów ZIP** przy pomocy Aspose.OCR dla .NET. Niezależnie od tego, czy potrzebujesz przekształcić zeskanowane obrazy w przeszukiwalne ciągi znaków, zbudować potok masowego pobierania obrazów, czy stworzyć przeszukiwalne repozytorium dokumentów, poniższe kroki obejmują wszystko — od instalacji biblioteki po wypisanie rozpoznanego tekstu dla każdego obrazu wewnątrz pliku ZIP.
@@ -234,19 +230,12 @@ A: Każdy `RecognitionResult` zawiera właściwość `Confidence` (0‑100 %).
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-17  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose
 
 ## Powiązane tutoriale
 
 - [Wyodrębnij tekst z obrazów przy użyciu operacji OCR na folderach](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak przetwarzać wsadowo obrazy OCR z listą w Aspose.OCR dla .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Wyodrębnij tekst z obrazów – ustawienia OCR z Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

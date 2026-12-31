@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تحويل PDF إلى نص باستخدام OCR في بايثون. تعلّم كيفية استخراج النص من
   PDF، إجراء معالجة OCR على دفعات، وتحميل PDF للـ OCR في بضع خطوات سهلة.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -54,10 +54,6 @@ title: تحويل PDF إلى نص باستخدام OCR في بايثون – د�
 url: /ar/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل PDF إلى نص باستخدام Python OCR – دليل كامل
 
 هل تساءلت يوماً كيف **convert PDF to text** دون عناء؟ ربما لديك مجموعة من العقود الممسوحة ضوئياً، الفواتير، أو الأوراق البحثية وتحتاج إلى نسخة نصية صافية للفهرسة أو التحليل. الخبر السار هو أن بضع أسطر من Python يمكنها القيام بالعمل الشاق نيابةً عنك.
@@ -72,8 +68,6 @@ url: /ar/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 - التعامل مع الحالات الشائعة مثل الملفات الكبيرة، ملفات PDF المشفرة، والوثائق متعددة اللغات.  
 
 بدون أدوات GUI ثقيلة، بدون نسخ يدوي—فقط كود نقي يمكنك إدراجه في خط أنابيب CI أو أداة سطح مكتب.
-
-![تحويل PDF إلى نص باستخدام Python OCR](https://example.com/images/convert-pdf-to-text.png "تحويل PDF إلى نص باستخدام Python OCR")
 
 ## المتطلبات المسبقة
 
@@ -272,8 +266,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

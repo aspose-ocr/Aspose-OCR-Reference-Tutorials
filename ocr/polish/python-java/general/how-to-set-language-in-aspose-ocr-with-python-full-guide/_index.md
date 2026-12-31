@@ -51,10 +51,6 @@ title: Jak ustawić język w Aspose OCR w Pythonie – pełny przewodnik
 url: /pl/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić język w Aspose OCR przy użyciu Pythona – pełny przewodnik
 
 Ustawienie języka w Aspose OCR przy użyciu Pythona jest często pierwszym krokiem do uzyskania dokładnych wyników. W tym samouczku przeprowadzimy Cię przez proces ustawiania języka, korzystania z OCR oraz wyodrębniania tekstu z obrazu PNG — wszystko w jednym, gotowym do uruchomienia skrypcie.
@@ -75,7 +71,7 @@ Bez ciężkich frameworków, bez akrobacji Docker — po prostu czysty Python i 
 Najpierw musisz mieć bibliotekę na swoim komputerze. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jeśli masz licencję, umieść `Aspose.OCR.Java.lic` (tak, licencja Java działa również w Pythonie) w bezpiecznym miejscu i załaduj ją w ten sposób:
@@ -259,11 +255,5 @@ Masz pytania dotyczące konkretnego języka lub potrzebujesz pomocy w debugowani
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu wraz z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cómo rotar una imagen y realizar OCR con Aspose en Python
 url: /es/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo rotar una imagen y realizar OCR con Aspose en Python
 
 ¿Alguna vez te has preguntado **how to rotate image** para que un motor OCR pueda leer realmente el texto? Tal vez escaneaste un formulario que quedó de lado, o una captura de cámara se giró 90° en sentido horario. En ese caso el texto se ve bien a simple vista, pero el motor OCR lo ve como un desastre. ¿La buena noticia? Es muy fácil corregir la orientación, recortar la región que te interesa y luego extraer el texto, todo con unas pocas líneas de Python y las bibliotecas de Aspose.
@@ -224,8 +220,3 @@ Si estás listo para avanzar, prueba experimentar con:
 - **Integración** con sistemas posteriores (p. ej., alimentando los datos extraídos a una base de datos)
 
 ¡Siéntete libre de adaptar el código a tu caso de uso, y feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Nhận dạng văn bản tiếng Trung trong C# – Hướng dẫn lập 
 url: /vi/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản tiếng Trung trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Trung** từ một ảnh chụp màn hình nhưng không muốn dựa vào dịch vụ internet? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi xây dựng công cụ offline, đặc biệt khi ngôn ngữ mục tiêu là tiếng Trung giản thể.  
@@ -233,8 +229,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cách trích xuất văn bản từ ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

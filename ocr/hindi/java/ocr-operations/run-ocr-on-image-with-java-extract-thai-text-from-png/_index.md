@@ -24,10 +24,6 @@ title: जावा के साथ छवि पर OCR चलाएँ – PN
 url: /hi/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ इमेज पर OCR चलाएँ – पूर्ण‑विशेष ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **run OCR on image** फ़ाइलों को सीधे जावा कोड से कैसे चलाया जाए? शायद आपके पास थाई रसीदों, स्कैन किए गए दस्तावेज़ों या स्क्रीनशॉट्स का संग्रह है और आपको टेक्स्ट चाहिए बिना मैन्युअल टाइप किए। यह एक आम समस्या है, विशेषकर जब स्रोत PNG हो और भाषा लैटिन नहीं हो।  
@@ -214,8 +210,3 @@ license.setLicense("Aspose.OCR.lic");
 अपनी खुद की इमेजेज़ के साथ इसे आज़माएँ—प्री‑प्रोसेसिंग सेटिंग्स को ट्यून करें, विभिन्न फ़ॉर्मैट्स के साथ प्रयोग करें, और देखें कि वास्तविक वर्कफ़्लो में यह समाधान कितना मजबूत लगता है।
 
 हैप्पी कोडिंग, और आपके OCR पाइपलाइन हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

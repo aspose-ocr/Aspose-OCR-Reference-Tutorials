@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Limpe o texto gerado por IA instantaneamente com verificação ortográfica
   integrada. Aprenda como habilitar a verificação ortográfica, aplicar o pós‑processador
   e corrigir automaticamente o texto de IA em minutos.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: Limpar Texto Gerado por IA – Ativar Verificação Ortográfica e Correção Automática
 url: /pt/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Texto Gerado por IA Limpo – Ativar Verificação Ortográfica e Correção Automática
 
@@ -172,8 +168,6 @@ Isso mantém o uso de memória baixo e ainda entrega a mesma qualidade de **clea
 
 Abaixo está um diagrama de fluxo simples ilustrando o processo da saída bruta ao texto limpo.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* fluxo de texto gerado por IA limpo
 
 ## Recapitulação: Por que Isso Importa
@@ -195,8 +189,3 @@ Sinta-se à vontade para experimentar: troque a verificação ortográfica embut
 ---
 
 *Feliz codificação! Se você encontrar alguma peculiaridade ao **cleaning AI generated text**, deixe um comentário abaixo ou me avise no Twitter. Vamos manter essas saídas brilhantes.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

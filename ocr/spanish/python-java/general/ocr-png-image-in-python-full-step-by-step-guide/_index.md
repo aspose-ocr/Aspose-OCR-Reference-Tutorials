@@ -53,10 +53,6 @@ title: OCR de imagen PNG en Python – Guía completa paso a paso
 url: /es/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PNG Image en Python – Guía Completa Paso a Paso
 
 ¿Alguna vez te has preguntado cómo **OCR PNG image** archivos directamente desde un script de Python? Tal vez tengas una carpeta llena de manuscritos antiguos escaneados y necesites **extract text from image** archivos sin tener que escribir todo manualmente. La buena noticia es que no necesitas un doctorado en visión por computadora—solo unas pocas líneas de código y la biblioteca adecuada, y estarás leyendo griego antiguo en segundos.
@@ -309,11 +305,5 @@ Hemos tomado un fragmento simple y lo hemos convertido en un flujo de trabajo ro
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer Texto de Imagen con Aspose OCR – Guía Paso a Paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo Establecer el Valor de Umbral en el Reconocimiento OCR de Imagen](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [reconocer texto de imagen con Aspose OCR para varios idiomas](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

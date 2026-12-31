@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: วิธีทำ OCR เป็นชุดอย่างมีประสิทธิภาพด้วย Python—เรียนรู้การดึงข้อความจากภาพและการแปลง
   OCR ของ PDF ด้วยการประมวลผลแบบขนาน
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'วิธีทำ OCR แบบแบตช์: การสกัดข้อความแบบขนานเร็ว'
 url: /th/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ batch OCR: การสกัดข้อความแบบขนานที่เร็ว
 
@@ -162,8 +158,6 @@ Batch result:
 
 ## ภาพรวมโดยภาพ (ตัวเลือก)
 
-![แผนภาพการทำงาน batch OCR](https://example.com/ocr-workflow.png "แผนภาพการทำงาน batch OCR")
-
 *แผนภาพแสดงกระบวนการจากการค้นหาไฟล์ → การสร้าง batch → การทำงานขนาน → การรวมผลลัพธ์.*
 
 ## สคริปต์เต็มที่คุณสามารถคัดลอก‑วางได้
@@ -241,8 +235,3 @@ if __name__ == "__main__":
 * แทนที่ thread pool ที่สร้างไว้ด้วย `asyncio` หากไลบรารี OCR ของคุณมี API แบบ async.  
 
 ทดลองต่อไป—เปลี่ยนเป็น Tesseract, Azure Cognitive Services, หรือ Google Vision, แล้วคุณจะเห็นรูปแบบเดียวกันทำงาน. ขอให้สนุกกับ OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

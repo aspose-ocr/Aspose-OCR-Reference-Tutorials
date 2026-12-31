@@ -25,10 +25,6 @@ title: Incorporar fontes em PDF – Criar PDFs pesquisáveis a partir de JPEG
 url: /pt/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes em PDF – Crie PDFs pesquisáveis a partir de JPEG
 
 Já precisou **incorporar fontes em PDF** que foram gerados a partir de imagens digitalizadas? Você não está sozinho. A maioria dos desenvolvedores encontra o problema onde o PDF resultante parece bom na sua máquina, mas mostra texto ausente quando aberto em outro lugar porque as fontes não foram incorporadas.  
@@ -241,8 +237,3 @@ Cobrimos todo o pipeline para **incorporar fontes em PDF** enquanto **reconhecem
 5. Salvar com as opções configuradas.
 
 Agora você pode integrar esse fluxo em serviços web, utilitários de desktop ou jobs em lote que precisem **converter imagem em PDF pesquisável** em tempo real. Em seguida, você pode explorar **como criar PDF pesquisável** a partir de PDFs de múltiplas páginas ou PDFs gerados
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

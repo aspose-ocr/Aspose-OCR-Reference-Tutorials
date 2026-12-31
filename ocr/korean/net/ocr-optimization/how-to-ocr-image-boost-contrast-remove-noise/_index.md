@@ -22,10 +22,6 @@ title: '이미지 OCR 방법: 대비 강화, 노이즈 제거'
 url: /ko/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 OCR 방법 – C#에서 대비 강화 및 노이즈 제거
 
 왜 **이미지 OCR** 파일이 기울어지거나 거칠거나 읽기 어려운 경우가 있는지 궁금하셨나요? 혼자가 아닙니다. 영수증을 스캔하거나 오래된 문서를 디지털화하는 실제 프로젝트에서는 원본 사진이 거의 완벽하지 않습니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose OCR만 있으면 **이미지 노이즈 제거**, **이미지 대비 강화**, 그리고 최종적으로 **텍스트 추출**을 손쉽게 할 수 있습니다.
@@ -143,8 +139,3 @@ Thank you for your business!
 
 ### 웹 API에서 실행할 수 있나요?  
 물론 가능합니다. 동일 로직을 ASP.NET Core 컨트롤러에 감싸고 `IFormFile`을 받아 OCR 결과를 JSON으로 반환하면 됩니다. `Image` 객체는 반드시 Dispose하세요
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extrayez du texte d’une image avec Python OCR en quelques minutes. Découvrez
   l’OCR d’images multilingues, la détection automatique de la langue OCR et comment
   extraire le texte OCR avec précision.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Extraire le texte d’une image avec OCR Python – Guide complet
 url: /fr/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extraire du texte d'une image avec Python OCR – Guide complet
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 N'hésitez pas à remplacer `multilang_page.png` par n'importe quelle image contenant du texte dans d'autres langues — grâce à **auto detect language OCR**, le script vous fournira toujours une balise de langue sensée et le texte correspondant.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Conclusion
 
 Vous savez maintenant exactement **comment extraire du texte OCR** d'une image, comment activer **auto detect language OCR**, et comment gérer les scénarios **OCR d'image multilingue** avec un minimum de code. En créant une instance du moteur OCR, en activant la détection automatique de langue, et en appelant `recognize_image`, vous pouvez extraire de façon fiable à la fois l'identifiant de langue et le texte brut.
@@ -211,8 +205,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

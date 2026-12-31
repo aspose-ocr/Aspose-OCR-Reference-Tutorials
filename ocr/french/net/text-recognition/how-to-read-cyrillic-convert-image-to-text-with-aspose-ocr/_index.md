@@ -23,10 +23,6 @@ title: 'Comment lire le cyrillique : convertir une image en texte avec Aspose O
 url: /fr/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire le cyrillique : convertir une image en texte avec Aspose OCR
 
 Vous vous êtes déjà demandé **comment lire le cyrillique** directement à partir d’une capture d’écran ou d’un document numérisé ? Vous n’êtes pas le seul—les développeurs ont constamment besoin d’extraire du texte russe des images pour la saisie de données, la localisation ou la formation de chatbots. La bonne nouvelle ? En quelques lignes de C# et Aspose OCR, vous pouvez **convertir une image en texte** en un clin d’œil.
@@ -178,8 +174,3 @@ Vous venez de transformer un PNG statique en caractères cyrilliques éditables�
 N’hésitez pas à modifier le code de langue en `"uk"` pour l’ukrainien ou `"bg"` pour le bulgare—Aspose OCR gère toute la famille cyrillique.
 
 Des questions sur les cas limites ou l’optimisation des performances ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

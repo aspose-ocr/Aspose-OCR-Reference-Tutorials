@@ -20,10 +20,6 @@ title: Aspose OCRで画像からテキストを認識する – 完全C#ガイ�
 url: /ja/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する – 完全 C# チュートリアル
 
 画像から **テキストを認識** したいのに、結果がドメイン固有の単語を抜け落とすことがありませんか？ あなたは一人ではありません。請求書のスキャン、バッジの読み取り、スクリーンショットからのキャプション抽出など、さまざまなプロジェクトでデフォルトの OCR エンジンは語彙を十分に理解できません。  
@@ -191,8 +187,3 @@ Welcome to Aspose OCR Demo
 ---
 
 *Happy coding! If you hit a snag, drop a comment below or check the Aspose.OCR documentation for deeper configuration options. Remember, a well‑crafted custom dictionary is often the secret sauce that turns mediocre OCR into razor‑sharp text extraction.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

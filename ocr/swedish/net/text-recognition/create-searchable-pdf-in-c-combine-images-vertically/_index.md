@@ -22,10 +22,6 @@ title: Skapa sökbar PDF i C# – Kombinera bilder vertikalt
 url: /sv/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF i C# – Kombinera bilder vertikalt
 
 Har du någonsin behövt **create searchable PDF** från ett fåtal skannade PNG-filer men var osäker på var du skulle börja? Du är inte ensam. I många dokument‑automationsprojekt är den största smärtan att omvandla en hög med bildfiler till en prydlig, sökbar PDF som du kan indexera och dela.
@@ -218,8 +214,3 @@ Alla dessa tillägg involverar naturligtvis samma grundkoncept: OCR‑uppsättni
 Vi har gått igenom allt du behöver för att **create searchable PDF** från en samling skannade bilder i C#. Genom att initiera en GPU‑aktiverad `OcrEngine`, köra en parallell batch med `OcrBatchProcessor`, **combining images vertically**, och slutligen anropa `RecognizeToPdf`, får du ett prydligt, sökbart dokument redo för arkivering eller indexering. Den extra JSON‑exporten ger dig full insyn i OCR‑resultaten, vilket öppnar dörrar för analys eller anpassade arbetsflöden.
 
 Prova det, experimentera med olika filter, och se hur ditt dokument‑automationspipeline blir mycket smidigare. Om du stöter på några konstigheter, lämna en kommentar—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

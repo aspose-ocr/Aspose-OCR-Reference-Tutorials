@@ -23,10 +23,6 @@ title: OCR-Fehler mit Aspose OCR & HuggingFace korrigieren – Vollständige Anl
 url: /de/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Fehler korrigieren – Vollständiges Aspose OCR & HuggingFace Tutorial
 
 Haben Sie jemals **OCR-Fehler korrigieren** müssen, aber nach der Rohausgabe festgesteckt? Sie sind nicht allein. Viele Entwickler stoßen auf verzerrte Zeichen, wenn sie Text aus gescannten Dokumenten extrahieren, insbesondere wenn die Quelle handschriftliche oder kontrastarme Schriftarten enthält.  
@@ -152,8 +148,6 @@ ai_processor.free_resources()
 
 Wenn Sie planen, einen Ordner mit Bildern zu verarbeiten, wickeln Sie den gesamten Ablauf in eine `for`‑Schleife ein und rufen Sie nach jeder Datei `free_resources()` auf, um Speicherlecks zu vermeiden.
 
-![Diagramm zum Korrigieren von OCR‑Fehlern](https://example.com/diagram.png "Diagramm, das die OCR‑Fehler‑Pipeline vom Laden des Bildes bis zur KI‑Nachbearbeitung zeigt")
-
 *Bild‑Alt‑Text: „Übersicht der OCR‑Fehler‑Pipeline“*
 
 ---
@@ -188,8 +182,3 @@ Als Nächstes sollten Sie experimentieren mit:
 - Kombination des korrigierten Textes mit nachgelagerten NLP‑Aufgaben (Zusammenfassung, Entitätsextraktion).
 
 Viel Spaß beim Coden, und möge Ihr OCR‑Ergebnis fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

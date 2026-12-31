@@ -25,10 +25,6 @@ title: استخراج النص من الصورة في C# – دليل OCR الك
 url: /ar/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل OCR كامل
 
 هل احتجت يوماً إلى **استخراج النص من الصورة** لكن النتائج بدت غير مفهومة؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل مسح الفواتير، رقمنة الملاحظات، أو ترحيل المستندات القديمة—الحصول على نص نظيف من صورة هو العائق الأول، وغالباً الأصعب.
@@ -236,8 +232,3 @@ Hello world, this is a test 123
 ## الخلاصة
 
 لقد عرضنا للتو طريقة عملية لـ **استخراج النص من الصورة** في C# باستخدام Aspose OCR، مع إظهار كيفية **load image for OCR**، **تحسين دقة OCR**، و**تصحيح أخطاء OCR** باستخدام مدقق إملائي مدمج وتنظيف بسيط باستخدام regex. المثال الكامل يعمل مباشرةً، يتطلب حزمة NuGet واحدة فقط، ويمكن توسيعه ليتناسب مع أي سيناريو رقمنة مستندات تقريباً.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

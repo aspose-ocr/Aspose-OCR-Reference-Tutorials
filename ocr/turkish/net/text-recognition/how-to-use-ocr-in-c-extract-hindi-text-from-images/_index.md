@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görsellerden Hintçe Metin Çıkarma
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görsellerden Hint Metni Çıkarma
 
 Hiç **OCR nasıl kullanılır** sorusunu aklınıza getirdiniz mi ve taranmış bir makbuzdan Hint cümlelerini çıkarmak istediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, karmaşık yazı sistemleri kullanan diller için *görseli metne dönüştür* gerektiğinde bir duvara çarpar.  
@@ -199,8 +195,3 @@ C#'ta **OCR nasıl kullanılır** gösterdik ve bir resimden **Hint metni çıka
 Bir sonraki meydan okumaya hazır mısınız? Aynı kodun diğer yazı sistemlerinden **metin çıkarma** yeteneğini görmek için `Language.Hindi` yerine `Language.Arabic` ya da `Language.ChineseSimplified` deneyin. Ya da bir klasördeki birden fazla görüntüyü toplu işleyerek deney yapın—sadece dosya adları üzerinde döngü kurun ve hız için aynı `OcrEngine` örneğini yeniden kullanın.
 
 İyi kodlamalar, ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Crea rapidamente un'istanza AsposeAI in Python, includendo la configurazione
   predefinita del modello e una callback di logging personalizzata per una migliore
   comprensione.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -48,10 +48,6 @@ tags:
 title: Crea un'istanza AsposeAI in Python – Guida completa
 url: /it/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Crea un'istanza AsposeAI in Python – Guida completa
 
@@ -225,8 +221,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come estrarre OCR – Configurazione OCR](/ocr/english/net/ocr-configuration/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Estrai testo da immagini usando l'operazione OCR su cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

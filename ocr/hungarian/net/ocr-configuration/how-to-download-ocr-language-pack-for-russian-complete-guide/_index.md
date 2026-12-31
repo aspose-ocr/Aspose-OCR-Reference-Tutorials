@@ -26,10 +26,6 @@ title: Hogyan töltsünk le orosz OCR nyelvi csomagot – Teljes útmutató
 url: /hu/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük le az OCR nyelvi csomagot orosz nyelvhez – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk le OCR** nyelvi adatokat, hogy az alkalmazásod el tudja olvasni a cirill szöveget? Nem vagy egyedül. Sok projektben az első akadály a megfelelő nyelvi csomag beszerzése, különösen akkor, amikor **orosz** karaktereket kell felismerni internetkapcsolat nélkül minden alkalommal.
@@ -188,8 +184,3 @@ Ha érdekelnek a **nyelvi csomag letöltési** stratégiák nagy‑méretű tele
 ---
 
 *Boldog kódolást! Ha bármilyen akadályba ütközöl a **OCR nyelvi csomagok letöltése** közben, vagy konkrét képpel kapcsolatban van kérdésed, írj egy megjegyzést alább. Gyorsabban válaszolok, mint egy neurális hálózat egy címke becslését.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

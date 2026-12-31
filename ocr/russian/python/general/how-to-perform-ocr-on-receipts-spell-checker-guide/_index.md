@@ -47,10 +47,6 @@ title: Как выполнять OCR на чеках — руководство 
 url: /ru/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на чеках – Руководство по проверке орфографии
 
 Когда‑нибудь задумывались **как выполнять OCR** на чеке, не теряя волосы? Вы не одиноки. Во многих реальных приложениях — трекерах расходов, бухгалтерских инструментах или даже простом сканере списка покупок — вам нужно **извлекать текст из чека** из изображений и убедиться, что текст читаем. Хорошая новость? Пара строк кода на Python и Aspose AI позволяют получить чистую строку с проверкой орфографии за секунды.
@@ -242,11 +238,5 @@ Thank you for shopping!
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как использовать AspOCR: предобработка изображений и OCR‑фильтры для .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

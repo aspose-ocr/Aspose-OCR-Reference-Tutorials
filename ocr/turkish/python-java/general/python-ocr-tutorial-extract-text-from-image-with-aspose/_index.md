@@ -22,10 +22,6 @@ title: Python OCR öğreticisi – Aspose ile Görüntüden Metin Çıkarma
 url: /tr/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR öğretici – Aspose ile Görüntüden Metin Çıkarma
 
 Hiç bulanık bir makbuzdan veya taranmış bir formdan metni saatlerce özel regexler yazarak çıkarmayı düşündünüz mü? Yalnız değilsiniz. Bu **python ocr tutorial**'da OCR için bir görüntüyü yüklemeyi, Python'da OCR gerçekleştirmeyi ve son olarak Aspose OCR kütüphanesini kullanarak makbuz dosyalarından metni tanımayı adım adım göstereceğiz.  
@@ -35,7 +31,7 @@ Bu rehberin sonunda, desteklenen herhangi bir görüntü formatını okuyabilen,
 ## Gereksinimler
 
 - Python 3.8 ve üzeri (kod tip ipuçları kullandığı için yeni bir yorumlayıcı tercih edilir)
-- `asposeocrjava` paketi `pip install aspose-ocr` ile kurulu
+- `asposeocrjava` paketi `pip install aspose-ocr-python-java` ile kurulu
 - Örnek bir görüntü – örneğin tipik bir mağaza makbuzu içeren `receipt_noisy.jpg`
 - (İsteğe bağlı) Bağımlılıkları düzenli tutmak için bir sanal ortam
 
@@ -47,7 +43,7 @@ Bu maddeleri tamamladıysanız, doğrudan koda geçebiliriz.
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -168,7 +164,7 @@ Aşağıda her şeyi bir araya getiren tam betik yer alıyor. `receipt_ocr.py` a
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -205,8 +201,6 @@ if __name__ == "__main__":
 
 Betik çalıştırıldığında, makbuzun içeriği konsolda görüntülenecek ve aynı verileri içeren `receipt_output.txt` dosyası da oluşturulacak.
 
-![Python OCR öğretici – örnek makbuz çıktısı](https://example.com/receipt_output.png "python ocr tutorial örneği")
-
 *Görsel alt metni:* **python ocr tutorial – örnek makbuz çıktısı**
 
 ## Özet ve Sonraki Adımlar
@@ -222,8 +216,3 @@ Sırada ne var? Düşük kontrastlı taramaları iyileştirmek için Aspose Imag
 Çok sayfalı PDF'ler veya Latin dışı betikler ile ilgili sorularınız mı var? Yorum bırakın—yardımcı olmaktan memnuniyet duyarız!  
 
 **Belge otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız?** Kodu alın, farklı görüntülerle deney yapın ve OCR motorunun ağır işi halletmesine izin verin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

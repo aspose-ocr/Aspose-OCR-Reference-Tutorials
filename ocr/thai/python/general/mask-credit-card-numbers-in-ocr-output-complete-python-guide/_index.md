@@ -23,10 +23,6 @@ title: ซ่อนหมายเลขบัตรเครดิตในผ�
 url: /th/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนหมายเลขบัตรเครดิต – คู่มือ Python ฉบับสมบูรณ์
 
 เคยต้องการ **ซ่อนหมายเลขบัตรเครดิต** ในข้อความที่มาจากเครื่อง OCR โดยตรงหรือไม่? คุณไม่ได้เป็นคนเดียว ในอุตสาหกรรมที่มีการควบคุม การเปิดเผย PAN (Primary Account Number) เต็มรูปแบบอาจทำให้คุณเจอปัญหากับผู้ตรวจสอบการปฏิบัติตาม PCI ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ post‑processing hook ของ AsposeAI คุณสามารถซ่อนเลข 8 หลักตรงกลางโดยอัตโนมัติและอยู่ในความปลอดภัย
@@ -41,7 +37,7 @@ url: /th/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - วิธีขยายรูปแบบเพื่อรองรับหลายรูปแบบบัตรหรือหมายเลขระหว่างประเทศ.
 - ผลลัพธ์ที่คาดหวังและวิธีตรวจสอบว่าการซ่อนทำงานถูกต้องหรือไม่.
 
-> **Prerequisites** – คุณควรมีสภาพแวดล้อม Python 3 ที่ทำงานได้, ติดตั้งแพคเกจ Aspose.AI for OCR (`pip install aspose-ocr`), และมีภาพตัวอย่าง (เช่น `receipt.png`) ที่มีหมายเลขบัตรเครดิต ไม่จำเป็นต้องใช้บริการภายนอกอื่นใด
+> **Prerequisites** – คุณควรมีสภาพแวดล้อม Python 3 ที่ทำงานได้, ติดตั้งแพคเกจ Aspose.AI for OCR (`pip install aspose-ocr-python-net`), และมีภาพตัวอย่าง (เช่น `receipt.png`) ที่มีหมายเลขบัตรเครดิต ไม่จำเป็นต้องใช้บริการภายนอกอื่นใด
 
 ---
 
@@ -262,10 +258,3 @@ Date: 2026-04-26
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเชื่อมต่อการซ่อนนี้กับขั้นตอน **database insertion** ที่เก็บเฉพาะสี่หลักสุดท้ายเพื่ออ้างอิง, หรือรวมกับ **batch processor** ที่สแกนโฟลเดอร์ใบเสร็จทั้งหมดในช่วงคืน คุณอาจสำรวจงาน **OCR post‑processing** อื่น ๆ เช่น การทำมาตรฐานที่อยู่หรือการตรวจจับภาษา—แต่ละงานใช้รูปแบบเดียวกับที่เราใช้ที่นี่
 
 มีคำถามเกี่ยวกับกรณีขอบ, ประสิทธิภาพ, หรือวิธีปรับโค้ดให้เข้ากับไลบรารี OCR อื่น? แสดงความคิดเห็นด้านล่างและเราจะสนทนาต่อไป ขอให้เขียนโค้ดอย่างสนุกและปลอดภัย!
-
-![แผนภาพแสดงวิธีการซ่อนหมายเลขบัตรเครดิตทำงานใน pipeline ของ OCR](https://example.com/images/ocr-mask-flow.png "แผนภาพของการซ่อนในขั้นตอน post‑processing ของ OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

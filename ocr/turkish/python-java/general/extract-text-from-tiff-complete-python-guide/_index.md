@@ -19,10 +19,6 @@ title: TIFF'ten Metin Çıkarma – Tam Python Rehberi
 url: /tr/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Metin Çıkarma – Tam Python Rehberi
 
 Python projenizde **TIFF'ten metin çıkarmak** mı istiyorsunuz? Bu rehber, Aspose OCR kütüphanesini kullanarak **TIFF'i metne dönüştürmenin** nasıl yapılacağını gösterir ve bunu bir başlangıç seviyesindekinin bile takip edebileceği bir şekilde sunar.  
@@ -49,7 +45,7 @@ Eğer bir çok sayfalı TIFF'e bakıp, kelimeleri manuel olarak yazmadan nasıl 
 İlk olarak, `aspose-ocr` paketine ihtiyacınız var. Paket PyPI'de barındırılıyor, bu yüzden basit bir `pip` kurulumu işinizi görür.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Bağımlılıkları izole tutmak için bir sanal ortam (`python -m venv venv`) kullanın. Bu, aynı anda yürüttüğünüz diğer projelerle sürüm çakışmalarını önler.
@@ -250,11 +246,4 @@ Python ve Aspose OCR kullanarak **TIFF'ten metin çıkarma** için ihtiyacınız
 
 Ölçekleme, lisanslama veya bulut depolama entegrasyonu hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar! 
 
-![TIFF dosyasından çıkarılan metne kadar OCR akışını gösteren diyagram](https://example.com/placeholder-image.png "Python kullanarak TIFF'ten metin çıkarma")
-
 *Görsel alt metni: Python kullanarak TIFF'ten metin çıkarma*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

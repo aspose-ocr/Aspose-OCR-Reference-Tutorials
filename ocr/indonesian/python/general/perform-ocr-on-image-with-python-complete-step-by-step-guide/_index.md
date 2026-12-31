@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Lakukan OCR pada gambar menggunakan Python. Pelajari cara mengonversi
   gambar menjadi teks dengan Python, memuat gambar untuk OCR, dan mengekstrak teks
   Cyrillic dari gambar dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: Lakukan OCR pada Gambar dengan Python – Panduan Lengkap Langkah demi Langkah
 url: /id/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lakukan OCR pada Gambar dengan Python – Panduan Lengkap Langkah‑per‑Langkah
 
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

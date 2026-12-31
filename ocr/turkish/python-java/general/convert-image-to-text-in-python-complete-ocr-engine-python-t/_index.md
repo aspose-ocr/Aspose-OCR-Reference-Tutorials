@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR ile görüntüyü metne dönüştür – görüntüden metin çıkarmayı
   ve jpg'den metin tanımayı gösteren adım adım bir Python OCR örneği.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -30,10 +30,6 @@ tags:
 title: Python’da Görüntüyü Metne Dönüştür – Tam OCR Motoru Python Eğitimi
 url: /tr/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüyü Metne Dönüştürme Python’da – Tam OCR Motoru Python Öğreticisi
 
@@ -173,8 +169,6 @@ Bu ince ayarlar, genellikle vasat bir **python ocr example**'ı üretim‑düzey
 
 Aşağıda, tüm parçaları bir araya getiren eksiksiz, çalıştırmaya hazır betik bulunmaktadır. `convert_image_to_text.py` olarak kaydedin ve `python convert_image_to_text.py` komutuyla çalıştırın.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren eksiksiz çalışan kod örnekleri sunar.
@@ -182,8 +176,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygula](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

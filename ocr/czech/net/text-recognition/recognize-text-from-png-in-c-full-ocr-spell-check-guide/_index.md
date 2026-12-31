@@ -22,10 +22,6 @@ title: Rozpoznání textu z PNG v C# – Kompletní průvodce OCR a kontrolou pr
 url: /cs/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání textu z png – Kompletní C# OCR a kontrola pravopisu
 
 Už jste někdy potřebovali **rozpoznat text z png** souborů, ale nevedeli jste, kterou knihovnu zvolit? Nejste sami; mnoho vývojářů narazí na tuto překážku, když poprvé řeší extrakci dat z obrázků. Dobrá zpráva? S Aspose OCR můžete v C# načíst obrázek, extrahovat text a dokonce spustit vestavěnou kontrolu pravopisu – vše během několika řádků kódu.
@@ -231,8 +227,3 @@ Každý z těchto kroků staví na základních krocích, které jsme probírali
 Prošli jsme kompletním, end‑to‑end příkladem, který ukazuje, jak **rozpoznat text z png** v C#, **načíst soubor obrázku C#** správně a následně **extrahovat text z obrázku C#** s kontrolou pravopisu. Kód je samostatný, vysvětlení pokrývají jak „jak“, tak „proč“, a nyní máte solidní základ pro jakoukoli OCR‑řízenou funkci, kterou budete potřebovat.
 
 Vyzkoušejte to, upravte předzpracování a uvidíte, jak čistý může být váš extrahovaný text. Pokud narazíte na nějaké problémy, zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

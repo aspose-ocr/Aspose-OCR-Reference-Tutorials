@@ -52,10 +52,6 @@ title: How to OCR Arabic Text in C# – Complete Guide
 url: /hu/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk arab szöveget C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan OCR-eljünk arab** szöveget C#-ban anélkül, hogy napokat töltenél a megfelelő könyvtár keresésével? Nem vagy egyedül. Sok fejlesztő akad el, amikor arab szöveget kell felismertetni egy PNG fájlból, különösen mivel a jobbról balra író írásrendszerek extra figyelmet igényelnek.  
@@ -252,8 +248,3 @@ Van még kérdésed a PNG fájlokból történő szövegfelismeréssel, más job
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg képek felismertetése Aspose OCR-rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

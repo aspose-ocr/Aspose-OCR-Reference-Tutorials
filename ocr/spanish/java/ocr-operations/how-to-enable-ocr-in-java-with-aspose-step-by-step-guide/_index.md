@@ -23,10 +23,6 @@ title: Cómo habilitar OCR en Java con Aspose – Guía paso a paso
 url: /es/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar OCR en Java con Aspose – Tutorial completo
 
 ¿Alguna vez te has preguntado **cómo habilitar OCR** en un proyecto Java sin cargar una montaña de dependencias? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan escanear una imagen ruidosa, extraer texto y aún obtener una ortografía decente. En esta guía recorreremos exactamente **cómo habilitar OCR** usando la biblioteca Aspose OCR, cargar una imagen para OCR y hacer que el corrector ortográfico incorporado haga su magia.
@@ -196,8 +192,6 @@ Este patrón mantiene el mismo motor activo, reutilizando la configuración que 
 
 ## Visión general visual
 
-![ejemplo de cómo habilitar OCR captura de pantalla](image-placeholder.png "ejemplo de cómo habilitar OCR")
-
 *La imagen anterior ilustra el flujo: cargar imagen → habilitar corrector ortográfico → reconocer → salida.*
 
 ## Recapitulación: lo que cubrimos
@@ -222,8 +216,3 @@ Siéntete libre de experimentar—cambiar idiomas, alimentar notas manuscritas o
 ---
 
 *¡Feliz codificación! Si encuentras un problema, deja un comentario abajo y lo solucionaremos juntos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

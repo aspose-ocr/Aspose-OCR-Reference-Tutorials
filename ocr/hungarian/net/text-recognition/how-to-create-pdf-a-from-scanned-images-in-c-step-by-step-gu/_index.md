@@ -24,10 +24,6 @@ title: PDF/A létrehozása beolvasott képekből C#-ban – Lépésről lépésr
 url: /hu/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk PDF/A-t beolvasott képekből C#-ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan készíts PDF/A-t** egy beolvasott képből anélkül, hogy rejtélyes parancssori eszközöket keresgélnél? Nem vagy egyedül. Sok dokumentumkezelő projektben felmerül a **kép PDF‑be konvertálása** miközben a fájlt kereshetővé kell tenni, és a megfelelőségi követelmény (PDF/A‑2b) olyan, mint egy váratlan fordulat.  
@@ -144,8 +140,6 @@ class Program
 }
 ```
 
-![C# code to create PDF/A from scanned image using Aspose OCR](https://example.com/placeholder-image.png "C# code to create PDF/A from scanned image using Aspose OCR")
-
 ### Várt kimenet
 
 Program futtatása egy megerősítő sort ír ki, és a keletkezett `archived-document.pdf`:
@@ -220,8 +214,3 @@ Innen kiindulva:
 Nyugodtan kísérletezz a nyelvi beállításokkal, előfeldolgozási opciókkal, vagy akár egyedi metaadatok beágyazásával. Az egyetlen korlát a PDF specifikáció – és a képzeleted.
 
 Van egy saját megoldásod, amit megosztanál? Írj kommentet, vagy jelezz a GitHub-on. Boldog kódolást, és élvezd az újonnan archivált PDF-eket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

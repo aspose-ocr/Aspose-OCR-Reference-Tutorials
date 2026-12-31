@@ -21,10 +21,6 @@ title: hur man OCR:ar TIFF – strömma stora TIFF-filer och extrahera textbrick
 url: /sv/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man ocr tiff – strömma stora TIFF-filer och extrahera textbrickor i Java
 
 Har du någonsin undrat **hur man ocr tiff** filer som är för stora för att laddas in i minnet på en gång? Du är inte ensam. Många utvecklare stöter på problem när deras TIFF-bilder är delade i dussintals brickor, och det vanliga anropet `ocrEngine.recognize()` bara hänger.  
@@ -211,8 +207,3 @@ Du har nu en solid förståelse för **hur man ocr tiff** filer med Aspose OCR:s
 Nästa steg? Prova att byta `"en"` mot ett annat språk, eller experimentera med olika bildformat (`.png`, `.jpg`). Du kan också mata OCR‑resultatet direkt in i ett sökindex eller en PDF‑generator. Mönstret förblir detsamma: strömma, sy ihop, känna igen.
 
 Har du frågor om att skala till hundratals brickor, eller behöver du hjälp med felhantering? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -84,10 +84,6 @@ title: Controleer OCR-taalondersteuning in C# – Stap‑voor‑stap gids
 url: /nl/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer OCR-taalondersteuning in C# – Complete gids
 
 In veel real‑world projecten werkt de OCR‑engine op de achtergrond en zet gescande afbeeldingen om in doorzoekbare tekst. Voordat je een oplossing uitbrengt, heb je een betrouwbare manier nodig om **OCR‑taal**‑modules te controleren zodat de functionaliteit nooit faalt tijdens runtime. Deze gids laat je stap voor stap zien hoe je OCR‑taalondersteuning controleert in C# met Aspose.OCR, waarom de verificatie belangrijk is, en hoe je reageert wanneer een vereist taalpakket ontbreekt.
@@ -331,11 +327,3 @@ Press any key to exit...
 - [Afbeeldingstekst extraheren in C# met taalselectie met Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe licentie toe te passen in Aspose OCR stap‑voor‑stap C‑gids](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Hoe GPU in te schakelen voor Aspose OCR stap‑voor‑stap gids](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

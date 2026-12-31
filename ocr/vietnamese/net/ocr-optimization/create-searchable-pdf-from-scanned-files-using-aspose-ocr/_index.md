@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm từ các tệp đã quét bằng Aspose 
 url: /vi/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ các tệp đã quét bằng Aspose OCR
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một đống tài liệu đã quét nhưng không biết bắt đầu từ đâu? Bạn không cô đơn—nhiều nhà phát triển gặp phải rào cản này khi xây dựng các pipeline quản lý tài liệu. Tin tốt là gì? Với Aspose OCR, bạn có thể **chuyển đổi PDF đã quét**, thêm một chút OCR, và tinh chỉnh chất lượng hình ảnh chỉ trong vài dòng C#.
@@ -231,8 +227,3 @@ Tiếp theo bạn có thể thử:
 Đừng ngại để lại bình luận nếu bạn gặp khó khăn hoặc phát hiện cách tối ưu thông minh. Chúc bạn lập trình vui vẻ và tận hưởng những PDF có thể tìm kiếm ngay lập tức!
 
 ![Lưu đồ tạo PDF có thể tìm kiếm hiển thị engine OCR → cấu hình ngôn ngữ → tùy chọn lưu PDF → đầu ra PDF có thể tìm kiếm](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

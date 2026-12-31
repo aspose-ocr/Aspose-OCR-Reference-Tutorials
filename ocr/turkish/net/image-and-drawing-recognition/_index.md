@@ -9,10 +9,6 @@ url: /tr/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR .NET Kullanarak Görüntüden Metin Çıkarma
 
 ## Giriş
@@ -103,10 +99,3 @@ C: Hayır, tek bir Aspose.OCR lisansı tüm desteklenen .NET platformlarını ka
 **Son Güncelleme:** 2025-12-17  
 **Test Edilen Versiyon:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

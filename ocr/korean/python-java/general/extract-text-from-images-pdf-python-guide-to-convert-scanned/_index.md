@@ -31,10 +31,6 @@ title: 이미지 PDF에서 텍스트 추출 – 스캔한 문서를 텍스트로
 url: /ko/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 PDF에서 텍스트 추출 – 스캔된 문서를 텍스트로 변환하는 Python 가이드
 
 시간을 들여 다시 타이핑하지 않고 **이미지 PDF에서 텍스트를 추출**해야 했던 적이 있나요? 이 가이드에서는 Python에서 간단한 비동기 OCR 워크플로를 사용해 **스캔된 문서를 텍스트로 변환**하는 방법을 보여드립니다.  
@@ -49,8 +45,6 @@ url: /ko/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - 결과를 가져와 원본 파일과 매핑하고 깔끔하게 출력하는 방법  
 
 **전제 조건**: Python 3.8 이상, `asyncio` 또는 `concurrent.futures`에 대한 기본 이해, 그리고 예제와 유사한 `OcrEngine` 클래스를 제공하는 OCR 라이브러리(예: Aspose.OCR, Tesseract 래퍼, 혹은 커스텀 래퍼). 별도의 복잡한 설정은 필요 없으며, 라이브러리만 설치하면 바로 시작할 수 있습니다.
-
-![이미지 PDF에서 텍스트 추출](https://example.com/placeholder.png "OCR 출력 스크린샷 – 이미지 PDF에서 텍스트 추출")
 
 ## 이미지 PDF에서 텍스트 추출 – OCR 엔진 설정하기
 
@@ -204,14 +198,7 @@ if __name__ == "__main__":
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 소개한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose OCR으로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에서 OCR 작업으로 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR으로 이미지에서 텍스트 추출 – 허용 문자 지정](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

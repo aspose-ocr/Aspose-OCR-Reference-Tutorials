@@ -47,10 +47,6 @@ url: /ar/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة صورة OCR مسبقًا باستخدام فلاتر Aspose.OCR لـ .NET
 
 ## مقدمة
@@ -189,10 +185,3 @@ A5: بالتأكيد! اتبع الخطوات الموضحة في الدليل،
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [حساب زاوية الانحراف لمعالجة صورة OCR مسبقًا](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [كيفية ضبط عدد الخيوط لتحسين دقة OCR في .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

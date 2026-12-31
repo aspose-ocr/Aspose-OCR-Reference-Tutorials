@@ -56,10 +56,10 @@ schemas:
       text from every page, with line breaks preserved as they appeared in the source
       PDF. **Expected output:** The console prints one continuous string'
   - name: handle special scenarios
-    text: '#### How does the engine deal with password‑protected PDFs? Supply the
-      password when adding the file to `OcrInput`: The `add` method overload that
-      accepts a password decrypts the document on the fly, allowing seamless OCR without
-      manual decryption.'
+    text: 'How does the engine deal with password‑protected PDFs? Supply the password
+      when adding the file to `OcrInput`: The `add` method overload that accepts a
+      password decrypts the document on the fly, allowing seamless OCR without manual
+      decryption.'
   type: HowTo
 - questions:
   - answer: Yes, the Aspose OCR free trial works for development and testing; a commercial
@@ -86,10 +86,6 @@ tags:
 title: 'Ví dụ Aspose OCR Java: trích xuất văn bản từ PDF nhanh chóng'
 url: /vi/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ví dụ Aspose OCR Java: trích xuất văn bản từ PDF nhanh chóng
 
@@ -307,10 +303,3 @@ java -cp ".:path/to/aspose-ocr.jar" ParallelOcrDemo
 - [Cách sử dụng OCR trong Java xử lý song song với Aspose](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/)
 - [Tạo PDF có thể tìm kiếm với hướng dẫn Aspose OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-guide/)
 - [Cách sử dụng OCR trong Java để trích xuất văn bản từ PDF Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar
 
 Cara melakukan OCR di C# adalah pertanyaan umum bagi pengembang yang perlu **membaca teks dari file gambar**. Dalam panduan ini kami akan menunjukkan cara mengekstrak teks dari gambar menggunakan pustaka `OcrEngine`, mengubah foto menjadi string yang dapat dicari hanya dengan beberapa baris kode.  
@@ -250,8 +246,3 @@ Siap untuk tantangan berikutnya? Coba ganti bahasa ke Inggris, gunakan halaman P
 Punya pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
 ![contoh cara melakukan OCR](images/ocr-example.png "contoh cara melakukan OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

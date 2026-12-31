@@ -31,10 +31,8 @@ schemas:
       you’d need a specialized model—Aspose currently offers a separate Handwriting
       OCR package.
     question: Does Aspose.OCR support handwritten text?
-  - answer: 'Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
-      feed that image to the OCR engine. --- ## Conclusion We’ve just **recognize
-      text from image** using a concise **c# OCR example** that shows how to **set
-      OCR language**, trigger automatic resource download, and **extract text fr'
+  - answer: Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
+      feed that image to the OCR engine.
     question: What if I need to extract text from a PDF page instead of a JPG?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Reconnaître du texte à partir d'une image en C# – un exemple complet d’OCR
 url: /fr/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconnaître du texte à partir d'une image en C# – Exemple complet d'OCR
 
@@ -218,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'une image C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [reconnaître le texte d'une image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Comment extraire du texte d'une image en utilisant Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

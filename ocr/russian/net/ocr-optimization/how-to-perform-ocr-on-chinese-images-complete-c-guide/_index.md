@@ -24,10 +24,6 @@ title: Как выполнить OCR на китайских изображен�
 url: /ru/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на китайских изображениях – Полное руководство C#
 
 Когда‑нибудь задавались вопросом **как выполнять OCR** на картинке, содержащей китайские символы? Вы не одиноки. Во многих приложениях — сканирование чеков, оцифровка учебников или создание многоязыкового поискового движка — получение чистого текста из изображения является решающей функцией.
@@ -261,8 +257,3 @@ Contains only Simplified Chinese? True
 ## Заключение
 
 Мы только что рассмотрели **how to perform OCR** на китайских изображениях от начала до конца, показали, как **extract Chinese text**, **convert the result to an ePub**, и применили несколько практических советов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

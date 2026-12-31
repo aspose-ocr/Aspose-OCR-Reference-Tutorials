@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: كيفية تشغيل OCR على ملف PNG واستخراج النص من الصورة باستخدام قاموس مخصص
   لتحسين دقة OCR. تعلم كيفية تحميل الصورة لـ OCR بسرعة.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: كيفية تشغيل OCR – استخراج النص من الصورة في بايثون
 url: /ar/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تشغيل OCR – استخراج النص من صورة في بايثون
 
@@ -251,8 +247,3 @@ python run_ocr.py
 جرّب استبدال `invoice_terms.txt` بقائمة من المصطلحات الطبية، أضف أحرفًا يونانية، أو قدّم للمحرك صورة منخفضة الدقة لترى إلى أي مدى يمكن أن تمتد الدقة. كلما لعبت أكثر، كلما فهمت أفضل التوازنات بين التمهيد المسبق، القواميس المخصصة، وإعدادات المحرك.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Przewodnik po zestawie znaków OCR: dowiedz się, jak używać silnika OCR,
   aby wyświetlić obsługiwane znaki dla skryptów łacińskiego i cyrylicy, z pełnymi
   przykładami w Pythonie.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Zestaw znaków OCR – Pobieranie i użycie silnika OCR w Pythonie
 url: /pl/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Zestaw znaków OCR – Pobieranie i używanie silnika OCR w Pythonie
 
@@ -241,7 +237,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Co warto nauczyć się dalej?
 
@@ -250,8 +246,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
 - [Postprocessing OCR – Pobieranie wyborów znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak ustawić wartość progową w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

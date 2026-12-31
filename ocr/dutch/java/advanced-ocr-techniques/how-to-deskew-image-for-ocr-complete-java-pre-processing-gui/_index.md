@@ -65,10 +65,6 @@ title: Hoe de OCR-nauwkeurigheid in Java te verbeteren – gids voor het rechtze
 url: /nl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de OCR-nauwkeurigheid in Java te verbeteren – afbeelding rechtzetten en preprocessen gids
 
 Als je **OCR-nauwkeurigheid in Java verbeteren** wilt voor projecten die werken met gescande facturen, handgeschreven formulieren of gearchiveerde kranten, is het eerste punt om de scheefstand van de afbeelding aan te pakken. Een scheve scan verwardt algoritmen voor regelsegmentatie, wat leidt tot gemiste tekens en kostbare handmatige correctie. In deze tutorial leer je hoe je afbeeldingen kunt rechtzetten, reinigen en binariseren met Aspose OCR voor Java, en vervolgens betrouwbare tekst uit formulieren kunt extraheren in slechts een paar regels code.
@@ -200,7 +196,6 @@ Als je de gereinigde afbeelding vóór OCR wilt zien, kun je deze exporteren:
                  .save("cleaned_form.png");
 ```
 
-![voorbeeld van afbeelding rechtzetten](https://example.com/cleaned_form.png "Resultaat van afbeelding rechtzetten met Aspose OCR")
 [voorbeeld van afbeelding rechtzetten](https://example.com/cleaned_form.png "Resultaat van afbeelding rechtzetten met Aspose OCR")
 
 De **alt‑tekst** bevat het primaire zoekwoord, voldoet aan de SEO‑vereiste en helpt schermlezers.
@@ -257,10 +252,3 @@ A: Ja, het ondersteunt **50+ talen**, waaronder Arabisch, Chinees en Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

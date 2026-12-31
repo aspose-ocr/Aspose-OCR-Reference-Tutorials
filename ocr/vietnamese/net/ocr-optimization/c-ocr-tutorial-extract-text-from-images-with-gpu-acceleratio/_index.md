@@ -24,10 +24,6 @@ title: c# OCR tutorial – Trích xuất văn bản từ hình ảnh với tăng
 url: /vi/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản từ hình ảnh với tăng tốc GPU
 
 Bạn đã bao giờ cần một **c# ocr tutorial** thực sự giúp bạn chuyển từ bản scan mờ mịt sang văn bản có thể chỉnh sửa mà không phải rối bời? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn sẽ gặp phải một tệp TIFF khổng lồ, tự hỏi làm sao **recognize text from image** một cách nhanh chóng và chính xác.
@@ -235,8 +231,3 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn nhanh
 ---
 
 ![Diagram showing the flow of a c# ocr tutorial that loads a TIFF, processes the image using GPU, runs OCR, and outputs text](csharp-ocr-tutorial-diagram.png "hướng dẫn c# ocr – process image using GPU để extract text from tiff")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

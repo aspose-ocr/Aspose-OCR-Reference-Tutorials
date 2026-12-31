@@ -23,10 +23,6 @@ title: जावा में OCR कैसे करें – भाषा क
 url: /hi/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR कैसे करें – ऑटो‑डिटेक्ट लैंग्वेज और टेक्स्ट एक्सट्रैक्ट करें
 
 क्या आपको कभी यह जानने की ज़रूरत पड़ी है कि **how to perform OCR** किसी ऐसी फोटो पर कैसे किया जाए जिसमें अंग्रेज़ी, स्पेनिश और शायद कुछ जापानी अक्षर हों? आप अकेले नहीं हैं—डेवलपर्स अक्सर इस समस्या का सामना करते हैं जब उनके ऐप्स को स्कैन किए गए दस्तावेज़ों, रसीदों, या बहुभाषी संकेतों से टेक्स्ट पढ़ना होता है।  
@@ -239,8 +235,3 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 क्या आपके पास कोई ऐसा परिदृश्य है जो यहाँ कवर नहीं हुआ? टिप्पणी करें, और मिलकर समाधान खोजें। Happy coding!  
 
 ![OCR कैसे करें उदाहरण](/images/ocr-demo.png "स्क्रीनशॉट दिखाता है कि जावा में Aspose OCR के साथ OCR कैसे करें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

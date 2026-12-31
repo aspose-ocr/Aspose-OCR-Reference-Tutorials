@@ -24,17 +24,11 @@ title: Hoe bestanden te verwijderen in Python – tutorial voor het leegmaken va
 url: /nl/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe bestanden te verwijderen in Python – modelcache wissen tutorial
 
 Heb je je ooit afgevraagd **hoe je bestanden kunt verwijderen** die je niet meer nodig hebt, vooral wanneer ze een modelcache‑map vervuilen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit probleem aan wanneer ze experimenteren met grote taalmodellen en eindigen met een berg *.gguf*‑bestanden.  
 
 In deze gids laten we je een beknopte, kant‑klaar oplossing zien die niet alleen **hoe je bestanden kunt verwijderen** uitlegt, maar ook **clear model cache**, **list directory files python**, **filter files by extension** en **delete file python** behandelt op een veilige, platform‑onafhankelijke manier. Aan het einde heb je een één‑regel script dat je in elk project kunt gebruiken, plus een reeks tips voor het omgaan met randgevallen.
-
-![illustratie hoe bestanden te verwijderen](https://example.com/clear-cache.png "hoe bestanden te verwijderen in Python")
 
 ## Hoe bestanden te verwijderen in Python – modelcache wissen
 
@@ -203,8 +197,3 @@ We hebben **how to delete files** in Python doorgenomen met een focus op het wis
 Volgende stappen? Probeer het script aan te passen voor andere extensies (bijv. `.bin` of `.ckpt`) of integreer het in een grotere opruimroutine die na elke model‑download wordt uitgevoerd. Je kunt ook `pathlib` verkennen voor een meer object‑georiënteerde aanpak, of het script plannen met `cron`/`Task Scheduler` om je werkruimte automatisch opgeruimd te houden.
 
 Heb je vragen over randgevallen, of wil je zien hoe dit werkt op Windows versus Linux? Laat een reactie achter hieronder, en veel succes met opruimen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

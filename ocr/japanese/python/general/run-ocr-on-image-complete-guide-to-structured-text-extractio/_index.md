@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 構造化OCR認識を用いて画像上でOCRを実行し、座標付きテキストを抽出する方法を学びましょう。ステップバイステップのPythonコードが含まれています。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -20,10 +20,6 @@ tags:
 title: 画像でOCRを実行する – 構造化テキスト抽出の完全ガイド
 url: /ja/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像で OCR を実行する – 構造化テキスト抽出の完全ガイド
 
@@ -154,8 +150,6 @@ img.show()
 
 ![画像で OCR を実行した例（バウンディングボックス表示）](/images/ocr-bounding-boxes.png "画像で OCR を実行 – バウンディングボックスのオーバーレイ")
 
-上記の alt テキストは **主要キーワード** を含んでおり、画像 alt 属性の SEO 要件を満たしています。
-
 ---
 
 ## なぜ構造化 OCR 認識が単純テキスト抽出より優れているのか
@@ -245,8 +239,3 @@ if __name__ == "__main__":
 次のステップは？ `aocr` エンジンを別のライブラリ（Tesseract、EasyOCR など）に置き換えて、構造化出力の違いを比較してみましょう。ドメイン固有のスペルチェックや正規表現フィルタを組み合わせて精度をさらに向上させることも可能です。大規模パイプラインを構築する場合は、`(text, bounds)` ペアをデータベースに保存して後で分析に活用してください。
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

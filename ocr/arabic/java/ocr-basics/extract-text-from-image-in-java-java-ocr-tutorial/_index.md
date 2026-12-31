@@ -21,10 +21,6 @@ title: استخراج النص من الصورة في جافا – دليل OCR 
 url: /ar/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في جافا – دليل OCR كامل
 
 هل احتجت يومًا إلى **استخراج النص من صورة** لكن لم تكن متأكدًا من أين تبدأ في جافا؟ لست وحدك—المطورون يواجهون هذه المشكلة باستمرار عند تحويل العلامات الممسوحة ضوئيًا، الإيصالات، أو الملاحظات المكتوبة يدويًا إلى سلاسل قابلة للبحث.  
@@ -228,8 +224,3 @@ public class KannadaOcrExample {
 لقد استعرضنا مثالًا كاملاً في جافا **يستخرج النص من الصورة**، موضحين بالضبط كيفية **تحميل الصورة لـ OCR**، ضبط إعدادات اللغة، و**استخدام OCR في جافا** للحصول على سلاسل قابلة للقراءة. المقتطف مستقل، يتعامل مع الأخطاء بسلاسة، ويمكن إدراجه في أي مشروع جافا بأقل جهد.  
 
 جرّبه، عدّل رمز اللغة، وسرعان ما ستحول المستندات الممسوحة إلى بيانات قابلة للبحث دون عناء. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

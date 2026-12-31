@@ -49,10 +49,6 @@ title: Maak doorzoekbare PDF van een afbeelding – volledige stapsgewijze handl
 url: /nl/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken – Complete C#-handleiding
 
 Heb je je ooit afgevraagd hoe je **zoekbare PDF** kunt maken van een gescande factuur zonder uren te besteden aan een GUI‑tool? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een afbeelding moeten omzetten naar een PDF die er zowel uitziet als het origineel en gebruikers in staat stelt de tekst te kopiëren of te zoeken.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe PDF OCR’en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Afbeeldingen naar PDF converteren C# – Meerdere OCR‑resultaten opslaan](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hoe afbeelding OCR’en – OCR uitvoeren op afbeelding in OCR‑afbeeldingsherkenning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

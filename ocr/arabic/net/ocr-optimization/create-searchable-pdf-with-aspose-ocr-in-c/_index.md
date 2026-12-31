@@ -22,10 +22,6 @@ title: إنشاء PDF قابل للبحث باستخدام Aspose OCR في C#
 url: /ar/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث باستخدام Aspose OCR في C#
 
 هل احتجت يومًا إلى **إنشاء ملفات PDF قابلة للبحث** من مجموعة من المستندات الممسوحة ضوئيًا؟ لست وحدك—فالكثير من الفرق تواجه صعوبة في تحويل ملفات PDF التي تحتوي على صور فقط إلى موارد يمكن البحث فيها نصيًا. الخبر السار؟ باستخدام Aspose OCR يمكنك **تحويل PDF الممسوح** إلى نسخة قابلة للبحث بالكامل في بضع أسطر من كود C#. في هذا الدليل سنستعرض العملية بالكامل، من إضافة OCR إلى PDF إلى تمكين **تسريع GPU** اختياريًا للحصول على زيادة في السرعة.
@@ -226,8 +222,6 @@ else
 
 ## مثال صورة
 
-![مثال ناتج PDF قابل للبحث](https://example.com/images/searchable-pdf.png "إنشاء PDF قابل للبحث باستخدام Aspose OCR")
-
 *نص بديل:* مثال **إنشاء PDF قابل للبحث** يُظهر قبل (ممسوح) وبعد (قابل للبحث).
 
 ---
@@ -238,8 +232,3 @@ else
 - **دعم لغات متقدم:** استكشف `ocrEngine.Language = Language.Multilingual` للمستندات التي تحتوي على نصوص مختلطة.
 - **تنظيف ما بعد OCR:** استخدم `TextFragmentAbsorber` من Aspose.PDF لتصحيح الأخطاء الشائعة في OCR (مثل “0” مقابل “O”).
 - **الأمان**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

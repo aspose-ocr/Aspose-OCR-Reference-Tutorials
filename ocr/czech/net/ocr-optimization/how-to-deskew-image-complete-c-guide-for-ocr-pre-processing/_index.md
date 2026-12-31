@@ -23,10 +23,6 @@ title: Jak vyrovnat obrázek – Kompletní průvodce C# pro předzpracování O
 url: /cs/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat obrázek – Kompletní C# průvodce pro předzpracování OCR
 
 Už jste se někdy zamysleli nad tím, **jak vyrovnat obrázek** soubory, které vyšly ze skeneru pod podivným úhlem? Nejste v tom sami; mnoho vývojářů narazí na tento problém, když se snaží vložit fotografii do OCR enginu. Dobrou zprávou je, že s několika řádky C# a Aspose OCR můžete narovnat, odstranit šum a zvýšit kontrast v jedné přehledné pipeline—bez potřeby Photoshopu.
@@ -215,8 +211,3 @@ Jste připraveni na další výzvu? Zkuste rozšířit pipeline tak, aby zvláda
 Máte otázky nebo obtížný obrázek, který stále ne spolupracuje? Zanechte komentář níže a společně to vyřešíme. Šťastné kódování!
 
 ![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

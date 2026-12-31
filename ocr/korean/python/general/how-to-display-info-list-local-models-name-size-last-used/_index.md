@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: AsposeAI에서 정보를 표시하는 방법을 배우고, 로컬 모델을 나열하여 모델 이름, 크기 및 마지막 사용 타임스탬프를 명확한
   Python 예제로 보여줍니다.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -21,10 +21,6 @@ tags:
 title: 정보 표시 방법 – 로컬 모델 목록, 이름, 크기, 마지막 사용 시각
 url: /ko/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 정보 표시 방법 – 로컬 모델 목록, 이름, 크기, 마지막 사용 시점
 
@@ -178,8 +174,3 @@ if __name__ == "__main__":
 모델 인벤토리를 명확히 파악하면 시간 절약, 저장소 과다 사용 방지, AI 서비스의 원활한 운영에 큰 도움이 됩니다. 스크립트를 실행해 보고 포맷을 원하는 대로 조정해 여러분의 도구 상자에 꼭 넣어두세요.
 
 행복한 코딩 되시고, 모델이 언제나 최신 상태이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

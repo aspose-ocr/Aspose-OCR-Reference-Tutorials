@@ -55,10 +55,6 @@ title: Java에서 표 OCR하는 방법 – 완전 단계별 가이드
 url: /ko/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 테이블 OCR 하는 방법 – 완전 단계별 가이드
 
 스캔된 문서에서 전체 페이지를 메모리로 로드하지 않고 **테이블을 OCR 하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 처리나 레거시 PDF에서 데이터 마이그레이션—에서는 표 영역만 중요하고 나머지는 잡음에 불과합니다.  
@@ -236,17 +232,10 @@ public class TableOcrDemo {
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## 다음에 배울 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
 
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: How to Use OCR in C# – Extract Text from Image with Aspose OCR
 url: /net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR in C# – Extract Text from Image
 
 Ever wondered **how to use OCR** to pull text out of a picture without manually typing it? You're not alone. Many developers hit a wall when they need to *extract text from image* files like PNGs, and the usual copy‑paste approach just doesn't cut it.  
@@ -253,8 +249,3 @@ Ready for the next challenge? Try feeding the OCR output into a searchable Azure
 ---
 
 *If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment below with your own OCR tricks. Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

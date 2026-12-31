@@ -25,10 +25,6 @@ title: 'c# OCR tutorial: Εξαγωγή κειμένου από εικόνες (
 url: /el/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Εξαγωγή Κειμένου από Εικόνες (WebP, Φωτογραφία)
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αρχεία αλλά δεν ήξερες από πού να ξεκινήσεις σε C#; Ίσως έχετε ένα στιγμιότυπο WebP, ένα JPEG από απόδειξη, ή μια σαρωμένη σελίδα PDF και θέλετε απλώς τις λέξεις μέσα. Σε αυτό το **c# OCR tutorial** θα περάσουμε από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που διαβάζει κείμενο από μια φωτογραφία, διαχειρίζεται WebP και άλλες σύγχρονες μορφές, και μετατρέπει την εικόνα σε απλό κείμενο—όλα σε λίγες γραμμές.
@@ -240,8 +236,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Convert image to text** χρησιμοποιώντας **Tesseract** για cross‑platform έργα.
 - **Extract text from PDF** με απόδοση κάθε σελίδας σε εικόνα πρώτα.
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

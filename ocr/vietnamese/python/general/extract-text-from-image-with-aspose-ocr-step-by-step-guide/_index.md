@@ -3,7 +3,7 @@ category: general
 date: 2026-02-27
 description: Học cách sửa lỗi OCR và trích xuất văn bản từ hình ảnh bằng Aspose OCR
   trong Python. Hướng dẫn này chỉ cách tải hình ảnh để OCR và làm sạch kết quả.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -22,10 +22,6 @@ title: Cách sửa lỗi OCR – Trích xuất văn bản từ hình ảnh bằn
   từng bước
 url: /vi/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Sửa Lỗi OCR – Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước
 
@@ -54,7 +50,7 @@ Aspose OCR kết hợp một engine nhận dạng nhanh, chính xác với một
 
 ### Bước 1: Cài đặt Aspose OCR và bộ xử lý AI
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -201,13 +197,8 @@ A: Có. Dùng `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"]
 
 ![Ví dụ trích xuất văn bản từ hình ảnh](extract_text_image.png "Trích xuất văn bản từ hình ảnh với Aspose OCR")
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose OCR 23.12, Aspose OCR AI 23.12  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-02-27  
+**Kiểm tra với:** Aspose OCR 23.12, Aspose OCR AI 23.12  
+**Tác giả:** Aspose

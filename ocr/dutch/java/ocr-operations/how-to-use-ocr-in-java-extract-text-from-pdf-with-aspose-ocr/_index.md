@@ -22,10 +22,6 @@ title: Hoe OCR te gebruiken in Java – Tekst extraheren uit PDF met Aspose.OCR
 url: /nl/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in Java – Tekst extraheren uit PDF met Aspose.OCR
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt gebruiken om een gescande PDF om te zetten in doorzoekbare tekst? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer een PDF binnenkomt als een stapel afbeeldingen, en de gebruikelijke tekst‑extractors geven gewoon niets terug. Het goede nieuws? Met een paar regels Java en Aspose.OCR kun je **tekst uit PDF extraheren**, **PDF naar afbeeldingen converteren** en **gescande PDF herkennen** in één eenvoudige workflow.
@@ -41,8 +37,6 @@ In deze tutorial lopen we alles door wat je moet weten – van het licentiëren 
 - Een IDE of eenvoudige teksteditor plus een terminal.
 
 Dat is alles. Geen Maven, geen Gradle, geen extra afhankelijkheden – alleen de Aspose.OCR‑JAR op je classpath.
-
-![voorbeeld van OCR gebruiken](image-placeholder.png "voorbeeld van OCR gebruiken")
 
 ## Stap 1 – Laad je Aspose.OCR‑licentie (Waarom het belangrijk is)
 
@@ -225,8 +219,3 @@ Elk van deze onderwerpen bouwt voort op de kernconcepten die we hebben behandeld
 ---
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt – zoals licentiefouten of onverwachte null‑resultaten – laat dan een reactie achter. Ik help graag met debuggen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

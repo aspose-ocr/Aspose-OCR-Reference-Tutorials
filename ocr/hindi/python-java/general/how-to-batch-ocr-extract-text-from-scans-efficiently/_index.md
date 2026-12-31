@@ -22,10 +22,6 @@ title: बैच OCR कैसे करें – स्कैन से टे
 url: /hi/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे बैच OCR करें – स्कैन से टेक्स्ट को प्रभावी ढंग से निकालें
 
 क्या आपने कभी सोचा है **कैसे बैच OCR** करके बड़ी मात्रा में स्कैन किए गए PDF को बिना पागल हुए निकालें? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, *“एक ही बार में स्कैन से टेक्स्ट कैसे निकालें?”* अच्छी खबर यह है कि कुछ पंक्तियों का Python कोड इस थकाऊ काम को एक सुगम, स्वचालित पाइपलाइन में बदल सकता है।
@@ -49,8 +45,6 @@ url: /hi/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 | आउटपुट फ़ोल्डर के लिए लिखने की अनुमति | JSON परिणाम सहेजना |
 
 यदि आपके पास ये सब है, तो चलिए शुरू करते हैं।
-
-![how to batch OCR workflow](image-placeholder.png){alt="बैच OCR कैसे करें कार्यप्रवाह"}
 
 ## चरण 1 – OCR इंजन को इनिशियलाइज़ करें (how to batch OCR)
 
@@ -226,8 +220,3 @@ print(data["text"])
 हमने अभी **कैसे बैच OCR** करके स्कैन की गई इमेज की पूरी डायरेक्टरी को प्रोसेस किया और **स्कैन से टेक्स्ट** को साफ़, मशीन‑रीडेबल JSON फ़ाइलों में निकाला। यह तरीका जानबूझकर सरल है: इंजन को एक बार सेट‑अप करें, फ़ोल्डर की ओर इशारा करें, और लाइब्रेरी को भारी काम करने दें। अब आप आगे कर सकते हैं:
 
 - JSON को प्लग‑इन करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

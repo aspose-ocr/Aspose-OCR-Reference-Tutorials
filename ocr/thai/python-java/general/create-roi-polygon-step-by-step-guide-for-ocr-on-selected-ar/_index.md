@@ -22,10 +22,6 @@ title: สร้างโพลิกอน ROI – คู่มือขั้�
 url: /th/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง ROI Polygon – คู่มือเต็มสำหรับ OCR บนพื้นที่ที่เลือก
 
 เคยต้อง **สร้าง ROI polygon** เพื่อให้คุณสามารถทำ OCR ได้เฉพาะส่วนของภาพที่สำคัญหรือไม่? บางครั้งคุณอาจสแกนใบเสร็จและต้องการเพียงยอดรวม, หรือมีแบบฟอร์มที่ต้องอ่านเฉพาะช่องลายเซ็นเท่านั้น. ในกรณีเหล่านี้, **ocr on selected area** จะช่วยประหยัดเวลาและเพิ่มความแม่นยำ.  
@@ -215,8 +211,3 @@ print(result)
 ลองใช้กับภาพของคุณเอง—ปรับพิกัด, เพิ่ม polygon, หรือเชื่อมต่อผลลัพธ์กับฐานข้อมูล. เมื่อคุณเชี่ยวชาญ OCR แบบโซน, สิ่งที่ทำได้ไม่มีขีดจำกัด.  
 
 มีคำถามหรืออยากแชร์กรณีการใช้งานที่เจ๋ง? แสดงความคิดเห็นด้านล่าง, แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PNG에서 텍스트 추출 – OCR로 이미지에서 텍스트 읽기
 url: /ko/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출 – 이미지에서 텍스트 읽기 (OCR)
 
 PNG에서 **텍스트를 추출**해야 했지만 어떤 라이브러리가 신뢰할 수 있는 결과를 제공할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다—개발자들은 “영수증 같은 이미지 파일에서 커스텀 신경망을 만들지 않고 텍스트를 어떻게 읽을 수 있나요?” 라는 질문을 끊임없이 합니다. 좋은 소식은 Aspose OCR이 무거운 작업을 대신 해 주며, GPU를 활용해 속도를 높일 수도 있다는 점입니다.
@@ -250,8 +246,3 @@ We’ve covered how to **extract text from PNG** files using Aspose OCR, demonst
 Feel free to experiment—OCR is a surprisingly flexible tool once you know the right knobs to turn. If you hit any snags, drop a comment below or check the Aspose OCR API reference for deeper dives.
 
 Happy coding, and enjoy turning those stubborn PNG receipts into searchable text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

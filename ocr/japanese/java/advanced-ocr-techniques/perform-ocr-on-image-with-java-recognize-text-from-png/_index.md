@@ -23,10 +23,6 @@ title: Javaで画像のOCRを実行 – PNGからテキストを認識する
 url: /ja/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像のOCRを実行 – PNGからテキストを認識する
 
 画像ファイルで **perform OCR on image** を実行したいのに、文字化けした結果ばかりになったことはありませんか？あなたは一人ではありません—ノイズの多いスキャン、低コントラストのPNG、奇妙なフォントは、きれいな文書を文字の乱れに変えてしまいます。  
@@ -230,8 +226,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## 結論
 
 ここまでで、Aspose OCR for Java を使用して **perform OCR on image** ファイルを処理する完全なエンドツーエンドのソリューションを解説しました。組み込みのスペル補正フラグを有効にすることで、**improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

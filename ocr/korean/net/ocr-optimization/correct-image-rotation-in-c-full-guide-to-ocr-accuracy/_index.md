@@ -22,10 +22,6 @@ title: C#에서 이미지 회전 정확히 하기 – OCR 정확도 완전 가�
 url: /ko/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 회전 보정 – C#에서 OCR 정확도 향상
 
 스캔한 문서에서 텍스트를 추출하기 전에 **이미지 회전 보정**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 사진이 몇 도 정도 기울어져 있거나 잡음이 많을 때 대부분의 개발자는 벽에 부딪히며, OCR 엔진은 의미 없는 결과를 반환합니다.  
@@ -235,8 +231,3 @@ A: Absolutely. Wrap the recognition code in a `foreach` loop; reuse the same `Oc
 다음 단계는? 더 높은 `DenoiseStrength`를 실험해 보고, 다양한 이진화 임계값을 조정하거나 업로드를 받는 ASP.NET Core 엔드포인트에 코드를 통합해 보세요. 인보이스, 여권, 손글씨 메모 등 어떤 종류의 문서를 처리하든 동일한 원리가 적용됩니다.
 
 행복한 코딩 되시길, 그리고 OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

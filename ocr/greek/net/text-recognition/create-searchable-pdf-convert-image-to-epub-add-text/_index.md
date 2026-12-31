@@ -26,10 +26,6 @@ title: Δημιουργία Αναζητήσιμου PDF – Μετατροπή 
 url: /el/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF – Μετατροπή Εικόνας σε EPUB & Προσθήκη Κειμένου
 
 Θέλετε να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη απόδειξη ή οποιαδήποτε εικόνα; Σε αυτό το tutorial θα σας δείξουμε πώς να δημιουργήσετε αναζητήσιμο PDF χρησιμοποιώντας το Aspose OCR, ενώ ταυτόχρονα **μετατρέπετε την εικόνα σε EPUB** και **προσθέτετε στρώματα αναζητήσιμου κειμένου**—όλα σε ένα μόνο έργο C#.  
@@ -180,8 +176,3 @@ namespace OcrToPdfAndEpub
 ## Συχνές Ερωτήσεις & Ειδικές Περιπτώσεις
 
 **Ε: Λειτουργεί αυτό με μη‑αγγλικές γλώσσες;**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

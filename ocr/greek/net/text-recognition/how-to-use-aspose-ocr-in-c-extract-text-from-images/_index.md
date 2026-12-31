@@ -31,10 +31,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose OCR σε C# – Ε
 url: /el/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose OCR σε C# – Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να εξάγετε λέξεις από μια φωτογραφία εγγράφου; Δεν είστε ο πρώτος που σκεφτόταν αυτό. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πρακτικό, ολοκληρωμένο παράδειγμα που δείχνει ακριβώς πώς να εξάγετε κείμενο από εικόνες, να εκτελέσετε OCR σε εικόνες σε παρτίδα και ακόμη να αναγνωρίσετε κείμενο από σάρωση με λίγες μόνο γραμμές C#.
@@ -135,8 +131,6 @@ Terms and Conditions
 
 Αυτή είναι η ουσία — **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε μια στοίβα σαρωμένων PDF ή JPEG σε αναζητήσιμο, επεξεργάσιμο κείμενο.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Image alt text: “How to use Aspose OCR example output showing recognized text from scans.”*
 
 ## Προαιρετικό: Βελτιστοποίηση Ακρίβειας – Όταν **Extract Text from Images** Χρειάζεται Ενίσχυση
@@ -229,8 +223,3 @@ class Program
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'cara ocr python: Pelajari cara mengekstrak teks dari gambar dan membaca
   file tiff python menggunakan contoh OCR dasar. Kode cepat yang dapat dijalankan
   disertakan.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: cara OCR python – Contoh OCR Dasar untuk Mengekstrak Teks
 url: /id/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to ocr python – Contoh OCR Dasar untuk Mengekstrak Teks
 
@@ -186,8 +182,3 @@ Silakan bereksperimen—ganti backend OCR, sesuaikan preprocessing, atau hubungk
 Ada pertanyaan tentang kasus tepi, paket bahasa, atau penyetelan performa? Tinggalkan komentar di bawah, dan selamat coding!
 
 ![contoh ocr python](/images/ocr-python-example.png "Tangkapan layar output skrip how to ocr python")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

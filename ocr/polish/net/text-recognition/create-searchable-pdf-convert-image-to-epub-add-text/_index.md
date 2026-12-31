@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF – konwertuj obraz na EPUB i dodaj tekst
 url: /pl/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – konwertuj obraz na EPUB i dodaj tekst
 
 Chcesz **utworzyć przeszukiwalny PDF** ze zeskanowanego paragonu lub dowolnego obrazu? W tym samouczku pokażemy, jak utworzyć przeszukiwalny PDF przy użyciu Aspose OCR, a także **konwertować obraz na EPUB** i **dodać warstwy przeszukiwalnego tekstu** — wszystko w jednym projekcie C#.
@@ -179,8 +175,3 @@ Jeśli otworzysz PDF w Adobe Acrobat i przejdziesz do **Plik → Właściwo�
 ## Częste pytania i przypadki brzegowe
 
 **P: Czy to działa z językami nieangielskimi?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

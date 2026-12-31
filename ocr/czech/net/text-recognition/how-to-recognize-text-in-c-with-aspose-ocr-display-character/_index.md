@@ -23,10 +23,6 @@ title: Jak rozpoznat text v C# pomocí Aspose OCR – Zobrazit počet znaků a n
 url: /cs/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat text v C# pomocí Aspose OCR – Kompletní průvodce
 
 Už jste se někdy zamysleli nad tím, **jak rozpoznat text** z fotografie, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují extrahovat řetězce ze skenovaných účtenek, občanských průkazů nebo snímků obrazovky, a neví, které API zvolit ani jak se držet limitů hodnocení.  
@@ -191,8 +187,3 @@ Prošli jsme **jak rozpoznat text** pomocí Aspose OCR, ukázali vám přesně *
 Jste připraveni na další krok? Zkuste načíst PDF (nejprve každou stránku převést na obrázek), experimentujte s dalšími jazyky nebo integrujte tento úryvek do ASP.NET Core API, které vrací JSON odpovědi. Nebojte se limitů — jen sledujte svou kvótu hodnocení.
 
 Šťastné programování a ať je váš OCR vždy přesný!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

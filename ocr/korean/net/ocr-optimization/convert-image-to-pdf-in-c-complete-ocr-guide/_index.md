@@ -77,10 +77,6 @@ title: C#와 OCR을 사용하여 스캔한 페이지를 PDF로 변환하는 방�
 url: /ko/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔한 페이지를 OCR을 사용하여 C#에서 PDF로 변환하는 방법
 
 스캔한 페이지를 텍스트 검색이 가능하도록 **convert a scanned page to PDF**해야 한다면, 올바른 위치에 오셨습니다. 이 튜토리얼에서는 Aspose OCR을 사용하여 **preprocess image for OCR**, **recognize Korean text image**, 그리고 마지막으로 **create searchable PDF image**를 수행하는 방법을 간단한 C# 콘솔 애플리케이션을 통해 안내합니다.
@@ -291,11 +287,3 @@ A: 물론 가능합니다. 단계 4‑6을 `foreach (var file in Directory.GetFi
 - [Aspose Ocr을 사용하여 스캔 파일에서 검색 가능한 PDF 만들기](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [OCR 전처리 파이프라인: 이미지에서 텍스트 인식하는 방법](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Aspose Ocr으로 이미지에서 텍스트 인식하기 - 완전한 C 가이드](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

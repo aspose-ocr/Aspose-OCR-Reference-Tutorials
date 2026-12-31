@@ -24,17 +24,11 @@ title: Buat PDF yang Dapat Dicari dari Gambar Pindai dengan Aspose OCR
 url: /id/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar yang Dipindai dengan Aspose OCR
 
 Pernah perlu **create searchable PDF** dari faktur yang hanya berupa kertas tetapi tidak tahu harus mulai dari mana? Dengan Aspose OCR Anda dapat **create searchable PDF** hanya dengan beberapa baris C#—tanpa layanan eksternal, tanpa menyalin‑tempel manual.  
 
 Dalam panduan ini kami akan menjelaskan semua yang Anda perlukan untuk **convert scanned pdf** menjadi PDF yang sepenuhnya dapat dicari, menjelaskan mengapa setiap langkah penting, dan bahkan menunjukkan cara **extract text from pdf** jika Anda lebih suka string mentah daripada output PDF. Pada akhir, Anda akan memiliki potongan kode yang dapat digunakan kembali yang menangani masalah umum “PDF hanya gambar” dan beberapa tips untuk kasus tepi.
-
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
 
 ## Apa yang Anda Butuhkan
 
@@ -203,8 +197,3 @@ A: Versi percobaan gratis dibatasi hingga 20 halaman per dokumen. Lisensi penuh 
 ## Kesimpulan
 
 Anda sekarang tahu cara **create searchable PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

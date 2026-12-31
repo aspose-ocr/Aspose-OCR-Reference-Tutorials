@@ -71,10 +71,6 @@ url: /tr/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR doğruluğunu artırma – URI'den eğim açısını hesaplama
 
 ## Giriş
@@ -203,15 +199,8 @@ C: Mevcut tüm API'ler ve kullanım desenleri hakkında ayrıntılı bilgi için
 **Test Edilen Versiyon:** Aspose.OCR for .NET 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [OCR Görüntü Ön İşleme için Eğim Açısını Hesaplama](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

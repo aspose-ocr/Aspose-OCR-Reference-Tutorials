@@ -38,10 +38,6 @@ title: Προεπεξεργασία εικόνας για OCR – Αυξήστε
 url: /el/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπεξεργασία Εικόνας για OCR – Βελτιώστε την Ακρίβεια με Προεπεξεργασία
 
 Έχετε αναρωτηθεί ποτέ γιατί τα αποτελέσματα του OCR σας φαίνονται σαν ακατάστατο μπερδεμένο κείμενο παρόλο που η αρχική εικόνα φαίνεται εντάξει; Στις περισσότερες περιπτώσεις ο ένοχος κρύβεται μέσα στην εικόνα—κλίση, θόρυβος, χαμηλή αντίθεση—στοιχεία που μπλοκάρουν ακόμη και τον πιο έξυπνο αναγνώστη. **Preprocess image for OCR** και θα δείτε μια δραματική βελτίωση στην ποιότητα.  
@@ -230,15 +226,8 @@ public class PreprocessDemo {
 
 Αποθηκεύστε το ως `PreprocessDemo.java`, προσθέστε το Aspose OCR JAR στο classpath σας (ή δηλώστε το στο Maven), και τρέξτε:
 
-
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να υπολογίσετε τη γωνία κλίσης java χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

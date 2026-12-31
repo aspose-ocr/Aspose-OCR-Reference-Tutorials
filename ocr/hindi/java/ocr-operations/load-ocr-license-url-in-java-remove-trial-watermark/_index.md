@@ -52,10 +52,6 @@ title: जावा में OCR लाइसेंस URL लोड करे�
 url: /hi/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OCR लाइसेंस URL लोड करें – ट्रायल वॉटरमार्क हटाएँ
 
 क्या आपको कभी Java प्रोजेक्ट में **load OCR license URL** लोड करने की जरूरत पड़ी लेकिन हर आउटपुट पर वह परेशान करने वाला ट्रायल वॉटरमार्क दिखता रहा? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में वॉटरमार्क न केवल अप्रोफेशनल दिखता है—यह डाउनस्ट्रीम वर्कफ़्लोज़ को भी तोड़ सकता है।  
@@ -233,8 +229,3 @@ public class CloudLicenseDemo {
 - [Java में लाइसेंस सेट करने और Aspose.OCR लाइसेंस सत्यापित करने का तरीका](/ocr/english/java/ocr-basics/set-license/)
 - [Java के लिए Aspose.OCR का उपयोग करके URL से इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose OCR Java के साथ झुकी हुई रेखा की गणना – पूर्ण गाइड](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Maak een doorzoekbare PDF van een afbeelding met Java OCR
 url: /nl/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF from image with Java OCR
 
 Heb je ooit een **create searchable PDF** moeten maken van een gescande factuur, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze een PDF willen die je daadwerkelijk kunt doorzoeken. Het goede nieuws? Met Aspose OCR for Java kun je **convert image to PDF**, OCR on the fly uitvoeren, en eindigen met een nette doorzoekbare file in slechts een paar regels code.
@@ -188,8 +184,3 @@ Al deze uitbreidingen bouwen nog steeds voort op de kernconcepten die we hebben 
 We hebben een volledig, uitvoerbaar voorbeeld doorgenomen dat laat zien hoe je een **create searchable PDF** maakt van een afbeelding met Aspose OCR for Java. De stappen omvatten het initialiseren van de engine, optioneel de taal instellen (antwoord op “how to set language”), de afbeelding laden, OCR uitvoeren, een doorzoekbare PDF opslaan, en optioneel platte tekst extraheren. We hebben ook het verwerken van meerdere pagina's, veelvoorkomende valkuilen en ideeën voor verdere automatisering behandeld.
 
 Probeer het met je eigen bonnetjes, contracten of handgeschreven notities—zet die statische afbeeldingen om in volledig doorzoekbare documenten in enkele seconden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

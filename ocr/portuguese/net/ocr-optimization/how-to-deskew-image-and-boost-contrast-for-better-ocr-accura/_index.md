@@ -24,10 +24,6 @@ title: Como endireitar a imagem e aumentar o contraste para melhorar a precisão
 url: /pt/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Corrigir a Inclinação da Imagem e Aumentar o Contraste para Melhorar a Precisão do OCR
 
 Já se perguntou **como corrigir a inclinação da imagem** que vem de um scanner ou de um smartphone?  
@@ -255,8 +251,3 @@ Boa codificação, e que seus resultados de OCR sejam sempre cristalinos!
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

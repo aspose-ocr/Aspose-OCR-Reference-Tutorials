@@ -35,10 +35,6 @@ title: Nastavení cesty k modelu OCR pomocí Aspose AI – Kompletní průvodce
 url: /cs/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurace cesty modelu OCR pomocí Aspose AI – Kompletní průvodce
 
 Už jste někdy potřebovali **konfigurovat cestu modelu OCR**, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha projektech je umístění modelu skrytým zdrojem chyb, zejména když chcete automatické stahování a vlastní post‑processing. Tento tutoriál vám krok za krokem ukáže, jak nastavit adresář modelu, povolit stahování na vyžádání a zapojit post‑processor ve stylu kontrolora pravopisu pomocí pomocníka **Aspose AI OCR**.
@@ -48,7 +44,7 @@ Provedeme vás reálným příkladem v Pythonu, vysvětlíme, proč je každý �
 ## Co budete potřebovat
 
 - Python 3.8+ (kód funguje na 3.9, 3.10 a novějších)
-- balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr`
+- balíček `aspose-ocr` nainstalovaný pomocí `pip install aspose-ocr-python-net`
 - složka, do které chcete kešovat soubory modelu (např. `./models`)
 - volitelně instance OCR enginu (`ocr`), která dokáže vytvořit objekt s raw výsledkem
 - základní znalost funkcí a slovníků v Pythonu
@@ -56,12 +52,10 @@ Provedeme vás reálným příkladem v Pythonu, vysvětlíme, proč je každý �
 Pokud vám některá z těchto věcí není známá, zastavte se a nejprve nainstalujte balíček – není to žádná velká věc, stačí spustit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teď se ponoříme do detailů.
-
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Ukázka kódu v Pythonu zobrazující konfiguraci cesty modelu OCR a registraci post‑processoru"}
 
 ## Krok 1: Importujte pomocníka Aspose AI OCR – Nastavení scény
 
@@ -197,17 +191,10 @@ Další kroky? Zkuste nahradit mock výsledek skutečným voláním `ocr.recogni
 
 Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázků pomocí Aspose.OCR – Povolené znaky](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

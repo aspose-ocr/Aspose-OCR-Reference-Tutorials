@@ -46,10 +46,6 @@ title: Aspose OCR を使用して画像を検索可能な PDF に変換 – 完�
 url: /ja/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像から検索可能な PDF への変換 – 完全な C# ガイド
 
 画像を **検索可能な PDF に変換** したいが、OCR と PDF/A‑2b 標準の両方に対応できるライブラリが分からない、ということはありませんか？ 多くのエンタープライズワークフロー、たとえば契約書のアーカイブや請求書のデジタル化において、スキャンした画像をテキスト検索可能な PDF に変換しつつコンプライアンスを保つことは、まさにゲームチェンジャーです。
@@ -281,8 +277,3 @@ Happy coding, and may your PDFs always stay searchable!
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

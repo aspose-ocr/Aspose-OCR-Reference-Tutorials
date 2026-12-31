@@ -24,10 +24,6 @@ title: Hogyan használjunk OCR-t Java-ban – Szöveg kinyerése PDF-ből az Asp
 url: /hu/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t Java-ban – Szöveg kinyerése PDF-ből az Aspose.OCR segítségével
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy egy beolvasott PDF-et kereshető szöveggé alakítsunk? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor egy PDF csak képekből áll, és a szokásos szövegkinyerők semmit sem adnak vissza. A jó hír? Néhány Java sorral és az Aspose.OCR-rel **kivonhatod a szöveget PDF-ből**, **PDF-et képekké konvertálhatod**, és **felismerheted a beolvasott PDF-et** egyetlen, fájdalommentes munkafolyamatban.
@@ -43,8 +39,6 @@ Ebben az útmutatóban végigvezetünk minden szükséges lépésen – a könyv
 - Egy IDE vagy egyszerű szövegszerkesztő plusz egy terminál.
 
 Ennyi. Nincs Maven, nincs Gradle, nincs extra függőség – csak az Aspose.OCR JAR a classpath-odban.
-
-![how to use OCR example](image-placeholder.png "how to use OCR example")
 
 ## 1. lépés – Töltsd be az Aspose.OCR licencet (Miért fontos)
 
@@ -227,8 +221,3 @@ Ezek a témák az általunk feltárt alapfogalmakra épülnek, szóval nyugodtan
 ---
 
 *Boldog kódolást! Ha bármilyen gondba ütköztél – például licenc hibák vagy váratlan null eredmények – írj egy megjegyzést alább. Mindig szívesen segítek a hibakeresésben.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Extrair Texto de Imagem – Ler Texto de Região Usando OCR
 url: /pt/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Imagem – Ler Texto de Região Usando OCR
 
 Já precisou **extrair texto de imagem** mas apenas uma parte específica importa — como o valor total em uma fatura? Você não está sozinho. Em muitos projetos do mundo real você vai se deparar com a necessidade de **ler texto de região** em vez de analisar a imagem inteira. Felizmente, com algumas linhas de Python você pode carregar uma imagem para OCR, definir uma região de interesse (ROI) e extrair exatamente os caracteres que precisa.
@@ -252,11 +248,5 @@ Sinta‑se à vontade para experimentar
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

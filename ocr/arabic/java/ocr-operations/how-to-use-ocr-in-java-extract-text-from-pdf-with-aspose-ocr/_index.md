@@ -22,10 +22,6 @@ title: كيفية استخدام OCR في جافا – استخراج النص �
 url: /ar/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في جافا – استخراج النص من PDF باستخدام Aspose.OCR
 
 هل تساءلت يومًا **كيف تستخدم OCR** لتحويل ملف PDF ممسوح ضوئيًا إلى نص قابل للبحث؟ لست وحدك. يواجه معظم المطورين مشكلة عندما يأتي PDF على شكل مجموعة من الصور، وتُعيد أدوات استخراج النص العادية لا شيء. الخبر السار؟ ببضع أسطر من جافا و Aspose.OCR يمكنك **استخراج النص من PDF**، **تحويل PDF إلى صور**، و **التعرف على PDF الممسوح** في سير عمل واحد وسهل.
@@ -41,8 +37,6 @@ url: /ar/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 - بيئة تطوير متكاملة أو محرر نصوص بسيط بالإضافة إلى الطرفية.
 
 هذا كل شيء. لا Maven، لا Gradle، ولا تبعيات إضافية — فقط ملف JAR الخاص بـ Aspose.OCR على مسار الـ classpath.
-
-![مثال على كيفية استخدام OCR](image-placeholder.png "مثال على كيفية استخدام OCR")
 
 ## الخطوة 1 – تحميل ترخيص Aspose.OCR (لماذا هو مهم)
 
@@ -225,8 +219,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *برمجة سعيدة! إذا واجهت أي مشاكل — مثل أخطاء الترخيص أو نتائج `null` غير متوقعة — اترك تعليقًا أدناه. أنا دائمًا مستعد لجلسة تصحيح.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

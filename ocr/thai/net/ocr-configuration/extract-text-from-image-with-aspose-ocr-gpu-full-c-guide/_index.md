@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR G
 url: /th/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพด้วย Aspose OCR GPU – คู่มือเต็ม C#
 
 เคยต้อง **ดึงข้อความจากรูปภาพ** แต่รู้สึกติดขัดเมื่อต้องการประสิทธิภาพสูงหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อ OCR กลายเป็นคอขวด ในบทเรียนนี้เราจะสาธิตวิธีดึงข้อความจากรูปภาพโดยใช้ Aspose OCR GPU runtime, โหลดรูปจากไฟล์, และแม้แต่ตั้งค่าขีดจำกัดหน่วยความจำ GPU เพื่อควบคุมทรัพยากรอย่างแม่นยำ
@@ -261,8 +257,3 @@ image you supplied.
 ปรับโค้ดให้เข้ากับสถานการณ์ของคุณได้เลย—ไม่ว่าจะเป็นการสร้าง pipeline ดิจิไทซ์เอกสาร, แอปแปลแบบเรียลไทม์, หรือบริการสแกนใบเสร็จ หลักการพื้นฐานยังคงเหมือนเดิม: เริ่มต้น GPU engine, จัดการหน่วยความจำอย่างชาญฉลาด, และตรวจสอบความมั่นใจเสมอ
 
 มีคำถามหรือเจอปัญหา? แสดงความคิดเห็นด้านล่างและมาช่วยกันแก้ไขกันเถอะ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

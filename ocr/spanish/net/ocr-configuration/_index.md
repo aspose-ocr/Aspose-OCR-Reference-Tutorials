@@ -10,10 +10,6 @@ url: /es/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de OCR
 
 ## Introducción
@@ -54,8 +50,6 @@ Lleva tus capacidades OCR a nuevos niveles dominando **ocr language selection** 
 Explora el enorme potencial de Aspose.OCR para .NET mientras realizas reconocimiento de imágenes OCR con listas de manera sencilla. Este tutorial no solo mejora la extracción de texto, sino que también incrementa la productividad al manejar conjuntos de datos diversos. Descubre la eficiencia del OCR con operaciones basadas en listas.
 
 ## Tutoriales de Configuración de OCR
-
-
 
 ### [OCROperation con Archivo en Reconocimiento de Imágenes OCR](./ocr-operation-with-archive/)
 Desbloquea el potencial del OCR en aplicaciones .NET con Aspose.OCR. Aprende a extraer texto de imágenes en archivos comprimidos paso a paso.
@@ -155,23 +149,12 @@ Aprenda a leer recursos incrustados en .NET y configurar correctamente la licenc
 ### [Descargar modelo de idioma OCR en C# con Aspose – Guía completa](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Aprenda a descargar e integrar el modelo de idioma OCR en C# usando Aspose en una guía paso a paso.
 
-
-
-
-
-
 ### [Cómo habilitar GPU para Aspose OCR – Guía paso a paso](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 Aprenda a activar la GPU en Aspose OCR y mejore el rendimiento del reconocimiento de texto paso a paso.
 ### [Reconocer texto de imagen en C# – OCR árabe con Aspose](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
 Reconozca texto árabe en imágenes con C# y Aspose OCR paso a paso.
 ### [Cómo establecer la licencia de Aspose en C# – Guía completa](./how-to-set-aspose-license-in-c-complete-guide/)
 Aprenda a configurar la licencia de Aspose en C# paso a paso y desbloquee todas sus funcionalidades.
-
-
-
-
-
-
 
 ### [Cómo aplicar la licencia en Aspose OCR – Guía paso a paso en C#](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Aprenda a aplicar la licencia de Aspose OCR en sus aplicaciones C# paso a paso.
@@ -208,10 +191,3 @@ En conclusión, estos tutoriales de configuración de OCR ofrecen una comprensi�
 ## Tutoriales de configuración de OCR
 ### [Cómo verificar la compatibilidad de idiomas OCR en C# – Guía completa](./how-to-check-ocr-language-support-in-c-complete-guide/)
 Descubra cómo comprobar qué idiomas admite Aspose.OCR en C# y garantice una extracción de texto precisa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

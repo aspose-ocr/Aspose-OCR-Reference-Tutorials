@@ -51,10 +51,6 @@ title: วิธีทำ OCR แบบกลุ่มด้วย Aspose OCR GP
 url: /th/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR แบบกลุ่มด้วย Aspose OCR GPU ใน C# ด้วย .NET
 
 ## คำตอบอย่างรวดเร็ว
@@ -275,9 +271,3 @@ class GpuBatchDemo
 
 - [วิธีใช้ OCR ใน C เพื่อดึงข้อความจากภาพด้วยการเร่ง GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [จดจำข้อความจากภาพด้วย Aspose OCR GPU เร่งความเร็วใน C](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

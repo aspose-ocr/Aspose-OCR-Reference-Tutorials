@@ -25,10 +25,6 @@ title: Wie man OCR in Java stapelweise mit Parallelverarbeitung durchführt
 url: /de/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Java stapelweise ausführt – Ein vollständiger Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man OCR stapelweise** ausführt, wenn Dutzende von PNG‑Screenshots vor einem stehen? Sie sind nicht allein. Die meisten Entwickler stoßen an ihre Grenzen, sobald das Ein‑Bild‑Demo funktioniert und die echte Arbeitslast – Hunderte von Dateien – die CPU zu ersticken beginnt.  
@@ -218,8 +214,3 @@ Experimentieren Sie weiter – tauschen Sie JPEGs aus, passen Sie die DPI an ode
 Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines so schnell laufen wie Ihre Kaffeemaschine! 🚀
 
 ![Diagramm, das den parallelen OCR‑Arbeitsablauf zeigt – wie man OCR über mehrere CPU‑Kerne stapelt]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

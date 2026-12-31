@@ -23,10 +23,6 @@ title: Cách bật GPU cho Java OCR – Hướng dẫn đầy đủ
 url: /vi/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách bật gpu cho Java OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật gpu** khi đang cố gắng trích xuất văn bản từ một bức ảnh chưa? Nếu bạn từng cần chạy OCR trên một bản quét độ phân giải cao và cảm thấy CPU chậm lại, bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua một **java ocr tutorial** không chỉ cho bạn cách trích xuất văn bản mà còn trình diễn cách nhanh nhất để **recognize text image java**‑style bằng cách bật hỗ trợ GPU thử nghiệm.
@@ -230,8 +226,3 @@ Chúng ta đã bao quát **cách bật gpu** cho quy trình OCR bằng Java, đi
 Tiếp theo bạn có thể thử đưa một loạt ảnh vào vòng lặp, thử nghiệm các ngôn ngữ khác nhau, hoặc kết hợp với Apache Tika để tự động lập chỉ mục văn bản đã trích xuất. Khi kết hợp OCR tăng tốc GPU với các thư viện Java khác, khả năng của bạn gần như không giới hạn.
 
 Có câu hỏi về **cách trích xuất văn bản** từ những ảnh khó, hoặc muốn biết thêm các thủ thuật **recognize text image java**? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

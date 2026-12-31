@@ -25,10 +25,6 @@ title: Загрузка изображения для OCR в C# – Полно�
 url: /ru/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # загрузка изображения для OCR в C# – Полный учебник по Aspose OCR и проверке орфографии
 
 Когда‑то задумывались, как **загрузить изображение для OCR** в консольном приложении C# без лишних нервов? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда пытаются совместить сырые результаты OCR с интеллектуальной проверкой орфографии, особенно при использовании сторонних библиотек, таких как **Aspose OCR**.
@@ -45,8 +41,6 @@ url: /ru/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 - Файл изображения с текстом (чек, отсканированная страница и т.д.)
 
 И всё. Никаких дополнительных SDK, никаких облачных ключей — только два NuGet‑пакета и картинка.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: load image for ocr example showing a receipt picture being processed.*
 
@@ -243,8 +237,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

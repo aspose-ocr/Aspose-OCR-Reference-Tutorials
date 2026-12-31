@@ -48,10 +48,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام Aspose OCR –
 url: /ar/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل برمجة كامل
 
 هل احتجت يومًا إلى **create searchable PDF** من صور ممسوحة ضوئيًا لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من سير العمل التي تعتمد على المستندات، يكون PDF الذي يحتوي فقط على صورة مجردة هو طريق مسدود للبحث والفهرسة.  
@@ -228,7 +224,6 @@ Searchable PDF created.
 
 افتح `searchable.pdf` في أي عارض PDF، حاول تحديد النص، وسترى الطبقة المخفية تعمل. لقد نجحت في **create searchable pdf** من صورة ممسوحة.
 
-![مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 [مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 
 *لقطة الشاشة أعلاه (عنصر نائب) عادةً ما تُظهر عارض PDF مع نص قابل للتحديد فوق صفحة ممسوحة.*
@@ -285,10 +280,3 @@ Searchable PDF created.
 - [إنشاء PDF قابل للبحث من PNG دليل Java كامل](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [كيفية التعرف الضوئي على مستندات PDF باستخدام Aspose.OCR للـ Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [كيفية التعرف الضوئي على نص الصورة باستخدام اللغة باستخدام Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

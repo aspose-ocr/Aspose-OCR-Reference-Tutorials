@@ -24,10 +24,6 @@ title: c# OCR öğreticisi – Görüntüleri aranabilir PDF'lere dönüştür
 url: /tr/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Görüntüleri Aranabilir PDF'lere Dönüştürme
 
 Üçüncü taraf hizmetler aramadan bir C# projesinde **metin görüntüsünü tanıma** dosyalarını nasıl tanıyacağınızı hiç merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—fatura tarayıcıları, makbuz izleyicileri veya çok dilli belge arşivleri gibi—geliştiricilerin güvenilir, yerinde bir OCR motoruna ve aynı zamanda güven puanları (confidence scores) üretebilen bir çözüme ihtiyacı vardır.
@@ -220,10 +216,3 @@ Bu **c# ocr tutorial** size şunları gösterir:
 - İsteğe bağlı olarak aranabilir bir PDF yazın (**image to pdf ocr**).
 
 Bunların hepsi sadece birkaç satır kod, ücretsiz bir Aspose.OCR deneme sürümü ve yukarıdaki kodla mümkündür. Deneyin, dil listesini ayarlayın ve dakikalar içinde üretime hazır bir OCR hattına sahip olun.
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

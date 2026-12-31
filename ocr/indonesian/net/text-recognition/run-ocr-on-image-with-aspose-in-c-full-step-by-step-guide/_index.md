@@ -25,10 +25,6 @@ title: Jalankan OCR pada Gambar dengan Aspose di C# – Panduan Langkah demi Lan
 url: /id/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar dengan Aspose di C# – Tutorial Lengkap
 
 Pernah membutuhkan untuk **run OCR on image** file tetapi tidak yakin pustaka mana yang akan memberikan hasil instan? Anda tidak sendirian—para pengembang terus-menerus menangani pra‑pemrosesan gambar, paket bahasa, dan sesekali sumber daya yang hilang.  
@@ -165,7 +161,7 @@ Sekarang Anda tidak hanya **run OCR on image** tetapi juga telah membuat pipelin
 
 ## Referensi Visual
 
-Di bawah ini adalah screenshot placeholder dari output konsol. Teks alt sengaja berisi kata kunci utama untuk keperluan SEO.
+Di bawah ini adalah screenshot placeholder dari output konsol.
 
 ![Contoh output menjalankan OCR pada gambar](example.png "Jalankan OCR pada gambar – hasil konsol menampilkan teks Hindi yang dikenali")
 
@@ -208,8 +204,3 @@ A: Tentu—pastikan paket `libgdiplus` terpasang karena `System.Drawing.Common` 
 ---
 
 **Siap menerapkan keterampilan OCR baru Anda?** Ambil beberapa tanda multibahasa, ubah properti `Language`, dan saksikan Aspose mengubah gambar menjadi teks yang dapat dicari dalam hitungan detik. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

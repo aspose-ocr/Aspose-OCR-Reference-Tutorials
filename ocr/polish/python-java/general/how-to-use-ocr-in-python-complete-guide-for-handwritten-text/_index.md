@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Jak używać OCR do wyodrębniania odręcznego tekstu z obrazów. Dowiedz
   się krok po kroku, jak rozpoznawać odręczny tekst, uruchamiać OCR na plikach graficznych
   i filtrować wyniki o wysokim stopniu pewności.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Jak korzystać z OCR w Pythonie – Kompletny przewodnik po tekście odręcznym
 url: /pl/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak używać OCR w Pythonie – Kompletny przewodnik po ręcznie pisanym tekście
 
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać AspOCR: Filtry wstępnego przetwarzania obrazu OCR dla .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

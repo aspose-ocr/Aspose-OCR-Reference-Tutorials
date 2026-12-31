@@ -62,10 +62,6 @@ title: Cara mengatur lisensi Aspose di C# – panduan langkah demi langkah
 url: /id/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur lisensi Aspose di C# – panduan langkah demi langkah
 
 Jika Anda perlu **mengatur lisensi Aspose di C#** tanpa meninggalkan file `.lic` terpisah di samping executable Anda, Anda berada di tempat yang tepat. Menyematkan lisensi ke dalam assembly Anda membuat deployment rapi, melindungi lisensi dari kehilangan tidak sengaja, dan menjamin mesin OCR berjalan dalam mode berlisensi penuh setiap saat. Dalam tutorial ini Anda akan belajar cara menyematkan file lisensi, mengambil aliran sumber daya manifest, dan menerapkan lisensi ke `OcrEngine` – semuanya dalam C# murni.
@@ -301,9 +297,3 @@ License active: True
 - [Baca Sumber Daya Tertanam di .NET Panduan Lengkap untuk Mengatur Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Cara Menerapkan Lisensi di Aspose OCR Langkah demi Langkah Panduan C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cara Memproses OCR Secara Batch di C dengan Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Aspose AI로 이미지 OCR 실행 – 완전 파이썬 튜토리얼
 url: /ko/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI를 사용한 이미지 OCR 실행 – 완전한 Python 튜토리얼
 
 저수준 API와 씨름하지 않고 **run OCR on image** 파일을 처리하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 청구서 처리, 영수증 스캔, 오래된 문서 디지털화와 같은 많은 프로젝트에서 사진으로부터 깨끗하고 검색 가능한 텍스트를 얻는 것이 첫 번째이자 가장 어려운 단계입니다.
@@ -60,7 +56,7 @@ url: /ko/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial
 Open a terminal and run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이 패키지는 핵심 OCR 엔진과 튜토리얼 전반에 사용할 가벼운 `aspose.ocr` 네임스페이스를 함께 가져옵니다.
@@ -244,11 +240,5 @@ ai.free_resources()
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

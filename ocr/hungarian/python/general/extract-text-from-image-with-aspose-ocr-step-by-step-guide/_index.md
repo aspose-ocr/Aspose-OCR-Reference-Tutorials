@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Tanulja meg, hogyan javíthatja az OCR hibákat és nyerhet ki szöveget
   képből az Aspose OCR Python használatával. Ez az útmutató bemutatja, hogyan töltsön
   be képet OCR-hez, és hogyan tisztítsa meg az eredményeket.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -25,16 +25,6 @@ title: Hogyan javítsuk ki az OCR hibákat – Szöveg kinyerése képből az As
   – Lépésről lépésre útmutató
 url: /hu/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan javítsuk ki az OCR hibákat – Szöveg kinyerése képből az Aspose OCR-rel – Lépésről‑lépésre útmutató
 
@@ -63,7 +53,7 @@ Az Aspose OCR egy gyors, pontos felismerő motorral kombinálja az opcionális A
 
 ### 1. lépés: Aspose OCR és az AI post‑processzor telepítése
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -209,11 +199,6 @@ A: Igen. Használd az `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Su
 ---
 
 ![Képből szöveg kinyerése példa](extract_text_image.png "Képből szöveg kinyerése az Aspose OCR-rel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -33,10 +33,6 @@ title: C# में कंसोल लॉगर कैसे बनाएं �
 url: /hi/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कंसोल लॉगर और स्पेल‑चेक OCR टेक्स्ट कैसे बनाएं
 
 यदि आपको स्कैन किए गए दस्तावेज़ों को प्रोसेस करते समय डायग्नोस्टिक आउटपुट के लिए **कंसोल लॉगर बनाना** है, तो यह गाइड एक पूर्ण समाधान दिखाता है। ट्यूटोरियल के अंत तक आप **बिल्ट‑इन स्पेल‑चेक पोस्ट‑प्रोसेसर** का उपयोग करके **OCR टेक्स्ट को सही** कर पाएँगे, जो Aspose AI SDK द्वारा प्रदान किया गया है।
@@ -185,8 +181,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: تعلّم كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) في بايثون والتعرف على
   النص من ملفات الصور. يوضح هذا الدليل كيفية استخراج النص من ملفات PNG وتحويل الصورة
   إلى نص بسرعة.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR في بايثون – دليل كامل خطو�
 url: /ar/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في بايثون – دليل خطوة بخطوة كامل  
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صورة التقطتها لتوك على هاتفك؟ لست وحدك—فالمطورون في كل مكان يحتاجون إلى طريقة موثوقة للتعرف على النص من ملفات الصور دون التعامل مع مكتبات أصلية معقدة.  
@@ -43,8 +39,6 @@ url: /ar/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 **المتطلبات المسبقة** – تحتاج إلى Python 3.8+ وحزمة `ocr` (يمكن تثبيتها عبر `pip install ocr`). لا توجد أدوات خارجية أخرى مطلوبة.  
 
 ---  
-
-![كيفية تنفيذ OCR في بايثون – مثال على النتيجة](https://example.com/ocr-demo.png "كيفية تنفيذ OCR في بايثون – النص المعترف به معروض")  
 
 *نص بديل للصورة: كيفية تنفيذ OCR في بايثون – مثال على النتيجة*  
 
@@ -177,8 +171,3 @@ python run_ocr.py
 لقد غطينا كل ما تحتاج معرفته لـ **كيفية تنفيذ OCR** في بايثون: تفعيل ترخيص تجريبي، إنشاء محرك، تحميل PNG، تشغيل التعرف، وطباعة النتيجة. ببضع أسطر فقط يمكنك **التعرف على النص من الصورة**، **استخراج النص من PNG**، و**تحويل الصورة إلى نص** لأي تطبيق لاحق.  
 
 جرّبه، عدّل إعدادات DPI أو اللغة، ودع المحرك يتولى الجزء الصعب. برمجة سعيدة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

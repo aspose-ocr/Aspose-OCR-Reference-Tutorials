@@ -9,10 +9,6 @@ url: /th/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognize PDF Text with Aspose.OCR for Java
 
 ## Introduction
@@ -111,9 +107,6 @@ weight: 21
 ### [แปลงภาพเป็น HTML ด้วย Aspose OCR – คู่มือเต็มขั้นตอนสำหรับ Java](./aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 เรียนรู้วิธีแปลงภาพเป็นไฟล์ HTML อย่างละเอียดด้วย Aspose OCR for Java  
 ### [วิธีทำ OCR ใน Java – คู่มือเต็มขั้นตอน Aspose OCR](./how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/)
-
-
-
 
 ### [แปลงรูปภาพเป็นข้อความด้วย Aspose OCR Java – คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](./convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 แปลงรูปภาพเป็นข้อความด้วย Aspose OCR for Java อย่างละเอียดตามขั้นตอน  
@@ -231,9 +224,9 @@ weight: 21
 
 ---
 
-**Last Updated:** 2025-12-10  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2025-12-10  
+**ทดสอบด้วย:** Aspose.OCR for Java 24.12  
+**ผู้เขียน:** Aspose
 ### [จดจำข้อความจากภาพด้วย Aspose OCR – คำแนะนำเต็มสำหรับ Java OCR](./recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 เรียนรู้ขั้นตอนเต็มเพื่อจดจำข้อความจากภาพด้วย Aspose OCR ใน Java  
 ### [สร้าง PDF ที่ค้นหาได้จาก PNG – คู่มือ Java ฉบับสมบูรณ์](./create-searchable-pdf-from-png-complete-java-guide/)
@@ -241,10 +234,3 @@ weight: 21
 ### [แปลงรูปภาพเป็นข้อความใน Java – คู่มือการประมวลผล OCR แบบกลุ่ม](./convert-images-to-text-in-java-batch-ocr-processing-guide/)
 แปลงรูปภาพเป็นข้อความใน Java ด้วยการประมวลผล OCR แบบกลุ่ม – คู่มือขั้นตอนเต็ม  
 ### [สร้าง PDF ที่ค้นหาได้ด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

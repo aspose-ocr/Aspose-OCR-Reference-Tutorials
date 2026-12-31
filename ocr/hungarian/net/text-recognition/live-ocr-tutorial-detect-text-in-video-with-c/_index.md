@@ -25,10 +25,6 @@ title: 'Élő OCR oktató: Szöveg felismerése videóban C#-val'
 url: /hu/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR bemutató: Szöveg felismerése videóban C#‑al
 
 Szükséged volt már egy **live OCR tutorialra**, ami tényleg működik videófolyamon? Lehet, hogy egy okoskamera‑alkalmazást vagy valós‑időben működő fordítási réteget építesz, és elakadtál a „hogyan kapjam meg a szöveget minden képkockából?” kérdésnél. A jó hír, hogy nem kell a kereket újra feltalálni. Ebben az útmutatóban egy teljes, futtatható példát mutatunk be, amely **beállítja az OCR nyelvet**, képkockákat olvas be a kamerából, és **valós‑időben felismeri a szöveget** a videófolyamban.
@@ -269,8 +265,3 @@ Ezek a kiterjesztések mind a már megtanult alapokra épülnek: `LiveOcr` inici
 - A fenti teljes program készen áll a futtatásra, és szilárd alapot nyújt bármely valós‑idő szöveg‑felismerő projekthez.
 
 Próbáld ki, finomítsd az előfeldolgozó csővezetéket, és nézd, ahogy az alkalmazásod egyesével olvassa a világot képkockáról képkockára. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

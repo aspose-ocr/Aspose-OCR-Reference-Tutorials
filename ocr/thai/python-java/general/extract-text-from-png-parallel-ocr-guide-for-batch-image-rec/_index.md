@@ -24,10 +24,6 @@ title: ดึงข้อความจาก PNG – คู่มือ OCR �
 url: /th/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PNG – คู่มือ OCR ขนานสำหรับการจดจำภาพแบบแบตช์
 
 เคยต้องการ **ดึงข้อความจากไฟล์ PNG** แต่รู้สึกติดขัดเมื่อภาพเดียวใช้เวลาประมวลผลนานเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น เครื่องสแกนใบแจ้งหนี้, ตัวแปลงใบเสร็จเป็นดิจิทัล, หรือเครื่องมือจัดเก็บเอกสาร—ความเร็วเป็นสิ่งสำคัญ และการประมวลผล PNG ทีละภาพไม่เพียงพอ  
@@ -56,7 +52,7 @@ url: /th/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 เริ่มจากขั้นตอนแรก—มาติดตั้งไลบรารี OCR บนระบบของคุณกัน  
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 ## ขั้นตอนที่ 2: โหลดภาพสำหรับ OCR – ฟังก์ชัน worker
@@ -267,8 +263,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -57,10 +57,6 @@ title: Trích xuất văn bản từ hình ảnh trong ASP.NET Core Minimal API 
 url: /vi/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong ASP.NET Core Minimal API – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ hình ảnh** mà không phải đấu tranh với các framework nặng? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách nhanh chóng để cho phép người dùng tải lên một bức ảnh và nhận lại các ký tự thô, cho dù đó là quét biên lai, số hoá ghi chú viết tay, hay cung cấp dữ liệu cho chỉ mục tìm kiếm.
@@ -298,8 +294,3 @@ Bạn có câu hỏi về xử lý PDF, xử lý batch, hay tối ưu GPU? Hãy 
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

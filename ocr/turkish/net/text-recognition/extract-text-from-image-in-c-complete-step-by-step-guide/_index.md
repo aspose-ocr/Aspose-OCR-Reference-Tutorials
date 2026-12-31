@@ -25,10 +25,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Tam Adım Adım Kılavuz
 url: /tr/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam C# Öğreticisi
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu, ama “nasıl‑yapacağım?” sorusu sizi durdurdu mu? Tek başınıza değilsiniz. İster bir market fişi, taranmış bir sözleşme, ister Rusça bir tabelanın ekran görüntüsü olsun, görsel veriyi düzenlenebilir metne dönüştürmek sihir gibi gelebilir.  
@@ -210,8 +206,3 @@ Bu konular, burada ele aldığımız temel kavramların üzerine inşa edildiği
 C# ile bir görüntüden metin çıkarma sürecini baştan sona yürüttük: OCR motorunu oluşturduk, Rusça dil paketini indirdik, dili seçtik, bir fiş görüntüsünden metin tanıdık ve sonucu ekrana yazdırdık. Bu kompakt örnek, **görüntüyü metne dönüştürme**, **fiş görüntüsünü okuma**, **rusça metni tanıma** ve **dosyadan metin tanıma** işlemlerini harici hizmetler veya karmaşık kurulumlar olmadan nasıl yapabileceğinizi gösteriyor.
 
 Deneyin—kendi görüntülerinizi ekleyin, farklı dillerle oynayın ve OCR’un .NET araç kutunuzda ne kadar hızlı bir güç haline gelebileceğini görün. Bir sorunla karşılaşırsanız, sorun giderme bölümüne geri dönün ya da aşağıya yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,12 +38,6 @@ url: /el/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την ακρίβεια OCR αναγνωρίζοντας τα ορθογώνια σελίδας στο Aspose.OCR
 
 Στις σύγχρονες γραμμές εργασίας αυτοματοποίησης εγγράφων, **recognize page rectangles** είναι η βασική τεχνική που σας επιτρέπει να υποδείξετε στην μηχανή OCR ακριβώς πού να κοιτάξει. Περιορίζοντας το Aspose.OCR στις περιοχές που περιέχουν πραγματικό κείμενο, αυξάνετε την ταχύτητα, μειώνετε τον θόρυβο και λαμβάνετε πιο καθαρά αποτελέσματα. Σε αυτό το tutorial θα περάσουμε από κάθε βήμα — ρύθμιση της βιβλιοθήκης, άδεια χρήσης, ορισμός ορθογωνίων και τέλος κλήση του OCR API — ώστε να μπορείτε με σιγουριά να εξάγετε κείμενο από οποιαδήποτε εικόνα και **improve OCR accuracy**.
@@ -178,10 +172,3 @@ import java.util.ArrayList;
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Παράδειγμα Aspose OCR Java – Αναγνώριση Γραμμών σε Εικόνες](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java Optical Character Recognition: OCR Συγκεκριμένη Σελίδα](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

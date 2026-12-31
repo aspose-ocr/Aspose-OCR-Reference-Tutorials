@@ -15,10 +15,6 @@ url: /tr/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Görüntülerden Metin Çıkarma – Aspose.OCR ile OCR Ayarları  
 
 ## Giriş  
@@ -134,18 +130,12 @@ OCR motorunuzu yükleyin, istediğiniz ayarları yapılandırın ve `Recognize` 
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-05-19  
+**Test Edilen:** Aspose.OCR 24.11 for .NET  
+**Yazar:** Aspose  
 
 ## İlgili Öğreticiler
 
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
 - [OCR Doğruluğunu Artırmak için .NET'te İş Parçacığı Sayısını Ayarla](/ocr/net/ocr-settings/set-threads-count/)
 - [Aspose OCR ile Çoklu Dillerde Metin Görüntüsü Tanıma](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

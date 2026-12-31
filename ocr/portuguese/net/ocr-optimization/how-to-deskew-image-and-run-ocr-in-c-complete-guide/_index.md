@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem e Executar OCR em C# – Guia Completo
 url: /pt/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem e Executar OCR em C# – Guia Completo
 
 Se você já se perguntou **como desinclinar imagem** antes de executar OCR, está no lugar certo. Neste tutorial, vamos guiá-lo através do aumento de contraste, carregamento de uma imagem para OCR e, finalmente, **extrair texto da digitalização** com Aspose OCR.  
@@ -212,8 +208,3 @@ Todos esses itens se baseiam nos conceitos centrais que abordamos: **how to desk
 Acabamos de demonstrar uma forma completa e pronta para produção de **how to deskew image** e executar OCR em C#. Ao encadear um filtro de desinclinação, uma etapa de denoising, um aumento de contraste e um binarizador, você obtém uma entrada limpa que permite ao Aspose OCR extrair texto da digitalização de forma confiável.  
 
 Teste o código, ajuste os parâmetros dos filtros para seus próprios documentos e verá como a precisão do reconhecimento melhora rapidamente. Tem dúvidas? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

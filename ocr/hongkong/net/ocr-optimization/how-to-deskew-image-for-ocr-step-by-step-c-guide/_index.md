@@ -20,10 +20,6 @@ title: 如何為 OCR 去除圖像傾斜 – C# 逐步指南
 url: /zh-hant/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像傾斜 – 完整 C# OCR 教學
 
 有沒有想過 **how to deskew image**，讓你的 OCR 引擎真的能讀出文字？你並不是唯一有這個疑問的人。在許多實務專案中——掃描的收據、拍攝的合約，或是手機相機拍出的模糊收據——圖片往往不是完全正立的。頁面傾斜會干擾字元辨識器，最終只會得到一堆亂碼。
@@ -247,8 +243,3 @@ Meeting Minutes
 ## Conclusion
 
 我們已完整說明 **how to deskew image** 在 OCR 中的重要性、為何調整對比度是一個既便宜又強大的 **improve OCR accuracy** 手段，以及如何使用乾淨、可重複使用的方式 **recognize text from image**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

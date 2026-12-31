@@ -24,10 +24,6 @@ title: πώς να κάνετε OCR αραβικού και ινδικού κε�
 url: /el/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR αραβικού και ινδικού κειμένου με Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR αραβικού** χαρακτήρων που ρέουν από δεξιά προς αριστερά, ενώ ταυτόχρονα εξάγετε γλυφές Χίντι από μια απόδειξη; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν χρειάζεται να **αναγνωρίσουν αραβικό κείμενο** και **αναγνωρίσουν ινδικό κείμενο** στην ίδια ροή εργασίας.  
@@ -193,8 +189,3 @@ class MultiLangDemo
 * **Hybrid language detection** – τροφοδοσία του ακατέργαστου bitmap σε μοντέλο αναγνώρισης γλώσσας πριν την επιλογή του enum.  
 
 Δοκιμάστε το, προσαρμόστε τα βήματα προεπεξεργασίας, και θα δείτε την ακρίβεια του OCR να αυξάνεται γρήγορα. Αν αντιμετωπίσετε οποιεσδήποτε ιδιαιτερότητες, στείλτε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

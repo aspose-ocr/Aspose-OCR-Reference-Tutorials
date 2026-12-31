@@ -20,10 +20,6 @@ title: C#で画像を一括OCR処理 – テキスト抽出の完全ガイド
 url: /ja/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR 画像 – テキスト抽出の完全ガイド
 
 Ever needed to **batch OCR images** but weren’t sure where to start? You’re not alone—many developers hit the same wall when they first try to **extract text from images** en masse. The good news is that with a few lines of C# and Aspose.OCR you can turn a folder full of pictures into tidy `.txt` files in no time.
@@ -146,7 +142,7 @@ You can now feed these files into a search index, run sentiment analysis, or sim
 **Q: これは Linux でも動作しますか？**  
 A: もちろんです。Aspose.OCR はクロスプラットフォームで、ここで使用している `System.IO` API は OS に依存しません。フォルダー パス（`/home/user/images`）を調整するだけです。
 
-**Q: **read files from directory** を再帰的に行う必要がある場合はどうすればいいですか？**  
+**Q: read files from directory を再帰的に行う必要がある場合はどうすればいいですか？**  
 A: `SearchOption.TopDirectoryOnly` を `SearchOption.AllDirectories` に変更してください。深いフォルダーでは権限の問題に注意しましょう。
 
 **Q: OCR の精度はどの程度ですか？**  
@@ -161,8 +157,3 @@ Next steps? Try adding a simple UI with WinForms or WPF, integrate the output wi
 Happy coding, and may your OCR batches be error‑free!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,15 +24,6 @@ title: 'Aspose का उपयोग कैसे करें: छवियो
 url: /hi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग कैसे करें: छवियों से हस्तलिखित पाठ को पहचानें
 
 क्या आपको कभी **हस्तलिखित नोट्स** को फोटो के अंदर पढ़ने की ज़रूरत पड़ी है लेकिन शुरू कहाँ से करें, यह नहीं पता था? आप अकेले नहीं हैं—डेवलपर्स लगातार धुंधली मीटिंग स्केच को सर्चेबल टेक्स्ट में बदलने के साथ जूझते रहते हैं। अच्छी खबर? इस काम के लिए **How to use Aspose** काफी सरल है, खासकर जब आप Python के लिए Aspose OCR लाइब्रेरी का उपयोग करते हैं।
@@ -43,7 +34,7 @@ url: /hi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 या नया (कोड f‑strings का उपयोग करता है, इसलिए पुराने संस्करण काम नहीं करेंगे)
 - एक सक्रिय Aspose OCR लाइसेंस या अस्थायी इवैल्यूएशन की (Handwritten पैकेज एक अलग ऐड‑ऑन है)
-- `aspose-ocr` पैकेज `pip install aspose-ocr` के माध्यम से स्थापित किया गया
+- `aspose-ocr` पैकेज `pip install aspose-ocr-python-net` के माध्यम से स्थापित किया गया
 - एक सैंपल इमेज (`meeting.jpg`) जिसमें स्पष्ट हस्तलिखित नोट्स हों
 
 यदि इनमें से कोई भी चीज़ अपरिचित लगती है, तो घबराएँ नहीं—पैकेज स्थापित करना और ट्रायल की प्राप्त करना केवल एक मिनट लेता है।
@@ -56,7 +47,7 @@ url: /hi/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -185,8 +176,3 @@ if __name__ == "__main__":
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

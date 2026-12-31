@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: AsposeAI를 사용하여 Python에서 AI를 빠르게 초기화하고, 자동 다운로드를 활성화하며, 모델 경로를 설정하고, GPU
   레이어를 구성하는 방법.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -49,10 +49,6 @@ tags:
 title: 자동 다운로드 및 GPU 레이어로 AI 초기화하는 방법
 url: /ko/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 자동 다운로드 및 GPU 레이어를 사용한 AI 초기화 방법
 
@@ -251,17 +247,10 @@ Model is ready for inference.
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움을 줍니다.
 
 - [Python으로 머신러닝 모델 목록 – 빠른 가이드](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [이미지 디스키우 – GPU 가속 OCR 가이드](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [.NET에서 OCR 정확도 향상을 위한 스레드 수 설정](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

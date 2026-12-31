@@ -11,10 +11,6 @@ url: /el/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR σε εικόνα – Εκτελέστε OCR σε εικόνα στην Αναγνώριση Εικόνας OCR
 
 ## Εισαγωγή
@@ -141,10 +137,3 @@ Console.WriteLine("PerformOCROnImage executed successfully");
 **Τελευταία ενημέρωση:** 2026-02-22  
 **Δοκιμή με:** Aspose.OCR για .NET 24.12 (τελευταία έκδοση τη στιγμή της συγγραφής)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

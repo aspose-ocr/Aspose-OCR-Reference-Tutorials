@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazów przy użyciu Aspose OCR – przewodnik P
 url: /pl/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazów przy użyciu Aspose OCR – Przewodnik Python
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazów**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — programiści nieustannie zmagają się z problemem przekształcania zeskanowanych PDF‑ów, zaszumionych zrzutów ekranu czy sfotografowanych paragonów w przeszukiwalne, edytowalne ciągi znaków.  
@@ -71,7 +67,7 @@ Teraz możesz przystąpić do instalacji SDK.
 Aspose dystrybuuje swój silnik OCR przez PyPI, więc wystarczy jedno polecenie `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Zablokuj wersję (np. `aspose-ocr==22.12`), aby uniknąć nieoczekiwanych zmian łamiących kompatybilność w przyszłości.
@@ -261,8 +257,3 @@ W tym przewodniku pokazaliśmy, jak **wyodrębnić tekst z obrazów** przy użyc
 Gotowy na kolejny krok? Rozważ połączenie tego potoku OCR z łącznikiem PDF, aby tworzyć przeszukiwalne PDF‑y, lub podłączenie go do wyzwalacza w chmurze, tak aby każdy przesłany skan był przetwarzany natychmiast. Możliwości są nieograniczone, a Ty masz już solidne podstawy do dalszej budowy.
 
 Masz pytania lub pomysły na ulepszenia? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

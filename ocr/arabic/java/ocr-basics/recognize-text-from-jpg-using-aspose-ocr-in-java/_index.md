@@ -50,10 +50,6 @@ title: التعرف على النص من ملف JPG باستخدام Aspose OCR 
 url: /ar/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من JPG باستخدام Aspose OCR في Java – دليل شامل
 
 هل احتجت يومًا إلى **التعرف على النص من JPG** لكنك لم تكن متأكدًا أي مكتبة تجعل العملية سهلة؟ لست وحدك. سواء كنت تقوم برقمنة فواتير قديمة، أو استخراج بيانات من نماذج ممسوحة، أو مجرد فضول حول تحويل الصور إلى سلاسل قابلة للبحث، يوضح هذا الدليل بالضبط كيفية **تحميل الصورة للتعرف الضوئي**، **استخراج النص من الصورة**، و**تحويل الصورة إلى نص** باستخدام Aspose OCR في Java.
@@ -245,8 +241,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (نفس المقتطف السابق، مع تعديلات اختيارية)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -254,8 +248,3 @@ my-ocr-project/
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [كيفية التعرف الضوئي على نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

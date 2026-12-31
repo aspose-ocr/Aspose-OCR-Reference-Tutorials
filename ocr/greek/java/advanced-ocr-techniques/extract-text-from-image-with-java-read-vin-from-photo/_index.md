@@ -52,10 +52,6 @@ title: Aspose OCR read VIN in Java – εξαγωγή αριθμού αναγν�
 url: /el/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR read VIN σε Java – εξαγωγή αριθμού ταυτότητας οχήματος γρήγορα
 
 If you need to **διαβάσετε έναν αριθμό ταυτότητας οχήματος (VIN) από μια φωτογραφία** and you’re working in Java, you’ve come to the right place. In this tutorial we’ll walk you through using **Aspose OCR read VIN** to pull the 17‑character VIN string from an image, isolate the region that contains it, and validate the result. Whether you’re building a fleet‑management dashboard or a one‑off VIN‑lookup tool, the steps below give you a reliable, production‑ready solution.
@@ -267,23 +263,15 @@ What’s next? Try integrating this snippet into a Spring Boot microservice, or 
 
 Happy coding, and may your OCR always be crystal‑clear! 
 
-![εξαγωγή κειμένου από παράδειγμα εικόνας](https://example.com/ocr-demo.png "εξαγωγή κειμένου από παράδειγμα εικόνας")
 [εξαγωγή κειμένου από παράδειγμα εικόνας](https://example.com/ocr-demo.png "εξαγωγή κειμένου από παράδειγμα εικόνας")
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 23.8  
-**Author:** Aspose
+**Τελευταία ενημέρωση:** 2026-12-23  
+**Δοκιμή με:** Aspose OCR for Java 23.8  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά tutorials
 - [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Προεπεξεργασία εικόνας OCR σε Java για βελτίωση ακρίβειας εξαγωγής κειμένου](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Εξαγωγή κειμένου από εικόνες χρησιμοποιώντας Aspose.OCR – Επιτρεπόμενοι χαρακτήρες](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

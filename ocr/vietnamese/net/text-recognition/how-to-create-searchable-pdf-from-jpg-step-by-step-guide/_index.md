@@ -24,10 +24,6 @@ title: Cách Tạo PDF Có Thể Tìm Kiếm Từ JPG – Hướng Dẫn Từng 
 url: /vi/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo PDF Có Thể Tìm Kiếm Từ JPG – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **how to create searchable pdf** từ một bức ảnh của tài liệu chưa? Bạn không đơn độc—các nhà phát triển luôn cần chuyển hình ảnh quét thành PDF có thể tìm kiếm bằng văn bản mà không gặp khó khăn. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách làm đó, cùng với những lợi ích bổ sung khi học **convert jpg to pdf with ocr**, **create pdf from scanned image**, và **generate pdf from ocr** bằng Aspose.OCR.
@@ -174,8 +170,3 @@ Bạn có thể tự do điều chỉnh mã cho quy trình của mình—có th�
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới và tôi sẽ giúp bạn khắc phục.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

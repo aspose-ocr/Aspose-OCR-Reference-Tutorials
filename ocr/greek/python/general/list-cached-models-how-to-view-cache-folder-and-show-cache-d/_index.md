@@ -27,10 +27,6 @@ title: Λίστα αποθηκευμένων μοντέλων – πώς να π
 url: /el/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # λίστα αποθηκευμένων μοντέλων – γρήγορος οδηγός για προβολή του καταλόγου cache
 
 Έχετε αναρωτηθεί ποτέ πώς να **καταγράψετε τα αποθηκευμένα μοντέλα** στον υπολογιστή σας χωρίς να ψάχνετε σε άγνωστους φακέλους; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να επαληθεύσουν ποια μοντέλα AI είναι ήδη αποθηκευμένα τοπικά, ειδικά όταν ο χώρος στο δίσκο είναι περιορισμένος. Τα καλά νέα; Με λίγες μόνο γραμμές κώδικα μπορείτε να **καταγράψετε τα αποθηκευμένα μοντέλα** και να **εμφανίσετε τον φάκελο cache**, αποκτώντας πλήρη ορατότητα στο φάκελο cache.
@@ -204,8 +200,6 @@ if __name__ == "__main__":
 
 ## Οπτική Επισκόπηση
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – console output displaying cached model names and the cache directory path.*
 
 ## Συμπέρασμα
@@ -215,8 +209,3 @@ if __name__ == "__main__":
 Στη συνέχεια, μπορείτε να εξερευνήσετε **πώς να καθαρίσετε το cache** προγραμματιστικά, ή να ενσωματώσετε αυτές τις κλήσεις σε μεγαλύτερο pipeline ανάπτυξης που επαληθεύει τη διαθεσιμότητα μοντέλων πριν την εκκίνηση εργασιών inference. Όπως και να έχει, έχετε τώρα τη βάση για να διαχειρίζεστε την τοπική αποθήκευση μοντέλων AI με σιγουριά.
 
 Έχετε ερωτήσεις για κάποιο συγκεκριμένο SDK AI; Αφήστε ένα σχόλιο παρακάτω, και καλή διαχείριση του cache!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Lakukan OCR pada gambar untuk mengekstrak teks dari gambar dengan cepat.
   Pelajari cara memuat gambar untuk OCR, membuat mesin OCR, dan meningkatkan akurasi
   OCR dengan opsi bahasa.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: Lakukan OCR pada Gambar – Panduan Langkah demi Langkah
 url: /id/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lakukan OCR pada Gambar – Tutorial Pemrograman Lengkap
 
@@ -232,8 +228,3 @@ Jalankan skrip dan perhatikan konsol. Jika Anda melihat blok “OCR Output” de
 | **Bahasa salah** | Bahasa default mungkin diatur ke selain bahasa Inggris | Panggil `engine.setLanguage("eng")` sebelum `recognize()` |
 | **Istilah kamus yang hilang** | Kata khusus domain menjadi berantakan | Tambahkan melalui `setDictionary` seperti pada Langkah 3 |
 | **Karakter dalam daftar hitam menyebabkan |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

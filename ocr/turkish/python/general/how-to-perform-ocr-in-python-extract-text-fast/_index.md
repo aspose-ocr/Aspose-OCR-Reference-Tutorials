@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python'da OCR nasıl yapılır öğrenin ve görüntüden metni kolayca çıkarın,
   taramadan metni okuyun veya basit bir OcrEngine kullanarak faturadan metin çıkarın.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python'da OCR Nasıl Yapılır – Metni Hızlıca Çıkar
 url: /tr/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da OCR Nasıl Yapılır – Metni Hızlı Çıkar
 
@@ -227,8 +223,3 @@ Artık Python'da **OCR nasıl yapılır** sorusuna sağlam, uçtan uca bir yanı
 Sırada ne var? Dosyaları bir döngüye besleyin, farklı dillerle deney yapın veya çıktıyı bir PDF oluşturma kütüphanesine bağlayarak aranabilir PDF'ler oluşturun. Gökyüzü sınırdır ve az önce gördüğünüz kod sağlam bir başlangıç platformudur.
 
 Belirli bir dosya formatı hakkında sorularınız mı var ya da güven eşiğini ayarlamakta yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın—OCR hattınızı ince ayar yapmanızda memnuniyetle yardımcı oluruz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

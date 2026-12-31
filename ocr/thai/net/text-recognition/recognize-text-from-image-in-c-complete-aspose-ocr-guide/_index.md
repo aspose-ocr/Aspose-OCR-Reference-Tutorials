@@ -22,10 +22,6 @@ title: แยกข้อความจากภาพใน C# – คู่�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – คู่มือเต็ม C# Aspose OCR
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่เชื่อถือได้หรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าจะเป็นใบแจ้งหนี้ที่สแกน, ไฟล์ DJVU เก่า, หรือภาพ PNG อย่างง่าย การสกัดตัวอักษรที่แม่นยำอาจรู้สึกเหมือนการถอดรหัสสคริปต์โบราณ
@@ -218,8 +214,3 @@ for (int i = 0; i < stream.PageCount; i++)
 - ใช้การแปลง PDF ของ Aspose เพื่อเปลี่ยนข้อความที่สกัดเป็น PDF ที่ค้นหาได้.
 
 ลองทำดู, ปรับ DPI, ทดลองกับฟอร์แมตภาพต่าง ๆ, แล้วให้ OCR engine ทำงานหนักให้คุณ. ขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

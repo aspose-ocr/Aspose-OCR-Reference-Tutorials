@@ -65,10 +65,6 @@ title: Cách cải thiện độ chính xác OCR trong Java – hướng dẫn d
 url: /vi/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cải thiện độ chính xác OCR trong Java – chỉnh nghiêng ảnh và hướng dẫn tiền xử lý
 
 Nếu bạn cần **cải thiện độ chính xác OCR Java** cho các dự án xử lý hoá đơn quét, mẫu viết tay, hoặc báo chí lưu trữ, điều đầu tiên cần giải quyết là độ nghiêng của ảnh. Một bản quét nghiêng làm rối loạn các thuật toán phân đoạn dòng, dẫn đến việc bỏ sót ký tự và tốn kém thời gian chỉnh sửa thủ công. Trong hướng dẫn này, bạn sẽ học cách làm thẳng, làm sạch và nhị phân hoá ảnh bằng Aspose OCR cho Java, sau đó trích xuất văn bản đáng tin cậy từ các mẫu chỉ trong vài dòng mã.
@@ -199,10 +195,7 @@ Nếu bạn muốn xem ảnh đã làm sạch trước khi OCR, bạn có thể 
                  .save("cleaned_form.png");
 ```
 
-![ví dụ cách chỉnh nghiêng ảnh](https://example.com/cleaned_form.png "Kết quả của cách chỉnh nghiêng ảnh bằng Aspose OCR")
 [ví dụ cách chỉnh nghiêng ảnh](https://example.com/cleaned_form.png "Kết quả của cách chỉnh nghiêng ảnh bằng Aspose OCR")
-
-**Văn bản thay thế** (alt text) bao gồm từ khóa chính, đáp ứng yêu cầu SEO và hỗ trợ trình đọc màn hình.
 
 ## Tóm tắt – những gì chúng ta đã đề cập
 - **Cách chỉnh nghiêng ảnh** bằng `DeskewFilter`.  
@@ -255,10 +248,3 @@ Mỗi chủ đề này dựa trên nền tảng bạn vừa xây dựng, và t�
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ดึงข้อความจากภาพ – OCR ด้วย Asp
 url: /th/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพ – คู่มือ OCR & การตรวจสอบการสะกดแบบครบถ้วน
 
 เคยต้องการ **สกัดข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ความเร็วและความแม่นยำพร้อมกัน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการประมวลผลใบแจ้งหนี้, การแปลงใบเสร็จเป็นดิจิทัล, หรือการสแกนสัญญา—การได้ข้อความที่สะอาดและค้นหาได้จากภาพเป็นอุปสรรคแรก.
@@ -40,7 +36,7 @@ url: /th/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## สิ่งที่คุณต้องการ
 
 - Python 3.9 หรือใหม่กว่า (โค้ดใช้ type hints แต่ทำงานได้กับเวอร์ชัน 3.x ก่อนหน้า)
-- แพ็กเกจ `aspose-ocr` และ `aspose-ai` (ติดตั้งโดยใช้ `pip install aspose-ocr aspose-ai`)
+- แพ็กเกจ `aspose-ocr` และ `aspose-ai` (ติดตั้งโดยใช้ `pip install aspose-ocr-python-net aspose-ai`)
 - GPU ที่รองรับ CUDA เป็นตัวเลือก; สคริปต์จะใช้ CPU หากไม่พบ GPU
 - ภาพตัวอย่าง เช่น `sample_invoice.png` ที่วางไว้ในโฟลเดอร์ที่คุณอ้างอิงได้
 
@@ -203,8 +199,3 @@ A: ประมาณ 1.5 GB สำหรับเวอร์ชันคอ�
 ในบทแนะนำนี้เราได้สาธิตวิธี **สกัดข้อความจากรูปภาพ** ด้วย Aspose OCR, กำหนดค่าโมเดล AI ขนาดเล็ก, ใช้ post‑processor ตรวจสอบการสะกด, และปล่อย **ทรัพยากร GPU** อย่างปลอดภัย กระบวนการครอบคลุมตั้งแต่การโหลดภาพจนถึงการทำความสะอาดหลังการใช้งาน ให้คุณมี pipeline ที่เชื่อถือได้สำหรับสถานการณ์ **จดจำข้อความจากใบแจ้งหนี้**  
 
 ขั้นตอนต่อไป? ลองเปลี่ยน post‑processor ตรวจสอบการสะกดเป็นโมเดลการสกัดเอนทิตีแบบกำหนดเอง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

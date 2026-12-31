@@ -24,10 +24,6 @@ title: Kép konvertálása ePub formátumba C#-ban – Teljes útmutató ePub f�
 url: /hu/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép konvertálása ePub formátumba C#-ban – Teljes útmutató ePub fájl generálásához
 
 Valaha szükséged volt **convert image to ePub**-ra, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel, amikor beolvasott könyvlapokkal (gyakran TIF fájlok) rendelkeznek, és rendezett ePub-ot szeretnének az e‑olvasókhoz.  
@@ -44,8 +40,6 @@ Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldáson vezetün
 Nincs szükség külső eszközökre, nincs manuális másolás‑beillesztés, csak néhány C# sor.
 
 > **Pro tipp:** Tartsd a képeket 5 MB-nál kisebb méreten; az Aspose OCR nagyobb fájlokkal is megbirkózik, de a memóriahasználat gyorsan megugrik.
-
-![Munkafolyamat diagram a kép ePub-ra konvertálásához Aspose OCR használatával](https://example.com/workflow.png "Munkafolyamat a kép ePub-ra konvertálásához Aspose OCR használatával")
 
 *Alt text: Munkafolyamat a kép ePub-ra konvertálásához Aspose OCR használatával*
 
@@ -208,8 +202,3 @@ Most már egy stabil, termelésre kész recepted van a **convert image to ePub**
 Ezután érdemes lehet felfedezni a **borítókép hozzáadását**, a **ePub stílusozását CSS-sel**, vagy egy **teljes beolvasott könyv kötegelt feldolgozását**. Mindezek a kiegészítések ugyanazon alaplépésekre épülnek, amelyeket most átnéztünk.
 
 Van kérdésed egy adott különleges esettel kapcsolatban? Hagyj megjegyzést, és jó e‑kiadást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

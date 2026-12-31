@@ -21,10 +21,6 @@ title: C#에서 PNG 이미지를 일괄 OCR하는 방법 – 완전 가이드
 url: /ko/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PNG 이미지 일괄 OCR 하는 방법 – 완전 가이드
 
 스크린샷이 가득한 폴더를 각각 파일을 수동으로 열지 않고 **일괄 OCR** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 특히 다운스트림 분석을 위해 텍스트 PNG 파일을 추출하는 것이 목표일 때, 대량의 PNG 컬렉션을 **일괄 OCR** 하는 방법을 지속적으로 묻습니다.  
@@ -186,8 +182,3 @@ File.WriteAllText(outputPath, content);
 다음은? OCR 제공자를 교체하거나, 멀티스레드 후처리(예: 맞춤법 검사)를 추가하거나, `.txt` 파일을 검색 인덱스로 공급해 보세요. 배치 워크플로우를 마스터하면 가능성은 무한합니다.
 
 특별한 팁이 있나요? 댓글로 공유해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

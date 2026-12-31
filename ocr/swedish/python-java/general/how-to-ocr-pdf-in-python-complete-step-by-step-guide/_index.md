@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Hur man OCR:ar PDF med Python, extraherar text från PDF, konverterar
   skannad PDF‑text och ändrar OCR‑språk med bara några rader kod.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -29,10 +29,6 @@ tags:
 title: Hur man OCR:ar PDF i Python – Komplett steg‑för‑steg‑guide
 url: /sv/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man OCR:ar PDF i Python – Komplett steg‑för‑steg‑guide
 
@@ -211,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
 - [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man OCR:ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

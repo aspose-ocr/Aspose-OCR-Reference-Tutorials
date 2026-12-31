@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Apprenez à reconnaître l’écriture manuscrite avec l’OCR Python. Cet exemple
   d’OCR en Python vous guide à travers l’extraction du texte manuscrit et le chargement
   d’image pour l’OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text
@@ -43,10 +43,6 @@ tags:
 title: Comment reconnaître l'écriture manuscrite en Python – Guide complet d’OCR
 url: /fr/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment reconnaître l’écriture manuscrite en Python – Guide complet d’OCR
 
@@ -214,8 +210,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui prolongent les
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

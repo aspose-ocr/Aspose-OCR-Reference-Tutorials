@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Μάθετε πώς να καταγράφετε την AI χρησιμοποιώντας το Aspose OCR με έναν
   προσαρμοσμένο καταγραφέα. Αυτός ο οδηγός καλύπτει ένα παράδειγμα προσαρμοσμένου
   καταγραφέα, πώς να εισάγετε το Aspose OCR και να ορίσετε προσαρμοσμένο καταγραφέα.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Πώς να καταγράψετε το AI με το Aspose OCR – Παράδειγμα προσαρμοσμένου καταγραφέα
 url: /el/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Καταγράψετε AI με Aspose OCR – Παράδειγμα Προσαρμοσμένου Logger
 
@@ -232,8 +228,3 @@ def file_logger(message: str):
 ---
 
 ![στιγμιότυπο πώς να καταγράψετε ai](image.png "πώς να καταγράψετε ai παράδειγμα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

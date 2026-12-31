@@ -23,10 +23,6 @@ title: Aspose OCR Motoru ile TIFF'ten Metin Çıkarma – Tam Örnek
 url: /tr/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Metin Çıkarma – C#'ta Tam OCR Motoru Örneği
 
 Hiç **TIFF** görüntülerinden metin çıkarmak istediniz ama çok sayfalı dosyaları işleyebilecek bir kütüphaneyi, bir dizi geçici çözümle bulmak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok eski sistemde belgeler çok sayfalı TIFF taramaları olarak gelir ve ham metni çıkarmak, arama, uyumluluk ya da veri girişi otomasyonu için vazgeçilmez bir özelliktir.
@@ -255,8 +251,3 @@ Diğer görüntü formatlarıyla da aynı desen çalışır; sadece kaynak dosya
 ## Sonuç
 
 Aspose OCR ile **TIFF'ten metin çıkarma** işlemini gerçekleştiren, temiz JSON ve isteğe bağlı XML üreten **tam bir OCR motoru örneği** üzerinden ilerledik. Kod kendi içinde bütünleşik, açıklamalar her adımın “neden”ini kapsıyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

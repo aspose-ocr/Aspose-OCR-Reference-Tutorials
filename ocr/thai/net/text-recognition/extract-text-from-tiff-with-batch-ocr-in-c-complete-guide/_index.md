@@ -23,10 +23,6 @@ title: ดึงข้อความจากไฟล์ TIFF ด้วย Bat
 url: /th/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากไฟล์ TIFF – คู่มือครบวงจรสำหรับ Batch OCR
 
 เคยต้องการ **สกัดข้อความจากไฟล์ TIFF** แต่รู้สึกติดขัดที่ขั้นตอนการประมวลผลแบบ batch ไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติเอกสาร การจัดการกับภาพ TIF ความละเอียดสูงหลายสิบรูปอาจกลายเป็นคอขวดอย่างรวดเร็ว—โดยเฉพาะเมื่อคุณต้องการรับข้อมูลความคืบหน้าแบบเรียลไทม์  
@@ -225,8 +221,3 @@ class BatchDemo
 จากจุดนี้คุณสามารถนำผลลัพธ์ไปบูรณาการกับฐานข้อมูล, สร้าง PDF ที่ค้นหาได้, หรือป้อนข้อความเข้าสู่ pipeline NLP ต่อไปได้ ไม่จำกัดอะไร—ลองปรับตั้งค่าภาษา, DPI, และการทำงานแบบขนานเพื่อให้เหมาะกับภาระงานของคุณ  
 
 มีคำถามหรืออยากแชร์วิธีที่คุณปรับแต่ง batch? แสดงความคิดเห็นด้านล่างและขอให้เขียนโค้ดอย่างสนุกสนาน!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

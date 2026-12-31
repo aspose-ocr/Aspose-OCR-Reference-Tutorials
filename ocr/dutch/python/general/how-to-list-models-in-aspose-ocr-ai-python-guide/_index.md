@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Hoe modellen weer te geven in Aspose OCR AI met Python – leer hoe je
   het modelpad krijgt, geïnstalleerde modellen controleert en in enkele seconden een
   Python‑modellijst ophaalt.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -23,10 +23,6 @@ tags:
 title: Hoe modellen op te sommen in Aspose OCR AI – Python-gids
 url: /nl/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe modellen te vermelden in Aspose OCR AI – Python‑gids
 
@@ -229,11 +225,4 @@ Volgende stappen? Probeer het standaardmodel te vervangen door een handgeschreve
 
 Veel plezier met coderen, en moge je modellijst altijd up‑to‑date zijn! 
 
-![Screenshot van modellen vermelden](https://example.com/images/how-to-list-models.png "Modellen vermelden")
-
 *Afbeeldingsalt‑tekst:* **screenshot van modellen vermelden** (voldoet aan de primaire trefwoordvereiste).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

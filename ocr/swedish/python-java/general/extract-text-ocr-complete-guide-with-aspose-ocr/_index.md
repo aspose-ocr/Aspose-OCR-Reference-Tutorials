@@ -24,10 +24,6 @@ title: extrahera text OCR – Komplett guide med Aspose OCR
 url: /sv/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahera text ocr – Komplett guide med Aspose OCR
 
 Någon gång behövt **extrahera text ocr** från en skakig skanning men var osäker på varför resultaten såg ut som nonsens? Du är inte ensam—många utvecklare stöter på samma problem när bilden är lutad, brusig eller helt enkelt lågkontrast. Den goda nyheten är att några konfigurationsjusteringar kan förvandla en rörig bild till ren, sökbar text. I den här handledningen går vi igenom ett komplett, end‑to‑end‑exempel som visar hur du **förbättrar ocr‑noggrannhet**, **laddar bild ocr**, **förbehandlar bild ocr**, och slutligen kör OCR‑skanning med Aspose OCR för Python.
@@ -37,7 +33,7 @@ I slutet av den här guiden har du ett körbart skript som läser en skannad JPE
 ## Vad du behöver
 
 - **Python 3.8+** (den senaste stabila versionen fungerar bäst)
-- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr-python-java`
 - En **licensfil** (`Aspose.OCR.Java.lic`) om du har köpt en (gratis provversion fungerar för testning)
 - En bild du vill bearbeta (t.ex. `skewed_scanned_doc.jpg`)
 
@@ -170,8 +166,3 @@ Vi har gått igenom hur man **extraherar text ocr** med Aspose OCR för Python, 
 - **Utforska batch‑behandling** för hundratals skanningar—paketera stegen i en funktion och mata in en mapp med bilder.
 
 Känn dig fri att justera koden, lägga till egen loggning eller koppla in den i en större dokumenthanteringspipeline. Om du stöter på problem, lämna en kommentar nedanför—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

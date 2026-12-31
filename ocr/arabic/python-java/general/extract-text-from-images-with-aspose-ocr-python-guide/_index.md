@@ -23,10 +23,6 @@ title: استخراج النص من الصور باستخدام Aspose OCR – �
 url: /ar/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصور باستخدام Aspose OCR – دليل بايثون
 
 هل احتجت يومًا إلى **استخراج النص من الصور** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يواجهون باستمرار مشكلة تحويل ملفات PDF الممسوحة، لقطات الشاشة المشوشة، أو الإيصالات المصورة إلى سلاسل نصية قابلة للبحث والتحرير.  
@@ -69,7 +65,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Aspose توزع محرك OCR الخاص بها عبر PyPI، لذا أمر `pip` واحد يكفي:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** قم بتثبيت نسخة محددة (مثال، `aspose-ocr==22.12`) لتجنب تغييرات غير متوقعة لاحقًا.
@@ -255,8 +251,3 @@ python batch_ocr.py
 هل أنت مستعد للخطوة التالية؟ فكر في ربط خط أنابيب OCR هذا مع أداة دمج PDF لإنشاء ملفات PDF قابلة للبحث، أو ربطه بمشغل تخزين سحابي بحيث يتم معالجة كل مسح مرفوع فورًا. السماء هي الحد، وأنت الآن تمتلك أساسًا قويًا للبناء عليه.
 
 هل لديك أسئلة أو أفكار للتحسين؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cách chạy OCR trên hình ảnh hoá đơn – Hướng dẫn chi ti�
 url: /vi/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên hình ảnh hoá đơn – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một hoá đơn đã quét và nhận được văn bản sạch, có thể tìm kiếm mà không phải tốn hàng giờ để làm sạch không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, đầu ra OCR thô đầy những lỗi nhận dạng—ví dụ “O” thay cho “0”, “l” thay cho “1”, hoặc thậm chí toàn bộ từ bị lộn xộn. Tin tốt? Chỉ với vài dòng Python, bạn không chỉ **thực hiện OCR trên hình ảnh** mà còn tự động **sửa lỗi OCR** bằng một mô hình nhẹ từ Hugging Face.
@@ -50,7 +46,7 @@ Trước khi bắt đầu, hãy chắc chắn rằng bạn có:
 Bạn có thể cài đặt các thư viện cần thiết bằng:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn dự định chạy LLM trên GPU, cài đặt `torch` với hỗ trợ CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -247,8 +243,3 @@ Bước tiếp theo? Hãy thử mở rộng pipeline để **trích xuất các 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng như pha lê!
 
 ![cách chạy OCR trên hình ảnh hoá đơn](ocr_invoice_example.png "cách chạy OCR trên hoá đơn")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

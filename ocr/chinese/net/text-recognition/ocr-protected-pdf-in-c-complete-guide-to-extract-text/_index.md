@@ -48,10 +48,6 @@ title: C# 中的 OCR 受保护 PDF – 提取文本的完整指南
 url: /zh/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 受保护 PDF 在 C# 中的完整指南
 
 是否曾需要 **OCR 受保护的 pdf** 文件，却不知从何入手？你并不孤单——许多开发者在 PDF 被密码锁定且仍需获取内部文本时都会卡住。
@@ -275,7 +271,6 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 
 有问题或遇到奇怪的 PDF？在下方留言吧，祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -283,8 +278,3 @@ dotnet run -- "C:\Docs\protected.pdf" "mySecret"
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Pythonで請求書画像をOCRし、OCR精度を向上させる方法
 url: /ja/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR invoice image in Python and improve OCR accuracy
 
 Python プロジェクトで **ocr invoice image** が必要な場合、本ガイドはすぐに実行できる完全なソリューションを示します。軽量な AI ポストプロセッサを組み込むことで、**improve OCR accuracy** をクラウドサービスに費用をかけずに実現できます（**free AI resources** を活用）。
@@ -56,7 +52,7 @@ Python プロジェクトで **ocr invoice image** が必要な場合、本ガ�
 Aspose OCR for Python は PyPI 経由で配布されています。`torch`（AI モデルに必須）と共に pip でインストールします。
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` のホイールは自動的に CPU のみビルドを選択し、`gpu_layers=0` 設定に合致します。GPU ドライバは不要で、セットアップは軽量かつ **free AI resources** にフレンドリーです。
@@ -228,17 +224,9 @@ Total Amount: $1,250.00
 
 Happy coding, and enjoy the boost in invoice‑processing reliability!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagram showing OCR invoice image processing pipeline with AI post‑processor"}
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能習得や代替実装の検討に役立ちます。
 
 - [How to recognize text from image python with Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

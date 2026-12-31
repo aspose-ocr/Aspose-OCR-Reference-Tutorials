@@ -47,10 +47,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Java kullanarak görüntüden metin tanıma – GPU OCR öğreticisi
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # görüntüden metin tanıma – Java – GPU OCR öğreticisi
 
@@ -266,14 +261,8 @@ C: Aspose OCR, temiz 300 DPI taramalarda %95'in üzerinde doğruluk rapor eder
 
 ## Özet
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 - [Metin Görüntülerini Çıkar – OCR Temelleri Aspose.OCR for Java ile](/ocr/english/java/ocr-basics/)
 - [Java’da Görüntüden Metin Çıkarma – Aspose.OCR Detect Areas Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Dil Seçimiyle Görüntü Metni OCR’ı Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

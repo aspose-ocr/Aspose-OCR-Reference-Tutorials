@@ -49,10 +49,6 @@ title: 如何在 Aspose OCR 中使用 Python 設定語言 – 完整指南
 url: /zh-hant/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR 使用 Python 設定語言 – 完整指南
 
 在 Aspose OCR 中使用 Python 設定語言通常是取得準確結果的第一步。在本教學中，我們將帶您了解如何設定語言、如何使用 OCR，以及如何從 PNG 圖片中擷取文字——全部在一個可直接執行的腳本中。
@@ -74,7 +70,7 @@ url: /zh-hant/python-java/general/how-to-set-language-in-aspose-ocr-with-python-
 首先，您需要在機器上安裝此程式庫。開啟終端機並執行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 如果您已有授權檔，請將 `Aspose.OCR.Java.lic`（是的，Java 授權同樣適用於 Python）放在安全的位置，然後這樣載入：
@@ -258,11 +254,5 @@ print(f"Text saved to {output_path}")
 
 以下教學與本指南所示技巧密切相關，能幫助您進一步掌握 API 功能並探索其他實作方式：
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR 進行語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 於 C# 提取圖像文字並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

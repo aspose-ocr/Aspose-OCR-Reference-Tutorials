@@ -31,10 +31,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: Texterkennung von Bildern in C# – Vollständiger OCR-Leitfaden
 url: /de/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Textbild in C# erkennen – Vollständiges OCR‑Tutorial
 
@@ -202,8 +196,6 @@ Console.WriteLine(text);
 
 **Warum Sie das lieben werden:** Der Helfer isoliert die OCR‑Logik, sodass Sie sich auf die Geschäftslogik konzentrieren können – perfekt für ein **c# ocr example**, das in mehreren Projekten wiederverwendet wird.
 
-![Beispiel für Textbild erkennen](https://example.com/ocr-demo.png "Screenshot der OCR-Konsolenausgabe, die das Ergebnis von recognize text image zeigt")
-
 *Alt-Text:* **recognize text image** Ausgabe einer C# OCR‑Konsolenanwendung.
 
 ## Häufig gestellte Fragen
@@ -234,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Bild in Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke für OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

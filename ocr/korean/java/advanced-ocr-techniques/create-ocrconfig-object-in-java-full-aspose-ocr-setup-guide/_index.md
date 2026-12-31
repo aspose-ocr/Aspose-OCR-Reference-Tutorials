@@ -29,10 +29,6 @@ title: Java에서 OCRConfig 객체 생성 – 전체 Aspose OCR 설정 가이드
 url: /ko/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCRConfig 객체 만들기 – 전체 Aspose OCR 설정 가이드
 
 Java에서 **OCRConfig 객체를 만들** 필요했지만 어떤 속성을 먼저 설정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 Aspose OCR의 평가 모드를 활성화하면서 동시에 처리 예산을 제어하려 할 때 벽에 부딪힙니다.
@@ -216,7 +212,6 @@ Hello
 
 ![Java에서 OCRConfig 객체를 만드는 방법을 보여주는 스크린샷](/images/create-ocrconfig-object-java.png "Java OCRConfig 객체 생성 예시")
 
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스에는 완전한 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -224,8 +219,3 @@ Hello
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

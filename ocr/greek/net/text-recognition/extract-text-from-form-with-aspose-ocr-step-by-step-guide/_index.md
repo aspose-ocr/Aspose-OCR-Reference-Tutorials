@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από φόρμα με Aspose OCR – Ο�
 url: /el/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Φόρμα με Aspose OCR – Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από φόρμα** αλλά ολόκληρη η σελίδα ήταν ένα θορυβώδες χάος; Δεν είστε μόνοι—οι προγραμματιστές παλεύουν συνεχώς με PDFs, σαρωμένα τιμολόγια ή χειρόγραφες έρευνες όπου μόνο ένα πεδίο έχει σημασία. Τα καλά νέα; Μπορείτε να πείτε στο Aspose OCR να κοιτάξει μόνο το τμήμα που σας ενδιαφέρει, αγνοώντας τα υπόλοιπα.  
@@ -256,8 +252,3 @@ using (var conn = new SqlConnection(connectionString))
 ## Συμπέρασμα
 
 Τώρα έχετε έναν σταθερό, έτοιμο για παραγωγή τρόπο να **εξάγετε κείμενο από φόρμα** εικόνες χρησιμοποιώντας το Aspose OCR. Εστιάζοντας σε ένα συγκεκριμένο ορθογώνιο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Mengenali teks dari gambar dalam Java – Tutorial OCR Lengkap
 url: /id/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dalam Java – Tutorial OCR Lengkap
 
 Pernah membutuhkan untuk **recognize text from image** tetapi tidak yakin pustaka Java mana yang dapat melakukan pekerjaan berat? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika mereka mencoba mengambil data dari faktur atau kwitansi yang dipindai.  
@@ -232,8 +228,3 @@ Anda kini memiliki **java ocr tutorial** yang konkret, end‑to‑end yang menun
 What’s next? Try expanding the solution:
 
 - Parse the recognized text into structured fields (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

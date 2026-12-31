@@ -24,10 +24,6 @@ title: Utwórz przeszukiwalny PDF – Kompletny przewodnik C# konwersja obrazu n
 url: /pl/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – Kompletny przewodnik C#
 
 Potrzebujesz **utworzyć przeszukiwalny pdf** z zeskanowanego obrazu? Nie jesteś jedyną osobą, która patrzyła na gigantyczny PNG i zastanawiała się, jak przekształcić go w lekki, tekstowo‑przeszukiwalny dokument. Dobra wiadomość jest taka, że z Aspose.OCR możesz zrobić to w kilku linijkach, a także nauczysz się **kompresować obrazy PDF**, **osadzać czcionki PDF** i **rozpoznawać tekst na obrazie** bez wysiłku.
@@ -210,8 +206,3 @@ Omówiliśmy wszystko, co potrzebne, aby **utworzyć przeszukiwalny pdf** z obra
 Gotowy na kolejny krok? Spróbuj dodać znak wodny, połączyć kilka przeszukiwalnych PDF‑ów lub zintegrować tę procedurę z API webowym, aby użytkownicy mogli przesyłać skany i natychmiast otrzymywać przeszukiwalne PDF‑y. Możliwości są nieograniczone, a dzięki solidnym podstawom łatwo rozbudujesz ten przepływ pracy.
 
 Miłego kodowania i niech Twoje PDF‑y pozostaną małe, przeszukiwalne i idealnie renderowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

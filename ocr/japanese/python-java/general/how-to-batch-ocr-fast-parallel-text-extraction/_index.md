@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: Python を使って効率的に OCR をバッチ処理する方法 — 画像や PDF からテキストを抽出し、並列処理で OCR 変換を学ぶ。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -19,10 +19,6 @@ tags:
 title: バッチOCRの方法：高速並列テキスト抽出
 url: /ja/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # バッチ OCR の方法：高速並列テキスト抽出
 
@@ -160,8 +156,6 @@ Batch result:
 
 ## ビジュアル概要（オプション）
 
-![バッチ OCR ワークフローダイアグラム](https://example.com/ocr-workflow.png "バッチ OCR ワークフロー")
-
 *この図は、ファイル検出 → バッチ作成 → 並列実行 → 結果集約のフローを示しています。*
 
 ## コピー＆ペースト可能な完全スクリプト
@@ -239,8 +233,3 @@ if __name__ == "__main__":
 * OCR ライブラリが非同期 API を提供している場合、組み込みのスレッドプールを `asyncio` に置き換える。  
 
 実験を続けてください—Tesseract、Azure Cognitive Services、Google Vision などに入れ替えても同じパターンが適用できるはずです。OCR を楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

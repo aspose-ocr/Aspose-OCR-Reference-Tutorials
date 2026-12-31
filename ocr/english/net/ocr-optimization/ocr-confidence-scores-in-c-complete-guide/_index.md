@@ -31,10 +31,6 @@ title: OCR confidence scores in C# – Complete Guide
 url: /net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR confidence scores in C# – Complete Guide
 
 Ever wondered how to **OCR confidence scores** when you need to *extract text from image*? Maybe you’re trying to **read receipt image** files for expense tracking and you want to know which characters the engine is unsure about. The good news? With Aspose.OCR you can pull confidence percentages, bounding boxes, and plain text from a JPG in just a few lines of C#.
@@ -82,7 +78,7 @@ These namespaces give you access to `OcrEngine`, `OcrOptions`, and the result ty
 
 ## Step 2 – Get OCR confidence scores and OCR bounding boxes
 
-This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph). The H2 header itself contains the primary keyword, satisfying the SEO rule.
+This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -254,14 +250,8 @@ Happy coding, and may your confidence scores always stay high!
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## What Should You Learn Next?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 在 Java 中对 ROI 执行 OCR – 完整的 Aspose OCR 指南
 url: /zh/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中对 ROI 执行 OCR – 完整的 Aspose OCR 教程
 
 是否曾经想过**在 Java 中对 ROI 执行 OCR**？你并不是唯一的提问者——开发者们经常会问：“**如何只提取发票中的表格部分，而不是扫描整张图片？**”。在本指南中，我们将一步步演示如何使用 Aspose OCR **在 ROI 上执行 OCR**，并展示在不同语言并列出现时**在区域内识别文本**的方法。
@@ -254,8 +250,3 @@ public class RoiDemo {
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

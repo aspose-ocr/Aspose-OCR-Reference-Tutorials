@@ -23,10 +23,6 @@ title: OCR Hình ảnh Hàng loạt trong Java – Trích xuất Văn bản từ
 url: /vi/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Hình ảnh Hàng loạt trong Java – Trích xuất Văn bản từ Tệp PNG Nhanh chóng
 
 Bạn đã bao giờ cần chạy **batch image OCR** trên một thư mục chứa các tệp PNG quét nhưng lo lắng về tốc độ? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—số hoá hoá đơn, lưu trữ sách đã quét, hoặc xử lý biên lai—các nhà phát triển phải **extract text from PNG** một cách nhanh chóng và đáng tin cậy.  
@@ -227,8 +223,3 @@ Ready for the next step? Try swapping the language to French, experiment with cu
 Happy coding, and may your text extraction be swift and spot‑on! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Sơ đồ mô tả các worker OCR song song xử lý nhiều tệp PNG"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

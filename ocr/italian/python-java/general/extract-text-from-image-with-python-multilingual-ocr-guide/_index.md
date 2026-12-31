@@ -4,7 +4,7 @@ date: 2026-04-26
 description: estrarre testo da un'immagine usando Aspose OCR in Python. Scopri come
   estrarre il testo, convertire l'immagine in testo e caricare l'immagine per OCR
   con supporto multilingue.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: estrarre testo da immagine con Python – Guida OCR multilingue
 url: /it/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # estrarre testo da immagine con Python – Guida OCR Multilingue
 
@@ -219,10 +215,3 @@ Da qui potresti:
 Buon coding, e che le tue pipeline OCR siano sempre accurate!  
 
 ---  
-
-![Screenshot del testo multilingue estratto – esempio di estrazione testo da immagine](image-placeholder.png "esempio di estrazione testo da immagine")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

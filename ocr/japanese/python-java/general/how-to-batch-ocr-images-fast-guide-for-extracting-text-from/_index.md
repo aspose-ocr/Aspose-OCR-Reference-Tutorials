@@ -17,10 +17,6 @@ title: 画像を一括OCRする方法 – JPEGファイルからテキストを�
 url: /ja/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をバッチOCRする方法 – JPEGファイルからテキストを抽出する高速ガイド
 
 個別にスクリプトを書かずに **how to batch OCR images** を実行できるか、考えたことはありませんか？ あなたは一人ではありません。請求書のスキャン、アーカイブのデジタル化、コンテンツモデレーションなど、多くのプロジェクトで、一度に数十〜数百枚の JPEG ファイルからテキストを抽出する必要があります。良いニュースは、Python の数行でこれが可能で、どのパイプラインにも組み込める再利用可能なエンジンが手に入ることです。
@@ -208,8 +204,3 @@ for path, res in zip(jpeg_paths, results):
 次のステップに進む準備はできましたか？ `ocr` ライブラリを Tesseract に置き換えてみたり、さまざまな画像前処理（しきい値処理、リサイズ）を試したり、抽出したテキストを自然言語処理モデルに渡して自動分類を行ったりしてください。可能性は無限で、しっかりとした基盤ができました。
 
 コーディングを楽しんで、OCR バッチが常にエラーなしで動作しますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

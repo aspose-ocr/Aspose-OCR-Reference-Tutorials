@@ -55,10 +55,6 @@ title: Fixed thread pool java – PNG के लिए समानांतर 
 url: /hi/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्थिर थ्रेड पूल जावा – PNG के लिए समानांतर OCR
 
 यदि आपको **PNG फ़ाइलों के बड़े संग्रह पर OCR को तेज़ करने** की आवश्यकता है, तो **स्थिर थ्रेड पूल जावा** आपको आवश्यक समवर्तीता प्रदान करता है जबकि संसाधन उपयोग को पूर्वानुमेय रखता है। इस ट्यूटोरियल में आप सीखेंगे कि **PNG** छवियों से समानांतर रूप से **पाठ निकालना**, **स्कैन किए गए पृष्ठों के पाठ को** साफ़ स्ट्रिंग्स में बदलना, और सही तरीके से **एक्ज़ीक्यूटर सर्विस को बंद करना** ताकि आपका एप्लिकेशन सुगमता से समाप्त हो सके। आप देखेंगे कि यह विधि मल्टी‑कोर CPU पर कैसे स्केल करती है और Aspose OCR कार्यान्वयन को कितनी सरल बनाता है।
@@ -238,10 +234,3 @@ A: हाँ, इंजन को थ्रेड‑सेफ़ डिज़ा
 - [जावा में समानांतर OCR के लिए स्थिर थ्रेड पूल बनाएं](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [जावा में बैच इमेज OCR - PNG फ़ाइलों से तेज़ी से पाठ निकालें](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [जावा में इमेज को टेक्स्ट में बदलें - बैच OCR प्रोसेसिंग गाइड](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

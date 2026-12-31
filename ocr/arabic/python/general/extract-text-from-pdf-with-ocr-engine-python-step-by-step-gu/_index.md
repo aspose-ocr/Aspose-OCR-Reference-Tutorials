@@ -23,10 +23,6 @@ title: استخراج النص من ملف PDF باستخدام محرك OCR ف�
 url: /ar/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من PDF باستخدام محرك OCR في بايثون – دليل كامل
 
 هل احتجت يومًا إلى **استخراج النص من PDF** لكن الملف مجرد صورة ممسوحة ضوئيًا؟ لست وحدك. في العديد من المشاريع الواقعية يكون ملف PDF الذي تستلمه لا يحتوي على نص قابل للتحديد، لذا فإن الطريقة الوحيدة هي **قراءة PDF باستخدام OCR**.  
@@ -260,8 +256,3 @@ python extract_pdf_ocr.py
 - دمج `pdf2image` للمعالجة المسبقة لملفات PDF التي تحتوي على تخطيطات معقدة.  
 
 جرّبه على دفعة فواتير متعددة الصفحات، عدّل عتبة الثقة، وشاهد مدى السرعة التي يمكنك بها تحويل ملفات PDF الممسوحة إلى نص قابل للبحث والتحرير. إذا واجهت أي صعوبات، اترك تعليقًا أدناه—نتمنى لك تجربة OCR موفقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

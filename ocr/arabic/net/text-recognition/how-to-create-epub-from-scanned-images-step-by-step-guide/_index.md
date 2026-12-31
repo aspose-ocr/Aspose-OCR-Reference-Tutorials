@@ -24,10 +24,6 @@ title: كيفية إنشاء ePub من الصور الممسوحة ضوئياً 
 url: /ar/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ePub من الصور الممسوحة – دليل C# كامل
 
 هل تساءلت يومًا **كيف تنشئ ePub** من صورة لصفحة كتاب؟ لست الوحيد. يحتاج العديد من المطورين إلى تحويل الكتب الورقية القديمة إلى ملفات ePub رقمية، لكن العملية غالبًا ما تشبه تجميع لغز دون صورة.  
@@ -286,9 +282,3 @@ epubBook.Chapters.Add(imgChapter);
 --- 
 
 *صورة توضح سير العمل (نص بديل: “كيفية إنشاء epub من صورة ممسوحة باستخدام مكتبات Aspose OCR و ePub”)*
-![كيفية إنشاء epub من صورة ممسوحة باستخدام مكتبات Aspose OCR و ePub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

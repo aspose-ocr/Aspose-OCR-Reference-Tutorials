@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: تعرّف على كيفية تشغيل OCR على ملفات PDF وتحسين دقة OCR باستخدام نموذج
   من Hugging Face. إعداد خطوة بخطوة، تحميل PDF للـ OCR، وتكوين نموذج Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: تشغيل OCR على PDF – دليل كامل لتعزيز الدقة
 url: /ar/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تشغيل OCR على PDF – دليل كامل لتعزيز الدقة
 
@@ -256,8 +252,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [كيفية OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [كيفية استخدام Aspose.OCR في .NET لإجراء OCR على PDF](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [كيفية OCR لملف PDF باستخدام Aspose.OCR في .NET](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Comment faire de l’OCR d’une ROI en Python – Comment définir le pr
 url: /fr/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR sur une ROI en Python – Comment définir le prétraitement
 
 Vous vous êtes déjà demandé **comment faire de l'OCR sur une ROI** dans une image de facture bruitée sans charger toute la page en mémoire ? Vous n'êtes pas le seul. Dans de nombreux projets réels, nous n'avons besoin que de quelques champs — nom du client, adresse, totaux — donc scanner le document entier est excessif.  
@@ -41,7 +37,7 @@ Bonne nouvelle ? Avec Aspose OCR, vous pouvez indiquer au moteur **où cherc
 ## Ce dont vous aurez besoin
 
 - **Python 3.8+** (le code fonctionne avec n’importe quelle version récente)  
-- **Aspose OCR for Python via .NET** – installez-le avec `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – installez-le avec `pip install aspose-ocr-python-java`  
 - Une image d’exemple (par ex., `invoice.png`) placée dans un dossier que vous pouvez référencer  
 - Une connaissance de base des fonctions Python et de la syntaxe orientée objet  
 
@@ -212,8 +208,3 @@ Vous disposez maintenant d’un exemple complet et exécutable qui montre **comm
 Prêt pour l’étape suivante ? Essayez d’ajuster les coordonnées de la ROI pour un type de document différent, ou expérimentez avec des drapeaux de prétraitement supplémentaires comme `sharpen` ou `noise_reduction`. La flexibilité d’Aspose OCR vous permet d’adapter le pipeline à pratiquement n’importe quelle qualité d’image.
 
 Si vous rencontrez un problème, consultez la sortie console pour les régions vides et revérifiez les paramètres de prétraitement. Bon codage, et que votre OCR soit toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

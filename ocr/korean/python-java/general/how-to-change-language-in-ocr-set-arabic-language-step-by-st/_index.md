@@ -44,10 +44,6 @@ title: OCR에서 언어 변경 방법 – 아랍어 설정 단계별 가이드
 url: /ko/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR에서 언어 변경 방법 – 완전 프로그래밍 가이드
 
 OCR 엔진에서 언어를 변경하는 것은 다국어 문서를 다루기 시작할 때 자주 마주치는 장애물입니다. 이 튜토리얼에서는 OCR 언어를 아랍어로 설정하는 정확한 단계들을 실행 가능한 코드 샘플과 각 라인에 대한 설명과 함께 안내합니다. *“파이프라인을 깨뜨리지 않고 다른 스크립트로 OCR을 설정하는 방법*”을 궁금해한 적이 있다면, 바로 여기가 맞습니다*.
@@ -70,8 +66,6 @@ OCR 엔진에서 언어를 변경하는 것은 다국어 문서를 다루기 시
 3. **언어 코드를 설정하기** – 아랍어의 ISO‑639‑2 코드는 `"ar"` 입니다.
 
 아래는 이러한 단계를 보여주는 최소한의 완전 실행 가능한 스크립트입니다.
-
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
 
 ## Step 1: Create or Obtain the OCR Engine Instance
 
@@ -279,8 +273,3 @@ Current OCR language: ar
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

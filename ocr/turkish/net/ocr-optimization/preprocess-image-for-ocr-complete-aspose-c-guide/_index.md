@@ -46,10 +46,6 @@ title: OCR için Görüntüyü Ön İşleme – Tam Aspose C# Kılavuzu
 url: /tr/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntü Ön İşleme – Tam Aspose C# Kılavuzu
 
 Her zaman metnin temiz çıkması için **preprocess image for OCR**'ı merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli gürültülü taramalar, düşük kontrastlı JPEG'ler ve öngörülemeyen aydınlatma ile mücadele ediyor. İyi haber? Birkaç akıllı ayarlama ile **improve OCR accuracy**'ı büyük ölçüde artırabilirsiniz ve Aspose bunu zahmetsiz hale getiriyor.
@@ -217,8 +213,3 @@ Filtre değerleriyle denemeler yapmaktan, farklı görüntü formatlarını dene
 - [Aspose.OCR Filtreleriyle .NET için Görüntü OCR Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [.NET için Aspose.OCR ile Görüntüden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

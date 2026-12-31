@@ -57,10 +57,6 @@ title: Как распознать таблицу в Java с помощью OCR�
 url: /ru/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как выполнить OCR таблицы в Java – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как выполнить OCR таблицы** из отсканированного документа, не загружая всю страницу в память? Вы не одиноки. Во многих реальных проектах — например, обработка счетов или миграция данных из устаревших PDF — важна только табличная область, а всё остальное — лишь шум.  
@@ -238,17 +234,10 @@ public class TableOcrDemo {
 
 ![пример OCR таблицы](ocr-table-diagram.png "пример OCR таблицы")
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

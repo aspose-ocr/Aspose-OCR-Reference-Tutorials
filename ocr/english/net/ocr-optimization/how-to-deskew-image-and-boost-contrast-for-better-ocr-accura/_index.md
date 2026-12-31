@@ -22,10 +22,6 @@ title: How to Deskew Image and Boost Contrast for Better OCR Accuracy
 url: /net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image and Boost Contrast for Better OCR Accuracy
 
 Ever wondered **how to deskew image** files that come from a scanner or a smartphone?  
@@ -253,8 +249,3 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

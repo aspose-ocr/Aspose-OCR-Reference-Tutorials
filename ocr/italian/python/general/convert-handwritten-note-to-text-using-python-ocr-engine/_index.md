@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Converti rapidamente una nota scritta a mano in testo con Python. Scopri
   come estrarre il testo da un'immagine usando l'OCR e abilitare il riconoscimento
   della scrittura a mano in pochi passaggi.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -51,8 +51,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Converti nota scritta a mano in testo con il motore OCR Python
 url: /it/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Converti una nota scritta a mano in testo usando il motore OCR Python
 
@@ -213,8 +208,6 @@ Se ti piace vedere l'output OCR sovrapposto all'immagine originale, molte librer
 
 ![Risultato OCR della scrittura a mano che mostra i riquadri intorno alle parole riconosciute – convert handwritten note to text](/images/handwritten_ocr_result.png)
 
-*Il testo alternativo include la parola chiave principale per SEO.*
-
 ## Domande frequenti
 
 **D: Funziona su tablet o foto scattate con il telefono?**  
@@ -259,8 +252,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

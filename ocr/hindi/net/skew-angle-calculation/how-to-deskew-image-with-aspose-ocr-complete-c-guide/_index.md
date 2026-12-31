@@ -25,10 +25,6 @@ title: Aspose OCR के साथ इमेज को डेस्क्यू 
 url: /hi/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज को डेस्क्यू कैसे करें – पूर्ण C# गाइड
 
 इमेज को डेस्क्यू करना एक सामान्य बाधा है जब आप तिरछी फोटो से टेक्स्ट निकालने की कोशिश कर रहे होते हैं। यदि आपने कभी **preprocess image for OCR** में कठिनाई महसूस की है, तो आप एक साफ़, सीधी फ़ाइल की सराहना करेंगे जो **reduces noise** भी करती है, इससे पहले कि आप **recognize text from image** करें।  
@@ -208,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 नीचे एक प्लेसहोल्डर इल्युस्ट्रेशन है जो बाएँ ओर मूल तिरछी इमेज और दाएँ ओर डेस्क्यूड, डेनॉइज़्ड संस्करण दिखाता है।
 
-![इमेज को डेस्क्यू कैसे करें – प्रोसेसिंग से पहले और बाद में](https://example.com/deskew-before-after.png "इमेज को डेस्क्यू करने का उदाहरण")
-
 *Alt text:* इमेज को डेस्क्यू कैसे करें – मूल बनाम प्रोसेस्ड इमेज का विज़ुअल तुलना।
 
 ## निष्कर्ष
@@ -217,8 +211,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 हमने Aspose OCR का उपयोग करके **how to deskew image** को कवर किया, नॉइज़ रिडक्शन के साथ **preprocess image for OCR** को समझाया, और C# में **recognize text from image** का एक साफ़ तरीका दिखाया। `AdaptiveDeskewFilter`, `NoiseReductionFilter`, और वैकल्पिक `ColorChannelFilter` को चेन करके, आपको एक मजबूत पाइपलाइन मिलती है जो अधिकांश वास्तविक‑दुनिया की फ़ोटो पर काम करती है।  
 
 अगला क्या? रेड चैनल फ़िल्टर को बदलने की कोशिश करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

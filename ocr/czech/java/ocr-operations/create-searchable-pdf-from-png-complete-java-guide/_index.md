@@ -22,10 +22,6 @@ title: Vytvořte prohledávatelný PDF z PNG – kompletní průvodce Java
 url: /cs/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z PNG – Kompletní průvodce v Javě
 
 Už jste někdy potřebovali **vytvořit prohledávatelné pdf** ze skenovaného obrázku, ale nevedeli jste, kde začít? Nejste jediní – vývojáři se při budování pipeline pro správu dokumentů často setkávají s tímto problémem. Dobrá zpráva? S několika řádky Javy a Aspose OCR můžete **převést obrázek na pdf**, vložit skrytý text a získat tak dokonale prohledávatelný dokument.
@@ -194,8 +190,3 @@ Právě jsme vám ukázali, jak **vytvořit prohledávatelné pdf** z PNG pomoc�
 Co dál? Zkuste zpracovat dávku naskenovaných faktur ve smyčce, uložit skrytý text do databáze pro full‑textové vyhledávání nebo experimentovat s různými jazyky a technikami předzpracování obrázků. Stejný vzor funguje i pro jiné formáty – stačí vyměnit vstupní soubor a budete schopni **obrázek na prohledávatelné pdf** během chvilky.
 
 Máte otázky nebo narazíte na problémy? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

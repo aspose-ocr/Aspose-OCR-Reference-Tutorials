@@ -24,10 +24,6 @@ title: Spusťte OCR na obrázku s GPU – C# Aspose OCR průvodce
 url: /cs/net/ocr-optimization/run-ocr-on-image-with-gpu-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku – Kompletní C# tutoriál s akcelerací GPU
 
 Už jste někdy potřebovali **spustit OCR na obrázku** soubory, ale proces vám připadal pomalý? Možná jste zkusili knihovnu jen pro CPU a latence byla nesnesitelná, zejména u vysoce rozlišených faktur nebo naskenovaných smluv.  
@@ -271,8 +267,3 @@ Klíčové poznatky:
 Jste připraveni na další krok? Zkuste výstup OCR předat do pipeline zpracování přirozeného jazyka, nebo experimentujte s podporou více jazyků. Můžete také integrovat tento úryvek do ASP.NET Core API a poskytovat OCR jako službu.
 
 Máte další otázky ohledně Aspose, nastavení GPU nebo nejlepších postupů pro OCR? Zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

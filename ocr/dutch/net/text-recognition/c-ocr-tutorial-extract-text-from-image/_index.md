@@ -23,10 +23,6 @@ title: c# ocr tutorial – tekst uit afbeelding halen
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR-handleiding – Tekst uit afbeelding extraheren
 
 Heb je je ooit afgevraagd hoe je de woorden uit een afbeelding kunt halen met C#? Je bent niet de enige. In deze **c# ocr handleiding** lopen we de exacte stappen door die je nodig hebt om **tekst uit afbeelding te extraheren** bestanden, of het nu JPEG's, PNG's of zelfs gescande PDF's zijn.  
@@ -159,8 +155,3 @@ Onthoud, het kernidee blijft hetzelfde: **afbeelding laden voor OCR**, stel de j
 
 In deze **c# ocr handleiding** hebben we alles behandeld, van het installeren van Aspose.OCR tot het extraheren van leesbare strings uit een JPEG‑bestand. Je weet nu hoe je **tekst uit afbeelding** kunt **extraheren**, **tekst uit jpg kunt herkennen**, en **afbeelding naar tekst kunt converteren** met slechts een paar regels code.  
 Probeer het voorbeeld, pas de taal aan, probeer een ander bestandstype, en je zult snel zien waarom OCR zo'n krachtig hulpmiddel is in moderne C#‑applicaties. Heb je vragen of een lastig beeld dat niet meewerkt? Laat een reactie achter—veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

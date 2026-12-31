@@ -24,10 +24,6 @@ title: Chạy OCR trên PNG trong C# – Hướng dẫn đầy đủ với Aspos
 url: /vi/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên PNG trong C# – Hướng dẫn đầy đủ với Aspose
 
 Bạn đã bao giờ cần **run OCR on PNG** nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc—các nhà phát triển thường hỏi *cách trích xuất văn bản* từ các ảnh chụp màn hình độ phân giải cao, biên lai, hoặc sơ đồ đã quét. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế, từ đầu đến cuối, cho phép bạn **run OCR on PNG** bằng thư viện Aspose.OCR, hoàn toàn bằng C# thuần.
@@ -234,8 +230,6 @@ Có—`ocrEngine.RecognizeWithDetails()` trả về một collection các đối
 
 <img src="https://example.com/ocr-output.png" alt="Kết quả ví dụ chạy OCR trên PNG hiển thị văn bản hoá đơn đã trích xuất">
 
-*Văn bản thay thế bao gồm từ khóa chính, đáp ứng yêu cầu SEO.*
-
 ## Kết luận
 
 Bây giờ bạn đã có một quy trình **run OCR on PNG** vững chắc, hoạt động ngay lập tức với Aspose.OCR. Bằng cách làm theo **OCR tutorial C#**, bạn có thể **how to extract text**, **read text PNG**, và **recognize text PNG** chỉ trong vài dòng code. Hỗ trợ GPU, tải ngôn ngữ và API đơn giản của engine khiến nó trở thành giải pháp hàng đầu cho bất kỳ nhà phát triển .NET nào cần chuyển đổi ảnh thành văn bản có thể tìm kiếm.
@@ -243,8 +237,3 @@ Bây giờ bạn đã có một quy trình **run OCR on PNG** vững chắc, ho�
 Tiếp theo? Hãy thử thay `LanguageModel.English` bằng ngôn ngữ khác, thử nghiệm `PreprocessOptions` cho các bản quét nhiễu, hoặc tích hợp kết quả vào chỉ mục tìm kiếm toàn văn bản. Các khả năng là vô hạn, và đoạn code bạn vừa viết là nền tảng tái sử dụng cho mọi dự án.
 
 Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu Aspose để biết các tùy chọn cấu hình sâu hơn. Chúc lập trình vui vẻ, và tận hưởng việc chuyển đổi những PNG cứng đầu thành văn bản có thể chỉnh sửa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

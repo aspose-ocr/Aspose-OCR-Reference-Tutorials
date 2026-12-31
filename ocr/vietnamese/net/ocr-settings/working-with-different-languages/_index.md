@@ -63,10 +63,6 @@ url: /vi/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ ocr c# – Nhận dạng hình ảnh văn bản với Aspose OCR trong .NET
 
 ## Giới thiệu
@@ -181,15 +177,8 @@ Bây giờ bạn có thể thấy chuỗi đã trích xuất trên console, ho�
 **Được kiểm tra với:** Aspose.OCR 24.12 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất văn bản hình ảnh – Cài đặt OCR](/ocr/net/ocr-settings/)
 - [Trích xuất văn bản từ hình ảnh bằng Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

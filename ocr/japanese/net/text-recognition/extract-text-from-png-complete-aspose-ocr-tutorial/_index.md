@@ -20,10 +20,6 @@ title: PNGからテキストを抽出 – 完全なAspose OCRチュートリア�
 url: /ja/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGからテキストを抽出 – 完全な Aspose OCR チュートリアル
 
 PNGファイルから **PNGからテキストを抽出** したことがありますか？しかし結果が意味不明な文字だらけだったことはありませんか？あなたは一人ではありません。実務のプロジェクト—請求書、領収書、スキャンしたフォーム—では、OCR の出力品質が自動化パイプラインの成否を左右します。  
@@ -214,8 +210,3 @@ PNG が 72 dpi でスキャンされていたり、圧縮アーティファク
 Happy coding, and may your OCR always be spot‑on!  
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

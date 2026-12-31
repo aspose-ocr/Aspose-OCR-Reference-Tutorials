@@ -61,10 +61,6 @@ title: Как включить GPU для Aspose OCR – полный учебн
 url: /ru/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить GPU для Aspose OCR – полный учебник
 
 Когда‑либо задавались вопросом **как включить GPU** при использовании Aspose OCR? Вы не одиноки — разработчики, работающие с огромными объёмами документов, часто сталкиваются с ограничениями производительности, потому что движок OCR застревает на CPU. Хорошая новость? Включить ускорение GPU довольно просто, и это может сэкономить секунды на каждой странице. В этом руководстве мы пройдёмся по **как включить GPU**, запустим **пакетную обработку OCR**, извлечём распознанный текст и даже выберем правильное GPU‑устройство. К концу вы узнаете **как использовать Aspose** для молниеносного извлечения текста OCR.
@@ -321,8 +317,3 @@ A: Движок потоково передаёт данные изображе�
 - [Как использовать OCR в C для извлечения текста из изображений с ускорением GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Руководство по извлечению текста из изображения с Aspose OCR GPU C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Полное руководство по удалению фона OCR с Aspose OCR и GPU](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

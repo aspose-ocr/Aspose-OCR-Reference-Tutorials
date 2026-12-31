@@ -44,10 +44,6 @@ title: Szöveg kinyerése titkosított PDF-ből Java-ban – Teljes útmutató
 url: /hu/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése titkosított PDF‑ből Java‑ban – Teljes útmutató
 
 Gondoltad már, hogyan **nyerheted ki a szöveget titkosított PDF‑ből** fáradság nélkül? Lehet, hogy egy jelszóval védett jelentést kaptál, és a nyers tartalmat szeretnéd indexelni, elemezni, vagy csak gyorsan átolvasni. A jó hír? Ezt megteheted Java‑ban – manuális dekódolás nélkül – az Aspose OCR kihasználásával.
@@ -232,8 +228,3 @@ Ha érdekelnek a további **PDF‑konvertálás szöveggé Java** módszerek, n�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

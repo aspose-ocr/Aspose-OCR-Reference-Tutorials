@@ -23,10 +23,6 @@ title: أساسيات OCR بايثون – تحويل TIFF إلى نص
 url: /ar/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – تحويل TIFF إلى نص مع معالجة ما بعد الذكاء الاصطناعي
 
 هل تبحث عن طريقة للقيام بـ **basic ocr python** على المستندات الممسوحة ضوئيًا؟ في هذا الدليل سنستعرض تحويل ملف TIFF إلى نص نظيف وقابل للبحث باستخدام Aspose OCR ومعالج ما بعد الذكاء الاصطناعي.  
@@ -46,7 +42,7 @@ url: /ar/python/general/basic-ocr-python-convert-tiff-to-text/
 ### المتطلبات المسبقة
 
 - Python 3.8+ مثبت على جهازك.  
-- حزمة `aspose-ocr` (`pip install aspose-ocr`).  
+- حزمة `aspose-ocr` (`pip install aspose-ocr-python-net`).  
 - اختياريًا: وحدة معالجة رسومية (GPU) بذاكرة VRAM لا تقل عن 4 GB إذا رغبت في **set GPU layers**؛ وإلا سيتحول الكود تلقائيًا إلى CPU.  
 
 ---
@@ -195,8 +191,3 @@ ocr_ai.free_resources()
 - إضافة واجهة مستخدم باستخدام Flask أو FastAPI لتمكين المستخدمين غير التقنيين من رفع الملفات والحصول على نص منقّى فورًا.  
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة وخالية من الأصفار!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

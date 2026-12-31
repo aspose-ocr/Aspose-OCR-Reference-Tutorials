@@ -22,10 +22,6 @@ title: Tutorial OCR c# – Ekstrak Teks dari Gambar JPEG
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Ekstrak Teks dari Gambar JPEG
 
 Pernah membutuhkan **c# OCR tutorial** untuk mengambil teks dari struk yang dipindai atau foto dokumen? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—pelacak pengeluaran, entri data otomatis, atau bahkan alat pencatatan cepat—Anda akan menemukan diri Anda perlu **mengekstrak teks dari JPEG** secara langsung.
@@ -40,8 +36,6 @@ Dalam panduan ini kami akan memberi Anda solusi lengkap yang siap dijalankan. An
 - Sebuah contoh gambar JPEG, misalnya `receipt.jpg`, ditempatkan di folder yang dapat Anda referensikan.
 
 Itu saja. Jika Anda sudah memiliki Visual Studio, buka proyek konsol baru dan Anda siap menyalin‑tempel.
-
-![contoh tutorial c# OCR yang menampilkan gambar struk yang diproses](https://example.com/placeholder.jpg "contoh tutorial c# OCR")
 
 *(Teks alternatif: c# OCR tutorial – tangkapan layar mesin OCR memproses gambar struk)*
 
@@ -163,8 +157,3 @@ Anda kini memiliki **c# OCR tutorial** yang memandu Anda melalui setiap fase men
 - **Beralih ke penyedia OCR lain** – kebanyakan SDK komersial menyediakan kelas serupa (`Engine`, `Config`, `Result`), sehingga pola yang Anda pelajari dapat dengan mudah dipindahkan.
 
 Cobalah, ubah pengaturan, dan Anda akan melihat betapa cepatnya OCR dapat menjadi bagian andal dari kotak peralatan C# Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

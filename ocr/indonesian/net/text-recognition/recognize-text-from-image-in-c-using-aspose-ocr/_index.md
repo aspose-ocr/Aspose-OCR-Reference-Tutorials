@@ -24,10 +24,6 @@ title: Mengenali teks dari gambar di C# menggunakan Aspose OCR
 url: /id/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dalam C# menggunakan Aspose OCR
 
 Pernah membutuhkan untuk **mengenali teks dari gambar** tetapi tidak yakin perpustakaan mana yang dapat menangani font khusus? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika PNG berisi jenis huruf proprietari yang terlewat oleh mesin OCR default.  
@@ -211,8 +207,6 @@ Anda harus melihat teks yang dikenali dicetak ke konsol, mengonfirmasi bahwa **m
 
 ## Bonus: Bantuan Visual
 
-![Diagram yang menunjukkan alur dari PNG → Model ONNX Kustom → Mesin Aspose OCR → Output Konsol](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Teks alternatif:* *diagram alur mengenali teks dari gambar yang menggambarkan bagaimana PNG diproses melalui model ONNX kustom menggunakan Aspose OCR.*
 
 ## Kesimpulan
@@ -222,8 +216,3 @@ Anda kini memiliki resep yang solid dan siap produksi untuk **mengenali teks dar
 Apa selanjutnya? Cobalah mengganti model ONNX dengan bahasa lain, bereksperimen dengan TIFF multi‑halaman, atau mengintegrasikan panggilan OCR ke dalam API web sehingga Anda dapat memproses unggahan secara langsung. Pola yang sama—membuat engine, mengatur `CustomModelPath`, memanggil `RecognizeImage`—berlaku untuk semua skenario tersebut.
 
 Ada pertanyaan tentang konversi model, penyetelan kinerja, atau lisensi? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

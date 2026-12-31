@@ -50,10 +50,6 @@ url: /de/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF in Text konvertieren mit Aspose.OCR für Java
 
 ## Einführung
@@ -196,19 +192,12 @@ A: Ja, laden Sie eine Testversion von [hier](https://releases.aspose.com/) herun
 
 ---
 
-**Last Updated:** 2026-07-18  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-18  
+**Getestet mit:** Aspose.OCR for Java 24.12  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Text aus Bildern extrahieren – OCR-Grundlagen mit Aspose.OCR für Java](/ocr/java/ocr-basics/)
 - [Wie man Aspose OCR Lizenz setzt und in Java verifiziert](/ocr/java/ocr-basics/set-license/)
 - [Text aus Bild Java mit Aspose.OCR Detect Areas Modus extrahieren](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

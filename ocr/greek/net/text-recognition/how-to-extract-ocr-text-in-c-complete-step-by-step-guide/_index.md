@@ -23,10 +23,6 @@ title: Πώς να εξάγετε κείμενο OCR σε C# – Πλήρης ο
 url: /el/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Κείμενο OCR σε C# – Ολοκληρωμένος Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε OCR** από μια σαρωμένη φόρμα χωρίς να ξοδεύετε ώρες γράφοντας προσαρμοσμένους αναλυτές; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—όπως επεξεργασία τιμολογίων, σάρωση διαβατηρίων ή ψηφιοποίηση παλιών αρχείων—χρειάζεστε έναν αξιόπιστο τρόπο για να αποσύρετε κείμενο από ένα αρχείο εικόνας. Τα καλά νέα; Με το Aspose.OCR μπορείτε να το κάνετε με λίγες μόνο γραμμές C#.
@@ -250,10 +246,3 @@ Console.WriteLine(recognitionResult.Text);
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να τροφοδοτήσετε μια παρτίδα σαρωμένων τιμολογίων στην ίδια ροή, πειραματιστείτε με διαφορετικά πακέτα γλωσσών, ή ενσωματώστε το JSON σε μια αναζητήσιμη βάση δεδομένων. Ο ουρανός είναι το όριο, και ο κώδικας που μόλις γράψατε είναι η πλατφόρμα εκτόξευσης.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον με συναδέλφους, δώστε αστέρι στο αποθετήριο, ή αφήστε ένα σχόλιο με τις δικές σας ιστορίες επιτυχίας OCR. Καλό κώδικα!
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

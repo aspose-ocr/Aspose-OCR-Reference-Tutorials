@@ -65,10 +65,6 @@ title: Aspose OCR AI ile Yazım Denetimi İşlemcisi Oluşturma – Tam Kılavuz
 url: /tr/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI ile Yazım Denetimi İşlemcisi Oluştur – Tam Kılavuz
 
 OCR hattınız için **spell check processor oluştur** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok belge‑otomasyon projesinde ham OCR çıktısı yazım hatalarıyla doludur ve bunları manuel olarak düzeltmek otomasyonun amacını boşa çıkarır.
@@ -300,8 +296,6 @@ This is an example
 
 Modelin indirilmesi gerekiyorsa, aşağıdaki gibi kısa bir log satırı görürsünüz:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -309,8 +303,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR ile .NET için Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

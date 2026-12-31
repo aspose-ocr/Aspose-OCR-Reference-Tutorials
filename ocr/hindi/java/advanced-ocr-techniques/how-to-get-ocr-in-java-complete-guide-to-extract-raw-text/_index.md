@@ -44,10 +44,6 @@ title: जावा में OCR कैसे प्राप्त करे�
 url: /hi/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR कैसे प्राप्त करें – कच्चा टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते हैं कि **how to get OCR** परिणाम लाइब्रेरी की स्वतः सफाई के बिना कैसे प्राप्त करें? शायद आप एक हस्तलिखित नोट के साथ काम कर रहे हैं और आपको इंजन द्वारा देखे गए सटीक अक्षर चाहिए, न कि एक “सुंदर‑प्रिंटेड” संस्करण। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से दिखाएंगे कि **how to get OCR** आउटपुट कैसे प्राप्त करें, **extract raw text** कैसे करें, और हस्तलिखित टेक्स्ट को पहचानते समय **turn off spell correction** क्यों करना चाहिए। अंत तक आप **how to load image** फ़ाइलों को Aspose OCR इंजन में बिना किसी समस्या के लोड करना भी जान जाएंगे।
@@ -282,8 +278,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectDemo
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Aspose AI के साथ Python में एक कस्टम OCR �
 url: /hi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Aspose AI के साथ एक कस्टम OCR पोस्ट‑प्रोसेसर बनाएं
 
 यदि आपको Python में **कस्टम OCR पोस्ट‑प्रोसेसर** लॉजिक बनाना है, तो यह गाइड आपको Aspose OCR AI के साथ इसे बिल्कुल कैसे करना है दिखाता है। आप देखेंगे कि स्वचालित मॉडल डाउनलोड कैसे सक्षम करें, पोस्ट‑प्रोसेसर फ़ंक्शन को परिभाषित करें, उसे रजिस्टर करें, और उन्नत OCR वर्कफ़्लो चलाएँ।
@@ -54,7 +50,7 @@ url: /hi/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose
 कोड लिखने से पहले, PyPI से आधिकारिक Aspose OCR AI पैकेज स्थापित करें:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 यह पैकेज `AsposeAI` क्लास को शामिल करता है, जो मॉडल प्रबंधन को संभालता है और कस्टम पोस्ट‑प्रोसेसिंग के लिए एक हुक प्रदान करता है।
@@ -203,16 +199,8 @@ print(enhanced)   # Output: SMAPLE TXT
 
 *हैप्पी कोडिंग! यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो इसे टीम के साथ शेयर करें या GitHub पर Aspose OCR रिपॉजिटरी को स्टार दें।*
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

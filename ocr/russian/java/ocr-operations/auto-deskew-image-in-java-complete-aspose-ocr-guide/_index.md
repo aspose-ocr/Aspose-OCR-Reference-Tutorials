@@ -32,10 +32,6 @@ title: Автоматическое исправление наклона изо
 url: /ru/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическое выравнивание изображения в Java – Полное руководство по Aspose OCR
 
 Задумывались ли вы когда‑нибудь, как **auto deskew image** файлы перед запуском OCR? Возможно, вы сфотографировали чек на наклонённом столе, или отсканированная форма пришла с лёгким наклоном, и извлечение текста получалось искажённым. Это распространённая проблема, особенно когда нужны надёжные результаты **extract text OCR** для последующей обработки.
@@ -224,8 +220,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как вычислить угол наклона java с использованием Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Распознавание текста на изображении с Aspose OCR – Полный Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Извлечение текста из изображения Java с Aspose.OCR в режиме Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

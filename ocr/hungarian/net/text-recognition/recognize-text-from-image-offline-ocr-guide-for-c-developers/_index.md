@@ -22,10 +22,6 @@ title: Szöveg felismerése képről – Offline OCR útmutató C# fejlesztőkne
 url: /hu/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes offline OCR útmutató
 
 Valaha is szükséged volt **szöveg felismerése képről**, de az alkalmazásod nem támaszkodhat internetkapcsolatra? Lehet, hogy egy terepi szolgáltatási eszközt építesz, amely strapabíró táblagépeken fut, vagy egy biztonságos környezetben, ahol az adatokat soha nem szabad elhagyniuk a készülékről. Ilyen helyzetekben egy offline OCR motor a megoldás.
@@ -188,8 +184,3 @@ Most már tudod, hogyan **szöveg felismerése képről** egy offline C# környe
 Készen állsz a következő kihívásra? Próbáld ki a lengyel nyelv helyett az angolt, adj hozzá egy egyszerű előfeldolgozási lépést a `System.Drawing`‑del, vagy integráld a kimenetet egy kereshető PDF‑be. A lehetőségek határtalanok, és már megvannak a legfontosabb építőelemek a sikerhez.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

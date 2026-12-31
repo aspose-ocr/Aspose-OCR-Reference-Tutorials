@@ -61,10 +61,6 @@ title: Jak włączyć GPU dla Aspose OCR – kompletny samouczek
 url: /pl/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak włączyć GPU dla Aspose OCR – kompletny poradnik
 
 Zastanawiałeś się kiedyś **jak włączyć GPU** podczas korzystania z Aspose OCR? Nie jesteś jedyny — programiści pracujący z ogromnymi wolumenami dokumentów często napotykają ograniczenia wydajności, ponieważ silnik OCR jest zablokowany na CPU. Dobra wiadomość? Włączenie przyspieszenia GPU jest dość proste i może odjąć kilka sekund od przetwarzania każdej strony. W tym przewodniku przeprowadzimy Cię przez **jak włączyć GPU**, uruchomimy **przetwarzanie OCR wsadowe**, wyodrębnimy rozpoznany tekst i nawet wybierzemy odpowiednie urządzenie GPU. Po zakończeniu będziesz wiedział **jak używać Aspose** do błyskawicznego wyodrębniania tekstu OCR.
@@ -319,8 +315,3 @@ O: Silnik strumieniuje dane obrazu, więc możesz przetwarzać obrazy do 10 00
 - [Jak używać OCR w C# – wyodrębniać tekst z obrazów przyspieszony GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Wyodrębnić tekst z obrazu przy użyciu Aspose OCR GPU – przewodnik C#](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Usuwanie tła OCR przy użyciu Aspose OCR – kompletny przewodnik GPU](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

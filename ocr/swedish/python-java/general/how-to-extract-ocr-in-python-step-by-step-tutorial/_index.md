@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hur man extraherar OCR från bilder med Python – ett Python‑OCR‑exempel
   som visar hur man laddar en bild för OCR och extraherar text från ett kvitto.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: hur man extraherar OCR i Python – steg‑för‑steg‑handledning
 url: /sv/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hur man extraherar ocr i Python – Komplett guide
 
@@ -201,8 +197,3 @@ Varje av dessa ämnen integrerar naturligt våra sekundära nyckelord: *python o
 Vi har precis gått igenom ett komplett **python ocr example** som visar **how to extract ocr** text från en kvittobild, filtrerar bort lågkonfidens‑symboler och levererar rena resultat. Stegen är enkla, koden är självständig, och metoden är tillräckligt flexibel för att anpassas till större projekt.
 
 Prova det med dina egna kvitton, justera konfidensgränsen och skala sedan upp till batch‑behandling. Om du stöter på egenheter—som en svag logotyp eller ett ovanligt typsnitt—kom ihåg tipsen för edge‑cases ovan. Lycka till med kodningen, och må dina OCR‑pipelines alltid vara korrekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

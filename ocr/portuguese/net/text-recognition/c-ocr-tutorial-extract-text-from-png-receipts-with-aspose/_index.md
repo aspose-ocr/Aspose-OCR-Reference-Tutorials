@@ -48,10 +48,6 @@ title: 'c# tutorial de OCR: extrair texto de recibos PNG com Aspose'
 url: /pt/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# OCR – Extrair Texto de Recibos PNG com Aspose
 
 Já precisou de um **c# OCR tutorial** que realmente faça o trabalho sem ficar pesquisando infinitamente? Você está no lugar certo. Neste guia vamos **carregar arquivo de imagem c#**, **reconhecer texto png**, e **ler OCR de recibo** results, tudo enquanto mostramos como **executar OCR em imagem** com Aspose OCR.
@@ -213,8 +209,3 @@ Happy coding, and may your receipts always be readable!
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Como usar OCR - Reconhecer Imagem sem Detecção de Área de Texto](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

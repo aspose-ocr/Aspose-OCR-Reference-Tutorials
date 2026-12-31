@@ -48,12 +48,6 @@ url: /cs/net/ocr-configuration/ocr-operation-with-language-selection/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR
 
 ## Úvod
@@ -193,10 +187,3 @@ Gratulujeme! Naučili jste se **jak extrahovat text z obrázku v C#** s výběre
 - [rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/net/ocr-settings/working-with-different-languages/)
 - [Extrahovat text z obrázků – nastavení OCR s Aspose.OCR](/ocr/net/ocr-settings/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

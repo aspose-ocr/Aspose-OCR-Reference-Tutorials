@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR tutorial – szöveg kinyerése képekből pontosan
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR oktató – szöveg pontos kinyerése képekből
 
 Ha gyorsan és pontosan szeretne szöveget kinyerni képekből vagy beolvasott dokumentumokból, a **Aspose OCR oktató** az útmutatója. Ebben az útmutatóban láthatja, hogyan teszi lehetővé az Aspose.OCR a .NET és Java fejlesztők számára, hogy a képeket kereshető, szerkeszthető szöveggé alakítsák – legyen szó dokumentumkezelő rendszer, adatbevitel‑automatizálási eszköz vagy mobil szkennelő alkalmazás fejlesztéséről. Felfedezi, miért emelkedik ki a könyvtár, megvizsgálja a leghasznosabb erőforrásokat, és gyakorlati tippeket kap a legjobb eredmények azonnali eléréséhez.
@@ -116,27 +112,25 @@ Az Aspose.OCR **30+ nyelvet** támogat, beleértve a bonyolult írásrendszereke
 - Aspose.OCR próba vagy licencelt csomag, amelyet az Aspose weboldaláról töltött le.
 
 ## Aspose.OCR .NET tutorialok
-{{% alert color="primary" %}}
-Fedezze fel az OCR képfelismerés teljes potenciálját az Aspose.OCR .NET-hez. A pontos dőlésszög számítástól a szövegfelismerésig és optimalizálásig, átfogó tutorialjaink lépésről‑lépésre nyújtanak útmutatást. Emelje projektjei pontosságát és hatékonyságát könnyedén, biztosítva a csúcstechnológiás OCR képességek zökkenőmentes integrációját. Merüljön el az Aspose.OCR .NET világában, és forradalmasítsa a szövegkinyerési folyamatot.
-{{% /alert %}}
+> [!NOTE]
+> Fedezze fel az OCR képfelismerés teljes potenciálját az Aspose.OCR .NET-hez. A pontos dőlésszög számítástól a szövegfelismerésig és optimalizálásig, átfogó tutorialjaink lépésről‑lépésre nyújtanak útmutatást. Emelje projektjei pontosságát és hatékonyságát könnyedén, biztosítva a csúcstechnológiás OCR képességek zökkenőmentes integrációját. Merüljön el az Aspose.OCR .NET világában, és forradalmasítsa a szövegkinyerési folyamatot.
 
 Az alábbiakban néhány hasznos erőforrás linkje található:
-- [Dőlésszög számítás]({{< relref "net/skew-angle-calculation" >}})
-- [Kép és rajz felismerés]({{< relref "net/image-and-drawing-recognition" >}})
-- [Szövegfelismerés]({{< relref "net/text-recognition" >}})
-- [OCR konfiguráció]({{< relref "net/ocr-configuration" >}})
-- [OCR optimalizálás]({{< relref "net/ocr-optimization" >}})
-- [OCR beállítások]({{< relref "net/ocr-settings" >}})
+- [Dőlésszög számítás](net/skew-angle-calculation/)
+- [Kép és rajz felismerés](net/image-and-drawing-recognition/)
+- [Szövegfelismerés](net/text-recognition/)
+- [OCR konfiguráció](net/ocr-configuration/)
+- [OCR optimalizálás](net/ocr-optimization/)
+- [OCR beállítások](net/ocr-settings/)
 
 ## Aspose.OCR Java tutorialok
-{{% alert color="primary" %}}
-Szabadítsa fel a szövegkinyerés erejét Java alkalmazásokban az Aspose.OCR-rel! Java tutorial oldalunk könnyed belépést biztosít az OCR képességek elsajátításához. Merüljön el átfogó útmutatókban, amelyek a szövegfelismerést, konfigurációt és optimalizálást fedik le. Emelje Java projektjeit az Aspose.OCR pontosságának és hatékonyságának feloldásával, biztosítva a zökkenőmentes integrációt és pontos eredményeket. Fedezze fel a tutorialokat még ma, és adjon erőt Java alkalmazásainak a csúcstechnológiás OCR technológiával.
-{{% /alert %}}
+> [!NOTE]
+> Szabadítsa fel a szövegkinyerés erejét Java alkalmazásokban az Aspose.OCR-rel! Java tutorial oldalunk könnyed belépést biztosít az OCR képességek elsajátításához. Merüljön el átfogó útmutatókban, amelyek a szövegfelismerést, konfigurációt és optimalizálást fedik le. Emelje Java projektjeit az Aspose.OCR pontosságának és hatékonyságának feloldásával, biztosítva a zökkenőmentes integrációt és pontos eredményeket. Fedezze fel a tutorialokat még ma, és adjon erőt Java alkalmazásainak a csúcstechnológiás OCR technológiával.
 
 Az alábbiakban néhány hasznos erőforrás linkje található:
-- [OCR alapok]({{< relref "java/ocr-basics" >}})
-- [OCR műveletek]({{< relref "java/ocr-operations" >}})
-- [Haladó OCR technikák]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR alapok](java/ocr-basics/)
+- [OCR műveletek](java/ocr-operations/)
+- [Haladó OCR technikák](java/advanced-ocr-techniques/)
 
 ## Gyakori problémák és megoldások
 | Probléma | Tipikus ok | Gyors megoldás |
@@ -169,13 +163,6 @@ V: Igen. A könyvtár platform‑független, és Docker konténerekben is fut, a
 **K: Hogyan dolgozhatok fel többoldalas PDF‑eket az Aspose.OCR-rel?**  
 V: Konvertálja minden PDF oldalt képpé (pl. az Aspose.PDF használatával), majd sorosan adja át a képeket az OCR motorba.
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.OCR latest release (as of 2026)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-12-23  
+**Tesztelve:** Aspose.OCR latest release (as of 2026)  
+**Szerző:** Aspose

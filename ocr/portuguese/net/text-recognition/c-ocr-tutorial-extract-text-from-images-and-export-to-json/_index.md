@@ -22,10 +22,6 @@ title: Tutorial de OCR em C# – Extrair texto de imagens e exportar para JSON
 url: /pt/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# OCR – Extrair Texto de Imagens e Exportar para JSON
 
 Já se perguntou como extrair texto de uma nota fiscal escaneada sem passar horas escrevendo analisadores personalizados? Você não está sozinho. Neste **tutorial c# OCR** vamos mostrar exatamente como carregar uma imagem para OCR, executar o motor de reconhecimento e então **escrever JSON em arquivo** para que você possa alimentar os dados em sistemas downstream.
@@ -212,8 +208,3 @@ Cada uma dessas extensões se baseia nos conceitos centrais que abordamos: carre
 Neste **tutorial c# OCR** percorremos cada passo necessário para **carregar imagem para OCR**, **extrair texto**, transformar o resultado em uma carga **OCR image to JSON** e, finalmente, **gravar JSON em arquivo**. O código completo está pronto para ser inserido em qualquer projeto .NET, e as explicações fornecem o contexto necessário para adaptar a solução a cenários reais.
 
 Experimente com seu próprio conjunto de recibos ou notas fiscais — ajuste o pré‑processamento de imagem, experimente diferentes idiomas e observe o JSON crescer. Se encontrar algum obstáculo, consulte a tabela de armadilhas ou deixe um comentário abaixo. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

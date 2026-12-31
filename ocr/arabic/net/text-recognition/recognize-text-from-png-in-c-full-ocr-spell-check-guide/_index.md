@@ -21,10 +21,6 @@ title: التعرف على النص من PNG في C# – دليل شامل لل�
 url: /ar/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG – دليل كامل لـ C# OCR وتدقيق الإملاء
 
 هل احتجت يومًا إلى **التعرف على النص من PNG** لكنك لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يبدأون باستخراج البيانات من الصور. الخبر السار؟ مع Aspose OCR يمكنك تحميل ملف صورة في C#، استخراج النص، وحتى تشغيل مدقق إملائي مدمج — كل ذلك في بضع أسطر.
@@ -230,8 +226,3 @@ class SpellCheckDemo
 لقد استعرضنا مثالًا كاملاً من البداية إلى النهاية يوضح كيفية **التعرف على النص من PNG** في C#، **تحميل ملف صورة C#** بشكل صحيح، ثم **استخراج النص من صورة C#** مع التقاط الأخطاء الإملائية. الشيفرة مستقلة، والتوضيحات تغطي كلًا من “كيف” و “لماذا”، والآن لديك أساس قوي لأي ميزة تعتمد على OCR قد تحتاجها.
 
 جرّبه، عدّل خيارات ما قبل المعالجة، وشاهد مدى نظافة النص المستخرج. إذا واجهت أي مشاكل، اترك تعليقًا أدناه — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

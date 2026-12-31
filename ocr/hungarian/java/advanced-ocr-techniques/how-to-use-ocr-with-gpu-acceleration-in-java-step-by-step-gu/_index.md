@@ -52,10 +52,6 @@ title: Hogyan ismerjünk fel szöveges képet OCR-rel és GPU-val Java-ban
 url: /hu/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel szöveges képet OCR-rel és GPU-val Java-ban
 
 Gondoltad már valaha, **hogyan használjuk az OCR-t**, hogy egy képből szöveget nyerjünk ki anélkül, hogy millió sor kódot írnánk? Nem vagy egyedül. Sok projektben—számla beolvasás, nyugta feldolgozás vagy egyszerűen régi dokumentumok digitalizálása—fejlesztőknek megbízható módra van szükségük a **szöveges kép** fájlok felismeréséhez, különösen a PNG-k esetében, amelyek gyakran tiszta, nagy felbontású grafikát tartalmaznak.  
@@ -172,8 +168,6 @@ Miután elsajátítottad a **szöveges kép** felismerését és a **szöveg kin
 
 Van még kérdésed az OCR‑ről, a GPU gyorsításról vagy az Aspose funkciókról? Nyugodtan hagyj megjegyzést, vagy böngészd a hivatalos Aspose OCR dokumentációt a mélyebb testreszabási lehetőségekért. Boldog kódolást! 🚀
 
-![hogyan használjunk OCR diagramot](https://example.com/images/ocr-gpu-diagram.png "hogyan használjunk OCR diagramot")
-
 ---
 
 **Legutóbb frissítve:** 2026-09-18  
@@ -253,11 +247,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas mód használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Kép előfeldolgozása OCR‑hez Java‑ban a pontosság növelése és szöveg kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

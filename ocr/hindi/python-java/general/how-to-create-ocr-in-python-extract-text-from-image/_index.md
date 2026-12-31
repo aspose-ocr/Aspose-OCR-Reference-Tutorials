@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR को जल्दी और भरोसेमंद तरीके से कैसे बनाएं। छवि से टेक्स्ट निकालना,
   OCR के लिए छवि लोड करना, और कस्टम शब्दकोश के साथ PNG पर OCR चलाना सीखें।
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Python में OCR कैसे बनाएं – छवि से टेक्स्ट निकालें
 url: /hi/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR कैसे बनाएं – चरण‑दर‑चरण गाइड
 
@@ -236,8 +232,3 @@ python run_ocr.py
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें—हम मदद करेंगे। और अपनी सफलता की कहानियाँ शेयर करना न भूलें; समुदाय वास्तविक‑दुनिया के उदाहरणों से सबसे अधिक सीखता है।  
 
 **क्या आप अपने काग़ज़ात को ऑटोमेट करना चाहते हैं?** कोड को पकड़ें, उसे अनुकूलित करें, और आज ही पिक्सल को सर्चेबल टेक्स्ट में बदलना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

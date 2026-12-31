@@ -25,10 +25,6 @@ title: Hogyan javítható az OCR az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR-t az Aspose OCR-rel – Teljes C# útmutató
 
 Valaha is elgondolkodtál **hogyan javítsuk az OCR-t**, amikor a motor folyamatosan félreérti az orvosi zsargont vagy a termékkódokat? Nem vagy egyedül. Sok valós projektben a kész modell nem ismeri fel a domain‑specifikus szavakat, ami frusztráló csökkenéshez vezet az **OCR pontosságának javítása** terén.  
@@ -43,8 +39,6 @@ Ebben az útmutatóban egy gyakorlati példán keresztül végigvezetünk, amely
 - Aspose.OCR for .NET NuGet csomag (`Install-Package Aspose.OCR`)
 - Egy minta kép (pl. `medical_form.png`), amely domain‑specifikus terminológiát tartalmaz
 - Visual Studio, VS Code, vagy bármely kedvelt szerkesztő
-
-![hogyan javítsuk az OCR példát](https://example.com/placeholder.png "hogyan javítsuk az OCR példát – egyedi szótár akcióban")
 
 *Kép alternatív szöveg: “hogyan javítsuk az OCR példát, amely az egyedi szótár használatát mutatja az Aspose OCR-ben.”*
 
@@ -250,8 +244,3 @@ Egy megfelelően előkészített képen való futtatás tiszta, szótár‑tudat
 Most már konkrét választ kapsz arra, **hogyan javítsuk az OCR-t** az Aspose OCR egyedi szótár funkciójával. Azáltal, hogy a motorba betáplálod a hiányzó szókincset, **javítod az OCR pontosságát** anélkül, hogy kicserélnéd a motort vagy felhőszolgáltatásokért fizetnél.
 
 Próbáld ki a saját adathalmazodon – cseréld le az orvosi kifejezéseket jogi zsargonra, termék SKU‑kra vagy bármilyen speciális szókincsre, amire szükséged van. Ugyanez a minta alkalmazható, és azonnali
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

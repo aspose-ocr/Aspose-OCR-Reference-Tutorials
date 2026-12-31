@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak przeprowadzić OCR na zeskanowanym formularzu, nauczyć się wstępnie
   przetwarzać obraz, aby zredukować szumy, i szybko wyodrębnić tekst z obrazu.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -21,10 +21,6 @@ tags:
 title: Jak uruchomić OCR i przetwarzać obrazy – wyodrębnić tekst ze skanowanych formularzy
 url: /pl/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak uruchomić OCR – Kompletny przewodnik po wyodrębnianiu tekstu z obrazów
 
@@ -174,8 +170,3 @@ Te rozszerzenia pozwalają skalować rozwiązanie od pojedynczego formularza do 
 Omówiliśmy **jak uruchomić OCR** od początku do końca, pokazaliśmy **jak wstępnie przetworzyć obraz**, aby **zredukować szumy**, oraz zademonstrowaliśmy **jak wyodrębnić tekst z obrazu** przy użyciu czystego, powtarzalnego skryptu. Najważniejsze wnioski? Kilka prostych filtrów — binaryzacja i median blur — może przekształcić zaszumiony skan w wiarygodne źródło danych, oszczędzając godziny ręcznego czyszczenia.  
 
 Wypróbuj skrypt na własnych dokumentach, dostosuj progi i obserwuj, jak rośnie dokładność. Gdy będziesz gotowy, zbadaj przetwarzanie wsadowe lub zintegrować wynik z bazą danych, aby uzyskać przeszukiwalne archiwa. Szczęśliwego kodowania i niech Twój OCR zawsze będzie precyzyjny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

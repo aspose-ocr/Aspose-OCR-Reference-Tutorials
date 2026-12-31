@@ -49,10 +49,6 @@ title: Πώς να χρησιμοποιήσετε OCR στην Python – Εξα
 url: /el/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε OCR σε Python – Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** σε ένα έργο Python; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν σαρωτή αποδείξεων, έναν αρχειοθέτη εγγράφων, ή απλώς είστε περίεργοι για το πώς να μετατρέψετε ένα στιγμιότυπο οθόνης σε επεξεργάσιμο κείμενο, η δυνατότητα **εξαγωγής κειμένου από εικόνα** είναι ένας καθοριστικός παράγοντας.
@@ -68,14 +64,12 @@ url: /el/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 - Το πακέτο Aspose OCR εγκατεστημένο μέσω `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Ένα αρχείο εικόνας που θέλετε να επεξεργαστείτε — ας χρησιμοποιήσουμε το `sample-multi-lang.png` ως παράδειγμα.
 
 Η προετοιμασία αυτών των προαπαιτήσεων θα διατηρήσει τη ροή ομαλή και θα αποφύγετε εκπλήξεις τύπου “module not found” αργότερα.
-
-![Διαδικασία χρήσης OCR σε Python](https://example.com/ocr-workflow.png "Πώς να χρησιμοποιήσετε OCR σε Python – εικονογραφική επεξήγηση βήμα‑βήμα")
 
 *Κείμενο εναλλακτικής εικόνας: Διάγραμμα που δείχνει πώς να χρησιμοποιήσετε OCR σε Python για την εξαγωγή κειμένου από μια εικόνα.*
 
@@ -264,11 +258,5 @@ print("Recognized text:\n", ocr_result.text)
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

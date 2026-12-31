@@ -22,10 +22,6 @@ title: Convert Image to ePub in C# – Complete Guide to Generate ePub File
 url: /net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to ePub in C# – Complete Guide to Generate ePub File
 
 Ever needed to **convert image to ePub** but weren’t sure where to start? You’re not alone; many developers hit that wall when they have scanned book pages (often TIF files) and want a tidy ePub for e‑readers.  
@@ -42,8 +38,6 @@ In this tutorial we’ll walk through a practical, end‑to‑end solution that 
 No external tools, no manual copy‑pasting, just a few lines of C#.
 
 > **Pro tip:** Keep your images under 5 MB each; Aspose OCR handles larger files, but memory usage spikes quickly.
-
-![Workflow diagram for convert image to ePub using Aspose OCR](https://example.com/workflow.png "Workflow for convert image to ePub using Aspose OCR")
 
 *Alt text: Workflow for convert image to ePub using Aspose OCR*
 
@@ -206,8 +200,3 @@ You now have a solid, production‑ready recipe to **convert image to ePub** usi
 Next, you might want to explore **adding cover images**, **styling the ePub with CSS**, or **batch‑processing an entire scanned book**. All of those extensions build on the same core steps we just covered.
 
 Got questions about a particular edge case? Drop a comment, and happy e‑publishing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

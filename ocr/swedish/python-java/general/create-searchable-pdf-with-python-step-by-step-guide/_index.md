@@ -50,10 +50,6 @@ title: Skapa sökbar PDF med Python – Steg‑för‑steg‑guide
 url: /sv/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF med Python – Steg‑för‑steg guide
 
 Har du någonsin undrat hur man **skapar sökbar PDF** från en skannad sida utan att jonglera med dussintals verktyg? Du är inte ensam. I många kontorsarbetsflöden hamnar en skannad TIFF eller JPEG på en gemensam enhet, och nästa person måste kopiera‑klistra text manuellt—smärtsamt, felbenäget och tidskrävande.  
@@ -63,14 +59,14 @@ I den här handledningen går vi igenom en ren, programmerbar lösning som låte
 ## Vad du behöver
 
 - Python 3.9+ (någon nyare version fungerar)
-- `aspose-ocr` and `aspose-pdf` packages (installerade via `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` and `aspose-pdf` packages (installerade via `pip install aspose-ocr-python-java aspose-pdf`)
 - En skannad bildfil (`.tif`, `.png`, `.jpg`, eller till och med en PDF‑sida som bara är en bild)
 - En måttlig mängd RAM (OCR‑motorn är lättviktig; även en laptop klarar det)
 
 > **Proffstips:** Om du använder Windows är det enklaste sättet att få paketen att köra kommandot i ett förhöjt PowerShell‑fönster.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Nu när förutsättningarna är avklarade, låt oss dyka ner i koden.
@@ -228,14 +224,8 @@ Har du fler frågor om **how to run OCR** i andra språk eller ramverk? Lämna e
 
 ![Diagram som visar flödet från skannad bild → OCR‑motor → sökbar PDF (create searchable pdf)](searchable-pdf-flow.png "Diagram för skapa sökbar pdf flöde")
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 date: 2026-02-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Coordinates: Extract Paragraph Rectangles
 
 ## Introduction
@@ -135,10 +131,3 @@ In this tutorial we’ve shown **how to convert image to coordinates** and extra
 **Last Updated:** 2026-02-22  
 **Tested With:** Aspose.OCR 24.11 for .NET  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

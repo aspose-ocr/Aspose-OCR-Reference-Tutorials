@@ -45,10 +45,6 @@ title: Créer un PDF consultable avec OCR – Guide complet
 url: /fr/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable avec OCR – Guide complet
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'un lot d'images numérisées mais vous n'étiez pas sûr des paramètres à ajuster ? Vous n'êtes pas le seul—la plupart des développeurs rencontrent le même problème lorsque le résultat devient un énorme bloc illisible.  
@@ -63,8 +59,6 @@ Dans ce tutoriel, nous parcourrons un exemple propre, de bout en bout, qui vous 
 * Conseils pour gérer les cas limites comme les numérisations multi‑pages ou les sources à basse résolution.  
 
 **Pré-requis** – Java 8+ installé, un SDK OCR compatible (le code utilise l'API ABBYY FineReader Engine, mais les concepts s'appliquent à toute bibliothèque offrant `setOutputFormat` et `setPdfCompression`). Un IDE tel qu'IntelliJ IDEA ou Eclipse facilitera la tâche, mais un simple éditeur de texte suffit également.
-
-![Créer un flux de travail PDF consultable](image-placeholder.png "Diagramme montrant le processus de création d'un PDF consultable à partir d'images numérisées jusqu'au PDF final")
 
 ## Étape 1 : Configurer le moteur OCR pour **Create Searchable PDF**
 
@@ -214,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Reconnaître le texte PDF – Opérations OCR avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/)
 - [Reconnaissance OCR de documents PDF dans Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convertir des images en PDF C# – Enregistrer le résultat OCR multipage](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

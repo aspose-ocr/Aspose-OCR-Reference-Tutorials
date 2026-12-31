@@ -23,10 +23,6 @@ title: C# में इमेज OCR को प्रीप्रोसेस �
 url: /hi/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज OCR का प्रीप्रोसेसिंग – सटीकता बढ़ाने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **preprocess image OCR** कैसे करें ताकि टेक्स्ट एक्सट्रैक्शन बिल्कुल सटीक हो? आप अकेले नहीं हैं। एक शोरयुक्त, तिरछी फोटो एक परिपूर्ण OCR इंजन को अनुमान लगाने का खेल बना सकती है, और जब आपको तेज़ी से भरोसेमंद डेटा चाहिए तो यह निराशाजनक होता है। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान पर चलेंगे जो न केवल *loads image C#* करता है बल्कि **improve OCR accuracy** के लिए स्मार्ट फ़िल्टर लागू करके **run OCR on image** फ़ाइलों को चलाने से पहले करता है।
@@ -182,8 +178,3 @@ Aspose.OCR विभिन्न फ़िल्टरों के साथ �
 कोडिंग का आनंद लें, और आपका OCR हमेशा क्रिस्टल की तरह स्पष्ट रहे!
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

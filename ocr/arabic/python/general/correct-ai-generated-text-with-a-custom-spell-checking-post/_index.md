@@ -50,10 +50,6 @@ title: تصحيح النص المُولد بواسطة الذكاء الاصطن
 url: /ar/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصحيح النص المُولد بواسطة الذكاء الاصطناعي باستخدام معالج ما بعد التدقيق الإملائي المخصص
 
 إذا كنت بحاجة إلى **تصحيح النص المُولد بواسطة الذكاء الاصطناعي**، يوضح لك هذا الدليل طريقة مختصرة للقيام بذلك في بايثون. من خلال **تطبيق تدقيق إملائي للنص** كمعالج ما بعد‑الإنتاج، يمكنك تنظيف أي أخطاء إملائية أو لغوية قد ينتجها نموذج اللغة تلقائيًا.
@@ -225,11 +221,4 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

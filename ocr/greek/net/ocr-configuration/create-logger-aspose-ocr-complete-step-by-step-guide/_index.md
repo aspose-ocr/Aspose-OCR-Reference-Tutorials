@@ -48,10 +48,6 @@ title: Δημιουργία Logger Aspose OCR – Πλήρης Οδηγός Βή
 url: /el/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Logger Aspose OCR – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **create logger Aspose OCR** αλλά δεν ήσασταν σίγουροι πού το logger εντάσσεται στην αλυσίδα AI; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η μηχανή OCR κάνει το σκληρό έργο, αλλά χωρίς έναν κατάλληλο logger χάνετε πολύτιμες διαγνώσεις, ειδικά όταν προσθέτετε τον **Aspose OCR AI** ελεγκτή ορθογραφίας post‑processor.
@@ -282,8 +278,3 @@ class Program
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

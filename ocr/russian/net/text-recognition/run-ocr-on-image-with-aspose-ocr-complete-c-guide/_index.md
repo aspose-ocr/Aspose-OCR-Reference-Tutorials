@@ -23,10 +23,6 @@ title: Запуск OCR на изображении с Aspose OCR – Полн�
 url: /ru/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении с Aspose OCR – Полное руководство на C#  
 
 Когда‑нибудь вам нужно было **run OCR on image** файлы, но вы не знали, с чего начать? Во многих реальных приложениях — например сканеры счетов или трекеры чеков — первая преграда — получить надёжный текст из JPEG. Хорошая новость? С Aspose OCR вы можете **run OCR on image** файлы всего в несколько строк кода на C#, и вы также узнаете, как **extract text from jpg**, **preprocess image for OCR** и **load image for OCR** без поиска по разрозненной документации.
@@ -227,8 +223,3 @@ class PreprocessExample
 ---
 
 Если вы столкнулись с проблемами, оставьте комментарий ниже или ознакомьтесь с документацией Aspose OCR для расширенных настроек. Приятного кодинга и наслаждайтесь превращением изображений в поисковый текст!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

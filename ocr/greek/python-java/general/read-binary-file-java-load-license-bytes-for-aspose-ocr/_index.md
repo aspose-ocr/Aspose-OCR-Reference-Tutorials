@@ -24,10 +24,6 @@ title: Ανάγνωση δυαδικού αρχείου Java – Φόρτωση 
 url: /el/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση Δυαδικού Αρχείου Java – Φόρτωση Bytes Άδειας για Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **αναγνώσετε δυαδικό αρχείο Java** όταν δουλεύετε με μια άδεια για μια βιβλιοθήκη τρίτου μέρους; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές Java συναντούν αυτό το πρόβλημα όταν προσπαθούν να τροφοδοτήσουν ένα αρχείο `.lic` σε μια μηχανή OCR, και τα συνηθισμένα κόλπα για αρχεία κειμένου δεν αρκούν.  
@@ -239,8 +235,3 @@ Failed to load license file: License file not found at: YOUR_DIRECTORY/Aspose.OC
 Από εδώ μπορείτε να προχωρήσετε σε πραγματικές εργασίες OCR — εξαγωγή κειμένου από PDFs, εικόνες ή ακόμη και σαρωμένα έγγραφα — με την πεποίθηση ότι το επίπεδο αδειοδότησης δεν θα σας εμποδίσει. Αν σας ενδιαφέρουν συναφή θέματα, δείτε tutorials για **Java FileInputStream**, **binary data handling Java**, και **read license file Java** για άλλες βιβλιοθήκες.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα OCR αποτελέσματά σας να είναι kristalline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

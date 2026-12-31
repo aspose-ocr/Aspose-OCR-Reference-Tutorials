@@ -45,10 +45,6 @@ title: Создание PDF с поиском (OCR) – Полное руков�
 url: /ru/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с OCR – Полное руководство
 
 Когда‑нибудь вам нужно было **create searchable PDF** из пакета отсканированных изображений, но вы не знали, какие настройки изменить? Вы не одиноки — большинство разработчиков сталкиваются с тем же, когда результат оказывается огромным, нечитаемым куском.  
@@ -65,8 +61,6 @@ url: /ru/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **Prerequisites** — установлен Java 8+, совместимый OCR SDK (в примере используется ABBYY FineReader Engine API, но концепции применимы к любой библиотеке, предоставляющей `setOutputFormat` и `setPdfCompression`). IDE, например IntelliJ IDEA или Eclipse, упростит работу, но подойдёт и простой текстовый редактор.
 
 ---
-
-![Создание поискового PDF workflow](image-placeholder.png "Диаграмма, показывающая процесс создания поискового PDF из отсканированных изображений до финального PDF")
 
 ## Step 1: Set the OCR Engine to **Create Searchable PDF**
 
@@ -216,8 +210,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [Распознавание текста PDF – OCR операции с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
 - [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Конвертация изображений в PDF C# – Сохранить многостраничный OCR‑результат](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

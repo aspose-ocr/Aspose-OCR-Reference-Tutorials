@@ -22,10 +22,6 @@ title: C#에서 Aspose OCR을 사용하여 중국어 텍스트 인식
 url: /ko/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용하여 C#에서 중국어 텍스트 인식하기
 
 사진에서 **중국어 텍스트를 인식**해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 중국어 표지판, 영수증, 스캔된 문서를 접할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 **중국어 텍스트를 인식**을 완전히 오프라인으로 수행할 수 있으며, 전체 과정이 몇 줄의 C# 코드에 깔끔하게 들어갑니다.
@@ -253,8 +249,3 @@ Parallel.ForEach(imageFiles, file =>
 --- 
 
 ![OCR 흐름을 보여주는 다이어그램 (중국어 텍스트 인식)](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

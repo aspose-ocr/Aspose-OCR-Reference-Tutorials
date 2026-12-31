@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Pelajari cara meluruskan gambar, mengenali teks dari gambar, dan membangun
   pipeline pra‑pemrosesan gambar untuk menghilangkan noise pada pemindaian serta mengonversi
   gambar yang dipindai menjadi teks.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -24,10 +24,6 @@ tags:
 title: Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap dengan OCR
 url: /id/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mengoreksi Kemiringan Gambar – Panduan Lengkap dengan OCR
 
@@ -203,8 +199,3 @@ Silakan bereksperimen dengan ambang batas, radius denoise, atau bahkan mengganti
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah—saya akan dengan senang hati membantu menyempurnakan pipeline Anda.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

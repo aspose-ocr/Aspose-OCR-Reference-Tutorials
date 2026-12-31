@@ -23,10 +23,6 @@ title: Pré-processamento de OCR de Imagem em C# – Guia Completo com Filtros
 url: /pt/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pré-processamento de OCR de Imagem em C# – Guia Completo com Filtros
 
 Já teve dificuldades em **preprocess image OCR** porque suas digitalizações estão tortas, granuladas ou simplesmente difíceis de ler? Você não está sozinho. Em muitos projetos do mundo real, uma foto tremida de um recibo ou um formulário escaneado com ruído pode fazer com que o motor OCR gere lixo em vez de dados úteis.  
@@ -153,8 +149,6 @@ Mesmo que o arquivo original estivesse rotacionado 10°, com manchas e baixo con
 
 Abaixo está uma ilustração rápida do pipeline de pré‑processamento. O diagrama não é necessário para a execução do código, mas ajuda a visualizar o fluxo.
 
-![diagrama de preprocess image OCR](https://example.com/ocr-pipeline.png "pipeline de preprocess image OCR")
-
 *Texto alternativo: pipeline de preprocess image OCR mostrando etapas de deskew, denoise, contrast boost e binarização adaptativa.*
 
 ---
@@ -192,8 +186,3 @@ Neste guia, nós **preprocess image OCR** adicionando uma série de filtros inte
 Lembre‑se, a chave para um OCR de qualidade não é apenas um motor poderoso — é uma entrada limpa. Ao reduzir o ruído da imagem e alinhar corretamente o texto, você dá ao reconhecedor a melhor chance possível de sucesso.  
 
 Sinta‑se à vontade para experimentar valores de filtro, testar diferentes formatos de imagem ou combinar esta abordagem com outras bibliotecas Aspose. Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação oficial da Aspose para aprofundar‑se em cada classe de filtro. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

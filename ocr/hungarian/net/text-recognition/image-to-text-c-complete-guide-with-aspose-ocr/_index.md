@@ -49,10 +49,6 @@ title: Kép szöveggé C# – Teljes útmutató az Aspose OCR-rel
 url: /hu/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kép szöveggé C# – Teljes útmutató az Aspose OCR-rel
 
 Valaha is elgondolkodtál, hogyan lehet **image to text C#** konverziót végezni anélkül, hogy alacsony szintű pixel elemzéssel küzdenél? Nem vagy egyedül. Sok fejlesztőnek kell szöveget kinyernie beolvasott PNG‑ekből vagy PDF‑ekből, és a szokásos „írj egy neurális hálót” megoldás túlzás. Ebben az útmutatóban bemutatunk egy tiszta, termelés‑kész módot a PNG‑fájlok szövegének kinyerésére, az OCR nyelv beállítására, és a beolvasott oldalak olvasására az Aspose.OCR segítségével.
@@ -268,8 +264,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR for .NET segítségével](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével az OCR‑ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

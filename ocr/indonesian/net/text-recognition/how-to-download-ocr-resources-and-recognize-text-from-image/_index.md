@@ -26,10 +26,6 @@ title: Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#
 url: /id/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengunduh Sumber Daya OCR dan Mengenali Teks dari Gambar di C#
 
 Pernah bertanya‑tanya **cara mengunduh modul OCR** sehingga Anda dapat menjalankan OCR tanpa koneksi internet? Anda bukan satu‑satunya—banyak pengembang mengalami hal ini ketika harus memproses gambar di laptop di lokasi terpencil. Kabar baiknya, Aspose OCR memudahkan Anda mengambil paket bahasa yang diperlukan, menunjuk mesin ke folder lokal, dan kemudian **mengenali teks dari file gambar**.  
@@ -195,8 +191,3 @@ Kami telah membahas **cara mengunduh paket bahasa OCR**, mengonfigurasi Aspose�
 Selanjutnya, Anda dapat mengeksplorasi **mengekstrak teks gambar Hindi** ke PDF, atau mengintegrasikan output OCR dengan API terjemahan. Bagaimanapun, sumber daya offline yang baru saja Anda unduh akan membuat aplikasi Anda cepat dan dapat diandalkan, bahkan ketika internet tidak tersedia.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

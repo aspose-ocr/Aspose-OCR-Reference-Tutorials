@@ -22,10 +22,6 @@ title: Muat Gambar dari Byte – Panduan OCR Python Lengkap
 url: /id/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Gambar dari Byte – Panduan Lengkap OCR Python
 
 Pernah perlu **memuat gambar dari byte** di Python tetapi tidak yakin bagaimana cara mengekstrak teks darinya? Anda tidak sendirian. Dalam banyak proyek dunia nyata Anda menerima gambar sebagai aliran byte mentah—misalnya respons API, antrian pesan, atau blob basis data—dan langkah selanjutnya biasanya adalah **mengekstrak teks dari gambar**.  
@@ -47,7 +43,7 @@ Semua yang Anda butuhkan adalah instalasi Python terbaru (disarankan 3.9+) dan l
 | Persyaratan | Alasan |
 |-------------|--------|
 | Python 3.9 atau lebih baru | Sintaks modern, penanganan `io.BytesIO` yang lebih baik |
-| Paket `asposeocrjava` (via `pip install aspose-ocr`) | Menyediakan kelas `OcrEngine` yang digunakan dalam contoh |
+| Paket `asposeocrjava` (via `pip install aspose-ocr-python-java`) | Menyediakan kelas `OcrEngine` yang digunakan dalam contoh |
 | Library `requests` | Mempermudah mengunduh gambar dari endpoint remote |
 | Koneksi internet (untuk URL gambar) | Demo mengambil gambar contoh dari `example.com` |
 
@@ -168,7 +164,7 @@ Menjalankan skrip akan mencetak hasil **ekstrak teks dari gambar**, yang kemudia
 | `OcrEngine` mengeluarkan `FileNotFoundError` | Aliran byte kosong (mungkin 404) | Verifikasi URL dan periksa `response.status_code` |
 | Karakter kacau dalam output | Gambar tidak dalam format yang didukung atau terlalu terkompresi | Konversi gambar ke PNG/JPEG sebelum OCR, atau tingkatkan DPI menggunakan `engine.setResolution(300)` |
 | Skor kepercayaan rendah | Kualitas gambar buruk (blur, kontras rendah) | Pra‑proses dengan OpenCV (`cv2.threshold`) sebelum memberi aliran |
-| `ImportError: No module named asposeocrjava` | Paket belum terpasang | `pip install aspose-ocr` dan pastikan Anda menggunakan lingkungan virtual yang tepat |
+| `ImportError: No module named asposeocrjava` | Paket belum terpasang | `pip install aspose-ocr-python-java` dan pastikan Anda menggunakan lingkungan virtual yang tepat |
 
 ### Memperluas ke Pemrosesan Batch
 
@@ -210,8 +206,3 @@ Silakan sesuaikan kode, tambahkan logging, atau integrasikan ke API Flask—bany
 --- 
 
 *Selamat coding, semoga byte Anda selalu berubah menjadi teks yang dapat dibaca!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

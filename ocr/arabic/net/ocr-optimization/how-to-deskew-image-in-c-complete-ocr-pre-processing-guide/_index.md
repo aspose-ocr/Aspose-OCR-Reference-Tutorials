@@ -44,10 +44,6 @@ title: كيفية تصحيح ميل الصورة في C# – دليل شامل �
 url: /ar/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة في C# – دليل شامل لمعالجة ما قبل OCR
 
 هل تساءلت يومًا **كيف تصحّح إمالة الصورة** قبل تمريرها إلى محرك OCR؟ ربما حاولت التعرف على النص من صورة وحصلت على ناتج مشوّش لأن الصورة أُخذت بزاوية. هذه مشكلة شائعة، خاصةً عندما تتعامل مع إيصالات ممسوحة، نماذج، أو أي مستند ليس مسطحًا تمامًا.
@@ -226,14 +222,8 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 
 برمجة سعيدة، ولتكن نتائج OCR واضحة كالكريستال!
 
-
 ## دروس ذات صلة
 
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

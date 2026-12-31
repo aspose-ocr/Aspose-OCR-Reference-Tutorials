@@ -44,10 +44,6 @@ title: การประมวลผล OCR แบบขนานใน Java �
 url: /th/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผล OCR แบบขนานใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **parallel OCR processing** แต่ไม่แน่ใจว่าจะขยายให้รองรับไฟล์ TIFF หลายหน้าแบบขนาดใหญ่ได้อย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต่างต่อสู้กับการสแกนแบบ single‑threaded ที่ช้าเมื่อเอกสารมีหลายร้อยหน้า  
@@ -65,8 +61,6 @@ url: /th/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 5. พิมพ์ข้อความที่สกัดออกมาที่คอนโซล.
 
 ไม่มีบริการภายนอก, ไม่มีเวทมนตร์ที่ซ่อนอยู่—เพียงโค้ด Java แท้ ๆ ที่คุณสามารถรันได้ทันที
-
-![แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนาน](https://example.com/parallel-ocr-diagram.png "แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนาน")
 
 *Alt text: แผนภาพสถาปัตยกรรมการประมวลผล OCR แบบขนานที่แสดงให้เห็นหลายเธรดจัดการหน้าของภาพ TIFF.*
 
@@ -220,8 +214,3 @@ Page 2: Another line appears here.
 - [จดจำข้อความจากภาพด้วย Aspose OCR – บทแนะนำ OCR Java ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [ดึงข้อความจากภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-basics/)
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

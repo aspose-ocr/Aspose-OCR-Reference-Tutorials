@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Python में स्थानीय AI मॉडल जल्दी से सूचीबद्ध करें। प्रारंभिक सत्यापन
   कैसे करें, स्वचालित मॉडल डाउनलोड को ट्रिगर करना, और स्पष्ट कोड उदाहरणों के साथ मॉडल
   डायरेक्टरी की जाँच करना सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Python में स्थानीय AI मॉडल सूचीबद्ध करें – चरण‑दर‑चरण मार्गदर्शिका
 url: /hi/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में स्थानीय AI मॉडल सूचीबद्ध करें – चरण‑दर‑चरण गाइड
 
@@ -246,7 +242,6 @@ Model directory: /home/user/.ai/models
 
 कोड को अपने विशिष्ट SDK के अनुसार अनुकूलित करने या लॉगिंग, त्रुटि‑हैंडलिंग, या मल्टी‑मॉडल चयन तर्क के साथ विस्तारित करने में संकोच न करें। मॉडलिंग का आनंद लें!
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -254,8 +249,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

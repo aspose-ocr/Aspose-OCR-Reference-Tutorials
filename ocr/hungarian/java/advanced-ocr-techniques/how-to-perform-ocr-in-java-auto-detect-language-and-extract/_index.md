@@ -25,10 +25,6 @@ title: Hogyan végezzünk OCR-t Java-ban – Automatikus nyelvfelismerés és sz
 url: /hu/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t Java-ban – Automatikus nyelvfelismerés és szöveg kinyerése
 
 Valaha is szükséged volt arra, hogy **hogyan végezzünk OCR-t** egy olyan fényképen, amely angol, spanyol és esetleg néhány japán karaktert kever? Nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a problémába, amikor alkalmazásaiknak beolvasott dokumentumok, nyugták vagy többnyelvű táblák szövegét kell elolvasniuk.  
@@ -243,8 +239,3 @@ Ne feledd, a zökkenőmentes **auto detect language OCR** kulcsa, hogy a motor m
 Van olyan szituáció, ami itt nincs lefedve? Írj egy megjegyzést, és együtt megoldjuk. Boldog kódolást!  
 
 ![how to perform OCR example](/images/ocr-demo.png "Screenshot showing how to perform OCR with Aspose OCR in Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

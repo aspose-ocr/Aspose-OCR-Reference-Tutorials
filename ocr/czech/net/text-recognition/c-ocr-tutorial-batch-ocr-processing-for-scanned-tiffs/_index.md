@@ -23,10 +23,6 @@ title: c# OCR tutoriál – Dávkové zpracování OCR pro naskenované TIFFy
 url: /cs/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Batch OCR Processing for Scanned TIFFs
 
 Už jste se někdy zamýšleli, jak **extrahovat text ze skenovaných dokumentů** bez ručního přepisování? To je přesně to, co vám **c# OCR tutorial** dokáže vyřešit. V tomto průvodci projdeme převodem více‑stránkového TIFFu na prohledávatelný text pomocí jediného, čistého volání – ideální pro dávkové zpracování OCR.
@@ -190,8 +186,3 @@ Tyto stavební kameny vám umožní automatizovat zadávání dat, umožnit full
 Nebojte se experimentovat – záměňte vlastní obrázky, upravte formát výstupu nebo výsledky vložte do databáze. Možnosti jsou neomezené, když ovládáte základy OCR v C#.
 
 Happy coding, and may your scans always be crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

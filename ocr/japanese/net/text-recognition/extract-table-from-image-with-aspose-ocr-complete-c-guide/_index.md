@@ -20,10 +20,6 @@ title: Aspose OCRで画像からテーブルを抽出 – 完全C#ガイド
 url: /ja/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテーブルを抽出 – 完全な C# ガイド
 
 テーブルを **画像から抽出** したいけれど、手動でのパースが山ほど必要になるライブラリはどれか分からない、ということはありませんか？請求書処理やレシートスキャンのプロジェクトでは、ノイズの多いビットマップを下流システムが利用できる構造化テーブルに変換することが最大の課題です。  
@@ -271,8 +267,3 @@ First cell value: Item
 ### 結論
 
 本稿では Aspose OCR を用いて **画像からテーブルを抽出** し、テーブルをクリーンな JSON に変換、さらに C# オブジェクトへデシリアライズする方法を示しました。同じパターンを使えば、さまざまなシナリオで OCR データを有効活用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

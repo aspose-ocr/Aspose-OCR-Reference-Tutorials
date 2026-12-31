@@ -49,10 +49,6 @@ title: OCR végrehajtása képen C#-ban az Aspose használatával – Teljes pro
 url: /hu/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen C#-ban – Teljes programozási útmutató
 
 Valaha szükséged volt **perform OCR on image** fájlok feldolgozására, de nem tudtad, hogyan alakítsd a nyers pixeleket használható szöveggé? Nem vagy egyedül. Legyen szó nyugták beolvasásáról, útlevelek adatainak kinyeréséről vagy régi dokumentumok digitalizálásáról, a **perform OCR on image** adatok programozott feldolgozása igazi áttörés minden .NET fejlesztő számára.
@@ -223,8 +219,6 @@ class JsonResultDemo
 
 Az alábbi gyors diagram a adatfolyamot ábrázolja: kép fájl → OCR motor → JSON kimenet → tárolás. Segít megérteni, hogy az egyes lépések hogyan illeszkednek egy nagyobb folyamatba.
 
-![OCR végrehajtása képen munkafolyamat diagram](https://example.com/ocr-workflow.png "OCR végrehajtása képen")
-
 *Alt szöveg: Diagram, amely bemutatja, hogyan végezzünk OCR-t képen az Aspose OCR használatával, JSON-re konvertálva és fájlba mentve.*
 
 ## Példa bővítése
@@ -253,8 +247,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez használva](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Kép konvertálása szöveggé – OCR végrehajtása képen URL-ből](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

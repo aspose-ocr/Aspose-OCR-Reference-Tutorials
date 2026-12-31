@@ -24,10 +24,6 @@ title: Hoe een afbeelding te deskewen voor OCR – Complete C#-gids
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten voor OCR – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt rechtzetten** voordat je deze aan een OCR‑engine voert? Je bent niet de enige—de meeste ontwikkelaars lopen tegen hetzelfde obstakel aan wanneer een gescande foto licht gekanteld, ruisig of gewoon moeilijk leesbaar is. Het goede nieuws? Met Aspose OCR kun je de afbeelding rechtzetten, schoonmaken en vervolgens de tekst extraheren in een paar regels C#.
@@ -243,8 +239,3 @@ Klaar voor de volgende uitdaging? Probeer een **taaldetectie**‑stap toe te voe
 Veel plezier met coderen, en moge je afbeeldingen altijd perfect recht zijn!
 
 ![Illustratie van een gecorrigeerd document na het rechtzetten](deskewed_example.png "hoe een afbeelding rechtzetten")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

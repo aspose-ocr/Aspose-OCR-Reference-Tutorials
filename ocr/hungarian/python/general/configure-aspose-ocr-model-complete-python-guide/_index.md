@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Állítsd be az Aspose OCR modellt, és tanuld meg, hogyan lehet engedélyezni
   a modell automatikus letöltését Pythonban. Lépésről lépésre útmutató teljes kóddal
   és tippekkel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -55,10 +55,6 @@ tags:
 title: Aspose OCR modell konfigurálása – Teljes Python útmutató
 url: /hu/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR modell konfigurálása – Teljes Python útmutató
 
@@ -228,14 +224,8 @@ Ezek a témák mind a most felépített alapra épülnek, és ugyanazt a konfigu
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API funkciókat saját projektjeidben is könnyedén alkalmazhasd.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Többnyelvű szövegfelismerés C#-ban az Aspose OCR-rel – Teljes útmu
 url: /hu/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Többnyelvű szövegfelismerés C#-ban az Aspose OCR-rel – Teljes útmutató
 
 Valaha szükséged volt **többnyelvű szövegfelismerésre** egy .NET alkalmazásban, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan *extract text from image* fájlokból, amelyek latin és cirill írásjeleket egyaránt tartalmaznak. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk végig az Aspose OCR használatával, lefedve mindent a **load image for OCR**‑tól a **run OCR recognition**‑ig, és végül a **recognize Cyrillic characters** megbízható elvégzéséig.
@@ -243,8 +239,3 @@ Mi a következő? Próbáld megcserélni a nyelvi maszkot, hogy további csomago
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta! 
 
 ![Diagram a többnyelvű szövegfelismerés folyamatáról – kép betöltése, nyelvek beállítása, OCR futtatása, szöveg lekérése](/images/multilingual-ocr-flow.png "Többnyelvű szövegfelismerés folyamatábrája")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

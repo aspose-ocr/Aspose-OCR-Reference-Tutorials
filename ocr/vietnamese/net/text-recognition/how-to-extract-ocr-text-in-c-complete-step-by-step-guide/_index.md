@@ -23,10 +23,6 @@ title: Cách trích xuất văn bản OCR trong C# – Hướng dẫn chi tiết
 url: /vi/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích xuất Văn bản OCR trong C# – Hướng dẫn Chi tiết Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách trích xuất OCR** từ một mẫu quét mà không phải mất hàng giờ viết bộ phân tích tùy chỉnh chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hoá đơn, quét hộ chiếu, hoặc số hoá các tài liệu lưu trữ cũ—bạn cần một cách đáng tin cậy để lấy văn bản từ tệp hình ảnh. Tin tốt là gì? Với Aspose.OCR, bạn có thể thực hiện chỉ với một vài dòng C#.
@@ -250,10 +246,3 @@ Bạn vừa học **cách trích xuất OCR** từ hình ảnh bằng C#. Bằng
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa một loạt hoá đơn quét vào cùng một pipeline, thử nghiệm các gói ngôn ngữ khác nhau, hoặc tích hợp đầu ra JSON vào cơ sở dữ liệu có khả năng tìm kiếm. Bầu trời là giới hạn, và đoạn mã bạn vừa viết là bệ phóng.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp, star repo, hoặc để lại bình luận với câu chuyện thành công OCR của bạn. Happy coding! 
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

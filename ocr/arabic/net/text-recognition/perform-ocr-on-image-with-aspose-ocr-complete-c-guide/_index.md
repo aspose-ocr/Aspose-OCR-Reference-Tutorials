@@ -32,10 +32,6 @@ title: تنفيذ التعرف الضوئي على الأحرف في الصور�
 url: /ar/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة باستخدام Aspose.OCR – دليل C# كامل
 
 هل تساءلت يومًا كيف **perform OCR on image** الملفات دون قضاء ساعات في البحث عن المكتبة المناسبة؟ في تجربتي، تجعل Aspose.OCR العملية بأكملها تشبه نزهة في الحديقة، خاصةً عندما تحتاج إلى **extract text from png** ملفات مكتوبة بالـ Cyrillic.  
@@ -43,8 +39,6 @@ url: /ar/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-gu
 في هذا الدرس سنستعرض مثالًا واقعيًا لا يقتصر فقط على **convert image to text** بل يوضح لك أيضًا كيفية **recognize text from png** و**read Russian text** بشكل موثوق. في النهاية ستحصل على تطبيق console جاهز للتنفيذ يطبع نتيجة OCR مباشرةً في وحدة التحكم.
 
 ---
-
-![مخطط سير عمل perform OCR on image](image-placeholder.png "مخطط سير عمل perform OCR on image")
 
 ## إجراء OCR على الصورة – تنفيذ خطوة بخطوة
 
@@ -191,8 +185,3 @@ license.SetLicense(@"C:\Licenses\Aspose.OCR.lic");
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [تحويل الصورة إلى نص – إجراء OCR على الصورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

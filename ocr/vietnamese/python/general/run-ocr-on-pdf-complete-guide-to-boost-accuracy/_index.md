@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tìm hiểu cách chạy OCR trên PDF và cải thiện độ chính xác của OCR bằng
   mô hình Hugging Face. Hướng dẫn cài đặt từng bước, tải PDF để OCR và cấu hình mô
   hình Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -43,10 +43,6 @@ tags:
 title: Chạy OCR trên PDF – Hướng Dẫn Toàn Diện Để Tăng Độ Chính Xác
 url: /vi/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # chạy OCR trên PDF – Hướng dẫn toàn diện để tăng độ chính xác
 
@@ -190,7 +186,7 @@ Chú ý cách phiên bản AI‑enhanced đã sửa các lỗi nhầm lẫn ch�
 
 ## Tùy chọn: Visualizing the Process
 
-Dưới đây là một sơ đồ đơn giản mô tả luồng xử lý. Văn bản thay thế (alt text) chứa từ khóa chính để đáp ứng SEO.
+Dưới đây là một sơ đồ đơn giản mô tả luồng xử lý.
 
 ![Sơ đồ mô tả các bước chạy OCR trên PDF và cải thiện độ chính xác OCR bằng một AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -257,8 +253,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

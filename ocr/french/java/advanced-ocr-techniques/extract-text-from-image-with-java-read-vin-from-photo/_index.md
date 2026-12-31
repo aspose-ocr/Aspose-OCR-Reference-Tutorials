@@ -54,10 +54,6 @@ title: Aspose OCR read VIN in Java – extraire rapidement le numéro d'identifi
 url: /fr/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR read VIN in Java – extrait rapidement le numéro d'identification du véhicule
 
 Si vous devez **lire un numéro d'identification du véhicule (VIN) à partir d'une photo** et que vous travaillez en Java, vous êtes au bon endroit. Dans ce tutoriel, nous vous guiderons à travers l'utilisation de **Aspose OCR read VIN** pour extraire la chaîne VIN de 17 caractères d'une image, isoler la région qui la contient et valider le résultat. Que vous construisiez un tableau de bord de gestion de flotte ou un outil ponctuel de recherche de VIN, les étapes ci‑dessous vous offrent une solution fiable, prête pour la production.
@@ -264,7 +260,6 @@ Et après ? Essayez d'intégrer cet extrait dans un microservice Spring Boot, 
 
 Bon codage, et que votre OCR soit toujours d'une clarté cristalline ! 
 
-![exemple d'extraction de texte à partir d'une image](https://example.com/ocr-demo.png "exemple d'extraction de texte à partir d'une image")
 [exemple d'extraction de texte à partir d'une image](https://example.com/ocr-demo.png "exemple d'extraction de texte à partir d'une image")
 
 ---
@@ -277,10 +272,3 @@ Bon codage, et que votre OCR soit toujours d'une clarté cristalline !
 - [Extraire du texte d'une image Java avec Aspose.OCR – Mode Détection des zones](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Prétraiter l'image OCR en Java pour améliorer la précision de l'extraction de texte](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extraire du texte d'images avec Aspose.OCR – Caractères autorisés](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

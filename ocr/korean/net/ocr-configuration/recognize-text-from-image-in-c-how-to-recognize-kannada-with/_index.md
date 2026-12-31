@@ -22,10 +22,6 @@ title: C#에서 이미지의 텍스트 인식 – Aspose OCR로 칸나다어 인
 url: /ko/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 (C#) – Aspose OCR으로 캔나다어 인식 방법
 
 이미지에서 **텍스트를 인식**해야 하는데 언어가 캔나다어처럼 특수한 경우가 있나요? 당신만 그런 것이 아닙니다—다국어 스캔 앱을 만들다 보면 많은 개발자들이 같은 문제에 부딪힙니다. 좋은 소식은? Aspose.OCR을 사용하면 캔나다어 언어 팩을 한 번 다운로드한 뒤 완전히 오프라인으로 OCR을 실행할 수 있습니다. 이번 튜토리얼에서는 언어 리소스를 가져오는 단계부터 이미지에서 캔나다어 텍스트를 추출하는 전체 과정을 차근차근 살펴보겠습니다.
@@ -195,8 +191,6 @@ class Program
 
 아래는 성공적인 실행 후 콘솔에 표시되는 출력 예시 스냅샷입니다.
 
-![이미지에서 텍스트 인식 출력](https://example.com/ocr-output.png "이미지에서 텍스트 인식 예시")
-
 *이미지는 콘솔에 인식된 캔나다어 문자열이 출력되는 모습을 보여줍니다.*
 
 ## Conclusion
@@ -206,8 +200,3 @@ class Program
 다음 단계는? 배치 작업에서 **extract Kannada text from image**를 시도하거나, ASP.NET Core 엔드포인트에 엔진을 통합하거나, 저품질 스캔에 대한 전처리 옵션을 실험해 정확도를 높여 보세요. 강력한 OCR 라이브러리와 약간의 C# 노하우만 있으면 가능성은 무한합니다.
 
 Happy coding, and may your images always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

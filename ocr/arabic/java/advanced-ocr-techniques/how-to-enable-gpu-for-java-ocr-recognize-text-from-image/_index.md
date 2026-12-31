@@ -51,10 +51,6 @@ title: كيفية تمكين GPU لـ Java OCR – التعرف على النص 
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GPU لـ Java OCR – التعرف على النص من الصورة
 
 هل تساءلت يومًا **كيف يمكن تمكين GPU** عند إجراء OCR في Java؟ لست وحدك—العديد من المطورين يواجهون عائقًا في الأداء عند معالجة مستندات كبيرة وعالية الدقة مثل الفواتير. الخبر السار؟ مع Aspose OCR يمكنك تبديل مفتاح واحد والسماح لبطاقة الرسومات بالقيام بالعمل الشاق. في هذا الدرس سنستعرض **مثال java ocr** يقوم بتحميل صورة، تمكين معالجة GPU، واستخراج النص من فاتورة بسرعة.
@@ -248,8 +244,6 @@ public class GpuOcrDemo {
 
 ---
 
-![مخطط يوضح خط أنابيب OCR مع تسريع GPU – كيفية تمكين GPU لـ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "كيفية تمكين GPU لـ Java OCR")
-
 [مخطط يوضح خط أنابيب OCR مع تسريع GPU – كيفية تمكين GPU لـ Java OCR](https://example.com/images/gpu-ocr-pipeline.png "كيفية تمكين GPU لـ Java OCR")
 
 ---
@@ -280,10 +274,3 @@ public class GpuOcrDemo {
 - [استخراج النص من صورة Java دليل OCR كامل](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [استخراج النص من صورة باستخدام Aspose OCR Java دليل سريع](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لـ Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

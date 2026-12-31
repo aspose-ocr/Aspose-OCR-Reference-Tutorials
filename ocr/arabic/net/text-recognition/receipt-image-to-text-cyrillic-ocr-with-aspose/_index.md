@@ -24,10 +24,6 @@ title: تحويل صورة الإيصال إلى نص – التعرف الضو�
 url: /ar/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل صورة الإيصال إلى نص – OCR سيريالي باستخدام Aspose
 
 هل احتجت يوماً إلى تحويل **صورة إيصال إلى نص** لكن جميع الأحرف سيريالية؟ لست الوحيد الذي يحاول حل هذه المشكلة. في العديد من تطبيقات التجزئة أو المحاسبة، تأتي الإيصالات باللغات الروسية أو البلغارية أو الصربية، وما زلت تريد نصًا نظيفًا وقابلًا للبحث.  
@@ -217,8 +213,3 @@ class CyrillicDemo
 الآن لديك حل شامل من البداية إلى النهاية لتحويل **صورة إيصال إلى نص**—وبشكل خاص للخطوط السيريالية—باستخدام Aspose OCR. غطّينا كيفية **إنشاء محرك OCR**، **تحميل الصورة لـ OCR**، **استخراج النص السيريالي**، و**التعرف على الأحرف السيريالية** ببضع أسطر من C#.  
 
 الخطوات التالية؟ جرّب معالجة مجلد من الإيصالات، جرب `ImagePreprocessor` لتحسين الدقة، أو دمج ناتج OCR مع قاعدة بيانات لأتمتة المحاسبة. إذا احتجت إلى التعامل مع أبجديات أخرى، استبدل `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

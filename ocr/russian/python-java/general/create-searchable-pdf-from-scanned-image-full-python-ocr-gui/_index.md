@@ -34,10 +34,6 @@ title: Создание поискового PDF из отсканированн
 url: /ru/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из отсканированного изображения – Полное руководство по OCR на Python
 
 Задумывались ли вы когда‑нибудь, как **создать поисковый PDF** из отсканированной картинки без необходимости платить за дорогое программное обеспечение? Вы не одиноки. Во многих офисах PDF‑файлы приходят в виде плоских изображений — их трудно искать, невозможно копировать‑вставлять, и они становятся кошмаром для аудитов соответствия. Хорошая новость? С помощью нескольких строк кода на Python вы можете превратить этот статичный PNG в полностью поисковый PDF, и процесс проще, чем вы думаете.
@@ -59,8 +55,6 @@ url: /ru/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 ## Создание поискового PDF — Обзор
 
 Ниже представлена высокоуровневая блок‑схема шагов, которые мы реализуем.  
-
-![Диаграмма рабочего процесса создания поискового PDF](https://example.com/flowchart.png "Диаграмма рабочего процесса создания поискового PDF")
 
 *Alt text: Диаграмма рабочего процесса создания поискового PDF, показывающая инициализацию движка, загрузку изображения, распознавание OCR, конвертацию в PDF и запись файла.*
 
@@ -279,8 +273,3 @@ python create_searchable_pdf.py
 - [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Конвертировать изображения в PDF C# — Сохранить многостраничный результат OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR распознавание PDF‑документов в Aspose.OCR для Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

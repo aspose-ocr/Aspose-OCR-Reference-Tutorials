@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: Python OCR を使用して画像から表を抽出し、画像をスプレッドシートに変換します。OCR 用に画像を読み込む方法、表を読み取る方法、表データを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -19,10 +19,6 @@ tags:
 title: 画像からテーブルを抽出する – ステップバイステップ OCR ガイド
 url: /ja/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像からテーブルを抽出 – 完全OCRチュートリアル
 
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 次のステップは？PDF ページを画像化して OCR にかけてみる、異なる言語やフォントで実験してみる、あるいは DataFrame を直接データベースやレポートツールに流し込むなど、可能性は無限です。
 
 このガイドが役に立ったら、ぜひシェアしたり、SDK をホストしているリポジトリにスターを付けたり、独自のコツをコメントで共有してください。Happy coding、そしてテーブルが常に完璧にパースされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

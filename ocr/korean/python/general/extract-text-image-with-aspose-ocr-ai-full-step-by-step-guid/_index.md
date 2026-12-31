@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Aspose OCR 및 AI를 사용하여 이미지에서 텍스트를 추출합니다. 이미지 OCR 로드 방법, OCR 정확도 향상, OCR
   오류 수정, 그리고 AI 리소스를 효율적으로 해제하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -61,10 +61,6 @@ title: Aspose OCR 및 AI를 사용한 텍스트 이미지 추출 – 전체 단�
 url: /ko/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 및 AI를 사용한 이미지 텍스트 추출 – 전체 단계별 가이드
 
 클라우드 서비스에 많은 비용을 들이지 않고 **이미지 텍스트 추출**을 할 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 원시 OCR 결과가 특히 노이즈가 많은 스캔에서 뒤죽박죽인 경우가 많아 개발자들이 벽에 부딪히곤 합니다.  
@@ -97,7 +93,7 @@ url: /ko/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 다음 명령으로 라이브러리를 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -282,8 +278,3 @@ def fix_with_formatting(text, _):
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

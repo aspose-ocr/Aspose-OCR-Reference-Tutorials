@@ -44,10 +44,6 @@ title: Jak změnit jazyk v OCR – Nastavení arabského jazyka krok za krokem
 url: /cs/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit jazyk v OCR – Kompletní programovací průvodce
 
 Změna jazyka v OCR enginech je častou překážkou, když začnete pracovat s vícejazyčnými dokumenty. V tomto tutoriálu vás provedeme přesné kroky, jak nastavit jazyk OCR na arabštinu, včetně spustitelného ukázkového kódu a vysvětlení každého řádku. Pokud jste se někdy ptali *„jak nastavit OCR* na jiný skript, aniž byste rozbili pipeline*, jste na správném místě*.
@@ -70,8 +66,6 @@ Změna jazyka je v podstatě tříkrokový tanec:
 3. **Nastavit kód jazyka** – pro arabštinu je ISO‑639‑2 kód `"ar"`.
 
 Níže je minimální, plně spustitelný skript, který tyto kroky demonstruje.
-
-![Jak změnit jazyk v OCR screenshot](image-placeholder.png "Jak změnit jazyk v OCR příklad")
 
 ## Krok 1: Vytvořit nebo získat instanci OCR engine
 
@@ -279,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak provést OCR – konfigurace OCR](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

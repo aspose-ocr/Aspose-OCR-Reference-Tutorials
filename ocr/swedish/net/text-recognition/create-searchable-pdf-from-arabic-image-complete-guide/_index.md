@@ -25,10 +25,6 @@ title: Skapa sökbar PDF från arabisk bild – Komplett guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från arabisk bild – Komplett guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad arabisk faktura men varit osäker på hur du behåller det ursprungliga utseendet samtidigt som texten blir markerbar? Du är inte ensam. I många dokument‑automatiseringsprojekt är utmaningen inte bara att konvertera en bild till PDF, utan också att bevara den visuella layouten och lägga till ett dolt textlager som sökmotorer kan indexera.
@@ -259,8 +255,3 @@ Nu när du vet hur du **skapar sökbar PDF** från en arabisk bild, kanske du vi
 - **Integrera med Azure Blob Storage** – lagra de genererade PDF‑filerna direkt i molnet för efterföljande arbetsflöden.
 
 Varje av dessa ämnen involverar naturligt de sekundära nyckelorden **convert image to pdf**, **extract**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

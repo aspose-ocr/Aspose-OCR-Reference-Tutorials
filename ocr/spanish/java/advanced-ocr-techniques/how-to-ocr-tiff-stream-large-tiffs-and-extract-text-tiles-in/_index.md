@@ -22,10 +22,6 @@ title: cómo hacer OCR a TIFF – Transmitir TIFF grandes y extraer mosaicos de 
 url: /es/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo hacer OCR a TIFF – Transmitir TIFF grandes y extraer fragmentos de texto en Java
 
 ¿Alguna vez te has preguntado **cómo hacer OCR a TIFF** archivos que son demasiado grandes para cargarlos en memoria de una sola vez? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando sus imágenes TIFF se dividen en docenas de mosaicos, y la llamada habitual `ocrEngine.recognize()` simplemente falla.  
@@ -228,8 +224,3 @@ Ahora tienes una comprensión sólida de **cómo hacer OCR a TIFF** usando las c
 ¿Próximos pasos? Prueba cambiar `"en"` por otro idioma, o experimenta con diferentes formatos de imagen (`.png`, `.jpg`). También podrías alimentar el resultado OCR directamente a un índice de búsqueda o a un generador de PDF. El patrón sigue siendo el mismo: transmitir, unir, reconocer.
 
 ¿Tienes preguntas sobre escalar a cientos de mosaicos, o necesitas ayuda con el manejo de errores? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Dakikalar içinde Python OCR ile görüntüden metin çıkarın. Çok dilli görüntü
   OCR'ını keşfedin, otomatik dil tespiti OCR'ını ve OCR metnini doğru bir şekilde
   nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Python OCR Kullanarak Görüntüden Metin Çıkarma – Tam Rehber
 url: /tr/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüden Metin Çıkarma – Python OCR Tam Kılavuz
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 `multilang_page.png` dosyasını, içinde başka dillerde metin bulunan herhangi bir resimle değiştirmekten çekinmeyin—**otomatik dil algılama OCR** sayesinde script hâlâ mantıklı bir dil etiketi ve ilgili metni sağlayacaktır.
 
-![Görüntüden metin çıkarma örneği](https://example.com/ocr-sample.png "Görüntüden metin çıkarma")
-
 ## Sonuç
 
 Artık bir görüntüden **OCR metni nasıl çıkarılır**, **otomatik dil algılama OCR** nasıl etkinleştirilir ve **çok dilli görüntü OCR** senaryoları minimum kodla nasıl yönetilir, biliyorsunuz. Bir OCR motoru örneği oluşturup, otomatik dil algılamayı açıp `recognize_image` çağırarak hem dil tanımlayıcısını hem de ham metni güvenilir bir şekilde alabilirsiniz.
@@ -204,17 +198,10 @@ Sırada ne var? Çıkarılan dizeleri bir çeviri API'sine gönderin, aranabilir
 
 Herhangi bir tuhaflıkla karşılaşırsanız, “Yaygın Tuzaklar” bölümüne geri dönün ya da görüntü ön‑işleme adımlarını ayarlayın. Kodlamanın tadını çıkarın ve bir sonraki projenizin doğru‑algılanan, kusursuz‑çıkarılan metinlerle dolu olmasını dileriz!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Resmi Metne Dönüştür – URL'den Görüntü Üzerinde OCR Yap](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Resimden Metin Çıkarma – Aspose.OCR ile .NET için OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose OCR ile birden fazla dilde metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何对图像进行去倾斜 – 完整的 C# OCR 预处理指南
 url: /zh/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 – 完整的 C# OCR 预处理指南
 
 Ever wondered **how to deskew image** files that came out of a scanner looking like a crooked postcard? You're not alone. In many real‑world projects the source pictures are tilted, noisy, or plagued by a mottled background, and that makes OCR stumble.  
@@ -205,8 +201,3 @@ Thank you for your business!
 准备好迎接下一个挑战了吗？试着把一个文件夹中的扫描 PDF 统一喂入此流水线，或尝试不同的去噪参数，观察它们对置信度分数的影响。玩得越多，您对速度与准确性之间的权衡就会越了解。
 
 有疑问或遇到顽固的图像无法处理？在下方留言，我们一起排查。祝编码愉快，愿您的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 使用 Aspose OCR Java 从图像识别文本 – 完整指南
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR Java 识别图像中的文本 – 完整指南
 
 是否曾经需要 **从图像中识别文本**，但结果却像一团乱码？你并不是唯一遇到这种情况的人。在许多项目中——无论是数字化手写表单还是从收据中提取数据——获取干净的文本都是任何自动化的第一步。
@@ -245,8 +241,3 @@ my-ocr-project/
 - [使用 Aspose.OCR 按语言 OCR 图像文本](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 检测区域模式从图像中提取文本（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

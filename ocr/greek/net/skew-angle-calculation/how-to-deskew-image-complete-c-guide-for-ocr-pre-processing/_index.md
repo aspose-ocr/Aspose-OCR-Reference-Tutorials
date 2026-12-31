@@ -26,10 +26,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας – Π�
 url: /el/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Deskew Image – Πλήρης Οδηγός C# για Προεπεξεργασία OCR
 
 Έχετε αναρωτηθεί ποτέ **how to deskew image** αρχεία που βγήκαν από σαρωτή και μοιάζουν με μια στραβή κάρτα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα οι πηγαίες εικόνες είναι κεκλιμένες, θορυβώδεις ή έχουν ακατάστατο φόντο, και αυτό κάνει το OCR να δυσκολεύεται.
@@ -215,8 +211,3 @@ Thank you for your business!
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να τροφοδοτήσετε έναν φάκελο σαρωμένων PDF σε αυτήν την αλυσίδα, ή πειραματιστείτε με διαφορετικές ρυθμίσεις denoise για να δείτε πώς επηρεάζουν τις βαθμολογίες εμπιστοσύνης. Όσο περισσότερο παίζετε με τις παραμέτρους, τόσο καλύτερα θα κατανοήσετε τις ανταλλαγές μεταξύ ταχύτητας και ακρίβειας.
 
 Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω, και ας το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική, και εύχομαι τα αποτελέσματα OCR σας πάντα να είναι κρυστάλλινα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

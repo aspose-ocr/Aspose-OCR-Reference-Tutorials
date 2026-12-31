@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tanulja meg, hogyan töltheti le a HuggingFace modellt Pythonban, és hogyan
   nyerhet ki szöveget képből Pythonban, miközben javítja az OCR pontosságát Pythonban
   az Aspose OCR Cloud segítségével.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python
@@ -24,10 +24,6 @@ tags:
 title: HuggingFace modell letöltése Pythonban – Lépésről‑lépésre OCR Boost útmutató
 url: /hu/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download huggingface model python – Teljes OCR Fejlesztési Bemutató
 
@@ -184,8 +180,3 @@ Lépésről‑lépésre végigjártunk egy teljes, vég‑végi példán, amely 
 Mi a következő? Próbálja ki egy másik HuggingFace modellt, kísérletezzen más nyelvi csomagokkal, vagy adja át a megtisztított szöveget egy downstream NLP csővezetéknek (pl. entitás‑kivonás számlatételhez). A lehetőségek végtelenek, és az alap, amit most felépített, szilárd.
 
 Van kérdése vagy egy nehéz kép, ami még mindig megzavarja az OCR‑t? Hagyjon kommentet alább, és együtt megoldjuk. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

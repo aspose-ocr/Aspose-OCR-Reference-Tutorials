@@ -24,10 +24,6 @@ title: Cara OCR PDF di Python – Panduan Langkah demi Langkah
 url: /id/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di Python – Panduan Langkah‑ demi‑Langkah
 
 Pernah bertanya‑tanya **cara OCR PDF** ketika file tersebut hanya berupa gambar halaman? Anda tidak sendirian. Pada tutorial ini kami akan membahas langkah‑langkah tepat untuk OCR PDF, mengekstrak teks dari PDF, dan mengubah PDF yang dipindai menjadi teks yang dapat dicari—semua dengan kode Python biasa.
@@ -49,7 +45,7 @@ Jika semua sudah ada, bagus—mari kita mulai. Jika belum, menginstal paketnya s
 Hal pertama yang harus Anda lakukan adalah mendapatkan modul Aspose OCR ke mesin Anda. Paketnya bernama `aspose-ocr`, dan Anda dapat menginstalnya via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Gunakan lingkungan virtual (`python -m venv venv`) agar dependensi Anda tetap rapi.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Output tersebut membuktikan bahwa Anda telah berhasil **extract text from PDF** dan **recognize text from PDF** menggunakan Aspose OCR. Sekarang Anda dapat menyalurkan string tersebut ke basis data, indeks pencarian, atau pipeline NLP apa pun.
-
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 
 *Teks alt gambar:* **how to ocr pdf example** – menampilkan output konsol teks yang dikenali per halaman.
 
@@ -210,8 +204,3 @@ Anda akan melihat output konsol yang mengonfirmasi teks setiap halaman dan lokas
 ## Kesimpulan
 
 Kami telah membahas **cara OCR PDF** menggunakan Python, menunjukkan cara **ocr pdf with python** yang bersih, memperlihatkan cara **extract text from PDF**, menjelaskan mekanisme di balik **recognize text from PDF**, dan akhirnya memberikan potongan kode siap pakai yang **convert scanned PDF to text**. Seluruh proses telah dibungkus
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

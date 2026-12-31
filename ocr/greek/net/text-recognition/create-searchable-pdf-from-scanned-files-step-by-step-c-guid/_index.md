@@ -25,10 +25,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναζητήσιμου PDF – Πλήρες C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από μια στοίβα σαρωμένων σελίδων; Ίσως ψηφιοποιείτε παλιά συμβόλαια ή απλώς θέλετε τα PDF σας να είναι αναζητήσιμα στον Windows Explorer. Σε κάθε περίπτωση, πιθανότατα αναρωτιέστε πώς να **μετατρέψετε σαρωμένο pdf** σε κάτι που μπορείτε πραγματικά να αναζητήσετε.  
@@ -254,8 +250,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 Τώρα έχετε μια πλήρη, έτοιμη για παραγωγή συνταγή για να μετατρέψετε οποιοδήποτε σαρωμένο έγγραφο σε ένα **create searchable pdf** αριστούργημα. Διαμορφώνοντας τη μηχανή OCR, φορτώνοντας την πηγή, εκτελώντας την αναγνώριση και αποθηκεύοντας το αποτέλεσμα, καλύψατε ολόκληρη τη ροή — από ακατέργαστη εικόνα μέχρι αναζητήσιμο, εξαγώγιμο PDF.  
 
 Δοκιμάστε το με τα δικά σας αρχεία, προσαρμόστε το DPI ή τις ρυθμίσεις γλώσσας, και θα 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

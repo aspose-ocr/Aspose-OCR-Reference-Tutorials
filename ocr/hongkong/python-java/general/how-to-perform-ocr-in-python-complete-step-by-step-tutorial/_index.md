@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 學習如何在 Python 中執行 OCR，並從圖像檔案辨識文字。本指南示範如何從 PNG 提取文字，快速將圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -20,10 +20,6 @@ title: 如何在 Python 中執行 OCR – 完整逐步教學
 url: /zh-hant/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中執行 OCR – 完整逐步教學  
 
 有沒有想過 **如何對剛用手機拍下的圖片執行 OCR**？你並不孤單——全球的開發者都需要一種可靠的方式，從影像檔案中辨識文字，而不必與複雜的原生函式庫糾纏。  
@@ -40,8 +36,6 @@ url: /zh-hant/python-java/general/how-to-perform-ocr-in-python-complete-step-by-
 **先備條件** – 需要 Python 3.8+ 與 `ocr` 套件（可透過 `pip install ocr` 安裝）。不需要其他外部工具。
 
 ---  
-
-![如何在 Python 中執行 OCR 範例](https://example.com/ocr-demo.png "如何在 Python 中執行 OCR – 顯示辨識文字")  
 
 *圖片說明：如何在 Python 中執行 OCR – 範例輸出*  
 
@@ -174,8 +168,3 @@ python run_ocr.py
 我們已說明在 Python 中 **如何執行 OCR** 的全部步驟：啟用試用授權、建立引擎、載入 PNG、執行辨識、印出結果。只需幾行程式碼，就能 **從影像中辨識文字**、**從 PNG 取出文字**，並 **將影像轉換為文字**，供任何後續應用使用。  
 
 快試試看，調整 DPI 或語言設定，讓引擎幫你完成繁重的工作。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

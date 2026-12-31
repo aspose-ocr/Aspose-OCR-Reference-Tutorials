@@ -25,10 +25,6 @@ title: Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμ�
 url: /el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε C# – Εξαγωγή Κειμένου από Εικόνα με το Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε C# χωρίς να τρελαίνεστε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να εξάγουν κείμενο από σαρωμένες φόρμες, αποδείξεις ή χειρόγραφα σημειώματα. Τα καλά νέα; Με το Aspose OCR μπορείτε **να εξάγετε κείμενο από εικόνα** με λίγες μόνο γραμμές κώδικα.
@@ -199,10 +195,3 @@ namespace AsposeOcrDemo
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το αγγλικό μοντέλο με κάποιο άλλο, πειραματιστείτε με διαφορετικές μορφές εικόνας ή ενσωματώστε το JSON payload σε έναν δείκτη αναζήτησης. Οι δυνατότητες είναι απεριόριστες, και με αυτά τα δομικά στοιχεία είστε έτοιμοι να αντιμετωπίσετε οποιαδήποτε πρόκληση εξαγωγής κειμένου.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα ακριβή! 
-
-![Διάγραμμα που απεικονίζει πώς να εκτελέσετε OCR σε C# με τη βιβλιοθήκη Aspose OCR](https://example.com/ocr-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

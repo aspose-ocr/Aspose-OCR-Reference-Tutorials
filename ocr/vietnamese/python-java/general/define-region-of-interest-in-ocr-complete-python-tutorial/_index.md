@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Xác định vùng quan tâm trong OCR để trích xuất văn bản tiếng Tây Ban
   Nha từ thẻ căn cước. Tìm hiểu cách tải ảnh cho OCR và chỉ định ROI một cách hiệu
   quả.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -30,10 +30,6 @@ title: Xác định vùng quan tâm trong OCR – Hướng dẫn Python đầy �
 url: /vi/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa vùng quan tâm trong OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào **định nghĩa vùng quan tâm trong OCR** để chỉ đọc phần ảnh bạn thực sự cần? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách thực hiện điều đó, đồng thời cho bạn biết cách **tải ảnh cho OCR** và trích xuất văn bản tiếng Tây Ban Nha từ thẻ ID chỉ trong vài dòng Python.  
@@ -51,8 +47,6 @@ Nếu bạn từng nhìn vào một bản scan nhiễu và nghĩ, “Phải có 
 Không yêu cầu bạn phải là chuyên gia OCR—chỉ cần một môi trường Python 3 hoạt động và một file JPEG của thẻ ID mà bạn muốn thử nghiệm.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Ví dụ vùng quan tâm được đánh dấu hình chữ nhật trên ảnh thẻ ID"}
 
 ## Bước 1: Cài đặt và nhập thư viện OCR
 
@@ -208,8 +202,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

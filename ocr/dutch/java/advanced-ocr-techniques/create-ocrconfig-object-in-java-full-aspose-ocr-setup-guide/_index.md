@@ -31,10 +31,6 @@ title: Maak OCRConfig-object in Java – Volledige Aspose OCR-installatiegids
 url: /nl/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak OCRConfig-object in Java – Volledige Aspose OCR Installatiegids
 
 Heb je ooit moeten **OCRConfig-object maken** in Java, maar wist je niet welke eigenschappen je eerst moet aanpassen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze proberen de evaluatiemodus van Aspose OCR in te schakelen terwijl ze ook het verwerkingsbudget onder controle houden.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe licentie instellen en Aspose.OCR-licentie verifiëren in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR PDF‑documenten herkennen in Aspose.OCR voor Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

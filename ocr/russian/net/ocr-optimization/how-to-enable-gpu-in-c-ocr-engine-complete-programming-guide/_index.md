@@ -32,10 +32,6 @@ title: Как включить GPU в OCR‑движке на C# – Полно�
 url: /ru/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить GPU в OCR‑движке на C# – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **как включить GPU**, когда запускаете OCR‑задачу на C#? Вы не одиноки — разработчики постоянно сталкиваются со стеной медленной обработки только на CPU, особенно при работе с высокоразрешающими сканами.  
@@ -218,7 +214,6 @@ Console.ReadKey();
 
 ---
 
-
 ## Что стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -226,8 +221,3 @@ Console.ReadKey();
 - [Как распознать изображение – Выполнение OCR на изображении в распознавании изображений](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Как использовать Aspose для распознавания изображения из потока в распознавании изображений](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Как установить пороговое значение в распознавании изображений](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

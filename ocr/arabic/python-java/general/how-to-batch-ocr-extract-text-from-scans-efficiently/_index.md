@@ -22,10 +22,6 @@ title: كيفية تنفيذ التعرف الضوئي على الحروف عل�
 url: /ar/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تقوم بعملية OCR دفعة واحدة – استخراج النص من المسح الضوئي بفعالية
 
 هل تساءلت يوماً **كيف تقوم بعملية OCR دفعة واحدة** على جبل من ملفات PDF الممسوحة دون أن تفقد أعصابك؟ لست وحدك—المطورون يسألون باستمرار، *“كيف يمكنني استخراج النص من المسحات الضوئية مرة واحدة؟”* الخبر السار هو أن بضع أسطر من بايثون يمكن أن تحول هذه المهمة المملة إلى خط أنابيب آلي سلس.
@@ -49,8 +45,6 @@ url: /ar/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 | صلاحيات كتابة لمجلد الإخراج | حفظ نتائج JSON |
 
 إذا كان لديك هذه المتطلبات، رائع—لنبدأ.
-
-![how to batch OCR workflow](image-placeholder.png){alt="مخطط سير عمل OCR دفعة واحدة"}
 
 ## الخطوة 1 – تهيئة محرك OCR (كيف تقوم بعملية OCR دفعة واحدة)
 
@@ -226,8 +220,3 @@ print(data["text"])
 لقد غطينا الآن **كيفية تنفيذ OCR دفعة واحدة** على دليل كامل من الصور الممسوحة و**استخراج النص من المسحات الضوئية** إلى ملفات JSON نظيفة قابلة للقراءة آليًا. النهج بسيط عمدًا: إعداد المحرك مرة واحدة، توجيهه إلى مجلد، وترك المكتبة تتولى العمل الشاق. من هنا يمكنك:
 
 - ربط JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

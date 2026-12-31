@@ -44,10 +44,6 @@ title: OCR을 위한 이미지 전처리 – 완전한 Aspose C# 가이드
 url: /ko/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전한 Aspose C# 가이드
 
 이미지를 **OCR용으로 전처리**하면 텍스트가 매번 깨끗하게 추출된다는 생각을 해본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 끊임없이 잡음이 많은 스캔, 저대비 JPEG, 예측할 수 없는 조명과 싸우고 있습니다. 좋은 소식은? 몇 가지 스마트한 조정만으로 **OCR 정확도**를 크게 향상시킬 수 있으며, Aspose가 이를 손쉽게 만들어 줍니다.
@@ -222,8 +218,3 @@ class Program
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

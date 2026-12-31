@@ -41,10 +41,6 @@ title: Kroky předzpracování OCR v C# – Zvyšte přesnost s Aspose.OCR
 url: /cs/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kroky předzpracování OCR v C# – Zvýšení přesnosti s Aspose.OCR
 
 Už jste se někdy zamýšleli, jak udělat **kroky předzpracování OCR** správně napoprvé? Pokud jste někdy zírali na zkreslený text po nasazení nakloněné fotografie do OCR enginu, znáte ten problém. Dobrá zpráva? Několik triků předzpracování může **zlepšit přesnost OCR** dramaticky, a můžete je implementovat jen v několika řádcích C#.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Vypočítat úhel zkosení pro předzpracování OCR obrázku](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

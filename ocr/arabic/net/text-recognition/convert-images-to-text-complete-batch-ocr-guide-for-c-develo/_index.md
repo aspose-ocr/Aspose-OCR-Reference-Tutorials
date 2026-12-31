@@ -22,10 +22,6 @@ title: تحويل الصور إلى نص – دليل OCR شامل للدفعا�
 url: /ar/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصور إلى نص – دليل OCR دفعي كامل لمطوري C#
 
 هل احتجت يوماً إلى **تحويل الصور إلى نص** لكن توقفت عند سؤال “كيف أعالج مجلدًا كاملاً؟”؟ لست وحدك. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير، أرشفة الإيصالات، أو حتى مسح الملاحظات المكتوبة يدويًا—يحتاج المطورون إلى **استخراج النص من الصور** على نطاق واسع، وليس ملفًا واحدًا في كل مرة.  
@@ -206,8 +202,3 @@ Console.ReadLine();
 ما الخطوة التالية؟ جرّب ربط ملفات `.txt` التي تم توليدها بمحرك بحث نص كامل مثل **Lucene.NET**، أو أدخلها في خط أنابيب تعلم آلي لتحليل المشاعر. يمكنك أيضًا استكشاف **حفظ OCR كنص** بصيغ أخرى (CSV، JSON) لتناسب نماذج البيانات اللاحقة.
 
 برمجة سعيدة، ولتتحول صورك دائمًا إلى نص نظيف وقابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

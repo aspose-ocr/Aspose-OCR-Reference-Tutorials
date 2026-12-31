@@ -24,17 +24,11 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένες Εικόνες με Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα τιμολόγιο μόνο σε χαρτί αλλά δεν ξέρατε από πού να ξεκινήσετε; Με το Aspose OCR μπορείτε να **δημιουργήσετε αναζητήσιμο PDF** με λίγες μόνο γραμμές C#—χωρίς εξωτερικές υπηρεσίες, χωρίς χειροκίνητη αντιγραφή‑επικόλληση.  
 
 Σε αυτόν τον οδηγό θα περάσουμε από όλα όσα χρειάζεστε για να **μετατρέψετε σαρωμένα pdf** αρχεία σε πλήρως αναζητήσιμα PDF, θα εξηγήσουμε γιατί κάθε βήμα είναι σημαντικό και ακόμη θα δείξουμε πώς να **εξάγετε κείμενο από pdf** εάν προτιμάτε ακατέργαστες συμβολοσειρές αντί για έξοδο PDF. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο snippet που αντιμετωπίζει το κοινό πρόβλημα του “PDF μόνο με εικόνες” και μια σειρά συμβουλών για ειδικές περιπτώσεις.
-
-![δημιουργία αναζητήσιμου pdf με χρήση Aspose OCR](image-placeholder.png "δημιουργία αναζητήσιμου pdf με χρήση Aspose OCR")
 
 ## Τι Θα Χρειαστείτε
 
@@ -203,8 +197,3 @@ A: Η δωρεάν δοκιμή περιορίζεται σε 20 σελίδες 
 ## Συμπέρασμα
 
 Τώρα ξέρετε πώς να **create searchable PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

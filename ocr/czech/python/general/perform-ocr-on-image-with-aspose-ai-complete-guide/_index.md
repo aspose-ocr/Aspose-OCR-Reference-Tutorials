@@ -46,10 +46,6 @@ title: Proveďte OCR na obrázku s Aspose AI – kompletní průvodce
 url: /cs/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku s Aspose AI – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **provádět OCR na obrázku** souborech, aniž byste se potýkali s těžkopádnými knihovnami? V mnoha reálných aplikacích stačí jen vytáhnout text ze skenované faktury nebo účtenky a případně jej vyčistit pomocí kontroloru pravopisu. Dobrou zprávou je, že Aspose AI to dělá hračkou a můžete také **extrahovat prostý text z obrázku** v jediném, čitelném skriptu.
@@ -237,11 +233,5 @@ Klidně experimentujte – vyměňte obrázek, upravte nastavení post‑proceso
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Come migliorare l'accuratezza OCR in Java – guida per deskew dell'immag
 url: /it/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come migliorare l'accuratezza OCR in Java – correggere l'inclinazione dell'immagine e guida di pre‑elaborazione
 
 Se hai bisogno di **migliorare l'accuratezza OCR Java** nei progetti che gestiscono fatture scannerizzate, moduli scritti a mano o giornali archiviati, la prima cosa da affrontare è l'inclinazione dell'immagine. Una scansione inclinata confonde gli algoritmi di segmentazione delle linee, portando a caratteri mancanti e a costose correzioni manuali. In questo tutorial imparerai a raddrizzare, pulire e binarizzare le immagini usando Aspose OCR per Java, per poi estrarre testo affidabile dai moduli in poche righe di codice.
@@ -197,10 +193,7 @@ Se vuoi vedere l'immagine pulita prima dell'OCR, puoi esportarla:
                  .save("cleaned_form.png");
 ```
 
-![esempio di correzione dell'inclinazione dell'immagine](https://example.com/cleaned_form.png "Risultato della correzione dell'inclinazione dell'immagine usando Aspose OCR")
 [esempio di correzione dell'inclinazione dell'immagine](https://example.com/cleaned_form.png "Risultato della correzione dell'inclinazione dell'immagine usando Aspose OCR")
-
-Il **testo alt** include la parola chiave principale, soddisfacendo il requisito SEO e aiutando i lettori di schermo.
 
 ## Riepilogo – cosa abbiamo coperto
 
@@ -254,10 +247,3 @@ R: Sì, supporta **oltre 50 lingue**, tra cui arabo, cinese e hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

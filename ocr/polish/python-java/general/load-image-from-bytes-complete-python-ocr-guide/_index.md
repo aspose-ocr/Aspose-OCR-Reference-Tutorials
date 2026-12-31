@@ -22,10 +22,6 @@ title: Wczytaj obraz z bajtów – Kompletny przewodnik po OCR w Pythonie
 url: /pl/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie obrazu z bajtów – Kompletny przewodnik po OCR w Pythonie
 
 Kiedykolwiek potrzebowałeś **załadować obraz z bajtów** w Pythonie, ale nie wiedziałeś, jak wyodrębnić z niego tekst? Nie jesteś sam. W wielu rzeczywistych projektach otrzymujesz obrazy jako surowe strumienie bajtów — pomyśl o odpowiedziach API, kolejkach wiadomości lub blobach w bazie danych — a kolejnym krokiem jest zazwyczaj **wyodrębnienie tekstu z obrazu**.  
@@ -47,7 +43,7 @@ Wystarczy, że masz zainstalowanego Pythona (zalecane 3.9+) oraz aktywną licenc
 | Wymaganie | Powód |
 |-----------|-------|
 | Python 3.9 lub nowszy | Nowoczesna składnia, lepsza obsługa `io.BytesIO` |
-| pakiet `asposeocrjava` (instalacja: `pip install aspose-ocr`) | Dostarcza klasę `OcrEngine` używaną w przykładzie |
+| pakiet `asposeocrjava` (instalacja: `pip install aspose-ocr-python-java`) | Dostarcza klasę `OcrEngine` używaną w przykładzie |
 | biblioteka `requests` | Ułatwia pobieranie obrazu z zdalnego endpointu |
 | Połączenie internetowe (do URL obrazu) | Demo pobiera przykładowy obraz z `example.com` |
 
@@ -168,7 +164,7 @@ Uruchomienie skryptu wypisze wynik **wyodrębniania tekstu z obrazu**, który mo
 | `OcrEngine` podnosi `FileNotFoundError` | Strumień bajtów jest pusty (np. 404) | Zweryfikuj URL i sprawdź `response.status_code` |
 | Zniekształcone znaki w wyniku | Obraz w nieobsługiwanym formacie lub mocno skompresowany | Przekonwertuj obraz na PNG/JPEG przed OCR lub zwiększ DPI przy pomocy `engine.setResolution(300)` |
 | Niskie wyniki pewności | Słaba jakość obrazu (rozmycie, niski kontrast) | Wstępnie przetwórz go w OpenCV (`cv2.threshold`) przed przekazaniem strumienia |
-| `ImportError: No module named asposeocrjava` | Pakiet niezainstalowany | `pip install aspose-ocr` i upewnij się, że używasz właściwego środowiska wirtualnego |
+| `ImportError: No module named asposeocrjava` | Pakiet niezainstalowany | `pip install aspose-ocr-python-java` i upewnij się, że używasz właściwego środowiska wirtualnego |
 
 ### Rozszerzenie do przetwarzania wsadowego
 
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *Miłego kodowania i niech Twoje bajty zawsze zamieniają się w czytelny tekst!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

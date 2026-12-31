@@ -8,10 +8,6 @@ url: /zh/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本 – 使用 Aspose.OCR 识别行
 
 ## Introduction
@@ -151,13 +147,6 @@ A5: 请参考 [documentation](https://reference.aspose.com/ocr/net/) 获取完�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.12 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最后更新：** 2026-02-22  
+**测试环境：** Aspose.OCR 24.12 for .NET  
+**作者：** Aspose  

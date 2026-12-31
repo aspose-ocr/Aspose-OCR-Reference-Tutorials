@@ -24,10 +24,6 @@ title: Kör OCR på bild med Java – GPU‑drivet textutdrag
 url: /sv/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kör OCR på bild med Java – GPU‑drivet textutdrag
 
 Har du någonsin behövt **köra OCR på bild**‑filer men varit osäker på var du ska börja i Java? Du är inte ensam—många utvecklare stöter på samma hinder när de första gången försöker extrahera text från ett skannat kvitto eller en PNG‑skärmdump.  
@@ -205,8 +201,3 @@ Nästa steg? Prova att stänga av GPU‑flaggan för att se prestandaskillnaden,
 Lycka till med kodandet, och må dina kvitton alltid vara läsbara!  
 
 ![exempel på kör OCR på bild](/images/run-ocr-on-image.png "kör OCR på bild – Java‑exempel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Como obter OCR em Java – Guia completo para extrair texto bruto
 url: /pt/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Obter OCR em Java – Guia Completo para Extrair Texto Bruto
 
 Já se perguntou **como obter OCR** sem a limpeza automática da biblioteca? Talvez você esteja lidando com uma nota manuscrita e precise dos caracteres exatos que o motor viu, não de uma versão “bonita”. Neste tutorial vamos percorrer um exemplo prático que mostra exatamente **como obter OCR**, como **extrair texto bruto** e por que você pode querer **desativar a correção ortográfica** ao reconhecer texto manuscrito. Ao final, você também saberá **como carregar imagem** nos arquivos para o motor Aspose OCR sem complicações.
@@ -284,8 +280,3 @@ Experimente, e sinta‑se à vontade para deixar suas dúvidas nos comentários.
 - [Como fazer OCR de texto em imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrair texto de imagem Java com Aspose.OCR modo de detecção de áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [reconhecer texto em imagem com Aspose OCR – Tutorial completo de OCR em Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

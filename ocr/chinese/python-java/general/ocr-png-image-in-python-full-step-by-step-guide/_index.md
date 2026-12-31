@@ -50,10 +50,6 @@ title: Python 中的 PNG 图像 OCR – 完整逐步指南
 url: /zh/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中 OCR PNG 图像 – 完整分步指南
 
 有没有想过如何直接在 Python 脚本中 **OCR PNG image** 文件？也许你有一整文件夹的扫描古籍手稿，需要 **extract text from image** 文件而不必手动逐字输入。好消息是，你不需要计算机视觉博士学位——只需几行代码和合适的库，就能在几秒钟内读取古希腊文。
@@ -322,11 +318,5 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 
 以下教程与本指南紧密相关，帮助你进一步深化所学技术。每篇资源都提供完整可运行的代码示例和逐步解释，助你在项目中灵活运用 API 并探索替代实现方案。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

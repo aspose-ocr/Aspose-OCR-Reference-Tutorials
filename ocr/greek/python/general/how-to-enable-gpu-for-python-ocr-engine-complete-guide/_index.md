@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Πώς να ενεργοποιήσετε την GPU σε μια μηχανή OCR Python με επιτάχυνση
   GPU. Μάθετε πώς να μετατρέπετε τη σάρωση σε κείμενο και να εξάγετε κείμενο από τη
   σάρωση αποδοτικά.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -47,10 +47,6 @@ tags:
 title: Πώς να ενεργοποιήσετε την GPU για τη μηχανή OCR Python – Πλήρης οδηγός
 url: /el/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να ενεργοποιήσετε το GPU για τη μηχανή OCR Python – Πλήρης Οδηγός
 
@@ -243,8 +239,3 @@ engine.load_image(downscaled_path)
 - [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου από εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Запустите модель на CPU и научитесь уменьшать использование памяти GPU,
   настраивая слои GPU в Aspose AI. Пошаговое руководство с примерами кода.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -43,10 +43,6 @@ title: Запуск модели на CPU – уменьшение исполь
   AI
 url: /ru/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Запуск модели на CPU – Снижение использования памяти GPU с Aspose AI
 
@@ -207,8 +203,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

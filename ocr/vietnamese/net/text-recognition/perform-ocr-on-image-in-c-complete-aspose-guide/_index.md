@@ -52,10 +52,6 @@ title: Thực hiện OCR trên ảnh trong C# – Hướng dẫn đầy đủ c�
 url: /vi/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh trong C# – Hướng dẫn đầy đủ Aspose
 
 Bạn đã bao giờ cần **perform OCR on image** nhưng không chắc thư viện .NET nào sẽ cho kết quả sạch sẽ, có cấu trúc? Bạn không phải là người duy nhất—các nhà phát triển thường hỏi cách **recognize text from image** tài nguyên, đặc biệt khi xử lý hoá đơn hoặc biên lai. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ thực hành không chỉ **loads image for OCR**, mà còn **extracts text from invoice** và **writes JSON to file** để xử lý tiếp theo.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng Aspose OCR để lấy kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

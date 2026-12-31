@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ubah gambar menjadi teks menggunakan Aspose OCR dan bersihkan teks OCR
   secara Python‑wise. Pelajari cara mengekstrak teks gambar dan memprosesnya lebih
   lanjut dalam satu skrip.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Mengonversi Gambar ke Teks dengan Python – Panduan Langkah-demi-Langkah Lengkap
 url: /id/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mengonversi Gambar ke Teks – Tutorial Python Lengkap
 
@@ -267,8 +263,3 @@ Jika Anda mencari langkah selanjutnya, pertimbangkan:
 * Menyimpan hasil ke basis data vektor untuk pencarian semantik.
 
 Cobalah, bereksperimenlah dengan parameter model, dan biarkan pipeline OCR‑to‑text menjadi andalan dalam kotak peralatan ingest data Anda. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ดึงข้อความจากภาพด้วย Aspose OCR �
 url: /th/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากภาพด้วย Aspose OCR – คำแนะนำเร็ว C#
 
 เคยต้องการ **สกัดข้อความจากภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหนใช่ไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักต้องต่อสู้กับการอ่านข้อความจากไฟล์ jpg อยู่เสมอ, โดยเฉพาะเมื่อเนื้อหาอยู่ในสคริปต์ที่ไม่ใช่ละติน. ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถรัน OCR บนไฟล์ภาพได้เพียงไม่กี่บรรทัดของโค้ด C#, และไลบรารีจะจัดการดาวน์โหลดแพคภาษาเมื่อจำเป็น.
@@ -248,8 +244,3 @@ Engine จะใช้แพคภาษาที่ดาวน์โหลด�
 * ผสานกระบวนการ OCR เข้าไปใน ASP.NET Core API เพื่อให้บริการอื่น ๆ สามารถขอสกัดข้อความได้ตามต้องการ.
 
 ขอให้เขียนโค้ดสนุกและภาพของคุณมีความคมชัดพอสำหรับ OCR ที่สมบูรณ์แบบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

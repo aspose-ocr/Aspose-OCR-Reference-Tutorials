@@ -31,10 +31,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας – Οδηγός Προεπεξεργασίας Εικόνας OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** ώστε η μηχανή OCR σας να διαβάζει πραγματικά το κείμενο; Δεν είστε οι μόνοι. Μια κεκλιμένη σάρωση μπορεί να μετατρέψει ένα τέλειο έγγραφο σε ακατάστατο μπερδεμένο κείμενο, και οι περισσότεροι προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα τουλάχιστον μία φορά.
@@ -223,8 +219,3 @@ Please remit payment within 30 days.
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

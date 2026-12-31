@@ -9,10 +9,6 @@ url: /pl/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu przy użyciu Aspose.OCR .NET
 
 ## Wprowadzenie
@@ -102,10 +98,3 @@ A: Nie, pojedyncza licencja Aspose.OCR obejmuje wszystkie obsługiwane platformy
 **Ostatnia aktualizacja:** 2025-12-17  
 **Testowano z:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

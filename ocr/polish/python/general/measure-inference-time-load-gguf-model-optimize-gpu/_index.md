@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Dowiedz się, jak zmierzyć czas inferencji w Pythonie, załadować model
   GGUF z Hugging Face i zoptymalizować wykorzystanie GPU, aby uzyskać szybsze wyniki.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Mierzenie czasu inferencji – Załaduj model GGUF i zoptymalizuj GPU
 url: /pl/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mierzenie czasu inferencji – Ładowanie modelu GGUF i optymalizacja GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="measure inference time diagram"}
 
 ## Krok 1: Ładowanie modelu GGUF – Konfiguracja modelu HuggingFace
 
@@ -217,8 +211,3 @@ Następne kroki, które możesz rozważyć:
 - Połącz model z rzeczywistym pipeline OCR zamiast używanego tutaj przykładowego tekstu.
 
 Szczęśliwego kodowania i niech Twoje czasy latencji zawsze będą niskie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

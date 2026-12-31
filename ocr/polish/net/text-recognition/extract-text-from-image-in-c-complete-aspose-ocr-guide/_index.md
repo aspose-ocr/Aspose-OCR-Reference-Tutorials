@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik po Aspose OC
 url: /pl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny przewodnik Aspose OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem przy pracy ze skanowanymi PDF‑ami, wielostronicowymi plikami TIFF lub paragonami w formie zdjęć. Dobra wiadomość jest taka, że dzięki Aspose OCR możesz **konwertować tekst ze skanowanego dokumentu** w zaledwie kilku linijkach C#.
@@ -153,8 +149,6 @@ Masz teraz **wyodrębniony tekst z obrazu** i skutecznie **przekonwertowany teks
 Poniżej prosty diagram przepływu ilustrujący proces.  
 *Alt text:* “Diagram pokazujący jak wyodrębnić tekst z obrazu przy użyciu przetwarzania wsadowego Aspose OCR w C#”.
 
-![Diagram pokazujący jak wyodrębnić tekst z obrazu przy użyciu przetwarzania wsadowego Aspose OCR w C#](placeholder-image-url.png)
-
 *(Jeśli publikujesz ten tutorial na statycznej stronie, zamień placeholder na rzeczywisty plik SVG lub PNG.)*
 
 ## Najczęściej zadawane pytania
@@ -247,8 +241,3 @@ Właśnie pokazaliśmy praktyczny sposób **wyodrębniania tekstu z obrazu** prz
 Śmiało eksperymentuj: wypróbuj różne języki, przełącz się na wyjście JSON lub zintegrować tę logikę z API webowym przetwarzającym pliki w locie. Podstawowy wzorzec pozostaje ten sam – wczytaj, rozpoznaj, zgromadź i zapisz.
 
 Masz więcej pytań dotyczących OCR, licencjonowania Aspose lub obsługi masowych partii dokumentów? Zostaw komentarz poniżej lub zajrzyj do oficjalnej dokumentacji Aspose, aby zgłębić temat. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wyodrębnianie tekstu OCR – Kompletny przewodnik z Aspose OCR
 url: /pl/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Kompletny przewodnik z Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **extract text ocr** z nieco rozmazanego skanu, ale nie rozumiałeś, dlaczego wyniki wyglądają jak bełkot? Nie jesteś sam — wielu programistów napotyka ten problem, gdy obraz jest pochyły, zaszumiony lub po prostu ma niski kontrast. Dobrą wiadomością jest to, że kilka drobnych zmian w konfiguracji może zamienić nieczytelny obraz w czysty, przeszukiwalny tekst. W tym tutorialu przeprowadzimy Cię przez pełny, end‑to‑end przykład, który pokaże, jak **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, a na końcu **run OCR scan** przy użyciu Aspose OCR for Python.
@@ -37,7 +33,7 @@ Do końca tego przewodnika będziesz mieć działający skrypt, który odczytuje
 ## Czego będziesz potrzebować
 
 - **Python 3.8+** (najlepiej najnowsza stabilna wersja)
-- **Aspose.OCR for Python via .NET** – instalacja za pomocą `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – instalacja za pomocą `pip install aspose-ocr-python-java`
 - Plik **license** (`Aspose.OCR.Java.lic`), jeśli posiadasz licencję (bezpłatna wersja próbna wystarczy do testów)
 - Obraz, który chcesz przetworzyć (np. `skewed_scanned_doc.jpg`)
 
@@ -168,8 +164,3 @@ Omówiliśmy, jak **extract text ocr** przy użyciu Aspose OCR for Python, od li
 - **Explore batch processing** dla setek skanów — opakuj kroki w funkcję i przetwarzaj folder z obrazami.
 
 Śmiało modyfikuj kod, dodawaj własne logowanie lub podłącz go do większego pipeline’u zarządzania dokumentami. Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

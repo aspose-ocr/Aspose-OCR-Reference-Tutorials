@@ -51,10 +51,6 @@ title: 이미지에서 OCR 실행 – 완전한 C# 가이드
 url: /ko/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 실행 – 완전한 C# 가이드
 
 이미지 파일에서 **run OCR on image**를 수행해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다; 많은 개발자들이 이미지 데이터에서 텍스트를 읽으려 할 때 이 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 영수증 스캔, PDF, 혹은 어떤 사진에서도 텍스트를 추출할 수 있다는 것입니다. 이 가이드에서는 **load image for OCR** 방법을 보여주고, GPU 가속을 활용하며, 메모리 사용량을 안전하게 제한하는 전체 실행 가능한 예제를 단계별로 살펴보겠습니다.
@@ -79,8 +75,6 @@ url: /ko/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 | C# IDE(Visual Studio, Rider, VS Code) | 빠른 컴파일 및 디버깅을 위해 |
 
 GPU가 없더라도 코드는 자동으로 CPU 모드로 전환됩니다—걱정하지 마세요.
-
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
 
 *Alt text: 인식된 영수증 텍스트를 보여주는 이미지 OCR 실행 예시 출력.*
 
@@ -201,8 +195,3 @@ We’ve just walked through a complete **run OCR on image** workflow in C#. Star
 - [Aspose.OCR을 사용한 언어 선택이 가능한 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 텍스트 추출 – OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [OCR에서 사각형을 준비하여 이미지 텍스트 추출하는 방법](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

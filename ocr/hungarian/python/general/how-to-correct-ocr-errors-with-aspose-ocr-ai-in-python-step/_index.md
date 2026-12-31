@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Hogyan javítsuk ki az OCR hibákat az Aspose OCR AI segítségével Pythonban
   – gyors int8 modell és pontos Qwen2.5 korrekció fejlesztőknek magyarázva.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -24,10 +24,6 @@ title: Hogyan javítsuk ki az OCR hibákat az Aspose OCR AI-val Pythonban – L�
 url: /hu/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk ki az OCR hibákat az Aspose OCR AI-val Pythonban
 
 Gondolkodtál már azon, **hogyan javítsd ki az OCR** kimenetet anélkül, hogy órákat töltenél kézi szerkesztéssel? Nem vagy egyedül. Tapasztalatom szerint a legtöbb fejlesztő ugyanabba a problémába ütközik: az OCR motor hibákkal teli szöveget ad ki, és a downstream logika leáll.
@@ -35,8 +31,6 @@ Gondolkodtál már azon, **hogyan javítsd ki az OCR** kimenetet anélkül, hogy
 Ebben a tutorialban egy teljes, futtatható megoldáson keresztül mutatjuk be, **hogyan javítsd ki az OCR** az Aspose OCR AI Python SDK használatával. Kezdetben egy könnyű **int8 quantization** modellt használunk a gyors, alacsony memóriaigényű javításokhoz, majd egy erősebb **Qwen2.5** modellre váltunk a hosszabb, zajos bekezdésekhez. Útközben áttekintjük az **OCR postprocessing**-ot, a GPU gyorsítási tippeket és a gyakori buktatókat, amelyekbe belefuthatsz.
 
 > **Pro tip:** Ha csak néhány szót kell megtisztítani, a gyors modell általában időt és GPU memóriát is megtakarít. A nehéz modellt a tömeges feldolgozáshoz tartsd meg.
-
-![Munkafolyamat diagram, amely bemutatja, hogyan javítsuk ki az OCR-t az Aspose OCR AI modellekkel](https://example.com/ocr-correction-workflow.png "Diagram, amely megmutatja, hogyan javítsuk ki az OCR-t az Aspose AI modellekkel")
 
 ## Amit megtanulsz
 
@@ -229,8 +223,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

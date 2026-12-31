@@ -24,17 +24,11 @@ title: Python'da dosyaları nasıl silinir – model önbelleğini temizleme ö�
 url: /tr/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da dosyaları silme – model önbelleğini temizleme öğreticisi
 
 Hiç **dosyaları nasıl silinir** diye merak ettiniz mi, özellikle bir model önbellek dizinini doldurduklarında? Yalnız değilsiniz; birçok geliştirici büyük dil modelleriyle deneme yaparken bu soruna takılıyor ve *.gguf* dosyalarının bir dağına sahip oluyor.  
 
 Bu rehberde, sadece **dosyaları nasıl silinir** öğretmekle kalmayıp aynı zamanda **clear model cache**, **list directory files python**, **filter files by extension** ve **delete file python** kavramlarını güvenli, çok platformlu bir şekilde açıklayan özlü, çalıştırmaya hazır bir çözüm göstereceğiz. Sonunda, herhangi bir projeye ekleyebileceğiniz tek satırlık bir betiğe ve kenar durumlarıyla başa çıkmak için birkaç ipucuya sahip olacaksınız.
-
-![dosyaları silme illüstrasyonu](https://example.com/clear-cache.png "Python'da dosyaları silme")
 
 ## Python'da Dosyaları Silme – Model Önbelleğini Temizleme
 
@@ -202,8 +196,3 @@ Bu betiği çalıştırdığınızda:
 Sonraki adımlar? Betiği diğer uzantılara (ör. `.bin` veya `.ckpt`) uyarlamayı deneyin ya da her model indirmesinden sonra çalışan daha büyük bir temizlik rutinine entegre edin. Daha nesne‑yönelimli bir his için `pathlib`'i keşfedebilir ya da betiği `cron`/`Task Scheduler` ile zamanlayarak çalışma alanınızı otomatik olarak düzenli tutabilirsiniz.
 
 Kenar durumlarıyla ilgili sorularınız mı var, yoksa bunun Windows vs. Linux'ta nasıl çalıştığını görmek mi istiyorsunuz? Aşağıya bir yorum bırakın, temizleme keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

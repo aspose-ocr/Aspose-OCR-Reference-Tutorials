@@ -25,10 +25,6 @@ title: seznam modelů v mezipaměti – jak zobrazit složku mezipaměti a ukáz
 url: /cs/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # seznam uložených modelů – rychlý průvodce pro zobrazení adresáře cache
 
 Už jste se někdy zamysleli, jak **list cached models** na svém pracovním stanici bez prohrabávání se v nejasných složkách? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují ověřit, které AI modely jsou již uloženy lokálně, zejména když je místo na disku omezené. Dobrá zpráva? V několika řádcích můžete jak **list cached models**, tak **show cache directory**, což vám poskytne úplný přehled o vaší cache složce.
@@ -202,8 +198,6 @@ Spusťte jej a okamžitě uvidíte jak seznam uložených modelů **a** umístě
 
 ## Visual Overview
 
-![snímek obrazovky list cached models](https://example.com/images/list-cached-models.png "list cached models – výstup v konzoli zobrazující modely a cestu ke cache")
-
 *Alt text:* *list cached models – výstup v konzoli zobrazující názvy uložených modelů a cestu k adresáři cache.*
 
 ## Conclusion
@@ -213,8 +207,3 @@ Probrali jsme vše, co potřebujete k **list cached models**, **show cache direc
 Dále můžete zkoumat **jak programově vymazat cache**, nebo integrovat tyto volání do většího nasazovacího pipeline, který ověří dostupnost modelu před spuštěním inference úloh. Každopádně nyní máte pevný základ pro správu lokálního úložiště AI modelů s jistotou.
 
 Máte otázky ohledně konkrétního AI SDK? Zanechte komentář níže a šťastné cachování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

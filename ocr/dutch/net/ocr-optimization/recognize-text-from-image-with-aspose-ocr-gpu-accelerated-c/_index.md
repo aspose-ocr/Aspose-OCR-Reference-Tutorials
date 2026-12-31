@@ -23,10 +23,6 @@ title: herken tekst uit afbeelding met Aspose OCR – GPU‑versnelde C#‑tutor
 url: /nl/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # herken tekst uit afbeelding – Complete GPU‑Versnelde C# Gids
 
 Heb je ooit **herken tekst uit afbeelding** nodig gehad, maar vond je de CPU‑versie pijnlijk traag? Misschien probeer je **tekst uit bon** bestanden te **extraheren** en de latentie verpest de gebruikerservaring. Het goede nieuws is dat je niet hoeft te accepteren dat het traag is—het GPU‑pakket van Aspose OCR kan het proces een turbo‑boost geven, en de code is slechts een paar regels lang.
@@ -173,10 +169,3 @@ Je hebt nu een **volledig, uitvoerbaar voorbeeld** dat laat zien hoe je **tekst 
 Klaar voor de volgende uitdaging? Probeer een live videostream aan `GpuOcrEngine` te voeren voor realtime bon‑scanning, of integreer het resultaat in een boekhoud‑API. De mogelijkheden zijn eindeloos wanneer je snelle GPU‑OCR combineert met een nette C#‑architectuur.
 
 *Happy coding, en moge je OCR altijd snel zijn!*
-
-![herken tekst uit afbeelding demo screenshot](placeholder-image.png "herken tekst uit afbeelding voorbeeld")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

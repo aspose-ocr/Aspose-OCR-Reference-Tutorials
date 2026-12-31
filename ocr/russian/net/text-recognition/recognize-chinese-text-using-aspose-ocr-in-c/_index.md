@@ -24,10 +24,6 @@ title: распознавание китайского текста с помо�
 url: /ru/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание китайского текста с помощью Aspose OCR в C#
 
 Когда‑нибудь вам нужно было **распознать китайский текст** с фотографии, но вы не знали, какую библиотеку выбрать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые видят надписи на мандаринском, чеки или отсканированные документы. Хорошая новость? С Aspose OCR вы можете **распознавать китайский текст** полностью офлайн, и весь процесс укладывается в несколько строк кода на C#.
@@ -257,8 +253,3 @@ Parallel.ForEach(imageFiles, file =>
 --- 
 
 ![Диаграмма, показывающая поток OCR для распознавания китайского текста](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

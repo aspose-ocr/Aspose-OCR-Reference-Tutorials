@@ -9,10 +9,6 @@ url: /hu/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése Aspose.OCR .NET segítségével
 
 ## Bevezetés
@@ -94,10 +90,3 @@ V: Nem, egyetlen Aspose.OCR licenc lefedi az összes támogatott .NET platformot
 **Utolsó frissítés:** 2025-12-17  
 **Tesztelve:** Aspose.OCR 24.11 for .NET  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

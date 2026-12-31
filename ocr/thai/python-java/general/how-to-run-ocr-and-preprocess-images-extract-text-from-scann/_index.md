@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: วิธีใช้ OCR กับแบบฟอร์มที่สแกน, เรียนรู้การเตรียมภาพล่วงหน้าเพื่อลดสัญญาณรบกวน,
   และดึงข้อความจากภาพอย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -20,10 +20,6 @@ tags:
 title: วิธีใช้ OCR และทำการประมวลผลภาพล่วงหน้า – ดึงข้อความจากแบบฟอร์มที่สแกน
 url: /th/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการรัน OCR – คู่มือครบขั้นตอนสำหรับการสกัดข้อความจากรูปภาพ
 
@@ -173,8 +169,3 @@ Amount: $123.45
 เราได้ครอบคลุม **วิธีการรัน OCR** ตั้งแต่ต้นจนจบ แสดง **วิธีการเตรียมภาพ** เพื่อ **ลดสัญญาณรบกวน** และสาธิต **วิธีการสกัดข้อความจากรูปภาพ** ด้วยสคริปต์ที่สะอาดและทำซ้ำได้ สิ่งที่ควรจำ? ตัวกรองง่าย ๆ ไม่กี่ตัว—binarization และ median blur—สามารถเปลี่ยนสแกนที่มีสัญญาณรบกวนให้กลายเป็นแหล่งข้อมูลที่เชื่อถือได้ ประหยัดเวลาทำความสะอาดด้วยมือหลายชั่วโมง
 
 ลองรันสคริปต์กับเอกสารของคุณ ปรับค่า threshold แล้วดูความแม่นยำเพิ่มขึ้น เมื่อพร้อมแล้วสำรวจการประมวลผลเป็นชุดหรือผสานผลลัพธ์เข้าสู่ฐานข้อมูลเพื่อสร้างคลังข้อมูลที่ค้นหาได้ Happy coding, and may your OCR always be spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

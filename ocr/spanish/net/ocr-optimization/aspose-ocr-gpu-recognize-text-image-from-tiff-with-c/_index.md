@@ -43,10 +43,6 @@ title: 'Aspose OCR GPU: Reconocer texto de una imagen TIFF con C#'
 url: /es/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: Reconocer Texto en Imagen desde TIFF con C#
 
 ¿Alguna vez te has preguntado cómo **reconocer texto en imagen** de un enorme archivo TIFF sin sobrecargar tu CPU? No eres el único. En muchos flujos de procesamiento de documentos, el cuello de botella es el paso de OCR, especialmente cuando se envían gigabytes de páginas escaneadas a un motor básico.  
@@ -238,8 +234,3 @@ Siéntete libre de experimentar—la aceleración GPU destaca sobre todo en TIFF
 - [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Cómo extraer texto de imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extraer texto de imagen – Reconocer línea con Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

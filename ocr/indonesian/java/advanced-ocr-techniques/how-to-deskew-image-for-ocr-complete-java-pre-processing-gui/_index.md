@@ -63,10 +63,6 @@ title: Cara meningkatkan akurasi OCR di Java – panduan deskew gambar dan pra�
 url: /id/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara meningkatkan akurasi OCR di Java – panduan deskew gambar dan pra‑pemrosesan
 
 Jika Anda perlu **meningkatkan akurasi OCR Java** pada proyek yang menangani faktur yang dipindai, formulir tulisan tangan, atau koran arsip, hal pertama yang harus diatasi adalah kemiringan gambar. Pemindaian yang miring membingungkan algoritma segmentasi baris, menyebabkan karakter terlewat dan koreksi manual yang mahal. Dalam tutorial ini Anda akan belajar cara meluruskan, membersihkan, dan membinarisasi gambar menggunakan Aspose OCR untuk Java, kemudian mengekstrak teks yang dapat diandalkan dari formulir hanya dengan beberapa baris kode.
@@ -204,10 +200,7 @@ Jika Anda ingin melihat gambar yang telah dibersihkan sebelum OCR, Anda dapat me
                  .save("cleaned_form.png");
 ```
 
-![contoh cara deskew gambar](https://example.com/cleaned_form.png "Hasil cara deskew gambar menggunakan Aspose OCR")
 [contoh cara deskew gambar](https://example.com/cleaned_form.png "Hasil cara deskew gambar menggunakan Aspose OCR")
-
-**Teks alt** mencakup kata kunci utama, memenuhi persyaratan SEO dan membantu pembaca layar.
 
 ## Ringkasan – apa yang telah kami bahas  
 
@@ -263,10 +256,3 @@ A: Ya, ia mendukung **lebih dari 50 bahasa**, termasuk Arab, Cina, dan Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

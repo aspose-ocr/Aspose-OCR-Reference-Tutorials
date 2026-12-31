@@ -25,10 +25,6 @@ title: C# में छवि से टेक्स्ट निकालें
 url: /hi/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में छवि से टेक्स्ट निकालें – JSON और XML में बदलें
 
 क्या आपको कभी **छवि से टेक्स्ट निकालने** की ज़रूरत पड़ी है किसी .NET प्रोजेक्ट में, लेकिन “डेटा वास्तव में कैसे निकालें?” सवाल पर अटक गए थे? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के एप्लिकेशन—जैसे इनवॉइस प्रोसेसिंग, रसीद स्कैनिंग, या बैज वेरिफिकेशन—में तस्वीर से कच्चे अक्षर निकालना पहला, महत्वपूर्ण कदम होता है।
@@ -292,8 +288,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 ध्यान रखें कि व्यापक भाषा सेट्स से
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

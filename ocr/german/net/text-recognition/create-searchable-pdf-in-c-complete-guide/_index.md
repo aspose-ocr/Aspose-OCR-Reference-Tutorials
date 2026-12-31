@@ -24,10 +24,6 @@ title: Durchsuchbare PDF in C# erstellen – Komplettanleitung
 url: /de/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF in C# erstellen – Vollständige Anleitung
 
 Haben Sie jemals ein **create searchable PDF** aus einem gescannten Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen auf dasselbe Problem, wenn sie mit TIFF‑Dateien und OCR arbeiten. In diesem Tutorial führen wir Sie durch eine praxisnahe Lösung, die es Ihnen ermöglicht, **generate PDF from image** zu erstellen, das Originalbild für perfekte Durchsuchbarkeit einzubetten und mit einem sauberen **OCR to PDF C#**‑Workflow abzuschließen.  
@@ -261,8 +257,3 @@ Passen Sie gerne die `PdfExportOptions` (Kompression, PDF‑Version usw.) an ode
 Haben Sie Fragen zur Skalierung auf tausende Dateien oder zur Integration in eine ASP.NET‑API? Hinterlassen Sie unten einen Kommentar oder melden Sie sich auf GitHub – happy coding!  
 
 ![Create searchable PDF example](/images/searchable-pdf.png "Create searchable PDF example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

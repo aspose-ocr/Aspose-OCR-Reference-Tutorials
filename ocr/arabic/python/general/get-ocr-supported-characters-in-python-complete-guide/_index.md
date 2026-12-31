@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: احصل على الأحرف المدعومة في OCR بسرعة باستخدام مكتبة aocr. تعلم كيفية
   سرد أحرف OCR، وتعيين اللغات، وتصحيح أخطاء محرك OCR الخاص بك في بايثون.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python
@@ -45,10 +45,8 @@ schemas:
   - answer: 'Absolutely. Use `ord(ch)` inside a list comprehension: ```python code_points
       = [hex(ord(ch)) for ch in supported_chars] ```'
     question: Can I get the Unicode code point for each character?
-  - answer: 'aocr includes an `ARABIC` enum. The character list will contain Arabic
-      glyphs, but you may need to enable RTL rendering in your downstream UI. ---
-      ## Conclusion You now know **how to get OCR supported characters** using the
-      aocr library in Python, how to switch between **supported OCR languages**, a'
+  - answer: aocr includes an `ARABIC` enum. The character list will contain Arabic
+      glyphs, but you may need to enable RTL rendering in your downstream UI.
     question: What about right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -58,10 +56,6 @@ tags:
 title: احصل على الأحرف المدعومة في OCR باستخدام بايثون – دليل كامل
 url: /ar/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # احصل على الأحرف المدعومة من OCR في بايثون – دليل كامل
 
@@ -284,8 +278,3 @@ Happy coding, and may your character sets always be complete!
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

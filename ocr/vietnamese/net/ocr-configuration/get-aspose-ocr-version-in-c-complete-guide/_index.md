@@ -57,10 +57,6 @@ title: Lấy phiên bản Aspose OCR trong C# – Hướng dẫn toàn diện
 url: /vi/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Phiên Bản Aspose OCR trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách lấy phiên bản Aspose OCR** từ dự án .NET của mình chưa? Có thể bạn đang gặp vấn đề không khớp phiên bản, hoặc chỉ muốn ghi lại bản dựng thư viện đang chạy trong môi trường production. Dù lý do gì, bạn đã đến đúng nơi.
@@ -280,14 +276,8 @@ Chúc lập trình vui vẻ, và chúc các pipeline OCR của bạn luôn sắc
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

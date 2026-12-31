@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm bằng C# – Kết hợp các hình ản
 url: /vi/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong C# – Kết hợp hình ảnh theo chiều dọc
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một vài tệp PNG đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá tài liệu, vấn đề khó khăn nhất là chuyển một chồng các tệp hình ảnh thành một PDF gọn gàng, có thể tìm kiếm mà bạn có thể lập chỉ mục và chia sẻ.  
@@ -219,8 +215,3 @@ Tất cả các mở rộng này đều liên quan đến các khái niệm cố
 Chúng tôi đã bao phủ mọi thứ bạn cần để **tạo PDF có thể tìm kiếm** từ một bộ sưu tập hình ảnh đã quét trong C#. Bằng cách khởi tạo một `OcrEngine` hỗ trợ GPU, chạy batch song song với `OcrBatchProcessor`, **kết hợp hình ảnh theo chiều dọc**, và cuối cùng gọi `RecognizeToPdf`, bạn sẽ có một tài liệu gọn gàng, có thể tìm kiếm, sẵn sàng để lưu trữ hoặc lập chỉ mục. Việc xuất JSON bổ sung cung cấp cho bạn khả năng quan sát đầy đủ kết quả OCR, mở ra các cơ hội cho phân tích hoặc quy trình tùy chỉnh.
 
 Hãy thử nghiệm, khám phá các bộ lọc khác nhau, và xem quy trình tự động hoá tài liệu của bạn trở nên mượt mà hơn. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

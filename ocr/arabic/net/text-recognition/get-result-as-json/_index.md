@@ -9,10 +9,6 @@ url: /ar/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النتيجة بصيغة JSON في التعرف الضوئي على الأحرف (OCR)
 
 ## المقدمة
@@ -126,10 +122,3 @@ Console.WriteLine("GetResultAsJson executed successfully");
 **المؤلف:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

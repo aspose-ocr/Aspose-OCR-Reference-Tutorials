@@ -33,10 +33,6 @@ title: Samouczek OCR obróconego dokumentu – Automatyczna korekta pochylenia i
 url: /pl/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Rotated Document Tutorial – Pełny przewodnik dla programistów C#  
 
 Czy kiedykolwiek natknąłeś się na **ocr rotated document tutorial**, gdy zeskanowany formularz był obrócony lub przechylony? Nie jesteś sam. Te krzywe obrazy mogą zepsuć czyste wyodrębnianie tekstu, ale dobra wiadomość jest taka, że Aspose OCR może automatycznie je wyprostować.  
@@ -270,8 +266,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [tryb dokumentu OCR – Tryb wykrywania obszarów w rozpoznawaniu obrazu OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Samouczek Aspose OCR – Rozpoznawanie znaków optycznych](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

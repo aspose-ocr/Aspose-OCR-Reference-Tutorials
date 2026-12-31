@@ -59,10 +59,8 @@ schemas:
   - answer: Absolutely. After the low‑confidence loop, write `ocr_results` to a `csv.DictWriter`
       where each row contains `text`, `confidence`, and bounding‑box coordinates.
     question: Can I export the results to CSV?
-  - answer: 'EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
-      Verify with `torch.cuda.is_available()` before running the script. --- ## Conclusion
-      We’ve just **run OCR on image** using Python, inspected the overall confidence,
-      and isolated any low‑confidence words that need a {{< /b'
+  - answer: EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
+      Verify with `torch.cuda.is_available()` before running the script.
     question: Is there a GPU‑accelerated version?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: Spusťte OCR na obrázku pomocí Pythonu – Kompletní krok‑za‑krokem průvodce
 url: /cs/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Spusťte OCR na obrázku pomocí Pythonu – Kompletní krok‑za‑krokem průvodce
 
@@ -332,8 +326,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrazu](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

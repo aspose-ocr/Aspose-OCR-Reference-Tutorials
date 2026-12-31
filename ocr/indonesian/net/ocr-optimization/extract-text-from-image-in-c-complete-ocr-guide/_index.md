@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan OCR Lengkap
 url: /id/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Panduan OCR Lengkap
 
 Pernahkah Anda perlu **extract text from image** tetapi hasilnya terlihat seperti omong kosong? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—seperti pemindaian struk, digitalisasi catatan, atau migrasi dokumen lama—mendapatkan teks bersih dari gambar adalah langkah pertama, dan seringkali yang paling sulit, hambatan.
@@ -236,8 +232,3 @@ Jika Anda penasaran tentang mengubah string yang diekstrak menjadi PDF yang dapa
 ## Kesimpulan
 
 Kami baru saja menunjukkan cara pragmatis untuk **extract text from image** di C# menggunakan Aspose OCR, sekaligus memperlihatkan cara **load image for OCR**, **improve OCR accuracy**, dan **fix OCR errors** dengan pemeriksa ejaan bawaan serta pembersihan regex kecil. Contoh lengkap ini dapat dijalankan langsung, hanya memerlukan satu paket NuGet, dan dapat diperluas untuk memenuhi hampir semua skenario digitalisasi dokumen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

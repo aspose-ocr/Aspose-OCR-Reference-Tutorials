@@ -23,10 +23,6 @@ title: วิธีใช้ Aspose OCR เพื่อจดจำข้อค�
 url: /th/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose OCR เพื่อจดจำข้อความภาษาจีน – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **how to use Aspose** สำหรับงาน OCR โดยไม่ต้องต่อสู้กับบริการคลาวด์? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากต้องการวิธีที่เชื่อถือได้ในการ **recognize Chinese text**, ดึงข้อมูลจากหน้าที่สแกน, และแม้กระทั่งสลับภาษาแบบทันที ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างครบวงจรที่แสดง **how to use Aspose** เพื่อดึงข้อความจากรูปภาพ, **download Hindi language pack**, และ **convert page to text**—ทั้งหมดแบบออฟไลน์
@@ -198,8 +194,3 @@ Aspose จะบันทึกไฟล์เหล่านั้นในโ�
 เมื่อคุณมีพื้นฐานที่มั่นคงแล้ว คุณสามารถขยายโซลูชันเพื่อประมวลผลหลายโฟลเดอร์พร้อมกัน, ผสานกับ ASP.NET API, หรือรวมกับบริการแปลภาษาเพื่อสร้างสายงานหลายภาษา ไม่จำกัดอะไร—ลองทดลองกับภาษาต่าง ๆ, ปรับตัวเลือกการเตรียมภาพ, และดูความแม่นยำของ OCR พุ่งสูงขึ้น
 
 มีคำถามเพิ่มเติมหรืออยากแชร์กรณีการใช้งานที่เจ๋ง? ฝากคอมเมนต์ด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

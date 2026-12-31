@@ -46,10 +46,6 @@ title: 영수증에서 OCR 수행 방법 – 맞춤법 검사기 가이드
 url: /ko/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 영수증에서 OCR 수행 방법 – 맞춤법 검사기 가이드
 
 머리카락을 뽑을 정도로 어려운 영수증에서 **OCR을 수행하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 앱—경비 추적기, 회계 도구, 혹은 간단한 장보기 목록 스캐너—에서 **영수증에서 텍스트를 추출**하고 그 텍스트가 읽을 수 있는지 확인해야 합니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose AI만 있으면 몇 초 만에 깔끔하고 맞춤법이 검사된 문자열을 얻을 수 있습니다.
@@ -241,11 +237,5 @@ Thank you for shopping!
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 사전 처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: كيفية استخراج نص PDF باستخدام OCR. تعلم كيفية تحميل PDF كصورة، التعرف
   على نص PDF واستخراج النص من PDF باستخدام مثال بسيط بلغة بايثون.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -21,10 +21,6 @@ tags:
 title: كيفية استخراج نص PDF باستخدام OCR – دليل خطوة بخطوة كامل
 url: /ar/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخراج نص PDF باستخدام OCR – دليل خطوة‑بخطوة كامل
 
@@ -218,8 +214,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="مخطط سير عمل استخراج PDF"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

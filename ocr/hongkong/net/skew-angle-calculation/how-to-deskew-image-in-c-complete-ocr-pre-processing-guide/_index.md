@@ -20,10 +20,6 @@ title: 如何在 C# 中校正圖像傾斜 – 完整 OCR 前置處理指南
 url: /zh-hant/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正圖像 – 完整 OCR 前處理指南
 
 有沒有想過在將圖像檔案送入 OCR 引擎之前 **如何校正圖像**？你並非唯一有此疑問。掃描文件常常傾斜、雜訊多或對比度低，這會影響任何文字辨識的嘗試。  
@@ -234,8 +230,3 @@ and the OCR engine has correctly read them.
 接下來的步驟是什麼？可以嘗試調整不同的過濾器強度、加入 `BinarizationFilter` 產生純黑白輸出，或將清理過的圖像送入後續的 NLP 流程。相同的模式同樣適用於收據、護照與歷史文件等。
 
 對於其他語言或框架的 **how to use OCR** 有更多問題嗎？歡迎留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

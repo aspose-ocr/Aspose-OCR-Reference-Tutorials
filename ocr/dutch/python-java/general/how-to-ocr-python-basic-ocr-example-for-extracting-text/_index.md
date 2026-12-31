@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'hoe OCR in Python: Leer tekst uit een afbeelding te extraheren en een
   TIFF‑bestand te lezen met Python met een basis‑OCR‑voorbeeld. Snelle, uitvoerbare
   code inbegrepen.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: hoe OCR met Python – Basis OCR‑voorbeeld voor het extraheren van tekst
 url: /nl/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hoe ocr python – Basis OCR-voorbeeld voor het extraheren van tekst
 
@@ -186,8 +182,3 @@ Voel je vrij om te experimenteren—verwissel de OCR‑backend, pas de preproces
 Heb je vragen over randgevallen, taalpakketten of prestatie‑afstemming? Laat een reactie achter hieronder, en happy coding!
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

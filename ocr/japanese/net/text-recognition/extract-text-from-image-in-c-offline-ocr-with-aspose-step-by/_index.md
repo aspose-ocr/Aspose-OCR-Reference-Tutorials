@@ -20,10 +20,6 @@ title: C#で画像からテキストを抽出 – Asposeによるオフライン
 url: /ja/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像からテキストを抽出 – AsposeによるオフラインOCR
 
 画像からテキストを抽出する必要があったことはありますか？しかし、ネットワーク遅延やライセンス制約が心配ですか？あなただけではありません。特に、ソースに英語とアラビア語の文字が混在している場合、インターネットに接続できないサーバーでOCRを実行しようとすると、多くの開発者が壁にぶつかります。
@@ -243,8 +239,3 @@ class Program
 - OCR 出力を **Entity Framework** と組み合わせて、抽出データをデータベースに保存する。
 
 楽しいコーディングを！最高の OCR 結果は、クリーンな画像と適切な言語リソースから始まります。問題が発生したらコメントを残してください—喜んでサポートします！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

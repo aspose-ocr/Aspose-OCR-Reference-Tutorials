@@ -20,10 +20,6 @@ title: 使用 GPU 加速的 OCR 在 C# 中辨識圖像文字
 url: /zh-hant/net/ocr-optimization/recognize-text-from-image-using-gpu-accelerated-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 GPU 加速 OCR 在 C# 中辨識影像文字
 
 有沒有曾經需要 **辨識影像文字**，卻因為 CPU 在高解析度掃描上卡頓？你並不孤單。在許多實務專案中——例如發票數位化或舊報紙的保存——單一 TIFF 檔案就可能讓整條流水線停滯數分鐘。好消息是？Aspose.OCR 只要切換一下開關，就能把繁重的運算交給 GPU，將緩慢的處理變成近乎即時的速度。
@@ -218,10 +214,3 @@ Total Amount: $1,235.00
 接下來的步驟是什麼？可以將此程式碼與 PDF 產生器結合，製作可搜尋的 PDF，或將擷取的字串送入自然語言處理管線。亦可嘗試 `GpuMode.Auto`，讓你的應用在沒有 GPU 的環境下自動切換。
 
 祝開發順利，願你的 OCR 執行如閃電般快速！
-
-![辨識影像文字範例](https://example.com/ocr-demo.png "使用 GPU 加速 OCR 辨識影像文字")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

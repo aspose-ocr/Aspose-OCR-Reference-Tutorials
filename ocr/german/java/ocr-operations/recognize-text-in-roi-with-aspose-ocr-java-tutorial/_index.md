@@ -29,10 +29,6 @@ title: Texterkennung im ROI mit Aspose OCR – Java‑Tutorial
 url: /de/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in ROI mit Aspose OCR – Java‑Tutorial
 
 Haben Sie jemals **Text in ROI** erkennen müssen, waren sich aber nicht sicher, wie Sie nur den Teil isolieren können, der Sie interessiert? Sie sind nicht allein. Egal, ob Sie ein Namensfeld aus einem gescannten Formular extrahieren oder eine Seriennummer von einem Etikett erfassen, die Fokussierung von OCR auf einen bestimmten Bereich spart Zeit und erhöht die Genauigkeit.
@@ -200,14 +196,8 @@ Probieren Sie es mit Ihren eigenen Formularen aus, passen Sie die Koordinaten an
 
 ---
 
-
 ## Was Sie als Nächstes lernen sollten
 
 - [Wie man Seitenrechtecke für OCR‑Texterkennung in Aspose.OCR erkennt](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bild in Text konvertieren – Text aus Bild erkennen und Textbereich‑Rechtecke abrufen](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

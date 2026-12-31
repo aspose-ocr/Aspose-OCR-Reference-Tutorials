@@ -78,10 +78,6 @@ title: วิธีแปลงหน้าสแกนเป็น PDF ใน C
 url: /th/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงหน้าสแกนเป็น PDF ด้วย C# และ OCR
 
 หากคุณต้องการ **แปลงหน้าสแกนเป็น PDF** พร้อมกับทำให้ข้อความสามารถค้นหาได้ คุณมาถูกที่แล้ว บทแนะนำนี้จะพาคุณผ่านการใช้ Aspose OCR เพื่อ **preprocess image for OCR**, **recognize Korean text image**, และสุดท้าย **create searchable PDF image** – ทั้งหมดจากแอปพลิเคชันคอนโซล C# อย่างง่าย
@@ -277,10 +273,3 @@ A: ได้เลย. ห่อขั้นตอนที่ 4‑6 ไว้�
 - [สร้าง PDF ที่สามารถค้นหาได้จากไฟล์สแกนโดยใช้ Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Pipeline การเตรียม OCR: วิธีจดจำข้อความจากภาพ](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [จดจำข้อความจากภาพด้วย Aspose Ocr คู่มือ C# ครบ](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

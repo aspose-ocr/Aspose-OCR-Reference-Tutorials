@@ -23,10 +23,6 @@ title: Esegui OCR su immagine con Java – Estrai testo tailandese da PNG
 url: /it/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine con Java – Tutorial Completo
 
 Ti sei mai chiesto come **eseguire OCR su immagine** direttamente dal codice Java? Forse hai una collezione di ricevute tailandesi, documenti scannerizzati o screenshot e ti serve il testo senza doverlo digitare manualmente. È un problema comune, soprattutto quando la sorgente è un PNG e la lingua non è latina.  
@@ -213,8 +209,3 @@ Da qui potresti:
 Provalo con le tue immagini—regola le impostazioni di preprocessing, sperimenta con diversi formati di file e osserva quanto la soluzione sia robusta nel tuo flusso di lavoro reale.
 
 Buon coding, e che le tue pipeline OCR siano sempre accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

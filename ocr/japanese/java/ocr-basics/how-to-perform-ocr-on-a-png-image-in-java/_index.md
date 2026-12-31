@@ -49,10 +49,6 @@ title: JavaでPNG画像のOCRを行う方法
 url: /ja/java/ocr-basics/how-to-perform-ocr-on-a-png-image-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPNG画像のOCRを実行する方法
 
 画像ファイルに対して **OCR を実行** する必要がある場合、Javaで **OCR を実行** する方法を学ぶことは多くの自動化タスクで不可欠です。領収書のデジタル化、スキャンした文書のインデックス作成、検索可能な写真アーカイブの構築など、 **画像からテキストを抽出** できることで、膨大な手作業の時間を削減できます。
@@ -302,8 +298,3 @@ String cleaned = recognizedText.replaceAll("[\\r\\n]+", " ").trim();
 - [Java で Aspose OCR を使用して画像からテキストを読み取る方法 – 完全ガイド](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java で OCR を使用する方法 – 画像からテキストを素早く認識](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Java でバッチ画像 OCR – PNG ファイルからテキストを高速抽出](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

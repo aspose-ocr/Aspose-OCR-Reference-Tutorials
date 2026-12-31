@@ -24,10 +24,6 @@ title: Jak wykonać wsadowe OCR w C# – Szybkie wyodrębnianie tekstu z obrazó
 url: /pl/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonywać OCR wsadowo w C# – Szybko wyodrębniać tekst z obrazów
 
 Zastanawiałeś się kiedyś **jak wykonywać OCR wsadowo**, gdy masz setki zdjęć leżących w folderze? Nie jesteś sam — programiści ciągle pytają, jak wyodrębnić tekst z obrazów bez pisania pętli dla każdego pliku. Dobrą wiadomością jest to, że Aspose.OCR zapewnia czysty, gotowy do równoległego przetwarzania sposób na **konwertowanie obrazów na tekst** w zaledwie kilku linijkach C#.
@@ -44,8 +40,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przy
 Bez dodatkowych usług, bez kluczy do chmury — tylko czysty kod C#, który działa lokalnie.
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="diagram przepływu OCR wsadowego"}
 
 ## Krok 1: Skonfiguruj projekt i zainstaluj Aspose.OCR
 
@@ -263,8 +257,3 @@ Właśnie omówiliśmy **jak wykonywać OCR wsadowo** w C# przy użyciu Aspose.O
 Gotowy na kolejny krok? Spróbuj zamienić `OcrOutputFormat.PlainText` na `SearchablePdf` i zobacz, jak łatwo jest generować przeszukiwalne PDF‑y. Albo eksperymentuj z różnymi wartościami `MaxDegreeOfParallelism`, aby wycisnąć każdy ostatni milisekundę na maszynie wielordzeniowej.
 
 Jeśli napotkasz problemy, sprawdź ponownie ścieżki folderów, upewnij się, że obrazy są czytelne i zweryfikuj, czy wyliczenie języka odpowiada tekstowi na Twoich zdjęciach. Szczęśliwego kodowania i niech Twoje wsady OCR będą szybkie i dokładne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

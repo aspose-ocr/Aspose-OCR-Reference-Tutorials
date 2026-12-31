@@ -23,10 +23,6 @@ title: OCR इंजन पायथन के साथ PDF से टेक्
 url: /hi/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF से टेक्स्ट निकालें OCR इंजन Python – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **PDF से टेक्स्ट निकालना** पड़ा है लेकिन फ़ाइल सिर्फ स्कैन की हुई इमेज है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में प्राप्त PDF में चयन योग्य टेक्स्ट नहीं होता, इसलिए आगे बढ़ने का एकमात्र तरीका **OCR के साथ PDF पढ़ना** है।  
@@ -260,8 +256,3 @@ python extract_pdf_ocr.py
 - `pdf2image` के साथ इंटीग्रेट करना ताकि जटिल लेआउट वाले PDFs को प्री‑प्रोसेस किया जा सके।  
 
 इसे मल्टी‑पेज इनवॉइस बैच पर आज़माएँ, कॉन्फिडेंस थ्रेशोल्ड को ट्यून करें, और देखें कि स्कैन किए हुए PDFs को सर्चेबल, एडिटेबल टेक्स्ट में बदलना कितना तेज़ हो सकता है। यदि कोई समस्या आती है, तो नीचे कमेंट छोड़ें—हैप्पी OCRing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pyth
 url: /cs/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu
 
 Už jste se někdy zamysleli, **jak spustit OCR** na naskenované faktuře a získat čistý, prohledávatelný text? Nejste v tom sami. Mnoho vývojářů narazí na problém, když je výstup OCR plný překlepů, rozbitých zalomení řádků a chybějící interpunkce. V tomto tutoriálu projdeme kompletní řešení, které nejen **extrahuje text z obrázku**, ale také **zvyšuje přesnost OCR** pomocí post‑processingu s modelem Aspose AI.
@@ -46,7 +42,7 @@ Než budeme moci **načíst obrázek pro OCR**, musíme zajistit, že jsou potř
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Tip:** Pokud plánujete využít akceleraci GPU, nainstalujte `torch` s podporou CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -302,8 +298,3 @@ Probrali jsme **jak spustit OCR** na fakturách, od načtení obrázku až po vy
 Vyzkoušejte to na různých rozvrženích faktur – třeba na ručně psaném účtence nebo naskenované smlouvě. Stejný pipeline se s minimálními úpravami přizpůsobí, což dokazuje, že dobře strukturovaná kombinace OCR + AI je univerzální nástroj pro jakýkoli projekt automatizace dokumentů.
 
 Pokud se vám tento návod hodil, podělte se o něj se spolupracovníky nebo označte hvězdičkou repozitář, který hostuje Aspose balíčky
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

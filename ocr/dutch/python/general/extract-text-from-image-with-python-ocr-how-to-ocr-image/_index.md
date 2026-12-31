@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Tekst uit een afbeelding extraheren met de aocr‑bibliotheek van Python.
   Leer hoe je een afbeelding OCR't, een afbeelding laadt voor OCR, en speciale tekens
   herkent in slechts een paar regels.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Tekst extraheren uit afbeelding met Python OCR – Hoe een afbeelding OCR’en
 url: /nl/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tekst uit afbeelding extraheren met Python OCR – Hoe een afbeelding OCR'en
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Afbeeldingsvoorbeeld:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Opmerking:** De `print`‑aanroep gebruikt standaard UTF‑8‑codering in moderne Python, dus je zou de speciale tekens correct moeten zien in de meeste terminals. Als je rommelige output krijgt, stel je console dan in op UTF‑8 of schrijf de string naar een bestand met `encoding='utf-8'`.
 
@@ -294,8 +287,3 @@ Probeer het, pas de taalinstellingen aan, en zie je data direct doorzoekbaar wor
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

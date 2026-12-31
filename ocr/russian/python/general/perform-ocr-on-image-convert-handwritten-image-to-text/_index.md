@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Выполните OCR на изображении и извлеките рукописный текст с фотографии.
   Узнайте, как преобразовать рукописное изображение, извлечь текст из JPG и распознать
   текст с фотографии.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -23,10 +23,6 @@ tags:
 title: Выполнить OCR на изображении – Преобразовать рукописное изображение в текст
 url: /ru/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Выполнить OCR на изображении – Полно‑стековое извлечение рукописного текста
 
@@ -223,8 +219,3 @@ Meeting notes:
 Отсюда вы можете **extract text from jpg** файлы массово, передать вывод в приложение для заметок или сочетать его с синтезом речи для доступности. Возможности безграничны, а приведённый выше код даёт прочную основу для экспериментов.  
 
 Есть интересный вариант, которым хотите поделиться — возможно, другой формат файла или необычный приём предобработки? Оставьте комментарий, и давайте продолжать обсуждение. Приятного кодинга и наслаждайтесь превращением этих каракулей в цифровое золото!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Az OCR pontosságának javítása az Aspose OCR-rel – Teljes Python út
 url: /hu/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az OCR pontosságának javítása az Aspose OCR-rel – Teljes Python útmutató
 
 Valaha szükséged volt **az OCR pontosságának javítására**, de az eredmények csak értelmetlen szövegnek tűntek? Nem vagy egyedül. Akár régi számlákat digitalizálsz, akár többnyelvű nyugtákból nyersz adatot, egy bizonytalan OCR motor egyszerű feladatot rémálommá változtathat.
@@ -265,11 +261,5 @@ Van kérdésed a szélsőséges esetekkel kapcsolatban, vagy szeretnéd megoszta
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szöveggé kivonása Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szöveggé kivonása – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

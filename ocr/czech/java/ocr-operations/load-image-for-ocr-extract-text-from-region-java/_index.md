@@ -53,10 +53,6 @@ title: načíst obrázek pro OCR, extrahovat text z oblasti – Java
 url: /cs/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # načíst obrázek pro OCR, extrahovat text z oblasti – Java
 
 Už jste někdy potřebovali **load image for OCR**, ale nebyli jste si jisti, jak omezit skenování jen na část, která vás zajímá? Nejste sami. V mnoha reálných projektech—např. faktury, formuláře nebo občanské průkazy—chcete **extract text from region**, který skutečně obsahuje data, ne celý obrázek.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR režim Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

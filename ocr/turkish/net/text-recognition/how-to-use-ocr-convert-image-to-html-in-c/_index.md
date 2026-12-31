@@ -23,10 +23,6 @@ title: 'OCR Nasıl Kullanılır: Görüntüyü C#''ta HTML''e Dönüştürme'
 url: /tr/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Nasıl Kullanılır: Görüntüyü C#'ta HTML'e Dönüştürme
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi ve bir menü fotoğrafını temiz, aranabilir HTML'e dönüştürmek istediniz mi? Tek başınıza değilsiniz—geliştiriciler, özellikle makbuzlar, broşürler veya taranmış PDF'lerle çalışırken **görüntüden metin çıkarma** ihtiyacı duyarlar. İyi haber? Birkaç satır C# kodu ile JPG'den metni tanıyabilir, ham stringleri alabilir ve anında stil verilmiş bir HTML sayfası oluşturabilirsiniz.
@@ -215,8 +211,3 @@ Daha ileri gitmek ister misiniz? Şunları deneyin:
 * Bu kodu bir ASP.NET Core API'ye entegre edip istemcilerin görüntü yükleyip anında HTML almasını sağlamak.
 
 Deney yapmaktan, hatalar üretmekten ve yorumlarda sorular sormaktan çekinmeyin. İyi kodlamalar ve OCR maceralarınız her zaman doğru sonuçlar versin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

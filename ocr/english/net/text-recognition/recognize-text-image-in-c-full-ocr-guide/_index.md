@@ -15,7 +15,8 @@ og_title: recognize text image in C# – Complete OCR Tutorial
 schemas:
 - author: Aspose
   dateModified: '2026-06-06'
-  description: recognize text image using C# OCR – a step‑by‑step c# ocr example that extracts text from scans and convert scan to text in minutes.
+  description: recognize text image using C# OCR – a step‑by‑step c# ocr example that
+    extracts text from scans and convert scan to text in minutes.
   headline: recognize text image in C# – Full OCR Guide
   type: TechArticle
 - questions:
@@ -27,10 +28,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -40,10 +39,6 @@ tags:
 title: Use Windows.Media.Ocr to recognize text image in C# – Full OCR Guide
 url: /net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # recognize text image in C# – Complete OCR Tutorial
 
@@ -200,8 +195,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "Screenshot of OCR console output showing recognize text image result")
-
 *Alt text:* **recognize text image** output from a C# OCR console application.
 
 ---
@@ -227,17 +220,10 @@ Ready for the next step? Try adding a simple UI with WinForms or WPF, experiment
 
 Happy coding, and may your scans always be crisp!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

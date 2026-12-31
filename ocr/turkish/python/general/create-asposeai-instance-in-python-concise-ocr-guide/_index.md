@@ -56,10 +56,6 @@ title: Python'da AsposeAI örneği oluşturun – öz OCR rehberi
 url: /tr/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da AsposeAI örneği oluşturma – kısa OCR rehberi
 
 Eğer Python'da **AsposeAI örneği oluşturmanız** gerekiyorsa, bu öğretici size adım adım tam süreci gösterir. Bir belge‑işleme hattı kuruyor olun ya da OCR ile deneme yapıyor olun, nesneyi hem varsayılan ayarlarla hem de özel bir günlük geri çağırmasıyla nasıl başlatacağınızı göreceksiniz.
@@ -83,7 +79,7 @@ Bu ön koşullar, kodun ek yapılandırma gerektirmeden çalışmasını sağlar
 İlk olarak resmi Aspose OCR SDK'sını ortamınıza ekleyin. Paketin adı `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Neden önemli:** `aspose-ocr` tekerleği, cihaz içinde OCR için gerekli olan `AsposeAI` sınıfını ve tüm yerel bağımlılıkları içerir. Bu adımı atlamak, `AsposeAI`'yi içe aktarmaya çalıştığınızda bir `ImportError` ile sonuçlanır.
@@ -204,11 +200,4 @@ Dosya eksikse veya görüntü desteklenmiyorsa, logger bir uyarı verir ve istis
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarın](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR ile AI Günlüğü Nasıl Tutulur – Özel Logger Örneği](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

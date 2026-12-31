@@ -23,10 +23,6 @@ title: C#で画像の傾き補正とOCRを行う方法 – 完全ガイド
 url: /ja/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像の傾きを補正しOCRを実行する方法 – 完全ガイド
 
 OCRを実行する前に **画像の傾きを補正する方法** が気になったことがあるなら、ここが最適です。このチュートリアルでは、コントラストの向上、OCR用の画像読み込み、そして最終的に **スキャンからテキストを抽出する** 方法を Aspose OCR を使って解説します。  
@@ -213,8 +209,3 @@ class Program
 本稿では、C# で **画像の傾きを補正し** OCR を実行するための、実践的かつ本番環境でも使える手順を示しました。傾き補正フィルタ、ノイズ除去、コントラスト強化、二値化を順に組み合わせることで、Aspose OCR が安定して **スキャンからテキストを抽出** できるクリーンな入力が得られます。  
 
 コードを試し、フィルタパラメータを自分の文書に合わせて調整すれば、認識精度がどれだけ向上するかすぐに実感できるはずです。質問があればコメントで教えてください。 happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

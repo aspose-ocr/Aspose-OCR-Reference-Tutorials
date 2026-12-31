@@ -21,10 +21,6 @@ title: Aspose OCR Java 예제 – 이미지를 빠르게 텍스트로 변환
 url: /ko/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example – 이미지 텍스트 빠르게 변환
 
 실제로 바로 사용할 수 있는 **aspose ocr java example**가 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 스크린샷, 스캔한 청구서, 손글씨 메모 등에서 *텍스트를 추출하는 방법*을 머리카락을 뽑지 않고도 자주 묻습니다.  
@@ -221,10 +217,3 @@ public class UkrainianExample {
 다음 단계는 언어 코드를 `"en"`으로 바꿔 영어를 시도해 보거나, 다양한 이미지 포맷을 실험해 보거나, Aspose OCR을 PDF 라이브러리와 결합해 스캔된 문서에서 바로 텍스트를 추출하는 것입니다. 이제 이 기반을 바탕으로 Java에서 견고하고 프로덕션 급 OCR 파이프라인을 구축할 준비가 되었습니다.
 
 궁금한 점이나 협조가 필요한 이미지가 있나요? 아래 댓글로 알려 주세요—행복한 코딩 되세요!  
-
-![aspose ocr java example 출력](https://example.com/placeholder.png "콘솔 출력에 우크라이나어 텍스트가 표시된 스크린샷")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

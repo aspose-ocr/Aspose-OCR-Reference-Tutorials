@@ -63,10 +63,6 @@ url: /cs/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat úhel sklonu ze streamu v C# – Tutoriál rozpoznávání obrazu
 
 ## Úvod
@@ -189,11 +185,3 @@ A: Komunitní [forum](https://forum.aspose.com/c/ocr/16) Aspose.OCR je skvělé 
 - [Vypočítat úhel sklonu pro předzpracování OCR obrazu](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Jak použít OCR – Vypočítat úhel sklonu z URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Jak použít AspOCR: Předzpracovat OCR filtry pro .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

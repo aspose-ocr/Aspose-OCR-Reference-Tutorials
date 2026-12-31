@@ -20,10 +20,6 @@ title: Aspose OCRで画像をテキストに変換 – ステップバイステ�
 url: /ja/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像からテキストへの変換 – ステップバイステップ C# ガイド
 
 画像からテキストへ **convert image to text** したいと思ったことはありませんか？でもどこから始めればいいか分からないことも多いでしょう。特に画像にキリル文字などのラテン文字以外が含まれると、開発者は壁にぶつかります。このチュートリアルでは、言語モジュールの登録方法、OCR 用の画像の読み込み方法、そして Aspose OCR for .NET を使用して画像からテキストを抽出するまでの、完全に実行可能なソリューションを順を追って解説します。
@@ -219,11 +215,4 @@ Aspose OCR を使用して **convert image to text** を行う方法を示しま
 
 次のステップに進む準備はできましたか？マルチページ PDF の変換を試したり、OCR 出力を検索インデックスに統合したり、Azure Cognitive Services と組み合わせて言語検出を行ったりしてみてください。画像からテキストへの変換の基本をマスターすれば、可能性は無限です。
 
-![画像からテキストへの変換例](image-placeholder.png "画像からテキストへの変換")
-
 *コーディングを楽しんでください！問題が発生したら、下にコメントを残してください。一緒にトラブルシュートします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

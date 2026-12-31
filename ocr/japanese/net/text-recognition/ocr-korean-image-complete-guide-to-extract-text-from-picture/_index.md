@@ -21,10 +21,6 @@ title: OCR韓国語画像：画像からテキストを抽出する完全ガイ�
 url: /ja/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – 画像からテキストを抽出する完全ガイド
 
 **OCR Korean image** が必要だったけど、ハングルを確実に処理できるライブラリが分からない…ということはありませんか？同じ壁にぶつかる開発者は多いです。韓国語の看板、メニュー、スキャンした文書から **how to extract text** しようとすると、なかなかうまくいきません。  
@@ -222,8 +218,3 @@ Aspose OCR を使って C# で **OCR Korean image** と **extract korean text** 
 **Ready to level up?** `Language.Korean` を `Language.Arabic` や `Language.Tamil` に差し替えて、同じパイプラインで **recognize text from image** を他のスクリプトでも試してみてください。`ocrEngine.Config` の各プロパティを調整すれば、ノイズの多いスキャンでもパフォーマンスを微調整できます。
 
 Happy coding, and may your OCR results always be crisp and accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C# ile Görüntüden Metin Çıkarma – Tam OCR Rehberi
 url: /tr/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma – Tam OCR Rehberi
 
 Hiç **extract text from image** ihtiyacınız oldu ama sonuçlar hatalarla doluydu? Yalnız değilsiniz; gürültülü, eğik bir fotoğraf en iyi OCR motorunu bile bir tahmin oyununa dönüştürebilir. İyi haber? Birkaç ön işleme adımıyla doğruluğu büyük ölçüde artırabilir ve sonunda temiz, aranabilir metin elde edebilirsiniz.
@@ -44,8 +40,6 @@ Bu öğreticide OCR için bir görüntüyü yüklemeyi, sağlam bir **preprocess
 Hepsi bu. Ekstra kütüphane yok, ağır görüntü işleme çerçeveleri yok. Aspose.OCR, en yaygın sorunları kapsayan yerleşik filtrelerle birlikte gelir.
 
 ---
-
-![OCR işlem hattını gösteren diyagram – görüntüyü yükle, ön işle, tanı, metni çıktı al](https://example.com/ocr-pipeline.png "Aspose OCR kullanarak görüntüden metin çıkarma")
 
 *Görsel alt metni: Aspose OCR işlem hattı illüstrasyonu kullanarak görüntüden metin çıkarma.*
 
@@ -228,8 +222,3 @@ C# kullanarak **extract text from image** için bilmeniz gereken her şeyi ele a
 Bir sonraki meydan okumaya hazır mısınız? Çıkarılan metni tam metin arama indeksine beslemeyi deneyin veya el yazısı notlarla denoise gücünü ayarlayarak deney yapın. OCR ön işleme temellerini kavradıktan sonra sınır yoktur.
 
 Eğer bu öğreticiyi faydalı bulduysanız, GitHub'da yıldız verin, bir meslektaşınızla paylaşın veya aşağıya yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

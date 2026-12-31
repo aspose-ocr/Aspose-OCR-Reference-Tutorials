@@ -25,10 +25,6 @@ title: OCR vícestránkový PDF – převod do HTML pomocí C# Aspose OCR
 url: /cs/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr multi page pdf – Převod do HTML pomocí C# Aspose OCR
 
 Už jste někdy potřebovali **ocr multi page pdf** soubory, ale nebyli jste si jisti, jak zachovat původní rozložení? Nejste sami – mnoho vývojářů narazí na tento problém, když se snaží extrahovat text z PDF a zachovat sloupce, tabulky a obrázky.  
@@ -203,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## Vizualizace
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![schéma toku převodu ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "tok převodu ocr multi page pdf")
 
 *Diagram ukazuje: Načíst PDF → Nastavit výstup HTML → Rozpoznat → Uložit HTML pro každou stránku.*
@@ -231,8 +225,3 @@ Otevřením libovolného souboru v Chrome se zobrazí věrná replika zdrojové 
 Nyní máte kompletní, připravené řešení pro soubory **ocr multi page pdf**, **convert pdf to html** a **extract text from pdf** pomocí Aspose OCR v C#. Přístup zvládá dokumenty chráněné heslem, velké dávky a dokonce se hladce integruje do webových API, což vám poskytuje flexibilní základ pro jakýkoli pipeline zpracování dokumentů.
 
 Co dál? Zkuste přidat krok post‑zpracování, který odstraní zbytečné CSS, nebo vložte HTML do indexeru vyhledávače. Můžete také experimentovat s
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 'aspose ocr java örneği: görüntüden metin tanıma java'
 url: /tr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java example: görüntüden metin tanıma java
 
 Hiç Java kullanarak gürültülü bir resimden temiz, düzeltilmiş metin çıkarmayı merak ettiniz mi? **aspose ocr java example** aradığınız kısayoldur. Bu rehberde yalnızca resmi okuyan değil, aynı zamanda İngilizce içerik için yazım düzeltmesi uygulayan tamamen çalışan bir kod parçacığını adım adım inceleyeceğiz.
@@ -186,8 +182,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

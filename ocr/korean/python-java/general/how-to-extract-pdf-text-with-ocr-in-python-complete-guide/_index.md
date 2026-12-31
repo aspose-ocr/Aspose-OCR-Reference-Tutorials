@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python에서 OCR을 사용하여 PDF 추출하는 방법 – PDF에서 텍스트 추출, 이미지에서 텍스트 인식, OCR Python
   예제를 포함한 단계별 튜토리얼.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -51,10 +51,6 @@ tags:
 title: Python에서 OCR로 PDF 텍스트 추출하는 방법 – 완전 가이드
 url: /ko/python-java/general/how-to-extract-pdf-text-with-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 파이썬에서 OCR을 사용해 PDF 텍스트 추출하기 – 완전 가이드
 
@@ -225,8 +221,3 @@ print(full_text)
 - [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [PDF 텍스트 인식 – Aspose.OCR for Java를 사용한 OCR 작업](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

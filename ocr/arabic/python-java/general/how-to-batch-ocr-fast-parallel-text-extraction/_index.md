@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: كيفية تنفيذ التعرف الضوئي على الأحرف (OCR) على دفعات بكفاءة باستخدام
   بايثون — تعلم استخراج النص من الصور وتحويل ملفات PDF إلى OCR باستخدام المعالجة المتوازية.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'كيفية تنفيذ OCR دفعةً: استخراج نص سريع ومتوازي'
 url: /ar/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تنفيذ OCR دفعة: استخراج نص سريع ومتوازي
 
@@ -162,8 +158,6 @@ Batch result:
 
 ## نظرة بصرية (اختياري)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *الرسم البياني يوضح التدفق من اكتشاف الملفات → إنشاء الدفعة → التنفيذ المتوازي → تجميع النتائج.*
 
 ## البرنامج الكامل يمكنك نسخه ولصقه
@@ -241,8 +235,3 @@ if __name__ == "__main__":
 * استبدال مجموعة الخيوط المدمجة بـ `asyncio` إذا كانت مكتبة OCR توفر واجهات غير متزامنة.  
 
 استمر في التجربة—استبدل Tesseract، Azure Cognitive Services، أو Google Vision، وستلاحظ أن النمط نفسه ينطبق. نتمنى لك OCR موفقًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

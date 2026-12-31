@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Jak przygotować obrazy do OCR przy użyciu Pythona. Dowiedz się, jak binaryzować
   obraz metodą Otsu, jak prostować zeskanowane dokumenty oraz jak poprawić dokładność
   OCR dla tekstu niemieckiego.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: Jak przygotować obrazy do OCR – Kompletny przewodnik w Pythonie
 url: /pl/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak przetwarzać obrazy pod OCR – Kompletny przewodnik w Pythonie
 
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak ustawić wartość progu w rozpoznawaniu obrazu OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

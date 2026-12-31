@@ -63,10 +63,6 @@ url: /hi/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# उदाहरण – Aspose OCR के साथ .NET में टेक्स्ट इमेज को पहचानें
 
 ## परिचय
@@ -184,14 +180,8 @@ A: जबकि Aspose.OCR प्रिंटेड टेक्स्ट पर
 **परीक्षण किया गया:** Aspose.OCR 24.12 for .NET  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट C# निकालें](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [टेक्स्ट इमेज निकालें – OCR सेटिंग्स](/ocr/net/ocr-settings/)
 - [Aspose.OCR .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

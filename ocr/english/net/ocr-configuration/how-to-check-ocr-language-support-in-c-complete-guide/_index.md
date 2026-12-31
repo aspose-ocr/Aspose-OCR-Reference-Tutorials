@@ -87,10 +87,6 @@ title: Check OCR language support in C# – Step‑by‑step guide
 url: /net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Check OCR language support in C# – Complete guide
 
 In many real‑world projects the OCR engine works behind the scenes, turning scanned images into searchable text. Before you ship a solution, you need a reliable way to **check OCR language** modules so the feature never fails at runtime. This guide shows you, step by step, how to check OCR language support in C# with Aspose.OCR, why the verification matters, and how to react when a required language pack is missing.
@@ -275,11 +271,6 @@ Happy coding, and may your OCR always read the right characters!
 **Tested With:** Aspose.OCR 24.10 for .NET  
 **Author:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -343,11 +334,3 @@ Press any key to exit...
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How To Apply License In Aspose Ocr Step By Step C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [How To Enable Gpu For Aspose Ocr Step By Step Guide](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

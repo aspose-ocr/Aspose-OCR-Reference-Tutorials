@@ -23,10 +23,6 @@ title: Esegui OCR su PNG in C# – Guida completa con Aspose
 url: /it/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su PNG in C# – Guida completa con Aspose
 
 Hai mai avuto bisogno di **eseguire OCR su PNG** ma non sapevi da dove cominciare? Non sei solo—gli sviluppatori chiedono continuamente *come estrarre testo* da screenshot ad alta risoluzione, ricevute o diagrammi scansionati. In questo tutorial ti guideremo attraverso una soluzione pratica, end‑to‑end, che ti permette di **eseguire OCR su PNG** usando la libreria Aspose.OCR, tutto in puro C#.
@@ -233,8 +229,6 @@ Sì—`ocrEngine.RecognizeWithDetails()` restituisce una collezione di oggetti `
 
 <img src="https://example.com/ocr-output.png" alt="Esempio di output di Run OCR su PNG che mostra il testo della fattura estratto">
 
-*Il testo alternativo include la parola chiave principale, soddisfacendo i requisiti SEO.*
-
 ## Conclusione
 
 Ora hai un flusso di lavoro solido per **eseguire OCR su PNG** che funziona subito con Aspose.OCR. Seguendo questo **tutorial OCR C#**, puoi **how to extract text**, **read text PNG**, e **recognize text PNG** in poche righe di codice. Il supporto GPU del motore, il caricamento delle lingue e l'API semplice lo rendono la soluzione ideale per qualsiasi sviluppatore .NET che deve trasformare le immagini in testo ricercabile.
@@ -242,8 +236,3 @@ Ora hai un flusso di lavoro solido per **eseguire OCR su PNG** che funziona subi
 Cosa fare dopo? Prova a sostituire `LanguageModel.English` con un'altra lingua, sperimenta con `PreprocessOptions` per scansioni rumorose, o integra il risultato in un indice di ricerca full‑text. Le possibilità sono infinite, e il codice che hai appena scritto è una base riutilizzabile per tutte queste avventure.
 
 Se incontri problemi, lascia un commento qui sotto o consulta la documentazione Aspose per opzioni di configurazione più approfondite. Buona programmazione e divertiti a trasformare quei PNG ostinati in testo modificabile!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

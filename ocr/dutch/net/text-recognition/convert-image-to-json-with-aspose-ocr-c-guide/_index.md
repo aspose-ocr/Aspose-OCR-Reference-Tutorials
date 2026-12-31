@@ -25,10 +25,6 @@ title: Afbeelding naar JSON converteren met Aspose OCR C#‑gids
 url: /nl/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar JSON converteren met Aspose OCR C# gids
 
 Heb je ooit **afbeelding naar JSON** moeten converteren, maar wist je niet welke bibliotheek je zowel de ruwe tekst als de exacte woordcoördinaten kon geven? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan wanneer ze tekst uit afbeeldingsbestanden proberen te extraheren—met name bonnen—terwijl ze ook een machine‑leesbare JSON‑payload voor downstream verwerking nodig hebben.
@@ -273,8 +269,3 @@ We hebben je zojuist laten zien hoe je **afbeelding naar JSON** kunt **converter
 Wat is de volgende stap? Probeer de JSON te voeden aan een front‑end viewer die elk woord markeert, of stuur de data naar een machine‑learning‑model dat regelitems op bonnen classificeert. Je kunt ook experimenteren met andere talen, hogere DPI‑instellingen, of batch‑verwerking van meerdere afbeeldingen in een lus.
 
 Als je tegen problemen aanloopt, onthoud dan de tips over bestandspaden, DPI en taal‑arrays. Voel je vrij om een reactie achter te laten of een issue te openen in de GitHub‑repo die je voor deze demo maakt. Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar gestructureerde JSON!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Thực hiện OCR trên hình ảnh và phát hiện từ sai chính tả
 url: /vi/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên Hình ảnh và Phát hiện Từ sai chính tả trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **perform OCR on image** mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang số hoá những lá thư cũ, quét biên lai, hay xây dựng một quy trình tài liệu thông minh, việc trích xuất văn bản sạch sẽ từ ảnh là rào cản đầu tiên. Tin tốt là gì? Với Aspose.OCR bạn có thể tạo giải pháp trong vài phút, và phần thưởng là bạn cũng có thể **detect misspelled words** và **get spelling suggestions** trong cùng một lần chạy.
@@ -235,8 +231,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

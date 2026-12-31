@@ -21,10 +21,6 @@ title: JavaでOCRを使用する方法 – 複数ページのPDFからテキス�
 url: /ja/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRを使用する方法 – マルチページPDFからテキストを抽出
 
 **JavaプロジェクトでOCRを使用する** 方法は？ PDFの内部テキスト層に依存せずにテキストを抽出する必要がある場合は、ここが正解です。このチュートリアルでは、**PDFからテキストを認識**し、PDFをテキストに変換し、さらに **OCRマルチページPDF** をワンコールで処理できる、完全に実行可能なソリューションをステップバイステップで解説します。
@@ -47,8 +43,6 @@ url: /ja/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page
 以上です—追加の OCR エンジンやネイティブバイナリは不要、JAR とライセンスだけで完結します。
 
 ---
-
-![how to use ocr example](https://example.com/ocr-demo.png "JavaでOCRを使用する方法 – 処理フローのビジュアル概要")
 
 *画像代替テキスト: JavaでOCRを使用する方法 – 読み込み、認識、テキスト出力のビジュアル概要。*
 
@@ -211,8 +205,3 @@ System.out.println(json);
 問題が発生した場合は、Aspose フォーラムで質問すると良いでしょう。また、API リファレンスは本チュートリアルで使用したすべてのメソッドの詳細情報を提供しています。
 
 コーディングを楽しみながら、頑固なスキャン画像を検索可能なテキストへ変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

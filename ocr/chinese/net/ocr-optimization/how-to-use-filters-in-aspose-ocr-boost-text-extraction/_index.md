@@ -20,10 +20,6 @@ title: 如何在 Aspose OCR 中使用过滤器 – 提升文本提取效果
 url: /zh/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR 中使用过滤器 – 提升文本提取
 
 是否曾经想过 **how to use filters**，以在读取图像中的文本时获得更干净的结果？你并不孤单——许多开发者在嘈杂的收据或倾斜的扫描件导致 OCR 输出错误时会卡住。好消息是，Aspose OCR 为你提供了一些预处理过滤器，能够在无需编写任何自定义图像处理代码的情况下显著 **improve OCR accuracy**。
@@ -149,8 +145,6 @@ Total         $4.45
 
 ## 可视化摘要
 
-![应用过滤器后 OCR 引擎输出的截图，显示提取的文本](https://example.com/ocr-output.png "使用过滤器后的 OCR 输出")
-
 *Alt text: 应用过滤器后 OCR 引擎输出的截图，显示提取的文本。*
 
 ## 常见问题与边缘情况
@@ -193,8 +187,3 @@ Aspose OCR 可以处理 PDF 或多页 TIFF。只需对每页调用 `RecognizeF
 这些主题都基于相同的基础：**how to use filters** 和 **ocr preprocessing steps**，以保持数据管道的清洁和可靠。
 
 *祝编码愉快！如果遇到问题或有巧妙的过滤器组合想分享，请在下方留言。让我们保持交流。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

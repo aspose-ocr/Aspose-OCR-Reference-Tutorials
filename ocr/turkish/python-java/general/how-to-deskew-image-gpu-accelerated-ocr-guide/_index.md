@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Görüntüyü eğriltmeyi düzeltmeyi ve kontrastını artırarak düz metni hızlıca
   elde etmeyi öğrenin. Adım adım Python kodu ve metin çıkarma ipuçları içerir.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: Görüntüyü Düzeltme – GPU Hızlandırmalı OCR Rehberi
 url: /tr/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüyü Düzeltme – GPU Hızlandırmalı OCR Kılavuzu
 
@@ -200,8 +196,3 @@ GPU hızlandırmalı bir OCR motoru kullanarak **görüntüyü nasıl düzeltirs
 Kendi makbuzlarınızla deneyin, kontrast seviyesini ayarlayın ve OCR’un ağır işini yapmasına izin verin. Bir sorunla karşılaşırsanız, yukarıdaki kenar‑durum tablosuna geri dönün—çoğu sorun sadece bir ayar değişikliğiyle çözülür.
 
 Kodlamanın tadını çıkarın, ve görüntüleriniz her zaman düz ve parlak olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

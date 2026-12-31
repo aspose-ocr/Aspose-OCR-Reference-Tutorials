@@ -23,10 +23,6 @@ title: Cara Menggunakan OCR di C# – Mengekstrak Teks dari Gambar Secara Asinkr
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar Secara Asinkron
 
 Pernahkah Anda perlu **how to use OCR** pada sebuah kwitansi, faktur, atau formulir yang dipindai dan bertanya-tanya mengapa contoh kode yang Anda temukan entah tidak lengkap atau terjebak di dunia sinkron? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata Anda ingin **extract text from image** tanpa membekukan UI, dan Anda juga menginginkan fleksibilitas untuk memilih bahasa yang tepat untuk pengenalan.  
@@ -46,7 +42,7 @@ Jika Anda belum memiliki salah satu dari itu, dapatkan paket NuGet dengan `dotne
 
 ## Cara Menggunakan OCR: Implementasi Langkah‑per‑Langkah
 
-Di bawah ini kami membagi proses menjadi empat langkah logis. Setiap langkah memiliki header H2 sendiri, dan header pertama mengulang kata kunci utama untuk memenuhi SEO.
+Di bawah ini kami membagi proses menjadi empat langkah logis.
 
 ### Langkah 1 – Inisialisasi Mesin OCR (How to Use OCR)
 
@@ -218,8 +214,3 @@ Dalam satu skrip mandiri Anda kini memiliki semua yang diperlukan untuk mulai me
 Siap untuk langkah selanjutnya? Coba ganti `OcrLanguage.English` dengan bahasa lain, bereksperimen dengan format gambar yang berbeda, atau hubungkan output ke basis data sederhana. Kemungkinannya seluas dokumen yang perlu Anda baca.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

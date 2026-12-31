@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF z obrazu – Przewodnik Java krok po kroku
 url: /pl/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z obrazu – Kompletny samouczek Java
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** ze zeskanowanego zdjęcia, ale nie wiedziałeś, którą bibliotekę wybrać? Nie jesteś sam. W wielu projektach — pomyśl o automatyzacji raportów wydatków lub cyfrowej archiwizacji — możliwość zamiany zwykłego obrazu w PDF, który naprawdę da się przeszukiwać, jest przełomowa.
@@ -191,10 +187,3 @@ Omówiliśmy wszystko, co potrzebne, aby **tworzyć przeszukiwalne PDF‑y** z o
 Gotowy na kolejny krok? Spróbuj przetwarzać wsadowo folder ze zeskanowanymi paragonami lub połącz ten przepływ z wyzwalaczem w chmurze (AWS Lambda, Azure Functions), aby zautomatyzować pipeline ingestingu dokumentów. Możliwości są nieograniczone — eksperymentuj!
 
 Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania!  
-
-![Diagram pokazujący przepływ: obraz → silnik OCR → przeszukiwalny PDF](image-placeholder.png "diagram przepływu tworzenia przeszukiwalnego pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

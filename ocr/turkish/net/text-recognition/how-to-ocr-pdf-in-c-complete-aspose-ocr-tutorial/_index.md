@@ -22,10 +22,6 @@ title: C#'ta PDF'yi OCR Nasıl Yapılır – Tam Aspose OCR Öğreticisi
 url: /tr/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi OCR Yapma – C# için Tam Aspose OCR Öğreticisi
 
 Hiç **PDF'yi OCR yapmanın** yerleşik metin katmanı eksik ya da bozuk olduğunda nasıl yapılacağını merak ettiniz mi? Belki büyük bir e‑kitabınız var ve **PDF'den metin çıkarmak** istiyorsunuz, sayfaları tek tek manuel kopyalamak zorunda kalmadan. Bu öğreticide, Aspose OCR for C# kullanarak tam da bunu yapan pratik bir çözümü adım adım inceleyeceğiz. Sonunda, **OCR PDF çalıştırma** yeteneğine sahip olacak ve herhangi bir belge—büyük ya da küçük—için temiz, aranabilir metin elde edeceksiniz.
@@ -220,8 +216,3 @@ Tam bir **Aspose OCR öğreticisi C#** üzerinden **PDF'yi OCR yapmanın** tam o
 Kendi PDF'lerinizde deneyin, sayfa listesini ayarlayın ve okunamaz taramaları ne kadar hızlı aranabilir metne dönüştürebileceğinizi görün. Kodlamanın tadını çıkarın!
 
 ![pdf nasıl OCR yapılır](/images/how-to-ocr-pdf.png "PDF'yi OCR Yap – Aspose OCR örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

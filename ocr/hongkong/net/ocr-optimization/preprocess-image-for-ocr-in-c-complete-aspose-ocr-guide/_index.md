@@ -27,10 +27,6 @@ title: 在 C# 中預處理影像以進行 OCR – 完整的 Aspose OCR 指南
 url: /zh-hant/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中預處理影像以進行 OCR – 完整 Aspose OCR 指南
 
 有沒有想過如何 **preprocess image for OCR**，讓引擎能完美讀取每個字元？你並非唯一有此疑問的人。在許多實際專案中——例如掃描收據、模糊的身分證照片或旋轉的發票——原始圖片根本無法勝任。好消息是？使用 Aspose OCR 函式庫，你只需幾行程式碼就能清理、去斜、去雜訊，然後交給 OCR 引擎取得精準的結果。
@@ -217,8 +213,3 @@ Hello World
 ## 結論
 
 我們剛剛示範了如何在 C# 中使用 Aspose **preprocess image for OCR**。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

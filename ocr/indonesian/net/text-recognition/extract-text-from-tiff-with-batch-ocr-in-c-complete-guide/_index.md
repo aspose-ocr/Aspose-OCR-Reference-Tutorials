@@ -25,10 +25,6 @@ title: Ekstrak Teks dari TIFF dengan OCR Batch di C# – Panduan Lengkap
 url: /id/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari TIFF – Panduan Lengkap Batch OCR
 
 Pernah perlu **mengekstrak teks dari TIFF** tetapi merasa terhambat pada bagian pemrosesan batch? Anda bukan satu-satunya. Dalam banyak proyek otomatisasi dokumen, menangani puluhan gambar TIF resolusi tinggi dapat dengan cepat menjadi bottleneck—terutama ketika Anda menginginkan umpan balik langsung tentang kemajuan.
@@ -247,8 +243,3 @@ Kami baru saja mendemonstrasikan cara **mengekstrak teks dari TIFF** secara efis
 Dari sini Anda dapat mengintegrasikan output ke dalam database, menghasilkan PDF yang dapat dicari, atau mengalirkan teks ke pipeline NLP berikutnya. Tidak ada batasan—cobalah pengaturan bahasa, penyesuaian DPI, dan eksekusi paralel untuk menyesuaikan beban kerja spesifik Anda.
 
 Ada pertanyaan atau ingin berbagi cara Anda menyesuaikan batch? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

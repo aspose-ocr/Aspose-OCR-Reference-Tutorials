@@ -22,10 +22,6 @@ title: c# OCR 튜토리얼 – 이미지에서 텍스트 추출 및 포맷된 JS
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – 이미지에서 텍스트 추출 및 JSON 출력 포맷팅
 
 이미지 파일에서 **텍스트를 추출**하는 작업을 저수준 픽셀 처리 없이 C# 프로젝트에서 어떻게 할 수 있을지 궁금하셨나요? 바로 이 *c# ocr tutorial*이 해결해 줍니다. 몇 분만에 **이미지를 OCR용으로 로드**하고 Aspose OCR을 실행한 뒤 **JSON 출력을 포맷팅**하는 방법을 확인할 수 있습니다.  
@@ -214,8 +210,3 @@ class JsonResultDemo
 --- 
 
 *Image illustrating the OCR flow (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

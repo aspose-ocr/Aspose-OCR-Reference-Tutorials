@@ -48,10 +48,6 @@ title: Εκτέλεση OCR σε εικόνα με C# και Aspose – Πλήρ
 url: /el/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αρχεία αλλά δεν ήξερες πώς να μετατρέψεις τα ακατέργαστα pixel σε χρήσιμο κείμενο; Δεν είστε μόνοι. Είτε σαρώσετε αποδείξεις, εξάγετε δεδομένα από διαβατήρια ή ψηφιοποιείτε παλιά έγγραφα, η δυνατότητα να **εκτελέσετε OCR σε εικόνα** δεδομένα προγραμματιστικά είναι ένας καθοριστικός παράγοντας για κάθε .NET προγραμματιστή.
@@ -222,8 +218,6 @@ class JsonResultDemo
 
 Παρακάτω υπάρχει ένα γρήγορο διάγραμμα που οπτικοποιεί τη ροή δεδομένων από το αρχείο εικόνας → OCR engine → JSON output → αποθήκευση. Σας βοηθά να δείτε πού εντάσσεται κάθε βήμα σε μια μεγαλύτερη αλυσίδα.
 
-![Perform OCR on Image workflow diagram](https://example.com/ocr-workflow.png "Perform OCR on Image")
-
 *Alt text: Διάγραμμα που δείχνει πώς να εκτελέσετε OCR σε εικόνα χρησιμοποιώντας το Aspose OCR, μετατρέποντας σε JSON και αποθηκεύοντας σε αρχείο.*
 
 ## Επέκταση του Παραδείγματος
@@ -252,8 +246,3 @@ class JsonResultDemo
 - [Πώς να Χρησιμοποιήσετε το Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

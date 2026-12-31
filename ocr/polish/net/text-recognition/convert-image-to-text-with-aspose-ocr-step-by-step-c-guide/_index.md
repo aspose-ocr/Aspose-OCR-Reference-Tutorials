@@ -25,10 +25,6 @@ title: Konwertuj obraz na tekst za pomocą Aspose OCR – Przewodnik krok po kro
 url: /pl/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie obrazu na tekst przy użyciu Aspose OCR – Przewodnik krok po kroku w C#
 
 Kiedykolwiek potrzebowałeś **konwertować obraz na tekst**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka problemy, gdy na zdjęciu znajdują się znaki niełacińskie, np. cyrylica. W tym samouczku przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które pokaże, jak zarejestrować moduł językowy, wczytać obraz do OCR i w końcu wyodrębnić tekst z obrazu przy użyciu Aspose OCR dla .NET.
@@ -240,11 +236,4 @@ Gotowy na kolejny krok? Wypróbuj konwersję wielostronicowych PDF‑ów, zinteg
 
 ---
 
-![przykład konwersji obrazu na tekst](image-placeholder.png "przykład konwersji obrazu na tekst")
-
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej, a pomożemy rozwiązać je razem.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo usar OCR en C# – Extraer texto de una imagen de forma asíncrona
 url: /es/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en C# – Extraer texto de una imagen de forma asíncrona
 
 ¿Alguna vez necesitaste **how to use OCR** en un recibo, factura o formulario escaneado y te preguntaste por qué los ejemplos de código que encuentras están incompletos o atrapados en un entorno sincrónico? No eres el único. En muchas aplicaciones del mundo real quieres **extract text from image** sin congelar la UI, y también deseas la flexibilidad de elegir el idioma correcto para el reconocimiento.  
@@ -45,7 +41,7 @@ Si te falta alguno de estos, obtén el paquete NuGet con `dotnet add package Asp
 
 ## Cómo usar OCR: Implementación paso a paso
 
-A continuación dividimos el proceso en cuatro pasos lógicos. Cada paso tiene su propio encabezado H2, y el primer encabezado repite la palabra clave principal para satisfacer SEO.
+A continuación dividimos el proceso en cuatro pasos lógicos.
 
 ### Paso 1 – Inicializar el motor OCR (How to Use OCR)
 
@@ -217,8 +213,3 @@ En un único script autocontenido ahora tienes todo lo necesario para comenzar a
 ¿Listo para el siguiente paso? Prueba cambiar `OcrLanguage.English` por otro idioma, experimenta con diferentes formatos de imagen, o conecta la salida a una base de datos simple. Las posibilidades son tan amplias como los documentos que necesitas leer.
 
 ¿Tienes preguntas o encontraste un obstáculo? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

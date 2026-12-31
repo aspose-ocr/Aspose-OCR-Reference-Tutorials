@@ -24,10 +24,6 @@ title: Hoe OCR in Java te gebruiken – Herken snel tekst uit een afbeelding
 url: /nl/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te gebruiken in Java – Tekst uit afbeelding snel herkennen
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** om tekst uit een foto van een bon te halen? Misschien heb je een paar online tools geprobeerd, alleen om te eindigen met onleesbare tekens of een formaat dat je niet kunt verwerken. Het goede nieuws is dat je met een paar regels Java‑code **tekst uit afbeelding** kunt **herkennen**, **tekst uit PNG**‑bonnen kunt **extraheren**, en zelfs **bon naar JSON kunt converteren** voor downstream verwerking.  
@@ -241,8 +237,3 @@ We hebben behandeld **hoe je OCR** in Java kunt gebruiken om **tekst uit afbeeld
 Vervolgens kun je meer geavanceerde scenario's verkennen: de JSON invoeren in Apache Kafka voor realtime verwerking, regex‑patronen toepassen om regel‑item totalen te extraheren, of integreren met een cloud‑OCR‑service voor schaalbaarheid. Wat je ook kiest, de basisprincipes die je nu hebt geleerd blijven hetzelfde.
 
 Heb je vragen, of liep je tegen een probleem aan tijdens het uitproberen? Laat een reactie achter hieronder, en laten we samen het probleem oplossen. Veel programmeerplezier, en geniet van het omzetten van die rommelige bonafbeeldingen naar schone, doorzoekbare data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

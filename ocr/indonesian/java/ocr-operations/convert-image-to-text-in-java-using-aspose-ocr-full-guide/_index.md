@@ -31,10 +31,6 @@ title: Mengonversi Gambar ke Teks di Java Menggunakan Aspose OCR – Panduan Len
 url: /id/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks di Java Menggunakan Aspose OCR – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **convert image to text** tanpa harus berurusan dengan trik pemrosesan gambar tingkat rendah? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika harus mengekstrak teks dari file pemindaian atau dokumen TIFF besar, terutama ketika sumbernya berasal dari aliran (stream) bukan dari jalur file sederhana.  
@@ -223,8 +219,6 @@ Apa selanjutnya? Cobalah memberi mesin OCR dengan PDF, bereksperimen dengan peng
 
 Ada pertanyaan atau gambar sulit yang tidak mau bekerja? Tinggalkan komentar di bawah, dan selamat coding! 
 
-![Diagram yang menunjukkan alur dari file gambar → InputStream → OcrEngine → Output teks – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram alur convert image to text")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -232,8 +226,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara mengekstrak teks dari tiff dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Mengonversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

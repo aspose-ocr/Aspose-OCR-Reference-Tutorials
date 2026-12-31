@@ -76,10 +76,6 @@ url: /tr/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr doğruluğunu artırma – OCR görüntü tanıma'da Alanları Algıla Modu
 
 ## Giriş
@@ -218,8 +214,6 @@ Console.WriteLine(result);
 **Test Edilen:** Aspose.OCR 24.11 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -256,8 +250,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Nasıl Çıkarılır](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR for .NET kullanarak Görüntüden Tablo Nasıl Çıkarılır](/ocr/net/text-recognition/recognize-table/)
 - [Görüntülerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

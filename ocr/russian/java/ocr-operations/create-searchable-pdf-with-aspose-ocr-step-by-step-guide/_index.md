@@ -50,10 +50,6 @@ title: Создание поискового PDF с помощью Aspose OCR �
 url: /ru/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать поисковый PDF – полное программное руководство
 
 Когда‑нибудь вам нужно было **create searchable PDF** файлы из отсканированных изображений, но вы не знали, с чего начать? Вы не одиноки. Во многих рабочих процессах с большим количеством документов обычный PDF, содержащий только изображения, является тупиковой точкой для поиска и индексации.  
@@ -236,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Скриншот выше (заполнитель) обычно показывает PDF‑просмотрщик с выделяемым текстом поверх отсканированной страницы.*
@@ -294,10 +288,3 @@ A: Да. Пробная лицензия подходит для оценки, �
 - [Создать поисковый PDF из PNG – полное руководство Java](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Как выполнять OCR PDF‑документов с Aspose.OCR для Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /sv/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man förbättrar OCR – Ange tillåtna tecken med Aspose.OCR för .NET
 
 I den här handledningen kommer du att upptäcka **hur man förbättrar OCR**-resultat genom att **ange tillåtna tecken** när du använder Aspose.OCR för .NET. Att begränsa OCR-motorn till en känd vitlista—t.ex. endast siffror—ökar noggrannheten, minskar bearbetningstiden och eliminerar oönskade symboler. Oavsett om du extraherar serienummer, faktura‑ID eller mätaravläsningar, låter stegen nedan dig tillämpa denna teknik på några minuter.
@@ -211,11 +207,3 @@ Genom att följa dessa steg har du lärt dig **hur man förbättrar OCR**‑nogg
 - [OCR Bildigenkänningsinställningar - Ange ignorerade tecken](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Förbehandla bild-OCR med Aspose.OCR-filter för .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

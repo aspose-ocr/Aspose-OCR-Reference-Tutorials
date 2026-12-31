@@ -59,10 +59,6 @@ title: Využijte všechna jádra CPU v Javě – Efektivně nastavte velikost po
 url: /cs/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít všechna CPU jádra v Javě – Kompletní průvodce konfigurací thread poolu
 
 Už jste se někdy zamysleli, jak **použít všechna CPU jádra** v Java aplikaci, aniž byste řešení přetěžovali? Nejste v tom sami. Když spustíte background worker nebo datový pipeline, výchozí počet vláken často nechává mnoho surového výkonu nevyužitého.  
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat OCR – Pokročilé techniky s Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Jak nastavit počet vláken pro zlepšení přesnosti OCR v .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Rozpoznat text z obrázku pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

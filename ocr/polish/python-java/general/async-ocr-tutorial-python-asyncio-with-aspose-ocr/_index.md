@@ -45,10 +45,6 @@ title: Samouczek asynchronicznego OCR – Python asyncio z Aspose OCR
 url: /pl/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Async OCR – Python asyncio z Aspose OCR
 
 Zastanawiałeś się kiedyś, jak uruchomić rozpoznawanie znaków optycznych bez blokowania aplikacji? W **samouczku async OCR** zobaczysz dokładnie to — nieblokujące wyodrębnianie tekstu przy użyciu `asyncio` w Pythonie i biblioteki Aspose OCR.  
@@ -70,7 +66,7 @@ W kolejnych sekcjach omówimy wszystko, czego potrzebujesz: instalację bibliote
 Na początek pobierz pakiet Aspose OCR z PyPI. Otwórz terminal i uruchom:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Jeśli pracujesz w wirtualnym środowisku (bardzo zalecane), najpierw je aktywuj. To utrzymuje zależności w izolacji i zapobiega konfliktom wersji.
@@ -230,11 +226,5 @@ Szczęśliwego kodowania i niech Twoje wyodrębnianie tekstu będzie zawsze szyb
 
 ## Co powinieneś nauczyć się dalej?
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Samouczek Aspose OCR – rozpoznawanie znaków optycznych](/ocr/english/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

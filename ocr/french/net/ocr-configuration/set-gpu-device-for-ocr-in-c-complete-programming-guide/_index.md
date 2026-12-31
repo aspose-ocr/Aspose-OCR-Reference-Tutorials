@@ -25,10 +25,6 @@ title: Définir le périphérique GPU pour l'OCR en C# – Guide complet de prog
 url: /fr/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le périphérique GPU pour l'OCR en C# – Guide de programmation complet
 
 Besoin de **définir le périphérique GPU** pour un traitement OCR plus rapide ? Dans ce guide, nous vous montrerons exactement comment définir le périphérique GPU avec Aspose OCR, puis extraire le texte d’une image de reçu en quelques lignes de code.  
@@ -236,8 +232,3 @@ Prêt pour l’étape suivante ? Essayez d’expérimenter avec :
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, et bon codage !
 
 ![Diagramme montrant comment définir le périphérique GPU pour le traitement OCR](set-gpu-device.png "définir le périphérique GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة باستخدام Aspose OCR – دليل C# كامل
 
 هل احتجت يوماً إلى **استخراج النص من صورة** لكن واجهت سؤال “كيف أحصل على البكسلات في الكود؟”؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير، التحقق من الهوية، أو مجرد تحويل الملاحظات المكتوبة بخط اليد إلى نص—الحصول على نتائج OCR موثوقة هو ميزة حاسمة.
@@ -236,8 +232,3 @@ class Program
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال حزمة Tamil بحزمة لغة أخرى، أو جرب المعالجة الدفعة لعدة ملفات بالتوازي. يمكنك أيضًا استكشاف **أدوات ما قبل معالجة الصور** من Aspose للحصول على دقة أعلى في المسحات الصعبة.
 
 إذا واجهت أي مشكلة، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

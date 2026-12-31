@@ -43,10 +43,6 @@ title: 如何在 Java 中執行 OCR – 完整指南：從圖像中提取文字
 url: /zh-hant/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中執行 OCR – 從圖像提取文字的完整指南
 
 有沒有想過 **如何在手機拍攝的圖片上執行 OCR**？你並非唯一的疑問者。無論你是要打造收據掃描應用，或只是需要從掃描的 PDF 中提取文字，**如何在 Java 中執行 OCR**都是一項快速見效的技能。在本教學中，我們將示範一個實用範例，**從圖像檔案中提取文字**、**將圖像轉換為文字**，甚至展示如何僅用幾行程式碼 **從 jpg 讀取文字**。
@@ -237,8 +233,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [提取圖像文字 – Aspose.OCR for Java 基礎](/ocr/english/java/ocr-basics/)
 - [在 Java 中使用 Aspose.OCR BufferedImage 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [使用 Aspose.OCR 以語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

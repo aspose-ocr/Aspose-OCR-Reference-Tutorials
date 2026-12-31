@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Wyodrębnij tekst z obrazu przy użyciu Aspose OCR i AI. Dowiedz się, jak
   wczytać obraz do OCR, poprawić dokładność OCR, korygować błędy OCR oraz efektywnie
   zwalniać zasoby AI.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -64,10 +64,6 @@ title: Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR i AI – Pełny pr
 url: /pl/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrahowanie tekstu z obrazu przy użyciu Aspose OCR i AI – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **extract text image** zawartość bez wydawania fortuny na usługi chmurowe? Nie jesteś sam. Wielu programistów napotyka problem, gdy surowy wynik OCR wygląda jak chaotyczny bałagan, szczególnie na szumnych skanach.  
@@ -100,7 +96,7 @@ Pod koniec będziesz mieć solidny wzorzec, który możesz ponownie wykorzystać
 Zainstaluj biblioteki za pomocą:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -281,8 +277,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

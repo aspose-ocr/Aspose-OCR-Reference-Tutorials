@@ -30,10 +30,6 @@ title: Převod obrázku na text v Javě pomocí Aspose OCR – Kompletní průvo
 url: /cs/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text v Javě pomocí Aspose OCR – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **convert image to text** bez boje s nízkoúrovňovými triky pro zpracování obrázků? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují extrahovat text ze skenovaných souborů nebo velkých TIFF dokumentů, zejména když zdroj pochází ze streamu místo jednoduché cesty k souboru.  
@@ -220,9 +216,6 @@ Co dál? Zkuste předat OCR engine PDF soubory, experimentujte s nastavením jaz
 
 Máte otázky nebo obtížný obrázek, který odmítá spolupracovat? Zanechte komentář níže a šťastné programování! 
 
-![Diagram zobrazující tok od souboru obrázku → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram toku convert image to text")
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -230,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text z TIFF pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Převod obrázku na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

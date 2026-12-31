@@ -45,10 +45,6 @@ title: إنشاء كائن الترخيص في بايثون – دليل خطو�
 url: /ar/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن الترخيص في بايثون – دليل الإعداد الكامل
 
 هل تحتاج إلى **create license instance** لـ Aspose OCR في بايثون؟ أنت في المكان الصحيح. في هذا الدرس سنوضح لك أيضًا كيفية **configure license path** حتى يعرف SDK أين يجد ملف `.lic` الخاص بك.
@@ -71,7 +67,7 @@ url: /ar/python-java/general/create-license-instance-in-python-step-by-step-guid
 قبل أن نتمكن من **create license instance**، يجب أن تكون المكتبة موجودة. افتح الطرفية ونفّذ الأمر التالي:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** إذا كنت تستخدم بيئة افتراضية (مستحسن جدًا)، فعّلها أولًا. هذا يحافظ على تنظيم الاعتمادات ويمنع تعارض الإصدارات.
@@ -235,8 +231,3 @@ Hello, Aspose OCR!
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

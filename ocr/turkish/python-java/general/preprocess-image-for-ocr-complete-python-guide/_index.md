@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Python ile OCR için görüntüyü ön işleme tabi tutarak doğruluğu artırın.
   Tam bir görüntü ön işleme hattını öğrenin, OCR sonuçlarını iyileştirin ve Kiril
   alfabesindeki görüntülerden metin çıkarın.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: OCR için Görüntü Ön İşleme – Tam Python Rehberi
 url: /tr/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR için Görüntü Ön İşleme – Tam Python Rehberi
 
@@ -286,8 +282,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR Görüntü Ön İşleme için Eğim Açısını Hesaplama](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [OCR Görüntü Tanıma’da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

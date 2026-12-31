@@ -68,10 +68,6 @@ url: /ko/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스트림에서 Aspose OCR을 사용한 이미지 텍스트 변환 수행 방법
 
 이 튜토리얼에서는 **Aspose.OCR for .NET**을 사용하여 원시 이미지 스트림을 검색 가능하고 편집 가능한 텍스트로 변환하는 방법을 배웁니다. 문서 처리 파이프라인을 구축하거나, 데이터 입력을 자동화하거나, OCR을 실험하든, 아래 단계는 PNG 스트림을 몇 줄의 C# 코드로 깨끗한 문자열로 변환하는 과정을 안내합니다.
@@ -188,14 +184,8 @@ A: 생산 환경에 Aspose OCR을 추가하려면 [Aspose OCR purchase page](htt
 **테스트 환경:** Aspose.OCR 24.12 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [이미지 to 텍스트 변환 – URL에서 이미지에 OCR 수행](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 사용한 OCR 최적화](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

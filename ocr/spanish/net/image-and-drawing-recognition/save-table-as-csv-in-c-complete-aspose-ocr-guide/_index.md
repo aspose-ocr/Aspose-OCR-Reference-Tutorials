@@ -24,10 +24,6 @@ title: Guardar tabla como CSV en C# – Guía completa de Aspose OCR
 url: /es/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar tabla como CSV en C# – Guía completa de Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **guardar tabla como CSV** cuando lo único que tienes es una factura escaneada o una captura de pantalla de una hoja de cálculo? No eres el único. En muchos proyectos del mundo real los datos de origen están en imágenes, y extraer esos datos a un formato legible por máquinas se siente como arrancar un diente.
@@ -51,8 +47,6 @@ url: /es/net/image-and-drawing-recognition/save-table-as-csv-in-c-complete-aspos
 | Conocimientos básicos de C# | Para adaptar el ejemplo a tu propio escenario |
 
 Si alguno de estos te resulta desconocido, simplemente descarga el SDK más reciente de .NET desde Microsoft e instala el paquete NuGet con `dotnet add package Aspose.OCR`. No se requieren otras bibliotecas externas.
-
-![Diagrama que muestra cómo guardar una tabla como CSV usando Aspose OCR](image-placeholder.png "diagrama de guardar tabla como csv")
 
 ## Paso 1: Cargar la imagen que contiene la tabla
 
@@ -261,8 +255,3 @@ Acabamos de demostrar **cómo extraer tabla** de una imagen, realizar **ocr tabl
 Siéntete libre de experimentar: cambia el delimitador, añade registro de logs o intégralo con una API web que reciba imágenes al vuelo. El cielo es el límite, y ahora tienes una base sólida para cualquier flujo de trabajo de **save table as CSV**.
 
 ¡Feliz codificación, y que tus CSV siempre estén perfectamente alineados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

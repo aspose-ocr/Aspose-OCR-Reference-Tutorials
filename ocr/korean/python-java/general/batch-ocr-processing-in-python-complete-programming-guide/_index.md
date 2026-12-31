@@ -43,10 +43,6 @@ title: Batch OCR Processing in Python – Complete Programming Guide
 url: /ko/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 배치 OCR 처리 – 완전 프로그래밍 가이드
 
 수십 페이지의 스캔된 이미지에 대해 **배치 OCR 처리**가 필요했지만 효율적으로 실행하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 이미지 배치에서 텍스트를 추출하려다 CPU가 과부하되는 상황에 자주 부딪힙니다.  
@@ -228,8 +224,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## 시각적 개요
 
-![배치 OCR 처리 흐름도](image-placeholder.png "배치 OCR 처리 단계들을 보여주는 다이어그램")
-
 *이미지 대체 텍스트:* *파일 리스트 생성, 병렬 OCR 실행, 결과 요약을 보여주는 배치 OCR 처리 흐름도.*
 
 ---
@@ -252,11 +246,5 @@ From here you might:
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET용 Aspose.OCR에서 리스트로 배치 OCR 이미지 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [이미지 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Szöveg felismerése JPG-ből C#-ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg felismerése JPG-ből C#-ban – Teljes OCR útmutató
 
 Valaha is szükséged volt **szöveg felismerésére JPG** fájlokból, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő ugyanabba a problémába ütközik, amikor először próbál szöveget kinyerni képfájlokból, különösen ha a forrás egy JPEG.
@@ -177,8 +173,3 @@ Most már rendelkezel egy stabil **C# OCR példával**, amely **szöveget felism
 Készen állsz a következő kihívásra? Próbálj ki előfeldolgozást a pontosság növeléséhez, vagy fedezd fel az Aspose többnyelvű OCR képességeit. Ha elakadnál, nézd meg az Aspose.OCR hivatalos dokumentációját, vagy írj egy megjegyzést lent – jó kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

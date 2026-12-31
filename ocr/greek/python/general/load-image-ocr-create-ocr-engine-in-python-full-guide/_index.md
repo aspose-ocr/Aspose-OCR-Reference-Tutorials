@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Φορτώστε γρήγορα OCR εικόνας με Python. Μάθετε πώς να δημιουργήσετε μηχανή
   OCR, να διαχειριστείτε σφάλματα και να εξάγετε κείμενο σε έναν βήμα‑βήμα οδηγό.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -22,10 +22,6 @@ tags:
 title: Φόρτωση εικόνας OCR – Δημιουργία μηχανής OCR σε Python – Πλήρης οδηγός
 url: /el/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Φόρτωση OCR Εικόνας – Δημιουργία Μηχανής OCR σε Python
 
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - Ενσωματώστε το αποτέλεσμα OCR σε μια βάση δεδομένων ή έναν δείκτη αναζήτησης για περιπτώσεις ανάκτησης εγγράφων.
 
 Έχετε ερωτήσεις ή κάποιο παράξενο edge case που αντιμετωπίσατε; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

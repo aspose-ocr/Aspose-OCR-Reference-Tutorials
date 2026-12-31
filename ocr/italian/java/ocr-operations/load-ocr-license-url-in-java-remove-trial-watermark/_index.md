@@ -53,10 +53,6 @@ title: Carica l'URL della licenza OCR in Java – Rimuovi la filigrana di prova
 url: /it/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica URL della licenza OCR in Java – Rimuovi filigrana di prova
 
 Hai mai avuto bisogno di **load OCR license URL** in un progetto Java ma continuavi a vedere quella fastidiosa filigrana di prova su ogni output? Non sei l'unico. In molti scenari aziendali la filigrana non solo appare poco professionale—può persino interrompere i flussi di lavoro a valle.  
@@ -234,8 +230,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

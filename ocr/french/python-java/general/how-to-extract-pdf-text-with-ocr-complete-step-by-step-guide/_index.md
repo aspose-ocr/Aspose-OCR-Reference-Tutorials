@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Comment extraire le texte d’un PDF à l’aide de l’OCR. Apprenez à charger
   le PDF comme image, à reconnaître le texte du PDF et à extraire le texte du PDF
   avec un exemple simple en Python.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -23,10 +23,6 @@ tags:
 title: Comment extraire le texte d’un PDF avec OCR – Guide complet étape par étape
 url: /fr/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment extraire le texte d'un PDF avec OCR – Guide complet étape par étape
 
@@ -220,8 +216,3 @@ Prochaines étapes ? Essayez de remplacer le mode moteur par défaut par un r�
 ![how to extract pdf example](images/ocr_flowchart.png){alt="diagramme du flux de travail d'extraction de PDF"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

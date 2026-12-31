@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Erfahren Sie, wie Sie OCR auf Bildern ausführen, das Hugging Face‑Modell
   automatisch herunterladen, OCR‑Text bereinigen und ein LLM‑Modell in Python mit
   Aspose OCR Cloud konfigurieren.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - download hugging face model
@@ -23,10 +23,6 @@ tags:
 title: OCR auf Bild mit Aspose OCR Cloud ausführen – Vollständige Schritt‑für‑Schritt‑Anleitung
 url: /de/python/general/run-ocr-on-image-with-aspose-ocr-cloud-full-step-by-step-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR auf Bild ausführen – Komplettes Aspose OCR Cloud Tutorial
 
@@ -196,8 +192,3 @@ Wenn Sie mit dieser Pipeline vertraut sind, experimentieren Sie gern mit:
 Passen Sie den Wert `gpu_layers` nach Belieben an, tauschen Sie das Modell aus oder fügen Sie Ihren eigenen Prompt ein. Der Himmel ist die Grenze, und der Code, den Sie jetzt haben, ist die Startrampe.
 
 Viel Spaß beim Programmieren, und möge Ihr OCR‑Ausgabe stets sauber sein! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

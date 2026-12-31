@@ -44,10 +44,6 @@ title: 이미지에서 텍스트 추출 Java – 완전한 OCR 가이드
 url: /ko/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 Java – 완전 OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 할 때, 어떤 라이브러리를 선택해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 말라얄람어, 힌디어 또는 라틴 문자가 아닌 스크립트를 사진에서 읽으려 할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 코드로 가능하며, 이 튜토리얼이 정확히 어떻게 하는지 보여드립니다.
@@ -213,11 +209,6 @@ public class LanguageOcrExample {
 **테스트 대상:** Aspose.OCR 23.10 for Java  
 **작성자:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -254,11 +245,3 @@ System.out.println(ocrResult.getText());
 - [Aspose Ocr Java 예제: GPU를 사용한 이미지에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Aspose Ocr Java 튜토리얼: 이미지 언어 감지](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java 완전 가이드: 양식에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

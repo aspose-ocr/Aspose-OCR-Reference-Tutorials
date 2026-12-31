@@ -46,10 +46,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας σε C# – Ολοκληρωμένος οδηγός προεπεξεργασίας OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** πριν την τροφοδοτήσετε σε μια μηχανή OCR; Ίσως έχετε προσπαθήσει να αναγνωρίσετε κείμενο από εικόνα μόνο και να λάβατε ακατάληπτο αποτέλεσμα επειδή η φωτογραφία λήφθηκε υπό γωνία. Αυτό είναι ένα κοινό πρόβλημα, ειδικά όταν εργάζεστε με σαρωμένες αποδείξεις, φόρμες ή οποιοδήποτε έγγραφο που δεν είναι τέλεια επίπεδο.
@@ -233,8 +229,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Πώς να ενισχύσετε την αντίθεση στο OCR Java 
 url: /el/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την αντίθεση σε Java OCR με το Aspose
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε την αντίθεση** ενώ εκτελείτε OCR σε μια τρεμάμενη, θορυβώδη φωτογραφία; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα—σκεφτείτε τη σάρωση αποδείξεων σε κινητό τηλέφωνο ή την εξαγωγή δεδομένων από σαρωμένες φόρμες—η ακατέργαστη εικόνα δεν είναι καθόλου τέλεια. Ευτυχώς, το Aspose OCR για Java σας παρέχει μια καθαρή αλυσίδα προεπεξεργασίας που μπορεί να **αναγνωρίσει κείμενο από εικόνα** ακόμη και όταν η πηγή μοιάζει με κακή selfie.
@@ -234,8 +230,3 @@ public class FilterPipelineDemo {
 - [αναγνώριση κειμένου από εικόνα με Aspose OCR – Πλήρης Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Πώς να υπολογίσετε τη γωνία κλίσης σε Java χρησιμοποιώντας το Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Εξαγωγή κειμένου από εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

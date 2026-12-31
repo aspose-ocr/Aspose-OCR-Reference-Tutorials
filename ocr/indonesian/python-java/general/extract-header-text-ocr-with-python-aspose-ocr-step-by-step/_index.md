@@ -23,10 +23,6 @@ title: Ekstrak Teks Header OCR dengan Python Aspose OCR – Panduan Langkah demi
 url: /id/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Header OCR – Tutorial Lengkap Python Aspose OCR
 
 Pernahkah Anda perlu **extract header text OCR** dari faktur yang dipindai tetapi tidak ingin memproses seluruh halaman? Anda bukan satu-satunya. Dalam banyak alur kerja dunia nyata, header berisi informasi paling penting—nomor faktur, tanggal, nama vendor—sehingga mengekstraknya dengan cepat dapat menghemat banyak pekerjaan di tahap selanjutnya.
@@ -59,7 +55,7 @@ Pada akhir tutorial, Anda akan dapat menyisipkan kode ini ke dalam proyek apa pu
 Pertama, tambahkan pustaka ke lingkungan Anda. Paket resmi adalah `aspose-ocr`. Jalankan ini sekali:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Jika Anda menggunakan lingkungan virtual (sangat disarankan), aktifkan terlebih dahulu sebelum menginstal. Ini memastikan paket tidak bentrok dengan proyek lain.
@@ -241,8 +237,3 @@ Anda kini memiliki panduan **lengkap, layak disitasi** untuk **extract header te
 Selanjutnya, Anda dapat mengeksplorasi **extract specific area text** untuk zona lain seperti footer atau baris item, atau menggabungkan pendekatan ini dengan konverter PDF‑ke‑gambar untuk mengotomatisasi alur kerja dokumen penuh. Kemungkinannya tak terbatas—ingatlah untuk menjaga koordinat ROI tetap akurat dan gambar Anda beresolusi tinggi.
 
 Memiliki tata letak yang rumit? Bagikan di komentar dan kami akan menyesuaikan ROI bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

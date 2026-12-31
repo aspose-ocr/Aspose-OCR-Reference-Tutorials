@@ -25,10 +25,6 @@ title: OCR por lotes de imágenes en C# – OCR paralelo de escaneos JPG
 url: /es/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR por lotes de imágenes en C# – OCR paralelo de escaneos JPG
 
 ¿Alguna vez necesitaste **OCR por lotes de imágenes** pero no sabías cómo escalar el trabajo entre varios archivos? No estás solo: los desarrolladores a menudo se topan con un muro cuando intentan leer texto de escaneos uno por uno. La buena noticia es que con Aspose OCR puedes **extraer texto de jpg**, **leer texto de escaneos** y **procesar una lista de imágenes** en paralelo con solo unas pocas líneas de C#.
@@ -214,10 +210,3 @@ Acabamos de demostrar un flujo de trabajo limpio de **OCR por lotes de imágenes
 ¿Listo para el siguiente paso? Prueba cambiar el idioma a francés, añade conversión de PDF a imagen o almacena el texto OCR en una base de datos. El patrón sigue siendo el mismo: inicializar una vez, alimentar una lista y dejar que Aspose haga el trabajo pesado en paralelo.
 
 ¿Tienes preguntas o quieres compartir tus propias mejoras? Deja un comentario abajo, ¡y feliz codificación! 
-
-![Flujo de procesamiento de imágenes OCR por lotes](https://example.com/placeholder.png "Diagrama que ilustra el flujo de trabajo de OCR por lotes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

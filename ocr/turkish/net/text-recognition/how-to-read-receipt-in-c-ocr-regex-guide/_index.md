@@ -22,10 +22,6 @@ title: C#'ta Makbuz Okuma – OCR + Regex Rehberi
 url: /tr/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Makbuz Okuma – OCR + Regex Rehberi
 
 Her zaman **makbuz nasıl okunur** görsellerini elle her satırı yazmadan okuyabilir miyim diye merak ettiniz mi? Birçok küçük işletme uygulamasında bir makbuz fotoğrafından toplam tutarı çekmeniz gerekir ve bunu elle yapmak otomasyonun amacını ortadan kaldırır. İyi haber? Aspose OCR ile motorun işi yapmasını sağlayabilir, ardından basit bir regular expression toplamı bulur. Bu öğreticide **OCR ile makbuz işleme** sürecini adım adım inceleyecek, tutarı regex ile çıkaracağız ve kullanıma hazır bir toplam değer elde edeceğiz.
@@ -305,8 +301,3 @@ Aspose OCR kullanarak C#'ta **makbuz nasıl okunur** sorusunu yanıtladık, ar
 Bir sonraki adıma hazır mısınız? Çözümü, tek tek satır öğelerini çekmek, vergiyi otomatik hesaplamak ya da bir harcama‑takip API'siyle bütünleştirmek için genişletin. Deseni kıran bir makbuzla karşılaşırsanız, **regex ile toplam bul** yaklaşımının sadece bir başlangıç olduğunu unutmayın—lokalinize göre deseni istediğiniz gibi ayarlayabilirsiniz.
 
 İyi kodlamalar, ve makbuz‑işlemenizin hızlı, doğru ve tamamen otomatik olmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

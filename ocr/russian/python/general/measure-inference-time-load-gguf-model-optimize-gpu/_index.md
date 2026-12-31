@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Узнайте, как измерять время вывода в Python, загрузить модель GGUF с
   Hugging Face и оптимизировать использование GPU для более быстрых результатов.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Измерение времени инференса – загрузка модели GGUF и оптимизация GPU
 url: /ru/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Измерение времени вывода – загрузка модели GGUF и оптимизация GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="measure inference time diagram"}
 
 ## Шаг 1: Загрузка модели GGUF – Настройка модели HuggingFace
 
@@ -217,8 +211,3 @@ A: Да. Вызовите `ai_engine.run_model(...)` (или аналогичн�
 - Комбинацию модели с реальным OCR‑конвейером вместо использованного здесь фиктивного текста.
 
 Счастливого кодинга, и пусть ваши показатели задержки всегда остаются низкими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C# में इमेज रिकग्निशन के साथ OC
 url: /hi/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR का उपयोग कैसे करें इमेज रिकग्निशन के साथ
 
 यदि आपको C# एप्लिकेशन में **how to use OCR** की आवश्यकता है, तो यह गाइड आपको पूरी प्रक्रिया के माध्यम से ले जाएगा। चाहे आप स्कैन किए गए अनुबंधों को डिजिटाइज़ कर रहे हों या फ़ोटो से जानकारी निकाल रहे हों, आप जल्दी और भरोसेमंद तरीके से **recognize text image** फ़ाइलों को पहचानना सीखेंगे।
@@ -183,8 +179,3 @@ class Program
 - [C# में Windows.Media.Ocr का उपयोग करके टेक्स्ट इमेज को पहचानें – पूर्ण OCR गाइड](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [C# में OCR का उपयोग कैसे करें – इमेज से असिंक्रोनस रूप से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [C# में OCR का उपयोग कैसे करें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

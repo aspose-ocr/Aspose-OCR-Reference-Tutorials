@@ -46,10 +46,6 @@ title: Java'da OCR Nasıl Yapılır – Görsellerden Metin Çıkarma İçin Tam
 url: /tr/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR Nasıl Yapılır – Görsellerden Metin Çıkarma Tam Kılavuzu
 
 Telefonunuzla çektiğiniz bir fotoğrafta **how to perform OCR** yapmayı hiç merak ettiniz mi? Tek başınıza değilsiniz. İster bir fiş tarama uygulaması geliştiriyor olun, ister taranmış bir PDF'den metin çıkarmanız gerekiyor olsun, Java'da **how to perform OCR** bir beceridir ve hızlıca karşılığını alır. Bu öğreticide, **extracts text from image** dosyalarından metin çıkarmayı, **converts image to text** işlemini ve hatta sadece birkaç satır kodla **read text from jpg** nasıl yapılır gösteren pratik bir örnek üzerinden ilerleyeceğiz.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Metin Görsellerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Java'da Aspose.OCR BufferedImage Kullanarak Görüntüyü Metne Dönüştür](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

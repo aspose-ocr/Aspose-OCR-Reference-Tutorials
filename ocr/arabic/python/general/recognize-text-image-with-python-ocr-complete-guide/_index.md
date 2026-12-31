@@ -29,10 +29,6 @@ title: التعرف على النص في الصورة باستخدام بايث�
 url: /ar/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص الصورة باستخدام Python OCR – دليل كامل
 
 هل تساءلت يومًا كيف **تتعرف على نص الصورة** في سكريبت بايثون دون استدعاء إطار عمل ضخم؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة سريعة لـ *load image OCR* لقطة شاشة، أو إيصال ممسوح، أو ملف PNG بسيط والحصول على النص مرة أخرى.  
@@ -240,18 +236,9 @@ Date: 2026‑06‑01
 
 جرّبه مع لقطات الشاشة الخاصة بك، وجرب تمهيد الصور، وستتمكن قريبًا من استخراج النص من أي PNG تضعه أمامه. هل لديك أسئلة؟ اترك تعليقًا—نتمنى لك OCR سعيد!  
 
-![مثال على التعرف على نص الصورة](placeholder.png)
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

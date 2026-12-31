@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada Gambar Faktur – Panduan Langkah-demi-Langkah 
 url: /id/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada Gambar Faktur – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **cara menjalankan OCR** pada faktur yang dipindai dan mendapatkan teks bersih yang dapat dicari tanpa menghabiskan berjam‑jam membersihkannya? Anda tidak sendirian. Dalam banyak proyek dunia nyata, output OCR mentah penuh dengan kesalahan pengenalan—misalnya “O” untuk “0”, “l” untuk “1”, atau bahkan kata‑kata yang seluruhnya kacau. Kabar baik? Dengan beberapa baris Python Anda tidak hanya dapat **melakukan OCR pada gambar** tetapi juga secara otomatis **memperbaiki kesalahan OCR** menggunakan model ringan dari Hugging Face.
@@ -49,7 +45,7 @@ Sebelum melanjutkan, pastikan Anda memiliki:
 Anda dapat menginstal pustaka yang diperlukan dengan:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Tips pro:** Jika Anda berencana menjalankan LLM di GPU, instal `torch` dengan dukungan CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -262,8 +258,3 @@ Langkah selanjutnya? Coba perluas pipeline untuk **mengekstrak bidang kunci** (n
 Selamat coding, semoga hasil OCR Anda selalu jernih! 
 
 ![cara menjalankan OCR pada gambar faktur](ocr_invoice_example.png "cara menjalankan OCR pada faktur")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

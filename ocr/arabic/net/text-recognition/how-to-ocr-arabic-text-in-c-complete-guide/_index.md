@@ -52,10 +52,6 @@ title: كيفية التعرف الضوئي على النص العربي في C#
 url: /ar/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص العربي في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بالتعرف الضوئي على النص العربي** باستخدام C# دون قضاء أيام في البحث عن المكتبة المناسبة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى التعرف على النص العربي من ملف PNG، خاصةً لأن النصوص من اليمين إلى اليسار تحتاج إلى عناية إضافية.  
@@ -252,8 +248,3 @@ engine.Configuration.Language = Language.Arabic | Language.English;
 - [استخراج نص الصورة في C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

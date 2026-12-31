@@ -24,10 +24,6 @@ title: Jak wykonać OCR PDF w Pythonie – Przewodnik krok po kroku
 url: /pl/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR PDF w Pythonie – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wykonać OCR PDF**, gdy plik jest jedynie zdjęciem strony? Nie jesteś jedyny. W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby wykonać OCR plików PDF, wyodrębnić tekst z PDF i przekształcić zeskanowany PDF w przeszukiwalny tekst — wszystko przy użyciu czystego kodu Python.
@@ -49,7 +45,7 @@ Jeśli już to masz, świetnie — zaczynamy. Jeśli nie, instalacja pakietu jes
 Pierwszą rzeczą, którą musisz zrobić, jest pobranie modułu Aspose OCR na swój komputer. Pakiet nazywa się `aspose-ocr` i możesz go zainstalować za pomocą pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Wskazówka:** Użyj wirtualnego środowiska (`python -m venv venv`), aby Twoje zależności były uporządkowane.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Ten wynik dowodzi, że udało Ci się **extract text from PDF** i **recognize text from PDF** przy użyciu Aspose OCR. Teraz możesz przekierować te ciągi do bazy danych, indeksu wyszukiwania lub dowolnego downstreamowego pipeline’u NLP.
-
-![przykład OCR PDF](placeholder-image.png "przykład OCR PDF")
 
 *Tekst alternatywny obrazu:* **przykład OCR PDF** – pokazuje wyjście konsoli z rozpoznanym tekstem dla każdej strony.
 
@@ -210,8 +204,3 @@ Powinieneś zobaczyć w konsoli potwierdzenie tekstu każdej strony oraz lokaliz
 ## Podsumowanie
 
 Omówiliśmy **how to OCR PDF** przy użyciu Pythona, zaprezentowaliśmy czysty sposób na **ocr pdf with python**, pokazaliśmy, jak **extract text from PDF**, wyjaśniliśmy mechanikę **recognize text from PDF**, a na koniec dostarczyliśmy gotowy fragment kodu, który **convert scanned PDF to text**. Cały proces jest opakowany
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

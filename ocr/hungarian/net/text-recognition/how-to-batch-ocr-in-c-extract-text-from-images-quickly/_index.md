@@ -23,10 +23,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Szöveg gyors kinyerése k�
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan végezz kötegelt OCR‑t** egy egész mappában lévő képen anélkül, hogy minden fájlhoz külön programot írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor több tucat‑ vagy akár több ezer beolvasott oldal, nyugta vagy képernyőfotó szövegét kell kinyerni. A jó hír? Az Aspose.OCR‑rel automatizálhatod az egész folyamatot, **kivonhatod a szöveget a képekből**, és **konvertálhatod a képeket txt‑re** néhány sor kóddal.
@@ -221,8 +217,3 @@ Ha érdekel a további feldolgozás, nézd meg a „Parsing OCR output with regu
 ---
 
 **Boldog kódolást!** Nyugodtan módosítsd a párhuzamosságot, adj hozzá további előfeldolgozási lépéseket, vagy csomagold be a megoldást egy Windows szolgáltatásba a folyamatos megfigyeléshez. Az ég a határ, ha az Aspose.OCR kötegelt képességeit egy kis .NET leleményességgel kombinálod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: 'Canlı OCR Eğitimi: C# ile Videoda Metin Algılama'
 url: /tr/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Canlı OCR Öğreticisi: Video'da Metin Algılama C# ile
 
 Hiç **canlı OCR öğreticisi**'ne ihtiyaç duydunuz mu ve gerçekten bir video akışında çalışıyor mu? Belki akıllı‑kamera uygulaması ya da gerçek‑zamanlı çeviri katmanı geliştiriyorsunuz ve “her kareden metni nasıl alırım?” sorusunda takılı kaldınız. İyi haber şu ki, tekerleği yeniden icat etmenize gerek yok. Bu rehberde **OCR dilini ayarlayan**, bir kameradan kareler yakalayan ve **canlı video** akışında metin algılayan tam, çalıştırılabilir bir örnek üzerinden ilerleyeceğiz.
@@ -269,8 +265,3 @@ Bu uzantıların her biri, ele aldığımız temel kavramlara dayanır: `LiveOcr
 - Yukarıdaki tam program çalıştırılmaya hazırdır ve herhangi bir gerçek‑zamanlı metin‑algılama projesi için sağlam bir temel oluşturur.
 
 Deneyin, ön işleme pipeline'ını ayarlayın ve uygulamanızın dünyayı bir karede bir kez okuyarak nasıl çalıştığını izleyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

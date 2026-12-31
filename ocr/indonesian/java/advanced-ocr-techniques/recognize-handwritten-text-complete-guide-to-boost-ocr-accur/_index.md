@@ -51,10 +51,6 @@ title: Cara menjalankan OCR pada gambar dan mengenali teks tulisan tangan
 url: /id/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menjalankan OCR pada gambar dan mengenali teks tulisan tangan
 
 Pernahkah Anda perlu **mengenali teks tulisan tangan** dari sebuah foto tetapi terus mendapatkan hasil yang tidak dapat dibaca? Anda bukan satu-satunya. Dalam banyak proyek—aplikasi pengambilan struk, aplikasi pencatatan, atau alat arsip—OCR tulisan tangan dapat terasa seperti mengejar target yang bergerak.  
@@ -291,14 +287,9 @@ A: A commercial license from the OCR vendor is required for production deploymen
 
 ---
 
-**Last Updated:** 2026-12-13  
-**Tested With:** Example OCR Library 3.2.1 (Java)  
-**Author:** Aspose  
-
-
-
-
-
+**Terakhir Diperbarui:** 2026-12-13  
+**Diuji Dengan:** Example OCR Library 3.2.1 (Java)  
+**Penulis:** Aspose  
 
 ```java
 config.setAutoRotate(true);
@@ -318,11 +309,3 @@ for (String path : imagePaths) {
 - [Contoh Aspose Ocr Java Mengenali Teks Dari Gambar Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Pra‑proses Gambar Ocr Di Java Tingkatkan Akurasi Ekstrak Teks](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Cara Mengaktifkan GPU Untuk Ocr Di Java Mengenali Teks Dari Gambar](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

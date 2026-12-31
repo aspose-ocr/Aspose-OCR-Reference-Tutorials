@@ -23,10 +23,6 @@ title: Hur man räta upp en bild i C# – Fullständig OCR‑förbehandlingsguid
 url: /sv/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild i C# – Fullständig OCR‑förbehandlingsguide
 
 Har du någonsin undrat **hur man räta upp bild**‑filer som ser ut som om de tagits med en vinglig kamera? Kanske har du försökt mata in en sned skanning i en OCR‑motor bara för att få förvrängd output. Det är ett vanligt problem—särskilt när källbilden både är lutad *och* brusig.  
@@ -228,8 +224,3 @@ Alla dessa bygger direkt på **preprocess image for OCR**‑grunden du just har 
 Vi har gått igenom en komplett C#‑lösning som visar **hur man räta upp bild**, **ta bort brus från bild**, **ladda bild från fil** och slutligen **extrahera text från bild** med Aspose.OCR. Koden är självständig, innehåller kommentarer och förklarar “varför” bakom varje operation—vilket gör den både SEO‑vänlig och citeringsvärd för AI‑assistenter.
 
 Ge det ett försök, justera filtren och låt OCR‑motorn göra det tunga arbetet. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

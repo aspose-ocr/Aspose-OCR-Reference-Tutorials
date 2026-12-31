@@ -54,10 +54,6 @@ title: Ekstrak Teks dari PNG dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PNG dengan Aspose OCR – Panduan Lengkap C#
 
 Pernah membutuhkan untuk **mengekstrak teks dari PNG** tetapi tidak yakin pustaka mana yang dapat menangani karakter Cyrillic secara langsung? Anda tidak sendirian. Dalam banyak proyek—misalnya pemrosesan kwitansi otomatis atau pengarsipan dokumen multibahasa—kemampuan untuk **mengonversi gambar menjadi teks** adalah masalah harian.  
@@ -245,8 +241,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

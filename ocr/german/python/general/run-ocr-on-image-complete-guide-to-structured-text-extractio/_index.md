@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Erfahren Sie, wie Sie OCR auf einem Bild ausführen und Text mit Koordinaten
   mithilfe strukturierter OCR‑Erkennung extrahieren. Schritt‑für‑Schritt‑Python‑Code
   inklusive.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -23,10 +23,6 @@ tags:
 title: OCR auf Bild ausführen – Vollständiger Leitfaden zur strukturierten Textextraktion
 url: /de/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR auf Bild ausführen – Komplettanleitung zur strukturierten Textextraktion
 
@@ -147,8 +143,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Der obige Alt‑Text enthält das **primary keyword**, was die SEO‑Anforderung für Bild‑Alt‑Attribute erfüllt.
-
 ## Warum strukturierte OCR-Erkennung die einfache Textextraktion übertrifft
 
 Sie fragen sich vielleicht: „Kann ich nicht einfach OCR ausführen und den Text erhalten? Warum die Geometrie?“.
@@ -230,8 +224,3 @@ Sie haben nun eine solide, eigenständige Lösung, um **run OCR on image** und *
 Was kommt als Nächstes? Versuchen Sie, die `aocr`‑Engine durch eine andere Bibliothek (Tesseract, EasyOCR) zu ersetzen und sehen Sie, wie sich deren strukturierte Ausgaben unterscheiden. Experimentieren Sie mit verschiedenen Nachbearbeitungsstrategien, wie Rechtschreibprüfung oder benutzerdefinierten Regex‑Filtern, um die Genauigkeit für Ihr Fachgebiet zu steigern. Und wenn Sie eine größere Pipeline bauen, überlegen Sie, die `(text, bounds)`‑Paare in einer Datenbank für spätere Analysen zu speichern.
 
 Viel Spaß beim Programmieren und mögen Ihre OCR‑Projekte stets genau sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

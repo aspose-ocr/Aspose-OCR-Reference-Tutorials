@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR kullanarak görüntüden metin çıkarın. Görüntüden metni tanımayı,
   OCR için görüntüyü yüklemeyi ve sadece birkaç satırda OCR dilini ayarlamayı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image
@@ -29,10 +29,6 @@ tags:
 title: Python'da Görüntüden Metin Çıkar – Metni Hızlı Tanı
 url: /tr/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüden Metin Çıkarma – Metni Hızlı Tanıma
 
@@ -196,14 +192,8 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

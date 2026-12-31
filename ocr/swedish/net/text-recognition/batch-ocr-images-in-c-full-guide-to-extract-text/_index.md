@@ -24,10 +24,6 @@ title: Batch OCR-bilder i C# – Fullständig guide för att extrahera text
 url: /sv/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR-bilder i C# – Fullständig guide för att extrahera text
 
 Har du någonsin behövt **batch OCR images** men var osäker på var du skulle börja? Du är inte ensam—många utvecklare stöter på samma hinder när de först försöker **extract text from images** i stor skala. Den goda nyheten är att med några rader C# och Aspose.OCR kan du förvandla en mapp full av bilder till prydliga `.txt`-filer på nolltid.
@@ -150,7 +146,7 @@ Du kan nu mata in dessa filer i ett sökindex, köra sentimentanalys, eller helt
 **Q: Fungerar detta på Linux?**  
 A: Absolut. Aspose.OCR är plattformsoberoende, och `System.IO`‑API:erna som används här är OS‑agnostiska. Justera bara sökvägarna (`/home/user/images`).
 
-**Q: Vad händer om jag behöver **read files from directory** rekursivt?**  
+**Q: Vad händer om jag behöver read files from directory rekursivt?**  
 A: Ändra `SearchOption.TopDirectoryOnly` till `SearchOption.AllDirectories`. Var medveten om behörighetsproblem i djupare mappar.
 
 **Q: Hur exakt är OCR?**  
@@ -165,8 +161,3 @@ Nästa steg? Prova att lägga till ett enkelt UI med WinForms eller WPF, integre
 Lycka till med kodningen, och må dina OCR‑batcher vara felfria!  
 
 ![Diagram över batch OCR-bilder process](batch-ocr-images-diagram.png "Batch OCR images arbetsflöde")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

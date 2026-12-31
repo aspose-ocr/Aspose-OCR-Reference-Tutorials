@@ -55,10 +55,6 @@ title: Tutorial OCR dipercepat GPU – Panduan Java untuk Gambar‑ke‑Teks Cep
 url: /id/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial ocr dipercepat gpu – Panduan Java untuk Gambar‑ke‑Teks Cepat
 
 Pernah bertanya‑tanya bagaimana cara **gpu accelerated ocr tutorial** aplikasi Java Anda sehingga dapat membaca teks dari gambar dengan kecepatan kilat? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mencoba meningkatkan kinerja perpustakaan OCR klasik yang hanya berbasis CPU.  
@@ -255,8 +251,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [mengakui teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Mengonversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

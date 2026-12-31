@@ -22,10 +22,6 @@ title: Aspose OCR으로 PNG 텍스트 인식 – 전체 Python 가이드
 url: /ko/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 텍스트 PNG 인식 – 전체 Python 가이드
 
 Ever needed to **recognize text png** files but weren’t sure which library would actually read Cyrillic letters? You’re not alone—many developers hit that wall when they try to extract text from image files that contain non‑Latin scripts.  
@@ -56,7 +52,7 @@ Aspose에 대한 사전 경험은 필요 없습니다—기본적인 Python 설�
 - `aspose-ocr`와 `aspose-storage` 패키지는 pip을 통해 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** 가상 환경을 사용 중이라면 먼저 활성화하세요—이렇게 하면 의존성을 깔끔하게 관리할 수 있습니다.
@@ -179,9 +175,9 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## 이미지 삽화
 
-Below is a tiny screenshot of the console output. The alt text contains the primary keyword, satisfying the SEO requirement.
+Below is a tiny screenshot of the console output.
 
-아래는 콘솔 출력의 작은 스크린샷입니다. alt 텍스트에 주요 키워드가 포함되어 SEO 요구사항을 충족합니다.
+아래는 콘솔 출력의 작은 스크린샷입니다.
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 
@@ -208,8 +204,3 @@ You now have a solid, end‑to‑end solution to **recognize text png** files wi
 What’s next? Try feeding the OCR output into a translation API, or combine it with a PDF generator to create searchable documents. You might also explore Aspose’s other modules—like `aspose.pdf`—to embed the extracted text directly into PDFs. Keep experimenting, and happy coding!
 
 다음은? OCR 출력 결과를 번역 API에 전달하거나 PDF 생성기와 결합해 검색 가능한 문서를 만들어 보세요. `aspose.pdf`와 같은 Aspose의 다른 모듈을 탐색해 추출된 텍스트를 PDF에 직접 삽입할 수도 있습니다. 계속 실험해 보시고, 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,7 +31,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -64,10 +64,6 @@ title: Obtenha as coordenadas da caixa delimitadora a partir de OCR em Python �
 url: /pt/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter Coordenadas da Caixa Delimitadora a partir de OCR em Python – Guia Completo
 
 Já precisou **obter coordenadas da caixa delimitadora** para cada palavra em uma nota fiscal escaneada, mas não sabia por onde começar? Você não está sozinho. Em muitos projetos de automação, é necessário localizar texto em uma imagem para destacar, ocultar ou alimentar análises posteriores. A boa notícia? Com algumas linhas de Python e Aspose.OCR você pode extrair tanto o texto **quanto** sua posição exata em uma única passagem.
@@ -91,7 +87,7 @@ Você também verá como adaptar o código para PDFs de várias páginas, difere
 
 - Python 3.8+ instalado na sua máquina.  
 - Uma licença ativa do Aspose.OCR para Python ou um teste gratuito (a biblioteca funciona sem licença, mas adiciona uma marca d'água).  
-- `pip install aspose-ocr` (o nome do pacote no PyPI).  
+- `pip install aspose-ocr-python-java` (o nome do pacote no PyPI).  
 - Uma imagem de exemplo chamada `invoice.png` colocada em uma pasta que você possa referenciar.
 
 É isso — sem frameworks pesados, sem serviços externos. Vamos mergulhar.
@@ -103,7 +99,7 @@ Você também verá como adaptar o código para PDFs de várias páginas, difere
 Primeiro, certifique-se de que o pacote Aspose OCR e o módulo interno `json` estejam disponíveis. O módulo `json` vem com o Python, portanto só precisamos instalar o Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Agora importe‑os no seu script:
@@ -316,18 +312,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como Usar Aspose OCR para Resultado JSON no Reconhecimento de Imagem](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

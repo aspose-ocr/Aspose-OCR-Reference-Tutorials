@@ -25,10 +25,6 @@ title: Chạy OCR trên hình ảnh bằng Java – Trích xuất văn bản s�
 url: /vi/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chạy OCR trên Hình ảnh bằng Java – Trích xuất Văn bản Tăng tốc GPU
 
 Bạn đã bao giờ cần **chạy OCR trên các tệp hình ảnh** nhưng không biết bắt đầu từ đâu trong Java? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi lần đầu tiên cố gắng trích xuất văn bản từ một biên lai quét hoặc ảnh chụp màn hình PNG.  
@@ -206,8 +202,3 @@ Bước tiếp theo? Hãy thử tắt cờ GPU để so sánh hiệu năng, th�
 Chúc lập trình vui vẻ, và hy vọng các biên lai của bạn luôn đọc được!  
 
 ![ví dụ chạy OCR trên hình ảnh](/images/run-ocr-on-image.png "ví dụ chạy OCR trên hình ảnh – Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

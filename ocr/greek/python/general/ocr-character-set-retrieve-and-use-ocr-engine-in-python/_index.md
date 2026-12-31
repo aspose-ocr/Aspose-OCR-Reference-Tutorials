@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Οδηγός συνόλου χαρακτήρων OCR: μάθετε πώς να χρησιμοποιείτε τη μηχανή
   OCR για να εμφανίσετε τους υποστηριζόμενους χαρακτήρες για τα λατινικά και κυριλλικά
   αλφάβητα με πλήρη παραδείγματα Python.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Σύνολο Χαρακτήρων OCR – Ανάκτηση και Χρήση της Μηχανής OCR σε Python
 url: /el/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Character Set – Ανάκτηση και Χρήση της Μηχανής OCR σε Python
 
@@ -202,8 +198,6 @@ else:
 
 Συνδυάζοντας όλα, εδώ είναι ένα ενιαίο script που μπορείτε να αντιγράψετε‑επικολλήσετε και να εκτελέσετε:
 
-
-
 ## Τι Να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -211,8 +205,3 @@ else:
 - [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/english/)
 - [OCR Post Processing – Λήψη Επιλογών Χαρακτήρων](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην OCR Αναγνώριση Εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Extrahovat text z obrázku – převést PNG na text v Javě
 url: /cs/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku – převést PNG na text v Javě
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna vám to umožní udělat bez zbytečných komplikací? Nejste jediní – vývojáři se neustále ptají: „Jak mohu převést PNG na text v Javě?“ Dobrou zprávou je, že Aspose OCR dělá celý proces jako procházku v parku. V tomto průvodci projdeme kompletní **java ocr tutorial**, ukážeme vám, jak **load image for OCR**, a získáte čistý, prohledávatelný text.
@@ -269,10 +265,3 @@ Vyzkoušejte to s vlastními obrázky – třeba snímkem účtenky nebo naskeno
 - [Extrahovat text z obrázku Java Načíst obrázek pro OCR](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose OCR Java příklad Převést obrázek na text rychle](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Dávkové OCR obrázků v Javě Extrahovat text z PNG souborů rychle](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -19,11 +19,6 @@ title: Cách chạy OCR với Aspose – Hướng dẫn toàn diện về cách 
 url: /vi/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR với Aspose – Hướng dẫn đầy đủ để thêm bộ xử lý hậu kỳ
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một bức ảnh mà không phải loay hoay với hàng tá thư viện chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp Python không chỉ thực hiện OCR mà còn chỉ ra **cách thêm bộ xử lý hậu kỳ** để tăng độ chính xác bằng mô hình AI của Aspose.  
@@ -247,10 +242,3 @@ Từ đây, bạn có thể khám phá:
 - Mở rộng giải pháp với hệ thống queue để xử lý hàng ngàn ảnh theo batch.
 
 Hãy thử, tinh chỉnh các tham số, và để AI thực hiện phần việc nặng cho dự án OCR của bạn. Chúc lập trình vui vẻ!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

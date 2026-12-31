@@ -48,10 +48,6 @@ title: Crear PDF buscable en C# – Guía completa con Aspose OCR
 url: /es/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable en C# – Guía completa con Aspose OCR
 
 ¿Alguna vez te has preguntado cómo **crear PDF buscable** directamente a partir de una imagen sin salir de tu proyecto C#? No eres el único. Ya sea que estés digitalizando documentos multilingües o construyendo una aplicación de escaneo de recibos, convertir una foto en un PDF que puedas buscar es una capacidad que cambia el juego.
@@ -261,8 +257,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

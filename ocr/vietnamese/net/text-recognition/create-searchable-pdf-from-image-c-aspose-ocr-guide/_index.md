@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm từ hình ảnh – Hướng dẫn OCR A
 url: /vi/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ Hình ảnh – Hướng dẫn C# Aspose OCR
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một bức ảnh đã quét nhưng không biết bắt đầu từ đâu? Có thể bạn có một biên lai PNG, một JPEG của hợp đồng, hoặc bất kỳ bitmap nào mà bạn muốn chuyển thành PDF mà thực sự có thể tìm kiếm. Đó là một vấn đề phổ biến, đặc biệt khi bạn phải làm việc với các bản quét cũ nằm im trong một thư mục.
@@ -219,8 +215,6 @@ Những điều chỉnh này đảm bảo rằng **trích xuất văn bản từ
 
 ## Kết quả Trực quan
 
-![PDF có thể tìm kiếm được tạo bằng Aspose OCR – tạo PDF có thể tìm kiếm](https://example.com/images/searchable-pdf.png)
-
 *Ảnh chụp màn hình trên cho thấy một PDF mà hình ảnh hiển thị, nhưng lớp văn bản có thể được tìm kiếm.*
 
 ## Kết luận
@@ -230,8 +224,3 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, sẵn sàng cho môi
 Tiếp theo là gì? Hãy thử thêm watermark, mã hoá PDF, hoặc đưa văn bản đã trích xuất vào chỉ mục tìm kiếm như Elasticsearch. Các khả năng là vô tận, và mẫu quy trình giống nhau — tải → nhận dạng → lưu — sẽ phục vụ tốt cho bất kỳ quy trình làm việc nào dựa trên OCR.
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có một trường hợp sử dụng thú vị để chia sẻ, hãy để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng việc biến những bản quét cứng đầu thành vàng có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

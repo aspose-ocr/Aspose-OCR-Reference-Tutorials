@@ -44,10 +44,6 @@ title: Hoe OCR in Java te krijgen – Complete gids voor het extraheren van ruwe
 url: /nl/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR in Java te krijgen – Complete gids voor het extraheren van ruwe tekst
 
 Heb je je ooit afgevraagd **hoe je OCR** resultaten kunt krijgen zonder de automatische opschoning van de bibliotheek? Misschien werk je met een handgeschreven notitie en heb je de exacte tekens nodig die de engine zag, niet een “mooi afgedrukte” versie. In deze tutorial lopen we een praktische voorbeeld door dat precies laat zien **hoe je OCR** uitvoer krijgt, hoe je **ruwe tekst** kunt **extraheren**, en waarom je mogelijk **spellingscorrectie wilt uitschakelen** bij het herkennen van handgeschreven tekst. Aan het einde weet je ook **hoe je afbeelding** bestanden in de Aspose OCR-engine kunt laden zonder problemen.
@@ -282,8 +278,3 @@ Probeer ze uit, en voel je vrij om je vragen in de reacties te plaatsen. Veel pl
 - [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [tekst afbeelding herkennen met Aspose OCR – volledige Java OCR‑tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

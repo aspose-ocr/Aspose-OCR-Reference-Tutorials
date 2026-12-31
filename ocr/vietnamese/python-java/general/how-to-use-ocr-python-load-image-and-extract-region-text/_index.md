@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Cách sử dụng OCR trong Python – học cách tải ảnh cho OCR, nhận dạng văn
   bản trong vùng và trích xuất nhanh văn bản vùng.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -28,10 +28,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: 'Cách sử dụng OCR Python: Tải ảnh và trích xuất văn bản vùng'
 url: /vi/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Sử Dụng OCR Python: Tải Ảnh và Trích Xuất Văn Bản Vùng
 
@@ -231,14 +225,8 @@ Nếu bạn gặp khó khăn hoặc có ý tưởng cải tiến, hãy để l�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

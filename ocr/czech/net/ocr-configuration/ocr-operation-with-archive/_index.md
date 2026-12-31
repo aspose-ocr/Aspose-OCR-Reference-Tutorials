@@ -48,10 +48,6 @@ url: /cs/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text pomocí OCR ze ZIP archivů s Aspose.OCR pro .NET
 
 V tomto tutoriálu se dozvíte **jak extrahovat text pomocí OCR ze ZIP archivů** s Aspose.OCR pro .NET. Ať už potřebujete převést naskenované obrázky na prohledávatelné řetězce, vytvořit hromadný pipeline pro ingestování obrázků, nebo vytvořit prohledávatelný úložiště dokumentů, níže uvedené kroky pokrývají vše—od instalace knihovny po výpis rozpoznaného textu pro každý obrázek uvnitř ZIP souboru.
@@ -240,11 +236,3 @@ A: Každý `RecognitionResult` obsahuje vlastnost `Confidence` (0‑100 %). M�
 - [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahovat text z obrázků – OCR nastavení s Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

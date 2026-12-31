@@ -26,10 +26,6 @@ title: Маскирование номеров кредитных карт в в
 url: /ru/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Маскирование номеров кредитных карт – Полное руководство по Python
 
 Когда‑нибудь вам нужно было **маскировать номера кредитных карт** в тексте, полученном напрямую от OCR‑движка? Вы не одиноки. В регулируемых отраслях раскрытие полного PAN (Primary Account Number) может привести к проблемам с аудиторами по PCI‑compliance. Хорошая новость? С помощью нескольких строк кода на Python и post‑processing‑hook от AsposeAI вы можете автоматически скрыть средние восемь цифр и оставаться в безопасности.
@@ -44,7 +40,7 @@ url: /ru/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - Способы расширения шаблона для нескольких форматов карт или международных номеров.  
 - Ожидаемый вывод и как проверить, что маскирование сработало.  
 
-> **Prerequisites** – Вы должны иметь рабочую среду Python 3, установленный пакет Aspose.AI for OCR (`pip install aspose-ocr`) и пример изображения (например, `receipt.png`), содержащий номер кредитной карты. Другие внешние сервисы не требуются.  
+> **Prerequisites** – Вы должны иметь рабочую среду Python 3, установленный пакет Aspose.AI for OCR (`pip install aspose-ocr-python-net`) и пример изображения (например, `receipt.png`), содержащий номер кредитной карты. Другие внешние сервисы не требуются.  
 
 ---
 
@@ -261,12 +257,3 @@ Date: 2026-04-26
 Готовы к следующему шагу? Попробуйте связать эту маску с процедурой **вставки в базу данных**, сохраняющей только последние четыре цифры для справки, или интегрировать **пакетный процессор**, сканирующий всю папку чеков за ночь. Вы также можете исследовать другие задачи **OCR post‑processing**, такие как стандартизация адресов или определение языка — каждая следует той же схеме, что и здесь.  
 
 Есть вопросы о граничных случаях, производительности или о том, как адаптировать код под другую OCR‑библиотеку? Оставьте комментарий ниже, и давайте продолжим обсуждение. Приятного кодинга и будьте в безопасности!  
-
-
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

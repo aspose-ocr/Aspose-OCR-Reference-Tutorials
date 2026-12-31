@@ -20,10 +20,6 @@ title: 在 C# 中辨識印地語文字 – 完整的 Aspose OCR 指南
 url: /zh-hant/net/text-recognition/recognize-hindi-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識印地文文字 – 完整 Aspose OCR 指南
 
 有沒有曾經需要從掃描收據中**辨識印地文文字**，卻不確定哪個函式庫能處理？你並不孤單。在本教學中，我們將示範如何從影像檔案中擷取文字、下載所需的語言套件，甚至使用單一簡潔的程式碼範例**讀取烏爾都文文字**。
@@ -191,8 +187,3 @@ Detected language: Hindi
 我們已說明使用 Aspose OCR **recognize hindi text** 所需的全部步驟，從安裝套件與 **download language packs**、載入影像到 **extract plain text**。完整範例可直接執行，說明亦讓你了解每個步驟的 *原因*，不僅是 *如何* 操作。
 
 使用自己的文件試試看，調整語言清單，即可觀察引擎直接從像素資料中抽取 Unicode 字元。若遇到任何問題，請回顧「常見問題」表格或在下方留言 – 祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

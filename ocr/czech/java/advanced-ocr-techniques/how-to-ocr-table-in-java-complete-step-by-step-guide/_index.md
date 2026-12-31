@@ -57,10 +57,6 @@ title: Jak provést OCR tabulky v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak ocr tabulku v Javě – kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak ocr tabulku** ze skenovaného dokumentu, aniž byste načítali celou stránku do paměti? Nejste v tom sami. V mnoha reálných projektech—například při zpracování faktur nebo migraci dat ze starých PDF—je důležitá jen tabulková oblast a zbytek je jen šum.
@@ -230,7 +226,6 @@ Jste připraveni na další výzvu? Zkuste exportovat výsledek OCR do CSV, pře
 
 ![příklad ocr tabulky](ocr-table-diagram.png "příklad ocr tabulky")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -238,8 +233,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Rozpoznat textový obrázek s Aspose OCR – kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

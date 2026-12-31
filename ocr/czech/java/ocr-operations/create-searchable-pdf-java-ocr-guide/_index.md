@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF – Průvodce OCR v Javě
 url: /cs/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF – Java OCR průvodce
 
 Už jste někdy potřebovali **create searchable PDF** soubory ze zásobníku naskenovaných knih, ale uvízli jste na první překážce? Nejste v tom sami. Většina vývojářů narazí na stejný problém, když jejich PDF vypadají jako statické obrázky a nelze je indexovat vyhledávacími nástroji. Dobrá zpráva? Několika řádky Java kódu a OCR engine, který dokáže využít vaši GPU, můžete proměnit tyto PDF obsahující jen obrázky na plně prohledávatelné dokumenty během okamžiku.
@@ -240,10 +236,3 @@ Odtud můžete dál zkoumat:
 Vyzkoušejte to, dolaďte nastavení podle svého hardware a nechte prohledávatelné PDF udělat těžkou práci za vás. Šťastné programování!  
 
 ---
-
-![Diagram vytvoření prohledávatelného PDF](https://example.com/images/create-searchable-pdf.png "Příklad vytvoření prohledávatelného PDF"){: alt="workflow diagram prohledávatelného pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

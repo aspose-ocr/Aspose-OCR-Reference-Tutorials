@@ -31,9 +31,7 @@ schemas:
       a specialized engine (e.g., Aspose OCR Handwriting or a third‑party AI model).
     question: Does Aspose OCR support handwriting?
   - answer: 'Pre‑process the image: increase DPI to 300+, apply contrast enhancement,
-      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.
-      --- ## Conclusion You now have a solid, production‑ready recipe to **extract
-      text from image using OCR** with Aspose OCR for Java, '
+      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.'
     question: How do I improve accuracy on low‑resolution scans?
   type: FAQPage
 tags:
@@ -44,10 +42,6 @@ tags:
 title: 使用 OCR 從圖片提取文字 – 完整 Java 指南
 url: /zh-hant/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從圖像提取文字（OCR） – 完整 Java 指南
 
@@ -259,7 +253,6 @@ A: 前置處理圖像：將 DPI 提升至 300 以上、加強對比度、去除�
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技術緊密相關，提供完整程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索其他實作方式。
@@ -267,8 +260,3 @@ A: 前置處理圖像：將 DPI 提升至 300 以上、加強對比度、去除�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

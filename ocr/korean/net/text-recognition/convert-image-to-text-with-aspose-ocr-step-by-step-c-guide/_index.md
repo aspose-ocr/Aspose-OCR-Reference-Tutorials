@@ -22,10 +22,6 @@ title: Aspose OCR로 이미지 텍스트 변환 – 단계별 C# 가이드
 url: /ko/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 텍스트 변환 – 단계별 C# 가이드
 
 이미지를 **텍스트로 변환**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 사진에 라틴 문자가 아닌 문자(예: 키릴 문자)가 포함될 때 난관에 부딪힙니다. 이 튜토리얼에서는 언어 모듈을 등록하고, OCR용 이미지를 로드한 뒤, Aspose OCR for .NET을 사용해 이미지에서 텍스트를 추출하는 완전한 실행 가능한 솔루션을 단계별로 살펴봅니다.
@@ -237,11 +233,4 @@ Aspose OCR을 활용해 **이미지를 텍스트로 변환**하는 방법을 살
 
 ---
 
-![이미지를 텍스트로 변환 예시](image-placeholder.png "이미지를 텍스트로 변환")
-
 *코딩을 즐기세요! 문제가 발생하면 아래 댓글로 알려 주세요. 함께 해결해 드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

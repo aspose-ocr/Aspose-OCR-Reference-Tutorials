@@ -29,10 +29,6 @@ title: 使用 Aspose OCR Java 載入圖像進行 OCR – 完整指南
 url: /zh-hant/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入影像以進行 OCR（Aspose OCR Java）完整指南
 
 需要在 Java 應用程式中 **載入影像以進行 OCR** 嗎？你並不是唯一為此抓狂的人。幸好，Aspose OCR for Java 讓整個流程幾乎毫不費力，尤其當你加入拼寫校正時。
@@ -168,8 +164,3 @@ for (String path : imagePaths) {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

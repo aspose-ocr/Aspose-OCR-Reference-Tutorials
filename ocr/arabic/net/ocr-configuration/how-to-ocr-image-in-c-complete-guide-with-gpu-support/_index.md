@@ -25,10 +25,6 @@ title: كيفية إجراء OCR على صورة في C# – دليل شامل �
 url: /ar/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف (OCR) للصور في C# – دليل كامل مع دعم GPU
 
 هل تساءلت يومًا **how to OCR image** مباشرةً من تطبيق .NET الخاص بك؟ لست وحدك—المطورون يحتاجون باستمرار إلى استخراج النص من ملفات PDF وTIFF والصور، خاصةً عند التعامل مع مستندات ممسوحة ضوئيًا كبيرة. الخبر السار؟ باستخدام Aspose.OCR يمكنك **extract image text** ببضع أسطر فقط، ويمكنك أيضًا **enable GPU** لتسريع المعالجة.
@@ -198,8 +194,3 @@ converted from image to editable characters.
 جرّبه على مجموعة من مسحاتك—جرب صيغ صور مختلفة، غيّر علم الـ GPU، ولاحظ الفرق في الأداء. عندما تكون جاهزًا، استكشف الميزات المتقدمة مثل قواميس اللغة أو استخراج إطارات الكلمات لجعل حلك أكثر ذكاءً.
 
 برمجة سعيدة، ولتكن خطوط OCR الخاصة بك سريعة، دقيقة، وخالية من المتاعب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

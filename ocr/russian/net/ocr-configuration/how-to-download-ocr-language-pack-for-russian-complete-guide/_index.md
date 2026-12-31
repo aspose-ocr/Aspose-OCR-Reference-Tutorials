@@ -25,10 +25,6 @@ title: Как скачать пакет языков OCR для русского
 url: /ru/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как загрузить языковой пакет OCR для русского языка – Полное руководство
 
 Когда‑нибудь задавались вопросом **как загрузить OCR** языковые данные, чтобы ваше приложение могло читать кириллический текст? Вы не одиноки. Во многих проектах первой преградой является получение правильного языкового пакета, особенно когда нужно **распознавать русский** символы без постоянного подключения к интернету.
@@ -187,8 +183,3 @@ class Program
 ---
 
 *Happy coding! If you hit any snags while trying to **download OCR** language packs or need help with a specific image, drop a comment below. I’ll get back to you faster than a neural network can infer a label.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

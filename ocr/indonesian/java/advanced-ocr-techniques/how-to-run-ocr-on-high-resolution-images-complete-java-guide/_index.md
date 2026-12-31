@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada Gambar Resolusi Tinggi – Panduan Java Lengkap
 url: /id/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada Gambar Resolusi Tinggi – Panduan Java Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada dokumen hasil scan yang sangat besar tanpa aplikasi Anda melambat? Anda tidak sendirian. Dalam banyak proyek dunia nyata, inputnya adalah file TIFF multi‑megabyte yang harus diproses dengan cepat, dan pendekatan satu‑thread biasanya tidak cukup.  
@@ -213,8 +209,3 @@ Siap untuk tantangan berikutnya? Coba:
 - **Penyetelan halus** ambang kepercayaan mesin untuk menyaring pengenalan berkualitas rendah.
 
 Jika Anda memiliki pertanyaan tentang **mengenali teks dari file TIFF** atau ingin berbagi trik performa Anda, tinggalkan komentar di bawah. Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

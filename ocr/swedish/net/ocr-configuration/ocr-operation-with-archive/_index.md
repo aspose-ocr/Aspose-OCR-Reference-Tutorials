@@ -48,10 +48,6 @@ url: /sv/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man extraherar text med OCR från ZIP‑arkiv med Aspose.OCR för .NET
 
 I den här handledningen kommer du att upptäcka **hur man extraherar text med OCR från ZIP‑arkiv** med Aspose.OCR för .NET. Oavsett om du behöver omvandla skannade bilder till sökbara strängar, bygga en bulk‑bildinmatningspipeline eller skapa ett sökbart dokumentarkiv, täcker stegen nedan allt—från att installera biblioteket till att skriva ut den igenkända texten för varje bild i ett ZIP‑arkiv.
@@ -240,11 +236,3 @@ A: Varje `RecognitionResult` innehåller en `Confidence`‑egenskap (0‑100 %
 - [Extrahera text från bilder med OCR‑operation på mappar](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hur man batch‑OCR‑bilder med lista i Aspose.OCR för .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahera text från bilder – OCR‑inställningar med Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

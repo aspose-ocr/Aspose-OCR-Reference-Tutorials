@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Μάθετε πώς να μετράτε το χρόνο εκτέλεσης σε Python, να φορτώνετε ένα
   μοντέλο GGUF από το Hugging Face και να βελτιστοποιείτε τη χρήση του GPU για ταχύτερα
   αποτελέσματα.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -23,10 +23,6 @@ tags:
 title: Μέτρηση Χρόνου Συμπερασμού – Φόρτωση Μοντέλου GGUF & Βελτιστοποίηση GPU
 url: /el/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Μέτρηση Χρόνου Εκτέλεσης – Φόρτωση Μοντέλου GGUF & Βελτιστοποίηση GPU
 
@@ -58,8 +54,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![διάγραμμα μέτρησης χρόνου inference](https://example.com/measure-inference-time.png){alt="διάγραμμα μέτρησης χρόνου inference"}
 
 ## Βήμα 1: Φόρτωση του Μοντέλου GGUF – Ρύθμιση Μοντέλου HuggingFace
 
@@ -220,8 +214,3 @@ python measure_inference.py
 - Συνδυάστε το μοντέλο με μια πραγματική ροή OCR αντί του ψεύτικου κειμένου που χρησιμοποιήσαμε εδώ.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι οι αριθμοί latency σας να παραμένουν πάντα χαμηλοί!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

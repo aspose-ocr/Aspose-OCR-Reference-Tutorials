@@ -49,12 +49,6 @@ url: /id/net/ocr-configuration/ocr-operation-with-language-selection/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR
 
 ## Pendahuluan
@@ -194,10 +188,3 @@ Selamat! Anda telah mempelajari **how to extract image text C#** dengan pemiliha
 - [mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/net/ocr-settings/working-with-different-languages/)
 - [Ekstrak Teks dari Gambar – Pengaturan OCR dengan Aspose.OCR](/ocr/net/ocr-settings/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

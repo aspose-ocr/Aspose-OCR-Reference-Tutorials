@@ -24,10 +24,6 @@ title: Hur man räta upp bild för OCR – Steg‑för‑steg C#‑guide
 url: /sv/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild – Komplett C# OCR‑handledning
 
 Har du någonsin undrat **hur man räta upp bild** så att din OCR‑motor faktiskt läser texten? Du är inte ensam. I många verkliga projekt—skannade kvitton, fotograferade kontrakt eller suddiga kvitton från en telefonkamera—är bilden inte helt upprätt. En sned sida stör teckenigenkänningen och resultatet blir en röra av nonsens.
@@ -251,8 +247,3 @@ Var och en av dessa kan placeras in i samma `FilterBuilder`‑kedja, vilket ger 
 ## Slutsats
 
 Vi har gått igenom allt du behöver veta om **hur man räta upp bild** för OCR, varför justering av kontrast är ett billigt men kraftfullt sätt att **förbättra OCR‑noggrannheten**, och hur du **läser text från bild** med en ren, återanvändbar pipeline.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Szöveg felismerése PNG-ből C#-ban – Teljes OCR és helyesírás-elle
 url: /hu/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése png‑ből – Teljes C# OCR és helyesírás-ellenőrző útmutató
 
 Valaha szükséged volt **recognize text from png** fájlok szövegének felismerésére, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül; sok fejlesztő szembesül ezzel, amikor először foglalkozik képalapú adatkinyeréssel. A jó hír? Az Aspose OCR segítségével betölthetsz egy képfájlt C#‑ban, kinyerheted a szöveget, és még beépített helyesírás-ellenőrzőt is futtathatsz – mindezt néhány sorban.
@@ -217,8 +213,3 @@ Ezek mind a lefektetett alaplépésekre épülnek, lehetővé téve, hogy egy eg
 Végigvezettünk egy teljes, vég‑től‑végig példán keresztül, amely bemutatja, hogyan **recognize text from png** C#‑ban, hogyan **load image file C#** helyesen, és hogyan **extract text from image C#**, miközben a helyesírási hibákat is elkapod. A kód önálló, a magyarázatok mind a „hogyan”, mind a „miért” kérdésre választ adnak, és most már szilárd alapod van bármely OCR‑alapú funkcióhoz.
 
 Próbáld ki, finomhangold az előfeldolgozási beállításokat, és nézd meg, mennyire tiszta lesz a kinyert szöveg. Ha bármilyen furcsasággal találkozol, írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

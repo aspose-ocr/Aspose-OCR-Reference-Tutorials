@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Lär dig hur du laddar en bild för OCR i Python och extraherar text från
   bilden i Python‑stil. Denna steg‑för‑steg‑handledning visar hur du använder OCR‑biblioteket
   effektivt.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python
@@ -29,10 +29,6 @@ tags:
 title: Läs in bild för OCR i Python – Komplett guide
 url: /sv/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ladda bild för OCR i Python – Komplett guide
 
@@ -253,8 +249,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose OCR を使用した C# で画像をテキストに変換する –
 url: /ja/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像をテキストに変換 – 完全 Aspose OCR チュートリアル
 
 画像をテキストに**変換したい**けれど、どのライブラリを選べばいいか分からないことはありませんか？同じ悩みを抱える開発者は多いです。特に、フォントが混在しノイズが多い JPEG からテキストを抽出しようとすると壁にぶつかります。  
@@ -191,10 +187,3 @@ Aspose OCR を使って C# で**画像をテキストに変換**するために�
 * **Azure Search との統合** – 抽出した文字列をインデックス化し、ドキュメント検索を高速化。
 
 ぜひ実装して設定を調整し、OCR に重い作業を任せてみてください。Happy coding!  
-
-![画像からテキストへの変換例](placeholder-image.png){alt="画像からテキストへの変換例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

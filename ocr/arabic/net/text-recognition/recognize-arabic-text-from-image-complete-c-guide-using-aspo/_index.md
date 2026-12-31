@@ -61,10 +61,6 @@ title: التعرف على النص العربي من الصورة – دليل 
 url: /ar/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص العربي من الصورة – دليل C# كامل باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **recognize arabic text from image** لكن شعرت بالعقبة عند السطر الأول من الكود؟ لست وحدك. في العديد من التطبيقات الواقعية—ماسحات الإيصالات، مترجمات اللافتات، أو روبوتات الدردشة متعددة اللغات—يعد استخراج الأحرف العربية بدقة ميزة أساسية.
@@ -80,8 +76,6 @@ url: /ar/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 - أفكار الخطوة التالية مثل المعالجة الدفعية وتكامل الواجهة UI.
 
 لا تحتاج إلى خبرة سابقة في OCR؛ فقط فهم أساسي لـ C# وبيئة تطوير .NET (Visual Studio، Rider، أو سطر الأوامر). لنبدأ.
-
-![recognize arabic text from image using Aspose OCR](https://example.com/images/arabic-ocr.png "recognize arabic text from image using Aspose OCR")
 
 ## المتطلبات المسبقة
 
@@ -288,7 +282,6 @@ Vietnamese: Hoá đơn: 12345
 
 Happy coding!
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -296,8 +289,3 @@ Happy coding!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何在 C# 中执行 OCR – 离线文本提取指南
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 离线文本提取指南
 
 有没有想过在 C# 应用程序中 **如何执行 OCR** 而不将任何数据发送到云端？你并不孤单。许多开发者需要一种可靠的方法来 *从图像中提取文本*，并且保持所有数据在本地——尤其是在处理敏感文档时。
@@ -175,8 +171,3 @@ class OfflineDemo
 请记住，成功的 OCR 关键在于优质的资源、恰当的预处理以及对多页文档等边缘情况的处理。欢迎尝试其他语言、微调引擎设置，或将代码集成到更大的工作流中。
 
 祝编码愉快，愿您的文本始终可读！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

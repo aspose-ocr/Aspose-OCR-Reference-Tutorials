@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: เรียนรู้วิธีแก้การเอียงของภาพ, แยกข้อความจากภาพและสร้างกระบวนการเตรียมภาพเพื่อกำจัดสัญญาณรบกวนจากการสแกนและแปลงภาพสแกนเป็นข้อความ.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -20,10 +20,6 @@ tags:
 title: วิธีปรับแนวภาพให้ตรง – คู่มือฉบับสมบูรณ์พร้อม OCR
 url: /th/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีแก้ไขการเอียงของภาพ – คู่มือฉบับเต็มกับ OCR
 
@@ -199,8 +195,3 @@ print(recognized_text)
 ---
 
 *ขอให้เขียนโค้ดอย่างสนุก! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ไว้ด้านล่าง—ผมยินดีช่วยคุณปรับแต่ง pipeline ให้เหมาะสม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

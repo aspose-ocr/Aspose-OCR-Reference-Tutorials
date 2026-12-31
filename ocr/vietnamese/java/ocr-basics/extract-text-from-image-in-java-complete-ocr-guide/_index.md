@@ -51,10 +51,6 @@ title: Trích xuất văn bản từ hình ảnh trong Java – Hướng dẫn O
 url: /vi/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh trong Java – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện Java nào phù hợp? Bạn không đơn độc. Dù bạn đang số hoá biên lai, quét PDF, hay xây dựng một kho lưu trữ có thể tìm kiếm, việc lấy văn bản ra từ file PNG là một vấn đề thường gặp đối với nhiều lập trình viên.
@@ -313,17 +309,10 @@ Mỗi mở rộng đều dựa trên các khái niệm cốt lõi mà chúng ta 
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ khó khăn nào*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ cùng các giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

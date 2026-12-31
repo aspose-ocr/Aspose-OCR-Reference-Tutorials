@@ -24,10 +24,6 @@ title: Jak zwiększyć kontrast w OCR – Kompletny przewodnik przetwarzania wst
 url: /pl/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zwiększyć kontrast w OCR – Kompletny przewodnik po wstępnej obróbce w Javie
 
 Zastanawiałeś się kiedyś **jak zwiększyć kontrast**, aby Twój silnik OCR naprawdę odczytywał tekst zamiast wypluwać bełkot? Nie jesteś sam. Większość programistów napotyka problem, gdy obraz źródłowy jest przyciemniony, przechylony lub pełen plamek, a rezultatem jest frustrująca porażka „rozpoznawania tekstu z obrazu”.
@@ -156,9 +152,7 @@ Jeśli wynik nadal jest nieczytelny, rozważ dostosowanie parametrów `ContrastE
 
 ## Krok 5 – Kontrola wizualna: Przed i po (opcjonalnie)
 
-Widok to wiara. Poniżej znajduje się ilustracja zastępcza, porównująca oryginalny plik z wersją po przetworzeniu. Tekst alternatywny wyraźnie zawiera główne słowo kluczowe dla SEO.
-
-![Diagram pokazujący jak zwiększyć kontrast w przetwarzaniu OCR – oryginalny vs. ulepszony obraz](https://example.com/contrast-demo.png "Jak zwiększyć kontrast w przetwarzaniu OCR")
+Widok to wiara. Poniżej znajduje się ilustracja zastępcza, porównująca oryginalny plik z wersją po przetworzeniu.
 
 *Jeśli uruchomisz kod na własnym obrazie, zauważysz tę samą dramatyczną poprawę czytelności.*
 
@@ -212,8 +206,3 @@ Jeśli interesują Cię inne triki poprawy obrazu — takie jak adaptacyjne prog
 ### Szczęśliwego kodowania!
 
 Teraz wiesz **jak zwiększyć kontrast** i całą historię wstępnej obróbki, która zamienia niechlujny skan w czysty, przeszukiwalny tekst. Zostaw komentarz, jeśli napotkasz problemy, lub podziel się tym, jak dostosowałeś pipeline do własnych projektów. Kontynuujmy dyskusję o OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

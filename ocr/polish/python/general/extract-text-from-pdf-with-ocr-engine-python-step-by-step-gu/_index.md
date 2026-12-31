@@ -26,10 +26,6 @@ title: Wyodrębnianie tekstu z PDF przy użyciu silnika OCR w Pythonie – Przew
 url: /pl/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PDF przy użyciu silnika OCR w Pythonie – Kompletny poradnik
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z PDF**, a plik był jedynie zeskanowanym obrazem? Nie jesteś sam. W wielu rzeczywistych projektach otrzymany PDF nie zawiera zaznaczalnego tekstu, więc jedyną drogą jest **odczyt PDF przy użyciu OCR**.  
@@ -263,8 +259,3 @@ Kolejne kroki, które możesz rozważyć:
 - Integracja z `pdf2image` w celu wstępnego przetwarzania PDF‑ów o skomplikowanych układach.  
 
 Wypróbuj go na partii faktur wielostronicowych, dostosuj próg pewności i zobacz, jak szybko zamienisz zeskanowane PDF‑y w przeszukiwalny, edytowalny tekst. Jeśli napotkasz problemy, zostaw komentarz poniżej – powodzenia w OCR‑owaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

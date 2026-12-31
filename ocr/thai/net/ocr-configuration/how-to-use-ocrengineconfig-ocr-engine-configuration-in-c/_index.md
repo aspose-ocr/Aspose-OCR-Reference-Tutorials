@@ -54,10 +54,6 @@ title: วิธีใช้ OcrEngineConfig – การกำหนดค่�
 url: /th/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OcrEngineConfig – การกำหนดค่า OCR Engine ใน C#
 
 วิธีใช้ OcrEngineConfig เป็นคำถามที่พบบ่อยสำหรับนักพัฒนาที่ต้องการควบคุม pipeline ของ OCR อย่างละเอียด ไม่ว่าคุณจะกำลังประมวลผลใบแจ้งหนี้ที่สแกน, ทำดิจิไทซ์ต้นฉบับอาหรับโบราณ, หรือสร้างสแกนเนอร์หลายภาษา การเข้าใจการกำหนดค่า OCR engine จะช่วยประหยัดเวลาและลดปัญหาได้มาก
@@ -224,8 +220,3 @@ var configs = new Dictionary<Language, OcrEngineConfig>
 - [วิธีดึงข้อมูล OCR – การกำหนดค่า OCR](/ocr/english/net/ocr-configuration/)
 - [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

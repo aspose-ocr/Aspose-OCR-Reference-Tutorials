@@ -20,10 +20,6 @@ title: C#에서 이미지의 텍스트 인식 – Aspose OCR 라이선스 삽입
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 (C#) – Aspose OCR 라이선스 임베드
 
 C# 애플리케이션에서 **이미지에서 텍스트를 인식**해야 한 적 있나요? Aspose OCR을 사용해 라이선스를 올바르게 임베드하면 텍스트 인식이 아주 쉬워집니다. 이 가이드에서는 **OCR을 사용해 텍스트를 추출**하는 방법과 파일 시스템을 건드리지 않고 **라이선스를 임베드하는 방법**을 자세히 알려드립니다.
@@ -226,8 +222,3 @@ dotnet run --project OcrDemo
 다음 단계는 무엇일까요? 여러 파일을 한 번에 처리해 보거나, 언어 팩을 실험해 보세요. OCR 결과를 검색 인덱스로 파이프라인에 연결하는 것도 좋은 방법입니다. 동일한 흐름—라이선스 임베드 → 엔진 초기화 → 이미지 로드 → 인식—은 PDF, 다중 페이지 TIFF, 실시간 카메라 스트림에서도 동일하게 적용됩니다.
 
 특정 상황에 대한 질문이 있거나 어려운 이미지 디버깅이 필요하면 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

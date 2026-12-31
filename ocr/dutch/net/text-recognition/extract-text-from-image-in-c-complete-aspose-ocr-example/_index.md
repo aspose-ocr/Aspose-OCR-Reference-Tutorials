@@ -24,10 +24,6 @@ title: Tekst extraheren uit afbeelding in C# – Volledig Aspose OCR‑voorbeeld
 url: /nl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeelding in C# – Volledig Aspose OCR-voorbeeld
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar wist je niet welke bibliotheek je UI responsief houdt? Je bent niet de enige. In veel desktop- of webapps bevriest de hele thread op het moment dat je een zware OCR-routine aanroept—tot je de async-mogelijkheden van Aspose OCR ontdekt.  
@@ -224,8 +220,6 @@ class AsyncOcrExample
 
 Als je van visuele hulpmiddelen houdt, hier is een snel diagram (alleen ter illustratie). De alt‑tekst is opzettelijk geoptimaliseerd voor SEO:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *De alt‑tekst bevat het primaire zoekwoord, wat zowel zoekmachines als AI‑assistenten helpt de afbeelding te begrijpen.*
 
 ## Samenvatting – Waarom deze aanpak geweldig is
@@ -248,8 +242,3 @@ Elk van deze onderwerpen bouwt voort op dezelfde kernconcepten die we hebben beh
 ---
 
 *Happy coding!* Als je tegen vreemde problemen aanloopt bij het proberen **extract text from image**, laat dan een reactie achter—laten we samen troubleshooten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 使用 Aspose OCR 从 PNG 识别文本 – GPU 加速批处理演示
 url: /zh/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 PNG 识别文本 – 完整的 C# GPU‑Accelerated 批处理教程
 
 是否曾经需要 **recognize text from png** 图像，但发现过程异常缓慢？你并不孤单。大多数开发者会先进行一次简单的 OCR 调用，然后在文件夹中有数十个截图时盯着像蜗牛一样爬行的控制台。  
@@ -202,10 +198,3 @@ class GpuBatchDemo
 下一步？如果需要非阻塞处理，可以将 `Recognize` 调用替换为 `ocrEngine.RecognizeAsync`，或者尝试 Aspose 提供的不同图像预处理选项（例如二值化）。你也可以将 OCR 结果写入数据库或搜索索引，以实现全文检索解决方案。
 
 对处理多页 PDF 有疑问，或想比较 Aspose OCR 与 Tesseract？欢迎留言或浏览我们的其他教程，如 **batch OCR C#**、**OCR performance tips** 和 **GPU‑driven image processing**。祝编码愉快！
-
-![控制台输出显示 PNG 文件的识别字符计数 – 使用 GPU 加速识别文本](image-placeholder.png "recognize text from png 输出示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

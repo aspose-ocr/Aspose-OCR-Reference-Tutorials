@@ -10,10 +10,6 @@ url: /it/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre rettangoli per i paragrafi nel riconoscimento di immagini OCR
 
 ## Introduzione
@@ -128,10 +124,3 @@ In questo tutorial abbiamo mostrato **come estrarre rettangoli** per i paragrafi
 **Ultimo aggiornamento:** 2025-12-17  
 **Testato con:** Aspose.OCR 24.11 per .NET  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

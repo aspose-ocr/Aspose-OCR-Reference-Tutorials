@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Jak używać OCR do rozpoznawania odręcznego tekstu na obrazach. Dowiedz
   się, jak wyodrębnić odręczny tekst, przekształcić obraz odręczny i szybko uzyskać
   czyste wyniki.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -22,10 +22,6 @@ tags:
 title: Jak używać OCR do rozpoznawania tekstu odręcznego – kompletny przewodnik
 url: /pl/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak używać OCR do rozpoznawania tekstu odręcznego – Kompletny przewodnik
 
@@ -135,7 +131,7 @@ else:
 
 ## Przegląd wizualny
 
-Poniżej znajduje się obraz zastępczy ilustrujący przepływ pracy — od sfotografowanej notatki do czystego tekstu. Tekst alternatywny zawiera główne słowo kluczowe, co sprawia, że obraz jest przyjazny SEO.
+Poniżej znajduje się obraz zastępczy ilustrujący przepływ pracy — od sfotografowanej notatki do czystego tekstu.
 
 ![jak używać OCR na obrazie notatki odręcznej](/images/handwritten_ocr_flow.png "jak używać OCR na obrazie notatki odręcznej")
 
@@ -217,8 +213,3 @@ Wszystkie te pomysły wciąż obracają się wokół podstawowych pojęć **rozp
 Pokażemy Ci **jak używać OCR**, aby rozpoznawać tekst odręczny, wyodrębniać go i wypolerować wynik do użytego ciągu znaków. Pełny skrypt jest gotowy do uruchomienia, przepływ pracy wyjaśniony krok po kroku, a Ty masz już listę kontrolną typowych przypadków brzegowych. Zrób zdjęcie swojej kolejnej notatki ze spotkania, podłącz je do skryptu i pozwól maszynie pisać za Ciebie.  
 
 Miłego kodowania i niech Twoje notatki zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

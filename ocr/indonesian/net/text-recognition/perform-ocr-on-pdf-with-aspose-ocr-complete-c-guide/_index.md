@@ -52,10 +52,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -66,10 +65,6 @@ tags:
 title: Lakukan OCR pada PDF dengan Aspose.OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lakukan OCR pada PDF dengan Aspose.OCR – Panduan Lengkap C#
 
@@ -168,8 +163,6 @@ Console.WriteLine("Searchable PDF created.");
 Properti `Binary` menyimpan byte PDF mentah. Anda juga dapat langsung mengalirkannya ke respons web jika Anda membangun API.
 
 ---
-
-![Diagram yang menunjukkan alur konversi OCR untuk membuat PDF yang dapat dicari](https://example.com/ocr-flow.png "Diagram alur Lakukan OCR pada PDF")
 
 *Teks alt gambar: Diagram alur Lakukan OCR pada PDF yang menggambarkan bagaimana PDF yang dipindai diubah menjadi PDF yang dapat dicari.*
 
@@ -297,8 +290,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

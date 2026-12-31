@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása C#-ban – Lépésről lépésre útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása C#‑ben – Teljes útmutató
 
 Valaha is szükséged volt **create searchable PDF** létrehozására egy beolvasott dokumentumból, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor a munkafolyamatuk kereshető archívumot igényel egy egyszerű képfájl helyett. A jó hír? Néhány C#‑sorral és az Aspose OCR‑rel bármely beolvasott TIFF‑et (vagy más képet) PDF/A‑2b fájlra alakíthatsz, amely azonnal kereshető és készen áll a szövegkinyerésre.
@@ -210,8 +206,3 @@ Most bemutattuk, hogyan lehet **create searchable PDF** fájlokat C#‑ben az As
 Mi a következő? Próbálj meg tucatnyi TIFF‑et kötegelt feldolgozni, kísérletezz különböző OCR‑nyelvekkel, vagy integráld az eredményt egy dokumentumkezelő rendszerbe. Érdemes lehet vízjelek, digitális aláírások hozzáadását vagy a végső PDF tömörítését is felfedezni a tárolási hatékonyság érdekében.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt a példát a saját projektjeidben. Boldog kódolást, és élvezd a statikus beolvasások kereshető, jövőbiztos PDF‑ekké alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

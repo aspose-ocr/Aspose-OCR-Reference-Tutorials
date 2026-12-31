@@ -24,10 +24,6 @@ title: Hogyan korrigáljuk a kép ferdeségét és futtassuk az OCR-t C#‑ban �
 url: /hu/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép ferdeségét és futtassuk az OCR-t C#‑ban – Teljes útmutató
 
 Ha valaha is elgondolkodtál azon, **hogyan korrigáljuk a képet** az OCR futtatása előtt, jó helyen vagy. Ebben az útmutatóban végigvezetünk a kontraszt növelésén, a kép betöltésén OCR‑hez, és végül a **szkennelésből szöveg kinyerése** az Aspose OCR‑rel.  
@@ -212,8 +208,3 @@ Mindegyik ezek a fő koncepciókra épül, amelyeket bemutattunk: **hogyan korri
 Most bemutattuk a teljes, termelésre kész módszert a **hogyan korrigáljuk a képet** és az OCR futtatására C#‑ban. Egy ferdeség‑korrigáló szűrő, egy zajcsökkentő lépés, egy kontraszt‑növelő és egy binarizáló láncolásával tiszta bemenetet kapsz, amely lehetővé teszi, hogy az Aspose OCR megbízhatóan **szkennelésből szöveg kinyerése**.  
 
 Próbáld ki a kódot, finomítsd a szűrő paramétereit a saját dokumentumaidhoz, és meglátod, milyen gyorsan javul a felismerési pontosság. Van kérdésed? Írj egy megjegyzést, és jó kódolást!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

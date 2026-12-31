@@ -22,10 +22,6 @@ title: Tekst uit afbeelding extraheren in C# – Stapsgewijze handleiding
 url: /nl/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren in C# – Complete programmeerhandleiding
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Hoe zet ik een JPG om naar tekst zonder gegevens naar de cloud te sturen?” Het goede nieuws is dat Aspose OCR je een volledig offline oplossing biedt die direct in je .NET‑app werkt.
@@ -59,8 +55,6 @@ Op een hoog niveau ziet het proces er als volgt uit:
 2. **Stel** de gewenste taal in (bijv. Russisch) met de `OcrLanguage`‑enum.  
 3. **Roep** `RecognizeImage` aan op een lokaal JPG‑bestand.  
 4. **Print** de geëxtraheerde string naar de console of leid het door naar je eigen workflow.
-
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
 
 *Het diagram is puur illustratief; de code doet het zware werk.*
 
@@ -223,8 +217,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

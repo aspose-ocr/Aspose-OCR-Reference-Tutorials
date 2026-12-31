@@ -24,10 +24,6 @@ title: Extraer texto de una imagen con Aspose OCR – Guía completa de C#
 url: /es/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de una imagen con Aspose OCR – Guía completa en C#
 
 ¿Alguna vez necesitaste **extraer texto de una imagen** pero los resultados estaban llenos de errores? No estás solo—la mayoría de los desarrolladores se topan con ese problema cuando la foto de origen está sesgada, ruidosa o de bajo contraste. La buena noticia es que una breve rutina de preprocesamiento puede convertir una captura temblorosa en una fuente limpia para OCR, y Aspose OCR hace que todo sea pan comido.
@@ -211,8 +207,3 @@ Acabamos de demostrar cómo **extraer texto de una imagen** usando Aspose OCR,
 Desde aquí puedes explorar filtros más avanzados, manejar documentos multipágina o integrar los resultados del OCR en un índice de búsqueda. Sea lo que sea que elijas, el patrón central—inicializar, preprocesar, reconocer y consumir—permanece igual.
 
 ¿Listo para subir de nivel? Prueba añadiendo un `BinarizationFilter` para escaneos en blanco y negro, o conecta la salida a una base de datos para PDFs buscables. ¡Feliz codificación, y que cada imagen que envíes a Aspose devuelva texto nítido y legible!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

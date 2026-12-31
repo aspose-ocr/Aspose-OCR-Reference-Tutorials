@@ -29,10 +29,6 @@ title: Javaでリソースパスを取得し、ダウンロードフォルダを
 url: /ja/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # リソースパス java の取得とダウンロードフォルダーの設定方法
 
 プロジェクトでファイルをダウンロードする際に **get resources path java** が必要な場合、このガイドでは完全に実行可能なソリューションを示します。ダウンロードフォルダーの設定方法と、ダウンロードしたファイルの保存場所を確実に管理する方法を学びます。
@@ -178,8 +174,3 @@ public class Downloader {
 - [Java で Aspose OCR ライセンスを設定し検証する方法](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose OCR を使用して Java で画像からテキストを読み取る方法 – 完全ガイド](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java で OCR を有効化する方法 – ステップバイステップガイド](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

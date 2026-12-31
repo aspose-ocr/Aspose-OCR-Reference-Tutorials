@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR لصور PNG على دفعات في C# – دل
 url: /ar/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعي لصور PNG في C# – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعي** لمجلد مليء بلقطات الشاشة دون فتح كل ملف يدويًا؟ لست وحدك—فالمطورون يسألون باستمرار كيف يمكنهم عمل OCR دفعي لمجموعات كبيرة من ملفات PNG، خاصة عندما يكون الهدف هو استخراج نص من ملفات PNG للتحليل اللاحق.  
@@ -187,8 +183,3 @@ File.WriteAllText(outputPath, content);
 ما التالي؟ جرّب استبدال موفر OCR، أضف معالجة ما بعد متعددة الخيوط (مثل التدقيق الإملائي)، أو أدخل ملفات `.txt` في فهرس بحث. السماء هي الحد عندما تتقن سير عمل الدفعة.  
 
 هل لديك تعديل ترغب في مشاركته؟ اترك تعليقًا، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

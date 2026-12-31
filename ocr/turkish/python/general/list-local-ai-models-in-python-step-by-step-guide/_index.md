@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Python'da yerel AI modellerini hızlıca listeleyin. Başlatmayı doğrulamayı,
   otomatik model indirmeyi tetiklemeyi ve net kod örnekleriyle model dizinini kontrol
   etmeyi öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Python’da yerel AI modellerini listele – adım adım rehber
 url: /tr/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da Yerel AI Modellerini Listeleme – adım adım kılavuz
 
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Python ile makine öğrenmesi modellerini listeleme – Hızlı Kılavuz](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

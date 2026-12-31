@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python에서 추론 시간을 측정하는 방법을 배우고, Hugging Face에서 GGUF 모델을 로드하며, 더 빠른 결과를
   위해 GPU 사용을 최적화하세요.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -21,10 +21,6 @@ tags:
 title: 추론 시간 측정 – GGUF 모델 로드 및 GPU 최적화
 url: /ko/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 추론 시간 측정 – GGUF 모델 로드 및 GPU 최적화
 
@@ -56,8 +52,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="추론 시간 측정 다이어그램"}
 
 ## 단계 1: GGUF 모델 로드 – HuggingFace 모델 구성
 
@@ -218,8 +212,3 @@ A: 가능합니다. `ai_engine.run_model(...)`(또는 동등한 메서드)를 �
 - 여기서 사용한 더미 텍스트 대신 실제 OCR 파이프라인과 모델을 결합
 
 코딩을 즐기세요, 그리고 지연 시간이 언제나 낮게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Cách OCR PDF trong Python – Tạo PDF có thể tìm kiếm từ hình
 url: /vi/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF – Chuyển Hình Ảnh Quét Thành PDF Có Thể Tìm Kiếm
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** khi bạn chỉ có một hình ảnh quét của hoá đơn hoặc biên lai chưa? Bạn không phải là người duy nhất. Ở nhiều văn phòng, tài liệu đến dưới dạng PNG hoặc JPEG phẳng, và bước tiếp theo—làm cho nội dung có thể tìm kiếm—cảm giác như một hộp đen.  
@@ -277,8 +273,6 @@ Tóm lại, bạn giờ đã biết **cách OCR PDF** bằng cách biến một 
 
 Hãy thử với hoá đơn, biên lai hoặc hợp đồng đã quét của bạn. Nếu gặp khó khăn, để lại bình luận bên dưới hoặc kiểm tra tài liệu chính thức của SDK—thường chứa nhiều ví dụ bổ sung. Chúc bạn lập trình vui vẻ, và tận hưởng khả năng mới giúp bất kỳ hình ảnh nào ngay lập tức có thể tìm kiếm!
 
-![Ví dụ cách OCR PDF hiển thị hình ảnh gốc và lớp PDF có thể tìm kiếm](placeholder.png "Ví dụ cách OCR PDF")
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -286,8 +280,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Nhận dạng Văn bản PDF – Các thao tác OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/)
 - [Chuyển Đổi Hình Ảnh sang PDF C# – Lưu Kết Quả OCR Đa Trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как разобрать JSON с помощью OCR Engine C# – Пол
 url: /ru/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как разобрать JSON с помощью OCR Engine C# – Полное пошаговое руководство
 
 Когда‑нибудь задумывались **how to parse json**, получаемый напрямую из OCR‑движка? Вы не одиноки. Большинство разработчиков сталкиваются с одной и той же проблемой — получают «сырой» JSON и пытаются понять, как лучше извлечь полезные данные, такие как оценки уверенности или сам текст. В этом руководстве мы пройдем процесс загрузки изображения для OCR, запуска распознавания и, наконец, **how to parse json** в чистом, поддерживаемом виде.
@@ -274,8 +270,3 @@ Passport No: 123456789
 О: После получения `result.Text` вызовите `File.WriteAllText(@"output.json", result.Text);`. Затем можно загрузить его обратно через `JObject.Parse(File.ReadAllText(...))`.
 
 ## Далее
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

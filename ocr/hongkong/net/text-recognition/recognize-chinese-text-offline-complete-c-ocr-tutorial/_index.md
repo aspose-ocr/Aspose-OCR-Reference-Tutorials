@@ -19,10 +19,6 @@ title: 離線識別中文文字 – 完整 C# OCR 教程
 url: /zh-hant/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 離線辨識中文文字 – 完整 C# OCR 教學
 
 是否曾需要從掃描的 PNG 中 **辨識中文文字**，但您的應用程式在沒有網路的機器上執行？您並不孤單。在許多企業情境——例如與外部斷絕連線的伺服器或現場裝置——依賴雲端服務根本不可行。
@@ -197,8 +193,3 @@ class OfflineExample
 ![辨識中文文字範例](/images/recognize-chinese-text.png "顯示辨識中文文字輸出於主控台的螢幕截圖")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

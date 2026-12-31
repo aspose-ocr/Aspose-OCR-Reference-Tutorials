@@ -53,10 +53,6 @@ title: Muat URL Lisensi OCR di Java – Hapus Watermark Percobaan
 url: /id/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat URL Lisensi OCR di Java – Hapus Watermark Percobaan
 
 Pernahkah Anda perlu **load OCR license URL** dalam proyek Java tetapi terus melihat watermark percobaan yang mengganggu pada setiap output? Anda bukan satu-satunya. Dalam banyak skenario perusahaan, watermark tidak hanya terlihat tidak profesional—bahkan dapat mengganggu alur kerja hilir.  
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

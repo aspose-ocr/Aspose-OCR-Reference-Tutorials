@@ -10,10 +10,6 @@ url: /el/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη αποτελέσματος ως JSON στην OCR αναγνώριση εικόνας
 
 ## Εισαγωγή
@@ -125,10 +121,3 @@ A: Ναι, μπορείτε να αγοράσετε άδεια [εδώ](https://
 **Τελευταία ενημέρωση:** 2026-01-02  
 **Δοκιμή με:** Aspose.OCR 24.11 for .NET  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

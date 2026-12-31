@@ -23,10 +23,6 @@ title: Tutorial OCR C# – Pemrosesan OCR Batch untuk TIFF yang Dipindai
 url: /id/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial c# OCR – Pemrosesan Batch OCR untuk TIFF yang Dipindai
 
 Pernah bertanya-tanya bagaimana cara **mengekstrak teks dari dokumen yang dipindai** tanpa harus mengetik semuanya secara manual? Itulah yang dapat diselesaikan oleh **tutorial c# OCR**. Dalam panduan ini kami akan menjelaskan cara mengonversi TIFF multi‑halaman menjadi teks yang dapat dicari menggunakan satu panggilan bersih—sempurna untuk pemrosesan batch OCR.
@@ -190,8 +186,3 @@ Blok bangunan ini memungkinkan Anda mengotomatisasi entri data, mengaktifkan pen
 Silakan bereksperimen—ganti dengan file gambar Anda sendiri, sesuaikan format output, atau sambungkan hasil ke basis data. Tidak ada batasan ketika Anda telah menguasai dasar-dasar OCR di C#.
 
 Selamat coding, semoga hasil pemindaian Anda selalu tajam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

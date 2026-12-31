@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή κειμένου από εικόνες εκτός σύνδεσης
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** σε ένα έργο .NET χωρίς να στέλνετε δεδομένα στο σύννεφο; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να *εξάγουν κείμενο από εικόνα* αρχεία σε έναν ασφαλή σταθμό εργασίας, και φοβούνται ότι η κίνηση δικτύου μπορεί να εκθέσει ευαίσθητες πληροφορίες.  
@@ -218,10 +214,3 @@ class Program
 Καλή προγραμματιστική δουλειά, και μη διστάσετε να πειραματιστείτε—το OCR είναι εκπληκτικά ανεκτικό μόλις η μηχανή ρυθμιστεί σωστά!
 
 --- 
-
-![Διάγραμμα που δείχνει τη ροή εργασίας OCR εκτός σύνδεσης – πώς να χρησιμοποιήσετε OCR σε ασφαλές περιβάλλον](https://example.com/ocr-workflow.png "διάγραμμα πώς να χρησιμοποιήσετε OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

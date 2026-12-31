@@ -48,10 +48,6 @@ title: Skompiluj projekt Java Maven i uruchom z wiersza poleceń
 url: /pl/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompilacja projektu Java Maven i uruchomienie z wiersza poleceń
 
 Jeśli potrzebujesz **compile java project maven** i uruchomić powstałą klasę bezpośrednio z terminala, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Po zakończeniu tutorialu będziesz w stanie wyczyścić stare artefakty, skompilować kod źródłowy i **execute java class command line** przy użyciu jednego łańcucha poleceń Maven.
@@ -206,8 +202,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać OCR w Javie – Kompletny przewodnik krok po kroku](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Uruchom OCR na obrazie w Javie – Kompletny przewodnik Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Jak wykonać OCR przy użyciu Aspose OCR w Javie – Przewodnik krok po kroku](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

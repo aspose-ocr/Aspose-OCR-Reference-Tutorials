@@ -24,10 +24,6 @@ title: Hur man räta upp bild i C# – Komplett guide för OCR-förbehandling
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild i C# – Komplett OCR‑förbehandlingsguide
 
 Har du någonsin undrat **hur man räta upp bild** filer innan du matar dem till en OCR‑motor? Du är inte ensam. Skannade dokument är ofta snedställda, brusiga eller har låg kontrast, och det stör alla textigenkänningsförsök.  
@@ -258,8 +254,3 @@ Vi har gått igenom **hur man räta upp bild** med Aspose.OCR, demonstrerat en k
 Nästa steg? Prova att experimentera med olika filterstyrkor, lägg till ett `BinarizationFilter` för rent svart‑vitt resultat, eller mata den rengjorda bilden in i en efterföljande NLP‑pipeline. Samma mönster fungerar för kvitton, pass och historiska dokument lika väl.  
 
 Har du fler frågor om **hur man använder OCR** i andra språk eller ramverk? Lägg en kommentar, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

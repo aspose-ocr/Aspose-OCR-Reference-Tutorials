@@ -21,10 +21,6 @@ title: 列出已缓存的模型 – 如何查看缓存文件夹并显示缓存�
 url: /zh/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出缓存模型 – 快速查看缓存目录指南
 
 是否曾想过在工作站上 **列出缓存模型** 而不必在晦涩的文件夹中翻找？你并不是唯一的遇到这种情况的人。许多开发者在需要确认哪些 AI 模型已经本地存储时会卡住，尤其是磁盘空间紧张时。好消息是？只需几行代码，你就可以 **列出缓存模型** 并 **显示缓存目录**，完整可视化你的缓存文件夹。
@@ -198,8 +194,6 @@ if __name__ == "__main__":
 
 ## 可视化概览
 
-![列出缓存模型截图](https://example.com/images/list-cached-models.png "列出缓存模型 – 控制台输出显示模型名称和缓存路径")
-
 *Alt text:* *列出缓存模型 – 控制台输出显示已缓存模型名称以及缓存目录路径。*
 
 ## 结论
@@ -209,8 +203,3 @@ if __name__ == "__main__":
 接下来，你可以探索 **如何以编程方式清除缓存**，或将这些调用集成到更大的部署流水线中，以在启动推理任务前验证模型可用性。无论哪种方式，你现在都具备了自信管理本地 AI 模型存储的基础。
 
 对特定 AI SDK 有疑问吗？在下方留言吧，祝你缓存愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python을 사용하여 PDF를 OCR하고, PDF에서 텍스트를 추출하며, 스캔된 PDF 텍스트를 변환하고, 몇 줄의 코드만으로
   OCR 언어를 변경하는 방법.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -28,10 +28,6 @@ tags:
 title: Python에서 PDF OCR 하는 방법 – 완전 단계별 가이드
 url: /ko/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 PDF OCR 하는 방법 – 완전 단계별 가이드
 
@@ -205,17 +201,10 @@ Python에서 **PDF에 OCR을 수행**하는 전체 과정을 다뤘습니다: OC
 
 행복한 코딩 되시고, 스캔된 문서가 마침내 검색 가능해지길 바랍니다!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

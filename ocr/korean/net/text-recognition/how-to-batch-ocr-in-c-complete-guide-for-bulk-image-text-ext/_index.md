@@ -23,10 +23,6 @@ title: C#에서 배치 OCR 수행 방법 – 대량 이미지 텍스트 추출 �
 url: /ko/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 배치 OCR 방법 – 전체 기능을 갖춘 C# 튜토리얼
 
 각 파일마다 별도의 루틴을 작성하지 않고 전체 사진 폴더를 **배치 OCR** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 인보이스 처리, 스캔한 책 보관, 영수증 대량 디지털화 등을 생각해 볼 수 있는데, 개발자들은 수십 개에서 수천 개에 이르는 이미지에서 텍스트를 빠르고 신뢰성 있게 추출할 방법이 필요합니다.  
@@ -41,8 +37,6 @@ url: /ko/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 - 지원되지 않는 파일 형식, 빈 폴더, 유니코드 문자 등 일반적인 엣지 케이스 처리.  
 
 **Prerequisites** – .NET 6+ (또는 .NET Framework 4.7.2+), Visual Studio 2022 또는 선호하는 IDE, 그리고 유효한 Aspose.OCR 라이선스(무료 체험판으로 데모 가능)가 필요합니다. 다른 서드파티 라이브러리는 필요하지 않습니다.
-
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
 
 ## Step 1: Aspose.OCR 설치 및 새 콘솔 프로젝트 생성
 
@@ -307,8 +301,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## 결론
 
 이제 C#을 사용한 **배치 OCR을 위한 완전하고 프로덕션 준비된 솔루션**을 갖추었습니다. 튜토리얼에서는 Aspose.OCR 설치, 엔진 초기화, 전체 폴더 처리, CSV 요약 내보내기까지 모든 과정을 다루었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

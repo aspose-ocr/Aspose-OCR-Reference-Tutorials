@@ -23,10 +23,6 @@ title: Rozpoznání textu z obrázku v C# – Offline OCR tutoriál
 url: /cs/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku – Kompletní offline OCR průvodce
 
 Už jste někdy potřebovali **recognize text from image**, když vaše aplikace běží na počítači bez přístupu k internetu? Možná stavíte skener pro pole, zabezpečený kioskový terminál nebo jen chcete vyhnout se latenci cloudových služeb. V tomto tutoriálu projdeme samostatný C# program, který **recognize text from image** pomocí Aspose OCR, a také vám ukážeme, jak **extract text from png** a správně **load image for ocr**, když jsou zdroje uloženy na disku.
@@ -237,8 +233,3 @@ Pokud vás zajímá zpracování PDF, podívejte se na náš průvodce „recogn
 ---
 
 *Šťastné kódování! Pokud narazíte na problémy, neváhejte zanechat komentář níže – pokusím se vám pomoci získat text z jakéhokoli obrázku, ať už je jakýkoli tvrdohlavý.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

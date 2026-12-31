@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Wie man OCR aus Bildern mit Python extrahiert – ein Python‑OCR‑Beispiel,
   das zeigt, wie man ein Bild für OCR lädt und Text von einer Quittung extrahiert.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: Wie man OCR in Python extrahiert – Schritt‑für‑Schritt‑Tutorial
 url: /de/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man OCR in Python extrahiert – Vollständige Anleitung
 
@@ -203,8 +199,3 @@ Jedes dieser Themen greift natürlich unsere sekundären Schlüsselwörter auf: 
 Wir haben ein komplettes **python ocr example** durchgearbeitet, das **wie man OCR**‑Text aus einem Kassenbon‑Bild extrahiert, niedrig‑zuverlässige Symbole filtert und saubere Ergebnisse ausgibt. Die Schritte sind einfach, der Code ist eigenständig und der Ansatz flexibel genug, um in größere Projekte zu integrieren.
 
 Probieren Sie es mit Ihren eigenen Kassenbons, passen Sie den Vertrauensschwellenwert an und skalieren Sie anschließend zur Stapelverarbeitung. Wenn Sie auf Eigenheiten stoßen – etwa ein schwaches Logo oder eine ungewöhnliche Schriftart – denken Sie an die oben genannten Randfall‑Tipps. Viel Spaß beim Coden und mögen Ihre OCR‑Pipelines stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

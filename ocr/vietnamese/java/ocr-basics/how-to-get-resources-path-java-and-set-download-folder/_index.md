@@ -32,10 +32,6 @@ title: Cách lấy đường dẫn tài nguyên trong Java và đặt thư mục
 url: /vi/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lấy đường dẫn tài nguyên java và thiết lập thư mục tải xuống
 
 Nếu bạn cần **get resources path java** cho một dự án tải xuống tệp, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách cấu hình **download folder** và **store downloaded files location** mà không để lại bất kỳ lỗ hổng nào.
@@ -181,8 +177,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thiết lập giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cách đọc văn bản từ hình ảnh trong Java bằng Aspose OCR – Hướng dẫn đầy đủ](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Cách bật OCR trong Java – Hướng dẫn từng bước](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

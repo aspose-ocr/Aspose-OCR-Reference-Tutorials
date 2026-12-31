@@ -23,10 +23,6 @@ title: Aspose OCR के साथ C# में OCR कैसे चलाएँ
 url: /hi/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे चलाएँ OCR Aspose OCR के साथ C# में – पूर्ण गाइड
 
 यदि आप **कैसे चलाएँ OCR** किसी रसीद की छवि पर C# का उपयोग करके करना चाहते हैं, तो आप सही जगह पर आए हैं। इस ट्यूटोरियल में हम **छवि से टेक्स्ट निकालें** और फिर **छवि को JSON में बदलें** या **छवि को XML में बदलें** Aspose OCR के साथ—एक ही स्व-निहित प्रोग्राम में।
@@ -254,8 +250,3 @@ class StructuredOutputDemo
 - Aspose OCR को मशीन‑लर्निंग मॉडल के साथ जोड़ें ताकि खर्च प्रकारों को ऑटो‑कैटेगराइज़ किया जा सके।
 
 बिना झिझक प्रयोग करें—`receipt.png` को इनवॉइस, बिज़नेस कार्ड, या हैंडरिटन नोट्स से बदलें। वही पैटर्न सभी पर लागू होता है
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

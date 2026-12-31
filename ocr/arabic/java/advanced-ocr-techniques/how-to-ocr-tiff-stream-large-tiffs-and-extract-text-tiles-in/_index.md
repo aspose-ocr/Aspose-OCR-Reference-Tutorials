@@ -21,10 +21,6 @@ title: كيفية إجراء OCR لملفات TIFF – بث ملفات TIFF ال
 url: /ar/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات TIFF – بث ملفات TIFF الكبيرة واستخراج قطع النص في Java
 
 هل تساءلت يومًا **how to ocr tiff** عن ملفات TIFF الكبيرة جدًا بحيث لا يمكن تحميلها في الذاكرة دفعة واحدة؟ لست وحدك. يواجه العديد من المطورين عقبة عندما تُقسم صور TIFF إلى عشرات القطع، وتفشل المكالمة المعتادة `ocrEngine.recognize()`.
@@ -227,8 +223,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 ما الخطوة التالية؟ جرّب استبدال `"en"` بلغة أخرى، أو جرب صيغ صور مختلفة (`.png`, `.jpg`). يمكنك أيضًا تمرير نتيجة OCR مباشرة إلى فهرس بحث أو مولد PDF. النمط يبقى نفسه: بث، دمج، تعرف.
 
 هل لديك أسئلة حول توسيع العملية لمئات القطع، أو تحتاج مساعدة في معالجة الأخطاء؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Wsadowe OCR PDF z GPU – Przewodnik szybkiego wyodrębniania tekstu
 url: /pl/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch PDF OCR z GPU – Przewodnik szybkiego wyodrębniania tekstu
 
 Potrzebujesz uruchomić **batch PDF OCR z GPU**, aby przyspieszyć przetwarzanie masywnych dokumentów? W tym przewodniku pokażemy, jak **wyodrębnić tekst z plików PDF** przy użyciu silnika **OCR przyspieszanego przez GPU** firmy Aspose.OCR. Niezależnie od tego, czy przetwarzasz tysiące faktur, czy skanujesz archiwa prawne, możliwość ustawienia języka OCR i uruchomienia GPU może zaoszczędzić minuty — a nawet godziny — w twoim obciążeniu.  
@@ -220,8 +216,6 @@ dotnet run
 
 Powinieneś zobaczyć liczbę znaków oraz wygenerowane pliki `.txt` pojawiające się obok każdego PDF.
 
-![Diagram przetwarzania Batch PDF OCR z GPU](https://example.com/image.png "Batch PDF OCR z GPU")
-
 *Tekst alternatywny obrazu: **Batch PDF OCR z GPU** diagram przetwarzania pokazujący PDF → GPU OCR → Wyjście tekstu.*
 
 ## Kolejne kroki i powiązane tematy
@@ -239,8 +233,3 @@ Właśnie opanowałeś **batch PDF OCR z GPU**, nauczyłeś się efektywnie **wy
 Wypróbuj to na własnym zestawie danych — dostosuj listę języków, eksperymentuj z różnymi urządzeniami GPU lub opakuj logikę w usługę w tle. Nie ma ograniczeń, gdy łączysz wysokowydajne OCR z nowoczesnym narzędziem .NET.  
 
 Masz pytania lub natrafiłeś na przypadek brzegowy, którego tutaj nie opisano? Dodaj komentarz lub otwórz zgłoszenie na forum Aspose. Szczęśliwego kodowania i niech twoje uruchomienia OCR będą szybkie i wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

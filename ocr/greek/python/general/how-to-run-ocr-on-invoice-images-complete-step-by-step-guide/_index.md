@@ -25,10 +25,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνες τιμολογί
 url: /el/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Εικόνες Τιμολογίων – Ολοκληρωμένος Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε ένα σαρωμένο τιμολόγιο και να πάρετε καθαρό, αναζητήσιμο κείμενο χωρίς να ξοδέψετε ώρες στην επεξεργασία του; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η ακατέργαστη έξοδος του OCR είναι γεμάτη λανθασμένες αναγνώσεις—π.χ. “O” αντί για “0”, “l” αντί για “1”, ή ακόμη και ολόκληρες λέξεις παραμορφωμένες. Τα καλά νέα; Με λίγες γραμμές Python μπορείτε όχι μόνο να **εκτελέσετε OCR σε εικόνα** αλλά και αυτόματα να **διορθώσετε σφάλματα OCR** χρησιμοποιώντας ένα ελαφρύ μοντέλο από το Hugging Face.
@@ -50,7 +46,7 @@ url: /el/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-g
 Μπορείτε να εγκαταστήσετε τις απαιτούμενες βιβλιοθήκες με:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Αν σκοπεύετε να τρέξετε το LLM σε GPU, εγκαταστήστε το `torch` με υποστήριξη CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -263,8 +259,3 @@ model_cfg = AsposeAIModelConfig(
 Καλή προγραμματιστική δουλειά, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα kristalliká! 
 
 ![πώς να εκτελέσετε OCR σε εικόνα τιμολογίου](ocr_invoice_example.png "πώς να εκτελέσετε OCR σε τιμολόγιο")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

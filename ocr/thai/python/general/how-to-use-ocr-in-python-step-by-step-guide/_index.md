@@ -48,10 +48,6 @@ title: วิธีใช้ OCR ใน Python – คู่มือขั้�
 url: /th/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Python – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **how to use OCR** เพื่อแปลงเอกสารสแกนหรือภาพหน้าจอให้เป็นข้อความที่แก้ไขได้ บทแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจรใน Python คุณจะได้เรียนรู้การจดจำข้อความจากภาพ, การดึงข้อความจากภาพ, การแปลงภาพเป็นข้อความ, และการทำความสะอาดข้อความ OCR ด้วย AI post‑processor ที่มีน้ำหนักเบา
@@ -231,11 +227,4 @@ This is a sample text from an image.
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนต่อขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
 
-- [แปลงภาพเป็นข้อความ: ดึงข้อความจากภาพโดยใช้ Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

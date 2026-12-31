@@ -21,10 +21,6 @@ title: 使用 Aspose OCR 在 Java 中识别 PDF 文本 – 完整指南
 url: /zh/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 Java 中识别 PDF 文本 – 完整指南
 
 是否曾经需要 **recognize pdf text**，但不确定哪个库既能提供速度又能保证准确性？你并不是唯一的遇到这种情况的人。在许多项目中——比如发票处理、可搜索档案或数据挖掘——从 PDF 中获取干净、可搜索的文本是一项必备技能。  
@@ -39,8 +35,6 @@ url: /zh/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 - 您熟悉的 IDE 或文本编辑器（IntelliJ、Eclipse、VS Code……）。
 
 就是这样。无需重量级 OCR 引擎，也不需要本地二进制文件，纯 Java 即可。
-
-![OCR 过程识别 PDF 文本的示意图](https://example.com/ocr-flow.png "OCR 过程识别 PDF 文本的示意图")
 
 *图片说明：展示 Aspose OCR 如何从扫描页中识别 PDF 文本的示意图。*
 
@@ -212,8 +206,3 @@ public class MultiCoreExample {
 接下来可以做什么？尝试将提取的文本导入搜索索引、自然语言处理管道或简单的关键字高亮器。您还可以尝试不同语言、调整 DPI 设置，或将代码集成到 Spring Boot 微服务中，实现按需 OCR。
 
 如果遇到任何问题——比如大 PDF 的内存问题或未识别的语言——请在下方留言。祝编码愉快，享受将顽固的扫描 PDF 转化为可搜索金矿的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

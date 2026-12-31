@@ -25,10 +25,6 @@ title: Uruchom OCR na obrazie w Javie – Wydobywanie tekstu z wykorzystaniem GP
 url: /pl/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchamianie OCR na obrazie w Javie – przyspieszenie dzięki GPU
 
 Kiedykolwiek potrzebowałeś **uruchomić OCR na plikach obrazu**, ale nie wiedziałeś od czego zacząć w Javie? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy po raz pierwszy próbują wyodrębnić tekst ze zeskanowanego paragonu lub zrzutu ekranu PNG.  
@@ -206,8 +202,3 @@ Co dalej? Spróbuj wyłączyć flagę GPU, aby zobaczyć różnicę w wydajnośc
 Miłego kodowania i niech Twoje paragony zawsze będą czytelne!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

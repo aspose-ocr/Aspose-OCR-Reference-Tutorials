@@ -45,10 +45,6 @@ title: 使用 Aspose 在 Java 中的 OCR 完整指南
 url: /zh-hant/python-java/general/how-to-use-ocr-in-java-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR – 完整指南
 
 有沒有想過在 Java 專案中 **如何使用 OCR**，卻不想因為設定而抓狂？你並不是唯一的開發者。許多開發者在需要快速 **提取圖像文字** 時會卡住，尤其是來源掃描圖像歪斜或使用未知語言時。
@@ -250,8 +246,3 @@ Hello World
 - [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 偵測區域模式從圖像提取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 OCR - Aspose.OCR for Java 進階技巧](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

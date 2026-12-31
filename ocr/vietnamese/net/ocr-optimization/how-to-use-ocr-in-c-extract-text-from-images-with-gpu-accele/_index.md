@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** trong dự án .NET mà không phải viết hàng ngàn dòng mã chưa? Có thể bạn đã quét một tệp TIFF khổng lồ và cần văn bản nhanh chóng, hoặc bạn chỉ muốn đếm ký tự cho bảng điều khiển báo cáo. Dù sao, bạn đang ở đúng chỗ. Trong tutorial này, chúng ta sẽ đi qua việc trích xuất văn bản từ hình ảnh, hiển thị số ký tự, và tăng tốc quá trình bằng **GPU acceleration OCR** – tất cả đều với thư viện **C# Aspose OCR**.
@@ -304,8 +300,3 @@ Từ đây, bạn có thể mở rộng—lưu văn bản vào cơ sở dữ li�
 - Mở rộng giải pháp trên Azure Functions hoặc AWS Lambda với các instance hỗ trợ GPU.  
 
 Hãy thử, phá vỡ, rồi cải tiến. Đó là cách các dự án OCR thực tế được xây dựng. Chúc bạn lập trình vui vẻ, và mong các bản quét của bạn luôn đọc được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

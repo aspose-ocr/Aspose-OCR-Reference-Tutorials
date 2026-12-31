@@ -24,10 +24,6 @@ title: كيفية تنفيذ OCR دفعيًا في جافا باستخدام ا�
 url: /ar/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في جافا – دليل شامل
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR دفعيًا** عندما يكون لديك العشرات من لقطات PNG التي تواجهك؟ لست وحدك. يواجه معظم المطورين عقبة بمجرد أن يعمل عرض الـsingle‑image وتبدأ عبء العمل الحقيقي—مئات الملفات—في إبطاء المعالج.  
@@ -215,8 +211,3 @@ public class ParallelOcrDemo {
 برمجة سعيدة، ولتعمل خطوط OCR الخاصة بك بسرعة آلة القهوة! 🚀
 
 ![مخطط يوضح سير عمل OCR المتوازي – كيفية تنفيذ OCR دفعيًا عبر عدة نوى للمعالج]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

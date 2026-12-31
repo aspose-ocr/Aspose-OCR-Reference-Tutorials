@@ -49,10 +49,6 @@ title: Comment utiliser l'exemple aspose ocr java pour créer un PDF recherchabl
 url: /fr/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser l'exemple Aspose OCR Java pour créer un PDF consultable
 
 Vous vous êtes déjà demandé comment **créer des PDF consultables** à partir d’une pile d’images numérisées ? Vous n’êtes pas seul — de nombreux développeurs rencontrent cet obstacle lorsqu’ils ont besoin de documents texte‑consultables pour l’archivage ou la conformité. La bonne nouvelle, c’est qu’avec quelques lignes de Java et Aspose OCR, vous pouvez transformer n’importe quel PDF numérisé en un PDF entièrement consultable en quelques secondes. Ce tutoriel présente un **exemple Aspose OCR Java** qui vous guide à travers l’installation, le réglage du DPI et de la langue, et l’appel de conversion final.
@@ -80,7 +76,6 @@ Chargez le PDF source avec `PdfOcrProcessor`, configurez les paramètres optionn
 
 ---
 
-![Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 [Create searchable PDF example](image-placeholder.png "create searchable pdf example")
 
 ## Vue d’ensemble de la création d’un PDF consultable
@@ -237,11 +232,3 @@ R : D’autres outils existent, mais Aspose OCR offre l’API Java la plus c
 - [Comment faire de l’OCR de documents PDF avec Aspose.OCR pour Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Obtenir le texte OCR en Java Exemple complet Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Créer un PDF consultable à partir d’une image avec le tutoriel OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

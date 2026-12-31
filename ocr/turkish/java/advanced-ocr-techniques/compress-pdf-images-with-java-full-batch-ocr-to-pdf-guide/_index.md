@@ -51,10 +51,6 @@ title: Java ile PDF Görüntülerini Sıkıştırma – Tam Toplu OCR'dan PDF'ye
 url: /tr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PDF Görüntülerini Sıkıştırma – Tam Toplu OCR'dan PDF'ye Rehber
 
 Hiç **PDF görüntülerini sıkıştırma** ihtiyacı duydunuz mu, bir klasördeki PNG'leri aranabilir PDF'lere dönüştürürken? Tek başınıza değilsiniz. Birçok otomasyon hattında en büyük sorun, görüntü kalitesi, OCR doğruluğu ve nihai PDF boyutunu aynı anda dengelemek.
@@ -293,8 +289,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve benzer
 - [PDF Metin Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java'da Aspose.OCR BufferedImage kullanarak Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

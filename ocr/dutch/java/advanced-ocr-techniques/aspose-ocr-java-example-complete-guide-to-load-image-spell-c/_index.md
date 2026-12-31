@@ -34,10 +34,6 @@ title: Aspose OCR Java-voorbeeld – Complete gids voor het laden van een afbeel
 url: /nl/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java‑voorbeeld – Complete gids voor het laden van een afbeelding, spell‑correctie en OCR verwerken
 
 Heb je ooit een **Aspose OCR Java example** nodig gehad die direct uit de doos werkt? Je bent niet de enige—ontwikkelaars staren vaak naar een wazige screenshot en vragen zich af waarom de geëxtraheerde tekst een rommel is. Het goede nieuws is dat de OCR‑engine van Aspose al ingebouwde spell‑correctie bevat, en je kunt zelfs je eigen woordenlijst aansluiten. In deze tutorial lopen we door het laden van een afbeelding‑OCR, het inschakelen van de correctiefunctie, eventueel een aangepast woordenboek instellen, en tenslotte het verwerken van afbeelding‑OCR om schone, leesbare tekst te krijgen.  
@@ -187,8 +183,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Lär dig hur du utför OCR i Python och enkelt extraherar text från en
   bild, läser text från en skanning eller extraherar text från en faktura med en enkel
   OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Hur man utför OCR i Python – Extrahera text snabbt
 url: /sv/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man utför OCR i Python – Extrahera text snabbt
 
@@ -231,8 +227,3 @@ Du har nu ett solidt, end‑to‑end‑svar på **hur man utför OCR** i Python.
 Vad blir nästa steg? Prova att mata in en batch av filer i en loop, experimentera med olika språk, eller anslut outputen till ett PDF‑genereringsbibliotek för att skapa sökbara PDF‑filer. Himlen är gränsen, och koden du just såg är en robust startplattform.
 
 Har du frågor om ett specifikt filformat eller behöver hjälp med att justera förtroendetrösklar? Lämna en kommentar nedan—glad att hjälpa dig finjustera din OCR‑pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

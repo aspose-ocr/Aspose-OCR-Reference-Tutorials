@@ -29,10 +29,6 @@ title: Hur man räta upp bild – Komplett guide för OCR-förbehandling
 url: /sv/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här deskewar du bild – Komplett guide för OCR-förbehandling
 
 Har du någonsin undrat **hur man deskewar en bild** som ser ut som om den tagits med en krokig scanner? Du är inte ensam. I många verkliga projekt är det första du måste göra innan du kan **extrahera text från bild** att räta upp den snedvridna bilden.  
@@ -222,8 +218,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man OCR‑ar bild – Utför OCR på bild i OCR‑bildigenkänning](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

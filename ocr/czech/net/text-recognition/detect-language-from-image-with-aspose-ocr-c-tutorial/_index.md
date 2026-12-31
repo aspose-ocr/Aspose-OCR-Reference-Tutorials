@@ -23,10 +23,6 @@ title: detekce jazyka z obrázku pomocí Aspose OCR – C# tutoriál
 url: /cs/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detekce jazyka z obrázku – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **detekovat jazyk z obrázku** a přemýšleli, proč jsou výsledky OCR zkreslené? Nejste sami; snímky obrazovky s více jazyky jsou častým problémem vývojářů pracujících na automatizaci dokumentů. V tomto tutoriálu si projdeme praktické řešení, které nejen **detekuje jazyk z obrázku**, ale také **extrahuje text z obrázku** pomocí Aspose OCR, a to vše s přehledným a znovupoužitelným kódem.
@@ -155,8 +151,3 @@ Prošli jsme kompletním, spustitelným příkladem, který ukazuje, jak **detek
 Vyzkoušejte to na vlastních snímcích, experimentujte s různou kvalitou obrázků a nechte engine udělat těžkou práci. Pokud narazíte na nějaké nesrovnalosti, výše uvedené tipy vám pomohou pokračovat bez větších překážek.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /vi/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản bằng OCR từ các tệp ZIP với Aspose.OCR cho .NET
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách trích xuất văn bản bằng OCR từ các tệp ZIP** với Aspose.OCR cho .NET. Cho dù bạn cần chuyển các hình ảnh đã quét thành chuỗi có thể tìm kiếm, xây dựng quy trình nhập ảnh hàng loạt, hoặc tạo một kho tài liệu có thể tìm kiếm, các bước dưới đây bao gồm mọi thứ — từ cài đặt thư viện đến in ra văn bản đã nhận dạng cho mỗi hình ảnh trong tệp ZIP.
@@ -231,20 +227,12 @@ A: Mỗi `RecognitionResult` bao gồm thuộc tính `Confidence` (0‑100 %).
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-17  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images – OCR Settings with Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

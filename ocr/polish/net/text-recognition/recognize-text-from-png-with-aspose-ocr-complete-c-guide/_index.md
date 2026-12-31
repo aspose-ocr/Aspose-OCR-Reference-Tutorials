@@ -68,10 +68,6 @@ title: Rozpoznawanie tekstu z PNG przy użyciu Aspose OCR – Kompletny przewodn
 url: /pl/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie tekstu z PNG przy użyciu Aspose OCR – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać tekst z png** w aplikacji .NET? Dzięki Aspose OCR możesz szybko **wyodrębnić tekst ze zeskanowanych stron** i **wykonywać OCR na obrazach** bez walki z niskopoziomowym przetwarzaniem obrazów. W tym samouczku przeprowadzimy Cię przez gotowy do uruchomienia przykład C#, wyjaśnimy, dlaczego każda linia ma znaczenie, i pokażemy, jak dostosować go do projektów w rzeczywistym świecie.
@@ -208,7 +204,6 @@ Thank you for your purchase!
 Jeśli otrzymasz pusty ciąg znaków, sprawdź ponownie, czy obrazy zawierają **rozpoznawalny tekst** (wyraźny kontrast, a nie zdjęcie rozmytego znaku). Aspose OCR działa najlepiej na wysokiej jakości skanach — myśl o 300 dpi lub wyżej.
 
 > **Przykład obrazu**  
-> ![przykład wyjścia rozpoznawania tekstu z png](https://example.com/ocr-output.png "rozpoznawanie tekstu z png – wynik w konsoli")
 
 ---
 
@@ -302,8 +297,3 @@ Omówiliśmy cały cykl życia **rozpoznawania tekstu z png** przy użyciu Aspos
 - [Wyodrębnianie tekstu z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

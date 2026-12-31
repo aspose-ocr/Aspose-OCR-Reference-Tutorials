@@ -43,10 +43,6 @@ title: Aspose OCRで検索可能なPDFを作成 – 完全C#ガイド
 url: /ja/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した検索可能 PDF の作成 – 完全 C# ガイド
 
 スキャンしたドキュメントから **検索可能な PDF** を作成したいが、ウォーターマークが表示され続けたことはありませんか？このチュートリアルでは、Aspose OCR を使用して C# で **検索可能な PDF** を作成し、**評価用ウォーターマークを削除** するシンプルなワークフローをご紹介します。  
@@ -206,8 +202,3 @@ Searchable PDF generated without evaluation watermark.
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [画像を PDF に変換 C# – 複数ページ OCR 結果を保存](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Aspose.OCR for Java で PDF 文書を OCR 認識](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

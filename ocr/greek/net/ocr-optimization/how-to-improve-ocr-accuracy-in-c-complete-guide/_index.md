@@ -24,10 +24,6 @@ title: Πώς να βελτιώσετε την ακρίβεια OCR σε C# – 
 url: /el/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την ακρίβεια OCR σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε το OCR** όταν το κείμενο που χρειάζεστε φαίνεται θολό, κεκλιμένο ή απλώς θορυβώδες; Δεν είστε μόνοι. Σε πραγματικά έργα, μια ασταθής φωτογραφία από απόδειξη ή ένα σαρωμένο συμβόλαιο συχνά παράγει ακατάληπτους χαρακτήρες, εκτός αν κάνετε μερικά επιπλέον βήματα.  
@@ -171,8 +167,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 Από εδώ μπορείτε να εξερευνήσετε πιο προχωρημένα θέματα όπως προσαρμοσμένα λεξικά, επεξεργασία παρτίδας ή ενσωμάτωση του pipeline OCR σε cloud function. Μη διστάσετε να πειραματιστείτε—ίσως δοκιμάσετε διαφορετικό συνδυασμό φίλτρων ή να αντικαταστήσετε το Aspose με άλλη βιβλιοθήκη για να δείτε πώς διαφέρουν τα αποτελέσματα.
 
 **Καλή προγραμματιστική, και το OCR σας πάντα να διαβάζει καθαρά!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# में इमेज टेक्स्ट को पहचाने
 url: /hi/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज टेक्स्ट को पहचानें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी स्कैन किए हुए रसीद से **इमेज टेक्स्ट को पहचानने** की ज़रूरत पड़ी, लेकिन सही लाइब्रेरी चुनने में दुविधा हुई? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—खर्च ट्रैकर, इनवॉइस प्रोसेसर, यहाँ तक कि एक्सेसिबिलिटी टूल्स—में तस्वीर से शब्द निकालना पहला कदम होता है।  
@@ -245,10 +241,3 @@ using (Graphics g = Graphics.FromImage(receiptImage))
 स्केलेबिलिटी, एरर हैंडलिंग, या Azure Functions के साथ इंटीग्रेशन के बारे में सवाल हैं? कमेंट करें या GitHub पर मुझे पिंग करें। Happy coding, और आपका OCR हमेशा साफ़ रहे! 
 
 ---
-
-![OCR JSON आउटपुट का स्क्रीनशॉट – इमेज टेक्स्ट पहचान उदाहरण](https://example.com/ocr-example.png "इमेज टेक्स्ट पहचान उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Aspose OCR ile Arapça Metni Tanıma – Çok Dilli Kılavuz
 url: /tr/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Arapça metni tanıma – Tam Çok‑Dilli Eğitim
 
 Bir fotoğraftan **Arapça metni tanıma** ihtiyacı duydunuz ama büyük bir kurulum gerektirmeyen bir kütüphanenin bunu yapıp yapmayacağından emin değildiniz? Yalnız değilsiniz. Gerçek dünyadaki birçok uygulamada—örneğin fiş tarayıcıları, tabela çevirmenleri veya çok dilli sohbet botları—bir görüntüden temiz Arapça karakterler elde etmek ilk ve çoğu zaman en zor adımdır.
@@ -231,9 +227,3 @@ Keyifli kodlamalar, OCR hatlarınız her zaman doğru olsun!
 --- 
 
 *Image illustration (optional)*  
-![Arapça metni tanıma örneği](https://example.com/arabic-ocr.png "Arapça OCR'un çalışmasını gösteren ekran görüntüsü")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

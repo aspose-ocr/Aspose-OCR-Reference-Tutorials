@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR कैसे करें और छवि को जल्दी से टेक्स्ट में बदलें। विशेष अक्षरों को
   पहचानना, छवि से टेक्स्ट निकालना, और OCR के लिए छवि लोड करना सीखें, एक पूर्ण पायथन
   उदाहरण के साथ।
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -22,10 +22,6 @@ tags:
 title: Python में OCR कैसे करें – चरण‑दर‑चरण गाइड
 url: /hi/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR कैसे करें – चरण‑दर‑चरण गाइड
 
@@ -228,8 +224,3 @@ python ocr_demo.py path/to/multilingual.png
 - OCR स्टेप को एक Flask API में इंटीग्रेट करें ताकि अन्य सर्विसेज़ इसे कॉल कर सकें।  
 
 यदि आपको कोई अजीब समस्या मिले, तो अधिकांश OCR लाइब्रेरीज़ के आसपास की कम्युनिटी सक्रिय है—“ocr library language pack installation” सर्च करें या नीचे कमेंट डालें। Happy coding, और तस्वीरों को खोज योग्य टेक्स्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

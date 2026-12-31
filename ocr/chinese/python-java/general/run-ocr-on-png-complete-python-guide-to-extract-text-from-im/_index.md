@@ -21,10 +21,6 @@ title: 在 PNG 上运行 OCR – 完整的 Python 图像文字提取指南
 url: /zh/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PNG 上运行 OCR – 完整的 Python 指南，提取图像中的文本
 
 是否曾需要 **在 PNG 上运行 OCR**，却不确定哪个库能提供干净、结构化的结果？你并不孤单。在许多真实项目中——比如发票自动化或收据扫描——第一步就是 **从图像中提取文本**，而 PNG 是常用格式，因为它保持无损质量。
@@ -48,7 +44,7 @@ url: /zh/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-tex
 在我们能够 **在 PNG 上运行 OCR** 之前，需要先在系统中安装该库。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **专业提示：** 使用虚拟环境 (`python -m venv venv`) 来隔离依赖。这可以避免在处理多个项目时出现版本冲突。
@@ -273,8 +269,3 @@ A: 该库提供带水印的免费评估模式。生产环境下需要购买许�
 尝试一下，调整置信度阈值，感受文档处理工作流的轻松流畅。还有其他问题或想分享的使用案例吗？欢迎在下方留言——祝你 OCR 顺利！
 
 ![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – visual example of OCR result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

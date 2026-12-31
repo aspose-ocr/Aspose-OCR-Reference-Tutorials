@@ -62,10 +62,6 @@ title: Criar PDF pesquisável em Java – Guia completo de OCR da Aspose
 url: /pt/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em Java – Guia completo do Aspose OCR
 
 Já se perguntou como **criar PDF pesquisável** diretamente em Java sem precisar lidar com dezenas de ferramentas de linha de comando? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam transformar PDFs escaneados em documentos pesquisáveis por texto, especialmente quando os PDFs de origem têm várias páginas.
@@ -194,8 +190,6 @@ Se você também precisar do texto bruto — para indexação, análise ou simpl
 
 Abaixo está um diagrama de fluxo simples que mapeia cada passo ao respectivo bloco de código. Ele ajuda a visualizar como o PDF de entrada percorre pré‑processamento, OCR e, finalmente, se torna um documento pesquisável.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
 *O texto alternativo contém a palavra‑chave principal para atender ao SEO de imagens.*
 
 ---
@@ -272,8 +266,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

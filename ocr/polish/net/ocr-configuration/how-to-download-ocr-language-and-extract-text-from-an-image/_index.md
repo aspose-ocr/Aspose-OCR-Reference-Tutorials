@@ -61,10 +61,8 @@ schemas:
       for that exact phrase.
     question: How does this differ from “recognize text from PNG” vs. “recognize text
       from image”?
-  - answer: 'Each `OcrEngine` instance is not thread‑safe. Create a separate instance
-      per thread or use a pool pattern if you need high‑throughput processing. ##
-      Edge cases and variations 1. **Multiple languages** – you can load several language
-      modules at once, e.g., `engine.LoadLanguage("cyrillic,english");`. '
+  - answer: Each `OcrEngine` instance is not thread‑safe. Create a separate instance
+      per thread or use a pool pattern if you need high‑throughput processing.
     question: Is the OCR engine thread‑safe?
   type: FAQPage
 tags:
@@ -75,10 +73,6 @@ tags:
 title: Jak pobrać język OCR i wyodrębnić tekst z obrazu
 url: /pl/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak pobrać język OCR i wyodrębnić tekst z obrazu
 
@@ -274,8 +268,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wykonać OCR w C# – Rozpoznawanie tekstu cyrylicą z Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Jak pobrać zasoby OCR i rozpoznać tekst z obrazu w C#](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [Jak pobrać model Aspose.OCR i wyodrębnić tekst z PNG w C#](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,9 +33,7 @@ schemas:
       a specialized engine (e.g., Aspose OCR Handwriting or a third‑party AI model).
     question: Does Aspose OCR support handwriting?
   - answer: 'Pre‑process the image: increase DPI to 300+, apply contrast enhancement,
-      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.
-      --- ## Conclusion You now have a solid, production‑ready recipe to **extract
-      text from image using OCR** with Aspose OCR for Java, '
+      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.'
     question: How do I improve accuracy on low‑resolution scans?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: Tekst uit afbeelding halen met OCR – Complete Java-gids
 url: /nl/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tekst uit afbeelding extraheren met OCR – Complete Java-gids
 
@@ -261,7 +255,6 @@ Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je 
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -269,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Tekst uit afbeelding extraheren in Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

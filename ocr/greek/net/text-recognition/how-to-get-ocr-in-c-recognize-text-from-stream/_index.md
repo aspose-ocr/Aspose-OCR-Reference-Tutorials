@@ -24,10 +24,6 @@ title: Πώς να αποκτήσετε OCR σε C# – Αναγνώριση κ�
 url: /el/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Λάβετε OCR σε C# – Αναγνώριση Κειμένου από Ροή
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR** να λειτουργεί σε μια εφαρμογή .NET χωρίς πρώτα να αποθηκεύσετε ολόκληρη την εικόνα στο δίσκο; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **αναγνωρίσουν κείμενο από ροή** — για παράδειγμα όταν επεξεργάζονται εικόνες που φθάνουν μέσω δικτύου, ροής κάμερας ή API αποθήκευσης στο cloud.
@@ -272,8 +268,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - Συνδυάστε το με Azure Functions ή AWS Lambda για αδιάκοπες αλυσίδες εξαγωγής κειμένου.
 
 Καλή προγραμματιστική, και εύχομαι οι ροές σας πάντα να είναι καθαρές και τα αποτελέσματα OCR άψογα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

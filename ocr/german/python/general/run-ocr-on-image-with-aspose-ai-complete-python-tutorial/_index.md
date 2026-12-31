@@ -36,10 +36,6 @@ title: OCR auf Bild mit Aspose AI ausführen – Komplettes Python‑Tutorial
 url: /de/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild mit Aspose AI – Komplettes Python‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **OCR auf Bild**‑Dateien ausführt, ohne sich mit Low‑Level‑APIs herumzuschlagen? Sie sind nicht allein. In vielen Projekten – Rechnungsverarbeitung, Belegscan oder das Digitalisieren alter Dokumente – ist das Erhalten von sauberem, durchsuchbarem Text aus einem Bild der erste und oft schwierigste Schritt.
@@ -60,7 +56,7 @@ Das war’s – keine schweren OCR‑Engines, keine externen Cloud‑Aufrufe, nu
 ## Schritt 1: Installieren des Aspose OCR‑Pakets
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Das Paket zieht die Kern‑OCR‑Engine sowie den leichten `aspose.ocr`‑Namespace, den wir im gesamten Tutorial verwenden, mit ein.
@@ -223,11 +219,5 @@ Wir haben erfolgreich **OCR auf Bild**‑Dateien mit Aspose OCR ausgeführt, gez
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bildtext in C# mit Sprachauswahl extrahieren mit Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

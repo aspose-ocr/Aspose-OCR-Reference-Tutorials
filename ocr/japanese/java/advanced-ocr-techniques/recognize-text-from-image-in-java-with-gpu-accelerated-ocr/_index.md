@@ -48,10 +48,6 @@ title: GPU 加速 OCR を用いた Java での画像テキスト認識
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでGPUアクセラレートOCRを使用して画像からテキストを認識する
 
 何千行ものコードを書かずに **画像からテキストを認識** できないか、考えたことはありませんか？ あなただけではありません—開発者は常に「画像内のテキストを効率的に **認識** するにはどうすればいいか？」と質問しています。 良いニュースは、Aspose OCR がすでに用意されたエンジンを提供しており、GPU を活用できるため、遅い CPU 処理を瞬時の高速処理に変換できることです。
@@ -254,8 +250,3 @@ for (OcrRegion region : result.getRegions()) {
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

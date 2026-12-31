@@ -19,10 +19,6 @@ title: 如何在表格上執行 OCR – 從圖像提取文字
 url: /zh-hant/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在表單上執行 OCR – 從影像提取文字
 
 有沒有想過 **how to run ocr** 在掃描文件上執行，而不需要花上數小時去玩弄晦澀的函式庫？你並不孤單。在許多專案中——無論是數位化發票、歸檔合約，或是從手寫表單中提取資料——能夠 **extract text from image** 檔案是每日的痛點。
@@ -148,8 +144,3 @@ Aspose OCR 提供 `TableRecognizer` 類別，但超出本入門指南的範圍
 接下來的步驟？嘗試將 JPEG 換成多頁 TIFF，實驗不同的信心門檻，或將輸出整合至資料庫以實現自動資料輸入。可能性與您需要處理的文件數量一樣廣闊。
 
 對 OCR、影像前處理或授權有更多問題嗎？在下方留言吧，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

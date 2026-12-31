@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: CPUでモデルを実行し、Aspose AIでGPUレイヤーを設定してGPUメモリ使用量を削減する方法を学びます。コードスニペット付きのステップバイステップガイド。
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -40,10 +40,6 @@ tags:
 title: CPUでモデルを実行 – Aspose AIでGPUメモリ使用量を削減
 url: /ja/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # CPU でモデルを実行 – Aspose AI で GPU メモリ使用量を削減
 
@@ -204,8 +200,3 @@ def switch_to_gpu(layers=12):
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Ladda bild från bytes – Komplett Python OCR-guide
 url: /sv/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda bild från bytes – Komplett Python OCR-guide
 
 Har du någonsin behövt **load image from bytes** i Python men varit osäker på hur du får ut texten? Du är inte ensam. I många verkliga projekt får du bilder som råa byte‑strömmar—tänk API‑svar, meddelandeköer eller datablasters—och nästa steg är vanligtvis att **extract text from image**.  
@@ -47,7 +43,7 @@ Allt du behöver är en aktuell Python‑installation (3.9+ rekommenderas) och e
 | Krav | Orsak |
 |-------------|--------|
 | Python 3.9 or newer | Modern syntax, bättre hantering av `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Tillhandahåller `OcrEngine`‑klassen som används i exemplet |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Tillhandahåller `OcrEngine`‑klassen som används i exemplet |
 | `requests` library | Förenklar nedladdning av bilden från en fjärr‑endpoint |
 | Internet connection (for the image URL) | Demo‑exemplet hämtar en exempelbild från `example.com` |
 
@@ -168,7 +164,7 @@ När du kör skriptet skrivs resultatet av **extract text from image** ut, vilke
 | `OcrEngine` raises `FileNotFoundError` | Byte‑strömmen är tom (kanske en 404) | Verifiera URL‑en och kontrollera `response.status_code` |
 | Garbled characters in output | Bilden är i ett format som inte stöds eller är kraftigt komprimerad | Konvertera bilden till PNG/JPEG före OCR, eller öka DPI med `engine.setResolution(300)` |
 | Low confidence scores | Dålig bildkvalitet (suddig, låg kontrast) | Förbehandla med OpenCV (`cv2.threshold`) innan du matar in strömmen |
-| `ImportError: No module named asposeocrjava` | Paketet är inte installerat | `pip install aspose-ocr` och säkerställ att du använder rätt virtuella miljö |
+| `ImportError: No module named asposeocrjava` | Paketet är inte installerat | `pip install aspose-ocr-python-java` och säkerställ att du använder rätt virtuella miljö |
 
 ### Utöka till batch‑bearbetning
 
@@ -210,8 +206,3 @@ Känn dig fri att justera koden, lägga till loggning eller integrera den i ett 
 --- 
 
 *Lycklig kodning, och må dina bytes alltid bli läsbar text!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Εκτελέστε OCR σε εικόνα για να εξάγετε γρήγορα κείμενο από την εικόνα.
   Μάθετε πώς να φορτώνετε εικόνα για OCR, να δημιουργείτε μηχανή OCR και να βελτιώνετε
   την ακρίβεια του OCR με επιλογές γλώσσας.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: Διενέργεια OCR σε εικόνα – Οδηγός βήμα‑βήμα
 url: /el/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε Εικόνα – Πλήρης Προγραμματιστικό Εγχειρίδιο
 
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Λάθος γλώσσα** | Η προεπιλεγμένη γλώσσα μπορεί να είναι κάτι διαφορετικό από τα Αγγλικά | Κλήση `engine.setLanguage("eng")` πριν από `recognize()` |
 | **Λείπουν όροι λεξικού** | Οι ειδικοί όροι του τομέα γίνονται ακατανόητοι | Προσθέστε τους μέσω `setDictionary` όπως φαίνεται στο Βήμα 3 |
 | **Οι αποκλεισμένοι χαρακτήρες προκαλούν** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

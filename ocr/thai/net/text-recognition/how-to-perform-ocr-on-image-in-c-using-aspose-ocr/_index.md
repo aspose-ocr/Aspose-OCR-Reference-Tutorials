@@ -34,10 +34,6 @@ title: วิธีทำ OCR บนรูปภาพใน C# ด้วย Asp
 url: /th/net/text-recognition/how-to-perform-ocr-on-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนรูปภาพใน C# ด้วย Aspose.OCR
 
 หากคุณต้องการ **ทำ OCR บนรูปภาพ** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจร ด้วย Aspose.OCR คุณสามารถ **จดจำข้อความจากรูปภาพ** เช่นไฟล์ JPG ได้อย่างรวดเร็วและแสดงผลลัพธ์ในหน้าต่างคอนโซล
@@ -231,8 +227,3 @@ class Program
 - [สกัดข้อความจากรูปภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
 - [สกัดข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีทำการสกัดข้อความจากภาพจากสตรีมโดยใช้ Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Tekst extraheren uit afbeelding java met Aspose OCR – gids
 url: /nl/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeelding java met Aspose OCR – gids
 
 Heb je ooit **tekst uit afbeelding extraheren** moeten, maar eindigde je met het doorzoeken van de hele foto, waardoor je CPU-cycli verspilde en ruisende resultaten kreeg? Je bent niet de enige. In veel real‑world apps—denk aan factuurscanners, paspoortlezers of gegevensinvoervelden—heb je alleen belang bij een handvol velden, niet het volledige canvas.  
@@ -300,8 +296,3 @@ A: Ja. Aspose OCR biedt een gratis proefversie, maar een commerciële licentie i
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Afbeelding voorbewerken Ocr in Java voor nauwkeurigheid – Tekst extraheren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Detecteer taal van afbeelding met Aspose Ocr Java tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

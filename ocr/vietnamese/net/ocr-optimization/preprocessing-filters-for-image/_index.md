@@ -48,10 +48,6 @@ url: /vi/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý OCR hình ảnh với bộ lọc Aspose.OCR cho .NET
 
 ## Giới thiệu
@@ -189,11 +185,3 @@ A5: Chắc chắn! Thực hiện các bước trong hướng dẫn, và bạn s�
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Tính góc lệch cho tiền xử lý hình ảnh OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Cách đặt số lượng luồng để cải thiện độ chính xác OCR trong .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

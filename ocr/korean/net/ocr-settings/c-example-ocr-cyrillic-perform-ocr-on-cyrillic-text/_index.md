@@ -36,10 +36,6 @@ title: c# 예제 OCR 키릴 문자 – 키릴 텍스트에 OCR 수행
 url: /ko/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# 예제 OCR 키릴 문자 – 키릴 문자에 대한 OCR 수행
 
 If you need a **c# example ocr cyrillic**, this tutorial walks you through the complete process. You’ll learn how to configure a C# OCR library, load an image that contains Cyrillic characters, and retrieve plain text from the recognition engine.
@@ -199,8 +195,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#에서 OCR 수행 방법 – Aspose로 키릴 텍스트 인식](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [png에서 텍스트 읽기 – Aspose OCR로 키릴 텍스트 추출](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [C#에서 이미지에서 텍스트 추출 – 완전한 Aspose OCR 예제](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

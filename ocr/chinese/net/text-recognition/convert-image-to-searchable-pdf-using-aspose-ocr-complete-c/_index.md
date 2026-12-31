@@ -46,10 +46,6 @@ title: 使用 Aspose OCR 将图像转换为可搜索的 PDF – 完整 C# 指南
 url: /zh/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 将图像转换为可搜索 PDF – 完整 C# 指南
 
 是否曾需要**将图像转换为可搜索 PDF**，但不确定哪个库能够同时处理 OCR 和 PDF/A‑2b 标准？您并不孤单。在许多企业工作流中——比如合同归档或发票数字化——能够将扫描图片转换为可文本搜索的 PDF 并保持合规性，是真正的改变游戏规则的能力。
@@ -281,8 +277,3 @@ PdfAStandard = PdfAStandard.PdfA1b
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [将图像转换为 PDF C# – 保存多页 OCR 结果](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [如何在 .NET 中使用 Aspose.OCR 对 PDF 进行 OCR（西班牙语）](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

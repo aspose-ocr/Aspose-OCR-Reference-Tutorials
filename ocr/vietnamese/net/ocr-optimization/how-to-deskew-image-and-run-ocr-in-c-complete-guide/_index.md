@@ -24,10 +24,6 @@ title: Cách chỉnh nghiêng ảnh và chạy OCR trong C# – Hướng dẫn t
 url: /vi/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cân Chỉnh Ảnh và Chạy OCR trong C# – Hướng Dẫn Toàn Diện
 
 Nếu bạn từng thắc mắc **cách cân chỉnh ảnh** trước khi chạy OCR, bạn đang ở đúng nơi. Trong tutorial này chúng tôi sẽ hướng dẫn bạn tăng độ tương phản, tải ảnh lên để OCR, và cuối cùng **trích xuất văn bản từ bản quét** bằng Aspose OCR.  
@@ -214,8 +210,3 @@ Tất cả các mục trên dựa trên các khái niệm cốt lõi chúng ta �
 Chúng tôi vừa trình bày một cách hoàn chỉnh, sẵn sàng cho môi trường production để **cách cân chỉnh ảnh** và chạy OCR trong C#. Bằng cách xâu chuỗi một bộ lọc cân chỉnh, một bước giảm nhiễu, một bộ tăng độ tương phản, và một bộ nhị phân hoá, bạn sẽ có một đầu vào sạch sẽ giúp Aspose OCR đáng tin cậy **trích xuất văn bản từ bản quét**.  
 
 Hãy thử chạy mã, điều chỉnh các tham số bộ lọc cho tài liệu của bạn, và bạn sẽ thấy độ chính xác nhận dạng cải thiện nhanh chóng. Có câu hỏi? Để lại bình luận, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

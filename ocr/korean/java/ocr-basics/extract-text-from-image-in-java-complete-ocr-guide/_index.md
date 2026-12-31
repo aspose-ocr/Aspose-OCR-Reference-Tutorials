@@ -49,10 +49,6 @@ title: Java에서 이미지에서 텍스트 추출 – 완전한 OCR 가이드
 url: /ko/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지에서 텍스트 추출 – 완전한 OCR 가이드
 
 이미지에서 **텍스트를 추출**해야 할 때가 있었지만 어떤 Java 라이브러리를 선택해야 할지 몰랐나요? 혼자가 아닙니다. 영수증을 디지털화하거나, PDF를 스캔하거나, 검색 가능한 아카이브를 구축하는 경우, PNG에서 텍스트를 추출하는 것은 많은 개발자에게 일상적인 어려움입니다.
@@ -318,8 +314,3 @@ public class OcrDemo {
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

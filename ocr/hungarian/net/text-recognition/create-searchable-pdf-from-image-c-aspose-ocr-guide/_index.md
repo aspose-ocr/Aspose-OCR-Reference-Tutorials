@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása képből – C# Aspose OCR útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása képből – C# Aspose OCR útmutató
 
 Valaha szükséged volt **create searchable PDF**-ra egy beolvasott képből, de nem tudtad, hol kezdjed? Lehet, hogy van egy PNG nyugta, egy JPEG szerződésről, vagy bármilyen bitmap, amelyet PDF‑vé szeretnél alakítani, amit ténylegesen keresni tudsz. Ez egy gyakori problémát jelent, különösen, ha régi beolvasott fájlokkal dolgozol, amelyek egy mappában ülnek.
@@ -220,8 +216,6 @@ Ezek a finomhangolások biztosítják, hogy a **extract text from image** megbí
 
 ## Visual Result
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *A fenti képernyőkép egy PDF‑et mutat, ahol a kép látható, de a szövegréteg kereshető.*
 
 ## Conclusion
@@ -231,8 +225,3 @@ Most már egy komplett, termelés‑kész recepted van **create searchable PDF**
 Mi a következő? Próbálj meg vízjelet hozzáadni, titkosítani a PDF‑et, vagy a kinyert szöveget egy keresőindexbe (pl. Elasticsearch) betáplálni. A lehetőségek végtelenek, és ugyanaz a minta – betöltés → felismerés → mentés – jól fog szolgálni minden OCR‑alapú munkafolyamatnál.
 
 Ha elakadsz, vagy van egy izgalmas felhasználási eseted, írj egy megjegyzést alul. Boldog kódolást, és élvezd a makacs szkenek kereshető aranyá alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

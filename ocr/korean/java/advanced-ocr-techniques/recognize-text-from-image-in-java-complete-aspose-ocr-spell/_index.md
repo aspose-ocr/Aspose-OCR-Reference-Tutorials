@@ -55,10 +55,6 @@ title: Java에서 이미지의 텍스트 인식 – 완전한 Aspose OCR 맞춤�
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 텍스트 인식 – 완전한 Aspose OCR 맞춤법 검사 가이드
 
 이미지에서 **텍스트를 인식**해야 하는데 결과에 오타가 가득할까 걱정한 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캔이나 문서 디지털화 프로젝트에서 원시 OCR 텍스트는 마치 졸린 고양이가 타이핑한 것처럼 보이곤 합니다. 좋은 소식은? Aspose OCR을 사용하면 그 잡음 같은 결과를 깨끗하고 맞춤법이 교정된 텍스트로 바꿀 수 있습니다—Java 안에서 바로 말이죠.
@@ -273,8 +269,3 @@ Aspose OCR을 사용해 Java에서 **이미지 텍스트 인식**을 수행하�
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

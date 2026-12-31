@@ -21,17 +21,6 @@ title: キャッシュされたモデルの一覧 – キャッシュフォル�
 url: /ja/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # キャッシュされたモデルの一覧 – キャッシュディレクトリを確認するクイックガイド
 
 作業用PCで **キャッシュされたモデルの一覧** を、わざわざ不明瞭なフォルダを探さずに確認したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、ローカルにどの AI モデルが保存されているかを確認しようとしたとき、特にディスク容量が限られている場合に壁にぶつかります。朗報です！数行のコードで **キャッシュされたモデルの一覧** と **キャッシュディレクトリの表示** の両方ができ、キャッシュフォルダ全体を把握できます。
@@ -205,8 +194,6 @@ if __name__ == "__main__":
 
 ## ビジュアル概要
 
-![キャッシュされたモデルの一覧 スクリーンショット](https://example.com/images/list-cached-models.png "キャッシュされたモデル – コンソール出力でモデルとキャッシュパスを表示")
-
 *Alt text:* *キャッシュされたモデル – コンソール出力でキャッシュされたモデル名とキャッシュディレクトリパスを表示しています。*
 
 ## 結論
@@ -216,8 +203,3 @@ if __name__ == "__main__":
 次のステップとして、**キャッシュのクリア方法** をプログラムで実装したり、モデルの可用性を検証してから推論ジョブを起動するデプロイパイプラインに組み込んだりすると良いでしょう。いずれにせよ、ローカル AI モデルの管理に自信を持って取り組める基盤が手に入りました。
 
 特定の AI SDK について質問がありますか？ コメントで教えてください。ハッピーキャッシング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

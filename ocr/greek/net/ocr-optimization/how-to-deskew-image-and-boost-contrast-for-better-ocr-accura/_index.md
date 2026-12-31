@@ -26,10 +26,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
 url: /el/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση μιας εικόνας και να ενισχύσετε την αντίθεση για καλύτερη ακρίβεια OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** που προέρχεται από σαρωτή ή smartphone;  
@@ -257,8 +253,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![πώς να διορθώσετε την κλίση μιας εικόνας παράδειγμα](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

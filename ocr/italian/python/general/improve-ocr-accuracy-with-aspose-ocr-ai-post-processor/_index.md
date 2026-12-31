@@ -61,10 +61,6 @@ title: Migliora l'accuratezza OCR con Aspose OCR e il post‑processore AI
 url: /it/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Migliora la Precisione OCR con Aspose OCR & AI Post‑Processor
 
 Vuoi **migliorare la precisione OCR** senza spendere una fortuna in servizi cloud costosi? In questo tutorial ti guideremo passo passo su come **caricare un'immagine per OCR**, eseguire Aspose OCR e **estrarre tabelle OCR** sfruttando un post‑processore di correzione ortografica AI per pulire i risultati.  
@@ -85,7 +81,7 @@ Non servono dipendenze pesanti oltre a Aspose OCR e Aspose AI, e un ambiente
 
 ## Migliora la Precisione OCR – Workflow Completo
 
-Di seguito trovi lo script completo e pronto all'uso. Copialo in un file chiamato `ocr_enhance.py` ed eseguilo dopo aver installato i pacchetti Aspose (`pip install aspose-ocr aspose-ai`). Il codice è volutamente dettagliato: ogni riga è commentata così da capire *perché* lo facciamo, non solo *cosa* facciamo.
+Di seguito trovi lo script completo e pronto all'uso. Copialo in un file chiamato `ocr_enhance.py` ed eseguilo dopo aver installato i pacchetti Aspose (`pip install aspose-ocr-python-net aspose-ai`). Il codice è volutamente dettagliato: ogni riga è commentata così da capire *perché* lo facciamo, non solo *cosa* facciamo.
 
 ```python
 # ocr_enhance.py
@@ -297,8 +293,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

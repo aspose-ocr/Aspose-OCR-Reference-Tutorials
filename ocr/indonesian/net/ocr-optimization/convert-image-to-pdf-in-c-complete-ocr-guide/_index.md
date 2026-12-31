@@ -79,10 +79,6 @@ title: Cara mengubah halaman yang dipindai menjadi PDF di C# dengan OCR
 url: /id/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengubah halaman yang dipindai menjadi PDF di C# dengan OCR
 
 Jika Anda perlu **mengonversi halaman yang dipindai menjadi PDF** sambil menjaga teks dapat dicari, Anda berada di tempat yang tepat. Tutorial ini memandu Anda menggunakan Aspose OCR untuk **preprocess image for OCR**, **recognize Korean text image**, dan akhirnya **create searchable PDF image** – semuanya dari aplikasi konsol C# sederhana.
@@ -294,11 +290,3 @@ Punya pertanyaan lebih lanjut? Tinggalkan komentar, dan selamat coding!
 - [Buat PDF Dapat Dicari Dari File yang Dipindai Menggunakan Aspose Ocr](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [Pipeline Pra-pemrosesan OCR Cara Mengenali Teks Dari Gambar](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Mengenali Teks Dari Gambar Dengan Aspose Ocr Panduan C Lengkap](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

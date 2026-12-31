@@ -25,10 +25,6 @@ title: إخفاء أرقام بطاقات الائتمان في مخرجات OCR
 url: /ar/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء أرقام بطاقات الائتمان – دليل بايثون كامل
 
 هل احتجت يومًا إلى **إخفاء أرقام بطاقات الائتمان** في نص يأتي مباشرةً من محرك OCR؟ لست وحدك. في الصناعات المنظمة، كشف رقم PAN الكامل (Primary Account Number) يمكن أن يضعك في مشكلة مع مدققي الامتثال PCI. الخبر السار؟ باستخدام بضع أسطر من بايثون و post‑processing hook الخاص بـ AsposeAI، يمكنك إخفاء الثمانية أرقام الوسطى تلقائيًا والبقاء في الجانب الآمن.
@@ -43,7 +39,7 @@ url: /ar/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-g
 - طرق توسيع النمط لتعدد صيغ البطاقات أو الأرقام الدولية.
 - المخرجات المتوقعة وكيفية التحقق من أن الإخفاء تم بنجاح.
 
-> **المتطلبات المسبقة** – يجب أن يكون لديك بيئة Python 3 تعمل، وحزمة Aspose.AI for OCR مثبتة (`pip install aspose-ocr`)، وصورة نموذجية (مثلاً `receipt.png`) تحتوي على رقم بطاقة ائتمان. لا توجد خدمات خارجية أخرى مطلوبة.
+> **المتطلبات المسبقة** – يجب أن يكون لديك بيئة Python 3 تعمل، وحزمة Aspose.AI for OCR مثبتة (`pip install aspose-ocr-python-net`)، وصورة نموذجية (مثلاً `receipt.png`) تحتوي على رقم بطاقة ائتمان. لا توجد خدمات خارجية أخرى مطلوبة.
 
 ---
 
@@ -260,10 +256,3 @@ Date: 2026-04-26
 هل أنت مستعد للخطوة التالية؟ جرّب ربط هذا الإخفاء مع دالة **إدخال قاعدة بيانات** تخزن الأربعة أرقام الأخيرة فقط للمرجعية، أو دمج **معالج دفعات** يمسح مجلدًا كاملاً من الإيصالات طوال الليل. يمكنك أيضًا استكشاف مهام **معالجة ما بعد OCR** أخرى مثل توحيد العناوين أو اكتشاف اللغة—كل منها يتبع نفس النمط الذي استخدمناه هنا.
 
 هل لديك أسئلة حول الحالات الخاصة، الأداء، أو كيفية تعديل الكود لمكتبة OCR مختلفة؟ اترك تعليقًا أدناه، ولنستمر في النقاش. برمجة سعيدة، وابق آمنًا!  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

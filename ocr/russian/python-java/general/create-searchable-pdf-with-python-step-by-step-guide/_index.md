@@ -51,10 +51,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Python – пошаговое руководство
 
 Задумывались ли вы когда‑нибудь, как **создать поисковый PDF** из отсканированной страницы без использования десятков инструментов? Вы не одиноки. Во многих офисных процессах отсканированный TIFF или JPEG попадает на общий диск, и следующий человек вынужден копировать‑вставлять текст вручную — болезненно, подвержено ошибкам и отнимает время.  
@@ -64,14 +60,14 @@ url: /ru/python-java/general/create-searchable-pdf-with-python-step-by-step-guid
 ## Что понадобится
 
 - Python 3.9+ (любая современная версия подойдет)
-- пакеты `aspose-ocr` и `aspose-pdf` (устанавливаются через `pip install aspose-ocr aspose-pdf`)
+- пакеты `aspose-ocr` и `aspose-pdf` (устанавливаются через `pip install aspose-ocr-python-java aspose-pdf`)
 - отсканированный файл изображения (`.tif`, `.png`, `.jpg` или даже страница PDF, содержащая только изображение)
 - умеренный объём ОЗУ (движок OCR лёгкий; даже ноутбук справится)
 
 > **Совет:** Если вы используете Windows, самый простой способ получить пакеты — выполнить команду в окне PowerShell с повышенными правами.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Теперь, когда предварительные требования выполнены, давайте погрузимся в код.
@@ -234,8 +230,3 @@ pdf_save_options.compression = "None"
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Конвертировать изображения в PDF C# – Сохранить многостраничный результат OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

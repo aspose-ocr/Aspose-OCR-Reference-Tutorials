@@ -23,10 +23,6 @@ title: Mengenali teks Cina dari JPG dengan Aspose OCR
 url: /id/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks Cina dari JPG dengan Aspose OCR
 
 Pernah perlu **mengenali teks Cina** dari file JPG tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ini saat membangun aplikasi pemindaian multibahasa. Kabar baiknya, Aspose OCR membuatnya sangat mudah, bahkan ketika Anda harus bekerja secara offline.
@@ -224,8 +220,3 @@ Anda baru saja mempelajari cara **recognize chinese text** dari file JPG menggun
 Apa selanjutnya? Coba proses sekumpulan gambar dengan engine yang sama, bereksperimen dengan paket bahasa lain, atau integrasikan langkah OCR ke dalam ASP .NET Web API sehingga pengguna dapat mengunggah gambar dan menerima teks terjemahan secara langsung. Langit adalah batasnya ketika Anda menggabungkan OCR yang handal dengan alat .NET modern.
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: JavaでOCRライセンスURLを読み込む – 試用版ウォーター�
 url: /ja/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRライセンスURLをロード – 試用版ウォーターマークを削除
 
 Javaプロジェクトで **OCRライセンスURLをロード** したいのに、出力に毎回煩わしい試用版ウォーターマークが表示されていませんか？ あなただけではありません。多くのエンタープライズ環境では、ウォーターマークは見た目が悪いだけでなく、下流のワークフローを壊すことさえあります。
@@ -232,8 +228,3 @@ Happy coding, and may your OCR results stay clean and watermark‑free!
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

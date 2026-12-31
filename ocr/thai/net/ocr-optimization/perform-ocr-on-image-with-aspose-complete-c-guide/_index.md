@@ -59,10 +59,6 @@ title: ทำ OCR บนภาพด้วย Aspose – คู่มือ C# �
 url: /th/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Aspose – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **perform OCR on image** แต่ผลลัพธ์ออกมาดูเบลอ ตัวอักษรหาย หรือแค่ผิดพลาดเลยหรือไม่? คุณไม่ได้เป็นคนเดียว—การสแกนใบเสร็จ, ใบแจ้งหนี้, หรือบันทึกมือมักกลายเป็นเกมเดา ในคู่มือนี้เราจะพาคุณผ่านวิธีการเชิงปฏิบัติในการ **load image for OCR**, ทำความสะอาด, และสุดท้าย **extract text from receipt** ด้วยการ **improve OCR accuracy** อย่างเห็นได้ชัด
@@ -264,8 +260,3 @@ namespace ReceiptOcrDemo
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีใช้ AspOCR: ฟิลเตอร์การเตรียมภาพสำหรับ OCR ใน .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

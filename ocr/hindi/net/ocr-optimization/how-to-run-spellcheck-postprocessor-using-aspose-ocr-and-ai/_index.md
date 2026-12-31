@@ -49,10 +49,6 @@ title: Aspose OCR और AI का उपयोग करके स्पेल�
 url: /hi/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR और AI का उपयोग करके स्पेलचेक पोस्टप्रोसेसर कैसे चलाएँ
 
 यदि आपको OCR आउटपुट पर **run spellcheck postprocessor** चलाने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। चाहे आप स्कैन किए गए इनवॉइस साफ़ कर रहे हों, फॉर्म प्रोसेस कर रहे हों, या फ़ोटो से निकाले गए टेक्स्ट को सुधार रहे हों, नीचे दिए गए चरण आपको Aspose के AI‑संचालित spell‑check प्रोसेसर को किसी भी `OcrResult` ऑब्जेक्ट से जोड़ने की अनुमति देते हैं।
@@ -78,8 +74,6 @@ url: /hi/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-o
 * AI इंजन को सही तरीके से डिस्पोज़ करके नेटिव रिसोर्सेज़ को मुक्त करना  
 
 आप एक runnable कंसोल एप्लिकेशन के साथ समाप्त करेंगे जो सुधारा गया OCR टेक्स्ट कंसोल में प्रिंट करता है।
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Aspose OCR का उपयोग करके OCR परिणामों पर स्पेलचेक पोस्टप्रोसेसर चलाने का आरेख"}
 
 ## Step 1: आवश्यक NuGet पैकेज इंस्टॉल करें
 
@@ -294,8 +288,3 @@ class Program
 - [Aspose OCR AI के साथ स्पेल चेक प्रोसेसर बनाएं – पूर्ण गाइड](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Aspose के साथ OCR कैसे चलाएँ – पोस्टप्रोसेसर जोड़ने का पूर्ण गाइड](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [Aspose AI के साथ OCR कैसे चलाएँ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

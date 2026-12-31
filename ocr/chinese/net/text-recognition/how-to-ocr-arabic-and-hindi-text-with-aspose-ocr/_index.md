@@ -20,10 +20,6 @@ title: 如何使用 Aspose OCR 对阿拉伯语和印地语文本进行 OCR
 url: /zh/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 识别阿拉伯语和印地语文本
 
 是否曾经想过 **如何 OCR 阿拉伯语** 那种从右到左书写的字符，同时又要从收据中提取印地语字形？你并不孤单。许多开发者在同一工作流中需要 **识别阿拉伯语文本** 和 **识别印地语文本** 时都会遇到同样的难题。  
@@ -189,8 +185,3 @@ class MultiLangDemo
 * **混合语言检测** – 在选择枚举前，将原始位图喂给语言识别模型进行自动检测。  
 
 动手尝试，调整预处理步骤，你会看到 OCR 准确率快速提升。如果遇到任何奇怪的问题，欢迎在下方留言。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Melakukan OCR pada Gambar Bahasa Cina – Panduan Lengkap C#
 url: /id/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR pada Gambar Bahasa Cina – Panduan Lengkap C#  
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada gambar yang berisi karakter Cina? Anda tidak sendirian. Dalam banyak aplikasi—memindai struk, mendigitalisasi buku teks, atau membangun mesin pencari multibahasa—mendapatkan teks bersih dari gambar adalah fitur yang menentukan keberhasilan.  
@@ -261,8 +257,3 @@ Jalankan program, buka `out.txt` atau `out.epub`, dan Anda akan melihat karakter
 ## Kesimpulan  
 
 Kami baru saja membahas **cara melakukan OCR** pada gambar Cina dari awal hingga akhir, menunjukkan cara **mengekstrak teks Cina**, **mengonversi hasil ke ePub**, dan menerapkan beberapa  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية تمكين الـ GPU لتقنية OCR في C# – التعر�
 url: /ar/net/ocr-optimization/how-to-enable-gpu-for-ocr-in-c-recognize-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات (GPU) لتقنية OCR في C# – التعرف على النص
 
 هل تساءلت يومًا **كيف يمكنك تمكين الـ GPU** لتقنية OCR عندما تحتاج إلى التعرف على النص من ملفات الصور؟ لست وحدك—المطورون يواجهون بطء التعرف المستند إلى المعالج المركزي، خاصةً مع الفواتير الكبيرة أو المسحات عالية الدقة. الخبر السار؟ ببضع أسطر من C# يمكنك تشغيل المحرك على الـ GPU، وتحديد حد لاستخدام الذاكرة.
@@ -263,8 +259,3 @@ class GpuExample
 جرّبه، عدّل حد الذاكرة ليتناسب مع عتادك، وشاهد الزيادة في السرعة. عندما تكون مستعدًا، انتقل إلى المعالجة المسبقة أو المعالجة الدفعية لتحويل عرض توضيحي لصورة واحدة إلى حل على مستوى المؤسسة.
 
 برمجة سعيدة، ونتمنى لك التوفيق
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

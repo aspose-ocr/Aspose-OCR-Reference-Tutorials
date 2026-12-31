@@ -32,10 +32,6 @@ title: วิธีทำ OCR รูปใบแจ้งหนี้ใน Pyth
 url: /th/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR รูปใบแจ้งหนี้ใน Python และปรับปรุงความแม่นยำของ OCR
 
 หากคุณต้องการ **ocr invoice image** ในโครงการ Python คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งานโดยตรง การแนบ AI post‑processor ที่มีน้ำหนักเบาจะทำให้คุณ **improve OCR accuracy** โดยไม่ต้องจ่ายค่าใช้บริการคลาวด์ ด้วยความช่วยเหลือจาก **free AI resources**.
@@ -56,7 +52,7 @@ url: /th/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Aspose OCR for Python แจกจ่ายผ่าน PyPI. ติดตั้งพร้อมกับ `torch` (จำเป็นสำหรับ AI model) โดยใช้ pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 wheel ของ `torch` จะเลือก build แบบ CPU‑only โดยอัตโนมัติ ซึ่งสอดคล้องกับการตั้งค่า `gpu_layers=0` ของเรา ไม่จำเป็นต้องมีไดรเวอร์ GPU ทำให้การตั้งค่านี้เบาและเป็นมิตรกับ **free AI resources**
@@ -228,17 +224,9 @@ Total Amount: $1,250.00
 
 ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการเพิ่มความน่าเชื่อถือในการประมวลผลใบแจ้งหนี้!
 
-![แผนภาพของกระบวนการประมวลผล OCR ใบแจ้งหนี้พร้อม AI post‑processor](placeholder.png){: .center-image alt="แผนภาพแสดงขั้นตอนการประมวลผล OCR ใบแจ้งหนี้พร้อม AI post‑processor"}
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
 
 - [วิธีจดจำข้อความจากรูปภาพด้วย Python และ Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [แปลงรูปภาพเป็นข้อความ: สกัดข้อความจากรูปภาพด้วย Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: วิธีสกัดข้อความจากรูปภาพด้วย OCR Engine ใน](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

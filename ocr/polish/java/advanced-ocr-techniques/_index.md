@@ -7,10 +7,6 @@ weight: 22
 url: /pl/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane techniki OCR
 
 ## Wstęp
@@ -306,10 +302,3 @@ Szybko skompresuj obrazy w plikach PDF i wykonaj wsadowe OCR, generując gotowe 
 
 ### [Jak rozpoznać tekst z obrazu w Javie przy użyciu Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 Dowiedz się, jak w Javie rozpoznawać tekst z obrazów przy użyciu biblioteki Aspose OCR.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

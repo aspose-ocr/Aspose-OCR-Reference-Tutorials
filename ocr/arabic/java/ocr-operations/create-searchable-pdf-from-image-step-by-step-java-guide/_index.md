@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة – دليل جا
 url: /ar/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة – دليل Java كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئيًا لكنك لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. في العديد من المشاريع—مثل أتمتة تقارير النفقات أو الأرشفة الرقمية—القدرة على تحويل صورة عادية إلى PDF يمكنك فعلاً البحث فيه تُغيّر قواعد اللعبة.
@@ -189,10 +185,3 @@ Searchable PDF created.
 هل أنت مستعد للخطوة التالية؟ جرّب معالجة مجموعة من الإيصالات الممسوحة ضوئيًا دفعة واحدة، أو اجمع هذا التدفق مع مشغل تخزين سحابي (AWS Lambda، Azure Functions) لأتمتة خطوط إدخال المستندات. الاحتمالات لا حصر لها—ابدأ بالتجربة!
 
 إذا واجهت أي مشاكل أو لديك أفكار للتحسين، اترك تعليقًا أدناه. Happy coding!  
-
-![مخطط يوضح التدفق: صورة → محرك OCR → PDF قابل للبحث](image-placeholder.png "مخطط تدفق إنشاء PDF قابل للبحث")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

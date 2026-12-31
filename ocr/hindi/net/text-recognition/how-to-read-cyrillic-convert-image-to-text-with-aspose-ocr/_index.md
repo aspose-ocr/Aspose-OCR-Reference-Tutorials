@@ -23,10 +23,6 @@ title: 'सिरिलिक कैसे पढ़ें: Aspose OCR के �
 url: /hi/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cyrillic कैसे पढ़ें: Aspose OCR के साथ इमेज को टेक्स्ट में बदलें
 
 क्या आपने कभी **Cyrillic कैसे पढ़ें** सीधे स्क्रीनशॉट या स्कैन किए हुए दस्तावेज़ से करने के बारे में सोचा है? आप अकेले नहीं हैं—डेवलपर्स को लगातार इमेज से रूसी टेक्स्ट निकालना पड़ता है डेटा‑एंट्री, लोकलाइज़ेशन या चैटबॉट ट्रेनिंग के लिए। अच्छी खबर? कुछ ही C# लाइनों और Aspose OCR के साथ आप **इमेज को टेक्स्ट में बदल सकते** हैं तुरंत।
@@ -178,8 +174,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 भाषा कोड को `"uk"` (Ukrainian) या `"bg"` (Bulgarian) में बदलने में संकोच न करें—Aspose OCR पूरी Cyrillic परिवार को सपोर्ट करता है।
 
 कोई भी एज केस या परफ़ॉर्मेंस ट्यूनिंग सवाल हों तो नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: 'Mengonversi Gambar ke PDF dengan OCR Aspose di C#: panduan langkah demi 
 url: /id/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image to PDF OCR dengan Aspose OCR di C#: panduan langkah‑demi‑langkah
 
 Jika Anda perlu **image to PDF OCR** dalam aplikasi .NET, panduan ini menunjukkan secara tepat cara memuat gambar untuk OCR, melakukan pra‑pemrosesan, dan mengekspor teks yang dikenali sebagai PDF yang dapat dicari. Anda akan melihat contoh *Aspose OCR C#* lengkap yang mengekstrak teks Cyrillic dari gambar dan menyimpan hasilnya sebagai file PDF.
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

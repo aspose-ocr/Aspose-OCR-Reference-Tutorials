@@ -24,10 +24,6 @@ title: C#'ta Aspose OCR kullanarak görüntüden metin tanıma
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR kullanarak görüntüden metin tanıma
 
 Ever needed to **recognize text from image** but weren’t sure which library would handle a custom font? You’re not alone—many developers hit that wall when a PNG contains a proprietary typeface that default OCR engines miss.  
@@ -221,8 +217,6 @@ Konsola tanınan metnin yazdırıldığını görmelisiniz, bu da **görüntüde
 
 ## Bonus: Görsel Yardım
 
-![PNG → Özel ONNX Modeli → Aspose OCR Motoru → Konsol Çıktısı akışını gösteren diyagram](https://example.com/ocr-flow.png "görüntüden metin tanıma akış diyagramı")
-
 *Alt metin:* *Bir PNG'nin Aspose OCR kullanarak özel bir ONNX modeli üzerinden nasıl işlendiğini gösteren görüntüden metin tanıma akış diyagramı.*
 
 ---
@@ -234,8 +228,3 @@ Artık C# ile Aspose OCR kullanarak **görüntüden metin tanıma** için sağla
 Sırada ne var? ONNX modelini başka bir dil için değiştirin, çok sayfalı TIFF'lerle deney yapın veya OCR çağrısını bir web API'ye entegre edin, böylece yüklemeleri anında işleyebilirsiniz. Aynı desen—bir motor oluşturun, `CustomModelPath`'i ayarlayın, `RecognizeImage`'ı çağırın—tüm bu senaryolarda geçerlidir.
 
 Model dönüşümü, performans ayarı veya lisanslama hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

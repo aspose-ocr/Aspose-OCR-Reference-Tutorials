@@ -25,10 +25,6 @@ title: Extrahování textu z obrázku pomocí Python Async OCR – Kompletní pr
 url: /cs/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Python Async OCR – Kompletní průvodce
 
 Potřebujete rychle **extrahovat text z obrázku**? S async OCR v Pythonu to můžete udělat během několika řádků kódu. Ať už pracujete s obrovským .tif skenem nebo s několika JPEGy, tento tutoriál vám ukáže, jak převést tif na text, načíst obrázek pro OCR a nakonec rozpoznat text z obrázku, aniž byste blokovali svůj event loop.
@@ -249,8 +245,3 @@ Aspose podporuje více než 60 jazyků; podívejte se do dokumentace na přesné
 Nyní máte robustní řešení **extrahování textu z obrázku**, které využívá Python `asyncio` a asynchronní API Aspose OCR Cloud. Dodržením výše uvedených kroků můžete **převést tif na text**, **načíst obrázek pro OCR** a **rozpoznat text z obrázku** neblokujícím způsobem—ideální pro nástroje příkazové řádky i služby s vysokým provozem.
 
 Co dál? Zkuste dávkovat složku se skeny, experimentujte s nastavením jazyků nebo přesměrujte výstup OCR do následného NLP pipeline. Obloha je
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

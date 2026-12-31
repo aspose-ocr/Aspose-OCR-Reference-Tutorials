@@ -56,22 +56,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -81,10 +66,6 @@ tags:
 title: Meningkatkan Kontras Gambar dalam OCR Java – Panduan Pemrograman Lengkap
 url: /id/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Meningkatkan Kontras Gambar dalam Java OCR – Panduan Pemrograman Lengkap
 
@@ -107,8 +88,6 @@ Dalam tutorial ini kami akan membimbing Anda melalui contoh praktis end‑to‑e
 - Sebuah contoh JPEG/PNG berisik yang ingin Anda jalankan OCR‑nya.  
 
 Jika Anda sudah memiliki semua itu, mari kita mulai.
-
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "meningkatkan kontras gambar")
 
 *Teks alt gambar: contoh increase image contrast Java OCR*
 
@@ -336,8 +315,3 @@ A: Memperkuat kontras secara berlebihan dapat menciptakan tepi keras yang mengga
 
 **Q: Bagaimana perbedaan antara denoising dan sharpening?**  
 A: Denoising menghaluskan lonjakan piksel acak, sementara sharpening mempertegas tepi. Menjalankannya dalam urutan ini (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

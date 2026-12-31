@@ -24,10 +24,6 @@ title: 'Sumber Daya AI Gratis: OCR Teks dari PNG menggunakan Aspose Python'
 url: /id/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sumber Daya AI Gratis: Teks OCR dari PNG menggunakan Aspose Python
 
 Pernah bertanya-tanya bagaimana cara mengekstrak teks dari PNG tanpa harus membayar layanan cloud? **Sumber daya AI gratis** membuat hal itu menjadi mungkin, dan dengan Aspose OCR Python Anda dapat melakukannya secara lokal hanya dengan beberapa baris kode. Dalam panduan ini kami akan menelusuri seluruh alur—mengenali teks dari PNG, mengunduh model Hugging Face, dan membebaskan sumber daya AI gratis setelah selesai.
@@ -37,7 +33,7 @@ Kami akan membahas semua yang perlu Anda ketahui: paket yang diperlukan, kode la
 ## Apa yang Anda Butuhkan
 
 - **Python 3.9+** – kode menggunakan type hints tetapi tetap berfungsi pada versi 3.x sebelumnya.  
-- **Aspose.OCR untuk Python** (`pip install aspose-ocr`) – mesin OCR inti.  
+- **Aspose.OCR untuk Python** (`pip install aspose-ocr-python-net`) – mesin OCR inti.  
 - **Akses internet** pada kali pertama Anda menjalankan skrip – untuk mengambil model dari Hugging Face.  
 - **GPU** (opsional) – kami akan mengatur `gpu_layers=20` sehingga model berjalan lebih cepat jika Anda memiliki CUDA.
 
@@ -209,8 +205,3 @@ Perhatikan bagaimana frasa “recognize text from PNG” menjadi sangat terbaca 
 - **Integrasi dengan FastAPI:** Ekspos endpoint OCR sebagai micro‑service, tetap menggunakan hanya sumber daya AI gratis.  
 
 Jika Anda penasaran tentang **cara mengekstrak teks** dari PDF alih‑alih PNG
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

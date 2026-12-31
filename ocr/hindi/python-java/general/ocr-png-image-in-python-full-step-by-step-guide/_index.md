@@ -53,10 +53,6 @@ title: Python में PNG इमेज का OCR – पूर्ण चर�
 url: /hi/python-java/general/ocr-png-image-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR PNG इमेज – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **OCR PNG image** फ़ाइलों को सीधे Python स्क्रिप्ट से कैसे किया जाए? शायद आपके पास स्कैन किए हुए प्राचीन पांडुलिपियों की एक फ़ोल्डर है और आपको **extract text from image** फ़ाइलों को मैन्युअल रूप से टाइप किए बिना निकालना है। अच्छी खबर यह है कि आपको कंप्यूटर विज़न में पीएचडी की जरूरत नहीं है—बस कुछ लाइनों का कोड और सही लाइब्रेरी, और आप सेकंडों में प्राचीन ग्रीक पढ़ पाएँगे।
@@ -309,11 +305,5 @@ digits = pytesseract.image_to_string(img, lang=self.lang, config='outputbase dig
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करेंगे।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR इमेज पहचान में थ्रेशोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

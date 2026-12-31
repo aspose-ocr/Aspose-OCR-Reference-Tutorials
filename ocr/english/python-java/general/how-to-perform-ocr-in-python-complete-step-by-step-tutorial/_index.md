@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Learn how to perform OCR in Python and recognize text from image files.
   This guide shows how to extract text from PNG and convert image to text quickly.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -22,10 +22,6 @@ title: How to Perform OCR in Python – Complete Step‑by‑Step Tutorial
 url: /python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Python – Complete Step‑by‑Step Tutorial  
 
 Ever wondered **how to perform OCR** on a picture you just snapped on your phone? You’re not alone—developers everywhere need a reliable way to recognize text from image files without wrestling with complex native libraries.  
@@ -42,8 +38,6 @@ In this tutorial we’ll walk through a hands‑on example that shows **how to p
 **Prerequisites** – you need Python 3.8+ and the `ocr` package (installable via `pip install ocr`). No other external tools are required.
 
 ---  
-
-![how to perform OCR example](https://example.com/ocr-demo.png "how to perform OCR in Python – recognized text displayed")  
 
 *Image alt text: how to perform OCR in Python – sample output*  
 
@@ -176,8 +170,3 @@ Each of these builds on the core idea of **convert image to text** and expands t
 We’ve covered everything you need to know to **how to perform OCR** in Python: activate a trial license, create an engine, load a PNG, run the recognition, and print the result. With just a handful of lines you can **recognize text from image**, **extract text from PNG**, and **convert image to text** for any downstream application.  
 
 Give it a try, tweak the DPI or language settings, and let the engine do the heavy lifting. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

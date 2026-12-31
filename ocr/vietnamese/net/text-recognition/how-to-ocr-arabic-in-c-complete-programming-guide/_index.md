@@ -25,10 +25,6 @@ title: Cách OCR tiếng Ả Rập trong C# – Hướng dẫn lập trình toà
 url: /vi/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thực hiện OCR tiếng Ả Rập trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR tiếng Ả Rập** từ một tài liệu đã quét mà không phải tốn hàng giờ điều chỉnh cài đặt? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi các ký tự tiếng Ả Rập bị lỗi hoặc biến mất. Tin tốt là gì? Với Aspose OCR, bạn có thể chuyển đổi một hình ảnh tiếng Ả Rập thành văn bản sạch, có thể tìm kiếm chỉ trong vài dòng.
@@ -211,8 +207,3 @@ Bạn đã sẵn sàng cho thử thách tiếp theo? Hãy thử:
 - Tích hợp quy trình vào một API ASP.NET Core để khách hàng có thể tải lên hình ảnh và nhận văn bản được mã hoá JSON.
 
 Hãy thử những cách trên, và bạn sẽ nhanh chóng trở thành người tham chiếu cho OCR tiếng Ả Rập trong đội của mình. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

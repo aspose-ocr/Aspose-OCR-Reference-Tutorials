@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn Asp
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh trong C# – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc nên chọn thư viện nào? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi một bức ảnh tài liệu xuất hiện trong hộp thư. Tin tốt? Với Aspose OCR, bạn có thể biến bức ảnh đó thành văn bản có thể chỉnh sửa chỉ trong vài dòng code C#, và thậm chí nhận được kết quả đã được kiểm tra chính tả ngay từ đầu.
@@ -181,8 +177,3 @@ Mỗi kịch bản này dựa trên nền tảng chúng ta đã đề cập—t�
 Hãy thoải mái thử nghiệm với các định dạng ảnh khác nhau, điều chỉnh cài đặt ngôn ngữ, hoặc nhúng đoạn code này vào quy trình lớn hơn. Nếu gặp khó khăn, tài liệu Aspose OCR là người bạn đồng hành tuyệt vời, nhưng code trên sẽ hoạt động ngay lập tức cho hầu hết các kịch bản thường ngày.
 
 Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn đủ sắc nét để **nhận dạng văn bản từ hình ảnh** một cách dễ dàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

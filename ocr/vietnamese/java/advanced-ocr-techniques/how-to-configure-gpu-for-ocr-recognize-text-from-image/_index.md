@@ -46,10 +46,6 @@ title: Kích hoạt tăng tốc GPU cho OCR, nhận dạng văn bản từ hình
 url: /vi/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt tăng tốc GPU cho OCR, nhận dạng văn bản từ hình ảnh
 
 Nếu bạn cần **enable GPU acceleration** cho quy trình OCR của mình, bạn đã đến đúng nơi. Hướng dẫn này sẽ chỉ cho bạn, từng bước, cách bật hỗ trợ GPU trong Aspose OCR cho Java, đặt giới hạn bộ nhớ an toàn, và trích xuất văn bản từ các tệp PNG hoặc JPEG trong một phần nhỏ thời gian so với chỉ dùng CPU.
@@ -88,7 +84,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -248,9 +243,3 @@ Chúc lập trình vui vẻ, và chúc GPU của bạn luôn mát trong khi OCR 
 - [Nhận dạng Văn bản từ Hình ảnh Java OCR với GPU Acceleration](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Ví dụ Aspose OCR Java Trích xuất Văn bản từ Hình ảnh với GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Chạy OCR trên Hình ảnh với Java GPU Powered Text Extraction](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

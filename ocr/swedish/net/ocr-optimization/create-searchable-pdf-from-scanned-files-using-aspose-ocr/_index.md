@@ -23,10 +23,6 @@ title: Skapa sökbar PDF från skannade filer med Aspose OCR
 url: /sv/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från skannade filer med Aspose OCR
 
 Har du någonsin behövt **skapa sökbar PDF** från en hög med skannade dokument men varit osäker på var du ska börja? Du är inte ensam—många utvecklare stöter på detta hinder när de bygger dokumenthanterings‑pipelines. Den goda nyheten? Med Aspose OCR kan du **konvertera skannad PDF**, lägga till lite OCR och finjustera bildkvaliteten på bara några rader C#.
@@ -227,8 +223,3 @@ Vad blir nästa steg? Prova att experimentera med:
 Känn dig fri att lämna en kommentar om du stöter på problem eller upptäcker en smart justering. Lycka till med kodandet, och njut av de omedelbart sökbara PDF‑filerna!
 
 ![Flödesdiagram för att skapa sökbar PDF som visar OCR‑motor → språk‑konfiguration → PDF‑spara‑alternativ → sökbar PDF‑utdata](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

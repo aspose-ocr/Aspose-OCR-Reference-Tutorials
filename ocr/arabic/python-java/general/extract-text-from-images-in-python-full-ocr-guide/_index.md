@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: استخراج النص من الصور باستخدام OCR في بايثون. تعلم الكشف التلقائي عن
   اللغة، المعالجة المتوازية، والتعرف على النصوص على دفعات في دليل مختصر.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -43,10 +43,6 @@ title: استخراج النص من الصور في بايثون – دليل OC
 url: /ar/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصور في بايثون – دليل OCR كامل
 
 هل تساءلت يومًا كيف **تستخرج النص من الصور** دون الحاجة إلى كتابة كل كلمة يدويًا؟ لست وحدك. سواء كنت تقوم برقمنة الإيصالات القديمة، أو تبني أرشيفًا مستندًا للبحث، أو مجرد تجربة حيل الذكاء الاصطناعي الرائعة، فإن القدرة على سحب النص من الصور هي مهارة أساسية لأي مطور بايثون اليوم.
@@ -73,8 +69,6 @@ url: /ar/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. إلمام أساسي بدوال وحلقات بايثون.
 
 هذا كل ما تحتاجه—بدون تبعيات ثقيلة، بدون سحر الـ GPU، فقط بايثون عادي.
-
-![مثال لاستخراج النص من الصور](https://example.com/ocr-demo.png "لقطة شاشة تُظهر ناتج استخراج النص من الصور")
 
 *نص بديل: مثال لاستخراج النص من الصور*
 
@@ -262,7 +256,6 @@ python batch_ocr.py ./my_images 4
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه—أنا دائمًا مستعد لمساعدتك في حل مشكلات OCR.*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -270,8 +263,3 @@ python batch_ocr.py ./my_images 4
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

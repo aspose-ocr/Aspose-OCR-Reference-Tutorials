@@ -22,10 +22,6 @@ title: 'دليل سريع: برنامج تعليمي C# OCR: استخراج ال
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل c# OCR – استخراج النص من الصور (WebP، صورة)
 
 هل احتجت يوماً إلى **استخراج النص من صورة** ولكنك لم تعرف من أين تبدأ في C#؟ ربما لديك لقطة شاشة بصيغة WebP، أو صورة JPEG لإيصال، أو صفحة PDF ممسوحة وتريد فقط الكلمات الموجودة بداخلها. في هذا **دليل c# OCR** سنستعرض مثالاً كاملاً جاهزاً للتنفيذ يقرأ النص من صورة، يدعم WebP وغيرها من الصيغ الحديثة، ويحول الصورة إلى نص عادي—كل ذلك في بضع أسطر فقط.
@@ -240,8 +236,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **تحويل الصورة إلى نص** باستخدام **Tesseract** للمشاريع متعددة المنصات.  
 - **استخراج النص من PDF** عن طريق تحويل كل صفحة إلى صورة أولاً.  
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

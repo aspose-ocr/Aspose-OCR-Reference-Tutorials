@@ -23,10 +23,6 @@ title: วิธีทำ OCR รูป JPEG แบบชุดใน C# – ค
 url: /th/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR รูป JPEG ใน C# – คู่มือเต็ม
 
 เคยสงสัย **how to batch OCR** โฟลเดอร์ที่เต็มไปด้วยรูปภาพโดยไม่ต้องเขียนโปรแกรมแยกสำหรับแต่ละไฟล์หรือไม่? ในคู่มือนี้เราจะแสดงให้คุณเห็นอย่างชัดเจนว่า **how to batch OCR** ไฟล์ JPEG ด้วย Aspose.OCR อย่างไร เพื่อให้คุณสามารถ **extract text from jpg** และ **convert jpg to txt** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด  
@@ -256,8 +252,3 @@ class Program
 อย่ากลัวจะทดลอง—เปลี่ยนภาษา ปิด GPU หรือส่งข้อความเข้าไปยังฐานข้อมูล แพทเทิร์นหลักยังคงเหมือนเดิมและตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการต่อยอด
 
 ขอให้เขียนโค้ดสนุกและ pipeline OCR ของคุณเร็วและแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

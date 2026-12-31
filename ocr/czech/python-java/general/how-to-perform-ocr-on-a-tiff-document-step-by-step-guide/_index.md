@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Jak provádět OCR rychle a přesně. Naučte se spustit OCR na dokumentu,
   extrahovat text z TIFF, načíst obrázek pro OCR a nastavit jazyk OCR v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -22,10 +22,6 @@ tags:
 title: Jak provést OCR na TIFF dokumentu – průvodce krok za krokem
 url: /cs/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provést OCR na TIFF dokumentu – kompletní průvodce
 
@@ -221,8 +217,3 @@ A máte to — stručný, plně funkční návod, **jak provést OCR** na TI
 Neváhejte experimentovat: upravte počet vláken, změňte jazyk nebo výstup OCR nasměrujte do pipeline pro zpracování přirozeného jazyka. Možnosti jsou neomezené, jakmile zvládnete základy.
 
 Máte další otázky? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

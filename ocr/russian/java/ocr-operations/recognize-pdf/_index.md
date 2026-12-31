@@ -52,10 +52,6 @@ url: /ru/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование PDF в текст с помощью Aspose.OCR для Java
 
 ## Введение
@@ -207,11 +203,3 @@ A: Да, скачайте пробную версию [здесь](https://relea
 - [Извлечение текста из изображений – Основы OCR с Aspose.OCR для Java](/ocr/java/ocr-basics/)
 - [Как установить лицензию Aspose OCR и проверить её в Java](/ocr/java/ocr-basics/set-license/)
 - [Извлечение текста из изображения Java с режимом Detect Areas в Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

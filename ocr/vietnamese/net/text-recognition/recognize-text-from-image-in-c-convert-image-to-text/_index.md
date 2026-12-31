@@ -45,10 +45,6 @@ title: Nhận dạng văn bản từ hình ảnh trong C# – Chuyển hình ả
 url: /vi/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong C# – Chuyển Đổi Hình Ảnh Thành Văn Bản
 
 Bạn đã bao giờ cần **recognize text from image** nhưng không chắc thư viện nào cho phép thực hiện mà không tốn phí bản quyền cao? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng chế độ Community miễn phí của Aspose OCR để **convert image to text**, trích xuất văn bản từ các tệp jpg, và thậm chí **set OCR language** cho các kịch bản đa ngôn ngữ.
@@ -63,8 +59,6 @@ Chúng tôi sẽ bao phủ mọi thứ từ việc cài đặt gói NuGet đến
 - Kết nối Internet để tải gói NuGet `Aspose.OCR`  
 
 Chỉ vậy—không cần DLL bổ sung, không dịch vụ bên ngoài, chỉ C# thuần.
-
-![recognize text from image example](https://example.com/ocr-screenshot.png "recognize text from image example")
 
 *(Ảnh chụp màn hình hiển thị đầu ra console sau khi nhận dạng một JPG mẫu.)*
 
@@ -236,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

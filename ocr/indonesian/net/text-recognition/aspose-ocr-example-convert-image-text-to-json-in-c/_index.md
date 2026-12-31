@@ -24,10 +24,6 @@ title: contoh aspose ocr – Mengonversi Teks Gambar ke JSON dalam C#
 url: /id/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Mengonversi Teks Gambar ke JSON dalam C#
 
 Pernah membutuhkan **aspose ocr example** yang tidak hanya membaca gambar tetapi juga menghasilkan JSON rapi untuk pemrosesan lanjutan? Anda tidak sendirian. Dalam banyak proyek—otomatisasi faktur, pemindaian kwitansi, atau bahkan pengarsipan dokumen sederhana—para pengembang menghadapi masalah yang sama: “Bagaimana cara mendapatkan hasil OCR dalam format yang disukai API saya?”  
@@ -220,8 +216,6 @@ Contoh ini berfokus pada satu gambar, tetapi Anda dapat melakukan loop pada seti
 - **Ukuran JSON:** Jika Anda hanya membutuhkan teks, hilangkan properti `Regions` untuk menjaga payload tetap kecil.  
 - **Pemeriksaan versi:** Tutorial ini diuji dengan Aspose.OCR 23.9.0; versi yang lebih baru mempertahankan antarmuka API yang sama, tetapi selalu periksa catatan rilis untuk perubahan yang memecah kompatibilitas.
 
-![Contoh output JSON OCR – aspose ocr example](https://example.com/sample-ocr-json.png "pratinjau JSON contoh aspose ocr")
-
 ## Kesimpulan
 
 Kami telah melewati contoh **aspose ocr example** lengkap yang membaca gambar, mengekstrak teksnya, dan menulis hasilnya ke file JSON menggunakan C# murni. Solusinya mandiri, siap produksi, dan mudah diperluas—baik Anda ingin menambahkan dukungan bahasa, menyesuaikan ambang kepercayaan, atau mengirim JSON ke layanan downstream.
@@ -229,8 +223,3 @@ Kami telah melewati contoh **aspose ocr example** lengkap yang membaca gambar, m
 Jika Anda mencari langkah selanjutnya, coba rangkaikan tutorial ini dengan **C# OCR tutorial** yang mengunggah JSON ke Azure Cognitive Search, atau bereksperimen dengan mengekstrak tabel dari faktur. Langit adalah batasnya setelah Anda memiliki JSON.
 
 Punya variasi yang ingin Anda bagikan? Tinggalkan komentar, fork repositori, atau hubungi saya di GitHub. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Ορίστε την περιοχή ενδιαφέροντος (ROI) στην OCR για την εξαγωγή ισπανικού
   κειμένου από ταυτότητες. Μάθετε πώς να φορτώνετε εικόνα για OCR και να καθορίζετε
   την ROI αποδοτικά.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Ορισμός περιοχής ενδιαφέροντος στην OCR �
 url: /el/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιοχής ενδιαφέροντος σε OCR – Πλήρες Python Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **ορίσετε περιοχή ενδιαφέροντος σε OCR** ώστε να διαβάζετε μόνο το μέρος μιας εικόνας που πραγματικά χρειάζεστε; Σε αυτό το tutorial θα σας καθοδηγήσουμε βήμα‑βήμα, καθώς και θα σας δείξουμε πώς να **φορτώσετε εικόνα για OCR** και να εξάγετε ισπανικό κείμενο από μια ταυτότητα σε λίγες μόνο γραμμές Python.  
@@ -52,8 +48,6 @@ url: /el/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 Δεν απαιτείται προηγούμενη εξοικείωση με OCR — μόνο ένα λειτουργικό περιβάλλον Python 3 και ένα JPEG μιας ταυτότητας που θέλετε να δοκιμάσετε.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Παράδειγμα ορισμού περιοχής ενδιαφέροντος που δείχνει ένα επισημασμένο ορθογώνιο σε εικόνα ταυτότητας"}
 
 ## Βήμα 1: Εγκατάσταση και Εισαγωγή της Βιβλιοθήκης OCR
 
@@ -209,8 +203,3 @@ if __name__ == "__main__":
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια σε OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

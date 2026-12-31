@@ -54,10 +54,6 @@ title: Batch OCR‑verwerking in C# – Uitgebreide gids voor het extraheren van
 url: /nl/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR-verwerking in C# – Complete gids om tekst uit afbeeldingen te extraheren
 
 Heb je je ooit afgevraagd hoe je **batch OCR processing** in C# kunt uitvoeren zonder voor elke afbeelding een aparte lus te schrijven? Je bent niet de enige. Wanneer je tientallen — of zelfs honderden — gescande bonnetjes, facturen of handgeschreven notities hebt, wordt het handmatig voeden van elk bestand aan een OCR‑engine al snel een nachtmerrie.  
@@ -271,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Hoe batch‑OCR‑afbeeldingen met een lijst te verwerken in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Hoe tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

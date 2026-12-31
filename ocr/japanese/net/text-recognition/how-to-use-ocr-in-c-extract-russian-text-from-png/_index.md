@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – PNGからロシア語テキストを抽
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-russian-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – PNG からロシア語テキストを抽出
 
 .NET プロジェクトで **OCR を使用する方法** を、適切なライブラリを探すのに何週間も費やすことなく知りたくありませんか？ 多くの実務アプリでは **PNG からテキストを読み取る** 必要があり、画像を検索可能な文字列に変換し、場合によってはロシア語処理のためにキリル文字を抽出します。
@@ -222,8 +218,3 @@ C# で **OCR を使用する方法** を、エンジンの初期化、PNG の読
 - 出力を翻訳サービスや検索インデックスに連携させ、アプリを真の多言語対応にする。
 
 ノイズの多いスキャンや Web API への OCR 統合に関する質問があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

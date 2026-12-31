@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Végezzen OCR-t a képen, hogy gyorsan kinyerje a szöveget a képből. Tanulja
   meg, hogyan töltsön be képet OCR-hez, hogyan hozza létre az OCR-motort, és hogyan
   javíthatja az OCR pontosságát nyelvi beállításokkal.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: OCR végrehajtása képen – Lépésről lépésre útmutató
 url: /hu/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR végrehajtása képen – Teljes programozási útmutató
 
@@ -232,8 +228,3 @@ Futtasd a szkriptet, és figyeld a konzolt. Ha látod a „OCR Output” blokkot
 | **Wrong language** | Az alapértelmezett nyelv lehet, hogy nem angol | Hívd meg `engine.setLanguage("eng")`-t a `recognize()` előtt |
 | **Missing dictionary terms** | A szakterületi szavak összezavarodnak | Add hozzá őket a `setDictionary` segítségével, ahogy a 3. lépésben látható |
 | **Blacklisted characters cause** |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

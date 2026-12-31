@@ -24,10 +24,6 @@ title: Hogyan futtassunk OCR-t C#-ban – Arab szöveg kinyerése PNG-ből
 url: /hu/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t C#‑ban – Arab szöveg kinyerése PNG‑ből
 
 Gondoltad már valaha, **hogyan futtassunk OCR‑t** egy olyan képen, amely arab karaktereket tartalmaz? Nem vagy egyedül. Sok fejlesztő akad el, amikor **arab szöveget kell kinyerni** egy PNG‑ből, de nem tudja, melyik könyvtár kezeli a jobbról balra írást fejfájás nélkül.  
@@ -222,8 +218,3 @@ A motor minden nyelvi modellt kipróbál, és a legjobban illeszkedőt választj
 Mi a következő lépés? Próbáld ki a `OcrLanguage.Arabic` helyett a koreai vagy a szerb cirill betűkészletet, hogy lásd a könyvtár többnyelvű erejét. Kísérletezz a preprocesszálási flag‑ekkel a zajos szkennelés pontosságának növeléséhez, vagy integráld az OCR‑rutint egy web‑API‑ba, hogy a felhasználók képeket tölthessenek fel és azonnali szöveges eredményt kapjanak.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ja/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# 例 – Aspose OCR を使用した .NET でのテキスト画像認識
 
 ## はじめに
@@ -182,15 +178,8 @@ A: Aspose.OCR は印刷テキストに焦点を当てていますが、`Recogniz
 **テスト環境:** Aspose.OCR 24.12 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [テキスト画像抽出 – OCR 設定](/ocr/net/ocr-settings/)
 - [Aspose.OCR .NET を使用した画像からのテキスト抽出](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Képen OCR végrehajtása az Aspose OCR és egy Hugging Face modell használatával.
   Tanulja meg, hogyan töltheti le a Hugging Face modellt, hogyan vonjon ki szöveget
   egy számlából, és hogyan szabadítsa fel a GPU erőforrásokat.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -32,10 +32,6 @@ tags:
 title: OCR végrehajtása képen az Aspose OCR és LLM segítségével – Teljes útmutató
 url: /hu/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR végrehajtása képen Aspose OCR & LLM segítségével – Teljes útmutató
 
@@ -249,8 +245,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek tov�
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

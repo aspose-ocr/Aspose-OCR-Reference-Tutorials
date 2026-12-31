@@ -19,10 +19,6 @@ title: Trích xuất văn bản từ bản quét trong C# – Hướng dẫn đ�
 url: /vi/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Ảnh Quét – Hướng dẫn Toàn diện Aspose OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ ảnh quét** nhưng luôn nhận được kết quả rối rắm? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn hoặc lưu trữ tài liệu cũ—việc lấy được văn bản sạch sẽ từ một hình ảnh quét là rào cản đầu tiên. Tin tốt là gì? Chỉ với vài dòng C# và Aspose OCR, bạn có thể biến một bức JPEG nhiễu thành các ký tự có thể đọc được, và một chút tiền xử lý sẽ tạo nên sự khác biệt giữa “được” và “đỉnh”.
@@ -191,8 +187,3 @@ Với những khối xây dựng này, bạn có thể tích hợp OCR vào bộ
 - Kết hợp đầu ra OCR với Xử lý Ngôn ngữ Tự nhiên để tự động trích xuất các trường quan trọng.
 
 Hãy để lại bình luận nếu bạn gặp khó khăn hoặc khám phá được cách tối ưu thông minh. Chúc lập trình vui vẻ, và hy vọng các ảnh quét của bạn luôn rõ nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak provést OCR na arabských obrázcích – Extrahovat text v C#
 url: /cs/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR na arabských obrázcích – Extrahovat text v C#  
 
 Už jste se někdy zamýšleli **jak provést OCR** na arabských obrázcích, aniž byste si trhali vlasy? Nejste v tom sami – vývojáři často narazí na problém, když potřebují číst text na obrázku psaný v pravotočivých (right‑to‑left) skriptech.  
@@ -222,8 +218,3 @@ Nyní víte **jak provést OCR** na arabských obrázcích, jak **extrahovat ara
 Jste připraveni na další výzvu? Zkuste přepnout jazyk na angličtinu, načíst PDF nebo integrovat výstup s překladovým API. Můžete také prozkoumat **extrahování textu z jpg** souborů paralelně pomocí `Parallel.ForEach` pro masivní datové sady.
 
 Máte otázky ohledně okrajových případů, ladění výkonu nebo alternativních knihoven? Zanechte komentář níže — šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

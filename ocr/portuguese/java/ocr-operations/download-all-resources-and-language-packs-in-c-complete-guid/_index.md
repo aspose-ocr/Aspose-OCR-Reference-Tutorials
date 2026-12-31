@@ -36,10 +36,6 @@ title: Baixe todos os recursos e pacotes de idioma em C# – guia completo
 url: /pt/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baixe todos os recursos e pacotes de idioma em C# – guia completo
 
 Se você precisa **baixar todos os recursos** para uma biblioteca que trabalha com dados de idioma, este guia mostra exatamente como fazer isso em C#. Seja para **baixar um pacote de idioma** para OCR, configurar **download automático de recursos**, ou buscar arquivos específicos, os passos abaixo cobrem todos os cenários.
@@ -265,7 +261,6 @@ OCR result: The quick brown fox jumps over the lazy dog.
 
 O programa demonstra **download de todos os recursos**, **como fazer download em massa**
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -273,8 +268,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Baixar modelo de idioma OCR em C# com Aspose – Guia completo](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [Como verificar o suporte a idiomas OCR em C# – Guia completo](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: สร้าง OCR Engine ด้วย C# – คู่มือฉบ�
 url: /th/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง OCR Engine ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่าจะแนวทาง **create OCR engine** อย่างไรใน C# โดยไม่ต้องค้นหาเอกสารที่ไม่มีที่สิ้นสุด? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อพวกเขาต้องสร้าง OCR engine, ตรวจสอบว่าอยู่ในโหมดทดลองหรือไม่, และแสดงสถานะการให้สิทธิ์ใช้งานให้ผู้ใช้ทราบ  
@@ -257,8 +253,3 @@ if (engine == null)
 - [วิธีการดึงข้อมูล OCR – การตั้งค่า OCR](/ocr/english/net/ocr-configuration/)
 - [วิธีรับผลลัพธ์ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [วิธี OCR PDF ใน .NET ด้วย Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

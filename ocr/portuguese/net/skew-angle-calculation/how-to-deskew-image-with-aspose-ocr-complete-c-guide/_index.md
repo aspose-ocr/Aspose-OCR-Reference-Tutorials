@@ -26,10 +26,6 @@ title: Como Desinclinar Imagem com Aspose OCR – Guia Completo em C#
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem com Aspose OCR – Guia Completo em C# 
 
 Desinclinar imagem é um obstáculo comum quando você está tentando extrair texto de uma foto inclinada. Se você já teve dificuldades em **preprocessar imagem para OCR**, vai apreciar um arquivo limpo e endireitado que também **reduz ruído** antes de **reconhecer texto da imagem**.  
@@ -211,8 +207,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Abaixo está uma ilustração de espaço reservado mostrando a imagem original inclinada à esquerda e a versão desinclinada e denoizada à direita.
 
-![Como desinclinar imagem – antes e depois do processamento](https://example.com/deskew-before-after.png "exemplo de como desinclinar imagem")
-
 *Texto alternativo:* como desinclinar imagem – comparação visual da original vs. imagem processada.
 
 ## Conclusão
@@ -220,8 +214,3 @@ Abaixo está uma ilustração de espaço reservado mostrando a imagem original i
 Cobremos **como desinclinar imagem** usando Aspose OCR, percorremos **pré‑processar imagem para OCR** com redução de ruído e demonstramos uma forma limpa de **reconhecer texto da imagem** em C#. Ao encadear `AdaptiveDeskewFilter`, `NoiseReductionFilter` e um opcional `ColorChannelFilter`, você obtém um pipeline robusto que funciona na maioria das fotos do mundo real.
 
 Qual o próximo passo? Experimente trocar o filtro de canal vermelho por
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

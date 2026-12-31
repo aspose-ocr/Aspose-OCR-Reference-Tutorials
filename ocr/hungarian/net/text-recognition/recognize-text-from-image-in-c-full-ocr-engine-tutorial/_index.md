@@ -30,10 +30,6 @@ title: Szöveg felismerése képről C#-ban – Teljes OCR motor útmutató
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének felismerése C#‑ban – Teljes OCR motor útmutató
 
 Valaha is szükséged volt **képről szöveg felismerésére**, de nem tudtad, melyik C# könyvtárat válaszd? Nem vagy egyedül – a fejlesztők állandóan küzdenek a beolvasott nyugták, képernyőképek vagy kézzel írott jegyzetek kereshető szöveggé alakításával. A jó hír? Egy modern **OCR engine C#** segítségével néhány sor kóddal megteheted, majd **konvertálhatod a képet JSON‑ra** vagy **konvertálhatod a képet XML‑re** a további feldolgozáshoz.
@@ -256,8 +252,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

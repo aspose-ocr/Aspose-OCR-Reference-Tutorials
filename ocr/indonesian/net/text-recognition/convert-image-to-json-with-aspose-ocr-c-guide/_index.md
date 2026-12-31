@@ -24,10 +24,6 @@ title: Konversi Gambar ke JSON dengan Panduan Aspose OCR C#
 url: /id/net/text-recognition/convert-image-to-json-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke JSON dengan Panduan Aspose OCR C#
 
 Pernah membutuhkan untuk **convert image to JSON** tetapi tidak yakin pustaka mana yang dapat memberikan Anda teks mentah sekaligus koordinat kata yang tepat? Anda tidak sendirian. Banyak pengembang mengalami kendala ini ketika mencoba mengekstrak teks dari file gambar—terutama kwitansi—sementara juga membutuhkan payload JSON yang dapat dibaca mesin untuk pemrosesan selanjutnya.
@@ -250,8 +246,3 @@ Kami baru saja menunjukkan cara **convert image to JSON** menggunakan Aspose OCR
 Apa selanjutnya? Cobalah mengirim JSON ke penampil front‑end yang menyorot setiap kata, atau dorong data ke model machine‑learning yang mengklasifikasikan item baris pada kwitansi. Anda juga dapat bereksperimen dengan bahasa lain, pengaturan DPI lebih tinggi, atau pemrosesan batch beberapa gambar dalam loop.
 
 Jika Anda mengalami kendala, ingatlah tips tentang jalur file, DPI, dan array bahasa. Jangan ragu untuk meninggalkan komentar atau membuka issue di repositori GitHub yang Anda buat untuk demo ini. Selamat coding, dan nikmati mengubah gambar menjadi JSON terstruktur!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

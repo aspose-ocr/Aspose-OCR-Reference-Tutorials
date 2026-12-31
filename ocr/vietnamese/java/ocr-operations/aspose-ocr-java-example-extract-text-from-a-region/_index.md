@@ -20,10 +20,6 @@ title: 'Ví dụ Aspose OCR Java: Trích xuất văn bản từ một vùng'
 url: /vi/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example: Trích xuất Văn bản từ một Vùng
 
 Bạn đang tìm một **ví dụ Aspose OCR Java** cho phép bạn lấy chỉ phần cần thiết từ một hình ảnh? Trong hướng dẫn này, chúng ta sẽ đi qua **tải hình ảnh để OCR** và **trích xuất văn bản từ một vùng**, hoàn hảo cho số hóa đơn, trường biểu mẫu, hoặc bất kỳ dữ liệu nào ẩn trong một bức ảnh lớn hơn.
@@ -168,8 +164,3 @@ Mỗi bước này đều dựa trên các khái niệm cốt lõi—**tải hì
 ---
 
 *Chúc bạn lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc truy cập diễn đàn Aspose, nơi cộng đồng chia sẻ các tinh chỉnh thực tế cho các bố cục khó khăn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

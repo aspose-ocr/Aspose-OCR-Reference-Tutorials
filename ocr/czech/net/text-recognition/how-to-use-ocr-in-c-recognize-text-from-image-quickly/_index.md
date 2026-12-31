@@ -22,10 +22,6 @@ title: Jak použít OCR v C# – Rychle rozpoznat text z obrázku
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Rychlé rozpoznání textu z obrázku
 
 Už jste se někdy zamýšleli **jak používat OCR** v .NET projektu k získání textu z obrázku? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují *rozpoznat text z obrázku*, zejména JPEG, a hledají „magický“ úryvek, který prostě funguje.
@@ -284,10 +280,3 @@ Odtud můžete:
 Takže do toho – vyzkoušejte kód, experimentujte s různou kvalitou obrázků a nechte engine udělat těžkou práci. Pokud narazíte na problém, komunita (a dokumentace Aspose) jsou jen vyhledávání daleko. Šťastné programování! 
 
 ---
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

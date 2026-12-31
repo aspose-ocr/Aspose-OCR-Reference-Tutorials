@@ -62,10 +62,6 @@ url: /ar/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين OCR – تعيين الأحرف المسموح بها باستخدام Aspose.OCR لـ .NET
 
 ## إجابات سريعة
@@ -204,10 +200,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [إعدادات التعرف على صورة OCR - تحديد الأحرف المتجاهلة](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [معالجة مسبقة لصورة OCR باستخدام فلاتر Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية تعيين قيمة العتبة في التعرف على صورة OCR](/ocr/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

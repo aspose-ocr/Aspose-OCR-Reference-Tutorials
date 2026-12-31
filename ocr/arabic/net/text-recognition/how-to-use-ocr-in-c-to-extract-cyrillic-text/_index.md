@@ -36,10 +36,6 @@ title: كيفية استخدام OCR في C# لاستخراج النص السي�
 url: /ar/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR في C# لاستخراج النص السيريلي
 
 إذا كنت بحاجة إلى **كيفية استخدام OCR** في C# لاستخراج النص السيريلي من المستندات الممسوحة ضوئياً، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم أيضًا كيفية **معالجة الصورة مسبقًا لـ OCR**، وكيفية **تحويل الصورة إلى PDF** أو **تحويل الصورة إلى HTML** بمجرد التعرف على النص.
@@ -176,8 +172,3 @@ class Program
 - [كيفية استخدام AspOCR: مرشحات معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [كيفية استخراج نص OCR في C# – دليل خطوة بخطوة كامل](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

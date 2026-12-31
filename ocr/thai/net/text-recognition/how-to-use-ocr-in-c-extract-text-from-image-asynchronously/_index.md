@@ -21,10 +21,6 @@ title: วิธีใช้ OCR ใน C# – ดึงข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพแบบอะซิงโครนัส
 
 เคยต้องการ **วิธีใช้ OCR** บนใบเสร็จ, ใบแจ้งหนี้ หรือแบบฟอร์มสแกนและสงสัยว่าตัวอย่างโค้ดที่เจอไม่สมบูรณ์หรือทำงานแบบซิงโครนัส? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลาย ๆ ตัวคุณต้องการ **ดึงข้อความจากรูปภาพ** โดยไม่ทำให้ UI ค้าง, และคุณยังต้องการความยืดหยุ่นในการเลือกภาษาที่เหมาะสมสำหรับการจดจำ  
@@ -43,8 +39,6 @@ url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynch
 ---
 
 ## วิธีใช้ OCR: การดำเนินการแบบขั้นตอน‑ต่อ‑ขั้นตอน
-
-ด้านล่างเราจะแบ่งกระบวนการออกเป็นสี่ขั้นตอนที่เป็นตรรกะ แต่ละขั้นตอนมีหัวข้อ H2 ของตนเอง และหัวข้อแรกจะทำซ้ำคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับ SEO
 
 ### ขั้นตอนที่ 1 – เริ่มต้น OCR Engine (How to Use OCR)
 
@@ -216,8 +210,3 @@ Your extracted text appears here, line by line.
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยน `OcrLanguage.English` เป็นภาษาอื่น, ทดลองกับรูปแบบภาพต่าง ๆ, หรือเชื่อมต่อผลลัพธ์กับฐานข้อมูลง่าย ๆ ความเป็นไปได้เท่ากับเอกสารที่คุณต้องอ่าน
 
 มีคำถามหรือเจออุปสรรค? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

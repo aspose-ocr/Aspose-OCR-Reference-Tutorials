@@ -24,10 +24,6 @@ title: Ejecutar OCR en una imagen – Ejemplo completo de OCR en Python
 url: /es/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejecutar OCR en Imagen – Ejemplo Completo de OCR en Python
 
 ¿Alguna vez necesitaste **ejecutar OCR en archivos de imagen** pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con esa barrera al intentar extraer texto de documentos escaneados por primera vez. En este tutorial recorreremos un **ejemplo de OCR en Python** que te permite **reconocer texto de archivos PNG**, **cargar imagen para OCR**, y **extraer palabras de la imagen** con puntuaciones de confianza, todo en unas pocas líneas de código.
@@ -236,8 +232,3 @@ Cada una de estas extensiones se basa directamente en la base que hemos creado a
 ### TL;DR
 
 Hemos mostrado un **ejemplo conciso de OCR en python** que demuestra cómo **cargar imagen para OCR**, **ejecutar OCR en imagen**, y **extraer palabras de la imagen** mientras se informa la confianza. El script completo está listo para ejecutarse, y ahora tienes el conocimiento para adaptarlo a cualquier proyecto que necesite **reconocer texto de PNG** (u otros formatos). Pruébalo, ajusta los umbrales de confianza y observa cómo tus aplicaciones se vuelven conscientes del texto en minutos. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

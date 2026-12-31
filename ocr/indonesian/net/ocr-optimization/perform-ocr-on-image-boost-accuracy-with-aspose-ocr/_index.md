@@ -23,10 +23,6 @@ title: Lakukan OCR pada Gambar – Tingkatkan Akurasi dengan Aspose OCR
 url: /id/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar – Tingkatkan Akurasi dengan Aspose OCR
 
 Pernah perlu **melakukan OCR pada file gambar** tetapi terus mendapatkan output yang berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata, pemindaian yang berisik dan miring dapat mengacaukan bahkan mesin OCR terbaik, menghasilkan teks yang tampak seperti diketik oleh kucing yang berjalan di atas keyboard.
@@ -172,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Berikut ilustrasi singkat sebelum‑dan‑sesudah (output Anda mungkin berbeda).
 
-![Hasil Lakukan OCR pada Gambar](https://example.com/ocr-before-after.png "Lakukan OCR pada Gambar – pra‑proses vs asli")
-
 *Alt text:* “Lakukan OCR pada Gambar – perbandingan pemindaian berisik asli dan versi yang dipra‑proses siap untuk OCR”.
 
 ---
@@ -238,8 +232,3 @@ Kami baru saja mendemonstrasikan cara **melakukan OCR pada gambar** menggunakan 
 Silakan bereksperimen dengan kekuatan filter, coba format gambar yang berbeda, atau integrasikan kode ini ke dalam layanan pemrosesan dokumen yang lebih besar. Langit adalah batasnya setelah pipeline OCR Anda solid.
 
 Punya pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

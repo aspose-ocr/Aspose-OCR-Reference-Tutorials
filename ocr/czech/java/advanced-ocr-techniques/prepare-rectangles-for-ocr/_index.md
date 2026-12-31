@@ -36,12 +36,6 @@ url: /cs/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit přesnost OCR rozpoznáváním obdélníků stránky v Aspose.OCR
 
 V moderních pipelinech pro automatizaci dokumentů je **recognize page rectangles** klíčová technika, která vám umožní přesně určit, kde má OCR engine hledat. Omezením Aspose.OCR na oblasti, které skutečně obsahují text, zvýšíte rychlost, snížíte šum a získáte čistší výsledky. V tomto tutoriálu projdeme každý krok – nastavení knihovny, licencování, definování obdélníků a nakonec volání OCR API – abyste mohli s jistotou extrahovat text z libovolného obrázku a **zlepšit přesnost OCR**.
@@ -176,10 +170,3 @@ import java.util.ArrayList;
 - [Extrahovat text z obrázku Java s Aspose.OCR Detekcí oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java příklad – Rozpoznávání řádků v obrázcích](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java optické rozpoznávání znaků: Specifická stránka OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

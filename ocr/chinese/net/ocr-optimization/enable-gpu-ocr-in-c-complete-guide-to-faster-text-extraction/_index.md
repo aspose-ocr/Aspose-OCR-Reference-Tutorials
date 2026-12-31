@@ -46,10 +46,9 @@ schemas:
   - answer: Absolutely—any CUDA‑compatible GPU, even the integrated RTX 3050, will
       accelerate the pixel‑processing stage.
     question: Can I use a laptop GPU?
-  - answer: 'Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
+  - answer: Spin up multiple `OcrEngine` instances, each bound to a different `GpuDeviceId`
       (if you have multiple GPUs) or use a thread‑pool that re‑uses a single engine
-      to avoid GPU context thrashing. --- ## Conclusion We’ve covered **how to enable
-      GPU OCR** in a C# application using Aspose.OCR, and we’ve show'
+      to avoid GPU context thrashing.
     question: What if I need to process dozens of images in parallel?
   type: FAQPage
 tags:
@@ -60,10 +59,6 @@ tags:
 title: 在 C# 中启用 GPU OCR – 更快文本提取的完整指南
 url: /zh/net/ocr-optimization/enable-gpu-ocr-in-c-complete-guide-to-faster-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 C# 中启用 GPU OCR – 更快文本提取的完整指南
 
@@ -304,7 +299,6 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术紧密相关，帮助你进一步掌握 API 功能并探索项目中的替代实现方案，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -312,8 +306,3 @@ A: 可以启动多个 `OcrEngine` 实例，每个实例绑定不同的 `GpuDevic
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

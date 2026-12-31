@@ -23,10 +23,6 @@ title: Extrair Texto de PDF – OCR de PDF com Python
 url: /pt/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de PDF – OCR PDF com Python
 
 Já precisou **extrair texto de PDF** mas o arquivo é apenas uma imagem escaneada? Você não está sozinho—muitos desenvolvedores encontram essa barreira ao tentar transformar PDFs em dados pesquisáveis. A boa notícia? Com Aspose OCR for Python você pode converter texto de PDF escaneado em poucas linhas, e até executar **processamento em lote de OCR PDF** quando tem dezenas de arquivos para tratar.
@@ -47,7 +43,7 @@ Neste tutorial vamos percorrer todo o fluxo de trabalho: configurar a biblioteca
 Primeiro, instale o pacote Aspose OCR a partir do PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Se você tem um arquivo de licença (`Aspose.OCR.lic`), coloque‑o na raiz do seu projeto e ative‑o assim:
@@ -210,8 +206,3 @@ engine.dispose()
 ## Exemplo Completo de ponta a ponta
 
 Juntando tudo, aqui está um único
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 PDF OCR 하는 방법 – PDF에서 텍스트 추출을 위한 �
 url: /ko/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF OCR하기 – PDF에서 텍스트 추출 완전 가이드
 
 스캔된 계약서가 복사‑붙여넣기가 안 될 때 **C#에서 PDF OCR을 어떻게 하는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 이미지 기반 PDF를 검색 가능한 텍스트로 바꾸려 할 때 많은 개발자들이 이 장벽에 부딪히곤 합니다. 이 가이드에서는 모호한 설명 없이 바로 .NET 프로젝트에 넣어 사용할 수 있는 구체적인 코드를 통해 전체 과정을 단계별로 살펴봅니다. **pdf에서 텍스트 추출**, **pdf를 텍스트로 변환**, 혹은 **pdf 페이지 인식**을 원하든, 여기서 모두 해결할 수 있습니다.
@@ -41,8 +37,6 @@ url: /ko/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 - 선호하는 IDE(Visual Studio, Rider, VS Code 등) – 어느 것이든 상관없습니다.
 
 추가 라이브러리는 필요하지 않습니다. Aspose가 PDF 파싱과 OCR을 모두 내부에서 처리합니다.  
-
-![스캔된 PDF가 일반 텍스트로 변환되는 과정을 보여주는 다이어그램 – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
 
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
@@ -210,8 +204,3 @@ A: 제 경험상, Aspose는 선명한 스캔에 대해 95 % 이상의 정확�
 ### TL;DR
 
 이제 **C#에서 PDF OCR**을 구현하는 명확하고 완전한 예제를 보유했습니다. 코드는 각 페이지를 인식하고 텍스트를 추출해 깔끔한 `.txt` 파일에 저장합니다—아카이브, 인덱싱, 검색 엔진 입력 등에 최적화되었습니다. 언어 설정을 조정하고, 비밀번호를 처리하거나, 대량 처리로 확장하는 등 필요에 맞게 자유롭게 변형해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

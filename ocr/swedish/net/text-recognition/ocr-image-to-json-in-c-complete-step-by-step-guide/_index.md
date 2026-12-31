@@ -24,10 +24,6 @@ title: ocr‑bild till json i C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/text-recognition/ocr-image-to-json-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr bild till json i C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **ocr image to json** men var osäker på vilket bibliotek du ska välja eller hur du får ett snyggt formaterat resultat? Du är inte ensam. I många verkliga applikationer—kvittoskanning, ID‑verifiering eller enkel dokumentarkivering—vill du extrahera text från en bild och få ett rent JSON‑payload som nedströms tjänster kan konsumera.
@@ -221,8 +217,3 @@ Du har nu en **complete, self‑contained solution to ocr image to json** i C#. 
 Härifrån kan du utforska **extract text from image** för andra filtyper (PDF, flersidig TIFF), experimentera med olika språk, eller skicka JSON till en NoSQL‑databas för analys. Himlen är gränsen—kom bara ihåg att hantera fel på ett elegant sätt och håll koll på licensiering om du skalar upp.
 
 Lycklig kodning, och må dina OCR‑pipelines alltid vara korrekta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

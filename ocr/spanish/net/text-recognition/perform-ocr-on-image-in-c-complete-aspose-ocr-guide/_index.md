@@ -25,10 +25,6 @@ title: Realizar OCR en una imagen en C# – Guía completa de Aspose OCR
 url: /es/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en una Imagen con C# – Guía Completa de Aspose OCR
 
 ¿Alguna vez necesitaste **realizar OCR en una imagen** pero no sabías qué biblioteca elegir para un proyecto en C#? No estás solo. En muchas aplicaciones del mundo real —piensa en escáneres de recibos, lectores de señalización multilingüe o digitalización de archivos— poder **extraer texto de una imagen** rápidamente es un factor decisivo.  
@@ -43,8 +39,6 @@ En este tutorial recorreremos un ejemplo práctico que muestra exactamente cómo
 - Cómo **extraer texto de una imagen** y mostrarlo, obteniendo una cadena lista para su posterior procesamiento.  
 
 > **Prerequisite:** .NET 6.0 o posterior, Visual Studio (o cualquier IDE de C#), y el paquete NuGet de Aspose OCR. No se requiere experiencia previa en OCR.
-
-![ejemplo de realizar OCR en una imagen](https://example.com/placeholder-image.png "ejemplo de realizar OCR en una imagen")
 
 ## Paso 1: Instalar el Paquete NuGet Aspose OCR
 
@@ -197,8 +191,3 @@ Acabamos de demostrar cómo **realizar OCR en una imagen** usando Aspose OCR en 
 A partir de aquí podrías explorar el procesamiento por lotes, integrar la salida OCR con una API de traducción, o almacenar los resultados en una base de datos searchable. Sea cual sea tu próximo paso, el patrón básico sigue siendo el mismo: inicializar el motor, configurar el idioma, suministrar una imagen y leer el texto.
 
 ¿Tienes más preguntas sobre OCR, soporte multilingüe o afinación de rendimiento? ¡Deja un comentario abajo y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Videó felirat OCR C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videó felirat OCR C#‑ben – Teljes útmutató
 
 Valaha szükséged volt **video subtitle ocr**‑ra, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár előadások felvételeit digitalizálod, akár képzési videókból szeretnél feliratokat kinyerni, vagy egyszerűen csak kíváncsi vagy a videóból **szöveg olvasása videóból** szöveg olvasására, ez a bemutató pontosan megmutatja, hogyan teheted meg C#‑ben és az Aspose.OCR‑rel.  
@@ -274,8 +270,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

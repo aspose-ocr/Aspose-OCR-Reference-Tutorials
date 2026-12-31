@@ -69,10 +69,6 @@ title: Jak poprawić dokładność OCR w Javie – Pełny przykład Aspose OCR
 url: /pl/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić dokładność OCR w Javie – Pełny przykład Aspose OCR
 
 Zastanawiałeś się kiedyś **jak poprawić wyniki OCR**, gdy Twoje skany wyglądają jak bałagan? Nie jesteś sam. Zaszumione dokumenty, nierównomierne oświetlenie i tekst o niskim kontraście mogą zamienić doskonały silnik OCR w zgadywankę. Dobra wiadomość? Inteligentna pipeline przetwarzania wstępnego może przekształcić te nieostre obrazy w czysty, maszynowo‑czytelny tekst.
@@ -287,8 +283,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

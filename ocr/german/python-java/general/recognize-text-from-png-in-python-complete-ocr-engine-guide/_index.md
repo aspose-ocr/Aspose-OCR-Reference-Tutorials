@@ -51,10 +51,6 @@ title: Text aus PNG in Python erkennen – Vollständiger Leitfaden für OCR‑E
 url: /de/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus PNG in Python erkennen – Vollständiger OCR‑Engine‑Leitfaden
 
 Haben Sie jemals **Text aus PNG**‑Dateien erkennen müssen, waren sich aber nicht sicher, welche Python‑Bibliothek Sie wählen sollten? Sie sind nicht allein. Egal, ob Sie gescannte Handbücher digitalisieren, Seriennummern von Produktetiketten extrahieren oder Daten aus einem Bild eines technischen Dokuments entnehmen – eine zuverlässige OCR‑Pipeline kann Ihnen Stunden manueller Kopier‑ und Einfügearbeiten ersparen.
@@ -78,7 +74,7 @@ In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das zeigt, wi
 Zuerst benötigen wir eine Bibliothek, die die eigentliche Arbeit übernimmt. Aspose OCR für Python via .NET ist eine kommerzielle Option, die sofort hohe Genauigkeit bietet, aber das gleiche Muster funktioniert mit Open‑Source‑Alternativen wie `pytesseract`. Um das Beispiel eigenständig zu halten, verwenden wir Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Wenn Sie unter Windows Berechtigungsfehler erhalten, führen Sie den Befehl in einer erhöhten PowerShell aus oder fügen Sie `--user` am Ende hinzu.
@@ -280,16 +276,11 @@ def main():
     result = run_ocr(engine, img)
 
     # ----
+```
 
 ## Was Sie als Nächstes lernen sollten?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Bild‑Textextraktion aus einem Stream mit Aspose OCR durchführt](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

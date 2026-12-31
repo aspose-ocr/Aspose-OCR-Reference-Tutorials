@@ -23,10 +23,6 @@ title: วิธีดาวน์โหลดแพ็คเกจภาษ OCR
 url: /th/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดาวน์โหลดแพ็คภาษา OCR สำหรับรัสเซีย – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีดาวน์โหลดข้อมูลภาษา OCR** เพื่อให้แอปของคุณอ่านข้อความแบบ Cyrillic ได้? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลายโครงการอุปสรรคแรกคือการนำแพ็คภาษาให้ถูกต้องเข้ามาใช้ โดยเฉพาะเมื่อคุณต้อง **จดจำอักษรรัสเซีย** โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตทุกครั้ง  
@@ -185,8 +181,3 @@ class Program
 ---
 
 *เขียนโค้ดให้สนุก! หากคุณเจออุปสรรคใดขณะ **ดาวน์โหลดแพ็คภาษา OCR** หรืออยากขอความช่วยเหลือเกี่ยวกับภาพเฉพาะใด ๆ ฝากคอมเมนต์ไว้ด้านล่างได้เลย ฉันจะตอบกลับคุณเร็วกว่าเครือข่ายประสาทเทียมจะคาดเดาเลเบล*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

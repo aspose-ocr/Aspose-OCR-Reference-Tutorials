@@ -34,10 +34,6 @@ title: C#에서 Aspose.OCR을 사용하여 이미지에서 텍스트 인식하�
 url: /ko/net/text-recognition/how-to-recognize-text-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR을 사용한 이미지 텍스트 인식 – 완전한 C# 튜토리얼
 
 .NET 프로젝트에서 이미지에서 텍스트를 인식해야 하는 경우, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. OCR 엔진 설정, 올바른 언어 모듈 선택, 추출된 문자 출력 방법을 확인할 수 있습니다. 또한 예제에서는 키릴 문자 이미지에 대한 OCR 처리 방법을 보여주어, 키릴 텍스트 이미지 파일을 읽는 일반적인 경우를 다룹니다.
@@ -205,8 +201,3 @@ Recognised text:
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR 전처리 파이프라인 – C#에서 이미지 텍스트 인식 방법](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

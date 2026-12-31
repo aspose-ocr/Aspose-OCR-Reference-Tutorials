@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR character set guide: learn how to use OCR engine to list supported
   characters for Latin and Cyrillic scripts with full Python examples.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -28,10 +28,6 @@ tags:
 title: OCR Character Set – Retrieve and Use OCR Engine in Python
 url: /python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Character Set – Retrieve and Use OCR Engine in Python
 
@@ -239,18 +235,12 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

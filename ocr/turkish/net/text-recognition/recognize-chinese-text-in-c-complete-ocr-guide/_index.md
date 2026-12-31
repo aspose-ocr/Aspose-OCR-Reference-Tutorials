@@ -24,10 +24,6 @@ title: C#'ta Çince metni tanıma – Tam OCR Rehberi
 url: /tr/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çince Metin Tanıma – Tam OCR Rehberi
 
 Hiç taranmış bir belgeden **Çince metin tanıma** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler çok dilli görüntülerle çalışırken sürekli bu engelle karşılaşıyor. İyi haber? Birkaç satır C# ve Aspose.OCR ile bir JPG'yi metne dönüştürebilir, görüntüden metin çıkarabilir ve jpg'den metni anında okuyabilirsiniz.
@@ -223,8 +219,3 @@ Artık **JPG'den Çince metin tanıma**, **görüntüden metin çıkarma** ve **
 Bir sonraki zorluğa hazır mısınız? Bir klasördeki birden çok görüntüyü işleyin, farklı dil paketleriyle deney yapın ya da OCR çıktısını bir çeviri API'sine bağlayın. Aspose.OCR'yi diğer .NET kütüphaneleriyle birleştirdiğinizde sınır yoktur.
 
 Bu rehberi faydalı bulduysanız, paylaşın, yorum bırakın veya görüntü işleme ve belge otomasyonu üzerine diğer öğreticilerimize göz atın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

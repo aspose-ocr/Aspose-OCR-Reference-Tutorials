@@ -52,10 +52,6 @@ title: C# 배치 OCR 처리 – 이미지에서 텍스트 추출을 위한 완�
 url: /ko/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 처리 – 이미지에서 텍스트 추출 완전 가이드
 
 이미지를 **배치 OCR 처리**하려고 할 때마다 각각의 사진마다 별도의 루프를 작성해야 한다고 생각해 본 적 있나요? 당신만 그런 것이 아닙니다. 수십, 수백 장의 스캔 영수증, 청구서, 손글씨 메모를 다룰 때, 각 파일을 OCR 엔진에 수동으로 전달하는 일은 곧 악몽이 됩니다.  
@@ -264,7 +260,6 @@ ocrBatchProcessor.OnError += (sender, args) =>
 
 **행복한 코딩!** 문제가 발생하거나 개선 아이디어가 있으면 아래 댓글로 알려 주세요. 함께 대화를 이어가며 OCR 자동화를 더욱 매끄럽게 만들어 갑시다.
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 다른 구현 방식을 탐색할 수 있도록 돕습니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
@@ -272,8 +267,3 @@ ocrBatchProcessor.OnError += (sender, args) =>
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

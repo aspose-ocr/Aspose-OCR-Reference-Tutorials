@@ -50,10 +50,6 @@ title: 載入 Java 中的 OCR 授權 URL – 移除試用水印
 url: /zh-hant/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中載入 OCR 授權 URL – 移除試用水印
 
 是否曾在 Java 專案中需要 **load OCR license URL**，卻一直看到每個輸出上那令人惱火的試用水印？你並非唯一遇到此問題的人。在許多企業情境下，水印不僅顯得不專業，甚至可能破壞後續工作流程。  
@@ -231,8 +227,3 @@ public class CloudLicenseDemo {
 - [如何在 Java 中設定授權並驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR for Java 從 URL 提取圖像文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

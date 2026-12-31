@@ -62,15 +62,9 @@ title: Πώς να χρησιμοποιήσετε OCR σε Java – πλήρες
 url: /el/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε OCR σε Java – πλήρες παράδειγμα Aspose OCR
 
 Αν χρειάζεστε **να λάβετε κείμενο OCR** από ένα σαρωμένο έγγραφο και αναρωτιέστε **πώς να χρησιμοποιήσετε OCR** σε ένα έργο Java, βρίσκεστε στο σωστό μέρος. Είτε αυτοματοποιείτε την επεξεργασία τιμολογίων, εξάγετε δεδομένα από πολύγλωσσες αποδείξεις, είτε μετατρέπετε χειρόγραφες φόρμες σε αναζητήσιμο κείμενο, το πρώτο βήμα είναι η μετατροπή μιας εικόνας σε επεξεργάσιμους χαρακτήρες. Αυτό το tutorial περνάει από ένα **java OCR example** χτισμένο με Aspose OCR for Java, δείχνοντας πώς να **φορτώσετε εικόνα OCR**, να ρυθμίσετε τις γλωσσικές ρυθμίσεις και να **εξάγετε κείμενο από σαρωμένη εικόνα** με λίγες μόνο γραμμές κώδικα.
-
-![Flowchart showing how to get OCR text from an image using Aspose OCR Java](https://example.com/ocr-flowchart.png "Get OCR text flow diagram")
 
 ## Γρήγορες απαντήσεις
 - **Ποια βιβλιοθήκη λειτουργεί καλύτερα για OCR σε Java;** Η Aspose OCR for Java παρέχει υψηλή ακρίβεια και πολύγλωσση υποστήριξη έτοιμη προς χρήση.  
@@ -269,11 +263,3 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.LanguageExample"
 - [Convert Image To Text Java Complete Aspose Ocr Example](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Load Image For Ocr With Aspose Ocr Java Complete Guide](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

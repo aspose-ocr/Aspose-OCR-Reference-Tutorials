@@ -20,10 +20,6 @@ title: 'Aspose OCR Java példa: Szöveg kinyerése egy régióból'
 url: /hu/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa: Szöveg kinyerése egy területről
 
 Keres egy **Aspose OCR Java példát**, amely lehetővé teszi, hogy csak a képből a szükséges részt nyerje ki? Ebben az útmutatóban végigvezetjük a **kép betöltését OCR-hez** és a **szöveg kinyerését egy területről**, ami tökéletes számlaszámok, űrlapmezők vagy bármely adatdarab kinyerésére, amely egy nagyobb képen belül helyezkedik el.
@@ -168,8 +164,3 @@ Ezek a lépések mind ugyanazokat az alapfogalmakat használják – **kép bet�
 ---
 
 *Boldog kódolást! Ha elakad, hagyjon megjegyzést alul, vagy nézze meg az Aspose fórumokat, ahol a közösség valós életbeli finomításokat oszt meg nehéz elrendezésekhez.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

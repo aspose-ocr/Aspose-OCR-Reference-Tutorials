@@ -23,10 +23,6 @@ title: 'hogyan OCR-eljünk képet: kontraszt növelése, zaj eltávolítása'
 url: /hu/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR-eljünk képet – Kontraszt növelése és zaj eltávolítása C#-ban
 
 Gondoltad már valaha, **hogyan OCR-eljünk képet** olyan fájlokból, amelyek ferde, szemcsés vagy egyszerűen nehezen olvashatóak? Nem vagy egyedül. Sok valós projektben – gondolj a nyugták beolvasására vagy a régi dokumentumok digitalizálására – a nyers kép ritkán tökéletes. A jó hír? Néhány C# sorral és az Aspose OCR-rel **eltávolíthatod a képszűrőzajt**, **növelheted a kép kontrasztját**, és végül **kivonhatod a szöveget a képből** anélkül, hogy izzadnál.
@@ -144,8 +140,3 @@ A szűrés előtt töltsd be a képet alacsonyabb felbontásban (`Image.Load(pat
 
 ### Futtatható ez web API-ban?  
 Természetesen. Csomagold be ugyanazt a logikát egy ASP.NET Core vezérlőbe, fogadj egy `IFormFile`-t, és az OCR eredményt JSON-ként add vissza. Ne felejtsd el a `Image` objektumokat eldobni, hogy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,7 +28,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -60,10 +60,6 @@ title: احصل على إحداثيات الصندوق المحيط من OCR ف�
 url: /ar/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على إحداثيات الصندوق المحيط من OCR في بايثون – دليل كامل
 
 هل احتجت يوماً إلى **الحصول على إحداثيات الصندوق المحيط** لكل كلمة في فاتورة ممسوحة ضوئياً، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع الأتمتة، تحتاج إلى تحديد موقع النص على صورة لتسليط الضوء عليه، أو إخفائه، أو إرساله إلى تحليلات لاحقة. الخبر السار؟ ببضع أسطر من بايثون و Aspose.OCR يمكنك استخراج النص **وكذلك** موقعه الدقيق في خطوة واحدة.
@@ -87,7 +83,7 @@ url: /ar/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - Python 3.8+ مثبت على جهازك.  
 - رخصة نشطة لـ Aspose.OCR for Python أو نسخة تجريبية مجانية (المكتبة تعمل بدون رخصة لكنها تضيف علامة مائية).  
-- `pip install aspose-ocr` (اسم الحزمة على PyPI).  
+- `pip install aspose-ocr-python-java` (اسم الحزمة على PyPI).  
 - صورة نموذجية باسم `invoice.png` موجودة في مجلد يمكنك الإشارة إليه.
 
 هذا كل شيء—بدون أطر عمل ثقيلة، بدون خدمات خارجية. هيا نبدأ.
@@ -99,7 +95,7 @@ url: /ar/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 أولاً، تأكد من أن حزمة Aspose OCR ووحدة `json` المدمجة متوفرة. وحدة `json` تأتي مع بايثون، لذا نحتاج فقط لتثبيت Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 الآن استوردها في سكريبتك:
@@ -312,18 +308,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

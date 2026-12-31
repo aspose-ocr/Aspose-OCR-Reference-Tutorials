@@ -64,10 +64,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaných souborů – kompletní C
 url: /cs/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaných souborů – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze zásobníku skenovaných dokumentů, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha kancelářských pracovních postupech je převod skenovaného PDF na prohledávatelné PDF chybějícím článkem, který promění statické obrázky na editovatelný, indexovatelný text.  
@@ -259,9 +255,6 @@ Give it a spin, tweak the DPI, swap language packs, or pipe the extracted text i
 
 Feel free to drop a comment if you hit any snags or want to share your own enhancements. Happy coding!  
 
-![Diagram toku vytváření prohledávatelného PDF](https://example.com/images/searchable-pdf-flow.png "Diagram toku vytváření prohledávatelného PDF")
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -269,8 +262,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků na PDF v C# – Uložit více-stránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

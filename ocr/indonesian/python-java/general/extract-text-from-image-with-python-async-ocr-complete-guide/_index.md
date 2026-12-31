@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dengan Python Async OCR – Panduan Lengkap
 url: /id/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image with Python Async OCR – Complete Guide
 
 Perlu **mengekstrak teks dari gambar** dengan cepat? Dengan async OCR di Python Anda dapat melakukannya hanya dalam beberapa baris kode. Baik Anda menangani pemindaian .tif yang sangat besar maupun beberapa file JPEG, tutorial ini menunjukkan cara mengubah tif menjadi teks, memuat gambar untuk OCR, dan akhirnya mengenali teks dari gambar tanpa memblokir event loop Anda.
@@ -248,8 +244,3 @@ Aspose supports over 60 languages; check the docs for the exact identifiers.
 Anda kini memiliki solusi **mengekstrak teks dari gambar** yang kuat dengan memanfaatkan `asyncio` Python dan API asynchronous Aspose OCR Cloud. Dengan mengikuti langkah‑langkah di atas Anda dapat **mengubah tif menjadi teks**, **memuat gambar untuk OCR**, dan **mengenali teks dari gambar** secara non‑blocking—sempurna untuk utilitas baris perintah maupun layanan web dengan traffic tinggi.
 
 What’s next? Coba proses batch folder berisi pemindaian, bereksperimen dengan pengaturan bahasa, atau alirkan output OCR ke pipeline NLP berikutnya. The sky’s
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

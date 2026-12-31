@@ -23,10 +23,6 @@ title: TIFF से खोज योग्य PDF बनाएं – पूर�
 url: /hi/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF से खोज योग्य PDF बनाएं – पूर्ण C# गाइड
 
 क्या आपको कभी स्कैन किए गए TIFF से **searchable PDF बनाना** पड़ा लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स इस समस्या का सामना करते हैं जब उन्हें ऐसा PDF/A‑2b दस्तावेज़ चाहिए जो सर्च इंजन द्वारा इंडेक्स किया जा सके। इस ट्यूटोरियल में हम आपको आवश्यक कोड दिखाएंगे, प्रत्येक पंक्ति का महत्व समझाएंगे, और दिखाएंगे कि कैसे **tiff को pdf में बदलें** बिना किसी टेक्स्ट को खोए।
@@ -182,8 +178,6 @@ namespace SearchablePdfDemo
 
 ## Visual Overview
 
-![TIFF से खोज योग्य PDF बनाएं उदाहरण](https://example.com/images/create-searchable-pdf.png "TIFF से खोज योग्य PDF बनाएं उदाहरण")
-
 *स्क्रीनशॉट में Acrobat में खुला PDF दिखाया गया है जहाँ सर्च बार ने पाया गया टेक्स्ट हाइलाइट किया है।*
 
 ---
@@ -222,8 +216,3 @@ namespace SearchablePdfDemo
 अगला कदम? इनवॉइस की बैच प्रोसेसिंग आज़माएँ, विभिन्न भाषा सेटिंग्स के साथ प्रयोग करें, या इस वर्कफ़्लो को डॉक्यूमेंट मैनेजमेंट सिस्टम के साथ इंटीग्रेट करें। एक बार जब आप स्केलेबल रूप में **searchable pdf बनाना** जान लेते हैं, तो संभावनाएँ असीमित हैं।
 
 यदि आपको कोई समस्या मिली या सुधार के विचार हैं, तो टिप्पणी छोड़ें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

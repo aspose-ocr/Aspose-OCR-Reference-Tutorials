@@ -51,10 +51,6 @@ title: Cách thêm phụ thuộc Java OCR Maven và định nghĩa ROI
 url: /vi/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm phụ thuộc Java OCR Maven và xác định ROI
 
 Nếu bạn cần **nhận dạng văn bản trong Java** nhưng muốn giới hạn việc quét chỉ ở một phần cụ thể của hình ảnh, bước đầu tiên là thêm **java ocr maven dependency** cho Aspose OCR. Hướng dẫn này sẽ chỉ cho bạn cách thêm artifact Maven, cấu hình vùng quan tâm (ROI), và trích xuất văn bản mong muốn — hoàn hảo cho việc xử lý biên lai, hoá đơn, hoặc bất kỳ tài liệu nào mà văn bản liên quan nằm ở vị trí dự đoán được.
@@ -206,11 +202,3 @@ ROI text: TOTAL $12.34
 - [Trích xuất văn bản từ hình ảnh với Aspose Ocr Java Hướng dẫn nhanh](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Ví dụ Aspose Ocr Java: Trích xuất văn bản từ một vùng](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [Tải hình ảnh cho OCR: Trích xuất văn bản từ vùng trong Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

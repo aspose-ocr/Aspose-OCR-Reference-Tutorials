@@ -22,10 +22,6 @@ title: Ekstrak teks dari gambar Java – muat gambar untuk OCR
 url: /id/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks dari gambar java – Panduan Lengkap
 
 Pernah membutuhkan untuk **extract text from image java** tetapi tidak yakin perpustakaan mana yang harus dipilih? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka mencoba memuat gambar untuk OCR dan kemudian mendapatkan teks mentah dalam format yang sulit diproses.  
@@ -219,11 +215,4 @@ Cobalah, sesuaikan pengaturan agar cocok dengan dokumen spesifik Anda, dan biark
 
 ---
 
-![ekstrak teks dari gambar java](placeholder-image.png "ekstrak teks dari gambar java")
-
 *Gambar: Representasi visual dari pipeline OCR – dari file gambar ke output JSON.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

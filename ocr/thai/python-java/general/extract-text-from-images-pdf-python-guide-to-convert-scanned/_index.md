@@ -30,10 +30,6 @@ title: ดึงข้อความจากไฟล์ PDF ภาพ – ค
 url: /th/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากไฟล์ PDF รูปภาพ – คู่มือ Python เพื่อแปลงเอกสารสแกนเป็นข้อความ
 
 เคยต้องการ **ดึงข้อความจากไฟล์ PDF รูปภาพ** โดยไม่ต้องใช้เวลาหลายชั่วโมงในการพิมพ์ซ้ำหรือไม่? ในคู่มือนี้เราจะสาธิตวิธี **แปลงเอกสารสแกนเป็นข้อความ** ด้วยกระบวนการ OCR แบบอะซิงโครนัสที่ง่ายใน Python.  
@@ -48,8 +44,6 @@ url: /th/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - ดึงผลลัพธ์กลับมา, จับคู่กับไฟล์ต้นฉบับ, และพิมพ์ผลลัพธ์ที่สะอาด  
 
 **Prerequisites**: Python 3.8+, ความเข้าใจพื้นฐานเกี่ยวกับ `asyncio` หรือ `concurrent.futures`, และไลบรารี OCR ที่เปิดเผยคลาส `OcrEngine` คล้ายกับตัวอย่าง (เช่น Aspose.OCR, ตัวห่อ Tesseract, หรือห่อแบบกำหนดเอง). ไม่ต้องตั้งค่าซับซ้อน—เพียงติดตั้งไลบรารีแล้วคุณก็พร้อมใช้งาน.
-
-![ดึงข้อความจากไฟล์ PDF รูปภาพ](https://example.com/placeholder.png "ภาพหน้าจอของผลลัพธ์ OCR – ดึงข้อความจากไฟล์ PDF รูปภาพ")
 
 ## ดึงข้อความจากไฟล์ PDF รูปภาพ – การตั้งค่าเครื่อง OCR
 
@@ -205,11 +199,5 @@ if __name__ == "__main__":
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโปรเจกต์ของคุณ.
 
-- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพโดยใช้การทำงาน OCR บนโฟลเดอร์](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [ดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR – ตัวอักษรที่อนุญาต](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

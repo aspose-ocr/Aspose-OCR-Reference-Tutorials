@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Çıkar
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntüden Metni Hızlıca Çıkarma
 
 Hiç **OCR nasıl kullanılır** diye merak ettiniz mi, bir resimden kelimeleri çıkarmanız gerektiğinde? Belki taranmış bir fişiniz, bir tabelanın ekran görüntüsü ya da bir Hintçe gazete sayfanız var ve metni kopyalayıp yapıştıramıyorsunuz. Bu klasik bir *görüntüden metin çıkarma* senaryosudur ve iyi haber şu ki bir bulut hizmetine ya da bilgisayarlı görme alanında doktora derecesine ihtiyacınız yok.
@@ -224,10 +220,3 @@ Programı çalıştırın (`dotnet run` projenizin klasöründen) ve hem ham hem
 .NET C#'ta **OCR nasıl kullanılır** konusunu, kütüphaneyi kurmaktan temiz bir **görüntüden metne dönüşüm** gerçekleştirmeye kadar ele aldık. Artık **görüntüden metin çıkarma**, **JPG'den metin okuma** ve **görüntüyü dizeye dönüştürme** konularını, çevrim dışı mod sayesinde internete dokunmadan nasıl yapacağınızı biliyorsunuz.
 
 Farklı bir dil paketiyle deneyin, daha yüksek çözünürlüklü bir fotoğraf deneyin veya mantığı bir web servisine sarın. Gökyüzü sınırdır ve üzerine inşa edebileceğiniz sağlam, kaynak gösterilebilir bir temele sahipsiniz.
-
-![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

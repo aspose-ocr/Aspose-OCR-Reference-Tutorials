@@ -24,10 +24,6 @@ title: تحديد حد ذاكرة GPU باستخدام Aspose OCR – دليل G
 url: /ar/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد حد ذاكرة GPU باستخدام Aspose OCR – دليل C# كامل
 
 هل احتجت يوماً إلى **تحديد حد ذاكرة GPU** لعمل OCR ولم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون مشكلة نفاد ذاكرة GPU أثناء معالجة الإيصالات أو الفواتير عالية الدقة. الخبر السار هو أن دعم GPU في Aspose OCR يتيح لك تحديد حد لاستخدام الذاكرة ببضع أسطر من الشيفرة، بحيث يمكنك الحفاظ على استقرار تطبيقك والاستمتاع بتسريع العتاد.
@@ -214,10 +210,3 @@ class GpuDemo
 ما التالي؟ جرّب تجربة صور أكبر، لغات مختلفة، أو حتى تشغيل عدة مثيلات `OcrEngine` بالتوازي—فقط تذكر الحفاظ على `MaxMemory` لكل مثيل ضمن ميزانية VRAM الإجمالية. إذا وجدت هذا الدليل مفيدًا، شاركه مع زملائك أو اترك تعليقًا إذا واجهت أي مشاكل.
 
 برمجة سعيدة، ولتظل بطاقة GPU الخاصة بك باردة!
-
-![مثال على تحديد حد ذاكرة GPU](placeholder-image.png "مثال على تحديد حد ذاكرة GPU")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

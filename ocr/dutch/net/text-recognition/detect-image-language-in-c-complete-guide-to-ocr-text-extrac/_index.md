@@ -24,10 +24,6 @@ title: detecteer de taal van een afbeelding in C# – Complete gids voor OCR en 
 url: /nl/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detecteer afbeeldings­taal in C# – Complete gids voor OCR & Tekstextractie
 
 Heb je ooit moeten detecteren welke taal een afbeelding heeft voordat je de tekst eruit haalt? Je bent niet de enige. In veel real‑world apps—denk aan bon‑scanners of meertalige bordlezer—moet je eerst weten *welke* taal de afbeelding bevat, dan kun je veilig de tekens extraheren.
@@ -42,8 +38,6 @@ In deze tutorial laten we je precies zien hoe je afbeeldings­taal **en** tekst 
 - Een favoriete IDE (Visual Studio, Rider, VS Code—kies wat je prettig vindt).
 
 Dat is alles. Als je deze onderdelen al hebt, kun je direct naar de code gaan.
-
-![detecteer afbeeldings­taal met Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detecteer afbeeldings­taal met Aspose OCR in C#")
 
 ## Stap 1: OCR‑engine instellen (detecteer afbeeldings­taal)
 
@@ -241,8 +235,3 @@ Je hebt nu een solide, end‑to‑end voorbeeld dat **afbeeldings­taal detectee
 Vervolgens kun je `Language.Ukrainian` vervangen door andere ondersteunde talen of de OCR‑output doorvoeren naar een vertaal‑API. Wil je PDF’s of gescande documenten verwerken? Hetzelfde patroon geldt—voed gewoon een bitmap die uit de PDF‑pagina is geëxtraheerd.
 
 Voel je vrij om te experimenteren, je bevindingen te delen, of vragen te stellen in de reacties. Veel plezier met coderen, en moge je OCR‑projecten altijd nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

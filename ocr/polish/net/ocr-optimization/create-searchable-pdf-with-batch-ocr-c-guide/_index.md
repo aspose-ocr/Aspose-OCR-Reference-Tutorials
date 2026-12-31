@@ -25,10 +25,6 @@ title: Tworzenie przeszukiwalnego PDF z wsadowym OCR – przewodnik C#
 url: /pl/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z batch OCR – Przewodnik C#
 
 Czy kiedykolwiek musiałeś **tworzyć przeszukiwalne pliki PDF** z góry zeskanowanych obrazów i utknąłeś już na pierwszym kroku? Nie jesteś sam — większość programistów napotyka ten sam problem, gdy ma do czynienia z niechlujnymi skanami, nierównymi stronami lub po prostu masową konwersją.  
@@ -226,8 +222,3 @@ Masz teraz **kompletne, gotowe do produkcji** rozwiązanie do **tworzenia przesz
 Co dalej? Spróbuj dodać własny schemat nazewnictwa, podłączyć framework logowania, aby rejestrować współczynniki pewności OCR, lub poeksperymentować z innymi `ImageFilters`, takimi jak `Sharpen()` dla słabo widocznego tekstu. API Aspose OCR jest na tyle elastyczne, że rośnie wraz z Twoimi potrzebami.
 
 Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

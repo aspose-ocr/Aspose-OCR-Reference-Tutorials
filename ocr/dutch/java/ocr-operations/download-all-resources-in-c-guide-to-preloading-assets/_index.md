@@ -35,10 +35,6 @@ title: Download alle resources in C# – gids voor het voorladen van assets
 url: /nl/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle resources downloaden in C# – gids voor het voorladen van assets
 
 Als je **alle resources** moet downloaden voordat je applicatie start, laat deze gids je een volledige oplossing zien. Het voorladen van assets vermindert de vertraging bij de eerste uitvoering en garandeert dat benodigde modellen, zoals OCR‑engines, beschikbaar zijn wanneer de gebruiker een verzoek initieert.
@@ -231,8 +227,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR te extraheren – OCR‑configuratie](/ocr/english/net/ocr-configuration/)
 - [Hoe het aantal threads in te stellen om OCR‑nauwkeurigheid in .NET te verbeteren](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Hoe OCR‑afbeeldingen in batch te verwerken met List in Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

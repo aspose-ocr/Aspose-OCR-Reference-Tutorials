@@ -24,10 +24,6 @@ title: Kép betöltése OCR-hez Java-ban – Lépésről lépésre útmutató
 url: /hu/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése OCR-hez Java-ban – Teljes programozási útmutató
 
 Valaha szükséged volt **load image for OCR**-ra, de nem tudtad, melyik hívásokat kell használni? Nem vagy egyedül – a legtöbb fejlesztő ebbe a helyzetbe kerül, amikor az első kép megérkezik, és az OCR motor összezavarodik. A jó hír, hogy a megoldás meglehetősen egyszerű, ha ismered a helyes lépéseket.
@@ -203,8 +199,3 @@ Most már egy teljes, futtatható példával rendelkezel, amely bemutatja, hogya
 A következő lépésként próbálj ki különböző képformátumokat (TIFF, BMP), vagy adj hozzá egy előfeldolgozó lépést az OpenCV-vel a zajos beolvasások pontosságának javításához. És ha érdekel a többoldalas kezelés, bővítsd a `RoiOcrExample` ciklust, hogy iteráljon az oldal indexeken.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

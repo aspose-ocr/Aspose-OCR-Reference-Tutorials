@@ -56,10 +56,6 @@ title: Créer une instance AsposeAI en Python – guide concis d’OCR
 url: /fr/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une instance AsposeAI en Python – guide OCR concis
 
 Si vous devez **créer une instance AsposeAI** en Python, ce tutoriel vous guide pas à pas. Que vous construisiez un pipeline de traitement de documents ou que vous expérimentiez avec l’OCR, vous verrez comment instancier l’objet avec les paramètres par défaut ainsi qu’avec un rappel de journalisation personnalisé.
@@ -83,7 +79,7 @@ Disposer de ces prérequis garantit que le code s’exécute sans configuration 
 La première chose à faire est d’ajouter le SDK officiel Aspose OCR à votre environnement. Le package s’appelle `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pourquoi c’est important :** La roue `aspose-ocr` contient la classe `AsposeAI` et toutes les dépendances natives nécessaires pour l’OCR sur l’appareil. Ignorer cette étape entraîne une `ImportError` lorsque vous essayez d’importer `AsposeAI`.
@@ -200,17 +196,8 @@ Si le fichier est absent ou que l’image n’est pas prise en charge, le logger
 
 ## Rec
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

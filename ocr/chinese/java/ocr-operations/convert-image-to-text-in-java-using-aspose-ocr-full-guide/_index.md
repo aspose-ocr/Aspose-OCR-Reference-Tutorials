@@ -27,10 +27,6 @@ title: 使用 Aspose OCR 在 Java 中将图像转换为文本 – 完整指南
 url: /zh/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 将图像转换为文本（Java） – 完整指南
 
 有没有想过如何在不与低层图像处理技巧搏斗的情况下 **convert image to text**？你并不孤单。当开发者需要从扫描文件或大型 TIFF 文档中提取文本时，尤其是当源来自流而不是简单的文件路径时，常常会碰壁。  
@@ -219,8 +215,6 @@ System.out.println("Text saved to " + outputPath);
 
 有问题或遇到顽固的图像无法识别？在下方留言吧，祝编码愉快！
 
-![显示从图像文件 → InputStream → OcrEngine → 文本输出的流程图 – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text 流程图")
-
 ## 接下来该学习什么？
 
 以下教程紧密围绕本指南中展示的技术，提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -228,8 +222,3 @@ System.out.println("Text saved to " + outputPath);
 - [如何使用 Aspose.OCR for Java 从 TIFF 中提取文本](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [使用 Aspose.OCR BufferedImage 在 Java 中将图像转换为文本](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [使用 Aspose.OCR 进行语言识别的图像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

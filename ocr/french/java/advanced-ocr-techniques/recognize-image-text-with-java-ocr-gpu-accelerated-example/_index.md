@@ -23,10 +23,6 @@ title: Reconnaître le texte d’une image avec Java OCR – Exemple accéléré
 url: /fr/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître le texte d'image avec Java OCR – Exemple accéléré par GPU
 
 Vous avez déjà eu besoin de **reconnaître le texte d'image** à partir d'un PNG massif mais avez trouvé que la version CPU était lente ? Vous n'êtes pas le seul. Dans de nombreux pipelines du monde réel—pensez à la numérisation de factures ou à l'archivage de documents historiques—la taille de l'image peut exploser, et le moteur OCR par défaut ne peut tout simplement pas suivre.  
@@ -231,8 +227,3 @@ Vous disposez maintenant d'un **exemple java OCR** concis et complet qui **recon
 Prêt pour l'étape suivante ? Essayez d'alimenter un dossier de reçus numérisés dans le même pipeline, ou expérimentez l'API `TextRegion` d'Aspose pour conserver la mise en page originale. Et si vous rencontrez des problèmes, les forums Aspose et le Javadoc sont d'excellentes ressources—souvenez‑vous simplement des bases que nous avons couvertes ici.
 
 Bon codage, et que votre OCR soit ultra‑rapide !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

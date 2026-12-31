@@ -24,10 +24,6 @@ title: Cách thực hiện OCR trong C# – Hướng dẫn đầy đủ của As
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong C# – Hướng Dẫn Đầy Đủ của Aspose
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một biên lai mờ hoặc một bức ảnh ngẫu nhiên chụp bằng điện thoại chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, chúng ta cần **nhận dạng văn bản từ ảnh** , **đọc văn bản từ tài liệu quét**, hoặc **trích xuất văn bản từ hình ảnh biên lai** mà không gửi dữ liệu lên dịch vụ đám mây.  
@@ -208,8 +204,3 @@ Bạn đã có một giải pháp toàn diện, đầu‑đến‑cuối cho **c
 Bước tiếp theo? Hãy thử thay mô hình tiếng Anh bằng mô hình viết tay, thử nghiệm các giá trị `BinarizeMethod` khác nhau, hoặc tích hợp lời gọi OCR vào một API ASP.NET xử lý tải lên ngay lập tức. Các khả năng chỉ bị giới hạn bởi những hình ảnh bạn đưa vào.
 
 Có thêm câu hỏi về OCR, tiền xử lý ảnh, hoặc các thư viện Aspose? Hãy để lại bình luận hoặc khám phá tài liệu chính thức của Aspose.OCR để tìm hiểu sâu hơn. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

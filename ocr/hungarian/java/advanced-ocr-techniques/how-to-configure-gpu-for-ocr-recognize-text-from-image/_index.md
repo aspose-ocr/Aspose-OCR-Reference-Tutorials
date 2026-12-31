@@ -47,10 +47,6 @@ title: GPU gyorsítás engedélyezése az OCR-hez, szöveg felismerése képekb�
 url: /hu/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU gyorsítás engedélyezése OCR-hez, szöveg felismerése képekről
 
 Ha **GPU gyorsítást** szeretnél engedélyezni az OCR folyamatodhoz, jó helyen vagy. Ez az útmutató lépésről lépésre bemutatja, hogyan kapcsolhatod be a GPU támogatást az Aspose OCR for Java-ban, hogyan állíthatsz be biztonságos memóriahatárt, és hogyan nyerhetsz ki szöveget PNG vagy JPEG fájlokból a CPU-nál jóval rövidebb idő alatt.
@@ -89,7 +85,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -240,18 +235,12 @@ Boldog kódolást, és legyen a GPU‑d hűvös, miközben az OCR gyors marad!
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-29  
+**Tesztelve:** Aspose OCR for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Szöveg felismerése képről Java OCR GPU gyorsítással](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Aspose OCR Java példa szöveg kinyerése képből GPU-val](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [OCR futtatása képen Java GPU által támogatott szövegkinyeréssel](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

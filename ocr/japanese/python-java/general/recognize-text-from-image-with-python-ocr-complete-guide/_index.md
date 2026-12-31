@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: PythonのOCRエンジンを使用して画像からテキストを認識する – レシートからテキストを抽出し、数分でOCR精度を向上させる方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -44,10 +44,6 @@ tags:
 title: Python OCRで画像から文字を認識する – 完全ガイド
 url: /ja/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCRで画像からテキストを認識する – 完全ガイド
 
@@ -240,8 +236,3 @@ Python を使って**recognize text from image**するシンプルな方法を�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

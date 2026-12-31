@@ -24,10 +24,6 @@ title: Aspose OCR का उपयोग करके चीनी पाठ क
 url: /hi/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR का उपयोग करके चीनी टेक्स्ट को पहचानने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी **how to use Aspose** को क्लाउड सेवाओं से जूझे बिना OCR कार्यों के लिए उपयोग करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को **recognize Chinese text** करने का भरोसेमंद तरीका चाहिए, स्कैन किए गए पेजों से डेटा निकालना है, और यहां तक कि भाषा को तुरंत बदलना है। इस ट्यूटोरियल में हम एक पूर्ण, एंड‑टू‑एंड उदाहरण के माध्यम से दिखाएंगे कि **how to use Aspose** का उपयोग करके इमेज से टेक्स्ट कैसे निकालें, **download Hindi language pack**, और **convert page to text**—सभी ऑफ़लाइन।
@@ -199,8 +195,3 @@ Aspose इन्हें उपयोगकर्ता के लोकल ऐ
 अब जब आपके पास एक ठोस बेसलाइन है, आप समाधान को फ़ोल्डर बैच‑प्रोसेसिंग, ASP.NET APIs के साथ इंटीग्रेट करने, या मल्टी‑लैंग्वेज पाइपलाइन के लिए ट्रांसलेशन सर्विसेज़ के साथ जोड़ने के लिए विस्तारित कर सकते हैं। संभावनाएँ अनंत हैं—विभिन्न भाषाओं के साथ प्रयोग करें, प्री‑प्रोसेसिंग विकल्पों को ट्यून करें, और अपने OCR की सटीकता को ऊँचा उड़ते देखें।
 
 और सवाल हैं या कोई कूल यूज़‑केस शेयर करना चाहते हैं? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

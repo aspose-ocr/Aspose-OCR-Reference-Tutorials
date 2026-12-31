@@ -47,10 +47,6 @@ title: रसीदों पर OCR कैसे करें – स्पे�
 url: /hi/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रसीदों पर OCR कैसे करें – स्पेल चेकर गाइड
 
 क्या आपने कभी **OCR कैसे करें** रसीद पर, बिना बाल खींचे, के बारे में सोचा है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—खर्च ट्रैकर, बही‑खाता टूल, या यहाँ तक कि एक साधारण किराना‑सूची स्कैनर—में आपको **रसीद से टेक्स्ट निकालें** इमेजेज़ से टेक्स्ट निकालना होता है और यह सुनिश्चित करना होता है कि वह पढ़ने योग्य हो। अच्छी खबर? कुछ ही पंक्तियों के Python और Aspose AI कोड से आप सेकंडों में एक साफ़, स्पेल‑चेक्ड स्ट्रिंग प्राप्त कर सकते हैं।
@@ -242,11 +238,5 @@ Thank you for shopping!
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [AspOCR का उपयोग कैसे करें: .NET के लिए इमेज OCR फ़िल्टर प्री‑प्रोसेसिंग](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

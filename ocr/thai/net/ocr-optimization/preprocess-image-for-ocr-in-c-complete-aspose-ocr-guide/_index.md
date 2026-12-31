@@ -29,10 +29,6 @@ title: การเตรียมภาพสำหรับ OCR ด้วย C
 url: /th/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR ใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **preprocess image for OCR** อย่างไรจึงทำให้เครื่องอ่านอักขระได้อย่างไม่มีข้อผิดพลาด? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในโครงการจริงหลาย ๆ โครงการ—เช่น ใบเสร็จสแกน, รูปบัตรประชาชนที่เบลอ, หรือใบแจ้งหนี้ที่หมุน—ภาพดิบก็ไม่เพียงพอ ข่าวดีคือ ด้วยไลบรารี Aspose OCR คุณสามารถทำความสะอาด, แก้ไขการเอียง, และลดสัญญาณรบกวนของภาพได้ในไม่กี่บรรทัด แล้วส่งต่อให้เครื่อง OCR เพื่อผลลัพธ์ที่แม่นยำ
@@ -219,8 +215,3 @@ Hello World
 ## สรุป
 
 เราได้ครอบคลุมวิธี **preprocess image for OCR** ใน C# ด้วย Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

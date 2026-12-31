@@ -23,10 +23,6 @@ title: Cách chạy OCR trên hoá đơn – Trích xuất văn bản từ hình
 url: /vi/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên hoá đơn – Trích xuất văn bản từ hình ảnh bằng Python
 
 Bạn đã bao giờ tự hỏi **cách chạy OCR** trên một hoá đơn đã quét và nhận được văn bản sạch, có thể tìm kiếm chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi đầu ra OCR thô đầy lỗi chính tả, ngắt dòng lộn xộn và thiếu dấu câu. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp toàn diện không chỉ **trích xuất văn bản từ hình ảnh** mà còn **cải thiện độ chính xác OCR** bằng việc xử lý hậu kỳ với mô hình AI của Aspose.
@@ -47,7 +43,7 @@ Trước khi chúng ta có thể **tải ảnh cho OCR**, chúng ta phải chắ
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn dự định sử dụng tăng tốc GPU, cài đặt `torch` với hỗ trợ CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -303,8 +299,3 @@ Chúng tôi đã trình bày **cách chạy OCR** trên hoá đơn, từ việc 
 Hãy thử với một vài mẫu hoá đơn khác nhau—có thể là biên lai viết tay hoặc hợp đồng đã quét. Pipeline này thích nghi với ít thay đổi, chứng minh rằng sự kết hợp OCR + AI được cấu trúc tốt là công cụ đa năng cho bất kỳ dự án tự động hoá tài liệu nào.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp hoặc đánh dấu sao cho repository chứa các gói Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

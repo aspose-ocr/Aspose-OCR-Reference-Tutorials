@@ -52,10 +52,6 @@ title: Mengonversi Gambar ke Teks dalam C# – Panduan Lengkap Aspose OCR
 url: /id/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks di C# – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **convert image to text** dalam aplikasi C# tanpa harus berurusan dengan pemrosesan gambar tingkat rendah? Anda bukan satu-satunya. Baik Anda sedang membuat pemindai struk, pengarsip dokumen, atau hanya penasaran bagaimana mengambil kata-kata dari tangkapan layar, kemampuan membaca teks dari file gambar adalah trik berguna yang dapat Anda miliki dalam kotak peralatan.
@@ -261,8 +257,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Melakukan Ekstraksi Teks Gambar dari Stream Menggunakan Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

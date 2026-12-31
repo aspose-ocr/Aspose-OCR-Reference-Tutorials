@@ -30,10 +30,6 @@ title: 如何在 C# 中建立主控台記錄器並對 OCR 文字進行拼字檢�
 url: /zh-hant/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立主控台記錄器並拼寫檢查 OCR 文字
 
 如果您需要 **建立主控台記錄器** 以在處理掃描文件時輸出診斷資訊，本指南將提供完整解決方案。完成本教學後，您將能使用 Aspose AI SDK 內建的拼寫檢查後處理器 **校正 OCR 文字**。
@@ -182,8 +178,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

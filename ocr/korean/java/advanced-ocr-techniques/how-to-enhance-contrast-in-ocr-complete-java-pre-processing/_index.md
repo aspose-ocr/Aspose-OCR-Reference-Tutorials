@@ -22,10 +22,6 @@ title: OCR에서 대비를 향상시키는 방법 – 완전한 Java 전처리 �
 url: /ko/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR에서 대비 향상하기 – 완전한 Java 전처리 가이드
 
 Ever wondered **how to enhance contrast** so that your OCR engine actually reads the text instead of spitting out gibberish? You're not alone. Most developers hit the wall when the source image is dim, skewed, or riddled with speckles, and the result is a frustrating “recognize text from image” failure.  
@@ -164,11 +160,9 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 ## Step 5 – 시각적 확인: 전후 (선택 사항)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 보는 것이 믿는 것입니다. 아래는 원본 파일과 처리된 버전을 비교하는 자리표시자 이미지입니다. alt‑text는 SEO를 위해 주요 키워드를 명시적으로 언급합니다.
-
-![OCR 전처리에서 대비를 향상시키는 방법을 보여주는 다이어그램 – 원본 vs. 향상된 이미지](https://example.com/contrast-demo.png "OCR 전처리에서 대비를 향상시키는 방법")
 
 *코드를 직접 이미지에 적용하면 가독성이 크게 향상되는 것을 확인할 수 있습니다.*
 
@@ -214,8 +208,3 @@ You can chain them just like the three core filters shown earlier. Remember, the
 ### 즐거운 코딩!
 
 이제 **how to enhance contrast**와 복잡한 스캔을 깨끗하고 검색 가능한 텍스트로 바꾸는 전체 전처리 과정을 알게 되었습니다. 문제가 발생하면 댓글을 남기거나, 여러분만의 파이프라인 커스터마이징 사례를 공유해주세요. OCR 이야기를 계속 이어갑시다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

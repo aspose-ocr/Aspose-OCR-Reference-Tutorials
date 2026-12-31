@@ -31,10 +31,6 @@ title: Maak doorzoekbare PDF in Java – Complete gids
 url: /nl/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in Java – Complete gids
 
 Heb je ooit **create searchable PDF** moeten maken van een gescand document, maar zat je vast bij de “hoe‑doe‑ik‑dat‑nou” stap? Je bent niet de enige. In veel projecten is het omzetten van een TIFF of JPEG naar een PDF die je daadwerkelijk kunt doorzoeken een *must‑have* functie, vooral wanneer je ook **compress images in PDF** wilt toepassen om de bestandsgrootte beheersbaar te houden.  
@@ -220,17 +216,10 @@ Klaar voor de volgende uitdaging? Probeer OCR‑taalpakketten toe te voegen, bat
 
 Heb je vragen of wil je je eigen tips delen? Laat een reactie achter, en happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

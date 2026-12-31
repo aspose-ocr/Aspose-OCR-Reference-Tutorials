@@ -31,10 +31,6 @@ title: Vytvořte prohledávatelný PDF v Javě – Kompletní průvodce
 url: /cs/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v Javě – Kompletní průvodce
 
 Už jste někdy potřebovali **create searchable PDF** z naskenovaného dokumentu, ale uvízli jste u části „jak to udělat“? Nejste v tom sami. V mnoha projektech je převod TIFF nebo JPEG na PDF, který lze skutečně prohledávat, *must‑have* funkcí, zejména když chcete také **compress images in PDF**, aby velikost souboru zůstala zvládnutelná.  
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rozpoznat text v PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

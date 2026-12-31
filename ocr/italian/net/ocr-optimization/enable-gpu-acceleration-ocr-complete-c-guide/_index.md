@@ -52,10 +52,6 @@ title: Abilita l'accelerazione GPU per OCR – Guida completa C#
 url: /it/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abilita l'accelerazione GPU per OCR – Guida completa C#
 
 Ti sei mai chiesto come **abilitare l'accelerazione GPU per OCR** in un progetto C# senza impazzire? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di estrarre testo ad alta velocità da scansioni di grandi dimensioni, soprattutto file TIF. La buona notizia? Con Aspose.OCR puoi **abilitare l'accelerazione GPU per OCR**, **impostare la lingua OCR** e **riconoscere il testo da immagini TIF** in poche righe.
@@ -251,8 +247,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Riconosci testo da immagine con Aspose OCR per più lingue](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

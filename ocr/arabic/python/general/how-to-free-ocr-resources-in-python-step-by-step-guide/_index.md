@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: تعلم كيفية تحرير موارد OCR وكيفية سرد نماذج الذكاء الاصطناعي على القرص
   باستخدام Aspose OCR AI في بايثون. دليل سريع وشامل للمطورين.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,13 +20,6 @@ tags:
 title: كيفية تحرير موارد OCR في بايثون – دليل خطوة بخطوة
 url: /ar/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تحرير موارد OCR في بايثون – دليل كامل
 
@@ -260,8 +253,3 @@ if __name__ == "__main__":
 هل لديك أسئلة أو نصيحة ذكية؟ اترك تعليقًا، شارك تجربتك، ولنستمر في تنشيط مجتمع OCR. برمجة سعيدة! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

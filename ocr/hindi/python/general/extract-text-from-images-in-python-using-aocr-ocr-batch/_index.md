@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr लाइब्रेरी के साथ छवियों से टेक्स्ट निकालें – बैच OCR सीखें,
   पहचान मोड को प्रिंटेड सेट करें, और एक AI पोस्टप्रोसेसर जोड़ें।
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch
@@ -47,10 +47,9 @@ schemas:
   - answer: Absolutely—just replace `aocr.RecognitionMode.PRINTED` with `aocr.RecognitionMode.HANDWRITTEN`.
       Expect a slower run time but better results on cursive notes.
     question: Can I change the recognition mode to handwritten?
-  - answer: 'The library ships with language packs. Install the desired language module
+  - answer: The library ships with language packs. Install the desired language module
       (`pip install aocr-lang-fr` for French, etc.) and set `ocr_batch.language =
-      "fr"` before running. ## Next Steps and Related Topics - **Parallel processing:**
-      Wrap the batch execution in a `concurrent.futures.ThreadPoolExecuto'
+      "fr"` before running.
     question: What if I need multilingual support?
   type: FAQPage
 tags:
@@ -60,10 +59,6 @@ tags:
 title: Python में aocr OCR बैच का उपयोग करके छवियों से टेक्स्ट निकालें
 url: /hi/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में aocr OCR बैच का उपयोग करके छवियों से टेक्स्ट निकालें
 
@@ -328,8 +323,3 @@ python batch_ocr.py
 - [Aspose OCR के साथ छवि से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [फ़ोल्डरों पर OCR ऑपरेशन का उपयोग करके छवियों से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET में सूची के साथ बैच OCR छवियों को कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

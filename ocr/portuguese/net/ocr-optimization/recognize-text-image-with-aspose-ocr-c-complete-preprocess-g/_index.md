@@ -22,10 +22,6 @@ title: Reconheça texto em imagem com Aspose OCR C# – Guia Completo de Pré-pr
 url: /pt/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto em imagem com Aspose OCR C# – Guia Completo de Pré‑Processamento
 
 Já precisou **reconhecer texto em imagem** e os resultados pareciam mais um monte de caracteres aleatórios do que frases legíveis? Você não está sozinho—digitalizações ruidosas, recibos inclinados ou capturas de tela de baixo contraste podem transformar o OCR em um jogo de adivinhação. A boa notícia? Com Aspose OCR C# você pode limpar essas imagens problemáticas antes mesmo que o motor as analise, e a saída fica dramaticamente mais clara.
@@ -255,8 +251,3 @@ Acabamos de mostrar como **reconhecer texto em imagem** de forma confiável usan
 Pegue este código, aponte para suas próprias digitalizações, ajuste os limiares e você verá o mesmo ganho em faturas, recibos ou notas manuscritas. Em seguida, explore recursos avançados do **aspose ocr c#** como dicionários personalizados, OCR baseado em regiões ou integração com Azure Blob storage para pipelines de grande escala.
 
 Bom código, e que seus resultados de OCR sejam sempre cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

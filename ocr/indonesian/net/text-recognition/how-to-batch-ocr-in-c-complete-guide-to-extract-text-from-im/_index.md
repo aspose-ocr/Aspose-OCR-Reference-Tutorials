@@ -22,10 +22,6 @@ title: Cara Batch OCR di C# – Panduan Lengkap untuk Mengekstrak Teks dari Gamb
 url: /id/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di C# – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** puluhan kwitansi yang dipindai tanpa menulis program terpisah untuk setiap file? Anda tidak sendirian. Dalam banyak proyek dunia nyata, kebutuhan untuk **mengekstrak teks dari gambar** dengan cepat dan andal adalah masalah harian.  
@@ -190,8 +186,3 @@ Semua ekstensi ini tetap bergantung pada **mesin OCR c#** yang baru saja Anda si
 Anda baru saja mempelajari **cara batch OCR** di C# menggunakan `OcrEngine` dari Aspose. Dengan membuat mesin sekali, menyiapkan daftar file gambar, dan memanggil `RecognizeBatch` dengan callback pratinjau sederhana, Anda dapat secara efisien **mengekstrak teks dari gambar** dalam skala besar. Sesuaikan pengaturan mesin untuk akurasi lebih tinggi, tambahkan penanganan error, dan Anda memiliki pipeline siap produksi untuk **ekstraksi teks batch**.
 
 Selamat coding, semoga proses OCR Anda cepat dan bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

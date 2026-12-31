@@ -25,10 +25,6 @@ title: Изображение чека в текст – кириллическ
 url: /ru/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # receipt image to text – Cyrillic OCR with Aspose
 
 Когда‑нибудь вам нужно было преобразовать **receipt image to text**, но все символы – кириллица? Вы не одиноки в этой проблеме. Во многих розничных и бухгалтерских приложениях чеки приходят на русском, болгарском или сербском языках, и вам всё равно нужен чистый, индексируемый текст.  
@@ -218,8 +214,3 @@ class CyrillicDemo
 Теперь у вас есть надёжное сквозное решение для преобразования **receipt image to text** — особенно для кириллических скриптов — с использованием Aspose OCR. Мы рассмотрели, как **создать OCR engine**, **загрузить изображение для OCR**, **извлечь кириллический текст** и **распознать кириллические символы** всего в несколько строк кода C#.  
 
 Что дальше? Попробуйте обрабатывать целую папку чеков, поэкспериментируйте с `ImagePreprocessor` для повышения точности или соедините вывод OCR с базой данных для автоматизированного учёта. Если нужно поддержать другие алфавиты, замените `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

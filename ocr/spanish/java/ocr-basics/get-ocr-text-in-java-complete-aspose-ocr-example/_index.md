@@ -62,15 +62,9 @@ title: Cómo usar OCR en Java – ejemplo completo de Aspose OCR
 url: /es/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar OCR en Java – ejemplo completo de Aspose OCR
 
 Si necesitas **obtener texto OCR** de un documento escaneado y te preguntas **cómo usar OCR** en un proyecto Java, has llegado al lugar correcto. Ya sea que estés automatizando el procesamiento de facturas, extrayendo datos de recibos multilingües, o convirtiendo formularios manuscritos en texto buscable, el primer paso es convertir una imagen en caracteres editables. Este tutorial recorre un **ejemplo de OCR en java** construido con Aspose OCR para Java, mostrándote cómo **cargar imagen OCR**, configurar la configuración de idioma y **extraer texto de imagen escaneada** con solo unas pocas líneas de código.
-
-![Diagrama de flujo que muestra cómo obtener texto OCR de una imagen usando Aspose OCR Java](https://example.com/ocr-flowchart.png "Diagrama de flujo de obtención de texto OCR")
 
 ## Respuestas rápidas
 - **¿Qué biblioteca funciona mejor para OCR en Java?** Aspose OCR for Java proporciona alta precisión y soporte multilingüe listo para usar.  
@@ -268,10 +262,3 @@ Hemos demostrado **cómo usar OCR** en Java con Aspose OCR, cubriendo la configu
 - [Convertir imagen a texto Java ejemplo completo de Aspose OCR](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Cargar imagen para OCR con Aspose OCR Java guía completa](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [Cómo extraer texto de una imagen desde URL usando Aspose.OCR para Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

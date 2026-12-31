@@ -55,10 +55,6 @@ title: Cách thiết lập giấy phép Aspose trong C# – hướng dẫn đầ
 url: /vi/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập giấy phép Aspose trong C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **set Aspose license C#** cho thư viện OCR và tránh các hạn chế thử nghiệm mặc định, bạn đã đến đúng nơi. Hướng dẫn này sẽ đưa bạn qua từng bước — từ việc đọc tệp `.lic` dưới dạng byte thô đến việc đưa các byte đó vào một `MemoryStream` và cuối cùng gọi `License.SetLicense`. Khi hoàn thành, bạn sẽ có một đoạn mã có thể tái sử dụng hoạt động trong các ứng dụng console, dịch vụ web, Azure Functions, hoặc bất kỳ dự án .NET 6+ nào.
@@ -181,9 +177,9 @@ Các bước tiếp theo có thể bao gồm đọc tệp giấy phép **bằng 
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-28  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ## Câu hỏi thường gặp
 
@@ -267,10 +263,3 @@ class LicenseDemo
 - [Cách kiểm tra hỗ trợ ngôn ngữ OCR trong C – Hướng dẫn đầy đủ](/ocr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Cách bật GPU cho Aspose OCR – Hướng dẫn từng bước](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn C đầy đủ](/ocr/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

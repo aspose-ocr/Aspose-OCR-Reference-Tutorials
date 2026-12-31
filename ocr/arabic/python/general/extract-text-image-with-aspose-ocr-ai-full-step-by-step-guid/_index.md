@@ -4,7 +4,7 @@ date: 2026-06-25
 description: استخراج النص من الصورة باستخدام Aspose OCR والذكاء الاصطناعي. تعلم كيفية
   تحميل صورة للـ OCR، تحسين دقة الـ OCR، تصحيح أخطاء الـ OCR، وتحرير موارد الذكاء
   الاصطناعي بكفاءة.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -64,10 +64,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR و�
 url: /ar/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص من صورة باستخدام Aspose OCR & AI – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا كيف يمكنك **استخراج نص من صورة** دون إنفاق ثروة على خدمات السحابة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون ناتج OCR الخام يبدو فوضويًا، خاصةً في المسحات الضوضائية.  
@@ -100,7 +96,7 @@ url: /ar/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 Install the libraries with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -285,8 +281,3 @@ The following tutorials cover closely related topics that build on the technique
 - [استخراج نص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [تحويل الصورة إلى نص – إجراء OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: تعيين الحد الأقصى للخيوط في Aspose OCR Java – ت
 url: /ar/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين set max threads في Aspose OCR Java – تسريع OCR
 
 هل تساءلت يومًا كيف **set max threads** عند استخدام Aspose OCR في Java؟ يتيح لك تعيين set max threads **تسريع OCR** و**extract text image** بسرعة أكبر على الأجهزة متعددة النوى. في هذا الدرس سنستعرض مثالًا كاملًا جاهزًا للتنفيذ يوضح بالضبط كيفية تكوين المعالجة المتوازية، ولماذا هي مهمة، وما يمكنك توقعه كناتج.
@@ -164,8 +160,6 @@ public class ParallelOcrDemo {
 
 ## نظرة بصرية
 
-![تكوين set max threads في Aspose OCR Java](https://example.com/images/set-max-threads.png "تكوين set max threads في Aspose OCR Java")
-
 *تُظهر لقطة الشاشة لوحة `ProcessingSettings` حيث يمكنك تعديل عدد المواضيع وتفعيل/إلغاء التجزيء.*
 
 ## أسئلة شائعة وحالات خاصة
@@ -190,8 +184,3 @@ public class ParallelOcrDemo {
 
 1. **Profile First** – شغّل قاعدة دون أي إعدادات متوازية، ثم فعّل `setMaxParallelThreads` وقارن الأوقات.  
 2. **Batch Process** – إذا كان لديك العشرات من الصور، قم بتمريرها تسلسليًا عبر نفس `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

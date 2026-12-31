@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: เรียนรู้วิธีทำ OCR ด้วย Python และค้นหาวิธีที่ดีที่สุดในการโหลดภาพสำหรับ
   OCR จากนั้นเพิ่มความแม่นยำด้วยการประมวลผลหลังจาก Aspose AI
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -54,10 +54,6 @@ title: วิธีทำ OCR ด้วย Python – คู่มือ Aspose 
 url: /th/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน Python – คู่มือ Aspose OCR & AI ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีทำ OCR** ใน Python โดยไม่ต้องต่อสู้กับเทคนิคระดับต่ำของรูปภาพหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะพาคุณผ่านการโหลดภาพสำหรับ OCR, การดึงข้อความธรรมดา, และจากนั้นทำให้ผลลัพธ์เรียบเนียนด้วย AI post‑processor ของ Aspose. เมื่อเสร็จคุณจะมีสคริปต์พร้อมใช้ที่เปลี่ยนสแกนที่มีเสียงรบกวนให้เป็นข้อความที่สะอาดและค้นหาได้—ไม่ต้องใช้บริการเพิ่มเติม
@@ -80,7 +76,7 @@ url: /th/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guid
 เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -287,8 +283,3 @@ for filename in os.listdir("invoices"):
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีใช้ AspOCR: ตัวกรองการประมวลผลล่วงหน้าภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# में बैच OCR कैसे करें – छवियो�
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – छवियों से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आपने कभी **बैच OCR** करने के बारे में सोचा है, जहाँ आप एक दर्जन स्कैन किए हुए रसीदों को प्रत्येक फ़ाइल के लिए अलग प्रोग्राम लिखे बिना प्रोसेस कर सकें? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में **छवियों से टेक्स्ट निकालना** तेज़ और भरोसेमंद तरीके से एक दैनिक समस्या है।  
@@ -190,8 +186,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 आपने अभी-अभी Aspose के `OcrEngine` का उपयोग करके C# में **बैच OCR** करना सीख लिया है। इंजन को एक बार बनाकर, इमेज फ़ाइलों की सूची तैयार करके, और सरल प्रीव्यू कॉलबैक के साथ `RecognizeBatch` को कॉल करके, आप बड़े पैमाने पर प्रभावी रूप से **छवियों से टेक्स्ट निकाल** सकते हैं। इंजन सेटिंग्स को उच्च सटीकता के लिए समायोजित करें, एरर हैंडलिंग जोड़ें, और आपके पास **बैच टेक्स्ट एक्सट्रैक्शन** के लिए प्रोडक्शन‑रेडी पाइपलाइन है।
 
 कोडिंग का आनंद लें, और आपकी OCR रन तेज़ और त्रुटि‑मुक्त हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

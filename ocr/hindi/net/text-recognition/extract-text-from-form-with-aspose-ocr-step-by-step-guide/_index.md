@@ -25,10 +25,6 @@ title: Aspose OCR के साथ फ़ॉर्म से टेक्स्�
 url: /hi/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ फ़ॉर्म से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **फ़ॉर्म से टेक्स्ट निकालना** पड़ा है लेकिन पूरी पेज शोरगुल भरी थी? आप अकेले नहीं हैं—डेवलपर्स लगातार PDFs, स्कैन किए हुए इनवॉइस, या हाथ से लिखे सर्वे के साथ जूझते रहते हैं जहाँ केवल एक फ़ील्ड महत्वपूर्ण होता है। अच्छी खबर? आप Aspose OCR को बता सकते हैं कि वह केवल उस हिस्से को देखे जिसमें आपकी रुचि है, बाकी को अनदेखा करे।  
@@ -256,8 +252,3 @@ using (var conn = new SqlConnection(connectionString))
 ## निष्कर्ष
 
 अब आपके पास Aspose OCR का उपयोग करके फ़ॉर्म इमेजेज़ से **टेक्स्ट निकालने** का एक ठोस, प्रोडक्शन‑रेडी तरीका है। एक विशिष्ट आयत पर फोकस करके
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

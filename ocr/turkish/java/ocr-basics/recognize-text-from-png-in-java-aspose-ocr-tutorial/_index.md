@@ -23,10 +23,6 @@ title: Java'da PNG'den metin tanıma – Aspose OCR öğreticisi
 url: /tr/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den metin tanıma Java’da – Tam Aspose OCR Rehberi
 
 Hiç **png'den metin tanıma** ihtiyacı duydunuz ama hangi kütüphaneyi seçeceğinizden emin değildiniz mi? Yalnız değilsiniz—birçok Java geliştiricisi, görüntü‑tabanlı veri çıkarımına ilk kez başladıklarında bu engelle karşılaşıyor. İyi haber, Aspose OCR tüm süreci neredeyse ağrısız hâle getiriyor ve bu rehberde **image java'dan metin çıkarma** projelerinde **OCR ile görüntü işleme** işlemini iş parçacığı‑güvenli bir şekilde nasıl yapacağınızı tam olarak göreceksiniz.
@@ -41,8 +37,6 @@ Hiç **png'den metin tanıma** ihtiyacı duydunuz ama hangi kütüphaneyi seçec
 - Favori IDE'niz ya da basit bir metin editörü ve bir terminal.
 
 Hepsi bu. Bunlara sahipseniz, doğrudan çözüme dalabiliriz.
-
-![Aspose OCR kullanarak png'den metin tanıyan Java kodu](image-placeholder.png "png'den metin tanıma Java örneği"){alt="Aspose OCR kullanarak png'den metin tanıyan Java kodu"}
 
 ## Adım‑Adım: png'den metin tanıma
 
@@ -211,8 +205,3 @@ Kısa bir Java programı kullanarak **png'den metin tanıma** işlemini gerçekl
 Denemekten çekinmeyin—görüntüyü değiştirin, iş parçacığı sayısını ayarlayın veya dilleri değiştirin. OCR motoru çoğu senaryoyu idare edecek kadar esnektir ve artık sahip olduğunuz temel ile genişletmek çok kolay.
 
 Sorularınız mı var, ya da akıllı bir optimizasyon mu keşfettiniz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak efektivně provádět dávkové OCR pomocí Pythonu – naučte se extrahovat
   text z obrázků a PDF pomocí OCR konverze s paralelním zpracováním.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'Jak provádět dávkové OCR: rychlé paralelní získávání textu'
 url: /cs/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak provádět hromadný OCR: rychlé paralelní získávání textu
 
@@ -162,8 +158,6 @@ Pokud víte, že většina vašeho zatížení jsou PDF, můžete pro ně alokov
 
 ## Vizualizace (volitelné)
 
-![diagram pracovního postupu hromadného OCR](https://example.com/ocr-workflow.png "diagram pracovního postupu hromadného OCR")
-
 *Diagram ukazuje tok od objevení souborů → vytvoření dávky → paralelní vykonání → agregaci výsledků.*
 
 ## Kompletní skript, který můžete zkopírovat‑vložit
@@ -241,8 +235,3 @@ Odtud můžete:
 * Nahradit vestavěný thread pool `asyncio`, pokud vaše OCR knihovna nabízí asynchronní API.  
 
 Experimentujte dál — vyzkoušejte Tesseract, Azure Cognitive Services nebo Google Vision a uvidíte, že stejný vzor funguje všude. Šťastné OCR‑ování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

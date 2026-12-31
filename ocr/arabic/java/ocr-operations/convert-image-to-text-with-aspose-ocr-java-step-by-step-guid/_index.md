@@ -22,10 +22,6 @@ title: تحويل الصورة إلى نص باستخدام Aspose OCR Java – 
 url: /ar/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص باستخدام Aspose OCR Java – دليل كامل
 
 هل احتجت يومًا إلى **تحويل الصورة إلى نص** لكن النتائج بدت فوضى مشوشة؟ لست الوحيد—العديد من المطورين يواجهون نفس المشكلة عندما يحتوي ناتج OCR على أخطاء إملائية، أحرف مفقودة، أو مجرد هراء.  
@@ -242,10 +238,3 @@ public class ConvertImageToText {
 - دمج الناتج مع فهرس بحث مثل Elasticsearch لاسترجاع المستندات بسرعة  
 
 إذا واجهت أي مشاكل أو كان لديك أفكار لتوسعات، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل الصور إلى نص قابل للبحث! 
-
-![مثال على تحويل الصورة إلى نص](image-placeholder.png "مثال على تحويل الصورة إلى نص")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

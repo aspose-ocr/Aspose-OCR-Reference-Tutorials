@@ -45,10 +45,6 @@ title: C#'ta Görüntüden Metin Tanıma – Görüntüyü Metne Dönüştür
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma C# – Görüntüyü Metne Dönüştür
 
 Görüntüden metin **tanıma** ihtiyacı hiç duydunuz mu, ancak pahalı bir lisans ücreti olmadan bunu yapmanıza izin verecek kütüphaneyi bulamadınız mı? Yalnız değilsiniz. Bu öğreticide, Aspose OCR’nin ücretsiz Community modunu kullanarak **görüntüyü metne dönüştürme**, jpg dosyalarından metin çıkarma ve çok dilli senaryolar için **OCR dilini ayarlama** konularını adım adım göstereceğiz.
@@ -63,8 +59,6 @@ Kurulumdan çok sayfalı PDF'ler veya düşük çözünürlüklü resimler gibi 
 - `Aspose.OCR` NuGet paketini indirmek için internet erişimi  
 
 Hepsi bu—ekstra DLL'ler yok, dış hizmetler yok, sadece saf C#.
-
-![görüntüden metin tanıma örneği](https://example.com/ocr-screenshot.png "görüntüden metin tanıma örneği")
 
 *(Ekran görüntüsü, örnek bir JPG'nin tanınmasından sonra konsol çıktısını gösterir.)*
 
@@ -238,8 +232,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu diller için görüntüden metin tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

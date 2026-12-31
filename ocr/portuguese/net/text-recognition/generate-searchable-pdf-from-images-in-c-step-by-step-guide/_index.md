@@ -24,10 +24,6 @@ title: Gerar PDF pesquisável a partir de imagens em C# – Guia passo a passo
 url: /pt/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar PDF pesquisável a partir de imagens em C# – Tutorial completo
 
 Já precisou **gerar PDF pesquisável** a partir de uma foto escaneada, mas não sabia por onde começar? Você não está sozinho—a maioria dos desenvolvedores encontra essa barreira ao se deparar com OCR. A boa notícia? Com Aspose OCR você pode **extrair texto de imagem**, **gerar texto simples**, e **converter imagem em PDF** em apenas algumas linhas de C#.
@@ -43,8 +39,6 @@ Neste guia, percorreremos todo o processo, desde o carregamento de um arquivo PN
 - Dicas para lidar com lotes grandes, armadilhas comuns e onde ajustar as configurações para melhor precisão.
 
 > **Pré-requisitos** – Você precisa de .NET 6+ (ou .NET Framework 4.7+), Visual Studio 2022 (ou qualquer editor), e uma licença Aspose OCR (ou um teste gratuito). Nenhuma outra biblioteca de terceiros é necessária.
-
-![exemplo de PDF pesquisável gerado](image-placeholder.png "Exemplo de um PDF pesquisável gerado")
 
 ## Etapa 1: Instalar Aspose OCR e criar o Engine
 
@@ -214,8 +208,3 @@ Sinta‑se à vontade para experimentar diferentes resoluções de imagem, modos
 ---
 
 **Feliz codificação!** Se você encontrar algum problema, deixe um comentário abaixo ou consulte a documentação do Aspose OCR para aprofundamentos. Seu próximo projeto—seja faturamento, arquivamento ou construção de uma base de conhecimento pesquisável—acabou de ficar muito mais fácil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

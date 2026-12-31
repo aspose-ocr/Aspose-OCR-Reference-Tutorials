@@ -58,10 +58,6 @@ title: Text aus Bild in Java extrahieren – Text aus OCR erhalten
 url: /de/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in Java – Text aus OCR erhalten
 
 Haben Sie jemals **extract text from image** extrahieren müssen, waren sich aber nicht sicher, welche Java‑Bibliothek Sie wählen sollen? Sie sind nicht allein. Egal, ob Sie Belege digitalisieren, Seriennummern aus Produktfotos extrahieren oder einfach nur an einem lustigen Nebenprojekt spielen, ein Bild in editierbaren Text zu verwandeln, ist ein häufiges Hindernis.
@@ -280,8 +276,3 @@ Wir haben alles durchgegangen, was Sie benötigen, um **extract text from image*
 - [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCRt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Bild in Text in Java konvertieren mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

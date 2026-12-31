@@ -31,10 +31,6 @@ title: จดจำข้อความจากภาพใน C# ด้วย
 url: /th/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพใน C# ด้วย Aspose OCR – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ไม่แน่ใจว่า API ตัวไหนจะจัดการรูปภาพหลายภาษาได้โดยไม่ยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียว ในแอปพลิเคชันจริงหลายกรณี—เช่น เครื่องสแกนใบเสร็จหรือเครื่องอ่านป้ายหลายภาษา—คุณต้อง **อ่านข้อความจากไฟล์ PNG** และต้องการให้เอนจินตรวจจับภาษาด้วยตัวเอง
@@ -203,8 +199,3 @@ Happy coding, and may your next project read text from PNGs as effortlessly as y
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

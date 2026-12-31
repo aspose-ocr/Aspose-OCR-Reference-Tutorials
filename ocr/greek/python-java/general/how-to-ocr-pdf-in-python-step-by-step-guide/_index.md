@@ -24,10 +24,6 @@ title: Πώς να κάνετε OCR PDF σε Python – Οδηγός βήμα‑
 url: /el/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR PDF σε Python – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR PDF** όταν το αρχείο είναι απλώς μια εικόνα μιας σελίδας; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από τα ακριβή βήματα για OCR αρχείων PDF, εξαγωγή κειμένου από PDF, και μετατροπή ενός σαρωμένου PDF σε αναζητήσιμο κείμενο—όλα με απλό κώδικα Python.
@@ -47,7 +43,7 @@ url: /el/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 Το πρώτο πράγμα που πρέπει να κάνετε είναι να αποκτήσετε το module Aspose OCR στον υπολογιστή σας. Το πακέτο ονομάζεται `aspose-ocr`, και μπορείτε να το εγκαταστήσετε μέσω pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Συμβουλή:** Χρησιμοποιήστε ένα εικονικό περιβάλλον (`python -m venv venv`) ώστε οι εξαρτήσεις σας να παραμένουν οργανωμένες.
@@ -106,8 +102,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Αυτή η έξοδος αποδεικνύει ότι έχετε εξάγει με επιτυχία **extract text from PDF** και **recognize text from PDF** χρησιμοποιώντας το Aspose OCR. Τώρα μπορείτε να μεταφέρετε τις συμβολοσειρές σε μια βάση δεδομένων, έναν δείκτη αναζήτησης ή οποιοδήποτε επόμενο pipeline NLP.
-
-![παράδειγμα ocr pdf](placeholder-image.png "παράδειγμα ocr pdf")
 
 *Κείμενο εναλλακτικής εικόνας:* **παράδειγμα ocr pdf** – εμφανίζει την έξοδο της κονσόλας με το αναγνωρισμένο κείμενο ανά σελίδα.
 
@@ -208,8 +202,3 @@ python ocr_pdf.py
 ## Συμπέρασμα
 
 Καλύψαμε **πώς να κάνετε OCR PDF** χρησιμοποιώντας Python, παρουσιάσαμε έναν καθαρό τρόπο **ocr pdf with python**, σας δείξαμε πώς να **extract text from PDF**, εξηγήσαμε τη λειτουργία του **recognize text from PDF**, και τελικά δώσαμε ένα έτοιμο προς χρήση snippet που **convert scanned PDF to text**. Η όλη διαδικασία είναι ολοκληρωμένη
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

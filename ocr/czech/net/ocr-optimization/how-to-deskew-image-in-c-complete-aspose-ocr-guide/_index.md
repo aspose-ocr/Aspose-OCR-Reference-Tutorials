@@ -55,10 +55,6 @@ title: Jak vyrovnat sklon obrázku v C# – Kompletní průvodce Aspose.OCR
 url: /cs/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrazu v C# – Kompletní průvodce Aspose.OCR
 
 Už jste se někdy zamýšleli **jak opravit zkosení obrazu** souborů před jejich předáním OCR enginu? Nejste v tom sami. Naskenované dokumenty často přicházejí nakloněné a tato malá rotace může zničit výsledky rozpoznávání. Dobrá zpráva? S Aspose.OCR můžete narovnat (deskew) a vyčistit obrázky během několika řádků C#.
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít AspOCR: Předzpracování filtrů OCR pro obrázek v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Jak OCR obrázek – Proveďte OCR na obrázku v rozpoznávání OCR obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Jak nastavit prahovou hodnotu v rozpoznávání OCR obrázků](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

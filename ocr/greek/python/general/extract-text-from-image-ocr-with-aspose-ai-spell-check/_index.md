@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνα – OCR με το Asp
 url: /el/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή κειμένου από εικόνα – Οδηγός πλήρους OCR & Spell‑Check
 
 Κάποτε χρειάστηκε να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας προσφέρει ταχύτητα και ακρίβεια; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα—όπως επεξεργασία τιμολογίων, ψηφιοποίηση αποδείξεων ή σάρωση συμβάσεων—η λήψη καθαρού, αναζητήσιμου κειμένου από μια φωτογραφία είναι το πρώτο εμπόδιο.
@@ -42,7 +38,7 @@ url: /el/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.9 ή νεότερο (ο κώδικας χρησιμοποιεί type hints αλλά λειτουργεί και σε παλαιότερες εκδόσεις 3.x)
-- Πακέτα `aspose-ocr` και `aspose-ai` (εγκατάσταση μέσω `pip install aspose-ocr aspose-ai`)
+- Πακέτα `aspose-ocr` και `aspose-ai` (εγκατάσταση μέσω `pip install aspose-ocr-python-net aspose-ai`)
 - Ένα GPU με υποστήριξη CUDA είναι προαιρετικό· το script θα επανέλθει σε CPU αν δεν βρεθεί GPU.
 - Μια εικόνα παραδείγματος, π.χ. `sample_invoice.png`, τοποθετημένη σε φάκελο που μπορείτε να αναφέρετε.
 
@@ -223,8 +219,3 @@ if __name__ == "__main__":
 Σε αυτό το tutorial δείξαμε πώς να **εξάγετε κείμενο από εικόνα** χρησιμοποιώντας το Aspose OCR, να διαμορφώσουμε ένα μικρό μοντέλο AI, να εφαρμόσουμε έναν post‑processor ελέγχου ορθογραφίας και να **απελευθερώσουμε με ασφάλεια τους πόρους GPU**. Η ροή εργασίας καλύπτει όλα, από τη φόρτωση της εικόνας μέχρι τον καθαρισμό μετά την ολοκλήρωση, παρέχοντάς σας μια αξιόπιστη pipeline για σενάρια **αναγνώρισης κειμένου από τιμολόγιο**.
 
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε τον έλεγχο ορθογραφίας με ένα προσαρμοσμένο μοντέλο εξαγωγής οντοτήτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

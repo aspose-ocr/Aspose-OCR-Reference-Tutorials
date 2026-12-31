@@ -32,10 +32,6 @@ title: Příklad Aspose OCR v Javě – Kompletní průvodce načtením obrázku
 url: /cs/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java příklad – Kompletní průvodce načtením obrázku, opravením pravopisu a zpracováním OCR
 
 Už jste někdy potřebovali **Aspose OCR Java example**, který skutečně funguje hned po vybalení? Nejste sami — vývojáři často zírají na rozmazaný snímek obrazovky a přemýšlejí, proč je extrahovaný text takový nepořádek. Dobrou zprávou je, že OCR engine od Aspose už obsahuje vestavěnou opravu pravopisu a můžete k němu připojit i vlastní seznam slov. V tomto tutoriálu vás provedeme načtením obrázku pro OCR, zapnutím funkce korekce, volitelným nastavením vlastního slovníku a nakonec zpracováním OCR obrázku, abyste získali čistý, čitelný text.  
@@ -185,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java příklad – Rozpoznávání řádků na obrázcích](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Πώς να βελτιώσετε την ακρίβεια του OCR σε 
 url: /el/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την ακρίβεια OCR σε Java – διόρθωση κλίσης εικόνας και οδηγός προεπεξεργασίας
 
 Αν χρειάζεστε **βελτίωση της ακρίβειας OCR Java** σε έργα που ασχολούνται με σαρωμένα τιμολόγια, χειρόγραφες φόρμες ή αρχειοθετημένες εφημερίδες, το πρώτο που πρέπει να αντιμετωπιστεί είναι η κλίση της εικόνας. Μια κλινή σάρωση συγχέει τους αλγόριθμους διαχωρισμού γραμμών, οδηγώντας σε χαμένα χαρακτήρες και δαπανηρή χειροκίνητη διόρθωση. Σε αυτό το tutorial θα μάθετε πώς να ευθυγραμμίζετε, καθαρίζετε και δυαδικοποιείτε εικόνες χρησιμοποιώντας το Aspose OCR για Java, και στη συνέχεια να εξάγετε αξιόπιστο κείμενο από φόρμες με λίγες μόνο γραμμές κώδικα.
@@ -200,7 +196,6 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![πώς να διορθώσετε την κλίση εικόνας παράδειγμα](https://example.com/cleaned_form.png "Αποτέλεσμα του πώς να διορθώσετε την κλίση εικόνας χρησιμοποιώντας το Aspose OCR")
 [παράδειγμα διόρθωσης κλίσης εικόνας](https://example.com/cleaned_form.png "Αποτέλεσμα του πώς να διορθώσετε την κλίση εικόνας χρησιμοποιώντας το Aspose OCR")
 
 Το **alt text** περιλαμβάνει τη βασική λέξη‑κλειδί, ικανοποιώντας την απαίτηση SEO και βοηθώντας τα προγράμματα ανάγνωσης οθόνης.
@@ -255,10 +250,3 @@ A: Ναι, υποστηρίζει **50+ γλώσσες**, συμπεριλαμβ
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Java Çıkarım Motorunda GPU'yu Nasıl Etkinleştirirsiniz – Tam Rehbe
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Çıkarım Motorunda GPU'yu Etkinleştirme – Tam Kılavuz
 
 Hiç **GPU'yu nasıl etkinleştirirsiniz** diye merak ettiniz mi ama yapılandırma aşamasında takıldınız mı? Tek başınıza değilsiniz. Birçok makine‑öğrenme projesinde darboğaz CPU olur ve GPU'ya geçiş her tahmin için saniyeler—hatta dakikalar—kazandırabilir.  
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konular�
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

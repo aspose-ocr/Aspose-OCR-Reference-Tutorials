@@ -22,10 +22,6 @@ title: How to OCR PDF with Aspose OCR – Complete Step‑by‑Step Guide
 url: /python-java/general/how-to-ocr-pdf-with-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR PDF with Aspose OCR – Complete Step‑by‑Step Guide
 
 Ever wondered **how to OCR PDF** files without wrestling with command‑line tools or paying for pricey SaaS? You're not the only one. In many projects—invoice automation, archival of scanned contracts, or building a searchable knowledge base—you’ll hit the need to extract text from PDFs fast and reliably.  
@@ -176,8 +172,3 @@ You now have a complete, production‑ready solution for **how to OCR PDF** usin
 Give it a spin, tweak the DPI or language settings, and watch your previously opaque PDFs become searchable assets. Need to go further? Try indexing the JSON into Elasticsearch, or post‑process the XML with XSLT to generate custom reports.
 
 Happy coding, and may your PDFs always be readable! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

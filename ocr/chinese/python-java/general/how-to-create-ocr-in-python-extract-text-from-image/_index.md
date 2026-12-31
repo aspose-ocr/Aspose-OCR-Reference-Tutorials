@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何快速可靠地创建 OCR。学习从图像中提取文本、加载用于 OCR 的图像，并使用自定义词典对 PNG 进行 OCR。
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: 如何在Python中创建OCR – 从图像中提取文本
 url: /zh/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中创建 OCR – 步骤指南
 
@@ -233,8 +229,3 @@ python run_ocr.py
 如果遇到任何问题，欢迎在下方留言——我们乐意帮助。别忘了分享你的成功案例，社区最需要真实的实践经验。  
 
 **准备好自动化你的文书工作了吗？** 获取代码，进行适配，从像素转化为可检索的文本，从今天开始！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

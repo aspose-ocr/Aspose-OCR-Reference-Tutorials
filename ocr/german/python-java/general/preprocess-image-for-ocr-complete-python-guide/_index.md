@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Bild für OCR mit Python vorverarbeiten, um die Genauigkeit zu steigern.
   Lernen Sie eine vollständige Bildvorverarbeitungspipeline, verbessern Sie die OCR-Ergebnisse
   und extrahieren Sie Text aus kyrillischen Bildern.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: Bild für OCR vorverarbeiten – Vollständiger Python‑Leitfaden
 url: /de/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bild für OCR vorverarbeiten – Vollständiger Python‑Leitfaden
 
@@ -286,8 +282,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Schrägwinkel für OCR‑Bildvorverarbeitung berechnen](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Wie man den Schwellenwert in OCR‑Bilderkennung einstellt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

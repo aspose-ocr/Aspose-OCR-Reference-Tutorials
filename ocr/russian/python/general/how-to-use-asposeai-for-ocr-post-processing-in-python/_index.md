@@ -4,7 +4,7 @@ date: 2026-09-19
 description: Как использовать AsposeAI для обработки результатов OCR с автоматической
   загрузкой модели и пользовательским пост‑процессором. Узнайте каждый шаг с полным
   кодом.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Как использовать AsposeAI для постобработки OCR в Python
 url: /ru/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Как использовать AsposeAI для пост‑обработки OCR в Python
 
@@ -212,8 +208,3 @@ if __name__ == "__main__":
 - [как запустить OCR с Aspose AI – пошаговое руководство](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [Как исправить результаты OCR с Aspose OCR и Hugging Face – пошагово](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Как освободить ресурсы OCR в Python – пошаговое руководство](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

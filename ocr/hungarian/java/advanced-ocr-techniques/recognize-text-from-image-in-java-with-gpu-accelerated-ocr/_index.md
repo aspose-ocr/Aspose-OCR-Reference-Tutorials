@@ -50,10 +50,6 @@ title: Szöveg felismerése képről Java-ban GPU‑gyorsított OCR‑rel
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-in-java-with-gpu-accelerated-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről Java-ban GPU‑gyorsított OCR-rel
 
 Gondolkodtál már azon, hogyan **ismerjünk fel szöveget képfájlokból** anélkül, hogy ezer sor kódot írnál? Nem vagy egyedül – a fejlesztők gyakran kérdezik: *„hogyan lehet hatékonyan szöveget felismerni egy képen?”* A jó hír, hogy az Aspose OCR egy kész motorral szolgál, amely még a GPU‑dat is használhatja, így a lassú CPU‑munkát villámgyors műveletté alakítja.
@@ -249,17 +245,10 @@ Ezek a kiterjesztések közvetlenül a **java ocr tutorial**‑ban bemutatott ko
 
 *Boldog kódolást! Ha elakadsz, írj egy megjegyzést alul – szívesen segítek, hogy a legtöbbet hozd ki az Aspose OCR‑ból és a GPU‑gyorsításból.*
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is könnyedén elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

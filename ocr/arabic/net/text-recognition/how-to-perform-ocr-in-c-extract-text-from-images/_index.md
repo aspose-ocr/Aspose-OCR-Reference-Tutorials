@@ -58,10 +58,6 @@ title: كيفية تنفيذ OCR في C# – استخراج النص من الص
 url: /ar/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – استخراج النص من الصور
 
 إذا كنت بحاجة إلى **كيفية تنفيذ OCR** في تطبيق .NET، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.OCR يمكنك **استخراج النص من صورة**، **تحويل الصورة إلى نص**، و**التعرف على النص من JPEG** ببضع أسطر من الشيفرة.
@@ -236,7 +232,6 @@ catch (Exception ex)
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -244,8 +239,3 @@ catch (Exception ex)
 - [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

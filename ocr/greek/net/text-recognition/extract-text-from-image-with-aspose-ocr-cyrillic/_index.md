@@ -53,10 +53,6 @@ title: Εξαγωγή κειμένου από εικόνα με το Aspose OCR 
 url: /el/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Κυριλλικά
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνα** όταν η εικόνα περιέχει κυριλλικούς χαρακτήρες; Δεν είστε ο μόνος. Σε πολλά έργα—είτε πρόκειται για σάρωση διαβατηρίων, ψηφιοποίηση παλιών αρχείων, ή δημιουργία πολύγλωσσου chatbot—θα φτάσετε σε σημείο όπου χρειάζεται να εξάγετε κυριλλικό κείμενο από μια εικόνα χωρίς χειροκίνητη αντιγραφή‑επικόλληση.  
@@ -193,8 +189,6 @@ public static class CyrillicOcrDemo
 }
 ```
 
-![Παράδειγμα εξαγωγής κειμένου από εικόνα](https://example.com/ocr-screenshot.png "Στιγμιότυπο οθόνης που δείχνει την εξαγωγή κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR")
-
 *Κείμενο alt εικόνας: “Στιγμιότυπο οθόνης που δείχνει την εξαγωγή κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR”* – αυτό ικανοποιεί την απαίτηση alt εικόνας για τη βασική λέξη-κλειδί.
 
 ## Διαχείριση Συνηθισμένων Περιπτώσεων Άκρων
@@ -250,8 +244,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR για πολλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

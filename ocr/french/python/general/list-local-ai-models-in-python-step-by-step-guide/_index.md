@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Listez rapidement les modèles d'IA locaux en Python. Apprenez à vérifier
   l'initialisation, déclencher le téléchargement automatique du modèle et vérifier
   le répertoire du modèle avec des exemples de code clairs.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Lister les modèles d'IA locaux en Python – guide étape par étape
 url: /fr/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lister les modèles d'IA locaux en Python – guide étape par étape
 
@@ -253,8 +249,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [liste des modèles d'apprentissage automatique avec Python – Guide rapide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Liste des modèles d'apprentissage automatique en hongrois – Guide rapide](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Liste des modèles d'apprentissage automatique en espagnol – Guide rapide](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

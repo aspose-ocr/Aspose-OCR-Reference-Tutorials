@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Voer OCR uit op een afbeelding met Python. Leer hoe je een afbeelding
   naar tekst converteert met Python, een afbeelding laadt voor OCR en Cyrillische
   tekst uit een afbeelding haalt in enkele minuten.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: Voer OCR uit op afbeelding met Python – Complete stapsgewijze gids
 url: /nl/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Perform OCR on Image with Python – Complete Step‑by‑Step Guide
 
@@ -241,8 +237,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Afbeelding omzetten naar tekst – OCR uitvoeren op afbeelding vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Afbeeldingstekst extraheren C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar'
 url: /id/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python: Ekstrak Teks Tabel dari Gambar
 
 Pernah membutuhkan **python ocr tutorial** yang benar‑benar menunjukkan cara mengambil tabel dari formulir yang dipindai? Anda tidak sendirian. Kebanyakan tutorial berhenti pada ekstraksi teks umum, meninggalkan Anda menebak cara mengisolasi grid data rapi yang Anda butuhkan.  
@@ -56,7 +52,7 @@ Jika Anda sudah memiliki semua itu, mari mulai—tanpa basa‑basi, hanya kode y
 Langkah pertama: Anda memerlukan pustaka Aspose OCR. Paketnya ada di PyPI, jadi satu perintah `pip` sudah cukup.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Sekarang impor modul dan helper apa pun yang Anda perlukan.
@@ -155,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -232,8 +228,3 @@ Setiap ekstensi ini dibangun di atas konsep inti yang dibahas dalam **python ocr
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah—saya akan dengan senang hati membantu menyempurnakan proses ekstraksi Anda.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

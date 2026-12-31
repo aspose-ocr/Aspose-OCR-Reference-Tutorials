@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: 'OCR karakter seti rehberi: OCR motorunu kullanarak Latin ve Kiril alfabeleri
   için desteklenen karakterleri tam Python örnekleriyle nasıl listeleyeceğinizi öğrenin.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -29,10 +29,6 @@ tags:
 title: OCR Karakter Seti – Python’da OCR Motorunu Al ve Kullan
 url: /tr/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Karakter Seti – Python'da OCR Motorunu Al ve Kullan
 
@@ -226,7 +222,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Sonra Ne Öğrenmelisiniz?
 
@@ -235,8 +231,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili ko
 - [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/english/)
 - [OCR Son İşleme – Karakter Seçeneklerini Al](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [OCR Görüntü Tanıma'da Eşik Değerini Nasıl Ayarlarsınız](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

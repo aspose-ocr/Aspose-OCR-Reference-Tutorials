@@ -55,10 +55,6 @@ title: OcrEngineConfig Nasıl Kullanılır – C#'ta OCR Motoru Yapılandırmas�
 url: /tr/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OcrEngineConfig Nasıl Kullanılır – C#'ta OCR Motoru Yapılandırması
 
 OcrEngineConfig nasıl kullanılır sorusu, OCR boru hatları üzerinde ince ayar yapması gereken geliştiriciler için sık sorulan bir sorudur. Tarama faturalarını işlerken, tarihi Arapça el yazmalarını dijitalleştirirken ya da çok dilli bir tarayıcı oluştururken, OCR motoru yapılandırmasını iyi kavramak zaman ve baş ağrısını azaltabilir.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Python으로 PDF OCR하기 – 이미지에서 검색 가능한 PDF 만�
 url: /ko/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 OCR하는 방법 – 스캔된 이미지를 검색 가능한 PDF로 변환하기
 
 청구서나 영수증의 스캔 이미지만 있을 때 **PDF를 OCR하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 사무실에서 들어오는 서류는 평면 PNG나 JPEG 형태로 도착하고, 그 다음 단계인 콘텐츠를 검색 가능하게 만드는 작업은 마치 블랙박스처럼 느껴집니다.  
@@ -276,8 +272,6 @@ if __name__ == "__main__":
 
 직접 청구서, 영수증, 스캔된 계약서를 가지고 실행해 보세요. 문제가 발생하면 아래에 댓글을 남기거나 SDK 공식 문서를 확인하세요—보통 추가 예제가 풍부하게 제공됩니다. 즐거운 코딩 되시고, 이제 어떤 이미지든 즉시 검색 가능하게 만드는 새로운 능력을 마음껏 활용하세요! 
 
-![원본 이미지와 검색 가능한 PDF 오버레이를 보여주는 OCR PDF 예시](placeholder.png "How to OCR PDF example")
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -285,8 +279,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

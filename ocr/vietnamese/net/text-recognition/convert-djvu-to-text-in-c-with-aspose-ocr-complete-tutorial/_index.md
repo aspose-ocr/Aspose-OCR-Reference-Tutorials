@@ -24,10 +24,6 @@ title: Chuyển đổi Djvu sang Văn bản trong C# với Aspose OCR – Hướ
 url: /vi/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Djvu Sang Văn Bản trong C# với Aspose OCR – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **chuyển đổi Djvu sang văn bản** nhưng không chắc thư viện nào có thể thực hiện? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi muốn trích xuất các chuỗi có thể tìm kiếm từ tài liệu DjVu đã quét. Tin tốt là gì? Aspose OCR làm cho toàn bộ quá trình trở nên đơn giản, cho phép bạn **nhận dạng văn bản từ hình ảnh** – bao gồm cả DjVu – mà không phải loay hoay với việc xử lý pixel cấp thấp.
@@ -44,8 +40,6 @@ Trước khi bắt đầu, hãy chắc chắn rằng máy của bạn đã có:
 * Visual Studio 2022 hoặc bất kỳ trình soạn thảo C# nào bạn thích
 
 Đó là tất cả—không có gì phức tạp. Nếu bạn đã có những yếu tố cơ bản này, bạn đã sẵn sàng để bắt đầu chuyển đổi Djvu sang văn bản.
-
-![ví dụ chuyển đổi djvu sang văn bản](image-placeholder.png "Ảnh chụp màn hình cho thấy Aspose OCR trích xuất văn bản từ tệp DjVu")
 
 ## Bước 1: Cài Đặt Gói NuGet Aspose.OCR
 
@@ -199,8 +193,3 @@ Cơ hội sẽ mở ra khi bạn đã nắm vững cách **nhận dạng văn b�
 ---
 
 *Chúc lập trình vui! Nếu gặp khó khăn, hãy để lại bình luận bên dưới—cùng nhau giải quyết nhé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

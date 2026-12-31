@@ -23,10 +23,6 @@ title: GPU ile Toplu PDF OCR – Hızlı Metin Çıkarma Rehberi
 url: /tr/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU ile Toplu PDF OCR – Hızlı Metin Çıkarma Rehberi
 
 **GPU ile toplu PDF OCR** çalıştırarak büyük belge işleme süreçlerini hızlandırmak mı istiyorsunuz? Bu rehberde, Aspose.OCR’un **GPU‑hızlandırmalı OCR** motorunu kullanarak **PDF dosyalarından metin çıkarmayı** göstereceğiz. Binlerce faturayı işliyor ya da yasal arşivleri tarıyorsanız, OCR dilini ayarlama ve GPU’yu devreye sokma yeteneği, iş yükünüzden dakikalar—hatta saatler—tasarruf sağlayabilir.
@@ -233,8 +229,6 @@ Karakter sayılarını ve oluşturulan `.txt` dosyalarının her PDF’in yanın
 
 ---
 
-![GPU ile Toplu PDF OCR işleme diyagramı](https://example.com/image.png "GPU ile Toplu PDF OCR")
-
 *Görsel alt metni: **GPU ile Toplu PDF OCR** işleme diyagramı, PDF → GPU OCR → Metin çıktısı gösteriyor.*
 
 ---
@@ -256,8 +250,3 @@ Karakter sayılarını ve oluşturulan `.txt` dosyalarının her PDF’in yanın
 Kendi veri kümenizle deneyin—dil listesini ayarlayın, farklı GPU cihazlarıyla oynayın ya da mantığı bir arka plan servisine sarın. Yüksek performanslı OCR ile modern .NET araçlarını birleştirdiğinizde sınır yok.
 
 Sorularınız mı var, yoksa burada ele alınmamış bir kenar durumu muyla karşılaştınız? Aspose forumlarında yorum bırakın ya da bir issue açın. İyi kodlamalar, OCR işlemleriniz hızlı ve hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

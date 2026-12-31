@@ -49,10 +49,6 @@ title: Como habilitar forms c# e extrair tabelas com OCR em C#
 url: /pt/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como habilitar formulários c# e extrair tabelas com OCR em C#
 
 Se você precisar **habilitar formulários c#** ao processar faturas, recibos ou qualquer digitalização estruturada, este guia mostra exatamente como fazer isso. Você também aprenderá **como extrair tabelas c#** da mesma imagem e executar OCR na foto em uma única chamada. Ao final do tutorial, você terá um programa de console C# pronto‑para‑executar que detecta tabelas, extrai pares chave‑valor e imprime tudo no console.
@@ -220,9 +216,9 @@ Em seguida, experimente substituir a imagem de exemplo por um PDF de fatura com 
 
 ---
 
-**Last Updated:** 2026-09-03  
-**Tested With:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
-**Author:** Aspose  
+**Última atualização:** 2026-09-03  
+**Testado com:** OCR SDK version 5.2 (supports .NET 6+ and .NET Framework 4.7+)  
+**Autor:** Aspose  
 
 ```csharp
 using System;
@@ -330,11 +326,3 @@ public class OcrDemo
 - [Como aplicar licença no Aspose OCR passo a passo Guia C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Como habilitar GPU para Aspose OCR passo a passo Guia](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

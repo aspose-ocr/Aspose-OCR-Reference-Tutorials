@@ -57,10 +57,6 @@ title: 'Ücretsiz AI Kaynakları: Python''da OCR Motoru ile Görüntüden Metin 
 url: /tr/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ücretsiz AI Kaynakları: Python'da bir OCR Engine Kullanarak Görüntüden Metin Çıkarma
 
 Pahalı SaaS platformlarına para ödemeden **extract text image** dosyalarını nasıl çıkaracağınızı hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede—makbuzlar, kimlik kartları, el yazısı notlar—görsellerden metin okumanın güvenilir bir yoluna ihtiyacınız var ve işlem hattını hafif tutmak istiyorsunuz.  
@@ -301,11 +297,5 @@ Kodlamanız keyifli olsun ve OCR pipeline'larınız her zaman doğru ve kaynak�
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Java için Aspose.OCR kullanarak URL'den Görüntü Metni Çıkarma](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Aspose.OCR kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

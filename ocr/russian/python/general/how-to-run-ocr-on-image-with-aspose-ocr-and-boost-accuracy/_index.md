@@ -34,10 +34,6 @@ title: Как выполнить OCR на изображении с помощь
 url: /ru/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на изображении с Aspose OCR и повышать точность
 
 Если вам нужно **выполнять OCR на изображении** файлы в Python, это руководство покажет вам полный, готовый к продакшн рабочий процесс. Вы увидите, как настроить модель OCR, извлечь текст из изображений счетов и улучшить точность OCR с помощью AI‑постпроцессора Aspose.
@@ -58,7 +54,7 @@ url: /ru/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accura
 Первое, что нужно сделать, — добавить библиотеку Aspose OCR в вашу среду. Пакет поставляется с AI‑моделью и пост‑процессором, которые понадобятся позже.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Выполнение этой команды устанавливает `asposeocr`, который предоставляет класс `AsposeAI`, используемый для **configure OCR model** настроек, таких как автоматическая загрузка и выполнение только на CPU.
@@ -238,10 +234,3 @@ python process_invoice.py
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как выполнять OCR на счетах — извлечение текста из изображения с Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Извлечение текста из изображения с Aspose OCR — пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Преобразование изображения в текст: извлечение текста из изображения с помощью Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

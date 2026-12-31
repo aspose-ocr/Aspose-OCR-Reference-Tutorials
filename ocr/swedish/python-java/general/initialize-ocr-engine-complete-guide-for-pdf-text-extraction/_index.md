@@ -45,10 +45,6 @@ title: Initiera OCR-motorn – Komplett guide för PDF-textutdragning
 url: /sv/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initiera OCR-motor – Komplett guide för PDF‑textutdragning
 
 Har du någonsin behövt **initialize OCR engine** för en bunt vietnamesiska fakturor men inte vetat var du ska börja? Du är inte ensam. I många verkliga projekt är det första hindret att få OCR‑biblioteket att prata med dina PDF‑filer, särskilt när du måste justera språk, förbehandling eller ett eget ordförråd.  
@@ -288,8 +284,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara OCR PDF di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF di C# – Panduan Langkah‑ demi‑Langkah
 
 Pernah bertanya‑tanya **cara OCR PDF** langsung dari aplikasi C# Anda? Mungkin Anda memiliki tumpukan faktur yang dipindai dan perlu mengekstrak teks tanpa menyalin‑tempel manual. Itu adalah masalah umum, terutama ketika PDF berbasis gambar dan ekstraksi teks tradisional gagal.  
@@ -248,10 +244,3 @@ Anda kini memiliki jawaban lengkap‑end‑to‑end tentang **cara OCR PDF** men
 Siap untuk langkah berikutnya? Cobalah mengalirkan output OCR ke mesin pencari teks penuh seperti Lucene.NET, atau hasilkan PDF yang dapat dicari dengan menimpa teks yang dikenali di atas gambar asli. Langit adalah batasnya, dan Anda kini memiliki alat untuk mencapainya.
 
 ---
-
-![contoh cara ocr pdf](image-placeholder.png "Ilustrasi proses OCR pada halaman PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

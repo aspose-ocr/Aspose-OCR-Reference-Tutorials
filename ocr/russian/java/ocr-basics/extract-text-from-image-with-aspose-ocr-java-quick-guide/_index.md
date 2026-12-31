@@ -70,10 +70,6 @@ title: Как конвертировать изображение в строк�
 url: /ru/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как преобразовать изображение в строку с помощью Aspose OCR на Java
 
 Если вам нужно **преобразовать изображение в строку** быстро и надёжно, Aspose OCR для Java — одно из самых точных готовых решений. Независимо от того, есть ли у вас отсканированный чек, PNG‑скриншот этикетки или многостраничный PDF, который вы хотите превратить в поисковый текст, это руководство проведёт вас через каждый шаг — от добавления библиотеки в проект, загрузки изображения, распознавания символов и, наконец, использования полученной строки в вашем приложении.
@@ -273,20 +269,12 @@ public class OcrTutorial {
 
 ---
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-30  
+**Тестировано с:** Aspose OCR for Java 24.11  
+**Автор:** Aspose
 
 ## Похожие руководства
 
 - [Aspose OCR Java Преобразовать изображение в HTML Полный пошаговый гид](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Пакетный OCR изображений в Java: быстрое извлечение текста из PNG‑файлов](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Определение языка изображения с помощью Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

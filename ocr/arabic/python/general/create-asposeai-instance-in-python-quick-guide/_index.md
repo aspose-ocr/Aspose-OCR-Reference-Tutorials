@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: أنشئ كائن AsposeAI في بايثون بسهولة. تعلم كيفية إعداد مكتبة Aspose AI بالإعدادات
   الافتراضية وإضافة رد اتصال تسجيل اختياري.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -56,10 +56,6 @@ tags:
 title: إنشاء كائن AsposeAI في بايثون – دليل سريع
 url: /ar/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إنشاء كائن AsposeAI في بايثون – دليل سريع
 
@@ -266,8 +262,3 @@ With Logging health: True
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية التعرف على نص الصورة باستخدام لغة معينة عبر Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [كيفية التعرف على نصوص PDF باستخدام Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

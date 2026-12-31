@@ -51,10 +51,6 @@ title: Tạo PDF có thể tìm kiếm bằng Python – Hướng dẫn từng b
 url: /vi/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm bằng Python – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo PDF có thể tìm kiếm** từ một trang đã quét mà không phải dùng hàng chục công cụ? Bạn không phải là người duy nhất. Trong nhiều quy trình văn phòng, một tệp TIFF hoặc JPEG đã quét được lưu vào ổ chia sẻ, và người tiếp theo phải sao chép‑dán văn bản thủ công—đau đầu, dễ gây lỗi và tốn thời gian.  
@@ -64,14 +60,14 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp lập trìn
 ## Những gì bạn cần
 
 - Python 3.9+ (bất kỳ phiên bản mới nào cũng hoạt động)
-- `aspose-ocr` và `aspose-pdf` packages (cài đặt bằng `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` và `aspose-pdf` packages (cài đặt bằng `pip install aspose-ocr-python-java aspose-pdf`)
 - Một tệp ảnh đã quét (`.tif`, `.png`, `.jpg`, hoặc thậm chí một trang PDF chỉ chứa hình ảnh)
 - Một lượng RAM vừa đủ (engine OCR nhẹ; ngay cả laptop cũng xử lý được)
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang dùng Windows, cách dễ nhất để lấy các gói là chạy lệnh trong cửa sổ PowerShell được nâng quyền.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Bây giờ các điều kiện tiên quyết đã được giải quyết, chúng ta hãy đi sâu vào mã.
@@ -229,14 +225,8 @@ Có thêm câu hỏi về **cách chạy OCR** trong các ngôn ngữ hoặc fra
 
 ![Sơ đồ hiển thị luồng từ ảnh đã quét → OCR engine → PDF có thể tìm kiếm (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
 
-
 ## Bạn nên học gì tiếp theo?
 
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Chuyển đổi hình ảnh sang PDF C# – Lưu kết quả OCR đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cách OCR văn bản hình ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

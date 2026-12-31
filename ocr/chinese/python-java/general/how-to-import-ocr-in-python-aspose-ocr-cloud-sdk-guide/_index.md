@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 如何在 Python 中使用 Aspose OCR Cloud SDK 导入 OCR。快速学习安装 SDK 并显示其版本。
-draft: false
+draft: true
 keywords:
 - how to import ocr
 - Aspose OCR Cloud SDK
@@ -28,10 +28,9 @@ schemas:
   - answer: Use `pip install asposeocrcloud==23.5.0` to lock to a particular **OCR
       SDK version**. Pinning versions helps with reproducible builds.
     question: What if I need a specific version of the SDK?
-  - answer: 'The cloud SDK sends images to Aspose’s servers for processing, so an
-      internet connection is required for OCR operations. Importing and version checking,
-      however, are purely local. ## Next Steps – Extending Your OCR Workflow Now that
-      you know **how to import OCR** and verify the library, you might wa'
+  - answer: The cloud SDK sends images to Aspose’s servers for processing, so an internet
+      connection is required for OCR operations. Importing and version checking, however,
+      are purely local.
     question: Can I use this SDK offline?
   type: FAQPage
 tags:
@@ -42,10 +41,6 @@ tags:
 title: 如何在 Python 中导入 OCR – Aspose OCR 云 SDK 指南
 url: /zh/python-java/general/how-to-import-ocr-in-python-aspose-ocr-cloud-sdk-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中导入 OCR – 完整分步指南
 
@@ -170,7 +165,6 @@ A: 云 SDK 会将图像发送到 Aspose 服务器进行处理，因此 OCR 操�
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言，我们一起排查。*
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每个资源都提供完整可运行的代码示例以及分步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -178,8 +172,3 @@ A: 云 SDK 会将图像发送到 Aspose 服务器进行处理，因此 OCR 操�
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

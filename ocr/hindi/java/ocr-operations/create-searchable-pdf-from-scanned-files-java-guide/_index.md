@@ -22,10 +22,6 @@ title: स्कैन किए गए फ़ाइलों से खोज �
 url: /hi/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्कैन किए गए फ़ाइलों से सर्चेबल PDF बनाएं – Java गाइड
 
 क्या आपको कभी **सर्चेबल PDF** बनाना पड़ा हो लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब उनके दस्तावेज़ वर्कफ़्लो को टेक्स्ट‑सर्चेबिलिटी चाहिए होती है। अच्छी खबर? कुछ ही Java लाइनों और Aspose OCR के साथ आप एक साधारण स्कैन्ड PDF को सेकंडों में पूरी तरह सर्चेबल डॉक्यूमेंट में बदल सकते हैं।
@@ -191,8 +187,3 @@ public class PdfToSearchableDemo {
 * **टेक्स्ट एनालिटिक्स के साथ संयोजन** – निकाले गए टेक्स्ट को NLP पाइपलाइन में फीड करके ऑटोमैटिक क्लासिफिकेशन या रेडैक्शन करें।
 
 भिन्न भाषाओं के साथ प्रयोग करने, GPU सेटिंग्स को ट्यून करने, या कोड को अपने मौजूदा डॉक्यूमेंट पाइपलाइन में जोड़ने में संकोच न करें। यदि कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी OCRिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Szöveg kinyerése a képből – PNG konvertálása szöveggé Java-ban
 url: /hu/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – PNG konvertálása szöveggé Java-ban
 
 Valaha is szükséged volt **extract text from image**-re, de nem tudtad, melyik könyvtár teszi ezt meg anélkül, hogy sok felesleges lépést kellene tenned? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik: „Hogyan konvertálhatok PNG-t szöveggé Java-ban?” A jó hír, hogy az Aspose OCR a teljes folyamatot olyan könnyűvé teszi, mint egy séta a parkban. Ebben az útmutatóban végigvezetünk egy teljes **java ocr tutorial**-on, megmutatjuk, hogyan **load image for OCR**, és tiszta, kereshető szöveget kapunk.
@@ -265,10 +261,3 @@ Kellemes kódolást, és legyen a következő projekted tele tiszta, kereshető 
 - [Kép szövegének kinyerése Java-ban – Kép betöltése OCR-hez](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose OCR Java példa – Kép gyors szöveggé konvertálása](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Kötegelt kép OCR Java-ban – PNG fájlok gyors szövegkinyerése](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

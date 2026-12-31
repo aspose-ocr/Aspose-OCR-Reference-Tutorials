@@ -63,10 +63,6 @@ url: /tr/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Akıştan Eğik Açıyı Hesaplama – Görüntü Tanıma Eğitimi
 
 ## Giriş
@@ -180,19 +176,12 @@ C: Aspose.OCR topluluğu [forum](https://forum.aspose.com/c/ocr/16) sorularını
 
 ---
 
-**Last Updated:** 2026-08-02  
-**Tested With:** Aspose.OCR for .NET (latest release)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-02  
+**Test Edilen:** Aspose.OCR for .NET (latest release)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 
 - [OCR Görüntü Ön İşleme için Eğik Açıyı Hesapla](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [OCR Kullanımı – URI'dan Eğik Açıyı Hesapla](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [AspOCR Kullanımı: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

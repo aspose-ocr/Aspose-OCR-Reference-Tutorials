@@ -22,12 +22,6 @@ title: C#에서 이미지 텍스트 추출 – 오프라인 OCR 예제
 url: /ko/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에서 텍스트 추출 – 오프라인 OCR 예제
 
 이미지에서 **텍스트를 추출**해야 했지만 네트워크 의존 API에 막힌 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 OCR 서비스가 런타임에 언어 팩을 다운로드하려 할 때, 특히 제한된 환경에서 벽에 부딪히곤 합니다.
@@ -222,8 +216,3 @@ dotnet run
 코드를 자유롭게 수정하고, 언어를 추가하거나, 출력을 데이터베이스에 연결해 보세요. 이미지 로드와 여권 스타일 사진에서 텍스트 인식 기본을 마스터하면 가능성은 무한합니다.
 
 질문이 있거나 직접 수정한 내용을 공유하고 싶으신가요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Detectar el idioma de la imagen en C# – Guía completa de OCR y extracc
 url: /es/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detectar el idioma de la imagen en C# – Guía completa de OCR y extracción de texto
 
 ¿Alguna vez necesitaste detectar el idioma de una imagen antes de extraer el texto? No eres el único. En muchas aplicaciones del mundo real —piense en escáneres de recibos o lectores de señales multilingües— primero tienes que saber *qué* idioma contiene la foto, y solo entonces puedes extraer los caracteres con seguridad.  
@@ -43,8 +39,6 @@ En este tutorial te mostraremos exactamente cómo **detectar el idioma de la ima
 - Un IDE favorito (Visual Studio, Rider, VS Code — elige el que te resulte más cómodo).
 
 Eso es todo. Si ya tienes esos elementos, puedes pasar directamente al código.
-
-![detectar el idioma de la imagen usando Aspose OCR en C#](https://example.com/aspose-ocr-demo.png "detectar el idioma de la imagen usando Aspose OCR en C#")
 
 ## Paso 1: Configurar el motor OCR (detectar idioma de la imagen)
 
@@ -242,8 +236,3 @@ Ahora tienes un ejemplo sólido, de extremo a extremo, que **detecta el idioma d
 A continuación, prueba cambiando `Language.Ukrainian` por otros idiomas compatibles o alimenta la salida OCR a una API de traducción. ¿Quieres procesar PDFs o documentos escaneados? El mismo patrón se aplica —solo necesitas proporcionar un bitmap extraído de la página del PDF.
 
 ¡Siéntete libre de experimentar, compartir tus hallazgos o hacer preguntas en los comentarios! Feliz codificación, y que tus proyectos OCR sean siempre precisos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

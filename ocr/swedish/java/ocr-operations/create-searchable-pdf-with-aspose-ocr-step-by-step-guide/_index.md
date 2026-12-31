@@ -50,10 +50,6 @@ title: Skapa sökbar PDF med Aspose OCR – Steg‑för‑steg‑guide
 url: /sv/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF – komplett programmeringshandledning
 
 Har du någonsin behövt **skapa sökbar PDF**‑filer från skannade bilder men varit osäker på var du ska börja? Du är inte ensam. I många dokumenttunga arbetsflöden är en ren bild‑endast PDF en återvändsgränd för sökning och indexering.  
@@ -236,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![exempel på skapa sökbar pdf](image-placeholder.png "exempel på skapa sökbar pdf")
-
 [exempel på skapa sökbar pdf](image-placeholder.png "exempel på skapa sökbar pdf")
 
 *Skärmbilden ovan (platshållare) skulle vanligtvis visa PDF‑visaren med markerbar text över en skannad sida.*
@@ -296,10 +290,3 @@ Känn dig fri att lämna en kommentar om du stöter på problem, och lycka till 
 - [Skapa sökbar PDF från PNG komplett Java‑guide](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Hur man OCR‑ar PDF‑dokument med Aspose.OCR för Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Hur man OCR‑ar bildtext med språk med Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

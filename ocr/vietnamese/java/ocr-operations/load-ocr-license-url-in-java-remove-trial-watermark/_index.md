@@ -52,10 +52,6 @@ title: Tải URL giấy phép OCR trong Java – Loại bỏ dấu watermark dù
 url: /vi/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải URL Giấy phép OCR trong Java – Loại bỏ Đánh dấu Thử nghiệm
 
 Bạn đã bao giờ **tải URL giấy phép OCR** trong một dự án Java nhưng vẫn thấy dấu watermark thử nghiệm phiền phức trên mọi kết quả chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp, watermark không chỉ trông không chuyên nghiệp—nó còn có thể phá vỡ các quy trình downstream.  
@@ -228,14 +224,8 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn s�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

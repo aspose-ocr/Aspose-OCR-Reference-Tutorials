@@ -25,10 +25,6 @@ title: Excel létrehozása képből C#‑val – Teljes Aspose OCR útmutató
 url: /hu/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel létrehozása képből C#‑val – Teljes Aspose OCR útmutató
 
 Valaha is szükséged volt **create excel from image**‑ra, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ütközik ebben a problémában beolvasott számlák, nyugták vagy PDF‑ekből kivágott táblázatok kezelésekor. A jó hír, hogy az Aspose.OCR segítségével **convert image to excel** néhány C#‑s sorral megvalósítható – manuális másolás‑beillesztés nélkül.
@@ -197,8 +193,3 @@ Most végigmentünk egy gyakorlati **create excel from image** munkafolyoton az 
 Most már képes vagy **convert image to excel**, **extract table from image** műveletekre, és még a nyers szöveg konvertálását is minimális erőfeszítéssel elvégezni. Következő lépésként próbáld meg összekapcsolni ezt a rutinot egy fájlfigyelő szolgáltatással, hogy bármely új beolvasott számla, amely egy mappába kerül, automatikusan táblázattá alakuljon. Vagy fedezd fel az Aspose.Cells‑t a generált munkafüzet programozott formázásához.
 
 Van még kérdésed az OCR‑rel, az Excel automatizálással vagy bármi mással kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

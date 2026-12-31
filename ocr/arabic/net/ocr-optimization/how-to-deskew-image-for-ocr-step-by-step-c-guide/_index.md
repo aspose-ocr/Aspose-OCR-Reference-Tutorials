@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة للتعرف الضوئي عل�
 url: /ar/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة – دليل C# OCR كامل
 
 هل تساءلت يومًا **how to deskew image** حتى يقرأ محرك OCR الخاص بك النص فعليًا؟ لست وحدك. في العديد من المشاريع الواقعية—الإيصالات الممسوحة، العقود المصورة، أو الإيصالات الضبابية من كاميرا الهاتف—الصورة ليست مائلة بشكل مثالي. الصفحة المائلة تشوش على مُعرّف الأحرف، والنتيجة تكون عبارة عن خليط من الهراء.
@@ -249,8 +245,3 @@ Meeting Minutes
 ## الخلاصة
 
 لقد غطينا كل ما تحتاج معرفته حول **how to deskew image** لـ OCR، ولماذا تعديل التباين طريقة رخيصة yet powerful لت **improve OCR accuracy**، وكيفية **recognize text from image** باستخدام نهج نظيف وقابل لإعادة الاستخدام
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

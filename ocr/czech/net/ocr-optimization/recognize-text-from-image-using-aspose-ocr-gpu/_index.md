@@ -54,10 +54,6 @@ title: rozpoznat text z obrázku pomocí Aspose OCR GPU
 url: /cs/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku pomocí Aspose OCR GPU
 
 Už jste se někdy zamysleli, jak **rozpoznat text z obrázku** bez psaní tisíců řádků kódu? Nejste v tom sami. Ať už skenujete účtenky pro výdajové zprávy nebo převádíte ručně psané poznámky na prohledávatelné PDF, získání čistého prostého textu z obrázku je běžná potřeba.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

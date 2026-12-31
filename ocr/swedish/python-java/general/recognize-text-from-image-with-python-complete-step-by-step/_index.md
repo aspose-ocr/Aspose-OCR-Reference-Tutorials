@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Känn igen text från en bild med Python OCR. Lär dig hur du laddar bilden
   för OCR, ställer in hög noggrannhetsläge och kör OCR-igenkänning för att konvertera
   bilden till text.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -44,10 +44,6 @@ tags:
 title: Känn igen text från bild med Python – Komplett steg‑för‑steg‑guide
 url: /sv/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # känna igen text från bild – Fullständig Python OCR-handledning
 
@@ -260,8 +256,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

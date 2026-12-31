@@ -24,10 +24,6 @@ title: Szöveg felismerése képről az Aspose OCR Java-val – Teljes útmutat�
 url: /hu/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg felismerése Aspose OCR Java-val – Teljes útmutató
 
 Valaha is szükséged volt **képről szöveg felismerésére**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok valós projektben – gondolj a nyugták beolvasására, űrlapok digitalizálására vagy a képernyőképek feliratainak kinyerésére – a bitmapből tiszta, nyers szöveg kinyerése mindennapi feladat.
@@ -206,8 +202,3 @@ Most már tudod, hogyan **képről szöveget felismerj** az Aspose OCR Java‑va
 A következő lépésként érdemes **szöveget kinyerni képről** tömegesen, kísérletezni nyelvi tippekkel, vagy integrálni a kimenetet egy keresőindexbe. Akárhogy is döntesz, az itt lefedett alapok biztosítják, hogy az OCR csővezetéked megbízható és könnyen karbantartható maradjon.
 
 Van valami saját trükköd? Nyugodtan hagyj megjegyzést vagy oszd meg a saját **Aspose OCR Java példádat**. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

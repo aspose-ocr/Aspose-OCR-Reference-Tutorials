@@ -23,10 +23,6 @@ title: Как пакетно выполнять OCR PNG‑изображений
 url: /ru/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно выполнять OCR PNG‑изображений в C# – Полное руководство
 
 Когда‑нибудь задумывались **как пакетно выполнять OCR** папки, полной скриншотов, без ручного открытия каждого файла? Вы не одиноки — разработчики постоянно спрашивают, как пакетно выполнять OCR больших коллекций PNG, особенно когда цель — извлечь текст из PNG‑файлов для последующего анализа.  
@@ -188,8 +184,3 @@ File.WriteAllText(outputPath, content);
 Что дальше? Попробуйте заменить поставщика OCR, добавить многопоточную пост‑обработку (например, проверку орфографии) или загрузить `.txt` файлы в поисковый индекс. Возможности безграничны, как только вы освоите пакетный рабочий процесс.
 
 Есть свой вариант? Оставьте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

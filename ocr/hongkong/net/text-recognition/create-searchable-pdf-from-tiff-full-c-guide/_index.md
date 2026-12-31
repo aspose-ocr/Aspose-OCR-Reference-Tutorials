@@ -22,10 +22,6 @@ title: 從 TIFF 建立可搜尋 PDF – 完整 C# 指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 TIFF 建立可搜尋的 PDF – 完整 C# 教學
 
 是否曾需要 **建立可搜尋的 PDF**，卻不知從何下手？你並不孤單——許多開發者在需要 PDF/A‑2b 文件以供搜尋引擎索引時，都會卡在這裡。在本教學中，我們將逐步示範所需的完整程式碼，說明每一行的意義，並展示如何 **convert tiff to pdf** 而不遺失任何文字。
@@ -181,8 +177,6 @@ namespace SearchablePdfDemo
 
 ## 視覺概覽
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *畫面顯示在 Acrobat 中開啟的 PDF，搜尋欄已高亮找到的文字。*
 
 ---
@@ -221,8 +215,3 @@ namespace SearchablePdfDemo
 接下來的步驟？試著批次處理發票、實驗不同語言設定，或將此工作流程與文件管理系統結合。只要掌握了 **create searchable pdf** 的大規模實作方法，未來的可能性無限。
 
 如果在實作過程中遇到問題或有改進建議，歡迎留下評論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

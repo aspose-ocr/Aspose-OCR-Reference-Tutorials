@@ -24,10 +24,6 @@ title: Comment réaliser une OCR par lots – Extraire le texte des numérisatio
 url: /fr/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire du OCR par lots – Extraire du texte à partir de numérisations efficacement
 
 Vous vous êtes déjà demandé **comment faire du OCR par lots** sur une montagne de PDF numérisés sans perdre la tête ? Vous n'êtes pas seul — les développeurs demandent constamment : *« Comment extraire du texte des numérisations en une seule passe ? »* La bonne nouvelle, c’est que quelques lignes de Python peuvent transformer cette tâche fastidieuse en un pipeline fluide et automatisé.
@@ -51,8 +47,6 @@ Dans ce tutoriel, nous parcourrons une solution complète, prête à l’emploi,
 | Permissions d’écriture pour le dossier de sortie | Enregistrement des résultats JSON |
 
 Si vous avez déjà tout cela, super — plongeons‑y.
-
-![how to batch OCR workflow](image-placeholder.png){alt="flux de travail du OCR par lots"}
 
 ## Étape 1 – Initialiser le moteur OCR (how to batch OCR)
 
@@ -228,8 +222,3 @@ Vous devriez voir le texte brut extrait par OCR affiché dans la console.
 Nous venons de couvrir **comment faire du OCR par lots** sur un répertoire complet d’images numérisées et **extraire du texte à partir de numérisations** dans des fichiers JSON propres et lisibles par machine. L’approche est volontairement simple : configurez le moteur une fois, pointez‑le vers un dossier, et laissez la bibliothèque faire le travail lourd. À partir d’ici, vous pouvez :
 
 - Brancher le JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

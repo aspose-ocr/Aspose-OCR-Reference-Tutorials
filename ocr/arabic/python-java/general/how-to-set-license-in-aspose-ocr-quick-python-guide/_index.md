@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: تعلم كيفية تعيين الترخيص في Aspose OCR وكيفية التحقق من صحة الترخيص باستخدام
   برنامج Python مختصر. اتبع التعليمات خطوة بخطوة لتفعيل سهل وخالٍ من المتاعب.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license
@@ -21,10 +21,6 @@ tags:
 title: كيفية تعيين الترخيص في Aspose OCR – دليل سريع بايثون
 url: /ar/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تعيين الترخيص في Aspose OCR – دليل Python السريع
 
@@ -188,8 +184,3 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 لقد غطينا العملية الكاملة **لتعيين الترخيص** لـ Aspose OCR، وأظهرنا **كيفية التحقق من الترخيص**، وقدمنا لك سكريبتًا كاملًا قابلًا للتنفيذ يطبع “License OK”. من خلال معالجة الأخطاء مسبقًا واستخدام متغيرات البيئة، تحافظ على تطبيقك آمنًا وقويًا.
 
 هل لديك المزيد من الأسئلة حول OCR أو الترخيص أو دمج Aspose في خط أنابيب أكبر؟ اترك تعليقًا، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

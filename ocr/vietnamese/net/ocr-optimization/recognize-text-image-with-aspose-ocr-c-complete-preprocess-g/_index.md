@@ -23,10 +23,6 @@ title: Nhận dạng hình ảnh văn bản bằng Aspose OCR C# – Hướng d�
 url: /vi/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng ảnh văn bản với Aspose OCR C# – Hướng dẫn Tiền xử lý Toàn diện
 
 Bạn đã bao giờ cần **nhận dạng ảnh văn bản** nhưng kết quả trông giống như mớ hỗn độn hơn là các câu có thể đọc được? Bạn không phải là người duy nhất—các bản quét nhiễu, biên nhận bị nghiêng, hoặc ảnh chụp màn hình độ tương phản thấp có thể biến OCR thành một trò đoán. Tin tốt là gì? Với Aspose OCR C# bạn có thể làm sạch những hình ảnh vấn đề trước khi engine thậm chí nhìn vào chúng, và đầu ra sẽ trở nên rõ ràng đáng kể.
@@ -256,8 +252,3 @@ Chúng tôi vừa cho bạn thấy cách **nhận dạng ảnh văn bản** mộ
 Hãy lấy đoạn mã này, chỉ vào các bản quét của bạn, điều chỉnh ngưỡng, và bạn sẽ thấy sự cải thiện tương tự trên hoá đơn, biên nhận, hoặc ghi chú viết tay. Tiếp theo, bạn có thể khám phá các tính năng nâng cao của **aspose ocr c#** như từ điển tùy chỉnh, OCR dựa trên vùng, hoặc tích hợp với Azure Blob storage cho các pipeline quy mô lớn.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

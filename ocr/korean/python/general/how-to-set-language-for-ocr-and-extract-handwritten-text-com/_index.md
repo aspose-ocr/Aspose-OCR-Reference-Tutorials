@@ -21,10 +21,6 @@ title: OCR 언어 설정 및 손글씨 텍스트 추출 방법 – 완전 가이
 url: /ko/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 언어 설정 및 손글씨 텍스트 추출 방법 – 완전 가이드
 
 OCR 엔진에 **언어를 설정하는 방법**을 궁금해 본 적 있나요? 실제로 필요한 문자를 인식하도록 말이죠. 식료품 목록 사진, 회의 메모, 혹은 흐릿한 다이어그램 사진이 있어도 텍스트를 추출하지 못할 때가 있죠. 좋은 소식은? 컴퓨터 비전 박사 학위가 필요 없습니다—몇 줄의 Python 코드와 올바른 플래그만 있으면 됩니다.
@@ -217,8 +213,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 다음 단계로는 다양한 언어 팩을 실험해 보거나, 폴더 전체를 배치 처리하거나, JSON 결과를 반환하는 웹 서비스에 이 로직을 통합해 보세요. 기본 원리는 동일하며, `ocr` 라이브러리의 유연성 덕분에 거의 모든 사용 사례에 맞게 조정할 수 있습니다.
 
 에지 케이스, 성능 최적화, 다른 언어 확장 등에 대한 질문이 있으면 댓글을 남기거나 GitHub 에서 저에게 ping 주세요 – 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

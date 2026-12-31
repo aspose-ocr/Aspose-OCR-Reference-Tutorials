@@ -25,10 +25,6 @@ title: Cara Mengaktifkan GPU untuk Aspose OCR di C# – Konversi Cepat Gambar ke
 url: /id/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU untuk Aspose OCR di C# – Mengonversi Gambar ke Teks Biasa dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan GPU** saat menggunakan Aspose OCR untuk mengubah gambar menjadi teks yang dapat diedit? Anda tidak sendirian—banyak pengembang mengalami hambatan kinerja saat memproses faktur besar atau kontrak yang dipindai. Kabar baik? Mengubah gambar menjadi teks biasa dapat menjadi sangat cepat begitu Anda memanfaatkan kartu grafis Anda.
@@ -231,8 +227,3 @@ Silakan bereksperimen: coba format gambar yang berbeda, sesuaikan `GpuDeviceId` 
 <img src="gpu-ocr.png" alt="cara mengaktifkan gpu dengan Aspose OCR di C# – mengonversi gambar ke teks biasa dengan cepat">
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau kunjungi forum resmi Aspose untuk penjelasan lebih mendalam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

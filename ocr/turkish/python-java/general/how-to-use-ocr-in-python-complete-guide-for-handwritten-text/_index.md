@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Görüntülerden el yazısı metni çıkarmak için OCR nasıl kullanılır. El
   yazısı metni tanıma, görüntü dosyalarında OCR çalıştırma ve yüksek güvenilirlik
   sonuçlarını filtreleme konularında adım adım öğrenin.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Python'da OCR Nasıl Kullanılır – El Yazısı Metin İçin Tam Rehber
 url: /tr/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da OCR Nasıl Kullanılır – El Yazısı Metin İçin Tam Rehber
 
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

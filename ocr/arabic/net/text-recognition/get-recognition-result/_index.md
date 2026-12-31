@@ -47,10 +47,6 @@ url: /ar/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET
 
 ## مقدمة
@@ -195,11 +191,3 @@ PrintRecognitionResult(result);
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/net/ocr-optimization/)
 - [استخراج النص من الصور – إعدادات OCR باستخدام Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

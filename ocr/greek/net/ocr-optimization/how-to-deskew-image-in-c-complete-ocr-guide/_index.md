@@ -24,10 +24,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας σε C#
 url: /el/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση μιας εικόνας σε C# – Πλήρης Οδηγός OCR
 
 Έχετε χρειαστεί ποτέ να **πώς να διορθώσετε την κλίση μιας εικόνας** πριν τρέξετε OCR, αλλά δεν ήσασταν σίγουροι ποια φίλτρα να εφαρμόσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν η πηγή φωτογραφίας είναι ελαφρώς λοξή ή θορυβώδης. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.OCR μπορείτε να ευθυγραμμίσετε, να καθαρίσετε και τελικά να εξάγετε κείμενο από την εικόνα με εντυπωσιακή ακρίβεια.
@@ -237,8 +233,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 --- 
 
 ![παράδειγμα deskew εικόνας](/images/deskew-example.png "πώς να διορθώσετε την κλίση μιας εικόνας")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

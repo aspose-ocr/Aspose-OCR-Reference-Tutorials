@@ -22,10 +22,6 @@ title: 'كيفية التعرف الضوئي على الصورة: تعزيز ا�
 url: /ar/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR على الصورة – تعزيز التباين وإزالة الضوضاء في C#
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR للصور** التي تكون مائلة، مليئة بالضوضاء، أو صعب قراءتها؟ لست وحدك. في العديد من المشاريع الواقعية — فكر في مسح الإيصالات أو رقمنة المستندات القديمة — الصورة الأصلية نادراً ما تكون مثالية. الخبر السار؟ باستخدام بضع سطور من C# و Aspose OCR يمكنك **إزالة ضوضاء الصورة**، **تعزيز تباين الصورة**، وأخيرًا **استخراج نص الصورة** دون عناء.
@@ -143,8 +139,3 @@ Thank you for your business!
 
 ### هل يمكن تشغيل هذا في واجهة برمجة تطبيقات ويب؟  
 بالطبع. غلف المنطق نفسه في متحكم ASP.NET Core، استقبل `IFormFile`، وأرجع نتيجة OCR كـ JSON. تذكّر تحرير كائنات `Image` لت
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

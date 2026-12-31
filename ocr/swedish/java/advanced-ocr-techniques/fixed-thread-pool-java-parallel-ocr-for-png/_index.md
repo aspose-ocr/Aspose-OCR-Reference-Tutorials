@@ -54,10 +54,6 @@ title: Fixed thread pool java – parallell OCR för PNG
 url: /sv/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed thread pool java – parallell OCR för PNG
 
 Om du behöver **snabba upp OCR på en stor samling PNG‑filer**, ger en **fixed thread pool java** dig den samtidighet du behöver samtidigt som resursanvändningen förblir förutsägbar. I den här handledningen lär du dig hur du **extraherar text från PNG**‑bilder parallellt, **omvandlar skannade sidors text** till rena strängar och korrekt **stänger ner executor‑tjänsten** så att ditt program avslutas smidigt. Du får också se varför detta tillvägagångssätt skalar på fler‑kärniga CPU:er och hur Aspose OCR gör implementeringen enkel.
@@ -239,20 +235,12 @@ Genom att kombinera en **fixed thread pool java** med Aspose OCR:s trådsäkra
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-07  
+**Testad med:** Aspose.OCR 23.9 for Java  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Create Fixed Thread Pool For Parallel Ocr In Java](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: aocr 라이브러리를 사용하여 OCR 지원 문자를 빠르게 가져오세요. OCR 문자를 나열하고, 언어를 설정하며, Python에서
   OCR 엔진을 디버그하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python
@@ -45,10 +45,8 @@ schemas:
   - answer: 'Absolutely. Use `ord(ch)` inside a list comprehension: ```python code_points
       = [hex(ord(ch)) for ch in supported_chars] ```'
     question: Can I get the Unicode code point for each character?
-  - answer: 'aocr includes an `ARABIC` enum. The character list will contain Arabic
-      glyphs, but you may need to enable RTL rendering in your downstream UI. ---
-      ## Conclusion You now know **how to get OCR supported characters** using the
-      aocr library in Python, how to switch between **supported OCR languages**, a'
+  - answer: aocr includes an `ARABIC` enum. The character list will contain Arabic
+      glyphs, but you may need to enable RTL rendering in your downstream UI.
     question: What about right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -58,10 +56,6 @@ tags:
 title: Python에서 OCR 지원 문자 가져오기 – 완전 가이드
 url: /ko/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 OCR 지원 문자 가져오기 – 완전 가이드
 
@@ -284,8 +278,3 @@ A: aocr에는 `ARABIC` enum이 포함되어 있습니다. 문자 리스트에 �
 - [Aspose.OCR for .NET을 사용한 OCR 허용 문자 지정](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Aspose.OCR을 이용한 언어별 이미지 텍스트 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR 후처리 – 인식 문자 선택지 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

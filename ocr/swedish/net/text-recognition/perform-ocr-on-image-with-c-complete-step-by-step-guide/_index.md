@@ -51,10 +51,6 @@ title: Utför OCR på bild med C# – Komplett steg‑för‑steg‑guide
 url: /sv/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild med C# – Komplett steg‑för‑steg guide
 
 Har du någonsin undrat hur man **perform OCR on image** filer utan att trassla med tunga GUI‑program? Du är inte ensam. Oavsett om du digitaliserar kvitton, hämtar data från skannade formulär, eller bara behöver omvandla en PNG till sökbar text, så kan några rader C# göra jobbet.
@@ -234,8 +230,3 @@ Har du frågor om hantering av fler‑sidiga TIFF‑filer, eller vill veta hur d
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera text från bild – känna igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

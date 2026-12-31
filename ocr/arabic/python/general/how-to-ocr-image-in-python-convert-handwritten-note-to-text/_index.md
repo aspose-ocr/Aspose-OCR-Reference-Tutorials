@@ -4,7 +4,7 @@ date: 2026-01-12
 description: كيفية إجراء التعرف الضوئي على الأحرف (OCR) لصورة في بايثون واستخراج النص
   من الصورة. تعلّم تحويل الملاحظة إلى نص باستخدام مثال OCR في بايثون باستخدام Aspose
   OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -24,10 +24,6 @@ title: كيفية التعرف الضوئي على الحروف في صورة ب
   يدوياً إلى نص
 url: /ar/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية التعرف الضوئي على الأحرف (OCR) في صورة باستخدام بايثون – تحويل ملاحظة مكتوبة بخط اليد إلى نص
 
@@ -283,8 +279,3 @@ print(result.text)
 ## الخلاصة
 
 لقد أجبنا على السؤال الأساسي **how to OCR image** في بايثون، وأظهرنا كيفية **extract text from image**، وعرضنا طريقة عملية لـ **convert note to text** باستخدام **python OCR example** مختصر. من خلال تبديل المحرك إلى
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

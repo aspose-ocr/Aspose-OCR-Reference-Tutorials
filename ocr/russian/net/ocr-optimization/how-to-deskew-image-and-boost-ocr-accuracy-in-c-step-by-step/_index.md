@@ -24,10 +24,6 @@ title: Как исправить наклон изображения и повы
 url: /ru/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения и повысить точность OCR в C#
 
 **Как исправить наклон изображения** – это распространённая проблема, когда нужно извлечь текст из фотографии, которая не идеально выровнена. В этом руководстве мы пройдемся по загрузке изображения, его предобработке и, наконец, **распознаванию текста на изображении** с помощью мощной цепочки фильтров Aspose.OCR.
@@ -191,8 +187,3 @@ class Program
 Готовы к следующему вызову? Попробуйте интегрировать эту цепочку в веб‑API или поэкспериментировать с распознаванием рукописных заметок, добавив `new BinarizationFilter()` перед выпрямлением. Возможности безграничны — приятного кодинга!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

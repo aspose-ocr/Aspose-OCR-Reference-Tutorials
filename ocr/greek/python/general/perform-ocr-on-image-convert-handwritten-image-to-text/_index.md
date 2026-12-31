@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Κάντε OCR σε εικόνα και εξάγετε το χειρόγραφο κείμενο από μια φωτογραφία.
   Μάθετε πώς να μετατρέψετε χειρόγραφη εικόνα, να εξάγετε κείμενο από jpg και να αναγνωρίσετε
   κείμενο από φωτογραφία.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -23,10 +23,6 @@ tags:
 title: Εκτέλεση OCR σε εικόνα – Μετατροπή χειρόγραφης εικόνας σε κείμενο
 url: /el/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε Εικόνα – Πλήρης Ανάκτηση Χειρόγραφου Κειμένου
 
@@ -223,8 +219,3 @@ Meeting notes:
 Από εδώ μπορείτε να **εξάγετε κείμενο από jpg** αρχεία μαζικά, να τροφοδοτήσετε το αποτέλεσμα σε εφαρμογή λήψης σημειώσεων, ή να το συνδυάσετε με σύνθεση ομιλίας για προσβασιμότητα. Ο ουρανός είναι το όριο, και ο παραπάνω κώδικας σας παρέχει μια σταθερή βάση για πειραματισμό.  
 
 Έχετε κάποια ιδέα που θέλετε να μοιραστείτε—ίσως διαφορετική μορφή αρχείου ή ένα ασυνήθιστο κόλπο προεπεξεργασίας; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλό προγραμματισμό, και απολαύστε τη μετατροπή αυτών των χαρών σε ψηφιακό χρυσό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

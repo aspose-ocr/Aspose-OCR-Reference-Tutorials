@@ -22,10 +22,6 @@ title: Исправление ошибок OCR в Python – Руководст
 url: /ru/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Исправление ошибок OCR в Python – Руководство по очистке текста OCR
 
 Когда‑нибудь вы смотрели на отсканированный счёт и думали: *«Как исправить ошибки OCR, прежде чем загрузить их в базу данных?»* Вы не одиноки. В мире автоматизации документов один неверно распознанный символ может сломать весь конвейер, поэтому изучение **как очистить OCR** вывод является необходимым.  
@@ -214,8 +210,3 @@ test_correct_ocr_errors()
 ---
 
 *Счастливого кодинга, и пусть ваши OCR‑конвейеры остаются без ошибок!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Definieren Sie den Interessensbereich (ROI) in der OCR, um spanischen
   Text von Ausweisen zu extrahieren. Erfahren Sie, wie Sie das Bild für die OCR laden
   und den ROI effizient festlegen.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Region von Interesse im OCR definieren – Vollständiges Python‑Tutori
 url: /de/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieren des Interessengebiets in OCR – Vollständiges Python‑Tutorial
 
 Haben Sie sich jemals gefragt, wie man **define region of interest in OCR** definiert, damit Sie nur den Teil eines Bildes lesen, den Sie tatsächlich benötigen? In diesem Tutorial führen wir Sie genau durch diesen Prozess und zeigen Ihnen, wie Sie **load image for OCR** ausführen und spanischen Text von einem Ausweis in nur wenigen Zeilen Python extrahieren.
@@ -50,8 +46,6 @@ Wenn Sie schon einmal auf einen verrauschten Scan gestarrt haben und dachten: �
 - Tipps zum Umgang mit Randfällen wie gedrehten Karten oder Scans mit geringem Kontrast.  
 
 Keine vorherige OCR‑Meisterschaft ist erforderlich – nur eine funktionierende Python 3‑Umgebung und ein JPEG eines Ausweises, den Sie testen möchten.
-
-![Define region of interest illustration](placeholder.png){alt="Beispiel für das Definieren des Interessengebiets, das ein hervorgehobenes Rechteck auf einem Ausweisbild zeigt"}
 
 ## Schritt 1: Installieren und Importieren der OCR‑Bibliothek
 
@@ -207,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Text aus einem Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Bildtext in C# mit Sprachauswahl mittels Aspose.OCR extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

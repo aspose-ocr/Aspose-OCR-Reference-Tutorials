@@ -23,10 +23,6 @@ title: Aspose OCR을 사용한 양식에서 텍스트 추출 – 단계별 가�
 url: /ko/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 양식에서 텍스트 추출 – 단계별 가이드
 
 양식에서 **텍스트를 추출**해야 하는데 전체 페이지가 잡음으로 가득했나요? 당신만 그런 것이 아닙니다—개발자들은 PDF, 스캔된 청구서, 손글씨 설문지 등에서 단 하나의 필드만 중요한 경우와 끊임없이 씨름합니다. 좋은 소식은? Aspose OCR에 관심 있는 부분만 보도록 지시하고 나머지는 무시할 수 있다는 것입니다.  
@@ -254,8 +250,3 @@ using (var conn = new SqlConnection(connectionString))
 ## 결론
 
 이제 Aspose OCR을 사용해 양식 이미지에서 **텍스트를 추출**하는 견고하고 프로덕션 준비된 방법을 갖추었습니다. 특정 사각형에 집중함으로써
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Βελτιώστε την ακρίβεια OCR με το Aspose OCR & AI 
 url: /el/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε την Ακρίβεια OCR με το Aspose OCR & AI Post‑Processor
 
 Θέλετε να **βελτιώσετε την ακρίβεια OCR** χωρίς να ξοδεύετε πολλά χρήματα σε ακριβά cloud services; Σε αυτό το tutorial θα σας καθοδηγήσουμε πώς να **φορτώσετε εικόνα για OCR**, να εκτελέσετε το Aspose OCR και να **εξάγετε OCR tables** ενώ αξιοποιείτε έναν AI spell‑check post‑processor για να καθαρίσετε τα αποτελέσματα.  
@@ -83,7 +79,7 @@ url: /el/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## Βελτιώστε την Ακρίβεια OCR – Πλήρης Ροή Εργασίας
 
-Παρακάτω βρίσκεται το πλήρες, εκτελέσιμο script. Αντιγράψτε‑και‑επικολλήστε το σε ένα αρχείο με όνομα `ocr_enhance.py` και εκτελέστε το μετά την εγκατάσταση των πακέτων Aspose (`pip install aspose-ocr aspose-ai`). Ο κώδικας είναι σκόπιμα αναλυτικός: κάθε γραμμή είναι σχολιασμένη ώστε να κατανοείτε *γιατί* το κάνουμε, όχι μόνο *τι* κάνουμε.
+Παρακάτω βρίσκεται το πλήρες, εκτελέσιμο script. Αντιγράψτε‑και‑επικολλήστε το σε ένα αρχείο με όνομα `ocr_enhance.py` και εκτελέστε το μετά την εγκατάσταση των πακέτων Aspose (`pip install aspose-ocr-python-net aspose-ai`). Ο κώδικας είναι σκόπιμα αναλυτικός: κάθε γραμμή είναι σχολιασμένη ώστε να κατανοείτε *γιατί* το κάνουμε, όχι μόνο *τι* κάνουμε.
 
 ```python
 # ocr_enhance.py
@@ -283,8 +279,3 @@ ai_processor.set_dictionary(custom_dict)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Βελτιώστε την Ακρίβεια OCR με Έλεγχο Ορθογραφίας σε Εικόνες](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Βελτιώστε την Ακρίβεια OCR – Λειτουργία Ανίχνευσης Περιοχών στο OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

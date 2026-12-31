@@ -47,10 +47,6 @@ title: 在 Java 中對文件執行 OCR – 完整指南
 url: /zh-hant/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中對文件執行 OCR – 完整指南
 
 是否曾需要 **對文件** 進行 OCR 卻不知從何下手？你並不孤單。無論是數位化舊檔案還是從掃描表單中抽取資料，從影像中取得可靠文字都是常見的痛點。
@@ -229,8 +225,3 @@ public class OcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

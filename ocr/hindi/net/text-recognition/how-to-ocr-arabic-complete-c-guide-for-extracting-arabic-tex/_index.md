@@ -23,10 +23,6 @@ title: अरबी OCR कैसे करें – अरबी टेक्�
 url: /hi/net/text-recognition/how-to-ocr-arabic-complete-c-guide-for-extracting-arabic-tex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic OCR कैसे करें – C# में अरबी टेक्स्ट निकालने की पूरी गाइड
 
 क्या आपने कभी **how to OCR Arabic** टेक्स्ट को एक स्ट्रीट‑साइन फोटो से सेटिंग्स में घंटों उलझे बिना निकालने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब भाषा की दिशा दाएँ‑से‑बाएँ हो जाती है और कैरेक्टर सेट लैटिन नहीं होता। अच्छी खबर? Aspose.OCR के साथ आप **load image for OCR**, **convert image arabic text**, और **recognize arabic characters** सिर्फ कुछ ही C# लाइनों में कर सकते हैं।
@@ -214,8 +210,3 @@ namespace ArabicOcrSample
 *Image alt text: how to OCR Arabic console output example*
 
 कोई समस्या या नया प्री‑प्रोसेसिंग ट्रिक मिले तो कमेंट में बताइए। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

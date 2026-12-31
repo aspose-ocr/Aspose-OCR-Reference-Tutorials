@@ -43,10 +43,6 @@ title: OCR titulků videa v C# – Kompletní průvodce
 url: /cs/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR titulků ve videu v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **video subtitle ocr**, ale nebyli jste si jisti, kde začít? Nejste v tom sami. Ať už digitalizujete nahrávky přednášek, získáváte titulky z výukových videí, nebo jste jen zvědaví, jak číst text z videa, tento tutoriál vám přesně ukáže, jak to provést v C# a s Aspose.OCR.  
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahování textu z obrázku pomocí Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

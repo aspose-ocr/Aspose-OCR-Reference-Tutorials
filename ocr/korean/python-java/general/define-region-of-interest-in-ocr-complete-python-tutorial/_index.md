@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: OCR에서 ID 카드의 스페인어 텍스트를 추출하기 위해 관심 영역을 정의합니다. OCR을 위한 이미지를 로드하고 ROI를 효율적으로
   지정하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -28,10 +28,6 @@ title: OCR에서 관심 영역 정의 – 완전 파이썬 튜토리얼
 url: /ko/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR에서 관심 영역 정의 – 완전한 Python 튜토리얼
 
 이미지에서 실제로 필요한 부분만 읽으려면 **OCR에서 관심 영역을 정의**하는 방법이 궁금하셨나요? 이 튜토리얼에서는 바로 그 방법을 단계별로 안내하고, **OCR용 이미지 로드**와 ID 카드에서 스페인어 텍스트를 몇 줄의 Python 코드만으로 추출하는 방법을 보여드립니다.  
@@ -49,8 +45,6 @@ url: /ko/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 사전 OCR 지식은 필요 없습니다—Python 3 환경과 테스트용 JPEG ID 카드만 있으면 됩니다.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="관심 영역 예시: ID 카드 이미지에 강조된 사각형을 보여줍니다"}
 
 ## 단계 1: OCR 라이브러리 설치 및 임포트
 
@@ -201,14 +195,8 @@ Happy coding!
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

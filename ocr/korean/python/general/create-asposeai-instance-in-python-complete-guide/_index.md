@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python에서 AsposeAI 인스턴스를 빠르게 생성하고, 기본 모델 구성 및 더 나은 인사이트를 위한 사용자 정의 로깅
   콜백을 포함합니다.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -46,10 +46,6 @@ tags:
 title: Python에서 AsposeAI 인스턴스 생성 – 완전 가이드
 url: /ko/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 AsposeAI 인스턴스 생성 – 완전 가이드
 
@@ -218,7 +214,6 @@ if __name__ == "__main__":
 
 *코딩 즐겁게! **create AsposeAI instance** 과정에서 문제가 생기면 아래 댓글로 알려 주세요—도와드리겠습니다.*
 
-
 ## 다음에 배울 내용은 무엇인가요?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
@@ -226,8 +221,3 @@ if __name__ == "__main__":
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

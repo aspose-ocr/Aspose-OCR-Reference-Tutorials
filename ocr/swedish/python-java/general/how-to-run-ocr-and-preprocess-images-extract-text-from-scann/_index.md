@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Hur man kör OCR på ett inskannat formulär, lär dig hur du förbehandlar
   bilden för att minska brus och extraherar text från bilden snabbt.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -21,10 +21,6 @@ tags:
 title: Hur man kör OCR och förbehandlar bilder – Extrahera text från skannade formulär
 url: /sv/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Så kör du OCR – En komplett guide för att extrahera text från bilder
 
@@ -168,8 +164,3 @@ Dessa tillägg låter dig skala lösningen från ett enstaka formulär till en f
 Vi har gått igenom **hur man kör OCR** från början till slut, visat **hur man förbehandlar bild** för att **reducera brus**, och demonstrerat **hur man extraherar text från bild** med ett rent, reproducerbart skript. Huvudpoängen? Några enkla filter—binarisering och median‑blur—kan förvandla en brusig skanning till en pålitlig datakälla, vilket sparar dig timmar av manuellt arbete.
 
 Kör skriptet med dina egna dokument, justera tröskelvärdena och se noggrannheten öka. När du är redo, utforska batch‑behandling eller integrera resultatet i en databas för sökbara arkiv. Lycka till med kodandet, och må din OCR alltid vara prickfri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Python के साथ OCR के लिए छवि को पूर्व‑प्रसंस्करण करें ताकि सटीकता बढ़े।
   एक पूर्ण छवि पूर्व‑प्रसंस्करण पाइपलाइन सीखें, OCR परिणामों में सुधार करें, और सिरीलिक
   छवियों से पाठ निकालें।
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: OCR के लिए छवि का पूर्व‑प्रसंस्करण – पूर्ण पायथन गाइड
 url: /hi/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR के लिए इमेज प्रीप्रोसेस – पूर्ण Python गाइड
 
@@ -279,17 +275,10 @@ Ready for the next challenge? Try swapping the language model to Arabic, experim
 
 Happy coding, and may your OCR results be ever crystal‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

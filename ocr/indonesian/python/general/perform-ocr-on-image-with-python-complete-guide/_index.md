@@ -22,10 +22,6 @@ title: Lakukan OCR pada Gambar dengan Python – Panduan Lengkap
 url: /id/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Python – Panduan Lengkap
 
 Pernah membutuhkan untuk **perform OCR on image** file tetapi terjebak pada tahap pengunduhan model atau pembersihan memori GPU? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika pertama kali mencoba menggabungkan optical character recognition dengan large language models.  
@@ -37,7 +33,7 @@ Dalam tutorial ini kami akan menjelaskan solusi tunggal, end‑to‑end yang **d
 ## Apa yang Anda Butuhkan
 
 - Python 3.9 atau lebih baru (contoh diuji pada 3.11)  
-- `aspose-ocr` paket (install via `pip install aspose-ocr`)  
+- `aspose-ocr` paket (install via `pip install aspose-ocr-python-net`)  
 - Koneksi internet untuk langkah **download HuggingFace model python**  
 - GPU yang kompatibel dengan CUDA jika Anda menginginkan peningkatan kecepatan (opsional tetapi disarankan)  
 
@@ -181,8 +177,3 @@ Kami baru saja menunjukkan cara **perform OCR on image** file di Python, secara 
 Langkah selanjutnya? Coba ganti model Qwen 2.5 dengan varian LLaMA yang lebih besar, bereksperimen dengan post‑processor yang berbeda, atau integrasikan output yang dibersihkan ke dalam indeks Elasticsearch yang dapat dicari. Kemungkinannya tak terbatas, dan Anda kini memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding, semoga pipeline OCR Anda selalu bersih dan ramah memori!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

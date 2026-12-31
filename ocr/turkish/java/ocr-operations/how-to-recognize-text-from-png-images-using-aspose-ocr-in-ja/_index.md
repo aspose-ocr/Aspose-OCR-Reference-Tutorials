@@ -55,10 +55,6 @@ title: Java'da Aspose OCR ile PNG görüntülerinden metin tanıma
 url: /tr/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG görüntülerinden metin tanıma Aspose OCR ile Java'da nasıl yapılır
 
 Java uygulamasında **PNG'den metin tanıma** ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Kılavuzun sonunda **görüntüden metin çıkarma**, görüntüyü düz metne dönüştürme ve sonucu konsolda gösterme yeteneğine sahip olacaksınız.
@@ -220,8 +216,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Tanıma – Tam Java Rehberi](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [Java'da Toplu Görüntü OCR – PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Aspose OCR GPU ile metin görüntüsü tanıma – Java](/ocr/english/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Hoe OCR te gebruiken om handgeschreven tekst uit afbeeldingen te extraheren.
   Leer stap‑voor‑stap hoe je handgeschreven tekst herkent, OCR op afbeeldingsbestanden
   uitvoert en resultaten met hoge zekerheid filtert.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -56,10 +56,6 @@ tags:
 title: Hoe OCR te gebruiken in Python – Complete gids voor handgeschreven tekst
 url: /nl/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR te gebruiken in Python – Complete gids voor handgeschreven tekst
 
@@ -261,8 +257,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AspOCR te gebruiken: OCR‑filters voor afbeelding pre‑processen voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Hoe tekst uit afbeelding te extraheren door rechthoeken voor te bereiden in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

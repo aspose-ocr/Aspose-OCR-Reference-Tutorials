@@ -23,10 +23,6 @@ title: Futtass OCR-t képen az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Aspose OCR-rel – Teljes C# útmutató
 
 Valaha is szükséged volt **OCR futtatására képen** fájlokon, de nem tudtad, hol kezdjed? Sok valós alkalmazásban – gondolj csak a számlabeolvasókra vagy a nyugták nyomon követésére – az első akadály a megbízható szöveg kinyerése egy JPEG‑ből. A jó hír? Az Aspose OCR‑val **OCR futtatása képen** fájlokon néhány C# sorral megoldható, és megtanulod, hogyan **szöveget nyerjünk ki jpg‑ból**, **képet előfeldolgozzunk OCR‑hez**, valamint **képet töltsünk be OCR‑hez**, anélkül, hogy szétszórt dokumentációt kellene átböngészni.
@@ -227,8 +223,3 @@ Nyugodtan kísérletezz különböző szűrőkombinációkkal, nyelvi csomagokka
 ---
 
 Ha bármilyen problémába ütköztél, írj egy megjegyzést alább, vagy nézd meg az Aspose OCR dokumentációját a haladó beállításokért. Boldog kódolást, és élvezd a képek kereshető szöveggé alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

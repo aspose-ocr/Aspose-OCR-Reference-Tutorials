@@ -23,10 +23,6 @@ title: 画像からOCRで検索可能なPDFを作成 – Javaチュートリア�
 url: /ja/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像から OCR で検索可能な PDF を作成 – Java チュートリアル
 
 スキャンした画像から **検索可能な PDF** を作成したいけど、どこから手を付ければいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。JPEG を実際に検索できる PDF に変換する最初の一歩は意外とハードルが高いものです。
@@ -191,8 +187,3 @@ public class CreateSearchablePdf {
 実装上の疑問やライセンス、パフォーマンスチューニングに関する質問があれば、ぜひコメントで教えてください。Happy coding!  
 
 ![Diagram illustrating OCR pipeline – create searchable pdf](/images/ocr-pipeline.png "Create searchable PDF diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

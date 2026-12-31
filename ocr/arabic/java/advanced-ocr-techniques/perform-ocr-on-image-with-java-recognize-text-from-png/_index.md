@@ -25,10 +25,6 @@ title: إجراء OCR على صورة باستخدام جافا – التعرف
 url: /ar/java/advanced-ocr-techniques/perform-ocr-on-image-with-java-recognize-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على صورة باستخدام Java – التعرف على النص من PNG
 
 هل احتجت يومًا إلى **perform OCR on image** ملفات ولكنك استمرّ في الحصول على نتائج مشوشة؟ لست وحدك—المسحات الضوضائية، PNG ذات التباين المنخفض، والخطوط الغريبة يمكن أن تحول مستندًا نظيفًا إلى فوضى من الأحرف.  
@@ -232,8 +228,3 @@ mvn compile exec:java -Dexec.mainClass=SpellCorrectExample
 ## الخلاصة
 
 لقد استعرضنا للتو حلاً كاملاً من البداية إلى النهاية لكيفية **perform OCR on image** الملفات باستخدام Aspose OCR للـ Java. من خلال تفعيل علامة تصحيح الإملاء المدمجة، يمكنك **improve
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 'Samouczek OCR w Pythonie: Wyodrębnianie tekstu z obrazów PNG'
 url: /pl/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek OCR w Pythonie – Wyodrębnianie tekstu z obrazów PNG
 
 Zastanawiałeś się kiedyś, jak **python ocr tutorial** może zamienić zrzut ekranu paragonu w edytowalny tekst? Nie jesteś sam. W wielu rzeczywistych projektach musimy szybko *read text image* pliki, a robienie tego samodzielnie przewyższa kopiowanie i wklejanie z GUI za każdym razem.  
@@ -270,11 +266,5 @@ Masz pytania lub trudny obraz, którego nie możesz rozgryźć? zostaw komentarz
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak rozpoznawać tekst obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

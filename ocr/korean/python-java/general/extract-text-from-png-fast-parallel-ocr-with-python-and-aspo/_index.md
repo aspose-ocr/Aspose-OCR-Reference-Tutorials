@@ -24,10 +24,6 @@ title: PNG에서 텍스트 추출 – Python 및 Aspose를 이용한 빠른 병�
 url: /ko/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출 – 파이썬을 이용한 빠른 병렬 OCR
 
 PNG 파일에서 **텍스트를 추출**해야 했지만 단일 스레드 OCR이 너무 느려서 고민한 적 있나요? 당신만 그런 것이 아닙니다. 스캔한 영수증을 디지털화하거나 강의 슬라이드를 검색 가능한 PDF로 변환하려 할 때, 병목 현상은 보통 OCR 단계 자체입니다.  
@@ -51,7 +47,7 @@ PNG 파일에서 **텍스트를 추출**해야 했지만 단일 스레드 OCR이
 Aspose 라이브러리는 다음 명령으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **프로 팁:** `pip list --outdated` 로 패키지를 최신 상태로 유지하면 최신 성능 개선을 바로 활용할 수 있습니다.
@@ -242,8 +238,3 @@ python parallel_ocr.py
 성능 높은 OCR 은 단순히 빠른 엔진만으로 되는 것이 아니라, 엔진에 작업을 공급하는 방식이 동시성을 최대화하도록 설계되는 것이 핵심입니다. 여기서 소개한 패턴을 활용하면 최소한의 코드 변경으로 수십, 수백 개의 PNG 스캔을 손쉽게 처리할 수 있습니다.
 
 행복한 코딩 되세요, 그리고 PDF 가 언제나 검색 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

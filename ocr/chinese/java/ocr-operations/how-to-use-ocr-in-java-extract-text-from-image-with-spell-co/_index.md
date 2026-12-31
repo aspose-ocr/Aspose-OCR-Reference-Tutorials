@@ -21,10 +21,6 @@ title: 如何在 Java 中使用 OCR —— 从图像提取文本并进行拼写�
 url: /zh/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 从图像提取文本并进行拼写校正
 
 是否曾想过 **如何使用 OCR** 将模糊的收据照片转换为干净、可搜索的文本？你并不孤单。在许多项目中——费用跟踪应用、发票数字化流水线，甚至是快速记事脚本——从图像中获取可靠的文本是第一道障碍。
@@ -209,8 +205,3 @@ ocrEngine.getSettings().setEnableAutoSkewCorrection(true);
 祝编码愉快，愿你的 OCR 结果永远比咖啡渍的收据更干净！
 
 ![如何使用 OCR 的示意图：图像 → OCR 引擎 → 校正后文本]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

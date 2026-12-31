@@ -61,10 +61,6 @@ title: Aspose OCR ile OCR Doğruluğunu Artırın – Tam Python Rehberi
 url: /tr/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile OCR Doğruluğunu Artırma – Tam Python Rehberi
 
 OCR doğruluğunu **artırmanız** gerektiğinde sonuçların hâlâ anlamsız bir karışıma benzemesinden bıktınız mı? Tek başınıza değilsiniz. İster eski faturaları dijitalleştiriyor olun, ister çok dilli makbuzlardan veri çekiyor olun, dengesiz bir OCR motoru basit bir görevi kabusa dönüştürebilir.
@@ -283,11 +279,5 @@ Köşe durumları hakkında sorularınız mı var ya da kendi ayarlamalarınız�
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR के साथ छवि से पाठ पहचाने
 url: /hi/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से पाठ पहचानें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **छवि से पाठ पहचानने** की जरूरत पड़ी है लेकिन परिणाम डोमेन‑विशिष्ट शब्दों को मिस कर रहे थे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—इनवॉइस स्कैनिंग, बैज रीडिंग, या बस स्क्रीनशॉट से कैप्शन निकालना—डिफ़ॉल्ट OCR इंजन आपके शब्दावली के बारे में पर्याप्त स्मार्ट नहीं है।  
@@ -197,8 +193,3 @@ Welcome to Aspose OCR Demo
 ---
 
 *हैप्पी कोडिंग! यदि आप किसी समस्या में फँसते हैं, तो नीचे कमेंट करें या गहरी कॉन्फ़िगरेशन विकल्पों के लिए Aspose.OCR डॉक्यूमेंटेशन देखें। याद रखें, एक अच्छी तरह से तैयार कस्टम डिक्शनरी अक्सर वही सीक्रेट सॉस होती है जो औसत OCR को तेज़, सटीक टेक्स्ट एक्सट्रैक्शन में बदल देती है।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

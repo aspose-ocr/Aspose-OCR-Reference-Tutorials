@@ -22,10 +22,6 @@ title: Jak používat OCR v Javě – Kompletní průvodce krok za krokem
 url: /cs/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste někdy potřebovali **jak používat OCR** na nakřivený snímek obrazovky a divili se, proč výstup vypadá jako nesmyslný text? Nejste v tom sami. V mnoha reálných aplikacích – skenování účtenek, digitalizace formulářů nebo získávání textu z memů – spolehlivé výsledky závisí na několika jednoduchých nastaveních.
@@ -197,8 +193,3 @@ Jste připraveni na další krok? Zkuste změnit obdélník ROI, zaměřit se na
 Máte další otázky ohledně OCR, předzpracování obrazu nebo integrace s Javou? Zanechte komentář a šťastné programování! 
 
 ![Jak používat OCR příklad](/images/ocr-demo.png "jak používat OCR – Java příklad ukazující předzpracování a výsledek")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

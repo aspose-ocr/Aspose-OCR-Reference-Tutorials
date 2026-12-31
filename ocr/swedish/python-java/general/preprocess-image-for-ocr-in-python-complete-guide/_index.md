@@ -65,10 +65,6 @@ title: Förbehandla bild för OCR i Python – Komplett guide
 url: /sv/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR i Python – Komplett guide
 
 Har du någonsin funderat på hur man **preprocess image for OCR** så att texten blir ren och pålitlig? Du är inte ensam – de flesta utvecklare stöter på samma problem när den skannade sidan är sned eller kontrasten är ojämn. Den goda nyheten är att några rader Python kan räta upp röran, binarisera bilden och ge dig skarp, sökbar text.
@@ -261,11 +257,5 @@ Happy coding, and may your OCR always be crisp!
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Wie man JPEG‑Bilder in C# stapelweise OCR verarbeitet – Komplettanlei
 url: /de/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man JPEG‑Bilder in C# stapelweise OCR‑t – Komplett‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man stapelweise OCR** auf einen Ordner voller Bilder anwendet, ohne für jede Datei ein separates Programm zu schreiben? In diesem Leitfaden zeigen wir Ihnen genau, **wie man stapelweise OCR** für JPEG‑Dateien mit Aspose.OCR durchführt, sodass Sie **Text aus jpg extrahieren** und **jpg in txt konvertieren** können – mit nur wenigen Code‑Zeilen.  
@@ -258,8 +254,3 @@ Wenn Sie weitergehen wollen, denken Sie an folgende nächste Schritte:
 Experimentieren Sie gern – ändern Sie die Sprache, deaktivieren Sie die GPU oder leiten Sie den Text in eine Datenbank weiter. Das Grundmuster bleibt gleich, und Sie haben jetzt ein solides Fundament, auf dem Sie aufbauen können.
 
 Viel Spaß beim Coden und mögen Ihre OCR‑Pipelines stets schnell und präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

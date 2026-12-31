@@ -84,10 +84,6 @@ title: كيفية تنفيذ OCR على الصور باستخدام Aspose OCR �
 url: /ar/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة – دليل Java كامل
 
 إذا كنت تبحث عن طريقة موثوقة **how to perform OCR** على ملفات الصور باستخدام Java، فقد وصلت إلى المكان الصحيح. باستخدام Aspose OCR for Java يمكنك استخراج النص من ملفات الصور ببضع أسطر من الشيفرة فقط، تحسين الدقة باستخدام قاموس مخصص، وتفعيل تصحيح الإملاء لتنظيف المسحات الضوضائية. يشرح هذا الدليل كل خطوة — من تحميل الصورة للـ OCR إلى طباعة النص المصحح — حتى تتمكن من دمج تحويل الصورة إلى نص في تطبيقاتك اليوم.
@@ -247,8 +243,6 @@ Total Amount: $1,250.00
 **تم الاختبار باستخدام:** Aspose OCR 24.12 for Java  
 **المؤلف:** Aspose  
 
-
-
 ## الأسئلة المتكررة
 
 **س: هل يتطلب Aspose OCR اتصالًا بالإنترنت؟**  
@@ -301,11 +295,3 @@ public class SpellCorrectDemo {
 - [إجراء OCR على صورة باستخدام Aspose OCR Java دليل خطوة بخطوة](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [معالجة مسبقة لصورة OCR في Java لتعزيز الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [كيفية تمكين GPU لـ OCR في Java للتعرف على النص من الصورة](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

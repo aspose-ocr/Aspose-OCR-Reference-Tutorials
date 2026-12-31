@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – Komplett offline OCR-guide
 url: /sv/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett offline OCR‑guide
 
 Har du någonsin behövt **extrahera text från bild** men oroat dig för nätverkslatens eller licensrestriktioner? Du är inte ensam. Många utvecklare stöter på problem när deras app måste fungera i en sandlådemiljö, men ändå kräver pålitlig OCR. De goda nyheterna? Med Aspose OCR kan du köra hela pipeline lokalt, **extrahera text från bild** utan att någonsin ansluta till internet.
@@ -200,8 +196,3 @@ Från att sätta upp NuGet‑paketet till att hantera kantfall som saknade språ
 Vad blir nästa steg? Prova att mata in PDF‑filer, skanna flera sidor, eller integrera resultatet med ett sökindex. Himlen är gränsen när du behärskar offline OCR.
 
 Lycka till med kodningen, och må dina bilder alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

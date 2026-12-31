@@ -17,10 +17,6 @@ title: 在 C# 中從圖片提取文字 – 完整指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 完整指南
 
 需要快速且可靠地**從圖像中提取文字**嗎？使用 Aspose OCR，您只需幾行 C# 程式碼即可完成。  
@@ -286,8 +282,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

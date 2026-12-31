@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Panduan Mengonversi Gambar ke JSON
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Mengonversi Gambar ke JSON
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada struk, faktur, atau dokumen yang dipindai menggunakan C#? Anda bukan satu-satunya. Banyak pengembang menemui kesulitan ketika mereka perlu mengekstrak teks *dan* mempertahankan tata letak tanpa menghabiskan berjam-jam menulis parser khusus.  
@@ -246,8 +242,3 @@ Kami telah membahas **how to perform OCR** di C# dari awal hingga akhir, menunju
 Apa selanjutnya? Cobalah memasukkan JSON ke dalam basis data, memvisualisasikan kotak pembatas pada UI, atau menghubungkan beberapa proses OCR untuk pemrosesan batch. Anda juga dapat bereksperimen dengan fitur Aspose lainnya seperti pengenalan tulisan tangan atau deteksi barcode—keduanya cocok secara alami dalam pipeline yang sama.
 
 Jika Anda menemui kendala, tinjau kembali tips pemecahan masalah di bagian “Load Image File C#”, atau jelajahi dokumentasi lengkap Aspose untuk pengaturan lanjutan. Selamat coding, dan nikmati mengubah gambar menjadi data terstruktur!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

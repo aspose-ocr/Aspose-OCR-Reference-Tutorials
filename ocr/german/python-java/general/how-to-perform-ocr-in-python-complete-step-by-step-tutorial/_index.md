@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Erfahren Sie, wie Sie OCR in Python durchführen und Text aus Bilddateien
   erkennen. Dieser Leitfaden zeigt, wie Sie Text aus PNG extrahieren und Bilder schnell
   in Text umwandeln.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Wie man OCR in Python durchführt – Vollständiges Schritt‑für‑Sch
 url: /de/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in Python durchführt – Vollständiges Schritt‑für‑Schritt‑Tutorial  
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einem Bild, das Sie gerade mit Ihrem Handy aufgenommen haben, durchführt? Sie sind nicht allein – Entwickler überall benötigen eine zuverlässige Methode, um Text aus Bilddateien zu erkennen, ohne sich mit komplexen nativen Bibliotheken herumschlagen zu müssen.  
@@ -44,8 +40,6 @@ In diesem Tutorial führen wir ein praktisches Beispiel durch, das **wie man OCR
 **Voraussetzungen** – Sie benötigen Python 3.8+ und das `ocr`‑Paket (installierbar via `pip install ocr`). Keine weiteren externen Werkzeuge sind erforderlich.
 
 ---  
-
-![Beispiel für OCR durchführen](https://example.com/ocr-demo.png "wie man OCR in Python durchführt – erkannter Text angezeigt")  
 
 *Bild‑Alt‑Text: wie man OCR in Python durchführt – Beispielausgabe*  
 
@@ -178,8 +172,3 @@ Jeder dieser Punkte baut auf der Kernidee **convert image to text** auf und erwe
 Wir haben alles behandelt, was Sie wissen müssen, um **wie man OCR** in Python durchzuführen: Testlizenz aktivieren, Engine erstellen, PNG laden, Erkennung ausführen und das Ergebnis ausgeben. Mit nur wenigen Zeilen können Sie **recognize text from image**, **extract text from PNG** und **convert image to text** für jede nachgelagerte Anwendung.  
 
 Probieren Sie es aus, passen Sie DPI‑ oder Spracheinstellungen an und lassen Sie die Engine die schwere Arbeit übernehmen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

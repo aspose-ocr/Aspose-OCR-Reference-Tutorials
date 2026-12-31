@@ -56,10 +56,6 @@ title: Thực hiện OCR trên hình ảnh trong Java – Trích xuất văn b�
 url: /vi/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh trong Java – Trích xuất văn bản từ JPG
 
 Cần **thực hiện OCR trên hình ảnh** bằng Java? Bạn đã đến đúng nơi. Trong vài phút tới, bạn sẽ thấy cách **tải hình ảnh cho OCR**, cấu hình một engine hiện đại, và cuối cùng **trích xuất văn bản từ hình ảnh** chỉ với một vài dòng code. Không có thư viện bí ẩn, không có thiết lập nặng nề—chỉ có mã sạch, có thể chạy được.
@@ -242,8 +238,6 @@ Nếu bạn xử lý hàng nghìn tệp, bật `setUseGpu(true)` có thể cắt
 
 Dưới đây là toàn bộ chương trình mà bạn có thể sao chép‑dán vào `OcrDemo.java`. Nó biên dịch và chạy ngay, với giả định SDK OCR đã có trong classpath của bạn.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -251,8 +245,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Trích xuất văn bản từ hình ảnh Java với Aspose.OCR chế độ phát hiện vùng](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách OCR văn bản hình ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

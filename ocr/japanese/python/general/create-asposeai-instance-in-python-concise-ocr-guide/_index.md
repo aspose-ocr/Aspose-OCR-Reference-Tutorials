@@ -53,10 +53,6 @@ title: PythonでAsposeAIインスタンスを作成 – 簡潔なOCRガイド
 url: /ja/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python で AsposeAI インスタンスを作成 – コンパクト OCR ガイド
 
 Python で **AsposeAI インスタンスを作成** したい方のために、本チュートリアルでは正確な手順を解説します。ドキュメント処理パイプラインを構築する場合でも、OCR を試すだけの場合でも、デフォルト設定とカスタム ロギング コールバックの両方でオブジェクトを起動する方法が分かります。
@@ -80,7 +76,7 @@ Aspose AI OCR Python ライブラリは OCR の統合をシンプルにします
 まず、公式の Aspose OCR SDK を環境に追加します。パッケージ名は `aspose-ocr` です。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Why this matters:** `aspose-ocr` のホイールには `AsposeAI` クラスと、デバイス上 OCR に必要なすべてのネイティブ依存関係が含まれています。この手順を省略すると、`AsposeAI` のインポート時に `ImportError` が発生します。
@@ -201,11 +197,4 @@ OCR succeeded, detected text length: 42
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説付きの完全なコード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

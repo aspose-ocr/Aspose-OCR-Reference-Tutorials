@@ -26,10 +26,6 @@ title: Kereshető PDF létrehozása arab képből – Teljes útmutató
 url: /hu/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása arab képből – Teljes útmutató
 
 Valaha szükséged volt **kereshető PDF** létrehozására egy beolvasott arab számláról, de nem tudtad, hogyan tartsd meg az eredeti megjelenést, miközben a szöveget kiválaszthatóvá teszed? Nem vagy egyedül. Sok dokumentum‑automatizálási projektben a kihívás nem csak a kép PDF‑re konvertálása, hanem a vizuális elrendezés megőrzése és egy rejtett szövegréteg hozzáadása, amelyet a keresőmotorok indexelni tudnak.
@@ -258,8 +254,3 @@ Most, hogy tudod, hogyan **hozz létre kereshető PDF‑et** egy arab képből, 
 - **Integráció Azure Blob Storage‑szal** – tárold a generált PDF‑eket közvetlenül a felhőben a további munkafolyamatokhoz.  
 
 Ezek a témák természetesen magukban foglalják a másodlagos kulcsszavakat **convert image to pdf**, **extract
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากรูป�
 url: /th/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จากรูปภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **สร้าง PDF ที่สามารถค้นหาได้** จากไฟล์ PNG ที่สแกนแล้วแต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เช่น การแปลงใบแจ้งหนี้เป็นดิจิทัลหรือการเก็บรักษาคู่มือเก่า—การเปลี่ยนรูปภาพให้เป็น PDF ที่คุณสามารถค้นหาได้จริงเป็นการเปลี่ยนเกมอย่างมาก  
@@ -237,8 +233,3 @@ license.SetLicense("Aspose.OCR.lic");
 จากนี้ต่อไปคุณสามารถทดลองแปลงเป็นชุด, ใช้ภาษาต่าง ๆ, หรือบีบอัดให้แคบลง—ตามที่เวิร์กโฟลว์ของคุณต้องการ หากเจอปัญหา, ฟอรั่มของ Aspose และเอกสาร API เป็นแหล่งข้อมูลที่ดี, แต่ขั้นตอนหลักข้างต้นจะครอบคลุมประมาณ 90 % ของกรณีการใช้งานทั่วไป
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณเป็น searchable เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

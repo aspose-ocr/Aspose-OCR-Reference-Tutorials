@@ -25,10 +25,6 @@ title: Hogyan állítsuk egyenesre a képet és tisztítsuk meg a szkenneléseke
 url: /hu/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan egyenesítsünk képet – Teljes C# OCR útmutató
 
 Valaha is elgondolkodtál **how to deskew image** fájlokon, amelyek úgy néznek ki, mintha egy ingatag szkennerről származnának? Nem vagy egyedül. A legtöbb fejlesztő ebben a helyzetben akad el, amikor a forrás TIFF egy kicsit ferde, és az OCR eredmények rendetlenek lesznek. A jó hír? Néhány C# sorral kiegyenesítheted a képet, eltávolíthatod a szemcsés hátteret, és tiszta, kereshető szöveget nyerhetsz ki a fájlból.
@@ -196,8 +192,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![hogyan egyenesítsünk képet példa](https://example.com/deskew-demo.png "hogyan egyenesítsünk képet példa")
-
 *Kép alternatív szövege:* **hogyan egyenesítsünk képet példa** – egy elfordult TIFF előtte/utána állapotát mutatja, amelyet az AutoDeskewFilter korrigált.
 
 ## Összegzés
@@ -207,8 +201,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 Készen állsz a következő lépésre? Próbáld ki a `AutoDeskewFilter` helyett a `AutoRotateFilter` használatát, ha a dokumentumaid fejjel lefelé vannak, vagy kísérletezz a `ContrastEnhancementFilter`‑rel elhalványult nyomatok esetén. Ugyanaz a minta – motor → szűrők → betöltés → felismerés – minden Aspose OCR szcenárióban érvényes, így újrahasznosíthatod ezt a vázat PDF‑ekhez, PNG‑khez vagy akár fényképekhez is.
 
 Boldog kódolást, és legyen az OCR‑d mindig pontos!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,12 +71,6 @@ url: /sv/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batchextrahera text från bilder med Aspose.OCR för .NET
 
 ## Introduktion
@@ -215,10 +209,3 @@ Grattis! Du har framgångsrikt lärt dig **hur man batch-OCR:ar bilder** med en 
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Extrahera text från bilder – OCR‑inställningar med Aspose.OCR](/ocr/net/ocr-settings/)
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

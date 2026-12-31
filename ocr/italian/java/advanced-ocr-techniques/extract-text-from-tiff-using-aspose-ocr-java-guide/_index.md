@@ -33,10 +33,6 @@ title: Estrai testo da TIFF usando Aspose OCR Java – Guida
 url: /it/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre testo da TIFF usando Aspose OCR Java – Guida
 
 Hai mai avuto bisogno di **estrarre testo da TIFF** ma hai trovato il processo lento come una lumaca? Non sei l’unico. Quando lanci un TIFF multi‑pagina a un motore OCR a thread singolo, il tempo di attesa può sembrare infinito—soprattutto in uno scenario di elaborazione batch.
@@ -159,8 +155,6 @@ Dopo aver eseguito la demo, dovresti vedere il testo estratto racchiuso dai marc
 
 La demo a file singolo è ottima per imparare, ma la produzione richiede spesso l'elaborazione batch. Di seguito è riportata un'estensione leggera che attraversa una directory, avvia un pool di thread e esegue il motore OCR su ogni file in modo concorrente. Questo dimostra **elaborazione OCR parallela** a livello di applicazione.
 
-
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -168,8 +162,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Estrarre Immagini di Testo – Nozioni di Base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Estrarre Testo da Immagine Java con Aspose.OCR Modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Come estrarre testo da immagine da URL usando Aspose.OCR per Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

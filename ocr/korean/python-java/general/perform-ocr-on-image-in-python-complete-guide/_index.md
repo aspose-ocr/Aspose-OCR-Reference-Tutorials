@@ -28,10 +28,6 @@ title: Python에서 이미지 OCR 수행 – 완전 가이드
 url: /ko/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 이미지에 OCR 수행 – 완전 가이드
 
 Ever needed to **perform OCR on image** files but felt stuck at the very first line of code? You’re not alone. In this walkthrough we’ll show you exactly how to **load image for OCR**, set up a lightweight **OCR engine**, and finally **recognize text from PNG** with just a handful of commands.
@@ -189,9 +185,6 @@ What’s next? Try swapping the whitelist for lowercase letters, experiment with
 
 Got questions or a quirky image that refuses to cooperate? Drop a comment below, and happy coding! 
 
-![Python을 사용한 이미지 OCR 수행 단계 도식](https://example.com/ocr-flow.png "Python OCR 엔진으로 이미지 OCR 수행 방법을 보여주는 도식")
-
-
 ## 다음에 배울 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -199,8 +192,3 @@ The following tutorials cover closely related topics that build on the technique
 - [이미지를 텍스트로 변환 – URL에서 이미지 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR에서 사각형을 준비해 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

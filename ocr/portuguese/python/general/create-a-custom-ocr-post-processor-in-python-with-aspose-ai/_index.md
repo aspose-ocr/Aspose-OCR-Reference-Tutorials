@@ -39,10 +39,6 @@ title: Crie um pós-processador OCR personalizado em Python com Aspose AI
 url: /pt/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar um pós‑processador OCR personalizado em Python com Aspose AI
 
 Se você precisa **criar lógica de pós‑processador OCR personalizada** em Python, este guia mostra exatamente como fazer isso com Aspose OCR AI. Você verá como habilitar o download automático de modelo, definir uma função de pós‑processamento, registrá‑la e executar o fluxo de trabalho OCR aprimorado.
@@ -54,7 +50,7 @@ Um pipeline OCR típico devolve texto bruto que frequentemente requer limpeza—
 Antes de escrever qualquer código, instale o pacote oficial Aspose OCR AI a partir do PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 O pacote inclui a classe `AsposeAI`, que gerencia os modelos e fornece um hook para pós‑processamento personalizado.
@@ -207,11 +203,4 @@ Essas extensões se baseiam na mesma fundação `Aspose OCR AI` que você acabou
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Como registrar IA com Aspose OCR – Exemplo de Logger Personalizado](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Converter imagem em texto: extrair texto de imagem usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Pós‑processamento OCR – Obter opções de caracteres](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

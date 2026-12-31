@@ -23,10 +23,6 @@ title: Extrahera text från bild i C# – Komplett Aspose OCR-guide
 url: /sv/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett Aspose OCR-guide
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på var du ska börja? Du är inte ensam; många utvecklare stöter på den muren när de hanterar skannade PDF‑filer, fler‑sidiga TIFF‑filer eller foto‑baserade kvitton. Den goda nyheten är att med Aspose OCR kan du **konvertera skannad dokumenttext** på bara några få rader C#.
@@ -151,8 +147,6 @@ Du har nu **extraherat text från bild** och effektivt **konverterat skannad dok
 Nedan är ett enkelt flödesdiagram som illustrerar processen.  
 *Alt‑text:* “Diagram som visar hur man extraherar text från bild med Aspose OCR batch‑behandling i C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Om du publicerar den här handledningen på en statisk webbplats, ersätt platshållaren med en faktisk SVG‑ eller PNG‑fil.)*
 
 ## Vanliga frågor
@@ -245,8 +239,3 @@ Vi har just demonstrerat ett praktiskt sätt att **extrahera text från bild** m
 Känn dig fri att experimentera: prova olika språk, byt till JSON‑utdata, eller integrera denna logik i ett webb‑API som bearbetar uppladdningar i realtid. Kärnmönstret förblir detsamma—ladda, känna igen, samla och spara.
 
 Har du fler frågor om OCR, Aspose‑licensiering eller hantering av massiva dokumentbuntar? Lämna en kommentar nedan eller kolla in Asposes officiella dokumentation för djupare insikter. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

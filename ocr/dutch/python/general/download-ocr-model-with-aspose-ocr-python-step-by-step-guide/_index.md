@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Download OCR‑model snel met Aspose OCR Python. Leer hoe je de modelmap
   instelt, het modelpad configureert en hoe je het model in een paar regels downloadt.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -22,10 +22,6 @@ tags:
 title: download OCR‑model met Aspose OCR Python – Stapsgewijze handleiding
 url: /nl/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download ocr model – Complete Aspose OCR Python Tutorial
 
@@ -249,8 +245,3 @@ We hebben zojuist het volledige proces behandeld om **download ocr model** te ge
 Vervolgens kun je de daadwerkelijke OCR‑aanroep (`ocr_ai.recognize_image(...)`) verkennen of experimenteren met een ander Hugging Face‑model om de nauwkeurigheid te verbeteren. Hoe dan ook, de basis die je hier hebt gelegd — duidelijke configuratie, automatische download en pad‑verificatie — maakt elke toekomstige integratie een fluitje van een cent.
 
 Heb je vragen over randgevallen, of wil je delen hoe jij de modeldirectory hebt aangepast voor cloud‑deployments? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

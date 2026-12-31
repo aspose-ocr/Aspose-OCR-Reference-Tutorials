@@ -23,10 +23,6 @@ title: Criar PDF pesquisável a partir de PNG – Guia completo de Java
 url: /pt/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável a partir de PNG – Guia Java Completo
 
 Já precisou **create searchable pdf** a partir de uma foto escaneada mas não sabia por onde começar? Você não está sozinho—os desenvolvedores constantemente esbarram nessa barreira ao construir pipelines de gerenciamento de documentos. A boa notícia? Com algumas linhas de Java e Aspose OCR você pode **convert image to pdf**, incorporar texto oculto e obter um documento perfeitamente pesquisável.
@@ -196,8 +192,3 @@ Acabamos de mostrar como **create searchable pdf** a partir de um PNG usando Jav
 O que vem a seguir? Tente processar um lote de notas fiscais escaneadas em um loop, armazenar o texto oculto em um banco de dados para busca full‑text, ou experimentar diferentes idiomas e técnicas de pré‑processamento de imagem. O mesmo padrão funciona para outros formatos—basta trocar o arquivo de entrada e você poderá **image to searchable pdf** em pouco tempo.
 
 Têm dúvidas ou encontraram problemas? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

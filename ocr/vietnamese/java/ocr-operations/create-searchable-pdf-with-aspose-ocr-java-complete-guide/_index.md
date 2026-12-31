@@ -56,10 +56,6 @@ title: Tạo PDF có thể tìm kiếm bằng Aspose OCR Java – Hướng dẫn
 url: /vi/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm với Aspose OCR Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một biên lai đã quét nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Biến một hình ảnh tĩnh thành PDF mà bạn thực sự có thể tìm kiếm là một kỹ năng thay đổi cuộc chơi cho bất kỳ ai làm việc với hoá đơn, hợp đồng, hoặc bất kỳ quy trình làm việc dựa trên giấy tờ nào.
@@ -222,8 +218,6 @@ Lưu lại dưới tên `SearchablePdfDemo.java`, chỉnh sửa các đường d
 
 ## Tổng quan hình ảnh
 
-![Create searchable PDF example – Java code converting a scanned image to a searchable PDF](https://example.com/create-searchable-pdf.png)
-
 *Alt text: “Create searchable PDF Java example showing OCR engine workflow.”*
 
 ---
@@ -241,8 +235,3 @@ Có câu hỏi về **cách sử dụng OCR** trong ngữ cảnh khác, hoặc c
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να εκτελείτε OCR σε εικόνες PNG στα αραβικά και να εξάγετε
   γρήγορα αραβικό κείμενο. Αυτός ο οδηγός δείχνει τη μετατροπή εικόνας σε κείμενο
   με βήμα‑βήμα κώδικα Python.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text
@@ -23,10 +23,6 @@ tags:
 title: Πώς να εκτελέσετε OCR σε αραβικό PNG – Εξαγωγή κειμένου από εικόνα
 url: /el/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Εκτελέσετε OCR σε Αραβικό PNG – Εξαγωγή Κειμένου από Εικόνα
 
@@ -224,8 +220,3 @@ ocr_engine.set_image(Imaging.Image.from_pil(prepped))
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

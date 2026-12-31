@@ -24,10 +24,6 @@ title: Cómo mejorar la precisión del OCR en C# con Aspose OCR
 url: /es/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar la precisión de OCR en C# con Aspose OCR
 
 ¿Alguna vez te has preguntado **cómo mejorar OCR** cuando tus escaneos salen como un revoltijo? No eres el único: los desarrolladores luchan constantemente contra páginas sesgadas, fondos ruidosos y texto de bajo contraste. ¿La buena noticia? Con algunos ajustes estratégicos puedes aumentar drásticamente la tasa de éxito de la extracción de texto.
@@ -205,8 +201,3 @@ Hemos recorrido **cómo mejorar OCR** paso a paso: establecer el idioma, deskew,
 ¿Listo para el próximo desafío? Prueba alimentar la salida OCR a un corrector ortográfico, o procesa un lote de PDFs con la misma canalización usando `Parallel.ForEach` para mayor velocidad. También podrías explorar la OCR Cloud API de Aspose si necesitas procesar imágenes a gran escala.
 
 ¿Tienes preguntas sobre un tipo de archivo específico o quieres ver cómo funciona con TIFFs de varias páginas? Deja un comentario abajo—¡feliz de ayudarte a seguir elevando la precisión de OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

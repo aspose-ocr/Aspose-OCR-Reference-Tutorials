@@ -69,10 +69,6 @@ url: /tr/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıştan Görüntüyü Metne Dönüştürme Nasıl Yapılır Aspose OCR ile
 
 Bu öğreticide, ham bir görüntü akışını **Aspose.OCR for .NET** kullanarak aranabilir, düzenlenebilir metne nasıl dönüştüreceğinizi öğreneceksiniz. Belge işleme hattı oluşturuyor, veri girişini otomatikleştiriyor ya da sadece OCR ile deneme yapıyor olun, aşağıdaki adımlar bir PNG akışından temiz bir dizeye sadece birkaç C# kod satırıyla nasıl ulaşacağınızı gösterir.
@@ -189,14 +185,8 @@ Artık Aspose OCR for .NET kullanarak bir akıştan **image to text conversion**
 **Test Edilen Versiyon:** Aspose.OCR 24.12 for .NET  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Görüntüyü Metne Dönüştür – URL'den Görüntüye OCR Uygula](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Görüntüyü OCR Nasıl Yapılır – OCR Görüntü Tanıma'da Görüntüye OCR Uygula](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Görüntüden Metin Çıkar – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

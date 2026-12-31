@@ -22,10 +22,6 @@ title: C# में खोज योग्य PDF बनाएं – TIFF क�
 url: /hi/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सर्चेबल PDF बनाएं – TIFF को PDF में बदलें
 
 क्या आपको कभी स्कैन किए गए दस्तावेज़ से **सर्चेबल PDF** बनाना था लेकिन नहीं पता था कहाँ से शुरू करें? आप अकेले नहीं हैं। कई ऑफिस‑ऑटोमेशन प्रोजेक्ट्स में आवश्यकता होती है कि मल्टी‑पेज TIFF को ऐसे PDF में बदला जाए जिसे आप खोज सकें, कॉपी कर सकें और इंडेक्स कर सकें।
@@ -51,8 +47,6 @@ url: /hi/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 - एक मल्टी‑पेज TIFF फ़ाइल (`multi_page.tif`) जिसे आप जानते हुए फ़ोल्डर में रखें।
 
 बस इतना ही। कोई अतिरिक्त कॉन्फ़िगरेशन नहीं।
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="सर्चेबल PDF बनाने का उदाहरण"}
 
 ## चरण 1 – OCR इंजन को इनिशियलाइज़ करें (ocr engine c#)
 
@@ -198,8 +192,3 @@ class SearchablePdfDemo
 बिना झिझक प्रयोग करें—इनपुट फ़ॉर्मेट बदलें, विभिन्न OCR भाषाएँ आज़माएँ, या PDF को डॉक्यूमेंट‑मैनेजमेंट सिस्टम में पाइप करें। जब आप जानते हैं कि **tiff को pdf में कैसे बदलें** और **pdf को फ़ाइल में कैसे लिखें**, तो संभावनाएँ असीम हैं।
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा सर्चेबल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

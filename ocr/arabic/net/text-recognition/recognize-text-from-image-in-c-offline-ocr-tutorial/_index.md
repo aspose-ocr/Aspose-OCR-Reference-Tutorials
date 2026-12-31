@@ -24,10 +24,6 @@ title: التعرف على النص من الصورة في C# – دليل OCR �
 url: /ar/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل OCR كامل دون اتصال
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** بينما يعمل تطبيقك على جهاز لا يتوفر فيه اتصال بالإنترنت؟ ربما تقوم بإنشاء ماسح جهاز ميداني، أو كشك آمن، أو تريد فقط تجنب زمن الانتظار في الخدمات السحابية. في هذا الدرس سنستعرض برنامج C# مستقل **يتعرف على النص من صورة** باستخدام Aspose OCR، وسنوضح لك أيضًا كيفية **استخراج النص من png** و**تحميل الصورة لـ OCR** بشكل صحيح عندما تكون الموارد مخزنة على القرص.
@@ -238,8 +234,3 @@ Hello World!
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبة، لا تتردد بترك تعليق أدناه—سأحاول مساعدتك في استخراج النص من أي صورة، مهما كانت عنيدة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

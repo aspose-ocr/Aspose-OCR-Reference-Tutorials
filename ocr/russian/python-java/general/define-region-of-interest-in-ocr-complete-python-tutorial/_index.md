@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Определите область интереса в OCR для извлечения испанского текста из
   удостоверений личности. Узнайте, как загрузить изображение для OCR и эффективно
   указать ROI.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Определение области интереса в OCR – Пол
 url: /ru/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение области интереса в OCR – Полный учебник по Python
 
 Вы когда‑нибудь задумывались, как **определить область интереса в OCR**, чтобы читать только ту часть изображения, которая вам действительно нужна? В этом учебнике мы подробно покажем, как это сделать, а также продемонстрируем, как **загрузить изображение для OCR** и извлечь испанский текст с удостоверения личности всего в несколько строк кода на Python.  
@@ -52,8 +48,6 @@ url: /ru/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 Никакой предварительной экспертизы в OCR не требуется — только рабочая среда Python 3 и JPEG‑файл удостоверения личности, который вы хотите протестировать.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Пример определения области интереса, показывающий выделенный прямоугольник на изображении удостоверения личности"}
 
 ## Шаг 1: Установите и импортируйте библиотеку OCR
 
@@ -209,8 +203,3 @@ if __name__ == "__main__":
 - [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

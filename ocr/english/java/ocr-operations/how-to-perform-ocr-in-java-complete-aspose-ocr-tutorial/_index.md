@@ -23,10 +23,6 @@ title: How to Perform OCR in Java – Complete Aspose OCR Tutorial
 url: /java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR in Java – Complete Aspose OCR Tutorial
 
 Ever wondered **how to perform OCR** on a PNG file without wrestling with low‑level image processing? You're not the only one. In many projects—invoice scanning, receipt digitization, or simply pulling text out of screenshots—developers need a reliable way to **recognize text from image** files. The good news? With Aspose OCR for Java you can **convert image to text** in just a few lines of code.
@@ -208,7 +204,7 @@ Run the program, and you’ll see the extracted text printed to the console, fol
 **Q: Does Aspose OCR work on PDF files?**  
 A: Yes. You can feed a PDF page as an image using `ocrEngine.recognizePdf("file.pdf", pageNumber)`. The API returns the same `OcrResult` object.
 
-**Q: What if I need to **recognize text from image** streams instead of files?**  
+**Q: What if I need to recognize text from image streams instead of files?**  
 A: Use `ocrEngine.recognizeImage(InputStream)`—perfect for web uploads or cloud storage blobs.
 
 **Q: Can I run this on Android?**  
@@ -226,8 +222,3 @@ We’ve covered **how to perform OCR** in Java using Aspose OCR, from licensing 
 Feel free to experiment with different languages, DPI settings, and batch processing—those tweaks often make the difference between a shaky prototype and a production‑grade solution. If you enjoyed this guide, check out our tutorials on **image preprocessing for OCR** and **integrating OCR results with Elasticsearch** for searchable document archives.
 
 Happy coding, and may your OCR results always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: igenkänn text från bild med Java – GPU OCR-handledning
 url: /sv/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # känna igen text från bild med Java – GPU OCR‑handledning
 
@@ -244,7 +239,7 @@ Om OCR‑motorn misslyckas med att hitta GPU:n får du en varning i konsolen, me
 
 ## Vanliga frågor  
 
-**Q: Kan jag använda detta för att **extract text from tiff**‑filer som innehåller flera sidor?**  
+**Q: Kan jag använda detta för att extract text from tiff‑filer som innehåller flera sidor?**  
 A: Ja. Ladda varje sida med `new OcrImage("file.tif", pageIndex)` i en loop, och concatenera sedan resultaten.
 
 **Q: Vad händer om jag inte har en GPU?**  
@@ -266,14 +261,8 @@ A: Aspose OCR rapporterar >95 % noggrannhet på rena, 300 DPI‑skanningar. 
 
 ## Sammanfattning
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

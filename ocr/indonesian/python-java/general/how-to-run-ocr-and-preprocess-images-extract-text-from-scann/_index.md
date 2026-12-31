@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Cara menjalankan OCR pada formulir yang dipindai, pelajari cara memproses
   gambar terlebih dahulu untuk mengurangi noise, dan mengekstrak teks dari gambar
   dengan cepat.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -23,10 +23,6 @@ title: Cara Menjalankan OCR dan Memproses Gambar – Ekstrak Teks dari Formulir 
   Dipindai
 url: /id/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Menjalankan OCR – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
@@ -176,8 +172,3 @@ Ekstensi ini memungkinkan Anda memperluas solusi dari satu formulir menjadi pipe
 Kami telah membahas **cara menjalankan OCR** dari awal hingga akhir, menunjukkan **cara memproses gambar** untuk **mengurangi noise**, dan mendemonstrasikan **cara mengekstrak teks dari gambar** dengan skrip yang bersih dan dapat direproduksi. Inti utama? Beberapa filter sederhana—binarization dan median blur—dapat mengubah scan yang berisik menjadi sumber data yang dapat diandalkan, menghemat Anda berjam‑jam pembersihan manual.
 
 Jalankan skrip ini dengan dokumen Anda sendiri, sesuaikan ambang batas, dan saksikan akurasi meningkat. Saat Anda siap, jelajahi pemrosesan batch atau integrasikan output ke dalam basis data untuk arsip yang dapat dicari. Selamat coding, semoga OCR Anda selalu tepat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

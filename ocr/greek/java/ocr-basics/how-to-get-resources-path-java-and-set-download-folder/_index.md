@@ -32,10 +32,6 @@ title: Πώς να λάβετε τη διαδρομή των πόρων σε Jav
 url: /el/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποκτήσετε τη διαδρομή πόρων java και να ορίσετε φάκελο λήψης
 
 Αν χρειάζεστε **get resources path java** για ένα έργο που κατεβάζει αρχεία, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα μάθετε πώς να ρυθμίσετε το φάκελο λήψης και να αποθηκεύσετε τη θέση των ληφθέντων αρχείων χωρίς να αφήσετε χαλαρά άκρα.
@@ -181,8 +177,3 @@ public class Downloader {
 - [Πώς να ορίσετε την άδεια Aspose OCR και να την επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Πώς να διαβάσετε κείμενο από εικόνα σε Java χρησιμοποιώντας Aspose OCR – Πλήρης Οδηγός](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Πώς να ενεργοποιήσετε το OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: baca teks dari png – ekstrak teks Cyrillic dengan Aspose OCR
 url: /id/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # membaca teks dari png – mengekstrak teks Cyrillic dengan Aspose OCR
 
 Perlu **membaca teks dari file png** dan mengambil karakter Cyrillic? Pada panduan ini kami akan menunjukkan cara membaca teks dari png menggunakan Aspose OCR, mengekstrak teks Cyrillic, dan **mengonversi gambar menjadi teks** hanya dalam beberapa baris C#.  
@@ -195,8 +191,3 @@ Anda kini tahu cara **membaca teks dari png**, **mengekstrak teks Cyrillic**, da
 Cobalah dengan gambar yang berbeda, bereksperimen dengan opsi `Settings`, dan saksikan aplikasi Anda menjadi dapat dicari, multibahasa, dan jauh lebih cerdas.  
 
 Selamat coding, dan jangan ragu meninggalkan komentar jika Anda mengalami kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

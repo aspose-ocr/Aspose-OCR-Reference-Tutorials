@@ -20,10 +20,6 @@ title: C#'ta görüntüden metin tanıma – Aspose OCR lisansını göm
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma C#'ta – Aspose OCR lisansını gömme
 
 C# uygulamasında **görüntüden metin tanıma** ihtiyacınız oldu mu? Aspose OCR kullanarak görüntüden metin tanıma, lisansı doğru şekilde gömdüğünüzde çok kolaydır. Bu rehberde ayrıca **OCR kullanarak metin çıkarma** yöntemini gösterecek ve **lisansı nasıl gömeceğiniz** sorusuna dosya sistemine dokunmadan cevap vereceğiz.
@@ -226,8 +222,3 @@ Artık Aspose OCR kullanarak C#'ta **görüntüden metin tanıma**, motorun tam 
 Sırada ne var? Motoru bir dosya topluluğu ile beslemeyi deneyin, dil paketleriyle oynayın veya OCR çıktısını bir arama indeksine yönlendirin. Aynı desen—lisansı gömme → motoru başlatma → görüntü yükleme → tanıma—PDF'ler, çok sayfalı TIFF'ler ve hatta canlı kamera akışları için de çalışır.
 
 Kenar durumlarıyla ilgili sorularınız mı var ya da zor bir görüntüyü ayıklama konusunda yardıma mı ihtiyacınız var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

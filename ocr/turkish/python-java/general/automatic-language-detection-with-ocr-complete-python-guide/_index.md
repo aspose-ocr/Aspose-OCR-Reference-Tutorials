@@ -4,7 +4,7 @@ date: 2026-05-31
 description: OCR'da otomatik dil algılaması artık çok kolay. Görüntü OCR'sini nasıl
   yükleyeceğinizi, otomatik dil algılamasını nasıl etkinleştireceğinizi ve metin görüntüsünü
   sadece birkaç adımda nasıl tanıyacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: OCR ile Otomatik Dil Tespiti – Tam Python Rehberi
 url: /tr/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Otomatik Dil Algılama ile OCR – Tam Python Rehberi
 
@@ -220,8 +216,6 @@ python automatic_language_detection_ocr.py
 
 ## Görsel Genel Bakış
 
-![otomatik dil algılama örnek çıktısı](https://example.com/auto-lang-detect.png "otomatik dil algılama")
-
 *Alt text:* otomatik dil algılama örnek çıktısı, algılanan dil kodunu ve çıkarılan çok dilli metni gösterir.
 
 ---
@@ -243,8 +237,3 @@ Farklı görüntü formatları (`.jpg`, `.tif`) ile deney yapın ve algılama do
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile Çoklu Diller İçin Görüntü Metni Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

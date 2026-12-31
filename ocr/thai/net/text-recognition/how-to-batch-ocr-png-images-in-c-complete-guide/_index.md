@@ -21,10 +21,6 @@ title: วิธีทำ OCR รูปภาพ PNG แบบแบตช์ใ
 url: /th/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR แบบกลุ่มสำหรับไฟล์ PNG ใน C# – คู่มือครบถ้วน
 
 เคยสงสัย **วิธีทำ OCR แบบกลุ่ม** สำหรับโฟลเดอร์ที่เต็มไปด้วยภาพหน้าจอโดยไม่ต้องเปิดไฟล์ทีละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธีทำ OCR แบบกลุ่มสำหรับคอลเลกชัน PNG จำนวนมาก โดยเฉพาะเมื่อเป้าหมายคือการ **ดึงข้อความจากไฟล์ PNG** เพื่อการวิเคราะห์ต่อไป  
@@ -186,8 +182,3 @@ File.WriteAllText(outputPath, content);
 ต่อไปคุณอาจลองสลับผู้ให้บริการ OCR, เพิ่มการประมวลผลหลังจากหลายเธรด (เช่น การตรวจสอบการสะกด), หรือส่งไฟล์ `.txt` ไปยังดัชนีการค้นหา ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณเชี่ยวชาญ workflow แบบ batch  
 
 มีเทคนิคหรือไอเดียอยากแชร์? แสดงความคิดเห็นได้เลย, และขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

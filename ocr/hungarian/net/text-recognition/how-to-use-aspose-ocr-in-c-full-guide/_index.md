@@ -50,10 +50,6 @@ title: Hogyan használjuk az Aspose OCR-t C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t C#‑ban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan használjuk az aspose‑t**, hogy szöveget nyerjünk ki egy csomó PNG képernyőképből? Nem vagy egyedül. Akár régi nyugtákat digitalizálsz, adatokat gyűjtesz be beolvasott jelentésekből, vagy egyszerűen képeket alakítasz kereshető PDF‑ekké, az Aspose OCR C#‑ban való elsajátítása igazi termelékenységnövelő.
@@ -286,8 +282,3 @@ Van kérdésed vagy elakadtál? Hagyj megjegyzést alább, és jó kódolást!
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,10 +13,6 @@ url: /vi/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Số Luồng Để Cải Thiện Độ Chính Xác OCR
 
 ## Giới thiệu
@@ -133,10 +129,3 @@ Console.WriteLine(result.RecognitionText);
 **Cập nhật lần cuối:** 2026-04-29  
 **Kiểm tra với:** Aspose.OCR 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

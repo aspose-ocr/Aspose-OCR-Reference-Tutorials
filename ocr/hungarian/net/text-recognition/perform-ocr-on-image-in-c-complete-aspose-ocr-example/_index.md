@@ -44,10 +44,6 @@ title: OCR végrehajtása képen C#-ban – Teljes Aspose OCR példa
 url: /hu/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép OCR végrehajtása C#‑ban – Teljes Aspose OCR példa
 
 Valaha szükséged volt már **képen OCR végrehajtására** C# konzolalkalmazásból, de nem tudtad, hogyan nyerd ki a szöveget és tárold azt szép módon? Nem vagy egyedül. Sok automatizálási folyamatban – gondolj a számla digitalizálásra vagy a többnyelvű dokumentumok archiválására – a kép kereshető szöveggé alakítása, majd **c# write json file** való átalakítása igazi termelékenységnövelő.
@@ -276,8 +272,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan használjuk az Aspose OCR‑t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan végezzünk képszöveg-kivonást streamből az Aspose OCR segítségével](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

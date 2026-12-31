@@ -53,10 +53,6 @@ title: Aspose OCR GPU ile C# ve .NET kullanarak toplu OCR nasıl yapılır
 url: /tr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve .NET kullanarak Aspose OCR GPU ile toplu OCR nasıl yapılır
 
 Yüzlerce taranmış sayfayı hızlı bir şekilde **toplu OCR** yapmanız gerekiyorsa, Aspose OCR GPU motoru tek bir çalıştırmada görüntülerden ve TIFF dosyalarından metin tanıma için hızlı ve güvenilir bir yol sunar. Bu rehberde, bir .NET projesi nasıl kurulur, GPU hızlandırması nasıl etkinleştirilir ve tüm bir klasördeki görüntüler nasıl işlenir, hiçbir boiler‑plate kod satırı yazmadan göreceksiniz.
@@ -279,8 +275,3 @@ class GpuBatchDemo
 
 - [C'de GPU Hızlandırmalı Görüntülerden Metin Çıkarma için OCR Nasıl Kullanılır](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Aspose OCR GPU Hızlandırmalı C ile Görüntüden Metin Tanıma](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

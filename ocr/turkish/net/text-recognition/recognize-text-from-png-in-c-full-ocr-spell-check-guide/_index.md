@@ -22,10 +22,6 @@ title: C#'ta PNG'den metin tanıma – Tam OCR ve Yazım Denetimi Rehberi
 url: /tr/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin tanıma – Tam C# OCR ve Yazım‑Denetimi Öğreticisi
 
 Hiç **png'den metin tanıma** dosyalarına ihtiyaç duydunuz mu ama hangi kütüphaneyi seçeceğinizden emin değildiniz? Yalnız değilsiniz; birçok geliştirici görüntü‑tabanlı veri çıkarma konusuna ilk kez yaklaştığında bu duvara çarpar. İyi haber? Aspose OCR ile bir görüntü dosyasını C#'ta yükleyebilir, metni çıkarabilir ve hatta yerleşik bir yazım denetleyicisini çalıştırabilirsiniz—hepsi sadece birkaç satırda.
@@ -217,8 +213,3 @@ Bunların her biri, ele aldığımız temel adımlara dayanır ve basit bir gör
 C#'ta **png'den metin tanıma**, **görüntü dosyasını C#'ta yükleme** ve ardından **görüntüden metin çıkarma C#** yaparken yazım hatalarını yakalama konularını gösteren tam, uçtan uca bir örnek üzerinden geçtik. Kod kendi içinde bağımsız, açıklamalar “nasıl” ve “neden”i kapsıyor ve artık ihtiyacınız olabilecek herhangi bir OCR‑tabanlı özellik için sağlam bir temele sahipsiniz.
 
 Deneyin, ön‑işleme seçeneklerini ayarlayın ve çıkarılan metnin ne kadar temiz olabileceğini görün. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

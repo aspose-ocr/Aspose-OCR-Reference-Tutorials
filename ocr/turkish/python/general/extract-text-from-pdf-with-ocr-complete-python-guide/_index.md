@@ -23,10 +23,6 @@ title: OCR ile PDF'den Metin Çıkarma – Tam Python Rehberi
 url: /tr/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den OCR ile Metin Çıkarma – Tam Python Rehberi
 
 Hiç **PDF'den metin çıkarmak** gerekti ve dosya sadece taranmış bir görüntü mü? Bu duvara yalnızca sen çarpmıyorsun. Birçok gerçek‑dünya projesinde aldığınız PDF'ler sadece görüntü içerir, bu yüzden basit bir “read PDF” çağrısı hiçbir şey döndürmez. İşte OCR burada devreye girer ve bugün size Aspose OCR for Python kullanarak **PDF metnini nasıl çıkaracağınızı** tam olarak göstereceğiz.
@@ -43,8 +39,6 @@ Bu neden önemli? Çünkü güven puanları düşük‑kaliteli sonuçları otom
 
 ---
 
-![Aspose OCR kullanarak PDF'den metin çıkarma](https://example.com/placeholder-image.jpg "pdf'den metin çıkarma")
-
 *Görsel alt metni: “Python'da Aspose OCR motoru kullanarak pdf'den metin çıkarma”*
 
 ## Adım 1 – Aspose OCR'yi Kurun ve İçe Aktarın
@@ -52,7 +46,7 @@ Bu neden önemli? Çünkü güven puanları düşük‑kaliteli sonuçları otom
 Kod çalıştırılmadan önce kütüphaneye ihtiyacınız var. Aspose OCR, saf‑Python tekerleği olarak gelir, bu yüzden tek bir `pip` komutu işi halleder.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Şimdi modülü içe aktarın. İçe aktarma satırı garip görünebilir (`aspose.ocr as aocr`) ancak ad alanını düzenli tutar.
@@ -205,7 +199,7 @@ Bu betiği çalıştırmak, bir örnek kelimeyi güveniyle ve toplam sayıyı ya
 |----------|--------|
 | *PDF'm şifre korumalıysa ne olur?* | `ocr_engine.load_image("file.pdf", password="secret")` çağrısını yapın. Motor rasterlemeden önce şifreyi çözecektir. |
 | *Birden fazla PDF'i toplu olarak işleyebilir miyim?* | Kesinlikle. `extract_words` çağrısını dosya yolu listesi üzerinde bir döngüye sarın. |
-| *Ek dil paketleri kurmam gerekiyor mu?* | İngilizce dışı PDF'ler için uygun dil paketini kurun (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Ek dil paketleri kurmam gerekiyor mu?* | İngilizce dışı PDF'ler için uygun dil paketini kurun (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Düşük güven puanlarını nasıl iyileştirebilirim?* | PDF sayfalarını yüklemeden önce ön işleme yapın (DPI'yi artırın, ikilileştirme uygulayın) veya `ocr_engine.image_preprocessing = True` özelliğini etkinleştirin. |
 
 ## Sonraki Adımlar – Temel Çıkarımın Ötesine Geçmek
@@ -226,8 +220,3 @@ Bu uzantıların her biri, az önce ele aldığımız aynı temel koda dayanır,
 Python'da Aspose OCR kullanarak **PDF'den metin çıkarma** imkanı sağlayan eksiksiz, uçtan‑uca bir çözümü adım adım inceledik. PDF'yi OCR için yükleyerek, yapılandırılmış tanıma gerçekleştirerek ve sayfalar, bloklar, satırlar ve kelimeler arasında döngü kurarak yalnızca ham metni değil, aynı zamanda kelime bazında güven puanlarını da elde edersiniz—kalite kontrolü için kritik.  
 
 Betik üzerinde istediğiniz gibi değişiklik yapmaktan, ön işleme eklemekten veya daha büyük bir belge‑işleme akışına bağlamaktan çekinmeyin. Eğer tuhaflıklarla karşılaşırsanız, aşağıya yorum bırakın; kodlamanız keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

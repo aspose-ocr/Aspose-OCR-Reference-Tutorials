@@ -30,10 +30,6 @@ title: Crea PDF ricercabile da immagini in Java – Guida completa all'OCR in ba
 url: /it/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagini in Java – Guida Completa al Batch OCR
 
 Hai mai avuto bisogno di **creare PDF ricercabili** da una pila di foto scannerizzate? Non sei l'unico: le aziende trasformano costantemente gli archivi cartacei in PDF ricercabili affinché i loro dati siano immediatamente trovabili.  
@@ -219,8 +215,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Riconoscere testo PDF – Operazioni OCR con Aspose.OCR per Java](/ocr/spanish/java/ocr-operations/)
 - [Riconoscimento OCR di documenti PDF in Aspose.OCR per Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

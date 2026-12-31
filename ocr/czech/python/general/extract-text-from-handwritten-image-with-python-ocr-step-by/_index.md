@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Extrahujte text z ručně psaného obrázku pomocí Python OCR. Naučte se,
   jak rychle a spolehlivě převést ručně psanou fotografii na text.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -30,17 +30,11 @@ title: Extrahujte text z ručně psaného obrázku pomocí Python OCR – krok z
 url: /cs/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z ručně psaného obrázku pomocí Python OCR – krok za krokem
 
 Už jste se někdy zamýšleli **jak rozpoznat ručně psaný text** na fotografii, kterou jste pořítili telefonem? Nejste v tom sami. V mnoha projektech – ať už jde o digitalizaci poznámek z přednášek nebo získávání dat z podepsaných formulářů – potřebujete **extrahovat text z ručně psaného obrázku** rychle a bez zbytečných komplikací.  
 
 V tomto tutoriálu projdeme kompletní, připravený příklad, který vám ukáže, jak **převést ručně psanou fotografii na text** pomocí populární Python OCR knihovny. Žádné vágní odkazy, jen konkrétní kód, vysvětlení a tipy, které můžete dnes zkopírovat a vložit.
-
-![extrahování textu z ručně psaného obrázku](https://example.com/placeholder-handwritten.jpg "extrahování textu z ručně psaného obrázku")
 
 ## Co budete potřebovat
 
@@ -209,8 +203,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak připravit obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Jak použít OCR – rozpoznat obrázek bez detekce textové oblasti](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

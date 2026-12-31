@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Cách bật GPU trong engine OCR Python với tăng tốc GPU. Học cách chuyển
   đổi bản quét thành văn bản và trích xuất văn bản từ bản quét một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -46,10 +46,6 @@ tags:
 title: Cách bật GPU cho Engine OCR Python – Hướng dẫn đầy đủ
 url: /vi/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách bật GPU cho Engine OCR Python – Hướng dẫn đầy đủ
 
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

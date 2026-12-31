@@ -21,10 +21,6 @@ title: 在 Java 中加载图像用于 OCR – 步骤指南
 url: /zh/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中加载图像进行 OCR – 完整编程指南
 
 是否曾经需要 **load image for OCR**，却不确定该调用哪些接口？你并不孤单——大多数开发者在第一张图像出现、OCR 引擎表现困惑时都会遇到这种障碍。好消息是，一旦了解正确的步骤，解决方案其实相当直接。
@@ -200,8 +196,3 @@ Total: $1,250.00
 接下来，尝试使用不同的图像格式（TIFF、BMP），或加入 OpenCV 预处理步骤，以提升噪声扫描的识别率。如果想进一步处理多页文档，可在 `RoiOcrExample` 中扩展循环以遍历页索引。
 
 祝编码愉快，愿你的 OCR 结果始终清晰如晶！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

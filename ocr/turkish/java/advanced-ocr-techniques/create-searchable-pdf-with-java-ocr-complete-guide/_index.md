@@ -42,10 +42,6 @@ title: Java OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tar scanned belgelerden **create searchable PDF** dosyaları oluşturmanız gerektiğinde, nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle performans önemli olduğunda, yalnızca görüntü içeren PDF'leri metin‑aranabilir varlıklara dönüştürmeye çalışırken aynı sorunla karşılaşıyor.
@@ -65,8 +61,6 @@ Bu öğreticide, Aspose OCR for Java kullanarak **creates searchable PDF** dosya
 * Tar scanned sayfalar içeren bir PDF dosyası (demo `mixed_lang.pdf` kullanır).  
 
 Bu maddeler size yabancı geliyorsa panik yapmayın – aşağıdaki adımlar sizi çalıştırmaya hazır hale getirecek tam komutları içeriyor.
-
-![Aspose OCR Java kullanarak aranabilir PDF oluşturma](https://example.com/images/create-searchable-pdf.png "Aspose OCR Java kullanarak aranabilir PDF oluşturma")
 
 ## Adım 1: Projeyi Kurun ve **Create Searchable PDF** – Proje Başlatma
 
@@ -239,8 +233,3 @@ Performans ayarı, lisanslama veya bu iş akışını bir Spring Boot servisine 
 - [PDF Metnini Tanıma – Aspose.OCR for Java ile OCR İşlemleri](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java'da PDF Belgelerini OCR ile Tanıma](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [.NET'te Aspose.OCR ile PDF OCR Nasıl Yapılır](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

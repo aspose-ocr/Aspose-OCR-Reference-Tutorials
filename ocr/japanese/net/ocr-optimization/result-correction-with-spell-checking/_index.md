@@ -13,10 +13,6 @@ url: /ja/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像のスペルチェックによる OCR 精度の向上
 
 光学文字認識 (OCR) を使用する際、最終的な目標は **OCR 精度を向上させ**、抽出されたテキストが元の画像と完全に一致することです。誤字はエラーの一般的な原因で、特に画像がノイズが多い場合や特殊なフォントが含まれる場合に顕著です。Aspose.OCR for .NET は、誤字を修正するだけでなく、カスタム辞書でエンジンを拡張できる組み込みのスペルチェック機能を提供します。このチュートリアルでは、スペルチェックを使用して OCR 結果を向上させる方法、ビフォーアフターの出力を確認する方法、そして特定の言語ニーズに合わせて補正プロセスをカスタマイズする方法を学びます。
@@ -166,10 +162,3 @@ A5: コミュニティサポートとガイダンスは [Aspose.OCR forum](https
 **最終更新日:** 2026-04-29  
 **テスト環境:** Aspose.OCR for .NET latest version  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

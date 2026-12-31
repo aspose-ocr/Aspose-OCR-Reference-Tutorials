@@ -51,10 +51,6 @@ url: /zh-hant/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中設定 OCR 授權並驗證它
 
 ## 介紹
@@ -210,10 +206,3 @@ try (InputStream licStream = getClass().getResourceAsStream("/Aspose.OCR.lic")) 
 - [提取文字圖像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/java/ocr-basics/)
 - [使用 Aspose OCR 完整 Java OCR 教程辨識文字圖像](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR for Java 中的 PDF 文件 OCR 識別](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

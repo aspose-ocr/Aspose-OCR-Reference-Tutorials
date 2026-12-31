@@ -22,10 +22,6 @@ title: Jak provést OCR PDF v C# – Kompletní tutoriál Aspose OCR
 url: /cs/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR PDF – Kompletní tutoriál Aspose OCR pro C#
 
 Už jste se někdy zamýšleli **jak OCR PDF** soubory, když chybí nebo je poškozena vestavěná textová vrstva? Možná máte obrovskou e‑knihu a potřebujete **extrahovat text z PDF** bez ručního kopírování stránku po stránce. V tomto tutoriálu projdeme praktické řešení, které přesně to umožňuje, pomocí Aspose OCR pro C#. Na konci budete schopni **spustit OCR PDF** na libovolném dokumentu – velkém i malém – a získat čistý, prohledávatelný text.
@@ -246,8 +242,3 @@ Vyzkoušejte to na svých PDF, upravte seznam stránek a uvidíte, jak rychle m�
 ---
 
 ![jak OCR PDF](/images/how-to-ocr-pdf.png "jak OCR PDF – příklad Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中從圖像提取文字 – 非同步 OCR 教學
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像提取文字 – 完整 C# 非同步 OCR 指南
 
 有沒有曾經需要**從影像提取文字**，卻不確定該選哪個 API？你並不孤單。在許多實務專案中——例如發票掃描器、收據應用程式或快速檢視工具——從圖片中提取文字是日常需求。
@@ -47,8 +43,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutori
 - 放置於可參考資料夾中的範例 PNG/JPG 影像（`input.png`）。
 
 不需要額外的函式庫——Aspose 已處理所有繁重工作。
-
-![從影像提取文字範例](https://example.com/ocr-result.png "螢幕截圖顯示提取的文字 – 從影像提取文字")
 
 ## 步驟 1 – 安裝 Aspose.OCR 並設定專案
 
@@ -219,8 +213,3 @@ else
 準備好進一步挑戰了嗎？試著改用 PDF、切換不同語言，或將 OCR 輸出導入搜尋索引。可能性幾乎無限，而使用非同步模式更能避免阻塞主執行緒，讓繁重工作在背後順暢完成。
 
 祝程式開發順利，願你的影像總是足夠清晰，讓 OCR 精準無誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

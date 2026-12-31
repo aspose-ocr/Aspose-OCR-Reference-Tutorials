@@ -24,10 +24,6 @@ title: Aspose OCR'de lisans bayrağını kontrol et – Lisans doğrulama için 
 url: /tr/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lisans bayrağını kontrol et – Aspose OCR Lisanslamasını C#'ta Doğrula
 
 Aspose OCR için **lisans bayrağını kontrol et**'i, sonsuz belgeler arasında kaybolmadan merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, uygulamalarının tam lisansla mı yoksa değerlendirme modunda mı çalıştığını anlamaya çalışırken bir duvara çarpıyor. İyi haber? C#'ta tek satır bir kod ve sonucu anında göreceksiniz.
@@ -227,8 +223,3 @@ Sırada ne var? Bu kontrolü daha büyük bir OCR hattına entegre etmeyi deneyi
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın. Mutlu kodlamalar ve OCR işlemlerinizin tam lisanslı kalması dileğiyle! 
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

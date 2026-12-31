@@ -48,10 +48,6 @@ title: TIFF konvertálása szöveggé C#-ban – Teljes kötegelt OCR útmutató
 url: /hu/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF konvertálása szöveggé C#‑ban – Teljes kötegelt OCR útmutató
 
 Valaha szükséged volt **TIFF szöveggé konvertálásra**, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő elakad a kötegelt OCR‑nál, amikor beolvasott dokumentumokkal dolgozik. Ebben az útmutatóban egy gyakorlati megoldáson keresztül vezetünk, amely **kivonja a szöveget a TIFF** fájlokból az Aspose.OCR használatával, és párhuzamosan hajtjuk végre, így a nagy mappák másodpercek alatt elkészülnek.
@@ -197,8 +193,3 @@ Próbáld ki, finomítsd a párhuzamosságot, és kezd el a frissen létrehozott
 - [Szöveg kinyerése képekből OCR művelettel mappákon](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR for .NET használatával](/ocr/english/net/ocr-optimization/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR segítségével](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

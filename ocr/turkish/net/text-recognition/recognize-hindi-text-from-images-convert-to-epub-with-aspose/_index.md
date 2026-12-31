@@ -25,10 +25,6 @@ title: Görsellerden Hint metnini tanıma – Aspose OCR (C#) ile ePub’a dön�
 url: /tr/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi metnini tanıma – Görüntüden ePub’a C# ile
 
 Tar scanned bir sayfada **Hindi metnini tanıma** ihtiyacı duyup saatlerce manuel olarak yazmak istemediğiniz oldu mu? Yalnız değilsiniz. Birçok yerelleştirme projesinde geliştiriciler tam da bu durumla karşılaşıyor: Devanagari karakterleriyle dolu bir bitmap'in aranabilir metin ya da taşınabilir bir e‑kitap haline gelmesi gerekiyor.  
@@ -225,8 +221,3 @@ Artık bir görüntüden **Hindi metnini tanıma**, **metni görüntüden çıka
 Sonraki adımlar? Aynı akışı çok sayfalı bir PDF ile deneyin, farklı dışa aktarma formatları (PDF, DOCX) ile oynayın ya da OCR adımını bir web API’sine entegre ederek kullanıcıların anlık olarak görüntü yüklemesini sağlayın. Olasılıklar sınırsızdır ve temel desen — yükle → tanı → dışa aktar — aynı kalır.
 
 Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman kristal‑net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

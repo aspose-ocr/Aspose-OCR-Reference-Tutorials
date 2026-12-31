@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Carga imágenes para OCR rápidamente con Python. Aprende a crear un motor
   OCR, manejar errores y extraer texto en un tutorial paso a paso.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Cargar Imagen OCR – Crear Motor OCR en Python – Guía Completa
 url: /es/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cargar OCR de Imagen – Crear motor OCR en Python
 
@@ -245,8 +241,3 @@ Recuerda: un OCR robusto no depende solo de la biblioteca que elijas; también i
 - Integra la salida OCR en una base de datos o un índice de búsqueda para casos de uso de recuperación de documentos.
 
 ¿Tienes preguntas o encontraste un caso extremo? ¡Deja un comentario abajo y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

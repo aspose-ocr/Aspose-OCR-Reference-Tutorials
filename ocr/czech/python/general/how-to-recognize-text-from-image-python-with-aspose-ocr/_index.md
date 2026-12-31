@@ -38,10 +38,6 @@ title: Jak rozpoznat text z obrázku v Pythonu s Aspose OCR
 url: /cs/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznat text z obrázku v Pythonu pomocí Aspose OCR
 
 Pokud potřebujete **rozpoznat text z obrázku v Pythonu**, tento tutoriál vám ukáže kompletní, připravené řešení. Použití Aspose OCR spolu s volitelným AI post‑procesorem vám poskytne výsledky vyšší kvality, aniž byste opustili ekosystém Pythonu. Ukážeme si, jak nastavit automatické stahování modelu, nastavit vlastní složku cache a použít jednoduchý post‑procesor pro kapitalizaci.
@@ -69,7 +65,7 @@ Před zahájením se ujistěte, že máte:
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tip:** Spusťte instalaci uvnitř virtuálního prostředí, aby byly závislosti izolovány.
@@ -261,11 +257,4 @@ Tyto rozšíření vám umožní vytvořit end‑to‑end pipeline pro zpracová
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

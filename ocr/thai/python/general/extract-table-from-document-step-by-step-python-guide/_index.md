@@ -20,10 +20,6 @@ title: สกัดตารางจากเอกสาร – คู่ม�
 url: /th/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงตารางจากเอกสาร – การสอน Python ฉบับสมบูรณ์
 
 เคยต้อง **ดึงตารางจากเอกสาร** แต่ไม่รู้จะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องจัดการกับ PDF ที่ซ่อนข้อมูลไว้ในตาราง ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันแบบครบวงจรที่ไม่เพียงแสดง **วิธีอ่านตารางจาก pdf** เท่านั้น แต่ยังสาธิต **วิธีวนลูปแถวของตาราง** เพื่อให้คุณสามารถส่งต่อข้อมูลไปยังที่ที่ต้องการได้
@@ -210,8 +206,3 @@ if __name__ == "__main__":
 - ใช้ pipeline เดียวกันเพื่อ **เขียนตารางกลับเข้า PDF** (กระบวนการย้อนกลับ)  
 
 ลองใช้สคริปต์กับ PDF ของคุณเองและดูว่าคุณสามารถเปลี่ยนตารางคงที่ให้เป็นข้อมูลที่นำไปใช้ได้เร็วแค่ไหน ขอให้สนุกกับการดึงข้อมูล!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

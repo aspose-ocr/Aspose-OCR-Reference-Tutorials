@@ -52,10 +52,6 @@ title: Cách OCR Văn bản tiếng Ả Rập trong C# – Hướng dẫn đầy
 url: /vi/net/text-recognition/how-to-ocr-arabic-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR Văn bản tiếng Ả Rập trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách OCR tiếng Ả Rập** bằng C# mà không phải mất hàng ngày để tìm thư viện phù hợp chưa? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần nhận dạng văn bản tiếng Ả Rập từ tệp PNG, đặc biệt vì các script viết từ phải sang trái cần một chút chú ý thêm.  
@@ -252,8 +248,3 @@ Có thêm câu hỏi về việc nhận dạng văn bản từ tệp PNG, xử l
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

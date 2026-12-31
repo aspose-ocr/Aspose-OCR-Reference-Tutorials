@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: How to run OCR on a scanned form, learn how to preprocess image to reduce
   noise, and extract text from image quickly.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -21,10 +21,6 @@ tags:
 title: How to Run OCR and Preprocess Images – Extract Text from Scanned Forms
 url: /python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to Run OCR – A Complete Guide for Extracting Text from Images
 
@@ -174,8 +170,3 @@ These extensions let you scale the solution from a single form to an enterprise�
 We’ve covered **how to run OCR** from start to finish, showed **how to preprocess image** to **reduce noise**, and demonstrated **how to extract text from image** with a clean, reproducible script. The key takeaway? A few simple filters—binarization and median blur—can turn a noisy scan into a reliable source of data, saving you hours of manual cleanup.
 
 Give the script a spin with your own documents, tweak the thresholds, and watch the accuracy climb. When you’re ready, explore batch processing or integrate the output into a database for searchable archives. Happy coding, and may your OCR always be spot‑on!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

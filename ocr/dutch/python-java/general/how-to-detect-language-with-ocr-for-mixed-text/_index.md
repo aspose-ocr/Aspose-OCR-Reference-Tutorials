@@ -23,10 +23,6 @@ title: Hoe taal te detecteren met OCR voor gemengde tekst
 url: /nl/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe taal te detecteren met OCR voor gemengde tekst
 
 Hoe taal te detecteren in afbeeldingen met Aspose OCR is een veelvoorkomende uitdaging bij meertalige documenten. Heb je je ooit afgevraagd **hoe tekst uit een afbeelding te extraheren** die zowel Engels als Frans op dezelfde pagina bevat? In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat precies laat zien hoe je OCR gebruikt om de taal te identificeren, de tekst eruit te halen en gemengde‑taalscenario's af te handelen zonder moeite.
@@ -139,8 +135,3 @@ Je weet nu **hoe taal te detecteren** in een gemengd‑taaldocument met Aspose O
 - Duik dieper in complexere **mixed language OCR**‑cases, zoals documenten die tussen drie of meer talen schakelen.
 
 Voel je vrij om de code aan te passen, te testen op je eigen afbeeldingen, en de engine het zware werk te laten doen. Als je ergens tegenaan loopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

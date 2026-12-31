@@ -56,10 +56,6 @@ title: Cách sử dụng OcrEngineConfig – Cấu hình công cụ OCR trong C#
 url: /vi/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OcrEngineConfig – Cấu Hình Engine OCR trong C#
 
 Cách sử dụng OcrEngineConfig là một câu hỏi phổ biến cho các nhà phát triển cần kiểm soát chi tiết quy trình OCR của mình. Cho dù bạn đang xử lý hóa đơn đã quét, số hoá bản thảo tiếng Ả Rập lịch sử, hay xây dựng một máy quét đa ngôn ngữ, việc nắm vững cấu hình engine OCR có thể tiết kiệm thời gian và giảm bớt rắc rối.
@@ -226,8 +222,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách Trích Xuất OCR – Cấu Hình OCR](/ocr/english/net/ocr-configuration/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

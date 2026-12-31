@@ -52,10 +52,6 @@ title: igenkänn text från bild i C# – steg‑för‑steg Aspose OCR‑guide
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-step-by-step-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild i C# – steg‑för‑steg Aspose OCR‑guide
 
 Om du behöver **igenkänna text från bild** i en .NET‑applikation, ger den här handledningen dig en komplett, färdig‑att‑köra‑lösning. Du kommer att se hur du extraherar text från PNG‑filer, konverterar bild till text och hanterar kyrilliska tecken—allt med Aspose.OCR‑biblioteket för C#.
@@ -248,8 +244,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

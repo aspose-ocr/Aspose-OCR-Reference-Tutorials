@@ -25,10 +25,6 @@ title: Αναγνώριση κειμένου από εικόνα σε C# – Ε�
 url: /el/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρης Οδηγός Offline OCR
 
 Κάποτε χρειάστηκε να **recognize text from image** ενώ η εφαρμογή σας τρέχει σε μηχάνημα χωρίς πρόσβαση στο διαδίκτυο; Ίσως να δημιουργείτε έναν σαρωτή για εξωτερικές συσκευές, ένα ασφαλές περίπτερο, ή απλώς θέλετε να αποφύγετε την καθυστέρηση των υπηρεσιών cloud. Σε αυτό το tutorial θα περάσουμε από ένα αυτόνομο πρόγραμμα C# που **recognize text from image** χρησιμοποιώντας Aspose OCR, και θα σας δείξουμε επίσης πώς να **extract text from png** και σωστά **load image for ocr** όταν οι πόροι βρίσκονται στον δίσκο.
@@ -239,8 +235,3 @@ Hello World!
 ---
 
 *Καλή κωδικοποίηση! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω — θα προσπαθήσω να σας βοηθήσω να εξάγετε το κείμενο από οποιαδήποτε εικόνα, ό,τι και αν είναι η σκληρότητά της.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

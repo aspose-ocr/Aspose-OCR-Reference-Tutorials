@@ -46,10 +46,6 @@ url: /ko/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET을 사용하여 ZIP 아카이브에서 OCR로 텍스트 추출하는 방법
 
 이 튜토리얼에서는 Aspose.OCR for .NET을 사용하여 **ZIP 아카이브에서 OCR로 텍스트를 추출하는 방법**을 알아봅니다. 스캔한 사진을 검색 가능한 문자열로 변환하거나, 대량 이미지 수집 파이프라인을 구축하거나, 검색 가능한 문서 저장소를 만들고자 할 때, 아래 단계는 라이브러리 설치부터 ZIP 파일 내부의 모든 이미지에 대한 인식된 텍스트를 출력하는 것까지 모두 다룹니다.
@@ -238,11 +234,3 @@ A: 각 `RecognitionResult`에는 `Confidence` 속성(0‑100 %)이 포함됩�
 - [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET에서 리스트를 사용해 이미지 일괄 OCR 수행 방법](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [이미지에서 텍스트 추출 – Aspose.OCR OCR 설정](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

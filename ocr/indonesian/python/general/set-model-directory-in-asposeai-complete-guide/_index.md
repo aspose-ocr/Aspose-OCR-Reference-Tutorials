@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Atur direktori model dan unduh model secara otomatis dengan AsposeAI.
   Pelajari cara menyimpan model dalam cache secara efisien dalam beberapa langkah
   saja.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -46,10 +46,6 @@ tags:
 title: Mengatur Direktori Model di AsposeAI – Panduan Lengkap
 url: /id/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Atur Direktori Model di AsposeAI – Panduan Lengkap
 
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

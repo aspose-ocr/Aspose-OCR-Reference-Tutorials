@@ -46,10 +46,6 @@ title: Kompilera java‑projekt med Maven och kör från kommandoraden
 url: /sv/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompilera java‑projekt med Maven och kör från kommandoraden
 
 Om du behöver **kompilera java‑projekt med Maven** och starta den resulterande klassen direkt från en terminal, visar den här guiden exakt hur du gör. I slutet av tutorialen kan du rensa gamla artefakter, kompilera källkoden och **köra java‑klass från kommandoraden** med en enda Maven‑kommandokedja.
@@ -199,17 +195,10 @@ Nästa steg kan vara att utforska:
 
 Experimentera med dessa variationer för att anpassa arbetsflödet till dina egna projekt, så får du en robust, repeterbar byggpipeline som fungerar på Windows, macOS och Linux. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande tutorials täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Use OCR in Java – Complete Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Run OCR on Image with Java – Complete Aspose OCR Guide](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [How to Perform OCR with Aspose OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

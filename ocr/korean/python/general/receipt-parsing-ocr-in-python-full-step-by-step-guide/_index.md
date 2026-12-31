@@ -30,10 +30,6 @@ title: Python을 이용한 영수증 파싱 OCR – 전체 단계별 가이드
 url: /ko/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 영수증 파싱 OCR – 전체 단계별 가이드
 
 흐릿한 슈퍼마켓 영수증을 깔끔하고 검색 가능한 JSON으로 변환하는 방법이 궁금하셨나요? **Receipt parsing OCR**이 답이며, 컴퓨터 비전 박사 학위가 없어도 구현할 수 있습니다. 이 튜토리얼에서는 이미지를 로드하고, 구조화된 텍스트 인식을 수행한 뒤 깔끔하게 포맷된 JSON 문자열을 출력하는 실용적인 **python ocr example**를 단계별로 살펴보겠습니다—회계 소프트웨어나 분석 파이프라인에 전달하기에 완벽합니다.
@@ -202,11 +198,5 @@ Python에서 **receipt parsing OCR**을 이제 마스터했습니다. 다음은 
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [AspOCR 사용법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

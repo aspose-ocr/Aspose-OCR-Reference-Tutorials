@@ -47,10 +47,6 @@ title: 'Οδηγός batch OCR σε Python: Επεξεργασία πολλαπ�
 url: /el/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – Γρήγορο Πολυνηματικό OCR για PNG Εικόνες
 
 Έχετε αναρωτηθεί ποτέ πώς να **python batch ocr tutorial** μέσα από εκατοντάδες PNG στιγμιότυπα χωρίς να βλέπετε τον CPU σας να λιώνει; Δεν είστε ο μόνος. Είτε ψηφιοποιείτε σαρωμένες φόρμες, εξάγετε κείμενο από αποδείξεις, είτε δημιουργείτε ένα αναζητήσιμο αρχείο, μια αξιόπιστη παρτίδα OCR εξοικονομεί ώρες.
@@ -245,8 +241,3 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 - [Aspose OCR Tutorial – Οπτική Αναγνώριση Χαρακτήρων](/ocr/english/)
 - [Πώς να Batch OCR Εικόνες με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

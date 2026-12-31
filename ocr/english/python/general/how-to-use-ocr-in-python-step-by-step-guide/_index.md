@@ -49,10 +49,6 @@ title: How to use OCR in Python – step‑by‑step guide
 url: /python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use OCR in Python – step‑by‑step guide
 
 If you need to **how to use OCR** for turning scanned documents or screenshots into editable text, this tutorial shows a complete solution in Python. You’ll learn to recognize text from image, extract text from image, convert image to text, and clean up OCR text with a lightweight AI post‑processor.
@@ -228,17 +224,8 @@ You now know **how to use OCR** in Python to recognize text from image, extract 
 
 Feel free to adapt the code to your specific workflow, and let the clean, searchable text empower the next stage of your application. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

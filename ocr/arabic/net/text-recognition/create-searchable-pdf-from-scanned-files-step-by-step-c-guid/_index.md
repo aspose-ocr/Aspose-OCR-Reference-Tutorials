@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من الملفات المم�
 url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل C# الكامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من مجموعة من الصفحات الممسوحة ضوئياً؟ ربما تقوم برقمنة عقود قديمة، أو تريد فقط أن تكون ملفات PDF الخاصة بك قابلة للبحث في مستكشف Windows. على أي حال، ربما تتساءل كيف **تحويل PDF الممسوح** إلى شيء يمكنك البحث فيه فعلياً.  
@@ -253,8 +249,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 أصبحت الآن تملك وصفة كاملة وجاهزة للإنتاج لتحويل أي مستند ممسوح إلى تحفة **إنشاء PDF قابل للبحث**. من خلال ضبط محرك OCR، تحميل المصدر، تشغيل التعرف، وحفظ النتيجة، غطيت كامل خط الأنابيب—من صورة خام إلى PDF قابل للبحث واستخراج النص.  
 
 جرّبها مع ملفاتك الخاصة، عدّل إعداد DPI أو اللغة، وست
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

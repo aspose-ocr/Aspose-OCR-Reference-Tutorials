@@ -44,10 +44,6 @@ title: Igenkänna text från bild med Java – Komplett Aspose OCR-guide
 url: /sv/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild – Fullständig Aspose OCR-handledning
 
 Ever needed to **recognize text from image** but the results kept missing domain‑specific words? You're not alone. In many projects—think of scanning schematics, manuals, or legal PDFs—the built‑in spell‑checker just doesn't get the jargon right.  
@@ -203,8 +199,3 @@ Feel free to drop a comment if you run into any snags, or share how you customiz
 - [igenkänna text bild med Aspose OCR – Full Java OCR-handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hur man OCR:ar bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

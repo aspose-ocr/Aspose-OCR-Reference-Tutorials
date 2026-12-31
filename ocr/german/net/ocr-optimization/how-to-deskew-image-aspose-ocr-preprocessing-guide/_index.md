@@ -24,10 +24,6 @@ title: Wie man ein Bild entschrägt – Aspose OCR‑Vorverarbeitungsleitfaden
 url: /de/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild entneigen – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt**, bevor man es an eine OCR‑Engine übergibt? Sie sind nicht allein. Ein schiefes Scan‑Bild oder ein Foto, das aus einem Winkel aufgenommen wurde, kann die Texterkennung durcheinanderbringen und zu unleserlichen Ausgaben führen.  
@@ -218,8 +214,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, ein mehrseitiges PDF du
 Fragen oder ein seltsamer Sonderfall? Hinterlassen Sie einen Kommentar, und wir lösen das gemeinsam. Viel Spaß beim Coden!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

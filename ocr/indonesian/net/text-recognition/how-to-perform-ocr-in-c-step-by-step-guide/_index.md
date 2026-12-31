@@ -25,10 +25,6 @@ title: Cara Melakukan OCR di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Tutorial Pemrograman Lengkap
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada gambar yang baru saja Anda ambil dengan ponsel? Mungkin Anda perlu mengambil teks tanda jalan dari JPEG untuk aplikasi navigasi, atau Anda memiliki sekumpulan kontrak yang dipindai dan ingin mengubahnya menjadi teks yang dapat dicari. Singkatnya, Anda ingin *mengekstrak teks dari gambar* tanpa mengirim apa pun ke cloud.
@@ -247,8 +243,3 @@ Dalam panduan ini kami membahas **cara melakukan OCR** menggunakan Aspose.OCR, m
 Silakan ubah pengaturan bahasa, proses folder secara batch, atau hubungkan output ke API web. OCR adalah blok bangunan; kekuatan sebenarnya muncul ketika Anda mengintegrasikannya ke dalam alur kerja yang lebih besar.
 
 Selamat coding, dan semoga gambar Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 'บทเรียน OCR ด้วย C#: ดึงข้อควา�
 url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – ดึงข้อความจากภาพด้วย Aspose OCR
 
 กำลังมองหา **c# ocr tutorial** ที่ใช้งานได้จริงหรือไม่? ในคู่มือนี้เราจะแสดงวิธี **ดึงข้อความจากภาพ** และ **ทำ OCR บนไฟล์ JPG** ด้วยไลบรารี Aspose.OCR ไม่ว่าคุณจะสร้างเครื่องสแกนใบเสร็จ, ระบบจัดเก็บเอกสาร, หรือแค่อยากรู้วิธีอ่านข้อความจากรูปภาพ ขั้นตอนต่อไปนี้จะพาคุณจากศูนย์ถึงโค้ดที่ทำงานได้ในไม่กี่นาที.
@@ -195,8 +191,3 @@ foreach (var file in files)
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยน `OcrLanguage.Russian` เป็น `OcrLanguage.English` เพื่อจดจำใบเสร็จภาษาอังกฤษ หรือทดลองปรับตัวเลือกของ `OcrEngine.Settings` (เช่น `PageSegmentationMode`, `ImagePreprocessing`) เพื่อปรับความแม่นยำ คุณยังสามารถนำผลลัพธ์ไปบันทึกในฐานข้อมูล สร้าง PDF หรือส่งต่อไปยัง API แปลภาษาได้.
 
 หากคุณเจอปัญหาใด ๆ ตรวจสอบเอกสาร Aspose.OCR หรือแสดงความคิดเห็นด้านล่าง ขอให้สนุกกับการเขียนโค้ด และขอให้ผลลัพธ์ OCR ของคุณใสเหมือนคริสตัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

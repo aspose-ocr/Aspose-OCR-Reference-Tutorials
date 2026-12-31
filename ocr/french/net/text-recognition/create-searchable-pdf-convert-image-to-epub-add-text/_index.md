@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable – Convertir l’image en EPUB et ajouter du
 url: /fr/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable – Convertir une image en EPUB et ajouter du texte
 
 Vous souhaitez **créer un PDF interrogeable** à partir d'un reçu numérisé ou de toute image ? Dans ce tutoriel, nous vous montrerons comment créer un PDF interrogeable en utilisant Aspose OCR tout en **convertissant l'image en EPUB** et **en ajoutant des calques de texte interrogeable** — le tout dans un seul projet C#.
@@ -179,8 +175,3 @@ Si vous ouvrez le PDF dans Adobe Acrobat et consultez **Fichier → Proprié
 ## Questions fréquentes et cas particuliers
 
 **Q : Cela fonctionne-t-il avec des langues non anglaises ?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

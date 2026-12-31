@@ -52,10 +52,6 @@ title: Importar la biblioteca Aspose OCR en Python – Guía completa
 url: /es/python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar la biblioteca Aspose OCR en Python – Guía completa
 
 ¿Alguna vez te has preguntado cómo **importar la biblioteca Aspose OCR** en un proyecto Python sin encontrarte con un obstáculo? No estás solo. Muchos desarrolladores se topan con el mismo problema cuando intentan añadir potentes capacidades OCR a sus aplicaciones, especialmente cuando entra en juego la licencia.  
@@ -78,7 +74,7 @@ En este tutorial recorreremos paso a paso los pasos exactos para poner en marcha
 Lo primero que necesitas es el paquete Python real. Si aún no lo has instalado, ejecuta:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Una vez instalado, la importación es directa:
@@ -223,17 +219,10 @@ Hemos cubierto todo lo necesario para **importar la biblioteca Aspose OCR** en u
 
 ¡Feliz codificación, y que tus resultados de OCR sean cristalinos!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

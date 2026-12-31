@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Extrahujte tabulku z obrázku pomocí Python OCR. Naučte se, jak extrahovat
   tabulku, převést obrázek na TSV a ovládnout techniky OCR tabulky v Pythonu.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -45,10 +45,6 @@ tags:
 title: Extrahovat tabulku z obrázku – převést obrázek na TSV v Pythonu
 url: /cs/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahovat tabulku z obrázku – Převést obrázek na TSV v Pythonu
 
@@ -258,7 +254,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## Co byste se měli naučit dál?
 
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

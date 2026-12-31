@@ -31,10 +31,6 @@ title: Πώς να εκτελέσετε OCR σε C# – Μετατροπή ει�
 url: /el/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια εφαρμογή C# χωρίς να παλεύετε με επεξεργασία εικόνας χαμηλού επιπέδου; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο για **μετατροπή εικόνας σε κείμενο**, ειδικά όταν εργάζονται με σαρωμένα έγγραφα ή φωτογραφίες αποδείξεων. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα τις ακριβείς ενέργειες για τη φόρτωση μιας εικόνας για OCR, την εκτέλεση της μηχανής αναγνώρισης και, τέλος, την ανάγνωση του εξαγόμενου κειμένου—όλα με το Aspose OCR.
@@ -231,14 +227,8 @@ This is a sample image for OCR testing.
 
 ![Παράδειγμα εκτέλεσης OCR](/images/ocr-example.png "Πώς να εκτελέσετε OCR σε C# – οπτική επισκόπηση")
 
-
 ## Σχετικά Μαθήματα
 
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Πώς να κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีบันทึก JSON จาก OCR ด้วย C# – ค
 url: /th/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก JSON จาก OCR ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีบันทึก JSON** ที่มีข้อความที่คุณดึงมาจากรูปภาพหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *ดึงข้อความจากข้อมูลภาพ* แล้วบันทึกข้อมูลนั้นเป็นไฟล์ JSON ที่จัดรูปแบบอย่างเรียบร้อย ข่าวดีคือ? วิธีแก้ง่ายมากเมื่อคุณมีส่วนประกอบที่ถูกต้อง
@@ -303,8 +299,3 @@ class JsonExportExample
 - ส่ง JSON โดยตรงไปยัง Web API แทนการบันทึกไฟล์ (ใช้ `HttpClient`)
 
 ลองทำ ปรับแต่งตัวเลือกต่าง ๆ แล้วให้ข้อมูล OCR เติมเต็มแอปพลิเคชันของคุณ หากมีคำถามคอมเมนต์ไว้ได้เลย และขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

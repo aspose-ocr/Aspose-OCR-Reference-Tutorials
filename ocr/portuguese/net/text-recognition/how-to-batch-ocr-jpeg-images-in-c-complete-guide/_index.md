@@ -25,10 +25,6 @@ title: Como fazer OCR em lote de imagens JPEG em C# – Guia completo
 url: /pt/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote de imagens JPEG em C# – Guia Completo
 
 Já se perguntou **como fazer OCR em lote** de uma pasta cheia de imagens sem precisar escrever um programa separado para cada arquivo? Neste guia vamos mostrar exatamente **como fazer OCR em lote** de arquivos JPEG usando Aspose.OCR, para que você possa **extrair texto de jpg** e **converter jpg para txt** com apenas algumas linhas de código.  
@@ -258,8 +254,3 @@ Se você está pronto para avançar, considere os próximos passos:
 Sinta‑se à vontade para experimentar — troque o idioma, desative a GPU ou direcione o texto para um banco de dados. O padrão central permanece o mesmo, e agora você tem uma base sólida para construir.
 
 Bom código, e que seus pipelines de OCR sejam sempre rápidos e precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

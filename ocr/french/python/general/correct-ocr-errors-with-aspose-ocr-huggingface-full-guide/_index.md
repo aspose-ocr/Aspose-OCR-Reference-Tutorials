@@ -23,10 +23,6 @@ title: Corriger les erreurs OCR avec Aspose OCR et HuggingFace – Guide complet
 url: /fr/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Corriger les erreurs d'OCR – Tutoriel complet Aspose OCR & HuggingFace
 
 Vous avez déjà eu besoin de **corriger les erreurs d'OCR** mais vous êtes resté bloqué après la sortie brute ? Vous n'êtes pas seul. De nombreux développeurs rencontrent des caractères illisibles en extrayant du texte à partir de documents numérisés, surtout lorsque la source contient de l'écriture manuscrite ou des polices à faible contraste.  
@@ -152,8 +148,6 @@ ai_processor.free_resources()
 
 Si vous prévoyez de traiter un dossier d'images, encapsulez tout le flux dans une boucle `for` et appelez `free_resources()` après chaque fichier pour éviter les fuites de mémoire.
 
-![Correct OCR errors flow diagram](https://example.com/diagram.png "Diagramme montrant le pipeline de correction des erreurs d'OCR depuis le chargement de l'image jusqu'au post‑traitement IA")
-
 *Image alt text: "Aperçu du pipeline de correction des erreurs d'OCR"*
 
 ---
@@ -186,8 +180,3 @@ Ensuite, envisagez d’expérimenter avec :
 - Combiner le texte corrigé avec des tâches NLP en aval (résumé, extraction d'entités).
 
 Bon codage, et que vos résultats d'OCR soient impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

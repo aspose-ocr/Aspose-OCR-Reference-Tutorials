@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Πώς να μετα-επεξεργαστείτε τα αποτελέσματα OCR και να εξάγετε κείμενο
   με συντεταγμένες. Μάθετε μια λύση βήμα‑βήμα χρησιμοποιώντας δομημένη έξοδο και διόρθωση
   AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -25,10 +25,6 @@ title: Πώς να επεξεργαστείτε το OCR μετά την εκτ�
   σε Python
 url: /el/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να επεξεργαστείτε μετά το OCR – Εξαγωγή κειμένου με συντεταγμένες σε Python
 
@@ -268,8 +264,3 @@ python ocr_postprocess_demo.py
 Τώρα έχετε μια στιβαρή, end‑to‑end συνταγή για **how to post‑process OCR** και αξιόπιστη **extract text with coordinates**. Ενεργοποιώντας τη δομημένη έξοδο, τροφοδοτώντας το αποτέλεσμα σε ένα επίπεδο διόρθωσης AI και διατηρώντας τα αρχικά πλαίσια περιγράμματος, μπορείτε να μετατρέψετε θορυβώδεις σκαναρίσματα OCR σε καθαρό, χωρικά‑συνειδητοποιημένο κείμενο έτοιμο για downstream εργασίες όπως δημιουργία PDF, αυτοματοποίηση εισαγωγής δεδομένων ή επαυξημένες πραγματικότητες.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το stub AI με μια κλήση OpenAI `gpt‑4o‑mini`, ή ενσωματώστε το pipeline σε ένα FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /pt/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Valor de Limiar no Reconhecimento de Imagem OCR
 
 Bem‑vindo ao empolgante mundo do Aspose.OCR para .NET! Neste tutorial você aprenderá **como definir o limiar** no reconhecimento de imagem OCR, explorando a fundo as capacidades do Aspose.OCR — uma ferramenta poderosa que torna o reconhecimento óptico de caracteres simples em aplicações .NET. Seja você um desenvolvedor experiente ou iniciante, vamos guiá‑lo passo a passo para que possa melhorar a precisão do OCR e reconhecer os resultados de OCR de imagens com confiança.
@@ -202,22 +196,25 @@ A4: Junte‑se à comunidade no [fórum Aspose.OCR](https://forum.aspose.com/c/o
 
 A5: Para desbloquear todos os recursos, visite a página de compra [aqui](https://purchase.aspose.com/buy).
 
-## Perguntas Frequentes (FAQ)
+### Q6: Alterar o limiar afeta o suporte a idiomas?
 
-**Q: Alterar o limiar afeta o suporte a idiomas?**  
-A: Não. O limiar influencia apenas a binarização da imagem; o reconhecimento de idioma permanece inalterado.
+A6: Não. O limiar influencia apenas a binarização da imagem; o reconhecimento de idioma permanece inalterado.
 
-**Q: Posso definir o limiar dinamicamente com base na análise da imagem?**  
-A: Sim. Você pode calcular um valor ideal (ex.: usando o método de Otsu) e atribuí‑lo a `ThresholdValue` antes de chamar `RecognizeImage`.
+### Q7: Posso definir o limiar dinamicamente com base na análise da imagem?
 
-**Q: A configuração do limiar está disponível na API de nuvem?**  
-A: A versão em nuvem também suporta `ThresholdValue` via o payload JSON da requisição.
+A7: Sim. Você pode calcular um valor ideal (ex.: usando o método de Otsu) e atribuí‑lo a `ThresholdValue` antes de chamar `RecognizeImage`.
 
-**Q: Qual é o limiar padrão se eu não especificar um?**  
-A: Aspose.OCR usa um algoritmo adaptativo que seleciona automaticamente um limiar adequado.
+### Q8: A configuração do limiar está disponível na API de nuvem?
 
-**Q: Um limiar mais alto sempre melhora os resultados?**  
-A: Não necessariamente. Um valor muito alto pode apagar caracteres fracos. Teste diferentes valores para seu conjunto específico de imagens.
+A8: A versão em nuvem também suporta `ThresholdValue` via o payload JSON da requisição.
+
+### Q9: Qual é o limiar padrão se eu não especificar um?
+
+A9: Aspose.OCR usa um algoritmo adaptativo que seleciona automaticamente um limiar adequado.
+
+### Q10: Um limiar mais alto sempre melhora os resultados?
+
+A10: Não necessariamente. Um valor muito alto pode apagar caracteres fracos. Teste diferentes valores para seu conjunto específico de imagens.
 
 ## Conclusão
 
@@ -234,10 +231,3 @@ Parabéns por concluir este tutorial abrangente sobre Aspose.OCR para .NET! Voc�
 - [Configurações de Reconhecimento de Imagem OCR - Especificar Caracteres Ignorados](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Converter Imagem em Texto – Executar OCR em Imagem a partir de URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [reconhecer imagem de texto com Aspose OCR para vários idiomas](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

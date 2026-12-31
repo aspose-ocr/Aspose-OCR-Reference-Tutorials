@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Hogyan inicializáljuk gyorsan az AI-t, engedélyezzük az automatikus letöltést,
   beállítsuk a modell útvonalát, és konfiguráljuk a GPU rétegeket Pythonban az AsposeAI
   használatával.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -52,10 +52,6 @@ tags:
 title: Hogyan inicializáljuk az AI-t automatikus letöltéssel és GPU rétegekkel
 url: /hu/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan inicializáljuk az AI-t automatikus letöltéssel és GPU rétegekkel
 
@@ -254,17 +250,10 @@ Ezek a témák mind a konfigurációs koncepciókra épülnek, erősítve az **a
 
 ---
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Gépi tanulási modellek listája Python‑ban – Gyors útmutató](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Kép kiegyenesítése – GPU‑gyorsított OCR útmutató](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Szálak számának beállítása az OCR pontosságának javításához .NET‑ben](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

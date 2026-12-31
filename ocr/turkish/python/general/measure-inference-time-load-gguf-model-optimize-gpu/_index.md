@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python'da çıkarım süresini nasıl ölçeceğinizi öğrenin, Hugging Face'ten
   bir GGUF modeli yükleyin ve daha hızlı sonuçlar için GPU kullanımını optimize edin.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Çıkarım Süresini Ölç – GGUF Modelini Yükle ve GPU'yu Optimize Et
 url: /tr/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Çıkarım Süresini Ölç – GGUF Modelini Yükle & GPU'yu Optimize Et
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![inference süresini ölçme diyagramı](https://example.com/measure-inference-time.png){alt="inference süresini ölçme diyagramı"}
 
 ## Adım 1: GGUF Modelini Yükle – HuggingFace Modelini Yapılandır
 
@@ -219,8 +213,3 @@ Sonraki adımlarınız şunlar olabilir:
 - Burada kullandığımız sahte metin yerine gerçek bir OCR hattı ile modeli birleştirmek.
 
 İyi kodlamalar, ve gecikme sayılarınız daima düşük olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

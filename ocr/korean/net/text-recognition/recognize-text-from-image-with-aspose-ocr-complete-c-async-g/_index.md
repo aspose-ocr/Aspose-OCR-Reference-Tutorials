@@ -22,10 +22,6 @@ title: Aspose OCR로 이미지에서 텍스트 인식 – 완전한 C# 비동기
 url: /ko/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 완전한 C# 비동기 가이드
 
 이미지에서 텍스트를 **인식**해야 했지만 어떤 API를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 거대한 TIFF 파일이나 스캔된 PDF를 가지고 빠르게 텍스트를 추출하려 할 때 난관에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 몇 줄의 C# 코드로 **이미지에서 텍스트 인식**할 수 있으며, 비동기 방식으로 수행해 UI가 응답성을 유지할 수 있습니다.
@@ -200,8 +196,3 @@ THIS AGREEMENT is made on the 1st day of January 2026...
 - Aspose.PDF를 사용해 **문서에서 텍스트 추출** PDF를 배우세요.
 - 다중 언어 스캔을 위한 언어별 OCR 설정을 탐색하세요.
 - 실시간 문서 처리를 위해 비동기 OCR 흐름을 ASP.NET Core Web API에 통합하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh-hant/net/image-and-drawing-recognition/recognize-line/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從影像中擷取文字 – 使用 Aspose.OCR 辨識行
 
 ## 介紹
@@ -154,10 +150,3 @@ A5：請參考 [documentation](https://reference.aspose.com/ocr/net/) 取得完�
 **最後更新：** 2026-02-22  
 **測試版本：** Aspose.OCR 24.12 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعلم كيفية تشغيل OCR على صور PNG العربية واستخراج النص العربي بسرعة.
   يوضح هذا الدليل تحويل الصورة إلى نص باستخدام كود بايثون خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - how to run ocr
 - extract arabic text
@@ -21,10 +21,6 @@ tags:
 title: كيفية تشغيل OCR على صورة PNG عربية – استخراج النص من الصورة
 url: /ar/python-java/general/how-to-run-ocr-on-arabic-png-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تشغيل OCR على PNG عربي – استخراج النص من الصورة
 
@@ -222,8 +218,3 @@ ocr_engine.set_image(Imaging.Image.from_pil(prepped))
 ---
 
 ![how to run OCR on Arabic PNG](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

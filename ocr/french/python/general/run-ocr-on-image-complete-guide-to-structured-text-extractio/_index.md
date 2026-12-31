@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Apprenez à exécuter l'OCR sur une image et à extraire le texte avec ses
   coordonnées en utilisant la reconnaissance OCR structurée. Code Python étape par
   étape inclus.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -26,10 +26,6 @@ title: Exécuter la reconnaissance optique de caractères sur une image – Guid
   de l'extraction de texte structuré
 url: /fr/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Exécuter OCR sur image – Guide complet de l'extraction de texte structuré
 
@@ -160,8 +156,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Le texte alternatif ci‑dessus contient le **primary keyword**, répondant à l'exigence SEO pour les attributs alt d'image.
-
 ---
 
 ## Pourquoi la reconnaissance OCR structurée surpasse l'extraction de texte simple
@@ -251,8 +245,3 @@ Vous disposez maintenant d'une solution solide et autonome pour **run OCR on ima
 Et ensuite ? Essayez de remplacer le moteur `aocr` par une autre bibliothèque (Tesseract, EasyOCR) et voyez comment leurs sorties structurées diffèrent. Expérimentez différentes stratégies de post‑processing, comme la correction orthographique ou des filtres regex personnalisés, pour améliorer la précision dans votre domaine. Et si vous construisez un pipeline plus large, envisagez de stocker les paires `(text, bounds)` dans une base de données pour des analyses ultérieures.
 
 Bon codage, et que vos projets OCR soient toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

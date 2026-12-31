@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar Secara Offline
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar Secara Offline
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** dalam proyek .NET tanpa mengirim data ke cloud? Anda tidak sendirian. Banyak pengembang perlu *mengekstrak teks dari gambar* pada workstation yang aman, dan mereka khawatir lalu lintas jaringan dapat mengungkap informasi sensitif.  
@@ -238,10 +234,3 @@ Ambil kode di atas, ganti jalur gambar Anda, dan mulailah membangun fitur sepert
 Selamat coding, dan jangan ragu bereksperimen—OCR ternyata cukup toleran setelah mesin disiapkan dengan benar!
 
 --- 
-
-![Diagram yang menunjukkan alur kerja OCR offline – cara menggunakan OCR di lingkungan yang aman](https://example.com/ocr-workflow.png "diagram cara menggunakan OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

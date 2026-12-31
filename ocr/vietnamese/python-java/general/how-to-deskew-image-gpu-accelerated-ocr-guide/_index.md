@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Học cách chỉnh nghiêng ảnh và tăng độ tương phản ảnh để nhanh chóng lấy
   văn bản thuần. Bao gồm mã Python từng bước và các mẹo để trích xuất văn bản.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: Cách chỉnh nghiêng ảnh – Hướng dẫn OCR tăng tốc bằng GPU
 url: /vi/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Định Khôi Hình Ảnh – Hướng Dẫn OCR Tăng Tốc GPU
 
@@ -200,8 +196,3 @@ Chúng ta đã đi qua **how to deskew image** bằng một engine OCR tăng t�
 Hãy thử với một vài biên lai của bạn, điều chỉnh mức độ tương phản, và để OCR làm phần việc nặng. Nếu gặp khó khăn, hãy xem lại bảng các trường hợp cạnh trên — hầu hết vấn đề chỉ cần một chút tinh chỉnh.
 
 Chúc lập trình vui vẻ, và mong rằng ảnh của bạn luôn thẳng và sáng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

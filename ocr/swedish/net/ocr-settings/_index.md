@@ -15,10 +15,6 @@ url: /sv/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Extrahera text från bilder – OCR-inställningar med Aspose.OCR  
 
 ## Introduktion  
@@ -89,7 +85,6 @@ Att ladda rätt paket (t.ex. `ocrEngine.Language = Language.French`) ökar noggr
 ## OCR‑inställningshandledningar  
 ### [c# example ocr cyrillic – perform OCR on Cyrillic text](./c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/)
 
-
 ### [Spara resultat som dokument i OCR‑bildigenkänning](./save-result-as-document/)  
 Lås upp potentialen i Aspose.OCR för .NET. Känn enkelt igen text i bilder och spara resultat i olika dokumentformat.  
 ### [Ställ in trådräkning i OCR‑bildigenkänning](./set-threads-count/)  
@@ -144,9 +139,3 @@ Ladda din OCR‑motor, konfigurera önskade inställningar och anropa `Recognize
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
 - [Ställ in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Känn igen textbild med Aspose OCR för flera språk](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

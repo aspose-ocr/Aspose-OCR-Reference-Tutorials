@@ -63,10 +63,6 @@ title: Java'da OCR doğruluğunu artırma – görüntüyü düzeltme ve ön iş
 url: /tr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR doğruluğunu artırma – Görüntüyü Düzeltme ve Ön İşleme Rehberi
 
 Tarama faturaları, el yazısı formlar veya arşivlenmiş gazetelerle çalışan **Java OCR doğruluğunu artırma** projelerine ihtiyacınız varsa, ilk ele almanız gereken şey görüntü eğimidir. Eğik bir tarama, satır‑segmentasyon algoritmalarını şaşırtır, karakterlerin kaçırılmasına ve maliyetli manuel düzeltmelere yol açar. Bu öğreticide, Aspose OCR for Java kullanarak görüntüleri nasıl düzleştireceğinizi, temizleyeceğinizi ve ikilileştireceğinizi öğrenecek, ardından sadece birkaç satır kodla formlardan güvenilir metin çıkaracaksınız.
@@ -203,7 +199,6 @@ OCR'dan önce temizlenmiş görüntüyü görmek isterseniz, dışa aktarabilirs
                  .save("cleaned_form.png");
 ```
 
-![görüntüyü nasıl düzeltir örnek](https://example.com/cleaned_form.png "Aspose OCR kullanarak görüntüyü nasıl düzeltir sonucı")
 [görüntüyü nasıl düzeltir örnek](https://example.com/cleaned_form.png "Aspose OCR kullanarak görüntüyü nasıl düzeltir sonucı")
 
 **alt metin**, ana anahtar kelimeyi içerir, SEO gereksinimini karşılar ve ekran okuyuculara yardımcı olur.
@@ -259,10 +254,3 @@ A: Evet, **50+ dili** destekler, Arapça, Çince ve Hintçe dahil.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

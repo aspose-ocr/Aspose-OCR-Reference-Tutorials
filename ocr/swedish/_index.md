@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR‑handledning – extrahera text från bilder med hög precision
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-handledning – extrahera text från bilder exakt
 
 Om du vill extrahera text från bilder eller skannade dokument snabbt och exakt är **Aspose OCR tutorial** din färdplan. I den här guiden kommer du att se hur Aspose.OCR ger både .NET‑ och Java‑utvecklare möjlighet att omvandla bilder till sökbar, redigerbar text—oavsett om du bygger ett dokumenthanteringssystem, ett verktyg för automatisering av datainmatning eller en mobil skanningsapp. Du kommer att upptäcka varför biblioteket sticker ut, utforska de mest användbara resurserna och få praktiska tips för att uppnå bästa resultat omedelbart.
@@ -116,27 +112,25 @@ Aspose.OCR stödjer **30+ språk**, inklusive komplexa skript som arabiska och h
 - En Aspose.OCR‑provversion eller licensierat paket nedladdat från Aspose‑webbplatsen.
 
 ## Aspose.OCR för .NET‑handledningar
-{{% alert color="primary" %}}
-Lås upp OCR‑bildigenkänningens fulla potential med Aspose.OCR för .NET. Från exakt beräkning av snedvinkel till textigenkänning och optimering, ger våra omfattande handledningar steg‑för‑steg‑vägledning. Höj noggrannheten och effektiviteten i dina projekt utan ansträngning, och säkerställ sömlös integration av den senaste OCR‑tekniken. Dyka ner i Aspose.OCR för .NET‑världen och revolutionera din textutvinningsresa.
-{{% /alert %}}
+> [!NOTE]
+> Lås upp OCR‑bildigenkänningens fulla potential med Aspose.OCR för .NET. Från exakt beräkning av snedvinkel till textigenkänning och optimering, ger våra omfattande handledningar steg‑för‑steg‑vägledning. Höj noggrannheten och effektiviteten i dina projekt utan ansträngning, och säkerställ sömlös integration av den senaste OCR‑tekniken. Dyka ner i Aspose.OCR för .NET‑världen och revolutionera din textutvinningsresa.
 
 Det här är länkar till några användbara resurser:
-- [Beräkning av snedvinkel]({{< relref "net/skew-angle-calculation" >}})
-- [Bild- och ritningsigenkänning]({{< relref "net/image-and-drawing-recognition" >}})
-- [Textigenkänning]({{< relref "net/text-recognition" >}})
-- [OCR‑konfiguration]({{< relref "net/ocr-configuration" >}})
-- [OCR‑optimering]({{< relref "net/ocr-optimization" >}})
-- [OCR‑inställningar]({{< relref "net/ocr-settings" >}})
+- [Beräkning av snedvinkel](net/skew-angle-calculation/)
+- [Bild- och ritningsigenkänning](net/image-and-drawing-recognition/)
+- [Textigenkänning](net/text-recognition/)
+- [OCR‑konfiguration](net/ocr-configuration/)
+- [OCR‑optimering](net/ocr-optimization/)
+- [OCR‑inställningar](net/ocr-settings/)
 
 ## Aspose.OCR för Java‑handledningar
-{{% alert color="primary" %}}
-Frigör kraften i textutvinning i Java‑applikationer med Aspose.OCR! Vår Java‑handledningssida är din port till att behärska OCR‑funktioner utan ansträngning. Dyka ner i omfattande guider som täcker textigenkänning, konfiguration och optimering. Höj dina Java‑projekt genom att låsa upp precisionen och effektiviteten i Aspose.OCR, vilket säkerställer sömlös integration och korrekta resultat. Utforska handledningarna idag och ge dina Java‑applikationer den mest moderna OCR‑tekniken.
-{{% /alert %}}
+> [!NOTE]
+> Frigör kraften i textutvinning i Java‑applikationer med Aspose.OCR! Vår Java‑handledningssida är din port till att behärska OCR‑funktioner utan ansträngning. Dyka ner i omfattande guider som täcker textigenkänning, konfiguration och optimering. Höj dina Java‑projekt genom att låsa upp precisionen och effektiviteten i Aspose.OCR, vilket säkerställer sömlös integration och korrekta resultat. Utforska handledningarna idag och ge dina Java‑applikationer den mest moderna OCR‑tekniken.
 
 Det här är länkar till några användbara resurser:
-- [OCR‑grunder]({{< relref "java/ocr-basics" >}})
-- [OCR‑operationer]({{< relref "java/ocr-operations" >}})
-- [Avancerade OCR‑tekniker]({{< relref "java/advanced-ocr-techniques" >}})
+- [OCR‑grunder](java/ocr-basics/)
+- [OCR‑operationer](java/ocr-operations/)
+- [Avancerade OCR‑tekniker](java/advanced-ocr-techniques/)
 
 ## Vanliga problem och lösningar
 | Problem | Typisk orsak | Snabb lösning |
@@ -169,13 +163,6 @@ A: Ja. Biblioteket är plattformsoberoende och körs i Docker‑behållare så l
 **Q: Hur kan jag bearbeta flersidiga PDF‑filer med Aspose.OCR?**  
 A: Konvertera varje PDF‑sida till en bild (t.ex. med Aspose.PDF) och mata in bilderna i OCR‑motorn sekventiellt.
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose.OCR latest release (as of 2026)  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose.OCR latest release (as of 2026)  
+**Författare:** Aspose

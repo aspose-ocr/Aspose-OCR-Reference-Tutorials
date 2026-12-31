@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Impara come eseguire l'OCR in Python e riconoscere il testo da file immagine.
   Questa guida mostra come estrarre il testo da PNG e convertire rapidamente l'immagine
   in testo.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -24,10 +24,6 @@ title: Come eseguire l'OCR in Python – Tutorial completo passo‑passo
 url: /it/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR in Python – Tutorial completo passo‑passo  
 
 Ti sei mai chiesto **come eseguire OCR** su una foto appena scattata con il tuo telefono? Non sei l'unico: gli sviluppatori di tutto il mondo hanno bisogno di un modo affidabile per riconoscere il testo da file immagine senza doversi confrontare con librerie native complesse.  
@@ -44,8 +40,6 @@ In questo tutorial percorreremo un esempio pratico che mostra **come eseguire OC
 **Prerequisites** – è necessario Python 3.8+ e il pacchetto `ocr` (installabile tramite `pip install ocr`). Non sono richiesti altri strumenti esterni.
 
 ---  
-
-![esempio di come eseguire OCR](https://example.com/ocr-demo.png "come eseguire OCR in Python – testo riconosciuto mostrato")  
 
 *Testo alternativo dell'immagine: come eseguire OCR in Python – esempio di output*  
 
@@ -178,8 +172,3 @@ Ognuno di questi si basa sull'idea centrale di **convert image to text** e ampli
 Abbiamo coperto tutto ciò che devi sapere per **how to perform OCR** in Python: attivare una licenza di prova, creare un motore, caricare un PNG, eseguire il riconoscimento e stampare il risultato. Con poche righe di codice puoi **recognize text from image**, **extract text from PNG** e **convert image to text** per qualsiasi applicazione successiva.  
 
 Provalo, regola le impostazioni DPI o lingua, e lascia che il motore faccia il lavoro pesante. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

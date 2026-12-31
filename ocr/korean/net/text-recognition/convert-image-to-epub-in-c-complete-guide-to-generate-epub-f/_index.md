@@ -22,13 +22,6 @@ title: C#에서 이미지를 ePub으로 변환 – ePub 파일 생성 완전 가
 url: /ko/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 를 ePub으로 변환 – ePub 파일 생성 완전 가이드
 
 스캔한 책 페이지(주로 TIF 파일)를 가지고 깔끔한 ePub을 전자책 리더용으로 만들고 싶지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 같은 문제에 부딪히곤 합니다.  
@@ -45,8 +38,6 @@ url: /ko/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-gener
 외부 도구 없이, 수동 복사‑붙여넣기 없이, C# 몇 줄만으로 가능합니다.
 
 > **Pro tip:** 각 이미지는 5 MB 이하로 유지하세요; Aspose OCR은 더 큰 파일도 처리할 수 있지만 메모리 사용량이 급격히 증가합니다.
-
-![Aspose OCR을 사용하여 이미지를 ePub으로 변환하는 워크플로우 다이어그램](https://example.com/workflow.png "Aspose OCR을 사용한 이미지 → ePub 변환 워크플로우")
 
 *Alt text: Aspose OCR을 사용한 이미지 → ePub 변환 워크플로우*
 
@@ -209,8 +200,3 @@ class EpubExportExample
 다음 단계로는 **표지 이미지 추가**, **CSS로 ePub 스타일링**, 혹은 **전체 스캔 도서 일괄 처리** 등을 시도해 볼 수 있습니다. 모든 확장은 방금 배운 핵심 단계들을 기반으로 합니다.
 
 특정 상황에 대한 질문이 있나요? 댓글로 알려 주세요. 즐거운 전자출판 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Python aocr 函式庫從圖像中提取文字 – 學習批次 OCR、設定辨識模式為印刷體，並加入 AI 後處理。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch
@@ -44,10 +44,9 @@ schemas:
   - answer: Absolutely—just replace `aocr.RecognitionMode.PRINTED` with `aocr.RecognitionMode.HANDWRITTEN`.
       Expect a slower run time but better results on cursive notes.
     question: Can I change the recognition mode to handwritten?
-  - answer: 'The library ships with language packs. Install the desired language module
+  - answer: The library ships with language packs. Install the desired language module
       (`pip install aocr-lang-fr` for French, etc.) and set `ocr_batch.language =
-      "fr"` before running. ## Next Steps and Related Topics - **Parallel processing:**
-      Wrap the batch execution in a `concurrent.futures.ThreadPoolExecuto'
+      "fr"` before running.
     question: What if I need multilingual support?
   type: FAQPage
 tags:
@@ -57,10 +56,6 @@ tags:
 title: 使用 aocr OCR 批次在 Python 中從圖像提取文字
 url: /zh-hant/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 aocr OCR 批次在 Python 中從圖像提取文字
 
@@ -325,8 +320,3 @@ A: 此函式庫附帶語言套件。安裝所需語言模組（例如法語 `pip
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 OCR 操作於資料夾提取圖像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [在 Aspose.OCR for .NET 中使用 List 批次 OCR 圖像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

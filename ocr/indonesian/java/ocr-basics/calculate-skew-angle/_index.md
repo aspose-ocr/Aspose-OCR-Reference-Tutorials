@@ -67,12 +67,6 @@ url: /id/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memutar dokumen yang dipindai dan menghitung sudut kemiringan dalam Java menggunakan Aspose.OCR
 
 ## Pendahuluan
@@ -194,9 +188,9 @@ Anda kini memiliki resep lengkap siap produksi untuk **cara memutar dokumen yang
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-19  
+**Diuji Dengan:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 
@@ -233,10 +227,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

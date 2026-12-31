@@ -28,10 +28,6 @@ title: 在 Java 中创建 OCRConfig 对象 – 完整的 Aspose OCR 设置指南
 url: /zh/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建 OCRConfig 对象 – 完整的 Aspose OCR 设置指南
 
 是否曾经需要在 Java 中 **创建 OCRConfig 对象**，但不确定首先要设置哪些属性？你并不孤单。许多开发者在尝试启用 Aspose OCR 的评估模式的同时，又想控制处理预算时，常常会卡住。
@@ -204,8 +200,3 @@ Hello
 - [如何在 Java 中设置和验证 Aspose.OCR 许可证](/ocr/english/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [在 Aspose.OCR for Java 中识别 PDF 文档的 OCR](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

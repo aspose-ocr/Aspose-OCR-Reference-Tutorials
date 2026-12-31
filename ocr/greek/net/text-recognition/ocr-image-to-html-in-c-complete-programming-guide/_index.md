@@ -54,10 +54,6 @@ title: OCR εικόνα σε HTML με C# – Πλήρης οδηγός προγ
 url: /el/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Εικόνας σε HTML με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **OCR image to HTML** χωρίς να τσακώσετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να **extract text from PNG** αρχεία και στη συνέχεια να μετατρέψουν αυτό το κείμενο σε καλά δομημένο HTML για προβολή στο web ή επεξεργασία σε επόμενα στάδια.  
@@ -285,8 +281,3 @@ OcrToHtmlDemo/
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 如何在具備 GPU 加速的 Python OCR 引擎中啟用 GPU。學習將掃描檔轉換為文字，並高效提取掃描內容。
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -43,10 +43,6 @@ tags:
 title: 如何為 Python OCR 引擎啟用 GPU – 完整指南
 url: /zh-hant/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何為 Python OCR 引擎啟用 GPU – 完整指南
 
@@ -241,8 +237,3 @@ engine.load_image(downscaled_path)
 - [使用 Aspose OCR 從影像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
 - [將影像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

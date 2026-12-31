@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Быстро скачайте OCR‑модель с помощью Aspose OCR Python. Узнайте, как
   задать каталог модели, настроить путь к модели и как загрузить модель в несколько
   строк.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -23,10 +23,6 @@ tags:
 title: Скачивание OCR‑модели с Aspose OCR Python – пошаговое руководство
 url: /ru/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # загрузить ocr модель – Полный учебник Aspose OCR для Python
 
@@ -250,8 +246,3 @@ Model is ready at: C:\ocr_models\openai_gpt2
 Дальше вы можете исследовать сам вызов OCR (`ocr_ai.recognize_image(...)`) или поэкспериментировать с другой моделью Hugging Face для повышения точности. В любом случае, построенная здесь база — чёткая конфигурация, автоматическая загрузка и проверка пути — упростит любые будущие интеграции.
 
 Есть вопросы о крайних случаях или хотите поделиться, как вы настроили каталог модели для облачных развертываний? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

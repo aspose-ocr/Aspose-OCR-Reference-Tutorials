@@ -28,10 +28,9 @@ schemas:
       to 1.6f. If the problem persists, consider applying a **binary threshold** (binarization)
       before OCR – many libraries expose a `setBinarization(true)` option.
     question: The output still contains stray symbols. What now?
-  - answer: 'Convert each page to an image (using Apache PDFBox, for instance) and
+  - answer: Convert each page to an image (using Apache PDFBox, for instance) and
       loop over the pages, re‑using the same `OcrEngine` instance but resetting the
-      image each iteration. --- ## Conclusion You’ve just learned how to **improve
-      OCR accuracy** in Java by correctly **load image OCR**, apply deskew, denoi'
+      image each iteration.
     question: How do I handle multi‑page PDFs?
   type: FAQPage
 tags:
@@ -42,10 +41,6 @@ tags:
 title: 提升 Java OCR 準確度 – 完整指南
 url: /zh-hant/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 提升 OCR 準確度（Java） – 完整指南
 
@@ -255,8 +250,3 @@ A: 先將每一頁轉成影像（例如使用 Apache PDFBox），然後在迴圈
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

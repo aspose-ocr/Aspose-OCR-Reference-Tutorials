@@ -24,10 +24,6 @@ title: Как выполнять OCR в PDF — пошаговое руково�
 url: /ru/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на PDF – Полный учебник
 
 Когда‑нибудь задавались вопросом **как выполнять OCR** на многоязычном PDF, содержащем неразборчивый почерк? Вы не одиноки. Во многих реальных проектах — например, оцифровка счетов или архивирование исторических писем — простое извлечение текста просто недостаточно. Это руководство покажет, как именно выполнять OCR на PDF, загружать PDF OCR, переключаться в режим рукописного OCR, а затем полировать результаты с помощью **модели OCR Hugging Face** для исправления орфографии и грамматики.
@@ -51,8 +47,6 @@ url: /ru/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 - Очистка AI‑ресурсов для предотвращения утечек памяти  
 
 Если вы когда‑либо пробовали обычный OCR‑движок и получали набор бессмыслицы на рукописных заметках, флаг «handwritten OCR mode» — это то, чего не хватало. А благодаря модели Hugging Face вы получите профессиональную полировку без выхода из вашего Python‑окружения.
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *Image alt text: how to run OCR workflow diagram* → *Текст изображения: диаграмма процесса OCR*
 
@@ -216,8 +210,3 @@ spell_corrector.free_resources()
 - Углубитесь в техники квантизации Hugging Face, чтобы ещё больше уменьшить размер модели.
 
 Удачной работы с OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

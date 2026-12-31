@@ -25,10 +25,6 @@ title: Πώς να δημιουργήσετε ePub από σαρωμένες ε�
 url: /el/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ePub από σαρωμένες εικόνες – Πλήρης οδηγός C# Tutorial
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε ePub** από μια φωτογραφία μιας σελίδας βιβλίου; Δεν είστε ο μόνος. Πολλοί προγραμματιστές χρειάζονται να μετατρέψουν παλιά έντυπα βιβλία σε ψηφιακά αρχεία ePub, αλλά η διαδικασία συχνά μοιάζει με συναρμολόγηση ενός παζλ χωρίς εικόνα.  
@@ -287,9 +283,3 @@ epubBook.Chapters.Add(imgChapter);
 --- 
 
 *Εικόνα που απεικονίζει τη ροή εργασίας (alt text: “πώς να δημιουργήσετε epub από σαρωμένη εικόνα χρησιμοποιώντας τις βιβλιοθήκες Aspose OCR και ePub”)*  
-![πώς να δημιουργήσετε epub από σαρωμένη εικόνα χρησιμοποιώντας τις βιβλιοθήκες Aspose OCR και ePub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

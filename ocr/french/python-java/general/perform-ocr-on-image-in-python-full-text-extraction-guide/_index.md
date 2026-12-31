@@ -5,7 +5,7 @@ description: Effectuez la reconnaissance optique de caractères (OCR) sur une im
   en utilisant la bibliothèque OCR de Python. Apprenez comment détecter le texte d’une
   image, reconnaître le texte d’un JPEG et extraire le texte d’une image numérisée
   efficacement.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg
@@ -54,22 +54,7 @@ schemas:
       libraries expose `image_preprocessing.sharpen = True` or you can use OpenCV’s
       `cv2.GaussianBlur` in reverse.
     question: What if the image is blurry?
-  - answer: 'Yes. Wrap `perform_ocr` in a loop over a list of file paths, ## What
-      Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-      - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-      - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes.
     question: Does the script support batch processing?
   type: FAQPage
 tags:
@@ -80,10 +65,6 @@ tags:
 title: Effectuer une OCR sur une image en Python – Guide complet d'extraction de texte
 url: /fr/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Effectuer une OCR sur une image en Python – Guide complet d'extraction de texte
 
@@ -299,8 +280,3 @@ R : Envisagez d’ajouter un filtre de netteté avant `engine.recognize`. De n
 
 **Q : Le script supporte‑t‑il le traitement par lots ?**  
 R : Oui. Enveloppez `perform_ocr` dans une boucle sur une liste de chemins de fichiers,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

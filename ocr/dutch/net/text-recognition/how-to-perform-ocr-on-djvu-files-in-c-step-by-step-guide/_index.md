@@ -24,10 +24,6 @@ title: Hoe OCR op DjVu‑bestanden uit te voeren in C# – Stapsgewijze handleid
 url: /nl/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op DjVu-bestanden in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een DjVu-document zonder je haar uit te trekken? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **tekst uit afbeelding** moeten **herkennen** die zich in DjVu-containers bevinden. Het goede nieuws? Met een paar regels C# en de Aspose OCR-bibliotheek kun je die verborgen tekst in een handomdraai extraheren.
@@ -260,8 +256,3 @@ Het uitvoeren van dit script maakt `sample_extracted.txt` aan met de inhoud van 
 ## Conclusie
 
 We hebben **hoe je OCR kunt uitvoeren** op DjVu‑bestanden van begin tot eind behandeld, manieren verkend om **tekst uit afbeelding** te **herkennen**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

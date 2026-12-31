@@ -22,10 +22,6 @@ title: OCR PDF hàng loạt với GPU – Hướng dẫn trích xuất văn bả
 url: /vi/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PDF Hàng Loạt với GPU – Hướng Dẫn Trích Xuất Văn Bản Nhanh
 
 Cần chạy **batch PDF OCR with GPU** để tăng tốc xử lý tài liệu khối lượng lớn? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **extract text from PDF** bằng cách sử dụng engine **GPU‑accelerated OCR** của Aspose.OCR. Dù bạn đang xử lý hàng ngàn hoá đơn hay quét các kho lưu trữ pháp lý, khả năng thiết lập ngôn ngữ OCR và kích hoạt GPU có thể giảm vài phút—hoặc thậm chí hàng giờ—cho công việc của bạn.
@@ -223,8 +219,6 @@ dotnet run
 
 Bạn sẽ thấy số ký tự và các tệp `.txt` được tạo xuất hiện bên cạnh mỗi PDF.
 
-![Sơ đồ xử lý Batch PDF OCR với GPU](https://example.com/image.png "Batch PDF OCR với GPU")
-
 *Văn bản thay thế hình ảnh: **Batch PDF OCR with GPU** sơ đồ xử lý cho thấy PDF → GPU OCR → Đầu ra văn bản.*
 
 ## Các Bước Tiếp Theo & Chủ Đề Liên Quan
@@ -242,8 +236,3 @@ Bạn vừa thành thạo **batch PDF OCR with GPU**, học cách **extract text
 Hãy thử trên bộ dữ liệu của bạn—tinh chỉnh danh sách ngôn ngữ, thử nghiệm các thiết bị GPU khác nhau, hoặc gói logic vào một dịch vụ nền. Không gì là giới hạn khi bạn kết hợp OCR hiệu năng cao với công cụ .NET hiện đại.
 
 Có câu hỏi, hoặc gặp trường hợp đặc biệt chưa được đề cập? Để lại bình luận hoặc mở issue trên diễn đàn Aspose. Chúc lập trình vui vẻ, và chúc các lần chạy OCR của bạn nhanh và không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

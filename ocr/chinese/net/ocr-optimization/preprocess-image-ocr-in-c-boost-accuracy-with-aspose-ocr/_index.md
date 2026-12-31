@@ -21,10 +21,6 @@ title: 在 C# 中预处理图像 OCR – 使用 Aspose OCR 提升准确率
 url: /zh/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中预处理图像 OCR – 使用 Aspose OCR 提升准确率
 
 有没有想过如何 **preprocess image ocr**，让引擎真正读取页面上的内容？你并不孤单——大多数开发者在面对噪声大、倾斜的扫描件时都会卡住。好消息是，几步聪明的预处理可以把灾难级的图像变成干净、可读的文本。
@@ -259,8 +255,3 @@ A: 支持——只需在调用 `Recognize` 前设置 `ocrEngine.Settings.Languag
 
 **Q: 如何处理多页 PDF？**  
 A: 将每页转换为图像（Aspose.PDF 可以完成），然后逐页喂给同一个 `OcrEngine` 实例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

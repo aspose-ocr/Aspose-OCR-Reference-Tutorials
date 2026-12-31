@@ -21,10 +21,6 @@ title: C#でAsposeを使って画像のOCRを実行する – 完全ステップ
 url: /ja/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した C# で画像の OCR を実行 – 完全チュートリアル
 
 Ever needed to **run OCR on image** files but weren't sure which library would give you instant results? You're not the only one—developers constantly juggle image preprocessing, language packs, and the occasional missing resource.  
@@ -149,7 +145,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ## ビジュアルリファレンス
 
-以下はコンソール出力のプレースホルダー画像です。alt テキストには SEO 用に主要キーワードを意図的に含めています。
+以下はコンソール出力のプレースホルダー画像です。
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 
@@ -186,8 +182,3 @@ A: `ocrEngine.Language = OcrLanguage.MultiLanguage;` を設定し、必要に応
 A: もちろんです—`System.Drawing.Common` が非 Windows プラットフォームで動作するために `libgdiplus` パッケージが必要です。インストールしてください。  
 
 **新しい OCR スキルを活かす準備はできましたか？** 複数言語のサインをいくつか用意し、`Language` プロパティを調整すれば、Aspose が画像を数秒で検索可能なテキストに変換します。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

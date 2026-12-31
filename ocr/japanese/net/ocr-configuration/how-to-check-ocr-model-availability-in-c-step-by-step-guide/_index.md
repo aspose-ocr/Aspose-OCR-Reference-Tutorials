@@ -21,10 +21,6 @@ title: C#でOCRモデルの利用可能性を確認する方法 – ステップ
 url: /ja/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR モデルの利用可能性を確認する方法 – 完全ガイド
 
 スキャンを実行する前に **OCR の確認方法** モデルの利用可能性を確認したことはありますか？多言語アプリを構築していて、実行時に大きなダウンロードでユーザーを待たせたくないかもしれません。良いニュースは、Aspose.OCR を使えばローカルキャッシュを簡単にチェックし、必要に応じて自動的にダウンロードをトリガーできることです。  
@@ -202,8 +198,3 @@ Downloading Hindi OCR model…
 ---
 
 *コーディングを楽しんでください！不明点があれば下にコメントを残してください。一緒に解決しましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

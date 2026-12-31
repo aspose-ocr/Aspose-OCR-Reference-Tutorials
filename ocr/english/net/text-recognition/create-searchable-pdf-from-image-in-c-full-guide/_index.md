@@ -23,10 +23,6 @@ title: Create Searchable PDF from Image in C# – Full Guide
 url: /net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Image in C# – Full Guide
 
 Ever needed to **create searchable PDF** files from a handful of scanned pictures? You're not alone—legal teams, accountants, and developers all hit this wall when they try to turn paper contracts into something you can Ctrl‑F.  
@@ -247,8 +243,3 @@ We’ve covered everything you need to **create searchable PDF** files from scan
 Give it a try with your own contracts, invoices, or any scanned document. Once you’ve mastered this flow, you’ll find it easy to **convert scanned document** batches, **extract text from scan**, and **perform OCR on image** for any downstream data‑processing task.
 
 If you hit a snag or have ideas for further automation, drop a comment below. Happy coding, and enjoy turning those paper piles into searchable digital assets!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

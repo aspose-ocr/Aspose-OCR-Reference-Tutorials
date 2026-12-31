@@ -25,10 +25,6 @@ title: C# ile Görüntüden Metin Çıkarma – Çevrimdışı OCR Adım Adım R
 url: /tr/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Metin Çıkarma – Çevrimdışı OCR Adım‑Adım Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz mu ama uygulamanız internet bağlantısına güvenemiyor mu? Belki güvenli bir tarayıcı oluşturuyorsunuz ve bu tarayıcı izole bir cihazda çalışıyor, ya da sadece gecikme dalgalanmalarından kaçınmak istiyorsunuz. Her iki durumda da güzel haber, Aspose.OCR'nin **png dosyalarından metin tanıma** işlemini tamamen çevrimdışı yapmanıza olanak tanıması.  
@@ -178,8 +174,6 @@ Kesinlikle. Yükleme ve tanıma mantığını bir `foreach (var file in Director
 
 ## Görsel Genel Bakış
 
-![Çevrimdışı OCR akışını gösteren diyagram – görüntüden metin çıkar → OCR için görüntü yükle → png'den metin tanı → metni çıktı al](https://example.com/ocr-flow.png "Görüntüden metin çıkarma iş akışı")
-
 *İllüstrasyon, bu kılavuzda ele alınan dört ana aşamayı vurgular.*
 
 ## Sonuç
@@ -189,8 +183,3 @@ Artık Aspose.OCR kullanarak **görüntü dosyalarından metin çıkarma** işle
 Sırada ne var? İngilizce dil paketini başka bir dil paketiyle değiştirin, görüntü ön işleme (eşikleme, eğikliği düzeltme) deneyin veya OCR çıktısını duygu analizi için bir doğal dil işleme hattına besleyin. Çevrimdışı OCR'yi modern .NET araçlarıyla birleştirdiğinizde sınır yoktur.
 
 Kodlamaktan keyif alın ve taramalarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

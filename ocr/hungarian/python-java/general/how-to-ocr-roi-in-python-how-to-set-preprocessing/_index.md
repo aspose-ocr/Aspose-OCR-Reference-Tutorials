@@ -23,10 +23,6 @@ title: Hogyan OCR-eljünk ROI-t Pythonban – Hogyan állítsuk be az előfeldol
 url: /hu/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-eljünk ROI-t Pythonban – Hogyan állítsuk be az előfeldolgozást
 
 Gondolkodtál már **hogyan OCR-eljünk ROI-t** egy zajos számla képen anélkül, hogy az egész oldalt a memóriába töltenéd? Nem vagy egyedül. Sok valós projektben csak néhány mezőre van szükség – ügyfél neve, cím, összegzések – így az egész dokumentum beolvasása túlzás.  
@@ -40,7 +36,7 @@ A végére egy kész‑futásra alkalmas szkriptet kapsz, amely konkrét blokkok
 ## Amire szükséged lesz
 
 - **Python 3.8+** (a kód bármely friss verzión működik)  
-- **Aspose OCR for Python via .NET** – telepítsd a `pip install aspose-ocr` paranccsal  
+- **Aspose OCR for Python via .NET** – telepítsd a `pip install aspose-ocr-python-java` paranccsal  
 - Egy minta kép (pl. `invoice.png`) egy olyan mappában, amelyre hivatkozhatsz  
 - Alapvető ismeretek a Python függvényekről és az objektum‑orientált szintaxisról  
 
@@ -211,8 +207,3 @@ Most már van egy teljes, futtatható példád, amely megmutatja, **hogyan OCR-e
 Készen állsz a következő lépésre? Próbáld ki a ROI koordináták módosítását egy másik dokumentumtípushoz, vagy kísérletezz további előfeldolgozási flag‑ekkel, mint a `sharpen` vagy a `noise_reduction`. Az Aspose OCR rugalmassága lehetővé teszi, hogy a csővezetékedet gyakorlatilag bármilyen képminőséghez igazítsd.
 
 Ha elakadsz, ellenőrizd a konzol kimenetét üres régiókért, és nézd át újra az előfeldolgozási beállításokat. Boldog kódolást, és legyen a OCR‑od mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

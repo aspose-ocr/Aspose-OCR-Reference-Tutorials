@@ -22,10 +22,6 @@ title: Görüntüyü Düzleştirip Kontrastı Artırarak OCR Doğruluğunu Nası
 url: /tr/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Düzleştirme ve Kontrastı Artırma ile Daha İyi OCR Doğruluğu
 
 Bir tarayıcı ya da akıllı telefondan gelen **how to deskew image** dosyalarını merak ettiniz mi?  
@@ -253,8 +249,3 @@ Kodu çalıştırın, filtre parametrelerini kendi belge özelliklerinize göre 
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

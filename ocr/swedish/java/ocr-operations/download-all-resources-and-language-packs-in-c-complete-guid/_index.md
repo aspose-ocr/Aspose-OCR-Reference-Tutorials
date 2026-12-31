@@ -35,10 +35,6 @@ title: Ladda ner alla resurser och språkpaket i C# – komplett guide
 url: /sv/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda ner alla resurser och språkpaket i C# – komplett guide
 
 Om du behöver **ladda ner alla resurser** för ett bibliotek som arbetar med språkdata, visar den här guiden exakt hur du gör det i C#. Oavsett om du vill **ladda ner ett språkpaket** för OCR, konfigurera **automatisk nedladdning av resurser**, eller hämta specifika filer, täcker stegen nedan varje scenario.
@@ -271,8 +267,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

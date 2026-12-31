@@ -25,10 +25,6 @@ title: Aspose OCR ile png'den metin tanıma – GPU Hızlandırmalı Toplu Demo
 url: /tr/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin tanıma – Tam C# GPU Hızlandırmalı Toplu Öğretici
 
 Hiç **png'den metin tanıma** ihtiyacı duydunuz mu ama sürecin ağrılı derecede yavaş olduğunu gördünüz mü? Yalnız değilsiniz. Çoğu geliştirici basit bir OCR çağrısıyla başlar, ardından bir klasörde onlarca ekran görüntüsü olduğunda bir salyangoz gibi ilerleyen bir konsola bakar.  
@@ -204,10 +200,3 @@ Artık **png dosyalarından metin tanıma** işlemini GPU hızlandırmasını et
 Sonraki adımlar? Engellemesiz işlem gerekiyorsa `Recognize` çağrısını `ocrEngine.RecognizeAsync` ile değiştirin veya Aspose'un sağladığı farklı görüntü ön işleme seçenekleriyle (ör. ikilileştirme) deney yapın. OCR sonuçlarını bir veritabanına veya tam metin arama çözümü için bir arama indeksine de aktarabilirsiniz.
 
 Çok sayfalı PDF'leri nasıl ele alacağınızla ilgili sorularınız mı var, ya da Aspose OCR'yi Tesseract ile karşılaştırmak mı istiyorsunuz? Bir yorum bırakın veya **batch OCR C#**, **OCR performans ipuçları** ve **GPU‑tabanlı görüntü işleme** konularındaki diğer öğreticilerimize göz atın. Kodlamanın tadını çıkarın!  
-
-![GPU hızlandırmasıyla png dosyalarından tanınan karakter sayısını gösteren konsol çıktısı](image-placeholder.png "png'den metin tanıma çıktısı örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

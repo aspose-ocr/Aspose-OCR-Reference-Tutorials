@@ -22,10 +22,6 @@ title: 使用 Aspose OCR 進行圖像光學字符辨識 – GPU 加速 C# 指南
 url: /zh-hant/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 進行圖像 OCR – GPU 加速 C# 指南
 
 有沒有想過 **如何 OCR 圖像**，當檔案是巨大的 300 DPI 掃描且需要在數秒內得到結果？你並不孤單——開發者常常與僅使用 CPU 的緩慢 OCR 引擎搏鬥，尤其是面對高解析度圖片。好消息是？Aspose OCR 讓你利用 GPU，大幅縮短處理時間，同時保持高準確度。
@@ -46,8 +42,6 @@ dotnet add package Aspose.OCR
 ```
 
 不需要額外的原生函式庫；Aspose 已為你捆綁 CUDA 執行時。
-
-![如何 OCR 圖像示意圖](image-placeholder.png "說明 GPU 加速 OCR 流程的圖示 – 如何 OCR 圖像")
 
 ## 步驟 1：建立 OCR 引擎並設定 GPU 裝置 ID  
 
@@ -185,8 +179,3 @@ image = image.AdjustContrast(1.2f).ApplyThreshold(0.5f);
 接下來，你可以探索 **批次處理**（遍歷資料夾中的多張掃描）或將 OCR 結果整合至 **搜尋索引**，以實現快速文件檢索。這兩個主題自然延伸自本教學，亦是絕佳的後續專案。
 
 祝開發順利，願你的 OCR 流程快速且完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

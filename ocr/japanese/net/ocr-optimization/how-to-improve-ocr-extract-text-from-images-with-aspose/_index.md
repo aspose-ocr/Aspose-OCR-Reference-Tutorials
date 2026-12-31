@@ -21,10 +21,6 @@ title: OCRを改善する方法 – Asposeで画像からテキストを抽出
 url: /ja/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の精度向上 – Aspose を使用した画像からのテキスト抽出
 
 画像が粒状で歪んでいたり、単にノイズが多い場合、**OCR の精度を向上させる方法**を考えたことはありませんか？ あなただけではありません。実際のプロジェクトでは、ぼやけたレシートや傾いた身分証明書が標準的な OCR エンジンの性能を大きく低下させることがあります。  
@@ -194,8 +190,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![OCR 改善例](/images/aspose-ocr-example.png "OCR 改善 – フィルタ適用前後")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

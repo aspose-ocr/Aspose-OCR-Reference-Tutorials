@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Liệt kê nhanh các mô hình AI cục bộ trong Python. Tìm hiểu cách xác minh
   việc khởi tạo, kích hoạt tải xuống mô hình tự động và kiểm tra thư mục mô hình với
   các ví dụ mã rõ ràng.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Liệt kê các mô hình AI cục bộ trong Python – hướng dẫn từng bước
 url: /vi/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Liệt kê các mô hình AI cục bộ trong Python – hướng dẫn từng bước
 
@@ -253,8 +249,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [liệt kê các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Liệt kê các mô hình học máy trong Python – Hướng dẫn nhanh](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Danh sách các mô hình học máy với Python – Hướng dẫn nhanh](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

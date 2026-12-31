@@ -21,10 +21,6 @@ title: 'c# OCR 튜토리얼: JPG 이미지에서 텍스트 추출'
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 튜토리얼 – 사진을 편집 가능한 텍스트로 변환
 
 빠른 개념 증명을 위해 **c# OCR tutorial**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 스캐너, 문서 아카이브를 만들든, 이미지‑텍스트 변환을 가지고 놀든, *이미지에서 텍스트 추출* 능력은 모든 .NET 개발자에게 유용한 스킬입니다.
@@ -172,8 +168,3 @@ public class OcrController : ControllerBase
 - OCR 출력과 **Natural Language Processing**을 결합해 문서를 자동 태깅하거나 데이터베이스를 채웁니다.
 
 특정 상황에 대한 질문이 있거나 파이프라인을 어떻게 조정했는지 공유하고 싶다면 아래에 댓글을 남겨 주세요—*c# OCR tutorial* 여정을 최대한 활용하도록 도와드리겠습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

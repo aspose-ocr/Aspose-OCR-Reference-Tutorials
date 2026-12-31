@@ -23,10 +23,6 @@ title: C#'de Aspose OCR ile Hintçe metni tanıma
 url: /tr/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR kullanarak hindi metni tanıma
 
 Tarayıcıdan alınmış bir makbuzdaki **hindi metni tanıma** ihtiyacı hiç duydunuz mu, ancak hangi kütüphanenin Latin dışı betiği işleyebileceğinden emin değildiniz? Yalnız değilsiniz. Birçok projede en büyük engel OCR motoru değil—doğru modelin indirilip önbelleğe alınması için *set OCR language* nasıl yapılır* bulmaktır.  
@@ -175,8 +171,6 @@ Kaydedin, derleyin (`dotnet build`) ve çalıştırın (`dotnet run`). Konsol, H
 
 ## Görsel genel bakış (isteğe bağlı)
 
-![hindi metni tanıma akış diyagramı](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR ile Hindi metni tanıma akışını gösteren diyagram")
-
 *Alt metin:* *hindi metni tanıma akış diyagramı* – görüntü motor başlatmayı, dil ayarını, kaynak indirmeyi ve metin çıkarımını gösterir.
 
 ---
@@ -215,8 +209,3 @@ Ana çıkarımlar şunlardır:
 Buradan, toplu işleme deneyebilir, çeviri API'lerini entegre edebilir veya makbuzlardan otomatik olarak Hindi verisi çeken küçük bir masaüstü tarayıcı bile oluşturabilirsiniz.  
 
 Düşük kaliteli taramaları nasıl ele alacağınız veya birden fazla dil paketini birleştirme konusunda sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# में OCR के लिए GPU कैसे सक्षम कर
 url: /hi/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to enable gpu for OCR in C# – Complete Walkthrough
 
 क्या आपने कभी सोचा है **GPU को कैसे सक्षम करें** जब आप Aspose OCR का उपयोग कर रहे हों? शायद आप सैकड़ों रसीदों को प्रोसेस करते‑वक्त प्रदर्शन की बाधा से टकरा गए हैं, और CPU नहीं संभाल पा रहा है। अच्छी खबर यह है कि GPU एक्सेलेरेशन को चालू करना बहुत आसान है, और एक बार चालू हो जाने पर आप OCR इंजन को छवियों पर तेज़ी से काम करते देखेंगे।
@@ -199,8 +195,3 @@ ocrEngine.Image = ImageHelper.Resize(
 ---
 
 ![how to enable gpu illustration](gpu-ocr-diagram.png "how to enable gpu illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

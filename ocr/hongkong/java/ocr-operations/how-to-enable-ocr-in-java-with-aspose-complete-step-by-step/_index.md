@@ -22,10 +22,6 @@ title: 如何在 Java 中使用 Aspose 啟用 OCR – 完整逐步指南
 url: /zh-hant/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中啟用 OCR – 完整逐步指南
 
 有沒有想過 **如何在 Java 應用程式中啟用 OCR**，卻不想花上好幾天翻閱 API 文件？你並不是唯一的開發者。大多數人在需要 **從影像檔案辨識文字**（尤其是大型 PNG）且仍要保持可接受的效能時，都會卡關。
@@ -224,10 +220,3 @@ Hello World
 準備好進一步挑戰了嗎？試著一次處理整個 PNG 資料夾、切換不同語言套件，或將 OCR 輸出導入搜尋索引。掌握基礎後，未來的可能性無限。
 
 有問題或卡關嗎？留下評論，我們一起解決。祝開發順利！
-
-![how to enable OCR illustration](https://example.com/placeholder-image.png "how to enable OCR in Java with Aspose")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

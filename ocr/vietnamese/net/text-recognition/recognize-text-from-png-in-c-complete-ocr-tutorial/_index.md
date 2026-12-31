@@ -51,10 +51,6 @@ title: Nhận dạng văn bản từ PNG trong C# – Hướng dẫn OCR toàn d
 url: /vi/net/text-recognition/recognize-text-from-png-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ PNG trong C# – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ PNG** trong một ứng dụng C# nhưng không chắc phải thực hiện những bước nào? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải ảnh cho OCR, **chuyển đổi hình ảnh thành văn bản**, và cuối cùng **trích xuất văn bản từ hình ảnh** — tất cả bằng một engine OCR nhẹ, hoạt động ngay sau khi cài đặt.
@@ -259,8 +255,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

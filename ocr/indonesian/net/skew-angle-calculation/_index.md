@@ -7,10 +7,6 @@ weight: 20
 url: /id/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perhitungan Sudut Kemiringan
 
 ## Perkenalan
@@ -62,9 +58,3 @@ Panduan lengkap C# untuk mengoreksi kemiringan gambar menggunakan Aspose OCR, me
 Panduan lengkap untuk menghilangkan kemiringan gambar menggunakan Aspose OCR di aplikasi C# Anda.
 ### [Tutorial Dokumen OCR Berputar – Perbaikan Skew & Rotasi Otomatis di C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Pelajari cara memperbaiki dokumen OCR yang miring secara otomatis dengan Aspose.OCR untuk .NET menggunakan C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

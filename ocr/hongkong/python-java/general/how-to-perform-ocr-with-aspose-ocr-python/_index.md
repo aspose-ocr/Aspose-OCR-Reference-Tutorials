@@ -56,10 +56,6 @@ title: 如何使用 Aspose OCR Python 執行光學字符辨識
 url: /zh-hant/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR Python 執行 OCR
 
 有沒有想過 **如何使用 Python 對收據、發票或任何掃描文件執行 OCR**？你並非唯一有此需求的人。在許多實務專案中，從影像中擷取文字是自動化、分析或歸檔的第一步。  
@@ -81,7 +77,7 @@ url: /zh-hant/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | 需求 | 重要原因 |
 |------|----------|
 | Python 3.8+ | Aspose OCR 的 wheel 針對現代直譯器 |
-| `aspose-ocr` package (`pip install aspose-ocr`) | 執行主要功能的核心函式庫 |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | 執行主要功能的核心函式庫 |
 | A sample image (e.g., `receipt.tif`) | 我們需要將其提供給引擎 |
 | Basic `json` knowledge | 我們將把 OCR 輸出解析為 Python dict |
 
@@ -270,11 +266,5 @@ if __name__ == "__main__":
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技巧。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何在影像辨識中使用 Aspose OCR 取得 JSON 結果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [如何使用 Aspose OCR 從串流執行影像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

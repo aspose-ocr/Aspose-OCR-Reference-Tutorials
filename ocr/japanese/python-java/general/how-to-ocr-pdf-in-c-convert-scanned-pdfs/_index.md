@@ -21,10 +21,6 @@ title: C#でPDFをOCRする方法 – スキャンしたPDFを変換
 url: /ja/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でPDFをOCRする方法 – スキャンされたPDFを変換
 
 Ever needed to **how to OCR PDF** but were stuck on a scanned file that refused to cooperate? You're not the only one. In many real‑world projects—think invoice digitization or archiving historic reports—you end up with a pile of images tucked inside a PDF, and the only way to make them searchable is to run OCR over them.  
@@ -200,10 +196,3 @@ You now have a complete, end‑to‑end solution for **how to OCR PDF** in C#. B
 Next steps? Try chaining this workflow with a document‑management system, or experiment with different languages (`engine.Language = OcrLanguage.French;`). You could also explore batch processing multiple files in a folder—just loop over the steps with a fresh `engine` instance each time.
 
 Happy coding, and may your PDFs always be searchable! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

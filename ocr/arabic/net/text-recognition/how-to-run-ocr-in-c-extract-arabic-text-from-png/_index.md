@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR في C# – استخراج النص العرب�
 url: /ar/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR في C# – استخراج النص العربي من PNG
 
 هل تساءلت يومًا **كيفية تشغيل OCR** على صورة تحتوي على أحرف عربية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى **استخراج النص العربي** من ملف PNG لكنهم لا يعرفون أي مكتبة ستتعامل مع النصوص من اليمين إلى اليسار دون عناء.  
@@ -218,8 +214,3 @@ ocrEngine.Language = OcrLanguage.AutoDetect;
 ما الخطوة التالية؟ جرّب استبدال `OcrLanguage.Arabic` بالكورية أو السيريلية الصربية لتستكشف قدرة المكتبة المتعددة اللغات. جرب علامات المعالجة المسبقة لتحسين الدقة في المسحات الضوضائية، أو دمج روتين OCR في واجهة برمجة تطبيقات ويب ليتمكن المستخدمون من رفع الصور والحصول على نتائج نصية فورية.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

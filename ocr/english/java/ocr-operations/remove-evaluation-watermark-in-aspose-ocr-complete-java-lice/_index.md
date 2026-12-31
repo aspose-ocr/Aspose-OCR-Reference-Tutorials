@@ -22,10 +22,6 @@ title: Remove Evaluation Watermark in Aspose OCR – Complete Java License Guide
 url: /java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Evaluation Watermark – Complete Java License Tutorial
 
 Ever wondered how to **remove evaluation watermark** from Aspose OCR output without fighting a never‑ending splash screen? You're not the only one. In many Java projects the first thing that pops up after a trial run is that stubborn watermark, and it can make a demo look unprofessional fast.  
@@ -202,8 +198,3 @@ You now know how to **remove evaluation watermark** from Aspose OCR Java by **lo
 Next, consider exploring **how to load license** for other Aspose products (PDF, Words, Slides) using the same pattern, or dive into advanced OCR settings like language packs and custom preprocessors. Both topics naturally extend the concepts you just mastered.
 
 Happy coding, and enjoy watermark‑free OCR results!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

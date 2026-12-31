@@ -23,10 +23,6 @@ title: Criar PDF pesquisável – Guia completo em C# para converter imagens em 
 url: /pt/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável – Guia completo em C#
 
 Precisa **criar PDF pesquisável** a partir de uma imagem escaneada? Você não é o único que ficou encarando um PNG gigante e se perguntou como transformá‑lo em um documento leve e pesquisável por texto. A boa notícia é que, com Aspose.OCR, você pode fazer isso em poucas linhas, e ainda aprenderá a **compactar imagens PDF**, **incorporar fontes PDF** e **reconhecer texto em imagem** sem esforço.
@@ -209,8 +205,3 @@ Cobrimos tudo o que você precisa para **criar PDF pesquisável** a partir de im
 Pronto para o próximo passo? Experimente adicionar uma marca d’água, mesclar vários PDFs pesquisáveis ou integrar esta rotina a uma API web para que usuários façam upload de escaneamentos e recebam PDFs pesquisáveis instantaneamente. As possibilidades são infinitas, e com os fundamentos em mãos será fácil estender o fluxo de trabalho.
 
 Boa codificação, e que seus PDFs permaneçam pequenos, pesquisáveis e perfeitamente renderizados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

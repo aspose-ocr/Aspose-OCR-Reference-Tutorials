@@ -31,10 +31,6 @@ title: Kereshető PDF készítése képekből Java nyelven – Teljes kötegelt 
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Készíts kereshető PDF-et képekből Java‑ban – Teljes kötegelt OCR útmutató
 
 Valaha is szükséged volt **kereshető PDF** fájlok létrehozására egy halom beolvasott képből? Nem vagy egyedül – a vállalatok folyamatosan papírarchívumaikat alakítják kereshető PDF‑ekké, hogy adataik azonnal megtalálhatók legyenek.  
@@ -206,8 +202,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java‑hoz](/ocr/spanish/java/ocr-operations/)
 - [PDF dokumentumok OCR felismerése Aspose.OCR Java‑ban](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR Java‑val](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

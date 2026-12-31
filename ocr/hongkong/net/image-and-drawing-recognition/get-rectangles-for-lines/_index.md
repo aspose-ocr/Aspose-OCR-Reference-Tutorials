@@ -8,10 +8,6 @@ url: /zh-hant/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 版面分析 OCR – 從圖像取得行矩形
 
 ## 簡介
@@ -149,10 +145,3 @@ A: 此程式庫支援 .NET Framework 4.5 以上、 .NET Core 3.1 以上，以及
 **最後更新：** 2026-02-22  
 **測試環境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

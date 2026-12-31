@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng kết quả lại đầy lỗi? Bạn không phải là người duy nhất—hầu hết các nhà phát triển gặp phải vấn đề này khi ảnh nguồn bị nghiêng, nhiễu hoặc độ tương phản thấp. Tin tốt là một quy trình tiền xử lý ngắn gọn có thể biến một bức ảnh mờ nhạt thành nguồn sạch cho OCR, và Aspose OCR biến mọi thứ trở nên dễ dàng.
@@ -211,8 +207,3 @@ Chúng ta vừa minh họa cách **trích xuất văn bản từ ảnh** bằng 
 Từ đây, bạn có thể khám phá các bộ lọc nâng cao hơn, xử lý tài liệu đa trang, hoặc tích hợp kết quả OCR vào chỉ mục tìm kiếm. Dù bạn chọn gì, mẫu pattern cốt lõi—khởi tạo, tiền xử lý, nhận dạng, và tiêu thụ—vẫn giữ nguyên.
 
 Sẵn sàng nâng cấp? Hãy thử thêm `BinarizationFilter` cho các bản quét đen‑trắng, hoặc đưa kết quả vào cơ sở dữ liệu để tạo PDF có thể tìm kiếm. Chúc lập trình vui vẻ, và mong mọi ảnh bạn đưa vào Aspose đều trả về văn bản rõ ràng, dễ đọc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

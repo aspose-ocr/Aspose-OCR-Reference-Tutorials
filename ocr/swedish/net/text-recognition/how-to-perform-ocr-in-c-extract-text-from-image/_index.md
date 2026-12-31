@@ -22,10 +22,6 @@ title: Hur man utför OCR i C# – Extrahera text från bild
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i C# – Extrahera text från bild
 
 Att utföra OCR i C# är en vanlig fråga för utvecklare som behöver **läsa text från bild**-filer. I den här guiden går vi igenom hur du extraherar text från en bild med hjälp av `OcrEngine`-biblioteket, och omvandlar bilder till sökbara strängar med bara några rader kod.  
@@ -244,8 +240,3 @@ Redo för nästa utmaning? Prova att byta språk till engelska, mata in en PDF�
 Har du frågor eller en knepig bild som inte samarbetar? Lämna en kommentar nedan, så felsöker vi tillsammans. Lycka till med kodandet!  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

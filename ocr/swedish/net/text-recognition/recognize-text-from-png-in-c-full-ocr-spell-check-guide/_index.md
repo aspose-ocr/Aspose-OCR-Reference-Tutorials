@@ -21,10 +21,6 @@ title: igenkänn text från png i C# – Fullständig OCR‑ och stavningskontro
 url: /sv/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från png – Komplett C# OCR‑ och stavningskontroll‑handledning
 
 Har du någonsin behövt **recognize text from png** filer men var osäker på vilket bibliotek du ska välja? Du är inte ensam; många utvecklare stöter på den muren när de först tar sig an bildbaserad dataextraktion. Den goda nyheten? Med Aspose OCR kan du ladda en bildfil i C#, extrahera texten och till och med köra en inbyggd stavningskontroll – allt på några få rader.
@@ -216,8 +212,3 @@ Var och en av dessa bygger på de grundläggande stegen vi gick igenom, och låt
 Vi har gått igenom ett komplett, end‑to‑end‑exempel som visar hur man **recognize text from png** i C#, **load image file C#** korrekt, och sedan **extract text from image C#** samtidigt som stavfel fångas. Koden är självständig, förklaringarna täcker både “hur” och “varför”, och du har nu en solid grund för alla OCR‑drivna funktioner du kan behöva.
 
 Prova det, justera förbehandlingsalternativen, och se hur ren din extraherade text kan bli. Om du stöter på några problem, lämna en kommentar nedan—lycklig kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

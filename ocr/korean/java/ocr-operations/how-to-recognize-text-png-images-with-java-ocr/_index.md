@@ -33,10 +33,6 @@ title: Java OCR로 텍스트 PNG 이미지를 인식하는 방법
 url: /ko/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR로 텍스트 PNG 이미지 인식하기
 
 Java 애플리케이션에서 **텍스트 PNG** 파일을 인식해야 한다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 이미지 로드, OCR 실행, 추출된 문자열 출력까지 몇 줄의 코드만으로 확인할 수 있습니다.
@@ -140,8 +136,6 @@ Hello World
 
 ### ## Java OCR로 텍스트 PNG 인식
 
-첫 번째 H2 헤더에는 주요 키워드가 포함되어 SEO 요구 사항을 충족하면서 목표를 명확히 제시합니다.
-
 #### Step 1 – OCR을 위한 이미지 로드 (`load image ocr`)
 
 ```java
@@ -210,8 +204,3 @@ System.out.println(text);
 - [Aspose OCR을 사용해 Java에서 PNG 이미지의 텍스트를 인식하는 방법 – 효율적인 텍스트 추출](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [Java에서 배치 이미지 OCR – PNG 파일을 빠르게 텍스트로 추출](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [이미지에서 텍스트 추출 – Java에서 PNG를 텍스트로 변환](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

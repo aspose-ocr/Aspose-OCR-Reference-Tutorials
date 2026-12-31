@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Trích xuất bảng từ hình ảnh và chuyển đổi hình ảnh thành bảng tính bằng
   Python OCR. Tìm hiểu cách tải hình ảnh cho OCR, đọc bảng và trích xuất dữ liệu bảng.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -21,10 +21,6 @@ tags:
 title: Trích xuất bảng từ hình ảnh – Hướng dẫn OCR từng bước
 url: /vi/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Trích xuất bảng từ hình ảnh – Hướng dẫn OCR đầy đủ
 
@@ -255,8 +251,3 @@ Bạn đã có một giải pháp hoàn chỉnh, từ đầu đến cuối, đ�
 Tiếp theo bạn muốn làm gì? Hãy thử đưa một trang PDF đã được render thành ảnh vào engine OCR, hoặc thử nghiệm với các ngôn ngữ và phông chữ khác nhau. Bạn cũng có thể truyền DataFrame trực tiếp vào cơ sở dữ liệu hoặc công cụ báo cáo — giới hạn chỉ là trí tưởng tượng của bạn.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ, star repository chứa SDK, hoặc để lại bình luận với các mẹo của mình. Chúc bạn lập trình vui vẻ, và hy vọng các bảng của bạn luôn được phân tích một cách hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

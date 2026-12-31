@@ -25,10 +25,6 @@ title: Text aus Bild mit Aspose OCR extrahieren – Python‑Leitfaden
 url: /de/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild extrahieren mit Aspose OCR – Python‑Guide
 
 Haben Sie jemals **Text aus Bild** extrahieren müssen, waren sich aber nicht sicher, welche Bibliothek zuverlässige Ergebnisse bei einem PNG‑Scan liefert? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie mit gescannten PDFs oder Fotos von Quittungen arbeiten. Die gute Nachricht? Mit Aspose OCR für Python können Sie Text aus PNG‑Dateien erkennen, Bild zu Text python‑style konvertieren und Bild für OCR mit nur wenigen Zeilen laden.
@@ -47,7 +43,7 @@ In diesem Tutorial führen wir Sie durch ein vollständiges, ausführbares Beisp
 
 - Python 3.8 + auf Ihrem Rechner installiert.
 - Eine Aspose OCR für Python Lizenz (oder ein kostenloser Testschlüssel) – Sie können sie von der Aspose‑Website beziehen.
-- Die Pakete `aspose-ocr` und `aspose-storage` über `pip install aspose-ocr aspose-storage` installiert.
+- Die Pakete `aspose-ocr` und `aspose-storage` über `pip install aspose-ocr-python-java aspose-storage` installiert.
 - Eine PNG‑ oder eine andere unterstützte Bilddatei, die Sie verarbeiten möchten.
 
 Jetzt tauchen wir ein.
@@ -217,8 +213,3 @@ Sie wissen jetzt, wie man **Text aus Bild extrahieren** mit Aspose OCR in Pyth
 Nächste Schritte? Versuchen Sie, einen Stapel gescannter Quittungen in das Skript zu speisen, exportieren Sie die Ergebnisse nach CSV oder integrieren Sie den OCR‑Schritt in einen größeren Dokument‑Verarbeitungs‑Workflow (z. B. automatisches Befüllen einer Datenbank). Sie können auch die Aspose PDF‑Bibliothek erkunden, um gescannte PDFs in durchsuchbare Dokumente zu verwandeln – eine offensichtliche Erweiterung, wenn Sie mit **Text aus gescanntem Bild** PDFs arbeiten.
 
 Viel Spaß beim Coden und fühlen Sie sich frei, mit verschiedenen Spracheinstellungen, Bild‑Vorverarbeitungs‑Tricks zu experimentieren oder sogar Aspose OCR mit Tesseract für einen hybriden Ansatz zu kombinieren. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – wir lösen sie gemeinsam!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

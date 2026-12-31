@@ -56,10 +56,6 @@ title: Cách OCR bảng trong Java – Hướng dẫn chi tiết từng bước
 url: /vi/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách thực hiện ocr table trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **how to ocr table** từ một tài liệu đã quét mà không cần tải toàn bộ trang vào bộ nhớ chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như xử lý hoá đơn hoặc di chuyển dữ liệu từ các PDF cũ—chỉ vùng bảng dữ liệu mới quan trọng, phần còn lại chỉ là nhiễu.
@@ -236,7 +232,6 @@ Chúc bạn lập trình vui vẻ, và đừng ngại để lại câu hỏi ho�
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -244,8 +239,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

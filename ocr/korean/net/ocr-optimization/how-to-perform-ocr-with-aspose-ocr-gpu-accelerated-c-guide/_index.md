@@ -24,10 +24,6 @@ title: Aspose OCR로 OCR 수행 방법 – GPU 가속 C# 가이드
 url: /ko/net/ocr-optimization/how-to-perform-ocr-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 수행 방법 – GPU 가속 C# 튜토리얼
 
 대용량 TIFF 스캔에 OCR을 적용하려고 했지만 왜 이렇게 오래 걸리는지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 이 가이드에서는 **OCR 수행 방법**을 GPU를 활용해 고해상도 이미지에서 텍스트를 빠르게 추출하는 방법을 보여드리며, 바로 실행 가능한 C# 프로그램을 제공해 TIFF 파일에서 순식간에 텍스트를 추출할 수 있게 합니다.
@@ -204,8 +200,3 @@ RTX 3070이 장착된 머신에서 실행하면 앞서 보여준 예시와 유
 이제 Aspose OCR과 GPU 가속을 이용해 고해상도 TIFF 파일에 **how to perform OCR**을 수행하고, CPU 전용 방식보다 훨씬 짧은 시간에 **extract text from tiff** 문서를 얻는 방법을 알게 되었습니다. 전체 복사‑붙여넣기 가능한 예제는 GPU 활성화부터 처리 시간 출력, 최종 텍스트까지 전체 흐름을 보여줍니다.
 
 코드를 실행해 보고, 언어 설정을 조정하고, 여러 페이지를 배치 처리해 보세요. 문제가 발생하면 “Using GPU OCR for Faster Processing” 표를 다시 확인하면 대부분 해결됩니다. 즐거운 코딩 되시고, 속도 향상을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

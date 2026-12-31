@@ -49,10 +49,6 @@ title: ऑफ़लाइन JPG से टेक्स्ट निकालन
 url: /hi/net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑफ़लाइन JPG से टेक्स्ट निकालने के लिए Aspose OCR का उपयोग कैसे करें
 
 क्या आपने कभी सोचा है **how to use aspose** OCR का उपयोग तब जब आप ट्रेन में फंसे हों और Wi‑Fi कमजोर हो? आप अकेले नहीं हैं। नेटवर्क कॉल के बिना JPG से टेक्स्ट निकालना एक आम समस्या है, खासकर सुरक्षित वातावरण में स्कैन किए गए दस्तावेज़ों की बैच‑प्रोसेसिंग के लिए।
@@ -239,8 +235,3 @@ else
 - [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [इमेज रिकग्निशन में JSON परिणाम के लिए Aspose OCR का उपयोग कैसे करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C# में](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

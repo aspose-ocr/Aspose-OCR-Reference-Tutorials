@@ -24,10 +24,6 @@ title: Создать поисковый PDF из TIFF – Полное рук�
 url: /ru/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из TIFF – Полное руководство C#
 
 Когда‑то вам нужно было **создать поисковый PDF** из отсканированного TIFF, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда им требуется документ PDF/A‑2b, который может индексироваться поисковыми системами. В этом руководстве мы пройдемся по точному коду, который вам нужен, объясним, почему каждая строка важна, и покажем, как **конвертировать tiff в pdf** без потери текста.
@@ -183,8 +179,6 @@ namespace SearchablePdfDemo
 
 ## Визуальный обзор
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *Скриншот показывает PDF, открытый в Acrobat, с подсвеченным найденным текстом в строке поиска.*
 
 ---
@@ -223,8 +217,3 @@ namespace SearchablePdfDemo
 Что дальше? Попробуйте обработать пакет счетов‑фактур, поэкспериментируйте с различными настройками языков или объедините этот рабочий процесс с системой управления документами. Возможности безграничны, как только вы узнаете, как **создавать поисковый pdf** в масштабе.
 
 Если у вас возникли трудности или есть идеи по улучшению, оставляйте комментарий. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

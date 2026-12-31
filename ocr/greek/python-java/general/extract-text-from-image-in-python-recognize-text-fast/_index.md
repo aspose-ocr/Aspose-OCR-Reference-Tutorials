@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Εξάγετε κείμενο από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να
   αναγνωρίζετε κείμενο από εικόνα, να φορτώνετε εικόνα για OCR και να ορίζετε τη γλώσσα
   OCR με λίγες μόνο γραμμές.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image
@@ -30,10 +30,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα σε Python – Γρήγορη αναγνώριση κειμένου
 url: /el/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Κειμένου από Εικόνα σε Python – Αναγνώριση Κειμένου Γρήγορα
 
@@ -195,7 +191,6 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 | **Το future δεν λυγίζει ποτέ** | Κατεστραμμένο ή μη αναγνώσιμο αρχείο εικόνας. | Τυλίξτε το `future.get()` σε try/except block και ελέγξτε `image.is_valid()` πριν την αναγνώριση. |
 | **Unicode loss** |
 
-
 ## Τι Θα Μάθετε Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
@@ -203,8 +198,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

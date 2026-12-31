@@ -23,10 +23,6 @@ title: C# में बैच OCR कैसे करें – छवियो�
 url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR कैसे करें – छवियों से तेज़ी से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **कैसे बैच OCR करें** जब आपके पास फ़ोल्डर में सैकड़ों तस्वीरें हों? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि छवियों से टेक्स्ट कैसे निकाला जाए बिना प्रत्येक फ़ाइल के लिए लूप लिखे। अच्छी खबर यह है कि Aspose.OCR आपको केवल कुछ ही C# लाइनों में **छवियों को टेक्स्ट में बदलने** का साफ़, समानांतर‑तैयार तरीका देता है।
@@ -43,8 +39,6 @@ url: /hi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fas
 कोई अतिरिक्त सेवाएँ नहीं, कोई क्लाउड कुंजियाँ नहीं—सिर्फ शुद्ध C# कोड जो स्थानीय रूप से चलता है।
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="how to batch OCR workflow diagram"}
 
 ## चरण 1: प्रोजेक्ट सेट अप करें और Aspose.OCR इंस्टॉल करें
 
@@ -262,8 +256,3 @@ class Program
 अगले कदम के लिए तैयार हैं? `OcrOutputFormat.PlainText` को `SearchablePdf` से बदलें और देखें कि सर्चेबल PDF बनाना कितना आसान है। या विभिन्न `MaxDegreeOfParallelism` मानों के साथ प्रयोग करें ताकि मल्टी‑कोर मशीन पर हर एक मिलीसेकंड निकाल सकें।
 
 यदि आपको कोई समस्या आती है, तो फ़ोल्डर पाथ दोबारा जांचें, सुनिश्चित करें कि छवियां पढ़ने योग्य हैं, और भाषा enum आपके चित्रों के टेक्स्ट से मेल खाता है। कोडिंग का आनंद लें, और आपकी OCR बैच तेज़ और सटीक हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

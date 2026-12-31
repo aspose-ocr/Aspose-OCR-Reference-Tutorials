@@ -20,10 +20,6 @@ title: 如何在 C# 中读取收据 – OCR + 正则表达式指南
 url: /zh/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中读取收据 – OCR + 正则指南
 
 有没有想过 **如何读取收据** 图像而不需要手动输入每一行？在许多小型业务应用中，你需要从收据照片中提取总金额，手动操作就失去了自动化的意义。好消息是？使用 Aspose OCR，你可以让引擎完成繁重的工作，然后用一个简单的正则表达式定位总额。在本教程中，我们将演示 **使用 OCR 处理收据** 的完整流程，使用正则提取金额，并得到一个可直接使用的总值。
@@ -303,8 +299,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 准备好下一步了吗？尝试扩展解决方案以提取单项商品、自动计算税额，或与费用跟踪 API 集成。如果遇到破坏模式的收据，记住 **正则查找总额** 只是起点——你随时可以根据特定地区调整模式。
 
 祝编码愉快，愿你的收据处理快速、准确、全自动！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

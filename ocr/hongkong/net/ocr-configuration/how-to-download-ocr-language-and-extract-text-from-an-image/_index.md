@@ -58,10 +58,8 @@ schemas:
       for that exact phrase.
     question: How does this differ from “recognize text from PNG” vs. “recognize text
       from image”?
-  - answer: 'Each `OcrEngine` instance is not thread‑safe. Create a separate instance
-      per thread or use a pool pattern if you need high‑throughput processing. ##
-      Edge cases and variations 1. **Multiple languages** – you can load several language
-      modules at once, e.g., `engine.LoadLanguage("cyrillic,english");`. '
+  - answer: Each `OcrEngine` instance is not thread‑safe. Create a separate instance
+      per thread or use a pool pattern if you need high‑throughput processing.
     question: Is the OCR engine thread‑safe?
   type: FAQPage
 tags:
@@ -72,10 +70,6 @@ tags:
 title: 如何下載 OCR 語言並從圖片提取文字
 url: /zh-hant/net/ocr-configuration/how-to-download-ocr-language-and-extract-text-from-an-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何下載 OCR 語言並從圖像中提取文字
 
@@ -269,8 +263,3 @@ A: 每個 `OcrEngine` 實例並非執行緒安全。若需高吞吐量處理，�
 - [如何在 C# 中執行 OCR – 使用 Aspose 辨識西里爾文字](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [如何下載 OCR 資源並在 C# 中辨識圖像文字](/ocr/english/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/)
 - [如何下載 Aspose.OCR 模型並在 C# 中從 PNG 提取文字](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

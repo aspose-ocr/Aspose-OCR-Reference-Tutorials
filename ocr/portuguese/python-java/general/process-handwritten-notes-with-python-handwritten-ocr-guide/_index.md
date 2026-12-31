@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Processar notas manuscritas em Python usando Aspose OCR – aprenda a extrair
   texto de imagens jpg rapidamente.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Processar notas manuscritas com Python – Guia de OCR manuscrito
 url: /pt/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processar Notas Manuscritas com Python – Guia de OCR Manuscrito
 
 Se você precisa **processar notas manuscritas** em Python, este guia mostra exatamente como fazer. Seja as notas em um recibo escaneado, uma foto de quadro branco de sala de aula, ou um selfie rápido de uma lista de tarefas, você aprenderá **como extrair texto** dessas imagens sem esforço.
@@ -43,8 +39,6 @@ Vamos percorrer cada passo — importando a biblioteca Aspose OCR, carregando um
 *Pré-requisitos*: Python 3.8+ instalado, uma licença válida do Aspose OCR (ou um teste gratuito) e um arquivo de imagem chamado `handwritten_notes.jpg` na pasta do seu projeto.
 
 ---
-
-![Exemplo de notas manuscritas](https://example.com/handwritten-notes.png "processar notas manuscritas")
 
 *Texto alternativo: processar notas manuscritas – imagem de exemplo mostrando texto manuscrito pronto para OCR.*
 
@@ -203,8 +197,3 @@ Agora você tem uma solução sólida, de ponta a ponta, para **processar notas 
 A partir daqui, experimente diferentes técnicas de pré‑processamento de imagem, aumente o limiar de confiança ou escale a solução para processar em lote centenas de notas. O céu é o limite, e o código que você acabou de aprender é sua plataforma de lançamento.
 
 *Feliz codificação, e que suas notas manuscritas finalmente se tornem texto pesquisável!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

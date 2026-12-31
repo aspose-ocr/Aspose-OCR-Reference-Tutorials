@@ -25,10 +25,6 @@ title: Jak poprawić OCR za pomocą AsposeAI – przewodnik krok po kroku
 url: /pl/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak poprawić OCR – kompletny poradnik AsposeAI
 
 Zastanawiałeś się kiedyś, **jak poprawić OCR** wyniki, które wyglądają jak zlepek znaków? Nie jesteś jedyny. W wielu projektach w rzeczywistym świecie surowy tekst generowany przez silnik OCR jest pełen literówek, nieprawidłowych podziałów linii i po prostu bezsensu. Dobra wiadomość? Dzięki AI post‑processorowi Aspose.OCR możesz to oczyścić automatycznie — bez ręcznego żonglowania wyrażeniami regularnymi.
@@ -46,7 +42,7 @@ W tym przewodniku przejdziemy przez wszystko, co musisz wiedzieć, aby **jak pop
 ### Wymagania wstępne
 
 - Python 3.8 lub nowszy.  
-- pakiet `aspose-ocr` (możesz go zainstalować poleceniem `pip install aspose-ocr`).  
+- pakiet `aspose-ocr` (możesz go zainstalować poleceniem `pip install aspose-ocr-python-net`).  
 - Umiarkowana karta GPU (opcjonalnie, ale zalecane dla kroku *ustawić warstwy GPU*).  
 - Plik obrazu (`invoice.png` w przykładzie), który chcesz poddać OCR.
 
@@ -274,8 +270,3 @@ Spróbuj zwiększyć `context_size` do `4096`. Dłuższy kontekst pozwala modelo
 ### 4. *Czy mogę użyć innego modelu HuggingFace?*
 
 Zdecydowanie. Po prostu zamień `hugging_face_repo_id` na inne repozytorium, które zawiera plik GGUF kompatybilny z kwantyzacją `int8`. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

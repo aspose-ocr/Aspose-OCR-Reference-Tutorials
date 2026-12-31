@@ -67,12 +67,6 @@ url: /nl/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java-voorbeeld – Regels herkennen in afbeeldingen
 
 ## Inleiding
@@ -208,10 +202,3 @@ A: Ja. Download een gratis proefversie van de Aspose‑website [**hier**](http
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Tekst extraheren uit afbeeldingen met Aspose.OCR – Toegestane tekens](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

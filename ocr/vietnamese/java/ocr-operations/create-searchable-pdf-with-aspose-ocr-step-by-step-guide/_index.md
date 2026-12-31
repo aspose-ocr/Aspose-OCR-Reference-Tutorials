@@ -49,10 +49,6 @@ title: Tạo searchable PDF với Aspose OCR – Hướng dẫn từng bước
 url: /vi/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ các hình ảnh đã quét nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều quy trình làm việc với tài liệu nặng, một PDF chỉ chứa hình ảnh là một lối chết cho việc tìm kiếm và lập chỉ mục.  
@@ -212,8 +208,6 @@ Searchable PDF created.
 
 Mở `searchable.pdf` trong bất kỳ trình xem PDF nào, thử chọn văn bản, và bạn sẽ thấy lớp ẩn hoạt động. Bạn đã thành công **tạo PDF có thể tìm kiếm** từ một hình ảnh đã quét.
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Ảnh chụp màn hình trên (placeholder) thường sẽ hiển thị trình xem PDF với văn bản có thể chọn được trên một trang đã quét.*
@@ -263,10 +257,3 @@ Bạn cứ thoải mái để lại bình luận nếu gặp bất kỳ khó kh�
 - [Tạo PDF có thể tìm kiếm từ PNG – Hướng dẫn Java đầy đủ](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Cách OCR tài liệu PDF với Aspose.OCR cho Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Cách OCR văn bản hình ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

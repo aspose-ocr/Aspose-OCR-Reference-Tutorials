@@ -29,10 +29,6 @@ title: 如何在 C# OCR 引擎中启用 GPU – 完整编程指南
 url: /zh/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# OCR 引擎中启用 GPU – 完整编程指南
 
 Ever wondered **如何启用 GPU** when you’re running an OCR workload in C#? You’re not the only one—developers constantly hit the wall of slow CPU‑only processing, especially with high‑resolution scans.  
@@ -215,7 +211,6 @@ If you hit any snags or have ideas for improvement, drop a comment—happy codin
 
 ---
 
-
 ## 接下来该学习什么？
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -223,8 +218,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何 OCR 图像 – 在 OCR 图像识别中执行图像 OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 Aspose 从流中识别图像 – 在 OCR 图像识别中](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Предобработка изображений OCR в C# – Повы
 url: /ru/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Повышение точности с Aspose OCR
 
 Задумывались ли вы когда‑нибудь, как **preprocess image ocr**, чтобы движок действительно читал то, что находится на странице? Вы не одиноки — большинство разработчиков сталкиваются с проблемой, когда шумный, наклонённый скан отказывается сотрудничать. Хорошая новость в том, что несколько умных шагов предобработки могут превратить изображение‑катастрофу в чистый, читаемый текст.
@@ -263,8 +259,3 @@ Invoice #12345 Date: 01/15/2026 Total: $1,250.00
 
 **Q: Как обрабатывать многостраничные PDF?**  
 **A:** Преобразуйте каждую страницу в изображение (это может сделать Aspose.PDF) и передавайте их по одной в тот же экземпляр `OcrEngine`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

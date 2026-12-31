@@ -3,7 +3,7 @@ category: general
 date: 2026-03-18
 description: इमेज पर OCR करके जल्दी से टेक्स्ट निकालें। जानिए OCR के लिए इमेज कैसे
   लोड करें, OCR इंजन कैसे बनाएं, और भाषा विकल्पों के साथ OCR की सटीकता कैसे बढ़ाएँ।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: छवि पर OCR करें – चरण-दर-चरण मार्गदर्शिका
 url: /hi/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज पर OCR करें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
@@ -230,8 +226,3 @@ if __name__ == "__main__":
 | **Wrong language** | डिफ़ॉल्ट भाषा अंग्रेज़ी के अलावा कुछ और सेट हो सकती है | `engine.setLanguage("eng")` को `recognize()` से पहले कॉल करें |
 | **Missing dictionary terms** | डोमेन‑स्पेसिफिक शब्द गड़बड़ हो जाते हैं | Step 3 में दिखाए अनुसार `setDictionary` से जोड़ें |
 | **Blacklisted characters cause** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

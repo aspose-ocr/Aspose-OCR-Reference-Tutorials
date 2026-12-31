@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Python의 OCR 엔진을 사용해 손글씨 텍스트를 인식합니다. 이미지에서 텍스트를 추출하고, 손글씨 모드를 켜며, 손글씨
   메모를 빠르게 읽는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python에서 손글씨 인식하기 – OCR 엔진 튜토리얼
 url: /ko/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 손글씨 인식 – OCR Engine 튜토리얼
 
@@ -151,8 +147,6 @@ OCR 엔진이 문자를 하나도 감지하지 못하면 `text` 필드가 빈 �
 
 ## Quick Visual Recap
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *위 이미지는 스크립트가 일반 텍스트로 변환할 수 있는 전형적인 손글씨 메모를 보여줍니다.*
 
 ## Full Working Example (One‑File Script)
@@ -197,8 +191,3 @@ python handwriting_ocr.py
 - **UI integration:** Flask 또는 FastAPI와 결합해 웹 기반 업로드 서비스를 제공합니다.
 
 특정 이미지 포맷에 대한 질문이 있거나 모델 튜닝이 필요하면 아래 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

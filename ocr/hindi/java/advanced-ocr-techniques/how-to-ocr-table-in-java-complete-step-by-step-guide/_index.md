@@ -56,10 +56,6 @@ title: जावा में टेबल को OCR कैसे करें 
 url: /hi/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में टेबल OCR कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी स्कैन किए गए दस्तावेज़ से पूरे पेज को मेमोरी में लोड किए बिना **how to ocr table** करने के बारे में सोचा है? आप अकेले नहीं हैं। कई वास्तविक‑विश्व प्रोजेक्ट्स—जैसे इनवॉइस प्रोसेसिंग या लेगेसी PDFs से डेटा‑माइग्रेशन—में केवल तालिका वाला क्षेत्र महत्वपूर्ण होता है, और बाकी बस शोर है।  
@@ -221,7 +217,6 @@ public class TableOcrDemo {
 
 ![how to ocr table उदाहरण](ocr-table-diagram.png "how to ocr table example")
 
-
 ## आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का पता लगाने में मदद करती हैं।
@@ -229,8 +224,3 @@ public class TableOcrDemo {
 - [Aspose.OCR में OCR टेक्स्ट रिकग्निशन के लिए पेज आयतें कैसे पहचानें](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR के साथ टेक्स्ट इमेज को पहचानें – पूर्ण जावा OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

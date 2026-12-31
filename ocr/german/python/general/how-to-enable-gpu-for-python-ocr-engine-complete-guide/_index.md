@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Wie man die GPU in einer Python-OCR-Engine mit GPU‑Beschleunigung aktiviert.
   Lernen Sie, Scans in Text zu konvertieren und Text aus Scans effizient zu extrahieren.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -46,10 +46,6 @@ tags:
 title: Wie man die GPU für die Python-OCR-Engine aktiviert – vollständige Anleitung
 url: /de/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man die GPU für die Python‑OCR‑Engine aktiviert – Komplett‑Anleitung
 
@@ -239,14 +235,8 @@ All diese Themen bauen auf dem Fundament auf, das Sie gerade gelegt haben, und h
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

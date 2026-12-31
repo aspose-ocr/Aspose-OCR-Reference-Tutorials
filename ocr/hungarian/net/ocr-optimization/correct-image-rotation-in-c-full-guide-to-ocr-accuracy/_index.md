@@ -23,10 +23,6 @@ title: Képek helyes forgatása C#-ban – Teljes útmutató az OCR pontosságá
 url: /hu/net/ocr-optimization/correct-image-rotation-in-c-full-guide-to-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek helyes forgatása – OCR pontosság növelése C#-ban
 
 Valaha szükséged volt **képek helyes forgatására**, mielőtt szöveget nyernél ki egy beolvasott dokumentumból? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor egy fénykép néhány fokkal el van fordítva vagy foltokkal van tele, és az OCR motor érthetetlen szöveget ad.
@@ -234,8 +230,3 @@ Most már van egy szilárd, vég‑től‑végig útmutatód a **képek helyes f
 Következő lépések? Kísérletezz magasabb `DenoiseStrength`-tel, próbálj ki különböző binarizálási küszöböket, vagy integráld a kódot egy ASP.NET Core végpontra, amely fogadja a feltöltéseket. Ugyanazok az elvek érvényesek, legyen szó számlák, útlevelek vagy kézírásos jegyzetek feldolgozásáról.
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

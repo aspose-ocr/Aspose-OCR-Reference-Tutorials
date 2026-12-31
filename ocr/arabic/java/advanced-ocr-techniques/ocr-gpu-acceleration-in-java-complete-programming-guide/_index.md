@@ -54,10 +54,6 @@ title: تسريع OCR باستخدام GPU في جافا – دليل برمجة
 url: /ar/java/advanced-ocr-techniques/ocr-gpu-acceleration-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسريع OCR باستخدام GPU في جافا – دليل برمجة كامل
 
 هل تساءلت يومًا كيف يمكن لتقنية **ocr gpu acceleration** أن توفر ثوانٍ من عملية استخراج النص؟ إذا كنت تتصفح يدويًا صفحات من ملفات PDF الممسوحة ضوئيًا أو تعاني من بطء OCR المعتمد على CPU فقط، فأنت لست وحدك. ببضع أسطر من جافا يمكنك **recognize text from image** بسرعة، حتى عندما تكون ملفات JPG كبيرة.
@@ -249,8 +245,3 @@ $ mvn compile exec:java -Dexec.mainClass=GpuExample
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,12 +65,6 @@ url: /vi/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xoay tài liệu đã quét và tính góc lệch trong Java bằng Aspose.OCR
 
 ## Giới thiệu
@@ -192,9 +186,9 @@ Bạn giờ đã có một công thức hoàn chỉnh, sẵn sàng cho môi trư
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Tác giả:** Aspose  
 
 ## Hướng dẫn liên quan
 
@@ -231,10 +225,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

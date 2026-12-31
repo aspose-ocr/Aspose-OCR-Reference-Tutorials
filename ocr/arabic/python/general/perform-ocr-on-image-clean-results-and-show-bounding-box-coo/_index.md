@@ -25,10 +25,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
 url: /ar/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة – تنظيف النتائج وعرض إحداثيات الصناديق المحيطة
 
 هل احتجت يوماً إلى **إجراء OCR على ملفات الصور** لكنك حصلت على نص فوضوي ولا تعرف أين يقع كل كلمة في الصورة؟ لست وحدك. في العديد من المشاريع—رقمنة الفواتير، مسح الإيصالات، أو استخراج النص البسيط—الحصول على مخرجات OCR الخام هو مجرد العائق الأول. الخبر السار؟ يمكنك تنظيف تلك المخرجات ورؤية إحداثيات الصناديق المحيطة لكل منطقة فوراً دون كتابة الكثير من الشيفرة المتكررة.
@@ -45,8 +41,6 @@ url: /ar/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 > **نصيحة احترافية:** إذا كنت تستخدم Tesseract، فإن الدالة `pytesseract.image_to_data` تُعطيك الصناديق المحيطة بالفعل. يمكنك تغليف نتيجتها بمحول صغير يحاكي واجهة `engine.recognize` الموضحة أدناه.
 
 ---
-
-![مثال على إجراء OCR على الصورة](image-placeholder.png "مثال على إجراء OCR على الصورة")
 
 *نص بديل: مخطط يوضح كيفية إجراء OCR على الصورة وتصور إحداثيات الصناديق المحيطة*
 
@@ -180,8 +174,3 @@ python perform_ocr.py sample_invoice.jpg
 إذا صادفتك أية مشاكل، تذكر أن أكبر فائدة تأتي من خطوة المعالجة اللاحقة القوية؛ النص المنظف أسهل بكثير في التعامل منه إلى تفريغ عشوائي من الأحرف.
 
 برمجة سعيدة، ولتكن خطوط أنابيب OCR الخاصة بك دائماً مرتبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

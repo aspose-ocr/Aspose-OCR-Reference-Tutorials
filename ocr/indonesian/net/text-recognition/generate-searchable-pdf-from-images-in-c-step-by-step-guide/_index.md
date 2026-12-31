@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar di C# – Panduan Langkah demi Lan
 url: /id/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan PDF yang Dapat Dicari dari Gambar dalam C# – Tutorial Lengkap
 
 Pernahkah Anda perlu **menghasilkan PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kebuntuan saat pertama kali bertemu OCR. Kabar baik? Dengan Aspose OCR Anda dapat **mengekstrak teks dari gambar**, **menghasilkan teks biasa**, dan **mengonversi gambar ke PDF** hanya dalam beberapa baris C#.
@@ -44,8 +40,6 @@ Dalam panduan ini kami akan membahas seluruh proses, mulai dari memuat file PNG 
 - Tips untuk menangani batch besar, jebakan umum, dan tempat menyesuaikan pengaturan untuk akurasi yang lebih baik.
 
 > **Prerequisites** – Anda memerlukan .NET 6+ (atau .NET Framework 4.7+), Visual Studio 2022 (atau editor apa pun), dan lisensi Aspose OCR (atau percobaan gratis). Tidak diperlukan pustaka pihak ketiga lainnya.
-
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
 
 ## Langkah 1: Instal Aspose OCR dan Buat Engine
 
@@ -217,8 +211,3 @@ Silakan bereksperimen dengan resolusi gambar yang berbeda, mode warna, dan penga
 ---
 
 **Happy coding!** Jika Anda menemukan kejanggalan, tinggalkan komentar di bawah atau periksa dokumentasi Aspose OCR untuk penjelasan lebih mendalam. Proyek Anda berikutnya—apakah itu penagihan, pengarsipan, atau membangun basis pengetahuan yang dapat dicari—baru saja menjadi jauh lebih mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

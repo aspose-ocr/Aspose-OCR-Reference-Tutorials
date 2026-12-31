@@ -25,10 +25,6 @@ title: C# में PDF को OCR कैसे करें – स्कैन
 url: /hi/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF को OCR कैसे करें – स्कैन किए गए PDFs को बदलें
 
 क्या आपको कभी **how to OCR PDF** करने की ज़रूरत पड़ी, लेकिन एक स्कैन किए गए फ़ाइल पर अटक गए जो सहयोग नहीं कर रही थी? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस डिजिटाइज़ेशन या ऐतिहासिक रिपोर्ट्स का अभिलेख—आपको PDF के अंदर छवियों का ढेर मिल जाता है, और उन्हें सर्चेबल बनाने का एकमात्र तरीका है कि उन पर OCR चलाया जाए।  
@@ -202,10 +198,3 @@ namespace OcrPdfDemo
 अगले कदम? इस वर्कफ़्लो को डॉक्यूमेंट‑मैनेजमेंट सिस्टम के साथ जोड़ने की कोशिश करें, या विभिन्न भाषाओं (`engine.Language = OcrLanguage.French;`) के साथ प्रयोग करें। आप फ़ोल्डर में कई फ़ाइलों को बैच प्रोसेस करने का भी पता लगा सकते हैं—बस प्रत्येक बार एक नई `engine` इंस्टेंस के साथ चरणों को लूप करें।  
 
 कोडिंग का आनंद लें, और आपके PDFs हमेशा सर्चेबल रहें! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

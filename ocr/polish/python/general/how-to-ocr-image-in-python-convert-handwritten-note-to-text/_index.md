@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Jak wykonać OCR obrazu w Pythonie i wyodrębnić tekst z obrazu. Dowiedz
   się, jak przekształcić notatkę w tekst przy użyciu przykładu OCR w Pythonie z Aspose
   OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Jak wykonać OCR obrazu w Pythonie – konwersja odręcznej notatki na tekst
 url: /pl/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak wykonać OCR obrazu w Pythonie – Konwersja odręcznej notatki na tekst
 
@@ -285,8 +281,3 @@ O: Spróbuj wstępnie przetworzyć obraz: zwiększ kontrast, zastosuj filtr medi
 ## Zakończenie
 
 Odpowiedzieliśmy na kluczowe pytanie **jak wykonać OCR obrazu** w Pythonie, pokazaliśmy, jak **wyodrębnić tekst z obrazu**, i przedstawiliśmy praktyczny sposób **konwertowania notatki na tekst** przy użyciu zwięzłego **przykładu OCR w Pythonie**. Przełączając silnik na tryb odręczny, uzyskasz lepsze wyniki i będziesz gotowy do integracji w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

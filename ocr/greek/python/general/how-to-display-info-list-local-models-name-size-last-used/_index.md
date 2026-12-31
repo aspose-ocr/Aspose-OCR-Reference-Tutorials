@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Μάθετε πώς να εμφανίζετε πληροφορίες από το AsposeAI, καταγράφοντας τα
   τοπικά μοντέλα, εμφανίζοντας το όνομα του μοντέλου, το μέγεθος και την ημερομηνία/ώρα
   τελευταίας χρήσης σε ένα σαφές παράδειγμα Python.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -25,10 +25,6 @@ title: Πώς να εμφανίσετε πληροφορίες – Λίστα τ
   χρήση
 url: /el/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να εμφανίσετε πληροφορίες – Λίστα τοπικών μοντέλων, Όνομα, Μέγεθος, Τελευταία χρήση
 
@@ -182,8 +178,3 @@ if __name__ == "__main__":
 Θυμηθείτε, η σαφής ορατότητα του αποθέματος μοντέλων εξοικονομεί χρόνο, μειώνει την υπερβολική χρήση αποθήκευσης και κρατά τις AI υπηρεσίες σας να λειτουργούν ομαλά. Δοκιμάστε το script, προσαρμόστε τη μορφοποίηση όπως θέλετε, και αφήστε το να γίνει βασικό εργαλείο στην εργαλειοθήκη σας.
 
 Καλή προγραμματιστική και να είναι πάντα φρέσκα τα μοντέλα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

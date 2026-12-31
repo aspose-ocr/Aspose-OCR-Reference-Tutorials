@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python에서 OCR을 수행하는 방법을 배우고, 간단한 OcrEngine을 사용하여 이미지에서 텍스트를 쉽게 추출하고, 스캔에서
   텍스트를 읽으며, 청구서에서 텍스트를 추출하세요.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python에서 OCR 수행 방법 – 텍스트를 빠르게 추출하기
 url: /ko/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 파이썬에서 OCR 수행하기 – 텍스트 빠르게 추출하기
 
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 다음 단계는? 파일을 배치로 처리하도록 루프에 넣어 보거나, 다른 언어를 실험하거나, 추출 결과를 PDF 생성 라이브러리에 연결해 검색 가능한 PDF를 만들 수 있습니다. 가능성은 무한하며, 방금 본 코드는 견고한 출발점이 될 것입니다.
 
 특정 파일 포맷에 대한 질문이 있거나 신뢰도 임계값 조정이 필요하면 아래 댓글로 알려 주세요—OCR 파이프라인을 미세 조정하는 데 기꺼이 도와드리겠습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

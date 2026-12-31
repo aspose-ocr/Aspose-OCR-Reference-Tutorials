@@ -50,10 +50,6 @@ title: Hogyan végezzünk OCR-t PDF-en Java-ban párhuzamos feldolgozással
 url: /hu/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t PDF-en Java-ban párhuzamos feldolgozással
 
 Valaha is elgondolkodtál **hogyan használjunk OCR-t**, hogy egy beolvasott dokumentumból szöveget nyerjünk ki könnyedén? Ebben az útmutatóban megtanulod, hogyan **végezzünk OCR PDF** feladatokat Java-ban az Aspose OCR beépített párhuzamos feldolgozásával. A megközelítés mind PDF, mind TIFF forrásoknál működik, drámaian csökkenti a feldolgozási időt, és finomhangolt vezérlést biztosít a szálhasználat felett. A végére egy készen álló Java osztályod lesz, amely bármely beolvasott PDF vagy többoldalas TIFF képszövegét egy töredékébe tudja kinyerni egy egy szálas megoldáshoz képest szükséges időnek.
@@ -357,10 +353,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Hogyan használjuk az OCR-t Java-ban szöveg kinyeréséhez PDF-ből Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [PDF szöveg felismerése Aspose OCR-rel Java-ban – Teljes útmutató](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Hogyan engedélyezzük a GPU-t OCR-hez Java-ban képből szöveg kinyeréséhez](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

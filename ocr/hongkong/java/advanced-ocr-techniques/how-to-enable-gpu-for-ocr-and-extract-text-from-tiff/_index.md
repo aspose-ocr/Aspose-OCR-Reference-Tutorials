@@ -46,10 +46,6 @@ title: 如何在 OCR Java 中使用 GPU 從 TIFF 檔案提取文字
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-and-extract-text-from-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 GPU 在 OCR Java 中從 tiff 檔案提取文字
 
 如果您需要快速 **從 tiff 檔案提取文字**，在 Aspose OCR for Java 中開啟 GPU 加速是最快的方法。在前 100 個字中，我們將說明 GPU 為何重要，然後帶您一步步載入 TIFF、啟用 GPU、（可選）選擇特定裝置、執行 OCR，最後讀取提取的文字。完成後，您只需幾行程式碼即可將 TIFF 轉換為文字。
@@ -215,10 +211,3 @@ A: 此函式庫支援超過 30 種點陣與文件格式，包括 TIFF、JPEG、P
 - [如何一步步啟用 Java OCR 的 GPU](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/)
 - [使用 Aspose OCR 完整 Java 指南從影像辨識文字](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
 - [在 Java 中前處理影像 OCR 提升準確度與文字提取](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

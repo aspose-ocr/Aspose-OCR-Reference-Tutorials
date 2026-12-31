@@ -36,10 +36,6 @@ title: Pobierz brakujące modele przy użyciu Aspose AI – kompletny przewodnik
 url: /pl/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie brakujących modeli w Aspose AI – kompletny przewodnik
 
 Jeśli potrzebujesz **pobrać brakujące modele** dla Aspose AI, ten samouczek pokazuje dokładnie, jak włączyć automatyczne pobieranie modeli i dołączyć post‑procesor w C#. Zobaczysz, jak SDK może automatycznie pobierać modele AI, skonfigurować procesor sprawdzania pisowni i uruchomić go na dowolnym tekście.
@@ -255,7 +251,6 @@ Eksperymentuj z różnymi źródłami wejściowymi — PDF‑ami, plikami Word l
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -263,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Przetwarzanie OCR – Pobieranie wyborów znaków](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak obliczyć OCR przy użyciu Aspose.OCR dla .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

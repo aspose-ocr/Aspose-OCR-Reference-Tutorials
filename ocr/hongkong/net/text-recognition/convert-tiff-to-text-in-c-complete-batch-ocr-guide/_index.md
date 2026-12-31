@@ -45,10 +45,6 @@ title: 在 C# 中將 TIFF 轉換為文字 – 完整批次 OCR 指南
 url: /zh-hant/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 TIFF 轉換為文字 – 完整批次 OCR 指南
 
 是否曾需要 **將 TIFF 轉換為文字**，卻不知從何下手？你並不孤單——許多開發者在處理掃描文件時，都會卡在批次 OCR 上。本文將手把手示範一個 **從 TIFF 檔案擷取文字** 的解決方案，使用 Aspose.OCR，並以平行方式執行，讓大型資料夾在數秒內完成。
@@ -189,14 +185,8 @@ Aspose.OCR 支援數十種語言。如果你的掃描文件是多語言，只要
 
 ---
 
-
 ## 相關教學
 
 - [使用 OCR 操作於資料夾中擷取影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [影像文字擷取 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [C# 以語言選擇擷取影像文字 – Aspose.OCR 範例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

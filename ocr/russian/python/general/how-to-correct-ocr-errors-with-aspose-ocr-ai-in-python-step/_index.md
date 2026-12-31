@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Как исправлять ошибки OCR с помощью Aspose OCR AI в Python — быстрый
   int8‑модель и точная коррекция Qwen2.5, объяснённые для разработчиков.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Как исправить ошибки OCR с помощью Aspose OCR A
 url: /ru/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправлять ошибки OCR с помощью Aspose OCR AI в Python
 
 Вам когда‑нибудь было интересно **как исправлять OCR** вывод без траты часов на ручное редактирование? Вы не одиноки. По моему опыту большинство разработчиков сталкиваются с одной и той же проблемой: OCR‑движок выдаёт текст, наполненный опечатками, и последующая логика останавливается.  
@@ -34,8 +30,6 @@ url: /ru/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 В этом руководстве мы пройдем полный, исполняемый пример, показывающий **как исправлять OCR** с помощью Python SDK Aspose OCR AI. Мы начнём с лёгкой модели **int8 quantization** для быстрых исправлений с небольшим потреблением памяти, затем перейдём к более мощной модели **Qwen2.5** для длинных, шумных абзацев. По пути мы рассмотрим **постобработку OCR**, советы по ускорению на GPU и распространённые подводные камни.
 
 > **Совет:** Если вам нужно очистить лишь несколько слов, быстрая модель обычно экономит и время, и память GPU. Тяжёлую модель используйте для массовой обработки.
-
-![Диаграмма рабочего процесса, иллюстрирующая, как исправлять OCR с помощью моделей Aspose OCR AI](https://example.com/ocr-correction-workflow.png "Диаграмма, показывающая, как исправлять OCR с помощью моделей Aspose AI")
 
 ## Что вы узнаете
 
@@ -228,8 +222,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -23,10 +23,6 @@ title: Cara OCR PDF di C# – Tutorial Lengkap Aspose OCR
 url: /id/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF – Tutorial Lengkap Aspose OCR untuk C#
 
 Pernah bertanya-tanya **bagaimana cara OCR PDF** ketika lapisan teks bawaan hilang atau rusak? Mungkin Anda memiliki e‑book besar dan perlu **mengekstrak teks dari PDF** tanpa menyalin secara manual halaman per halaman. Dalam tutorial ini kami akan membahas solusi praktis yang melakukan hal tersebut, menggunakan Aspose OCR untuk C#. Pada akhir tutorial Anda akan dapat **menjalankan OCR PDF** pada dokumen apa pun—besar atau kecil—dan mendapatkan teks bersih yang dapat dicari kembali.
@@ -245,8 +241,3 @@ Kami telah menelusuri tutorial lengkap **Aspose OCR tutorial C#** yang menunjukk
 Cobalah pada PDF Anda sendiri, sesuaikan daftar halaman, dan lihat seberapa cepat Anda dapat mengubah pemindaian yang tidak dapat dibaca menjadi teks yang dapat dicari. Selamat coding!
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

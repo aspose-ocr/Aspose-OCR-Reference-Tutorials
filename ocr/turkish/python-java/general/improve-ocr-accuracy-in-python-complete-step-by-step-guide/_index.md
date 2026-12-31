@@ -44,10 +44,6 @@ title: Python'da OCR Doğruluğunu Geliştirin – Tam Adım Adım Rehber
 url: /tr/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Doğruluğunu Artırma – Tam Adım‑Adım Kılavuz
 
 OCR doğruluğunu **artırmaya** çalıştığınızda çıktının karışık geldiğini hiç gördünüz mü? Tek başınıza değilsiniz. Çoğu geliştirici, ham görüntü gürültülü, eğik ya da düşük kontrast olduğunda takılı kalıyor. İyi haber? Birkaç ön‑işleme tekniği, bulanık bir ekran görüntüsünü temiz, makine‑okunur bir metne dönüştürebilir.
@@ -248,11 +244,5 @@ Belirli bir görüntü türü hakkında sorularınız mı var ya da bunu bir web
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

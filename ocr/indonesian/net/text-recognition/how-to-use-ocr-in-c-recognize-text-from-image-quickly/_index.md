@@ -24,10 +24,6 @@ title: Cara menggunakan OCR di C# – Mengenali Teks dari Gambar dengan Cepat
 url: /id/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan OCR di C# – Mengenali Teks dari Gambar dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** dalam proyek .NET untuk mengambil teks dari sebuah gambar? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka perlu *mengenali teks dari gambar* file, terutama JPEG, dan berakhir mencari potongan kode “ajaib” yang langsung berfungsi.
@@ -264,10 +260,3 @@ Dari sini Anda dapat:
 - Gabungkan OCR dengan pemrosesan bahasa alami untuk mengindeks dokumen yang dipindai.
 
 Jadi silakan—coba kode tersebut, bereksperimen dengan kualitas gambar yang berbeda, dan biarkan mesin melakukan pekerjaan berat. Jika Anda mengalami kendala, komunitas (dan dokumentasi Aspose) hanya sejauh pencarian. Selamat coding!
-
-![how to use OCR example screenshot](placeholder-image.png "how to use OCR in C# example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

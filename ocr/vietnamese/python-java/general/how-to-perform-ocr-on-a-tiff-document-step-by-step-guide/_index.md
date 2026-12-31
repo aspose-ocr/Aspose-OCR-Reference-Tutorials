@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cách thực hiện OCR nhanh chóng và chính xác. Học cách chạy OCR trên tài
   liệu, trích xuất văn bản từ tiff, tải hình ảnh cho OCR và thiết lập ngôn ngữ OCR
   trong Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -23,10 +23,6 @@ tags:
 title: Cách thực hiện OCR trên tài liệu TIFF – Hướng dẫn từng bước
 url: /vi/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Thực Hiện OCR trên Tài Liệu TIFF – Hướng Dẫn Đầy Đủ
 
@@ -222,8 +218,3 @@ Vậy là bạn đã có một hướng dẫn ngắn gọn, đầy đủ về **
 Hãy thoải mái thử nghiệm: điều chỉnh số luồng, chuyển đổi ngôn ngữ, hoặc đưa đầu ra OCR vào pipeline xử lý ngôn ngữ tự nhiên. Khi đã nắm vững nền tảng, bạn có thể mở rộng vô hạn.
 
 Có câu hỏi thêm? Hãy để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

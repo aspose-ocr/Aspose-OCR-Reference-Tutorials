@@ -84,10 +84,6 @@ title: Come eseguire l'OCR su immagini con Aspose OCR in Java
 url: /it/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su immagine – tutorial Java completo
 
 Se stai cercando un modo affidabile per **eseguire OCR** su file immagine usando Java, sei nel posto giusto. Con Aspose OCR per Java puoi estrarre testo da risorse immagine in poche righe di codice, aumentare la precisione con un dizionario personalizzato e abilitare la correzione ortografica per pulire scansioni rumorose. Questo tutorial ti guida passo dopo passo—dalla lettura dell’immagine per l’OCR alla stampa del testo corretto—così potrai integrare la conversione immagine‑testo nelle tue applicazioni oggi.
@@ -256,8 +252,6 @@ Ognuna di queste estensioni si basa sui passaggi fondamentali descritti sopra, q
 **Testato con:** Aspose OCR 24.12 per Java  
 **Autore:** Aspose  
 
-
-
 ## Domande frequenti
 
 **D: Aspose OCR richiede una connessione internet?**  
@@ -312,11 +306,3 @@ public class SpellCorrectDemo {
 - [Perform Ocr On Image With Aspose Ocr Java Step By Step Guide](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How To Enable Gpu For Ocr In Java Recognize Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

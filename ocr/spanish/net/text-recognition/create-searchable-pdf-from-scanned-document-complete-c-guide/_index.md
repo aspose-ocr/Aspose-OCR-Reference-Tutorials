@@ -22,10 +22,6 @@ title: Crear PDF buscable a partir de documento escaneado – Guía completa de 
 url: /es/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de un documento escaneado – Guía completa en C#
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de un escaneo en papel pero no sabías por dónde empezar? No estás solo; muchos desarrolladores se topan con esa barrera cuando se enfrentan a una pila de PDFs solo con imágenes. La buena noticia es que con unas pocas líneas de C# y Aspose OCR puedes **convertir PDF escaneado**, extraer el texto oculto y obtener un archivo que se comporta como cualquier PDF nativo.  
@@ -40,8 +36,6 @@ En este tutorial recorreremos todo el proceso: cómo **reconocer texto PDF**, c�
 - Un IDE favorito (Visual Studio, Rider o VS Code)  
 
 Eso es todo—sin servicios externos, sin herramientas de línea de comandos complicadas. Vamos al grano.
-
-![Ejemplo de PDF buscable creado](https://example.com/create-searchable-pdf.png "ejemplo de PDF buscable creado")
 
 ## Paso 1 – Configura tu proyecto e instala Aspose.OCR
 
@@ -242,8 +236,3 @@ Hemos cubierto todo lo necesario para **crear PDF buscable** en C#: configurar A
 ¿Qué sigue? Prueba procesar lotes en un servicio en segundo plano, experimenta con preprocesamiento de imágenes personalizado, o alimenta el texto extraído a un motor de búsqueda de texto completo. El cielo es el límite una vez domines los fundamentos de **cómo OCR PDF**.
 
 Si este tutorial te resultó útil, compártelo, deja un comentario con tu caso de uso, o explora nuestros otros tutoriales sobre manipulación de PDF y automatización documental. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

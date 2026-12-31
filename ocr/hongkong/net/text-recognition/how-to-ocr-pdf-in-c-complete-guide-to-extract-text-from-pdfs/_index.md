@@ -22,10 +22,6 @@ title: 如何在 C# 中對 PDF 進行 OCR – 完整指南：從 PDF 中提取�
 url: /zh-hant/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR PDF – 完整指南：從 PDF 中提取文字
 
 Ever wondered **how to OCR PDF in C#** when you have a scanned contract that refuses to copy‑paste? You're not the only one; many developers hit that wall when trying to turn image‑based PDFs into searchable text. In this guide we’ll walk through the entire process—no vague references, just concrete code that you can drop into a .NET project today. Whether you want to **extract text from pdf**, **convert pdf to text**, or simply **recognize pdf pages**, we’ve got you covered.
@@ -40,8 +36,6 @@ Ever wondered **how to OCR PDF in C#** when you have a scanned contract that ref
 - 喜愛的 IDE（Visual Studio、Rider 或 VS Code）– 任一皆可。
 
 No additional libraries are required; Aspose handles both PDF parsing and OCR under the hood.  
-
-![說明掃描 PDF 轉換為純文字的流程圖 – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
 
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
@@ -209,8 +203,3 @@ A: 依我的使用經驗，Aspose 在清晰掃描件上可達 >95 % 的準確�
 ### TL;DR
 
 您現在擁有一個完整、端對端的 **how to OCR PDF in C#** 範例，使用 Aspose OCR 逐頁辨識、提取文字，並寫入整潔的 `.txt` 檔案，適合用於歸檔、索引或餵入搜尋引擎。隨時可調整語言設定、處理密碼保護，或將流程擴展至大量批次作業。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

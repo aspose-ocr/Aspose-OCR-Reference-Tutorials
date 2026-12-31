@@ -63,10 +63,6 @@ title: كيفية تحسين التباين في OCR باستخدام Java و As
 url: /ar/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين التباين في OCR للغة Java باستخدام Aspose
 
 هل تساءلت يومًا **عن كيفية تحسين التباين** أثناء تشغيل OCR على صورة مهزوزة ومليئة بالضوضاء؟ لست وحدك. في العديد من المشاريع الواقعية—مثل مسح الإيصالات على الهاتف المحمول أو استخراج البيانات من النماذج الممسوحة ضوئيًا—الصورة الأصلية ليست مثالية على الإطلاق. لحسن الحظ، يوفر Aspose OCR للغة Java خط أنابيب معالجة مسبقة منظم يمكنه **التعرف على النص من الصورة** حتى عندما يبدو المصدر كصورة سيلفي سيئة.
@@ -233,8 +229,3 @@ public class FilterPipelineDemo {
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل للغة Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [كيفية حساب زاوية الانحراف في Java باستخدام Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

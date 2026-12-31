@@ -26,10 +26,6 @@ title: How to Recognize Chinese Text with Aspose.OCR for .NET – Complete Guide
 url: /net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Recognize Chinese Text with Aspose.OCR for .NET – Complete Guide
 
 Ever needed to **recognize chinese text** from a scanned document but didn’t want any network latency? You’re not the only one. Whether you’re building a multilingual receipt scanner or a heritage‑preservation tool, being able to **extract text from image** locally is a real game‑changer.
@@ -222,7 +218,6 @@ From here you might:
 
 Give it a try, tweak the image preprocessing, and let the OCR engine do the heavy lifting for you. If you hit a snag, drop a comment below—happy coding!
 
-
 ## What should you learn next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -230,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

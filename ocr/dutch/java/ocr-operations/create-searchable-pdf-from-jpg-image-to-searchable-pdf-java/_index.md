@@ -23,10 +23,6 @@ title: Maak doorzoekbare PDF van JPG – Afbeelding naar doorzoekbare PDF Java-g
 url: /nl/java/ocr-operations/create-searchable-pdf-from-jpg-image-to-searchable-pdf-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken van JPG – Image to Searchable PDF Java‑gids
 
 Heb je ooit een **zoekbare PDF** moeten **maken** van een gescande afbeelding, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een JPG hebben die doorzoekbaar moet worden. Het goede nieuws is dat je met Aspose OCR for Java die afbeelding in slechts een paar regels code kunt omzetten naar een volledig doorzoekbare PDF.
@@ -178,10 +174,3 @@ Al deze taken bouwen voort op de basis die je zojuist hebt opgezet.
 * Je beschikt nu over een herbruikbaar patroon voor **image to searchable PDF**, **recognize text from image**, **extract text from jpg**, en **convert jpg to pdf**.
 
 Probeer het met je eigen documenten, pas de taalinstellingen aan indien nodig, en laat de OCR het zware werk doen. Veel programmeerplezier!  
-
-![Create searchable PDF example](placeholder.png){alt="Voorbeeld van doorzoekbare PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

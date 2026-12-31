@@ -23,10 +23,6 @@ title: วิธีทำ OCR แบบกลุ่มใน C# – คู่ม
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR – การสอน C# เต็มรูปแบบ
 
 เคยสงสัย **วิธีทำ batch OCR** โฟลเดอร์รูปภาพทั้งหมดโดยไม่ต้องเขียนโค้ดแยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น การประมวลผลใบแจ้งหนี้, การเก็บรักษาหนังสือสแกน, หรือการแปลงใบเสร็จรับเงินเป็นดิจิทัลจำนวนมาก—นักพัฒนาต้องการวิธีที่เร็วและเชื่อถือได้ในการดึงข้อความจากหลายสิบหรือแม้แต่หลายพันภาพ
@@ -41,8 +37,6 @@ url: /th/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 - จัดการกับกรณีขอบที่พบบ่อย เช่น ประเภทไฟล์ที่ไม่รองรับ, โฟลเดอร์ว่าง, และอักขระ Unicode  
 
 **ข้อกำหนดเบื้องต้น** – คุณต้องมี .NET 6+ (หรือ .NET Framework 4.7.2+), Visual Studio 2022 หรือ IDE ที่คุณชอบ, และไลเซนส์ Aspose.OCR ที่ถูกต้อง (รุ่นทดลองฟรีใช้ได้สำหรับสาธิต) ไม่ต้องใช้ไลบรารีของบุคคลที่สามอื่นใด
-
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
 
 ## ขั้นตอนที่ 1: ติดตั้ง Aspose.OCR และสร้างโปรเจกต์คอนโซลใหม่
 
@@ -307,8 +301,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## สรุป
 
 คุณมี **โซลูชันครบถ้วนพร้อมใช้งานในระดับผลิตภัณฑ์สำหรับวิธีทำ batch OCR** ด้วย C# แล้ว คู่มือได้ครอบคลุมตั้งแต่การติดตั้ง Aspose.OCR, การเริ่มต้นเอนจิน, การประมวลผลโฟลเดอร์ทั้งหมด, การส่งออกสรุปเป็น CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

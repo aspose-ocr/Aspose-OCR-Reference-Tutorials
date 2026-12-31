@@ -62,10 +62,6 @@ title: Aspose OCR ve AI Post‑Processor ile OCR Doğruluğunu Artırın
 url: /tr/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ve AI Son İşlemci ile OCR Doğruluğunu Artırın
 
 Pahalı bulut hizmetlerine harcama yapmadan **OCR doğruluğunu artırmak** ister misiniz? Bu öğreticide **OCR için görüntü yükleme**, Aspose OCR çalıştırma ve **OCR tablolarını çıkarma** adımlarını, sonuçları temizlemek için bir AI yazım‑denetimi son işlemcisini kullanarak size göstereceğiz.  
@@ -86,7 +82,7 @@ Aspose OCR ve Aspose AI dışındaki ağır bağımlılıklar yoktur; temel 
 
 ## OCR Doğruluğunu Artır – Tam İş Akışı
 
-Aşağıda çalıştırılabilir tam betik yer alıyor. `ocr_enhance.py` adlı bir dosyaya kopyalayıp, Aspose paketlerini kurduktan sonra (`pip install aspose-ocr aspose-ai`) çalıştırın. Kod kasıtlı olarak ayrıntılı yorumlanmıştır: her satır *ne* yaptığımızı değil, *neden* yaptığımızı açıklıyor.
+Aşağıda çalıştırılabilir tam betik yer alıyor. `ocr_enhance.py` adlı bir dosyaya kopyalayıp, Aspose paketlerini kurduktan sonra (`pip install aspose-ocr-python-net aspose-ai`) çalıştırın. Kod kasıtlı olarak ayrıntılı yorumlanmıştır: her satır *ne* yaptığımızı değil, *neden* yaptığımızı açıklıyor.
 
 ```python
 # ocr_enhance.py
@@ -298,8 +294,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Resimden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Resimlerde Yazım Denetimi ile OCR Doğruluğunu Artırma](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Doğruluğunu Artır – OCR’da Alan Algılama Modu](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

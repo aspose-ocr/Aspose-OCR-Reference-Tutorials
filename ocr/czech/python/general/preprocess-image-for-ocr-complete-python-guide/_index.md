@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Předzpracujte obrázek pro OCR s automatickým otočením, binarizací a odstraňováním
   šumu v Pythonu. Získejte strukturovaný výstup ve formátu JSON pomocí OCR enginu.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -53,10 +53,6 @@ tags:
 title: Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 url: /cs/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Předzpracování obrázku pro OCR – Kompletní průvodce v Pythonu
 
@@ -220,8 +216,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak nastavit hodnotu prahu v OCR rozpoznávání obrázku](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

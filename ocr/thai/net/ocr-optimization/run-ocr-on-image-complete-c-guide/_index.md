@@ -52,10 +52,6 @@ title: รัน OCR บนรูปภาพ – คู่มือ C# ฉบ�
 url: /th/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รัน OCR บนภาพ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **run OCR on image** ไฟล์แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องอ่านข้อความจากข้อมูลภาพเป็นครั้งแรก ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณก็สามารถดึงข้อความจากสแกนใบเสร็จ, PDF, หรือรูปภาพใด ๆ ที่คุณใส่เข้าไปได้ ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างที่พร้อมรันเต็มรูปแบบซึ่งยังแสดงวิธี **load image for OCR**, ใช้การเร่งความเร็วด้วย GPU, และจำกัดการใช้หน่วยความจำอย่างปลอดภัย
@@ -84,8 +80,6 @@ url: /th/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 หากคุณไม่มี GPU โค้ดจะกลับไปใช้โหมด CPU โดยอัตโนมัติ—ไม่ต้องกังวล
 
 ---
-
-![Run OCR on image example output](https://example.com/ocr-output.png "Run OCR on image – sample console output")
 
 *Alt text: Run OCR on image example output showing recognized receipt text.*
 
@@ -224,8 +218,3 @@ Thank you!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

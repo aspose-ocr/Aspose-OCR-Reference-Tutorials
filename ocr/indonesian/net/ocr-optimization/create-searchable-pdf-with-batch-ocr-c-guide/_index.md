@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dengan OCR Batch – Panduan C#
 url: /id/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat dicari dengan batch OCR – Panduan C#
 
 Pernah perlu **membuat PDF yang dapat dicari** dari tumpukan gambar yang dipindai tetapi terhenti pada langkah pertama? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika berhadapan dengan pemindaian yang berantakan, halaman yang tidak rata, atau sekadar konversi massal biasa.  
@@ -208,8 +204,3 @@ Anda kini memiliki solusi **lengkap, siap produksi** untuk **membuat PDF yang da
 Langkah selanjutnya? Coba tambahkan skema penamaan khusus, hubungkan kerangka logging untuk menangkap skor kepercayaan OCR, atau bereksperimen dengan `ImageFilters` lain seperti `Sharpen()` untuk teks yang pudar. API Aspose OCR cukup fleksibel untuk berkembang bersama kebutuhan Anda.
 
 Selamat coding, semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose OCR के साथ छवि से तालिका निक
 url: /hi/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेबल निकालें – पूर्ण C# गाइड
 
 क्या आपको कभी **extract table from image** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी मैन्युअल पार्सिंग की बड़ी मात्रा के बिना यह कर सकती है? आप अकेले नहीं हैं। कई इनवॉइस‑प्रोसेसिंग या रसीद‑स्कैनिंग प्रोजेक्ट्स में, वास्तविक समस्या शोरयुक्त बिटमैप को एक संरचित टेबल में बदलना है जिसे आपका डाउनस्ट्रीम सिस्टम उपयोग कर सके।  
@@ -269,8 +265,3 @@ First cell value: Item
 ### निष्कर्ष
 
 हमने अभी आपको दिखाया कि कैसे Aspose OCR का उपयोग करके **extract table from image** किया जाता है, उस टेबल को साफ़ JSON में बदला जाता है, और यहाँ तक कि इसे C# ऑब्जेक्ट्स में डीसिरियलाइज़ किया जाता है। वही पैटर्न
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: ดึงข้อความจากภาพด้วย Python OCR ภายในไม่กี่นาที ค้นพบ OCR ภาพหลายภาษา
   การตรวจจับภาษาอัตโนมัติด้วย OCR และวิธีดึงข้อความ OCR อย่างแม่นยำ.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -48,10 +48,6 @@ tags:
 title: สกัดข้อความจากภาพด้วย Python OCR – คู่มือครบวงจร
 url: /th/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ดึงข้อความจากภาพด้วย Python OCR – คู่มือฉบับเต็ม
 
@@ -192,8 +188,6 @@ Welcome to our multilingual brochure.
 
 คุณสามารถเปลี่ยน `multilang_page.png` เป็นภาพใดก็ได้ที่มีข้อความในภาษาต่าง ๆ — ด้วย **auto detect language OCR** สคริปต์จะยังคงให้แท็กภาษาที่เหมาะสมและข้อความที่สอดคล้องกัน
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## สรุป
 
 ตอนนี้คุณรู้แล้วว่า **วิธีดึง OCR text** จากภาพอย่างไร, วิธีเปิด **auto detect language OCR**, และวิธีจัดการกับสถานการณ์ **multilingual image OCR** ด้วยโค้ดเพียงไม่กี่บรรทัด โดยการสร้างอินสแตนซ์ OCR engine, เปิดการตรวจจับภาษาอัตโนมัติ, และเรียก `recognize_image` คุณสามารถดึงทั้งตัวระบุภาษาและข้อความดิบได้อย่างน่าเชื่อถือ
@@ -209,8 +203,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

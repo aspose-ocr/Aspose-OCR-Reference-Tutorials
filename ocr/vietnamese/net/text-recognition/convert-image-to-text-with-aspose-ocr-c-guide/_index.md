@@ -24,10 +24,6 @@ title: Chuyển đổi hình ảnh thành văn bản với Aspose OCR – Hướ
 url: /vi/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình ảnh thành văn bản với Aspose OCR – Hướng dẫn C# 
 
 Bạn muốn **convert image to text** trong một ứng dụng C#? Việc chuyển đổi hình ảnh thành văn bản là một nhiệm vụ phổ biến, đặc biệt khi bạn cần **extract text from picture** các tệp chứa các script không phải Latin. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy **how to extract Arabic text**, cách **load image for OCR**, và các bước chính xác để **recognize Arabic** ký tự bằng thư viện Aspose.OCR.
@@ -209,7 +205,7 @@ Chạy chương trình bằng `dotnet run` và bạn sẽ thấy văn bản Arab
 
 ## Tóm tắt hình ảnh
 
-Dưới đây là ảnh chụp màn hình placeholder minh họa kết quả console. **alt text** bao gồm từ khóa chính để tuân thủ SEO.
+Dưới đây là ảnh chụp màn hình placeholder minh họa kết quả console. **
 
 ![ví dụ chuyển đổi hình ảnh thành văn bản – console hiển thị kết quả OCR Arabic](convert-image-to-text-example.png)
 
@@ -228,8 +224,3 @@ Với kiến thức này, bạn có thể tích hợp OCR vào bất kỳ dự �
 - Sử dụng thuộc tính `ocrResult.Confidence` để lọc các dòng có độ tin cậy thấp trước khi lưu.
 
 Có câu hỏi về các trường hợp đặc biệt hoặc tối ưu hiệu năng? Để lại bình luận hoặc hỏi trong luồng thảo luận. Chúc lập trình vui vẻ, và mong ảnh của bạn luôn cho ra văn bản sạch, có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

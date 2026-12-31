@@ -22,10 +22,6 @@ title: Cara Melakukan OCR di C# – Panduan Multi‑Bahasa
 url: /id/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Multi‑Bahasa
 
 Pernah bertanya‑tanya **bagaimana melakukan OCR** pada gambar yang berisi lebih dari satu bahasa? Mungkin Anda memiliki kwitansi Rusia dan selebaran Hindi yang berdampingan, dan Anda membutuhkan teks dari keduanya tanpa harus menggunakan alat terpisah. Itu adalah masalah umum bagi siapa saja yang menangani dokumen internasional.  
@@ -233,8 +229,3 @@ Cobalah kode tersebut, ganti gambar contoh dengan milik Anda, dan bereksperimen 
 Selamat coding, semoga petualangan ekstraksi teks Anda bebas error! 
 
 ![contoh cara melakukan OCR](/images/ocr-demo.png "contoh cara melakukan OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

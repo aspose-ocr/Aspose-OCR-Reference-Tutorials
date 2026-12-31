@@ -28,7 +28,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -60,10 +60,6 @@ title: รับพิกัดกล่องขอบเขตจาก OCR �
 url: /th/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงพิกัด Bounding Box จาก OCR ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **ดึงพิกัด bounding box** ของทุกคำในใบแจ้งหนี้ที่สแกนไว้ แต่ไม่แน่ใจว่าจะเริ่มอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติ คุณต้องระบุตำแหน่งข้อความบนภาพเพื่อไฮไลท์, ปกปิด, หรือส่งต่อไปยังการวิเคราะห์ต่อไป ข่าวดีคือ ด้วยไม่กี่บรรทัดของ Python และ Aspose.OCR คุณสามารถดึงข้อความ **และ** ตำแหน่งที่แม่นยำได้ในหนึ่งขั้นตอน
@@ -87,7 +83,7 @@ url: /th/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - ติดตั้ง Python 3.8+ บนเครื่องของคุณ  
 - ลิขสิทธิ์ Aspose.OCR for Python ที่ใช้งานได้หรือทดลองฟรี (ไลบรารีทำงานได้โดยไม่มีลิขสิทธิ์แต่จะมีลายน้ำ)  
-- `pip install aspose-ocr` (ชื่อแพคเกจบน PyPI)  
+- `pip install aspose-ocr-python-java` (ชื่อแพคเกจบน PyPI)  
 - ภาพตัวอย่างชื่อ `invoice.png` ที่วางไว้ในโฟลเดอร์ที่คุณสามารถอ้างอิงได้  
 
 เท่านี้—ไม่มีเฟรมเวิร์กหนัก ๆ ไม่มีบริการภายนอก มาเริ่มกันเลย
@@ -97,7 +93,7 @@ url: /th/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 แรกสุด ตรวจสอบให้แน่ใจว่าแพคเกจ Aspose OCR และโมดูล `json` ที่มาพร้อม Python พร้อมใช้งาน โมดูล `json` มาพร้อมกับ Python ดังนั้นเราต้องติดตั้งแค่ Aspose เท่านั้น
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 จากนั้นนำเข้าพวกมันในสคริปต์ของคุณ:
@@ -294,18 +290,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโครงการของคุณ
 
-- [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์เป็น JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
 - [วิธีดึงข้อความจากภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

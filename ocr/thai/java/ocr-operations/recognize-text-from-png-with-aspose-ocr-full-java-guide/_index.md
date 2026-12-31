@@ -19,10 +19,6 @@ title: แปลงข้อความจาก PNG ด้วย Aspose OCR �
 url: /th/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก PNG ด้วย Aspose OCR – การสอน Java ฉบับเต็ม
 
 เคยต้อง **จดจำข้อความจาก PNG** แต่ไม่แน่ใจว่าห้องสมุดไหนจะจัดการกับหลายภาษาได้อย่างราบรื่นหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อแอปของพวกเขาต้องอ่านใบเสร็จ, หนังสือเดินทาง, หรือป้ายหลายภาษา  
@@ -218,8 +214,3 @@ public class MixedLangExample {
 คุณมีตัวอย่างครบวงจรที่แสดงวิธี **recognize text from png** ด้วย Aspose OCR, **extract text from image**, และ **enable auto language detection** สำหรับเนื้อหาหลายภาษา โค้ดสมบูรณ์ คำอธิบายครอบคลุมทั้ง “วิธีทำ” และ “ทำไมต้องทำ” และคุณได้เห็นผลลัพธ์ที่คาดหวังเพื่อยืนยันว่าทุกอย่างทำงานบนเครื่องของคุณ  
 
 มีกรณีการใช้งานอื่น? แสดงความคิดเห็น, แบ่งปันผลการทดสอบ, หรือสำรวจขั้นตอนต่อไปที่แนะนำด้านบน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

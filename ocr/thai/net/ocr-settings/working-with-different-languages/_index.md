@@ -62,10 +62,6 @@ url: /th/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# ตัวอย่าง – จดจำข้อความในรูปภาพด้วย Aspose OCR ใน .NET
 
 ## บทนำ
@@ -182,15 +178,8 @@ A: แม้ว่า Aspose.OCR จะเน้นที่ข้อควา�
 **ทดสอบด้วย:** Aspose.OCR 24.12 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ดึงข้อความจากรูปภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [ดึงข้อความจากรูปภาพ – การตั้งค่า OCR](/ocr/net/ocr-settings/)
 - [ดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: C#'ta Taranmış Görüntülerden PDF/A Nasıl Oluşturulur – Adım Ad�
 url: /tr/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Tarama Görüntülerinden PDF/A Oluşturma – Tam Kılavuz
 
 Hiç **PDF/A nasıl oluşturulur** sorusunu, karmaşık komut satırı araçları aramadan bir tarama resminden merak ettiniz mi? Yalnız değilsiniz. Birçok belge‑yönetimi projesinde **görüntüyü PDF'ye dönüştürme** ihtiyacı ortaya çıkar, dosyanın aranabilir kalması gerekir ve uyumluluk gereksinimi (PDF/A‑2b) bir sürpriz gibi gelebilir.  
@@ -142,8 +138,6 @@ class Program
 }
 ```
 
-![Aspose OCR kullanarak taranmış görüntüden PDF/A oluşturmak için C# kodu](https://example.com/placeholder-image.png "Aspose OCR kullanarak taranmış görüntüden PDF/A oluşturmak için C# kodu")
-
 ### Beklenen Çıktı
 
 Program çalıştırıldığında bir onay satırı yazdırır ve ortaya çıkan `archived-document.pdf` dosyası:
@@ -218,8 +212,3 @@ Bundan sonra şunları yapabilirsiniz:
 Dil ayarları, ön işleme seçenekleri veya özel meta verileri gömmekle ilgili denemeler yapmaktan çekinmeyin. Tek sınırlama PDF spesifikasyonu ve hayal gücünüzdür.
 
 Paylaşmak istediğiniz bir farklılık var mı? Bir yorum bırakın ya da GitHub'da bana mesaj atın. Mutlu kodlamalar ve yeni arşivlenmiş PDF'lerinizin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

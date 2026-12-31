@@ -15,10 +15,6 @@ url: /ko/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 이미지에서 텍스트 추출 – Aspose.OCR 설정  
 
 ## 소개  
@@ -143,9 +139,3 @@ A: 라이브러리는 **500 MB**까지의 이미지를 문제없이 처리하�
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 이용한 OCR 최적화](/ocr/net/ocr-optimization/)
 - [.NET에서 OCR 정확도 향상을 위한 스레드 수 설정](/ocr/net/ocr-settings/set-threads-count/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 學習如何在圖像上執行 OCR，並使用結構化 OCR 識別提取帶有座標的文字。附有逐步 Python 程式碼。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -20,10 +20,6 @@ tags:
 title: 在圖像上執行 OCR – 結構化文字提取完整指南
 url: /zh-hant/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在圖像上執行 OCR – 結構化文字提取完整指南
 
@@ -154,8 +150,6 @@ img.show()
 
 ![在圖像上執行 OCR 示例 – 顯示邊界框](/images/ocr-bounding-boxes.png "在圖像上執行 OCR – 邊界框疊加")
 
-上述 alt 文字包含 **主要關鍵字**，符合圖片 alt 屬性的 SEO 要求。
-
 ---
 
 ## 為何結構化 OCR 辨識優於簡單文字提取
@@ -245,8 +239,3 @@ if __name__ == "__main__":
 接下來可以嘗試將 `aocr` 引擎換成其他函式庫（如 Tesseract、EasyOCR），觀察它們的結構化輸出差異。也可以實驗不同的後處理策略，例如拼寫檢查或自訂正則表達式過濾，以提升特定領域的準確度。若你正在建構更大型的流水線，考慮將 `(text, bounds)` 配對存入資料庫，以供日後分析使用。
 
 祝編程順利，願你的 OCR 專案永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

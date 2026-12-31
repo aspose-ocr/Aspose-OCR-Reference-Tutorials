@@ -24,10 +24,6 @@ title: Hogyan engedélyezzük az OCR-t C#-ban – PDF könnyű átalakítása sz
 url: /hu/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük az OCR-t C#-ban – PDF konvertálása szöveggé egyszerűen
 
 Hogyan engedélyezzük az OCR-t C#-ban egy kérdés, amelyet sok fejlesztő feltesz, amikor szöveget kell kinyerni a PDF-ekből. Ha valaha is egy beolvasott számlát néztél, és azon tűnődtél, *„Hogyan tudom kinyerni ezt a szöveget anélkül, hogy mindent újra be kellene gépelnem?”*, akkor jó helyen jársz. Ebben az útmutatóban egy teljes, azonnal futtatható megoldáson keresztül vezetünk végig, amely nem csak **how to enable OCR**-t mutat be, hanem **how to convert PDF to text**, **how to extract text** többnyelvű dokumentumokból, valamint **how to recognize PDF** tartalmat C#-ban.
@@ -218,8 +214,3 @@ Futtasd a programot, mutasd rá a PDF-re, és a konzol kiírja mind a teljes tö
 Következő lépések? Próbáld ki a nyelvi jelzők cseréjét, hogy kínait vagy koreait is tartalmazzanak, kísérletezz a `ImageProcessingOptions`‑szel zajos beolvasásoknál, vagy csatlakoztasd a kinyert szöveget egy természetes nyelvfeldolgozó csővezetékhez. Mindezek a kiterjesztések ugyanarra az alapelvre épülnek: **how to enable OCR** helyes beállítása a kezdetektől.
 
 Boldog kódolást, és legyenek a PDF-jeid mindig kereshetőek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

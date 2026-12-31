@@ -33,10 +33,6 @@ title: OCR-Text bereinigen mit einem benutzerdefinierten OCR-Nachbearbeiter – 
 url: /de/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑Text bereinigen mit einem benutzerdefinierten OCR‑Postprozessor – Vollständige Python‑Anleitung
 
 Haben Sie schon einmal **OCR‑Text bereinigen** müssen, aber die Rohausgabe immer wieder durch Zeilenumbrüche, überflüssige Leerzeichen und Zeichen mit niedriger Vertrauenswürdigkeit gestört wurde? Sie sind nicht allein. In vielen realen Pipelines liefert die OCR‑Engine Ihnen einen Text‑Blob plus einen Vertrauens‑Score, und Sie müssen selbst entscheiden, wie Sie das in etwas Nützliches verwandeln.
@@ -261,14 +257,7 @@ Passen Sie den Code nach Belieben an, experimentieren Sie mit verschiedenen Vert
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: استخراج النص من ملفات TIFF باستخدام Aspose OCR 
 url: /ar/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من ملفات TIFF باستخدام Aspose OCR في Java  
 
 إذا كنت بحاجة إلى **استخراج النص من TIFF** ملفات التي يصل حجمها إلى عشرات أو مئات الميجابايت، فإن هذا الدرس يقدم لك حلاً جاهزًا للإنتاج. ستتعلم كيفية إنشاء محرك OCR في Java، وبث ملف TIFF الضخم عبر `InputStream`، والحصول على نص Unicode دقيق دون استنزاف ذاكرة JVM.
@@ -303,9 +299,3 @@ java -cp ".:aspose-ocr-23.12.jar" LargeImageDemo
 - [التعرف على النص من صورة باستخدام دليل Aspose Ocr Java](/ocr/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/)
 - [استخراج النص من صورة باستخدام دليل Aspose Ocr Java السريع](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [التعرف على نص الصورة باستخدام Aspose Ocr GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

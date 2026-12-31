@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: Python에서 사용자 정의 후처리기를 사용하여 OCR 오류를 수정하는 방법. 등록, OCR 텍스트 정리, 구조화된 출력 처리
   및 모델 리소스 해제 방법을 배웁니다.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -34,10 +34,6 @@ tags:
 title: Python에서 맞춤형 후처리기로 OCR 오류를 수정하는 방법
 url: /ko/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 사용자 정의 후처리기로 OCR 오류 수정하기
 
@@ -276,7 +272,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## What Should You Learn Next?
 
@@ -285,8 +281,3 @@ print("After first line  :", cleaned_struct["
 - [Python에서 Aspose AI를 사용해 맞춤형 OCR 후처리기 만들기](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [맞춤형 OCR 후처리기로 OCR 텍스트 정리 – 전체 Python 가이드](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Aspose AI 후처리기로 OCR 정확도 향상하기](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

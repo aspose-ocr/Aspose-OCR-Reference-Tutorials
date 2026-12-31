@@ -23,10 +23,6 @@ title: Создание полигона ROI – пошаговое руков
 url: /ru/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание ROI‑многоугольника – Полный учебник по OCR в выбранной области
 
 Когда‑нибудь вам нужно было **создать ROI‑многоугольник**, чтобы запускать OCR только на той части изображения, которая важна? Возможно, вы сканируете чеки и важны только итоги, или у вас есть форма, где нужно распознать только поле подписи. В таких случаях **ocr on selected area** экономит время и повышает точность.  
@@ -216,8 +212,3 @@ print(result)
 Попробуйте на своих изображениях — подправьте координаты, добавьте новые полигоны или подключите вывод к базе данных. Возможности безграничны, как только вы освоите OCR, основанный на регионах.  
 
 Есть вопросы или хотите поделиться интересным кейсом? Оставляйте комментарий ниже, и счастливого кодинга!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

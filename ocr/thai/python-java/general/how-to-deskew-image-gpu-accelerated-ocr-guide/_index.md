@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: เรียนรู้วิธีการแก้ไขการเอียงของภาพและเพิ่มความคมชัดของภาพเพื่อให้ได้ข้อความธรรมดาอย่างรวดเร็ว
   รวมถึงโค้ด Python ทีละขั้นตอนและเคล็ดลับในการสกัดข้อความ
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: วิธีปรับแนวภาพ – คู่มือ OCR เร่งด้วย GPU
 url: /th/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการ Deskew รูปภาพ – คู่มือ OCR เร่งความเร็วด้วย GPU
 
@@ -200,8 +196,3 @@ python deskew_and_ocr.py
 ลองใช้กับใบเสร็จของคุณเอง ปรับระดับคอนทราสต์ตามต้องการ แล้วปล่อยให้ OCR ทำงานหนัก หากเจอปัญหาให้กลับไปดูตารางกรณีขอบด้านบน—ส่วนใหญ่แก้ได้ด้วยการปรับค่าเล็กน้อย
 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ภาพของคุณตรงและสว่างเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

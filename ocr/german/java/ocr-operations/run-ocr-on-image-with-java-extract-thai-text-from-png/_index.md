@@ -25,10 +25,6 @@ title: OCR auf Bild mit Java ausführen – Thailändischen Text aus PNG extrahi
 url: /de/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild mit Java ausführen – Vollständiges Tutorial
 
 Haben Sie sich schon einmal gefragt, wie man **OCR auf Bild**‑Dateien direkt aus Java‑Code ausführt? Vielleicht haben Sie eine Sammlung thailändischer Quittungen, gescannte Dokumente oder Screenshots und benötigen den Text, ohne ihn manuell abzutippen. Das ist ein häufiges Problem, besonders wenn die Quelle ein PNG ist und die Sprache nicht‑lateinisch ist.  
@@ -215,8 +211,3 @@ Von hier aus können Sie:
 Probieren Sie es mit Ihren eigenen Bildern aus – passen Sie die Vorverarbeitungs‑Einstellungen an, experimentieren Sie mit verschiedenen Dateiformaten und prüfen Sie, wie robust die Lösung in Ihrem realen Workflow ist.
 
 Viel Spaß beim Coden und möge Ihre OCR‑Pipeline stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

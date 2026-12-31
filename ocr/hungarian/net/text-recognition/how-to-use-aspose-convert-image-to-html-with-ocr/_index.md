@@ -59,10 +59,6 @@ title: 'Hogyan használjuk az Aspose-t: Kép konvertálása HTML-re OCR-rel'
 url: /hu/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose: Kép konvertálása HTML-re OCR-rel
 
 Valaha is elgondolkodtál már azon, **hogyan használjuk az Aspose‑t**, hogy egy beolvasott képet rendezett HTML‑re alakítsunk? Lehet, hogy egy magazinoldalad, egy nyugta vagy egy kézzel írott jegyzeted van, és a szöveget és az elrendezést meg kell őrizni a webes közzétételhez. A jó hír, hogy nem kell saját elemzőt írnod vagy alacsony szintű képfeldolgozással bajlódnod – az Aspose.OCR elvégzi a nehéz munkát helyetted.
@@ -255,7 +251,6 @@ Próbáld ki, finomítsd a beállításokat, és nézd meg, milyen könnyedén a
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -263,8 +258,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Szöveg felismerése képen az Aspose OCR‑rel több nyelvhez](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

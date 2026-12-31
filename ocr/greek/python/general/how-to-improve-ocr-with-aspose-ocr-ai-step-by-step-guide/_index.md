@@ -25,10 +25,6 @@ title: Πώς να βελτιώσετε το OCR με το Aspose OCR & AI – �
 url: /el/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να βελτιώσετε το OCR – Πλήρη Εκπαίδευση Aspose OCR & AI
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε τα αποτελέσματα του OCR** όταν σαρώνετε θορυβώδεις τιμολόγια ή αποδείξεις χαμηλής ανάλυσης; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα το ακατέργαστο κείμενο που παράγει το OCR είναι γεμάτο τυπογραφικά λάθη, ελλιπή χαρακτήρες ή ακόμη και ακατανόητο κείμενο. Τα καλά νέα; Συνδυάζοντας το Aspose OCR με τον AI post‑processor μπορείτε να αυξήσετε δραματικά την ακρίβεια χωρίς να αλλάξετε την υπάρχουσα ροή εργασίας.
@@ -46,7 +42,7 @@ url: /el/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **Προαπαιτούμενα** – Χρειάζεστε Python 3.8+ και ενεργή άδεια Aspose OCR (ή δωρεάν δοκιμή). Εγκαταστήστε το πακέτο με:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αυτό είναι όλο. Ας βουτήξουμε.
@@ -178,8 +174,3 @@ ai_engine.free_resources()
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε το δείγμα τιμολογίου με μια χειρόγραφη φόρμα, πειραματιστείτε με μεγαλύτερο μοντέλο, ή ενσωματώστε αυτή τη ροή σε μια web υπηρεσία που επεξεργάζεται uploads σε πραγματικό χρόνο. Οι δυνατότητες είναι ατελείωτες, και το βασικό μοτίβο—ακατέργαστο OCR ➜ AI διόρθωση—παραμένει το ίδιο.
 
 Καλός κώδικας, και να διαβάζει το OCR σας πάντα σαν άνθρωπος!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Wyodrębnianie tabel z obrazu przy użyciu Aspose OCR – Kompletny przew
 url: /pl/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tabel z obrazu – Kompletny przewodnik C#  
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tabele z obrazu**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem, próbując przekształcić zeskanowane faktury lub paragony w użyteczne dane. Dobra wiadomość? Dzięki Aspose OCR możesz **przekształcić obraz w tabelę** w zaledwie kilku linijkach kodu C#.
@@ -339,8 +335,3 @@ Właśnie pokazaliśmy Ci, jak
 - [Jak wyodrębnić tabelę z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak wyodrębnić tekst z obrazu poprzez przygotowanie prostokątów w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

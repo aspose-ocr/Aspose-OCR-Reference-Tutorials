@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Apprenez à redresser une image, à reconnaître le texte d’une image et
   à créer un pipeline de prétraitement d’images pour éliminer le bruit d’un scan et
   convertir l’image numérisée en texte.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Comment redresser une image – Guide complet avec OCR
 url: /fr/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment deskew une image – Guide complet avec OCR
 
@@ -202,8 +198,3 @@ N'hésitez pas à expérimenter avec différents seuils, rayons de débruitage, 
 ---
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous—je serai ravi de vous aider à peaufiner la pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

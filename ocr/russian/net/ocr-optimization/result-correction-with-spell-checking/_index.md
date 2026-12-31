@@ -15,10 +15,6 @@ url: /ru/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение точности OCR с проверкой орфографии в изображениях
 
 Когда вы работаете с оптическим распознаванием символов (OCR), конечная цель — **повысить точность OCR**, чтобы извлечённый текст полностью соответствовал оригинальному изображению. Ошибки в написании слов являются распространённым источником ошибок, особенно когда исходное изображение шумное или содержит необычные шрифты. Aspose.OCR для .NET предлагает встроенные возможности проверки орфографии, которые не только исправляют эти ошибки, но и позволяют расширять движок пользовательскими словарями. В этом руководстве вы узнаете, как использовать проверку орфографии для повышения результатов OCR, увидите результаты до и после, а также узнаете, как адаптировать процесс исправления под ваши конкретные языковые потребности.
@@ -168,10 +164,3 @@ Console.WriteLine("AFTER CORRECTION WITH USER DICTIONARY:\n" + correctedResultUs
 **Последнее обновление:** 2026-04-29  
 **Тестировано с:** Aspose.OCR for .NET latest version  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

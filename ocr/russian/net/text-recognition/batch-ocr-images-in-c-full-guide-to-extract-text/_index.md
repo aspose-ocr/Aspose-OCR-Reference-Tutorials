@@ -24,10 +24,6 @@ title: Пакетное OCR изображений в C# — Полное рук
 url: /ru/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетное OCR изображений в C# – Полное руководство по извлечению текста
 
 Когда‑нибудь вам нужно было **batch OCR images**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же, когда впервые пытаются **extract text from images** массово. Хорошая новость в том, что с несколькими строками C# и Aspose.OCR вы можете превратить папку, полную изображений, в аккуратные файлы `.txt` за считанные секунды.
@@ -150,7 +146,7 @@ Thank you for your business!
 **Q: Работает ли это на Linux?**  
 A: Абсолютно. Aspose.OCR кросс‑платформенный, а используемые здесь API `System.IO` независимы от ОС. Просто скорректируйте пути к папкам (`/home/user/images`).
 
-**Q: Что делать, если нужно **read files from directory** рекурсивно?**  
+**Q: Что делать, если нужно read files from directory рекурсивно?**  
 A: Замените `SearchOption.TopDirectoryOnly` на `SearchOption.AllDirectories`. Учтите возможные проблемы с правами доступа в более глубоких папках.
 
 **Q: Насколько точен OCR?**  
@@ -165,8 +161,3 @@ A: Точность зависит от качества изображения,
 Удачной разработки, и пусть ваши OCR‑пакеты будут без ошибок!  
 
 ![Схема процесса пакетного OCR изображений](batch-ocr-images-diagram.png "Рабочий процесс пакетного OCR изображений")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

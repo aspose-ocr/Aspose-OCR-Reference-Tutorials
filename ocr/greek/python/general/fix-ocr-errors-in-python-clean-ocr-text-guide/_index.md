@@ -24,10 +24,6 @@ title: Διορθώστε τα σφάλματα OCR στην Python – Οδηγ
 url: /el/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διόρθωση Σφαλμάτων OCR σε Python – Οδηγός Καθαρισμού Κειμένου OCR
 
 Έχετε ποτέ κολλήσει σε ένα σαρωμένο τιμολόγιο και σκεφτείτε, *«Πώς διορθώνω τα σφάλματα OCR πριν το εισάγω στη βάση δεδομένων μου;»* Δεν είστε μόνοι. Στον κόσμο της αυτοματοποίησης εγγράφων, ένας μόνο λανθασμένος χαρακτήρας μπορεί να διακόψει ολόκληρη τη ροή, γι' αυτό η εκμάθηση **πώς να καθαρίζετε το OCR** είναι απαραίτητη.  
@@ -216,8 +212,3 @@ test_correct_ocr_errors()
 ---
 
 *Καλή προγραμματιστική, και οι OCR pipelines σας να παραμείνουν χωρίς σφάλματα!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

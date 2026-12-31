@@ -18,10 +18,6 @@ title: 在 C# 中從 PNG 識別文字 – 完整 OCR 與拼寫檢查指南
 url: /zh-hant/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 識別文字 – 完整的 C# OCR 與拼寫檢查教學
 
 是否曾需要 **recognize text from png** 檔案卻不確定該選哪個函式庫？你並不孤單；許多開發者在首次處理以影像為基礎的資料擷取時，都會卡在這裡。好消息是，使用 Aspose OCR 只要幾行程式碼，就能在 C# 中載入影像檔、擷取文字，甚至執行內建的拼寫檢查。
@@ -227,8 +223,3 @@ class SpellCheckDemo
 我們已完整示範從 C# 中 **recognize text from png**、正確 **load image file C#**，再到 **extract text from image C#** 並同時執行拼寫檢查的全流程。程式碼自足，說明同時涵蓋「如何」與「為何」，讓你擁有穩固的基礎，能應對任何 OCR 驅動的功能需求。
 
 快試試看，調整前處理選項，觀察提取出的文字有多乾淨。若遇到任何問題，歡迎在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

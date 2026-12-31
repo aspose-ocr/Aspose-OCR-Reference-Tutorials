@@ -31,10 +31,6 @@ title: 如何用 Java OCR 識別文字 PNG 圖像
 url: /zh-hant/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java OCR 識別文字 PNG 圖片
 
 如果你需要在 Java 應用程式中 **recognize text PNG** 檔案，本教學會提供一個完整、可直接執行的解決方案。你將會看到如何載入圖片、執行 OCR，並輸出擷取的字串——只需幾行程式碼。
@@ -137,8 +133,6 @@ Hello World
 
 ### ## 使用 Java OCR 識別文字 PNG
 
-第一個 H2 標題包含主要關鍵字，符合 SEO 要求，同時清楚說明目標。
-
 #### 步驟 1 – 載入 OCR 圖片 (`load image ocr`)
 
 ```java
@@ -207,8 +201,3 @@ System.out.println(text);
 - [學習如何使用 Aspose OCR 在 Java 中辨識 PNG 圖片文字 – 高效擷取文字](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [Java 批次影像 OCR – 快速從 PNG 檔案擷取文字](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [從影像擷取文字 – 在 Java 中將 PNG 轉換為文字](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

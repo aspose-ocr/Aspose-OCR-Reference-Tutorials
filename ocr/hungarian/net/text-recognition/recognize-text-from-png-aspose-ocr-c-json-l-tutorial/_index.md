@@ -24,10 +24,6 @@ title: szöveg felismerése PNG-ből – Aspose OCR C# JSON‑L útmutató
 url: /hu/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése png‑ből – Teljes Aspose OCR C# útmutató
 
 Valaha is szükséged volt **szöveg felismerésére png** fájlokból, de nem tudtad, melyik könyvtár ad tiszta, sor‑on‑sor eredményeket? Nem vagy egyedül. Sok kisvállalkozási alkalmazásban a nyugta PNG képként tárolódik, és az összeg, a dátum vagy a kereskedő neve kinyerése mindennapi problémát jelent.  
@@ -232,8 +228,3 @@ Most bemutattuk, hogyan **recognize text from png** fájlokat használva az Aspo
 Próbáld ki néhány minta nyugtával, állítsd be a biztonsági küszöböt, és meglátod, milyen gyorsan alakul át egy zajos képkupac strukturált, elemzésre kész adatokra. Ha már magabiztos vagy, fedezd fel a batch feldolgozást vagy adj hozzá egy kis ML modellt, amely automatikusan osztályozza a költségkategóriákat.
 
 Van kérdésed, vagy találtál egy okos trükköt? Írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

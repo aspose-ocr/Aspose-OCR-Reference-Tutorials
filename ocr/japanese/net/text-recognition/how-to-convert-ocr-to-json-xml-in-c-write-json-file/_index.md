@@ -20,10 +20,6 @@ title: C#でOCRをJSONとXMLに変換する方法 – JSONファイルを書き�
 url: /ja/net/text-recognition/how-to-convert-ocr-to-json-xml-in-c-write-json-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を JSON と XML に変換する方法 – JSON ファイルの書き込み
 
 **How to convert OCR** の結果を実際に使える形にすることは、多くの開発者が抱える質問です。このガイドでは、画像からテキストを抽出し、OCR の出力を整形された JSON と XML に変換し、C# でそれらのファイルを書き出す方法を示します。
@@ -189,8 +185,3 @@ class JsonXmlOcrDemo
 これで **how to convert OCR** の結果を JSON と XML の両方に変換し、C# で **extract text from image**、**write JSON file C#**、**write XML file C#** を数行のコードで実現できました。この手法は高速で信頼性が高く、Aspose.OCR がサポートするすべての画像タイプで動作します。
 
 次のチャレンジに挑戦してみませんか？ぜひ以下の内容を試してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

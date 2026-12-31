@@ -26,10 +26,6 @@ title: Hoe OCR-bestanden in batch verwerken in C# – Volledig codevoorbeeld
 url: /nl/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe batch‑OCR‑bestanden in C# uit te voeren – Complete gids
 
 Heb je je ooit afgevraagd **hoe je batch‑OCR** kunt toepassen op een stapel PDF‑s en afbeeldingsscans zonder voor elk bestand een aparte lus te schrijven? Je bent niet de enige. De meeste ontwikkelaars lopen tegen deze muur aan wanneer ze tekst uit tientallen pagina’s in één keer moeten halen. Het goede nieuws? Met Aspose OCR kun je een collectie bestanden aan één engine voeren en het zware werk laten doen.  
@@ -217,8 +213,3 @@ Voer `dotnet run` uit vanuit de projectmap en zie hoe de console vult met de ge�
 - **Alternatieve bibliotheken**: Vergelijk Aspose OCR met Tesseract.NET als je op zoek bent naar een open‑source optie – beide kunnen **extract text scanned pdf** maar verschillen in licentiëring en out‑of‑the‑box nauwkeurigheid.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

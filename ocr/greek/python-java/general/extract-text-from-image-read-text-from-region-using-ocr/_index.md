@@ -35,10 +35,6 @@ title: Εξαγωγή κειμένου από εικόνα – Ανάγνωση 
 url: /el/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα – Ανάγνωση Κειμένου από Περιοχή με OCR
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά μόνο ένα συγκεκριμένο τμήμα έχει σημασία—όπως το συνολικό ποσό σε ένα τιμολόγιο; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα θα βρείτε ότι χρειάζεται να **διαβάσετε κείμενο από περιοχή** αντί να επεξεργαστείτε ολόκληρη την εικόνα. Ευτυχώς, με λίγες γραμμές Python μπορείτε να φορτώσετε μια εικόνα για OCR, να ορίσετε μια περιοχή ενδιαφέροντος (ROI) και να εξάγετε ακριβώς τους χαρακτήρες που χρειάζεστε.
@@ -257,11 +253,5 @@ for name, rect in fields.items():
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετα χαρακτηριστικά API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

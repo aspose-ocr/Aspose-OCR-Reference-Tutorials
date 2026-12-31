@@ -24,10 +24,6 @@ title: Java OCR ile Görüntü Metnini Tanıma – GPU Hızlandırmalı Örnek
 url: /tr/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR ile Görüntü Metni Tanıma – GPU‑Hızlandırmalı Örnek
 
 Büyük bir PNG dosyasından **görüntü metni tanıma** ihtiyacı duyup CPU sürümünün çok yavaş çalıştığını gördünüz mü? Tek başınıza değilsiniz. Gerçek dünyadaki birçok işlem hattında—fatura tarama ya da tarihi belgelerin arşivlenmesi gibi—görüntü boyutu çok büyük olabilir ve varsayılan OCR motoru yeterli gelmez.  
@@ -232,8 +228,3 @@ Artık **java ocr example** olarak **recognize image text**, **extract text png*
 Bir sonraki adıma hazır mısınız? Aynı hattı taranmış makbuzların bulunduğu bir klasöre uygulayın ya da Aspose’un `TextRegion` API’siyle orijinal düzeni korumayı deneyin. Herhangi bir sorunla karşılaşırsanız, Aspose forumları ve Javadoc mükemmel kaynaklardır—burada ele aldığımız temelleri aklınızda tutun.
 
 İyi kodlamalar, OCR’unuz yıldırım hızıyla çalışsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tutorial de OCR en Python – Procesamiento por lotes de OCR fácil
 url: /es/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR en Python – Procesamiento por lotes de OCR fácil
 
 ¿Alguna vez necesitaste un **python ocr tutorial** que realmente te permita ejecutar OCR en docenas de archivos PNG sin volverte loco? No estás solo. En muchos proyectos del mundo real tienes que **load png image** archivos, alimentarlos a un motor y luego limpiar los recursos de IA cuando terminas.  
@@ -293,8 +289,3 @@ Coloca estas carpetas junto a `batch_ocr.py` y el script se ejecutará, imprimie
 Ahora tienes un **python ocr tutorial** que demuestra cómo **load png image** archivos, realizar **batch OCR processing**, y gestionar responsablemente **free AI resources**. El ejemplo completo y ejecutable muestra exactamente cómo **recognize text from image** objetos y limpiar después, para que puedas copiar‑pegarlo en tus propios proyectos sin buscar piezas faltantes.
 
 ¿Listo para el siguiente paso? Prueba intercambiar los módulos simulados `aocr` y `ai` por bibliotecas reales como `pytesseract` y `torchvision`. También puedes extender el script para generar JSON, enviar resultados a una base de datos o integrarlo con un bucket de almacenamiento en la nube. El cielo es el límite—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

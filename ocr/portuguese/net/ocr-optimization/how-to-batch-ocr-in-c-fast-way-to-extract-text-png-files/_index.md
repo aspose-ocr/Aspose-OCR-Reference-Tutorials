@@ -22,10 +22,6 @@ title: Como fazer OCR em lote em C# – Forma rápida de extrair texto de arquiv
 url: /pt/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote no C# – Forma rápida de extrair texto de arquivos PNG
 
 Já se perguntou **como fazer OCR em lote** de uma pasta inteira de capturas de tela sem escrever um loop para cada arquivo? Você não está sozinho. Em muitos projetos—pense em digitalização de notas fiscais ou arquivamento de recibos escaneados—acabam surgindo dezenas, às vezes centenas, de arquivos PNG que precisam ter seu texto extraído. A boa notícia? Com Aspose.OCR você pode **extrair texto PNG** de imagens em paralelo, e todo o processo pode ser encapsulado em apenas algumas linhas de C#.
@@ -242,8 +238,3 @@ Agora você tem uma receita sólida, pronta para produção, de **como fazer OCR
 Pronto para o próximo passo? Experimente trocar o callback para inserir os resultados em um banco de dados, ou adicione pré‑processamento de imagem (ex.: deskew) antes do OCR. O padrão escala bem, permitindo que você o adapte a qualquer cenário de processamento em lote que encontrar.
 
 Boa codificação, e que seus pipelines de OCR sejam rápidos e livres de erros!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

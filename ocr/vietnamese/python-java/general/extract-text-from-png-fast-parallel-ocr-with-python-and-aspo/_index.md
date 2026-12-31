@@ -26,10 +26,6 @@ title: Trích xuất văn bản từ PNG – OCR song song nhanh bằng Python v
 url: /vi/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PNG – OCR Song song Nhanh với Python
 
 Bạn đã bao giờ cần **extract text from PNG** nhưng lại thấy OCR đơn luồng chậm chạp? Bạn không phải là người duy nhất. Dù bạn đang số hoá một đống biên lai đã quét hoặc chuyển các slide bài giảng thành PDF có thể tìm kiếm, nút thắt thường là bước OCR itself.  
@@ -53,7 +49,7 @@ Trong hướng dẫn này, chúng tôi sẽ cho bạn thấy một giải pháp 
 Bạn có thể cài đặt các thư viện Aspose bằng:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Mẹo chuyên nghiệp:** Giữ các gói của bạn luôn cập nhật (`pip list --outdated`) để hưởng lợi từ các cải tiến hiệu năng mới nhất.
@@ -244,8 +240,3 @@ Nếu bạn sẵn sàng tiến xa hơn, hãy thử:
 Hãy nhớ, chìa khóa để OCR hiệu năng cao không chỉ là một engine nhanh hơn—mà còn là cách cung cấp công việc cho engine sao cho tối đa hoá tính đồng thời. Với mẫu đã trình bày ở đây, bạn có thể xử lý hàng chục hoặc thậm chí hàng trăm bản quét PNG với ít thay đổi mã.
 
 Chúc lập trình vui vẻ, và chúc các PDF của bạn luôn có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

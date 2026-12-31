@@ -24,10 +24,6 @@ title: Java ile Görüntüde OCR Çalıştır – GPU Destekli Metin Çıkarma
 url: /tr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Çalıştırma Java ile – GPU Destekli Metin Çıkarma
 
 Java’da **görüntüde OCR çalıştırma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, taranmış bir fişten ya da PNG ekran görüntüsünden metin çıkarmaya ilk kez çalıştıklarında aynı duvara çarpıyor.
@@ -205,8 +201,3 @@ Sonraki adımlar? GPU bayrağını kapatarak performans farkını gözlemleyin, 
 Kodlamanın tadını çıkarın, ve fişleriniz her zaman okunabilir olsun!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

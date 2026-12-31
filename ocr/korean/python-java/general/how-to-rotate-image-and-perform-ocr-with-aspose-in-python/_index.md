@@ -23,10 +23,6 @@ title: Python에서 Aspose를 사용하여 이미지 회전 및 OCR 수행 방�
 url: /ko/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose로 이미지 회전 및 OCR 수행 방법
 
 이미지를 **회전**해서 OCR 엔진이 실제로 텍스트를 읽을 수 있게 만든 적 있나요? 양식을 스캔했는데 옆으로 눕혀졌거나, 카메라 촬영이 시계 방향으로 90° 회전된 경우일 수 있습니다. 사람 눈에는 텍스트가 정상적으로 보이지만 OCR 엔진은 엉망이 됩니다. 좋은 소식은, 몇 줄의 Python 코드와 Aspose 라이브러리만으로 방향을 바로잡고, 관심 영역을 잘라낸 뒤 텍스트를 추출하는 것이 아주 간단하다는 것입니다.
@@ -240,8 +236,3 @@ if __name__ == "__main__":
 - 추출된 데이터를 데이터베이스 등 **다운스트림 시스템**에 연동
 
 코드를 자신의 상황에 맞게 자유롭게 변형하고, 즐거운 코딩 되세요! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

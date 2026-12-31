@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Thực hiện OCR trên hình ảnh bằng Python. Học cách chuyển đổi hình ảnh
   thành văn bản bằng Python, tải hình ảnh cho OCR và trích xuất văn bản Cyrillic từ
   hình ảnh trong vài phút.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn chi tiết từng bước
 url: /vi/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Thực hiện OCR trên hình ảnh bằng Python – Hướng dẫn chi tiết từng bước
 
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

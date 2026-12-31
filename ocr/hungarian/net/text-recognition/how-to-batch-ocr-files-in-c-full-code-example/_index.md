@@ -26,10 +26,6 @@ title: Hogyan hajtsunk végre kötegelt OCR-t C#-ban – Teljes kódrészlet
 url: /hu/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kötegelt OCR-t végezzünk fájlokon C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan kötegelt OCR-t** végezz egy csomó PDF-en és képszkennelésen anélkül, hogy minden fájlhoz külön ciklust írnál? Nem vagy egyedül. A legtöbb fejlesztő erre a problémára fut bele, amikor egyszerre szeretne szöveget kinyerni tucatnyi oldalról. A jó hír? Az Aspose OCR segítségével egy gyűjteményt adhatunk egyetlen motorba, és az elvégzi a nehéz munkát.
@@ -215,8 +211,3 @@ Futtasd a `dotnet run` parancsot a projekt mappájából, és figyeld, ahogy a k
 - **Language packs**: Cseréld le a `Language.English`-t `Language.French`-re vagy tölts be egy egyedi szótárat, amikor **recognize text from images** más nyelveken kell.  
 - **Post‑processing**: Az OCR kimenetet irányítsd át egy helyesírás-ellenőrzőnek vagy egy természetes nyelv feldolgozó parsernek, hogy javítsd a pontosságot beolvasott szerződések esetén.  
 - **Alternative libraries**: Hasonlítsd össze az Aspose OCR-t a Tesseract.NET-tel, ha nyílt forráskódú megoldást keresel – mindkettő **extract text scanned pdf** képes, de eltérnek a licencelésben és a kész pontosságban.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

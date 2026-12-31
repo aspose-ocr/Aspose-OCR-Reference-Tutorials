@@ -25,10 +25,6 @@ title: Cách sử dụng Aspose – Trích xuất dữ liệu biên lai từ hì
 url: /vi/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose – Trích Xuất Dữ Liệu Hóa Đơn Từ Hình Ảnh trong C#
 
 Bạn có bao giờ tự hỏi **cách sử dụng Aspose** để lấy thông tin có cấu trúc từ một bức ảnh hoá đơn không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một ứng dụng theo dõi chi phí hay tự động nhập hoá đơn, vấn đề vẫn giống nhau: bạn có một tệp PNG hoặc JPEG, và bạn cần tên cửa hàng, ngày tháng và tổng số tiền mà không phải gõ tay.
@@ -245,8 +241,3 @@ Trong hướng dẫn này, chúng ta đã tìm hiểu **cách sử dụng Aspose
 Bước tiếp theo? Hãy đưa các giá trị đã trích xuất vào cơ sở dữ liệu, tạo bản tóm tắt PDF hoá đơn, hoặc thậm chí đưa chúng vào mô hình machine‑learning để phân loại chi phí. Bạn cũng có thể thử nghiệm với các loại tài liệu có cấu trúc khác như hoá đơn bán hàng hoặc nhãn vận chuyển—`ExtractInvoiceData` của Aspose hoạt động tương tự.
 
 Có câu hỏi về các trường hợp đặc biệt hoặc muốn biết cách xử lý PDF đa trang? Hãy để lại bình luận hoặc tham khảo tài liệu chính thức của Aspose.OCR cho các kịch bản nâng cao. Chúc bạn lập trình vui vẻ, và tận hưởng sự đơn giản của **cách sử dụng Aspose** cho tự động hoá hoá đơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

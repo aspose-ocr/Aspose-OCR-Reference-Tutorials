@@ -16,10 +16,6 @@ url: /hu/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Képek szövegének kinyerése – OCR beállítások az Aspose.OCR-rel  
 
 ## Bevezetés  
@@ -144,9 +140,3 @@ A: A könyvtár kényelmesen kezeli a **500 MB**‑ig terjedő képeket; nagyo
 - [Képek szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET‑vel](/ocr/net/ocr-optimization/)
 - [Szálak számának beállítása az OCR pontosságának javításához .NET‑ben](/ocr/net/ocr-settings/set-threads-count/)
 - [Képszöveg felismerése az Aspose OCR‑rel több nyelven](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

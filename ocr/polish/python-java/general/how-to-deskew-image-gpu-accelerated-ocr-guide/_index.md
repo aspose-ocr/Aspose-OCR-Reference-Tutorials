@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Dowiedz się, jak prostować obraz i zwiększyć kontrast, aby szybko uzyskać
   czysty tekst. Zawiera krok po kroku kod w Pythonie oraz wskazówki dotyczące wyodrębniania
   tekstu.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -22,10 +22,6 @@ tags:
 title: Jak wyprostować obraz – przewodnik po OCR przyspieszonym GPU
 url: /pl/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak prostować obraz – przewodnik OCR przyspieszony GPU
 
@@ -199,8 +195,3 @@ Przeprowadziliśmy Cię przez **jak prostować obraz** przy użyciu silnika OCR 
 Wypróbuj to na kilku własnych paragonach, dostosuj poziom kontrastu i pozwól OCR wykonać ciężką pracę. Jeśli napotkasz problemy, wróć do tabeli przypadków brzegowych – większość problemów rozwiązuje się drobną korektą.
 
 Miłego kodowania i niech Twoje obrazy zawsze będą proste i jasne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

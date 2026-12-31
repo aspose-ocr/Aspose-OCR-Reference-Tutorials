@@ -24,10 +24,6 @@ title: Jak používat Aspose – Extrahovat data z účtenek z obrázků v C#
 url: /cs/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose – extrahovat data z účtenek z obrázků v C#
 
 Už jste se někdy zamýšleli **jak používat Aspose** k získání strukturovaných informací z fotografie účtenky? Nejste jediní. Ať už vytváříte aplikaci pro sledování výdajů nebo automatizujete zadávání faktur, problém je stejný: máte PNG nebo JPEG a potřebujete název obchodníka, datum a celkovou částku bez ručního zadávání.
@@ -248,8 +244,3 @@ V tomto průvodci jsme pokryli **jak používat Aspose** k **načtení obrázku 
 Další kroky? Zkuste vložit extrahované hodnoty do databáze, vygenerovat PDF souhrn účtenky nebo je dokonce předat modelu strojového učení pro klasifikaci výdajů. Můžete také experimentovat s dalšími strukturovanými typy dokumentů, jako jsou faktury nebo přepravní štítky – `ExtractInvoiceData` od Aspose funguje velmi podobně.
 
 Máte otázky ohledně okrajových případů nebo chcete vidět, jak zacházet s vícestránkovými PDF? Zanechte komentář nebo se podívejte do oficiální dokumentace Aspose.OCR pro pokročilé scénáře. Šťastné programování a užívejte si jednoduchost **jak používat Aspose** pro automatizaci účtenek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

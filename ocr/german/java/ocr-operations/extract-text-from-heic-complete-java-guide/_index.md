@@ -19,17 +19,11 @@ title: Text aus HEIC extrahieren – Vollständiger Java‑Leitfaden
 url: /de/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus HEIC extrahieren – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Text aus HEIC**‑Dateien extrahiert, ohne sie zuerst in JPEG oder PNG zu konvertieren? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn eine mobile App ihnen ein `.heic`‑Foto liefert und sie den eingebetteten Text für Indexierung oder Analysen benötigen. Die gute Nachricht? Mit Aspose OCR für Java können Sie **Text aus HEIC** direkt extrahieren – kein zusätzlicher Konvertierungsschritt erforderlich.  
 
 In diesem Tutorial zeigen wir Ihnen außerdem, wie Sie **HEIC in Text** in einer einzigen, sauberen Pipeline **konvertieren** können, sodass Sie den Code in jedes Java‑Projekt einbinden und noch heute Zeichenketten aus diesen hocheffizienten Bildern extrahieren können.
-
-![Beispiel für das Extrahieren von Text aus HEIC](https://example.com/placeholder.png "Beispiel für das Extrahieren von Text aus HEIC")
 
 ## Was Sie lernen werden
 
@@ -246,8 +240,3 @@ Jetzt können Sie:
 Als Nächstes könnten Sie **das OCR‑Ergebnis in einen durchsuchbaren Index einbetten** (z. B. Elasticsearch) oder **Bildvorverarbeitung hinzufügen**, um die Genauigkeit bei kontrastarmen HEIC‑Fotos zu steigern. Der Himmel ist die Grenze – experimentieren, messen und iterieren.
 
 Haben Sie Fragen oder stoßen Sie auf eine knifflige HEIC‑Datei? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

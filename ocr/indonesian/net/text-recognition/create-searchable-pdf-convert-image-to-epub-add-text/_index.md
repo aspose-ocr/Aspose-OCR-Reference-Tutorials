@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari – Konversi Gambar ke EPUB & Tambahkan Teks
 url: /id/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Konversi Gambar ke EPUB & Tambahkan Teks
 
 Ingin **membuat PDF yang dapat dicari** dari kwitansi yang dipindai atau gambar apa pun? Dalam tutorial ini kami akan menunjukkan cara membuat PDF yang dapat dicari menggunakan Aspose OCR sekaligus **mengonversi gambar ke EPUB** dan **menambahkan lapisan teks yang dapat dicari**—semua dalam satu proyek C#.
@@ -179,8 +175,3 @@ Jika Anda membuka PDF di Adobe Acrobat dan melihat **File → Properties �
 ## Common Questions & Edge Cases
 
 **Q: Apakah ini bekerja dengan bahasa non‑Inggris?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

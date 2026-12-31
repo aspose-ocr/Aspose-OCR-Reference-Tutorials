@@ -33,10 +33,6 @@ title: Configure OCR Model Path with Aspose AI – Complete Guide
 url: /python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configure OCR Model Path with Aspose AI – Complete Guide
 
 Ever needed to **configure OCR model path** but weren’t sure where to start? You’re not alone. In many projects the model location is a hidden source of bugs, especially when you want automatic downloading and custom post‑processing. This tutorial shows you, step by step, how to set the model directory, enable on‑demand download, and plug in a spell‑checker‑style post processor using the **Aspose AI OCR** helper.
@@ -46,7 +42,7 @@ We’ll walk through a real‑world Python example, explain why each line matter
 ## What You’ll Need
 
 - Python 3.8+ (the code works on 3.9, 3.10, and newer)
-- `aspose-ocr` package installed via `pip install aspose-ocr`
+- `aspose-ocr` package installed via `pip install aspose-ocr-python-net`
 - A folder where you’d like to cache the model files (e.g., `./models`)
 - Optionally, an OCR engine instance (`ocr`) that can produce a raw result object
 - Basic familiarity with functions and dictionaries in Python
@@ -54,12 +50,10 @@ We’ll walk through a real‑world Python example, explain why each line matter
 If any of those sound unfamiliar, pause and install the package first—no big deal, just run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Now, let’s dive in.
-
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Configure OCR model path in Python using Aspose AI OCR"}
 
 ## Step 1: Import the Aspose AI OCR Helper – Setting the Stage
 
@@ -195,17 +189,10 @@ Next steps? Try swapping the mock result for a real `ocr.recognize_image` call, 
 
 Happy coding, and may your OCR pipelines be ever accurate!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

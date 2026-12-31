@@ -54,10 +54,6 @@ title: Java'da Görüntü Metnini Çıkarmak İçin Aspose OCR Maven Bağımlıl
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da görüntü metnini çıkarmak için Aspose OCR Maven bağımlılığını ekleyin
 
 Java'da **görüntü metnini çıkarmak** istiyorsanız ve bunu hızlı ve güvenilir bir şekilde yapmak istiyorsanız, Aspose OCR Maven bağımlılığını eklemek en basit yoldur. İster fatura işleme hattı, ister aranabilir bir arşiv, ister el yazısı formları okuyan bir mobil backend oluşturuyor olun, kütüphane yerleşik yazım denetimi, dil seçimi ve özel sözlük desteğiyle hazır bir OCR motoru sunar. Bu öğreticide Maven bağımlılığını nasıl ekleyeceğinizi, motoru nasıl yapılandıracağınızı ve desteklenen herhangi bir görüntü formatından temiz, düzeltilmiş metni nasıl alacağınızı göreceksiniz.
@@ -201,11 +197,6 @@ Adımları deneyin, yapılandırma seçenekleriyle oynayın ve sıfırdan bir OC
 **Test Edilen Versiyon:** Aspose OCR 24.10 for Java  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -293,11 +284,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Görüntülerden Metin Çıkarma – Java için OCR Temelleri](/ocr/java/ocr-basics/)
 - [görüntüden metne java: Aspose.OCR ile Görüntüyü Metne Dönüştür](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Java ile Görüntüde OCR Çalıştırma – Tam Aspose OCR Rehberi](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

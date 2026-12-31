@@ -44,10 +44,6 @@ title: Convert Images to Text Python – Complete Step‑by‑Step Guide
 url: /python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Images to Text Python – Complete Step‑by‑Step Guide
 
 Ever wondered how to **convert images to text python** without hunting down dozens of libraries? You're not the only one. Whether you're digitizing old receipts, pulling data from scanned invoices, or building a searchable archive of PDFs, turning pictures into plain‑text files is a daily grind for many developers.
@@ -95,7 +91,7 @@ source venv/bin/activate
 Aspose.OCR is a commercial library, but it ships with a free NuGet‑style wheel that you can pull from PyPI. Run the following command inside the activated virtual environment:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 If you hit a permission error, add the `--user` flag or run the command with `sudo` (Linux/macOS only). After installation you should see something like:
@@ -247,14 +243,7 @@ From here you might:
 
 Got questions, or spotted a hiccup with a particular file type? Drop a comment below, and let’s troubleshoot together. Happy coding, and may your OCR runs be fast and error‑free!
 
-
 ## What Should You Learn Next?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

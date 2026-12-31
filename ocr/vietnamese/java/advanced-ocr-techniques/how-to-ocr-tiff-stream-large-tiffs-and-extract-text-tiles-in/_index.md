@@ -22,10 +22,6 @@ title: Cách OCR TIFF – Xử lý luồng các tệp TIFF lớn và trích xu�
 url: /vi/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách ocr tiff – Xử lý luồng các TIFF lớn và Trích xuất các khối văn bản trong Java
 
 Bạn đã bao giờ tự hỏi **cách ocr tiff** các tệp quá lớn để tải vào bộ nhớ cùng một lúc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi các ảnh TIFF của họ được chia thành hàng chục khối, và lệnh `ocrEngine.recognize()` thông thường chỉ “đơ”.  
@@ -228,8 +224,3 @@ Bây giờ bạn đã nắm vững **cách ocr tiff** bằng khả năng streami
 Bước tiếp theo? Thử thay `"en"` bằng ngôn ngữ khác, hoặc thử nghiệm với các định dạng ảnh khác (`.png`, `.jpg`). Bạn cũng có thể đưa kết quả OCR trực tiếp vào một chỉ mục tìm kiếm hoặc trình tạo PDF. Mô hình vẫn giữ nguyên: stream, stitch, recognize.
 
 Có câu hỏi về việc mở rộng lên hàng trăm khối, hoặc cần trợ giúp về xử lý lỗi? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

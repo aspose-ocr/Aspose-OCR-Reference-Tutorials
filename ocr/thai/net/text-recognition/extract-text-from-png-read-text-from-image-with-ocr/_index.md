@@ -22,10 +22,6 @@ title: ดึงข้อความจาก PNG – อ่านข้อค�
 url: /th/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PNG – อ่านข้อความจากภาพด้วย OCR
 
 เคยต้องการ **extract text from PNG** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่เชื่อถือได้? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะอ่านข้อความจากไฟล์ภาพเช่นใบเสร็จโดยไม่ต้องเขียน neural net เองได้อย่างไร?” ข่าวดีคือ Aspose OCR ทำงานหนักให้คุณ และคุณยังสามารถเปิดใช้ GPU เพื่อเพิ่มความเร็วได้อีกด้วย.
@@ -250,8 +246,3 @@ namespace ReceiptOcrDemo
 อย่าลังเลที่จะทดลอง—OCR เป็นเครื่องมือที่ยืดหยุ่นอย่างน่าประหลาดใจเมื่อคุณรู้ว่าต้องปรับอะไร. หากเจอปัญหาใด ๆ, แสดงความคิดเห็นด้านล่างหรือดูเอกสารอ้างอิง Aspose OCR API เพื่อศึกษาเพิ่มเติม.
 
 ขอให้สนุกกับการเขียนโค้ด, และเพลิดเพลินกับการแปลงใบเสร็จ PNG ที่ดื้อดึงให้เป็นข้อความที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

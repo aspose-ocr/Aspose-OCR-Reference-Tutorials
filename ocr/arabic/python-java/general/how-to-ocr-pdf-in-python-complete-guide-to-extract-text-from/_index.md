@@ -4,7 +4,7 @@ date: 2026-06-22
 description: تعلم كيفية التعرف الضوئي على النص (OCR) لملفات PDF باستخدام بايثون، استخراج
   النص من PDF، وتحويل PDF إلى نص باستخدام نهج يعتمد على التدفق. خطوات بسيطة لمعالجة
   ملفات PDF الممسوحة ضوئياً.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -47,10 +47,6 @@ tags:
 title: كيفية إجراء OCR لملف PDF في بايثون – دليل شامل لاستخراج النص من ملفات PDF
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية التعرف الضوئي على الحروف (OCR) لملفات PDF في بايثون – دليل شامل لاستخراج النص من ملفات PDF
 
@@ -260,8 +256,3 @@ python ocr_pdf.py > extracted_text.txt
 - [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [كيفية استخراج النص من صورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

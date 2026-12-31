@@ -44,10 +44,6 @@ title: Hogyan használjunk OCR-t Java-ban – Teljes útmutató a nyers szöveg 
 url: /hu/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapjunk OCR-t Java-ban – Teljes útmutató a nyers szöveg kinyeréséhez
 
 Gondolt már arra, **hogyan kapjon OCR** eredményeket a könyvtár automatikus tisztítása nélkül? Lehet, hogy egy kézzel írott jegyzettel dolgozik, és pontosan azokat a karaktereket kell látnia, amelyeket a motor látott, nem egy „szép formázott” változatot. Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, hogyan **kapjon OCR** kimenetet, hogyan **nyerje ki a nyers szöveget**, és miért lehet hasznos **kikapcsolni a helyesírás-ellenőrzést**, amikor kézzel írott szöveget ismer fel. A végére **tudni fogja, hogyan töltsön be képfájlokat** az Aspose OCR motorba gond nélkül.
@@ -282,8 +278,3 @@ Próbálja ki ezeket, és nyugodtan tegye fel kérdéseit a megjegyzésekben. Bo
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [szöveg képfelismerés Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

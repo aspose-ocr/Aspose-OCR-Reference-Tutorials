@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Načtěte obrázek pro OCR a proveďte OCR na PNG pomocí krok‑za‑krokem Python
   tutoriálu s aocr. Naučte se ladění, logování a osvědčené postupy.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -42,10 +42,6 @@ tags:
 title: Načtení obrázku pro OCR – Kompletní průvodce prováděním OCR na PNG souborech
 url: /cs/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Načtení obrázku pro OCR – Kompletní průvodce prováděním OCR na PNG souborech
 
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

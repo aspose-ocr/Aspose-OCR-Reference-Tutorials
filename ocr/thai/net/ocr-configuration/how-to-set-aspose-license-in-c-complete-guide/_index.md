@@ -60,10 +60,6 @@ title: วิธีตั้งค่าใบอนุญาต Aspose ใน C
 url: /th/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าใบอนุญาต Aspose ใน C# – คู่มือขั้นตอนโดยขั้นตอน
 
 หากคุณต้องการ **ตั้งค่าใบอนุญาต Aspose ใน C#** โดยไม่ต้องทิ้งไฟล์ `.lic` แยกไว้ข้างไฟล์ปฏิบัติการของคุณ คุณมาถูกที่แล้ว การฝังใบอนุญาตไว้ใน assembly ของคุณทำให้การปรับใช้เป็นระเบียบ ปกป้องใบอนุญาตจากการสูญหายโดยไม่ได้ตั้งใจ และรับประกันว่าเครื่องมือ OCR จะทำงานในโหมดที่มีใบอนุญาตเต็มรูปแบบทุกครั้ง ในบทเรียนนี้คุณจะได้เรียนรู้วิธีฝังไฟล์ใบอนุญาต, ดึงสตรีมทรัพยากร manifest, และนำใบอนุญาตไปใช้กับ `OcrEngine` – ทั้งหมดใน C# แท้
@@ -289,9 +285,3 @@ License active: True
 - [อ่าน Embedded Resource ใน .NET คู่มือเต็มเพื่อตั้งค่า Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [วิธีใช้ใบอนุญาตใน Aspose OCR ขั้นตอนโดยขั้นตอน C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [วิธีทำ Batch OCR ใน C ด้วย Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

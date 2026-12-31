@@ -23,10 +23,6 @@ title: Извлечение текста из PNG – полный учебни
 url: /ru/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PNG – Полный учебник по Aspose OCR
 
 Когда‑то вам нужно было **извлечь текст из PNG**‑файлов, но результаты были полны бессмыслицы? Вы не одиноки. Во многих реальных проектах – счета‑фактуры, чеки или отсканированные формы – качество вывода OCR может решить судьбу автоматических конвейеров.  
@@ -217,8 +213,3 @@ Thank you for your business!
 Счастливого кодинга, и пусть ваш OCR всегда будет безупречным! 
 
 ![Пример извлечения текста из png](/images/extract-text-from-png.png "извлечение текста из png – демонстрация Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

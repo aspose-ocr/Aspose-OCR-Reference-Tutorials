@@ -25,10 +25,6 @@ title: Установка GPU‑устройства для OCR в C# – По�
 url: /ru/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить GPU‑устройство для OCR в C# – Полное руководство по программированию
 
 Нужно **установить GPU‑устройство** для более быстрой обработки OCR? В этом руководстве мы пошагово покажем, как задать GPU‑устройство с помощью Aspose OCR, а затем извлечь текст из изображения чека всего в несколько строк кода.  
@@ -236,8 +232,3 @@ class GpuDemo
 Не стесняйтесь оставить комментарий, если столкнётесь с проблемами, и счастливого кодинга!
 
 ![Диаграмма, показывающая, как установить GPU‑устройство для обработки OCR](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

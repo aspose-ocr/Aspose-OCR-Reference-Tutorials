@@ -23,10 +23,6 @@ title: Kép betöltése bájtokból – Teljes Python OCR útmutató
 url: /hu/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése bájtokból – Teljes Python OCR útmutató
 
 Valaha szükséged volt már **load image from bytes** betöltésére Pythonban, de nem tudtad, hogyan nyerheted ki belőle a szöveget? Nem vagy egyedül. Sok valós projektben nyers bájtfolyamként kapod a képeket – gondolj API válaszokra, üzenetsorokra vagy adatbázis blobokra – és a következő lépés általában a **extract text from image**.
@@ -50,7 +46,7 @@ Minden, amire szükséged van, egy friss Python (ajánlott 3.9+) telepítés és
 | Követelmény | Indok |
 |-------------|--------|
 | Python 3.9 or newer | Modern szintaxis, jobb `io.BytesIO` kezelés |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Biztosítja a példában használt `OcrEngine` osztályt |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Biztosítja a példában használt `OcrEngine` osztályt |
 | `requests` library | Egyszerűsíti a kép letöltését egy távoli végpontról |
 | Internet connection (for the image URL) | A demó egy mintaképet tölt le a `example.com`-ról |
 
@@ -171,7 +167,7 @@ A szkript futtatása kiírja a **extract text from image** eredményt, amelyet a
 | `OcrEngine` `FileNotFoundError`-t dob | A bájtfolyam üres (lehet 404) | Ellenőrizd az URL-t és a `response.status_code`-t |
 | Torzuló karakterek a kimenetben | A kép nem támogatott formátumú vagy erősen tömörített | Konvertáld a képet PNG/JPEG formátumba OCR előtt, vagy növeld a DPI-t a `engine.setResolution(300)` használatával |
 | Alacsony bizalmi pontszámok | Rossz képminőség (elmosódás, alacsony kontraszt) | Előfeldolgozás OpenCV-vel (`cv2.threshold`) a stream beadása előtt |
-| `ImportError: No module named asposeocrjava` | A csomag nincs telepítve | `pip install aspose-ocr` és győződj meg róla, hogy a megfelelő virtuális környezetet használod |
+| `ImportError: No module named asposeocrjava` | A csomag nincs telepítve | `pip install aspose-ocr-python-java` és győződj meg róla, hogy a megfelelő virtuális környezetet használod |
 
 ### Kiterjesztés kötegelt feldolgozáshoz
 
@@ -213,8 +209,3 @@ Nyugodtan módosítsd a kódot, adj hozzá naplózást, vagy integráld egy Flas
 --- 
 
 *Boldog kódolást, és legyenek a bájtjaid mindig olvasható szöveggé!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

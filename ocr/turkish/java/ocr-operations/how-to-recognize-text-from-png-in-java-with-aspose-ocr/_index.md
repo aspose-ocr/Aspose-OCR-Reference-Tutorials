@@ -34,10 +34,6 @@ title: Java'da Aspose OCR ile PNG'den metni nasıl tanıyabilirsiniz
 url: /tr/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG dosyalarından metin tanıma Java’da Aspose OCR ile
 
 Java uygulamanızda **PNG dosyalarından metin tanıma** ihtiyacınız varsa, bu eğitim tam, çalıştırılabilir bir çözüm sunar. Rehberin sonunda **görüntüden metin çıkarma**, taranmış bir görüntüyü metne dönüştürme ve Aspose OCR kütüphanesini kullanarak **OCR için görüntü yükleme** işlemlerini yapabileceksiniz.
@@ -188,7 +184,6 @@ Bu genişletmeler, bu rehberde ele alınan temel kavramlar üzerine inşa edilir
 
 *Artık bir görüntüyü OCR için nasıl yükleyeceğinizi, taranmış bir görüntüyü metne nasıl dönüştüreceğinizi ve Aspose OCR kullanarak Java kodunda görüntüden metin okuma işlemini nasıl yapacağınızı öğrendiniz. Bu deseni diğer görüntü formatları, diller ve dağıtım senaryoları için uygulayarak güçlü belge‑otomasyon yeteneklerinin kilidini açın.*
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -196,8 +191,3 @@ Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanan yakından il
 - [Java OCR Example – Load Image and Recognize Text with Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Batch Image OCR in Java – Extract Text from PNG Files Fast](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Extract text from image java using Aspose OCR – guide](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: How to Run OCR on Invoice Images – Complete Step‑by‑Step Guide
 url: /python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR on Invoice Images – Complete Step‑by‑Step Guide
 
 Ever wondered **how to run OCR** on a scanned invoice and get clean, searchable text without spending hours cleaning it up? You're not the only one. In many real‑world projects the raw OCR output is riddled with mis‑recognitions—think “O” for “0”, “l” for “1”, or even entire words garbled. The good news? With a few lines of Python you can not only **perform OCR on image** files but also automatically **correct OCR errors** using a lightweight model from Hugging Face.
@@ -49,7 +45,7 @@ Before diving in, make sure you have:
 You can install the required libraries with:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** If you plan to run the LLM on GPU, install `torch` with CUDA support (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -262,8 +258,3 @@ Next steps? Try extending the pipeline to **extract key fields** (invoice number
 Happy coding, and may your OCR results always be crystal‑clear! 
 
 ![how to run OCR on an invoice image](ocr_invoice_example.png "how to run OCR on invoice")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

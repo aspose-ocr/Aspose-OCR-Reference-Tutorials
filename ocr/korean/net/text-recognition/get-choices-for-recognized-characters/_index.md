@@ -49,10 +49,6 @@ url: /ko/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 후처리 – 문자 선택 가져오기
 
 ## 소개
@@ -187,22 +183,25 @@ Aspose는 **개발자당**, **사이트 전체**, **클라우드 기반** 옵션
 
 예, Aspose 웹사이트에서 완전 기능을 갖춘 무료 체험판을 다운로드할 수 있습니다. 체험판은 모든 기능을 포함하며, 문자 선택 기능을 제한 없이 평가할 수 있고, 출력에만 평가 상태를 나타내는 워터마크가 표시됩니다.
 
-## 추가 FAQ (AI 친화적)
+### Q6: OCR 후처리는 OCR 정확도를 어떻게 향상시키나요?
 
-**Q: OCR 후처리는 OCR 정확도를 어떻게 향상시키나요?**  
-A: 인식 문자 목록에 반환된 대체 문자를 검토하고, 컨텍스트 인식 규칙(예: 사전 검사)을 적용하여 가장 가능성이 높은 글리프를 선택함으로써 오인식을 줄이고 정확도를 향상시킬 수 있습니다.
+인식 문자 목록에 반환된 대체 문자를 검토하고, 컨텍스트 인식 규칙(예: 사전 검사)을 적용하여 가장 가능성이 높은 글리프를 선택함으로써 오인식을 줄이고 정확도를 향상시킬 수 있습니다.
 
-**Q: 인식 문자 목록을 상위 세 개 선택만으로 필터링할 수 있나요?**  
-A: 예, 각 `char[]`를 순회하면서 첫 세 요소를 사용하면 가장 높은 신뢰도의 대체 문자들을 얻을 수 있습니다.
+### Q7: 인식 문자 목록을 상위 세 개 선택만으로 필터링할 수 있나요?
 
-**Q: `RecognitionCharactersList`가 모든 언어에 대해 제공되나요?**  
-A: 지원되는 모든 언어에 대해 목록이 채워지지만, 대체 문자의 다양성은 `RecognitionSettings`에 설정된 언어 모델에 따라 달라질 수 있습니다.
+예, 각 `char[]`를 순회하면서 첫 세 요소를 사용하면 가장 높은 신뢰도의 대체 문자들을 얻을 수 있습니다.
 
-**Q: 이 튜토리얼과 호환되는 .NET 버전은 무엇인가요?**  
-A: 코드는 .NET Framework 4.6 이상, .NET Core 3.1, .NET 5, .NET 6 이상에서 작동합니다.
+### Q8: `RecognitionCharactersList`가 모든 언어에 대해 제공되나요?
 
-**Q: 더 많은 Aspose OCR 샘플은 어디서 찾을 수 있나요?**  
-A: 공식 Aspose 문서와 GitHub 저장소에 추가 예제와 전체 **Aspose OCR 튜토리얼** 컬렉션이 포함되어 있습니다.
+지원되는 모든 언어에 대해 목록이 채워지지만, 대체 문자의 다양성은 `RecognitionSettings`에 설정된 언어 모델에 따라 달라질 수 있습니다.
+
+### Q9: 이 튜토리얼과 호환되는 .NET 버전은 무엇인가요?
+
+코드는 .NET Framework 4.6 이상, .NET Core 3.1, .NET 5, .NET 6 이상에서 작동합니다.
+
+### Q10: 더 많은 Aspose OCR 샘플은 어디서 찾을 수 있나요?
+
+공식 Aspose 문서와 GitHub 저장소에 추가 예제와 전체 **Aspose OCR 튜토리얼** 컬렉션이 포함되어 있습니다.
 
 ## 결론
 
@@ -214,14 +213,8 @@ A: 공식 Aspose 문서와 GitHub 저장소에 추가 예제와 전체 **Aspose 
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.OCR for .NET을 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/net/text-recognition/get-recognition-result/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/net/ocr-optimization/)
 - [허용 문자 지정 OCR – Aspose.OCR for .NET 사용](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

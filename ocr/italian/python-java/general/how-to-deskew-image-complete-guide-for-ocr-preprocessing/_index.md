@@ -31,10 +31,6 @@ title: Come raddrizzare l'immagine – Guida completa alla pre‑elaborazione OC
 url: /it/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Correggere l'Inclinazione di un'Immagine – Guida Completa per la Pre‑elaborazione OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** che sembra essere stata scansionata con uno scanner storto? Non sei l'unico. In molti progetti reali la prima cosa da fare prima di **estrarre testo da un'immagine** è raddrizzare quel disallineamento.  
@@ -220,8 +216,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Usare AspOCR: Filtri OCR di Pre‑elaborazione Immagine per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Come Eseguire OCR su Immagine – Esegui OCR su Immagine nel Riconoscimento Immagini OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

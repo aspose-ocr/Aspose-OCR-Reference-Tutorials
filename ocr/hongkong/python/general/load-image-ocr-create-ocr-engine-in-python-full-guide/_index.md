@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Python 快速載入圖像 OCR。學習如何建立 OCR 引擎、處理錯誤，以及在一步一步的教學中提取文字。
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -19,10 +19,6 @@ tags:
 title: 載入圖像 OCR – 使用 Python 建立 OCR 引擎 – 完整指南
 url: /zh-hant/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 載入影像 OCR – 在 Python 中建立 OCR 引擎
 
@@ -244,8 +240,3 @@ if __name__ == "__main__":
 - 將 OCR 輸出整合至資料庫或搜尋索引，以支援文件檢索的使用情境。  
 
 有任何問題或遇到奇怪的邊緣案例嗎？歡迎在下方留言，祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

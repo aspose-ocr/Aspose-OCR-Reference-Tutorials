@@ -7,10 +7,6 @@ weight: 14
 url: /zh/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 指定 OCR 图像识别中忽略的字符
 
 ## 介绍
@@ -106,9 +102,3 @@ A4：Aspose.OCR 支持多种语言，使其成为 OCR 任务的多功能选择�
 ### Q5：我可以购买 Aspose.OCR 的临时许可证吗？
 
  A5: 是的，如果您需要临时许可证，您可以获得它[这里](https://purchase.aspose.com/temporary-license/)供短期使用。
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

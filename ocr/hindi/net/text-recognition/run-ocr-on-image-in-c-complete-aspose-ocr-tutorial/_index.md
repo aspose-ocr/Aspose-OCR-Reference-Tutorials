@@ -23,10 +23,6 @@ title: C# में इमेज पर OCR चलाएँ – पूर्ण 
 url: /hi/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज पर OCR चलाएँ – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज पर OCR चलाने** की ज़रूरत पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स अक्सर स्कैन किए गए दस्तावेज़ों, रसीदों या बहुभाषी संकेतों से निपटते समय इस समस्या का सामना करते हैं। अच्छी खबर? Aspose OCR के साथ आप केवल कुछ ही लाइनों में **इमेज पर OCR चला** सकते हैं, और आपको साफ़, खोज योग्य टेक्स्ट मिल जाएगा।
@@ -213,8 +209,3 @@ class Program
 बिना हिचकिचाए प्रयोग करें—हिंदी भाषा को अंग्रेज़ी में बदलें, प्री‑प्रोसेसिंग को ट्यून करें, या कोड को माइक्रोसर्विस में रैप करें। यदि आपको कोई समस्या आती है, तो Aspose फ़ोरम और आधिकारिक डॉक्यूमेंटेशन गहराई से खोजने के लिए बेहतरीन जगहें हैं।
 
 हैप्पी कोडिंग, और आपकी इमेजेस हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Pipeline de preprocesamiento OCR – Cómo reconocer texto de una imagen 
 url: /es/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Guía completa de C#
 
 ¿Alguna vez has tenido problemas para **reconocer texto de imagen** en archivos que están torcidos, ruidosos o simplemente difíciles de leer? No estás solo. En muchos proyectos del mundo real, la foto cruda que obtienes de un escáner o de la cámara del teléfono necesita un poco de cuidado antes de que el motor OCR pueda hacer su trabajo.  
@@ -221,8 +217,3 @@ Acabamos de crear un **ocr preprocessing pipeline** en C# que **auto deskews ima
 ---
 
 ![Diagrama de un ocr preprocessing pipeline que muestra los pasos: load image → smart deskew → noise reduction → OCR → output text](ocr-preprocessing-pipeline.png "diagrama del pipeline de preprocesamiento OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

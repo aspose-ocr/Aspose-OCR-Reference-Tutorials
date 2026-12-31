@@ -22,10 +22,6 @@ title: Wie man OCR auf PDFs ausführt – Schritt‑für‑Schritt‑Leitfaden m
 url: /de/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf PDFs ausführt – Vollständiges Tutorial
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einem mehrsprachigen PDF mit unordentlicher Handschrift ausführt? Sie sind nicht allein. In vielen realen Projekten – denken Sie an die Digitalisierung von Rechnungen oder die Archivierung historischer Briefe – reicht die reine Textextraktion nicht aus. Dieser Leitfaden zeigt Ihnen genau, wie man OCR auf PDFs ausführt, PDF OCR lädt, in den **handwritten OCR mode** wechselt und dann die Ergebnisse mit einem **Hugging Face OCR‑Modell** für Rechtschreib‑ und Grammatik‑Korrekturen verfeinert.
@@ -49,8 +45,6 @@ Wir gehen alles durch, was Sie benötigen: von der Installation des Aspose OCR C
 - Bereinigen von KI‑Ressourcen, um Speicherlecks zu vermeiden  
 
 Wenn Sie jemals eine Standard‑OCR‑Engine ausprobiert haben und bei handschriftlichen Notizen Kauderwelsch erhalten haben, ist das Flag **handwritten OCR mode** der Wendepunkt, den Sie vermisst haben. Und dank des Hugging Face‑Modells erhalten Sie zudem eine professionelle Verfeinerung, ohne Ihre Python‑Umgebung zu verlassen.
-
-![Diagramm zum OCR‑Ablauf](https://example.com/ocr-workflow.png "wie man OCR ausführt")
 
 *Image alt text: Diagramm zum OCR‑Ablauf*
 
@@ -214,8 +208,3 @@ Probieren Sie es mit Ihren eigenen Dokumenten aus, experimentieren Sie mit versc
 - Vertiefen Sie sich in Hugging Face‑Quantisierungstechniken, um die Modellgröße noch weiter zu reduzieren.
 
 Viel Spaß beim OCR‑Hacken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

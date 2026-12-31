@@ -22,10 +22,6 @@ title: C#에서 OCR을 위한 GPU 가속 활성화 – 영수증에서 텍스트
 url: /ko/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 위한 GPU 가속 활성화 – 영수증에서 텍스트 추출
 
 영수증 이미지에 OCR을 실행할 때 **GPU 가속 활성화**하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 CPU에 의존하는 OCR 파이프라인이 특히 고해상도 스캔에서 느려지는 문제에 부딪히곤 합니다.  
@@ -222,10 +218,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 우리는 Aspose.OCR에 대해 **GPU 가속 활성화**, **OCR용 이미지 로드**, **GPU 장치 선택**, 그리고 최종적으로 **이미지에서 텍스트 인식**을 통해 **영수증에서 텍스트 추출**을 수행하는 완전한 C# 콘솔 앱을 살펴보았습니다. 코드는 바로 실행할 수 있고, 개념도 설명되었으며, 배치 처리나 보다 깊은 데이터 추출을 위해 솔루션을 확장할 명확한 경로가 제공됩니다.
 
 자신의 영수증으로 직접 시도해 보고, 언어 설정을 조정해 보며 성능 향상을 확인하세요. 문제가 발생하면 언제든 댓글을 남겨 주세요—코딩 즐겁게!
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

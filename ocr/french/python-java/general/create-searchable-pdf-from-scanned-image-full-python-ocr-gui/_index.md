@@ -33,10 +33,6 @@ title: Créer un PDF consultable à partir d’une image numérisée – Guide c
 url: /fr/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d’une image numérisée – Guide complet OCR Python
 
 Vous êtes-vous déjà demandé comment **créer un PDF consultable** à partir d’une photo numérisée sans payer de logiciels coûteux ? Vous n’êtes pas seul. Dans de nombreux bureaux, les PDF arrivent sous forme d’images plates — difficiles à rechercher, impossibles à copier‑coller, et un cauchemar pour les audits de conformité. La bonne nouvelle ? En quelques lignes de Python, vous pouvez transformer ce PNG statique en un PDF entièrement consultable, et le processus est plus simple que vous ne le pensez.
@@ -58,8 +54,6 @@ Aucune expérience préalable avec l’OCR n’est requise — juste un envi
 ## Créer un PDF consultable – Vue d’ensemble
 
 Voici un diagramme de flux de haut niveau des étapes que nous allons implémenter.  
-
-![Diagramme du flux de création d’un PDF consultable](https://example.com/flowchart.png "Diagramme du flux de création d’un PDF consultable")
 
 *Texte alternatif : Diagramme du flux de création d’un PDF consultable montrant l’initialisation du moteur, le chargement de l’image, la reconnaissance OCR, la conversion en PDF et l’écriture du fichier.*
 
@@ -271,17 +265,10 @@ python create_searchable_pdf.py
 
 Vous devriez voir un
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Aspose OCR Java ile Formdan Metin Çıkarma – Tam Kılavuz
 url: /tr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formdan Metin Çıkarma Aspose OCR Java – Tam Kılavuz
 
 Ever needed to **extract text from form** but weren’t sure how to target just the fields you care about? You’re not alone—most developers hit the same wall when a scanned form comes with a noisy background or unwanted margins. The good news? With Aspose OCR for Java you can zero‑in on a specific rectangle, auto‑correct rotation, and pull out clean text in a handful of lines.
@@ -229,8 +225,3 @@ What’s next? Try expanding the ROI to capture multiple fields, experiment with
 - [Görüntülerden Metin Çıkarma – Aspose.OCR for Java ile OCR Temelleri](/ocr/english/java/ocr-basics/)
 - [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR'ı](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

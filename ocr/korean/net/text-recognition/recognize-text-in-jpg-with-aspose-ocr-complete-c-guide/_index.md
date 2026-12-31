@@ -22,10 +22,6 @@ title: Aspose OCR로 JPG에서 텍스트 인식 – 완전 C# 가이드
 url: /ko/net/text-recognition/recognize-text-in-jpg-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG에서 텍스트 인식 – 완전한 C# 가이드
 
 JPG 파일에서 **텍스트를 인식**해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 사진이나 스캔한 문서에서 단어를 추출하려고 할 때 같은 장벽에 부딪힙니다.  
@@ -229,10 +225,3 @@ namespace ImageToEpubDemo
 한 번 시도해 보고 다양한 이미지 품질을 실험해 보세요. OCR 엔진이 무거운 작업을 대신해 줄 것입니다. Happy coding!
 
 ---
-
-![recognize text in jpg output screenshot](placeholder-image.png "recognize text in jpg example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

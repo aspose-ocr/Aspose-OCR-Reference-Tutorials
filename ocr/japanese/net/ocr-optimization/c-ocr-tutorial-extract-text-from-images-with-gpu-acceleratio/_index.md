@@ -22,10 +22,6 @@ title: C# OCRチュートリアル – GPUアクセラレーションで画像�
 url: /ja/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – GPUアクセラレーションで画像からテキストを抽出
 
 ぼやけたスキャンから編集可能なテキストへと導く **c# ocr tutorial** が欲しかったことはありませんか？ あなた一人ではありません。実際のプロジェクトでは、巨大な TIFF ファイルを前にして、**recognize text from image** を迅速かつ正確に行う方法を考えることがよくあります。  
@@ -229,8 +225,3 @@ dotnet run
 ---
 
 ![c# ocr tutorial が TIFF を読み込み、GPU で画像を処理し、OCR を実行してテキストを出力するフローを示す図](csharp-ocr-tutorial-diagram.png "c# ocr tutorial 図 – GPU を使用して TIFF からテキストを抽出する画像処理")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

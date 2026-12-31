@@ -38,12 +38,6 @@ url: /el/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Συγκεκριμένη Σελίδα Java – Java Οπτική Αναγνώριση Χαρακτήρων
 
 Αν χρειάζεστε **εξαγωγή κειμένου από μια εικόνα σε Java**, ειδικά όταν σας ενδιαφέρει μόνο μια σελίδα, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.OCR. Θα περάσουμε από τη ρύθμιση του περιβάλλοντος, την εισαγωγή των σωστών πακέτων και τη συγγραφή του κώδικα Java που εκτελεί **ocr specific page java** άμεσα. Στο τέλος θα καταλάβετε γιατί η στόχευση μιας μόνο σελίδας μπορεί να **βελτιώσει την απόδοση του OCR**, και θα έχετε ένα επαναχρησιμοποιήσιμο απόσπασμα για οποιοδήποτε έργο που χρειάζεται ακριβή εξαγωγή κειμένου.
@@ -133,7 +127,6 @@ A: Η βιβλιοθήκη λειτουργεί με Java 8 και νεότε�
 **Q: Υπάρχουν συμβουλές απόδοσης;**  
 A: Προκλιμακώστε μεγάλες εικόνες σε περίπου 300 DPI και αφαιρέστε περιττά κανάλια χρώματος· αυτό μπορεί να μειώσει τον χρόνο CPU κατά περίπου 40 % ανά εικόνα.
 
-## Συχνές Ερωτήσεις (Πρόσθετες)
 **Q: Υποστηρίζει το Aspose.OCR χειρόγραφο κείμενο;**  
 A: Ναι, η μηχανή περιλαμβάνει μοντέλα για αναγνώριση χειρόγραφου σε πολλές γλώσσες, παρέχοντας συγκρίσιμη ακρίβεια με το τυπωμένο κείμενο.
 
@@ -156,10 +149,3 @@ A: Το τρέχον Java API επιστρέφει απλό κείμενο· τ�
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Πώς να Αναγνωρίσετε Ορθογώνια Σελίδας για OCR Αναγνώριση Κειμένου στο Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Παράδειγμα Aspose OCR Java – Αναγνώριση Γραμμών σε Εικόνες](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

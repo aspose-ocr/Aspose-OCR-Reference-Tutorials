@@ -24,10 +24,6 @@ title: Εκτέλεση OCR σε εικόνα με το Aspose OCR – Αναγ�
 url: /el/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα – Πλήρης Οδηγός C# για Κινεζικό Κείμενο
 
 Έχετε ποτέ χρειαστεί να **run OCR on image** αρχεία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα διαχειριστεί τα Απλοποιημένα Κινεζικά χωρίς προβλήματα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν προσπαθούν να **recognize Chinese text** και καταλήγουν να τσακίζουν τα μαλλιά τους λόγω προβλημάτων κωδικοποίησης.
@@ -212,8 +208,3 @@ class Program
 Έχετε ερωτήσεις σχετικά με τη ρύθμιση του OCR ή τη διαχείριση άλλων γραφών; Αφήστε ένα σχόλιο, και καλή προγραμματιστική! 
 
 ![Run OCR on image example](image.png "Run OCR on image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

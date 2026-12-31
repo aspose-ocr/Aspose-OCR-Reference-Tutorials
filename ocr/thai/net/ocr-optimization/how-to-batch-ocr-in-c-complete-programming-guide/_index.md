@@ -23,10 +23,6 @@ title: วิธีทำ OCR แบบแบตช์ใน C# – คู่ม
 url: /th/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR แบบกลุ่มใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัย **how to batch OCR** กองใบแจ้งหนี้ที่สแกนเป็นจำนวนมหาศาลโดยไม่ต้องเขียนสคริปต์แยกสำหรับแต่ละไฟล์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ปัญหาที่เจอไม่ได้อยู่ที่ความแม่นยำของ OCR แต่เป็นปริมาณภาพที่ต้องจัดการ—มักเป็นไฟล์ TIFF—ที่ต้องแปลงเป็นข้อความที่สามารถค้นหาได้  
@@ -292,8 +288,3 @@ dotnet run
 - เพิ่ม **error handling** สำหรับ TIFF ที่เสียหายหรือปัญหาการอนุญาต.  
 
 ลองใช้งานดู,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как выполнять OCR арабского текста в C# – 
 url: /ru/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознать арабский текст в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались **как распознать арабский текст** в приложении .NET? В этом руководстве мы пошагово пройдем процесс **извлечения арабского текста** из изображения с помощью Aspose OCR. Будь то многоязычный сканер или просто необходимость импортировать арабские вывески в базу данных, процесс довольно прост, как только у вас есть нужные компоненты.
@@ -219,8 +215,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *Удачной разработки! Если возникнут проблемы, оставляйте комментарий ниже или смотрите документацию Aspose.OCR для более глубоких настроек.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

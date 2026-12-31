@@ -20,10 +20,6 @@ title: C#에서 PNG 이미지의 텍스트 인식 – 전체 OCR 및 맞춤법 �
 url: /ko/net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 인식 – 완전한 C# OCR 및 맞춤법 검사 튜토리얼
 
 PNG 파일에서 **텍스트를 인식**해야 했지만 어떤 라이브러리를 선택해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다; 많은 개발자들이 이미지 기반 데이터 추출을 처음 시도할 때 이 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 C#에서 이미지 파일을 로드하고 텍스트를 추출하며, 내장된 맞춤법 검사기까지 몇 줄의 코드로 실행할 수 있다는 것입니다.
@@ -229,8 +225,3 @@ class SpellCheckDemo
 우리는 C#에서 **PNG에서 텍스트를 인식**하고, **C#에서 이미지 파일을 로드**한 뒤, 맞춤법 오류를 잡으며 **이미지에서 텍스트를 추출**하는 완전한 엔드‑투‑엔드 예제를 살펴보았습니다. 코드는 독립적이며, 설명은 “방법”과 “이유”를 모두 다루고 있어 이제 필요할 수 있는 모든 OCR 기반 기능을 구현할 탄탄한 기반을 갖추게 되었습니다.
 
 한 번 실행해 보고, 전처리 옵션을 조정해 보며 추출된 텍스트가 얼마나 깔끔해지는지 확인하세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

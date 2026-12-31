@@ -24,10 +24,6 @@ title: Извлечение текста из изображения в C# –
 url: /ru/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Пример офлайн OCR
 
 Когда‑то вам нужно **извлечь текст из изображения**, но вы зависаете из‑за сетевых API? Вы не одиноки. Многие разработчики сталкиваются с тем, что сервис OCR пытается загрузить языковые пакеты во время выполнения, особенно в ограниченных средах.
@@ -222,8 +218,3 @@ dotnet run
 Не стесняйтесь менять код, добавлять новые языки или сохранять вывод в базу данных. Возможности безграничны, как только вы освоите основы **load image for OCR** и распознавания текста из фотографии в стиле паспорта.
 
 Есть вопросы или хотите поделиться своими доработками? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

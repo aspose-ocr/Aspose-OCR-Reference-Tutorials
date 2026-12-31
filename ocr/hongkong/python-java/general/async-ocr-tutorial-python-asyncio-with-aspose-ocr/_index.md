@@ -43,10 +43,6 @@ title: 非同步 OCR 教學 – Python asyncio 與 Aspose OCR
 url: /zh-hant/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR 教學 – Python asyncio 與 Aspose OCR
 
 有沒有想過如何在不阻塞應用程式的情況下執行光學字符辨識？在 **async OCR 教學** 中，你將會看到這正是透過 Python 的 `asyncio` 以及 Aspose OCR 函式庫實現的非阻塞文字擷取。
@@ -68,7 +64,7 @@ url: /zh-hant/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-
 首先，從 PyPI 取得 Aspose OCR 套件。開啟終端機並執行以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **專業提示：** 若你在虛擬環境中工作（強烈建議），請先啟動它。這樣可以讓相依套件彼此隔離，避免版本衝突。
@@ -228,11 +224,5 @@ async def safe_async_ocr(image_path):
 
 ## 接下來該學什麼？
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR 教學 – 光學字符辨識](/ocr/english/)
 - [如何使用 Aspose.OCR 以語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

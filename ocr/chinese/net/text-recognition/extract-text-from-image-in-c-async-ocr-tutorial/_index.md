@@ -21,10 +21,6 @@ title: 在 C# 中从图像提取文本 – 异步 OCR 教程
 url: /zh/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本 – 完整的 C# 异步 OCR 指南
 
 是否曾需要**从图像中提取文本**却不确定该选哪个 API？你并不孤单。在许多实际项目中——比如发票扫描器、收据应用或快速查看工具——从图片中提取文字是日常需求。
@@ -47,8 +43,6 @@ url: /zh/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 - 一个示例 PNG/JPG 图像（`input.png`），放置在可引用的文件夹中。
 
 无需额外库——Aspose 已经处理了所有繁重的工作。
-
-![从图像中提取文本示例](https://example.com/ocr-result.png "截图显示提取的文本 – 从图像中提取文本")
 
 ## 第一步 – 安装 Aspose.OCR 并设置项目
 
@@ -219,8 +213,3 @@ else
 准备好下一步了吗？尝试替换为 PDF，实验不同语言，或将 OCR 输出写入搜索索引。可能性几乎无限，而使用异步模式可以让你在后台完成繁重工作时不阻塞主线程。
 
 祝编码愉快，愿你的图像始终足够清晰以实现精准 OCR！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

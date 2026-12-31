@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR 对图像进行去倾斜 – 完整 C# 指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 对图像进行去倾斜 – 完整 C# 指南
 
 有没有想过在将图像输入 OCR 引擎之前 **如何去倾斜图像**？你并不是唯一遇到这种情况的人——倾斜的扫描件、斜拍的照片，甚至稍微歪斜的 PDF 都会影响任何文字识别库的效果。
@@ -206,8 +202,3 @@ class DeskewOcrDemo
 对特定文件类型有疑问或需要帮助微调 `ContrastBoost` 参数？在下方留言或前往 Aspose 论坛交流。祝编码愉快，愿你的 OCR 始终精准无误！  
 
 ![左侧为原始倾斜图像，右侧为去倾斜并清理后的结果示意图](deskew-diagram.png "原始倾斜图像与去倾斜结果示意图 – 如何去倾斜图像示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

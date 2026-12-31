@@ -22,10 +22,6 @@ title: ROI 폴리곤 만들기 – 선택 영역에 대한 OCR 단계별 가이�
 url: /ko/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI 폴리곤 만들기 – 선택 영역에 대한 OCR 전체 튜토리얼
 
 이미지에서 중요한 부분만 OCR을 실행하려면 **ROI 폴리곤 만들기**가 필요했던 적이 있나요? 영수증을 스캔하면서 총액만 필요하거나, 서명 필드만 읽어야 하는 양식이 있을 수 있습니다. 이런 경우 **선택 영역에 대한 OCR**은 시간을 절약하고 정확성을 높여줍니다.  
@@ -215,8 +211,3 @@ print(result)
 자신만의 이미지로 직접 시도해 보세요—좌표를 조정하고, 폴리곤을 추가하고, 출력 결과를 데이터베이스에 연결해도 좋습니다. 영역 기반 OCR을 마스터하면 가능성은 무한합니다.  
 
 질문이 있거나 멋진 활용 사례를 공유하고 싶다면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Nhận dạng văn bản PNG với Aspose OCR – Hướng dẫn Python �
 url: /vi/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản png với Aspose OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ cần **recognize text png** nhưng không chắc thư viện nào thực sự đọc được các ký tự Cyrillic? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cố gắng trích xuất văn bản từ các tệp hình ảnh chứa các ký tự không phải Latin.  
@@ -52,7 +48,7 @@ Không cần kinh nghiệm trước với Aspose—chỉ cần một cài đặt
 - Các gói `aspose-ocr` và `aspose-storage`, bạn có thể cài đặt qua pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Nếu bạn đang sử dụng môi trường ảo, hãy kích hoạt nó trước—điều này giúp các phụ thuộc của bạn gọn gàng hơn.
@@ -173,7 +169,7 @@ Xử lý batch là một kịch bản thực tế phổ biến khi bạn cần *
 
 ## Hình minh họa
 
-Dưới đây là một ảnh chụp màn hình nhỏ của kết quả console. Văn bản alt chứa từ khóa chính, đáp ứng yêu cầu SEO.
+Dưới đây là một ảnh chụp màn hình nhỏ của kết quả console.
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 
@@ -200,8 +196,3 @@ Dưới đây là một ảnh chụp màn hình nhỏ của kết quả console.
 Bạn giờ đã có một giải pháp toàn diện, đầu‑cuối để **recognize text png** bằng Aspose OCR, tự động **detect cyrillic characters**, và **extract text from image** cho các quy trình downstream. Script đã sẵn sàng chạy, dễ mở rộng, và bao gồm bước xác minh nhanh để đảm bảo bạn có thể **read cyrillic letters** một cách chính xác.
 
 Tiếp theo gì? Hãy thử đưa đầu ra OCR vào một API dịch thuật, hoặc kết hợp với trình tạo PDF để tạo tài liệu có thể tìm kiếm. Bạn cũng có thể khám phá các module khác của Aspose—như `aspose.pdf`—để nhúng văn bản đã trích xuất trực tiếp vào PDF. Tiếp tục thử nghiệm, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

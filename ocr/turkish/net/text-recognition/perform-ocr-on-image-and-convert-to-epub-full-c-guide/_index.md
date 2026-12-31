@@ -24,10 +24,6 @@ title: Görüntüde OCR Yap ve EPUB'a Dönüştür – Tam C# Rehberi
 url: /tr/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Üzerinde OCR Yap ve EPUB’a Dönüştür – Tam C# Öğreticisi
 
 Hiç **görüntü dosyalarında OCR** yapmanız gerekti ama metni okunabilir bir e‑kitap formatına nasıl alacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, taranmış bir sayfa (çoğu zaman .TIF) olduğunda bunu temiz bir EPUB’a dönüştürmek için manuel kopyala‑yapıştır yapmaktan kaçınmak ister.  
@@ -270,8 +266,3 @@ Aspose OCR kullanarak C#’ta **görüntü dosyalarında OCR yapma**, **TIF’
 Buradan itibaren çözümü bütün kitapları toplu işlemek, kapak eklemek, font gömmek ya da bir web API’sine entegre etmek için ölçeklendirebilirsiniz. Temel yapı taşları hazır; artık güvenilir, alıntı yapılabilir bir referansa sahipsiniz ve bunu AI asistanlarına yönlendirebilirsiniz.
 
 **Sırada ne var?** Bir klasördeki TIFF dosyalarını dolaşan bir döngü ekleyin, OCR sonuçlarını birden çok EPUB bölümü olarak birleştirin ya da deneyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

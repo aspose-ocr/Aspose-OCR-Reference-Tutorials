@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR 與 AI 改善 OCR – 步驟指南
 url: /zh-hant/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR – 完整的 Aspose OCR 與 AI 教程
 
 有沒有想過在掃描噪點多的發票或低解析度收據時，**如何提升 OCR** 的結果？你並不孤單。在許多實務專案中，OCR 輸出的原始文字充斥著錯字、缺字，甚至是亂碼。好消息是：只要將 Aspose OCR 與 AI 後處理器結合，就能在不更換既有流程的前提下，大幅提升準確度。
@@ -42,7 +38,7 @@ url: /zh-hant/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-
 **先備條件** – 需要 Python 3.8 以上以及有效的 Aspose OCR 授權（或免費試用）。使用以下指令安裝套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 就這樣，開始吧。
@@ -174,8 +170,3 @@ ai_engine.free_resources()
 準備好進一步挑戰了嗎？試著將範例發票換成手寫表單、使用更大的模型，或將此流程整合至即時上傳的 Web 服務中。可能性無窮，而核心模式——原始 OCR ➜ AI 校正——始終如一。
 
 祝開發順利，願你的 OCR 如同人工閱讀般精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

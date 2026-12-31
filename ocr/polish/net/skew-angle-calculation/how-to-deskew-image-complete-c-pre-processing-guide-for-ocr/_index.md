@@ -25,10 +25,6 @@ title: Jak wyprostować obraz – Kompletny przewodnik po przetwarzaniu wstępny
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wyrównać obraz – Kompletny przewodnik przetwarzania wstępnego C# dla OCR
 
 Zastanawiałeś się kiedyś **jak wyrównać obraz** przed przekazaniem go do silnika OCR? Nie jesteś sam. W wielu rzeczywistych scenariuszach — zeskanowane umowy, paragony czy stare fotokopie — tekst jest lekko pochyły, obraz jest ziarnisty, a kontrast jest nierównomierny. Dobra wiadomość? Kilka linijek kodu C# może wyprostować ten kąt, usunąć szumy obrazu i zwiększyć kontrast, dając Twojemu OCR solidną bazę.
@@ -223,8 +219,3 @@ Właśnie omówiliśmy **jak wyrównać obraz** w C# jednocześnie **usuwając s
 Gotowy na kolejny krok? Spróbuj zamienić `ContrastFilter` na `BinarizeFilter`, aby zobaczyć, jak konwersja do trybu czarno‑białego wpływa na wyniki, lub poeksperymentuj z `ResizeFilter`, aby podać silnikowi obraz o wyższej rozdzielczości. Ten sam wzorzec działa niezależnie od wybranych filtrów, więc masz elastyczną bazę dla wszystkich przyszłych projektów OCR.
 
 Masz pytania dotyczące obsługi PDF‑ów, wielojęzycznego OCR lub integracji tego rozwiązania w API ASP.NET? Zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

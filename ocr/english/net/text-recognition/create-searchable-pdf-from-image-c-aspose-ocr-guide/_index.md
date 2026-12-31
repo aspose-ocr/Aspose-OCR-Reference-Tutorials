@@ -24,10 +24,6 @@ title: Create searchable PDF from Image – C# Aspose OCR Guide
 url: /net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create searchable PDF from Image – C# Aspose OCR Guide
 
 Ever needed to **create searchable PDF** from a scanned picture but weren't sure where to start? Maybe you have a PNG receipt, a JPEG of a contract, or any bitmap that you want to turn into a PDF you can actually search through. That's a common pain point, especially when you’re dealing with legacy scans that sit idle in a folder.
@@ -219,8 +215,6 @@ These tweaks ensure that **extract text from image** works reliably across diffe
 
 ## Visual Result
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *The above screenshot shows a PDF where the image is visible, but the text layer can be searched.*
 
 ## Conclusion
@@ -230,8 +224,3 @@ You now have a complete, production‑ready recipe to **create searchable PDF** 
 What’s next? Try adding a watermark, encrypting the PDF, or feeding the extracted text into a search index like Elasticsearch. The possibilities are endless, and the same pattern—load → recognize → save—will serve you well for any OCR‑driven workflow.
 
 If you hit any snags or have a cool use‑case to share, drop a comment below. Happy coding, and enjoy turning those stubborn scans into searchable gold!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

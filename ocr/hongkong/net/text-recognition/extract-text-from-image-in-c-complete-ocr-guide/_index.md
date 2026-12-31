@@ -22,10 +22,6 @@ title: 在 C# 中從圖像提取文字 – 完整 OCR 指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 完整 OCR 指南
 
 曾經需要 **從圖像中提取文字**，卻不確定哪個函式庫能處理巨大的 TIFF 而不會卡住嗎？你並不孤單。在許多實務專案中——例如發票數位化或掃描書籍的存檔——能夠載入圖像進行 OCR，然後從 TIFF 識別文字，往往是成敗關鍵。
@@ -42,8 +38,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-ocr-gui
 - （可選）支援 CUDA 11+ 的 GPU —— 若沒有，函式庫會自動切換至 CPU 模式。
 
 就這樣。讓我們開始吧。
-
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
 
 ## 步驟 1：提取文字 – 初始化 OCR 引擎
 
@@ -173,8 +167,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 你現在擁有一個完整、端對端的範例，能使用 Aspose OCR 在 C# 中 **extract text from image** 檔案。透過載入影像、呼叫引擎辨識 TIFF 文字，並處理 GPU 與 CPU 兩種情境，本教學為你提供了可直接投入生產環境的基礎，無論是發票、護照或任何掃描文件皆可套用。
 
 接下來要做什麼？可以嘗試將 TIFF 換成多頁 PDF、實驗自訂語言套件，或將輸出串接至自然語言處理管線，以自動化資料抽取。可能性無限——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

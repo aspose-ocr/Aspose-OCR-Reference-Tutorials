@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 離線從圖片提取文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 離線從圖像提取文字
 
 有沒有想過 **如何在 .NET 專案中使用 OCR** 而不將資料傳送到雲端？你並不孤單。許多開發人員需要在受保護的工作站上 *從圖像檔案提取文字*，且擔心網路流量會洩露敏感資訊。  
@@ -212,10 +208,3 @@ class Program
 使用上述程式碼，替換成自己的圖像路徑，即可開始開發可搜尋的 PDF、資料輸入自動化或無障礙工具等功能。接下來，你可以探索批次 **辨識 PNG 文字**，或將引擎整合至 ASP.NET Core API，為前端應用提供 OCR 結果。
 
 祝開發順利，盡情嘗試吧——只要正確設定引擎，OCR 的容錯度相當高！
-
-![顯示離線 OCR 工作流程的圖示 – 如何在安全環境中使用 OCR](https://example.com/ocr-workflow.png "如何使用 OCR 圖示")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

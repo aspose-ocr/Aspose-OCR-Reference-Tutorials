@@ -28,10 +28,6 @@ title: Pythonで手書き文字をOCRする方法 – 手書きテキストを�
 url: /ja/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonで手書き文字をOCRする方法 – 手書きテキストを認識する
 
 ノートの写真から直接 **手書き文字をOCRする方法** を知りたくなったことはありませんか？ あなただけではありません。会議の議事録をデジタル化したり、メモ取りアプリを作ったりする多くのプロジェクトで、**手書きテキストを認識する**ことが、乱雑な画像を検索可能なデータに変える欠けているピースです。
@@ -50,7 +46,7 @@ url: /ja/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 pipでAspose OCRライブラリをインストールできます:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **プロのコツ:** 仮想環境内で作業する場合は、まずそれを有効化してください（`python -m venv venv && source venv/bin/activate`） これによりグローバルの site‑packages が汚染されるのを防げます。
@@ -221,8 +217,3 @@ if __name__ == "__main__":
 - [テキスト画像抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

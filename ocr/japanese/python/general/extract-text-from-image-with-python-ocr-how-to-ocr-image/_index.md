@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: Python の aocr ライブラリを使用して画像からテキストを抽出します。数行のコードで画像の OCR 方法、OCR 用画像の読み込み、特殊文字の認識を学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -39,10 +39,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -52,10 +50,6 @@ tags:
 title: Python OCRで画像からテキストを抽出 – 画像をOCRする方法
 url: /ja/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像からテキストを抽出する Python OCR – 画像の OCR 方法
 
@@ -162,7 +156,6 @@ print(recognized_text)
 ```
 
 *画像例:*  
-![画像からテキストを抽出した例の出力](https://example.com/ocr-output.png "画像からテキストを抽出した例の出力")
 
 > **注意:** `print` はモダンな Python ではデフォルトで UTF‑8 エンコーディングです。そのため、ほとんどの端末で特殊文字が正しく表示されます。文字化けする場合は、コンソールを UTF‑8 に設定するか、`encoding='utf-8'` でファイルに書き出してください。
 
@@ -290,8 +283,3 @@ A: もちろん可能です。`main` 関数を `Path(folder).glob("*.png")` の�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

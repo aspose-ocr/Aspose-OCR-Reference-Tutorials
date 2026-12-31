@@ -22,10 +22,6 @@ title: Create Searchable PDF – Complete C# Guide for Image to PDF
 url: /net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF – Complete C# Guide
 
 Need to **create searchable pdf** from a scanned image? You’re not the only one who’s stared at a giant PNG and wondered how to turn it into a lightweight, text‑searchable document. The good news is that with Aspose.OCR you can do it in a handful of lines, and you’ll also learn how to **compress PDF images**, **embed fonts PDF**, and **recognize text image** without breaking a sweat.
@@ -208,8 +204,3 @@ We’ve covered everything you need to **create searchable pdf** files from imag
 Ready for the next step? Try adding a watermark, merging multiple searchable PDFs, or integrating this routine into a web API so users can upload scans and instantly receive searchable PDFs. The possibilities are endless, and with the fundamentals in place you’ll find it easy to extend the workflow.
 
 Happy coding, and may your PDFs stay tiny, searchable, and perfectly rendered!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

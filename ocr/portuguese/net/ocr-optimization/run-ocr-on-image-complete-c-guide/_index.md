@@ -52,10 +52,6 @@ title: Execute OCR em Imagem – Guia Completo de C#
 url: /pt/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar OCR em Imagem – Guia Completo em C#
 
 Já precisou **executar OCR em imagem** mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores encontram essa barreira ao tentar ler texto a partir de dados de imagem. A boa notícia é que, com algumas linhas de C#, você pode extrair texto de escaneamentos de recibos, PDFs ou qualquer foto que você lançar. Neste guia, percorreremos um exemplo completo, pronto‑para‑executar, que também mostra como **carregar imagem para OCR**, aproveitar a aceleração GPU e limitar o uso de memória com segurança.
@@ -82,8 +78,6 @@ Nenhum serviço externo é necessário — apenas uma biblioteca local e uma ima
 | Any C# IDE (Visual Studio, Rider, VS Code) | Para compilação rápida e depuração |
 
 Se você não tem uma GPU, o código simplesmente retornará ao modo CPU — sem problemas.
-
-![Saída de exemplo de execução de OCR em imagem](https://example.com/ocr-output.png "Execução de OCR em imagem – saída de console de exemplo")
 
 *Texto alternativo: Saída de exemplo de execução de OCR em imagem mostrando o texto reconhecido do recibo.*
 
@@ -204,8 +198,3 @@ Experimente com alguns layouts de recibo diferentes, ajuste a configuração, e 
 - [Extrair texto de imagem C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Como Extrair Texto de Imagem Preparando Retângulos no OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

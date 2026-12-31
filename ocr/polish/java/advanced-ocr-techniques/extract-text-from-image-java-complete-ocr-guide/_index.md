@@ -45,10 +45,6 @@ title: Wyodrębnianie tekstu z obrazu w Javie – Kompletny przewodnik OCR
 url: /pl/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Javie – Kompletny przewodnik OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie byłeś pewien, której biblioteki wybrać? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy próbują odczytać malajalam, hindi lub jakikolwiek inny skrypt nie‑łaciński z obrazu. Dobra wiadomość? Z Aspose OCR możesz to zrobić w kilku linijkach, a ten samouczek pokaże Ci dokładnie, jak.
@@ -216,11 +212,6 @@ Wypróbuj go z różnymi językami, spróbuj przetwarzania wsadowego lub podłą
 **Testowano z:** Aspose.OCR 23.10 for Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -257,11 +248,3 @@ System.out.println(ocrResult.getText());
 - [Przykład Aspose OCR Java wyodrębnianie tekstu z obrazu z GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Wykrywanie języka obrazu z Aspose OCR Java – samouczek](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Wyodrębnianie tekstu z formularza z Aspose OCR Java – kompletny przewodnik](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

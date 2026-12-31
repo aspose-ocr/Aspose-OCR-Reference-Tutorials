@@ -56,10 +56,6 @@ title: Utwórz przeszukiwalny PDF przy użyciu Aspose OCR – Kompletny przewodn
 url: /pl/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF za pomocą Aspose OCR – Kompletny przewodnik Java
 
 Czy kiedykolwiek potrzebowałeś **create searchable PDF** z zeskanowanego paragonu, ale nie byłeś pewien, która biblioteka może to obsłużyć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy próbują zamienić zwykły obraz na PDF, który można rzeczywiście przeszukiwać.  
@@ -255,8 +251,6 @@ Teraz możesz zautomatyzować przetwarzanie paragonów, archiwizować zeskanowan
 
 Masz więcej pytań o **aspose ocr pdf** lub chcesz zobaczyć bardziej szczegółowe omówienie dostosowywania PDF? Napisz komentarz i powodzenia w kodowaniu!  
 
-![przykład tworzenia przeszukiwalnego pdf](https://example.com/images/create-searchable-pdf.png "Zrzut ekranu pokazujący przeszukiwalny PDF wygenerowany przez Aspose OCR")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -264,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Rozpoznawanie tekstu PDF – operacje OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-operations/)
 - [Rozpoznawanie dokumentów PDF przy użyciu OCR w Aspose.OCR dla Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Rozpoznawanie OCR dokumentów PDF w Aspose.OCR dla Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

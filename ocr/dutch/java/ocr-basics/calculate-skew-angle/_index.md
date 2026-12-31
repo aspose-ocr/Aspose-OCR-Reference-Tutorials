@@ -67,12 +67,6 @@ url: /nl/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een gescand document te roteren en de scheefhoek te berekenen in Java met Aspose.OCR
 
 ## Introductie
@@ -194,9 +188,9 @@ Je hebt nu een complete, productie‑klare handleiding voor **how to rotate scan
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-19  
+**Getest met:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 
@@ -233,10 +227,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

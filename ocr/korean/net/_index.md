@@ -52,10 +52,6 @@ url: /ko/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트를 추출하는 방법 Aspose.OCR for .NET
 
 ## 소개
@@ -163,17 +159,8 @@ Aspose.OCR for .NET 튜토리얼을 통해 OCR 정확도를 극대화하세요. 
 **테스트 환경:** Aspose.OCR for .NET 24.11  
 **작성자:** Aspose  
 
-
-
 ## 관련 튜토리얼
 
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET OCR 최적화](/ocr/net/ocr-optimization/)
 - [텍스트 이미지 추출 – OCR 설정](/ocr/net/ocr-settings/)
 - [Aspose.OCR 필터를 사용한 .NET 이미지 OCR 전처리](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

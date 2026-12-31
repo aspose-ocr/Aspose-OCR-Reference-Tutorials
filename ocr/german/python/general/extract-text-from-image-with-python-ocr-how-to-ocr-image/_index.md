@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Extrahiere Text aus einem Bild mit der Python‑Bibliothek aocr. Lerne,
   wie du ein Bild OCR‑verarbeitest, das Bild für OCR lädst und Sonderzeichen in nur
   wenigen Zeilen erkennst.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Text aus Bild mit Python OCR extrahieren – So OCRt man ein Bild
 url: /de/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Text aus Bild mit Python OCR extrahieren – Wie man ein Bild OCRt
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Bildbeispiel:*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **Hinweis:** Der `print`‑Aufruf verwendet standardmäßig UTF‑8‑Kodierung in modernem Python, sodass Sie die Sonderzeichen in den meisten Terminals korrekt sehen sollten. Wenn die Ausgabe verzerrt ist, stellen Sie Ihre Konsole auf UTF‑8 ein oder schreiben Sie die Zeichenkette mit `encoding='utf-8'` in eine Datei.
 
@@ -294,8 +287,3 @@ Probieren Sie es aus, passen Sie die Spracheinstellungen an und sehen Sie, wie I
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

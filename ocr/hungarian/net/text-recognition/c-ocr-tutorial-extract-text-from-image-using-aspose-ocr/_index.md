@@ -22,10 +22,6 @@ title: c# OCR útmutató – Szöveg kinyerése képből az Aspose OCR használa
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR útmutató – Szöveg kinyerése képből az Aspose OCR-rel
 
 Gondolkodtál már azon, hogyan **kaphatod ki a szöveget a képfájlokból** anélkül, hogy a hajadba nyúlnál? Sok valós alkalmazásban be kell olvasnod egy beolvasott számlát, ki kell nyerned egy sorozatszámot egy fényképről, vagy egyszerűen egy JPG‑t kereshető szöveggé kell alakítanod. Ez a **c# ocr tutorial** pontosan megmutatja, hogyan csináld, az Aspose OCR könyvtár használatával, és még a finom különbségeket is bemutatja a *recognize text from jpg* és a *convert image to text* között.
@@ -254,8 +250,3 @@ A: Az Aspose egy teljesen funkcionális értékelő módot kínál vízjellel. T
 ## Összegzés
 
 Most befejezted a **c# OCR tutorial**‑t, amely végigvezette a Aspose OCR telepítésén, a motor inicializálásán, és a **extracting text from image** fájlok – köztük a JPEG‑ek – feldolgozásán, így *convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

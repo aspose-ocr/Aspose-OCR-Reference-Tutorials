@@ -23,10 +23,6 @@ title: Provádějte OCR na obrázku s akcelerací GPU – Kompletní C# průvodc
 url: /cs/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku s akcelerací GPU – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **provádět OCR na obrázku**, ale váš CPU se dusil při obrovských TIFF souborech? Nejste v tom sami. V mnoha reálných projektech může zpracování velkých dokumentů proměnit několik sekund na minuty a toto zpomalení škodí jak uživatelům, tak rozpočtům.  
@@ -196,8 +192,3 @@ Právě jsme vám ukázali **jak provádět OCR na obrázku** pomocí GPU‑akce
 Klidně experimentujte – vyměňte `OcrLanguage.English` za jiný jazyk, vyzkoušejte různé formáty obrázků nebo integrujte engine do ASP.NET API. Možnosti jsou neomezené, pokud **use GPU OCR** používáte zodpovědně.
 
 Šťastné programování a ať vaše OCR úlohy běží bleskovou rychlostí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

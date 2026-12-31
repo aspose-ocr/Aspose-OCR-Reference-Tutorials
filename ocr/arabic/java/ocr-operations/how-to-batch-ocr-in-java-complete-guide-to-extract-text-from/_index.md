@@ -46,10 +46,6 @@ title: كيفية استخراج النص من الصور في Java باستخد
 url: /ar/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من الصور في Java باستخدام OCR الدفعي
 
 إذا كنت تحتاج إلى **استخراج النص من الصور** بسرعة ودون كتابة حلقة لكل ملف، فإن OCR الدفعي هو الجواب. في العديد من المشاريع الواقعية تستلم مجلدًا مليئًا بالمسحات—إيصالات PNG، لقطات شاشة JPG، أو ملفات TIFF متعددة الصفحات—ويجب تحويلها إلى نص قابل للبحث. يتيح لك Aspose OCR القيام بذلك تمامًا باستدعاء طريقة واحدة تعالج ملفات PNG و JPG و TIFF معًا، مما يوفر وقت التطوير ودورات CPU.
@@ -304,10 +300,3 @@ ocrProcessor.setResolution(300); // increase DPI for better accuracy
 - [استخراج النص من الصور – أساسيات OCR للـ Java](/ocr/java/ocr-basics/)
 - [كيفية تنفيذ OCR دفعي في Java – دليل كامل لاستخراج النص من](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [معالجة مسبقة لصورة OCR في Java لزيادة الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

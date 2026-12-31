@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR와 AI 맞춤법 검사를 사용하여 이미지를 일괄 OCR하는 방법. 이미지에서 텍스트를 추출하고, 맞춤법 검사를
   적용하며, 무료 AI 리소스를 활용하고 OCR 오류를 수정하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCR으로 배치 OCR 수행하기 – 전체 파이썬 가이드
 url: /ko/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR로 배치 OCR 수행하기 – 전체 Python 가이드
 
@@ -206,8 +202,3 @@ ai_processor.free_resources()
 배치 OCR은 복잡할 필요가 없습니다. Aspose OCR과 가벼운 AI 모델을 결합하면 **이미지에서 텍스트 추출**, **맞춤법 검사 적용**, **OCR 오류 교정**, **AI 리소스 해제**를 한 번에 해결하는 **원스톱 솔루션**을 얻을 수 있습니다. 테스트 폴더에서 스크립트를 실행해 보고, GPU 레이어 수를 하드웨어에 맞게 조정하면 몇 분 안에 프로덕션 수준 파이프라인을 구축할 수 있습니다.
 
 모델 튜닝, PDF 처리, 웹 서비스 연동 등에 대한 질문이 있으면 아래 댓글을 남기거나 GitHub에서 저에게 ping 주세요. 즐거운 코딩 되시고, OCR이 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

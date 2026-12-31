@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 学习如何在 Python 中使用 OCR 检测图像中的语言并提取文本。一步步教程，涵盖自动语言检测和文本提取。
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -47,10 +47,6 @@ tags:
 title: 使用 OCR 从图像检测语言 – 完整 Python 指南
 url: /zh/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 OCR 从图像中检测语言 – 完整 Python 指南
 
@@ -272,8 +268,3 @@ if __name__ == "__main__":
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

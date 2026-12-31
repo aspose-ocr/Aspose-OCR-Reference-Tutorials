@@ -24,10 +24,6 @@ title: Mengonversi Gambar ke Teks – Panduan OCR Batch Lengkap untuk Pengembang
 url: /id/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke Teks – Panduan Batch OCR Lengkap untuk Pengembang C# 
 
 Pernah membutuhkan untuk **mengonversi gambar ke teks** tetapi terhambat pada pertanyaan “bagaimana cara memproses seluruh folder?”? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti digitalisasi faktur, pengarsipan kwitansi, atau bahkan pemindaian catatan tulisan tangan—pengembang harus **mengekstrak teks dari gambar** secara massal, bukan satu file per satu.  
@@ -208,8 +204,3 @@ Kami telah membahas semua yang Anda perlukan untuk **mengonversi gambar ke teks*
 Langkah selanjutnya? Cobalah menghubungkan file `.txt` yang dihasilkan ke mesin pencari full‑text seperti **Lucene.NET**, atau masukkan ke pipeline pembelajaran mesin untuk analisis sentimen. Anda juga dapat mengeksplorasi **menyimpan OCR sebagai teks** dalam format lain (CSV, JSON) agar lebih cocok dengan model data selanjutnya.
 
 Selamat coding, semoga gambar Anda selalu berubah menjadi teks bersih yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: इमेज़ PDF से टेक्स्ट निकालें �
 url: /hi/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेजेज़ PDF से टेक्स्ट निकालें – स्कैन किए गए दस्तावेज़ों को टेक्स्ट में बदलने के लिए पाइथन गाइड
 
 क्या आपको कभी **extract text from images pdf** बिना घंटों टाइपिंग किए चाहिए था? इस गाइड में हम आपको दिखाएंगे कि कैसे **convert scanned documents to text** पाइथन में एक सरल असिंक्रोनस OCR वर्कफ़्लो का उपयोग करके किया जाए।  
@@ -51,8 +47,6 @@ url: /hi/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - परिणामों को प्राप्त करना, उन्हें स्रोत फ़ाइलों के साथ जोड़ना, और साफ़ आउटपुट प्रिंट करना।  
 
 **Prerequisites**: Python 3.8+, `asyncio` या `concurrent.futures` की बुनियादी समझ, और एक OCR लाइब्रेरी जो उदाहरण में दिखाए गए `OcrEngine` क्लास को एक्सपोज़ करती हो (जैसे, Aspose.OCR, Tesseract wrapper, या एक कस्टम wrapper)। कोई भारी सेटअप आवश्यक नहीं—सिर्फ लाइब्रेरी इंस्टॉल करें और आप तैयार हैं।
-
-![extract text from images pdf](https://example.com/placeholder.png "Screenshot of OCR output – extract text from images pdf")
 
 ## इमेजेज़ PDF से टेक्स्ट निकालें – OCR इंजन सेटअप करना
 
@@ -208,11 +202,5 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'görüntüyü OCR yapma: kontrastı artır, gürültüyü kaldır'
 url: /tr/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü OCR Yapma – Kontrastı Artırma ve Gürültüyü Kaldırma C#'ta
 
 Hiç **görüntüyü OCR yapma** dosyalarının eğik, grenli ya da sadece okunması zor olduğunu merak ettiniz mi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—örneğin makbuz tarama veya eski belgeleri dijitalleştirme—ham resim nadiren mükemmeldir. İyi haber? Birkaç C# satırı ve Aspose OCR ile **görüntü gürültüsünü kaldırabilir**, **görüntü kontrastını artırabilir** ve sonunda **görüntü metnini çıkarabilirsiniz** zahmetsizce.
@@ -144,8 +140,3 @@ Filtrelemeden önce resmi daha düşük bir çözünürlükte yükleyin (`Image.
 
 ### Bunu bir web API içinde çalıştırabilir miyim?  
 Kesinlikle. Aynı mantığı bir ASP.NET Core denetleyicisinde paketleyin, bir `IFormFile` kabul edin ve OCR sonucunu JSON olarak döndürün. `Image` nesnelerini dispose etmeyi unutmayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

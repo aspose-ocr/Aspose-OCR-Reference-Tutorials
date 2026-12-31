@@ -24,10 +24,6 @@ title: Jalankan OCR pada Gambar – Contoh Lengkap OCR dengan Python
 url: /id/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada Gambar – Contoh Python OCR Lengkap
 
 Pernahkah Anda perlu **run OCR on image** file tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan saat pertama kali menangani ekstraksi teks dari dokumen yang dipindai. Dalam tutorial ini kami akan membahas **Python OCR example** yang memungkinkan Anda **recognize text from PNG** file, **load image for OCR**, dan **extract words from image** dengan skor kepercayaan—semua dalam beberapa baris kode.
@@ -234,8 +230,3 @@ Setiap ekstensi ini dibangun langsung di atas fondasi yang kami buat di sini, me
 ### TL;DR
 
 Kami telah menunjukkan **python OCR example** yang ringkas yang mendemonstrasikan cara **load image for OCR**, **run OCR on image**, dan **extract words from image** sambil melaporkan kepercayaan. Skrip lengkap siap dijalankan, dan Anda kini memiliki pengetahuan untuk menyesuaikannya ke proyek apa pun yang membutuhkan **recognize text from PNG** (atau format lain). Cobalah, sesuaikan ambang kepercayaan, dan saksikan aplikasi Anda menjadi sadar teks dalam hitungan menit. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

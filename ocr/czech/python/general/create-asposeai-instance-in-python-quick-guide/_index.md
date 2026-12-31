@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Jednoduše vytvořte instanci AsposeAI v Pythonu. Naučte se, jak nastavit
   knihovnu Aspose AI s výchozími nastaveními a volitelným zpětným voláním pro logování.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -56,10 +56,6 @@ tags:
 title: Vytvořte instanci AsposeAI v Pythonu – rychlý průvodce
 url: /cs/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Vytvoření instance AsposeAI v Pythonu – Rychlý průvodce
 
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak provést OCR textu z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak provést OCR PDF dokumentů pomocí Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

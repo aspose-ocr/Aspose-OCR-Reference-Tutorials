@@ -44,10 +44,6 @@ title: reconocer texto de una imagen en C# – Convertir imagen a texto
 url: /es/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto de imagen en C# – Convertir Imagen a Texto
 
 ¿Alguna vez necesitaste **reconocer texto de imagen** pero no estabas seguro de qué biblioteca te permitiría hacerlo sin una costosa licencia? No estás solo. En este tutorial recorreremos el uso del modo Community gratuito de Aspose OCR para **convertir imagen a texto**, extraer texto de archivos jpg y también **establecer el idioma OCR** para escenarios multilingües.
@@ -60,8 +56,6 @@ Cubrirémos todo, desde la instalación del paquete NuGet hasta el manejo de cas
 - Visual Studio 2022 o cualquier editor que prefieras
 - Un archivo de imagen (JPG, PNG, BMP…) que contenga texto legible
 - Acceso a Internet para obtener el paquete NuGet `Aspose.OCR`
-
-![ejemplo de reconocimiento de texto de imagen](https://example.com/ocr-screenshot.png "ejemplo de reconocimiento de texto de imagen")
 
 *(La captura de pantalla muestra la salida de consola después de reconocer un JPG de ejemplo.)*
 
@@ -235,8 +229,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

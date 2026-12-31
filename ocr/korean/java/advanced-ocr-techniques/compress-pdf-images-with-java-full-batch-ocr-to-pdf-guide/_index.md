@@ -49,10 +49,6 @@ title: Java로 PDF 이미지 압축 – 전체 배치 OCR을 PDF로 변환하는
 url: /ko/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 PDF 이미지 압축 – 전체 배치 OCR to PDF 가이드
 
 Ever needed to **PDF 이미지 압축** while turning a folder of PNGs into searchable PDFs? You’re not the only one. In many automation pipelines the biggest pain point is juggling image quality, OCR accuracy, and final PDF size—all at once.  
@@ -284,7 +280,6 @@ Got questions or want to share your own tweaks? Drop a comment below, and happy 
 
 ![배치 OCR 워크플로우 다이어그램: 입력 이미지, 전처리, OCR 엔진 및 압축된 PDF 출력](alt="Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output")
 
-
 ## 다음에 배워야 할 내용은?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -292,8 +287,3 @@ The following tutorials cover closely related topics that build on the technique
 - [PDF 텍스트 인식 – Aspose.OCR for Java OCR 작업](/ocr/english/java/ocr-operations/)
 - [텍스트 이미지 인식 with Aspose OCR – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java에서 Aspose.OCR BufferedImage를 사용해 이미지 텍스트 변환](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

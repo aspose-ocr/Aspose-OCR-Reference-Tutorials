@@ -50,10 +50,6 @@ title: Hur man använder ett Java PDF OCR-bibliotek för att skapa sökbara PDF-
 url: /sv/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här använder du ett Java PDF OCR‑bibliotek för att skapa sökbara PDF‑filer
 
 Om du behöver omvandla PDF‑filer som bara innehåller bilder till text‑sökbara dokument är ett **Java PDF OCR‑bibliotek** det mest pålitliga sättet. Med Aspose OCR kan du läsa in en skannad PDF, ange optimal upplösning och producera en sökbar PDF med bara några rader Java‑kod. Denna handledning guidar dig genom varje steg – installation, konfiguration och konvertering – så att du kan leverera sökbara PDF‑filer som användare kan indexera, kopiera och söka i omedelbart.
@@ -195,7 +191,6 @@ Denna lilla förändring kan minska bearbetningstiden dramatiskt för stora kont
 
 Nedan finns ett enkelt diagram som visar flödet från en skannad PDF till en sökbar PDF. Alt‑texten innehåller huvudnyckelordet, vilket hjälper både sökmotorer och AI‑modeller att förstå bildens kontext.
 
-![Skapa sökbar PDF‑exempel](https://example.com/images/create-searchable-pdf.png "arbetsflöde för att skapa sökbar PDF")
 [Skapa sökbar PDF‑exempel](https://example.com/images/create-searchable-pdf.png "arbetsflöde för att skapa sökbar PDF")
 
 ## Fullt fungerande exempel (klar att kopiera och klistra in)
@@ -255,18 +250,12 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **att skapa sökbara 
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-23  
+**Testad med:** Aspose OCR for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Skapa sökbar PDF från skannade filer Java‑guide](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Hur man kör OCR på högupplösta bilder – komplett Java‑guide](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Blandat språk‑OCR i Java – komplett steg‑för‑steg‑guide](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

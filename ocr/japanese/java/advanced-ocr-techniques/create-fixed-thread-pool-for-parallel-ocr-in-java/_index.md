@@ -49,10 +49,6 @@ title: Javaでparallel OCRのためにfixed thread poolを作成する方法
 url: /ja/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで並列OCRのための固定スレッドプールを作成する方法
 
 If you need to **create fixed thread pool java** to accelerate OCR jobs, you’re in the right place. Single‑threaded OCR quickly becomes a bottleneck when you have dozens of images to process. By spinning up a pool of worker threads that run in parallel, you can dramatically reduce overall processing time while keeping CPU usage under control. This guide walks you through extracting text from images, running OCR efficiently, and converting image to text java without overwhelming your system.
@@ -234,11 +230,6 @@ A: サンプルは Aspose OCR for Java 23.10 でコンパイルおよび実行
 **テスト環境:** Aspose OCR for Java 23.10  
 **作者:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -286,11 +277,3 @@ public class ParallelOcrTutorial {
 - [PNG 用の Java 並列 OCR 固定スレッドプール](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Java OCR 並列処理で画像からテキストを認識する](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR Java の例：並列で TIFF からテキストを抽出](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

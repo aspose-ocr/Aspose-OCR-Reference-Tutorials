@@ -31,10 +31,6 @@ title: Aspose OCR Java példa – Szöveg kinyerése képből GPU-val
 url: /hu/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa – Szöveg kinyerése képből GPU-val
 
 Gondolkodtál már azon, hogyan **extract text from image Java** alkalmazásokban lehet szöveget kinyerni a képből anélkül, hogy a CPU-dat leállítaná? Nem vagy egyedül. Sok valós helyzetben—például nyugta beolvasás, személyazonosság ellenőrzés vagy tömeges dokumentum archiválás—az szűk keresztmetszet maga az OCR motor.
@@ -217,8 +213,6 @@ Van kérdésed, vagy segítségre van szükséged a memória beállítások fino
 
 ---
 
-![Aspose OCR Java Example diagram showing flow from image input → GPU‑accelerated OCR → text output](https://example.com/images/aspose-ocr-java-example-diagram.png "aspose ocr java example diagram")
-
 ## Mit érdemes következőként megtanulni?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -226,8 +220,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állíts be licencet és ellenőrizd az Aspose.OCR licencet Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Kép konvertálása szöveggé Java-ban az Aspose.OCR BufferedImage használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

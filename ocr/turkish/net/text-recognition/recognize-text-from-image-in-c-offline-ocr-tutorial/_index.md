@@ -24,10 +24,6 @@ title: C#'te Görüntüden Metin Tanıma – Çevrimdışı OCR Öğreticisi
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-offline-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görselden metin tanıma – Tam Çevrimdışı OCR Kılavuzu
 
 Hiç **görselden metin tanıma** ihtiyacı duydunuz mu uygulamanız internet bağlantısı olmayan bir makinede çalışırken? Belki bir saha cihazı tarayıcısı, güvenli bir kiosk geliştiriyorsunuz ya da sadece bulut hizmetlerinin gecikmesinden kaçınmak istiyorsunuz. Bu öğreticide, Aspose OCR kullanarak **görselden metin tanıma** yapan bağımsız bir C# programını adım adım inceleyeceğiz ve ayrıca **png'den metin çıkarma** ve kaynaklar diskte bulunduğunda **ocr için görsel yükleme** nasıl yapılır göstereceğiz.
@@ -238,8 +234,3 @@ PDF'lerle çalışmakla ilgileniyorsanız, “Aspose PDF kullanarak PDF'den meti
 ---
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—her ne kadar inatçı olursa olsun, herhangi bir görselden metni çıkarmanıza yardımcı olmaya çalışacağım.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

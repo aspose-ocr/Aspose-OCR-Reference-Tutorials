@@ -55,10 +55,6 @@ title: Prétraitement d'image pour OCR avec Aspose en Java – guide
 url: /fr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraitement d'image pour OCR avec Aspose en Java – guide
 
 Si vous avez déjà essayé d'extraire du texte d'un scan bruité, vous savez à quelle vitesse la précision de l'OCR peut chuter. **Image preprocessing for OCR** est l'ensemble des étapes qui nettoient une image avant que le moteur de reconnaissance ne s'exécute – suppression des taches, redressement des pages inclinées et amélioration du contraste. Dans ce tutoriel, nous parcourrons un exemple Java complet et exécutable qui montre exactement comment appliquer ces filtres avec Aspose OCR, pourquoi chaque filtre est important, et quels résultats vous pouvez attendre.
@@ -181,11 +177,7 @@ Si l'image d'origine était bruitée, vous constaterez beaucoup moins de caract�
 
 ## Résumé visuel  
 
-![Exemple d'image d'entrée montrant le bruit avant le traitement – exemple de réduction du bruit d'image](https://example.com/images/noisy-scan.png "exemple de réduction du bruit d'image")
-
 [Exemple d'image d'entrée montrant le bruit avant le traitement – exemple de réduction du bruit d'image](https://example.com/images/noisy-scan.png "exemple de réduction du bruit d'image")
-
-Le texte alternatif ci‑dessus contient le **mot‑clé principal**, satisfaisant le SEO tout en décrivant l'image pour l'accessibilité.
 
 ## Questions fréquemment posées (FAQ)
 
@@ -228,8 +220,3 @@ Nous avons présenté une solution complète, de bout en bout, qui **réduit le 
 - [Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Reduce Image Noise In Ocr With Aspose Full Java Guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Maak doorzoekbare PDF – Java OCR‑gids
 url: /nl/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorzoekbare PDF maken – Java OCR‑gids
 
 Heb je ooit **doorzoekbare PDF**‑bestanden moeten maken van een stapel ingescande boeken, maar liep je al bij de eerste hindernis vast? Je bent niet de enige. De meeste ontwikkelaars stuiten op hetzelfde probleem wanneer hun PDF’s eruitzien als statische afbeeldingen en niet geïndexeerd kunnen worden door zoektools. Het goede nieuws? Met een paar regels Java en een OCR‑engine die je GPU kan benutten, kun je die alleen‑afbeelding‑PDF’s in een handomdraai omzetten naar volledig doorzoekbare documenten.
@@ -241,10 +237,3 @@ Vanaf hier kun je verder gaan met:
 Probeer het, pas de instellingen aan op jouw hardware, en laat de doorzoekbare PDF’s het zware werk voor je doen. Veel programmeerplezier!  
 
 ---
-
-![Doorzoekbare PDF diagram](https://example.com/images/create-searchable-pdf.png "Voorbeeld van doorzoekbare PDF"){: alt="workflow diagram voor doorzoekbare PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

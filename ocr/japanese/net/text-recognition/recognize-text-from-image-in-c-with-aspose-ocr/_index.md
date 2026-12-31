@@ -21,10 +21,6 @@ title: C# と Aspose OCR を使用して画像からテキストを認識する
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Aspose OCR を使って画像からテキストを認識する
 
 画像からテキストを **認識したい** が、C# で何から始めればいいか分からないことはありませんか？ 開発者の多くが OCR に初めて触れるときに同じ壁にぶつかります。このチュートリアルでは、**png からテキストを抽出する**、**画像をテキストに変換する**、さらには **C# の埋め込みリソースからライセンスを読み込む** 方法を、手間なく実装できるソリューションとして紹介します。
@@ -197,8 +193,3 @@ foreach (var path in images)
 本稿では、Aspose OCR を用いて C# で **画像からテキストを認識する** 完全なプロダクション向けサンプルをステップバイステップで解説しました。埋め込みリソースからのライセンス取得、PNG の読み込み、OCR の実行、結果の出力まで、すべて網羅しています。
 
 これで **png からテキストを抽出する**、**画像をテキストに変換する**、さらには **C# の埋め込みリソースからライセンスを読み込む** が数十行のコードで実現できます。さまざまな言語や大規模バッチ、独自の文書処理パイプラインへの統合など、自由に試してみてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

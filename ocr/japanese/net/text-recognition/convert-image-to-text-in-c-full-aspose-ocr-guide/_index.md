@@ -50,10 +50,6 @@ title: C#で画像をテキストに変換 – 完全版 Aspose OCR ガイド
 url: /ja/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像をテキストに変換 – 完全 Aspose OCR ガイド
 
 低レベルの画像処理に悩むことなく、**画像をテキストに変換**したいと思ったことはありませんか？ あなただけではありません。レシートスキャナや文書アーカイバを作る場合でも、単にスクリーンショットから文字を抽出したいだけでも、画像ファイルからテキストを読み取る能力はツールボックスにあると便利な技です。
@@ -259,8 +255,3 @@ class CompleteImageToText
 - [Aspose.OCR for .NET を使用した画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR で言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR を使用したストリームからの画像テキスト抽出の実装](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

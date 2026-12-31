@@ -23,10 +23,6 @@ title: วิธีใช้ Aspose OCR เพื่อแปลงรูปภ�
 url: /th/net/text-recognition/how-to-use-aspose-ocr-to-convert-image-to-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose OCR เพื่อแปลงรูปภาพเป็นข้อความใน C#
 
 เคยสงสัย **how to use Aspose** ว่าจะดึงข้อความจากรูปภาพโดยไม่ต้องเขียนเครือข่ายประสาทเทียมแบบกำหนดเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่สงสัยเช่นนั้น นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้อง *convert image to text* อย่างรวดเร็ว—โดยเฉพาะเมื่อภาษาต้นฉบับใช้ตัวอักษร Cyrillic. ข่าวดี? Aspose OCR ทำให้ปัญหานั้นเกือบจะเป็นเรื่องง่าย.
@@ -236,8 +232,3 @@ namespace AsposeOcrDemo
 Happy coding, and may your images always be crystal clear! 
 
 ![วิธีใช้ Aspose OCR ตัวอย่าง](/images/aspose-ocr-demo.png "ภาพหน้าจอการใช้ Aspose OCR แสดงผลคอนโซล")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

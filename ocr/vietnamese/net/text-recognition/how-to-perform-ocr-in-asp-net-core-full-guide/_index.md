@@ -30,10 +30,6 @@ title: Cách thực hiện OCR trong ASP.NET Core – Hướng dẫn đầy đ�
 url: /vi/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong ASP.NET Core – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trong một API web hiện đại mà không làm rối mình chưa? Bạn không phải là người duy nhất. Các nhà phát triển liên tục cần cho phép người dùng tải lên một bức ảnh—có thể là biên lai, ảnh quét hộ chiếu, hoặc ghi chú viết tay—và nhận lại văn bản thô dưới dạng JSON.  
@@ -237,8 +233,3 @@ Chúc lập trình vui vẻ, và hy vọng văn bản của bạn luôn rõ ràn
 - [Cách OCR Hình Ảnh – Thực Hiện OCR trên Hình Ảnh trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Cách Sử Dụng Aspose để Nhận Diện Hình Ảnh từ Stream trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cách Đặt Giá Trị Ngưỡng trong Nhận Diện Hình Ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

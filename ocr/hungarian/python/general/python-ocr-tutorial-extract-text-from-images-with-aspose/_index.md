@@ -24,10 +24,6 @@ title: 'Python OCR útmutató: Szöveg kinyerése képekből az Aspose segítsé
 url: /hu/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Tutorial – Képek átalakítása szerkeszthető szöveggé
 
 Egy valóban működő **python ocr tutorial**-ra van szükséged? Ebben az útmutatóban végigvezetünk a szöveg kinyerésén egy képből az Aspose OCR segítségével, így néhány sorban **convert image to text python** stílusban tudod átalakítani. Legyen a forrás JPEG, BMP, vagy egy nehéz PNG cirill karakterekkel, a lépések ugyanazok.
@@ -48,7 +44,7 @@ Mielőtt belemerülnénk, győződj meg róla, hogy rendelkezel:
 * A `aspose-ocr` csomag telepítve pip‑el:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ha virtuális környezetet használsz (erősen ajánlott), először aktiváld azt. Ez rendezetten tartja a függőségeket és elkerüli a verzióütközéseket.
@@ -191,8 +187,3 @@ A szkript futtatása kiírja a kinyert karaktereket a konzolra, és elmenti őke
 Mi a következő? Próbáld ki az Aspose helyett egy nyílt forráskódú alternatívát, például a Tesseract‑ot, hogy összehasonlítsd a pontosságot, vagy láncolj az OCR lépést természetes nyelvfeldolgozással (NLTK, spaCy), hogy entitásokat nyerj ki a beolvasott dokumentumokból. A lehetőségek végtelenek, és ezzel az útmutatóval fel vagy vértezve a felfedezéshez.
 
 Van kérdésed, vagy egy szeszélyes képpel akadtál el? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

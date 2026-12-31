@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: Python에서 aocr을 사용해 손글씨 텍스트를 인식하기 – 손글씨 메모를 변환하고 이미지에서 OCR을 수행하는 단계별 가이드.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -43,10 +43,6 @@ tags:
 title: Python으로 손글씨 텍스트 인식 – 완전한 OCR 가이드
 url: /ko/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 손글씨 텍스트 인식 – 완전한 OCR 가이드
 
@@ -240,8 +236,3 @@ Handwritten text:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

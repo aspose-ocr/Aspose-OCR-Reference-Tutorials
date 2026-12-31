@@ -53,10 +53,6 @@ title: Загрузка URL лицензии OCR в Java – Удаление �
 url: /ru/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка URL лицензии OCR в Java – Удаление пробного водяного знака
 
 Когда‑нибудь вам нужно было **load OCR license URL** в Java‑проекте, но вы постоянно видели раздражающий пробный водяной знак на каждом результате? Вы не одиноки. Во многих корпоративных сценариях водяной знак выглядит непрофессионально — и может даже нарушать последующие рабочие процессы.  
@@ -234,8 +230,3 @@ public class CloudLicenseDemo {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

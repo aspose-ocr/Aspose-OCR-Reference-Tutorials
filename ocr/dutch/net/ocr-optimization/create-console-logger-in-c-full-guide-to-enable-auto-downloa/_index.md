@@ -64,10 +64,6 @@ title: Console Logger maken in C# – Volledige gids om automatisch downloaden e
 url: /nl/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Console Logger in C# – Volledige Gids voor Auto‑Download inschakelen & OCR‑tekst corrigeren
 
 Heb je je ooit afgevraagd hoe je **console logger** maakt in een .NET console‑app terwijl je de Aspose AI‑engine automatisch zijn model laat downloaden? Als je worstelt met onstabiele OCR‑output, ben je niet de enige. In deze tutorial verbinden we een eenvoudige logger, schakelen we **enable auto download** in voor het AI‑model, en corrigeren we uiteindelijk **OCR‑tekst** met Aspose’s spell‑check post‑processor. Aan het einde heb je een kant‑klaar voorbeeld dat alle drie de stappen uitvoert zonder mysterie‑stappen.
@@ -349,16 +345,9 @@ Nu je de basis onder de knie hebt, overweeg je de volgende uitbreidingen:
 
 1. **Batchverwerking**
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken uit deze gids. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementaties in je eigen projecten te verkennen.
 
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

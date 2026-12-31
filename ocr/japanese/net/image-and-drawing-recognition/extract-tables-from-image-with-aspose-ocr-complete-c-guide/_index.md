@@ -64,10 +64,6 @@ title: Aspose OCRで画像からテーブルを抽出する – 完全C#ガイ�
 url: /ja/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテーブルを抽出 – 完全な C# ガイド
 
 画像からテーブルを **extract tables from image** したいと思ったことはありませんか？ スタート地点が分からずに戸惑う開発者は多いです。スキャンした請求書や領収書を利用可能なデータに変換しようとすると、この壁にぶつかります。良いニュースは、Aspose OCR を使えば、C# の数行で **convert image to table** が可能です。
@@ -334,8 +330,3 @@ class Program
 - [Aspose.OCR for .NET を使用した画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
 - [画像からテキストを抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [OCR で矩形領域を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

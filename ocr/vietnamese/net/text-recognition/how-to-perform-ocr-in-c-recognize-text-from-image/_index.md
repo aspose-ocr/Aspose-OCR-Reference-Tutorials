@@ -23,10 +23,6 @@ title: Cách thực hiện OCR trong C# – Nhận dạng văn bản từ hình 
 url: /vi/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trong C# – Nhận dạng văn bản từ hình ảnh
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh bạn chụp từ máy quét hoặc điện thoại chưa? Trong nhiều dự án, bạn sẽ cần **nhận dạng văn bản từ hình ảnh** — dù đó là một hoá đơn, một ghi chú viết tay, hoặc một trang PDF được chuyển thành JPEG. Tin tốt là với Aspose.OCR, bạn có thể **trích xuất văn bản từ jpg** và **chuyển đổi hình ảnh thành văn bản** chỉ với vài dòng C#.
@@ -228,8 +224,3 @@ Bây giờ bạn đã nắm vững **cách thực hiện OCR** trong C# bằng A
 Tiếp theo bạn sẽ làm gì? Thử thay JPEG bằng PNG, thử nghiệm với `OcrLanguage.Multilingual`, hoặc truyền văn bản đã trích xuất vào pipeline xử lý ngôn ngữ tự nhiên. Khi bạn có thể biến ảnh thành chuỗi có thể tìm kiếm, chỉnh sửa, khả năng là vô hạn.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

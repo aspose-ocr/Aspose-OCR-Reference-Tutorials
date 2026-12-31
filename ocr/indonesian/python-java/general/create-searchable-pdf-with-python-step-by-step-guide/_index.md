@@ -51,10 +51,6 @@ title: Buat PDF yang Dapat Dicari dengan Python – Panduan Langkah demi Langkah
 url: /id/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dengan Python – Panduan Langkah‑ demi‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **create searchable PDF** dari halaman yang dipindai tanpa harus menggunakan puluhan alat? Anda tidak sendirian. Dalam banyak alur kerja kantor, sebuah TIFF atau JPEG yang dipindai ditempatkan di drive bersama, dan orang berikutnya harus menyalin‑tempel teks secara manual—menyakitkan, rawan kesalahan, dan membuang waktu.  
@@ -64,14 +60,14 @@ Dalam tutorial ini kami akan membahas solusi yang bersih dan programatis yang me
 ## Apa yang Anda Butuhkan
 
 - Python 3.9+ (versi terbaru apa pun dapat digunakan)
-- `aspose-ocr` dan `aspose-pdf` packages (diinstal via `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` dan `aspose-pdf` packages (diinstal via `pip install aspose-ocr-python-java aspose-pdf`)
 - File gambar yang dipindai (`.tif`, `.png`, `.jpg`, atau bahkan halaman PDF yang hanya berupa gambar)
 - Jumlah RAM yang cukup (mesin OCR ringan; bahkan laptop dapat menangani)
 
 > **Pro tip:** Jika Anda menggunakan Windows, cara termudah untuk mendapatkan paket-paket tersebut adalah menjalankan perintah di jendela PowerShell yang dijalankan dengan hak istimewa.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Sekarang prasyarat sudah selesai, mari kita selami kode.
@@ -229,14 +225,8 @@ Ada pertanyaan lebih lanjut tentang **how to run OCR** di bahasa atau kerangka k
 
 ![Diagram showing the flow from scanned image → OCR engine → searchable PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Jak uložit JSON z OCR v C# – krok za krokem průvodce
 url: /cs/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit JSON z OCR v C# – Kompletní tutoriál
 
 Jak uložit json z OCR výsledků v C# je častá potřeba, když převádíte naskenované papíry na strukturovaná data. V tomto průvodci uvidíte přesně, jak extrahovat text z obrázku, převést ho na json a nakonec zapsat json soubor c# stylem — žádné zbytečnosti, jen fungující řešení.
@@ -250,8 +246,3 @@ Tyto rychlé kontroly udržují váš **write json file c#** workflow plynulý a
 Nyní, když víte **jak uložit json**, můžete chtít:
 
 - **Uložit the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /el/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Κειμένου PDF με Aspose.OCR για Java
 
 ## Εισαγωγή
@@ -212,10 +206,3 @@ weight: 21
 
 ### [Πώς να αναγνωρίσετε κείμενο PNG εικόνων με Java OCR](./how-to-recognize-text-png-images-with-java-ocr/)
 Μάθετε πώς να εξάγετε κείμενο από εικόνες PNG χρησιμοποιώντας OCR σε Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

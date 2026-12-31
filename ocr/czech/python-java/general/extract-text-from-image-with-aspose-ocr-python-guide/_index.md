@@ -25,10 +25,6 @@ title: Extrahovat text z obrázku pomocí Aspose OCR – průvodce pro Python
 url: /cs/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrahovat text z obrázku pomocí Aspose OCR – Python průvodce
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna vám poskytne spolehlivé výsledky u PNG skenu? Nejste v tom sami — mnoho vývojářů narazilo na tento problém při práci se skenovanými PDF nebo fotografiemi účtenek. Dobrá zpráva? S Aspose OCR pro Python můžete rozpoznat text z PNG souborů, převést obrázek na text v python‑stylu a načíst obrázek pro OCR během několika řádků.
@@ -47,7 +43,7 @@ V tomto tutoriálu projdeme kompletním, spustitelným příkladem, který přes
 
 - Python 3.8 + nainstalovaný na vašem počítači.
 - Licence Aspose OCR pro Python (nebo klíč pro bezplatnou zkušební verzi) – můžete ji získat na webu Aspose.
-- Balíčky `aspose-ocr` a `aspose-storage` nainstalované pomocí `pip install aspose-ocr aspose-storage`.
+- Balíčky `aspose-ocr` a `aspose-storage` nainstalované pomocí `pip install aspose-ocr-python-java aspose-storage`.
 - PNG nebo jakýkoli jiný podporovaný soubor obrázku, který chcete zpracovat.
 
 Nyní se ponořme.
@@ -217,8 +213,3 @@ Nyní víte, jak **extrahovat text z obrázku** pomocí Aspose OCR v Pythonu, 
 Další kroky? Zkuste nasadit dávku skenovaných účtenek do skriptu, exportovat výsledky do CSV nebo integrovat OCR krok do většího workflow zpracování dokumentů (např. automatické naplnění databáze). Můžete také prozkoumat knihovnu Aspose PDF, která převádí skenované PDF na prohledávatelné dokumenty — zřejmá rozšíření, pokud pracujete s **čtením textu ze skenovaného obrázku** PDF.
 
 Šťastné kódování a nebojte se experimentovat s různými nastaveními jazyků, triky předzpracování obrázků nebo dokonce kombinovat Aspose OCR s Tesseract pro hybridní přístup. Pokud narazíte na problémy, zanechte komentář níže — pokusíme se je společně vyřešit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: tekst herkennen uit afbeelding in C# met Aspose OCR
 url: /nl/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit afbeelding in C# met Aspose OCR
 
 Heb je ooit **tekst uit een afbeelding moeten herkennen** maar wist je niet welke bibliotheek een aangepast lettertype aankan? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer een PNG een propriëtair lettertype bevat dat standaard OCR‑engines missen.  
@@ -221,8 +217,6 @@ Je zou de herkende tekst in de console moeten zien verschijnen, wat bevestigt da
 
 ## Bonus: Visuele hulp
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt‑tekst:* *herken tekst uit afbeelding stroomdiagram dat illustreert hoe een PNG wordt verwerkt via een aangepast ONNX‑model met Aspose OCR.*
 
 ---
@@ -234,8 +228,3 @@ Je hebt nu een solide, productie‑klare handleiding om **tekst uit een afbeeldi
 Wat nu? Probeer het ONNX‑model te vervangen door een andere taal, experimenteer met multi‑page TIFF's, of integreer de OCR‑aanroep in een web‑API zodat je uploads on‑the‑fly kunt verwerken. Hetzelfde patroon—een engine maken, `CustomModelPath` instellen, `RecognizeImage` aanroepen—geldt voor al deze scenario's.
 
 Heb je vragen over modelconversie, prestatie‑afstemming of licenties? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

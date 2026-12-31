@@ -22,10 +22,6 @@ title: How to OCR PDF in C# – Complete Aspose OCR Tutorial
 url: /net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR PDF – Complete Aspose OCR Tutorial for C#
 
 Ever wondered **how to OCR PDF** files when the built‑in text layer is missing or corrupted? Maybe you have a massive e‑book and need to **extract text from PDF** without manually copying page by page. In this tutorial we’ll walk through a practical solution that does exactly that, using Aspose OCR for C#. By the end you’ll be able to **run OCR PDF** on any document—big or small—and get clean, searchable text back.
@@ -246,8 +242,3 @@ Give it a try on your own PDFs, tweak the page list, and see how quickly you can
 ---
 
 ![how to ocr pdf](/images/how-to-ocr-pdf.png "how to OCR PDF – Aspose OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

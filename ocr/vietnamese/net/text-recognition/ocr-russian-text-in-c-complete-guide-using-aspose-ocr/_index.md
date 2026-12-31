@@ -52,10 +52,6 @@ title: OCR Văn bản tiếng Nga trong C# – Hướng dẫn toàn diện sử 
 url: /vi/net/text-recognition/ocr-russian-text-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Văn Bản Tiếng Nga trong C# – Hướng Dẫn Toàn Diện Sử Dụng Aspose OCR
 
 Bạn đã bao giờ cần OCR văn bản tiếng Nga trong C# nhưng không chắc thư viện nào đáng tin cậy? Bạn không đơn độc. Việc lấy được các ký tự sạch, có thể đọc được từ một ảnh Cyrillic có thể giống như giải mã tin nhắn bí mật—đặc biệt nếu bạn chưa thiết lập đúng mô hình ngôn ngữ.
@@ -300,8 +296,3 @@ Có câu hỏi hoặc ảnh khó chịu không hợp? Để lại bình luận b
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất Văn Bản Từ Ảnh Sử Dụng Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

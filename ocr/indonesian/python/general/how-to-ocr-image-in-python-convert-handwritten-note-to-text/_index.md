@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Cara melakukan OCR gambar di Python dan mengekstrak teks dari gambar.
   Pelajari cara mengubah catatan menjadi teks dengan contoh OCR Python menggunakan
   Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Cara OCR Gambar di Python – Mengubah Catatan Tangan menjadi Teks
 url: /id/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara OCR Gambar di Python – Mengonversi Catatan Tertulis Tangan menjadi Teks
 
@@ -266,8 +262,3 @@ A: Coba pra‑proses gambar: tingkatkan kontras, terapkan filter median, atau bi
 ## Kesimpulan
 
 Kami telah menjawab pertanyaan inti **how to OCR image** di Python, mendemonstrasikan cara **extract text from image**, dan menunjukkan cara praktis untuk **convert note to text** menggunakan **python OCR example** yang ringkas. Dengan mengubah engine ke
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

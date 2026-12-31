@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Πώς να εκτελέσετε OCR γρήγορα και με ακρίβεια. Μάθετε πώς να τρέχετε
   OCR σε έγγραφο, να εξάγετε κείμενο από tiff, να φορτώνετε εικόνα για OCR και να
   ορίζετε τη γλώσσα OCR στην Python.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -23,10 +23,6 @@ tags:
 title: Πώς να εκτελέσετε OCR σε έγγραφο TIFF – Οδηγός βήμα‑προς‑βήμα
 url: /el/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να εκτελέσετε OCR σε έγγραφο TIFF – Οδηγός πλήρους
 
@@ -222,8 +218,3 @@ python ocr_tiff_example.py
 Μη διστάσετε να πειραματιστείτε: αλλάξτε τον αριθμό νημάτων, εναλλάξτε γλώσσες, ή τροφοδοτήστε το αποτέλεσμα OCR σε pipeline φυσικής γλώσσας. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τα βασικά.
 
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

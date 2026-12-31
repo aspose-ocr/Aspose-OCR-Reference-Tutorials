@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: تعرّف على النص من الصورة بسرعة من خلال تعلم كيفية تحميل الصورة للتعرف
   الضوئي على الأحرف واستخراج البيانات من منطقة محددة. اتبع هذا الدليل العملي.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -22,10 +22,6 @@ tags:
 title: التعرف على النص من الصورة – دليل OCR خطوة بخطوة باستخدام بايثون
 url: /ar/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص من الصورة – دليل Python OCR كامل
 
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - الانتقال إلى خدمة OCR سحابية (Google Vision، Azure Computer Vision) عندما تحتاج إلى موثوقية أعلى على نطاق واسع.
 
 جرّبه، عدّل إحداثيات المستطيل لتتناسب مع نماذجك، وشاهد الأتمتة تعمل. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

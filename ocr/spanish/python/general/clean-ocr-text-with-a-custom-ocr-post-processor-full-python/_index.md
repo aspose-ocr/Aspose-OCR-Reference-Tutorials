@@ -32,10 +32,6 @@ title: Limpia texto OCR con un procesador posterior de OCR personalizado – Gu�
 url: /es/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limpiar texto OCR con un procesador posterior OCR personalizado – Guía completa en Python
 
 ¿Alguna vez necesitaste **limpiar texto OCR** pero la salida cruda seguía teniendo saltos de línea, espacios sueltos y caracteres de baja confianza? No eres el único. En muchos flujos de trabajo reales el motor OCR te entrega un bloque de texto más una puntuación de confianza, y te queda averiguar cómo convertir eso en algo útil.  
@@ -262,11 +258,5 @@ Siéntete libre de ajustar el código, experimentar con diferentes umbrales de c
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cómo reconocer rectángulos de página para reconocimiento de texto OCR en Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'c# OCR ट्यूटोरियल: प्रीप्रोसेस
 url: /hi/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr ट्यूटोरियल – इमेज से टेक्स्ट को पहचानें प्रीप्रोसेसिंग के साथ
 
 क्या आपने कभी सोचा है कि C# एप्लिकेशन में **इमेज से टेक्स्ट को पहचानें** बिना हफ़्तों तक फ़िल्टरों को ट्यून किए? आप अकेले नहीं हैं। इस **c# ocr ट्यूटोरियल** में हम एक पूर्ण, तैयार‑चलाने‑योग्य उदाहरण के माध्यम से चलेंगे जो न केवल टेक्स्ट पढ़ता है बल्कि **OCR के लिए इमेज को प्रीप्रोसेस** भी करता है ताकि सटीकता बढ़े।
@@ -226,8 +222,3 @@ In this **c# ocr ट्यूटोरियल** we covered everything you need
 Feel free to experiment—swap in a different filter, tweak the contrast level, or integrate the result into a larger data‑pipeline. The concepts here apply to any OCR library: preprocessing is often the difference between a half‑read invoice and a perfectly captured document.
 
 Got more questions? Maybe you’re curious about handling handwritten text or batch‑processing thousands of files. Drop a comment, and we’ll explore those scenarios together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

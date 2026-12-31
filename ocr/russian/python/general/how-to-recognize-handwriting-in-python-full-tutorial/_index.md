@@ -22,10 +22,6 @@ title: Как распознавать рукописный ввод в Python 
 url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознавать рукописный текст в Python – Полный учебник
 
 Когда‑нибудь вам понадобилось **как распознавать рукописный текст** в проекте на Python, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно спрашивают: «Могу ли я извлечь текст из отсканированной записи?» Хорошая новость в том, что современные библиотеки OCR делают это проще простого. В этом руководстве мы пройдемся по **как распознавать рукописный текст** с использованием Aspose OCR, и вы также научитесь **извлекать рукописный текст** надёжно.
@@ -37,7 +33,7 @@ url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## Что понадобится
 
 - **Python 3.9+** (последняя стабильная версия работает лучше всего)  
-- **Aspose.OCR for Python via .NET** — установить с помощью `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** — установить с помощью `pip install aspose-ocr-python-net`  
 - **Рукописное изображение** (JPEG/PNG), которое вы хотите обработать  
 - Необязательно: виртуальное окружение для аккуратного управления зависимостями  
 
@@ -55,7 +51,7 @@ url: /ru/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ Aspose OCR также умеет работать с PDF‑страницами,
 Дальше вы можете изучить **handwritten text recognition python** для многоязычных заметок или объединить OCR с обработкой естественного языка, чтобы автоматически резюмировать протоколы встреч. Возможности безграничны — попробуйте и позвольте вашему коду оживить рукописные каракули.
 
 Счастливого кодинга, и не стесняйтесь задавать вопросы в комментариях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

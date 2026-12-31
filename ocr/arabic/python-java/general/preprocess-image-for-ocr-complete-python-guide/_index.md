@@ -4,7 +4,7 @@ date: 2026-06-28
 description: قم بمعالجة الصورة مسبقًا للتعرف الضوئي على الأحرف باستخدام بايثون لتعزيز
   الدقة. تعلم خط أنابيب كامل لمعالجة الصور مسبقًا، حسّن نتائج التعرف الضوئي على الأحرف،
   واستخرج النص من الصور السيريالية.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -52,10 +52,6 @@ tags:
 title: معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف – دليل بايثون الكامل
 url: /ar/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # معالجة الصورة للتعرف الضوئي على الحروف – دليل بايثون كامل
 
@@ -286,8 +282,3 @@ def batch_extract(folder: str):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

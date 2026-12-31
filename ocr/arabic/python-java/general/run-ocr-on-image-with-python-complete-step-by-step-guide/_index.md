@@ -57,10 +57,8 @@ schemas:
   - answer: Absolutely. After the low‑confidence loop, write `ocr_results` to a `csv.DictWriter`
       where each row contains `text`, `confidence`, and bounding‑box coordinates.
     question: Can I export the results to CSV?
-  - answer: 'EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
-      Verify with `torch.cuda.is_available()` before running the script. --- ## Conclusion
-      We’ve just **run OCR on image** using Python, inspected the overall confidence,
-      and isolated any low‑confidence words that need a {{< /b'
+  - answer: EasyOCR automatically uses CUDA if a compatible GPU and PyTorch are installed.
+      Verify with `torch.cuda.is_available()` before running the script.
     question: Is there a GPU‑accelerated version?
   type: FAQPage
 tags:
@@ -71,10 +69,6 @@ title: تشغيل التعرف الضوئي على الأحرف (OCR) على ص�
   بخطوة
 url: /ar/python-java/general/run-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تشغيل OCR على الصورة باستخدام بايثون – دليل خطوة بخطوة كامل
 
@@ -330,8 +324,3 @@ Low‑confidence word: 'imgae' (57.90%)
 - [كيفية ضبط قيمة العتبة في التعرف على الصور باستخدام OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

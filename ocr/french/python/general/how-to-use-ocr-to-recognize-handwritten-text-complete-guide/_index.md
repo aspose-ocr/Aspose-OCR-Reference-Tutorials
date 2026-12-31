@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Comment utiliser l'OCR pour reconnaître le texte manuscrit dans les images.
   Apprenez à extraire le texte manuscrit, à convertir l'image manuscrite et à obtenir
   des résultats propres rapidement.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: Comment utiliser l’OCR pour reconnaître le texte manuscrit – Guide complet
 url: /fr/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment utiliser l'OCR pour reconnaître le texte manuscrit – Guide complet
 
@@ -136,7 +132,7 @@ else:
 
 ## Vue d’ensemble visuelle
 
-Ci‑dessous se trouve une image de substitution qui illustre le flux de travail — d’une note photographiée à du texte propre. Le texte alternatif contient le mot‑clé principal, rendant l’image optimisée pour le SEO.
+Ci‑dessous se trouve une image de substitution qui illustre le flux de travail — d’une note photographiée à du texte propre.
 
 ![comment utiliser l'OCR sur une image de note manuscrite](/images/handwritten_ocr_flow.png "comment utiliser l'OCR sur une image de note manuscrite")
 
@@ -218,8 +214,3 @@ Toutes ces idées tournent toujours autour des concepts clés de **reconnaître 
 Nous vous avons montré **comment utiliser l'OCR** pour reconnaître le texte manuscrit, l’extraire et affiner le résultat en une chaîne exploitable. Le script complet est prêt à être exécuté, le flux de travail est expliqué étape par étape, et vous disposez maintenant d’une checklist pour les cas limites courants. Prenez une photo de votre prochaine note de réunion, branchez‑la dans le script, et laissez la machine taper pour vous.  
 
 Bonne programmation, et que vos notes soient toujours lisibles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

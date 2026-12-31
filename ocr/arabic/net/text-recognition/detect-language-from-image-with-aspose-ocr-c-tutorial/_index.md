@@ -22,10 +22,6 @@ title: اكتشاف اللغة من الصورة باستخدام Aspose OCR –
 url: /ar/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف اللغة من الصورة – دليل C# الكامل
 
 هل احتجت يومًا إلى **اكتشاف اللغة من الصورة** وتساءلت لماذا تبدو نتائج OCR مشوشة؟ لست وحدك؛ لقطات الشاشة المختلطة اللغات هي مشكلة شائعة للمطورين الذين يعملون على أتمتة المستندات. في هذا الدرس سنستعرض حلًا عمليًا لا يكتفي فقط بـ **اكتشاف اللغة من الصورة** بل أيضًا **استخراج النص من الصورة** باستخدام Aspose OCR، مع الحفاظ على شفرة واضحة وقابلة لإعادة الاستخدام.
@@ -154,8 +150,3 @@ Hello world!
 جرّبها على لقطاتك الخاصة، جرب جودة صور مختلفة، ودع المحرك يتولى الجزء الصعب. إذا واجهت أي عقبات، فإن النصائح أعلاه ستساعدك على الاستمرار دون الكثير من العوائق.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

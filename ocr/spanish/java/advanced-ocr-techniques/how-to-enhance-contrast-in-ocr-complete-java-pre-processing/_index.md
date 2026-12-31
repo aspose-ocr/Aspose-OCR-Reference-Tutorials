@@ -24,10 +24,6 @@ title: Cómo mejorar el contraste en OCR – Guía completa de preprocesamiento 
 url: /es/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar el contraste en OCR – Guía completa de pre‑procesamiento en Java
 
 ¿Alguna vez te has preguntado **cómo mejorar el contraste** para que tu motor OCR realmente lea el texto en lugar de generar basura? No estás solo. La mayoría de los desarrolladores se topan con un muro cuando la imagen de origen está tenue, sesgada o llena de manchas, y el resultado es un frustrante fallo de “reconocer texto de la imagen”.
@@ -156,9 +152,7 @@ Si el resultado sigue viéndose borroso, considera ajustar los parámetros del `
 
 ## Paso 5 – Verificación visual: Antes y después (Opcional)
 
-Ver para creer. A continuación tienes una ilustración de marcador de posición que compara el archivo original con la versión procesada. El texto alternativo menciona explícitamente la palabra clave principal para SEO.
-
-![Diagrama que muestra cómo mejorar el contraste en el pre‑procesamiento OCR – imagen original vs. mejorada](https://example.com/contrast-demo.png "Cómo mejorar el contraste en el pre‑procesamiento OCR")
+Ver para creer. A continuación tienes una ilustración de marcador de posición que compara el archivo original con la versión procesada.
 
 *Si ejecutas el código con tu propia imagen, notarás el mismo aumento dramático en la legibilidad.*
 
@@ -212,8 +206,3 @@ Si tienes curiosidad por otros trucos de mejora de imágenes—como umbral adapt
 ### ¡Feliz codificación!
 
 Ahora sabes **cómo mejorar el contraste** y toda la historia de pre‑procesamiento que convierte un escaneo desordenado en texto limpio y buscable. Deja un comentario si encuentras algún obstáculo, o comparte cómo has personalizado la cadena para tus propios proyectos. ¡Sigamos la conversación sobre OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

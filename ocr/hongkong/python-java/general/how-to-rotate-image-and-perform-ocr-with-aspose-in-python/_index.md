@@ -21,10 +21,6 @@ title: 如何在 Python 中使用 Aspose 旋轉圖像並執行 OCR
 url: /zh-hant/python-java/general/how-to-rotate-image-and-perform-ocr-with-aspose-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 Python 中旋轉圖像並執行 OCR
 
 有沒有想過 **如何旋轉圖像** 讓 OCR 引擎真的能讀取文字？也許你掃描的表單被翻成側向，或是相機拍攝的畫面順時針旋轉了 90°。在人眼看來文字仍然正常，但 OCR 引擎卻會看到一團亂。好消息是，只要幾行 Python 程式碼與 Aspose 套件，就能輕鬆修正方向、裁切關注的區域，並抽取文字。
@@ -238,8 +234,3 @@ if __name__ == "__main__":
 - **與下游系統整合**（例如將抽取的資料寫入資料庫）
 
 歡迎依需求自行調整程式碼，祝開發順利！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 在 C# 中从图像识别文本 – 完整 OCR 示例
 url: /zh/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别图像文字 – 完整 OCR 示例
 
 Ever wondered how to **recognize text from image** in a C# application without pulling your hair out over blurry scans? You’re not alone. Whether you’re digitizing receipts, extracting data from forms, or just playing with AI‑powered image tricks, getting clean OCR results hinges on proper preprocessing—think auto deskew image and noise reduction.  
@@ -273,8 +269,3 @@ The following tutorials cover closely related topics that build on the technique
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 预处理过滤器](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [从图像提取文字 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/english/net/ocr-optimization/)
 - [如何使用 Aspose.OCR for .NET 提取图像文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

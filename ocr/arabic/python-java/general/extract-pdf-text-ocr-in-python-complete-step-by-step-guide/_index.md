@@ -29,10 +29,6 @@ title: استخراج نص PDF باستخدام OCR في بايثون – دلي
 url: /ar/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج نص PDF باستخدام OCR في بايثون – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **استخراج نص PDF باستخدام OCR** لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع ملفات PDF متعددة الصفحات دون عناء؟ لست وحدك. في العديد من المشاريع الواقعية—مثل العقود القانونية، الفواتير الممسوحة، أو التقارير المؤرشفة—الحصول على نص نظيف وقابل للبحث من ملف PDF هو مهارة أساسية.
@@ -59,7 +55,7 @@ url: /ar/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-ste
 قبل تشغيل أي كود، تحتاج إلى حزمة Aspose.OCR. يتم توزيعها عبر PyPI، لذا أمر pip واحد يكفي.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** إذا كنت تعمل داخل بيئة افتراضية (مستحسن جدًا)، فعّلها أولاً للحفاظ على عزل الاعتمادات.
@@ -154,7 +150,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -212,11 +208,5 @@ python extract_pdf_text_ocr.py
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة‑بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR للجاڤا](/ocr/english/java/ocr-basics/)
 - [كيفية إجراء OCR لنص الصورة باستخدام اللغة مع Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

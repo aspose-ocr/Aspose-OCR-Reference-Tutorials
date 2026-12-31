@@ -22,10 +22,6 @@ title: C# में OCR इंजन कैसे बनाएं – ऑफ़�
 url: /hi/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR इंजन कैसे बनाएं – ऑफ़लाइन सेटअप गाइड
 
 क्या आपने कभी सोचा है **how to create OCR** जो कभी इंटरनेट से कनेक्ट नहीं होता? शायद आप एक सुरक्षित डेस्कटॉप ऐप बना रहे हैं, या आपको अनियमित नेटवर्क कॉल्स पसंद नहीं हैं। किसी भी तरह, आपको एक OCR इंजन चाहिए जो पूरी तरह क्लाइंट मशीन पर ही रहे।  
@@ -229,8 +225,3 @@ namespace OfflineOcrDemo
 अगली चुनौती के लिए तैयार हैं? अंग्रेज़ी मॉडल को किसी अन्य भाषा से बदलें, या विभिन्न इमेज प्री‑प्रोसेसिंग स्टेप्स (ग्रेस्केल कन्वर्ज़न, डेस्क्यूइंग) के साथ प्रयोग करें ताकि सटीकता बढ़े। वही पैटर्न लागू होता है—बस इंजन को किसी अलग रिसोर्स फ़ोल्डर की ओर इंगित करें।  
 
 यदि आपको कोई समस्या आती है, तो ऊपर दी गई किनारे के मामलों की तालिका को फिर से देखें या टिप्पणी छोड़ें; कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: รู้จำข้อความจาก PNG ด้วย Aspose OCR
 url: /th/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจาก PNG ด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text from png** ไฟล์ในแอปพลิเคชัน .NET หรือไม่? ด้วย Aspose OCR คุณสามารถ **extract text from scanned pages** และ **perform OCR on images** ได้อย่างรวดเร็วโดยไม่ต้องต่อสู้กับการประมวลผลภาพระดับต่ำ ในบทแนะนำนี้เราจะเดินผ่านตัวอย่าง C# ที่พร้อมรัน อธิบายว่าทำไมแต่ละบรรทัดสำคัญ และแสดงวิธีปรับใช้สำหรับโครงการจริง
@@ -208,7 +204,6 @@ Thank you for your purchase!
 หากคุณได้รับสตริงว่าง ให้ตรวจสอบอีกครั้งว่าภาพมี **recognizable text** (คอนทราสต์ชัดเจน ไม่ใช่ภาพถ่ายของป้ายที่เบลอ). Aspose OCR ทำงานดีที่สุดกับการสแกนคุณภาพสูง—ประมาณ 300 dpi หรือมากกว่า
 
 > **ตัวอย่างผลลัพธ์การจดจำข้อความจาก png**  
-> ![ตัวอย่างผลลัพธ์การจดจำข้อความจาก png](https://example.com/ocr-output.png "จดจำข้อความจาก png – ผลลัพธ์คอนโซล")
 
 ---
 
@@ -302,8 +297,3 @@ for (int pageNum = 1; pageNum <= pdf.Pages.Count; pageNum++)
 - [ดึงข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [ดึงข้อความจากภาพ – จดจำบรรทัดด้วย Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

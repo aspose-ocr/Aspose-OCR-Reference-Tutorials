@@ -24,10 +24,6 @@ title: Aspose OCR példa – Helyesírás-ellenőrzés engedélyezése és hibá
 url: /hu/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR példa – Helyesírás-ellenőrzés engedélyezése és hibák javítása C#‑ban
 
 Valaha is szükséged volt egy **Aspose OCR példára**, amely nem csak képről olvas szöveget, hanem megtisztítja azokat a makacs helyesírási hibákat is? Nem vagy egyedül. Sok valós projektben a nyers OCR kimenet tele van elírásokkal, különösen ha a forráskép alacsony kontrasztú betűket vagy kézírásos jegyzeteket tartalmaz.  
@@ -212,8 +208,3 @@ Most már rendelkezel egy **teljes Aspose OCR példával**, amely bemutatja, **h
 Készen állsz a következő lépésre? Próbáld ki a nyelvet spanyolra állítani, dolgozz többoldalas PDF‑vel, vagy integráld a kimenetet egy kereshető Azure Cognitive Search indexbe. Ugyanaz a minta – csak állítsd be a nyelvi flag‑et, és esetleg bővítsd a saját szótárat.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést alább. Boldog kódolást, és legyenek az OCR eredményeid mindig hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

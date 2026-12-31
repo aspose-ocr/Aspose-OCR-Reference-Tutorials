@@ -4,7 +4,7 @@ date: 2026-05-03
 description: วิธีทำ OCR รูปภาพเป็นชุดโดยใช้ Aspose OCR และการตรวจสอบการสะกดด้วย AI
   เรียนรู้วิธีดึงข้อความจากรูปภาพ ใช้การตรวจสอบการสะกด แหล่งทรัพยากร AI ฟรี และแก้ไขข้อผิดพลาดของ
   OCR
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: วิธีทำ OCR แบบกลุ่มด้วย Aspose OCR – คู่มือ Python ฉบับเต็ม
 url: /th/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ Batch OCR ด้วย Aspose OCR – คู่มือ Python ฉบับเต็ม
 
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 การทำ Batch OCR ไม่จำเป็นต้องเป็นภาระหนัก ด้วยการใช้ Aspose OCR ร่วมกับโมเดล AI ที่เบา คุณจะได้ **โซลูชันครบวงจร** ที่ **ดึงข้อความจากรูปภาพ**, **ใช้การตรวจสอบการสะกด**, **แก้ไขข้อผิดพลาด OCR**, และ **ปล่อยทรัพยากร AI** อย่างสะอาด ให้สคริปต์ทำงานบนโฟลเดอร์ทดสอบ, ปรับจำนวนชั้น GPU ให้ตรงกับฮาร์ดแวร์ของคุณ, แล้วคุณจะมี pipeline พร้อมใช้งานในไม่กี่นาที.
 
 มีคำถามเกี่ยวกับการปรับโมเดล, การจัดการ PDF, หรือการรวมเข้ากับบริการเว็บ? แสดงความคิดเห็นด้านล่างหรือทักมาผมบน GitHub. โค้ดดิ้งอย่างสนุกสนาน, และขอให้ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

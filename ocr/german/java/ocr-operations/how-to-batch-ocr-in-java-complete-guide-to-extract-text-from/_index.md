@@ -48,10 +48,6 @@ title: Wie man Text aus Bildern in Java per Batch OCR extrahiert
 url: /de/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bildern in Java per Batch‑OCR extrahieren
 
 Wenn Sie **Text aus Bildern** schnell extrahieren möchten, ohne für jede Datei eine Schleife zu schreiben, ist Batch‑OCR die Lösung. In vielen realen Projekten erhalten Sie einen Ordner voller Scans — PNG‑Belege, JPG‑Screenshots oder mehrseitige TIFFs — und müssen diese in durchsuchbaren Text umwandeln. Aspose OCR ermöglicht genau das mit einem einzigen Methodenaufruf, der PNG‑, JPG‑ und TIFF‑Dateien gemeinsam verarbeitet und sowohl Entwicklungszeit als auch CPU‑Zyklen spart.
@@ -293,20 +289,12 @@ A: Einzelne Bilddateien bis zu 200 MB werden unterstützt; größere Dateien s
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-09-18  
+**Getestet mit:** Aspose OCR 24.9 for Java  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

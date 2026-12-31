@@ -55,15 +55,9 @@ title: Как извлечь текст из png в Java – руководст�
 url: /ru/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из PNG в Java – руководство по пакетному OCR
 
 Если вам когда‑нибудь нужно было **извлечь текст из PNG**‑файлов, но вы не знали, как масштабировать процесс за пределы нескольких изображений, вы попали в нужное место. Многие разработчики начинают с одиночного вызова OCR и быстро сталкиваются с ограничениями производительности, когда папка растёт до десятков или сотен файлов. С Aspose OCR для Java вы можете создать надёжный пакетный конвейер OCR, который обходит каталог, фильтрует только нужные типы изображений, выполняет распознавание параллельно и возвращает результаты в том же порядке, что и исходные файлы. К концу этого руководства у вас будет готовый фрагмент кода Java, который надёжно и эффективно обрабатывает **пакетную OCR‑обработку**.
-
-![Convert images to text example](https://example.com/convert-images-to-text.png "Screenshot of Java console output showing converted text from PNG files")
 
 ## Быстрые ответы
 - **Какая библиотека обрабатывает OCR?** Aspose OCR for Java.
@@ -273,9 +267,9 @@ public class BatchOcrDemo {
 
 ---
 
-**Last Updated:** 2026-08-28  
-**Tested with:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Последнее обновление:** 2026-08-28  
+**Тестировано с:** Aspose OCR for Java 24.10  
+**Автор:** Aspose  
 
 ```xml
 <dependency>
@@ -433,11 +427,3 @@ public class BatchParallelExample {
 - [Конвертировать изображения в текст в Java: руководство по пакетной обработке OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Читать текст из изображения в Java: полное руководство Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Извлекать текст из изображений с помощью Aspose.OCR – разрешённые символы](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

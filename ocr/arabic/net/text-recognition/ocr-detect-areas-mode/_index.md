@@ -76,10 +76,6 @@ url: /ar/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR – وضع اكتشاف المناطق في التعرف على الصور باستخدام OCR
 
 ## المقدمة
@@ -218,8 +214,6 @@ Console.WriteLine(result);
 **تم الاختبار مع:** Aspose.OCR 24.11 لـ .NET  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -256,8 +250,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [كيفية استخراج جدول من صورة باستخدام Aspose.OCR لـ .NET](/ocr/net/text-recognition/recognize-table/)
 - [تحسين دقة OCR باستخدام التدقيق الإملائي في الصور](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

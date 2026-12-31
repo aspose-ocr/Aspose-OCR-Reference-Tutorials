@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python으로 이미지를 빠르게 OCR하세요. OCR 엔진을 만드는 방법, 오류를 처리하는 방법, 텍스트를 추출하는 방법을
   단계별 튜토리얼에서 배워보세요.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: 이미지 로드 OCR – 파이썬으로 OCR 엔진 만들기 – 전체 가이드
 url: /ko/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지 OCR 로드 – Python에서 OCR 엔진 만들기
 
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - OCR 결과를 데이터베이스나 검색 인덱스에 통합해 문서 검색 활용 사례를 구현해 보세요.
 
 궁금한 점이나 특이한 상황을 겪으셨나요? 아래 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

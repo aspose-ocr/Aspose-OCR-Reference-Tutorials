@@ -24,10 +24,6 @@ title: OCR-Sprachmodell in C# mit Aspose herunterladen – Vollständige Anleitu
 url: /de/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Sprachmodell herunterladen – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie jemals **OCR-Sprachmodell**‑Dateien on the fly herunterladen müssen, wussten aber nicht, wie Sie den Prozess automatisieren können? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie Arabisch, Hindi, Russisch oder irgendeine andere Schrift unterstützen wollen, ohne manuell nach Ressourcenpaketen zu suchen.  
@@ -44,8 +40,6 @@ In diesem Tutorial führen wir Sie durch eine saubere, End‑to‑End‑Lösung 
 - Internetverbindung für den ersten Download jedes Sprachmodells  
 
 Wenn Sie das alles haben, können wir den „Was‑wenn‑ich‑es‑nicht‑habe“-Teil überspringen und gleich loslegen.
-
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
 
 ## Schritt 1 – Aspose.OCR über NuGet installieren
 
@@ -238,8 +232,3 @@ Als Nächstes könnten Sie:
 - **Integration mit Azure Blob Storage**, um die gecachten Modelle über mehrere Server hinweg zu teilen.  
 
 Experimentieren Sie gern, fügen Sie eigene Fehlerbehandlungen hinzu oder erstellen Sie sogar eine Wrapper‑Bibliothek, die die Download‑und‑Cache‑Logik für das gesamte Team abstrahiert. Viel Spaß beim Coden und genießen Sie das reibungslose OCR‑Erlebnis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

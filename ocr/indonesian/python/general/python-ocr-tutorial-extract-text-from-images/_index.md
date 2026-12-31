@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Tutorial OCR Python yang menunjukkan cara mengekstrak teks dari gambar
   dengan Aspose OCR Cloud. Pelajari cara memuat gambar untuk OCR dan mengonversi gambar
   menjadi teks biasa dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -23,10 +23,6 @@ tags:
 title: Tutorial OCR Python – Ekstrak Teks dari Gambar
 url: /id/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tutorial OCR Python – Ekstrak Teks dari Gambar
 
@@ -226,8 +222,3 @@ Sekarang Anda telah menguasai **python ocr tutorial**, pertimbangkan untuk menje
 Silakan bereksperimen: coba format gambar yang berbeda, sesuaikan kontras, atau ganti bahasa. Lanskap OCR sangat luas, dan keterampilan yang baru Anda dapatkan merupakan fondasi yang kuat untuk proyek otomatisasi dokumen apa pun.
 
 Selamat coding, semoga teks Anda selalu dapat dibaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

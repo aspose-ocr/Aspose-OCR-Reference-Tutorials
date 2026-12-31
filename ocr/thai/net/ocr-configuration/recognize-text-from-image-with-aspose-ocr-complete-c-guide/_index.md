@@ -22,10 +22,6 @@ title: แปลงข้อความจากภาพด้วย Aspose OC
 url: /th/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากภาพ** แต่ติดขัดกับรายละเอียดการตั้งค่าบ้างไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อเอ็นจิ้น OCR พยายามดาวน์โหลดแพ็คภาษาในขณะรันไทม์ หรือเมื่อไม่สามารถดึงอักขระจีนออกจากภาพป้ายได้  
@@ -199,8 +195,3 @@ class Program
 โค้ดที่ทำงานได้เต็มรูปแบบที่แสดงด้านบนเป็นเวิร์กโฟลว์ที่ใช้งานได้จริงซึ่งคุณสามารถนำไปใช้ในโปรเจกต์จริงได้เลย จากนี้ลองทดลองกับคุณภาพภาพที่ต่างกัน, เพิ่มการจัดการข้อผิดพลาด, หรือรวมผลลัพธ์เข้ากับระบบที่ใหญ่ขึ้น ความเป็นไปได้แทบไม่มีที่สิ้นสุด  
 
 มีคำถามเกี่ยวกับภาษาอื่น, การปรับประสิทธิภาพ, หรือการปรับใช้บนคลาวด์? อย่าลังเลที่จะคอมเมนต์—ขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

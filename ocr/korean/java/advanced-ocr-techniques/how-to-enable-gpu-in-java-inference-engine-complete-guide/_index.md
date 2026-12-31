@@ -41,10 +41,6 @@ title: Java 추론 엔진에서 GPU를 활성화하는 방법 – 완전 가이�
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-inference-engine-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 추론 엔진에서 GPU 활성화 방법 – 완전 가이드
 
 GPU **활성화** 방법이 궁금했지만 설정 단계에서 막히셨나요? 여러분만 그런 것이 아닙니다. 많은 머신러닝 프로젝트에서 병목 현상은 CPU이며, GPU로 전환하면 각 예측마다 몇 초, 심지어 몇 분까지도 단축될 수 있습니다.  
@@ -209,8 +205,3 @@ engine.initialize();
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

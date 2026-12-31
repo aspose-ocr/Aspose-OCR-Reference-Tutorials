@@ -31,10 +31,6 @@ title: Skor Kepercayaan OCR di C# – Panduan Lengkap
 url: /id/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skor kepercayaan OCR dalam C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **OCR confidence scores** ketika Anda perlu *extract text from image*? Mungkin Anda sedang mencoba **read receipt image** untuk pelacakan pengeluaran dan ingin mengetahui karakter mana yang tidak pasti bagi mesin. Kabar baik? Dengan Aspose.OCR Anda dapat mengambil persentase kepercayaan, bounding boxes, dan teks biasa dari JPG hanya dalam beberapa baris C#.
@@ -82,7 +78,7 @@ Namespace ini memberi Anda akses ke `OcrEngine`, `OcrOptions`, dan tipe hasil ya
 
 ## Langkah 2 – Dapatkan skor kepercayaan OCR dan bounding box OCR
 
-Ini adalah inti dari tutorial. Kami akan mengonfigurasi mesin sehingga setiap karakter yang dikenali dilengkapi dengan **confidence score** dan **bounding box** (persegi panjang yang mengelilingi glyph). Header H2 itu sendiri berisi kata kunci utama, memenuhi aturan SEO.
+Ini adalah inti dari tutorial. Kami akan mengonfigurasi mesin sehingga setiap karakter yang dikenali dilengkapi dengan **confidence score** dan **bounding box** (persegi panjang yang mengelilingi glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -259,8 +255,3 @@ Selamat coding, dan semoga confidence scores Anda selalu tinggi!
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mendapatkan Pilihan Karakter OCR untuk Karakter yang Diakui dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'hoe een afbeelding OCR''en: contrast verhogen, ruis verwijderen'
 url: /nl/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe een afbeelding OCR'en – Contrast verhogen & ruis verwijderen in C#
 
 Heb je je ooit afgevraagd **hoe je een afbeelding OCR't** die scheef, korrelig of gewoon moeilijk leesbaar is? Je bent niet de enige. In veel real‑world projecten—denk aan het scannen van bonnetjes of het digitaliseren van oude documenten—is de ruwe foto zelden perfect. Het goede nieuws? Met een paar regels C# en Aspose OCR kun je **beeldruis verwijderen**, **beeldcontrast verhogen**, en uiteindelijk **tekst uit een afbeelding extraheren** zonder al te veel gedoe.
@@ -144,8 +140,3 @@ Laad de afbeelding met een lagere resolutie (`Image.Load(path, new LoadOptions {
 
 ### Kan ik dit draaien in een web‑API?  
 Zeker. Verpak dezelfde logica in een ASP.NET Core‑controller, accepteer een `IFormFile`, en retourneer het OCR‑resultaat als JSON. Vergeet niet `Image`‑objecten te disposen om
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

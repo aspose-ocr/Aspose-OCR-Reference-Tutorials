@@ -23,10 +23,6 @@ title: Extrahera text från bild i Java – Komplett OCR‑exempel
 url: /sv/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild i Java – Komplett OCR‑exempel
 
 Har du någonsin funderat på hur man **extraherar text från bild**‑filer utan att dra i håret? Kanske har du en hög med skannade fakturor och behöver siffrorna snabbt. Enligt min erfarenhet är det enklaste sättet att låta ett dedikerat OCR‑bibliotek göra det tunga arbetet. Denna handledning visar *hur man extraherar text* från en typisk fakturabild med Aspose OCR för Java, och den demonstrerar dessutom ett **java ocr example** som skriver ut OCR‑texten som du kan skicka vidare till ditt downstream‑system.
@@ -240,8 +236,3 @@ Vi har just gått igenom hur man **extraherar text från bild**‑filer i Java m
 Nästa steg? Prova att utöka ROI för att inkludera rad‑item‑tabeller, experimentera med olika språkinställningar, eller skicka de extraherade strängarna till ett PDF‑genereringsbibliotek för sökbara dokument. Himlen är gränsen när du kombinerar OCR med moderna Java‑verktyg.
 
 Har du fler frågor om **hur man extraherar text** från andra dokumenttyper, eller behöver hjälp med att finjustera ROI för ovanliga layouter? Lämna en kommentar nedan – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

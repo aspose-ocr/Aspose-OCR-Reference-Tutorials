@@ -45,10 +45,6 @@ title: Ekstrak Teks dari Gambar Java – Panduan OCR Lengkap
 url: /id/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak teks dari gambar Java – Panduan OCR Lengkap
 
 Pernah membutuhkan untuk **extract text from image** tetapi tidak yakin perpustakaan mana yang harus dipilih? Anda tidak sendirian—banyak pengembang mengalami kebuntuan saat pertama kali mencoba membaca Malayalam, Hindi, atau skrip non‑Latin apa pun dari sebuah gambar. Kabar baiknya? Dengan Aspose OCR Anda dapat melakukannya dalam beberapa baris kode, dan tutorial ini akan menunjukkan cara tepatnya.
@@ -249,11 +245,3 @@ System.out.println(ocrResult.getText());
 - [Contoh Aspose Ocr Java Ekstrak Teks Dari Gambar Dengan GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Deteksi Bahasa Gambar Dengan Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Ekstrak Teks Dari Formulir Dengan Aspose Ocr Java Panduan Lengkap](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari – Panduan Lengkap C# untuk Mengubah Gambar k
 url: /id/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Panduan Lengkap C#
 
 Perlu **membuat searchable pdf** dari gambar yang dipindai? Anda bukan satu‑satunya yang menatap PNG raksasa dan bertanya‑tanya bagaimana mengubahnya menjadi dokumen ringan yang dapat dicari teksnya. Kabar baiknya, dengan Aspose.OCR Anda dapat melakukannya dalam beberapa baris kode, dan Anda juga akan belajar cara **compress PDF images**, **embed fonts PDF**, dan **recognize text image** tanpa kesulitan.
@@ -210,8 +206,3 @@ Kami telah membahas semua yang Anda perlukan untuk **create searchable pdf** dar
 Siap untuk langkah berikutnya? Coba tambahkan watermark, gabungkan beberapa PDF yang dapat dicari, atau integrasikan rutinitas ini ke dalam web API sehingga pengguna dapat mengunggah scan dan langsung menerima PDF yang dapat dicari. Kemungkinannya tak terbatas, dan dengan dasar yang sudah ada Anda akan mudah memperluas alur kerja.
 
 Selamat coding, semoga PDF Anda tetap kecil, dapat dicari, dan tampil sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

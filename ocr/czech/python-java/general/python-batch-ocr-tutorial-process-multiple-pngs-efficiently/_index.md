@@ -47,10 +47,6 @@ title: 'Python dávkový OCR tutoriál: Efektivní zpracování více PNG soubor
 url: /cs/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – Rychlý vícestupňový OCR pro PNG obrázky
 
 Už jste se někdy zamysleli, jak **python batch ocr tutorial** projít stovkami PNG snímků, aniž by se vám roztavil procesor? Nejste v tom sami. Ať už digitalizujete naskenované formuláře, extrahujete text z účtenek nebo budujete prohledávatelný archiv, solidní dávkový OCR kanál vám ušetří hodiny.
@@ -237,7 +233,6 @@ Máte otázky? Neváhejte zanechat komentář níže a šťastné programování
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -245,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose OCR Tutorial – Optické rozpoznávání znaků](/ocr/english/)
 - [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

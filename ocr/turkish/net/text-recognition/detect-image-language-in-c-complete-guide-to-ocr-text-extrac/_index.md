@@ -24,10 +24,6 @@ title: C#'ta Görüntü Dilini Algıla – OCR ve Metin Çıkarma İçin Tam Kı
 url: /tr/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü Dilini Algıla – OCR ve Metin Çıkarma İçin Tam Kılavuz
 
 Metni çıkarmadan önce görüntü dilini algılamanız gerektiğinde hiç oldu mu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada—örneğin fiş tarayıcıları veya çok dilli işaret okuyucular—önce resmin hangi dili içerdiğini bilmeniz gerekir, ardından karakterleri güvenle çıkarabilirsiniz.  
@@ -42,8 +38,6 @@ Bu öğreticide, .NET için Aspose.OCR kütüphanesini kullanarak görüntü dil
 - Sevdiğiniz IDE (Visual Studio, Rider, VS Code—size uygun olanı seçin).
 
 Hepsi bu. Bu bileşenlere zaten sahipseniz, doğrudan koda geçebilirsiniz.
-
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
 
 ## Adım 1: OCR Motorunu Kurun (görüntü dilini algıla)
 
@@ -241,8 +235,3 @@ Artık Aspose OCR kullanarak C#'ta **görüntü dilini algılayan**, **görünt�
 Şimdi, `Language.Ukrainian`'ı diğer desteklenen dillerle değiştirin veya OCR çıktısını bir çeviri API'sine besleyin. PDF'leri veya taranmış belgeleri işlemek mi istiyorsunuz? Aynı desen geçerlidir—sadece PDF sayfasından çıkarılan bir bitmap'i besleyin.  
 
 Denemeler yapmaktan, bulgularınızı paylaşmaktan veya yorumlarda soru sormaktan çekinmeyin. İyi kodlamalar, ve OCR projeleriniz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

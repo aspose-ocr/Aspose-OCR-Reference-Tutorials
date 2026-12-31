@@ -22,10 +22,6 @@ title: c# ocr örneği – Aspose OCR ile Görsellerden Metin Çıkarma
 url: /tr/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr örneği – Aspose OCR ile Görüntülerden Metin Çıkarma
 
 Hiç **extract text from image c#** projelerinde saçınızı yolmak zorunda kalmadan metin çıkarmayı düşündünüz mü? Belki taranmış bir dizi makbuz, çok dilli PDF’ler ya da aranabilir hâle getirilmesi gereken birkaç ekran görüntünüz vardır. İyi haber? Tek bir **c# ocr example** ile bu resimleri saniyeler içinde düzenlenebilir string’lere dönüştürebilirsiniz.
@@ -269,8 +265,3 @@ Daha fazlasını denemek isterseniz:
 - Düşük çözünürlüklü taramalar için doğruluğu ince ayarlamak amacıyla `Config` özellikleriyle deneyler yapın.
 
 Kodlamanın tadını çıkarın, OCR sonuçlarınız her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

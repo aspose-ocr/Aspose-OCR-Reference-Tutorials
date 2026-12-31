@@ -32,10 +32,6 @@ title: Javaで画像に対してOCRを実行する方法 – ステップバイ�
 url: /ja/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像のOCRを実行する方法 – ステップバイステップガイド
 
 画像で **OCR の実行方法** が必要な場合、このチュートリアルでは Java で実行可能な完全なソリューションを示します。画像ファイルの読み込み方法、OCR エンジンの設定方法、エンジンが認識したテキストの抽出方法が分かります。
@@ -220,8 +216,3 @@ Happy coding, and enjoy turning pictures into searchable text!
 - [JavaでOCRを使用する方法 – スペル補正付き画像テキスト抽出](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Aspose OCR を使った Java の画像からテキストへの変換 – 完全ガイド](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [Java で OCR に GPU を有効化する方法 – 画像からテキスト抽出](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

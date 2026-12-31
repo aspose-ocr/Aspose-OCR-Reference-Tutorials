@@ -23,10 +23,6 @@ title: 이미지에서 검색 가능한 PDF 만들기 – 완전한 C# 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-from-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 검색 가능한 PDF 만들기 – 완전한 C# 가이드
 
 스캔한 PNG에서 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 인보이스 디지털화나 오래된 매뉴얼 보관 같은 많은 프로젝트에서 사진을 실제로 검색할 수 있는 PDF로 바꾸는 것은 큰 변화를 가져옵니다.  
@@ -221,8 +217,3 @@ license.SetLicense("Aspose.OCR.lic");
 이제 배치 변환, 다양한 언어 지원, 혹은 더 강력한 압축 등 워크플로에 맞는 실험을 자유롭게 해보세요. 문제가 발생하면 Aspose 포럼과 API 문서가 좋은 자료가 되지만, 위 핵심 단계만으로도 일반적인 사용 사례의 90 %를 커버합니다.
 
 코딩 즐겁게 하시고, 여러분의 PDF가 언제나 검색 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

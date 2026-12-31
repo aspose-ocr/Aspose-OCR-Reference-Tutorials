@@ -28,10 +28,6 @@ title: ทำ OCR บนรูปภาพด้วย Python – คู่ม�
 url: /th/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพด้วย Python – คู่มือครบถ้วน
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่รู้สึกติดขัดตั้งแต่บรรทัดแรกของโค้ดหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะสาธิตให้คุณเห็นวิธี **load image for OCR**, ตั้งค่า **OCR engine** ที่เบาและสุดท้าย **recognize text from PNG** ด้วยเพียงไม่กี่คำสั่ง.
@@ -189,9 +185,6 @@ Recognized text: SN12345
 
 มีคำถามหรือภาพแปลก ๆ ที่ไม่ทำงาน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด! 
 
-![แผนภาพแสดงขั้นตอนการทำ OCR บนรูปภาพด้วย Python](https://example.com/ocr-flow.png "แผนภาพแสดงวิธีทำ OCR บนรูปภาพด้วย Python OCR engine")
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานได้เต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจกต์ของคุณ.
@@ -199,8 +192,3 @@ Recognized text: SN12345
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [วิธีใช้ AspOCR: ตัวกรองการเตรียมภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

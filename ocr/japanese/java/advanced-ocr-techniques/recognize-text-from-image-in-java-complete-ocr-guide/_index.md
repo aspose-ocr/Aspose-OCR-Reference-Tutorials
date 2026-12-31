@@ -50,10 +50,6 @@ title: Javaで画像からテキストを認識する – 完全OCRガイド
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像からテキストを認識する – 完全なOCRガイド
 
 If you need to **recognize text from image** in a Java application, this tutorial shows you exactly how. By the end of the guide you’ll be able to extract text from image files, improve OCR accuracy, and run OCR on PNG assets with multi‑core and GPU support.
@@ -274,8 +270,6 @@ Putting everything together, here’s a self‑contained class you can copy‑pa
 
 以下をすべて組み合わせた、IDEにコピペして Maven 依存関係を追加すればすぐに実行できる自己完結型クラスです。
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -285,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.OCRを使用した言語別画像テキストOCRの方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Modeで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Aspose.OCRで画像をテキストに変換](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

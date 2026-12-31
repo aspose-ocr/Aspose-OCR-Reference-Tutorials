@@ -48,10 +48,6 @@ title: 'Hướng dẫn OCR bằng C#: Trích xuất văn bản từ hoá đơn P
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn OCR c# – Trích xuất văn bản từ biên lai PNG với Aspose
 
 Bạn đã bao giờ cần một **c# OCR tutorial** thực sự hoàn thành công việc mà không phải tìm kiếm vô tận trên Google chưa? Bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ **load image file c#**, **recognize png text**, và **read receipt OCR** kết quả, đồng thời chỉ cho bạn cách **perform OCR image** xử lý với Aspose OCR.
@@ -213,8 +209,3 @@ Chúc lập trình vui vẻ, và hy vọng biên lai của bạn luôn dễ đ�
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hoá OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách sử dụng OCR - Nhận dạng hình ảnh mà không cần phát hiện vùng văn bản](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: OCR घुमाए गए दस्तावेज़ ट्यूटो
 url: /hi/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR घुमा हुआ दस्तावेज़ ट्यूटोरियल – C# डेवलपर्स के लिए पूर्ण गाइड  
 
 क्या आप कभी **ocr rotated document tutorial** पर अटक गए हैं जब स्कैन किया गया फ़ॉर्म साइडवे या तिरछा आया हो? आप अकेले नहीं हैं। ये विकृत छवियां साफ़ टेक्स्ट एक्सट्रैक्शन को बिगाड़ सकती हैं, लेकिन अच्छी खबर यह है कि Aspose OCR आपके लिए इसे स्वचालित रूप से सीधा कर सकता है।  
@@ -265,8 +261,3 @@ PDFs, मल्टी‑पेज TIFFs, या Azure Functions के साथ
 - [ocr document mode – Detect Areas Mode in OCR Image Recognition](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

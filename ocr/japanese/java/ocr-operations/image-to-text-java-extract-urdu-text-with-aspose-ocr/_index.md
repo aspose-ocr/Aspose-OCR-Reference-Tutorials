@@ -22,10 +22,6 @@ title: '画像からテキストへ Java: Aspose OCRでウルドゥー語テキ�
 url: /ja/java/ocr-operations/image-to-text-java-extract-urdu-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java: Aspose OCRでウルドゥー語テキストを抽出
 
 ウルドゥー語の文書に対して **image to text java** 変換が必要な場合、ここが適切な場所です。手書きのメモやスキャンした新聞ページの画像から *テキストを抽出する方法* を考えたことはありませんか？このガイドでは、Aspose OCR を使用して画像からウルドゥー文字を直接抽出する **java ocr example** をステップバイステップで紹介します。
@@ -173,8 +169,3 @@ JAR のバージョン（`23.10`）はダウンロードしたものに置き換
 これで、Aspose OCR を使用して画像からウルドゥー語文字を抽出する堅実な **image to text java** ワークフローが手に入りました。このチュートリアルでは、ライセンス設定や言語選択から画像のロード、結果の出力までのすべての手順を網羅しているので、コードを任意の Java プロジェクトに貼り付けるだけで動作を確認できます。
 
 次に、より大きな PDF や異なるスクリプトで実験したり、OCR ステップを Spring Boot の REST エンドポイントに統合してみてください。同じ原則—**how to extract text**、**load image o** 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

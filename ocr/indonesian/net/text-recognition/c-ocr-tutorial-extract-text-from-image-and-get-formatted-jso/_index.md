@@ -23,10 +23,6 @@ title: tutorial OCR c# – Ekstrak Teks dari Gambar dan Dapatkan JSON Terformat
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Ekstrak Teks dari Gambar dan Format Output JSON
 
 Pernah bertanya-tanya bagaimana cara **mengekstrak teks dari gambar** dalam proyek C# tanpa harus berurusan dengan pemrosesan piksel tingkat rendah? Itulah masalah yang diselesaikan oleh *c# ocr tutorial* ini. Dalam beberapa menit Anda akan melihat cara **memuat gambar untuk ocr**, menjalankan Aspose OCR, dan **memformat output json** sehingga Anda dapat langsung mengirim data ke API atau basis data Anda.
@@ -215,8 +211,3 @@ Jika Anda menemui kendala, periksa kembali bahwa path gambar sudah benar dan lis
 --- 
 
 *Image illustrating the OCR flow (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

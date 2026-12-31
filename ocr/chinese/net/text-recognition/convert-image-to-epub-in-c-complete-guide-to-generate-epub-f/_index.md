@@ -20,12 +20,6 @@ title: 在 C# 中将图像转换为 ePub – 生成 ePub 文件的完整指南
 url: /zh/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-generate-epub-f/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将图像转换为 ePub – 生成 ePub 文件的完整指南
 
 是否曾经需要 **convert image to ePub** 但不知从何入手？你并不孤单；许多开发者在拥有扫描的书页（通常是 TIF 文件）并希望为电子阅读器生成整洁的 ePub 时都会遇到这个难题。  
@@ -42,8 +36,6 @@ url: /zh/net/text-recognition/convert-image-to-epub-in-c-complete-guide-to-gener
 无需外部工具，无需手动复制粘贴，只需几行 C# 代码。
 
 > **Pro tip:** 将每张图片保持在 5 MB 以下；Aspose OCR 能处理更大的文件，但内存使用会迅速飙升。
-
-![使用 Aspose OCR 将图像转换为 ePub 的工作流程图](https://example.com/workflow.png "使用 Aspose OCR 将图像转换为 ePub 的工作流程")
 
 *Alt 文本：使用 Aspose OCR 将图像转换为 ePub 的工作流程*
 
@@ -206,8 +198,3 @@ class EpubExportExample
 接下来，你可能想探索 **adding cover images**、**styling the ePub with CSS**，或 **batch‑processing an entire scanned book**。所有这些扩展都基于我们刚刚讲解的核心步骤。
 
 对某个特定边缘情况有疑问吗？留下评论吧，祝你 e‑publishing 愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Tingkatkan Akurasi OCR dengan Aspose OCR & AI Post‑Processor
 url: /id/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Akurasi OCR dengan Aspose OCR & AI Post‑Processor
 
 Ingin **meningkatkan akurasi OCR** tanpa mengeluarkan banyak uang untuk layanan cloud yang mahal? Dalam tutorial ini kami akan memandu Anda cara **memuat gambar untuk OCR**, menjalankan Aspose OCR, dan **mengekstrak tabel OCR** sambil memanfaatkan AI spell‑check post‑processor untuk membersihkan hasilnya.  
@@ -85,7 +81,7 @@ Tidak diperlukan dependensi berat selain Aspose OCR dan Aspose AI, serta lin
 
 ## Meningkatkan Akurasi OCR – Alur Kerja Lengkap
 
-Berikut adalah skrip lengkap yang dapat dijalankan. Salin‑tempelkan ke dalam file bernama `ocr_enhance.py` dan jalankan setelah menginstal paket Aspose (`pip install aspose-ocr aspose-ai`). Kode ini sengaja dibuat verbose: setiap baris diberi komentar sehingga Anda memahami *mengapa* kami melakukannya, bukan hanya *apa* yang kami lakukan.
+Berikut adalah skrip lengkap yang dapat dijalankan. Salin‑tempelkan ke dalam file bernama `ocr_enhance.py` dan jalankan setelah menginstal paket Aspose (`pip install aspose-ocr-python-net aspose-ai`). Kode ini sengaja dibuat verbose: setiap baris diberi komentar sehingga Anda memahami *mengapa* kami melakukannya, bukan hanya *apa* yang kami lakukan.
 
 ```python
 # ocr_enhance.py
@@ -297,8 +293,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Meningkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Meningkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Reconnaître le texte arabe à partir d'une image – Guide complet C# ut
 url: /fr/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte arabe à partir d'une image – Guide complet C# avec Aspose OCR
 
 Vous avez déjà eu besoin de **reconnaître du texte arabe à partir d'une image** mais vous êtes resté bloqué dès la première ligne de code ? Vous n'êtes pas seul. Dans de nombreuses applications réelles—scanneurs de reçus, traducteurs de panneaux, ou chatbots multilingues—extraire correctement les caractères arabes est une fonctionnalité indispensable.
@@ -84,8 +80,6 @@ Dans ce tutoriel, nous vous montrons exactement comment **reconnaître du texte 
 - Idées de prochaines étapes comme le traitement par lots et l’intégration UI.
 
 Aucune expérience préalable avec l’OCR n’est requise ; il suffit d’une compréhension de base du C# et d’un environnement de développement .NET (Visual Studio, Rider ou la CLI). C’est parti.
-
-![reconnaître du texte arabe à partir d'une image avec Aspose OCR](https://example.com/images/arabic-ocr.png "reconnaître du texte arabe à partir d'une image avec Aspose OCR")
 
 ## Prérequis
 
@@ -299,8 +293,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

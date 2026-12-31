@@ -25,10 +25,6 @@ title: pipeline de prétraitement OCR – Comment reconnaître du texte à parti
 url: /fr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pipeline de prétraitement OCR – Guide complet C#
 
 Avez‑vous déjà eu du mal à **reconnaître du texte à partir d'images** qui sont de travers, bruyantes ou simplement difficiles à lire ? Vous n'êtes pas seul. Dans de nombreux projets réels, la photo brute obtenue d'un scanner ou d'un appareil photo de téléphone a besoin d'un peu de soins avant que le moteur OCR puisse faire son travail.  
@@ -218,8 +214,3 @@ Prêt pour l'étape suivante ? Essayez de faire passer un lot de fichiers par le
 Bon codage, et que vos résultats OCR soient toujours précis ! 🚀
 
 ![Diagramme d'un pipeline de prétraitement OCR montrant les étapes : charger l'image → redressement intelligent → réduction du bruit → OCR → texte de sortie](ocr-preprocessing-pipeline.png "diagramme du pipeline de prétraitement OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

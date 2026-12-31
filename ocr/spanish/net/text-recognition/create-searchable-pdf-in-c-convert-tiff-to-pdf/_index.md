@@ -22,10 +22,6 @@ title: Crear PDF buscable en C# – Convertir TIFF a PDF
 url: /es/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable en C# – Convertir TIFF a PDF
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de un documento escaneado pero no sabías por dónde empezar? No estás solo. En muchos proyectos de automatización de oficina el requisito es convertir un TIFF de varias páginas en un PDF que puedas buscar, copiar e indexar.  
@@ -51,8 +47,6 @@ Sin servicios externos, sin herramientas complicadas de línea de comandos, solo
 - Un archivo TIFF de varias páginas (`multi_page.tif`) colocado en una carpeta conocida.
 
 Eso es todo. No se requiere configuración adicional.
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Ejemplo de creación de PDF buscable"}
 
 ## Paso 1 – Inicializar el OCR Engine (ocr engine c#)
 
@@ -196,8 +190,3 @@ Hemos cubierto todo lo que necesitas para **create searchable PDF** a partir de 
 Siéntete libre de experimentar—cambia el formato de entrada, prueba diferentes idiomas OCR, o canaliza el PDF a un sistema de gestión documental. El cielo es el límite cuando sabes cómo **convert tiff to pdf** y **write pdf to file** programáticamente.
 
 ¡Feliz codificación, y que tus PDFs siempre sean buscables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

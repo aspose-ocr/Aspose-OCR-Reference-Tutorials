@@ -15,10 +15,6 @@ url: /de/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbessern Sie die OCR-Genauigkeit mit Rechtschreibprüfung in Bildern
 
 Wenn Sie mit Optical Character Recognition (OCR) arbeiten, ist das Hauptziel, **die OCR-Genauigkeit zu verbessern**, sodass der extrahierte Text perfekt mit dem Originalbild übereinstimmt. Rechtschreibfehler sind eine häufige Fehlerquelle, besonders wenn das Quellbild verrauscht ist oder ungewöhnliche Schriftarten enthält. Aspose.OCR für .NET bietet integrierte Rechtschreibprüfungsfunktionen, die nicht nur diese Fehler korrigieren, sondern Ihnen auch ermöglichen, die Engine mit benutzerdefinierten Wörterbüchern zu erweitern. In diesem Tutorial lernen Sie, wie Sie die Rechtschreibprüfung nutzen, um OCR‑Ergebnisse zu verbessern, die Vorher‑Nachher‑Ausgabe zu sehen und den Korrekturprozess an Ihre spezifischen Sprachbedürfnisse anzupassen.
@@ -168,10 +164,3 @@ A5: Besuchen Sie das [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) für 
 **Zuletzt aktualisiert:** 2026-04-29  
 **Getestet mit:** Aspose.OCR for .NET latest version  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

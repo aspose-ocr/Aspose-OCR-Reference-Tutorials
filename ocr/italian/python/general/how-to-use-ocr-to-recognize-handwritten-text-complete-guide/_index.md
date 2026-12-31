@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Come usare l'OCR per riconoscere il testo scritto a mano nelle immagini.
   Impara a estrarre il testo scritto a mano, convertire l'immagine scritta a mano
   e ottenere risultati puliti rapidamente.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: Come utilizzare l'OCR per riconoscere il testo scritto a mano – Guida completa
 url: /it/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come usare OCR per riconoscere il testo scritto a mano – Guida completa
 
@@ -136,7 +132,7 @@ else:
 
 ## Visual Overview
 
-Below is a placeholder image that illustrates the workflow—from a photographed note to clean text. The alt text contains the primary keyword, making the image SEO‑friendly.
+Below is a placeholder image that illustrates the workflow—from a photographed note to clean text.
 
 ![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
 
@@ -218,8 +214,3 @@ All of these ideas still revolve around the core concepts of **recognize handwri
 We showed you **how to use OCR** to recognize handwritten text, extract it, and polish the result into a usable string. The full script is ready to run, the workflow is explained step‑by‑step, and you now have a checklist for common edge cases. Grab a photo of your next meeting note, plug it into the script, and let the machine do the typing for you.  
 
 Happy coding, and may your notes always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

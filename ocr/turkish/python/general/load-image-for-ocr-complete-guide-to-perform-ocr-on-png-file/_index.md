@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: OCR için resmi yükleyin ve aocr kullanarak adım adım bir Python öğreticisiyle
   PNG üzerinde OCR gerçekleştirin. Hata ayıklamayı, kaydı ve en iyi uygulamaları öğrenin.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -43,10 +43,6 @@ tags:
 title: OCR için Görüntü Yükleme – PNG Dosyalarında OCR Yapma Tam Rehberi
 url: /tr/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR için Görüntü Yükleme – PNG Dosyalarında OCR Gerçekleştirme İçin Tam Kılavuz
 
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüyü OCR Yapma – OCR Görüntü Tanıma'da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

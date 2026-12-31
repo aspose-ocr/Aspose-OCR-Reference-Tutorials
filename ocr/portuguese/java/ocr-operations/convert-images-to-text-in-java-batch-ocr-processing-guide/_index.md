@@ -55,15 +55,9 @@ title: Como extrair texto de png em Java – guia de OCR em lote
 url: /pt/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como extrair texto de png em Java – guia de OCR em lote
 
 Se você já precisou **extrair texto de png** arquivos mas não tinha certeza de como dimensionar a operação além de algumas imagens, você está no lugar certo. Muitos desenvolvedores começam com uma chamada OCR de imagem única e rapidamente encontram limites de desempenho quando a pasta cresce para dezenas ou centenas de arquivos. Com Aspose OCR for Java você pode criar um pipeline robusto de OCR em lote que percorre um diretório, filtra apenas os tipos de imagem que lhe interessam, executa o reconhecimento em paralelo e devolve os resultados na mesma ordem dos arquivos de origem. Ao final deste guia você terá um trecho de código Java pronto para uso que lida com **processamento de OCR em lote** de forma confiável e eficiente.
-
-![Convert images to text example](https://example.com/convert-images-to-text.png "Screenshot of Java console output showing converted text from PNG files")
 
 ## Respostas rápidas
 - **Qual biblioteca lida com OCR?** Aspose OCR for Java.
@@ -275,11 +269,6 @@ A: Sim. Ao construir `ParallelRecognizer`, passe a contagem máxima de threads d
 **Testado com:** Aspose OCR for Java 24.10  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -436,11 +425,3 @@ public class BatchParallelExample {
 - [Converter imagens em texto em Java – Guia de processamento OCR em lote](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Ler texto de imagem em Java – Guia completo Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extrair texto de imagens usando Aspose.OCR – Caracteres permitidos](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

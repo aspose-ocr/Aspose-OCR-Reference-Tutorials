@@ -25,10 +25,6 @@ title: जावा में OCR की सटीकता बढ़ाएँ �
 url: /hi/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OCR की सटीकता बढ़ाएँ – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है कि आपका OCR परिणाम छोटे बच्चे की लिखावट जैसा क्यों दिखता है? यदि आप गुम अक्षरों, गलत शब्दों या बस बेतुकी गड़बड़ी से जूझ रहे हैं, तो आप अकेले नहीं हैं। **OCR की सटीकता बढ़ाएँ** वह पहला कदम है जिसे अधिकांश डेवलपर्स तब उठाते हैं जब उनका टेक्स्ट एक्सट्रैक्शन भरोसेमंद नहीं लगता।  
@@ -253,8 +249,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## निष्कर्ष
 
 हमने अभी **OCR की सटीकता बढ़ाएँ**... (शेष भाग मूल सामग्री के अनुसार जारी रहेगा) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

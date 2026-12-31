@@ -120,10 +120,6 @@ url: /vi/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh TIFF bằng Aspose.OCR cho Java
 
 Trong hướng dẫn toàn diện này, bạn sẽ học **cách trích xuất văn bản từ tiff** bằng Aspose.OCR cho Java. Cho dù bạn cần PDF có thể tìm kiếm cho hệ thống quản lý tài liệu hoặc muốn lập chỉ mục các hợp đồng đã quét, bài hướng dẫn này sẽ dẫn bạn qua từng bước — từ cài đặt thư viện đến in kết quả OCR — để bạn có thể bắt đầu xử lý hình ảnh TIFF trong vài phút.
@@ -266,10 +262,3 @@ A: Tham gia thảo luận trên **[Aspose.OCR forum](https://forum.aspose.com/c/
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR cho Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Trích xuất văn bản từ hình ảnh Java với chế độ Detect Areas của Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

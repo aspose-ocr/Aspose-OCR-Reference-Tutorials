@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: บทเรียน OCR ด้วย Python แสดงวิธีดึงข้อความจากรูปภาพด้วย Aspose OCR Cloud
   เรียนรู้การโหลดรูปภาพสำหรับ OCR และแปลงรูปภาพเป็นข้อความธรรมดาในไม่กี่นาที
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -21,10 +21,6 @@ tags:
 title: บทเรียน OCR ด้วย Python – ดึงข้อความจากรูปภาพ
 url: /th/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # บทเรียน Python OCR – แยกข้อความจากรูปภาพ
 
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 ลองทดลองได้เลย: ใช้รูปแบบไฟล์ต่างๆ, ปรับคอนทราสต์, หรือสลับภาษา. โลกของ OCR กว้างขวาง, และทักษะที่คุณเพิ่งเรียนรู้เป็นพื้นฐานที่มั่นคงสำหรับโครงการอัตโนมัติเอกสารใด ๆ.
 
 Happy coding, and may your text always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

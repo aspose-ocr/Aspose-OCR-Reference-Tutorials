@@ -23,10 +23,6 @@ title: Exécuter l'OCR sur une image avec Aspose OCR – Guide complet C#
 url: /fr/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter OCR sur une image avec Aspose OCR – Guide complet C#
 
 Vous avez déjà eu besoin de **run OCR on image** des fichiers image sans savoir par où commencer ? Dans de nombreuses applications réelles – pensez aux scanners de factures ou aux traceurs de reçus – le premier obstacle est d’obtenir un texte fiable à partir d’un JPEG. Bonne nouvelle : avec Aspose OCR, vous pouvez **run OCR on image** en quelques lignes de code C#, et vous apprendrez également à **extract text from jpg**, **preprocess image for OCR**, et **load image for OCR** sans fouiller dans une documentation éparpillée.
@@ -227,8 +223,3 @@ N’hésitez pas à expérimenter avec différentes combinaisons de filtres, pac
 ---
 
 Si vous avez rencontré des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation Aspose OCR pour les paramètres avancés. Bon codage, et profitez de la transformation des images en texte recherchable !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความธ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความธรรมดาจากรูปภาพ
 
 เคยสงสัย **วิธีใช้ OCR** ในโปรเจกต์ .NET โดยไม่ต้องต่อสู้กับไลบรารีเนทีฟหรือไม่? บางทีคุณอาจมีโฟลเดอร์ที่เก็บใบเสร็จสแกน, ภาพหน้าจอหลายภาพที่มีคำบรรยายเป็นภาษาซิริลิก, หรือแค่ต้องการดึงข้อความจากไฟล์ JPEG เพื่อการวิเคราะห์อย่างรวดเร็ว ข่าวดีคือ Aspose OCR ทำให้กระบวนการทั้งหมดเป็นเรื่องง่าย
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 เราได้ครอบคลุม **วิธีใช้ OCR** ใน C# เพื่อ **ดึงข้อความธรรมดา** จาก JPEG, แสดงขั้นตอน **โหลดภาพสำหรับ OCR**, แสดงวิธี **จดจำข้อความ jpg**, และแม้กระทั่งดึง **ข้อความซิริลิก** จากรูปภาพ ตัวอย่างทำงานเต็มรูปแบบ, ต้องการเพียงแพคเกจ NuGet เดียว, และสามารถขยายเพื่อรองรับเอกสารหลายภาษา, งานแบบแบตช์, หรือการสแกนแบบเรียลไทม์ได้
 
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองสลับภาษาซิริลิกเป็น Arabic, ทดลองกับแฟล็ก `AutoRotate`, หรือผสานผลลัพธ์เข้ากับดัชนีการค้นหา ความเป็นไปได้ไม่มีที่สิ้นสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

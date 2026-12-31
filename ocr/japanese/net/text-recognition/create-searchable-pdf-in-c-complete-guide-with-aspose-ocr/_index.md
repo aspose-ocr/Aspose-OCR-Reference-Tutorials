@@ -45,10 +45,6 @@ title: C#で検索可能なPDFを作成 – Aspose OCR 完全ガイド
 url: /ja/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で検索可能なPDFを作成する – Aspose OCRによる完全ガイド
 
 画像から直接 **searchable PDF** を作成したいと思ったことはありませんか？ あなただけではありません。多言語文書をデジタル化したり、レシートスキャンアプリを構築したりする際に、画像を検索可能な PDF に変換できることは、ゲームチェンジャーです。
@@ -258,8 +254,3 @@ Searchable PDF saved.
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

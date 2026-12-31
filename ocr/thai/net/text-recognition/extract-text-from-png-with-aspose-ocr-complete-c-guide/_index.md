@@ -52,10 +52,6 @@ title: ดึงข้อความจาก PNG ด้วย Aspose OCR – �
 url: /th/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก PNG ด้วย Aspose OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **ดึงข้อความจาก PNG** แต่ไม่แน่ใจว่ามีไลบรารีใดที่สามารถจัดการอักษร Cyrillic ได้โดยตรงหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการประมวลผลใบเสร็จอัตโนมัติหรือการจัดเก็บเอกสารหลายภาษา—การที่สามารถ **แปลงภาพเป็นข้อความ** ได้เป็นปัญหาประจำวัน  
@@ -245,8 +241,3 @@ Console.WriteLine("Text saved to extracted_text.txt");
 - [ดึงข้อความจากรูปภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

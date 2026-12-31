@@ -19,10 +19,6 @@ title: 將圖片轉換為表格 – 完整 Python 指南
 url: /zh-hant/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換圖像為表格 – 完整 Python 指南
 
 有沒有曾經需要 **convert image to table**，卻因為模糊的螢幕截圖卡住了？你並不是唯一遇到這種情況的人。在許多資料驅動的專案中，將數字快速放入 dataframe 的方法，就是拍下印刷表格的照片，讓腳本負責繁重的工作。好消息是？只要結合現代的 OCR 引擎與小型 AI 後處理器，你幾乎可以從任何圖像中提取出乾淨、結構化的表格。
@@ -182,8 +178,3 @@ A: 可以。對許多專案而言，幾個正規表達式的取代（例如把�
 準備好接受下一個挑戰了嗎？試著把管線套用到即時影片畫格，或實驗基於語言模型的後處理器，讓它自行推斷缺失的欄位名稱。天際無限，現在你已擁有堅實的基礎可以持續建構。
 
 祝編程愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความจากรูปภาพ
 
 เคยสงสัย **how to use OCR** ว่าจะดึงข้อความออกจากรูปภาพโดยไม่ต้องพิมพ์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *extract text from image* จากไฟล์เช่น PNGs และวิธีคัดลอก‑วางแบบเดิมก็ไม่เพียงพอ  
@@ -252,8 +248,3 @@ Console.WriteLine("✅ PDF created with extracted text.");
 ---  
 
 *หากคุณพบว่าคู่มือนี้เป็นประโยชน์, ให้ดาวบน GitHub, แบ่งปันกับทีม, หรือแสดงความคิดเห็นด้านล่างพร้อมเทคนิค OCR ของคุณเอง. Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

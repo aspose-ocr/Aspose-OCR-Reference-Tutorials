@@ -33,10 +33,6 @@ title: Hur man kör OCR på bild med Aspose OCR och ökar noggrannheten
 url: /sv/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR på bild med Aspose OCR och förbättrar noggrannheten
 
 Om du behöver **köra OCR på bild**-filer i Python visar den här guiden ett komplett, produktionsklart arbetsflöde. Du kommer att se hur du konfigurerar OCR-modellen, extraherar text från fakturabilder och förbättrar OCR‑noggrannheten med Asposes AI‑postprocessor.
@@ -57,7 +53,7 @@ Inga ytterligare system‑nivåberoenden krävs; SDK:n hanterar modellnedladdnin
 Det första du måste göra är att lägga till Aspose OCR‑biblioteket i din miljö. Paketet levereras med AI‑modellen och postprocessorn du kommer att behöva senare.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Att köra detta kommando installerar `asposeocr`, som tillhandahåller `AsposeAI`‑klassen som används för att **konfigurera OCR‑modell**‑inställningar såsom automatiska nedladdningar och körning enbart på CPU.
@@ -237,10 +233,3 @@ Genom att experimentera med dessa idéer förvandlar du en enkel OCR‑demo till
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man kör OCR på fakturor – Extrahera text från bild med Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

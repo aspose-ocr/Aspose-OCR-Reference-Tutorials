@@ -23,10 +23,6 @@ title: Načtení obrázku pro OCR v Javě – krok za krokem průvodce
 url: /cs/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení obrázku pro OCR v Javě – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **load image for OCR**, ale nebyli jste si jisti, jaké volání použít? Nejste sami – většina vývojářů narazí na tuto překážku, když přijde první obrázek a OCR engine vypadá zmateně. Dobrou zprávou je, že řešení je poměrně jednoduché, jakmile znáte správné kroky.
@@ -202,8 +198,3 @@ Nyní máte kompletní, spustitelný příklad, který demonstruje, jak **load i
 Dále zkuste experimentovat s různými formáty obrázků (TIFF, BMP) nebo přidat krok předzpracování s OpenCV pro zlepšení přesnosti u špinavých skenů. A pokud vás zajímá zpracování více stránek, rozšiřte smyčku v `RoiOcrExample`, aby iterovala přes indexy stránek.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy naprosto čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

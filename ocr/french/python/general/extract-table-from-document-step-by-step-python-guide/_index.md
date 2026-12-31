@@ -24,10 +24,6 @@ title: Extraire un tableau d’un document – Guide Python étape par étape
 url: /fr/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire un tableau d'un document – Tutoriel complet Python
 
 Vous avez déjà eu besoin d'**extraire un tableau d'un document** sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu'ils manipulent des PDF qui cachent les données dans des tableaux. Dans ce tutoriel, nous parcourrons une solution pratique, de bout en bout, qui montre non seulement **comment lire des tableaux depuis un PDF**, mais aussi **comment itérer les lignes du tableau** afin que vous puissiez acheminer les données où vous le souhaitez.
@@ -214,8 +210,3 @@ Prochaines étapes que vous pourriez explorer :
 - Utiliser le même pipeline pour **écrire des tableaux dans un nouveau PDF** (flux inverse).  
 
 Testez le script avec quelques PDF qui vous appartiennent et voyez à quel point il est rapide de transformer des tableaux statiques en données exploitables. Bonne extraction !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

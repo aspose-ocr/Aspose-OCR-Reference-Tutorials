@@ -24,10 +24,6 @@ title: Extraire un tableau d’une image avec Aspose OCR – Guide complet C#
 url: /fr/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire un tableau à partir d'une image – Guide complet C#  
 
 Vous avez déjà eu besoin d'**extraire un tableau à partir d'une image** mais vous n'étiez pas sûr de la bibliothèque qui pouvait le faire sans une montagne de parsing manuel ? Vous n'êtes pas seul. Dans de nombreux projets de traitement de factures ou de numérisation de reçus, le vrai point douloureux est de transformer un bitmap bruité en un tableau structuré que votre système en aval peut consommer.  
@@ -273,8 +269,3 @@ Chacun de ces sujets introduit naturellement les autres mots-clés secondaires c
 ### Conclusion
 
 Nous venons de vous montrer comment **extraire un tableau à partir d'une image** avec Aspose OCR, transformer ce tableau en JSON propre, et même le désérialiser en objets C#. Le même modèle
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

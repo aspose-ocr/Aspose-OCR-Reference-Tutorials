@@ -58,10 +58,6 @@ title: Hur man utför OCR i C# – extrahera text från bilder
 url: /sv/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så utför du OCR i C# – extrahera text från bilder
 
 Om du behöver **hur man utför OCR** i en .NET‑applikation, ger den här handledningen dig en komplett, färdig‑att‑köra‑lösning. Med Aspose.OCR kan du **extrahera text från bild**‑filer, **konvertera bild till text**, och **känna igen text från JPEG** med bara några få kodrader.
@@ -241,8 +237,3 @@ Du vet nu **hur man utför OCR** i C# med Aspose.OCR, från att installera paket
 - [Hur man använder OCR i C# – Extrahera text från bildfiler](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Konvertera bild till text i C# med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Hur man utför OCR i C# – Extrahera text och skriv JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

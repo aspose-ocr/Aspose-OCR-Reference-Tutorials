@@ -52,10 +52,6 @@ title: การจดจำภาพข้อความใน Java ด้ว�
 url: /th/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acceleration-full-tuto/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความในรูปภาพด้วย Java พร้อมการเร่งความเร็วด้วย GPU – บทเรียนเต็ม
 
 เคยสงสัยไหมว่าการ **recognize text image** จะทำได้เร็วพอสำหรับการประมวลผลแบบเรียลไทม์ได้อย่างไร? บางทีคุณอาจเคยลองใช้ไลบรารี OCR บน CPU ธรรมดาและรู้สึกว่าช้า โดยเฉพาะกับการสแกนความละเอียดสูง ข่าวดีคืออะไร? ด้วย Aspose.OCR สำหรับ Java คุณสามารถเปิดการสนับสนุน GPU ด้วยบรรทัดเดียวและเห็นความเร็วเพิ่มขึ้นอย่างมหาศาล.
@@ -73,8 +69,6 @@ url: /th/java/advanced-ocr-techniques/recognize-text-image-in-java-with-gpu-acce
 คุณต้องการเพียง Java 17 (หรือรุ่นใหม่กว่า) runtime และ GPU ที่รองรับ CUDA; หากคุณไม่มี GPU โค้ดจะย้อนกลับไปใช้โหมด CPU อย่างราบรื่น ดังนั้นคุณยังคงเห็น **extract text example** ทำงานได้
 
 ---
-
-![จดจำข้อความในรูปภาพโดยใช้ Aspose OCR Java](image-placeholder.png "ตัวอย่างการจดจำข้อความในรูปภาพ")
 
 *ข้อความแทน: จดจำข้อความในรูปภาพโดยใช้ Aspose OCR Java*
 
@@ -261,8 +255,3 @@ Aspose.OCR ยังรองรับ OpenCL, ซึ่งทำงานได
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

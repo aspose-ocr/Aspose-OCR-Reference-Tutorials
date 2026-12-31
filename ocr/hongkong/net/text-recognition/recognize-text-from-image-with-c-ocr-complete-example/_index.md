@@ -50,10 +50,6 @@ title: 使用 C# OCR 從圖像辨識文字 – 完整範例
 url: /zh-hant/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# OCR 識別圖像文字 – 完整範例
 
 是否曾經需要 **recognize text from image**，卻不確定該選擇哪個 C# 函式庫？你並不孤單——開發者常問：「如何把標誌的照片轉換成可編輯的文字？」好消息是，只要幾行程式碼，就能讓完整的 **c# ocr example** 正式運作。
@@ -286,8 +282,3 @@ class Program
 - [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字擷取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 Aspose OCR 從串流執行圖像文字擷取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [從圖像擷取文字 – 使用 Aspose.OCR 於 .NET 的 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να ευθυγραμμίσετε μια εικόνα και να 
 url: /el/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση εικόνας και να βελτιώσετε την ακρίβεια OCR σε C#
 
 **How to deskew image** είναι ένα κοινό εμπόδιο όποτε χρειάζεται να εξάγετε κείμενο από μια φωτογραφία που δεν είναι τέλεια ευθυγραμμισμένη. Σε αυτόν τον οδηγό θα περάσουμε από τη φόρτωση της εικόνας, την προεπεξεργασία της, και τελικά **recognize text image** χρησιμοποιώντας την ισχυρή αλυσίδα φίλτρων της Aspose.OCR.
@@ -192,8 +188,3 @@ A: Απόλυτα. Τυλίξτε τον κώδικα σε έναν βρόχο `
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να ενσωματώσετε αυτήν την αλυσίδα σε ένα web API, ή πειραματιστείτε με αναγνώριση χειρόγραφων σημειώσεων προσθέτοντας το `new BinarizationFilter()` πριν το deskew. Οι δυνατότητες είναι απεριόριστες—καλή προγραμματιστική!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Aspose OCR read VIN w Java – szybkie wyodrębnianie numeru identyfikacy
 url: /pl/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR read VIN w Javie – szybkie wyodrębnianie numeru identyfikacyjnego pojazdu
 
 Jeśli potrzebujesz **odczytać numer identyfikacyjny pojazdu (VIN) ze zdjęcia** i pracujesz w Javie, trafiłeś we właściwe miejsce. W tym samouczku przeprowadzimy Cię przez użycie **Aspose OCR read VIN**, aby wyciągnąć 17‑znakowy ciąg VIN z obrazu, wyodrębnić region, który go zawiera, i zweryfikować wynik. Niezależnie od tego, czy tworzysz pulpit zarządzania flotą, czy jednorazowe narzędzie do wyszukiwania VIN, poniższe kroki zapewnią Ci niezawodne, gotowe do produkcji rozwiązanie.
@@ -277,7 +273,6 @@ Co dalej? Spróbuj zintegrować ten fragment z mikroserwisem Spring Boot lub prz
 
 Miłego kodowania i niech Twój OCR zawsze będzie krystalicznie czysty! 
 
-![przykład wyodrębniania tekstu z obrazu](https://example.com/ocr-demo.png "przykład wyodrębniania tekstu z obrazu")
 [przykład wyodrębniania tekstu z obrazu](https://example.com/ocr-demo.png "przykład wyodrębniania tekstu z obrazu")
 
 ---
@@ -291,10 +286,3 @@ Miłego kodowania i niech Twój OCR zawsze będzie krystalicznie czysty!
 - [Wyodrębnij tekst z obrazu Java z Aspose.OCR tryb wykrywania obszarów](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wstępne przetwarzanie obrazu OCR w Javie zwiększające dokładność wyodrębniania tekstu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Wyodrębnij tekst z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

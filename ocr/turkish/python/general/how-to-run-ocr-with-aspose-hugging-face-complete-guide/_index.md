@@ -23,10 +23,6 @@ title: Aspose ve Hugging Face ile OCR Nasıl Çalıştırılır – Tam Rehber
 url: /tr/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose & Hugging Face ile OCR Çalıştırma – Tam Kılavuz
 
 Hiç **OCR çalıştırmanın** taranmış belgeler yığını üzerinde saatlerce ayar yapmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede geliştiriciler, **tarama üzerinden metin tanıma** işlemini hızlıca yapmak istiyor, ancak model indirme ve son‑işleme aşamalarında takılıyorlar.  
@@ -36,13 +32,11 @@ Hiç **OCR çalıştırmanın** taranmış belgeler yığını üzerinde saatler
 ## Gerekenler
 
 - Python 3.8+ (kod f‑string kullandığı için daha eski sürümler yeterli olmayacak)
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurulur)
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-net` ile kurulur)
 - İlk model indirme için internet erişimi  
 - Görüntü taramaları içeren bir klasör (`.png`, `.jpg` veya `.tif`)
 
 Hepsi bu—ekstra ikili dosyalar yok, manuel model ayarlamaları yok. Hadi başlayalım.
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
 
 ## Adım 1: Aspose OCR Sınıflarını İçe Aktarın ve Ortamı Hazırlayın
 
@@ -174,8 +168,3 @@ Denemekten çekinmeyin—modeli değiştirin, `gpu_layers` değerini ayarlayın 
 ---
 
 *Kodlamanız keyifli olsun! Bir sorunla karşılaşırsanız aşağıya yorum bırakın ya da daha derin yapılandırma seçenekleri için Aspose OCR belgelerine göz atın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Converteer PDF naar tekst met Python OCR. Leer hoe je tekst uit PDF kunt
   extraheren, batch‑OCR‑verwerking kunt uitvoeren en PDF kunt laden voor OCR in een
   paar eenvoudige stappen.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -56,10 +56,6 @@ title: PDF naar Tekst converteren met Python OCR – Complete Gids
 url: /nl/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF naar Tekst Converteren met Python OCR – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **PDF naar tekst** kunt converteren zonder al te veel moeite? Misschien heb je een stapel gescande contracten, facturen of onderzoekspapers en heb je de platte‑tekstversie nodig voor indexering of analyse. Het goede nieuws is dat een paar regels Python het zware werk voor je kunnen doen.
@@ -74,8 +70,6 @@ In deze tutorial lopen we een praktische oplossing door die niet alleen **PDF na
 - Behandel veelvoorkomende randgevallen zoals grote bestanden, versleutelde PDF’s en documenten met gemengde talen.  
 
 Geen zware GUI‑tools, geen handmatig kopiëren—alleen pure code die je kunt toevoegen aan een CI‑pipeline of een desktop‑utility.
-
-![PDF naar Tekst Converteren met Python OCR](https://example.com/images/convert-pdf-to-text.png "PDF naar Tekst Converteren met Python OCR")
 
 ## Vereisten
 
@@ -274,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF‑tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
 - [Hoe PDF OCR‑en in .NET met Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Hoe Tekst uit ZIP‑archieven te extraheren met Aspose.OCR voor .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

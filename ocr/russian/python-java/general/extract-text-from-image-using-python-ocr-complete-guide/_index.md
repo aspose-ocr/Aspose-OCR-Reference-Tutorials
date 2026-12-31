@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Извлеките текст из изображения с помощью Python OCR за считанные минуты.
   Откройте многоязычный OCR, автоматическое определение языка и способы точного извлечения
   текста.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Извлечение текста из изображения с помощью Python OCR – Полное руководство
 url: /ru/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Извлечение текста из изображения с помощью Python OCR – Полное руководство
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Не стесняйтесь заменять `multilang_page.png` любой картинкой, содержащей текст на других языках — благодаря **auto detect language OCR** скрипт всё равно выдаст разумный языковой тег и соответствующий текст.
 
-![Пример извлечения текста из изображения](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Заключение
 
 Теперь вы точно знаете, **как извлечь OCR‑текст** из изображения, как включить **auto detect language OCR** и как работать с **многоязычными OCR‑изображениями** с минимальным объёмом кода. Создав экземпляр OCR‑движка, включив автоматическое определение языка и вызвав `recognize_image`, вы надёжно получаете как идентификатор языка, так и сырый текст.
@@ -211,8 +205,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

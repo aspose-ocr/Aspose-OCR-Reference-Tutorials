@@ -82,10 +82,6 @@ title: 在 C# 中检查 OCR 语言支持 – 步骤指南
 url: /zh/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查 C# 中的 OCR 语言支持 – 完整指南
 
 在许多真实项目中，OCR 引擎在后台工作，将扫描的图像转换为可搜索的文本。在发布解决方案之前，您需要一种可靠的方法来**检查 OCR 语言**模块，以确保功能在运行时永不失败。本指南将逐步展示如何使用 Aspose.OCR 在 C# 中检查 OCR 语言支持，说明验证为何重要，以及在缺少所需语言包时该如何应对。
@@ -274,11 +270,6 @@ Aspose.OCR 与核心库同步发布语言包。如果您升级了核心 NuGet �
 **测试环境：** Aspose.OCR 24.10 for .NET  
 **作者：** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -342,11 +333,3 @@ Press any key to exit...
 - [使用 Aspose.OCR 的语言选择提取图像文本（C#）](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何在 Aspose OCR 中逐步应用许可证（C 指南）](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [如何为 Aspose OCR 启用 GPU（逐步指南）](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

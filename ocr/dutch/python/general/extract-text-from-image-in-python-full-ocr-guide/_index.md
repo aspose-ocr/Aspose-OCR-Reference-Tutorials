@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Haal tekst uit een afbeelding met Python OCR. Leer hoe je een afbeelding
   laadt voor OCR, OCR uitvoert in Python, en een bon converteert naar JSON in een
   paar eenvoudige stappen.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR
@@ -55,10 +55,6 @@ tags:
 title: Tekst extraheren uit afbeelding in Python – Volledige OCR-gids
 url: /nl/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tekst uit afbeelding extraheren in Python – Volledige OCR-gids
 
@@ -257,8 +253,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stap‑voor‑stap gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [Hoe een tabel uit een afbeelding te extraheren met Aspose.OCR voor .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

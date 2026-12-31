@@ -25,10 +25,6 @@ title: Создание PDF с возможностью поиска в C# – 
 url: /ru/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF в C# – Полное руководство по OCR‑конвертации
 
 Когда‑нибудь вам нужно было **create searchable pdf** из отсканированного документа, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с тем же, когда у них есть куча PDF‑файлов или изображений, выглядящих как фотографии, а не как настоящий текст.  
@@ -209,8 +205,3 @@ namespace SearchablePdfDemo
 
 - **Extracting text programmatically** из сгенерированного PDF с помощью `Aspose.Pdf` — идеально для построения поисковых индексов.  
 - **Batch conversion pipelines** that watch a folder for
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

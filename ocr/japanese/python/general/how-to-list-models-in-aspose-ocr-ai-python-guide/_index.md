@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Python を使用して Aspose OCR AI のモデルを一覧表示する方法 – モデルパスの取得、インストール済みモデルの確認、数秒で
   Python のモデルリストを取得する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -20,10 +20,6 @@ tags:
 title: Aspose OCR AIでモデルを一覧表示する方法 – Pythonガイド
 url: /ja/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR AIでモデルを一覧表示する方法 – Pythonガイド
 
@@ -240,11 +236,4 @@ Happy coding, and may your model list always be up‑to‑date!
 
 ---
 
-![モデル一覧表示のスクリーンショット](https://example.com/images/how-to-list-models.png "モデル一覧表示")
-
 *画像の代替テキスト:* **モデル一覧表示のスクリーンショット** (主要キーワード要件を満たす)。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: 使用 Aspose OCR AI 建立拼寫檢查處理器 – 完整指南
 url: /zh-hant/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR AI 建立拼寫檢查處理器 – 完整指南
 
 有沒有曾經需要為 OCR 工作流程 **建立拼寫檢查處理器**，卻不知從何下手？你並不孤單。在許多文件自動化專案中，原始 OCR 輸出充斥著錯別字，若手動修正就失去了自動化的意義。
@@ -296,8 +292,6 @@ This is an example
 
 如果模型需要下載，你會看到類似以下的簡短日誌：
 
-
-
 ## What Should You Learn Next?
 
 以下教學與本指南緊密相關，能幫助你進一步掌握 API 功能，並探索在專案中實作的其他方式。
@@ -305,8 +299,3 @@ This is an example
 - [提升影像 OCR 準確度：使用拼寫檢查](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [使用 Aspose.OCR 以 C# 進行影像文字擷取並選擇語言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR for .NET 從影像擷取文字](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

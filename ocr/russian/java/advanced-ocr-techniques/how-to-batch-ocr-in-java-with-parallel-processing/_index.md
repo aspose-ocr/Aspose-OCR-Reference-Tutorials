@@ -25,10 +25,6 @@ title: Как пакетно выполнять OCR в Java с параллел�
 url: /ru/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетный OCR в Java – Полное руководство
 
 Когда‑нибудь задумывались **как выполнять пакетный OCR**, когда у вас десятки скриншотов PNG, уставших от вашего взгляда? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, как только демонстрация с одним изображением работает, а реальная нагрузка — сотни файлов — начинает перегружать процессор.  
@@ -216,8 +212,3 @@ public class ParallelOcrDemo {
 Удачной разработки, и пусть ваши OCR‑конвейеры работают так же быстро, как ваша кофемашина! 🚀
 
 ![Диаграмма, показывающая параллельный рабочий процесс OCR — как выполнять пакетный OCR на нескольких ядрах CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

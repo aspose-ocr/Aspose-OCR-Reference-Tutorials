@@ -57,10 +57,6 @@ title: Αναγνώριση κειμένου σε εικόνα με Aspose OCR �
 url: /el/net/text-recognition/recognize-text-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου σε εικόνα με Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο σε εικόνα** αλλά τα αποτελέσματα να είναι θολά ή εξαιρετικά αργά; Δεν είστε μόνοι. Είτε σαρώνετε ένα υψηλής ανάλυσης τιμολόγιο είτε εξάγετε δεδομένα από ένα σαρωμένο συμβόλαιο, η λήψη καθαρού, αξιόπιστου αποτελέσματος είναι κρίσιμη. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο προς εκτέλεση παράδειγμα που **αναγνωρίζει κείμενο σε εικόνα** από αρχείο υψηλής ανάλυσης, **εξάγει κείμενο από εικόνα**, και ακόμη **ορίζει τη γλώσσα OCR** για βέλτιστη ακρίβεια — όλα με χρήση επιτάχυνσης GPU.
@@ -284,8 +280,3 @@ Amount Due: $2,340.00
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

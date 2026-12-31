@@ -29,10 +29,6 @@ title: دليل Aspose OCR Java – تصحيح الأخطاء الإملائية
 url: /ar/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – تصحيح الأخطاء الإملائية للصور الضوضائية بسرعة
 
 هل تساءلت يومًا كيف تحول مسحًا ضبابيًا مليئًا بالبقع إلى نص واضح ومقروء باستخدام Java؟ لست وحدك. في هذا **aspose ocr java tutorial** سنستعرض الخطوات الدقيقة لتحميل الترخيص، تفعيل تصحيح الإملاء، واستخراج سلاسل نظيفة من صورة ضوضائية.  
@@ -204,8 +200,3 @@ public class SpellCorrectDemo {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

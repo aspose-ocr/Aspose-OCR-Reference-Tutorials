@@ -22,10 +22,6 @@ title: Cách Đọc Biên Lai trong C# – Hướng Dẫn OCR + Regex
 url: /vi/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Hóa Đơn trong C# – Hướng Dẫn OCR + Regex
 
 Bạn đã bao giờ tự hỏi **cách đọc hình ảnh hóa đơn** mà không phải gõ tay từng dòng chưa? Trong nhiều ứng dụng doanh nghiệp nhỏ, bạn cần lấy tổng số tiền từ một bức ảnh của hóa đơn, và việc làm thủ công sẽ làm mất ý nghĩa của tự động hoá. Tin tốt là gì? Với Aspose OCR, bạn có thể để engine thực hiện công việc nặng, sau đó một biểu thức chính quy đơn giản sẽ tìm ra tổng. Trong hướng dẫn này, chúng ta sẽ đi qua **process receipt with OCR**, trích xuất số tiền bằng regex, và có được giá trị tổng sẵn sàng sử dụng.
@@ -305,8 +301,3 @@ Chúng ta đã khám phá **cách đọc hình ảnh hóa đơn** trong C# bằn
 Sẵn sàng cho bước tiếp theo? Hãy thử mở rộng giải pháp để lấy từng mục hàng, tính thuế tự động, hoặc tích hợp với API theo dõi chi phí. Và nếu gặp một hóa đơn phá vỡ mẫu, hãy nhớ rằng **regex find total** chỉ là điểm khởi đầu—bạn luôn có thể điều chỉnh mẫu để phù hợp với địa phương của mình.
 
 Chúc lập trình vui vẻ, và hy vọng quá trình xử lý hóa đơn của bạn sẽ nhanh, chính xác và hoàn toàn tự động!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

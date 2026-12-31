@@ -21,10 +21,6 @@ title: การเตรียมภาพ OCR ใน Java – เพิ่ม�
 url: /th/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพ OCR ใน Java – คู่มือเต็ม
 
 เคยเจอปัญหา **preprocess image OCR** เพราะสแกนของคุณดูเป็นจุดรบกวนและข้อความเอียงไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อภาพดิบมีเสียงรบกวน, เอียง, หรือคอนทราสต์ต่ำ ทำให้เครื่องมือ OCR แสดงผลเป็นอักขระไร้ความหมายแทนประโยคที่คาดหวัง  
@@ -221,8 +217,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ต่อไปคุณอาจลองใช้ฟีเจอร์การเตรียมภาพอื่น ๆ เช่น `setBinarizationThreshold` สำหรับภาพไบนารี, หรือทำ batch job กับหลายภาพพร้อมกัน คุณอาจผสานผลลัพธ์กับ Apache Tika เพื่อทำดัชนี, หรือป้อนให้โมเดลภาษาวิเคราะห์อารมณ์ ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณเชี่ยวชาญพื้นฐานของ **how to preprocess OCR**
 
 มีคำถามเกี่ยวกับประเภทไฟล์หรือภาษาที่เฉพาะเจาะจงไหม? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

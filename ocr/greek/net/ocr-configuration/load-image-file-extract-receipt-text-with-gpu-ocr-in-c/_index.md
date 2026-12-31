@@ -25,10 +25,6 @@ title: Φόρτωση αρχείου εικόνας & εξαγωγή κειμέ�
 url: /el/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση Αρχείου Εικόνας & Εξαγωγή Κειμένου Από Απόδειξη με GPU OCR σε C#
 
 Έχετε ποτέ χρειαστεί να **load image file** και να εξάγετε το ακριβές κείμενο από μια απόδειξη, αλλά να έχετε κολλήσει στο βήμα OCR; Δεν είστε οι μόνοι. Σε πολλές πραγματικές εφαρμογές—εφαρμογές παρακολούθησης εξόδων, συστήματα αποθεμάτων ή ακόμη και απλοί bot σάρωσης αποδείξεων—η δυνατότητα γρήγορης ανάγνωσης μιας εικόνας απόδειξης μπορεί να είναι καθοριστική.  
@@ -233,8 +229,3 @@ gpuEngine.Language = OcrLanguage.French;
 Τώρα που έχετε κατακτήσει τα βασικά, σκεφτείτε να εξερευνήσετε:
 
 * **Fine‑tuning OCR accuracy** – πειραματιστείτε με `gpuEngine.RecognitionOptions` όπως `EnableDeskew` ή `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

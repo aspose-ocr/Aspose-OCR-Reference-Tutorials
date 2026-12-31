@@ -33,9 +33,7 @@ schemas:
       a specialized engine (e.g., Aspose OCR Handwriting or a third‑party AI model).
     question: Does Aspose OCR support handwriting?
   - answer: 'Pre‑process the image: increase DPI to 300+, apply contrast enhancement,
-      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.
-      --- ## Conclusion You now have a solid, production‑ready recipe to **extract
-      text from image using OCR** with Aspose OCR for Java, '
+      and remove background noise. The `Image` class offers methods like `image.adjustContrast(1.2)`.'
     question: How do I improve accuracy on low‑resolution scans?
   type: FAQPage
 tags:
@@ -46,10 +44,6 @@ tags:
 title: OCR का उपयोग करके छवि से टेक्स्ट निकालें – पूर्ण जावा गाइड
 url: /hi/python-java/general/extract-text-from-image-using-ocr-complete-java-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR का उपयोग करके इमेज से टेक्स्ट निकालें – पूर्ण जावा गाइड
 
@@ -252,8 +246,3 @@ A: इमेज को प्री‑प्रोसेस करें: DPI �
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR BufferedImage का उपयोग करके जावा में इमेज को टेक्स्ट में कन्वर्ट करें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR Detect Areas Mode के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

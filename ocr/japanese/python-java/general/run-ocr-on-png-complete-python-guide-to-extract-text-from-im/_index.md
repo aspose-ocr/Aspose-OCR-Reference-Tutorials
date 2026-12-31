@@ -21,10 +21,6 @@ title: PNGでOCRを実行 – 画像からテキストを抽出する完全なPy
 url: /ja/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGでOCRを実行 – 画像からテキストを抽出する完全Pythonガイド
 
 PNGファイルで **OCRを実行** したいけど、どのライブラリがきれいで構造化された結果を出すか分からないことはありませんか？実際のプロジェクト—たとえば請求書の自動化やレシートのスキャン—では、最初のステップは **画像からテキストを抽出** することです。PNGはロスレス品質を保つため、よく使われるフォーマットです。
@@ -48,7 +44,7 @@ PNGファイルで **OCRを実行** したいけど、どのライブラリが�
 **PNGでOCRを実行** できるように、まずライブラリをシステムにインストールします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** 仮想環境 (`python -m venv venv`) を使って依存関係を分離しましょう。複数プロジェクトを扱う際のバージョン衝突を防げます。
@@ -273,8 +269,3 @@ Python で **PNGでOCRを実行** するために必要なすべての手順を�
 ぜひ試してみて、信頼度閾値を調整し、ドキュメント処理ワークフローがどれだけ楽になるか体感してください。質問や面白いユースケースがあればコメントで教えてください—Happy OCRing!
 
 ![run OCR on PNG example](run-ocr-on-png.png "run OCR on PNG – OCR結果のビジュアル例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

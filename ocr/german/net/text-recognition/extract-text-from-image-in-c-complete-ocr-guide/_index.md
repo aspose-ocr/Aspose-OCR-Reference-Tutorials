@@ -25,10 +25,6 @@ title: Text aus Bild in C# extrahieren – Vollständiger OCR-Leitfaden
 url: /de/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in C# extrahieren – Vollständiger OCR-Leitfaden
 
 Haben Sie jemals **Text aus Bild** extrahieren müssen, waren sich aber nicht sicher, welche Bibliothek ein riesiges TIFF ohne Probleme verarbeiten kann? Sie sind nicht allein. In vielen realen Projekten – denken Sie an die Digitalisierung von Rechnungen oder die Archivierung gescannter Bücher – wird die Fähigkeit, ein Bild für OCR zu laden und dann Text aus einem TIFF zu erkennen, schnell zu einem entscheidenden Merkmal.
@@ -45,8 +41,6 @@ In diesem Leitfaden führen wir Sie durch eine praktische Lösung, die genau das
 - (Optional) Eine GPU, die CUDA 11+ unterstützt – falls Sie keine haben, wechselt die Bibliothek automatisch in den CPU‑Modus.
 
 Das war’s. Lassen Sie uns eintauchen.
-
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
 
 ## Schritt 1: Text aus Bild extrahieren – OCR‑Engine initialisieren
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Sie haben jetzt ein vollständiges End‑zu‑Ende‑Beispiel, das **Text aus Bild**‑Dateien mit Aspose OCR in C# extrahiert. Durch das Laden des Bildes für OCR, das Aufrufen der Engine zur Texterkennung aus TIFF und die Handhabung von GPU‑ versus CPU‑Szenarien bietet Ihnen dieses Tutorial eine produktionsreife Grundlage, die Sie an Rechnungen, Reisepässe oder beliebige gescannte Dokumente anpassen können.
 
 Was kommt als Nächstes? Versuchen Sie, das TIFF durch ein mehrseitiges PDF zu ersetzen, experimentieren Sie mit benutzerdefinierten Sprachpaketen oder leiten Sie die Ausgabe in eine Natural‑Language‑Processing‑Pipeline für automatisierte Datenerfassung weiter. Der Himmel ist die Grenze – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

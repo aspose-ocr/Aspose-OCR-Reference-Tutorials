@@ -21,10 +21,6 @@ title: Känn igen bildtext i C# – Fullständig guide med JSON‑export
 url: /sv/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize image text i C# – Komplett steg‑för‑steg guide
 
 Har du någonsin behövt **recognize image text** från ett skannat kvitto men varit osäker på vilket bibliotek du ska välja? Du är inte ensam. I många verkliga appar—utgiftsspårare, fakturaprocessorer, till och med tillgänglighetsverktyg—är det första hindret att dra ut orden ur en bild.  
@@ -244,10 +240,3 @@ Vad blir nästa steg? Prova att byta ut Aspose mot en annan motor (Tesseract, Mi
 Har du frågor om skalning, felhantering eller integration med Azure Functions? Lämna en kommentar eller kontakta mig på GitHub. Lycka till med kodandet, och må din OCR alltid vara skarp! 
 
 ---
-
-![Skärmdump av OCR JSON‑utdata – exempel på recognize image text](https://example.com/ocr-example.png "exempel på recognize image text")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

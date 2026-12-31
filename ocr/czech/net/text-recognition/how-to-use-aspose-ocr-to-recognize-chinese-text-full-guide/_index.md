@@ -24,10 +24,6 @@ title: Jak použít Aspose OCR k rozpoznání čínského textu – kompletní p
 url: /cs/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose OCR k rozpoznání čínského textu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak používat Aspose** pro úlohy OCR bez boje s cloudovými službami? Nejste v tom sami. Mnoho vývojářů potřebuje spolehlivý způsob, jak **rozpoznat čínský text**, získat data ze skenovaných stránek a dokonce během provozu přepínat jazyky. V tomto tutoriálu projdeme kompletním, end‑to‑end příkladem, který ukazuje **jak používat Aspose** k extrakci textu z obrázku, **stáhnout balíček jazyka hindštiny** a **převést stránku na text** — vše offline.
@@ -199,8 +195,3 @@ Probrali jsme **jak používat Aspose** k **rozpoznání čínského textu**, **
 Nyní, když máte pevný základ, můžete řešení rozšířit na dávkové zpracování složek, integraci s ASP.NET API nebo kombinaci s překladatelskými službami pro vícejazykové pipeline. Možnosti jsou neomezené — experimentujte s různými jazyky, upravujte možnosti předzpracování a sledujte, jak se vaše OCR přesnost zvyšuje.
 
 Máte další otázky nebo chcete sdílet zajímavý případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Bild in JSON konvertieren – C# OCR‑Tutorial für Belege
 url: /de/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in JSON konvertieren – C# OCR‑Tutorial für Belege
 
 Haben Sie jemals **Bild in JSON konvertieren** müssen, wussten aber nicht, wo Sie anfangen sollen? In diesem Leitfaden führen wir Sie durch ein komplettes, End‑to‑End‑C#‑OCR‑Tutorial, das ein Foto eines Belegs nimmt, den Text erkennt und ein ordentliches JSON‑Payload ausgibt.  
@@ -185,8 +181,6 @@ Wenn Sie einen Fehler wie *401 Unauthorized* erhalten, prüfen Sie, ob Ihr API�
 
 ## Visuelle Übersicht
 
-![Diagramm, das den Ablauf von Bilddatei → OCR‑Client → JSON‑Antwort → benutzerdefinierte Verarbeitung → endgültige JSON‑Ausgabe zeigt](https://example.com/ocr-flow-diagram.png "Bild in JSON konvertieren")
-
 *Alt‑Text:* *Flussdiagramm „Bild in JSON konvertieren“, das die in diesem Tutorial behandelten Schritte veranschaulicht.*
 
 ## Zusammenfassung
@@ -208,8 +202,3 @@ Die wichtigsten Erkenntnisse sind:
 Experimentieren Sie gern mit verschiedenen Bildformaten (PNG, TIFF) oder probieren Sie den **Beleg mit OCR verarbeiten**‑Ablauf mit mobil aufgenommenen Fotos aus. Der Himmel ist die Grenze, sobald Sie eine zuverlässige Methode haben, **Bild in JSON zu konvertieren**.
 
 Haben Sie Fragen oder ein Problem? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

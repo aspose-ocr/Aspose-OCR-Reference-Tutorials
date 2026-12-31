@@ -22,10 +22,6 @@ title: How to Deskew Image – Complete C# Guide for OCR Pre‑processing
 url: /net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Complete C# Guide for OCR Pre‑processing
 
 Ever wondered **how to deskew image** files that came out of a scanner at a weird angle?  You’re not the only one; many developers hit that snag when they try to feed a photo into an OCR engine.  The good news is that with a few lines of C# and Aspose OCR you can straighten, denoise, and boost contrast in one tidy pipeline—no Photoshop required.
@@ -214,8 +210,3 @@ Ready for the next challenge? Try extending the pipeline to handle multi‑page 
 Got questions or a tricky image that still won’t cooperate? Drop a comment below, and we’ll troubleshoot together. Happy coding! 
 
 ![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

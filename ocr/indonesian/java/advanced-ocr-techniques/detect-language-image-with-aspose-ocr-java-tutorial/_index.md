@@ -53,10 +53,6 @@ title: Cara melakukan image to text di Java menggunakan Aspose OCR
 url: /id/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan image to text di Java menggunakan Aspose OCR
 
 Jika Anda perlu **image to text java** dan juga ingin mengetahui bahasa apa yang terdapat dalam gambar, Aspose OCR membuatnya mudah. Dalam tutorial ini Anda akan belajar cara mengkonfigurasi engine, mengaktifkan deteksi bahasa otomatis, mengekstrak teks yang dapat dicari dari PNG, dan mengambil kode bahasa yang terdeteksi—semua tanpa menulis model machine‑learning khusus.
@@ -328,10 +324,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

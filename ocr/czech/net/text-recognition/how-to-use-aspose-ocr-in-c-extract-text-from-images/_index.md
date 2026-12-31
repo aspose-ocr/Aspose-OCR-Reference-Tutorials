@@ -29,10 +29,6 @@ title: Jak používat Aspose OCR v C# – Extrahovat text z obrázků
 url: /cs/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose OCR v C# – Extrahovat text z obrázků
 
 Už jste se někdy zamýšleli **jak používat Aspose** k získání slov z fotografie dokumentu? Nejste první, kdo nad tím přemýšlí. V tomto tutoriálu projdeme praktickým, end‑to‑end příkladem, který vám ukáže, jak přesně extrahovat text z obrázků, spustit OCR na obrázcích ve skupině a dokonce rozpoznat text ze skenů pomocí několika řádků C#.
@@ -133,8 +129,6 @@ Terms and Conditions
 
 To je ten pravý moment – **jak používat Aspose** k převodu hromady skenovaných PDF nebo JPEG do prohledávatelného, editovatelného textu.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Alt text obrázku: „Ukázka výstupu Aspose OCR ukazující rozpoznaný text ze skenů.“*
 
 ## Volitelné: Ladění přesnosti – Když **Extract Text from Images** potřebuje posílení
@@ -220,7 +214,6 @@ Prošli jsme kompletním, produkčně připraveným příkladem, který odpovíd
 
 Vyzkoušejte to, upravte konfigurační příznaky a brzy budete měnit hory papíru na prohledávatelný text.
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, abyste si osvojili další funkce API a prozkoumali alternativní implementační přístupy ve svých projektech.
@@ -228,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

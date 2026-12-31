@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Texterkennung aus Bild mit Aspose OCR – lernen Sie, wie man ein Bild
   für OCR lädt und OCR auf dem Bild mit KI‑Nachbearbeitung in Python durchführt.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -70,10 +70,6 @@ tags:
 title: Text aus Bild mit Aspose OCR & KI erkennen
 url: /de/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Texterkennung aus Bild mit Aspose OCR & KI
 
@@ -276,8 +272,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild extrahieren mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Bild in Text umwandeln – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Bildtext in C# extrahieren mit Sprachauswahl mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

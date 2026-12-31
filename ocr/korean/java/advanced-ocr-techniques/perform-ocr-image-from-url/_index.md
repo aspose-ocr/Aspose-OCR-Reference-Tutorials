@@ -40,12 +40,6 @@ url: /ko/java/advanced-ocr-techniques/perform-ocr-image-from-url/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for Java를 사용하여 URL에서 텍스트 추출
 
 In this hands‑on **Aspose OCR Java tutorial**, you’ll discover how to **extract text from URL**‑hosted images with just a few lines of code. By the end of the guide you’ll have a ready‑to‑run Java snippet that downloads an image directly from a web address, runs Aspose.OCR’s high‑accuracy engine, and returns both plain text and detailed JSON metadata. This workflow is ideal for web crawlers, automated document pipelines, or any system that needs to turn online pictures into searchable text.
@@ -192,10 +186,3 @@ for (String warning : result.warnings) {
     System.out.println(warning);
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

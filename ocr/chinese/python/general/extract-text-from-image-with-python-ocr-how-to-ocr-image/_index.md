@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Python 的 aocr 库从图像中提取文本。学习如何对图像进行 OCR、加载用于 OCR 的图像，并仅用几行代码识别特殊字符。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -39,10 +39,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -52,10 +50,6 @@ tags:
 title: 使用 Python OCR 从图像提取文本 – 如何对图像进行 OCR
 url: /zh/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python OCR 从图像提取文本 – 如何进行 OCR
 
@@ -162,7 +156,6 @@ print(recognized_text)
 ```
 
 *图像示例：*  
-![从图像提取文本示例输出](https://example.com/ocr-output.png "从图像提取文本示例输出")
 
 > **注意：** `print` 调用在现代 Python 中默认使用 UTF‑8 编码，因此在大多数终端中你应该能正确看到特殊字符。如果出现乱码，请将控制台设置为 UTF‑8，或使用 `encoding='utf-8'` 将字符串写入文件。
 
@@ -290,8 +283,3 @@ A: 完全可以。将 `main` 函数包装在 `Path(folder).glob("*.png")` 循环
 - [使用 Aspose OCR 从图像提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 通过语言选择在 C# 中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose.OCR for .NET 优化图像文本提取](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

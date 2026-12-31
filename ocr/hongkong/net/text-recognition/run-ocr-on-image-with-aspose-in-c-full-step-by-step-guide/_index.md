@@ -22,10 +22,6 @@ title: 使用 Aspose 在 C# 中對圖像執行 OCR – 完整逐步指南
 url: /zh-hant/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 C# 中執行影像 OCR – 完整教學
 
 曾經需要 **在影像上執行 OCR**，卻不確定哪個函式庫能即時取得結果嗎？你並不是唯一的開發者——大家常常要同時處理影像前置處理、語言套件，以及偶爾缺少資源的問題。  
@@ -162,7 +158,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ## 視覺參考
 
-以下是主控台輸出畫面的示意圖。 alt 文字特意包含主要關鍵字以利 SEO。
+以下是主控台輸出畫面的示意圖。
 
 ![Run OCR on image example output](example.png "Run OCR on image – console result showing recognized Hindi text")
 
@@ -205,8 +201,3 @@ A: 完全可以——只要安裝 `libgdiplus` 套件，因為 `System.Drawing.C
 ---
 
 **準備好把新學的 OCR 技能付諸實踐了嗎？** 抓幾張多語言標示圖，調整 `Language` 屬性，觀察 Aspose 如何在數秒內把圖片變成可搜尋的文字。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

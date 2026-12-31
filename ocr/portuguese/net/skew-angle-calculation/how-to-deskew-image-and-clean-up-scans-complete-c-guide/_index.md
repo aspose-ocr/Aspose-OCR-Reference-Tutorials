@@ -24,10 +24,6 @@ title: Como Desinclinar Imagens e Limpar Digitalizações – Guia Completo em C
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Corrigir Inclinação de Imagem – Tutorial Completo de OCR em C#
 
 Já se perguntou **como corrigir a inclinação de imagens** que parecem ter sido tiradas de um scanner instável? Você não está sozinho. A maioria dos desenvolvedores se depara com esse problema quando o TIFF de origem está um pouco torto, e os resultados do OCR ficam bagunçados. A boa notícia? Com apenas algumas linhas de C# você pode endireitar a imagem, eliminar o fundo granulado e extrair texto limpo e pesquisável diretamente do arquivo.
@@ -207,8 +203,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![exemplo de como corrigir inclinação de imagem](https://example.com/deskew-demo.png "exemplo de como corrigir inclinação de imagem")
-
 *Texto alternativo da imagem:* **exemplo de como corrigir inclinação de imagem** – mostra um antes/depois de um TIFF rotacionado corrigido pelo AutoDeskewFilter.
 
 ---
@@ -220,8 +214,3 @@ Cobremos **como corrigir a inclinação de imagens**, **como reduzir ruído**, e
 Pronto para o próximo passo? Experimente substituir `AutoDeskewFilter` por `AutoRotateFilter` se seus documentos estiverem de cabeça para baixo, ou experimente `ContrastEnhancementFilter` para impressões desbotadas. O mesmo padrão — motor → filtros → carregamento → reconhecimento — vale para todos os cenários do Aspose OCR, permitindo reutilizar este esqueleto para PDFs, PNGs ou até fotos tiradas com câmera.
 
 Feliz codificação, e que seu OCR seja sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: วิธีทำ OCR ด้วย Aspose.OCR – คู่มือ C# 
 url: /th/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ด้วย Aspose.OCR – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีทำ OCR** บนใบแจ้งหนี้ที่สแกนโดยไม่ต้องเขียนโค้ดซ้ำซ้อนมากมายหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องดึงข้อความจากภาพ โดยเฉพาะเมื่อรูปแบบผลลัพธ์ต้องเป็น JSON เพื่อการใช้งานที่ง่าย
@@ -244,8 +240,3 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 - [วิธีใช้ Aspose OCR เพื่อรับผลลัพธ์ JSON ในการจดจำภาพ](/ocr/english/net/text-recognition/get-result-as-json/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีดึงข้อความจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

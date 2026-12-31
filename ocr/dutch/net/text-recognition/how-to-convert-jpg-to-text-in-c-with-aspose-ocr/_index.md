@@ -37,10 +37,6 @@ title: Hoe JPG naar tekst te converteren in C# met Aspose OCR
 url: /nl/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JPG naar tekst te converteren in C# met Aspose OCR
 
 Als je snel **JPG naar tekst wilt converteren**, laat deze gids je precies zien hoe. Aan het einde van de tutorial heb je een uitvoerbaar C# OCR‑voorbeeld dat een afbeelding laadt, tekst uit de afbeelding leest en de resulterende string extraheert — alles met slechts een paar regels code.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe OCR uit te voeren in C# – Tekst uit afbeelding extraheren met Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [Afbeelding naar tekst converteren in C# met Aspose OCR – Stapsgewijze gids](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

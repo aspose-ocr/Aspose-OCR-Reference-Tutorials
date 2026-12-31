@@ -24,10 +24,6 @@ title: OCR εικόνα σε JSON με C# – Πλήρης Οδηγός Βήμα
 url: /el/net/text-recognition/ocr-image-to-json-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr εικόνας σε json σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **ocr image to json** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε ή πώς να αποκτήσετε ένα ωραία μορφοποιημένο αποτέλεσμα; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—σάρωση αποδείξεων, επαλήθευση ταυτότητας ή απλή αρχειοθέτηση εγγράφων—θα θέλετε να εξάγετε κείμενο από μια εικόνα και να καταλήξετε με ένα καθαρό JSON payload που οι επόμενες υπηρεσίες μπορούν να καταναλώσουν.
@@ -221,8 +217,3 @@ class Program
 Από εδώ μπορείτε να εξερευνήσετε **extract text from image** για άλλους τύπους αρχείων (PDF, πολυ‑σελίδες TIFF), να πειραματιστείτε με διαφορετικές γλώσσες ή να διοχετεύσετε το JSON σε αποθήκη NoSQL για αναλύσεις. Ο ουρανός είναι το όριο—απλώς θυμηθείτε να διαχειρίζεστε τα σφάλματα με χάρη και να παρακολουθείτε τις άδειες αν κλιμακώσετε.  
 
 Καλή προγραμματιστική, και οι OCR pipelines σας να είναι πάντα ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

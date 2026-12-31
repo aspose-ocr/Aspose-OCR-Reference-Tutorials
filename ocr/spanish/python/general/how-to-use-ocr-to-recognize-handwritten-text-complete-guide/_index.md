@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Cómo usar OCR para reconocer texto manuscrito en imágenes. Aprende a
   extraer texto manuscrito, convertir imágenes manuscritas y obtener resultados limpios
   rápidamente.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -22,10 +22,6 @@ tags:
 title: Cómo usar OCR para reconocer texto manuscrito – Guía completa
 url: /es/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cómo usar OCR para reconocer texto manuscrito – Guía completa
 
@@ -135,7 +131,7 @@ else:
 
 ## Visión general visual
 
-A continuación hay una imagen de marcador de posición que ilustra el flujo de trabajo — desde una nota fotografiada hasta texto limpio. El texto alternativo contiene la palabra clave principal, haciendo que la imagen sea SEO‑friendly.
+A continuación hay una imagen de marcador de posición que ilustra el flujo de trabajo — desde una nota fotografiada hasta texto limpio.
 
 ![how to use OCR on a handwritten note image](/images/handwritten_ocr_flow.png "how to use OCR on a handwritten note image")
 
@@ -217,8 +213,3 @@ Todas estas ideas siguen girando en torno a los conceptos centrales de **reconoc
 Te mostramos **cómo usar OCR** para reconocer texto manuscrito, extraerlo y pulir el resultado en una cadena utilizable. El script completo está listo para ejecutar, el flujo de trabajo está explicado paso a paso, y ahora tienes una lista de verificación para casos límite comunes. Toma una foto de tu próxima nota de reunión, introdúcela en el script y deja que la máquina haga la escritura por ti.  
 
 ¡Feliz codificación, y que tus notas siempre sean legibles!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

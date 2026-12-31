@@ -23,10 +23,6 @@ title: Como usar OCR em C# – Extraia texto de recibos rapidamente
 url: /pt/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como usar OCR em C# – Extrair Texto de Recibos Rapidamente
 
 Já se perguntou **como usar OCR** para extrair dados diretamente de uma foto de um recibo de supermercado? Você não está sozinho. Em muitos aplicativos de pequenas empresas, o gargalo é transformar um PNG borrado em texto estruturado que você realmente pode usar.  
@@ -50,8 +46,6 @@ Ao final, você terá um programa autônomo que extrai o texto de qualquer recib
 * Uma imagem de recibo de exemplo – `receipt.png` funciona bem, mas qualquer formato raster comum serve.  
 
 Se você já tem tudo isso, ótimo – vamos mergulhar.
-
-![exemplo de como usar OCR](https://example.com/ocr-receipt.png "exemplo de como usar OCR")
 
 ## Etapa 1: Instalar Aspose.OCR e Criar um Novo Projeto
 
@@ -222,8 +216,3 @@ A: Crie um loop `Parallel.ForEach` e reutilize uma única instância de `OcrEngi
 
 **Q: Isso funciona com fotos tiradas em dispositivos móveis em ângulo?**  
 A: O motor inclui correção básica de inclinação, mas para imagens muito inclinadas você pode pré‑processar com uma biblioteca de processamento de imagens (por exemplo, OpenCV) para endireitar o recibo primeiro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

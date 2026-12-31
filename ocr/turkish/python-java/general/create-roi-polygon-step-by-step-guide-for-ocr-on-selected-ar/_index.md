@@ -23,10 +23,6 @@ title: ROI Poligonu Oluştur – Seçilen Alanda OCR için Adım Adım Kılavuz
 url: /tr/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI Polygon Oluşturma – Seçili Alan Üzerinde OCR İçin Tam Kılavuz
 
 Hiç **ROI polygon** oluşturmanız gerekti ve sadece görüntünün önemli kısmında OCR çalıştırmak istediniz mi? Belki makbuzları tarıyorsunuz ve sadece toplamlar önemli, ya da bir formunuz var ve sadece imza alanının okunması gerekiyor. Bu durumlarda, **seçili alanda OCR** zaman kazandırır ve doğruluğu artırır.  
@@ -216,8 +212,3 @@ Diagram, iki dikdörtgenin (mavi ve yeşil) temel görüntü üzerine nasıl yer
 Kendi görüntülerinizle deneyin—koordinatları ayarlayın, daha fazla poligon ekleyin veya çıktıyı bir veritabanına bağlayın. Bölge‑tabanlı OCR’u kavradığınızda sınırlar yoktur.  
 
 Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak ister misiniz? Aşağıya yorum bırakın, mutlu kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

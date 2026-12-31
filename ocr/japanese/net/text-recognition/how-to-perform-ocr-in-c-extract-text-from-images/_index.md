@@ -56,10 +56,6 @@ title: C#でOCRを実行する方法 – 画像からテキストを抽出する
 url: /ja/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を実行する方法 – 画像からテキストを抽出する
 
 .NET アプリケーションで **OCR の実行方法** が必要な場合、このチュートリアルは完全に動作するソリューションを提供します。Aspose.OCR を使用すれば、**画像からテキストを抽出**、**画像をテキストに変換**、そして **JPEG からテキストを認識** するコードを数行書くだけで実現できます。
@@ -234,7 +230,6 @@ Aspose.OCR を使って C# で **OCR の実行方法** をインストールか�
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、追加の API 機能を習得したり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
@@ -242,8 +237,3 @@ Aspose.OCR を使って C# で **OCR の実行方法** をインストールか�
 - [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

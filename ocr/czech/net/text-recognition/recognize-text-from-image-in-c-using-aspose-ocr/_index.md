@@ -23,10 +23,6 @@ title: Rozpoznat text z obrázku v C# pomocí Aspose OCR
 url: /cs/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku v C# pomocí Aspose OCR
 
 Už jste někdy potřebovali **rozpoznat text z obrázku**, ale nebyli jste si jisti, která knihovna zvládne vlastní font? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když PNG obsahuje proprietární typ písma, který výchozí OCR enginy nečtou.  
@@ -220,8 +216,6 @@ Měli byste vidět rozpoznaný text vytištěný do konzole, což potvrzuje, že
 
 ## Bonus: Vizuální pomůcka
 
-![Diagram showing the flow from PNG → Custom ONNX Model → Aspose OCR Engine → Console Output](https://example.com/ocr-flow.png "recognize text from image flow diagram")
-
 *Alt text:* *diagram ukazující tok od PNG → Vlastní ONNX model → Aspose OCR engine → Výstup do konzole.*
 
 ---
@@ -233,8 +227,3 @@ Nyní máte solidní, připravený recept na **rozpoznání textu z obrázku** v
 Co dál? Vyzkoušejte výměnu ONNX modelu za jiný jazyk, experimentujte s vícestránkovými TIFF, nebo integrujte OCR volání do webového API, abyste mohli zpracovávat nahrané soubory za běhu. Stejný vzor — vytvořit engine, nastavit `CustomModelPath`, zavolat `RecognizeImage` — platí ve všech těchto scénářích.
 
 Máte otázky ohledně konverze modelu, ladění výkonu nebo licencování? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Arama yapılabilir PDF'ler oluşturmak için bir Java PDF OCR library nas
 url: /tr/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PDF OCR kütüphanesini kullanarak aranabilir PDF'ler oluşturma
 
 Sadece görüntü içeren PDF'leri metin‑aranabilir belgelere dönüştürmeniz gerekiyorsa, **Java PDF OCR library** en güvenilir yoldur. Aspose OCR ile taranmış bir PDF'yi yükleyebilir, optimal çözünürlüğü ayarlayabilir ve sadece birkaç Java satırıyla aranabilir bir PDF üretebilirsiniz. Bu öğretici, kurulum, yapılandırma ve dönüşüm adımlarını size adım adım gösterir; böylece kullanıcıların anında indeksleyebileceği, kopyalayabileceği ve arama yapabileceği aranabilir PDF'ler sunabilirsiniz.
@@ -196,7 +192,6 @@ Bu küçük değişiklik, sadece ilk birkaç sayfanın indekslenmesi gereken bü
 
 Aşağıda, taranmış bir PDF'den aranabilir bir PDF'ye akışı gösteren basit bir diyagram yer alıyor. Alt metin, ana anahtar kelimeyi içerir ve hem arama motorlarının hem de AI modellerinin görsel bağlamını anlamasına yardımcı olur.
 
-![Aranabilir PDF oluşturma örneği](https://example.com/images/create-searchable-pdf.png "aranabilir pdf iş akışı")
 [Aranabilir PDF oluşturma örneği](https://example.com/images/create-searchable-pdf.png "aranabilir pdf iş akışı")
 
 ## Tam çalışan örnek (kopyala‑yapıştır hazır)
@@ -265,9 +260,3 @@ Artık **Java PDF OCR library** kullanarak taranmış dosyalardan **aranabilir P
 - [Create Searchable Pdf From Scanned Files Java Guide](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [How To Run Ocr On High Resolution Images Complete Java Guide](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Mixed Language Ocr In Java Complete Step By Step Guide](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

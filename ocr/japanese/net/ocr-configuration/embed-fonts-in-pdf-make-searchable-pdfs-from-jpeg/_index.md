@@ -22,10 +22,6 @@ title: PDFにフォントを埋め込む – JPEGから検索可能なPDFを作�
 url: /ja/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFにフォントを埋め込む – JPEGから検索可能なPDFを作成
 
 スキャン画像から生成された **PDF にフォントを埋め込む** 必要があったことはありませんか？ あなただけではありません。多くの開発者が、生成された PDF は自分のマシンでは問題なく表示されても、他の環境で開くとフォントが埋め込まれていないために文字が欠けているという問題に直面します。  
@@ -256,8 +252,3 @@ Aspose OCR は、`EmbedFonts` が true の場合、テキスト方向を自動�
 5. 設定したオプションで保存する。
 
 これで、画像をリアルタイムで **検索可能な PDF に変換** する必要がある Web サービス、デスクトップユーティリティ、バッチジョブにこのフローを組み込むことができます。次は、マルチページ PDF や生成された PDF から **検索可能な PDF を作成** する方法を探求してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

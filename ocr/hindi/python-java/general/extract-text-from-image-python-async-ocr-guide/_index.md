@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR का उपयोग करके Python में छवि से टेक्स्ट निकालें। केवल कुछ
   ही मिनटों में async कोड के साथ स्कैन की गई छवि को टेक्स्ट में बदलना सीखें।
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -20,10 +20,6 @@ title: छवि से पाठ निकालें Python – असिं�
 url: /hi/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट निकालें Python – Async OCR गाइड
 
 क्या आपको कभी **extract text from image Python** स्क्रिप्ट्स की ज़रूरत पड़ी है लेकिन OCR भाग में अटक गए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए हुए दस्तावेज़ मिलते हैं और उन्हें खोज योग्य टेक्स्ट में बदलना चाहते हैं, बिना सिर दर्द के।
@@ -38,8 +34,6 @@ url: /hi/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - `asyncio` की बुनियादी जानकारी (अगर नहीं है, तो चिंता न करें – हम हर कदम समझाएंगे)
 
 कोई अतिरिक्त सिस्टम डिपेंडेंसीज़ की ज़रूरत नहीं है; Aspose OCR सब कुछ बंडल कर देता है।
-
-![async OCR प्रवाह दर्शाता आरेख – इमेज से टेक्स्ट निकालें Python](https://example.com/async-ocr-diagram.png "async OCR प्रवाह दर्शाता आरेख – इमेज से टेक्स्ट निकालें Python")
 
 ## Step 1 – Set Up the Asynchronous Helper Function  
 
@@ -186,8 +180,3 @@ if __name__ == "__main__":
 - FastAPI जैसे वेब फ्रेमवर्क के साथ इंटीग्रेट करना ताकि RESTful OCR सर्विस मिल सके।
 
 हैप्पी कोडिंग, और इन स्कैन किए हुए इमेजेज़ को सर्चेबल, एडिटेबल टेक्स्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

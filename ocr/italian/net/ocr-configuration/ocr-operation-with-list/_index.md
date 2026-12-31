@@ -71,12 +71,6 @@ url: /it/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai Testo da Immagini in Batch con Aspose.OCR per .NET
 
 ## Introduzione
@@ -206,19 +200,12 @@ Congratulazioni! Hai appreso con successo **come eseguire OCR in batch su immagi
 
 ---
 
-**Last Updated:** 2026-07-23  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-23  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose
 
 ## Tutorial Correlati
 
 - [Come Estrarre Testo da Immagine con Aspose.OCR per .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Estrarre Testo da Immagini – Impostazioni OCR con Aspose.OCR](/ocr/net/ocr-settings/)
 - [Come Usare AspOCR: Filtri di Pre‑elaborazione OCR per .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

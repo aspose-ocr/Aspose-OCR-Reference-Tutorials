@@ -55,10 +55,6 @@ title: Создание поискового PDF с помощью Aspose OCR в
 url: /ru/net/text-recognition/create-searchable-pdf-with-aspose-ocr-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Aspose OCR в C# – пошаговое руководство
 
 Когда‑нибудь задумывались, как **создать поисковый PDF** из отсканированных изображений без покупки дорогого программного обеспечения? Вы не одиноки. Во многих офисных процессах поисковый PDF — это разница между бесполезным сканом и документом, который действительно можно читать, копировать или индексировать.
@@ -265,8 +261,3 @@ Aspose OCR автоматически определяет разрывы стр
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)  
 - [Преобразование изображений в PDF C# – сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)  
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

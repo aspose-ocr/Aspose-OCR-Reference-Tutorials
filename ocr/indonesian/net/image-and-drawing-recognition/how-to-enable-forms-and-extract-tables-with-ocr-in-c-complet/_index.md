@@ -50,10 +50,6 @@ title: Cara mengaktifkan forms c# dan mengekstrak tabel dengan OCR di C#
 url: /id/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengaktifkan formulir c# dan mengekstrak tabel dengan OCR di C#
 
 Jika Anda perlu **enable forms c#** saat memproses faktur, kwitansi, atau pemindaian terstruktur apa pun, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan belajar **how to extract tables c#** dari gambar yang sama dan menjalankan OCR pada gambar dalam satu panggilan. Pada akhir tutorial Anda akan memiliki program konsol C# siap‑jalankan yang mendeteksi tabel, mengambil pasangan kunci‑nilai, dan mencetak semuanya ke konsol.
@@ -331,11 +327,3 @@ public class OcrDemo
 - [Cara Menerapkan Lisensi di Aspose Ocr Langkah demi Langkah Panduan C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cara Mengaktifkan GPU untuk Aspose Ocr Panduan Langkah demi Langkah](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

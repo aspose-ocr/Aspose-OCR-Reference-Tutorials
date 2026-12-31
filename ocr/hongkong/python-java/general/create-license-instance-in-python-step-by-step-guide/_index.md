@@ -43,10 +43,6 @@ title: 在 Python 中建立授權實例 – 逐步指南
 url: /zh-hant/python-java/general/create-license-instance-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中建立授權實例 – 完整設定指南
 
 需要在 Python 中 **create license instance** Aspose OCR 嗎？您來對地方了。在本教學中，我們還會示範如何 **configure license path**，讓 SDK 知道 `.lic` 檔案的所在位置。
@@ -69,7 +65,7 @@ url: /zh-hant/python-java/general/create-license-instance-in-python-step-by-step
 在我們能 **create license instance** 之前，必須先安裝此函式庫。打開終端機並執行：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 如果您使用虛擬環境（強烈建議），請先啟動它。這樣可以保持相依性整潔，避免版本衝突。
@@ -233,8 +229,3 @@ Hello, Aspose OCR!
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

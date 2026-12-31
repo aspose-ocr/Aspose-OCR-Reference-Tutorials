@@ -20,10 +20,6 @@ title: استخراج النص من الصورة وتحويله إلى JSONL –
 url: /ar/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة وتحويله إلى JSONL – دليل C# الكامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة ستعطيك ناتجًا نظيفًا ومنظمًا؟ لست وحدك. في العديد من مشاريع معالجة الإيصالات أو رقمنة المستندات، تكون العقبة هي تحويل صورة bitmap إلى نص قابل للبحث *و* إلى تنسيق يمكن للآلة قراءته.
@@ -47,8 +43,6 @@ url: /ar/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - بيئة تطوير أو محرر من اختيارك—Visual Studio، VS Code، Rider، إلخ.
 
 لا إعدادات معقدة، لا خدمات خارجية، فقط عدد قليل من حزم NuGet.
-
-![استخراج النص من الصورة باستخدام C# مع Aspose OCR](https://example.com/assets/ocr-sample.png)
 
 *Alt text: استخراج النص من الصورة باستخدام C# مع Aspose OCR*
 
@@ -251,8 +245,3 @@ namespace OcrToJsonlDemo
 جرّبه مع إيصالاتك، فواتيرك، أو نماذجك الممسوحة ضوئيًا—راقب محرك OCR يحول البكسلات إلى بيانات قابلة للبحث ومهيكلة سطرًا بسطر في ثوانٍ. إذا صادفت حالات حافة (مثل المسح المائل أو النص متعدد اللغات)، عد إلى قسم *RecognitionOptions* وعدّل اللغة أو خطوات المعالجة المسبقة.
 
 برمجة سعيدة، ولتكن خطوط أنابيب البيانات دائمًا نظيفة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

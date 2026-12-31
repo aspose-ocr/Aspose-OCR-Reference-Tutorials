@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python kullanarak toplu OCR'ı verimli bir şekilde nasıl yapabilirsiniz—görüntülerden
   ve PDF'lerden metin çıkarma, paralel işleme ile OCR dönüşümünü öğrenin.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'OCR''yi toplu işleme: hızlı paralel metin çıkarımı'
 url: /tr/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # toplu ocr nasıl yapılır: hızlı paralel metin çıkarma
 
@@ -163,8 +159,6 @@ Her blok, orijinal dosyanın düz‑metin temsilini içerir. **pdf ocr dönüş�
 
 ## Görsel Genel Bakış (isteğe bağlı)
 
-![toplu ocr iş akışı diyagramı](https://example.com/ocr-workflow.png "toplu ocr iş akışı")
-
 *Diyagram, dosya keşfinden → toplu oluşturma → paralel yürütme → sonuç birleştirme akışını gösterir.*
 
 ## Kopyala‑Yapıştırabileceğiniz Tam Betik
@@ -242,8 +236,3 @@ Bundan sonra şunları yapabilirsiniz:
 * OCR kütüphaneniz async API'ler sunuyorsa, yerleşik iş parçacığı havuzunu `asyncio` ile değiştirin.  
 
 Denemeye devam edin—Tesseract, Azure Cognitive Services veya Google Vision'ı değiştirin, aynı desenin uygulandığını göreceksiniz. İyi OCR'lamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

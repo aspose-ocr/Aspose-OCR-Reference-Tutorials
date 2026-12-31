@@ -51,10 +51,6 @@ title: Aspose OCRで画像のOCRを実行する – ヒンディー語ガイド
 url: /ja/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRで画像のOCRを実行 – ヒンディー語ガイド
 
 画像ファイルに対して **OCR を実行** したいが、ヒンディー文字を取得する方法が分からないことはありませんか？ 初めてラテン文字以外のスクリプトを読み取ろうとする開発者は多く、この壁にぶつかります。良いニュースは、Aspose OCR を使えば非常に簡単に、しかも完全にオフラインで実行できることです。
@@ -254,17 +250,10 @@ Aspose OCR を使って **画像の OCR を実行** する方法を、**画像�
 
 ![Perform OCR on image example
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

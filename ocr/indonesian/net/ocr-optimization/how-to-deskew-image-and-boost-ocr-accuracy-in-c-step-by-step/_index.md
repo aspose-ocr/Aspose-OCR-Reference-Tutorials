@@ -25,10 +25,6 @@ title: Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Akurasi OCR di C# – 
 url: /id/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dan Meningkatkan Akurasi OCR di C#
 
 **Cara mengoreksi kemiringan gambar** adalah tantangan umum setiap kali Anda perlu mengekstrak teks dari foto yang tidak sejajar sempurna. Dalam panduan ini kami akan membahas cara memuat gambar, melakukan pra‑pemrosesan, dan akhirnya **mengenali teks gambar** menggunakan rangkaian filter kuat dari Aspose.OCR.
@@ -192,8 +188,3 @@ Kami telah menunjukkan **cara mengoreksi kemiringan gambar** secara programatik,
 Siap untuk tantangan berikutnya? Cobalah mengintegrasikan pipeline ini ke dalam API web, atau bereksperimen dengan pengenalan catatan tulisan tangan dengan menambahkan `new BinarizationFilter()` sebelum deskew. Kemungkinannya tak terbatas—selamat coding!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

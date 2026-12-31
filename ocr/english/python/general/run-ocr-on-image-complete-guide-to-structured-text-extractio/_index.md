@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Learn how to run OCR on image and extract text with coordinates using
   structured OCR recognition. Step‑by‑step Python code included.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Run OCR on image – Complete Guide to Structured Text Extraction
 url: /python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-The alt text above contains the **primary keyword**, satisfying the SEO requirement for image alt attributes.
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ You now have a solid, self‑contained solution to **run OCR on image** and **ex
 What’s next? Try swapping the `aocr` engine for another library (Tesseract, EasyOCR) and see how their structured outputs differ. Experiment with different post‑processing strategies, such as spell‑checking or custom regex filters, to boost accuracy for your domain. And if you’re building a larger pipeline, consider storing the `(text, bounds)` pairs in a database for later analytics.
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

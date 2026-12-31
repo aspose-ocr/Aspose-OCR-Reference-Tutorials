@@ -23,10 +23,6 @@ title: Aspose OCR-exempel – Aktivera stavningskontroll och rätta fel i C#
 url: /sv/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-exempel – Aktivera stavningskontroll och rätta fel i C#
 
 Har du någonsin behövt ett **Aspose OCR example** som inte bara läser text från en bild utan också rensar bort de irriterande stavningsfelen? Du är inte ensam. I många verkliga projekt är den råa OCR‑utdata full av stavfel, särskilt när källbilden innehåller lågkontrastteckensnitt eller handskrivna anteckningar.  
@@ -209,8 +205,3 @@ Du har nu ett **complete Aspose OCR example** som demonstrerar **how to enable s
 Redo för nästa steg? Prova att byta språk till spanska, mata in en flersidig PDF, eller integrera resultatet i ett sökbart Azure Cognitive Search‑index. Samma mönster gäller – justera bara språkflaggan och eventuellt expandera det anpassade lexikonet.
 
 Om du fann den här guiden hjälpsam, ge den en stjärna på GitHub, dela den med kollegor, eller lämna en kommentar nedan. Lycka till med kodandet, och må dina OCR‑resultat alltid vara felfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

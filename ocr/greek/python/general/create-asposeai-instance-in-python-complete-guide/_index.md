@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Δημιουργήστε γρήγορα μια παρουσία AsposeAI στην Python, καλύπτοντας τη
   προεπιλεγμένη διαμόρφωση του μοντέλου και μια προσαρμοσμένη κλήση καταγραφής για
   καλύτερη εικόνα.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -49,10 +49,6 @@ tags:
 title: Δημιουργία αντικειμένου AsposeAI σε Python – Πλήρης οδηγός
 url: /el/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Δημιουργία Αντικειμένου AsposeAI σε Python – Πλήρης Οδηγός
 
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας OCR Λειτουργία σε Φακέλους](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

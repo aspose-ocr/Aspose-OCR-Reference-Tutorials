@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Naučte se, jak zaznamenávat AI pomocí Aspose OCR s vlastním loggerem.
   Tento průvodce zahrnuje příklad vlastního loggeru, jak importovat Aspose OCR a nastavit
   vlastní logger.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Jak logovat AI pomocí Aspose OCR – Příklad vlastního loggeru
 url: /cs/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak zaznamenávat AI s Aspose OCR – Příklad vlastního loggeru
 
@@ -228,8 +224,3 @@ Pokud chcete jít dál, zkuste nahradit logger založený na `print` modulem `lo
 Šťastné programování a ať jsou vaše logy vždy tak jasné jako výsledky OCR!
 
 ![screenshot jak zaznamenávat AI](image.png "příklad jak zaznamenávat AI")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

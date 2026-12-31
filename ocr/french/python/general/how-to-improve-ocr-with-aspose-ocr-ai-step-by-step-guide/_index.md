@@ -25,10 +25,6 @@ title: Comment améliorer l’OCR avec Aspose OCR et IA – Guide étape par ét
 url: /fr/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment améliorer locr – Tutoriel complet Aspose OCR & IA
 
 Vous êtes-vous déjà demandé **comment améliorer locr** lorsqu’on numérise des factures bruyantes ou des reçus à basse résolution ? Vous n’êtes pas seul. Dans de nombreux projets réels, le texte brut que l’OCR génère est truffé de fautes de frappe, de caractères manquants ou même de charabia. La bonne nouvelle ? En associant Aspose OCR à son post‑processeur IA, vous pouvez augmenter considérablement la précision sans remplacer votre pipeline existant.
@@ -46,7 +42,7 @@ Dans ce guide, nous allons parcourir un exemple pratique qui montre **comment am
 **Prérequis** – Vous avez besoin de Python 3.8+ et d’une licence active Aspose OCR (ou d’un essai gratuit). Installez le package avec :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 C’est tout. Plongeons‑y.
@@ -178,8 +174,3 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, qui montre **c
 Prêt pour l’étape suivante ? Essayez de remplacer la facture d’exemple par un formulaire manuscrit, expérimentez avec un modèle plus grand, ou intégrez ce flux dans un service web qui traite les téléchargements à la volée. Les possibilités sont infinies, et le schéma de base — OCR brut ➜ correction IA — reste le même.
 
 Bon codage, et que votre OCR lise toujours comme un humain !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

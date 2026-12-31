@@ -22,10 +22,6 @@ title: OCR auf Bild mit Python durchführen – Komplettanleitung
 url: /de/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild mit Python – Komplettleitfaden
 
 Haben Sie jemals **OCR auf Bild** Dateien durchführen müssen, sind aber beim Modell‑Download oder der GPU‑Speicher‑Bereinigung hängen geblieben? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie erstmals optische Zeichenerkennung mit großen Sprachmodellen kombinieren.
@@ -37,7 +33,7 @@ In diesem Tutorial führen wir Sie durch eine einzige, durchgängige Lösung, di
 ## Was Sie benötigen
 
 - Python 3.9 oder neuer (das Beispiel wurde mit 3.11 getestet)  
-- `aspose-ocr`‑Paket (Installation via `pip install aspose-ocr`)  
+- `aspose-ocr`‑Paket (Installation via `pip install aspose-ocr-python-net`)  
 - Eine Internetverbindung für den **download HuggingFace model python**‑Schritt  
 - Eine CUDA‑kompatible GPU, wenn Sie den Geschwindigkeitsvorteil nutzen wollen (optional aber empfohlen)
 
@@ -181,8 +177,3 @@ Wir haben Ihnen gerade gezeigt, wie Sie **perform OCR on image** Dateien in Pyth
 Nächste Schritte? Versuchen Sie, das Qwen 2.5‑Modell gegen eine größere LLaMA‑Variante auszutauschen, experimentieren Sie mit verschiedenen Post‑Processor‑Varianten oder integrieren Sie die bereinigte Ausgabe in einen durchsuchbaren Elasticsearch‑Index. Die Möglichkeiten sind endlos, und Sie haben nun eine solide Grundlage zum Weiterbauen.
 
 Viel Spaß beim Coden, und mögen Ihre OCR‑Pipelines stets sauber und speichereffizient sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

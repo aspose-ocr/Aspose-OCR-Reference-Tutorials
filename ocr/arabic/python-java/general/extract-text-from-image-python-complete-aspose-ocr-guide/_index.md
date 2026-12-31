@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: استخراج النص من صورة باستخدام بايثون و Aspose OCR. تعلم دليل OCR خطوة
   بخطوة للبايثون مع دعم مختلط للغات اللاتينية والسيريلية.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -21,10 +21,6 @@ tags:
 title: استخراج النص من صورة بايثون – دليل Aspose OCR الكامل
 url: /ar/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج النص من صورة باستخدام Python – دليل Aspose OCR الكامل
 
@@ -216,8 +212,3 @@ Aspose OCR يتضمن أدوات لتصحيح الانحراف وتقليل ال
 ![مثال لاستخراج النص من صورة باستخدام Python](/images/extract-text-from-image-python.png "لقطة شاشة تُظهر ناتج OCR – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

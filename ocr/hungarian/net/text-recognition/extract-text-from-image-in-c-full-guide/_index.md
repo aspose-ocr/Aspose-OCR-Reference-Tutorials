@@ -19,10 +19,6 @@ title: Képből szöveg kinyerése C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése C#‑ban – Teljes útmutató
 
 Szükséged van arra, hogy **kivonja a szöveget a képből** gyorsan és megbízhatóan? Az Aspose OCR segítségével pontosan ezt megteheted néhány C#‑sorral.  
@@ -288,8 +284,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

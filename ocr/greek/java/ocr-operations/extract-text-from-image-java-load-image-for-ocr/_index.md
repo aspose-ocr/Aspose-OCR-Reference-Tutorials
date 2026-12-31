@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα Java – Φόρτωσ
 url: /el/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **extract text from image java** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να **load image for OCR** και στη συνέχεια λαμβάνουν το ακατέργαστο κείμενο σε μορφή που είναι δύσκολο να επεξεργαστεί.
@@ -219,11 +215,4 @@ public class JsonExportExample {
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Σχήμα: Οπτική αναπαράσταση της διαδικασίας OCR – από το αρχείο εικόνας στο JSON output.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

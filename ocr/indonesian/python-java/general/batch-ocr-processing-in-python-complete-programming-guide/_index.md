@@ -44,10 +44,6 @@ title: Pemrosesan OCR Batch di Python – Panduan Pemrograman Lengkap
 url: /id/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan OCR Batch di Python – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan **batch OCR processing** tetapi tidak yakin cara menjalankannya secara efisien pada puluhan halaman yang dipindai? Anda tidak sendirian—para pengembang sering menemui kendala ketika mencoba mengekstrak teks dari batch gambar tanpa membuat CPU mereka kehabisan daya.  
@@ -226,8 +222,6 @@ Jalankan skrip dengan `python batch_ocr.py` dan saksikan terminal menampilkan st
 
 ## Gambaran Visual
 
-![Diagram alur pemrosesan OCR batch](image-placeholder.png "Diagram yang menggambarkan langkah‑langkah pemrosesan OCR batch")
-
 *Image alt text:* *Diagram alur pemrosesan OCR batch yang menunjukkan pembuatan daftar file, eksekusi OCR paralel, dan rangkuman hasil.*
 
 ---
@@ -252,11 +246,5 @@ Ada pertanyaan tentang pengaturan bahasa, pra‑pemrosesan gambar, atau penyebar
 
 Tutorial berikut mencakup topik terkait yang erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara Batch OCR Gambar dengan Daftar di Aspose.OCR untuk .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

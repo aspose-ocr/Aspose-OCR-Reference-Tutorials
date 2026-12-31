@@ -48,10 +48,6 @@ title: 使用 Aspose OCR 在 Java 中对 PDF 执行 OCR – 完整指南
 url: /zh/java/ocr-operations/perform-ocr-on-pdf-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 在 Java 中对 PDF 执行 OCR – 完整指南
 
 是否曾经需要**对 PDF 执行 OCR**但不确定哪个库能让你轻松实现？你并不孤单——扫描的 PDF 随处可见，从收据到法律合同，提取文本有时像破解保险箱一样困难。
@@ -238,8 +234,3 @@ System.out.println("PDF converted to text file at " + output.toAbsolutePath());
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

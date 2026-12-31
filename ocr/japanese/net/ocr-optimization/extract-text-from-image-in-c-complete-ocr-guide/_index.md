@@ -22,10 +22,6 @@ title: C#で画像からテキストを抽出 – 完全OCRガイド
 url: /ja/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像からテキストを抽出する – 完全OCRガイド
 
 Ever needed to **画像からテキストを抽出** but the results looked like gibberish? You’re not the only one. In many real‑world apps—think receipt scanning, note digitisation, or legacy document migration—getting clean text out of a picture is the first, and often toughest, hurdle.
@@ -235,8 +231,3 @@ If you’re curious about turning the extracted strings into searchable PDFs, ch
 ## 結論
 
 We’ve just demonstrated a pragmatic way to **画像からテキストを抽出** in C# using Aspose OCR, while also showing how to **OCR 用に画像をロード**, **OCR精度を向上**, and **OCR エラーを修正** with a built‑in spell‑checker and a tiny regex clean‑up. The full example runs out‑of‑the‑box, requires only a single NuGet package, and can be extended to fit virtually any document‑digitisation scenario
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

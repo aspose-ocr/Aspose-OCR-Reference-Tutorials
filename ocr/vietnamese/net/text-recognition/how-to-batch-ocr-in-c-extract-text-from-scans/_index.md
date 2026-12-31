@@ -24,10 +24,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bả
 url: /vi/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Trích xuất văn bản từ ảnh quét
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** khi có một thư mục đầy các tệp PDF hoặc JPEG đã quét chưa? Bạn không phải là người duy nhất đang nhìn vào một đống hình ảnh và nghĩ, “Phải có cách nhanh hơn để lấy văn bản ra.” Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp thực tế không chỉ cho phép bạn **trích xuất văn bản từ ảnh quét** mà còn tăng tốc độ bằng việc sử dụng GPU và xử lý song song.
@@ -238,8 +234,3 @@ Tiếp theo? Hãy thử các ý tưởng sau:
 - **Đóng gói ứng dụng console thành Windows Service** để giám sát liên tục một thư mục thả (drop‑folder).
 
 Bạn có thể thoải mái thử nghiệm, điều chỉnh mức độ song song, hoặc thay đổi mô hình ngôn ngữ. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc bạn OCR vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

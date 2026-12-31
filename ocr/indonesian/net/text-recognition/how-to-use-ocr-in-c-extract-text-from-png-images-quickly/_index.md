@@ -22,10 +22,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar PNG dengan Cepat
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-png-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar PNG dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** untuk mengambil teks dari beberapa screenshot PNG? Mungkin Anda memiliki kwitansi yang dipindai, faktur, atau mock‑up UI dan Anda memerlukan teks tersebut dalam format yang dapat dicari. Kabar baiknya? Dengan Aspose.OCR Anda dapat mengonversi gambar menjadi teks hanya dengan beberapa baris kode C# asynchronous.  
@@ -233,8 +229,3 @@ Cobalah dengan dokumen Anda sendiri, bereksperimen dengan bahasa berbeda, dan mu
 - **Integrasi dengan Azure Cognitive Services** jika Anda memerlukan OCR berbasis cloud dengan fitur tambahan.  
 
 Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana Anda memperluas alur dasar ini. Selamat coding!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="how to use OCR example output"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

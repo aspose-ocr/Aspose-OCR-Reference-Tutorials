@@ -79,10 +79,6 @@ title: C# ile OCR kullanarak taranmış bir sayfayı PDF'ye dönüştürme
 url: /tr/net/ocr-optimization/convert-image-to-pdf-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile OCR Kullanarak Tarama Sayfasını PDF'e Dönüştürme
 
 Eğer metni aranabilir tutarak **tarama sayfasını PDF'e dönüştürmek** istiyorsanız, doğru yerdesiniz. Bu öğretici, Aspose OCR kullanarak **preprocess image for OCR**, **recognize Korean text image** ve sonunda **create searchable PDF image** işlemlerini basit bir C# konsol uygulamasıyla nasıl yapacağınızı adım adım gösterir.
@@ -279,10 +275,3 @@ Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
 - [Tarama Dosyalarından Aranabilir PDF Oluşturma Aspose Ocr Kullanarak](/ocr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/)
 - [OCR Ön İşleme Boru Hattı Görüntüden Metin Tanıma](/ocr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 - [Aspose Ocr ile Görüntüden Metin Tanıma Tam C Rehberi](/ocr/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

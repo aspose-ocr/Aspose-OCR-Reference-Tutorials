@@ -26,10 +26,6 @@ title: استخراج النص من PNG – دليل OCR المتوازي للت
 url: /ar/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من PNG – دليل OCR المتوازي للتعرف على الصور على دفعات
 
 هل احتجت يومًا إلى **استخراج النص من PNG** لكن شعرت بأنك عالق عندما تستغرق صورة واحدة وقتًا طويلاً للمعالجة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل ماسحات الفواتير، محولات الإيصالات إلى رقمية، أو أدوات الأرشفة—السرعة مهمة، ومعالجة كل PNG واحدةً تلو الأخرى لن تكون كافية.  
@@ -58,7 +54,7 @@ url: /ar/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 أولًا وقبل كل شيء—لنقم بتثبيت مكتبة OCR على نظامك.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 هذا السطر الواحد يجلب أحدث ملفات Aspose OCR الثنائية وربطها ببايثون. إذا واجهت خطأ في الصلاحيات، جرّب إضافة `--user` أو استخدام بيئة افتراضية.
@@ -273,8 +269,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

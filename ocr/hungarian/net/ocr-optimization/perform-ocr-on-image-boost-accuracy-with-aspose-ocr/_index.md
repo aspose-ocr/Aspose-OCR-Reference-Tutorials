@@ -23,10 +23,6 @@ title: Képen OCR végrehajtása – Növeld a pontosságot az Aspose OCR-rel
 url: /hu/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen – Pontosság növelése az Aspose OCR-rel
 
 Valaha szükséged volt **perform OCR on image** fájlokra, de csak összezavarodott kimenetet kaptál? Nem vagy egyedül. Sok valós projektben egy zajos, ferde beolvasás még a legjobb OCR motorokat is összezavarhatja, és olyan szöveget eredményez, mintha egy macska járna a billentyűzeten.
@@ -172,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Alább egy gyors előtte‑utána illusztráció (a tényleges kimenet eltérhet).
 
-![OCR végrehajtása képen eredmény](https://example.com/ocr-before-after.png "OCR végrehajtása képen – előfeldolgozott vs eredeti")
-
 *Alt szöveg:* “OCR végrehajtása képen – az eredeti zajos beolvasás és az OCR-re előkészített előfeldolgozott verzió összehasonlítása”.
 
 ---
@@ -238,8 +232,3 @@ Most bemutattuk, hogyan **perform OCR on image** fájlokat használva az Aspose 
 Nyugodtan kísérletezz a szűrő erősségekkel, próbálj ki különböző képfájlformátumokat, vagy integráld ezt a kódot egy nagyobb dokumentum‑feldolgozó szolgáltatásba. A lehetőségek határtalanok, amint az OCR csővezeték stabil.
 
 Van kérdésed vagy egy izgalmas felhasználási eset? Írj kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

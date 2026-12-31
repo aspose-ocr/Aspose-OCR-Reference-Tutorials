@@ -31,10 +31,6 @@ title: OCR-förtroendescore i C# – Komplett guide
 url: /sv/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑konfidenspoäng i C# – Komplett guide
 
 Har du någonsin undrat hur man **OCR confidence scores** när du behöver *extrahera text från bild*? Kanske försöker du **read receipt image**‑filer för kostnadsspårning och vill veta vilka tecken motorn är osäker på. De goda nyheterna? Med Aspose.OCR kan du hämta konfidensprocent, avgränsningsrutor och ren text från en JPG på bara några rader C#.
@@ -255,8 +251,3 @@ Lycka till med kodningen, och må dina konfidenspoäng alltid vara höga!
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man får OCR‑teckenval för igenkända tecken i bildigenkänning](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

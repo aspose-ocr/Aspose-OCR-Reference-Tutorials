@@ -19,10 +19,6 @@ title: 如何在 Python 中识别手写文字 – 完整教程
 url: /zh/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中识别手写文字 – 完整教程
 
 是否曾在 Python 项目中需要 **如何识别手写文字** 却不知从何入手？你并不孤单——开发者们常常问：“我能从扫描的笔记中提取文字吗？”好消息是，现代 OCR 库让这变得轻而易举。在本指南中，我们将演示使用 Aspose OCR **如何识别手写文字**，并教你可靠地 **提取手写文本**。
@@ -34,7 +30,7 @@ url: /zh/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## 你需要准备的东西
 
 - **Python 3.9+**（最新稳定版效果最佳）  
-- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr` 安装  
+- **Aspose.OCR for Python via .NET** – 使用 `pip install aspose-ocr-python-net` 安装  
 - 一张 **手写图像**（JPEG/PNG），即你想要处理的文件  
 - 可选：用于管理依赖的虚拟环境  
 
@@ -52,7 +48,7 @@ url: /zh/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -148,7 +144,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -268,8 +264,3 @@ Aspose OCR 也能处理 PDF 页面，但需要先将每页转换为图像（例�
 接下来，你可以探索针对多语言笔记的 **handwritten text recognition python**，或将 OCR 与自然语言处理结合，实现会议纪要的自动摘要。可能性无限——快去尝试，让你的代码为涂鸦赋予生命吧。
 
 祝编码愉快，欢迎在评论区留下你的问题！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

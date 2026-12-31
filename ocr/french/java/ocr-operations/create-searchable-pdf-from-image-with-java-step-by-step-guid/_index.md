@@ -23,10 +23,6 @@ title: Créer un PDF interrogeable à partir d’une image avec Java – Guide �
 url: /fr/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d'une image avec Java – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'une image numérisée mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul—les développeurs demandent constamment comment transformer un PNG en un PDF réellement interrogeable. Dans ce guide, nous parcourrons les étapes exactes, en utilisant Aspose OCR pour Java, pour convertir une image en un document PDF entièrement consultable. À la fin, vous disposerez d'une solution prête à l'emploi qui gère la conversion *image to searchable PDF*, et vous comprendrez pourquoi chaque paramètre est important.
@@ -47,8 +43,6 @@ Nous couvrirons tout : les bibliothèques requises, l'analyse ligne par ligne du
 > - Une image PNG que vous souhaitez transformer en PDF (toute résolution fonctionne, mais 300 dpi est idéal).  
 
 Si vous avez cela, plongeons‑y.
-
-![Exemple de création de PDF consultable](image-placeholder.png "Créer un PDF consultable à partir d'un PNG avec Aspose OCR")
 
 ## Étape 1 : Ajouter Aspose OCR pour Java à votre projet
 
@@ -196,8 +190,3 @@ Nous venons de **créer des PDF consultables** à partir d'images PNG en Java, c
 Prochaines étapes ? Essayez de convertir tout un dossier d'images avec une simple boucle `for‑each`, ou expérimentez les fonctionnalités *java ocr pdf* comme la détection de codes-barres. Vous pouvez également explorer Aspose PDF pour ajouter des filigranes ou fusionner plusieurs PDF consultables en un seul rapport.  
 
 Des questions sur les subtilités de *png to pdf java* ou les détails de licence d'Aspose OCR ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

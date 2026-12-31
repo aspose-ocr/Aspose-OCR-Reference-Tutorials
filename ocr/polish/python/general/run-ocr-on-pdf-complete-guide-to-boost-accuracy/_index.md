@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Dowiedz się, jak uruchomić OCR na plikach PDF i poprawić dokładność OCR
   przy użyciu modelu Hugging Face. Krok po kroku konfiguracja, wczytywanie PDF do
   OCR i ustawianie modelu Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -44,10 +44,6 @@ tags:
 title: Uruchom OCR na PDF – Kompletny przewodnik zwiększający dokładność
 url: /pl/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # uruchom OCR na PDF – Kompletny przewodnik zwiększający dokładność
 
@@ -191,7 +187,7 @@ Zauważ, że wersja ulepszona przez AI naprawiła pomyłki typu zero‑litera (`
 
 ## Opcjonalnie: Wizualizacja procesu
 
-Poniżej prosty diagram ilustrujący przepływ. Tekst alternatywny zawiera główne słowo kluczowe, aby spełnić wymagania SEO.
+Poniżej prosty diagram ilustrujący przepływ.
 
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
@@ -258,8 +254,3 @@ Poniższe samouczki dotyczą tematów ściśle powiązanych, które rozwijają t
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

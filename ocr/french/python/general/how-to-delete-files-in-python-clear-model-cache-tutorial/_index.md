@@ -26,17 +26,11 @@ title: Comment supprimer des fichiers en Python – tutoriel pour nettoyer le ca
 url: /fr/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment supprimer des fichiers en Python – tutoriel de nettoyage du cache du modèle
 
 Vous êtes-vous déjà demandé **comment supprimer des fichiers** dont vous n’avez plus besoin, surtout lorsqu’ils encombrent un répertoire de cache de modèle ? Vous n’êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu’ils expérimentent avec de grands modèles de langage et se retrouvent avec une montagne de fichiers *.gguf*.  
 
 Dans ce guide, nous vous présentons une solution concise, prête à l’emploi, qui non seulement explique **comment supprimer des fichiers**, mais aussi **clear model cache**, **list directory files python**, **filter files by extension**, et **delete file python** de manière sûre et multiplateforme. À la fin, vous disposerez d’un script d’une ligne que vous pourrez intégrer à n’importe quel projet, ainsi que de quelques astuces pour gérer les cas limites.
-
-![illustration de la suppression de fichiers](https://example.com/clear-cache.png "comment supprimer des fichiers en Python")
 
 ## Comment supprimer des fichiers en Python – nettoyer le cache du modèle
 
@@ -205,8 +199,3 @@ Nous avons parcouru **comment supprimer des fichiers** en Python en nous concent
 Et après ? Essayez d’adapter le script à d’autres extensions (par ex. `.bin` ou `.ckpt`) ou intégrez‑le à une routine de nettoyage plus large qui s’exécute après chaque téléchargement de modèle. Vous pouvez également explorer `pathlib` pour une approche plus orientée objet, ou planifier le script avec `cron`/`Task Scheduler` afin de garder votre espace de travail propre automatiquement.
 
 Des questions sur les cas limites, ou envie de voir comment cela fonctionne sous Windows vs. Linux ? Laissez un commentaire ci‑dessous, et bon nettoyage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

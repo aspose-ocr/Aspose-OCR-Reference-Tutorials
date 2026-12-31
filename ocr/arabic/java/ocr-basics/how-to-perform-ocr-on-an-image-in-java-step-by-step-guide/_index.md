@@ -34,10 +34,6 @@ title: كيفية تنفيذ OCR على صورة في جافا – دليل خط
 url: /ar/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR على صورة في Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **how to perform OCR** على صورة، يوضح لك هذا الدرس حلاً كاملاً قابلاً للتنفيذ في Java. سترى كيفية قراءة ملف صورة، وتكوين محرك OCR، واستخراج النص الذي يتعرف عليه المحرك.
@@ -222,8 +218,3 @@ The quick brown fox jumps over the lazy dog.
 - [كيفية استخدام OCR في Java – استخراج النص من الصورة مع تصحيح إملائي](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [كيفية تمكين GPU لـ OCR في Java – استخراج النص من الصورة](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

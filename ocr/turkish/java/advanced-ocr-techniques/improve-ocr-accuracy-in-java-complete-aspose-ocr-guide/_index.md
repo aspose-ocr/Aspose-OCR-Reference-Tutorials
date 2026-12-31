@@ -25,10 +25,6 @@ title: Java'da OCR Doğruluğunu Artırın – Tam Aspose OCR Rehberi
 url: /tr/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da OCR Doğruluğunu Artırma – Tam Aspose OCR Rehberi
 
 Hiç merak ettiniz mi OCR sonuçlarınızın bir çocuğun el yazısına benzemesinin nedenini? Eğer eksik harfler, yanlış kelimeler ya da tamamen anlamsız metinlerle mücadele ediyorsanız, yalnız değilsiniz. **OCR doğruluğunu artır** çoğu geliştiricinin metin çıkarımı güvenilir olmadığında ilk başvurduğu şeydir.  
@@ -253,8 +249,3 @@ Konsolda düzeltilmiş çok dilli metnin yazdırıldığını görmelisiniz.
 ## Sonuç
 
 Şimdi **OCR'yi geliştirdik**.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Görüntü PDF'lerinden Metin Çıkarma – Taralı Belgeleri Metne Dön�
 url: /tr/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntülerden PDF Metni Çıkarma – Tarama Belgelerini Metne Dönüştürmek için Python Rehberi
 
 Saatlerce yeniden yazmak zorunda kalmadan **extract text from images pdf**'yi çıkarmanız gerektiğinde? Bu rehberde, Python'da basit bir asenkron OCR iş akışı kullanarak **convert scanned documents to text** nasıl yapılacağını göstereceğiz.  
@@ -50,8 +46,6 @@ Eğer bir yığın taranmış PDF'ye bakıp “Daha hızlı bir yol olmalı” d
 - Sonuçları geri çekme, kaynak dosyalarla eşleştirme ve temiz bir çıktı üretme.  
 
 **Önkoşullar**: Python 3.8+, `asyncio` veya `concurrent.futures` hakkında temel bir anlayış ve örnekteki `OcrEngine` sınıfına benzer bir OCR kütüphanesi (ör. Aspose.OCR, Tesseract sarmalayıcısı veya özel bir sarmalayıcı). Ağır bir kurulum gerekmez—kütüphaneyi kurun, hazırsınız.
-
-![görüntülerden pdf metni çıkarma](https://example.com/placeholder.png "OCR çıktısının ekran görüntüsü – extract text from images pdf")
 
 ## Görüntülerden PDF Metni Çıkarma – OCR Motorunu Kurma
 
@@ -207,11 +201,5 @@ Paylaşmak istediğiniz bir varyasyon var mı—belki el yazısı notlarda OCR y
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR Kullanarak Görüntülerden Metin Çıkarma – İzin Verilen Karakterler](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

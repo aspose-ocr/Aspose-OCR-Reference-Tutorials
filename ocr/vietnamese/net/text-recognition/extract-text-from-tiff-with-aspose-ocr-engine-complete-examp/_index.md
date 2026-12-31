@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ TIFF bằng công cụ OCR Aspose – Ví d
 url: /vi/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-engine-complete-examp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ TIFF – Ví dụ Động cơ OCR đầy đủ bằng C#
 
 Bạn đã bao giờ cần **trích xuất văn bản từ TIFF** nhưng không chắc thư viện nào có thể xử lý các tệp đa trang mà không phải dùng vô số giải pháp tạm thời? Bạn không phải là người duy nhất. Trong nhiều hệ thống legacy, tài liệu đến dưới dạng các bản quét TIFF đa trang, và việc lấy ra văn bản thô là tính năng bắt buộc cho tìm kiếm, tuân thủ, hoặc tự động hoá nhập dữ liệu.
@@ -255,8 +251,3 @@ Nếu bạn tò mò về các định dạng ảnh khác, cùng một mẫu sẽ
 ## Kết luận
 
 Chúng tôi đã trình bày một **ví dụ đầy đủ về động cơ OCR** cho phép bạn **trích xuất văn bản từ các tệp TIFF** bằng Aspose OCR, xuất ra JSON sạch sẽ và XML tùy chọn cho bất kỳ quy trình downstream nào. Mã nguồn độc lập, các giải thích bao gồm “tại sao” cho mỗi bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

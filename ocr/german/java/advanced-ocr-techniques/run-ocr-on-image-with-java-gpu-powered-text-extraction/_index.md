@@ -25,10 +25,6 @@ title: OCR auf Bild mit Java ausführen – GPU‑gestützte Textextraktion
 url: /de/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild mit Java ausführen – GPU‑beschleunigte Textextraktion
 
 Hast du jemals **OCR auf Bild**‑Dateien ausführen müssen, warst dir aber nicht sicher, wo du in Java anfangen sollst? Du bist nicht allein – viele Entwickler stoßen beim ersten Versuch, Text aus einem gescannten Kassenbon oder einem PNG‑Screenshot zu extrahieren, auf dieselbe Hürde.  
@@ -206,8 +202,3 @@ Nächste Schritte? Schalte das GPU‑Flag aus, um den Leistungsunterschied zu se
 Viel Spaß beim Coden, und mögen deine Bons immer lesbar sein!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Lär dig hur du utför OCR i Python och upptäck det bästa sättet att ladda
   bild för OCR, för att sedan öka noggrannheten med Aspose AI‑efterbehandling.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -54,10 +54,6 @@ title: Hur man utför OCR i Python – Komplett Aspose OCR- och AI-guide
 url: /sv/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i Python – Komplett Aspose OCR & AI-guide
 
 Har du någonsin undrat **hur man utför OCR** i Python utan att kämpa med låg‑nivå bildtrick? Du är inte ensam. I den här handledningen går vi igenom hur man laddar en bild för OCR, kör ren textutvinning och sedan polerar resultatet med Asposes AI‑postprocessor. I slutet har du ett färdigt skript som förvandlar brusiga skanningar till ren, sökbar text—utan extra tjänster.
@@ -78,7 +74,7 @@ Om någon av dessa låter obekant, panik inte—installationen av SDK:n är en e
 Öppna en terminal och kör:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -285,8 +281,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

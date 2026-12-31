@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak używać OCR na zeskanowanych PDF-ach, wyodrębniać tekst z PDF, uruchamiać
   OCR w PDF i konwertować zeskanowany PDF na pliki przeszukiwalne w kilku krokach
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: Jak używać OCR – wyodrębnić tekst z PDF w Pythonie
 url: /pl/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak używać OCR – wyodrębnić tekst z PDF za pomocą Pythona
 
@@ -224,8 +220,3 @@ Miłego kodowania i niech Twoje PDFy zawsze będą przeszukiwalne!
 ![przykład użycia OCR](/images/ocr_workflow.png "użycie OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

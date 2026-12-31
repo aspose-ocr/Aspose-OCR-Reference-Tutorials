@@ -32,10 +32,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -45,10 +43,6 @@ tags:
 title: Αναγνώριση εικόνας κειμένου σε C# – Πλήρης Οδηγός OCR
 url: /el/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # αναγνώριση κειμένου σε εικόνα σε C# – Πλήρης Οδηγός OCR
 
@@ -205,8 +199,6 @@ Console.WriteLine(text);
 
 ---
 
-![παράδειγμα recognize text image](https://example.com/ocr-demo.png "Στιγμιότυπο οθόνης εξόδου OCR κονσόλας που δείχνει το αποτέλεσμα του recognize text image")
-
 *Κείμενο εναλλακτικής περιγραφής:* **recognize text image** έξοδος από μια εφαρμογή C# OCR κονσόλας.
 
 ---
@@ -239,8 +231,3 @@ A: Δεν είναι δυνατό εξ αρχής. Μετατρέψτε πρώτ
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στην OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

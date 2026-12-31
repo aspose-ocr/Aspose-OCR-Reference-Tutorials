@@ -24,10 +24,6 @@ title: Szöveg felismerése képből az Aspose OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes C# Aspose OCR Tutorial
 
 Valaha szükséged volt már arra, hogy szöveget ismerj fel képről, de nem tudtad, melyik könyvtár tudja valóban elvégezni a nehéz munkát? Nem vagy egyedül. Sok valós alkalmazásban—gondolj csak a számlascan‑erekre, nyugtavételezőkre vagy a többnyelvű jel‑fordító eszközökre—a karakterek JPEG‑ből vagy PNG‑ből való kinyerése teljesen létfontosságú.
@@ -217,8 +213,3 @@ Most már egy teljes, vég‑től‑végig receptet birtokolsz a **recognize tex
 > **Következő lépések** – Próbáld megcserélni a `OcrLanguage.Hindi`‑t `OcrLanguage.Multilingual`‑ra, hogy kevert írásrendszerű dokumentumokat kezelj, vagy integráld a metódust egy ASP.NET Core API‑ba, hogy a felhasználók valós időben feltölthessenek képeket. Emellett felfedezheted az `OcrResult` metaadatait kereshető PDF‑ek létrehozásához vagy a szöveg egy fordító szolgáltatásba való továbbításához.
 
 Ha bármilyen furcsaságba ütközöl, hagyj megjegyzést alább, vagy nézd meg az Aspose OCR fórumokat. Boldog kódolást, és legyenek a képeid mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

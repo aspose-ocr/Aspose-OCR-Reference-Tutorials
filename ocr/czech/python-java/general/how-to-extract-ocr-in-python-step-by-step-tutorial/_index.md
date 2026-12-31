@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak extrahovat OCR z obrázků pomocí Pythonu – příklad OCR v Pythonu,
   který ukazuje, jak načíst obrázek pro OCR a extrahovat text z účtenky.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: Jak extrahovat OCR v Pythonu – krok za krokem tutoriál
 url: /cs/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak extrahovat OCR v Pythonu – kompletní průvodce
 
@@ -203,8 +199,3 @@ Každé z těchto témat přirozeně zahrnuje naše sekundární klíčová slov
 Právě jsme prošli kompletním **python OCR příkladem**, který ukazuje **jak extrahovat OCR** text z obrázku účtenky, filtrovat nízkodůvěryhodné symboly a výstupovat čisté výsledky. Kroky jsou jednoduché, kód je samostatný a přístup je dostatečně flexibilní pro rozšíření na větší projekty.
 
 Vyzkoušejte to na svých vlastních účtenkách, upravte prahovou hodnotu důvěry a poté přejděte na dávkové zpracování. Pokud narazíte na podivnosti — například slabé logo nebo neobvyklé písmo — pamatujte na výše uvedené tipy pro okrajové případy. Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

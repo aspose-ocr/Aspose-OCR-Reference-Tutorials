@@ -20,10 +20,6 @@ title: C# OCR 教程 – 从 JPEG 图像提取文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 从 JPEG 图像提取文本
 
 是否曾需要一个 **c# OCR 教程** 来从扫描的收据或文档照片中提取文字？你并不孤单。在许多实际应用中——费用追踪、自动化数据录入，甚至是快速记事工具——你都会需要 **从 JPEG 中提取文本** 并即时处理。
@@ -38,8 +34,6 @@ url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 - 一张示例 JPEG 图像，例如 `receipt.jpg`，放在可引用的文件夹中。
 
 就这些。如果你已经安装了 Visual Studio，打开一个新的控制台项目，即可复制粘贴代码。
-
-![c# OCR 教程示例，显示收据图像的处理过程](https://example.com/placeholder.jpg "c# OCR 教程示例")
 
 *(Alt text: c# OCR 教程 – OCR 引擎处理收据图像的截图)*
 
@@ -161,8 +155,3 @@ Total          $7.57
 - **切换 OCR 提供商** – 大多数商业 SDK 都提供类似的类（`Engine`、`Config`、`Result`），因此你学到的模式可以轻松迁移。
 
 动手试一试，调节设置，你会发现 OCR 能够快速成为 C# 工具箱中可靠的一环。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

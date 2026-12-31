@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Yapılır ve Aranabilir PDF Oluşturulur
 url: /tr/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile OCR Nasıl Yapılır ve Aranabilir PDF Oluşturulur
 
 Tarama belgesi üzerinde **perform OCR** (OCR gerçekleştirmek) yapmanız gerektiğinde, sonucu aranabilir bir PDF'ye nasıl dönüştüreceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz—birçok geliştirici, eski TIFF arşivleri veya yalnızca görüntü içeren PDF'lerle çalışırken bu engelle karşılaşıyor. İyi haber? Birkaç satır C# ve Aspose.OCR kütüphanesiyle, bir TIFF'i ya da herhangi bir görüntüyü birkaç saniye içinde tamamen aranabilir bir PDF'ye dönüştürebilirsiniz.
@@ -196,8 +192,3 @@ TİFF (veya herhangi bir görüntü) üzerinde **how to perform OCR** konusunu v
 Bundan sonra dil ayarları, büyük toplu işleme deneyebilir ya da çıktıyı diğer PDF manipülasyon görevleriyle birleştirebilirsiniz. Aynı desen **tiff to searchable pdf**, **searchable pdf from image** ve hatta taranmış PDF'ler için de çalışır.
 
 Bir sonraki meydan okumaya hazır mısınız? OCR'ı bir web API'sine entegre ederek kullanıcıların taramaları yükleyip anında aranabilir PDF'ler almasını sağlayın, ya da `OcrEngine`'in gelişmiş ayarlarıyla el yazısı notlarda OCR'ı keşfedin. Olanaklar sınırsız—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

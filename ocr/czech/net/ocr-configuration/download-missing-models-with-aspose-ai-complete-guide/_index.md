@@ -35,10 +35,6 @@ title: Stáhněte chybějící modely pomocí Aspose AI – kompletní průvodce
 url: /cs/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stáhněte chybějící modely s Aspose AI – kompletní průvodce
 
 Pokud potřebujete **download missing models** pro Aspose AI, tento tutoriál vám přesně ukáže, jak povolit automatické získávání modelů a připojit post‑processor v C#. Uvidíte, jak SDK může automaticky stáhnout AI modely, nakonfigurovat procesor pro kontrolu pravopisu a spustit jej na libovolném textu.
@@ -256,17 +252,10 @@ Experimentujte s různými zdroji vstupu – PDF, Word soubory nebo čisté 
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [OCR Post Processing – Získání možností znaků](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Jak provést OCR textu z obrázku s výběrem jazyka pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak vypočítat OCR pomocí Aspose.OCR pro .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Cách tải mô hình OCR và trích xuất văn bản từ PNG bằng As
 url: /vi/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải mô hình OCR và trích xuất văn bản từ PNG bằng Aspose.OCR trong C#
 
 Nếu bạn cần **tải mô hình OCR** cho Aspose.OCR, hướng dẫn này sẽ chỉ cho bạn cách **trích xuất văn bản từ PNG** một cách nhanh chóng và đáng tin cậy. Bạn sẽ thấy cách **chuyển đổi hình ảnh thành văn bản**, **nhận dạng văn bản từ hình ảnh**, và cuối cùng **đọc văn bản từ hình ảnh** trong một ứng dụng console C# sạch sẽ.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

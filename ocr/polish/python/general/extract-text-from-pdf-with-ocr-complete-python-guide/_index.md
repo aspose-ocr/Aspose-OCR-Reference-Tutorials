@@ -23,14 +23,6 @@ title: Wyodrębnij tekst z PDF przy użyciu OCR – Kompletny przewodnik Pythona
 url: /pl/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z PDF przy użyciu OCR – Kompletny przewodnik w Pythonie
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z PDF**, a plik był jedynie zeskanowanym obrazem? Nie jesteś jedynym, który napotyka taki problem. W wielu rzeczywistych projektach otrzymywane PDF‑y są wyłącznie obrazami, więc zwykłe wywołanie „read PDF” nie zwraca nic. Wtedy wkracza OCR, a dzisiaj pokażemy Ci dokładnie **jak wyodrębnić tekst z PDF** przy użyciu Aspose OCR dla Pythona.
@@ -47,8 +39,6 @@ Dlaczego to ważne? Ponieważ współczynniki pewności pozwalają automatycznie
 
 ---
 
-![Wyodrębnianie tekstu z PDF przy użyciu Aspose OCR](https://example.com/placeholder-image.jpg "wyodrębnianie tekstu z pdf")
-
 *Tekst alternatywny obrazu: „wyodrębnianie tekstu z pdf przy użyciu silnika Aspose OCR w Pythonie”*
 
 ## Krok 1 – Instalacja i import Aspose OCR
@@ -56,7 +46,7 @@ Dlaczego to ważne? Ponieważ współczynniki pewności pozwalają automatycznie
 Zanim jakikolwiek kod zostanie uruchomiony, potrzebna jest biblioteka. Aspose OCR dostarcza czysty pakiet w formacie wheel, więc pojedyncze polecenie `pip` wystarczy.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Teraz zaimportuj moduł. Linia importu może wyglądać nieco dziwnie (`aspose.ocr as aocr`), ale utrzymuje porządek w przestrzeni nazw.
@@ -209,7 +199,7 @@ Uruchomienie tego skryptu wypisze przykładowe słowo z jego pewnością oraz ca
 |----------|--------|
 | *Co zrobić, jeśli mój PDF jest zabezpieczony hasłem?* | Wywołaj `ocr_engine.load_image("file.pdf", password="secret")`. Silnik odszyfruje plik przed rasteryzacją. |
 | *Czy mogę przetwarzać wiele PDF‑ów jednocześnie?* | Oczywiście. Umieść wywołanie `extract_words` w pętli iterującej po liście ścieżek do plików. |
-| *Czy muszę instalować dodatkowe pakiety językowe?* | Dla PDF‑ów nie‑angielskich zainstaluj odpowiedni pakiet językowy (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Czy muszę instalować dodatkowe pakiety językowe?* | Dla PDF‑ów nie‑angielskich zainstaluj odpowiedni pakiet językowy (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Jak poprawić niskie współczynniki pewności?* | Przetwórz najpierw strony PDF (zwiększ DPI, zastosuj binaryzację) przed ładowaniem lub włącz `ocr_engine.image_preprocessing = True`. |
 
 ## Kolejne kroki – wyjście poza podstawowe wyodrębnianie
@@ -230,8 +220,3 @@ Każde z tych rozszerzeń opiera się na tym samym podstawowym kodzie, który w�
 Przeszliśmy przez kompletną, end‑to‑end rozwiązanie, które pozwala **wyodrębnić tekst z PDF** przy użyciu Aspose OCR w Pythonie. Ładując PDF do OCR, wykonując rozpoznawanie strukturalne i iterując po stronach, blokach, liniach i słowach, otrzymujesz nie tylko surowy tekst, ale także pewność dla każdego słowa — kluczową informację dla kontroli jakości.  
 
 Śmiało modyfikuj skrypt, dodawaj wstępne przetwarzanie lub włącz go do większego workflowu przetwarzania dokumentów. Jeśli napotkasz problemy, zostaw komentarz poniżej; powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

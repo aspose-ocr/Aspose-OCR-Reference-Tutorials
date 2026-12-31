@@ -25,10 +25,6 @@ title: Kereshető PDF létrehozása TIF‑ből – Kép PDF‑vé konvertálása
 url: /hu/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása TIF‑ből – Teljes C# útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy beolvasott számlából, de nem tudtad, hogyan tartsd a szöveget kereshetőnek és a fájl metaadatait rendezettnek? Nem vagy egyedül. Sok automatizálási projektben a PDF‑nek mind gép‑olvashatónak, mind megfelelően címkézettnek kell lennie olyan információkkal, mint a cím, a szerző és a megbízhatósági küszöbök.
@@ -194,8 +190,3 @@ Futtasd a programot (`dotnet run` vagy nyomd meg a **F5**‑öt a Visual Studio�
 Mindezek a kiterjesztések az általunk most bemutatott alapmintára épülnek: **kereshető PDF létrehozása**, **kép konvertálása PDF‑be**, és **PDF metaadatok hozzáadása**.
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg az Aspose.OCR dokumentációt a legújabb API‑frissítésekért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

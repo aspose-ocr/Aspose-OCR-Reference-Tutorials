@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ JPG trong C# – Hướng dẫn OCR đầy 
 url: /vi/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Văn bản từ JPG trong C# – Hướng dẫn OCR Hoàn chỉnh
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ các tệp JPG** nhưng không chắc nên dùng thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một rào cản khi lần đầu tiên cố gắng trích xuất văn bản từ các tệp ảnh, đặc biệt là khi nguồn là JPEG.  
@@ -177,8 +173,3 @@ Bạn giờ đã có một **ví dụ OCR C#** vững chắc để **nhận dạ
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm tiền xử lý ảnh để tăng độ chính xác, hoặc khám phá khả năng OCR đa ngôn ngữ của Aspose. Nếu gặp khó khăn, hãy tham khảo tài liệu chính thức của Aspose.OCR hoặc để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Jak korzystać z OCR: wsadowe wyodrębnianie tekstu z PNG w C#'
 url: /pl/net/text-recognition/how-to-use-ocr-batch-png-text-extraction-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR: wsadowa ekstrakcja tekstu z PNG w C#
 
 Zastanawiałeś się kiedyś **jak używać OCR** na folderze pełnym zrzutów ekranu? Może masz góry plików PNG – paragony, faktury lub zeskanowane formularze – i potrzebujesz tekstu bez ręcznego otwierania każdego pliku. Dobra wiadomość? Kilka linijek C# i Aspose OCR pozwoli Ci **odczytać pliki PNG**, **wyodrębnić tekst PNG**‑po‑PNG i **konwertować obrazy na tekst** równolegle – bez problemu.
@@ -265,8 +261,3 @@ Jeśli otrzymujesz zniekształcony tekst, rozważ:
 3. **Trwałe zapisywanie wyników** – zamiast `ConcurrentBag` zapisuj każdy wynik OCR od razu do bazy danych lub pliku CSV. Dzięki temu nie utracisz danych, jeśli proces się zawiesi.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Java OCR에서 GPU 사용 방법 – 이미지에서 텍스트 인식
 url: /ko/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU를 Java OCR에 활성화하는 방법 – 이미지에서 텍스트 인식
 
 Java에서 OCR을 할 때 **GPU를 어떻게 활성화하는지** 궁금했던 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 청구서와 같은 대형 고해상도 문서를 처리할 때 성능 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 한 번의 스위치를 전환하여 그래픽 카드가 무거운 작업을 수행하게 할 수 있습니다. 이 튜토리얼에서는 이미지를 로드하고 GPU 처리를 활성화하며 청구서에서 텍스트를 빠르게 추출하는 **java ocr example**를 살펴보겠습니다.
@@ -247,8 +243,6 @@ public class GpuOcrDemo {
 
 ---
 
-![GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법](https://example.com/images/gpu-ocr-pipeline.png "GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법")
-
 [GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법](https://example.com/images/gpu-ocr-pipeline.png "GPU 가속 OCR 파이프라인 다이어그램 – Java OCR에서 GPU를 활성화하는 방법")
 
 ---
@@ -279,10 +273,3 @@ A: There is no hard limit, but processing extremely large batches may require st
 - [Extract Text From Image Java Complete Ocr Guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Extract Text From Image With Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

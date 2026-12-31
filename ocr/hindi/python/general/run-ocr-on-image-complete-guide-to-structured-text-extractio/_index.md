@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: छवि पर OCR चलाना और संरचित OCR मान्यता का उपयोग करके निर्देशांक के साथ
   पाठ निकालना सीखें। चरण‑दर‑चरण Python कोड शामिल है।
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: इमेज पर OCR चलाएँ – संरचित टेक्स्ट निष्कर्षण के लिए पूर्ण गाइड
 url: /hi/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Run OCR on image – Structured Text Extraction का पूरा गाइड
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image उदाहरण जिसमें बाउंडिंग बॉक्स दिखाए गए हैं](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-ऊपर का alt टेक्स्ट **primary keyword** को शामिल करता है, जिससे इमेज alt एट्रिब्यूट के SEO आवश्यकताओं को पूरा किया गया है।
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ if __name__ == "__main__":
 अब क्या अगला कदम? `aocr` इंजन को किसी अन्य लाइब्रेरी (Tesseract, EasyOCR) से बदलें और देखें कि उनका structured आउटपुट कैसे अलग है। विभिन्न पोस्ट‑प्रोसेसिंग स्ट्रेटेजी जैसे स्पेल‑चेकिंग या कस्टम रेगेक्स फ़िल्टर आज़माएँ ताकि आपके डोमेन की एक्यूरेसी बढ़े। और यदि आप बड़ा पाइपलाइन बना रहे हैं, तो `(text, bounds)` पेयर्स को डेटाबेस में स्टोर करने पर विचार करें ताकि बाद में एनालिटिक्स आसान हो सके।
 
 Happy coding, और आपके OCR प्रोजेक्ट्स हमेशा सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

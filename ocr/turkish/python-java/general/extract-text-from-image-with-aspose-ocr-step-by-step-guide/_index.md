@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz
 url: /tr/python-java/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Çıkarma – Adım‑Adım Kılavuz
 
 Görüntüden **metin çıkarmak** mı istiyorsunuz? Tek başınıza değilsiniz—geliştiriciler sürekli gürültülü taramalar, makbuzlar ve faturalarla uğraşıyor. Bu öğreticide, sadece *görüntüden metin çıkarmayı* göstermekle kalmayıp aynı zamanda **ilgi bölgesi tanımlamayı**, **OCR için görüntüyü yüklemeyi** ve bir faturadan ihtiyacınız olan tam satırı çekmeyi de gösteren eksiksiz bir çözüm üzerinden geçeceğiz.
@@ -197,8 +193,3 @@ Bir sonraki adıma hazır mısınız? Bu betiği bir Flask API'sine entegre etme
 Kodlamaktan keyif alın ve çıkarılan metniniz her zaman temiz olsun!  
 
 ![Aspose OCR kullanarak görüntüden metin çıkarma sürecini gösteren iş akışı diyagramı](workflow.png){: .center-image alt="Aspose OCR kullanarak görüntüden metin çıkarma sürecini gösteren iş akışı diyagramı"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

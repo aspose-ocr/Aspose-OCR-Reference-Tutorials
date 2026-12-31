@@ -24,10 +24,6 @@ title: 'Hur man använder OCR: Konvertera bild till HTML i C#'
 url: /sv/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR: Konvertera bild till HTML i C#
 
 Har du någonsin funderat **how to use OCR** för att förvandla ett menyfoto till ren, sökbar HTML? Du är inte ensam—utvecklare behöver ständigt **extract text from image**‑filer, särskilt när de hanterar kvitton, flyers eller skannade PDF‑filer. Den goda nyheten? Med några rader C# kan du känna igen text från JPG, hämta de råa strängarna och omedelbart skriva en stylad HTML‑sida.
@@ -212,8 +208,3 @@ Vill du gå längre? Prova:
 * Integrera koden i ett ASP.NET Core‑API så att klienter kan ladda upp bilder och få HTML direkt.
 
 Känn dig fri att experimentera, bryta saker och ställa frågor i kommentarerna. Lycka till med kodandet, och må dina OCR‑äventyr alltid vara träffsäkra!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Napraw błędy OCR w Pythonie – Przewodnik czyszczenia tekstu OCR
 url: /pl/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Napraw Błędy OCR w Pythonie – Przewodnik po Czyszczeniu Tekstu OCR
 
 Czy kiedykolwiek patrzyłeś na zeskanowaną fakturę i myślałeś, *„Jak naprawić błędy OCR, zanim wprowadzę to do mojej bazy danych?”* Nie jesteś sam. W świecie automatyzacji dokumentów pojedynczy źle odczytany znak może zepsuć cały pipeline, więc nauka **jak czyścić OCR** jest niezbędna.  
@@ -201,8 +197,6 @@ Uruchomienie tego testu potwierdza, że funkcja **naprawia błędy OCR** konsekw
 
 ## Ilustracja Obrazkowa
 
-Poniżej szkic wizualny pipeline (główne słowo kluczowe pojawia się w alt‑tekście dla SEO).
-
 ![Diagram przepływu naprawy błędów OCR – pokazuje surowy OCR podawany do post‑procesora, który zamienia zero na O]()
 
 ## Zakończenie – Co Osiągnęliśmy
@@ -214,8 +208,3 @@ Gotowy na kolejny krok? Spróbuj dodać walidator regex dla kodów produktów, e
 ---
 
 *Szczęśliwego kodowania i niech Twoje pipeline'y OCR pozostają wolne od błędów!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

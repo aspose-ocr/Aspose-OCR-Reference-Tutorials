@@ -14,10 +14,6 @@ url: /fr/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le nombre de threads pour améliorer la précision de l'OCR
 
 ## Introduction
@@ -129,10 +125,3 @@ Définir le **nombre de threads** est une méthode simple mais puissante pour **
 **Dernière mise à jour :** 2026-04-29  
 **Testé avec :** Aspose.OCR 24.11 for .NET  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

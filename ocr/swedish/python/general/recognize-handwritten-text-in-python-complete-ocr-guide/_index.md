@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: igenkänna handskriven text i Python med aocr – steg‑för‑steg‑guide för
   att konvertera handskrivna anteckningar och utföra OCR på bild.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -45,10 +45,6 @@ tags:
 title: Känn igen handskriven text i Python – Komplett OCR-guide
 url: /sv/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # känna igen handskriven text i Python – Komplett OCR-guide
 
@@ -242,8 +238,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

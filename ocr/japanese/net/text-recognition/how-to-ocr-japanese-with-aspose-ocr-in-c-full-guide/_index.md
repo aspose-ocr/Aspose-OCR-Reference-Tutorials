@@ -21,10 +21,6 @@ title: C#でAspose OCRを使用して日本語をOCRする方法 – 完全ガ�
 url: /ja/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した C# で日本語 OCR の完全チュートリアル
 
 サインやレシート、スクリーンショットがデスクに届いたとき、**日本語 OCR の方法** を考えたことはありませんか？ あなただけではありません。多くの開発者が多言語アプリを構築する際にこの壁にぶつかります。このガイドでは、**日本語 OCR の方法** を正確に示し、画像から日本語テキストを抽出し、検索可能な文字列に変換する方法を、C# の数行で実現します。
@@ -161,8 +157,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Aspose OCR を使用した C# での **日本語 OCR の方法** に関する完全で本番環境対応の解答が手に入りました。エンジン作成、言語有効化、画像読み込み、OCR 実行、テキスト表示の 5 ステップを踏めば、**日本語テキストの抽出**、**画像からテキストへの変換**、**日本語文字の読み取り** を数行のコードで実現できます。バッチ処理や前処理テクニック、多言語サポートを試して、プロジェクトに最適な形にカスタマイズしてください。
 
 Happy coding, and may your next app flawlessly recognize every Japanese sign you throw at it!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

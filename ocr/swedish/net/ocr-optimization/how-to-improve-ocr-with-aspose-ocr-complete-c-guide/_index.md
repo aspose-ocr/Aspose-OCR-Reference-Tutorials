@@ -23,10 +23,6 @@ title: Hur du förbättrar OCR med Aspose OCR – Komplett C#-guide
 url: /sv/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man förbättrar OCR med Aspose OCR – Komplett C#‑guide
 
 Har du någonsin undrat **hur man förbättrar OCR**‑resultat när motorn ständigt misstolkar medicinsk jargong eller produktkoder? Du är inte ensam. I många verkliga projekt missar den färdiga modellen domänspecifika ord, vilket leder till en frustrerande nedgång i **improve OCR accuracy**.  
@@ -43,8 +39,6 @@ I den här handledningen går vi igenom ett praktiskt exempel som visar exakt **
 - Visual Studio, VS Code eller någon annan editor du föredrar
 
 Inga extra OCR‑modeller, inga externa API:er – bara Aspose OCR och några rader C#.
-
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
 
 *Bildtext: “how to improve OCR example showing custom dictionary usage in Aspose OCR.”*
 
@@ -252,8 +246,3 @@ Att köra detta på en korrekt förberedd bild kommer att producera ren, ordboks
 Du har nu ett konkret svar på **hur man förbättrar OCR** med Aspose OCR:s anpassade ordboksfunktion. Genom att ge motorn det vokabulär den saknar, **improve OCR accuracy** utan att byta ut motorn eller betala för molntjänster.  
 
 Prova det på dina egna dataset – byt ut de medicinska termerna mot juridisk jargong, produkt‑SKU:er eller någon annan nischlexikon du behöver. Mönstret är detsamma, och du kommer att se omedelbara resultat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

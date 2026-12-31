@@ -56,10 +56,6 @@ title: C#에서 OCR 수행 방법 – 이미지에서 텍스트 추출
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행 방법 – 이미지에서 텍스트 추출하기
 
 .NET 애플리케이션에서 **OCR 수행 방법**이 필요하다면, 이 튜토리얼은 완전한 실행 가능한 솔루션을 제공합니다. Aspose.OCR을 사용하면 **이미지 파일에서 텍스트를 추출**하고, **이미지를 텍스트로 변환**하며, **JPEG에서 텍스트를 인식**하는 작업을 몇 줄의 코드만으로 할 수 있습니다.
@@ -234,17 +230,10 @@ catch (Exception ex)
 
 ---
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 밀접한 주제를 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [C#에서 OCR 사용 방법 – 이미지 파일에서 텍스트 추출](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Aspose OCR으로 C#에서 이미지 → 텍스트 변환 – 단계별 가이드](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [C#에서 OCR 수행 – 텍스트 추출 및 JSON 쓰기](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

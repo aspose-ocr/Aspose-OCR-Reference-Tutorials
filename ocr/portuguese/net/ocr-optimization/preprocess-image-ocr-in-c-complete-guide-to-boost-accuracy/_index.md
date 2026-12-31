@@ -23,10 +23,6 @@ title: Pré-processamento de OCR de Imagem em C# – Guia Completo para Aumentar
 url: /pt/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pré‑processamento de OCR de Imagem em C# – Guia Completo para Aumentar a Precisão
 
 Já se perguntou como **pré‑processar OCR de imagem** para que a extração de texto seja impecável? Você não está sozinho. Uma foto ruidosa ou inclinada pode transformar um motor de OCR perfeito em um jogo de adivinhação, e isso é frustrante quando você precisa de dados confiáveis rapidamente. Neste tutorial, vamos percorrer uma solução prática que não só *carrega imagem C#* mas também **melhora a precisão do OCR** aplicando filtros inteligentes antes de **executar OCR em arquivos de imagem**.
@@ -184,8 +180,3 @@ Teste com seus próprios scans ruidosos — ajuste os parâmetros dos filtros, t
 Feliz codificação, e que seu OCR seja sempre cristalino! 
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

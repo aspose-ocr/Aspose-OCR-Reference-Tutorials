@@ -40,10 +40,6 @@ title: 提升 Python OCR 準確度 – 完整逐步指南
 url: /zh-hant/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 Python OCR 準確度 – 完整逐步指南
 
 有沒有嘗試過 **提升 OCR 準確度**，結果卻得到一堆亂碼？你並不是唯一遇到這種情況的人。大多數開發者在原始影像噪點太多、傾斜或對比度低時，都會卡住。好消息是，只要使用幾個前處理技巧，就能把模糊的螢幕截圖變成乾淨、機器可讀的文字。
@@ -244,11 +240,5 @@ if __name__ == "__main__":
 
 ## 接下來該學什麼？
 
-- [從影像中擷取文字 – Aspose OCR 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從影像中擷取文字 – Aspose.OCR for .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [如何透過在 OCR 中準備矩形來擷取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

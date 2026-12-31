@@ -23,10 +23,6 @@ title: PDF'den Metin Çıkar – Python ile OCR PDF
 url: /tr/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'den Metin Çıkarma – Python ile OCR PDF
 
 Hiç **PDF'den metin çıkarmak** istediğinizde dosyanın sadece taranmış bir görüntü olduğunu fark ettiniz mi? Yalnız değilsiniz—birçok geliştirici PDF'leri aranabilir veri haline getirmeye çalışırken bu engelle karşılaşıyor. İyi haber? Aspose OCR for Python ile taranmış PDF metnini birkaç satırda dönüştürebilir ve hatta **toplu OCR PDF işleme** yapabilirsiniz; dosyalarınız onlarca olduğunda bile.
@@ -49,7 +45,7 @@ Hepsi bu—harici ağır bağımlılıklar yok, OpenCV gibi ek kütüphaneler de
 İlk olarak Aspose OCR paketini PyPI üzerinden yükleyin:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Lisans dosyanız (`Aspose.OCR.lic`) varsa proje kök dizinine koyun ve şu şekilde etkinleştirin:
@@ -212,8 +208,3 @@ engine.dispose()
 ## Tam Uçtan Uca Örnek
 
 Her şeyi bir araya getirerek, işte tek bir
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

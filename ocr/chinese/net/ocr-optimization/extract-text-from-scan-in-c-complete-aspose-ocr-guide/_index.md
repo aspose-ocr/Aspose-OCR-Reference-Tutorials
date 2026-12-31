@@ -17,10 +17,6 @@ title: 在 C# 中从扫描中提取文本 – 完整的 Aspose OCR 指南
 url: /zh/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从扫描中提取文本 – 完整的 Aspose OCR 指南
 
 是否曾经需要**从扫描文件中提取文本**却总是得到乱码？你并不是唯一遇到这种情况的人。在许多真实项目中——比如发票数字化或旧文档归档——从扫描图像中获取干净的文本是第一道难关。好消息是，只需几行 C# 代码和 Aspose OCR，你就可以把噪声 JPEG 转换为可读字符，而一点预处理就能让结果从“马马虎虎”变成“惊艳”。
@@ -189,8 +185,3 @@ if (ocrResult.Confidence < 0.75)
 - 将 OCR 输出与自然语言处理结合，自动抽取关键字段。
 
 如果在使用过程中遇到问题或发现了巧妙的技巧，欢迎留言交流。祝编码愉快，愿你的扫描始终清晰如新！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

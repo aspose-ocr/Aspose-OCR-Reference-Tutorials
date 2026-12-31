@@ -23,10 +23,6 @@ title: Batch-PDF-OCR mit GPU – Leitfaden für schnelle Textextraktion
 url: /de/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch PDF OCR mit GPU – Schnelltext‑Extraktions‑Leitfaden
 
 Müssen Sie **Batch PDF OCR mit GPU** ausführen, um die massive Dokumentenverarbeitung zu beschleunigen? In diesem Leitfaden zeigen wir Ihnen, wie Sie **Text aus PDF**‑Dateien mithilfe der **GPU‑beschleunigten OCR**‑Engine von Aspose.OCR extrahieren. Egal, ob Sie Tausende von Rechnungen verarbeiten oder juristische Archive scannen, die Möglichkeit, die OCR‑Sprache festzulegen und die GPU zu aktivieren, kann Minuten – oder sogar Stunden – von Ihrer Arbeitslast abziehen.
@@ -221,8 +217,6 @@ dotnet run
 
 Sie sollten die Zeichenanzahlen sehen und die erzeugten `.txt`‑Dateien neben jedem PDF erscheinen.
 
-![Batch PDF OCR GPU Verarbeitungsdiagramm](https://example.com/image.png "Batch PDF OCR mit GPU")
-
 *Bild‑Alt‑Text: **Batch PDF OCR mit GPU** Verarbeitungsdiagramm, das PDF → GPU OCR → Textausgabe zeigt.*
 
 ## Nächste Schritte & verwandte Themen
@@ -240,8 +234,3 @@ Sie haben gerade **Batch PDF OCR mit GPU** gemeistert, gelernt, wie man **Text a
 Probieren Sie es mit Ihrem eigenen Datensatz – passen Sie die Sprachliste an, experimentieren Sie mit verschiedenen GPU‑Geräten oder verpacken Sie die Logik in einen Hintergrund‑Service. Der Himmel ist die Grenze, wenn Sie Hochleistungs‑OCR mit modernem .NET‑Tooling kombinieren.
 
 Haben Sie Fragen oder sind Sie auf einen Randfall gestoßen, der hier nicht behandelt wurde? Hinterlassen Sie einen Kommentar oder öffnen Sie ein Issue im Aspose‑Forum. Viel Spaß beim Coden, und möge Ihre OCR‑Ausführung schnell und fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

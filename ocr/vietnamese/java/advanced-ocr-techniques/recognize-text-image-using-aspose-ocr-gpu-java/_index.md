@@ -51,10 +51,6 @@ title: Cách trích xuất văn bản từ hình ảnh bằng Aspose OCR GPU tro
 url: /vi/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ hình ảnh bằng Aspose OCR GPU trong Java
 
 Nếu bạn từng cố gắng **trích xuất văn bản từ hình ảnh** trong một ứng dụng Java và thấy CPU gặp khó khăn với các bản quét độ phân giải cao, bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải các nút thắt hiệu năng khi xử lý tài liệu lớn. Aspose OCR cho Java loại bỏ rào cản đó bằng cách cho phép bạn chạy OCR trên GPU, giảm đáng kể thời gian xử lý. Trong hướng dẫn này, bạn sẽ thấy một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy cách thiết lập giấy phép, bật tăng tốc GPU, và **đặt id thiết bị gpu** khi có nhiều card đồ họa.
@@ -284,10 +280,3 @@ A: Có — `OcrResult` cung cấp thông tin bố cục, bao gồm các bounding
 - [Nhận dạng Văn bản từ Hình ảnh Java OCR với Tăng tốc GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Cách bật GPU cho OCR trong Java để Trích xuất Văn bản từ Hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR Java – Hướng dẫn nhanh](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

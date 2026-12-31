@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Come creare OCR rapidamente e in modo affidabile. Impara a estrarre il
   testo da un'immagine, caricare l'immagine per l'OCR e eseguire l'OCR su PNG con
   un dizionario personalizzato.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Come creare OCR in Python – Estrarre testo da un'immagine
 url: /it/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come creare OCR in Python – Guida passo‑passo
 
@@ -235,8 +231,3 @@ Prova lo script, modifica il dizionario per adattarlo al tuo gergo, e avrai una 
 Se hai incontrato problemi, lascia un commento qui sotto—siamo felici di aiutare. E non dimenticare di condividere le tue storie di successo; la community impara meglio dagli esempi reali.  
 
 **Pronto a automatizzare la tua burocrazia?** Prendi il codice, adattalo e inizia a trasformare i pixel in testo ricercabile oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

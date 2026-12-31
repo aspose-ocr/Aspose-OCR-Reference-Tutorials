@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Pelajari cara membebaskan sumber daya OCR dan cara menampilkan model
   AI di disk menggunakan Aspose OCR AI dengan Python. Panduan cepat dan lengkap untuk
   pengembang.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -21,10 +21,6 @@ tags:
 title: Cara Membebaskan Sumber Daya OCR di Python – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Membebaskan Sumber Daya OCR di Python – Panduan Lengkap
 
@@ -258,8 +254,3 @@ Siap untuk tantangan berikutnya? Coba ganti model Aspose default dengan model ya
 Punya pertanyaan atau tip cerdas? Tinggalkan komentar, bagikan pengalaman Anda, dan mari kita terus menggerakkan komunitas OCR. Selamat coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

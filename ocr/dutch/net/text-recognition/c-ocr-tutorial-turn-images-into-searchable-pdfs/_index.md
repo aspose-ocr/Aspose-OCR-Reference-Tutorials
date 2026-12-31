@@ -24,10 +24,6 @@ title: c# OCR‑tutorial – Zet afbeeldingen om in doorzoekbare PDF‑bestanden
 url: /nl/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Zet afbeeldingen om in doorzoekbare PDF's
 
 Heb je je ooit afgevraagd hoe je **tekst in afbeelding** bestanden kunt herkennen in een C# project zonder op zoek te gaan naar diensten van derden? Je bent niet de enige. In veel real‑world apps—denk aan factuurscanners, bonregistraties of meertalige documentarchieven—hebben ontwikkelaars een betrouwbare, on‑premise OCR‑engine nodig die ook vertrouwensscores levert.  
@@ -226,10 +222,3 @@ Deze **c# ocr tutorial** laat je zien hoe je:
 Al dit is haalbaar met slechts een handvol regels, een gratis Aspose.OCR‑proefversie, en de bovenstaande code. Probeer het, pas de talenlijst aan, en je hebt binnen enkele minuten een productie‑klare OCR‑pipeline.
 
 ---
-
-![c# ocr tutorial example image](https://example.com/placeholder-image.jpg "c# ocr tutorial example image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

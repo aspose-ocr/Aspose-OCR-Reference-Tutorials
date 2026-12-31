@@ -44,10 +44,6 @@ title: Aspose OCR Java उदाहरण – समानांतर प्र
 url: /hi/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java उदाहरण – Parallel Processing के साथ TIFF से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **टेक्स्ट कैसे निकाला जाए** बड़े स्कैन किए गए दस्तावेज़ों से बिना आपके एप्लिकेशन को रुकावट के? आप अकेले नहीं हैं। इस **Aspose OCR Java example** में हम OCR इंजन को कॉन्फ़िगर करने, पैरालल प्रोसेसिंग शुरू करने, और मल्टी‑मेगाबाइट TIFF फ़ाइल से साफ़ Unicode टेक्स्ट निकालने की प्रक्रिया को कुछ ही लाइनों में दिखाएंगे।
@@ -118,7 +114,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **छवि चित्रण**  
-> ![Aspose OCR Java example processing image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt text:* Aspose OCR Java उदाहरण जो TIFF इमेज की पैरालल प्रोसेसिंग दिखाता है।
 
@@ -237,8 +232,3 @@ String cleaned = result.getText().trim();
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR for Java के साथ TIFF को कैसे पहचानें](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [OCR का उपयोग कैसे करें - Aspose.OCR for Java के साथ उन्नत तकनीकें](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

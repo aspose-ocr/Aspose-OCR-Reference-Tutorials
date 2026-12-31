@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 如何對 PNG 檔案執行 OCR，並使用自訂字典從圖片中擷取文字，以提升 OCR 準確度。學習快速載入圖片進行 OCR。
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: 如何執行 OCR – 在 Python 中從圖像提取文字
 url: /zh-hant/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中執行 OCR – 從影像中擷取文字
 
@@ -249,8 +245,3 @@ python run_ocr.py
 嘗試把 `invoice_terms.txt` 換成醫療術語清單、加入希臘字母，或使用低解析度照片測試，引擎的準確度會有什麼變化。實驗越多，你就越能了解前處理、自訂詞彙與引擎設定之間的取捨。
 
 祝編程愉快，願你的 OCR 結果始終清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

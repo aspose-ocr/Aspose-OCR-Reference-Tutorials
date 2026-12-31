@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: 使用 Python 對圖像執行 OCR。學習如何將圖像轉換為文字、載入圖像進行 OCR，並在數分鐘內從圖像中提取西里爾文字。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -26,10 +26,6 @@ tags:
 title: 使用 Python 進行圖像 OCR – 完整逐步指南
 url: /zh-hant/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python 執行影像 OCR – 完整步驟指南
 
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

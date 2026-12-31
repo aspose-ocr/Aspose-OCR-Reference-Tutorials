@@ -29,10 +29,6 @@ title: Jak narovnat obrázek – Kompletní průvodce pro předzpracování OCR
 url: /cs/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak deskewovat obrázek – Kompletní průvodce pro předzpracování OCR
 
 Už jste se někdy zamýšleli **jak deskewovat obrázek** soubory, které vypadají, jako by byly pořízeny zkřiveným skenerem? Nejste v tom sami. V mnoha reálných projektech je první věc, kterou musíte udělat, než **extrahujete text z obrázku**, narovnat ten náklon.  
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít AspOCR: Předzpracování OCR filtrů pro obrázek v .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak OCR obrázek – Provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

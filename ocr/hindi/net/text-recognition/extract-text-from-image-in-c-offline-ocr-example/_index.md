@@ -24,10 +24,6 @@ title: C# में इमेज से टेक्स्ट निकाले
 url: /hi/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट निकालें C# में – ऑफ़लाइन OCR उदाहरण
 
 क्या आपको कभी **छवि से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन नेटवर्क‑निर्भर API के कारण अटके रहे? आप अकेले नहीं हैं। कई डेवलपर्स को समस्या आती है जब OCR सेवा रनटाइम पर भाषा पैक डाउनलोड करने की कोशिश करती है, विशेषकर प्रतिबंधित वातावरण में।
@@ -220,8 +216,3 @@ dotnet run
 कोड को अपनी मर्ज़ी से बदलें, अधिक भाषाएँ जोड़ें, या आउटपुट को डेटाबेस में प्लग करें। एक बार जब आप OCR के लिए छवि लोड करने और पासपोर्ट‑स्टाइल फोटो से टेक्स्ट पहचानने की बुनियादों में महारत हासिल कर लेते हैं, तो संभावनाएँ असीमित हैं।
 
 कोई प्रश्न हैं या अपने बदलाव साझा करना चाहते हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

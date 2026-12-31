@@ -54,10 +54,6 @@ title: Képelőfeldolgozás OCR-hez az Aspose Java-ban – útmutató
 url: /hu/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képelőfeldolgozás OCR-hez Aspose Java-ban – útmutató
 
 Ha valaha is megpróbált szöveget kinyerni egy zajos beolvasott dokumentumból, tudja, milyen gyorsan csökkenhet az OCR pontossága. **Image preprocessing for OCR** a lépések sorozata, amely megtisztítja a képet, mielőtt a felismerő motor elindul – eltávolítja a szemcséket, kiegyenesíti a ferde oldalakat, és fokozza a kontrasztot. Ebben az útmutatóban egy teljes, futtatható Java példán keresztül mutatjuk be, hogyan alkalmazhatók ezek a szűrők az Aspose OCR-rel, miért fontos minden szűrő, és milyen eredményeket várhat.
@@ -180,8 +176,6 @@ Ha az eredeti kép zajos volt, sokkal kevesebb torz karaktert fog észrevenni eg
 
 ## Vizuális összefoglaló  
 
-![Minta bemeneti kép, amely a zajt mutatja a feldolgozás előtt – képzaj csökkentés példája](https://example.com/images/noisy-scan.png "zaj csökkentése")
-
 [Minta bemeneti kép, amely a zajt mutatja a feldolgozás előtt – képzaj csökkentés példája](https://example.com/images/noisy-scan.png "zaj csökkentése")
 
 A fenti alt szöveg tartalmazza a **fő kulcsszót**, ami megfelel az SEO‑nak, miközben leírja a képet a hozzáférhetőség érdekében.
@@ -227,8 +221,3 @@ Mindezek a kiterjesztések az **image preprocessing for OCR** alapötletére ép
 - [Szöveg kép felismerése Aspose OCR teljes Java OCR útmutatóval](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Képzaj csökkentése OCR-ben Aspose teljes Java útmutatóval](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Szöveg kinyerése képből Java-val Aspose.OCR Detektálási területek mód](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

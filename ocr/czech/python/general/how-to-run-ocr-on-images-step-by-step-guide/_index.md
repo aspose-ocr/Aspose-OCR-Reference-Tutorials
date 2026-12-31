@@ -23,10 +23,6 @@ title: Jak spustit OCR na obrázcích – krok za krokem průvodce
 url: /cs/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR – Kompletní tutoriál pro přesné získání textu
 
 Už jste se někdy zamýšleli **jak spustit OCR** na snímku obrazovky plném překlepů? Nejste v tom sami. V mnoha projektech vývojáři potřebují získat čistý, prohledávatelný text ze skenovaných dokumentů, účtenek nebo dokonce memů, a surový výstup může být nepořádný. Dobrá zpráva? Několika řádky Pythonu můžete načíst obrázek, spustit OCR engine a poté vylepšit výsledky pomocí AI‑vylepšeného post‑processoru.  
@@ -199,10 +195,3 @@ You now know **how to run OCR** on any picture, from loading the image to extrac
 Ready for the next challenge? Try integrating **extract text from image** into a searchable database, or experiment with custom post‑processing rules tailored to your domain. The sky’s the limit, and with the right pipeline you’ll rarely see a typo slip through again.
 
 Šťastné programování! 🚀
-
-![příklad jak spustit OCR](https://example.com/ocr-demo.png "příklad jak spustit OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

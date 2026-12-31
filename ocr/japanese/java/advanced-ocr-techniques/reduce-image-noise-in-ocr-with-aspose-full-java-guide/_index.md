@@ -52,10 +52,6 @@ title: Image preprocessing for OCR with Aspose in Java – ガイド
 url: /ja/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java の Aspose を使用した OCR 用画像前処理 – ガイド
 
 ノイズの多いスキャンからテキストを抽出しようとしたことがあるなら、OCR の精度がどれほど急速に低下するかをご存知でしょう。**Image preprocessing for OCR** は、認識エンジンが実行される前に画像をクリーンアップする一連の手順で、斑点の除去、傾いたページの補正、コントラストの強調を行います。このチュートリアルでは、Aspose OCR を使用してこれらのフィルタを適用する方法、各フィルタの重要性、期待できる結果を示す完全な実行可能な Java のサンプルを順に解説します。
@@ -172,11 +168,7 @@ Thank you for your business!
 
 ## ビジュアルサマリー  
 
-![処理前のノイズがあるサンプル入力画像 – 画像ノイズ低減例](https://example.com/images/noisy-scan.png "画像ノイズ低減")
-
 [処理前のノイズがあるサンプル入力画像 – 画像ノイズ低減例](https://example.com/images/noisy-scan.png "画像ノイズ低減")
-
-上記の alt テキストには **主要キーワード** が含まれており、SEO を満たすと同時にアクセシビリティのために画像を説明しています。
 
 ## よくある質問 (FAQ)
 
@@ -210,17 +202,12 @@ A: はい。有効な Aspose OCR ライセンスは評価制限を解除し、�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR for Java 23.10  
-**Author:** Aspose
+**最終更新日:** 2026-09-18  
+**テスト環境:** Aspose OCR for Java 23.10  
+**作者:** Aspose
 
 ## 関連チュートリアル
 
 - [Aspose OCR 完全版 Java OCR チュートリアルで画像テキストを認識](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose 完全版 Java ガイドで OCR の画像ノイズを低減](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Aspose.OCR の検出領域モードで Java から画像テキストを抽出](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

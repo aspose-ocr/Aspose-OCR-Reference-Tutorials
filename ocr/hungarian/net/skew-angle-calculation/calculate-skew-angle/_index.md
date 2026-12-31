@@ -57,10 +57,6 @@ url: /hu/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – Dőlés szögének kiszámítása OCR-hez
 
 Welcome to the world of Aspose.OCR for .NET, a powerful library that lets you add **ocr image preprocessing** directly into your C# projects. In this tutorial we’ll show **how to deskew image** by calculating its skew angle, a crucial step that dramatically **improve(s) OCR accuracy**. By the end you’ll understand the whole workflow, from loading an image to retrieving the rotation value and applying it to your document.
@@ -187,11 +183,10 @@ Congratulations! You now know **how to deskew image** by calculating its skew an
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-05-24  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Image Recognition Tutorial – Calculate Skew Angle from Stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [How to Use OCR – Calculate Skew Angle from URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

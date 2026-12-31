@@ -24,10 +24,6 @@ title: cargar imagen para OCR en C# – Guía completa de Aspose OCR y correcci�
 url: /es/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cargar imagen para ocr en C# – Tutorial completo de Aspose OCR & Spell‑Check
 
 ¿Alguna vez te has preguntado cómo **cargar imagen para ocr** en una aplicación de consola C# sin volverte loco? No eres el único. La mayoría de los desarrolladores se topan con un muro cuando intentan combinar la salida cruda de OCR con una corrección ortográfica inteligente, especialmente al usar bibliotecas de terceros como **Aspose OCR**.
@@ -44,8 +40,6 @@ La cuestión es: la solución es bastante directa una vez que entiendes las dos 
 - Un archivo de imagen que contenga texto (un recibo, una página escaneada, etc.)
 
 Eso es todo. Sin SDKs adicionales, sin claves de nube—solo los dos paquetes NuGet y una foto.
-
-![ejemplo de cargar imagen para OCR](https://example.com/ocr-load.png "ejemplo de cargar imagen para OCR")
 
 *Texto alternativo: ejemplo de cargar imagen para OCR mostrando una foto de un recibo siendo procesada.*
 
@@ -242,8 +236,3 @@ Al ejecutar el programa contra una imagen de recibo típica, deberías ver un bl
 |----------|-----------|
 | **¿Qué pasa si la imagen está en un stream en lugar de un archivo?** | Usa `OcrImage.FromStream(yourStream)` – el resto de la canalización permanece idéntico. |
 | **¿Puedo procesar varias imágenes en un bucle?** | Por supuesto. Crea un `OcrEngine` y un `Asp |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

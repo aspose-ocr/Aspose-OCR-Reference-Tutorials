@@ -24,10 +24,6 @@ title: Mask Credit Card Numbers in OCR Output – Complete Python Guide
 url: /python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mask Credit Card Numbers – Complete Python Guide
 
 Ever needed to **mask credit card numbers** in text that comes straight from an OCR engine?  You’re not the only one.  In regulated industries, exposing a full PAN (Primary Account Number) can land you in hot water with PCI compliance auditors.  The good news?  With a few lines of Python and AsposeAI’s post‑processing hook, you can automatically hide the middle eight digits and stay on the safe side.
@@ -42,7 +38,7 @@ In this tutorial we’ll walk through a real‑world scenario: running OCR on a 
 - Ways to extend the pattern for multiple card formats or international numbers.
 - Expected output and how to verify that the masking worked.
 
-> **Prerequisites** – You should have a working Python 3 environment, the Aspose.AI for OCR package installed (`pip install aspose-ocr`), and a sample image (e.g., `receipt.png`) that contains a credit‑card number. No other external services are required.
+> **Prerequisites** – You should have a working Python 3 environment, the Aspose.AI for OCR package installed (`pip install aspose-ocr-python-net`), and a sample image (e.g., `receipt.png`) that contains a credit‑card number. No other external services are required.
 
 ---
 
@@ -259,12 +255,3 @@ We’ve just shown you how to **mask credit card numbers** in OCR results using 
 Ready for the next step? Try coupling this mask with a **database insertion** routine that stores only the last four digits for reference, or integrate a **batch processor** that scans an entire folder of receipts overnight.  You might also explore other **OCR post‑processing** tasks like address standardization or language detection—each follows the same pattern we used here.
 
 Got questions about edge cases, performance, or how to adapt the code for a different OCR library? Drop a comment below, and let’s keep the conversation going. Happy coding, and stay secure!  
-
-
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

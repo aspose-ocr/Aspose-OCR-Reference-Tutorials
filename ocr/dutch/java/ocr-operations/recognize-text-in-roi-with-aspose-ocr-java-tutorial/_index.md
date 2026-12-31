@@ -28,10 +28,6 @@ title: tekst herkennen in ROI met Aspose OCR – Java-tutorial
 url: /nl/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst herkennen in ROI met Aspose OCR – Java Tutorial
 
 Heb je ooit **tekst in ROI moeten herkennen** maar wist je niet hoe je alleen het deel dat je nodig hebt kon isoleren? Je bent niet de enige. Of je nu een naamveld uit een gescand formulier haalt of een serienummer van een label oppikt, het richten van OCR op een specifiek gebied bespaart tijd en verbetert de nauwkeurigheid.
@@ -201,14 +197,8 @@ Probeer het met je eigen formulieren, pas de coördinaten aan, en al snel automa
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 - [Hoe pagina‑rechthoeken te herkennen voor OCR‑tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Afbeelding naar tekst converteren – Tekst herkennen uit afbeelding en tekst‑gebied‑rechthoeken ophalen](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

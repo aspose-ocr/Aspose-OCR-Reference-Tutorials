@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة وتعزيز التباين ل�
 url: /ar/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُصحّح انحراف الصورة وتزيد التباين لتحسين دقة OCR
 
 هل تساءلت يومًا **كيف تُصحّح انحراف الصورة** التي تأتي من الماسح الضوئي أو الهاتف الذكي؟  
@@ -253,8 +249,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![مثال على كيفية تصحيح انحراف الصورة](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

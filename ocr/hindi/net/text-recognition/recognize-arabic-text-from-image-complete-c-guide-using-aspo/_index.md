@@ -61,10 +61,6 @@ title: छवि से अरबी पाठ को पहचानें – 
 url: /hi/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से अरबी टेक्स्ट पहचानें – Aspose OCR के साथ पूरा C# गाइड
 
 क्या आपको **इमेज से अरबी टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन कोड की पहली लाइन पर ही अटक गए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—रसीद स्कैनर, साइन ट्रांसलेटर, या बहुभाषी चैटबॉट्स—में अरबी अक्षरों को सटीक रूप से निकालना एक अनिवार्य फीचर है।
@@ -80,8 +76,6 @@ url: /hi/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 - अगले‑स्टेप आइडियाज़ जैसे बैच प्रोसेसिंग और UI इंटीग्रेशन।
 
 OCR का कोई पूर्व अनुभव आवश्यक नहीं है; बस C# की बुनियादी समझ और एक .NET डेवलपमेंट एनवायरनमेंट (Visual Studio, Rider, या CLI) चाहिए। चलिए शुरू करते हैं।
-
-![इमेज से अरबी टेक्स्ट पहचानें Aspose OCR के साथ](https://example.com/images/arabic-ocr.png "इमेज से अरबी टेक्स्ट पहचानें Aspose OCR के साथ")
 
 ## आवश्यकताएँ
 
@@ -288,7 +282,6 @@ Vietnamese: Hoá đơn: 12345
 
 Happy coding!
 
-
 ## अब आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का पता लगा सकें।
@@ -296,8 +289,3 @@ Happy coding!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

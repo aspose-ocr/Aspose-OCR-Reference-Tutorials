@@ -22,10 +22,6 @@ title: استخراج النص من صورة في C# – دليل OCR كامل
 url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل OCR كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي مكتبة ستوفر لك السرعة *والدقة*؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء خطوط أنابيب تحويل المستندات إلى رقمية. الخبر السار؟ باستخدام Aspose OCR يمكنك استخراج النص من أي صورة تقريبًا، ومع بضع أسطر من الشيفرة ستحصل على تسريع GPU يعمل في الخلفية.
@@ -203,8 +199,3 @@ namespace ExtractTextFromImageDemo
 هل أنت مستعد للتحدي التالي؟ جرّب إيقاف تشغيل علامة GPU لتلاحظ فرق الأداء، أو جرب صيغ صور مختلفة مثل PNG أو JPEG. السماء هي الحد—برمجة سعيدة!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Hogyan töltsük le az OCR modellt, és nyerjünk ki szöveget PNG-ből a
 url: /hu/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük le az OCR modellt és nyerjünk ki szöveget PNG-ből az Aspose.OCR segítségével C#-ban
 
 Ha szükséged van az **OCR modell letöltésére** az Aspose.OCR-hez, ez az útmutató megmutatja, hogyan **nyerjünk ki szöveget PNG-ből** gyorsan és megbízhatóan. Megláthatod, hogyan **konvertáljuk a képet szöveggé**, **ismerjük fel a szöveget a képen**, és végül **olvassuk el a szöveget a képről** egy tiszta C# konzolalkalmazásban.
@@ -242,8 +238,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Extract Text from Image in C# – Offline OCR with Aspose (Step‑by‑Step Guide)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

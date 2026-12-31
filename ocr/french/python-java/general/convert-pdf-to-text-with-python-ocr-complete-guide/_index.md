@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Convertir un PDF en texte avec Python OCR. Apprenez comment extraire
   le texte d’un PDF, effectuer un traitement OCR par lots et charger un PDF pour l’OCR
   en quelques étapes simples.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -56,10 +56,6 @@ title: Convertir un PDF en texte avec OCR Python – Guide complet
 url: /fr/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PDF en texte avec Python OCR – Guide complet
 
 Vous êtes-vous déjà demandé comment **convertir un PDF en texte** sans effort ? Peut‑être avez‑vous une pile de contrats numérisés, factures ou articles de recherche et avez besoin de la version texte brut pour l’indexation ou l’analyse. Bonne nouvelle : quelques lignes de Python peuvent faire le travail à votre place.
@@ -74,8 +70,6 @@ Dans ce tutoriel, nous allons parcourir une solution pratique qui non seulement 
 - Gérer les cas courants comme les gros fichiers, les PDF chiffrés et les documents multilingues.  
 
 Pas d’outils GUI lourds, pas de copier‑coller manuel — juste du code pur que vous pouvez intégrer dans une pipeline CI ou un utilitaire de bureau.
-
-![Convertir PDF en texte avec Python OCR](https://example.com/images/convert-pdf-to-text.png "Convertir PDF en texte avec Python OCR")
 
 ## Prérequis
 
@@ -267,17 +261,10 @@ if __name__ == "__main__":
 
 En maîtrisant ces modèles, vous serez capable de
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités d’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

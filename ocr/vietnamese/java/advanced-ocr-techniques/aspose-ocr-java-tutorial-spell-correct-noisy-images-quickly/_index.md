@@ -29,10 +29,6 @@ title: hướng dẫn aspose ocr java – Sửa lỗi chính tả cho hình ản
 url: /vi/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Sửa lỗi chính tả nhanh cho ảnh nhiễu
 
 Bạn đã bao giờ tự hỏi làm thế nào để biến một bản scan mờ, đầy đốm thành văn bản rõ ràng, dễ đọc bằng Java? Bạn không đơn độc. Trong **aspose ocr java tutorial** này, chúng tôi sẽ hướng dẫn chi tiết các bước để tải giấy phép, bật tính năng sửa lỗi chính tả, và lấy các chuỗi sạch từ một hình ảnh nhiễu.  
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thiết lập giấy phép và xác minh Aspose.OCR License trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

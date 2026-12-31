@@ -32,10 +32,6 @@ title: Extrahovat text z obrázku – Číst text z oblasti pomocí OCR
 url: /cs/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku – číst text z oblasti pomocí OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale zajímá vás jen konkrétní část – například celková částka na faktuře? Nejste v tom sami. V mnoha reálných projektech budete potřebovat **číst text z oblasti** místo parsování celého obrázku. Naštěstí s několika řádky Pythonu můžete načíst obrázek pro OCR, definovat oblast zájmu (ROI) a získat přesně ty znaky, které potřebujete.
@@ -250,17 +246,9 @@ Právě jsme prošli kompletním workflow od začátku do konce pro **extrahová
 
 Klidně experimentujte
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

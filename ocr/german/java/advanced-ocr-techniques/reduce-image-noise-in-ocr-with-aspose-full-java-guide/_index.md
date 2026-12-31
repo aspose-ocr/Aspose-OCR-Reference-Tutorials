@@ -56,10 +56,6 @@ title: Bildvorverarbeitung für OCR mit Aspose in Java – Leitfaden
 url: /de/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildvorverarbeitung für OCR mit Aspose in Java – Anleitung
 
 Wenn Sie jemals versucht haben, Text aus einem verrauschten Scan zu extrahieren, wissen Sie, wie schnell die OCR‑Genauigkeit sinken kann. **Image preprocessing for OCR** ist die Reihe von Schritten, die ein Bild bereinigen, bevor die Erkennungs‑Engine läuft – Entfernen von Sprenkeln, Geradebiegen von schrägen Seiten und Schärfen des Kontrasts. In diesem Tutorial gehen wir ein komplettes, ausführbares Java‑Beispiel durch, das genau zeigt, wie man diese Filter mit Aspose OCR anwendet, warum jeder Filter wichtig ist und welche Ergebnisse Sie erwarten können.
@@ -176,8 +172,6 @@ Wenn das Originalbild verrauscht war, werden Sie deutlich weniger fehlerhafte Ze
 
 ## Visuelle Zusammenfassung
 
-![Beispiel‑Eingabebild, das Rauschen vor der Verarbeitung zeigt – Beispiel zur Rauschreduzierung](https://example.com/images/noisy-scan.png "Rauschreduzierung")
-
 [Beispiel‑Eingabebild, das Rauschen vor der Verarbeitung zeigt – Beispiel zur Rauschreduzierung](https://example.com/images/noisy-scan.png "Rauschreduzierung")
 
 Der obige Alt‑Text enthält das **primäre Schlüsselwort**, erfüllt SEO‑Anforderungen und beschreibt das Bild gleichzeitig für die Barrierefreiheit.
@@ -221,8 +215,3 @@ Wir haben eine vollständige End‑zu‑End‑Lösung vorgestellt, die **Bildrau
 - [Textbild erkennen mit Aspose OCR Vollständiges Java OCR‑Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Bildrauschen in OCR mit Aspose reduzieren – Vollständiger Java‑Leitfaden](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Text aus Bild Java extrahieren mit Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

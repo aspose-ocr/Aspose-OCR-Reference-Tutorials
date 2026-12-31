@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aktivieren Sie GPU‑Schichten, um Aspose AI OCR zu beschleunigen. Erfahren
   Sie, wie Sie das Modell von HuggingFace herunterladen, das LLM‑Modell konfigurieren
   und die OCR‑Genauigkeit mit Nachbearbeitung verbessern.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -31,10 +31,6 @@ tags:
 title: GPU‑Schichten in Aspose AI OCR aktivieren – Vollständiger Programmierleitfaden
 url: /de/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # GPU‑Schichten in Aspose AI OCR aktivieren – Vollständiger Programmierleitfaden
 
@@ -239,8 +235,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [OCR‑Genauigkeit mit Rechtschreibprüfung in Bildern verbessern](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR‑Genauigkeit – Erkennungs‑Bereich‑Modus](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

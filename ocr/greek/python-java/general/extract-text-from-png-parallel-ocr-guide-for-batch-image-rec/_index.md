@@ -26,10 +26,6 @@ title: Εξαγωγή κειμένου από PNG – Οδηγός Παράλλ�
 url: /el/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από PNG – Οδηγός Παράλληλης OCR για Μαζική Αναγνώριση Εικόνων
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από PNG** αρχεία αλλά να έχετε κολλήσει στο σημείο όπου μια μόνο εικόνα χρειάζεται αιώνιες για να επεξεργαστεί; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα—σκεφτείτε σαρωτές τιμολογίων, ψηφιοποιητές αποδείξεων ή εργαλεία αρχειοθέτησης—η ταχύτητα μετράει, και η επεξεργασία κάθε PNG ένα‑ένα δεν αρκεί.
@@ -58,7 +54,7 @@ url: /el/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-
 Πρώτα απ’ όλα—ας εγκαταστήσουμε τη βιβλιοθήκη OCR στο σύστημά σας.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Αυτή η μοναδική γραμμή κατεβάζει τα πιο πρόσφατα δυαδικά αρχεία Aspose OCR και τις Python bindings του. Αν αντιμετωπίσετε σφάλμα δικαιωμάτων, δοκιμάστε να προσθέσετε `--user` ή να χρησιμοποιήσετε ένα εικονικό περιβάλλον.
@@ -271,8 +267,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

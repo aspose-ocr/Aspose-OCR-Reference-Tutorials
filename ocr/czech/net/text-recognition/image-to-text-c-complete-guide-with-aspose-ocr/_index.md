@@ -49,10 +49,6 @@ title: Z obrázku na text C# – Kompletní průvodce s Aspose OCR
 url: /cs/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text C# – Kompletní průvodce s Aspose OCR
 
 Už jste se někdy zamýšleli, jak provést **image to text C#** konverzi bez boje s nízkoúrovňovou analýzou pixelů? Nejste v tom sami. Mnoho vývojářů potřebuje vytáhnout text ze skenovaných PNG nebo PDF a běžná cesta „napsat neuronovou síť“ je zbytečná. V tomto tutoriálu vám ukážeme čistý, připravený pro produkci způsob, jak extrahovat text z PNG souborů, nastavit jazyk OCR a číst skenované stránky pomocí Aspose.OCR.
@@ -268,8 +264,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

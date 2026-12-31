@@ -52,10 +52,6 @@ title: แยกข้อความจากภาพด้วย C# OCR – �
 url: /th/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย C# OCR – ตัวอย่างครบถ้วน
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าจะเลือกไลบรารี C# ตัวไหนไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะเปลี่ยนรูปถ่ายของป้ายให้เป็นข้อความที่แก้ไขได้อย่างไร?” ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของโค้ดคุณก็สามารถสร้าง **c# ocr example** ที่ทำงานเต็มรูปแบบได้
@@ -290,8 +286,3 @@ class Program
 - [สกัดข้อความจากภาพ C# ด้วยการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีทำการสกัดข้อความจากภาพจาก Stream ด้วย Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [สกัดข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

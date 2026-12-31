@@ -25,10 +25,6 @@ title: Förbättra OCR‑noggrannheten i Java – Komplett Aspose OCR‑guide
 url: /sv/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra OCR‑noggrannhet i Java – Komplett Aspose OCR‑guide
 
 Har du någonsin undrat varför dina OCR‑resultat ser ut som ett barns handstil? Om du kämpar med saknade bokstäver, felaktiga ord eller bara rena nonsens, är du inte ensam. **Improve OCR accuracy** är det första de flesta utvecklare tar till när deras textutvinning känns opålitlig.  
@@ -253,8 +249,3 @@ Du bör se den korrigerade flerspråkiga texten skriven till konsolen.
 ## Slutsats
 
 Vi har just **förbättrat OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

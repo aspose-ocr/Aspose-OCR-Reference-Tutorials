@@ -22,10 +22,6 @@ title: Vytvořte prohledávatelný PDF v C# – převod TIFF na PDF
 url: /cs/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Převod TIFF na PDF
 
 Už jste někdy potřebovali **create searchable PDF** z naskenovaného dokumentu, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha projektech kancelářské automatizace je požadavek převést více‑stránkový TIFF na PDF, který můžete prohledávat, kopírovat a indexovat.
@@ -51,8 +47,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným k spuštění pří
 - Soubor více‑stránkový TIFF (`multi_page.tif`) umístěný ve známé složce.
 
 To je vše. Žádná další konfigurace není potřeba.
-
-![Příklad vytvoření prohledávatelného PDF](https://example.com/create-searchable-pdf.png){: .align-center alt="Příklad vytvoření prohledávatelného PDF"}
 
 ## Krok 1 – Inicializace OCR enginu (ocr engine c#)
 
@@ -196,8 +190,3 @@ Probrali jsme vše, co potřebujete k **create searchable PDF** z workflow **con
 Neváhejte experimentovat — vyměňte vstupní formát, vyzkoušejte různé OCR jazyky nebo přesměrujte PDF do systému pro správu dokumentů. Možnosti jsou neomezené, když víte, jak programově **convert tiff to pdf** a **write pdf to file**.
 
 Šťastné programování a ať jsou vaše PDF vždy prohledávatelná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

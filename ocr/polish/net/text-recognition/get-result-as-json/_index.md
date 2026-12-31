@@ -11,10 +11,6 @@ url: /pl/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj wynik jako JSON w rozpoznawaniu obrazu OCR
 
 ## Wprowadzenie
@@ -121,15 +117,8 @@ Postępując zgodnie z tymi krokami, teraz wiesz **how to use Aspose** OCR, aby 
 
 ---
 
-**Last Updated:** 2026-01-02  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-01-02  
+**Testowano z:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

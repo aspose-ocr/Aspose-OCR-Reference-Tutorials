@@ -23,10 +23,6 @@ title: Установить максимальное количество пот
 url: /ru/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set max threads in Aspose OCR Java – Speed up OCR
 
 Задумывались ли вы когда‑нибудь, как **set max threads** при работе с Aspose OCR в Java? Установка максимального количества потоков позволяет **speed up OCR** и **extract text image** файлов гораздо быстрее на многопоточных машинах. В этом руководстве мы пройдем полный, готовый к запуску пример, который покажет, как именно настроить параллельную обработку, почему это важно и чего ожидать в результате.
@@ -184,8 +180,6 @@ public class ParallelOcrDemo {
 
 ## Visual Overview
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *Скриншот показывает панель `ProcessingSettings`, где можно отрегулировать количество потоков и включить/выключить разбиение.*
 
 ---
@@ -214,8 +208,3 @@ public class ParallelOcrDemo {
 
 1. **Profile First** – Запустите базовый тест без параллельных настроек, затем включите `setMaxParallelThreads` и сравните время.  
 2. **Batch Process** – Если у вас десятки изображений, передавайте их последовательно через один и тот же `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

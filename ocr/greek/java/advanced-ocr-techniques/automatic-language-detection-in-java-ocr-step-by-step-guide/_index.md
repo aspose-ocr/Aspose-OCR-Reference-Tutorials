@@ -64,10 +64,6 @@ title: Προσθήκη εξάρτησης java ocr maven για αυτόματ�
 url: /el/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εξάρτησης java ocr maven για αυτόματη ανίχνευση
 
 Η αυτόματη ανίχνευση γλώσσας είναι μια επαναστατική λύση όταν χρειάζεται να εξάγετε κείμενο από εικόνες που περιέχουν περισσότερα από ένα σύστημα γραφής — σκεφτείτε αποδείξεις που συνδυάζουν Αγγλικά και Ρωσικά, ή memes στα κοινωνικά δίκτυα που αναμειγνύουν λατινικούς και κυριλλικούς χαρακτήρες. Στην Java, το Aspose OCR for Java μπορεί αυτόματα να αναγνωρίσει τις γλώσσες που εμφανίζονται σε μια εικόνα, ώστε να μην χρειάζεται ποτέ να ορίσετε χειροκίνητα τη γλώσσα. Αυτό το tutorial παρουσιάζει ένα **java ocr example** που δείχνει πώς να προσθέσετε το **java ocr maven dependency**, να ενεργοποιήσετε την **automatic language detection**, να επεξεργαστείτε ένα PNG με μεικτή γλώσσα και να εκτυπώσετε το εξαγόμενο κείμενο στην κονσόλα. Στο τέλος θα μπορείτε να **convert png to text** με λίγες μόνο γραμμές κώδικα.
@@ -273,10 +269,3 @@ mvn compile exec:java -Dexec.mainClass=MixedLanguageDemo
 - [Ανίχνευση γλώσσας εικόνας με το Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Εξαγωγή κειμένου από εικόνα σε Java – Πλήρες παράδειγμα OCR](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch Image Ocr σε Java – Γρήγορη εξαγωγή κειμένου από αρχεία PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

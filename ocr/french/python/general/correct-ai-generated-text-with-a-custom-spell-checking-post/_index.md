@@ -51,10 +51,6 @@ title: Corriger le texte généré par l'IA avec un post-processeur de vérifica
 url: /fr/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Corriger le texte généré par l'IA avec un post‑processeur de vérification orthographique personnalisé
 
 Si vous devez **corriger le texte généré par l'IA**, ce guide vous montre une méthode concise pour le faire en Python. En **appliquant la vérification orthographique** comme post‑processeur, vous pouvez automatiquement corriger les fautes de frappe ou les erreurs grammaticales que le modèle de langage peut produire.
@@ -226,11 +222,4 @@ N’hésitez pas à expérimenter avec les paramètres optionnels et à partager
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

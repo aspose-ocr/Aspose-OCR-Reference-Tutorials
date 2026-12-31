@@ -22,10 +22,6 @@ title: Aspose OCR ile PDF'de OCR Yapma – Tam Rehber
 url: /tr/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile PDF Üzerinde OCR Yapma – Tam Kılavuz
 
 PDF dosyalarında **OCR yapma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—örneğin otomatik fatura işleme veya arşiv raporlarını dijitalleştirme—taratılmış bir PDF'den metin çıkarabilmek bir zorunluluktur.  
@@ -263,8 +259,3 @@ Tüm bu uzantılar hâlâ temel **PDF'yi OCR için yükleme** yeteneğine dayan�
 Aspose OCR kullanarak C# ile **PDF üzerinde OCR yapma** ve **PDF'den metin çıkarma** için ihtiyacınız olan her şeyi kapsadık. Kütüphaneyi kurmaktan PDF'yi yüklemeye, sayfa bazlı dilleri atamaya, tanıma motorunu çalıştırmaya ve sonunda **PDF'den metin çıkarma** ve kaydetmeye kadar, bu öğretici size bağımsız, üretim‑hazır bir çözüm sunar.  
 
 Paralel işleme, farklı dil kombinasyonları denemeye ya da OCR metnini diğer belge‑işleme kütüphaneleriyle birleştirmeye özgürsünüz. Bir sorunla karşılaşırsanız, yukarıdaki sorun giderme tablosuna bakın ya da bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

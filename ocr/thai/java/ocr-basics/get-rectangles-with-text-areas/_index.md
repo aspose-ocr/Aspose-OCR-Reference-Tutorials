@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -57,12 +57,6 @@ title: Image to Text Java – แปลงภาพเป็นข้อคว�
 url: /th/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ภาพเป็นข้อความใน Java – แปลงภาพเป็นข้อความและดึงสี่เหลี่ยมพื้นที่ข้อความ
 
@@ -162,8 +156,6 @@ for (Rectangle r : rectResult) {
 ### ขั้นตอนที่ 5: รับสี่เหลี่ยมที่มีพื้นที่ข้อความ
 ดึงสี่เหลี่ยมขอบเขตสำหรับแต่ละย่อหน้า (หรือประเภทพื้นที่อื่น) ขั้นตอนนี้จะคืนคอลเลกชันของอ็อบเจกต์ `Rectangle` ที่ล้อมรอบบล็อกข้อความที่ตรวจพบอย่างแม่นยำ, ช่วยให้คุณไฮไลท์หรือประมวลผลส่วนย่อยต่อไปได้
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## ปัญหาที่พบบ่อย & การแก้ไข
 
 | Symptom | Likely Cause | Fix |
@@ -195,19 +187,12 @@ A: รองรับ, ไลบรารีนี้ปลอดภัยต่
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-19  
+**ทดสอบด้วย:** Aspose.OCR 23.10 for Java  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: วิธีแก้การเอียงของภาพ – ค�
 url: /th/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือเต็มสำหรับการเตรียมภาพ OCR
 
 เคยสงสัยไหมว่า **วิธีแก้ไขการเอียงของภาพ** ที่ดูเหมือนถ่ายจากสแกนเนอร์เอียง?  คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ สิ่งแรกที่ต้องทำก่อนที่คุณจะ **ดึงข้อความจากภาพ** คือการทำให้ภาพตรงขึ้น  
@@ -222,8 +218,3 @@ show_comparison(raw_image, preprocessed)
 - [วิธีใช้ AspOCR: ฟิลเตอร์เตรียมภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีทำ OCR ภาพ – ทำ OCR บนภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

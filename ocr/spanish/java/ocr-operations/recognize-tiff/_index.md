@@ -119,10 +119,6 @@ url: /es/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de imágenes TIFF usando Aspose.OCR para Java
 
 En esta guía completa aprenderás **cómo extraer texto de tiff** archivos con Aspose.OCR para Java. Ya sea que necesites PDFs buscables para un sistema de gestión de documentos o quieras indexar contratos escaneados, este tutorial te guía paso a paso—desde la instalación de la biblioteca hasta la impresión de los resultados de OCR—para que puedas comenzar a procesar imágenes TIFF en minutos.
@@ -265,10 +261,3 @@ A: Únete a la discusión en el **[Aspose.OCR forum](https://forum.aspose.com/c/
 - [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/java/ocr-basics/)
 - [OCR Reconociendo documentos PDF en Aspose.OCR para Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Extraer texto de imagen Java con modo Detectar áreas de Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

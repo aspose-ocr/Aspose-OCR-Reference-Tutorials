@@ -22,10 +22,6 @@ title: Jak spustit OCR na vysoce rozlišených obrázcích – kompletní průvo
 url: /cs/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na vysoce rozlišených obrázcích – Kompletní průvodce v Javě
 
 Už jste se někdy zamýšleli **jak spustit OCR** na obrovském naskenovaném dokumentu, aniž by se vaše aplikace zastavila? Nejste v tom sami. V mnoha reálných projektech je vstupem multi‑megabajtový TIFF, který je potřeba zpracovat rychle, a běžný jednovláknový přístup prostě nestačí.  
@@ -213,8 +209,3 @@ Jste připraveni na další výzvu? Vyzkoušejte:
 - **Doladění** prahových hodnot důvěry engine pro filtrování nízkokvalitních rozpoznání.
 
 Máte-li otázky ohledně **rozpoznání textu z TIFF** souborů nebo chcete sdílet vlastní tipy na výkon, zanechte komentář níže. Šťastné programování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

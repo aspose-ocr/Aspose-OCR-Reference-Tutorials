@@ -79,10 +79,6 @@ title: GPU‑hızlandırmalı Aspose OCR ile görüntüden metin nasıl çıkar�
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU‑hızlandırmalı Aspose OCR ile Metin Çıkarma
 
 Ever wondered **how to enable GPU** for OCR and get instant results from a photo? You're not alone. In many computer‑vision projects the bottleneck is the OCR step, especially when you’re dealing with high‑resolution PNG files. The good news is that Aspose OCR lets you turn on GPU acceleration with a single line of code, which can slash processing time dramatically. In this guide you’ll learn to **extract text from image** files, **recognize text from PNG** assets, **read text from photo** inputs, and ultimately **convert image to text** using the Aspose OCR library.
@@ -251,10 +247,3 @@ Deney yapmaktan çekinmeyin—PNG'yi taranmış bir PDF ile değiştirin, `setPr
 - [Java'da GPU'yu OCR için Etkinleştirme ve Görüntüden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Aspose OCR GPU Java ile Metin Görüntüsü Tanıma](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Java'da Toplu Görüntü OCR - PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

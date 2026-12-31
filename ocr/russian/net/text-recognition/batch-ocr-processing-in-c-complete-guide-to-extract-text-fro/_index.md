@@ -53,10 +53,6 @@ title: Пакетная обработка OCR в C# – Полное руко�
 url: /ru/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетная обработка OCR в C# – Полное руководство по извлечению текста из изображений
 
 Когда‑то задумывались, как выполнить **пакетную обработку OCR** в C# без написания отдельного цикла для каждой картинки? Вы не одиноки. Когда у вас десятки — а иногда и сотни отсканированных чеков, счетов или рукописных заметок, вручную передавать каждый файл в OCR‑движок быстро превращается в кошмар.  
@@ -265,17 +261,10 @@ ocrBatchProcessor.OnError += (sender, args) =>
 
 **Счастливого кодинга!** Если возникнут проблемы или появятся идеи по улучшению, оставляйте комментарий ниже. Давайте поддерживать диалог и делать автоматизацию OCR ещё более гладкой.
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Wyodrębnianie tekstu z obrazu w C# przy użyciu Aspose OCR – Kompletny
 url: /pl/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# przy użyciu Aspose OCR – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazu** bez pisania własnej sieci neuronowej? Nie jesteś sam. Niezależnie od tego, czy obraz to zeskanowana faktura, zrzut ekranu, czy rozmazane zdjęcie tablicy, przekształcenie go w edytowalny tekst to powszechna potrzeba. W tym tutorialu pokażemy dokładnie, jak **odczytać tekst z plików bmp** oraz **uruchomić OCR na plikach zdjęć** przy użyciu asynchronicznego API Aspose OCR.
@@ -248,8 +244,6 @@ Co dalej? Spróbuj zmienić język na francuski, poeksperymentuj z `Region`, aby
 
 Jeśli napotkasz problemy lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania! 
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
 ## Co warto się nauczyć dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -257,8 +251,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [Jak wykonać wyodrębnianie tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

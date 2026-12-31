@@ -52,10 +52,6 @@ title: Buat PDF yang Dapat Dicari dengan Aspose OCR – Jalankan OCR pada PDF
 url: /id/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat PDF yang Dapat Dicari dengan Aspose OCR – Jalankan OCR pada PDF
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari sekumpulan dokumen yang dipindai? Anda tidak sendirian. Dalam banyak alur kerja kantor, satu‑satunya hal yang menghalangi Anda memiliki arsip yang sepenuhnya dapat dicari hanyalah beberapa baris kode yang menjalankan OCR pada halaman PDF.  
@@ -292,8 +288,3 @@ Silakan ubah contoh, integrasikan ke dalam pipeline manajemen dokumen Anda, atau
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

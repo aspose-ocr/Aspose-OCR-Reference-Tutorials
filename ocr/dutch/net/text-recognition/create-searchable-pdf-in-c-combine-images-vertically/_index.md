@@ -23,10 +23,6 @@ title: Maak doorzoekbare PDF in C# – Combineer afbeeldingen verticaal
 url: /nl/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in C# – Afbeeldingen verticaal combineren
 
 Heb je ooit **zoekbare PDF** moeten maken van een handvol gescande PNG's, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel document‑automatiseringsprojecten is het grootste pijnpunt het omzetten van een stapel afbeeldingsbestanden naar één nette, doorzoekbare PDF die je kunt indexeren en delen.  
@@ -221,8 +217,3 @@ We hebben alles behandeld wat je nodig hebt om **zoekbare PDF** te maken van een
 Probeer het, experimenteer met verschillende filters, en zie hoe je document‑automatiseringspipeline veel soepeler wordt. Als je tegen problemen aanloopt, laat een reactie achter—veel plezier met coderen!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

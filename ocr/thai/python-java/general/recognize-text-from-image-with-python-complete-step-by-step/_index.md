@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: จดจำข้อความจากภาพด้วย Python OCR. เรียนรู้วิธีโหลดภาพสำหรับ OCR, ตั้งค่าโหมดความแม่นยำสูง,
   และรันการจดจำ OCR เพื่อแปลงภาพเป็นข้อความ.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -42,10 +42,6 @@ tags:
 title: แยกข้อความจากภาพด้วย Python – คู่มือขั้นตอนเต็มรูปแบบ
 url: /th/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความจากภาพ – Full Python OCR Tutorial
 
@@ -258,8 +254,3 @@ if __name__ == "__main__":
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีตั้งค่า Threshold Value ใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan C#
 url: /id/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar Pindai – Panduan C#
 
 Pernah perlu **membuat PDF yang dapat dicari** dari kontrak kertas, kwitansi, atau arsip lama? Anda tidak sendirian—kebanyakan pengembang mengalami kendala ini ketika klien menyerahkan tumpukan pemindaian TIFF dan mengharapkan PDF yang dapat dicari sebagai hasil akhir.  
@@ -183,8 +179,3 @@ Cobalah ide-ide tersebut, dan Anda akan segera menjadi orang yang diandalkan unt
 ### TL;DR
 
 Anda sekarang tahu cara **membuat PDF yang dapat dicari** dari gambar pindai menggunakan Aspose OCR di C#. Prosesnya: inisialisasi mesin, muat gambar, jalankan OCR, dan simpan dengan `PdfSearchable`. Sesuaikan pengaturan bahasa, DPI, dan kompresi untuk menangani kasus khusus, dan Anda siap untuk **mengonversi gambar pindai**, **mengekstrak teks dari gambar**, dan bahkan **mengonversi TIFF ke PDF** secara skala. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

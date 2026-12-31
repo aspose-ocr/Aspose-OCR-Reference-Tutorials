@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Πώς να προεπεξεργαστείτε εικόνες για OCR χρησιμοποιώντας Python. Μάθετε
   να δυαδικοποιήσετε την εικόνα με τη μέθοδο Otsu, πώς να διορθώσετε την κλίση των
   σαρωμένων εγγράφων και να βελτιώσετε την ακρίβεια του OCR για γερμανικό κείμενο.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -52,10 +52,6 @@ tags:
 title: Πώς να προεπεξεργαστείτε εικόνες για OCR – Πλήρης οδηγός Python
 url: /el/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Προεπεξεργαστείτε Εικόνες για OCR – Πλήρης Οδηγός Python
 
@@ -228,8 +224,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Εξαγωγή κειμένου από εικόνα C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να Κάνετε OCR σε Εικόνα – Εκτέλεση OCR σε Εικόνα στην Αναγνώριση Εικόνας OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

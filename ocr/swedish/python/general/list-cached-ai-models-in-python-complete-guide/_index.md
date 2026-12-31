@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Lär dig hur du listar cachade AI-modeller med AI‑SDK i Python. Inkluderar
   steg för att hämta modellens cachekatalog och hantera lokala AI-modeller effektivt.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -57,10 +57,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -70,10 +69,6 @@ tags:
 title: Lista cachade AI-modeller i Python – Komplett guide
 url: /sv/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lista cachade AI-modeller i Python – Komplett guide
 
@@ -161,8 +156,6 @@ På Windows kan du se något i stil med `C:\Users\you\AppData\Local\ai\models`. 
 ---
 
 ## Visuell sammanfattning
-
-![Diagram som visar hur man listar cachade AI-modeller, hämtar deras namn och hittar cache‑katalogen](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Diagram som illustrerar processen att **lista cachade AI-modeller** med AI SDK i Python.
 
@@ -308,8 +301,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man batchar OCR‑bilder med List i Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man extraherar text från ZIP‑arkiv med Aspose.OCR för .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何批量进行 OCR——高效提取扫描文本
 url: /zh/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何批量 OCR – 高效从扫描件提取文本
 
 有没有想过 **如何批量 OCR** 那么多扫描的 PDF，却不让自己抓狂？你并不是唯一的——开发者们经常会问，*“怎么一次性从扫描件中提取文本？”* 好消息是，只需几行 Python 代码，就能把这项繁琐的工作变成流畅的自动化流水线。
@@ -47,8 +43,6 @@ url: /zh/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficientl
 | Write permissions for the output folder | 保存 JSON 结果 |
 
 如果你已经具备这些条件，太好了——让我们开始吧。
-
-![how to batch OCR workflow](image-placeholder.png){alt="批量 OCR 工作流"}
 
 ## 步骤 1 – 初始化 OCR 引擎（how to batch OCR）
 
@@ -224,8 +218,3 @@ print(data["text"])
 我们刚刚介绍了 **如何批量 OCR** 整个扫描图像目录，并将 **从扫描件中提取文本** 保存为干净、机器可读的 JSON 文件。整个思路刻意保持简洁：一次性创建引擎实例，指向目标文件夹，让库负责繁重的工作。接下来，你可以：
 
 - 将 JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Cara menginisialisasi AI dengan cepat, mengaktifkan unduhan otomatis,
   mengatur jalur model, dan mengonfigurasi lapisan GPU di Python menggunakan AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -49,10 +49,6 @@ tags:
 title: Cara menginisialisasi AI dengan unduhan otomatis dan lapisan GPU
 url: /id/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara menginisialisasi AI dengan unduhan otomatis dan lapisan GPU
 
@@ -251,17 +247,10 @@ Setiap topik ini membangun di atas konsep konfigurasi yang dibahas di sini, memp
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Daftar model pembelajaran mesin dengan Python – Panduan Cepat](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Cara Mengoreksi Kemiringan Gambar – Panduan OCR Berakselerasi GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Cara Mengatur Jumlah Thread untuk Meningkatkan Akurasi OCR di .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

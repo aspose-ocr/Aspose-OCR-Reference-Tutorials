@@ -10,10 +10,6 @@ url: /nl/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rechthoeken voor alinea's te extraheren in OCR-beeldherkenning
 
 ## Introductie
@@ -128,10 +124,3 @@ In deze tutorial hebben we **hoe rechthoeken te extraheren** voor alinea's met A
 **Laatst bijgewerkt:** 2025-12-17  
 **Getest met:** Aspose.OCR 24.11 voor .NET  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

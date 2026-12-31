@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Gyorsan végezz OCR-t képeken Python segítségével. Tanulj meg OCR-motort
   létrehozni, hibákat kezelni, és szöveget kinyerni egy lépésről‑lépésre útmutatóban.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Kép betöltése OCR – OCR motor létrehozása Pythonban – Teljes útmutató
 url: /hu/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kép OCR betöltése – OCR motor létrehozása Pythonban
 
@@ -245,8 +241,3 @@ Ne feledd: a robusztus OCR nem csak a választott könyvtárról szól; a hibame
 - Integráld az OCR kimenetet egy adatbázisba vagy keresőindexbe dokumentum‑lekérdezési felhasználási esetekhez.
 
 Van kérdésed vagy egy különös edge case‑ed? Írj kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

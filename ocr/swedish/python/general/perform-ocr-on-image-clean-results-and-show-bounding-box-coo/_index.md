@@ -23,10 +23,6 @@ title: Utför OCR på bild – Rensa resultat och visa koordinater för avgräns
 url: /sv/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild – Rensa resultat och visa koordinater för avgränsningsrutor
 
 Har du någonsin behövt **perform OCR on image** filer men fått rörig text och är osäker på var varje ord finns på bilden? Du är inte ensam. I många projekt—fakturadigitalisering, kvittoskanning eller enkel textutvinning—är det råa OCR‑utdata bara det första hindret. Den goda nyheten? Du kan rensa den utdata och omedelbart se varje regions avgränsningsrutekoordinater utan att skriva en massa boilerplate‑kod.
@@ -43,8 +39,6 @@ I den här guiden går vi igenom **how to extract OCR**, kör en **how to clean 
 > **Pro tip:** Om du använder Tesseract ger `pytesseract.image_to_data`‑funktionen dig redan avgränsningsrutor. Du kan omsluta dess resultat i en liten adapter som efterliknar `engine.recognize`‑API:t som visas nedan.
 
 ---
-
-![utför OCR på bild exempel](image-placeholder.png "utför OCR på bild exempel")
 
 *Alt text: diagram som visar hur man utför OCR på bild och visualiserar avgränsningsrutekoordinater*
 
@@ -178,8 +172,3 @@ Du har precis lärt dig **how to perform OCR on image**, rensat den råa utdata 
 Om du stöter på konstigheter, kom ihåg att den största vinsten kommer från ett solidt post‑processing‑steg; en ren sträng är mycket enklare att arbeta med än en rå dump av tecken.
 
 Lycka till med kodandet, och må dina OCR‑pipelines alltid vara prydliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

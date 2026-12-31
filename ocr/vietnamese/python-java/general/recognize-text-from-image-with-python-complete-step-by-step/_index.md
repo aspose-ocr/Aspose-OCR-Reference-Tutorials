@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Nhận dạng văn bản từ hình ảnh bằng Python OCR. Tìm hiểu cách tải hình
   ảnh cho OCR, thiết lập chế độ độ chính xác cao và chạy nhận dạng OCR để chuyển hình
   ảnh thành văn bản.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -44,10 +44,6 @@ tags:
 title: Nhận dạng văn bản từ hình ảnh bằng Python – Hướng dẫn chi tiết từng bước
 url: /vi/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn OCR Python đầy đủ
 
@@ -260,8 +256,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

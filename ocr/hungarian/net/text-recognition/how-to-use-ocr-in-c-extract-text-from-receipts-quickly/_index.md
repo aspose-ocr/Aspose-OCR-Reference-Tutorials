@@ -24,10 +24,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg gyors kinyerése nyugtákr
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk az OCR-t C#-ban – Szöveg kinyerése a nyugtákból gyorsan
 
 Ever wondered **how to use OCR** to pull data straight out of a photo of a grocery receipt? You're not the only one. In many small‑business apps, the bottleneck is turning a blurry PNG into structured text you can actually work with.  
@@ -53,8 +49,6 @@ By the end you’ll have a self‑contained program that extracts the text from 
 * A sample receipt image – `receipt.png` works fine, but any common raster format will do.  
 
 If you already have those, great – let’s dive in.
-
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
 
 ## Step 1: Install Aspose.OCR and Create a New Project
 
@@ -225,8 +219,3 @@ A: Spin up a `Parallel.ForEach` loop and reuse a single `OcrEngine` instance –
 
 **Q: Does this work with mobile photos taken at an angle?**  
 A: The engine includes basic deskewing, but for heavily skewed images you might pre‑process with an image‑processing library (e.g., OpenCV) to straighten the receipt first.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

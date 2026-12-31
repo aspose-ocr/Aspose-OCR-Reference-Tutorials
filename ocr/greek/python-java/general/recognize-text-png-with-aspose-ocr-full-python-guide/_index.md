@@ -24,10 +24,6 @@ title: Αναγνώριση κειμένου PNG με Aspose OCR – Πλήρη�
 url: /el/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου png με Aspose OCR – Πλήρης Οδηγός Python
 
 Έχετε ποτέ χρειαστεί να **αναγνωρίσετε κείμενο png** αρχεία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί πραγματικά να διαβάσει κυριλλικούς χαρακτήρες; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να εξάγουν κείμενο από αρχεία εικόνας που περιέχουν μη‑λατινικά σενάρια.  
@@ -54,7 +50,7 @@ url: /el/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - Πακέτα `aspose-ocr` και `aspose-storage`, τα οποία μπορείτε να εγκαταστήσετε μέσω pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Συμβουλή:** Εάν χρησιμοποιείτε εικονικό περιβάλλον, ενεργοποιήστε το πρώτα—αυτό διατηρεί τις εξαρτήσεις σας οργανωμένες.
@@ -202,8 +198,3 @@ def ocr_folder(folder_path: str, output_folder: str):
 Τώρα έχετε μια ισχυρή, ολοκληρωμένη λύση για **αναγνώριση κειμένου png** αρχείων με Aspose OCR, αυτόματη **εντοπισμό κυριλλικών χαρακτήρων**, και **εξαγωγή κειμένου από εικόνα** για επεξεργασία downstream. Το script είναι έτοιμο να εκτελεστεί, εύκολο στην επέκταση, και περιλαμβάνει ένα γρήγορο βήμα επαλήθευσης για να διασφαλίσετε ότι μπορείτε να **διαβάζετε κυριλλικά γράμματα** σωστά.  
 
 Τι ακολουθεί; Δοκιμάστε να τροφοδοτήσετε το αποτέλεσμα του OCR σε ένα API μετάφρασης, ή συνδυάστε το με έναν δημιουργό PDF για να δημιουργήσετε έγγραφα με δυνατότητα αναζήτησης. Μπορείτε επίσης να εξερευνήσετε άλλα modules του Aspose—όπως το `aspose.pdf`—για να ενσωματώσετε το εξαγόμενο κείμενο απευθείας σε PDF. Συνεχίστε να πειραματίζεστε, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

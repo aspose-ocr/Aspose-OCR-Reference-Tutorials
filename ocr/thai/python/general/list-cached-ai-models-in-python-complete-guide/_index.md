@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: เรียนรู้วิธีแสดงรายการโมเดล AI ที่เก็บไว้ในแคชโดยใช้ AI SDK ในภาษา Python
   รวมถึงขั้นตอนการดึงไดเรกทอรีแคชของโมเดลและการจัดการโมเดล AI ในเครื่องอย่างมีประสิทธิภาพ
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -57,10 +57,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -70,10 +69,6 @@ tags:
 title: รายการโมเดล AI ที่แคชใน Python – คู่มือฉบับสมบูรณ์
 url: /th/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # รายการโมเดล AI ที่แคชไว้ใน Python – คู่มือฉบับสมบูรณ์
 
@@ -163,8 +158,6 @@ Model cache directory: /home/you/.cache/ai/models
 ---
 
 ## Visual Summary
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* แผนภาพแสดงกระบวนการ **list cached AI models** ด้วย AI SDK ใน Python
 
@@ -310,8 +303,3 @@ A: เปลี่ยนบรรทัด import ให้เป็นชื่
 - [วิธีทำ Batch OCR รูปภาพด้วย List ใน Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [สกัดข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีสกัดข้อความจากไฟล์ ZIP ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

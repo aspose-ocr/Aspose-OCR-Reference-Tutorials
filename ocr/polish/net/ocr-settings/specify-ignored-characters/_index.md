@@ -7,10 +7,6 @@ weight: 14
 url: /pl/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ ignorowane znaki w rozpoznawaniu obrazu OCR
 
 ## Wstęp
@@ -106,9 +102,3 @@ O4: Aspose.OCR obsługuje szeroką gamę języków, co czyni go wszechstronnym w
 ### P5: Czy mogę kupić tymczasową licencję na Aspose.OCR?
 
  Odpowiedź 5: Tak, jeśli potrzebujesz licencji tymczasowej, możesz ją uzyskać[Tutaj](https://purchase.aspose.com/temporary-license/) do krótkotrwałego użytkowania.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

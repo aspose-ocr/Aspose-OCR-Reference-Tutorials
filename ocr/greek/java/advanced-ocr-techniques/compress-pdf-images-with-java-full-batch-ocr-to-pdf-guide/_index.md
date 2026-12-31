@@ -51,10 +51,6 @@ title: Συμπίεση εικόνων PDF με Java – Οδηγός πλήρο
 url: /el/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπίεση Εικόνων PDF με Java – Οδηγός Πλήρους Batch OCR σε PDF
 
 Έχετε ποτέ χρειαστεί να **συμπιέσετε εικόνες PDF** ενώ μετατρέπετε έναν φάκελο PNG σε αναζητήσιμα PDF; Δεν είστε μόνοι. Σε πολλά αυτοματοποιημένα pipelines το μεγαλύτερο πρόβλημα είναι η διαχείριση της ποιότητας της εικόνας, της ακρίβειας του OCR και του τελικού μεγέθους του PDF—όλα ταυτόχρονα.  
@@ -286,7 +282,6 @@ name.toLowerCase().endsWith(".bmp")
 
 ![Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output](alt="Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output")
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας projects.
@@ -294,8 +289,3 @@ name.toLowerCase().endsWith(".bmp")
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

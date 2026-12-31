@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: tekst extraheren uit afbeeldingen met Python OCR. Leer automatische taaldetectie,
   parallelle verwerking en batchherkenning in een beknopte tutorial.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -43,10 +43,6 @@ title: tekst uit afbeeldingen halen in Python – volledige OCR-gids
 url: /nl/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst uit afbeeldingen extraheren in Python – Volledige OCR-gids
 
 Heb je je ooit afgevraagd hoe je **tekst uit afbeeldingen** kunt **extraheren** zonder elk woord handmatig te typen? Je bent niet de enige. Of je nu oude bonnen digitaliseert, een doorzoekbaar documentarchief opzet, of gewoon speelt met coole AI-trucs, de mogelijkheid om tekst uit plaatjes te halen is een onmisbare vaardigheid voor elke Python‑ontwikkelaar van vandaag.
@@ -73,8 +69,6 @@ Voordat we beginnen, zorg dat je het volgende hebt:
 4. Basiskennis van Python‑functies en loops.
 
 Dat is alles—geen zware afhankelijkheden, geen GPU‑magie, gewoon pure Python.
-
-![voorbeeld van tekst uit afbeeldingen extraheren](https://example.com/ocr-demo.png "Schermafbeelding die de uitvoer van tekst uit afbeeldingen extraheren toont")
 
 *Alt‑tekst: voorbeeld van tekst uit afbeeldingen‑demo‑schermafbeelding*
 
@@ -269,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

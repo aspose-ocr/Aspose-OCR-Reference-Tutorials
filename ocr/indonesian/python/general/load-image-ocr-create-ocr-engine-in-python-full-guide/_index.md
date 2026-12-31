@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Muat OCR gambar dengan cepat menggunakan Python. Pelajari cara membuat
   mesin OCR, menangani kesalahan, dan mengekstrak teks dalam tutorial langkah demi
   langkah.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -22,10 +22,6 @@ tags:
 title: Muat Gambar OCR – Buat Mesin OCR di Python – Panduan Lengkap
 url: /id/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Muat OCR Gambar – Membuat Mesin OCR di Python
 
@@ -246,8 +242,3 @@ Ingat: OCR yang kuat bukan hanya tentang pustaka yang Anda pilih; itu tentang pe
 - Integrasikan output OCR ke basis data atau indeks pencarian untuk kasus penggunaan penelusuran dokumen.
 
 Punya pertanyaan atau kasus tepi yang unik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

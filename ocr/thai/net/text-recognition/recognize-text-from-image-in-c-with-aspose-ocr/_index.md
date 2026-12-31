@@ -23,10 +23,6 @@ title: แยกข้อความจากภาพใน C# ด้วย As
 url: /th/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อความจากรูปภาพใน C# ด้วย Aspose OCR
 
 เคยต้อง **recognize text from image** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรใน C# หรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่ก็เจออุปสรรคเดียวกันเมื่อต้องเจอกับ OCR ครั้งแรก ในบทแนะนำนี้เราจะลงลึกไปยังโซลูชันที่ทำงานได้จริงที่ช่วยให้คุณ **extract text from png**, **convert image to text**, และแม้กระทั่ง **read embedded resource c#** สำหรับการใช้งานใบอนุญาตโดยไม่ต้องกังวล
@@ -199,8 +195,3 @@ foreach (var path in images)
 เราได้เดินผ่านตัวอย่างครบวงจรที่พร้อมใช้งานในระดับผลิตภัณฑ์ ซึ่งแสดงวิธี **recognize text from image** ใน C# ด้วย Aspose OCR ตั้งแต่การอ่าน Embedded Resource สำหรับใบอนุญาตจนถึงการโหลด PNG, ทำ OCR, และพิมพ์ผลลัพธ์ ทุกขั้นตอนถูกครอบคลุมแล้ว  
 
 ตอนนี้คุณสามารถ **extract text from png**, **convert image to text**, และแม้กระทั่ง **read embedded resource c#** สำหรับการใช้งานใบอนุญาต—ทั้งหมดในไม่กี่สิบบรรทัดของโค้ด อย่าลังเลที่จะทดลองกับภาษาอื่น, ชุดภาพขนาดใหญ่, หรือรวมผลลัพธ์เข้ากับ pipeline การประมวลผลเอกสารของคุณเอง ขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: PNG에서 텍스트 추출 – 완전한 Aspose OCR 튜토리얼
 url: /ko/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출 – 완전한 Aspose OCR 튜토리얼
 
 PNG 파일에서 **텍스트를 추출**하려고 했지만 결과가 엉망이었나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—청구서, 영수증, 스캔된 양식 등—에서 OCR 출력 품질은 자동화 파이프라인의 성공을 좌우합니다.  
@@ -216,8 +212,3 @@ Thank you for your business!
 행복한 코딩 되시고, OCR이 언제나 정확하기를 바랍니다! 
 
 ![Extract text from png example](/images/extract-text-from-png.png "extract text from png – Aspose OCR demo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

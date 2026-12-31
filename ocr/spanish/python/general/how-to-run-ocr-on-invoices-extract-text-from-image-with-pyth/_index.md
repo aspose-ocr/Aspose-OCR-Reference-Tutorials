@@ -23,10 +23,6 @@ title: Cómo ejecutar OCR en facturas – Extraer texto de una imagen con Python
 url: /es/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ejecutar OCR en facturas – Extraer texto de una imagen con Python
 
 ¿Alguna vez te has preguntado **cómo ejecutar OCR** en una factura escaneada y obtener texto limpio y buscable? No estás solo. Muchos desarrolladores se topan con un muro cuando la salida cruda del OCR está llena de errores ortográficos, saltos de línea rotos y puntuación ausente. En este tutorial recorreremos una solución full‑stack que no solo **extrae texto de la imagen**, sino que también **mejora la precisión del OCR** mediante un post‑procesamiento con un modelo AI de Aspose.
@@ -47,7 +43,7 @@ Antes de poder **cargar la imagen para OCR**, debemos asegurarnos de que las bib
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Consejo profesional:** Si planeas usar aceleración GPU, instala `torch` con soporte CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -303,8 +299,3 @@ Hemos cubierto **cómo ejecutar OCR** en facturas, desde cargar la imagen hasta 
 Pruébalo con diferentes diseños de facturas—quizá un recibo manuscrito o un contrato escaneado. El mismo pipeline se adapta con mínimas modificaciones, demostrando que una combinación bien estructurada de OCR + IA es una herramienta versátil para cualquier proyecto de automatización documental.
 
 Si te resultó útil esta guía, considera compartirla con tus compañeros o darle una estrella al repositorio que aloja los paquetes Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

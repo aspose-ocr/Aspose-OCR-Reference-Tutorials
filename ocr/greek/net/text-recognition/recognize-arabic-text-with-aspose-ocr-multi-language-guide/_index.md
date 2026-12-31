@@ -26,10 +26,6 @@ title: Αναγνώριση αραβικού κειμένου με το Aspose O
 url: /el/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση αραβικού κειμένου με Aspose OCR – Πλήρες Πολλαπλών‑Γλωσσών Tutorial
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε αραβικό κείμενο** από μια φωτογραφία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να το κάνει χωρίς εκτενή εγκατάσταση; Δεν είστε μόνοι. Σε πολλές πραγματικές εφαρμογές—όπως σαρωτές αποδείξεων, μεταφραστές πινακίδων ή πολυγλωσσικά chatbots—η λήψη καθαρών αραβικών χαρακτήρων από μια εικόνα είναι το πρώτο, και συχνά το πιο δύσκολο, βήμα.
@@ -229,9 +225,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![παράδειγμα αναγνώρισης αραβικού κειμένου](https://example.com/arabic-ocr.png "Στιγμιότυπο οθόνης που δείχνει το Aspose OCR σε δράση")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

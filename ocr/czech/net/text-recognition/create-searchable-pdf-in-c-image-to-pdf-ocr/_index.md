@@ -25,10 +25,6 @@ title: Vytvořte prohledávatelný PDF v C# – OCR z obrázku do PDF
 url: /cs/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF v C# – Obrázek na PDF OCR
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného dokumentu, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha kancelářských pracovních postupech je prohledávatelné PDF rozdíl mezi souborem, který končí v mrtvé uličce, a prohledávatelným archivem.  
@@ -186,8 +182,6 @@ Open `output.pdf` and you should be able to type any word from the original TIFF
 
 ---
 
-![Příklad vytvoření prohledávatelného PDF](placeholder-image.png){: .align-center alt="příklad vytvoření prohledávatelného pdf"}
-
 *Snímek obrazovky výše ukazuje prohledávatelné PDF otevřené v prohlížeči s aktivní skrytou textovou vrstvou.*
 
 ---
@@ -241,8 +235,3 @@ If you’re ready to go further, try:
 
 * **Convert TIFF to PDF** pro neprohledávatelné archivy (stačí přeskočit krok OCR).  
 * Experimentujte s **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

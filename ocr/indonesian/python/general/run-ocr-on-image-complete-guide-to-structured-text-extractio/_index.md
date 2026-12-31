@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Pelajari cara menjalankan OCR pada gambar dan mengekstrak teks beserta
   koordinatnya menggunakan pengenalan OCR terstruktur. Kode Python langkah demi langkah
   disertakan.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -23,10 +23,6 @@ tags:
 title: Jalankan OCR pada gambar – Panduan Lengkap untuk Ekstraksi Teks Terstruktur
 url: /id/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jalankan OCR pada gambar – Panduan Lengkap untuk Ekstraksi Teks Terstruktur
 
@@ -157,8 +153,6 @@ img.show()
 
 ![run OCR on image contoh menampilkan kotak pembatas](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Teks alt di atas mengandung **kata kunci utama**, memenuhi persyaratan SEO untuk atribut alt gambar.
-
 ---
 
 ## Mengapa Pengenalan OCR Terstruktur Lebih Baik daripada Ekstraksi Teks Sederhana
@@ -248,8 +242,3 @@ Anda kini memiliki solusi mandiri yang solid untuk **menjalankan OCR pada gambar
 Apa selanjutnya? Coba ganti mesin `aocr` dengan pustaka lain (Tesseract, EasyOCR) dan lihat bagaimana output terstruktur mereka berbeda. Bereksperimenlah dengan strategi post‑processing lain, seperti pemeriksaan ejaan atau filter regex khusus, untuk meningkatkan akurasi pada domain Anda. Dan jika Anda membangun pipeline yang lebih besar, pertimbangkan menyimpan pasangan `(text, bounds)` ke dalam basis data untuk analisis di masa mendatang.
 
 Selamat coding, semoga proyek OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

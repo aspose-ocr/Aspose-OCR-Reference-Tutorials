@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: 이미지를 왜곡 보정하는 방법, 이미지에서 텍스트를 인식하는 방법, 스캔에서 노이즈를 제거하고 스캔된 이미지를 텍스트로 변환하는
   이미지 전처리 파이프라인을 구축하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -21,10 +21,6 @@ tags:
 title: 이미지 기울기 보정 방법 – OCR 완전 가이드
 url: /ko/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지 기울기 보정 방법 – OCR 완전 가이드
 
@@ -201,8 +197,3 @@ print(recognized_text)
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*  
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요—파이프라인을 미세 조정하는 데 기꺼이 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

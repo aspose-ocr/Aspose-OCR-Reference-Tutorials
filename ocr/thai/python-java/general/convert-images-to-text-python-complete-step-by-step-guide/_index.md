@@ -44,10 +44,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความด้วย Python – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **convert images to text python** ทำได้อย่างไรโดยไม่ต้องค้นหาหลายสิบไลบรารี? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังดิจิไทซ์ใบเสร็จเก่า ดึงข้อมูลจากใบแจ้งหนี้ที่สแกนไว้ หรือสร้างคลัง PDF ที่สามารถค้นหาได้ การแปลงรูปภาพเป็นไฟล์ข้อความธรรมดาเป็นงานประจำวันของนักพัฒนาหลายคน
@@ -95,7 +91,7 @@ source venv/bin/activate
 Aspose.OCR เป็นไลบรารีเชิงพาณิชย์ แต่มี wheel แบบ NuGet‑style ที่ฟรีและสามารถดึงจาก PyPI ได้ รันคำสั่งต่อไปนี้ภายใน virtual environment ที่เปิดใช้งานแล้ว:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 หากเจอข้อผิดพลาดเรื่องสิทธิ์ ให้เพิ่ม flag `--user` หรือรันคำสั่งด้วย `sudo` (สำหรับ Linux/macOS เท่านั้น) หลังการติดตั้งคุณควรเห็นข้อความประมาณนี้:
@@ -249,11 +245,5 @@ deactivate
 
 ## สิ่งที่คุณควรเรียนต่อไป
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

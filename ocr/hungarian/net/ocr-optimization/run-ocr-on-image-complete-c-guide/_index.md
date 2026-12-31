@@ -53,10 +53,6 @@ title: OCR futtatása képen – Teljes C# útmutató
 url: /hu/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen – Teljes C# útmutató
 
 Valaha is szükséged volt **run OCR on image** fájlok futtatására, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő elakad ebben, amikor először próbál szöveget olvasni képadatokból. A jó hír, hogy néhány C# sorral ki tudod nyerni a szöveget nyugtaolvasó szkennelt számlákról, PDF-ekről vagy bármilyen képről, amit csak bevetel. Ebben az útmutatóban végigvezetünk egy teljes, azonnal futtatható példán, amely megmutatja, hogyan **load image for OCR**, hogyan használhatod a GPU gyorsítást, és hogyan korlátozhatod biztonságosan a memóriahasználatot.
@@ -83,8 +79,6 @@ Nincs szükség külső szolgáltatásokra – csak egy helyi könyvtárra és e
 | Any C# IDE (Visual Studio, Rider, VS Code) | Gyors fordítás és hibakeresés céljából |
 
 Ha nincs GPU-d, a kód egyszerűen CPU módra vált vissza – semmi gond.
-
-![Run OCR on image példakimenet, amely a felismert számla szöveget mutatja.](https://example.com/ocr-output.png "OCR futtatása képen – minta konzol kimenet")
 
 *Alt szöveg: Run OCR on image példakimenet, amely a felismert számla szöveget mutatja.*
 
@@ -225,8 +219,3 @@ Próbáld ki néhány különböző számla elrendezéssel, finomítsd a konfigu
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan nyerjünk ki szöveget képről téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

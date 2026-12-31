@@ -4,7 +4,7 @@ date: 2026-06-22
 description: تعلم كيفية سرد نماذج الذكاء الاصطناعي المخزنة مؤقتًا باستخدام مجموعة
   أدوات الذكاء الاصطناعي في بايثون. يتضمن خطوات لاسترجاع دليل ذاكرة التخزين المؤقت
   للنماذج وإدارة نماذج الذكاء الاصطناعي المحلية بفعالية.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: قائمة نماذج الذكاء الاصطناعي المخزنة مؤقتًا في بايثون – دليل كامل
 url: /ar/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # قائمة نماذج الذكاء الاصطناعي المخزنة مؤقتًا في بايثون – دليل كامل
 
@@ -163,8 +158,6 @@ Model cache directory: /home/you/.cache/ai/models
 ---
 
 ## ملخص بصري
-
-![مخطط يوضح كيفية سرد نماذج الذكاء الاصطناعي المخزنة، استرجاع أسمائها، وتحديد موقع دليل الذاكرة المؤقتة](https://example.com/images/list-cached-ai-models.png)
 
 *نص بديل:* مخطط يوضح العملية لـ **list cached AI models** باستخدام AI SDK في بايثون.
 
@@ -308,8 +301,3 @@ Enter a model name to purge (or press Enter to skip):
 - [كيفية معالجة مجموعة من صور OCR باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

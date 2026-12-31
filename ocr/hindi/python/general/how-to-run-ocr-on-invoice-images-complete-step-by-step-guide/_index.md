@@ -25,10 +25,6 @@ title: इनवॉइस इमेजेज़ पर OCR कैसे चल�
 url: /hi/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इनवॉइस इमेजेज़ पर OCR चलाने का पूरा चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **कैसे OCR चलाएँ** किसी स्कैन किए गए इनवॉइस पर और साफ़, सर्चेबल टेक्स्ट प्राप्त करें बिना घंटों तक सफ़ाई किए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में कच्चा OCR आउटपुट अक्सर गलत पहचान से भरा होता है—जैसे “O” को “0”, “l” को “1”, या यहाँ‑तक कि पूरे शब्द गड़बड़। अच्छी खबर? कुछ ही पंक्तियों के Python कोड से आप न सिर्फ **इमेज पर OCR कर सकते** हैं बल्कि Hugging Face के हल्के मॉडल का उपयोग करके **OCR त्रुटियों को स्वचालित रूप से सुधार** भी सकते हैं।
@@ -50,7 +46,7 @@ url: /hi/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-g
 आप आवश्यक लाइब्रेरीज़ इस तरह इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** यदि आप GPU पर LLM चलाने की योजना बना रहे हैं, तो CUDA सपोर्ट के साथ `torch` इंस्टॉल करें (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`)।
@@ -263,8 +259,3 @@ model_cfg = AsposeAIModelConfig(
 कोडिंग का आनंद लें, और आपकी OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें! 
 
 ![इनवॉइस इमेज पर OCR चलाने का उदाहरण](ocr_invoice_example.png "इनवॉइस पर OCR चलाने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

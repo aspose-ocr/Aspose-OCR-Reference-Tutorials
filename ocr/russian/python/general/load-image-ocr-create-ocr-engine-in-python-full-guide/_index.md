@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Быстро загружайте изображение для OCR с помощью Python. Узнайте, как
   создать OCR‑движок, обрабатывать ошибки и извлекать текст в пошаговом руководстве.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Загрузка изображения OCR – Создание OCR‑движка в Python – Полное руководство
 url: /ru/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Load Image OCR – Create OCR Engine in Python
 
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - Интегрируйте вывод OCR в базу данных или поисковый индекс для сценариев поиска по документам.
 
 Есть вопросы или странный кейс, с которым столкнулись? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: OCR用画像の前処理 – Javaでテキスト抽出精度を向上さ�
 url: /ja/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像の前処理 – 完全な Java ガイド
 
 **preprocess image for OCR** を試したことがありますか？ それでも文字化けした出力になることはありませんか？ あなただけではありません。実際のプロジェクトでは、生のスキャンやスマートフォンで撮影した画像に歪み、ノイズ、低コントラストが含まれ、最も高度な認識エンジンさえも混乱させます。良いニュースは、短い前処理パイプライン—de‑skew、denoise、binarize—を行うだけで **improve OCR accuracy preprocessing** を大幅に向上させられることです。
@@ -214,8 +210,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *OCR パイプラインを強化したいですか？ コードを取得し、フィルタを調整して、精度が上がる様子を確認してください。問題があれば下のコメントで教えてください—ハッピーコーディング！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でOCRファイルを一括処理する方法 – 完全コード例
 url: /ja/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でファイルをバッチ OCR する方法 – 完全ガイド
 
 PDF や画像スキャンの山を **バッチ OCR** したいと考えたことはありませんか？ 各ファイルごとに別々のループを書かなければならない壁にぶつかる開発者は多いです。朗報です。Aspose OCR を使えば、ファイルのコレクションを 1 つのエンジンに渡すだけで、重い処理を任せられます。  
@@ -213,8 +209,3 @@ class Program
 - **代替ライブラリ**: オープンソースを求めるなら Tesseract.NET と比較検討—どちらも **extract text scanned pdf** が可能ですが、ライセンス形態と初期精度に違いがあります  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

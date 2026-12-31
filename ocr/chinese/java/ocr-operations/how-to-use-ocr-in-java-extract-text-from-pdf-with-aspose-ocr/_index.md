@@ -22,10 +22,6 @@ title: 如何在 Java 中使用 OCR – 使用 Aspose.OCR 从 PDF 中提取文�
 url: /zh/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 使用 Aspose.OCR 从 PDF 中提取文本
 
 有没有想过 **如何使用 OCR** 将扫描的 PDF 转换为可搜索的文本？你并不是唯一有此困惑的人。大多数开发者在面对以图像形式存在的 PDF 时都会卡住，常规的文本提取器往往返回空。好消息是，只需几行 Java 代码和 Aspose.OCR，你就可以 **从 PDF 中提取文本**、**将 PDF 转换为图像**，以及 **识别扫描的 PDF**，整个工作流轻松完成。
@@ -41,8 +37,6 @@ url: /zh/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 - 一个 IDE 或简单的文本编辑器加上终端。
 
 就这些。无需 Maven、Gradle 或其他额外依赖——只需把 Aspose.OCR JAR 放入类路径即可。
-
-![how to use OCR example](image-placeholder.png "how to use OCR example")
 
 ## 第一步 – 加载 Aspose.OCR 授权（为何重要）
 
@@ -225,8 +219,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *祝编码愉快！如果在使用过程中遇到授权错误或意外的空结果等问题，欢迎在下方留言，我随时乐意帮助调试。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

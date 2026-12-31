@@ -46,10 +46,6 @@ title: tekst herkennen uit afbeelding met Java – Complete Aspose OCR-gids
 url: /nl/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit afbeelding – volledige Aspose OCR tutorial
 
 Heb je ooit **tekst moeten herkennen uit afbeelding** maar bleven de resultaten domeinspecifieke woorden missen? Je bent niet de enige. In veel projecten—denk aan het scannen van schema's, handleidingen of juridische PDF's—komt de ingebouwde spellingscontrole simpelweg niet met het jargon overeen.  
@@ -205,8 +201,3 @@ Voel je vrij om een reactie achter te laten als je tegen problemen aanloopt, of 
 - [tekst herkennen uit afbeelding met Aspose OCR – volledige Java OCR tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

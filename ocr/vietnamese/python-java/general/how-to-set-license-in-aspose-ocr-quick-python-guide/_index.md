@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tìm hiểu cách thiết lập giấy phép trong Aspose OCR và cách xác thực giấy
   phép bằng một script Python ngắn gọn. Thực hiện các hướng dẫn từng bước để kích
   hoạt một cách dễ dàng.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license
@@ -22,10 +22,6 @@ tags:
 title: Cách thiết lập giấy phép trong Aspose OCR – Hướng dẫn nhanh Python
 url: /vi/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Đặt Giấy Phép cho Aspose OCR – Hướng Dẫn Nhanh Python
 
@@ -191,8 +187,3 @@ Mỗi chủ đề này dựa trên một engine đã được cấp phép thành
 Chúng ta đã bao quát toàn bộ quy trình **cách đặt giấy phép** cho Aspose OCR, trình bày **cách xác thực giấy phép**, và cung cấp một script hoàn chỉnh, có thể chạy được và in ra “License OK”. Bằng cách xử lý lỗi từ đầu và sử dụng biến môi trường, bạn giữ cho ứng dụng của mình vừa an toàn vừa ổn định.
 
 Có thêm câu hỏi về OCR, giấy phép, hoặc tích hợp Aspose vào pipeline lớn hơn? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

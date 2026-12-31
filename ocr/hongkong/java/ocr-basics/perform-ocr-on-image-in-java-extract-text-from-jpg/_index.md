@@ -52,10 +52,6 @@ title: 在 Java 中對圖像執行 OCR – 從 JPG 提取文字
 url: /zh-hant/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中對圖像執行 OCR – 從 JPG 提取文字
 
 如果你需要在 Java 中**對圖像執行 OCR**，你來對地方了。接下來的幾分鐘內，你將看到如何**載入 OCR 圖像**、設定現代引擎，最後只用幾行程式碼就**從圖像提取文字**。不需要神祕的函式庫，也不需要繁重的設定——只有乾淨、可執行的程式碼。
@@ -238,8 +234,6 @@ if (m.find()) {
 
 以下是完整程式碼，你可以直接複製貼上到 `OcrDemo.java`。只要 OCR SDK 已加入 classpath，即可直接編譯執行。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -247,8 +241,3 @@ if (m.find()) {
 - [使用 Aspose OCR 識別圖像文字 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 以語言進行圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

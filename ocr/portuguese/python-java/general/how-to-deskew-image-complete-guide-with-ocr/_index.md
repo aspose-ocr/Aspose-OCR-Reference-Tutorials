@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aprenda a corrigir a inclinação de imagens, reconhecer texto a partir
   de imagens e criar um pipeline de pré‑processamento de imagens para remover ruído
   de digitalizações e converter imagens escaneadas em texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Como Desinclinar Imagem – Guia Completo com OCR
 url: /pt/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como Deskew Image – Guia Completo com OCR
 
@@ -202,8 +198,3 @@ Sinta‑se à vontade para experimentar diferentes limiares, raios de denoise, o
 ---
 
 *Feliz codificação! Se encontrar problemas, deixe um comentário abaixo—ficarei feliz em ajudar a ajustar o pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

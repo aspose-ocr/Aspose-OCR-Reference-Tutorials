@@ -23,10 +23,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Aspose ile Çevrimdışı OCR (Ad
 url: /tr/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Metin Çıkarma – Aspose ile Çevrimdışı OCR
 
 Görüntüden **metin çıkarmak** istediğinizde ağ gecikmesi ya da lisans kısıtlamaları konusunda endişe duyduğunuz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, özellikle kaynak hem English hem de Arabic karakterler içerdiğinde, internet erişimi olmayan bir sunucuda OCR çalıştırmaya çalıştığında bir engelle karşılaşıyor.
@@ -224,8 +220,3 @@ Bir deneyin, dil listesini Çince ya da Hintçe ihtiyacınıza göre ayarlayın 
 - OCR çıktısını **Entity Framework** ile birleştirerek çıkarılan verileri bir veritabanına kaydedin.
 
 Kodlamaktan keyif alın ve unutmayın: en iyi OCR sonuçları temiz görüntüler ve doğru dil kaynaklarıyla başlar. Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—yardımcı olmaktan mutluluk duyarım!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

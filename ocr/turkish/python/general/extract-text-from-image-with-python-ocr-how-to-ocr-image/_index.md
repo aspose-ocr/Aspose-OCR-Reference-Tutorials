@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Python'ın aocr kütüphanesini kullanarak görüntüden metin çıkarın. Görüntüyü
   OCR ile nasıl işleyebileceğinizi, OCR için görüntüyü nasıl yükleyeceğinizi ve sadece
   birkaç satırda özel karakterleri nasıl tanıyacağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Python OCR ile Görüntüden Metin Çıkarma – Görüntüyü OCR Nasıl Yapılır
 url: /tr/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR ile Görüntüden Metin Çıkarma – OCR Nasıl Yapılır
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Görsel örneği:*  
-![Görselden metin çıkarma örnek çıktısı](https://example.com/ocr-output.png "Görselden metin çıkarma örnek çıktısı")
 
 > **Not:** `print` çağrısı modern Python’da varsayılan olarak UTF‑8 kodlamasını kullanır, bu yüzden çoğu terminalde özel karakterleri doğru şekilde görmelisiniz. Eğer bozuk çıktı alırsanız, konsolunuzu UTF‑8’e ayarlayın veya dizeyi `encoding='utf-8'` ile bir dosyaya yazın.
 
@@ -294,8 +287,3 @@ Deneyin, dil ayarlarını değiştirin ve verilerinizin anında aranabilir hale 
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR kullanarak C# ile görüntü metni çıkarma ve dil seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görselden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: πώς να εξάγετε OCR από εικόνες χρησιμοποιώντας Python – ένα παράδειγμα
   OCR σε Python που δείχνει πώς να φορτώσετε εικόνα για OCR και να εξάγετε κείμενο
   από απόδειξη.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -23,10 +23,6 @@ tags:
 title: πώς να εξάγετε OCR σε Python – Βήμα‑βήμα Εγχειρίδιο
 url: /el/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # πώς να εξάγετε OCR σε Python – Πλήρης Οδηγός
 
@@ -205,8 +201,3 @@ python ocr_receipt.py
 Μόλις περάσαμε από ένα πλήρες **python ocr example** που δείχνει **πώς να εξάγετε OCR** κείμενο από εικόνα απόδειξης, φιλτράροντας σύμβολα χαμηλής εμπιστοσύνης, και εξάγοντας καθαρά αποτελέσματα. Τα βήματα είναι απλά, ο κώδικας αυτόνομος, και η προσέγγιση αρκετά ευέλικτη για μεγαλύτερα έργα.
 
 Δοκιμάστε το με τις δικές σας αποδείξεις, προσαρμόστε το όριο εμπιστοσύνης, και στη συνέχεια κλιμακώστε σε επεξεργασία παρτίδας. Αν αντιμετωπίσετε ιδιομορφίες—όπως ένα αχνό λογότυπο ή μια ασυνήθιστη γραμματοσειρά—θυμηθείτε τις συμβουλές για περιπτώσεις άκρων παραπάνω. Καλή προγραμματιστική δουλειά, και οι pipelines OCR σας να είναι πάντα ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

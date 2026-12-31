@@ -23,10 +23,6 @@ title: Aspose OCR Example – Enable Spellcheck and Fix Errors in C#
 url: /net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Example – Enable Spellcheck and Fix Errors in C#
 
 Ever needed an **Aspose OCR example** that not only reads text from an image but also cleans up those pesky spelling mistakes? You're not the only one. In many real‑world projects the raw OCR output is riddled with typos, especially when the source image contains low‑contrast fonts or handwritten notes.  
@@ -211,8 +207,3 @@ You now have a **complete Aspose OCR example** that demonstrates **how to enable
 Ready for the next step? Try swapping the language to Spanish, feed a multi‑page PDF, or integrate the output into a searchable Azure Cognitive Search index. The same pattern applies—just adjust the language flag and maybe expand the custom dictionary.
 
 If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment below. Happy coding, and may your OCR results always be error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: extraire le texte des images PNG avec C# – OCR par lots avec Aspose OCR
 url: /fr/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extraire du texte d'images à partir de PNG avec C# – OCR par lot avec Aspose OCR
 
 Vous avez déjà eu besoin d'**extraire du texte d'images** d'un dossier de PNG numérisés mais vous êtes resté bloqué sur la question « comment le rendre rapide ? »? Vous n'êtes pas seul. Dans de nombreux projets réels, les développeurs doivent **définir le parallélisme maximal** afin que des dizaines de pages soient traitées en quelques secondes au lieu de minutes.  
@@ -216,8 +212,3 @@ Vous disposez maintenant d’une recette solide, de bout en bout, pour **extrair
 Et après ? Essayez de remplacer la liste de PNG par une boucle dynamique `Directory.GetFiles`, expérimentez différents nombres de threads, ou alimentez la sortie dans un PDF recherchable. Le même schéma s’étend à des centaines de pages avec à peine une ligne de code supplémentaire.
 
 Des questions ou un cas limite difficile ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

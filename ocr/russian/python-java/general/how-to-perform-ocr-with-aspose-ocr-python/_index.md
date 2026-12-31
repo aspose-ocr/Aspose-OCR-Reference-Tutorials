@@ -58,10 +58,6 @@ title: Как выполнить OCR с помощью Aspose OCR на Python
 url: /ru/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR с Aspose OCR Python
 
 Когда‑нибудь задавались вопросом **как выполнять OCR** на чеке, счете‑фактуре или любом отсканированном документе с помощью Python? Вы не одиноки. Во многих реальных проектах извлечение текста из изображений — первый шаг к автоматизации, аналитике или архивированию.  
@@ -83,7 +79,7 @@ url: /ru/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | Требование | Почему это важно |
 |-------------|----------------|
 | Python 3.8+ | Колёса Aspose OCR ориентированы на современные интерпретаторы |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Основная библиотека, выполняющая тяжёлую работу |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Основная библиотека, выполняющая тяжёлую работу |
 | A sample image (e.g., `receipt.tif`) | Пример изображения (например, `receipt.tif`) |
 | Basic `json` knowledge | Базовые знания `json` |
 
@@ -266,11 +262,5 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как использовать Aspose OCR для получения результата в формате JSON при распознавании изображений](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Как выполнять извлечение текста из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

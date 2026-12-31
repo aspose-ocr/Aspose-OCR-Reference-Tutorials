@@ -47,10 +47,6 @@ title: 使用 Aspose OCR 建立可搜尋的 PDF – 逐步指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋 PDF – 完整程式教學
 
 是否曾需要從掃描圖像**建立可搜尋 PDF**檔案，但不知從何開始？你並不孤單。在許多文件密集的工作流程中，僅含圖像的 PDF 對搜尋與索引而言是死路。  
@@ -213,8 +209,6 @@ Searchable PDF created.
 
 在任何 PDF 檢視器中開啟 `searchable.pdf`，嘗試選取文字，即可看到隱形層的效果。你已成功**create searchable pdf** 從掃描圖像。
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *上方的螢幕截圖（佔位）通常會顯示 PDF 檢視器，文字可在掃描頁面上被選取。*
@@ -265,10 +259,3 @@ A: 是的。試用授權僅供評估使用，完整授權則會移除評估浮�
 - [從 PNG 完整 Java 指南建立可搜尋 PDF](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [如何使用 Aspose OCR for Java OCR PDF 文件](/ocr/java/ocr-operations/recognize-pdf/)
 - [如何使用 Aspose OCR 以語言 OCR 圖像文字](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

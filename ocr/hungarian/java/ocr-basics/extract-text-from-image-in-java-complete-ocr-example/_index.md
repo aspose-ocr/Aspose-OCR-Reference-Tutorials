@@ -24,10 +24,6 @@ title: Kép szövegének kinyerése Java-ban – Teljes OCR példa
 url: /hu/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből Java-ban – Teljes OCR példa
 
 Gondolkodtál már azon, hogyan **szöveg kinyerése képből** fájlokból anélkül, hogy a hajadba nyúlnál? Lehet, hogy egy halom beolvasott számlád van, és gyorsan szükséged van a számokra. Tapasztalatom szerint a legegyszerűbb mód, ha egy dedikált OCR könyvtárra bízzuk a nehéz munkát. Ez a tutorial megmutatja, hogyan *hogyan nyerjünk ki szöveget* egy tipikus számla képből az Aspose OCR for Java használatával, és még egy **java ocr example**-t is bemutat, amely az OCR szöveget adja ki, amit továbbíthatsz a downstream rendszeredbe.
@@ -219,8 +215,3 @@ Most bemutattuk, hogyan **szöveg kinyerése képből** fájlokban Java használ
 Következő lépések? Próbáld meg kibővíteni a ROI-t, hogy tartalmazza a sor‑elemek táblázatait, kísérletezz különböző nyelvi beállításokkal, vagy add át a kinyert karakterláncokat egy PDF‑generáló könyvtárnak kereshető dokumentumokhoz. Nincs határ, ha az OCR-t modern Java eszközökkel kombinálod.
 
 Van még kérdésed a **hogyan nyerjünk ki szöveget** más dokumentumtípusokból, vagy segítségre van szükséged a ROI finomhangolásához szokatlan elrendezésekhez? Írj egy megjegyzést alább — jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: แยกข้อความจากภาพด้วย Aspose OCR – เรียนรู้วิธีโหลดภาพสำหรับ OCR และทำ
   OCR บนภาพโดยใช้การประมวลผลหลังจาก AI ใน Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -69,10 +69,6 @@ tags:
 title: แยกข้อความจากภาพโดยใช้ Aspose OCR & AI
 url: /th/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความจากรูปภาพด้วย Aspose OCR & AI
 
@@ -275,8 +271,3 @@ Thank you for your business!
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนทีละขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [แปลงรูปภาพเป็นข้อความ – ทำ OCR บนรูปภาพจาก URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [ดึงข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

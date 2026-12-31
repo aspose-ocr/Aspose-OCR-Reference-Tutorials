@@ -26,10 +26,6 @@ title: Känn igen kinesisk text offline – Komplett C#‑guide
 url: /sv/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen kinesisk text offline – Komplett C#-guide
 
 Har du någonsin behövt **recognize chinese text** från ett skannat dokument men din app körs på en maskin utan internet? Du är inte den enda som stöter på det problemet. I många företags‑ eller edge‑enhetsscenarier är nätverket antingen bakom en brandvägg eller helt enkelt otillgängligt, så du måste få OCR‑motorn att fungera helt offline.  
@@ -208,8 +204,3 @@ Har du fler scenarier du är nyfiken på—som att hantera flersidiga PDF‑file
 ---  
 
 ![Skärmbild av konsolutdata som visar igenkänd kinesisk text](/images/recognize-chinese-text-console.png "igenkänd kinesisk text konsolutdata")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

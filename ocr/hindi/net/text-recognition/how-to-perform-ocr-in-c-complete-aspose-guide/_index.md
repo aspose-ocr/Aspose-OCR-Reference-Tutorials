@@ -23,10 +23,6 @@ title: C# में OCR कैसे करें – पूर्ण Aspose ग
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – पूर्ण Aspose गाइड
 
 क्या आपने कभी **OCR कैसे करें** इस बारे में सोचा है जब आपके पास धुंधली रसीद या फोन से ली गई कोई यादृच्छिक फोटो हो? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स में हमें **फ़ोटो से टेक्स्ट पहचानना**, **स्कैन दस्तावेज़ों से टेक्स्ट पढ़ना**, या **रसीद की छवियों से टेक्स्ट निकालना** पड़ता है, वह भी बिना डेटा को क्लाउड सर्विस पर भेजे।  
@@ -207,8 +203,3 @@ ocrEngine.LoadLanguage(LanguageModel.Spanish);
 अगला कदम? अंग्रेज़ी मॉडल को हस्तलिखित मॉडल से बदलें, विभिन्न `BinarizeMethod` मानों के साथ प्रयोग करें, या OCR कॉल को किसी ASP.NET API में इंटीग्रेट करें जो अपलोड को रियल‑टाइम प्रोसेस करे। संभावनाएँ उतनी ही विस्तृत हैं जितनी आप उन्हें फ़ीड करने वाली छवियाँ।
 
 OCR, इमेज प्री‑प्रोसेसिंग, या Aspose लाइब्रेरीज़ के बारे में और प्रश्न हैं? टिप्पणी करें या आधिकारिक Aspose.OCR दस्तावेज़ देखें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

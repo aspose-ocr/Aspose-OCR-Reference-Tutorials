@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何使用 Python 從圖像提取 OCR – 一個 Python OCR 範例，展示如何載入圖像進行 OCR 並從收據中提取文字。
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Python 中提取 OCR – 步驟教學
 url: /zh-hant/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中提取 OCR – 完整指南
 
@@ -199,8 +195,3 @@ python ocr_receipt.py
 我們剛剛完整示範了一個 **python ocr example**，說明如何 **how to extract ocr** 收據圖片的文字，過濾低信心符號，並輸出乾淨的結果。步驟簡單、程式碼自足，且此方法足夠彈性，可套用於更大型的專案。
 
 試著用自己的收據跑一遍，調整信心門檻，然後再擴展至批次處理。若遇到奇怪情況——例如淡淡的商標或不常見的字型——請記得上述的邊緣案例建議。祝編程愉快，願你的 OCR 流程永遠精準！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

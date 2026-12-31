@@ -22,10 +22,6 @@ title: 이미지에서 OCR 실행 – PNG에서 텍스트를 빠르게 추출
 url: /ko/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 OCR 실행 – PNG에서 텍스트 빠르게 추출
 
 이미지 파일에 **OCR을 실행**해야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 스캔한 기사 파일이 `article.png`로 저장돼 있고 단순히 텍스트만 원하거나, 보관을 위해 검색 가능한 PDF가 필요할 수도 있습니다. 어느 경우든 올바른 곳에 오셨습니다. 이번 튜토리얼에서는 PNG에서 텍스트를 추출하고, 텍스트 이미지를 인식하며, 그 PNG를 검색 가능한 PDF로 변환하는 과정을 몇 줄의 코드만으로 진행해 보겠습니다.
@@ -217,8 +213,3 @@ OCR 단계와 결합하면 검색 가능한 버전을 만들 수 있고, 그렇�
 이제 **이미지에 OCR을 실행**하는 방법, **PNG에서 텍스트를 추출**하는 방법, **텍스트 이미지를 인식**해 후속 작업에 활용하는 방법, **검색 가능한 PDF를 생성**하는 방법, 그리고 **간단히 PNG를 PDF로 변환**하는 방법을 모두 알게 되었습니다. 제공된 스크립트는 바로 사용할 수 있는 완전한 복사‑붙여넣기 솔루션이며, 선택적 섹션을 통해 필요에 맞게 출력을 조정할 수 있습니다.
 
 ### What’s next?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

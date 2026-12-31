@@ -57,10 +57,6 @@ title: 'नि:शुल्क एआई संसाधन: पायथन म
 url: /hi/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मुफ्त AI संसाधन: Python में OCR इंजन का उपयोग करके इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है कि **इमेज फ़ाइलों से टेक्स्ट निकालें** बिना महंगे SaaS प्लेटफ़ॉर्म के भुगतान किए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—रसीदें, आईडी कार्ड, हाथ से लिखे नोट्स—में आपको तस्वीरों से टेक्स्ट पढ़ने का भरोसेमंद तरीका चाहिए, और आप पाइपलाइन को हल्का रखना चाहते हैं।  
@@ -301,11 +297,5 @@ Hello World On 2026
 
 निम्नलिखित ट्यूटोरियल्स निकटतम संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

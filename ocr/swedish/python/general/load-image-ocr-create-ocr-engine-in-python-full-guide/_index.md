@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Läs in bild‑OCR snabbt med Python. Lär dig hur du skapar en OCR‑motor,
   hanterar fel och extraherar text i en steg‑för‑steg‑handledning.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Ladda bild OCR – Skapa OCR-motor i Python – Fullständig guide
 url: /sv/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Läs in bild‑OCR – Skapa OCR‑motor i Python
 
@@ -245,8 +241,3 @@ Kom ihåg: robust OCR handlar inte bara om vilket bibliotek du väljer; det hand
 - Integrera OCR‑resultatet i en databas eller ett sökindex för dokument‑återvinning.
 
 Har du frågor eller ett udda edge‑case du stött på? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

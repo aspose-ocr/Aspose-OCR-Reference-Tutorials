@@ -23,10 +23,6 @@ title: kínai szöveg felismerése offline – Teljes C# OCR útmutató
 url: /hu/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kínai szöveg felismerése offline – Teljes C# OCR útmutató
 
 Volt már szükséged **kínai szöveg felismerésére** egy beolvasott PNG‑ről, de az alkalmazásod egy internetkapcsolat nélküli gépen fut? Nem vagy egyedül. Sok vállalati helyzetben—gondolj a levegővel elzárt szerverekre vagy a terepi eszközökre—a felhőszolgáltatásokra támaszkodni egyszerűen nem lehetséges.  
@@ -203,8 +199,3 @@ Ha más képformátumokból szeretnél szöveget kinyerni, ugyanaz a minta alkal
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

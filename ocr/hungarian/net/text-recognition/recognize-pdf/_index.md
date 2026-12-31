@@ -39,10 +39,6 @@ url: /hu/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et .NET-ben az Aspose.OCR-rel (hogyan OCR PDF)
 
 ## Bevezetés
@@ -172,19 +168,12 @@ V: Létrehozhat egy új kereshető PDF-et az OCR szöveg eredeti oldalakra való
 
 ---
 
-**Last Updated:** 2026-05-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-05-29  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó útmutatók
 
 - [Képszöveg kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép konvertálása szöveggé – OCR végrehajtása URL-ből származó képen](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Hogyan nyerjünk ki táblázatot képből az Aspose.OCR for .NET használatával](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

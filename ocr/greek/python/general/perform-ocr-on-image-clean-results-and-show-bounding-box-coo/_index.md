@@ -25,10 +25,6 @@ title: Εκτέλεση OCR σε εικόνα – Καθαρά αποτελέσ�
 url: /el/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα – Καθαρά Αποτελέσματα και Εμφάνιση Συντεταγμένων Πλαισίου Περιγράμματος
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε εικόνα** αλλά να λαμβάνετε ακατάστατο κείμενο και να μην ξέρετε πού βρίσκεται κάθε λέξη στην εικόνα; Δεν είστε μόνοι. Σε πολλά έργα—ψηφιοποίηση τιμολογίων, σάρωση αποδείξεων ή απλή εξαγωγή κειμένου—η λήψη του ακατέργαστου αποτελέσματος OCR είναι μόνο το πρώτο εμπόδιο. Τα καλά νέα; Μπορείτε να καθαρίσετε αυτό το αποτέλεσμα και να δείτε αμέσως τις συντεταγμένες του πλαισίου περιγράμματος κάθε περιοχής χωρίς να γράψετε πολύ κώδικα boilerplate.
@@ -45,8 +41,6 @@ url: /el/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box
 > **Pro tip:** Αν χρησιμοποιείτε Tesseract, η συνάρτηση `pytesseract.image_to_data` παρέχει ήδη πλαίσια περιγράμματος. Μπορείτε να τυλίξετε το αποτέλεσμα της σε έναν μικρό προσαρμογέα που μιμείται το API `engine.recognize` που φαίνεται παρακάτω.
 
 ---
-
-![παράδειγμα εκτέλεσης OCR σε εικόνα](image-placeholder.png "παράδειγμα εκτέλεσης OCR σε εικόνα")
 
 *Alt text: diagram showing how to perform OCR on image and visualize bounding box coordinates*
 
@@ -180,8 +174,3 @@ python perform_ocr.py sample_invoice.jpg
 Αν αντιμετωπίσετε ιδιομορφίες, θυμηθείτε ότι η μεγαλύτερη νίκη προέρχεται από ένα ισχυρό βήμα μετα‑επεξεργασίας· μια καθαρή συμβολοσειρά είναι πολύ πιο εύκολο να δουλέψει από μια ακατέργαστη ροή χαρακτήρων.
 
 Καλό προγραμματισμό, και εύχομαι οι OCR pipelines σας να είναι πάντα τακτικοί!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

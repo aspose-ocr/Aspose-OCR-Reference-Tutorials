@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose – Ekstrak Data Kwitansi dari Gambar dalam C#
 url: /id/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose – Mengekstrak Data Resi dari Gambar dalam C#
 
 Pernah bertanya‑tanya **cara menggunakan Aspose** untuk mengambil informasi terstruktur dari foto sebuah resi? Anda tidak sendirian. Baik Anda membangun aplikasi pelacakan pengeluaran atau mengotomatisasi entri faktur, masalahnya sama: Anda memiliki file PNG atau JPEG, dan Anda memerlukan nama merchant, tanggal, serta total amount tanpa harus mengetik secara manual.
@@ -245,8 +241,3 @@ Dalam panduan ini kami membahas **cara menggunakan Aspose** untuk **memuat gamba
 Langkah selanjutnya? Coba masukkan nilai yang diekstrak ke dalam basis data, buat ringkasan PDF resi, atau bahkan gunakan dalam model machine‑learning untuk klasifikasi pengeluaran. Anda juga dapat bereksperimen dengan tipe dokumen terstruktur lain seperti faktur atau label pengiriman—`ExtractInvoiceData` milik Aspose berfungsi dengan cara yang sangat mirip.
 
 Punya pertanyaan tentang kasus khusus atau ingin melihat cara menangani PDF multi‑halaman? Tinggalkan komentar atau lihat dokumentasi resmi Aspose.OCR untuk skenario lanjutan. Selamat coding, dan nikmati kemudahan **cara menggunakan Aspose** untuk otomatisasi resi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

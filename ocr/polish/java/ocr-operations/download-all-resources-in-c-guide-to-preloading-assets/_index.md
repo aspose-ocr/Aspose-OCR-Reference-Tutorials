@@ -35,10 +35,6 @@ title: Pobierz wszystkie zasoby w C# – przewodnik po wstępnym ładowaniu zaso
 url: /pl/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wszystkie zasoby w C# – przewodnik po preładowaniu zasobów
 
 Jeśli potrzebujesz **pobrać wszystkie zasoby** przed uruchomieniem aplikacji, ten przewodnik przedstawia kompletne rozwiązanie. Preładowanie zasobów zmniejsza opóźnienie przy pierwszym uruchomieniu i zapewnia, że wymagane modele, takie jak silniki OCR, są dostępne w momencie, gdy użytkownik zainicjuje żądanie.
@@ -231,8 +227,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

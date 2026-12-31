@@ -11,10 +11,6 @@ url: /nl/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstafbeeldingen extraheren – OCR Basics
 
 ## Inleiding
@@ -159,10 +155,3 @@ Leer stap voor stap hoe je OCR toepast op een afbeelding in Java met Aspose.OCR 
 **Laatst bijgewerkt:** 2025-12-08  
 **Getest met:** Aspose.OCR voor Java 24.11  
 **Auteur:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

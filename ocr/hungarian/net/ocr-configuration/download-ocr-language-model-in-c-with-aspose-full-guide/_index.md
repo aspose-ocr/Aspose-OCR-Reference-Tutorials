@@ -24,10 +24,6 @@ title: OCR nyelvi modell letöltése C#-ban az Aspose segítségével – Teljes
 url: /hu/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Letöltés OCR nyelvi modell – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt **OCR nyelvi modell** fájlok gyors letöltésére, de nem tudtad, hogyan automatizáld a folyamatot? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor arab, hindi, orosz vagy bármely más írásrendszert szeretne támogatni anélkül, hogy manuálisan keresné a forráscsomagokat.
@@ -44,8 +40,6 @@ Ebben az útmutatóban egy tiszta, vég‑ponttól‑vég‑pontig megoldáson v
 - Internetkapcsolat az egyes nyelvi modellek első letöltéséhez  
 
 Ha ezek megvannak, kihagyhatjuk a „mi van, ha nincs meg” részt, és egyenesen belevágunk.
-
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
 
 ## 1. lépés – Aspose.OCR telepítése NuGet-en keresztül
 
@@ -238,8 +232,3 @@ Next, you might explore:
 - **Integráció az Azure Blob Storage-szal** a cache-elt modellek több szerver közötti megosztásához.  
 
 Nyugodtan kísérzz, adj hozzá saját hibakezelést, vagy akár hozz létre egy wrapper könyvtárat, amely elrejti a letöltés‑és‑cache logikát a teljes csapat számára. Boldogódolást, és élvezd a zökkenőmentes OCR élményt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

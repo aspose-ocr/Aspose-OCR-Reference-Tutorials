@@ -50,10 +50,6 @@ title: Cách sử dụng thư viện Java PDF OCR để tạo PDF có thể tìm
 url: /vi/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng thư viện Java PDF OCR để tạo PDF có thể tìm kiếm
 
 Nếu bạn cần chuyển các PDF chỉ chứa hình ảnh thành tài liệu có thể tìm kiếm bằng văn bản, một **Java PDF OCR library** là cách đáng tin cậy nhất. Với Aspose OCR, bạn có thể tải một PDF đã quét, đặt độ phân giải tối ưu và tạo ra một PDF có thể tìm kiếm chỉ trong vài dòng Java. Hướng dẫn này sẽ đưa bạn qua từng bước—cài đặt, cấu hình và chuyển đổi—để bạn có thể cung cấp các PDF có thể tìm kiếm mà người dùng có thể lập chỉ mục, sao chép và tìm kiếm ngay lập tức.
@@ -195,7 +191,6 @@ Thay đổi nhỏ này có thể giảm đáng kể thời gian xử lý cho cá
 
 Dưới đây là một sơ đồ đơn giản hiển thị luồng từ PDF đã quét đến PDF có thể tìm kiếm. Văn bản thay thế (alt) bao gồm từ khóa chính, giúp cả công cụ tìm kiếm và mô hình AI hiểu ngữ cảnh hình ảnh.
 
-![Ví dụ tạo PDF có thể tìm kiếm](https://example.com/images/create-searchable-pdf.png "luồng công việc tạo PDF có thể tìm kiếm")
 [Ví dụ tạo PDF có thể tìm kiếm](https://example.com/images/create-searchable-pdf.png "luồng công việc tạo PDF có thể tìm kiếm")
 
 ## Ví dụ hoàn chỉnh (sẵn sàng sao chép‑dán)
@@ -264,8 +259,3 @@ Bạn đã có một quy trình hoàn chỉnh, sẵn sàng cho sản xuất đ�
 - [Tạo PDF có thể tìm kiếm từ các tệp đã quét Hướng dẫn Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Cách chạy OCR trên hình ảnh độ phân giải cao Hướng dẫn Java đầy đủ](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [OCR đa ngôn ngữ trong Java Hướng dẫn từng bước đầy đủ](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

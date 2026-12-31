@@ -25,10 +25,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#‑ban – Teljes programozási útm
 url: /hu/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t** egy hegynyi beolvasott számlán anélkül, hogy minden fájlhoz külön szkriptet írnál? Nem vagy egyedül. Sok valós projektben a fájdalom forrása nem maga az OCR pontossága, hanem a képek hatalmas mennyisége – gyakran TIFF‑ek –, amelyeket kereshető szöveggé kell alakítani.  
@@ -295,8 +291,3 @@ Innen tovább felfedezheted:
 - **Hibakezelés** hozzáadása sérült TIFF‑ek vagy jogosultsági problémák esetén.
 
 Próbáld ki,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

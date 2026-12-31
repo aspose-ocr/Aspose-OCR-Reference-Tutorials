@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Demo từ
 url: /vi/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Demo từng bước
 
 Bạn đã bao giờ cần **extract text from image** nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên thực hiện quét biên lai hoặc xác thực CMND. Tin tốt? Với Aspose OCR, bạn có thể tải một hình ảnh, xác định vùng chính xác chứa văn bản, và lấy các ký tự ra chỉ trong vài dòng.
@@ -208,8 +204,3 @@ Từ đây bạn có thể khám phá:
 * **Post‑processing** – áp dụng regex hoặc fuzzy matching để làm sạch các lỗi OCR.
 
 Hãy thử những ý tưởng này, điều chỉnh hình chữ nhật cho phù hợp với tài liệu của bạn, và bạn sẽ có một pipeline trích xuất văn bản mạnh mẽ trong thời gian ngắn. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: OCR kullanarak PDF metnini nasıl çıkarılır. PDF'yi görüntü olarak yüklemeyi,
   PDF metnini tanımayı ve basit bir Python örneğiyle PDF'den metin çıkarmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: OCR ile PDF Metnini Nasıl Çıkarılır – Tam Adım Adım Rehber
 url: /tr/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR ile PDF Metni Nasıl Çıkarılır – Tam Adım‑Adım Kılavuz
 
@@ -219,8 +215,3 @@ Sonraki adımlar? Varsayılan motor modunu yüksek‑doğruluk ayarına geçirin
 ![how to extract pdf example](images/ocr_flowchart.png){alt="PDF nasıl çıkarılır iş akışı diyagramı"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

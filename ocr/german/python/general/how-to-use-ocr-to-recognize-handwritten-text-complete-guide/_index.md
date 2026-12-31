@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Wie man OCR verwendet, um handgeschriebenen Text in Bildern zu erkennen.
   Lernen Sie, handgeschriebenen Text zu extrahieren, handgeschriebene Bilder zu konvertieren
   und schnell saubere Ergebnisse zu erhalten.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: Wie man OCR verwendet, um handgeschriebenen Text zu erkennen – Komplettanleitung
 url: /de/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man OCR verwendet, um handgeschriebenen Text zu erkennen – Komplett‑Guide
 
@@ -218,8 +214,3 @@ All diese Ideen drehen sich weiterhin um die Kernkonzepte **handgeschriebenen Te
 Wir haben dir gezeigt, **wie man OCR** verwendet, um handgeschriebenen Text zu erkennen, zu extrahieren und das Ergebnis zu einem nutzbaren String zu verfeinern. Das vollständige Skript ist einsatzbereit, der Workflow wird Schritt für Schritt erklärt und du hast jetzt eine Checkliste für gängige Randfälle. Schnapp dir ein Foto deiner nächsten Sitzungsnotiz, steck es ins Skript und lass die Maschine das Tippen übernehmen.  
 
 Viel Spaß beim Coden und möge deine Handschrift immer lesbar bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

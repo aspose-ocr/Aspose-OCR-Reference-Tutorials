@@ -24,10 +24,6 @@ title: Cách sử dụng OCR trong Java – Trích xuất văn bản từ hình 
 url: /vi/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong Java – Trích xuất văn bản từ hình ảnh với sửa lỗi chính tả
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để biến một bức ảnh biên lai mờ thành văn bản sạch, có thể tìm kiếm không? Bạn không phải là người duy nhất. Trong nhiều dự án—ứng dụng theo dõi chi phí, quy trình số hoá hoá đơn, hoặc thậm chí một script ghi chú nhanh—việc lấy văn bản đáng tin cậy từ hình ảnh là rào cản đầu tiên.  
@@ -212,8 +208,3 @@ Từ đây, hãy cân nhắc kết hợp logic này với việc ghi lại vào 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn sạch sẽ hơn cả những biên lai bị dơ cà phê! 
 
 ![how to use ocr diagram showing image → OCR engine → corrected text flow]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

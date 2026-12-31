@@ -25,10 +25,6 @@ title: Πώς να αποθηκεύσετε JSON από OCR σε C# – Πλήρ
 url: /el/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε JSON από OCR σε C# – Ολοκληρωμένος Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε JSON** που περιέχει το κείμενο που μόλις εξάγατε από μια εικόνα; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να *εξάγουν κείμενο από εικόνα* και στη συνέχεια να διατηρήσουν αυτές τις πληροφορίες ως ένα καλαίσθητα μορφοποιημένο αρχείο JSON. Τα καλά νέα; Η λύση είναι αρκετά απλή μόλις έχετε τα σωστά στοιχεία στη θέση τους.
@@ -305,8 +301,3 @@ class JsonExportExample
 - Ροή του JSON απευθείας σε web API αντί για εγγραφή αρχείου (χρήση `HttpClient`).
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και αφήστε τα δεδομένα OCR να τροφοδοτήσουν ό,τι εφαρμογή χτίζετε. Έχετε ερωτήσεις; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

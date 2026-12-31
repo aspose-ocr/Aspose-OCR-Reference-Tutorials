@@ -35,10 +35,6 @@ title: Αναγνώριση κειμένου από εικόνα με χρήση
 url: /el/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Aspose OCR – πλήρης οδηγός
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο από εικόνα** αλλά τα αποτελέσματα του OCR φαίνονται σαν ακατάστατο μπέρδεμα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα η ακατέργαστη έξοδος λείπουν σημεία στίξης, μπερδεύουν αριθμούς ή απλώς αποτυγχάνουν σε σαρώσεις χαμηλής ποιότητας.  
@@ -61,7 +57,7 @@ url: /el/python/general/recognize-text-from-image-using-aspose-ocr-auto-download
 Πρώτα απ' όλα, χρειάζεστε τη βιβλιοθήκη που επικοινωνεί με τη μηχανή OCR. Ανοίξτε ένα τερματικό και εκτελέστε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αυτή η εντολή φέρνει τα βασικά δυαδικά αρχεία OCR **και** το προαιρετικό runtime για AI inference. Αν χρησιμοποιείτε Windows, ίσως χρειαστείτε το Visual C++ redistributable — συνήθως ήδη εγκατεστημένο στα περισσότερα μηχανήματα προγραμματιστών.
@@ -101,17 +97,9 @@ engine.load_image("YOUR_DIRECTORY/invoice.png")  # replace with your own path
 
 Εδώ συμβαίνει η μαγεία. Με την αλλαγή μερικών ιδιοτήτων, υποδεικνύετε στην Aspose να κατεβάσει το πιο πρόσφατο μοντέλο Qwen2.5‑3B‑Instruct από το Hugging Face την πρώτη εκτέλεση. Οι επόμενες εκτελέσεις θα χρησιμοποιούν το αποθηκευμένο αντίγραφο, ώστε να μην υπάρχει καθυστέρηση δικτύου μετά την αρχική λήψη.
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή κειμένου από εικόνα με Aspose OCR – Οδηγός βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να εξάγετε κείμενο από εικόνα από URL χρησιμοποιώντας Aspose.OCR για Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

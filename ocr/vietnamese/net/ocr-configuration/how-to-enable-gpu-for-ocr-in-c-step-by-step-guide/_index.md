@@ -23,10 +23,6 @@ title: Cách bật GPU cho OCR trong C# – Hướng dẫn từng bước
 url: /vi/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU cho OCR trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật gpu** khi sử dụng Aspose OCR chưa? Có thể bạn đã gặp giới hạn hiệu năng khi xử lý hàng trăm biên lai, và CPU không thể theo kịp. Tin tốt là việc bật tăng tốc GPU rất đơn giản, và một khi đã bật, bạn sẽ thấy engine OCR chạy nhanh như chớp qua các hình ảnh.
@@ -200,8 +196,3 @@ Chúc lập trình vui vẻ, và tận hưởng sức mạnh bổ sung mà tăng
 ---
 
 ![hình minh họa cách bật gpu](gpu-ocr-diagram.png "hình minh họa cách bật gpu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

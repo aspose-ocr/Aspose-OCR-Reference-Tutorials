@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python का उपयोग करके बैच OCR को कुशलतापूर्वक कैसे करें—छवियों और PDF
   से टेक्स्ट निकालना और समानांतर प्रोसेसिंग के साथ OCR रूपांतरण सीखें।
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'बैच OCR कैसे करें: तेज़ समानांतर पाठ निष्कर्षण'
 url: /hi/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # बैच OCR कैसे करें: तेज़ समानांतर टेक्स्ट निष्कर्षण
 
@@ -162,8 +158,6 @@ Batch result:
 
 ## Visual Overview (optional)
 
-![बैच OCR वर्कफ़्लो आरेख](https://example.com/ocr-workflow.png "बैच OCR वर्कफ़्लो आरेख")
-
 *यह आरेख फ़ाइल डिस्कवरी → बैच निर्माण → समानांतर निष्पादन → परिणाम एकत्रीकरण के प्रवाह को दर्शाता है।*
 
 ## Full Script You Can Copy‑Paste
@@ -241,8 +235,3 @@ if __name__ == "__main__":
 * यदि आपका OCR लाइब्रेरी async API देता है तो बिल्ट‑इन थ्रेड पूल को `asyncio` से बदलें।  
 
 प्रयोग जारी रखें—Tesseract, Azure Cognitive Services, या Google Vision को बदलें, और आप वही पैटर्न लागू होते देखेंगे। Happy OCR-ing!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

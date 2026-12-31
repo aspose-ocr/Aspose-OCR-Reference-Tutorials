@@ -23,10 +23,6 @@ title: C# में इमेज से सर्चेबल PDF बनाए�
 url: /hi/net/text-recognition/create-searchable-pdf-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए इनवॉइस से **searchable PDF** बनाने की ज़रूरत पड़ी लेकिन सब कुछ हाथ से टाइप नहीं करना चाहते थे? आप अकेले नहीं हैं। कई ऑफिस वर्कफ़्लो में, बिटमैप स्कैन को ऐसे PDF में बदलना जिसे आप वास्तव में खोज सकें, एक दैनिक समस्या है। अच्छी खबर? कुछ ही C# लाइनों और Aspose के OCR & PDF लाइब्रेरीज़ के साथ, आप पूरी प्रक्रिया को ऑटोमेट कर सकते हैं—कोई मैन्युअल कॉपी‑पेस्ट नहीं।
@@ -258,8 +254,3 @@ pdfDocument.Encrypt("ownerPwd", "userPwd", EncryptionAlgorithms.AES256);
 अगला कदम तैयार है? कोड को फ़ोल्डर में मौजूद रसीदों के बैच‑प्रोसेसिंग के लिए विस्तारित करें, या इसे वेब API में इंटीग्रेट करें जिससे ऑन‑द‑फ़्लाई सर्चेबल PDF रिटर्न हो। आप विभिन्न फ़ॉन्ट्स के साथ प्रयोग कर सकते हैं, मेटाडेटा जोड़ सकते हैं, या ऑडिट ट्रेल के लिए OCR कॉन्फिडेंस स्कोर को PDF एनोटेशन के रूप में एम्बेड कर सकते हैं।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे स्टार दें, टीम के साथ शेयर करें, या अपने खुद के ट्वीक के साथ कमेंट करें। Happy coding, और आपके PDFs हमेशा सर्चेबल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

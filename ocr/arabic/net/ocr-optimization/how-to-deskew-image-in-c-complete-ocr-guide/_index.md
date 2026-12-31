@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة في C# – دليل OCR الك
 url: /ar/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة في C# – دليل OCR كامل
 
 هل احتجت يومًا إلى **كيفية تصحيح إمالة الصورة** قبل تشغيل OCR، لكنك لم تكن متأكدًا من الفلاتر التي يجب تطبيقها؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما تكون الصورة المصدر مائلة قليلًا أو مشوشة. الخبر السار؟ ببضع أسطر من C# و Aspose.OCR يمكنك تعديل الصورة، تنظيفها، وأخيرًا استخراج النص منها بدقة مذهلة.
@@ -235,8 +231,3 @@ Aspose.OCR يمكنه قراءة صفحات PDF كصور، لكنك ستحتاج
 --- 
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

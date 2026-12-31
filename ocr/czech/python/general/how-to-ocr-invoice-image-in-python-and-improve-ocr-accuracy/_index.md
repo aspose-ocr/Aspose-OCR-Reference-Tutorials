@@ -32,10 +32,6 @@ title: Jak provést OCR faktury v Pythonu a zlepšit přesnost OCR
 url: /cs/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak OCR fakturu z obrázku v Pythonu a zlepšit přesnost OCR
 
 Pokud potřebujete **ocr invoice image** v Python projektu, tento návod vám ukáže kompletní, připravené řešení. Připojením lehkého AI post‑processoru **zlepšíte přesnost OCR** bez placení za cloudové služby, díky **free AI resources**.  
@@ -56,7 +52,7 @@ V následujících sekcích se naučíte, jak nainstalovat požadované knihovny
 Aspose OCR pro Python je distribuováno přes PyPI. Nainstalujte jej spolu s `torch` (vyžadováno pro AI model) pomocí pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` balíček automaticky vybere verzi pouze pro CPU, což odpovídá našemu nastavení `gpu_layers=0`. Ovladač GPU není potřeba, což udržuje instalaci lehkou a plně **free AI resources**‑přátelskou.
@@ -226,17 +222,9 @@ Odtud můžete zkoumat:
 
 Šťastné programování a užijte si zvýšení spolehlivosti zpracování faktur!
 
-![Diagram ukazující pipeline zpracování OCR faktury s AI post‑processorem](placeholder.png){: .center-image alt="Diagram ukazující pipeline zpracování OCR faktury s AI post‑processorem"}
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto návodu. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak rozpoznat text z obrázku v Pythonu s Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Jak extrahovat text z obrázku pomocí OCR engine v](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

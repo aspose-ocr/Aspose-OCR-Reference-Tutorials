@@ -35,10 +35,6 @@ title: Hogyan futtassunk OCR-t képen az Aspose OCR-rel és növeljük a pontoss
 url: /hu/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t képen az Aspose OCR-rel és növeljük a pontosságot
 
 Ha **OCR-t kell futtatnod képfájlokon** Pythonban, ez az útmutató egy teljes, termelés‑kész munkafolyamatot mutat be. Megmutatjuk, hogyan konfiguráld az OCR modellt, hogyan nyerd ki a szöveget számla képekről, és hogyan javítsd az OCR pontosságát az Aspose AI utófeldolgozójával.
@@ -61,7 +57,7 @@ További rendszer‑szintű függőségek nem szükségesek; az SDK automatikusa
 Az első teendő, hogy hozzáadd az Aspose OCR könyvtárat a környezetedhez. A csomag tartalmazza az AI modellt és az utófeldolgozót, amire később szükséged lesz.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ezzel a paranccsal települ a `asposeocr`, amely biztosítja az `AsposeAI` osztályt a **OCR modell** beállításainak konfigurálásához, például az automatikus letöltésekhez és a CPU‑csak végrehajtáshoz.
@@ -236,17 +232,9 @@ Ezekkel a gondolatokkal egy egyszerű OCR demóból egy robusztus dokumentum‑f
 
 *Most már tudod, hogyan kell **OCR-t futtatni képen** az Aspose OCR‑rel, hogyan konfiguráld az OCR modellt az optimális teljesítményért, és hogyan javítsd az OCR pontosságát az AI utófeldolgozóval. Alkalmazd ezeket a lépéseket a saját számlafeldolgozó folyamataidban, és élvezd a tisztább, megbízhatóbb szövegkinyerést.*
 
-
 ## Mit érdemes legközelebb tanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

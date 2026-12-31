@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – 画像からテキストを抽出する
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – 画像からテキストを抽出する
 
 スクリーンショットに韓国語テキストがたくさんあって、プレーンな文字列が欲しいとき、**OCR の使い方**に悩んだことはありませんか？ 同じように頭を抱えている方は多いです。このチュートリアルでは、**画像からテキストを抽出**し、**画像をテキストに変換**し、さらに Aspose.OCR を使って **韓国語文字を読み取る** 完全な実行可能サンプルを順を追って解説します。
@@ -200,8 +196,3 @@ C# で **OCR の使い方**をステップバイステップで解説し、**画
 次のチャレンジはどうですか？別の言語に差し替えたり、PDF をページ単位で処理したり、OCR 呼び出しを Web API に組み込んでユーザーが画像をアップロードして即座にテキストを取得できるようにしたり。可能性は無限大です。これでしっかりとした土台ができました。
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

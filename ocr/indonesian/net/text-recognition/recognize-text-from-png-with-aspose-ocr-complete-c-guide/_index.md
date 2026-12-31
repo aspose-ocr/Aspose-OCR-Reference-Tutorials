@@ -68,10 +68,6 @@ title: Mengenali Teks dari PNG dengan Aspose OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali teks dari png dengan Aspose OCR – Panduan Lengkap C# 
 
 Pernah membutuhkan untuk **recognize text from png** file dalam aplikasi .NET? Dengan Aspose OCR Anda dapat dengan cepat **extract text from scanned pages** dan **perform OCR on images** tanpa berurusan dengan pemrosesan gambar tingkat rendah. Dalam tutorial ini kami akan membahas contoh C# yang siap dijalankan, menjelaskan mengapa setiap baris penting, dan menunjukkan cara menyesuaikannya untuk proyek dunia nyata.
@@ -204,7 +200,6 @@ Thank you for your purchase!
 Jika Anda mendapatkan string kosong, periksa kembali bahwa gambar berisi **recognizable text** (kontras jelas, bukan foto tanda yang buram). Aspose OCR bekerja paling baik dengan pemindaian berkualitas tinggi—pikirkan 300 dpi atau lebih.
 
 > **Contoh gambar**  
-> ![contoh output mengenali teks dari png](https://example.com/ocr-output.png "mengenali teks dari png – output konsol")
 
 ## Langkah 4: Kesulitan Umum Saat **extracting text from scanned pages**
 
@@ -290,8 +285,3 @@ Kami telah membahas seluruh siklus hidup **recognize text from png** menggunakan
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Kenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

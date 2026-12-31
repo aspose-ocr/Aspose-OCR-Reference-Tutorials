@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Så här batchar du OCR på bilder med Aspose OCR och AI‑stavningskontroll.
   Lär dig att extrahera text från bilder, tillämpa stavningskontroll, använda gratis
   AI‑resurser och korrigera OCR‑fel.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Hur man batchar OCR med Aspose OCR – Fullständig Python‑guide
 url: /sv/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur man batch‑OCR med Aspose OCR – Fullständig Python‑guide
 
@@ -208,8 +204,3 @@ Från här kan du:
 Batch‑OCR behöver inte vara ett krångligt arbete. Genom att utnyttja Aspose OCR tillsammans med en lättviktig AI‑modell får du en **one‑stop‑solution** som **extraherar text från bilder**, **applikerar stavningskontroll**, **korrigerar OCR‑fel**, och **friger AI‑resurser** på ett rent sätt. Prova skriptet på en testmapp, justera GPU‑lagersantalet så det passar din hårdvara, så har du en produktionsklar pipeline på några minuter.
 
 Har du frågor om att finjustera modellen, hantera PDF‑filer eller integrera detta i en webbtjänst? Lämna en kommentar nedan eller ping mig på GitHub. Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Embed Fonts in PDF – Make Searchable PDFs from JPEG
 url: /net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts in PDF – Make Searchable PDFs from JPEG
 
 Ever needed to **embed fonts in PDF** files that were generated from scanned images? You're not the only one. Most developers hit the snag where the resulting PDF looks fine on their machine but shows missing text when opened elsewhere because the fonts weren’t embedded.  
@@ -253,8 +249,3 @@ We’ve covered the entire pipeline for **embed fonts in PDF** while **recognize
 5. Save with the configured options.
 
 Now you can integrate this flow into web services, desktop utilities, or batch jobs that need to **convert image to searchable PDF** on the fly. Next up, you might explore **how to create searchable PDF** from multi‑page PDFs or PDFs generated
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Cómo hacer OCR de escritura a mano en Python – Reconocer texto manuscr
 url: /es/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR de escritura a mano en Python – Reconocer texto manuscrito
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de escritura a mano** directamente desde una foto de tu cuaderno? No estás solo. En muchos proyectos—ya sea que estés digitalizando actas de reuniones o construyendo una aplicación de toma de notas—**reconocer texto manuscrito** es la pieza que falta para convertir una imagen desordenada en datos buscables.
@@ -56,7 +52,7 @@ Antes de sumergirnos en el código, asegúrate de contar con:
 Puedes instalar la biblioteca Aspose OCR con pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Consejo profesional:** Si trabajas dentro de un entorno virtual, actívalo primero (`python -m venv venv && source venv/bin/activate`) para evitar contaminar tus paquetes globales.
@@ -227,8 +223,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

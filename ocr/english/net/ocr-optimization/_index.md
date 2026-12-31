@@ -8,10 +8,6 @@ url: /net/ocr-optimization/
 date: 2025-12-22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Optimization
 
 ## Introduction
@@ -41,7 +37,7 @@ Extracting text from an image means using optical character recognition (OCR) to
 
 ## Perform OCR on Image from URL in OCR Image Recognition
 
-Dive into the world of OCR with Aspose.OCR for .NET. Our tutorial on [perform OCR on images from URL tutorial]({{< relref "perform-ocr-on-image-from-url/_index.md" >}}) guides you through seamless integration. Recognize text from images with precision, making your applications smarter.
+Dive into the world of OCR with Aspose.OCR for .NET. Our tutorial on [perform OCR on images from URL tutorial](perform-ocr-on-image-from-url/) guides you through seamless integration. Recognize text from images with precision, making your applications smarter.
 
 ```csharp
 using Aspose.OCR;
@@ -61,7 +57,7 @@ using (var client = new WebClient())
 
 ## Prepare rectangles in OCR image recognition
 
-Are you ready to unleash the full potential of Aspose.OCR for .NET? Our guide on [preparing rectangles tutorial]({{< relref "prepare-rectangles/_index.md" >}}) for image recognition is your key to success. Learn step-by-step how to optimize image recognition by strategically placing rectangles. Elevate your .NET applications with this indispensable knowledge.
+Are you ready to unleash the full potential of Aspose.OCR for .NET? Our guide on [preparing rectangles tutorial](prepare-rectangles/) for image recognition is your key to success. Learn step-by-step how to optimize image recognition by strategically placing rectangles. Elevate your .NET applications with this indispensable knowledge.
 
 ### [ocr preprocessing pipeline – How to Recognize Text from Image in C#](./ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
 Learn to build a preprocessing pipeline to recognize text from images using Aspose.OCR for .NET in C#.
@@ -80,15 +76,15 @@ Learn how to preprocess images in C# to boost OCR accuracy using Aspose.OCR, cov
 
 ## Result correction with spell checking in OCR image recognition
 
-Enhance OCR accuracy with Aspose.OCR for .NET by exploring [preprocessing filters tutorial]({{< relref "preprocessing-filters-for-image/_index.md" >}}). Download now and discover how to fine‑tune your images before recognition. This tutorial ensures seamless integration, boosting accuracy and efficiency.
+Enhance OCR accuracy with Aspose.OCR for .NET by exploring [preprocessing filters tutorial](preprocessing-filters-for-image/). Download now and discover how to fine‑tune your images before recognition. This tutorial ensures seamless integration, boosting accuracy and efficiency.
 
 ## Result correction with spell checking in OCR image recognition
 
-Achieve unparalleled OCR accuracy with [result correction with spell checking tutorial]({{< relref "result-correction-with-spell-checking/_index.md" >}}). Our tutorial on result correction with spell checking empowers you to customize dictionaries, correct spellings, and ensure error‑free text recognition effortlessly. Dive into a world of precision with Aspose.OCR.
+Achieve unparalleled OCR accuracy with [result correction with spell checking tutorial](result-correction-with-spell-checking/). Our tutorial on result correction with spell checking empowers you to customize dictionaries, correct spellings, and ensure error‑free text recognition effortlessly. Dive into a world of precision with Aspose.OCR.
 
 ## Save multipage result as document in OCR image recognition
 
-Effortlessly save multipage OCR results as documents with Aspose.OCR for .NET. Our [save multipage result as document tutorial]({{< relref "save-multipage-result-as-document/_index.md" >}}) unlocks the full potential of document creation. Seamlessly integrate Aspose.OCR and transform your OCR results into multipage documents with ease.
+Effortlessly save multipage OCR results as documents with Aspose.OCR for .NET. Our [save multipage result as document tutorial](save-multipage-result-as-document/) unlocks the full potential of document creation. Seamlessly integrate Aspose.OCR and transform your OCR results into multipage documents with ease.
 
 Using Aspose.OCR For .NET Tutorials Listing, you can access additional resources and stay updated on the latest advancements in OCR optimization. Dive into the world of precision and efficiency with Aspose.OCR for .NET tutorials.
 
@@ -99,11 +95,11 @@ Learn how to correct image skew in C# to improve OCR accuracy using Aspose.OCR's
 ### [How to Deskew Image and Run OCR in C# – Complete Guide](./how-to-deskew-image-and-run-ocr-in-c-complete-guide/)
 Learn to deskew images and perform OCR in C# using Aspose.OCR, improving accuracy for tilted documents.
 ### [Perform OCR on Image from URL in OCR Image Recognition](./perform-ocr-on-image-from-url/)
-### [Perform OCR on Image from URL tutorial]({{< relref "perform-ocr-on-image-from-url/_index.md" >}})
+### [Perform OCR on Image from URL tutorial](perform-ocr-on-image-from-url/)
 Explore seamless OCR integration with Aspose.OCR for .NET. Recognize text from images with precision.
-### [Prepare rectangles tutorial]({{< relref "prepare-rectangles/_index.md" >}})
+### [Prepare rectangles tutorial](prepare-rectangles/)
 Unlock the potential of Aspose.OCR for .NET with our comprehensive guide. Learn step-by-step how to prepare rectangles for image recognition. Elevate your .NET applications with seamless OCR integration.
-### [Preprocessing filters tutorial]({{< relref "preprocessing-filters-for-image/_index.md" >}})
+### [Preprocessing filters tutorial](preprocessing-filters-for-image/)
 Explore Aspose.OCR for .NET. Boost OCR accuracy with preprocessing filters. Download now for seamless integration.
 ### [How to Enhance Contrast in OCR – Complete C# Tutorial](./how-to-enhance-contrast-in-ocr-complete-c-tutorial/)
 Boost OCR accuracy by enhancing image contrast using Aspose.OCR in C#. Follow this complete tutorial for step-by-step guidance.
@@ -208,13 +204,13 @@ Learn how to process multiple images efficiently using Aspose OCR Engine in C# f
 ### [preprocess image ocr in C# – Boost Accuracy with Aspose OCR](./preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/)
 Boost OCR accuracy in C# by preprocessing images with Aspose OCR. Learn techniques to enhance recognition results efficiently.
 
-### [Result correction with spell checking tutorial]({{< relref "result-correction-with-spell-checking/_index.md" >}})
+### [Result correction with spell checking tutorial](result-correction-with-spell-checking/)
 Enhance OCR accuracy with Aspose.OCR for .NET. Correct spellings, customize dictionaries, and achieve error‑free text recognition effortlessly.
 ### [How to run spellcheck postprocessor using Aspose OCR and AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
 Learn how to apply AI‑enhanced spellcheck post‑processing to OCR results for higher accuracy.
-### [Save multipage result as document tutorial]({{< relref "save-multipage-result-as-document/_index.md" >}})
+### [Save multipage result as document tutorial](save-multipage-result-as-document/)
 Unlock the potential of Aspose.OCR for .NET. Effortlessly save multipage OCR results as documents with this comprehensive step‑by‑step guide.
-### [Enable GPU in C# OCR Engine tutorial]({{< relref "how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/_index.md" >}})
+### [Enable GPU in C# OCR Engine tutorial](how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/)
 Learn how to activate GPU acceleration in Aspose.OCR for .NET using C#, boosting OCR performance and speed.
 ### [Image to PDF OCR with Aspose OCR in C#: step‑by‑step guide](./image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/)
 Convert images to searchable PDFs using Aspose OCR in C# with a detailed step‑by‑step guide.
@@ -241,10 +237,3 @@ A: Aspose offers perpetual and subscription licenses. Choose the model that best
 **Last Updated:** 2025-12-22  
 **Tested With:** Aspose.OCR for .NET (latest stable release)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

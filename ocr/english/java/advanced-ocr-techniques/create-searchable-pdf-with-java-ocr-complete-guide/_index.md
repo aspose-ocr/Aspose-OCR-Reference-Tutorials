@@ -36,10 +36,6 @@ title: Convert PDFs to Searchable PDFs with Aspose OCR for Java – Complete Gui
 url: /java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert PDFs to Searchable PDFs with Aspose OCR for Java – Complete Guide
 
 Ever needed to **create searchable PDF** files from scanned documents but weren’t sure where to start? You’re not alone. Many developers hit the same wall when trying to turn image‑only PDFs into text‑searchable assets, especially when performance matters.
@@ -61,8 +57,6 @@ Before we dive in, make sure you have:
 * A PDF file that contains scanned pages (the demo uses `mixed_lang.pdf`).  
 
 If any of these sound unfamiliar, don’t panic – the steps below include the exact commands to get you up and running.
-
-![Create searchable PDF using Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Create searchable PDF using Aspose OCR Java")
 
 ## Step 1: Set Up the Project and **Create Searchable PDF** – Project Initialization
 
@@ -232,12 +226,6 @@ Got questions about performance tuning, licensing, or integrating this workflow 
 
 ## Related Tutorials
 
-- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java]({{< relref "ocr/english/java/ocr-operations/_index.md" >}})
-- [OCR Recognizing PDF Documents in Aspose.OCR for Java]({{< relref "ocr/english/java/ocr-operations/recognize-pdf/_index.md" >}})
-- [How to OCR PDF in .NET with Aspose.OCR]({{< relref "ocr/english/net/text-recognition/recognize-pdf/_index.md" >}})
-
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
+- [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](../../ocr-operations/)
+- [OCR Recognizing PDF Documents in Aspose.OCR for Java](../../ocr-operations/recognize-pdf/)
+- [How to OCR PDF in .NET with Aspose.OCR](../../../net/text-recognition/recognize-pdf/)

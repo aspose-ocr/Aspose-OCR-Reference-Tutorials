@@ -15,10 +15,6 @@ url: /sv/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra OCR‑noggrannhet med stavningskontroll i bilder
 
 När du arbetar med Optical Character Recognition (OCR) är det ultimata målet att **förbättra OCR‑noggrannheten** så att den extraherade texten matchar originalbilden perfekt. Felstavade ord är en vanlig felkälla, särskilt när källbilden är brusig eller innehåller ovanliga typsnitt. Aspose.OCR for .NET erbjuder inbyggda stavningskontroller som inte bara korrigerar dessa misstag utan också låter dig utöka motorn med egna ordböcker. I den här handledningen kommer du att lära dig hur du använder stavningskontroll för att förbättra OCR‑resultaten, se före‑och‑efter‑utdata och upptäcka hur du anpassar korrigeringsprocessen efter dina specifika språkbehov.
@@ -168,10 +164,3 @@ A5: Besök [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) för gemenskaps
 **Senast uppdaterad:** 2026-04-29  
 **Testad med:** Aspose.OCR for .NET latest version  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

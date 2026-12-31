@@ -38,10 +38,6 @@ title: 'Conversion d''image en PDF OCR avec Aspose OCR en C# : guide étape pa
 url: /fr/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'image en PDF avec OCR Aspose en C# : guide étape par étape
 
 Si vous devez effectuer une **OCR d'image en PDF** dans une application .NET, ce guide vous montre exactement comment charger une image pour l'OCR, la prétraiter et exporter le texte reconnu sous forme de PDF consultable. Vous verrez un *exemple Aspose OCR C#* complet qui extrait du texte cyrillique d'une image et enregistre le résultat dans un fichier PDF.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment effectuer l'OCR en C# – Extraire du texte d'une image avec Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

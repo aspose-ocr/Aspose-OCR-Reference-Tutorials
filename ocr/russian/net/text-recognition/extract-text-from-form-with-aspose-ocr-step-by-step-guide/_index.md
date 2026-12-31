@@ -23,10 +23,6 @@ title: Извлечение текста из формы с помощью Aspos
 url: /ru/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из формы с помощью Aspose OCR – пошаговое руководство
 
 Когда‑нибудь вам нужно было **извлечь текст из формы**, но вся страница была шумной мешаниной? Вы не одиноки — разработчики постоянно борются с PDF, отсканированными счетами или рукописными опросами, где важна только одна ячейка. Хорошая новость? Вы можете указать Aspose OCR смотреть только на интересующий вас участок, игнорируя остальное.  
@@ -244,8 +240,3 @@ using (var conn = new SqlConnection(connectionString))
 ## Заключение
 
 Теперь у вас есть надёжный, готовый к продакшену способ **извлечь текст из формы** изображений с помощью Aspose OCR. Сфокусировавшись на конкретном прямоугольнике
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

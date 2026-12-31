@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Aocr का उपयोग करके हस्तलेखित पाठ को जल्दी पहचानें। जानें कि हस्तलेखित
   ऐड‑ऑन को कैसे सक्षम करें, OCR के लिए छवि लोड करें, और छवि से पाठ निकालें।
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -48,10 +48,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Aocr के साथ हस्तलिखित पाठ को पहचानें – पूर्ण पायथन गाइड
 url: /hi/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aocr के साथ हस्तलेखित टेक्स्ट को पहचानें – पूर्ण Python गाइड
 
@@ -270,8 +265,3 @@ A: Aocr का `recognize()` प्लेन टेक्स्ट रिटर�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

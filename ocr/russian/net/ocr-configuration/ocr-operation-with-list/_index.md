@@ -71,12 +71,6 @@ url: /ru/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пакетное извлечение текста из изображений с помощью Aspose.OCR для .NET
 
 ## Введение
@@ -216,10 +210,3 @@ for (int i = 0; i < result.Length; i++)
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Извлечение текста из изображений — настройки OCR с Aspose.OCR](/ocr/net/ocr-settings/)
 - [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

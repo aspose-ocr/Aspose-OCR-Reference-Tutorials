@@ -53,10 +53,6 @@ title: Δημιουργία μηχανής OCR σε C# – Πλήρης οδηγ
 url: /el/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία OCR Engine σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε OCR engine** αντικείμενα σε C# χωρίς να ψάχνετε σε ατέλειωτη τεκμηρίωση; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να εκκινήσουν ένα OCR engine, να ελέγξουν αν λειτουργεί σε λειτουργία δοκιμής και να εμφανίσουν την κατάσταση αδειοδότησης στους χρήστες.  
@@ -259,8 +255,3 @@ if (engine == null)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

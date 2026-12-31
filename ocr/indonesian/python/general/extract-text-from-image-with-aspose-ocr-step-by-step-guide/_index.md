@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Pelajari cara memperbaiki kesalahan OCR dan mengekstrak teks dari gambar
   menggunakan Aspose OCR di Python. Panduan ini menunjukkan cara memuat gambar untuk
   OCR dan membersihkan hasil.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -24,10 +24,6 @@ title: Cara Memperbaiki Kesalahan OCR – Mengekstrak Teks dari Gambar dengan As
   OCR – Panduan Langkah demi Langkah
 url: /id/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Memperbaiki Kesalahan OCR – Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah
 
@@ -56,7 +52,7 @@ Aspose OCR menggabungkan mesin pengenalan yang cepat dan akurat dengan AI post�
 
 ### Langkah 1: Instal Aspose OCR dan AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -202,11 +198,6 @@ J: Ya. Gunakan `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 ---
 
 ![Contoh ekstrak teks dari gambar](extract_text_image.png "Ekstrak teks dari gambar dengan Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Tekst extraheren uit afbeelding met Python en Aspose OCR. Leer hoe je
   een gescande afbeelding naar tekst kunt converteren met asynchrone code in slechts
   enkele minuten.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -19,10 +19,6 @@ tags:
 title: Tekst extraheren uit afbeelding met Python – Async OCR-gids
 url: /nl/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tekst uit afbeelding halen met Python – Async OCR-gids
 
@@ -40,8 +36,6 @@ Voordat we beginnen, zorg ervoor dat je het volgende hebt:
 - Basiskennis van `asyncio` (zo niet, geen zorgen – we leggen elke stap uit)
 
 Er zijn geen extra systeemafhankelijkheden nodig; Aspose OCR bundelt alles wat je nodig hebt.
-
-![Diagram die async OCR‑stroom toont – tekst uit afbeelding halen met python](https://example.com/async-ocr-diagram.png "async OCR‑stroom – tekst uit afbeelding halen met python")
 
 ## Stap 1 – De asynchrone hulpfunctie instellen  
 
@@ -188,8 +182,3 @@ Voel je vrij om de code aan te passen aan je eigen pipelines—of je nu een docu
 - Integratie met een webframework zoals FastAPI voor een RESTful OCR‑service.
 
 Veel programmeerplezier, en geniet van het omzetten van die gescande afbeeldingen naar doorzoekbare, bewerkbare tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

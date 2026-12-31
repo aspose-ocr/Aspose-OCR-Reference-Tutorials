@@ -45,10 +45,6 @@ title: 如何在 Python 中使用 OCR – 從圖像提取文字
 url: /zh-hant/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中使用 OCR – 從圖像提取文字
 
 有沒有想過在 Python 專案中 **如何使用 OCR**？你並不是唯一有此疑問的人。無論你是要建立收據掃描器、文件歸檔系統，或只是好奇如何將螢幕截圖轉換成可編輯的文字，**從圖像提取文字** 的能力都是改變遊戲規則的利器。
@@ -64,14 +60,12 @@ url: /zh-hant/python-java/general/how-to-use-ocr-in-python-extract-text-from-ima
 - 透過 `pip` 安裝的 Aspose OCR 套件：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - 你想要處理的圖像檔案——這裡以 `sample-multi-lang.png` 作為示範。
 
 事先準備好上述前置條件，可讓流程順暢，避免之後出現 “module not found” 的錯誤。
-
-![如何在 Python 中使用 OCR 工作流程](https://example.com/ocr-workflow.png "如何在 Python 中使用 OCR – 步驟說明圖")
 
 *圖片說明文字：示意圖顯示如何在 Python 中使用 OCR 從圖像提取文字。*
 
@@ -258,11 +252,5 @@ print("Recognized text:\n", ocr_result.text)
 
 以下教學涵蓋與本指南密切相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟說明指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 以語言選擇方式提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak rozpoznawać odręczne pismo w Pythonie – pełny tutorial
 url: /pl/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozpoznać odręczne pismo w Pythonie – pełny tutorial
 
 Kiedykolwiek potrzebowałeś **jak rozpoznać odręczne pismo** w projekcie Pythona, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — programiści często pytają: „Czy mogę wyodrębnić tekst ze zeskanowanej notatki?” Dobra wiadomość jest taka, że nowoczesne biblioteki OCR czynią to dziecinnie proste. W tym przewodniku przejdziemy przez **jak rozpoznać odręczne pismo** przy użyciu Aspose OCR, a także nauczysz się **wyodrębniać odręczny tekst** w sposób niezawodny.
@@ -38,7 +34,7 @@ Omówimy wszystko, od instalacji biblioteki po dostosowywanie progów pewności 
 ## Czego będziesz potrzebować
 
 - **Python 3.9+** (najlepiej najnowsza stabilna wersja)  
-- **Aspose.OCR for Python via .NET** – zainstaluj za pomocą `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – zainstaluj za pomocą `pip install aspose-ocr-python-net`  
 - Obraz **odręcznego pisma** (JPEG/PNG), który chcesz przetworzyć  
 - Opcjonalnie: wirtualne środowisko, aby utrzymać zależności w porządku  
 
@@ -56,7 +52,7 @@ Na początek potrzebujemy samego silnika OCR. Aspose udostępnia przejrzyste API
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -152,7 +148,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -272,8 +268,3 @@ Omówiliśmy **jak rozpoznać odręczne pismo** w Pythonie od początku do końc
 Następnie możesz zgłębić **handwritten text recognition python** dla wielojęzycznych notatek lub połączyć OCR z przetwarzaniem języka naturalnego, aby automatycznie podsumowywać protokoły spotkań. Nie ma granic — wypróbuj i pozwól swojemu kodowi ożywić odręczne zapiski.
 
 Miłego kodowania i śmiało zadawaj pytania w komentarzach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

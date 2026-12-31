@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: jak wyodrębnić OCR z obrazów przy użyciu Pythona – przykład OCR w Pythonie,
   który pokazuje, jak załadować obraz do OCR i wyodrębnić tekst z paragonu.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -21,10 +21,6 @@ tags:
 title: Jak wyodrębnić OCR w Pythonie – Samouczek krok po kroku
 url: /pl/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # jak wyodrębnić OCR w Pythonie – Kompletny przewodnik
 
@@ -203,8 +199,3 @@ Każdy z tych tematów naturalnie włącza nasze drugorzędne słowa kluczowe: *
 Przeszliśmy kompletny **przykład OCR w Pythonie**, który pokazuje **jak wyodrębnić OCR** z obrazu paragonu, odfiltrować symbole o niskiej pewności i uzyskać czyste wyniki. Kroki są proste, kod jest samodzielny, a podejście na tyle elastyczne, że można je dostosować do większych projektów.
 
 Wypróbuj go na własnych paragonach, dostosuj próg pewności, a potem przejdź do przetwarzania wsadowego. Jeśli napotkasz problemy — np. słabe logo lub nietypową czcionkę — pamiętaj o wskazówkach dotyczących przypadków brzegowych. Powodzenia w kodowaniu i niech Twoje pipeline’y OCR będą zawsze precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

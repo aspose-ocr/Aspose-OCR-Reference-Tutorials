@@ -20,10 +20,6 @@ title: 从字节加载图像 – 完整的 Python OCR 指南
 url: /zh/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从字节加载图像 – 完整的 Python OCR 指南
 
 是否曾经需要在 Python 中 **从字节加载图像**，却不确定如何提取其中的文本？你并不孤单。在许多实际项目中，你会收到原始字节流形式的图像——比如 API 响应、消息队列或数据库 BLOB——接下来通常要 **从图像中提取文本**。
@@ -45,7 +41,7 @@ url: /zh/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 | 要求 | 原因 |
 |------|------|
 | Python 3.9 或更高版本 | 现代语法，更好的 `io.BytesIO` 处理 |
-| `asposeocrjava` 包（通过 `pip install aspose-ocr`） | 提供示例中使用的 `OcrEngine` 类 |
+| `asposeocrjava` 包（通过 `pip install aspose-ocr-python-java`） | 提供示例中使用的 `OcrEngine` 类 |
 | `requests` 库 | 简化从远程端点下载图像 |
 | 网络连接（用于图像 URL） | 示例从 `example.com` 拉取示例图像 |
 
@@ -166,7 +162,7 @@ if __name__ == "__main__":
 | `OcrEngine` 抛出 `FileNotFoundError` | 字节流为空（可能是 404） | 核实 URL 并检查 `response.status_code` |
 | 输出出现乱码字符 | 图像格式不受支持或压缩过度 | 将图像转换为 PNG/JPEG 再 OCR，或使用 `engine.setResolution(300)` 提高 DPI |
 | 置信度分数偏低 | 图像质量差（模糊、对比度低） | 在送入流之前使用 OpenCV（`cv2.threshold`）进行预处理 |
-| `ImportError: No module named asposeocrjava` | 包未安装 | 执行 `pip install aspose-ocr` 并确保使用正确的虚拟环境 |
+| `ImportError: No module named asposeocrjava` | 包未安装 | 执行 `pip install aspose-ocr-python-java` 并确保使用正确的虚拟环境 |
 
 ### 扩展为批量处理
 
@@ -208,8 +204,3 @@ for txt in texts:
 --- 
 
 *祝编码愉快，愿你的字节总能转化为可读文本！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

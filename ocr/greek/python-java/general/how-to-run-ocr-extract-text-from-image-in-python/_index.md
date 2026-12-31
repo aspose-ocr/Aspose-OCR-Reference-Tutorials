@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Πώς να εκτελέσετε OCR σε αρχείο PNG και να εξάγετε κείμενο από εικόνα
   με προσαρμοσμένο λεξικό για βελτιωμένη ακρίβεια OCR. Μάθετε πώς να φορτώνετε εικόνα
   για OCR γρήγορα.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Πώς να εκτελέσετε OCR – Εξαγωγή κειμένου από εικόνα σε Python
 url: /el/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Εκτελέσετε OCR – Εξαγωγή Κειμένου από Εικόνα σε Python
 
@@ -252,8 +248,3 @@ python run_ocr.py
 Δοκιμάστε να αντικαταστήσετε το `invoice_terms.txt` με μια λίστα ιατρικής ορολογίας, προσθέστε ελληνικούς χαρακτήρες, ή τροφοδοτήστε το engine με μια χαμηλής ανάλυσης φωτογραφία για να δείτε πόσο μακριά μπορεί να φτάσει η ακρίβεια. Όσο περισσότερο πειραματίζεστε, τόσο καλύτερα θα κατανοήσετε τις ανταλλαγές μεταξύ προεπεξεργασίας, προσαρμοσμένων λεξιλογίων και ρυθμίσεων του engine.
 
 Καλό κώδικα, και εύχομαι τα αποτελέσματα OCR σας να είναι πάντα καθαρά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

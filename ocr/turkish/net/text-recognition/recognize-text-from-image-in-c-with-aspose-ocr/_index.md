@@ -24,10 +24,6 @@ title: C# ile Aspose OCR kullanarak görüntüden metin tanıma
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose OCR kullanarak görüntüden metin tanıma
 
 Görüntüden metin tanıma ihtiyacınız oldu ama C#’ta nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—çoğu geliştirici OCR ile ilk karşılaştıklarında aynı duvara çarpar. Bu öğreticide, **png’den metin çıkarma**, **görüntüyü metne dönüştürme** ve lisanslama için **embedded resource c#** okuma gibi işlemleri sorunsuz bir şekilde yapmanızı sağlayacak çalışan bir çözüme doğrudan dalacağız.
@@ -200,8 +196,3 @@ Tüm bu uzantılar aynı temel deseni izler: lisansı yükle, motoru oluştur, b
 C# ile Aspose OCR kullanarak **görüntüden metin tanıma** nasıl yapılır konusunu baştan sona, üretim‑hazır bir örnekle ele aldık. Gömülü kaynak lisansını okumaktan PNG yüklemeye, OCR çalıştırmaya ve sonucu yazdırmaya kadar her adımı kapsadık.
 
 Artık birkaç düzine satır kodla **png’den metin çıkarma**, **görüntüyü metne dönüştürme** ve lisanslama için **embedded resource c#** okuma işlemlerini gerçekleştirebilirsiniz. Farklı diller, daha büyük görüntü topluları ya da çıktıyı kendi belge‑işleme hattınıza entegre etme konusunda özgürce denemeler yapın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

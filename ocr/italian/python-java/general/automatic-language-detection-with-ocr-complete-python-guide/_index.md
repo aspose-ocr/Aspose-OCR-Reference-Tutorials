@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Rilevamento automatico della lingua nell'OCR reso semplice. Scopri come
   caricare l'OCR di un'immagine, abilitare il rilevamento automatico della lingua
   e riconoscere il testo dell'immagine in pochi passaggi.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Rilevamento automatico della lingua con OCR – Guida completa a Python
 url: /it/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Rilevamento Automatico della Lingua con OCR – Guida Completa Python
 
@@ -215,8 +211,6 @@ Dovresti vedere il codice della lingua seguito dal testo estratto, proprio come 
 
 ## Panoramica Visiva
 
-![output di esempio del rilevamento automatico della lingua](https://example.com/auto-lang-detect.png "rilevamento automatico della lingua")
-
 *Alt text:* output di esempio del rilevamento automatico della lingua che mostra il codice della lingua rilevata e il testo multilingue estratto.
 
 ---
@@ -238,8 +232,3 @@ Sentiti libero di sperimentare con formati immagine diversi (`.jpg`, `.tif`) e o
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

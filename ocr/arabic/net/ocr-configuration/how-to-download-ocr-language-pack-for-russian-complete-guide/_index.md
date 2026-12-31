@@ -24,10 +24,6 @@ title: كيفية تنزيل حزمة لغة OCR للروسية – دليل ك�
 url: /ar/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنزيل حزمة لغة OCR للروسية – دليل كامل
 
 هل تساءلت يومًا **كيفية تنزيل OCR** لبيانات اللغة حتى يتمكن تطبيقك من قراءة النص السيريلي؟ لست الوحيد. في العديد من المشاريع العائق الأول هو الحصول على حزمة اللغة المناسبة، خاصة عندما تحتاج إلى **التعرف على الأحرف الروسية** دون اتصال بالإنترنت في كل مرة.  
@@ -186,8 +182,3 @@ class Program
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات أثناء محاولة **تنزيل حزم OCR** أو احتجت مساعدة بخصوص صورة معينة، اترك تعليقًا أدناه. سأرد عليك أسرع من أن يُستنتج الشبكة العصبية تسمية.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

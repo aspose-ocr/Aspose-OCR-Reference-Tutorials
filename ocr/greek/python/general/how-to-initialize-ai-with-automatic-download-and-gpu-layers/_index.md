@@ -4,7 +4,7 @@ date: 2026-08-12
 description: Πώς να αρχικοποιήσετε γρήγορα το AI, να ενεργοποιήσετε την αυτόματη λήψη,
   να ορίσετε τη διαδρομή του μοντέλου και να διαμορφώσετε τα επίπεδα GPU στην Python
   χρησιμοποιώντας το AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -52,10 +52,6 @@ tags:
 title: Πώς να αρχικοποιήσετε την AI με αυτόματη λήψη και στρώματα GPU
 url: /el/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να αρχικοποιήσετε το AI με αυτόματη λήψη και επίπεδα GPU
 
@@ -254,17 +250,10 @@ Model is ready for inference.
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [Λίστα μοντέλων μηχανικής μάθησης με Python – Γρήγορος Οδηγός](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Πώς να διορθώσετε την κλίση εικόνας – Οδηγός OCR με επιτάχυνση GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Πώς να ορίσετε αριθμό νημάτων για βελτίωση ακρίβειας OCR σε .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

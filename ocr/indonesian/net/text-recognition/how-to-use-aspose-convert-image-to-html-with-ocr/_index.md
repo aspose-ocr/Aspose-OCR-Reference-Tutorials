@@ -59,10 +59,6 @@ title: 'Cara Menggunakan Aspose: Mengonversi Gambar ke HTML dengan OCR'
 url: /id/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose: Mengonversi Gambar ke HTML dengan OCR
 
 Pernah bertanya-tanya **bagaimana cara menggunakan Aspose** untuk mengubah gambar yang dipindai menjadi HTML yang rapi? Mungkin Anda memiliki halaman majalah, struk, atau catatan tulisan tangan dan Anda memerlukan teks serta tata letak yang dipertahankan untuk publikasi web. Kabar baiknya, Anda tidak perlu menulis parser khusus atau berurusan dengan pemrosesan gambar tingkat rendah—Aspose.OCR melakukan pekerjaan berat untuk Anda.
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Mengenali teks gambar dengan Aspose OCR untuk banyak bahasa](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

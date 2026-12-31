@@ -46,12 +46,6 @@ url: /tr/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Dikdörtgenlerle Metin Çıkarma – OCR Rehberi
 
 ## Giriş
@@ -215,10 +209,3 @@ Artık Aspose.OCR for .NET ile özel dikdörtgenler hazırlayarak **görüntüde
 - [OCR Görüntü Tanımasında Paragraflar İçin Dikdörtgenleri Nasıl Çıkarılır](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [Görüntüyü OCR Yap – OCR Görüntü Tanımasında Görüntü Üzerinde OCR Gerçekleştirme](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,12 +37,6 @@ url: /hu/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítható az OCR pontossága az oldalkeretek felismerésével az Aspose.OCR-ban
 
 A modern dokumentum‑automatizálási folyamatokban a **recognize page rectangles** a kulcsfontosságú technika, amely lehetővé teszi, hogy pontosan megmondja az OCR motornak, hol keressen. Az Aspose.OCR korlátozásával azokra a területekre, amelyek ténylegesen szöveget tartalmaznak, növeli a sebességet, csökkenti a zajt, és tisztább eredményeket kap. Ebben az útmutatóban minden lépést végigvezetünk – a könyvtár beállítása, licencelés, téglalapok definiálása, és végül az OCR API meghívása – hogy magabiztosan szöveget tudjon kinyerni bármely képből, és **javítsa az OCR pontosságát**.
@@ -177,10 +171,3 @@ import java.util.ArrayList;
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java példa – Sorok felismerése képeken](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java optikai karakterfelismerés: OCR specifikus oldal](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

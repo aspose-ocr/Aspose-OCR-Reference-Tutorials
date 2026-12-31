@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Samouczek OCR w Pythonie pokazujący, jak wyodrębnić tekst z obrazu w
   Pythonie przy użyciu Aspose OCR Cloud. Dowiedz się, jak wczytać obraz do OCR i w
   kilka minut przekształcić obraz w zwykły tekst.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -22,10 +22,6 @@ tags:
 title: Samouczek OCR w Pythonie – Wyodrębnianie tekstu z obrazów
 url: /pl/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR Tutorial – Wyodrębnianie tekstu z obrazów
 
@@ -225,8 +221,3 @@ Teraz, gdy opanowałeś **python ocr tutorial**, rozważ dalsze zagadnienia:
 Śmiało eksperymentuj: wypróbuj różne formaty obrazów, dostosuj kontrast lub zmień język. Środowisko OCR jest szerokie, a nabyte umiejętności stanowią solidną podstawę dla każdego projektu automatyzacji dokumentów.
 
 Szczęśliwego kodowania i niech Twój tekst zawsze będzie czytelny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

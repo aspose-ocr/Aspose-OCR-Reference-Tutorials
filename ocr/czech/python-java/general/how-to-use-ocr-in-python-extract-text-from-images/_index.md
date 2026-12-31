@@ -47,10 +47,6 @@ title: Jak použít OCR v Pythonu – Extrahovat text z obrázků
 url: /cs/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v Pythonu – Extrahovat text z obrázků
 
 Už jste se někdy zamysleli, **jak použít OCR** v Python projektu? Nejste v tom sami. Ať už budujete skener účtenek, archivátor dokumentů nebo vás jen zajímá, jak převést snímek obrazovky na editovatelný text, schopnost **extrahovat text z obrázku** je průlomová.
@@ -68,14 +64,12 @@ Než se pustíme do práce, ujistěte se, že máte následující:
 - Balíček Aspose OCR nainstalovaný pomocí `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Obrázkový soubor, který chcete zpracovat – použijeme `sample-multi-lang.png` jako ukázku.
 
 Mít tyto předpoklady připravené zajistí plynulý průběh a vyhnete se pozdějším překvapením typu „module not found“.
-
-![Postup, jak používat OCR v Pythonu](https://example.com/ocr-workflow.png "Jak používat OCR v Pythonu – krok‑za‑krokem ilustrace")
 
 *Image alt text: Diagram ukazující, jak používat OCR v Pythonu k extrahování textu z obrázku.*
 
@@ -264,11 +258,5 @@ Máte otázky ohledně obtížných fontů, škálování výkonu nebo licencov�
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

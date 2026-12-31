@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας Python OCR. Μάθετε πώς να
   φορτώνετε εικόνα για OCR, να εκτελείτε OCR σε Python και να μετατρέπετε την απόδειξη
   σε JSON σε λίγα απλά βήματα.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR
@@ -55,10 +55,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα σε Python – Πλήρης οδηγός OCR
 url: /el/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Κειμένου από Εικόνα με Python – Πλήρης Οδηγός OCR
 
@@ -257,8 +253,3 @@ python receipt_ocr.py
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να εξάγετε πίνακα από εικόνα χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

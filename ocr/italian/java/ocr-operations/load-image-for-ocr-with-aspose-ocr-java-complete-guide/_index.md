@@ -32,10 +32,6 @@ title: Carica immagine per OCR con Aspose OCR Java – Guida completa
 url: /it/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica immagine per OCR con Aspose OCR Java – Guida completa
 
 Hai bisogno di **caricare un'immagine per OCR** in un'applicazione Java? Non sei l'unico a grattarsi la testa per questo. Fortunatamente, Aspose OCR per Java rende l'intero processo quasi indolore, soprattutto quando aggiungi la correzione ortografica.
@@ -171,8 +167,3 @@ Buon coding, e che i tuoi risultati OCR siano sempre cristallini!
 - [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Estrai testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Converti immagine in testo in Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

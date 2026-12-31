@@ -39,10 +39,6 @@ title: Come scaricare il modello OCR ed estrarre testo da PNG usando Aspose.OCR 
 url: /it/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come scaricare il modello OCR ed estrarre testo da PNG usando Aspose.OCR in C#
 
 Se hai bisogno di **download OCR model** per Aspose.OCR, questa guida ti mostra come **extract text from PNG** rapidamente e in modo affidabile. Vedrai come **convert image to text**, **recognize text from image**, e infine **read text from image** in una pulita applicazione console C#.
@@ -241,8 +237,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo da immagine in C# – OCR offline con Aspose (Guida passo‑passo)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

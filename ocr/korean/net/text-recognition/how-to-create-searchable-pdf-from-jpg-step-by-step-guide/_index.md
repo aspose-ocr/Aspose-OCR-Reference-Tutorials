@@ -23,10 +23,6 @@ title: JPG에서 검색 가능한 PDF 만들기 – 단계별 가이드
 url: /ko/net/text-recognition/how-to-create-searchable-pdf-from-jpg-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG에서 검색 가능한 PDF 만들기 – 완전한 C# 튜토리얼
 
 문서 사진에서 **how to create searchable pdf**가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 스캔한 이미지를 텍스트 검색이 가능한 PDF로 손쉽게 변환해야 합니다. 이 가이드에서는 바로 그 방법을 보여드리며, Aspose.OCR을 사용해 **convert jpg to pdf with ocr**, **create pdf from scanned image**, **generate pdf from ocr**를 배우는 추가적인 이점도 소개합니다.
@@ -173,8 +169,3 @@ new OcrEngine().RecognizeImage("input.jpg").SaveAsPdf("output.pdf");
 ---
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남겨 주세요. 해결을 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

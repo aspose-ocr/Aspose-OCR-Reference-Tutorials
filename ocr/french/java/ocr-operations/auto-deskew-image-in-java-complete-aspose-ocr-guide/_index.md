@@ -31,10 +31,6 @@ title: Correction automatique de l’inclinaison d’image en Java – Guide com
 url: /fr/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Deskew Image en Java – Guide complet Aspose OCR
 
 Vous êtes‑vous déjà demandé comment **auto deskew image** les fichiers avant d'exécuter l'OCR ? Peut‑être avez‑vous pris en photo un reçu sur une table inclinée, ou un formulaire numérisé est arrivé avec une légère inclinaison, et l'extraction du texte devient illisible. C’est un problème fréquent, surtout lorsque vous avez besoin de résultats **extract text OCR** fiables pour le traitement en aval.
@@ -223,8 +219,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment calculer l’angle d’inclinaison en Java avec Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Reconnaître du texte sur image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extraire du texte d’une image Java avec Aspose.OCR en mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

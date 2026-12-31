@@ -52,10 +52,6 @@ title: Μετατροπή εικόνας σε κείμενο σε C# – Πλή�
 url: /el/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Εικόνας σε Κείμενο σε C# – Πλήρης Οδηγός Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **convert image to text** σε μια εφαρμογή C# χωρίς να ασχοληθείτε με χαμηλού επιπέδου επεξεργασία εικόνας; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν σαρωτή αποδείξεων, έναν αρχειοθέτη εγγράφων, είτε απλώς είστε περίεργοι να εξάγετε λέξεις από στιγμιότυπα οθόνης, η δυνατότητα ανάγνωσης κειμένου από αρχεία εικόνας είναι ένα χρήσιμο κόλπο που πρέπει να έχετε στο εργαλείο σας.
@@ -261,8 +257,3 @@ Next
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας το Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας το Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου Εικόνας από Stream Χρησιμοποιώντας το Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Maak doorzoekbare PDF met OCR – Volledige gids
 url: /nl/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF met OCR – Volledige gids
 
 Heb je ooit **create searchable PDF** moeten maken van een reeks gescande afbeeldingen, maar wist je niet welke instellingen je moest aanpassen? Je bent niet de enige – de meeste ontwikkelaars lopen tegen dezelfde muur aan wanneer het resultaat een enorme, onleesbare blob wordt.  
@@ -64,8 +60,6 @@ In deze tutorial lopen we een schoon, end‑to‑end voorbeeld door dat je preci
 **Prerequisites** – Java 8+ geïnstalleerd, een compatibele OCR‑SDK (de code gebruikt de ABBYY FineReader Engine API, maar de concepten gelden voor elke bibliotheek die `setOutputFormat` en `setPdfCompression` biedt). Een IDE zoals IntelliJ IDEA of Eclipse maakt het leven makkelijker, maar een eenvoudige teksteditor volstaat ook.
 
 ---
-
-![Create searchable PDF workflow](image-placeholder.png "Diagram showing the create searchable pdf process from scanned images to final PDF")
 
 ## Stap 1: Stel de OCR‑engine in op **Create Searchable PDF**
 
@@ -215,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

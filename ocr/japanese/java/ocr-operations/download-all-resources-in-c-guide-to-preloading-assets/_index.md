@@ -31,10 +31,6 @@ title: C#で全リソースをダウンロード – アセットの事前読み
 url: /ja/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ですべてのリソースをダウンロード – アセットの事前読み込みガイド
 
 アプリケーション開始前に **すべてのリソースをダウンロード** する必要がある場合、本ガイドでは完全なソリューションを示します。アセットを事前に読み込むことで、初回実行時の遅延が減少し、OCR エンジンなどの必要なモデルがユーザーのリクエスト時に利用可能であることが保証されます。
@@ -225,8 +221,3 @@ All download operations completed.
 - [OCR の抽出方法 – OCR 設定](/ocr/english/net/ocr-configuration/)
 - [.NET で OCR の精度を向上させるスレッド数の設定方法](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Aspose.OCR for .NET で List を使用して OCR 画像をバッチ処理する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: PDF szöveg felismerése Aspose OCR-rel Java-ban – Teljes útmutató
 url: /hu/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szöveg felismerése Aspose OCR-rel Java‑ban – Teljes útmutató
 
 Szükséged volt már **PDF szöveg felismerésére**, de nem tudtad, melyik könyvtár nyújtja a sebességet és pontosságot egyaránt? Nem vagy egyedül. Sok projektben – gondolj csak a számlafeldolgozásra, kereshető archívumokra vagy adatbányászatra – elengedhetetlen, hogy tiszta, kereshető szöveget nyerjünk ki egy PDF‑ből.  
@@ -41,8 +37,6 @@ A jó hír, hogy az Aspose OCR for Java-val a **PDF szöveg felismerése** gyere
 - Egy IDE vagy szövegszerkesztő, amiben otthon vagy (IntelliJ, Eclipse, VS Code…).
 
 Ennyi. Nincs nehéz OCR motor, nincs natív bináris, csak tiszta Java.
-
-![Diagram of OCR process recognizing pdf text](https://example.com/ocr-flow.png "Diagram of OCR process recognizing pdf text")
 
 *Image alt text: diagram showing how Aspose OCR recognizes pdf text from scanned pages.*
 
@@ -210,8 +204,3 @@ Most egy komplett **java OCR példát** dolgoztunk fel, amely megmutatja, hogyan
 Mi a következő? Próbáld meg a kinyert szöveget keresőindexbe, természetes nyelvi feldolgozási pipeline‑ba vagy egy egyszerű kulcsszó‑kiemelőbe betáplálni. Kísérletezhetsz különböző nyelvekkel, finomhangolhatod a DPI beállításokat, vagy integrálhatod a kódot egy Spring Boot mikroszolgáltatásba on‑demand OCR‑hez.
 
 Ha bármilyen akadályba ütközöl – legyen az memóriahiba hatalmas PDF‑eknél vagy egy nem felismert nyelv – írj egy megjegyzést alább. Boldog kódolást, és élvezd, ahogy a makacs beolvasott PDF‑ek kereshető aranygázzá válnak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

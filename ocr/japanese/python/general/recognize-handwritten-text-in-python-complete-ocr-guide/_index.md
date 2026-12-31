@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-05
 description: Pythonでaocrを使用して手書きテキストを認識する – 手書きノートを変換し、画像上でOCRを実行するステップバイステップガイド
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -43,10 +43,6 @@ tags:
 title: Pythonで手書き文字を認識する – 完全OCRガイド
 url: /ja/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Pythonで手書き文字を認識する – 完全OCRガイド
 
@@ -240,8 +236,3 @@ Happy coding, and may your digital notes be ever‑clear!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

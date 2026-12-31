@@ -46,10 +46,6 @@ title: Afbeeldingen naar Tekst Converteren met Python – Complete Stapsgewijze 
 url: /nl/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen naar Tekst Converteren Python – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd hoe je **afbeeldingen naar tekst python** kunt converteren zonder tientallen bibliotheken te hoeven doorzoeken? Je bent niet de enige. Of je nu oude bonnen digitaliseert, gegevens uit gescande facturen haalt, of een doorzoekbaar archief van PDF‑bestanden wilt opbouwen, het omzetten van afbeeldingen naar platte‑tekstbestanden is een dagelijkse klus voor veel ontwikkelaars.
@@ -97,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR is een commerciële bibliotheek, maar wordt geleverd met een gratis NuGet‑achtige wheel die je van PyPI kunt halen. Voer het volgende commando uit binnen de geactiveerde virtuele omgeving:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Als je een permissiefout krijgt, voeg dan de `--user`‑vlag toe of voer het commando uit met `sudo` (alleen Linux/macOS). Na de installatie zou je iets moeten zien als:
@@ -251,11 +247,5 @@ Heb je vragen, of ben je een probleem tegengekomen met een specifiek bestandstyp
 
 ## Wat moet je hierna leren?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /th/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพด้วย Aspose.OCR .NET
 
 ## บทนำ
@@ -103,10 +99,3 @@ A: ไม่จำเป็น, ลิขสิทธิ์ Aspose.OCR หนึ
 **อัปเดตล่าสุด:** 2025-12-17  
 **ทดสอบกับ:** Aspose.OCR 24.11 for .NET  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: 在图像上运行 OCR – 完整 C# 指南
 url: /zh/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上运行 OCR – 完整 C# 指南
 
 是否曾经需要 **run OCR on image** 文件，却不知从何入手？你并不孤单；许多开发者在首次尝试从图像数据读取文本时都会遇到这个难题。好消息是，只需几行 C# 代码，你就可以从收据扫描件、PDF 或任何图片中提取文本。在本指南中，我们将演示一个完整、可直接运行的示例，展示如何 **load image for OCR**、利用 GPU 加速，并安全地限制内存使用。
@@ -82,8 +78,6 @@ url: /zh/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 如果没有 GPU，代码会自动回退到 CPU 模式——无需担心。
 
 ---
-
-![在图像上运行 OCR 示例输出](https://example.com/ocr-output.png "在图像上运行 OCR – 示例控制台输出")
 
 *Alt text: 在图像上运行 OCR 示例输出，显示识别后的收据文本。*
 
@@ -222,8 +216,3 @@ Thank you!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

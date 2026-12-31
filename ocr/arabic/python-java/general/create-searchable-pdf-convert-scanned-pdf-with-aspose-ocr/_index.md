@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث – تحويل PDF الممسو
 url: /ar/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث – دليل خطوة بخطوة  
 
 هل احتجت يومًا إلى **إنشاء ملف PDF قابل للبحث** من مجموعة من الصفحات الممسوحة ضوئيًا لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—فمعظم المطورين يواجهون هذه المشكلة عندما تصل أول عملية مسح إلى الخادم الخاص بهم.  
@@ -45,7 +41,7 @@ url: /ar/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspo
 ## المتطلبات المسبقة  
 
 * Python 3.8 أو أحدث.  
-* `aspose-ocr` package – install with `pip install aspose-ocr`.  
+* `aspose-ocr` package – install with `pip install aspose-ocr-python-java`.  
 * ملف PDF ممسوح ضوئيًا (أو PDF يحتوي على صور فقط).  
 * إلمام أساسي ببرمجة بايثون.  
 
@@ -233,8 +229,3 @@ if __name__ == "__main__":
 بعد ذلك، قد ترغب في استكشاف سيناريوهات **convert image pdf** حيث يكون المصدر سلسلة من ملفات JPEG مدمجة في PDF، أو الغوص أعمق في OCR الخاص باللغات لتحسين الدقة في المستندات متعددة اللغات. في كل الأحوال، يبقى النمط نفسه: ضبط الخيارات، تشغيل `recognize()`، ثم الحفظ.  
 
 لا تتردد في التجربة—غيّر نطاق الصفحات، عدّل DPI، أو أدخل قاموسًا مخصصًا. إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو راجع الوثائق الرسمية لـ Aspose للحصول على أحدث تفاصيل الـ API. OCR سعيد  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

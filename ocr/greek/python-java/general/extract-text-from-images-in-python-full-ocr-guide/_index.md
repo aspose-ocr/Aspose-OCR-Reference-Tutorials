@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Εξάγετε κείμενο από εικόνες χρησιμοποιώντας Python OCR. Μάθετε αυτόματη
   ανίχνευση γλώσσας, παράλληλη επεξεργασία και αναγνώριση σε παρτίδες σε ένα σύντομο
   σεμινάριο.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -45,10 +45,6 @@ title: Εξαγωγή κειμένου από εικόνες σε Python – Π�
 url: /el/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # εξαγωγή κειμένου από εικόνες σε Python – Πλήρης Οδηγός OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνες** χωρίς να πληκτρολογείτε κάθε λέξη χειροκίνητα; Δεν είστε οι μόνοι. Είτε ψηφιοποιείτε παλιές αποδείξεις, είτε δημιουργείτε ένα αναζητήσιμο αρχείο εγγράφων, είτε απλώς πειραματίζεστε με εντυπωσιακές τεχνικές AI, η δυνατότητα εξαγωγής κειμένου από εικόνες είναι απαραίτητη για κάθε προγραμματιστή Python σήμερα.
@@ -75,8 +71,6 @@ url: /el/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. Βασική εξοικείωση με συναρτήσεις και βρόχους της Python.
 
 Αυτό είναι όλο — χωρίς βαριές εξαρτήσεις, χωρίς μαγικά GPU, μόνο καθαρή Python.
-
-![extract text from images example](https://example.com/ocr-demo.png "Στιγμιότυπο που δείχνει το αποτέλεσμα εξαγωγής κειμένου από εικόνες")
 
 *Alt text: στιγμιότυπο επίδειξης εξαγωγής κειμένου από εικόνες*
 
@@ -264,7 +258,6 @@ python batch_ocr.py ./my_images 4
 
 *Καλό κώδικα! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω — είμαι πάντα διαθέσιμος για troubleshooting OCR.*
 
-
 ## Τι Πρέπει να Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές του παρόντος οδηγού. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κυριαρχήσετε σε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -272,8 +265,3 @@ python batch_ocr.py ./my_images 4
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

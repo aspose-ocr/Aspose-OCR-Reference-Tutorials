@@ -23,10 +23,6 @@ title: Tải ảnh từ byte – Hướng dẫn OCR Python toàn diện
 url: /vi/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Hình Ảnh Từ Byte – Hướng Dẫn Toàn Diện Python OCR
 
 Bạn đã bao giờ cần **load image from bytes** trong Python nhưng không chắc làm sao để lấy văn bản từ nó? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn nhận được hình ảnh dưới dạng luồng byte thô—như phản hồi API, hàng đợi tin nhắn, hoặc blob trong cơ sở dữ liệu—và bước tiếp theo thường là **extract text from image**.  
@@ -48,7 +44,7 @@ Bạn chỉ cần một cài đặt Python mới (khuyến nghị 3.9+), và m�
 | Yêu cầu | Lý do |
 |-------------|--------|
 | Python 3.9 hoặc mới hơn | Cú pháp hiện đại, xử lý `io.BytesIO` tốt hơn |
-| Gói `asposeocrjava` (qua `pip install aspose-ocr`) | Cung cấp lớp `OcrEngine` được dùng trong ví dụ |
+| Gói `asposeocrjava` (qua `pip install aspose-ocr-python-java`) | Cung cấp lớp `OcrEngine` được dùng trong ví dụ |
 | Thư viện `requests` | Đơn giản hoá việc tải hình ảnh từ endpoint từ xa |
 | Kết nối Internet (để tải hình ảnh) | Demo lấy một hình mẫu từ `example.com` |
 
@@ -169,7 +165,7 @@ Chạy script sẽ in kết quả **extract text from image**, sau đó bạn c�
 | `OcrEngine` raises `FileNotFoundError` | Luồng byte rỗng (có thể 404) | Kiểm tra URL và xác nhận `response.status_code` |
 | Ký tự bị rối trong đầu ra | Hình ảnh không ở định dạng được hỗ trợ hoặc bị nén mạnh | Chuyển đổi hình ảnh sang PNG/JPEG trước OCR, hoặc tăng DPI bằng `engine.setResolution(300)` |
 | Điểm tin cậy thấp | Chất lượng hình ảnh kém (mờ, độ tương phản thấp) | Tiền xử lý bằng OpenCV (`cv2.threshold`) trước khi đưa vào stream |
-| `ImportError: No module named asposeocrjava` | Gói chưa được cài đặt | `pip install aspose-ocr` và chắc chắn bạn đang dùng đúng môi trường ảo |
+| `ImportError: No module named asposeocrjava` | Gói chưa được cài đặt | `pip install aspose-ocr-python-java` và chắc chắn bạn đang dùng đúng môi trường ảo |
 
 ### Extending to Batch Processing
 
@@ -211,8 +207,3 @@ Bạn có thể tự do chỉnh sửa code, thêm logging, hoặc tích hợp v�
 --- 
 
 *Chúc lập trình vui vẻ, và mong các byte của bạn luôn biến thành văn bản có thể đọc được!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中加载图像进行 OCR – 完整的 Aspose OCR 与拼写检查
 url: /zh/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中加载图像进行 OCR – 完整的 Aspose OCR 与拼写检查教程
 
 有没有想过如何在 C# 控制台应用中 **load image for ocr** 而不抓狂？你并不是唯一的。大多数开发者在尝试将原始 OCR 输出与智能拼写检查结合时会遇到瓶颈，尤其是使用像 **Aspose OCR** 这样的第三方库时。
@@ -41,8 +37,6 @@ url: /zh/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 - 包含文本的图像文件（收据、扫描页等）
 
 就这些。无需额外的 SDK，也不需要云密钥——只需这两个 NuGet 包和一张图片。
-
-![加载图像进行 OCR 示例](https://example.com/ocr-load.png "加载图像进行 OCR 示例")
 
 *Alt 文本：加载图像进行 OCR 示例，显示正在处理的收据图片。*
 
@@ -239,8 +233,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **如果图像是以流而不是文件形式提供怎么办？** | 使用 `OcrImage.FromStream(yourStream)` —— 流程的其余部分保持不变。 |
 | **我可以在循环中处理多张图像吗？** | 当然。创建一个 `OcrEngine` 和一个 `Asp |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

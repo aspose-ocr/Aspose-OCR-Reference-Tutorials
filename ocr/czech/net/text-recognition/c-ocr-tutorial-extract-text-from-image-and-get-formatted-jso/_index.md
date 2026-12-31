@@ -23,10 +23,6 @@ title: c# OCR tutoriál – Extrahujte text z obrázku a získejte formátovaný
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extrahování textu z obrázku a formátování výstupu JSON
 
 Už jste se někdy zamýšleli, jak **extrahovat text z obrázku** v projektu C# bez nutnosti zabývat se nízkoúrovňovým zpracováním pixelů? To je problém, který tento *c# ocr tutorial* řeší. během několika minut uvidíte, jak **načíst obrázek pro OCR**, spustit Aspose OCR a **formátovat výstup JSON**, abyste data mohli rovnou předat do svého API nebo databáze.
@@ -215,8 +211,3 @@ Pokud narazíte na potíže, zkontrolujte, že cesta k obrázku je správná a �
 --- 
 
 *Obrázek ilustrující OCR tok (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

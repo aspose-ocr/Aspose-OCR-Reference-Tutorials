@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε C# – Εξαγωγή κειμ�
 url: /el/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε C# – Εξαγωγή Κειμένου από Εικόνα
 
 Το πώς να εκτελέσετε OCR σε C# είναι μια συχνή ερώτηση για προγραμματιστές που χρειάζεται να **διαβάσουν κείμενο από αρχεία εικόνας**. Σε αυτόν τον οδηγό θα σας δείξουμε πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας τη βιβλιοθήκη `OcrEngine`, μετατρέποντας τις φωτογραφίες σε αναζητήσιμες συμβολοσειρές με λίγες μόνο γραμμές κώδικα.  
@@ -250,8 +246,3 @@ class Program
 Έχετε ερωτήσεις ή μια δύσκολη εικόνα που δεν συνεργάζεται; Αφήστε ένα σχόλιο παρακάτω και ας το λύσουμε μαζί. Καλό coding!  
 
 ![παράδειγμα εκτέλεσης OCR](images/ocr-example.png "παράδειγμα εκτέλεσης OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

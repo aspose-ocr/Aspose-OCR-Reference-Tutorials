@@ -24,10 +24,6 @@ title: แยกข้อความจากภาพด้วย Aspose OCR �
 url: /th/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ผลลัพธ์ที่เชื่อถือได้? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อลองดึงข้อมูลจาก PDF ที่สแกน, ใบเสร็จ, หรือรายงานห้องปฏิบัติการเป็นครั้งแรก. ข่าวดีคือ Aspose OCR for Java ทำให้กระบวนการทั้งหมดง่ายเหมือนเค้ก, และคุณยังสามารถ **convert image to text** ได้ด้วยเพียงไม่กี่บรรทัด.
@@ -229,8 +225,3 @@ import java.io.File;
 ![ภาพหน้าจอของผลลัพธ์ OCR ในคอนโซล – recognize text from image](/images/ocr_console_result.png "ตัวอย่าง recognize text from image")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

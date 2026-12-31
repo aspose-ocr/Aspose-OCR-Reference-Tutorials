@@ -21,10 +21,6 @@ title: كيفية التعرف على الخط اليدوي في بايثون �
 url: /ar/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على الكتابة اليدوية في بايثون – دليل كامل
 
 هل احتجت يوماً إلى **how to recognize handwriting** في مشروع بايثون لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار، “هل يمكنني استخراج النص من ملاحظة ممسوحة ضوئيًا؟” الخبر السار هو أن مكتبات OCR الحديثة تجعل ذلك سهلًا للغاية. في هذا الدليل سنستعرض **how to recognize handwriting** باستخدام Aspose OCR، وستتعلم أيضًا كيفية **extract handwritten text** بشكل موثوق.
@@ -36,7 +32,7 @@ url: /ar/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## ما ستحتاجه
 
 - **Python 3.9+** (الإصدار المستقر الأحدث هو الأنسب)  
-- **Aspose.OCR for Python via .NET** – تثبيت باستخدام `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – تثبيت باستخدام `pip install aspose-ocr-python-net`  
 - صورة **handwritten image** (JPEG/PNG) تريد معالجتها  
 - اختياري: بيئة افتراضية للحفاظ على نظافة الاعتمادات  
 
@@ -54,7 +50,7 @@ url: /ar/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -150,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -270,8 +266,3 @@ result = ocr_engine.recognize("deskewed.jpg")
 في المستقبل، قد تستكشف **handwritten text recognition python** للملاحظات متعددة اللغات، أو تجمع بين OCR ومعالجة اللغة الطبيعية لتلخيص محاضر الاجتماعات تلقائيًا. السماء هي الحد—جرّبها ودع كودك يمنح الحياة للرسومات.
 
 برمجة سعيدة، ولا تتردد في طرح أسئلتك في التعليقات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

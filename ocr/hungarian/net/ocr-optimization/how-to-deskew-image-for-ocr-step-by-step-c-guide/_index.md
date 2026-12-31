@@ -24,10 +24,6 @@ title: Hogyan kiegyenesítsük a képet OCR-hez – Lépésről lépésre C# út
 url: /hu/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését – Teljes C# OCR útmutató
 
 Gondolkodtál már azon, **hogyan korrigáljuk a kép dőlését**, hogy az OCR motorod tényleg elolvassa a szöveget? Nem vagy egyedül. Sok valós projektben—beolvasott nyugták, lefotózott szerződések vagy elmosódott nyugták a telefonkamerából—a kép nem áll tökéletesen függőlegesen. A ferde oldal felborítja a karakterfelismerőt, és az eredmény egy értelmetlen kusza szöveg.
@@ -251,8 +247,3 @@ Ezek mind beilleszthetők ugyanabba a `FilterBuilder` láncba, így egy modulár
 ## Következtetés
 
 Mindezt áttekintettük, amit a **hogyan korrigáljuk a kép dőlését** OCR-hez tudnod kell, miért egy olcsó, de hatékony mód a kontraszt beállítása az **OCR pontosság javításához**, és hogyan **ismerjünk fel szöveget a képről** egy tiszta, újrahasználható
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

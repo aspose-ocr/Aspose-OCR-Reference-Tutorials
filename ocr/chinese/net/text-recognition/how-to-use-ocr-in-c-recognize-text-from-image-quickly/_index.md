@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 快速识别图像中的文字
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 快速识别图像中的文字
 
 有没有想过在 .NET 项目中 **how to use OCR** 从图片中提取文字？你并不孤单。许多开发者在需要 *recognize text from image*（从图像中识别文字）时，尤其是 JPEG 文件，常常卡住，最终只能寻找一个“神奇”的代码片段来实现。
@@ -266,10 +262,3 @@ ocrEngine.Settings.PreserveFormatting = true;
 现在就动手吧——尝试代码，实验不同的图像质量，让引擎完成繁重的工作。如果遇到问题，社区（以及 Aspose 的文档）随时可查。祝编码愉快！
 
 ---
-
-![如何使用 OCR 示例截图](placeholder-image.png "C# 中如何使用 OCR 示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

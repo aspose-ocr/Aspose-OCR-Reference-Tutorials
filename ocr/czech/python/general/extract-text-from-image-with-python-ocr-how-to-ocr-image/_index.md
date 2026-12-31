@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Extrahujte text z obrázku pomocí knihovny aocr v Pythonu. Naučte se,
   jak provést OCR obrázku, načíst obrázek pro OCR a rozpoznat speciální znaky během
   několika řádků.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Extrahujte text z obrázku pomocí Python OCR – Jak provést OCR obrázku
 url: /cs/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahování textu z obrázku pomocí Python OCR – Jak provést OCR obrázku
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Ukázkový výstup extrahování textu z obrázku](https://example.com/ocr-output.png "Ukázkový výstup extrahování textu z obrázku")
 
 > **Poznámka:** Volání `print` používá v moderním Pythonu ve výchozím nastavení kódování UTF‑8, takže byste měli vidět speciální znaky správně ve většině terminálů. Pokud získáte poškozený výstup, nastavte konzoli na UTF‑8 nebo zapište řetězec do souboru s `encoding='utf-8'`.
 
@@ -294,8 +287,3 @@ Vyzkoušejte to, upravte nastavení jazyka a sledujte, jak se vaše data okamži
 - [Extrahování textu z obrázku s Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahování textu z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahování textu z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

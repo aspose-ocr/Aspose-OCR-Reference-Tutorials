@@ -25,10 +25,6 @@ title: OCR futtatása PNG-n – Teljes Python útmutató a képek szövegének k
 url: /hu/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása PNG-n – Teljes Python útmutató a képek szövegének kinyeréséhez
 
 Valaha szükséged volt **OCR futtatására PNG** fájlokon, de nem tudtad, melyik könyvtár adna tiszta, strukturált eredményeket? Nem vagy egyedül. Sok valós projektben—gondolj számlázási automatizálásra vagy nyugták beolvasására—a első lépés a **szöveg kinyerése a képből** fájlokból, és a PNG egy gyakori formátum, mert veszteségmentes minőséget őriz.
@@ -50,7 +46,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be az Aspose.
 Mielőtt **OCR‑t futtathatnánk PNG-n**, a könyvtárnak telepítve kell lennie a rendszereden.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv venv`), hogy a függőségek izoláltak legyenek. Megakadályozza a verzióütközéseket, ha több projektet kezelsz egyszerre.
@@ -257,8 +253,3 @@ A következőket érdemes még felfedezni:
 Próbáld ki, állítsd be a megbízhatósági küszöböket, és nézd, ahogy a dokumentumfeldolgozási munkafolyamatod könnyedé válik. Van még kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést alább – jó OCR‑zést!  
 
 ![OCR futtatása PNG példája](run-ocr-on-png.png "OCR futtatása PNG – vizuális példa az OCR eredményére")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

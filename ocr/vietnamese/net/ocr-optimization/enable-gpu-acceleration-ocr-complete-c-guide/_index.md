@@ -50,10 +50,6 @@ title: Kích hoạt Tăng tốc GPU cho OCR – Hướng dẫn C# toàn diện
 url: /vi/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt Tăng tốc GPU cho OCR – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **kích hoạt tăng tốc GPU cho OCR** trong một dự án C# mà không phải đau đầu không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần trích xuất văn bản với tốc độ cao từ các bản quét lớn, đặc biệt là các tệp TIF. Tin tốt? Với Aspose.OCR, bạn có thể **kích hoạt tăng tốc GPU cho OCR**, **đặt ngôn ngữ OCR**, và **nhận dạng văn bản từ ảnh TIF** chỉ trong vài dòng mã.
@@ -249,8 +245,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cách Trích xuất Văn bản từ Ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

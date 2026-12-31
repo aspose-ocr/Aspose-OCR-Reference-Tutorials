@@ -23,10 +23,6 @@ title: lista maskininlärningsmodeller med Python – Snabbguide
 url: /sv/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lista maskininlärningsmodeller – En komplett Python‑handledning
 
 Har du någonsin funderat på hur du **listar maskininlärningsmodeller** som redan är installerade på din arbetsstation? Kanske felsöker du en pipeline, eller så vill du bara bekräfta att rätt version av en modell finns innan du påbörjar träning. Den goda nyheten är att du inte behöver rota igenom mappar eller gissa med kommandoradstrick – Python kan berätta exakt vad som är tillgängligt, direkt från ditt skript.
@@ -187,8 +183,3 @@ Om du är nyfiken på djupare integration, kika i bibliotekets dokumentation fö
 ---
 
 *Lycka till med kodandet! Om den här guiden hjälpte dig att lista dina modeller, dela gärna dina egna justeringar i kommentarerna. Ju mer vi vet om att hantera AI‑modell‑inventarier, desto smidigare blir våra projekt.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

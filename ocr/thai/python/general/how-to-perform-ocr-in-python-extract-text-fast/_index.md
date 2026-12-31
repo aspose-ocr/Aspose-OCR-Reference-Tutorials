@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีทำ OCR ด้วย Python และดึงข้อความจากภาพได้อย่างง่ายดาย อ่านข้อความจากการสแกน
   หรือดึงข้อความจากใบแจ้งหนี้โดยใช้ OcrEngine อย่างง่าย
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: วิธีทำ OCR ด้วย Python – ดึงข้อความอย่างรวดเร็ว
 url: /th/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีทำ OCR ใน Python – ดึงข้อความอย่างรวดเร็ว
 
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 ต่อไปคืออะไร? ลองป้อนไฟล์หลายไฟล์ในลูป, ทดลองกับภาษาต่าง ๆ, หรือเชื่อมต่อผลลัพธ์กับไลบรารีการสร้าง PDF เพื่อสร้าง PDF ที่ค้นหาได้ ความเป็นไปได้ไม่มีขีดจำกัด และโค้ดที่คุณเพิ่งเห็นเป็นฐานที่มั่นคง
 
 มีคำถามเกี่ยวกับรูปแบบไฟล์เฉพาะหรืออยากปรับค่าเกณฑ์ความมั่นใจ? แสดงความคิดเห็นด้านล่าง—ยินดีช่วยคุณปรับแต่ง pipeline OCR ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

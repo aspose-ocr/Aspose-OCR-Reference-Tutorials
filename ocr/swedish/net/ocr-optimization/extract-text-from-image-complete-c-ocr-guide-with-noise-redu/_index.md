@@ -23,10 +23,6 @@ title: Extrahera text från bild – Komplett C# OCR-guide med brusreducering
 url: /sv/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild – Komplett C# OCR‑guide
 
 Har du någonsin behövt **extrahera text från bild** men resultaten var fulla av fel? Kanske var bilden lite skakig, bakgrunden brusig eller texten något sned. Enligt min erfarenhet är dessa små imperfektioner de största bovarna bakom dåliga OCR‑resultat. Den goda nyheten? Med några förbehandlingssteg – som brusreducering och korrigering av snedvridning – kan du dramatiskt **förbättra OCR‑noggrannheten** utan att ändra en enda rad i igenkänningskoden.
@@ -249,8 +245,3 @@ Redo för nästa steg? Prova att byta språk, experimentera med egna filter elle
 Har du frågor eller har du stött på ett udda kantfall? Lämna en kommentar nedan; jag hjälper gärna till att finjustera arbetsflödet. Lycka till med kodandet, och må din OCR alltid vara kristallklar! 
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

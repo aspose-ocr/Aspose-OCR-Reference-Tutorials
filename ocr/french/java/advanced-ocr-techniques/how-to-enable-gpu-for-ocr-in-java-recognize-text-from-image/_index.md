@@ -69,10 +69,6 @@ title: Comment activer le GPU pour l'OCR en Java – Reconnaître rapidement le 
 url: /fr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment activer le GPU pour l'OCR en Java – Reconnaître rapidement du texte à partir d'une image
 
 L'activation de l'accélération GPU dans une application OCR Java peut réduire considérablement le temps de traitement, surtout lorsque vous devez extraire du texte à partir de grandes images ou de lots à haut volume. Dans ce tutoriel, vous apprendrez **comment activer le GPU**, comment **reconnaître du texte à partir d'une image** et les étapes exactes pour **extraire du texte d'un PNG** en utilisant la bibliothèque Aspose OCR. Nous parcourrons également les options de prétraitement d'image qui améliorent la précision et répondrons aux questions courantes « comment reconnaître du texte » en cours de route.
@@ -286,18 +282,12 @@ Nous avons parcouru **comment activer le GPU** pour Aspose OCR en Java, vous avo
 
 Prêt pour l'étape suivante ? Essayez de remplacer le modèle anglais par défaut par un modèle multilingue, ou expérimentez des pipelines de prétraitement personnalisés pour les reçus bruyants. Le ciel est la limite—surtout lorsque vous avez un GPU qui effectue le gros du travail.
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-22  
+**Testé avec :** Aspose OCR for Java 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 
 - [Reconnaître le texte d'une image avec le tutoriel complet Aspose OCR Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Comment définir la licence Aspose OCR et la vérifier en Java](/ocr/java/ocr-basics/set-license/)
 - [Extraire du texte d'une image Java avec le mode Détection de zones Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

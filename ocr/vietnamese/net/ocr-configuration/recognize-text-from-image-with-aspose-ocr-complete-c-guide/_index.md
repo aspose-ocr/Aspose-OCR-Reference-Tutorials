@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng gặp khó khăn với các chi tiết cấu hình? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rào cản khi engine OCR cố gắng tải xuống các gói ngôn ngữ tại thời gian chạy, hoặc khi họ không thể trích xuất các ký tự tiếng Trung từ một bức ảnh biển hiệu.  
@@ -201,8 +197,3 @@ Bạn vừa học cách **nhận dạng văn bản từ hình ảnh** bằng Asp
 Mã hoàn chỉnh, có thể chạy ở trên minh họa một quy trình thực tế mà bạn có thể đưa vào các dự án thực tế. Từ đây, hãy thử nghiệm với các chất lượng hình ảnh khác nhau, thêm xử lý lỗi, hoặc tích hợp đầu ra vào hệ thống lớn hơn. Các khả năng gần như vô hạn.  
 
 Có câu hỏi về các ngôn ngữ khác, tối ưu hiệu năng, hoặc triển khai trên đám mây? Hãy để lại bình luận—chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

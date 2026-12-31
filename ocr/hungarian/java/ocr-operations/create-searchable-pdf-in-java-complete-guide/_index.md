@@ -32,10 +32,6 @@ title: Kereshető PDF létrehozása Java-ban – Teljes útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Java-ban – Teljes útmutató
 
 Valaha is szükséged volt **create searchable PDF** létrehozására egy beolvasott dokumentumból, de elakadtál a „hogyan‑csináljam‑meg” részben? Nem vagy egyedül. Sok projektben a TIFF vagy JPEG PDF‑vé alakítása, amelyet ténylegesen keresni is lehet, *elengedhetetlen* funkció, különösen ha **compress images in PDF**‑t is szeretnél, hogy a fájlméretek kezelhetőek maradjanak.  
@@ -221,17 +217,10 @@ Készen állsz a következő kihívásra? Próbáld ki az OCR nyelvi csomagok ho
 
 Van kérdésed, vagy szeretnél saját trükköket megosztani? Írj egy megjegyzést alul, és jó kódolást!
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/)
 - [PDF dokumentumok OCR‑os felismerése Aspose.OCR for Java‑ban](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hogyan OCR‑ozz PDF‑et .NET‑ben az Aspose.OCR‑val](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /cs/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z PNG pomocí OCR bez detekce textových oblastí
 
 ## Úvod
@@ -152,13 +148,13 @@ A5: Ano, dočasnou licenci můžete získat [zde](https://purchase.aspose.com/te
 
 ## Další často kladené otázky
 
-**Q: Jak mohu **how to recognize text** z vícestránkového PDF?**  
+**Q: Jak mohu how to recognize text z vícestránkového PDF?**  
 A: Převést každou stránku PDF na obrázek (např. PNG) a spustit stejnou metodu `RecognizeImage` na každé stránce.
 
-**Q: Podporuje Aspose.OCR **text extraction .net** pro ručně psané poznámky?**  
+**Q: Podporuje Aspose.OCR text extraction .net pro ručně psané poznámky?**  
 A: Engine zahrnuje rozpoznávání rukopisu, ale výsledky závisí na kvalitě obrázku a čitelnosti rukopisu.
 
-**Q: Jaký je nejlepší způsob, jak **extract text from png** soubory hromadně?**  
+**Q: Jaký je nejlepší způsob, jak extract text from png soubory hromadně?**  
 A: Napište smyčku, která projde všechny PNG soubory ve složce, zavolá `RecognizeImage` pro každý z nich a uloží výstup do CSV nebo databáze.
 
 **Q: Mohu přizpůsobit OCR engine pro zlepšení přesnosti pro konkrétní font?**  
@@ -173,10 +169,3 @@ Po provedení těchto kroků nyní víte, **jak používat OCR** v .NET prostře
 **Poslední aktualizace:** 2026-02-22  
 **Testováno s:** Aspose.OCR for .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

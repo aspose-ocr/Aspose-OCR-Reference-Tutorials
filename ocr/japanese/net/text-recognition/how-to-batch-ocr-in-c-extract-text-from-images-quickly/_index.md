@@ -20,10 +20,6 @@ title: C#でバッチOCRを実行する方法 – 画像からテキストを素
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR を行う方法 – 完全ステップバイステップガイド
 
 個別にプログラムを書かずに、フォルダー内の画像全体を **how to batch OCR** したいと思ったことはありませんか？ あなただけではありません。多数（時には何千もの）スキャンしたページ、領収書、スクリーンショットからテキストを抽出する必要があるとき、多くの開発者が壁にぶつかります。良いニュースは、Aspose.OCR を使えば、パイプライン全体を自動化し、**extract text from images** と **convert images to txt** を数行のコードで実現できることです。
@@ -218,8 +214,3 @@ Aspose.OCR は `OcrEngine` の設定で GPU をサポートしていますが、
 ---
 
 **Happy coding!** 並列度を調整したり、前処理ステップを追加したり、継続的監視のために Windows サービスとしてラップしたり、自由にカスタマイズしてください。Aspose.OCR のバッチ機能と .NET の工夫を組み合わせれば、可能性は無限です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

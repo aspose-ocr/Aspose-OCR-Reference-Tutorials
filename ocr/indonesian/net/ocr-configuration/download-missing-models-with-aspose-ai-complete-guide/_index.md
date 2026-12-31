@@ -36,10 +36,6 @@ title: Unduh model yang hilang dengan Aspose AI – panduan lengkap
 url: /id/net/ocr-configuration/download-missing-models-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unduh model yang hilang dengan Aspose AI – panduan lengkap
 
 Jika Anda perlu **mengunduh model yang hilang** untuk Aspose AI, tutorial ini menunjukkan secara tepat cara mengaktifkan pengambilan model otomatis dan melampirkan post‑processor dalam C#. Anda akan melihat bagaimana SDK dapat mengunduh otomatis model AI, mengonfigurasi processor pemeriksaan ejaan, dan menjalankannya pada teks apa pun.
@@ -257,7 +253,6 @@ Cobalah berbagai sumber input—PDF, file Word, atau string mentah—untuk melih
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -265,8 +260,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Pemrosesan Post OCR – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Menghitung OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

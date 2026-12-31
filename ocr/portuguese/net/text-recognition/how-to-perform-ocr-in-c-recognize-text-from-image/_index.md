@@ -22,10 +22,6 @@ title: Como Realizar OCR em C# – Reconhecer Texto a partir de Imagem
 url: /pt/net/text-recognition/how-to-perform-ocr-in-c-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Realizar OCR em C# – Reconhecer Texto de Imagem
 
 Já se perguntou **como realizar OCR** em uma foto que você pegou de um scanner ou de um celular? Em muitos projetos você precisará **reconhecer texto de imagem** — seja um recibo, uma nota manuscrita ou uma página de PDF convertida em JPEG. A boa notícia é que, com Aspose.OCR, você pode **extrair texto de jpg** e **converter imagem em texto** com apenas algumas linhas de C#.
@@ -227,8 +223,3 @@ Agora você tem uma compreensão sólida de **como realizar OCR** em C# usando A
 Qual o próximo passo? Experimente trocar o JPEG por um PNG, teste `OcrLanguage.Multilingual` ou canalize o texto extraído para um pipeline de processamento de linguagem natural. O céu é o limite quando você pode transformar imagens em strings pesquisáveis e editáveis.
 
 Tem dúvidas ou encontrou algum problema? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

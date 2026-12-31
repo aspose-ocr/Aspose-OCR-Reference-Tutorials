@@ -25,10 +25,6 @@ title: Kép konvertálása szöveggé az Aspose OCR segítségével – Lépésr
 url: /hu/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szöveggé konvertálása Aspose OCR‑rel – Lépésről‑lépésre C# útmutató
 
 Valaha is szükséged volt **kép szöveggé konvertálására**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő elakad, amikor a kép nem latin karaktereket, például cirill betűket tartalmaz. Ebben a tutorialban egy teljes, azonnal futtatható megoldáson keresztül vezetünk végig, amely megmutatja, hogyan regisztrálj egy nyelvi modult, tölts be egy képet OCR‑hez, és végül hogyan nyerd ki a szöveget a képből az Aspose OCR for .NET segítségével.
@@ -240,11 +236,4 @@ Készen állsz a következő lépésre? Kísérletezz többoldalas PDF konvertá
 
 ---
 
-![convert image to text example](image-placeholder.png "kép szöveggé konvertálása példa")
-
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alul, és együtt megoldjuk a problémát.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

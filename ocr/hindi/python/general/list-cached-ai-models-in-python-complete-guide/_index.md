@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Python में AI SDK का उपयोग करके कैश किए गए AI मॉडल को सूचीबद्ध करना सीखें।
   इसमें मॉडल कैश डायरेक्टरी प्राप्त करने और स्थानीय AI मॉडलों को कुशलतापूर्वक प्रबंधित
   करने के चरण शामिल हैं।
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: Python में कैश किए गए AI मॉडल की सूची – पूर्ण गाइड
 url: /hi/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में कैश किए गए AI मॉडल की सूची – पूर्ण गाइड
 
@@ -165,8 +160,6 @@ Windows पर यह कुछ इस तरह दिख सकता है `
 ---
 
 ## दृश्य सारांश
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* AI SDK का उपयोग करके **कैश किए गए AI मॉडल की सूची** बनाने, उनके नाम प्राप्त करने, और कैश डायरेक्टरी का पता लगाने की प्रक्रिया को दर्शाता आरेख।
 
@@ -312,8 +305,3 @@ Enter a model name to purge (or press Enter to skip):
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

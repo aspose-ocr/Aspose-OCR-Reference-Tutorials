@@ -22,10 +22,6 @@ title: Extrahovat text z obrázku v C# – c# obrázek na text pomocí Aspose OC
 url: /cs/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, kterou knihovnu zvolit? Nejste sami. Mnoho vývojářů narazí na tento problém, když mají PNG screenshot, naskenovanou fakturu nebo vícejazyčný cedule a chtějí převést pixely na prohledávatelný text.  
@@ -48,8 +44,6 @@ Externí dokumentace není potřeba; vše, co potřebujete, je v níže uvedený
 - NuGet balíček **Aspose.OCR** (nainstalujte pomocí `dotnet add package Aspose.OCR`)  
 
 Pokud máte vše připravené, pojďme na to.
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## Krok 1 – Načtení obrázku pro OCR
 
@@ -220,8 +214,3 @@ Právě jste se naučili, jak **extrahovat text z obrázku** v C# pomocí Aspose
 Jste připraveni na další výzvu? Zkuste předat extrahovaný řetězec do vyhledávacího indexu, přeložit jej pomocí Azure Cognitive Services nebo vygenerovat prohledávatelný PDF se stejnou textovou vrstvou. Možnosti jsou neomezené a nyní máte pevný základ pro jakýkoli **c# image to text** projekt.
 
 Klidně experimentujte, upravujte nastavení jazyků nebo integrujte tento úryvek do větší aplikace. Pokud narazíte na problémy, zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

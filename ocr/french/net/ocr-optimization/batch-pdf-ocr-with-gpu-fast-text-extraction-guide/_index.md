@@ -23,10 +23,6 @@ title: OCR de PDF par lots avec GPU – Guide d'extraction rapide de texte
 url: /fr/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR PDF par lot avec GPU – Guide d'extraction rapide de texte
 
 Vous devez exécuter **OCR PDF par lot avec GPU** pour accélérer le traitement massif de documents ? Dans ce guide, nous vous montrons comment **extraire du texte à partir de fichiers PDF** en utilisant le moteur **OCR accéléré par GPU** d’Aspose.OCR. Que vous traitiez des milliers de factures ou que vous numérisiez des archives juridiques, la possibilité de définir la langue OCR et d’activer le GPU peut vous faire gagner des minutes — voire des heures — sur votre charge de travail.
@@ -233,8 +229,6 @@ Vous devriez voir les comptes de caractères et les fichiers `.txt` générés a
 
 ---
 
-![Diagramme de traitement OCR PDF par lot avec GPU](https://example.com/image.png "OCR PDF par lot avec GPU")
-
 *Texte alternatif de l’image : **Diagramme de traitement OCR PDF par lot avec GPU** montrant PDF → OCR GPU → Sortie texte.*
 
 ---
@@ -256,8 +250,3 @@ Vous venez de maîtriser **l’OCR PDF par lot avec GPU**, d’apprendre comment
 Testez-le sur votre propre jeu de données — ajustez la liste des langues, expérimentez avec différents appareils GPU, ou encapsulez la logique dans un service d’arrière‑plan. Le ciel est la limite lorsque vous combinez un OCR haute performance avec les outils .NET modernes.
 
 Des questions, ou un cas particulier non couvert ici ? Laissez un commentaire ou ouvrez un ticket sur les forums Aspose. Bon codage, et que vos exécutions OCR soient rapides et sans erreur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

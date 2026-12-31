@@ -24,10 +24,6 @@ title: Cách tạo ePub từ hình ảnh đã quét – Hướng dẫn từng b�
 url: /vi/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo ePub Từ Hình Ảnh Được Quét – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tạo ePub** từ một bức ảnh của trang sách chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển các cuốn sách giấy cũ sang các tệp ePub kỹ thuật số, nhưng quá trình này thường giống như ghép một câu đố mà không có hình ảnh tham khảo.  
@@ -286,9 +282,3 @@ Tiếp theo, hãy thử mở rộng hướng dẫn: thêm mục lục, nhúng c�
 --- 
 
 *Hình ảnh minh họa quy trình (alt text: “cách tạo epub từ hình ảnh đã quét bằng thư viện Aspose OCR và ePub”)*
-![cách tạo epub từ hình ảnh đã quét bằng thư viện Aspose OCR và ePub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

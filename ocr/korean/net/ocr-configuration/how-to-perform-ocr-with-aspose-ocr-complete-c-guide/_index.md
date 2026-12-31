@@ -51,10 +51,6 @@ title: Aspose.OCR로 OCR 수행 방법 – 완전 C# 가이드
 url: /ko/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR로 OCR 수행하기 – 완전한 C# 가이드
 
 스캔한 청구서에서 **OCR 수행 방법**을 많은 보일러플레이트 코드를 작성하지 않고도 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이미지에서 텍스트를 추출해야 할 때, 특히 하위 시스템에서 쉽게 사용할 수 있도록 JSON 형식이어야 할 때 벽에 부딪히곤 합니다.
@@ -234,8 +230,3 @@ JSON 파일을 열면 추출된 텍스트가 다음 작업에 바로 사용할 �
 - [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR를 사용한 언어 선택으로 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET용 Aspose.OCR로 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

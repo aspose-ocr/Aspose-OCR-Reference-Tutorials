@@ -25,10 +25,6 @@ title: Konwertuj obraz na JSON – samouczek OCR w C# dla paragonów
 url: /pl/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie obrazu do JSON – Samouczek OCR w C# dla paragonów
 
 Kiedykolwiek potrzebowałeś **convert image to JSON**, ale nie wiedziałeś, od czego zacząć? W tym przewodniku przeprowadzimy Cię przez kompletny, end‑to‑end samouczek OCR w C#, który przyjmuje zdjęcie paragonu, rozpoznaje tekst i generuje schludny ładunek JSON.  
@@ -186,8 +182,6 @@ Jeśli otrzymasz błąd taki jak *401 Unauthorized*, sprawdź ponownie, czy Twó
 
 ## Przegląd wizualny
 
-![Diagram przedstawiający przepływ od pliku obrazu → klient OCR → odpowiedź JSON → niestandardowe parsowanie → końcowy wynik JSON](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *diagram przepływu convert image to json ilustrujący kroki omówione w tym samouczku.*
 
 ## Podsumowanie
@@ -209,8 +203,3 @@ Kluczowe wnioski są:
 Śmiało eksperymentuj z różnymi formatami obrazów (PNG, TIFF) lub wypróbuj przepływ **process receipt with OCR** na zdjęciach zrobionych telefonem. Nie ma ograniczeń, gdy masz niezawodny sposób na **convert image to JSON**.
 
 Masz pytania lub napotkałeś problem? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java에서 OCR 라이선스 URL 로드 – 체험판 워터마크 제거
 url: /ko/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 라이선스 URL 로드 – 체험판 워터마크 제거
 
 프로젝트에서 **OCR 라이선스 URL을 로드**해야 하는데 매 출력마다 성가신 체험판 워터마크가 표시된 적이 있나요? 당신만 그런 것이 아닙니다. 많은 엔터프라이즈 환경에서 워터마크는 비전문적으로 보일 뿐만 아니라 다운스트림 워크플로우를 깨뜨리기도 합니다.  
@@ -233,8 +229,3 @@ public class CloudLicenseDemo {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

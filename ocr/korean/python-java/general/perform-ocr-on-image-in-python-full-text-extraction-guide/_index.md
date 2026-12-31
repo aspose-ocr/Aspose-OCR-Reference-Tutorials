@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python의 OCR 라이브러리를 사용하여 이미지에서 OCR을 수행합니다. 이미지에서 텍스트를 감지하고, JPEG에서 텍스트를
   인식하며, 스캔한 이미지에서 텍스트를 효율적으로 추출하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg
@@ -50,22 +50,7 @@ schemas:
       libraries expose `image_preprocessing.sharpen = True` or you can use OpenCV’s
       `cv2.GaussianBlur` in reverse.
     question: What if the image is blurry?
-  - answer: 'Yes. Wrap `perform_ocr` in a loop over a list of file paths, ## What
-      Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-      - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-      - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes.
     question: Does the script support batch processing?
   type: FAQPage
 tags:
@@ -76,10 +61,6 @@ tags:
 title: Python에서 이미지 OCR 수행 – 전체 텍스트 추출 가이드
 url: /ko/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 OCR 수행 (Python) – 전체 텍스트 추출 가이드
 
@@ -295,8 +276,3 @@ A: `engine.recognize` 전에 샤프닝 필터를 적용해 보세요. 많은 OCR
 
 **Q: 스크립트가 배치 처리도 지원하나요?**  
 A: 예. 파일 경로 리스트에 대해 `perform_ocr` 를 루프 안에서 호출하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

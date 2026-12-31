@@ -23,10 +23,6 @@ title: Görselde OCR Yap – Aspose OCR ile Doğruluğu Artırın
 url: /tr/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Üzerinde OCR Yap – Aspose OCR ile Doğruluğu Artırın
 
 Görüntü dosyalarında **perform OCR on image** yapmanız gerektiğinde ama sürekli bozuk çıktı mı alıyorsunuz? Yalnız değilsiniz. Gerçek dünyadaki birçok projede, gürültülü, eğik bir tarama en iyi OCR motorlarını bile şaşırtabilir ve size klavyenin üzerinden yürüyen bir kedinin yazdığına benzeyen bir metin bırakabilir.
@@ -160,8 +156,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Aşağıda hızlı bir önce‑ve‑sonra illüstrasyonu (gerçek çıktınız farklı olabilir).
 
-![Görüntü Üzerinde OCR Sonucu](https://example.com/ocr-before-after.png "Görüntü Üzerinde OCR – ön işlenmiş vs orijinal")
-
 *Alt metin:* “Görüntü Üzerinde OCR – orijinal gürültülü taramanın ve OCR için hazır ön işlenmiş sürümün karşılaştırması”.
 
 ## ## Özet: Tam Çalışan Örnek
@@ -220,8 +214,3 @@ Az önce Aspose OCR kullanarak **perform OCR on image** dosyalarında nasıl OCR
 Filtre güçleriyle denemeler yapmaktan, farklı görüntü formatlarını denemekten veya bu kodu daha büyük bir belge‑işleme servisine entegre etmekten çekinmeyin. OCR hattı sağlam olduğunda sınır yoktur.
 
 Sorularınız veya ilginç bir kullanım senaryonuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

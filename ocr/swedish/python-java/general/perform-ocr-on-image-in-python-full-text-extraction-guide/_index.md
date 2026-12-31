@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Utför OCR på bild med Pythons OCR‑bibliotek. Lär dig hur du upptäcker
   text i en bild, känner igen text från JPEG och extraherar text från skannad bild
   på ett effektivt sätt.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - recognize text from jpeg
@@ -52,22 +52,7 @@ schemas:
       libraries expose `image_preprocessing.sharpen = True` or you can use OpenCV’s
       `cv2.GaussianBlur` in reverse.
     question: What if the image is blurry?
-  - answer: 'Yes. Wrap `perform_ocr` in a loop over a list of file paths, ## What
-      Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-      - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-      - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Yes.
     question: Does the script support batch processing?
   type: FAQPage
 tags:
@@ -78,10 +63,6 @@ tags:
 title: Utför OCR på bild i Python – Fullständig guide för textutdragning
 url: /sv/python-java/general/perform-ocr-on-image-in-python-full-text-extraction-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Utför OCR på bild i Python – Fullständig guide för textutvinning
 
@@ -297,8 +278,3 @@ A: Överväg att lägga till ett skärpande filter innan `engine.recognize`. Må
 
 **Q: Stöder skriptet batch‑bearbetning?**  
 A: Ja. Wrappa `perform_ocr` i en loop över en lista med sökvägar,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

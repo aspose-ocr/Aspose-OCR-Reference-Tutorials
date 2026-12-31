@@ -64,10 +64,6 @@ title: Agregar la dependencia java ocr maven para detección automática
 url: /es/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir dependencia java ocr maven para detección automática
 
 La detección automática de idioma es un cambio de juego cuando necesitas extraer texto de imágenes que contienen más de un guion—piensa en recibos que mezclan inglés y ruso, o memes de redes sociales que combinan caracteres latinos y cirílicos. En Java, Aspose OCR for Java puede reconocer automáticamente el/los idioma(s) presente(s) en una imagen, de modo que nunca tendrás que codificar manualmente una configuración de idioma. Este tutorial muestra un **ejemplo java ocr** que demuestra cómo añadir la **dependencia java ocr maven**, habilitar la **detección automática de idioma**, procesar un PNG multilingüe y imprimir el texto extraído en la consola. Al final podrás **convertir png a texto** en solo unas pocas líneas de código.
@@ -265,11 +261,6 @@ Si encuentras problemas de detección, verifica que la imagen sea clara, tenga s
 **Probado con:** Aspose OCR for Java 24.12  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -283,11 +274,3 @@ Si encuentras problemas de detección, verifica que la imagen sea clara, tenga s
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extract Text From Image In Java Complete Ocr Example](/ocr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/)
 - [Batch Image Ocr In Java Extract Text From Png Files Fast](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

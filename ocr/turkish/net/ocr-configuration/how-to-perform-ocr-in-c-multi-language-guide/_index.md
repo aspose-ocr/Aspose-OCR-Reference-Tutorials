@@ -22,10 +22,6 @@ title: C#'ta OCR Nasıl Yapılır – Çok Dilli Rehber
 url: /tr/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Çok Dilli Rehber
 
 Birden fazla dil içeren görüntülerde **OCR nasıl yapılır** diye hiç merak ettiniz mi? Belki yan yana bir Rus fişi ve bir Hint broşürü var ve her ikisinin metnini ayrı araçlar kullanmadan elde etmeniz gerekiyor. Bu, uluslararası belgelerle çalışan herkes için yaygın bir baş ağrısı.  
@@ -233,8 +229,3 @@ Kodu çalıştırın, örnek görüntüleri kendi dosyalarınızla değiştirin 
 Kodlamaktan keyif alın ve metin‑çıkarma maceralarınız hatasız olsun! 
 
 ![OCR nasıl yapılır örneği](/images/ocr-demo.png "OCR nasıl yapılır örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

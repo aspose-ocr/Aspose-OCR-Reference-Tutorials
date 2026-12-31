@@ -50,10 +50,6 @@ title: Jak utworzyć fixed thread pool w Javie do równoległego OCR
 url: /pl/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć stałą pulę wątków w Javie do równoległego OCR
 
 Jeśli potrzebujesz **utworzyć stałą pulę wątków java**, aby przyspieszyć zadania OCR, jesteś we właściwym miejscu. Jednowątkowy OCR szybko staje się wąskim gardłem, gdy masz dziesiątki obrazów do przetworzenia. Tworząc pulę wątków pracowników działających równolegle, możesz znacząco skrócić całkowity czas przetwarzania, jednocześnie utrzymując zużycie CPU pod kontrolą. Ten przewodnik prowadzi Cię przez wyodrębnianie tekstu z obrazów, efektywne uruchamianie OCR oraz konwersję obrazu na tekst java bez przeciążania systemu.
@@ -225,11 +221,6 @@ A: Przykład został skompilowany i uruchomiony z Aspose OCR for Java 23.10.
 **Testowano z:** Aspose OCR for Java 23.10  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```java
 import com.aspose.ocr.*;
 import java.util.*;
@@ -277,11 +268,3 @@ public class ParallelOcrTutorial {
 - [Fixed Thread Pool Java Parallel Ocr For Png](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Recognize Text From Image With Java Ocr Parallel Processing](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose Ocr Java Example Extract Text From Tiff With Parallel](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

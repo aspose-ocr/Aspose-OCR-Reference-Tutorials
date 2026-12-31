@@ -25,10 +25,6 @@ title: Tekst extraheren uit afbeelding in C# – Complete stapsgewijze handleidi
 url: /nl/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Complete C#-tutorial
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar zat je vast bij de vraag “hoe doe ik dat eigenlijk?”? Je bent niet de enige. Of het nu een kassabon, een gescand contract of een screenshot van een Russisch bord is, het omzetten van visuele data naar bewerkbare tekst kan aanvoelen als magie.  
@@ -210,8 +206,3 @@ Elk van deze onderwerpen bouwt voort op de kernconcepten die we hebben behandeld
 We hebben de volledige workflow doorlopen voor het extraheren van tekst uit een afbeelding met C#: de OCR‑engine maken, het Russische taalpakket downloaden, de taal selecteren, tekst herkennen uit een kassabon‑afbeelding, en tenslotte het resultaat afdrukken. Dit compacte voorbeeld laat zien hoe je **afbeelding naar tekst kunt converteren**, **kassabon‑afbeelding kunt lezen**, **Russische tekst kunt herkennen**, en **tekst uit bestand kunt herkennen** zonder externe services of complexe configuratie.
 
 Probeer het zelf—vervang de afbeeldingen door je eigen bestanden, experimenteer met verschillende talen, en zie hoe snel OCR een krachtig onderdeel van je .NET‑toolbox kan worden. Als je ergens vastloopt, raadpleeg dan de foutopsporingssectie of laat een reactie achter. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

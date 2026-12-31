@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Aspose OCR का उपयोग करके छवि को टेक्स्ट में बदलें और Python‑अनुसार OCR
   टेक्स्ट को साफ़ करें। सीखें कि कैसे एक ही स्क्रिप्ट में छवि का टेक्स्ट निकालें और
   उसे पोस्ट‑प्रोसेस करें।
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Python के साथ इमेज को टेक्स्ट में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 url: /hi/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज को टेक्स्ट में बदलें – पूरा Python ट्यूटोरियल
 
@@ -267,8 +263,3 @@ spell_checker.free_resources()
 * परिणामों को वेक्टर डेटाबेस में स्टोर करके सेमेंटिक सर्च करें।
 
 इसे आज़माएँ, मॉडल पैरामीटर्स के साथ प्रयोग करें, और OCR‑से‑टेक्स्ट पाइपलाइन को अपने डेटा‑इंगेस्ट टूलबॉक्स में एक मुख्य घटक बनाएं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

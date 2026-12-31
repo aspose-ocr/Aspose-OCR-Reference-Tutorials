@@ -55,15 +55,9 @@ title: Πώς να εξάγετε κείμενο από png σε Java – οδη
 url: /el/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από png σε Java – οδηγός batch OCR
 
 Αν ποτέ χρειαστήκατε να **εξάγετε κείμενο από png** αρχεία αλλά δεν ήσασταν σίγουροι πώς να κλιμακώσετε τη λειτουργία πέρα από μερικές εικόνες, βρίσκεστε στο σωστό μέρος. Πολλοί προγραμματιστές ξεκινούν με μια κλήση OCR για μία εικόνα και γρήγορα αντιμετωπίζουν περιορισμούς απόδοσης όταν ο φάκελος μεγαλώνει σε δεκάδες ή εκατοντάδες αρχεία. Με το Aspose OCR for Java μπορείτε να δημιουργήσετε μια ισχυρή αλυσίδα batch OCR που διασχίζει έναν κατάλογο, φιλτράρει μόνο τους τύπους εικόνων που σας ενδιαφέρουν, εκτελεί την αναγνώριση παράλληλα και επιστρέφει τα αποτελέσματα με την ίδια σειρά όπως τα αρχικά αρχεία. Στο τέλος αυτού του οδηγού θα έχετε ένα έτοιμο κομμάτι κώδικα Java που διαχειρίζεται **batch OCR processing** αξιόπιστα και αποδοτικά.
-
-![Παράδειγμα μετατροπής εικόνων σε κείμενο](https://example.com/convert-images-to-text.png "Στιγμιότυπο οθόνης της εξόδου της κονσόλας Java που εμφανίζει το μετατρεπόμενο κείμενο από αρχεία PNG")
 
 ## Γρήγορες απαντήσεις
 - **Ποια βιβλιοθήκη διαχειρίζεται το OCR;** Aspose OCR for Java.
@@ -277,11 +271,6 @@ A: Ναι. Κατά την κατασκευή του `ParallelRecognizer`, πε�
 **Δοκιμή με:** Aspose OCR for Java 24.10  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -438,11 +427,3 @@ public class BatchParallelExample {
 - [Μετατροπή Εικόνων σε Κείμενο σε Java Οδηγός Batch OCR Επεξεργασίας](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Ανάγνωση Κειμένου από Εικόνα σε Java Πλήρης Οδηγός Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Εξαγωγή Κειμένου από Εικόνες Χρησιμοποιώντας Aspose.OCR – Επιτρεπόμενοι Χαρακτήρες](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

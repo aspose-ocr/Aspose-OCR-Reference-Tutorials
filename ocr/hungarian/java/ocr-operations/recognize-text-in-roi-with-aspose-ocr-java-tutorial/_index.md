@@ -29,10 +29,6 @@ title: Szöveg felismerése ROI-ban az Aspose OCR segítségével – Java útmu
 url: /hu/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése ROI-ban az Aspose OCR-rel – Java útmutató
 
 Valaha is szükséged volt **szöveg felismerésére ROI-ban**, de nem tudtad, hogyan izoláld csak azt a részt, ami érdekel? Nem vagy egyedül. Akár egy névmezőt szeretnél kinyerni egy beolvasott űrlapról, akár egy sorozatszámot egy címkéről, az OCR-t egy meghatározott területre összpontosítva időt takarít meg és növeli a pontosságot.
@@ -187,8 +183,3 @@ Próbáld ki a saját űrlapjaiddal, finomítsd a koordinátákat, és hamarosan
 - [Hogyan ismerjünk fel oldal téglalapokat az OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Kép konvertálása szöveggé – Szöveg felismerése képről és szövegterület téglalapok lekérése](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-05-31
 description: تعرّف على النص المكتوب بخط اليد بسرعة باستخدام Aocr. تعلّم كيفية تمكين
   إضافة النص المكتوب بخط اليد، تحميل الصورة للتعرف الضوئي على الأحرف، واستخراج النص
   من الصورة.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -50,10 +50,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -63,10 +62,6 @@ tags:
 title: التعرف على النص المكتوب بخط اليد باستخدام Aocr – دليل بايثون الكامل
 url: /ar/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص المكتوب بخط اليد باستخدام Aocr – دليل بايثون كامل
 
@@ -272,8 +267,3 @@ python handwritten_ocr.py
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج النص من الصورة عبر إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضعية اكتشاف المناطق](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة باستخدام Aspose OCR – دليل برمجة C#
 
 هل احتجت يومًا إلى **استخراج النص من صورة** لكنك لم تكن متأكدًا أي مكتبة ستتعامل مع الأحرف السيريلية دون مشاكل؟ لست وحدك. في العديد من المشاريع—مسح الفواتير، التحقق من جواز السفر، أو تدوين الملاحظات السريعة—الحصول على نص موثوق من صورة أمر أساسي.  
@@ -192,8 +188,3 @@ namespace ExtractCyrillicDemo
 جرّبه على لقطاتك الخاصة، استبدل حزمة اللغة بالعربية أو الصينية، وشاهد كيف يعمل النمط نفسه في جميع أنحاء العالم. نتمنى لك برمجة سعيدة، وأن تكون نتائج OCR دائمًا واضحة كالكريستال! 
 
 ![مثال على استخراج النص من صورة](extract-text-from-image.png "مثال على استخراج النص من صورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

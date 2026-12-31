@@ -20,10 +20,6 @@ title: Aspose OCRでPNGのテキストを認識する – 完全Pythonガイド
 url: /ja/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRでテキストPNGを認識する – 完全Pythonガイド
 
 **テキストPNG** ファイルを認識したいけれど、どのライブラリがキリル文字を正しく読み取れるか分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、ラテン文字以外のスクリプトを含む画像ファイルからテキストを抽出しようとしたときに同じ壁にぶつかります。  
@@ -48,7 +44,7 @@ Aspose の事前知識は不要です。基本的な Python 環境と画像フ�
 - `aspose-ocr` と `aspose-storage` パッケージ（pip でインストール可能）
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **プロのコツ:** 仮想環境を使用している場合は、まずそれをアクティベートしてください。依存関係が整理されます。
@@ -169,7 +165,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## Image illustration
 
-以下はコンソール出力の小さなスクリーンショットです。alt テキストに主要キーワードを含め、SEO 要件を満たしています。
+以下はコンソール出力の小さなスクリーンショットです。
 
 ![テキストPNG認識例](path/to/console_screenshot.png "OCRスクリプト実行後のコンソール出力 – テキストPNG認識")
 
@@ -196,8 +192,3 @@ def ocr_folder(folder_path: str, output_folder: str):
 これで、Aspose OCR を使って **テキストPNG** ファイルを認識し、**キリル文字を自動検出**、さらに **画像からテキストを抽出** して下流処理に活用できる、堅牢なエンドツーエンドソリューションが手に入りました。スクリプトはすぐに実行可能で拡張もしやすく、**キリル文字を正しく読む** ことを確認する簡易検証ステップも組み込まれています。
 
 次は何をしますか？ OCR の出力を翻訳 API に渡したり、PDF ジェネレータと組み合わせて検索可能な文書を作成したりしてみましょう。また、`aspose.pdf` など Aspose の他モジュールを試して、抽出したテキストを直接 PDF に埋め込むことも可能です。引き続き実験を重ねて、コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

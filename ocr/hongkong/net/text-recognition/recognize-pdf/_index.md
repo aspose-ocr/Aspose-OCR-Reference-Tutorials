@@ -38,10 +38,6 @@ url: /zh-hant/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 .NET 使用 Aspose.OCR 進行 PDF OCR（how to ocr pdf）
 
 ## 介紹
@@ -175,15 +171,8 @@ A: 可以在抽取文字後，使用 Aspose.PDF 將 OCR 文字覆蓋於原始頁
 **測試版本：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [如何使用 Aspose.OCR for .NET 從圖像中提取表格](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

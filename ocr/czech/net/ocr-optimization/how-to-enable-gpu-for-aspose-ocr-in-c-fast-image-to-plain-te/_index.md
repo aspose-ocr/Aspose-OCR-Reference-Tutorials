@@ -23,10 +23,6 @@ title: Jak povolit GPU pro Aspose OCR v C# – Rychlý převod obrázku na prost
 url: /cs/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro Aspose OCR v C# – Rychlé převádění obrázku na prostý text
 
 Už jste se někdy zamýšleli **jak povolit GPU** při používání Aspose OCR k převodu obrázku na editovatelný text? Nejste sami – mnoho vývojářů narazí na výkonovou bariéru při zpracování velkých faktur nebo naskenovaných smluv. Dobrá zpráva? Převod obrázku na prostý text může být bleskově rychlý, jakmile využijete svou grafickou kartu.
@@ -230,8 +226,3 @@ Neváhejte experimentovat: vyzkoušejte různé formáty obrázků, upravte `Gpu
 <img src="gpu-ocr.png" alt="jak povolit gpu s Aspose OCR v C# – rychle převést obrázek na prostý text">
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže nebo navštivte oficiální fóra Aspose pro podrobnější informace.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: c# OCR-handledning – extrahera text från bild
 url: /sv/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR-handledning – Extrahera text från bild
 
 Har du någonsin undrat hur man drar ut orden ur en bild med C#? Du är inte ensam. I den här **c# OCR-handledning** går vi igenom de exakta stegen du behöver för att **extrahera text från bild** filer, oavsett om de är JPEGs, PNGs eller till och med skannade PDF‑filer.  
@@ -159,8 +155,3 @@ Kom ihåg, kärnidén förblir densamma: **load image for OCR**, sätt rätt spr
 I den här **c# OCR-handledning** gick vi igenom allt från att installera Aspose.OCR till att extrahera läsbara strängar från en JPEG‑fil. Du vet nu hur du **extract text from image**, **recognize text from jpg**, och **convert image to text** med bara några rader kod.  
 
 Kör igenom exemplet, justera språket, prova en annan filtyp, så ser du snabbt varför OCR är ett så kraftfullt verktyg i moderna C#‑applikationer. Har du frågor eller en knepig bild som inte samarbetar? Lämna en kommentar nedan—lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

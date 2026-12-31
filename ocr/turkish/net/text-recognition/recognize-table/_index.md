@@ -53,12 +53,6 @@ url: /tr/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Görüntü Tanıma'da Tablo Tanıma
 
 ## Giriş
@@ -181,16 +175,17 @@ A4: Toplulukla bağlantı kurmak ve yardım almak için [Aspose.OCR forumuna](ht
 
 A5: Evet, satın almadan önce özellikleri keşfetmek için ücretsiz deneme sürümüne [buradan](https://releases.aspose.com/) ulaşabilirsiniz.
 
-## Sıkça Sorulan Sorular
+### S6: API .NET Core ile çalışıyor mu?
 
-**S: API .NET Core ile çalışıyor mu?**  
-C: Kesinlikle. Aspose.OCR, .NET Core, .NET 5 ve sonraki sürümlerle tam uyumludur.
+A6: Kesinlikle. Aspose.OCR, .NET Core, .NET 5 ve sonraki sürümlerle tam uyumludur.
 
-**S: Tek bir görüntüde birden fazla tabloyu işleyebilir miyim?**  
-C: Evet. `RecognitionResult` üzerinden döngü kurarak algılanan her tabloyu ayrı ayrı çıkarabilirsiniz.
+### S7: Tek bir görüntüde birden fazla tabloyu işleyebilir miyim?
 
-**S: Tanınan tabloyu CSV’ye dışa aktarmak mümkün mü?**  
-C: `result.RecognitionText` elde edildikten sonra satır ve sütunları ayrıştırıp standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
+A7: Evet. `RecognitionResult` üzerinden döngü kurarak algılanan her tabloyu ayrı ayrı çıkarabilirsiniz.
+
+### S8: Tanınan tabloyu CSV’ye dışa aktarmak mümkün mü?
+
+A8: `result.RecognitionText` elde edildikten sonra satır ve sütunları ayrıştırıp standart .NET I/O sınıflarıyla bir CSV dosyasına yazabilirsiniz.
 
 ---
 
@@ -205,10 +200,3 @@ C: `result.RecognitionText` elde edildikten sonra satır ve sütunları ayrışt
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/net/text-recognition/get-recognition-result/)
 - [OCR’da Dikdörtgenler Hazırlayarak Görüntüden Metin Çıkarma](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [OCR Görüntüsü – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

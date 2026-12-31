@@ -7,10 +7,6 @@ weight: 20
 url: /el/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός γωνίας λοξής
 
 ## Εισαγωγή
@@ -61,9 +57,3 @@ url: /el/net/skew-angle-calculation/
 Μάθετε βήμα-βήμα πώς να αφαιρέσετε την κλίση από εικόνες χρησιμοποιώντας το Aspose OCR σε C#.
 ### [Οδηγός OCR για Περιστραμμένο Έγγραφο – Αυτόματη Διόρθωση Λοξότητας & Περιστροφής σε C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Μάθετε πώς να εντοπίζετε και να διορθώνετε αυτόματα τη λοξότητα και την περιστροφή σε έγγραφα OCR χρησιμοποιώντας το Aspose.OCR για .NET σε C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

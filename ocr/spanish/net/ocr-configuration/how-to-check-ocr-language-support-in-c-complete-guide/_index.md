@@ -86,10 +86,6 @@ title: Comprobar la compatibilidad de idiomas OCR en C# – Guía paso a paso
 url: /es/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verificar la compatibilidad de idioma OCR en C# – Guía completa
 
 En muchos proyectos del mundo real, el motor OCR funciona en segundo plano, convirtiendo imágenes escaneadas en texto buscable. Antes de lanzar una solución, necesitas una forma fiable de **verificar los módulos de idioma OCR** para que la función nunca falle en tiempo de ejecución. Esta guía te muestra, paso a paso, cómo comprobar la compatibilidad de idioma OCR en C# con Aspose.OCR, por qué es importante la verificación y cómo reaccionar cuando falta un paquete de idioma requerido.
@@ -270,14 +266,9 @@ Al integrar estas verificaciones temprano, puedes lanzar aplicaciones con OCR ha
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose  
-
-
-
-
-
+**Última actualización:** 2026-09-08  
+**Probado con:** Aspose.OCR 24.10 for .NET  
+**Autor:** Aspose  
 
 ```csharp
 // FullDemo.cs – complete, runnable example
@@ -342,11 +333,3 @@ Press any key to exit...
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cómo aplicar la licencia en Aspose OCR paso a paso Guía C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Cómo habilitar GPU para Aspose OCR paso a paso](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

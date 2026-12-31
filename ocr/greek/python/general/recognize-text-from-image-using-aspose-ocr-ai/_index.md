@@ -4,7 +4,7 @@ date: 2026-06-06
 description: αναγνωρίστε κείμενο από εικόνα με το Aspose OCR – μάθετε πώς να φορτώνετε
   εικόνα για OCR και να εκτελείτε OCR στην εικόνα χρησιμοποιώντας AI post‑processing
   σε Python.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -71,10 +71,6 @@ tags:
 title: Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR & AI
 url: /el/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αναγνώριση κειμένου από εικόνα χρησιμοποιώντας Aspose OCR & AI
 
@@ -277,8 +273,3 @@ Thank you for your business!
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

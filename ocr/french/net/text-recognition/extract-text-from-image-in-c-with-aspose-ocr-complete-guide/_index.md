@@ -43,10 +43,6 @@ title: Extraire du texte d’une image en C# avec Aspose OCR – Guide complet
 url: /fr/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image en C# avec Aspose OCR – Guide complet
 
 Vous vous êtes déjà demandé comment **extraire du texte d'une image** sans écrire un réseau neuronal personnalisé ? Vous n'êtes pas le seul. Que l'image soit une facture numérisée, une capture d'écran ou cette photo floue d'un tableau blanc, la transformer en texte modifiable est un besoin fréquent. Dans ce tutoriel, nous vous montrerons exactement comment **lire du texte à partir de fichiers bmp** et **exécuter l'OCR sur des fichiers photo** en utilisant l'API asynchrone d'Aspose OCR.
@@ -265,9 +261,6 @@ Et ensuite ? Essayez de changer la langue en français, expérimentez avec `Re
 
 Si vous rencontrez des problèmes ou avez des idées d'amélioration, n'hésitez pas à laisser un commentaire ci‑dessous. Bon codage !
 
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png "Extract text from image using Aspose OCR in C#")
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -275,8 +268,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Extraire le texte d'image C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire du texte d'image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Comment effectuer l'extraction de texte d'image depuis un flux avec Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

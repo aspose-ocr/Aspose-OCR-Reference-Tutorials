@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tanulja meg, hogyan mérje az inferencia időt Pythonban, hogyan töltsön
   be egy GGUF modellt a Hugging Face-ről, és hogyan optimalizálja a GPU használatát
   a gyorsabb eredmények érdekében.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -24,10 +24,6 @@ tags:
 title: Az inferencia idő mérése – GGUF modell betöltése és GPU optimalizálása
 url: /hu/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Inferenz Idő Mérése – GGUF Modell Betöltése és GPU Optimalizálása
 
@@ -59,8 +55,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="inferenz idő mérés diagram"}
 
 ## 1. lépés: GGUF Modell Betöltése – HuggingFace Modell Konfigurálása
 
@@ -219,8 +213,3 @@ Ezután esetleg szeretnéd:
 - A modellt egy valódi OCR pipeline‑nal kombinálni a helyettesítő szöveg helyett, amit itt használtunk.
 
 Boldog kódolást, és legyenek a késleltetési számaid mindig alacsonyak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

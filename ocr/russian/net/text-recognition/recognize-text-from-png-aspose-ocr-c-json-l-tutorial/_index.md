@@ -24,10 +24,6 @@ title: распознавание текста из PNG – учебник Aspo
 url: /ru/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста из PNG – Полное руководство Aspose OCR C#  
 
 Когда‑нибудь вам нужно было **распознавать текст из png** файлов, но вы не знали, какая библиотека даст чистый результат построчно? Вы не одиноки. Во многих небольших бизнес‑приложениях чек хранится как изображение PNG, и извлечение суммы, даты или названия продавца является ежедневной проблемой.  
@@ -245,8 +241,3 @@ class JsonLExample
 Попробуйте на нескольких образцах чеков, отрегулируйте порог уверенности, и вы увидите, как быстро шумный набор изображений превращается в структурированные данные, готовые к аналитике. Когда будете уверены, исследуйте пакетную обработку или добавьте небольшую модель ML для автоматической классификации категорий расходов.  
 
 Есть вопросы или нашли хитрый приём? Оставьте комментарий ниже — happy coding!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

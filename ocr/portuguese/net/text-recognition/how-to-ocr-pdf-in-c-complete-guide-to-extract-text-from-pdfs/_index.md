@@ -24,10 +24,6 @@ title: Como fazer OCR de PDF em C# – Guia completo para extrair texto de PDFs
 url: /pt/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em PDF com C# – Guia Completo para Extrair Texto de PDFs
 
 Já se perguntou **como fazer OCR em PDF com C#** quando tem um contrato escaneado que se recusa a copiar‑colar? Você não está sozinho; muitos desenvolvedores enfrentam esse obstáculo ao tentar transformar PDFs baseados em imagem em texto pesquisável. Neste guia, percorreremos todo o processo — sem referências vagas, apenas código concreto que você pode inserir em um projeto .NET hoje. Seja para **extrair texto de pdf**, **converter pdf para texto**, ou simplesmente **reconhecer páginas pdf**, temos tudo o que você precisa.
@@ -42,8 +38,6 @@ Já se perguntou **como fazer OCR em PDF com C#** quando tem um contrato escanea
 - Uma IDE favorita (Visual Studio, Rider ou VS Code) – qualquer uma serve.
 
 Nenhuma biblioteca adicional é necessária; a Aspose lida tanto com a análise de PDF quanto com OCR nos bastidores.  
-
-![Diagrama mostrando como um PDF escaneado é convertido em texto simples – ilustração do processo de como fazer OCR em PDF](https://example.com/ocr-pdf-diagram.png "diagrama de como fazer OCR em PDF")
 
 ## Etapa 1: Inicializar o Motor OCR — Definir Idioma e Opções  
 
@@ -209,8 +203,3 @@ Todas essas ideias estão ligadas às nossas palavras‑chave principais — **e
 ### TL;DR
 
 Agora você tem um exemplo claro, de ponta a ponta, de **como fazer OCR em PDF com C#** usando Aspose OCR. O código reconhece cada página, extrai o texto e o grava em um arquivo `.txt` organizado — perfeito para arquivamento, indexação ou alimentação em um motor de busca. Sinta‑se à vontade para ajustar as configurações de idioma, lidar com senhas ou escalar a abordagem para processamento em massa
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-09-19
 description: ऑटोमैटिक मॉडल डाउनलोड और कस्टम पोस्ट‑प्रोसेसर के साथ OCR परिणामों को
   प्रोसेस करने के लिए AsposeAI का उपयोग कैसे करें। पूर्ण कोड के साथ प्रत्येक चरण सीखें।
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -34,10 +34,6 @@ tags:
 title: Python में OCR पोस्ट‑प्रोसेसिंग के लिए AsposeAI का उपयोग कैसे करें
 url: /hi/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR पोस्ट‑प्रोसेसिंग के लिए AsposeAI का उपयोग कैसे करें
 
@@ -208,8 +204,3 @@ if __name__ == "__main__":
 - [Aspose AI के साथ OCR चलाने का तरीका – चरण‑दर‑चरण गाइड](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [Aspose OCR और Hugging Face के साथ OCR परिणामों को सुधारने का तरीका – चरण‑दर‑चरण](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Python में OCR संसाधनों को मुक्त करने का तरीका – चरण‑दर‑चरण गाइड](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

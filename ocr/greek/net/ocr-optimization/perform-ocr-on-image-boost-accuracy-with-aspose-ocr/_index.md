@@ -23,10 +23,6 @@ title: Εκτελέστε OCR σε εικόνα – Αυξήστε την ακρ
 url: /el/net/ocr-optimization/perform-ocr-on-image-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα – Βελτιώστε την Ακρίβεια με το Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε αρχεία εικόνας** αλλά έχετε συνεχώς λησμονημένα αποτελέσματα; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, μια θορυβώδης, κεκλιμένη σάρωση μπορεί να αποπροσανατολίσει ακόμη και τις καλύτερες μηχανές OCR, αφήνοντάς σας με κείμενο που μοιάζει με κάτι που πληκτρολόγησε μια γάτα που περπατά πάνω από το πληκτρολόγιο.
@@ -172,8 +168,6 @@ ocrEngine.Configuration.Language = "fr";   // for French text
 
 Παρακάτω υπάρχει μια γρήγορη εικονογράφηση πριν‑και‑μετά (το πραγματικό σας αποτέλεσμα μπορεί να διαφέρει).
 
-![Perform OCR on Image result](https://example.com/ocr-before-after.png "Perform OCR on Image – preprocessed vs original")
-
 *Alt text:* “Perform OCR on Image – σύγκριση αρχικής θορυβώδους σάρωσης και προεπεξεργασμένης έκδοσης έτοιμης για OCR”.
 
 ---
@@ -238,8 +232,3 @@ class Program
 Μη διστάσετε να πειραματιστείτε με τις δυνάμεις των φίλτρων, να δοκιμάσετε διαφορετικές μορφές εικόνας ή να ενσωματώσετε αυτόν τον κώδικα σε μια μεγαλύτερη υπηρεσία επεξεργασίας εγγράφων. Ο ουρανός είναι το όριο μόλις η αλυσίδα OCR είναι σταθερή.
 
 Έχετε ερωτήσεις ή ένα ενδιαφέρον σενάριο χρήσης; Αφήστε ένα σχόλιο παρακάτω, και καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

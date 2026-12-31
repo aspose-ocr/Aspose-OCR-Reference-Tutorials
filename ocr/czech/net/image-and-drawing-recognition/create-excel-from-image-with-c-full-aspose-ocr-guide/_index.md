@@ -24,10 +24,6 @@ title: Vytvořte Excel z obrázku pomocí C# – Kompletní průvodce Aspose OCR
 url: /cs/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu z obrázku pomocí C# – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **vytvořit excel z obrázku**, ale nevedeli ste, kde začít? Nejste sami; mnoho vývojářů narazí na tento problém při práci s naskenovanými fakturami, účtenkami nebo tabulkami vytaženými z PDF. Dobrou zprávou je, že s Aspose.OCR můžete **převést obrázek na excel** během několika řádků C# – bez ručního kopírování a vkládání.
@@ -196,8 +192,3 @@ Prošli jsme praktickým workflow **create excel from image** pomocí Aspose.OCR
 Nyní můžete **convert image to excel**, **extract table from image** a dokonce i zpracovávat surový text s minimálním úsilím. Dalším krokem může být propojení tohoto postupu s file‑watcher službou, aby se každá nově naskenovaná faktura umístěná do složky automaticky převedla na tabulku. Nebo prozkoumejte Aspose.Cells pro programové stylování vygenerovaného sešitu.
 
 Máte další otázky ohledně OCR, automatizace Excelu nebo čehokoli jiného? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

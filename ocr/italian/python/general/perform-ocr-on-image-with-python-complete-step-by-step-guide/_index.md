@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Esegui OCR su un'immagine usando Python. Impara come convertire un'immagine
   in testo con Python, caricare l'immagine per l'OCR ed estrarre testo cirilico dall'immagine
   in pochi minuti.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -30,10 +30,6 @@ tags:
 title: Esegui OCR su un'immagine con Python – Guida completa passo passo
 url: /it/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Esegui OCR su Immagine con Python – Guida Completa Passo‑per‑Passo
 
@@ -241,8 +237,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che approfondiscon
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Converti immagine in testo – Esegui OCR su immagine da URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Estrai testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

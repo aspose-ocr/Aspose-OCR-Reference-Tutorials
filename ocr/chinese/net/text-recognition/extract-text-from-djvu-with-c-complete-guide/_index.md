@@ -53,10 +53,6 @@ title: 使用 C# 从 DjVu 提取文本 – 完整指南
 url: /zh/net/text-recognition/extract-text-from-djvu-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 从 DjVu 中提取文本 – 完整指南
 
 需要在 .NET 应用程序中 **从 DjVu 文件提取文本** 吗？本指南展示了如何使用 Aspose OCR 从 DjVu 中提取文本，并且还涵盖了如何高效 **将 DjVu 转换为文本**。无论是数字化旧手册，还是从扫描书籍中提取可搜索的字符串，下面的代码都能在几秒钟内完成任务。
@@ -202,7 +198,6 @@ DjvuOcrDemo/
 
 *祝编码愉快！如果遇到奇怪的问题，欢迎在下方留言，我们一起排查。*
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源都提供了完整的可运行代码示例和逐步解释。
@@ -210,8 +205,3 @@ DjvuOcrDemo/
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

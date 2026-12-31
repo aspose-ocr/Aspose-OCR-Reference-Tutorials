@@ -53,10 +53,6 @@ title: Как выполнить преобразование изображен
 url: /ru/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнить преобразование изображения в текст в Java с использованием Aspose OCR
 
 Если вам нужен **image to text java** и также нужно определить, какой язык содержит изображение, Aspose OCR делает это без труда. В этом руководстве вы узнаете, как настроить движок, включить автоматическое определение языка, извлечь индексируемый текст из PNG и получить код обнаруженного языка — без написания собственной модели машинного обучения.
@@ -328,10 +324,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

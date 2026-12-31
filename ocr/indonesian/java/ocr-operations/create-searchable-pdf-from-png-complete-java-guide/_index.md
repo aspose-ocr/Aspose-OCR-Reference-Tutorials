@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari PNG – Panduan Java Lengkap
 url: /id/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari PNG – Panduan Java Lengkap
 
 Pernahkah Anda perlu **create searchable pdf** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang sering menemui hal ini saat membangun alur kerja manajemen dokumen. Kabar baik? Dengan beberapa baris Java dan Aspose OCR Anda dapat **convert image to pdf**, menyematkan teks tersembunyi, dan menghasilkan dokumen yang sepenuhnya dapat dicari.
@@ -193,8 +189,3 @@ Kami baru saja menunjukkan cara **create searchable pdf** dari PNG menggunakan J
 Apa selanjutnya? Coba proses batch faktur yang dipindai dalam loop, simpan teks tersembunyi ke basis data untuk pencarian teks penuh, atau bereksperimen dengan bahasa dan teknik pra‑pemrosesan gambar yang berbeda. Pola yang sama berlaku untuk format lain—ganti saja file input dan Anda akan dapat **image to searchable pdf** dalam sekejap.
 
 Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

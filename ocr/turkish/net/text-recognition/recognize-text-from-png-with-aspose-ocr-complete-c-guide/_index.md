@@ -67,10 +67,6 @@ title: Aspose OCR ile PNG'den metin tanıma – Tam C# Rehberi
 url: /tr/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png'den metin tanıma Aspose OCR ile – Tam C# Kılavuzu
 
 Bir .NET uygulamasında **png dosyalarından metin tanıma** ihtiyacınız oldu mu? Aspose OCR ile **tarama sayfalarından metin çıkarabilir** ve **görüntüler üzerinde OCR gerçekleştirebilirsiniz** düşük seviyeli görüntü işleme ile uğraşmadan. Bu öğreticide, çalıştırmaya hazır bir C# örneği üzerinden adım adım ilerleyecek, her satırın neden önemli olduğunu açıklayacak ve gerçek dünya projelerine nasıl uyarlayabileceğinizi göstereceğiz.
@@ -203,7 +199,6 @@ Thank you for your purchase!
 Eğer boş bir dize alırsanız, görüntülerin **tanınabilir metin** içerdiğini (net kontrast, bulanık bir işaret fotoğrafı değil) iki kez kontrol edin. Aspose OCR, yüksek kaliteli taramalarla en iyi çalışır—300 dpi veya daha yüksek düşünün.
 
 > **Image example**  
-> ![png'den metin tanıma örnek çıktısı](https://example.com/ocr-output.png "png'den metin tanıma – konsol çıktısı")
 
 ## Adım 4: **Tarama sayfalarından metin çıkarma** sırasında yaygın tuzaklar
 
@@ -289,8 +284,3 @@ Aspose OCR kullanarak **png'den metin tanıma** sürecinin tüm yaşam döngüs�
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

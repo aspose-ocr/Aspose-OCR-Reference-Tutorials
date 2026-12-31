@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Установите каталог моделей и автоматически загружайте модели с помощью
   AsposeAI. Узнайте, как эффективно кэшировать модели всего за несколько шагов.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -45,10 +45,6 @@ tags:
 title: Установка каталога модели в AsposeAI – Полное руководство
 url: /ru/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Установка каталога моделей в AsposeAI – Полное руководство
 
@@ -253,8 +249,3 @@ except Exception as e:
 - [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
 - [Установить количество потоков для повышения точности OCR в .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

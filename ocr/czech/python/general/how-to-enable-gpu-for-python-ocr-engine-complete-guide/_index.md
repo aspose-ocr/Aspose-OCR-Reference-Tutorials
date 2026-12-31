@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Jak povolit GPU v Python OCR enginu s GPU akcelerací. Naučte se převádět
   sken na text a efektivně z něj extrahovat text.
-draft: false
+draft: true
 keywords:
 - how to enable gpu
 - convert scan to text
@@ -45,10 +45,6 @@ tags:
 title: Jak povolit GPU pro OCR engine v Pythonu – kompletní průvodce
 url: /cs/python/general/how-to-enable-gpu-for-python-ocr-engine-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak povolit GPU pro Python OCR Engine – Kompletní průvodce
 
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázků – základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как выпрямить изображение в C# – Полное �
 url: /ru/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения в C# – Полное руководство по предобработке OCR
 
 Вы когда‑нибудь задумывались **как исправить наклон изображения** перед тем, как передать его OCR‑движку? Вы не одиноки. Сканированные документы часто наклонены, шумные или с низким контрастом, и это мешает любой попытке распознавания текста.  
@@ -239,8 +235,3 @@ and the OCR engine has correctly read them.
 Следующие шаги? Попробуйте экспериментировать с различными силами фильтров, добавить `BinarizationFilter` для чисто черно‑белого вывода или передать очищенное изображение в последующий NLP‑конвейер. Та же схема работает с чеками, паспортами и историческими документами.  
 
 Есть дополнительные вопросы о **том, как использовать OCR** в других языках или фреймворках? Оставляйте комментарий, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Comprobar bandera de licencia en Aspose OCR – Guía rápida para verifi
 url: /es/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # verificar bandera de licencia – Verificar Licenciamiento de Aspose OCR en C#
 
 ¿Alguna vez te has preguntado cómo **verificar la bandera de licencia** para Aspose OCR sin hurgar en interminables documentos? No estás solo. Muchos desarrolladores se topan con un muro al intentar averiguar si su aplicación se ejecuta con una licencia completa o está atrapada en modo de evaluación. ¿La buena noticia? Es una sola línea en C#, y verás el resultado al instante.
@@ -231,8 +227,3 @@ Ahora sabes exactamente **cómo verificar la bandera de licencia** para Aspose O
 Si encontraste algún inconveniente, deja un comentario abajo. ¡Feliz codificación, y que tus ejecuciones OCR permanezcan totalmente licenciadas!
 
 ![captura de pantalla de verificar bandera de licencia](/images/check-license-flag.png "verificar bandera de licencia en la salida de consola de Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 画像のOCR方法：コントラストを強化し、ノイズを除去
 url: /ja/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の OCR 方法 – コントラストを上げてノイズを除去する C#
 
 歪んでいたり、粒状だったり、読みにくい **画像の OCR** を行う方法を考えたことはありませんか？ あなたは一人ではありません。 多くの実務プロジェクト—例えばレシートのスキャンや古い文書のデジタル化—では、生の画像が完璧であることはほとんどありません。 良いニュースは、C# と Aspose OCR の数行のコードで **画像ノイズの除去**、**画像コントラストの向上**、そして最終的に **画像からテキストを抽出** できることです。
@@ -141,8 +137,3 @@ Thank you for your business!
 
 ### Web API で実行できますか？  
 もちろんです。 同じロジックを ASP.NET Core コントローラにラップし、`IFormFile` を受け取って OCR 結果を JSON で返すだけです。 `Image` オブジェクトは必ず Dispose してリソースを解放してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

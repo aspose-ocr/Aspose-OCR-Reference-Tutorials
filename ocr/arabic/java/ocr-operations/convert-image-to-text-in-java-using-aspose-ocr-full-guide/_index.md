@@ -30,10 +30,6 @@ title: تحويل الصورة إلى نص في جافا باستخدام Aspose
 url: /ar/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص في جافا باستخدام Aspose OCR – دليل كامل
 
 هل تساءلت يومًا كيف **تحويل الصورة إلى نص** دون الخوض في حيل معالجة الصور منخفضة المستوى؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من ملفات المسح أو مستندات TIFF الكبيرة، خاصةً عندما يكون المصدر من تدفق بيانات بدلاً من مسار ملف بسيط.  
@@ -220,8 +216,6 @@ System.out.println("Text saved to " + outputPath);
 
 هل لديك أسئلة أو صورة صعبة ترفض التعاون؟ اترك تعليقًا أدناه، وبرمجة سعيدة! 
 
-![مخطط يوضح التدفق من ملف الصورة → InputStream → OcrEngine → ناتج النص – تحويل الصورة إلى نص](https://example.com/convert-image-to-text-diagram.png "مخطط تدفق تحويل الصورة إلى نص")
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة تعمل مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -229,8 +223,3 @@ System.out.println("Text saved to " + outputPath);
 - [كيفية استخراج النص من TIFF باستخدام Aspose.OCR لجافا](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [تحويل الصورة إلى نص في جافا باستخدام Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [كيفية إجراء OCR لنص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

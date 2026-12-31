@@ -25,10 +25,6 @@ title: تحميل صورة للتعرف الضوئي على الأحرف في C#
 url: /ar/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل صورة للتعرف الضوئي على الأحرف (OCR) في C# – دليل كامل لـ Aspose OCR وتدقيق الإملاء
 
 هل تساءلت يوماً كيف **load image for ocr** في تطبيق C# console دون أن تفقد أعصابك؟ لست وحدك. معظم المطورين يواجهون صعوبة عندما يحاولون دمج ناتج OCR الخام مع تدقيق إملائي ذكي، خاصةً عند استخدام مكتبات طرف ثالث مثل **Aspose OCR**.
@@ -45,8 +41,6 @@ url: /ar/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 - ملف صورة يحتوي على نص (إيصال، صفحة ممسوحة، إلخ)
 
 هذا كل شيء. لا تحتاج إلى SDK إضافية، ولا مفاتيح سحابة—فقط الحزمتان من NuGet وصورة واحدة.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *نص بديل: مثال على تحميل صورة للتعرف الضوئي على الأحرف يُظهر صورة إيصال يتم معالجتها.*
 
@@ -246,8 +240,3 @@ class SpellCheckTutorial
 | **ما هو الحد الأدنى لمتطلبات الذاكرة لتشغيل نموذج AI؟** | يختلف حسب حجم النموذج، لكن عادةً 1‑2 GB من الذاكرة العشوائية يكفي لمعظم النماذج المدمجة. |
 | **هل يمكن تشغيل المعالج على خادم بدون اتصال بالإنترنت؟** | نعم، بعد تحميل النموذج مرة واحدة، يمكنك تشغيله بالكامل دون اتصال. |
 | **كيف أتحكم في لغة التدقيق الإملائي؟** | اضبط خاصية `Language` في `SpellCheckAIProcessor` إلى اللغة المطلوبة (مثال: `Language = "en"`). |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Hogyan javítható az OCR pontossága Java-ban – deskew image és prepr
 url: /hu/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR pontosságát Java-ban – kép kiegyenesítése és előfeldolgozási útmutató
 
 Ha **javítania kell az OCR pontosságát Java** projektekben, amelyek beolvasott számlákkal, kézzel írott űrlapokkal vagy archivált újságokkal dolgoznak, az első dolog, amit kezelni kell, a kép ferdesége. A ferde beolvasás összezavarja a sor‑szegmentációs algoritmusokat, ami hiányzó karakterekhez és költséges manuális javításhoz vezet. Ebben az útmutatóban megtanulja, hogyan egyenesítse, tisztítsa meg és binarizálja a képeket az Aspose OCR for Java segítségével, majd hogyan nyerjen megbízható szöveget az űrlapokból néhány kódsorral.
@@ -196,10 +192,7 @@ Ha szeretné megtekinteni a tisztított képet az OCR előtt, exportálhatja:
                  .save("cleaned_form.png");
 ```
 
-![példa a kép kiegyenesítésére](https://example.com/cleaned_form.png "Az Aspose OCR használatával történő kép kiegyenesítés eredménye")
 [példa a kép kiegyenesítésére](https://example.com/cleaned_form.png "Az Aspose OCR használatával történő kép kiegyenesítés eredménye")
-
-Az **alt szöveg** tartalmazza az elsődleges kulcsszót, ezzel teljesítve az SEO követelményt és segítve a képernyőolvasókat.
 
 ## Összefoglalás – amit átfedtünk
 - **Hogyan kiegyenesítsük a képet** a `DeskewFilter` használatával.  
@@ -251,10 +244,3 @@ A: Igen, **50+ nyelvet** támogat, többek között arab, kínai és hindi nyelv
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

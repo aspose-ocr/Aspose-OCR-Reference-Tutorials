@@ -32,10 +32,6 @@ title: Vytvořte prohledávatelný PDF ze skenovaného obrázku – Kompletní p
 url: /cs/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF ze skenovaného obrázku – Kompletní průvodce OCR v Pythonu
 
 Už jste se někdy zamysleli, jak **vytvořit prohledávatelné PDF** ze skenovaného obrázku, aniž byste museli platit za drahý software? Nejste v tom sami. V mnoha kancelářích přicházejí PDF jako ploché obrázky – těžko prohledatelné, nemožné kopírovat‑vkládat a noční můra při auditech shody. Dobrá zpráva? Několika řádky Pythonu můžete převést tento statický PNG na plně prohledávatelné PDF a proces je snadnější, než si myslíte.
@@ -55,8 +51,6 @@ Předchozí zkušenost s OCR není vyžadována – stačí funkční prostřed�
 ## Vytvoření prohledávatelného PDF – Přehled
 
 Below is a high‑level flowchart of the steps we’ll implement.  
-
-![Diagram pracovního postupu pro vytvoření prohledávatelného PDF](https://example.com/flowchart.png "Diagram pracovního postupu pro vytvoření prohledávatelného PDF")
 
 *Alt text: Diagram pracovního postupu pro vytvoření prohledávatelného PDF ukazující inicializaci engine, načtení obrázku, rozpoznání OCR, konverzi do PDF a zápis souboru.*
 
@@ -261,8 +255,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků do PDF C# – Uložení více‑stránkového OCR výsledku](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tạo PDF có thể tìm kiếm từ PNG trong C# – Hướng dẫn chi 
 url: /vi/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ PNG trong C# – Hướng dẫn đầy đủ
 
 Cần **tạo pdf có thể tìm kiếm** từ một tệp PNG trong C#? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi họ muốn hình ảnh đã quét vừa có thể xem được **và** có thể tìm kiếm bằng văn bản. Trong hướng dẫn này, chúng ta sẽ đi qua toàn bộ quy trình: **chuyển đổi hình ảnh sang pdf**, chạy OCR để **trích xuất văn bản từ png**, và cuối cùng lưu mọi thứ dưới dạng tài liệu **PDF/A‑2b** tuân thủ chuẩn tìm kiếm.  
@@ -39,8 +35,6 @@ Kết thúc, bạn sẽ có một đoạn mã duy nhất, có thể tái sử d�
 > * Giấy phép Aspose OCR hợp lệ (hoặc bản dùng thử miễn phí).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Tạo PDF có thể tìm kiếm từ PNG bằng C#"}
 
 ## Bước 1 – Cài đặt và Tham chiếu Aspose OCR cho C#
 
@@ -218,8 +212,3 @@ Chúng tôi đã chỉ cho bạn cách **tạo pdf có thể tìm kiếm** từ 
 4. Lưu tệp và kiểm tra lớp có thể tìm kiếm.
 
 Hãy thử, điều chỉnh các tùy chọn, và bạn sẽ sớm có một quy trình mạnh mẽ để chuyển bất kỳ hình ảnh đã quét nào thành PDF có thể tìm kiếm, sẵn sàng lưu trữ lâu dài. Chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: التعرف على النص من ملف PNG في جافا – دليل A
 url: /ar/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG في Java – دليل Aspose OCR الكامل
 
 هل احتجت يومًا إلى **recognize text from png** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك—العديد من مطوري Java يواجهون هذه المشكلة عندما يتعاملون لأول مرة مع استخراج البيانات من الصور. الخبر السار هو أن Aspose OCR يجعل العملية بأكملها شبه بلا ألم، وفي هذا الدليل سترى بالضبط كيف **extract text from image java** المشاريع بينما **process image with OCR** بطريقة آمنة للخيوط.
@@ -40,8 +36,6 @@ url: /ar/java/ocr-basics/recognize-text-from-png-in-java-aspose-ocr-tutorial/
 - بيئتك المفضلة IDE أو محرر نصوص بسيط وواجهة سطر الأوامر.
 
 هذا كل شيء. إذا كان لديك هذه المتطلبات، يمكننا الغوص مباشرةً في الحل.
-
-![Java code to recognize text from png using Aspose OCR](image-placeholder.png "مثال Java للتعرف على النص من png"){alt="كود Java للتعرف على النص من png باستخدام Aspose OCR"}
 
 ## خطوة بخطوة: التعرف على النص من PNG
 
@@ -210,8 +204,3 @@ ocrEngine.getLanguage().setLanguage(OcrLanguage.FRENCH);
 لا تتردد في التجربة—بدل الصورة، عدل عدد الخيوط، أو غيّر اللغات. محرك OCR مرن بما يكفي للتعامل مع معظم السيناريوهات، ومع الأساس الذي لديك الآن، توسيعه سهل جدًا.
 
 هل لديك أسئلة، أو اكتشفت تحسينًا ذكيًا؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

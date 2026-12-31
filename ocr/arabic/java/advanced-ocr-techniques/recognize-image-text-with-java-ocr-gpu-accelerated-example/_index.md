@@ -22,10 +22,6 @@ title: التعرف على نص الصورة باستخدام Java OCR – مث�
 url: /ar/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص الصورة باستخدام Java OCR – مثال مع تسريع GPU
 
 هل احتجت يومًا إلى **التعرف على نص الصورة** من ملف PNG ضخم لكن نسخة الـ CPU كانت بطيئة جدًا؟ لست وحدك. في العديد من خطوط الأنابيب الواقعية—مثل مسح الفواتير أو أرشفة الوثائق التاريخية—يمكن أن يصبح حجم الصورة هائلًا، ومحرك OCR الافتراضي لا يستطيع مواكبة السرعة.  
@@ -230,8 +226,3 @@ public class GpuExample {
 هل أنت مستعد للخطوة التالية؟ جرّب تغذية مجلد من الإيصالات الممسوحة ضوئيًا عبر نفس الخط الأنابيب، أو جرب واجهة `TextRegion` في Aspose للحفاظ على التخطيط الأصلي. وإذا واجهت أي صعوبات، فإن منتديات Aspose وJavadoc موارد ممتازة—تذكر الأساسيات التي غطيناها هنا.
 
 برمجة سعيدة، ولتكن OCR الخاص بك سريعة كالبرق!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

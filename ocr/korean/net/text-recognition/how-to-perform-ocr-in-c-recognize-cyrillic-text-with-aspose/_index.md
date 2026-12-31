@@ -22,10 +22,6 @@ title: C#에서 OCR 수행 방법 – Aspose로 키릴 문자 인식
 url: /ko/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 수행하기 – Aspose로 키릴 문자 인식
 
 이미지에 키릴 문자가 포함되어 있을 때 **OCR을 어떻게 수행하는지** 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 이미지 파일에서 텍스트를 추출해야 할 때, 특히 라틴 기반이 아닌 언어일 경우 벽에 부딪히곤 합니다. 좋은 소식은? Aspose OCR을 사용하면 **process image with OCR**을 몇 줄의 C# 코드만으로 수행할 수 있으며, 깨끗하고 검색 가능한 텍스트를 얻을 수 있다는 것입니다.
@@ -217,8 +213,3 @@ Aspose OCR을 사용해 키릴 문자가 포함된 이미지에서 **how to pe
 다음 단계는? 언어 모델을 **recognize cyrillic text**와 함께 English로 교체해 보거나, 다양한 이미지 포맷을 실험하고, 출력 결과를 번역 API에 파이프라인으로 연결해 보세요. 안정적으로 **convert image to text**할 수 있다면 가능성은 무한합니다.
 
 해상도가 낮은 스캔이나 잡음이 많은 배경 같은 특수 상황에 대한 질문이 있나요? 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

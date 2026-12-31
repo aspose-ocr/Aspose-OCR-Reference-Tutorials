@@ -22,10 +22,6 @@ title: Jak spustit OCR s Aspose a Hugging Face – kompletní průvodce
 url: /cs/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR s Aspose & Hugging Face – Kompletní průvodce
 
 Už jste se někdy zamysleli nad **tím, jak spustit OCR** na hromadě naskenovaných dokumentů, aniž byste museli strávit hodiny laděním nastavení? Nejste v tom sami. V mnoha projektech vývojáři potřebují rychle **rozpoznat text ze skenů**, ale narážejí na stahování modelů a následné zpracování.  
@@ -35,13 +31,11 @@ Dobrá zpráva: tento tutoriál vám ukáže připravené řešení, které **po
 ## Co budete potřebovat
 
 - Python 3.8+ (kód používá f‑stringy, takže starší verze nebudou stačit)
-- `aspose-ocr` package (nainstalujte pomocí `pip install aspose-ocr`)
+- `aspose-ocr` package (nainstalujte pomocí `pip install aspose-ocr-python-net`)
 - Přístup k internetu pro první stažení modelu  
 - Složka s obrazovými skeny (`.png`, `.jpg`, nebo `.tif`)
 
 To je vše—žádné extra binární soubory, žádné ruční manipulace s modelem. Pojďme na to.
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
 
 ## Krok 1: Importujte třídy Aspose OCR a nastavte prostředí
 
@@ -173,8 +167,3 @@ Neváhejte experimentovat—vyměňte model, upravte `gpu_layers` nebo přidejte
 ---
 
 *Šťastné kódování! Pokud narazíte na problém, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose OCR pro podrobnější možnosti konfigurace.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

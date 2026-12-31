@@ -46,10 +46,6 @@ title: Python 批次 OCR 教學：高效處理多個 PNG 圖片
 url: /zh-hant/python-java/general/python-batch-ocr-tutorial-process-multiple-pngs-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # python batch ocr tutorial – 快速多執行緒 PNG 圖像 OCR
 
 有沒有想過如何 **python batch ocr tutorial** 在數百張 PNG 截圖中快速完成 OCR，而不讓 CPU 發熱過度？你並不是唯一有此需求的人。無論是數位化掃描表單、從收據中提取文字，或是建立可搜尋的檔案庫，穩定的批次 OCR 流程都能為你節省大量時間。
@@ -243,8 +239,3 @@ Output folder set to YOUR_DIRECTORY/ocr_results
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

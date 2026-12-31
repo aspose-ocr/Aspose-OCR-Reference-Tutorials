@@ -23,10 +23,6 @@ title: Aspose와 함께 Java에서 OCR을 활성화하는 방법 – 단계별 �
 url: /ko/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose를 사용하여 OCR 활성화하기 – 완전 가이드
 
 수많은 의존성을 끌어들이지 않고 Java 프로젝트에서 **OCR을 활성화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 잡음이 많은 이미지를 스캔하고 텍스트를 추출하면서도 적절한 맞춤법을 얻어야 할 때 벽에 부딪히곤 합니다. 이 가이드에서는 Aspose OCR 라이브러리를 사용하여 정확히 **OCR을 활성화하는 방법**을 단계별로 살펴보고, OCR용 이미지를 로드하고, 내장된 맞춤법 교정기가 마법처럼 작동하도록 할 것입니다.
@@ -198,8 +194,6 @@ System.out.println(fullText);
 
 ## 시각적 개요
 
-![OCR 활성화 예시 스크린샷](image-placeholder.png "OCR 활성화 예시")
-
 *위 이미지는 흐름을 보여줍니다: 이미지 로드 → 맞춤법 교정기 활성화 → 인식 → 출력.*
 
 ## 요약: 다룬 내용
@@ -224,8 +218,3 @@ System.out.println(fullText);
 ---
 
 *행복한 코딩 되세요! 문제가 생기면 아래 댓글로 알려 주세요. 함께 해결해 드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

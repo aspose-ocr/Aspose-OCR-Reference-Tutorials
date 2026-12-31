@@ -50,10 +50,6 @@ title: วิธีใช้ OcrEngine ใน C# – คู่มือ OCR ฉ�
 url: /th/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OcrEngine ใน C# – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยสงสัย **how to use OcrEngine** หรือไม่เมื่อคุณต้องดึงข้อความจาก PDF ที่สแกนหรือ TIFF หลายหน้า? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องทำให้การแปลงเอกสารเป็นดิจิทัลอัตโนมัติ ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถสร้าง OCR engine, ชี้ไปที่ไฟล์, และรับข้อความของทุกหน้ากลับมาในพริบตา
@@ -314,8 +310,3 @@ namespace OcrEngineDemo
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Trích xuất văn bản từ hình ảnh bằng thư viện aocr của Python. Tìm hiểu
   cách OCR hình ảnh, tải hình ảnh cho OCR và nhận dạng các ký tự đặc biệt chỉ trong
   vài dòng.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -44,10 +44,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -58,10 +56,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python OCR – Cách th�
   ảnh
 url: /vi/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Trích xuất văn bản từ hình ảnh bằng Python OCR – Cách OCR Hình ảnh
 
@@ -168,7 +162,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Ví dụ kết quả trích xuất văn bản từ hình ảnh](https://example.com/ocr-output.png "Ví dụ kết quả trích xuất văn bản từ hình ảnh")
 
 > **Lưu ý:** Lệnh `print` sử dụng mã hoá UTF‑8 theo mặc định trong Python hiện đại, vì vậy bạn sẽ thấy các ký tự đặc biệt hiển thị đúng trong hầu hết các terminal. Nếu bạn nhận được đầu ra bị rối, hãy đặt console của bạn sang UTF‑8 hoặc ghi chuỗi ra file với `encoding='utf-8'`.
 
@@ -296,8 +289,3 @@ Hãy thử nghiệm, điều chỉnh cài đặt ngôn ngữ, và xem dữ liệ
 - [Trích xuất văn bản từ hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – Offline O
 url: /el/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε C# – Offline OCR με Aspose
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα** αλλά να ανησυχείτε για την καθυστέρηση δικτύου ή περιορισμούς αδειοδότησης; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να τρέξουν OCR σε διακομιστή χωρίς πρόσβαση στο διαδίκτυο, ειδικά όταν η πηγή περιέχει τόσο αγγλικούς όσο και αραβικούς χαρακτήρες.  
@@ -248,8 +244,3 @@ class Program
 - Συνδυάστε το OCR output με **Entity Framework** για αποθήκευση των εξαγόμενων δεδομένων σε βάση.
 
 Καλή προγραμματιστική, και θυμηθείτε: τα καλύτερα αποτελέσματα OCR ξεκινούν με καθαρές εικόνες και τους σωστούς πόρους γλώσσας. Αν αντιμετωπίσετε πρόβλημα, αφήστε ένα σχόλιο παρακάτω—είμαι στη διάθεσή σας για βοήθεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

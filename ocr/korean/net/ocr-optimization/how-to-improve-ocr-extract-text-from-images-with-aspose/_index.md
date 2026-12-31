@@ -22,10 +22,6 @@ title: OCR 개선 방법 – Aspose를 사용한 이미지에서 텍스트 추�
 url: /ko/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 개선 방법 – Aspose를 사용한 이미지에서 텍스트 추출
 
 소스 이미지가 거칠거나, 기울어져 있거나, 단순히 잡음이 많을 때 **OCR을 어떻게 개선할 수 있을까** 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 흐릿한 영수증이나 기울어진 신분증 사진이 표준 OCR 엔진을 완전히 망가뜨릴 수 있습니다.  
@@ -195,8 +191,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![OCR 개선 예시](/images/aspose-ocr-example.png "OCR 개선 – 필터 적용 전후")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

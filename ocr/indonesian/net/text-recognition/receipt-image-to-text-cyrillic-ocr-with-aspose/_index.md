@@ -24,10 +24,6 @@ title: gambar kwitansi ke teks – OCR Cyrillic dengan Aspose
 url: /id/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gambar kwitansi ke teks – OCR Cyrillic dengan Aspose
 
 Pernahkah Anda perlu mengubah **gambar kwitansi menjadi teks** tetapi karakternya semuanya Cyrillic? Anda bukan satu-satunya yang kebingungan dengan hal ini. Dalam banyak aplikasi ritel atau akuntansi, kwitansi muncul dalam skrip Rusia, Bulgaria, atau Serbia, dan Anda tetap menginginkan string yang bersih dan dapat dicari.  
@@ -217,8 +213,3 @@ Jalankan program (`dotnet run` dari folder proyek) dan Anda akan mendapatkan fil
 Anda kini memiliki solusi menyeluruh, end‑to‑end untuk mengubah **gambar kwitansi menjadi teks**—khususnya untuk skrip Cyrillic—menggunakan Aspose OCR. Kami telah membahas cara **membuat OCR engine**, **memuat gambar untuk OCR**, **mengekstrak teks Cyrillic**, dan **mengenali karakter Cyrillic** dalam hanya beberapa baris C#.  
 
 Langkah selanjutnya? Coba proses folder berisi kwitansi, bereksperimen dengan `ImagePreprocessor` untuk meningkatkan akurasi, atau gabungkan output OCR dengan basis data untuk pembukuan otomatis. Jika Anda perlu menangani alfabet lain, ganti `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

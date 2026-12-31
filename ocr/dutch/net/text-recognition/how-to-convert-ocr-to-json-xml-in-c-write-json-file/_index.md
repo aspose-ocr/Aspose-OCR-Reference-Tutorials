@@ -23,10 +23,6 @@ title: Hoe OCR omzetten naar JSON & XML in C# – JSON‑bestand schrijven
 url: /nl/net/text-recognition/how-to-convert-ocr-to-json-xml-in-c-write-json-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR te converteren naar JSON & XML in C# – JSON‑bestand schrijven
 
 **Hoe OCR te converteren** resultaten naar iets dat je daadwerkelijk kunt gebruiken is een vraag die veel ontwikkelaars stellen. In deze gids laten we je zien hoe je tekst uit een afbeelding haalt, die OCR‑uitvoer omzet in mooi opgemaakte JSON en XML, en vervolgens die bestanden naar schijf schrijft met C#.
@@ -192,8 +188,3 @@ Voer het programma uit, en je zult twee nieuwe bestanden vinden — `invoice.jso
 Je weet nu **hoe OCR**‑resultaten om te zetten naar zowel JSON als XML met C#. Door de bovenstaande stappen te volgen kun je **tekst uit afbeelding** extraheren, vervolgens **JSON‑bestand schrijven C#** en **XML‑bestand schrijven C#** met slechts een handvol regels. Deze aanpak is snel, betrouwbaar, en werkt met elk afbeeldingstype dat Aspose.OCR ondersteunt.
 
 Klaar voor de volgende uitdaging? Probeer de
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

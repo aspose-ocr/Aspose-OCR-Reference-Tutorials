@@ -24,10 +24,6 @@ title: Wyodrębnij tabelę z obrazu przy użyciu Aspose OCR – Kompletny przewo
 url: /pl/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tabelę z obrazu – Kompletny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **extract table from image**, ale nie byłeś pewien, która biblioteka może to zrobić bez góry ręcznego parsowania? Nie jesteś sam. W wielu projektach przetwarzania faktur lub skanowania paragonów prawdziwym problemem jest przekształcenie zaszumionego bitmapa w ustrukturyzowaną tabelę, którą może wykorzystać Twój system downstream.  
@@ -273,8 +269,3 @@ Każdy z tych tematów naturalnie wprowadza pozostałe słowa kluczowe, takie ja
 ### Podsumowanie
 
 Pokazaliśmy właśnie, jak **extract table from image** przy użyciu Aspose OCR, przekształcić tę tabelę w czysty JSON i nawet zdeserializować ją do obiektów C#. Ten sam wzorzec
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

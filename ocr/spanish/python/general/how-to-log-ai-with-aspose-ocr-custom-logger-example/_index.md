@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aprenda a registrar IA usando Aspose OCR con un registrador personalizado.
   Esta guía cubre un ejemplo de registrador personalizado, cómo importar Aspose OCR
   y configurar un registrador personalizado.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Cómo registrar IA con Aspose OCR – Ejemplo de registrador personalizado
 url: /es/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cómo registrar IA con Aspose OCR – Ejemplo de registrador personalizado
 
@@ -117,7 +113,9 @@ engine_with_custom_logger = ai.AsposeAI(logging=custom_logger)
 
 ### Salida esperada
 
-Ejecutar una llamada OCR trivial (p.ej., `engine_with_custom_logger.recognize("sample.png")`) producirá una salida similar a```
+Ejecutar una llamada OCR trivial (p.ej., `engine_with_custom_logger.recognize("sample.png")`) producirá una salida similar a:
+
+```
 [AI LOG] AsposeAI initialized – version 23.10
 [AI LOG] Loading language model...
 [AI LOG] Model loaded successfully.
@@ -228,8 +226,3 @@ Si estás listo para avanzar, prueba a sustituir el registrador basado en `print
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

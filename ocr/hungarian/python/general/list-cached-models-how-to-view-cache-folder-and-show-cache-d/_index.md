@@ -27,10 +27,6 @@ title: Gyorsítótárazott modellek listázása – hogyan tekinthetjük meg a g
 url: /hu/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list cached models – gyors útmutató a gyorsítótár könyvtár megtekintéséhez
 
 Gondolkodtál már azon, hogyan **list cached models** listázhatók a munkaállomáson anélkül, hogy rejtett mappákban kellene keresgélni? Nem vagy egyedül. Sok fejlesztő akad el, amikor ellenőrizni szeretné, mely AI modellek vannak már helyileg tárolva, különösen, ha a lemezkapacitás szűkös. A jó hír? Néhány sor kóddal egyszerre **list cached models** és **show cache directory** is ki tudod íratni, így teljes áttekintést kapsz a gyorsítótár mappáról.
@@ -204,8 +200,6 @@ Futtasd, és azonnal megjelenik mind a **list cached models**, mind a gyorsító
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – konzolkimenet, amely a gyorsítótárban lévő modellek nevét és a gyorsítótár könyvtár útvonalát mutatja.*
 
 ## Conclusion
@@ -215,8 +209,3 @@ Mindent átbeszéltünk, ami ahhoz szükséges, hogy **list cached models**, **s
 A következő lépésben felfedezheted, hogyan **clear the cache** programozottan, vagy integrálhatod ezeket a hívásokat egy nagyobb telepítési pipeline‑ba, amely a modell elérhetőségét ellenőrzi, mielőtt elindítja az inference feladatokat. Akárhogy is, most már van egy szilárd alapod a helyi AI modell tárolás kezeléséhez.
 
 Van kérdésed egy konkrét AI SDK‑val kapcsolatban? Írj egy megjegyzést alább, és jó gyorsítótárazást kívánunk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

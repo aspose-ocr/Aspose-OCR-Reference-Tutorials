@@ -42,10 +42,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Java OCR – Πλ�
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Java OCR – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από σαρωμένα έγγραφα αλλά δεν ήξερτε από πού να ξεκινήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μετατρέψουν PDF μόνο με εικόνες σε περιουσιακά στοιχεία με δυνατότητα αναζήτησης κειμένου, ειδικά όταν η απόδοση μετρά.
@@ -67,8 +63,6 @@ url: /el/java/advanced-ocr-techniques/create-searchable-pdf-with-java-ocr-comple
 * Ένα αρχείο PDF που περιέχει σαρωμένες σελίδες (το demo χρησιμοποιεί `mixed_lang.pdf`).  
 
 Αν κάποιο από αυτά σας φαίνεται άγνωστο, μην πανικοβληθείτε – τα παρακάτω βήματα περιλαμβάνουν τις ακριβείς εντολές για να ξεκινήσετε.
-
-![Create searchable PDF using Aspose OCR Java](https://example.com/images/create-searchable-pdf.png "Create searchable PDF using Aspose OCR Java")
 
 ## Βήμα 1: Ρύθμιση του Project και **Create Searchable PDF** – Αρχικοποίηση Project
 
@@ -241,8 +235,3 @@ mvn compile exec:java -Dexec.mainClass="com.example.ocr.QuickDemo"
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

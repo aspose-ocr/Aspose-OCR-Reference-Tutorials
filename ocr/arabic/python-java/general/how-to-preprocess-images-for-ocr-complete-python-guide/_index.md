@@ -4,7 +4,7 @@ date: 2026-06-06
 description: كيفية معالجة الصور مسبقًا للتعرف الضوئي على الأحرف (OCR) باستخدام بايثون.
   تعلم كيفية تحويل الصورة إلى ثنائية باستخدام طريقة أوتسو، وكيفية تصحيح انحراف المستندات
   الممسوحة ضوئيًا، وتحسين دقة التعرف الضوئي على النص الألماني.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: كيفية معالجة الصور مسبقًا للتعرف الضوئي على الأحرف – دليل بايثون الكامل
 url: /ar/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية معالجة الصور قبل OCR – دليل بايثون كامل
 
@@ -227,8 +223,3 @@ Die schnelle braune Füchsin springt über den faulen Hund.
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#'ta Görüntüden Metin Çıkarma – Aspose OCR ile C# Görüntüden M
 url: /tr/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma C# – Tam Aspose OCR Kılavuzu
 
 Hiç **görüntüden metin çıkarma** ihtiyacı duydunuz ama hangi kütüphaneyi seçeceğinize karar veremediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, PNG ekran görüntüsü, taranmış bir fatura veya çok dilli bir tabela sahip olduklarında pikselleri aranabilir metne dönüştürmek istediğinde bu engelle karşılaşıyor.  
@@ -49,8 +45,6 @@ Harici bir dokümantasyona gerek yok; ihtiyacınız olan her şey aşağıdaki k
 - NuGet paketi **Aspose.OCR** (`dotnet add package Aspose.OCR` komutuyla kurun)  
 
 Bunlara sahipseniz, başlayalım.
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## Adım 1 – OCR için Görüntüyü Yükleme
 
@@ -221,8 +215,3 @@ Aspose OCR kullanarak C#'ta **görüntüden metin çıkarma** yöntemini yeni 
 Bir sonraki meydan okumaya hazır mısınız? Çıkarılan dizeyi bir arama indeksine besleyin, Azure Cognitive Services ile çevirin veya aynı metin katmanıyla aranabilir bir PDF oluşturun. Olasılıklar sınırsızdır ve artık herhangi bir **c# image to text** projesi için sağlam bir temele sahipsiniz.
 
 Denemekten, dil ayarlarını değiştirmekten veya bu kod parçacığını daha büyük bir uygulamaya entegre etmekten çekinmeyin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

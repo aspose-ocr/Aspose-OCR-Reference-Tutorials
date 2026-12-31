@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงของภาพแ�
 url: /th/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพและเพิ่มคอนทราสต์เพื่อความแม่นยำของ OCR ที่ดียิ่งขึ้น
 
 เคยสงสัย **วิธีแก้ไขการเอียงของภาพ** ที่ได้จากสแกนเนอร์หรือสมาร์ทโฟนหรือไม่?  
@@ -253,8 +249,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![ตัวอย่างวิธีแก้ไขการเอียงของภาพ](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

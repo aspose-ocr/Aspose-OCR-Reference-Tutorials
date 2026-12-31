@@ -23,10 +23,6 @@ title: استخراج النص من الصورة في C# – تحويل الصو
 url: /ar/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل Aspose OCR الكامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي مكتبة تختار؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما يكون لديهم لقطة شاشة PNG، أو فاتورة ممسوحة ضوئيًا، أو علامة متعددة اللغات ويرغبون في تحويل البكسلات إلى نص قابل للبحث.  
@@ -49,8 +45,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 - حزمة NuGet **Aspose.OCR** (تثبيت باستخدام `dotnet add package Aspose.OCR`)  
 
 إذا كان لديك هذه المتطلبات، لنبدأ.
-
-![استخراج النص من الصورة باستخدام Aspose OCR في C#](https://example.com/aspsoe-ocr-demo.png "استخراج النص من الصورة باستخدام Aspose OCR")
 
 ## الخطوة 1 – تحميل الصورة للتعرف الضوئي على الأحرف
 
@@ -221,8 +215,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 هل أنت مستعد للتحدي التالي؟ جرّب إدخال السلسلة المستخرجة في فهرس بحث، ترجمتها باستخدام Azure Cognitive Services، أو إنشاء PDF قابل للبحث بنفس طبقة النص. الاحتمالات لا حصر لها، والآن لديك أساس قوي لأي مشروع **c# image to text**.
 
 لا تتردد في التجربة، تعديل إعدادات اللغة، أو دمج هذا المقتطف في تطبيق أكبر. إذا واجهت أي مشاكل، اترك تعليقًا أدناه — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /zh-hant/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 後處理 – 取得字元選項
 
 ## 介紹
@@ -165,42 +161,45 @@ Console.WriteLine("GetChoiceForRecognizedCharacters executed successfully");
 
 ## 常見問答
 
-### Q1：Aspose.OCR for .NET 是否適用於大規模文件處理？
+### Q1: Aspose.OCR for .NET 是否適用於大規模文件處理？
 
 Aspose.OCR 為高吞吐量情境而設計；在一般伺服器上每小時可處理數千頁，利用多核心平行運算，且透過串流頁面而非一次載入整份文件，保持低記憶體使用量。它亦提供批次處理 API，讓您能有效排程大型工作。
 
-### Q2：我可以在 Web 應用程式中使用 Aspose.OCR for .NET 嗎？
+### Q2: 我可以在 Web 應用程式中使用 Aspose.OCR for .NET 嗎？
 
 可以，您可以將 Aspose.OCR 整合至 ASP.NET Core、MVC 或 Web API 專案。此函式庫可安全於伺服器環境執行，您可以提供接受影像上傳並回傳辨識文字與字元選項清單的 OCR 端點。它支援非同步執行，以避免阻塞 Web 請求。
 
-### Q3：Aspose.OCR for .NET 有哪些授權方案？
+### Q3: Aspose.OCR for .NET 有哪些授權方案？
 
 Aspose 提供多種授權模式，包括 **每位開發人員**、**全站** 與 **雲端** 方案。所有授權皆會移除評估浮水印，解鎖完整功能集，包含 `RecognitionCharactersList` API、優先支援，以及未來更新的免費存取。
 
-### Q4：如何取得 Aspose.OCR for .NET 的支援或提問？
+### Q4: 如何取得 Aspose.OCR for .NET 的支援或提問？
 
 您可透過官方 Aspose 社群論壇 [Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16) 取得協助，產品工程師與社群成員會回覆技術問題並分享最佳實務。另有 Aspose 為授權客戶提供電子郵件支援。
 
-### Q5：是否提供 Aspose.OCR for .NET 的免費試用？
+### Q5: 是否提供 Aspose.OCR for .NET 的免費試用？
 
 是的，您可從 Aspose 官方網站下載功能完整的免費試用版。試用版包含全部功能，讓您無限制評估字元選項功能，且僅在輸出中加上浮水印以標示為評估版。
 
-## 其他常見問答（AI 友好）
+### Q6: OCR 後處理如何提升 OCR 準確度？
 
-**Q：OCR 後處理如何提升 OCR 準確度？**  
-A：透過檢查辨識字元清單中返回的替代字元，您可以套用情境感知規則（例如字典檢查）來選擇最可能的字形，減少誤辨識。
+透過檢查辨識字元清單中返回的替代字元，您可以套用情境感知規則（例如字典檢查）來選擇最可能的字形，減少誤辨識。
 
-**Q：我可以將辨識字元清單過濾為僅保留前三個選項嗎？**  
-A：可以，遍歷每個 `char[]`，取前三個元素，即為信賴度最高的替代字元。
+### Q7: 我可以將辨識字元清單過濾為僅保留前三個選項嗎？
 
-**Q：`RecognitionCharactersList` 是否支援所有語言？**  
-A：此清單會為所有支援的語言填充；但替代字元的豐富度可能因 `RecognitionSettings` 中設定的語言模型而異。
+可以，遍歷每個 `char[]`，取前三個元素，即為信賴度最高的替代字元。
 
-**Q：本教學相容哪些 .NET 版本？**  
-A：程式碼相容於 .NET Framework 4.6 以上、 .NET Core 3.1、 .NET 5 以及 .NET 6 以上。
+### Q8: `RecognitionCharactersList` 是否支援所有語言？
 
-**Q：在哪裡可以找到更多 Aspose OCR 範例？**  
-A：官方 Aspose 文件與 GitHub 倉庫中提供更多範例，以及完整的 **Aspose OCR 教程** 集合。
+此清單會為所有支援的語言填充；但替代字元的豐富度可能因 `RecognitionSettings` 中設定的語言模型而異。
+
+### Q9: 本教學相容哪些 .NET 版本？
+
+程式碼相容於 .NET Framework 4.6 以上、 .NET Core 3.1、 .NET 5 以及 .NET 6 以上。
+
+### Q10: 在哪裡可以找到更多 Aspose OCR 範例？
+
+官方 Aspose 文件與 GitHub 倉庫中提供更多範例，以及完整的 **Aspose OCR 教程** 集合。
 
 ## 結論
 
@@ -208,19 +207,12 @@ A：官方 Aspose 文件與 GitHub 倉庫中提供更多範例，以及完整的
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**最後更新：** 2026-08-12  
+**測試環境：** Aspose.OCR 24.11 for .NET  
+**作者：** Aspose  
 
 ## 相關教學
 
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/net/text-recognition/get-recognition-result/)
 - [從影像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/net/ocr-optimization/)
 - [指定允許字元 OCR – 使用 Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

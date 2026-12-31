@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: Naučte se, jak odstranit zkosení obrázku a zvýšit kontrast, abyste rychle
   získali prostý text. Obsahuje krok za krokem Python kód a tipy pro extrakci textu.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -21,10 +21,6 @@ tags:
 title: Jak zarovnat obrázek – Průvodce OCR s GPU akcelerací
 url: /cs/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak deskewovat obrázek – Průvodce OCR s akcelerací GPU
 
@@ -200,8 +196,3 @@ Prošli jsme **jak deskewovat obrázek** pomocí OCR engine s akcelerací GPU, u
 Vyzkoušejte to na několika vlastních účtenkách, upravte úroveň kontrastu a nechte OCR udělat těžkou práci. Pokud narazíte na podivnosti, podívejte se zpět na tabulku s okrajovými případy – většina problémů se řeší drobným nastavením.
 
 Šťastné kódování a ať jsou vaše obrázky vždy rovné a jasné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

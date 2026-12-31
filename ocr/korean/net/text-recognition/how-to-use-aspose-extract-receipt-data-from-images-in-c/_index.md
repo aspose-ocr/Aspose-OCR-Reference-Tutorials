@@ -23,10 +23,6 @@ title: Aspose 사용 방법 – C#에서 이미지에서 영수증 데이터 추
 url: /ko/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose 사용 방법 – C#에서 이미지에서 영수증 데이터 추출
 
 영수증 사진에서 구조화된 정보를 추출하기 위해 **Aspose 사용 방법**이 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 비용 추적 앱을 만들든 인보이스 입력을 자동화하든, 문제는 동일합니다: PNG 또는 JPEG 파일이 있고, 상점 이름, 날짜, 총 금액을 수동 입력 없이 얻어야 합니다.
@@ -247,8 +243,3 @@ namespace ReceiptExtractor
 다음 단계는? 추출한 값을 데이터베이스에 저장하거나 PDF 영수증 요약을 생성하거나, 비용 분류를 위한 머신러닝 모델에 입력해 보세요. 또한 인보이스나 배송 라벨과 같은 다른 구조화 문서 유형을 실험해 볼 수 있습니다—Aspose의 `ExtractInvoiceData` 도 매우 유사하게 동작합니다.
 
 엣지 케이스에 대한 질문이 있거나 다중 페이지 PDF 처리 방법을 보고 싶다면 댓글을 남기거나 공식 Aspose.OCR 문서를 확인하세요. 즐거운 코딩 되시고, 영수증 자동화를 위한 **how to use Aspose** 의 간편함을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

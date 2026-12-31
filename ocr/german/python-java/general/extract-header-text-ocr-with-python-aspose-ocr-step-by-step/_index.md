@@ -23,10 +23,6 @@ title: Header-Text per OCR mit Python Aspose OCR extrahieren – Schritt‑für�
 url: /de/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopfzeilentext OCR extrahieren – Vollständiges Python Aspose OCR Tutorial
 
 Haben Sie jemals **Kopfzeilentext OCR** aus einer gescannten Rechnung extrahieren müssen, wollten aber nicht die gesamte Seite verarbeiten? Sie sind nicht allein. In vielen realen Pipelines enthält die Kopfzeile die wichtigsten Informationen – Rechnungsnummer, Datum, Lieferantenname – sodass das schnelle Herausziehen viel nachgelagerte Arbeit sparen kann.
@@ -59,7 +55,7 @@ Am Ende können Sie diesen Code in jedes Projekt einbinden, das **Kopfzeilentext
 Zuerst fügen Sie die Bibliothek zu Ihrer Umgebung hinzu. Das offizielle Paket heißt `aspose-ocr`. Führen Sie dies einmal aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Wenn Sie eine virtuelle Umgebung verwenden (dringend empfohlen), aktivieren Sie sie vor der Installation. So wird sichergestellt, dass das Paket nicht mit anderen Projekten kollidiert.
@@ -241,8 +237,3 @@ Sie haben jetzt eine **vollständige, zitierfähige** Anleitung zum **Extrahiere
 Als Nächstes könnten Sie **spezifischen Bereichstext** für andere Zonen wie Fußzeilen oder Positionen extrahieren oder diesen Ansatz mit einem PDF‑zu‑Bild‑Konverter kombinieren, um vollständige Dokument‑Pipelines zu automatisieren. Die Möglichkeiten sind endlos – denken Sie nur daran, Ihre ROI‑Koordinaten genau zu halten und Ihre Bilder hochauflösend zu verwenden.
 
 Haben Sie ein kniffliges Layout? Teilen Sie es in den Kommentaren und wir passen die ROI gemeinsam an. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

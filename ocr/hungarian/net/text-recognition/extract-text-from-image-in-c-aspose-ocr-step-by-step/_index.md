@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből C#-ban – Aspose OCR lépésről lépésre
 url: /hu/net/text-recognition/extract-text-from-image-in-c-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image in C# – Complete Aspose OCR Guide
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár ad megbízható eredményt? Lehet, hogy van egy csomó DJVU szkenned, és csak a tiszta szöveget szeretnéd, anélkül, hogy harmadik fél eszközeit kellene használni. Ebben a tutorialban néhány perc alatt megoldjuk a problémát az Aspose OCR for .NET segítségével.
@@ -244,8 +240,3 @@ Ez a teljes recept bármely támogatott kép – beleértve a DJVU‑t – keres
 Nyugodtan kísérletezz különböző képformátumokkal, finomítsd az előfeldolgozási beállításokat, vagy láncold össze ezt a kódot más Aspose könyvtárakkal. Ha elakadsz, írj egy megjegyzést alább – jó kódolást!  
 
 ![példa képről szöveg kinyerése](/images/ocr-example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

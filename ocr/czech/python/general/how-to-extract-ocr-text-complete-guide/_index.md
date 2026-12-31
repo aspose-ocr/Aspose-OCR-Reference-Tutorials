@@ -22,10 +22,6 @@ title: Jak extrahovat OCR text – kompletní průvodce
 url: /cs/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat OCR text – kompletní programovací tutoriál
 
 Už jste se někdy zamýšleli **jak extrahovat OCR** ze skenovaného dokumentu, aniž byste skončili s hromadou překlepů a rozbitých řádků? Nejste v tom sami. V mnoha reálných projektech vypadá surový výstup z OCR enginu jako zamotaný odstavec a jeho čištění připadá na obtížnou práci.  
@@ -272,8 +268,4 @@ def final_cleanup(structured: StructuredResult) -> str:
         for line in block.lines:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

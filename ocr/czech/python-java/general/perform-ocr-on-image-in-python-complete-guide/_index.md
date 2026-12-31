@@ -28,10 +28,6 @@ title: Proveďte OCR na obrázku v Pythonu – Kompletní průvodce
 url: /cs/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **provést OCR na obrázku** souborů, ale zůstali jste uvězněni už v první řádce kódu? Nejste v tom sami. V tomto návodu vám ukážeme přesně, jak **načíst obrázek pro OCR**, nastavit lehký **OCR engine** a nakonec **rozpoznat text z PNG** pomocí několika příkazů.
@@ -189,19 +185,10 @@ Co dál? Vyzkoušejte zaměnit whitelist za malá písmena, experimentujte s rů
 
 Máte otázky nebo podivný obrázek, který odmítá spolupracovat? Zanechte komentář níže a šťastné kódování! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram ukazující, jak provést OCR na obrázku s Python OCR engineem")
-
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

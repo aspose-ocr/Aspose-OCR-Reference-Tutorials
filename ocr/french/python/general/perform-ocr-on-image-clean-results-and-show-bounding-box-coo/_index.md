@@ -26,10 +26,6 @@ title: Effectuer l'OCR sur une image – Nettoyer les résultats et afficher les
 url: /fr/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image – Nettoyer les résultats et afficher les coordonnées des boîtes englobantes
 
 Vous avez déjà eu besoin d'**effectuer une OCR sur des fichiers image** mais vous obteniez du texte désordonné sans savoir où chaque mot se situe sur l'image ? Vous n'êtes pas seul. Dans de nombreux projets—numérisation de factures, scan de reçus ou extraction de texte simple—obtenir la sortie brute d'une OCR n'est que le premier obstacle. Bonne nouvelle : vous pouvez nettoyer cette sortie et voir instantanément les coordonnées de la boîte englobante de chaque région sans écrire une tonne de code boilerplate.
@@ -46,8 +42,6 @@ Dans ce guide, nous allons parcourir **comment extraire l'OCR**, exécuter un **
 > **Astuce :** Si vous utilisez Tesseract, la fonction `pytesseract.image_to_data` vous fournit déjà les boîtes englobantes. Vous pouvez envelopper son résultat dans un petit adaptateur qui imite l'API `engine.recognize` montrée ci‑dessous.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "exemple d'exécution d'OCR sur une image")
 
 *Texte alternatif : diagramme montrant comment effectuer une OCR sur une image et visualiser les coordonnées des boîtes englobantes*
 
@@ -181,8 +175,3 @@ Vous venez d'apprendre **comment effectuer une OCR sur une image**, nettoyer la 
 Si vous rencontrez des particularités, souvenez‑vous que le plus grand gain provient d'une étape de post‑traitement solide ; une chaîne propre est bien plus facile à manipuler qu'un dump brut de caractères.
 
 Bon codage, et que vos pipelines OCR restent toujours impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: liste des modèles d’apprentissage automatique avec Python – guide ra
 url: /fr/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lister les modèles d'apprentissage automatique – Un tutoriel complet Python
 
 Vous êtes-vous déjà demandé comment **lister les modèles d'apprentissage automatique** déjà installés sur votre poste de travail ? Peut‑être déboguez‑vous un pipeline, ou vous voulez simplement confirmer que la bonne version d’un modèle est présente avant de commencer l’entraînement. Bonne nouvelle : vous n’avez pas besoin de fouiller dans les dossiers ou de deviner avec des astuces en ligne de commande — Python peut vous indiquer exactement ce qui est disponible, directement depuis votre script.
@@ -188,8 +184,3 @@ Si vous souhaitez une intégration plus poussée, consultez la documentation de 
 ---
 
 *Bon codage ! Si ce guide vous a aidé à lister vos modèles, n’hésitez pas à partager vos propres ajustements dans les commentaires. Plus nous savons gérer les inventaires de modèles IA, plus nos projets seront fluides.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

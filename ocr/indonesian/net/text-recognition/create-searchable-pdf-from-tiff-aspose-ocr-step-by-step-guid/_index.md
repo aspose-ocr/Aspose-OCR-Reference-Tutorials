@@ -26,10 +26,6 @@ title: Buat PDF yang Dapat Dicari dari TIFF – Panduan Langkah-demi-Langkah Asp
 url: /id/net/text-recognition/create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari TIFF – Panduan Langkah‑per‑Langkah Aspose OCR
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari TIFF yang dipindai tetapi tidak yakin perpustakaan mana yang dapat menangani pekerjaan berat? Anda tidak sendirian. Dalam banyak proyek otomasi kantor, kami berakhir dengan tumpukan file TIFF yang terlihat seperti gambar, bukan teks. Kabar baiknya? Dengan Aspose OCR Anda dapat **mengonversi tiff ke pdf**, menjalankan OCR pada gambar, dan menghasilkan PDF/A‑2b yang sepenuhnya dapat dicari.
@@ -232,8 +228,3 @@ J: Ya. Gunakan `ocrEngine.Options.PdfOptions.Font = PdfFont.CreateFont("path/to/
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **membuat PDF yang dapat dicari** dari gambar TIFF menggunakan Aspose OCR. Mulai dari menginstal paket NuGet, memuat model bahasa yang tepat, hingga menghasilkan PDF/A‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

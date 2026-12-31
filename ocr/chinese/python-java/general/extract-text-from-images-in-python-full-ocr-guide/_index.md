@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python OCR 从图像中提取文本。在简明教程中学习自动语言检测、并行处理和批量识别。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -41,10 +41,6 @@ title: 使用Python从图像中提取文本 – 完整OCR指南
 url: /zh/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本 – 完整 OCR 指南
 
 是否曾想过 **从图像中提取文本** 而不必手动输入每个单词？你并不孤单。无论是数字化旧收据、构建可搜索的文档档案，还是仅仅玩转酷炫的 AI 技巧，从图片中提取文字都是当今任何 Python 开发者的必备技能。
@@ -71,8 +67,6 @@ url: /zh/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. 对 Python 函数和循环有基本了解。
 
 就是这么简单——没有繁重的依赖，没有 GPU 魔法，纯粹的 Python。
-
-![从图像中提取文本示例](https://example.com/ocr-demo.png "显示从图像中提取文本输出的截图")
 
 *Alt text: 从图像中提取文本演示截图*
 
@@ -260,7 +254,6 @@ python batch_ocr.py ./my_images 4
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言——我随时乐于帮助解决 OCR 的各种怪癖。*
 
-
 ## 接下来该学什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -268,8 +261,3 @@ python batch_ocr.py ./my_images 4
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

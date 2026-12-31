@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: igenkänna text från png med Aspose OCR Python – lär dig hur du laddar
   en bild för OCR, konverterar bilden till text och snabbt läser text från bilden.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -55,10 +55,6 @@ tags:
 title: igenkänn text från png med Aspose OCR Python – Fullständig steg‑för‑steg‑guide
 url: /sv/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # igenkänna text från png med Aspose OCR Python – Komplett guide
 
@@ -272,8 +268,6 @@ Vad blir nästa? Prova att föra OCR‑utdata in i en naturlig språk‑pipeline
 
 Har du frågor om att hantera färgade bakgrunder eller flerspråkiga dokument? Lämna en kommentar nedan, och lycka till med kodandet!
 
-![exempel på att känna igen text från png](https://example.com/ocr-png-screenshot.png "igenkänna text från png")
-
 *Bilden visar ett terminalfönster där skriptet skriver ut den extraherade texten från en PNG-fil.*
 
 ## Vad bör du lära dig härnäst?
@@ -283,8 +277,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man OCR‑ar bildtext med språk med hjälp av Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hur man extraherar text från bild från URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

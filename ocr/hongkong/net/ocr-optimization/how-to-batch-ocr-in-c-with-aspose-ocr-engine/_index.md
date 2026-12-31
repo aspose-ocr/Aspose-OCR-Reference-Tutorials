@@ -51,10 +51,6 @@ title: 如何在 C#（使用 .NET）以 Aspose OCR GPU 進行批次 OCR
 url: /zh-hant/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 .NET 進行 Aspose OCR GPU 批次 OCR
 
 如果您需要 **batch OCR** 數百頁掃描文件，Aspose OCR GPU 引擎提供快速且可靠的方式，在一次執行中從影像與 TIFF 檔案辨識文字。本指南將示範如何設定 .NET 專案、啟用 GPU 加速，並在不撰寫任何樣板程式碼的情況下處理整個影像資料夾。
@@ -223,9 +219,9 @@ A: Yes, set `ocrEngine.Language = OcrLanguage.Spanish` (or any supported languag
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**最後更新：** 2026-09-13  
+**測試環境：** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**作者：** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...
@@ -277,9 +273,3 @@ class GpuBatchDemo
 
 - [如何在 C 中使用 GPU 加速提取圖像文字](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [使用 Aspose OCR GPU 加速的 C 版圖像文字辨識](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

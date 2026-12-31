@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python을 사용하여 이미지에서 OCR을 수행합니다. 이미지에서 텍스트로 변환하는 방법, OCR을 위한 이미지 로드 및 몇
   분 안에 이미지에서 키릴 문자 텍스트를 추출하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -28,10 +28,6 @@ tags:
 title: Python으로 이미지 OCR 수행 – 완전 단계별 가이드
 url: /ko/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 OCR 수행하기 (Python) – 완전 단계별 가이드
 
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

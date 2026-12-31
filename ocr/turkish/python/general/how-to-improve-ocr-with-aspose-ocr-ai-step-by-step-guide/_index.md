@@ -25,10 +25,6 @@ title: Aspose OCR ve AI ile OCR'yi nasıl geliştirebilirsiniz – Adım Adım R
 url: /tr/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to improve ocr – Complete Aspose OCR & AI Tutorial
 
 Hiç **how to improve ocr** sonuçlarının gürültülü faturalar ya da düşük çözünürlüklü makbuzlar tarandığında nasıl iyileştirilebileceğini merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede OCR’nin ürettiği ham metin, yazım hataları, eksik karakterler ya da tamamen anlamsız ifadelerle dolu olur. İyi haber? Aspose OCR’yi AI post‑processörüyle birleştirerek mevcut hattınızı değiştirmeden doğruluğu büyük ölçüde artırabilirsiniz.
@@ -46,7 +42,7 @@ Bu rehberde, **how to improve ocr** adım adım gösteren uygulamalı bir örnek
 **Prerequisites** – Python 3.8+ ve aktif bir Aspose OCR lisansına (veya ücretsiz deneme sürümüne) ihtiyacınız var. Paketi şu şekilde kurun:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Hepsi bu. Hadi başlayalım.
@@ -178,8 +174,3 @@ Artık Aspose OCR’yi bir AI post‑processörüyle birleştirerek **how to i
 Bir sonraki adıma hazır mısınız? Örnek faturayı el yazısı bir formla değiştirin, daha büyük bir modelle deney yapın ya da bu akışı anlık yüklemeleri işleyen bir web servisine entegre edin. Olanaklar sınırsız ve temel desen — ham OCR ➜ AI düzeltme — aynı kalıyor.
 
 İyi kodlamalar, ve OCR’niz her zaman insan gibi okunsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

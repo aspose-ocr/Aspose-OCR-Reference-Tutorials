@@ -23,10 +23,6 @@ title: Αναγνώριση κειμένου από εικόνα με το Aspos
 url: /el/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κειμένου από εικόνα – Πλήρες Tutorial C#
 
 Έχετε χρειαστεί ποτέ να **αναγνωρίσετε κείμενο από εικόνα** αλλά τα αποτελέσματα να λείπουν λέξεις ειδικές για το πεδίο σας; Δεν είστε μόνοι. Σε πολλά έργα—σάρωση τιμολογίων, ανάγνωση καρτών, ή απλώς εξαγωγή λεζάντων από screenshots—η προεπιλεγμένη μηχανή OCR δεν είναι αρκετά έξυπνη για το λεξιλόγιό σας.  
@@ -194,8 +190,3 @@ Welcome to Aspose OCR Demo
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την τεκμηρίωση του Aspose.OCR για πιο προχωρημένες επιλογές διαμόρφωσης. Θυμηθείτε, ένα καλά σχεδιασμένο προσαρμοσμένο λεξικό είναι συχνά το μυστικό συστατικό που μετατρέπει ένα μέτριο OCR σε εξαιρετικά ακριβή εξαγωγή κειμένου.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

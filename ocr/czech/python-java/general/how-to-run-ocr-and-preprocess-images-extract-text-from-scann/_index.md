@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak spustit OCR na naskenovaném formuláři, naučit se, jak předzpracovat
   obrázek ke snížení šumu, a rychle extrahovat text z obrázku.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -21,10 +21,6 @@ tags:
 title: Jak spustit OCR a předzpracovat obrázky – Extrahovat text ze skenovaných formulářů
 url: /cs/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak spustit OCR – Kompletní průvodce pro extrakci textu z obrázků
 
@@ -174,8 +170,3 @@ Tyto rozšíření vám umožní škálovat řešení od jednoho formuláře po 
 Probrali jsme **jak spustit OCR** od začátku do konce, ukázali **jak předzpracovat obrázek** k **snížení šumu** a demonstrovali **jak extrahovat text z obrázku** pomocí čistého, reprodukovatelného skriptu. Hlavní výsledek? Několik jednoduchých filtrů – binarizace a median blur – může proměnit špinavý sken na spolehlivý zdroj dat, čímž vám ušetří hodiny ručního čištění.
 
 Vyzkoušejte skript na svých vlastních dokumentech, upravte prahy a sledujte, jak se přesnost zvyšuje. Až budete připraveni, prozkoumejte dávkové zpracování nebo integrujte výstup do databáze pro prohledávatelné archivy. Šťastné kódování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

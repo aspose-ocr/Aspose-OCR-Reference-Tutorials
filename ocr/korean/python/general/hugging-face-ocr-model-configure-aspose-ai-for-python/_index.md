@@ -32,10 +32,6 @@ title: 'Hugging Face OCR 모델: Python용 Aspose AI 구성'
 url: /ko/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCR 모델: Python용 Aspose AI 구성
 
 Python 프로젝트에서 Hugging Face OCR 모델을 사용해야 한다면, 이 튜토리얼에서는 OCR을 구성하고, 맞춤법 검사 포스트 프로세서를 연결하며, 리소스를 깔끔하게 해제하는 방법을 보여줍니다. Aspose AI 헬퍼와 OCR 엔진을 통합한 완전하고 실행 가능한 예제를 확인할 수 있습니다.
@@ -45,7 +41,7 @@ Python 프로젝트에서 Hugging Face OCR 모델을 사용해야 한다면, 이
 ## 사전 요구 사항
 
 * Python 3.8 이상이 설치되어 있어야 합니다.
-* Aspose OCR 라이선스(또는 체험 키)와 `pip install aspose-ocr` 로 설치한 `aspose-ocr` 패키지가 필요합니다.
+* Aspose OCR 라이선스(또는 체험 키)와 `pip install aspose-ocr-python-net` 로 설치한 `aspose-ocr` 패키지가 필요합니다.
 * Hugging Face에서 모델을 선택적으로 다운로드하기 위한 인터넷 연결이 필요합니다.
 * GPU에서 레이어를 실행하려는 경우 CUDA를 지원하는 GPU가 필요합니다(선택 사항).
 
@@ -56,7 +52,7 @@ Python 프로젝트에서 Hugging Face OCR 모델을 사용해야 한다면, 이
 먼저 SDK를 설치하고, AI 헬퍼와 모델 구성을 관리하는 클래스를 임포트합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python
@@ -219,16 +215,3 @@ ai_helper.free_resources()
 * **성능 튜닝** – 다양한 `gpu_layers` 값을 실험하거나 더 큰 트랜스포머 모델로 전환해 정확도를 높입니다.
 
 코드를 자유롭게 자신의 워크플로에 맞게 수정하고, 아래 댓글 섹션에 발견한 개선 사항을 공유해 주세요. 즐거운 코딩 되세요!
-
-## 다음에 배워야 할 내용은?
-
-다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 숙달하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
-
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별 가이드](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Aspose OCR 및 Hugging Face로 OCR 결과를 교정하는 방법 – 단계별 안내](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

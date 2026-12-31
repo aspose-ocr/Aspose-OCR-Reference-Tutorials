@@ -52,10 +52,6 @@ title: Voer OCR uit op ROI in Java – Volledige Aspose OCR-gids
 url: /nl/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op ROI in Java – Complete Aspose OCR Tutorial
 
 Heb je je ooit afgevraagd hoe je **perform OCR on ROI** in Java kunt uitvoeren? Je bent niet de enige—ontwikkelaars vragen voortdurend, *“Hoe kan ik alleen het tabelgedeelte van een factuur extraheren zonder de hele afbeelding te scannen?”* In deze gids lopen we precies uit hoe je **perform OCR on ROI** kunt gebruiken met Aspose OCR, en we laten je ook zien hoe je **recognize text in region** kunt doen wanneer verschillende talen naast elkaar verschijnen.
@@ -255,8 +251,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Paginarectangles te Herkennen voor OCR Tekstherkenning in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Tekst Extraheren uit Afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hoe Afbeeldingstekst te OCR'en met Taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

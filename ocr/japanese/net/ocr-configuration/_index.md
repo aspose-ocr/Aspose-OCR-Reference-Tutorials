@@ -9,10 +9,6 @@ url: /ja/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 設定
 
 ## はじめに
@@ -125,11 +121,6 @@ Aspose ライセンスを設定するために、.NET アプリケーション�
 ### [Aspose を使用した C# での OCR 言語モデルのダウンロード – 完全ガイド](./download-ocr-language-model-in-c-with-aspose-full-guide/)
 Aspose を活用し、C# で OCR 言語モデルをダウンロードし設定する手順を詳しく解説します。
 
-
-
-
-
-
 ### [C# で画像テキストを認識 – Aspose のアラビア語 OCR](./recognize-image-text-in-c-arabic-ocr-with-aspose/)
 Aspose OCR を使用して、C# アプリケーションでアラビア語の画像テキストを抽出する方法を学びます。
 ### [Aspose OCR の GPU を有効化する方法 – ステップバイステップ ガイド](./how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
@@ -137,18 +128,8 @@ Aspose OCR で GPU を有効にし、パフォーマンスを向上させる手�
 ### [C# で Aspose ライセンスを設定する方法 – 完全ガイド](./how-to-set-aspose-license-in-c-complete-guide/)
 Aspose のライセンスを C# アプリケーションに設定し、フル機能を有効化する手順を詳しく解説します。
 
-
-
-
-
-
 ### [Aspose OCR のライセンス適用方法 – ステップバイステップ C# ガイド](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 Aspose OCR のライセンスを適用し、.NET アプリケーションで OCR 機能を有効にする手順を詳しく解説します。
-
-
-
-
-
 
 ## よくある質問
 
@@ -183,10 +164,3 @@ A: はい、`OcrResult` オブジェクトが各単語の信頼度スコアを�
 ### [C# で OCR 言語サポートを確認する方法 – 完全ガイド](./how-to-check-ocr-language-support-in-c-complete-guide/)
 
 ### [OCR 言語をダウンロードし、画像からテキストを抽出する方法](./how-to-download-ocr-language-and-extract-text-from-an-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

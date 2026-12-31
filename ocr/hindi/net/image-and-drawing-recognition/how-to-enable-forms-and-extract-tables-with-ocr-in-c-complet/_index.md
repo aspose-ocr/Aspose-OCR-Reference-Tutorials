@@ -49,10 +49,6 @@ title: C# में forms c# को सक्षम करने और OCR क�
 url: /hi/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में फ़ॉर्म सक्षम करना और OCR के साथ तालिकाएँ निकालना
 
 ## त्वरित उत्तर
@@ -328,11 +324,3 @@ public class OcrDemo
 - [Aspose OCR में लाइसेंस लागू करने की चरण-दर-चरण C गाइड](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose OCR के लिए GPU सक्षम करने की चरण-दर-चरण गाइड](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Načíst soubor obrázku a extrahovat text z účtenky pomocí GPU OCR v 
 url: /cs/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení souboru obrázku a extrakce textu z účtenky pomocí GPU OCR v C#
 
 Už jste někdy potřebovali **load image file** a získat přesný text z účtenky, ale uvízli jste v kroku OCR? Nejste jediní. V mnoha reálných aplikacích—sledovačích výdajů, inventárních systémech nebo dokonce jednoduchých botách pro skenování účtenek—může schopnost rychle přečíst obrázek účtenky změnit hru.  
@@ -233,8 +229,3 @@ Engine pak použije odpovídající znakovou sadu.
 Nyní, když ovládáte základy, zvažte prozkoumání:
 
 * **Fine‑tuning OCR accuracy** – experimentujte s `gpuEngine.RecognitionOptions` jako `EnableDeskew` nebo `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

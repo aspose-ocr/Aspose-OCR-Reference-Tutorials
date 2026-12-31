@@ -24,10 +24,6 @@ title: Durchsuchbare PDF aus gescanntem Dokument erstellen – Vollständiger C#
 url: /de/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF aus gescanntem Dokument erstellen – Vollständige C#‑Anleitung
 
 Haben Sie schon einmal **durchsuchbare PDFs** aus einem Papierscan erstellen wollen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen an diese Hürde, wenn sie zum ersten Mal einem Stapel rein bildbasierter PDFs gegenüberstehen. Die gute Nachricht: Mit ein paar Zeilen C# und Aspose OCR können Sie **gescannte PDFs konvertieren**, den verborgenen Text extrahieren und erhalten eine Datei, die sich wie jedes native PDF verhält.  
@@ -42,8 +38,6 @@ In diesem Tutorial führen wir Sie durch den gesamten Prozess – wie man **PDF�
 - Eine bevorzugte IDE (Visual Studio, Rider oder VS Code)  
 
 Das ist alles – keine externen Dienste, keine unübersichtlichen Kommandozeilen‑Tools. Los geht’s.
-
-![Durchsuchbares PDF Beispiel](https://example.com/create-searchable-pdf.png "Durchsuchbares PDF Beispiel")
 
 ## Schritt 1 – Projekt einrichten und Aspose.OCR installieren
 
@@ -244,8 +238,3 @@ Wir haben alles behandelt, was Sie benötigen, um **durchsuchbare PDFs** in C# z
 Wie geht es weiter? Versuchen Sie, Stapelverarbeitungen in einem Hintergrund‑Service zu realisieren, experimentieren Sie mit benutzerdefinierter Bild‑Vorverarbeitung oder speisen Sie den extrahierten Text in eine Volltext‑Suchmaschine ein. Der Himmel ist die Grenze, sobald Sie die Grundlagen von **wie man PDF OCR** beherrscht.
 
 Wenn Ihnen dieser Leitfaden geholfen hat, teilen Sie ihn, hinterlassen Sie einen Kommentar mit Ihrem Anwendungsfall oder entdecken Sie unsere anderen Tutorials zu PDF‑Manipulation und Dokumenten‑Automatisierung. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

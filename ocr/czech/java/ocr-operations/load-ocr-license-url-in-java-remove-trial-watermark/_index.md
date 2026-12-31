@@ -52,10 +52,6 @@ title: Načtení URL licence OCR v Javě – Odstranění zkušebního vodoznaku
 url: /cs/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení URL licence OCR v Javě – Odstranění zkušební vodoznaku
 
 Už jste někdy potřebovali **load OCR license URL** v Java projektu, ale stále se vám na každém výstupu zobrazoval otravný zkušební vodoznak? Nejste v tom sami. V mnoha podnikových scénářích vodoznak nejen vypadá neprofesionálně – může dokonce narušit následné pracovní postupy.  
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit licenci a ověřit licenci Aspose.OCR v Javě](/ocr/english/java/ocr-basics/set-license/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un docx à partir d'une image avec Aspose OCR – Guide C# étape 
 url: /fr/net/text-recognition/create-docx-from-image-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un docx à partir d'une image – Tutoriel complet Aspose OCR C#  
 
 Besoin de **créer un docx à partir d'une image** rapidement ? Avec Aspose OCR, vous pouvez le faire en quelques lignes de C#. Que vous numérisiez des contrats scannés ou que vous transformiez des notes manuscrites en fichiers Word éditables, ce guide vous accompagne à travers l’ensemble du processus — pas de mystère, juste du code clair.  
@@ -188,7 +184,7 @@ Chacune de ces options s’appuie sur les mêmes concepts fondamentaux que nous 
 
 ## Vue d’ensemble visuelle  
 
-Voici un diagramme simple du flux de données. Le texte alternatif contient intentionnellement le mot‑clé principal pour l’accessibilité et le SEO.
+Voici un diagramme simple du flux de données.
 
 ![Diagramme montrant l'entrée d'image → moteur Aspose OCR → sortie DOCX (créer docx à partir d'image)](ocr-flow.png "OCR flow – create docx from image")  
 
@@ -199,8 +195,3 @@ Vous venez d’apprendre comment **créer un docx à partir d’une image** en u
 Avec cette base, vous pouvez **extraire du texte d’une image**, **convertir une image en Word**, et répondre en toute confiance à la question « **comment utiliser Aspose** pour OCR image to docx » dans vos propres projets. Expérimentez avec différents formats d’image, ajustez les options d’enregistrement, et voyez votre automatisation s’accélérer considérablement.  
 
 Vous avez d’autres idées ? Laissez un commentaire, partagez vos expériences, ou explorez le chapitre suivant — peut‑être la création d’une API de conversion de documents complète. Bon codage !  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

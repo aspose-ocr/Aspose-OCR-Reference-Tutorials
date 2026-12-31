@@ -22,10 +22,6 @@ title: Hogyan javítható az OCR fejlett előfeldolgozással Java-ban
 url: /hu/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítsuk az OCR-t fejlett előfeldolgozással Java-ban
 
 Valaha is elgondolkodtál **hogyan javítsuk az OCR** eredményeket, amikor a beolvasott képek rendetlenek? Lehet, hogy a dokumentum el van forgatva, szemcsés hibákkal tarkított, vagy egyszerűen túl alacsony kontrasztú ahhoz, hogy olvasható legyen. A jó hír, hogy néhány előfeldolgozási lépés egy ingatag képet tisztává, gép‑olvasható szöveggé alakíthat – varázslat nélkül.
@@ -201,8 +197,3 @@ Van még kérdésed az OCR trükkökkel kapcsolatban, vagy segítségre van szü
 ![Hogyan javítsuk az OCR előfeldolgozást](/images/ocr-preprocess-example.png "hogyan javítsuk az OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Kereshető PDF létrehozása OCR-rel – Teljes útmutató
 url: /hu/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása OCR-rel – Teljes útmutató
 
 Volt már szükséged **kereshető PDF** létrehozására egy sor beolvasott képből, de nem tudtad, mely beállításokat kell módosítani? Nem vagy egyedül – a legtöbb fejlesztő ugyanabba a helyzetbe ütközik, amikor a kimenet egy hatalmas, olvashatatlan tömb lesz.
@@ -65,8 +61,6 @@ Ebben az útmutatóban egy tiszta, vég‑től‑végig példán keresztül muta
 **Előfeltételek** – Java 8+ telepítve, egy kompatibilis OCR SDK (a kód az ABBYY FineReader Engine API-t használja, de a koncepciók bármely olyan könyvtárra alkalmazhatók, amely támogatja a `setOutputFormat` és `setPdfCompression` metódusokat). Egy IDE, mint az IntelliJ IDEA vagy az Eclipse megkönnyíti a munkát, de egy egyszerű szövegszerkesztő is megfelel.
 
 ---
-
-![Kereshető PDF létrehozásának munkafolyamata](image-placeholder.png "Diagram a kereshető PDF folyamatáról beolvasott képekből a végső PDF-ig")
 
 ## 1. lépés: Állítsd be az OCR motort **Kereshető PDF létrehozására**
 
@@ -214,8 +208,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [PDF szöveg felismerése – OCR műveletek Aspose.OCR for Java-val](/ocr/english/java/ocr-operations/)
 - [OCR PDF dokumentumok felismerése Aspose.OCR for Java-ban](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Képek konvertálása PDF-re C# – Többoldalas OCR eredmény mentése](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

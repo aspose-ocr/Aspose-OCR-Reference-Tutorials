@@ -20,10 +20,6 @@ title: 画像をテキストに変換 – C# 開発者のための完全バッ�
 url: /ja/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をテキストに変換 – C# 開発者向け完全バッチ OCR ガイド
 
 画像を **テキストに変換** したいときに、「フォルダー全体をどう処理すればいいの？」という壁にぶつかったことはありませんか？ あなたは一人ではありません。実務の多くのプロジェクト—たとえば請求書のデジタル化、領収書のアーカイブ、手書きメモのスキャン—では、開発者は **画像からテキストを抽出** する必要があり、1 ファイルずつではなく大量に処理しなければなりません。  
@@ -204,8 +200,3 @@ Aspose のバッチ OCR 機能を使って **画像をテキストに変換** �
 次のステップは？生成された `.txt` ファイルを **Lucene.NET** の全文検索エンジンに流し込んだり、感情分析用の機械学習パイプラインに渡したりしてみてください。また、**OCR をテキストとして保存** を CSV や JSON など他形式で出力すれば、下流データモデルへの適合性がさらに高まります。
 
 コーディングを楽しんで、画像が常にクリーンで検索可能なテキストに変換されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

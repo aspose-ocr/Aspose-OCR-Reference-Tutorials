@@ -20,10 +20,6 @@ title: Rozpoznat text z obrázku v C# – vložit licenci Aspose OCR
 url: /cs/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku v C# – vložit licenci Aspose OCR
 
 Už jste někdy potřebovali **rozpoznat text z obrázku** v aplikaci C#? Rozpoznat text z obrázku pomocí Aspose OCR je hračka, jakmile správně vložíte licenci. V tomto průvodci vám také ukážeme, jak **extrahovat text pomocí OCR** a odpovíme na dlouholetou otázku **jak vložit licenci** bez zásahu do souborového systému.
@@ -226,8 +222,3 @@ Nyní víte, jak **rozpoznat text z obrázku** v C# pomocí Aspose OCR, jak **vl
 Co dál? Zkuste předat engine dávku souborů, experimentujte s jazykovými balíčky nebo přesměrujte výstup OCR do vyhledávacího indexu. Stejný vzor – vložit‑licenci → inicializovat engine → načíst obrázek → rozpoznat – funguje pro PDF, více‑stránkové TIFF a dokonce i živé video streamy z kamery.
 
 Máte otázky ohledně okrajových případů nebo potřebujete pomoc s laděním obtížného obrázku? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

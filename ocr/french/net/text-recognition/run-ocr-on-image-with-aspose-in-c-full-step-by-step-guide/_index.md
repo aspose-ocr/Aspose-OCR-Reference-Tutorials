@@ -24,10 +24,6 @@ title: Exécuter l'OCR sur une image avec Aspose en C# – Guide complet étape 
 url: /fr/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter la reconnaissance OCR sur une image avec Aspose en C# – Tutoriel complet
 
 Vous avez déjà eu besoin d'**exécuter la reconnaissance OCR sur des images** mais vous ne saviez pas quelle bibliothèque vous donnerait des résultats instantanés ? Vous n'êtes pas le seul—les développeurs jonglent constamment avec le prétraitement d'images, les packs de langues et parfois des ressources manquantes.  
@@ -164,7 +160,7 @@ Vous avez maintenant non seulement **exécuté la reconnaissance OCR sur une ima
 
 ## Référence visuelle
 
-Ci-dessous se trouve une capture d'écran factice du résultat console. Le texte alternatif contient intentionnellement le mot‑clé principal à des fins SEO.
+Ci-dessous se trouve une capture d'écran factice du résultat console.
 
 ![Exemple de sortie OCR sur image](example.png "OCR sur image – résultat console affichant le texte hindi reconnu")
 
@@ -207,8 +203,3 @@ R : Absolument—assurez‑vous simplement que le paquet `libgdiplus` est inst
 ---
 
 **Prêt à mettre vos nouvelles compétences OCR en pratique ?** Récupérez quelques panneaux multilingues, ajustez la propriété `Language`, et regardez Aspose transformer les images en texte consultable en quelques secondes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

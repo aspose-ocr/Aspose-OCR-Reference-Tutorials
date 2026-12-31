@@ -35,10 +35,6 @@ title: Cách thực hiện OCR trên hình ảnh trong Java – hướng dẫn t
 url: /vi/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên hình ảnh trong Java – hướng dẫn từng bước
 
 Nếu bạn cần **cách thực hiện OCR** trên một bức ảnh, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, có thể chạy được trong Java. Bạn sẽ thấy cách đọc file ảnh, cấu hình engine OCR và trích xuất văn bản mà engine nhận dạng.
@@ -223,8 +219,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Kép szövegének kinyerése az Aspose OCR használatával Pythonban. Tanulja
   meg, hogyan nyerhet ki szöveget, konvertálhatja a képet szöveggé, és töltheti be
   a képet OCR-hez többnyelvű támogatással.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: Szöveg kinyerése képből Python segítségével – Többnyelvű OCR útmutató
 url: /hu/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # szöveg kinyerése képből Python‑nal – Többnyelvű OCR útmutató
 
@@ -208,10 +204,3 @@ Mostantól:
 Boldog kódolást, és legyen az OCR csővezetéked mindig pontos!
 
 ---
-
-![Képernyőkép a kinyert többnyelvű szövegről – szöveg kinyerése képből példa](image-placeholder.png "szöveg kinyerése képből példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

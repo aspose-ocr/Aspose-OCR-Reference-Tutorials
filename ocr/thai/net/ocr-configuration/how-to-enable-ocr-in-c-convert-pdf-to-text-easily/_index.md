@@ -23,10 +23,6 @@ title: วิธีเปิดใช้งาน OCR ใน C# – แปลง
 url: /th/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน OCR ใน C# – แปลง PDF เป็นข้อความได้ง่าย
 
 วิธีเปิดใช้งาน OCR ใน C# เป็นคำถามที่นักพัฒนาหลายคนถามเมื่อจำเป็นต้องดึงข้อความออกจาก PDF หากคุณเคยมองใบแจ้งหนี้สแกนแล้วคิดว่า *“จะดึงข้อความนั้นออกโดยไม่ต้องพิมพ์ใหม่ทั้งหมดได้อย่างไร?”* คุณมาถูกที่แล้ว ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันที่พร้อมรันครบวงจร ซึ่งไม่เพียงแต่แสดง **วิธีเปิดใช้งาน OCR** แต่ยังสาธิต **วิธีแปลง PDF เป็นข้อความ**, **วิธีดึงข้อความ** จากเอกสารหลายภาษา, และ **วิธีจดจำเนื้อหา PDF** ด้วย C#  
@@ -219,8 +215,3 @@ Welcome to our report...
 ขั้นตอนต่อไป? ลองเปลี่ยน flag ภาษาเพื่อรวมจีนหรือเกาหลี, ทดลอง `ImageProcessingOptions` สำหรับสแกนที่มีเสียงรบกวน, หรือส่งข้อความที่ดึงมาเข้าสู่ pipeline การประมวลผลภาษาธรรมชาติ ทั้งหมดยังคงอิงหลักการเดียวกัน: **วิธีเปิดใช้งาน OCR** อย่างถูกต้องตั้งแต่ต้น
 
 ขอให้เขียนโค้ดสนุกและ PDF ของคุณค้นหาได้เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

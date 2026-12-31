@@ -31,10 +31,6 @@ title: Cara Melakukan OCR di C# – Mengonversi Gambar menjadi Teks dengan Aspos
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to perform OCR** dalam aplikasi C# tanpa harus berurusan dengan pemrosesan gambar tingkat rendah? Anda tidak sendirian. Banyak pengembang membutuhkan cara yang andal untuk **convert image to text**, terutama saat menangani dokumen yang dipindai atau foto kwitansi. Dalam tutorial ini kami akan memandu langkah‑langkah tepat untuk memuat gambar untuk OCR, menjalankan mesin pengenalan, dan akhirnya membaca teks yang diekstrak—semua dengan Aspose OCR.
@@ -238,8 +234,3 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala atau menemukan tri
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

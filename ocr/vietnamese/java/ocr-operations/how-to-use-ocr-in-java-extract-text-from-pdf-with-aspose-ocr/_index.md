@@ -22,10 +22,6 @@ title: Cách sử dụng OCR trong Java – Trích xuất văn bản từ PDF v�
 url: /vi/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong Java – Trích Xuất Văn Bản từ PDF với Aspose.OCR
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để biến một PDF đã quét thành văn bản có thể tìm kiếm chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi một PDF xuất hiện dưới dạng một loạt các hình ảnh, và các công cụ trích xuất văn bản thông thường chỉ trả về rỗng. Tin tốt là gì? Chỉ với vài dòng Java và Aspose.OCR, bạn có thể **trích xuất văn bản từ PDF**, **chuyển PDF thành hình ảnh**, và **nhận dạng PDF đã quét** trong một quy trình đơn giản, không đau đầu.
@@ -41,8 +37,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua mọi thứ bạn cần biết
 - Một IDE hoặc trình soạn thảo văn bản đơn giản cộng với terminal.
 
 Đó là tất cả. Không cần Maven, không cần Gradle, không có phụ thuộc bổ sung — chỉ cần JAR Aspose.OCR nằm trong classpath của bạn.
-
-![cách sử dụng OCR ví dụ](image-placeholder.png "cách sử dụng OCR ví dụ")
 
 ## Bước 1 – Tải Bản Quyền Aspose.OCR của Bạn (Tại Sao Điều Này Quan Trọng)
 
@@ -225,8 +219,3 @@ Mỗi chủ đề này dựa trên các khái niệm cốt lõi mà chúng ta đ
 ---
 
 *Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ trục trặc nào — như lỗi giấy phép hoặc kết quả null không mong muốn — hãy để lại bình luận bên dưới. Tôi luôn sẵn sàng hỗ trợ gỡ lỗi.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

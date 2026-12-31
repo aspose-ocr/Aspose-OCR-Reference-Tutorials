@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย C# – การประมวล
 url: /th/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – การประมวลผล OCR แบบเป็นชุดสำหรับไฟล์ TIFF ที่สแกน
 
 เคยสงสัยไหมว่า **สกัดข้อความจากเอกสารที่สแกน** ทำอย่างไรโดยไม่ต้องพิมพ์ทุกอย่างด้วยตนเอง? นั่นแหละคือสิ่งที่ **c# OCR tutorial** สามารถแก้ได้ ในคู่มือนี้เราจะอธิบายการแปลงไฟล์ TIFF หลายหน้าให้เป็นข้อความที่ค้นหาได้โดยใช้การเรียกเดียวที่เรียบง่าย—เหมาะสำหรับการประมวลผล OCR แบบเป็นชุด.
@@ -189,8 +185,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 อย่ากลัวที่จะทดลอง—เปลี่ยนไฟล์ภาพของคุณ, ปรับรูปแบบผลลัพธ์, หรือเชื่อมผลลัพธ์เข้าฐานข้อมูล. สิ่งที่ทำได้ไม่มีขีดจำกัดเมื่อคุณเชี่ยวชาญพื้นฐานของ OCR ใน C#.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้สแกนของคุณสดใสเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

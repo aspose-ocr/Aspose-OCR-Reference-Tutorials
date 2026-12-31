@@ -23,10 +23,6 @@ title: C# में OCR कैसे प्राप्त करें – स�
 url: /hi/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे प्राप्त करें – स्ट्रीम से टेक्स्ट पहचानें
 
 क्या आपने कभी सोचा है **how to get OCR** को .NET एप्लिकेशन में बिना पूरी तस्वीर को डिस्क पर पहले सहेजे कैसे काम में लाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को **recognize text from stream** की आवश्यकता होती है—उदाहरण के लिए जब नेटवर्क, कैमरा फ़ीड, या क्लाउड स्टोरेज API के माध्यम से आने वाली छवियों को प्रोसेस किया जाता है।  
@@ -271,8 +267,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - Azure Functions या AWS Lambda के साथ इसे जोड़ें ताकि सर्वरलेस टेक्स्ट एक्सट्रैक्शन पाइपलाइन बन सके।
 
 कोडिंग का आनंद लें, और आपकी स्ट्रीम्स हमेशा स्पष्ट रहें और आपके OCR परिणाम त्रुटिरहित हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

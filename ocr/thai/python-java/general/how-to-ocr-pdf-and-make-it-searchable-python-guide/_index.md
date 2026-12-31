@@ -22,10 +22,6 @@ title: วิธีทำ OCR PDF ให้สามารถค้นหาไ�
 url: /th/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF และทำให้ค้นหาได้ – คู่มือ Python
 
 เคยสงสัย **how to OCR PDF** ไฟล์โดยไม่ต้องจ่ายเงินจำนวนมากให้กับซอฟต์แวร์เชิงพาณิชย์หรือไม่? คุณไม่ได้เป็นคนเดียวที่มีความกังวลนี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องแปลงสัญญาที่สแกน, ใบแจ้งหนี้, หรือ PDF ที่เป็นรูปภาพให้เป็นเอกสารที่สามารถค้นหาได้ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Python และ Aspose OCR คุณสามารถแปลง PDF ที่สแกน, ดึงข้อความจาก PDF, และทำให้ PDF สามารถค้นหาได้ภายในไม่กี่นาที
@@ -53,7 +49,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 เมื่อติดตั้งแพคเกจเรียบร้อยแล้ว คุณสามารถเริ่มเขียนสคริปต์ได้
@@ -202,10 +198,3 @@ for src in glob.glob("scans/*.pdf"):
 มีคำถามเพิ่มเติมเกี่ยวกับ **ocr scanned pdf python** หรืออยากขอความช่วยเหลือในการแก้ปัญหาการสแกนที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

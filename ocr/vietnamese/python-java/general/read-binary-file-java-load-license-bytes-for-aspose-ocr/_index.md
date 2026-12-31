@@ -23,10 +23,6 @@ title: Đọc tệp nhị phân Java – Tải byte giấy phép cho Aspose OCR
 url: /vi/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tệp Nhị Phân Java – Tải Byte Giấy Phép cho Aspose OCR
 
 Bạn đã bao giờ cần **đọc tệp nhị phân Java** khi làm việc với giấy phép của một thư viện bên thứ ba chưa? Bạn không phải là người duy nhất. Hầu hết các lập trình viên Java đều gặp khó khăn này khi cố gắng đưa một tệp `.lic` vào engine OCR, và các thủ thuật với tệp văn bản thông thường không hiệu quả.  
@@ -238,8 +234,3 @@ Bây giờ bạn đã biết cách **đọc tệp nhị phân Java** để tải
 Từ đây, bạn có thể tiến tới các nhiệm vụ OCR thực tế—trích xuất văn bản từ PDF, ảnh, hoặc tài liệu quét—với sự yên tâm rằng lớp giấy phép sẽ không gây rắc rối. Nếu bạn quan tâm đến các chủ đề liên quan, hãy xem các tutorial về **Java FileInputStream**, **binary data handling Java**, và **read license file Java** cho các thư viện khác.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ luôn rõ nét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

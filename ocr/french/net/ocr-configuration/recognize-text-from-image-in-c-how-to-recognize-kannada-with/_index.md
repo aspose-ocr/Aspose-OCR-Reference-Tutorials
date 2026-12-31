@@ -25,10 +25,6 @@ title: reconnaître du texte à partir d'une image en C# – comment reconnaîtr
 url: /fr/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image en C# – comment reconnaître le Kannada avec Aspose OCR
 
 Vous avez déjà eu besoin de **recognize text from image** mais la langue était quelque chose d'exotique comme le Kannada ? Vous n'êtes pas le seul — de nombreux développeurs rencontrent ce problème lorsqu'ils créent des applications de numérisation multilingues. La bonne nouvelle ? Avec Aspose.OCR, vous pouvez télécharger le pack de langue Kannada une fois, puis exécuter l'OCR complètement hors ligne. Dans ce tutoriel, nous parcourrons l’ensemble du processus, depuis le téléchargement des ressources linguistiques jusqu’à l’extraction du texte Kannada d’une image.
@@ -198,8 +194,6 @@ Vous pouvez également afficher les scores de confiance en inspectant `result.Co
 
 Voici un aperçu rapide de la sortie console que vous devriez obtenir après une exécution réussie.
 
-![reconnaître du texte à partir d'une image sortie](https://example.com/ocr-output.png "exemple de reconnaissance de texte à partir d'une image")
-
 *L’image montre la console affichant la chaîne Kannada reconnue.*
 
 ## Conclusion
@@ -209,8 +203,3 @@ Vous savez maintenant comment **recognize text from image** en C# avec Aspose.OC
 Prochaines étapes ? Essayez **extract Kannada text from image** dans un travail par lots, intégrez le moteur dans un point de terminaison ASP.NET Core, ou expérimentez les options de prétraitement pour améliorer la précision sur des numérisations de faible qualité. Le ciel est la limite lorsque vous combinez une bibliothèque OCR robuste avec un peu d’ingéniosité C#.
 
 Bon codage, et que vos images soient toujours d’une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Nhận dạng văn bản từ hình ảnh trong Java – hướng dẫn O
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh trong Java – hướng dẫn OCR toàn diện
 
 Nếu bạn cần **nhận dạng văn bản từ hình ảnh** trong một ứng dụng Java, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Khi hoàn thành, bạn sẽ có thể trích xuất văn bản từ các tệp hình ảnh, cải thiện độ chính xác của OCR, và chạy OCR trên các tài nguyên PNG với hỗ trợ đa lõi và GPU.
@@ -218,8 +214,6 @@ Vì engine đã được cấu hình cho đa lõi và GPU, vòng lặp này có 
 
 Kết hợp tất cả lại, đây là một lớp tự chứa mà bạn có thể sao chép‑dán vào IDE, thêm phụ thuộc Maven phù hợp, và chạy ngay lập tức:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -227,8 +221,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Python 비동기 OCR을 사용한 이미지 텍스트 추출 – 완전 �
 url: /ko/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (Python Async OCR) – 완전 가이드
 
 텍스트를 **이미지에서 빠르게 추출**하고 싶나요? Python의 async OCR을 사용하면 몇 줄의 코드만으로 가능합니다. 거대한 .tif 스캔이든 몇 장의 JPEG이든, 이 튜토리얼에서는 tif를 텍스트로 변환하고, OCR을 위해 이미지를 로드하며, 이벤트 루프를 차단하지 않고 이미지에서 텍스트를 인식하는 방법을 보여줍니다.
@@ -246,8 +242,3 @@ Aspose는 60개가 넘는 언어를 지원하니, 정확한 식별자는 문서�
 이제 Python `asyncio`와 Aspose OCR Cloud의 비동기 API를 활용한 **이미지에서 텍스트 추출** 솔루션을 갖추었습니다. 위 단계들을 따라 하면 **tif를 텍스트로 변환**, **OCR을 위한 이미지 로드**, **이미지에서 텍스트 인식**을 비차단 방식으로 구현할 수 있어, CLI 유틸리티든 고트래픽 웹 서비스든 모두에 적합합니다.
 
 다음은? 스캔 폴더를 배치 처리해 보거나, 언어 설정을 실험하거나, OCR 결과를 다운스트림 NLP 파이프라인에 연결해 보세요. 가능성은 무한합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

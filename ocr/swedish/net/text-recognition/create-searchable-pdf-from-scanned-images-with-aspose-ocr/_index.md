@@ -24,17 +24,11 @@ title: Skapa sökbar PDF från skannade bilder med Aspose OCR
 url: /sv/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från skannade bilder med Aspose OCR
 
 Har du någonsin behövt **skapa sökbar PDF** från en faktura som bara finns på papper men inte vet var du ska börja? Med Aspose OCR kan du **skapa sökbar PDF** med bara några rader C#—utan externa tjänster, utan manuellt kopiera‑och‑klistra.  
 
 I den här guiden går vi igenom allt du behöver för att **convert scanned pdf** filer till helt sökbara PDF:er, förklarar varför varje steg är viktigt, och visar även hur du **extract text from pdf** om du föredrar råa strängar framför en PDF-utdata. I slutet har du ett återanvändbart kodsnutt som hanterar det vanliga “endast bild‑PDF”‑problemet och några tips för kantfall.
-
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
 
 ## Vad du behöver
 
@@ -203,8 +197,3 @@ A: Gratisprovet begränsar till 20 sidor per dokument. En full licens tar bort d
 ## Slutsats
 
 Du vet nu hur man **create searchable PDF**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

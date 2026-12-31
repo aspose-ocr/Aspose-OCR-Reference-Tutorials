@@ -33,10 +33,6 @@ title: Contoh Aspose OCR Java – Panduan Lengkap untuk Memuat Gambar, Memperbai
 url: /id/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example – Panduan Lengkap Memuat Gambar, Memperbaiki Ejaan, dan Memproses OCR
 
 Pernah membutuhkan **Aspose OCR Java example** yang benar‑benar berfungsi langsung? Anda tidak sendirian—para pengembang sering menatap screenshot yang buram dan bertanya‑tanya mengapa teks yang diekstrak berantakan. Kabar baiknya, mesin OCR Aspose sudah dilengkapi dengan koreksi ejaan bawaan, dan Anda bahkan dapat menambahkan daftar kata Anda sendiri. Dalam tutorial ini kami akan menjelaskan cara memuat gambar OCR, mengaktifkan fitur koreksi, secara opsional mengatur kamus khusus, dan akhirnya memproses gambar OCR untuk mendapatkan teks yang bersih dan dapat dibaca.
@@ -186,8 +182,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengatur Lisensi dan Memverifikasi Lisensi Aspose.OCR di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Mengenali Garis dalam Gambar](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

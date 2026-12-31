@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari dari TIF – Konversi Gambar ke PDF, Tambahkan
 url: /id/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari TIF – Panduan Lengkap C#
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari faktur yang dipindai tetapi tidak yakin bagaimana menjaga teks tetap dapat dicari dan metadata file tetap rapi? Anda tidak sendirian. Dalam banyak proyek otomatisasi PDF harus dapat dibaca mesin dan ditandai dengan benar dengan informasi seperti judul, penulis, dan ambang kepercayaan.  
@@ -196,8 +192,3 @@ Semua ekstensi ini dibangun di atas pola inti yang baru saja kita bahas: **buat 
 ---
 
 *Selamat coding! Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.OCR untuk pembaruan API terbaru.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

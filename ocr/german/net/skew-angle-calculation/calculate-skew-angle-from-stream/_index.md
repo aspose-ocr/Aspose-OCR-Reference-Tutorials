@@ -65,10 +65,6 @@ url: /de/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Schrägwinkel aus einem Stream in C# berechnet – Bild­erkennungs‑Tutorial
 
 ## Einführung
@@ -189,10 +185,3 @@ A: Das Aspose.OCR‑Community‑[Forum](https://forum.aspose.com/c/ocr/16) ist e
 - [Schrägwinkel für OCR‑Bildvorverarbeitung berechnen](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Wie man OCR verwendet – Schrägwinkel aus URI berechnen](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Wie man AspOCR verwendet: Bild‑OCR‑Filter für .NET vorverarbeiten](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

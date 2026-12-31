@@ -58,10 +58,6 @@ title: 'Ingyenes AI források: Hogyan nyerjünk ki szöveget egy képből OCR mo
 url: /hu/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingyenes AI erőforrások: Szöveg kinyerése képből OCR motor használatával Pythonban
 
 Valaha is elgondolkodtál azon, hogyan lehet **képről szöveg kinyerése** fájlokat anélkül, hogy drága SaaS platformokért fizetnél? Nem vagy egyedül. Sok projektben—számlák, személyi igazolványok, kézírásos jegyzetek—megbízható módra van szükség a képek szövegének olvasásához, és szeretnéd a folyamatot karcsúan tartani.  
@@ -302,11 +298,5 @@ Boldog kódolást, és legyen az OCR csővezetékeid mindig pontos és erőforr�
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

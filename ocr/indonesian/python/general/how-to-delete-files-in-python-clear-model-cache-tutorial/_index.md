@@ -24,17 +24,11 @@ title: cara menghapus file di Python – tutorial menghapus cache model
 url: /id/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menghapus file di Python – tutorial membersihkan cache model
 
 Pernah bertanya-tanya **how to delete files** yang tidak lagi Anda perlukan, terutama ketika mereka memenuhi direktori cache model? Anda tidak sendirian; banyak pengembang mengalami masalah ini saat bereksperimen dengan model bahasa besar dan berakhir dengan tumpukan file *.gguf*.
 
 Dalam panduan ini kami akan menunjukkan solusi singkat yang siap‑jalan yang tidak hanya mengajarkan **how to delete files** tetapi juga menjelaskan **clear model cache**, **list directory files python**, **filter files by extension**, dan **delete file python** dengan cara yang aman dan lintas‑platform. Pada akhir tutorial Anda akan memiliki skrip satu baris yang dapat Anda masukkan ke dalam proyek apa pun, plus beberapa tips untuk menangani kasus tepi.
-
-![ilustrasi cara menghapus file](https://example.com/clear-cache.png "cara menghapus file di Python")
 
 ## Cara Menghapus File di Python – Membersihkan Cache Model
 
@@ -203,8 +197,3 @@ Kami telah membahas **how to delete files** di Python dengan fokus pada pembersi
 Langkah selanjutnya? Coba sesuaikan skrip untuk ekstensi lain (mis., `.bin` atau `.ckpt`) atau integrasikan ke dalam rutinitas pembersihan yang lebih besar yang dijalankan setelah setiap unduhan model. Anda juga dapat mengeksplorasi `pathlib` untuk nuansa yang lebih berorientasi objek, atau menjadwalkan skrip dengan `cron`/`Task Scheduler` agar ruang kerja Anda tetap rapi secara otomatis.
 
 Ada pertanyaan tentang kasus tepi, atau ingin melihat cara kerja ini di Windows vs. Linux? Tinggalkan komentar di bawah, dan selamat membersihkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

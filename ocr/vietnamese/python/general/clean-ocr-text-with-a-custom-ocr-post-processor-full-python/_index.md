@@ -32,10 +32,6 @@ title: Làm sạch văn bản OCR bằng bộ xử lý hậu OCR tùy chỉnh �
 url: /vi/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm sạch văn bản OCR với Bộ xử lý hậu xử lý OCR tùy chỉnh – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ cần **làm sạch văn bản OCR** nhưng đầu ra thô luôn gặp rắc rối với các ngắt dòng, khoảng trắng lẻ và ký tự có độ tin cậy thấp? Bạn không phải là người duy nhất. Trong nhiều quy trình thực tế, engine OCR đưa cho bạn một khối văn bản cùng với điểm tin cậy, và bạn phải tự tìm cách biến chúng thành thứ có ích.
@@ -262,11 +258,5 @@ Hãy thoải mái tùy chỉnh code, thử nghiệm các ngưỡng tin cậy kh�
 
 Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ code hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách OCR Văn bản Hình ảnh theo Ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách Nhận dạng Hình chữ nhật Trang cho OCR Text Recognition trong Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

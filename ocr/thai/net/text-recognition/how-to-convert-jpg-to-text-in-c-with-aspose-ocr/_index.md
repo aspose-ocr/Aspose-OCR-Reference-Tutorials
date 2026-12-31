@@ -35,10 +35,6 @@ title: วิธีแปลง JPG เป็นข้อความใน C# �
 url: /th/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง JPG เป็นข้อความใน C# ด้วย Aspose OCR
 
 หากคุณต้องการ **แปลง JPG เป็นข้อความ** อย่างรวดเร็ว คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน เมื่อจบบทเรียนคุณจะได้ตัวอย่าง C# OCR ที่สามารถรันได้ ซึ่งโหลดภาพ อ่านข้อความจากภาพ และดึงสตริงผลลัพธ์ออกมา — ทั้งหมดด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -215,8 +211,3 @@ Console.WriteLine("Text saved to output.txt");
 - [วิธีทำ OCR ใน C# – สกัดข้อความจากภาพด้วย Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [แปลงภาพเป็นข้อความใน C# ด้วย Aspose OCR – คู่มือขั้นตอนต่อขั้นตอน](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [สกัดข้อความจากภาพใน C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

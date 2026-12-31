@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cách chỉnh sửa kết quả OCR và chạy OCR trên hình ảnh bằng Aspose OCR,
   sau đó sử dụng mô hình Hugging Face để sửa lỗi. Tìm hiểu cách nhận dạng văn bản
   và tải hình ảnh cho OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -24,10 +24,6 @@ tags:
 title: Cách sửa kết quả OCR bằng Aspose OCR và Hugging Face – Hướng dẫn từng bước
 url: /vi/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Sửa Kết Quả OCR với Aspose OCR và Hugging Face – Hướng Dẫn Từng Bước
 
@@ -254,8 +250,3 @@ Trong hướng dẫn này, chúng ta đã minh họa **cách sửa OCR** bằng 
 Giờ đây, bạn có thể tự tin làm sạch các ghi chú viết tay, biên lai, hoặc bất kỳ bản quét chất lượng thấp nào mà không cần chỉnh sửa thủ công từng dòng. Muốn tiến xa hơn? Hãy thử thay thế mô hình Qwen bằng một biến thể LLaMA lớn hơn, hoặc tích hợp script vào một API Flask để ứng dụng web của bạn có thể sửa OCR ngay lập tức.
 
 Có câu hỏi về việc tải hình ảnh cho OCR, tinh chỉnh prompt, hoặc mở rộng quy mô giải pháp? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cách thực hiện OCR trên hình ảnh bằng Aspose OCR trong Java
 url: /vi/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR trên hình ảnh với Aspose OCR trong Java
 
 Nếu bạn cần **perform OCR on image** các tệp trong ứng dụng Java, hướng dẫn này cung cấp một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách **recognize text from JPEG** các tệp, **extract text from image** dữ liệu, và **convert image to text** bằng API hiện đại của Aspose OCR.
@@ -224,7 +220,6 @@ Từ đây bạn có thể khám phá các chủ đề liên quan như **recogni
 --- 
 
 *Hình ảnh minh họa kết quả mã*  
-![ví dụ thực hiện OCR trên hình ảnh Java](image-placeholder.png){alt="thực hiện OCR trên hình ảnh bằng Aspose OCR Java"}
 
 ## Bạn nên học gì tiếp theo?
 
@@ -233,8 +228,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tiền xử lý OCR Hình ảnh trong Java với Aspose OCR – Tăng Độ chính xác & Trích xuất Văn bản](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

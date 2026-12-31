@@ -59,10 +59,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image en Java 
 url: /fr/java/ocr-basics/perform-ocr-on-image-in-java-extract-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectuer une OCR sur une image en Java – Extraire du texte d'un JPG
 
 Besoin d'**effectuer une OCR sur une image** avec Java ? Vous êtes au bon endroit. Dans les prochaines minutes, vous verrez comment **charger une image pour l'OCR**, configurer un moteur moderne, et enfin **extraire du texte d'une image** en quelques lignes seulement. Pas de bibliothèques mystérieuses, pas de configuration lourde—juste du code propre et exécutable.
@@ -245,8 +241,6 @@ Si vous traitez des milliers de fichiers, activer `setUseGpu(true)` peut économ
 
 Voici le programme complet que vous pouvez copier‑coller dans `OcrDemo.java`. Il compile et s'exécute tel quel, en supposant que le SDK OCR se trouve sur votre classpath.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -254,8 +248,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [reconnaître du texte d'image avec Aspose OCR – Tutoriel complet OCR Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extraire du texte d'une image Java avec Aspose.OCR mode Détection de zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Comment OCR le texte d'une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

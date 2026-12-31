@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: how to use OCR on scanned PDFs, extract text from PDF, run OCR on PDF,
   and convert scanned PDF to searchable files in a few steps.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: how to use OCR – Extract Text from PDF with Python
 url: /python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to use OCR – Extract Text from PDF with Python
 
@@ -224,8 +220,3 @@ Happy coding, and may your PDFs always be searchable!
 ![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

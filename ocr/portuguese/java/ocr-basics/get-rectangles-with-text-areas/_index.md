@@ -37,7 +37,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -59,12 +59,6 @@ title: Image to Text Java – Converta Image em Text e Recupere Retângulos das 
 url: /pt/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Imagem para Texto Java – Converter Imagem em Texto e Recuperar Retângulos de Áreas de Texto
 
@@ -164,8 +158,6 @@ for (Rectangle r : rectResult) {
 ### Passo 5: Obter Retângulos com Áreas de Texto
 Recupere os retângulos delimitadores para cada parágrafo (ou outros tipos de área). Esta etapa devolve uma coleção de objetos `Rectangle` que envolvem precisamente os blocos de texto detectados, permitindo que você destaque ou processe individualmente as seções.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Problemas Comuns & Solução de Problemas
 
 | Sintoma | Causa Provável | Correção |
@@ -197,19 +189,12 @@ Neste **aspose ocr java tutorial** você aprendeu como **converter imagem em tex
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.OCR 23.10 for Java  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/java/ocr-basics/)
 - [Extrair Texto de Imagem Java com Modo Detectar Áreas do Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Converter Imagem em Texto em Java usando Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

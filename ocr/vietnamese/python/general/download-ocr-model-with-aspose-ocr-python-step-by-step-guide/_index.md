@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Tải mô hình OCR nhanh chóng bằng Aspose OCR Python. Tìm hiểu cách đặt
   thư mục mô hình, cấu hình đường dẫn mô hình và cách tải mô hình trong vài dòng.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -22,10 +22,6 @@ tags:
 title: Tải mô hình OCR với Aspose OCR Python – Hướng dẫn từng bước
 url: /vi/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # tải mô hình ocr – Hướng dẫn đầy đủ Aspose OCR Python
 
@@ -146,8 +142,6 @@ Dưới đây là một sơ đồ đơn giản thể hiện luồng từ cấu h
 
 ![lưu đồ tải mô hình ocr hiển thị cấu hình, tải tự động và đường dẫn cục bộ](/images/download-ocr-model-flow.png)
 
-*Alt text includes the primary keyword for SEO.*
-
 ---
 
 ## Common Variations & How to Handle Them
@@ -249,8 +243,3 @@ Chúng ta vừa hoàn thành quy trình đầy đủ để **download ocr model*
 Tiếp theo, bạn có thể khám phá lời gọi OCR thực tế (`ocr_ai.recognize_image(...)`) hoặc thử một mô hình Hugging Face khác để cải thiện độ chính xác. Dù sao, nền tảng bạn đã xây dựng ở đây—cấu hình rõ ràng, tải tự động, và xác minh đường dẫn—sẽ làm cho bất kỳ tích hợp nào trong tương lai trở nên dễ dàng.
 
 Có câu hỏi về các trường hợp đặc biệt, hoặc muốn chia sẻ cách bạn điều chỉnh thư mục mô hình cho triển khai trên đám mây? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

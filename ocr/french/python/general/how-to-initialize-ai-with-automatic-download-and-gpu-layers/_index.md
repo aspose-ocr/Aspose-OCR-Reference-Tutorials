@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: Comment initialiser rapidement l'IA, activer le téléchargement automatique,
   définir le chemin du modèle et configurer les couches GPU en Python avec AsposeAI.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -51,10 +51,6 @@ tags:
 title: Comment initialiser l'IA avec téléchargement automatique et couches GPU
 url: /fr/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment initialiser l'IA avec téléchargement automatique et couches GPU
 
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Liste des modèles d'apprentissage automatique avec Python – Guide rapide](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Comment redresser une image – Guide OCR accéléré par GPU](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [Comment définir le nombre de threads pour améliorer la précision OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

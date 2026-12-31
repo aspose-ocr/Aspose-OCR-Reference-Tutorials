@@ -21,10 +21,6 @@ title: レシート画像からテキストへ – Asposeによるキリル文�
 url: /ja/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レシート画像からテキストへ – Aspose を使用したキリル文字 OCR
 
 レシート画像を **テキストに変換** したいけれど、文字がすべてキリル文字だったことはありませんか？ 同じように頭を抱えている人は他にもいます。小売や会計アプリでは、レシートがロシア語、ブルガリア語、セルビア語などのスクリプトで提供されることがあり、検索可能な文字列が欲しいですよね。
@@ -214,8 +210,3 @@ class CyrillicDemo
 これで、Aspose OCR を使って **レシート画像からテキストへ**、特にキリル文字スクリプトに対応したエンドツーエンドのソリューションが手に入りました。**OCR エンジンの作成**、**画像のロード**、**キリル文字テキストの抽出**、**キリル文字の認識** を数行の C# で実装できました。
 
 次のステップは？ フォルダー内のレシートを一括処理したり、`ImagePreprocessor` を活用して精度を向上させたり、OCR 出力をデータベースと連携させて自動帳簿管理を実装したりしてみてください。他の文字体系を扱う必要がある場合は、` 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

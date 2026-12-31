@@ -24,10 +24,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản trong C# – Hướng Dẫn
 url: /vi/net/text-recognition/convert-image-to-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản trong C# – Hướng Dẫn OCR Toàn Diện
 
 Bạn đã bao giờ cần **convert image to text** trong một dự án .NET nhưng không chắc nên chọn thư viện nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển phải vật lộn với việc trích xuất ký tự từ ảnh chụp màn hình, PDF đã quét, hoặc ghi chú viết tay, và cuối cùng lại tự tạo lại công cụ.  
@@ -216,8 +212,3 @@ Tất cả những điều này dựa trực tiếp trên các bước **create 
 Bạn đã biết cách **convert image to text** trong C# bằng Aspose OCR. Bằng việc học cách **create OCR engine**, **load image file C#**, **read image stream C#**, và **extract image text C#**, bạn có thể biến bất kỳ hình ảnh chứa văn bản nào thành một chuỗi có thể tìm kiếm chỉ trong vài giây.  
 
 Hãy thử với các ngôn ngữ khác nhau, lô lớn hơn, hoặc thậm chí nguồn video webcam thời gian thực – cùng một mẫu áp dụng. Nếu gặp khó khăn, hãy kiểm tra bảng khắc phục sự cố ở trên hoặc ghé thăm diễn đàn cộng đồng Aspose. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

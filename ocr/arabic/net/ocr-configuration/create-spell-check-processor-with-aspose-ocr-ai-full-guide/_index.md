@@ -63,10 +63,6 @@ title: إنشاء معالج تدقيق إملائي باستخدام Aspose OCR
 url: /ar/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء معالج تدقيق إملائي باستخدام Aspose OCR AI – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء معالج تدقيق إملائي** لأنابيب OCR الخاصة بك لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع أتمتة المستندات يكون ناتج OCR الخام مليئًا بالأخطاء الإملائية، وإصلاحها يدويًا يتعارض مع هدف الأتمتة.
@@ -298,8 +294,6 @@ This is an example
 
 إذا كان النموذج بحاجة إلى تنزيل، سترى سطر سجل قصير مثل:
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -307,8 +301,3 @@ This is an example
 - [تحسين دقة OCR باستخدام تدقيق إملائي في الصور](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

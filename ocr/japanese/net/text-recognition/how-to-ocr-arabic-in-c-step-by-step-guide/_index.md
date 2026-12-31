@@ -21,10 +21,6 @@ title: C#でアラビア語をOCRする方法 – ステップバイステップ
 url: /ja/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でアラビア語をOCRする方法 – 完全プログラミングガイド
 
 .NET アプリケーションで **アラビア語を OCR する方法** を気になったことはありませんか？このチュートリアルでは、Aspose OCR を使用して画像から **アラビア語テキストを抽出** する正確な手順を解説します。多言語スキャナーを構築する場合でも、データベースにアラビア語の看板を取り込むだけの場合でも、必要な要素が揃っていれば手順はかなりシンプルです。
@@ -215,8 +211,3 @@ Aspose で **アラビア語 OCR の方法** を習得したので、次のこ�
 ---
 
 *コーディングを楽しんでください！問題が発生したら下にコメントを残すか、Aspose.OCR のドキュメントで詳細な設定オプションを確認してください。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,12 +36,6 @@ url: /zh-hant/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 特定頁面 Java – Java 光學字符識別教學
 
 如果您需要在 Java 中**從圖像提取文字**，尤其是只關注單一頁面，本教學將向您展示如何使用 Aspose.OCR 完成此操作。我們會一步步說明環境設定、匯入正確的套件，並編寫執行**ocr specific page java**的 Java 程式碼。完成後，您將了解為何針對單一頁面可以**提升 OCR 效能**，並擁有可在任何需要精準文字提取的專案中重複使用的程式片段。
@@ -142,8 +136,6 @@ try {
 **Q: 有什麼效能建議？**  
 **A:** 先將大型影像縮放至約 300 DPI，並去除不必要的色彩通道；此可將每張影像的 CPU 時間減少約 40 %。
 
-## 常見問答（補充）
-
 **Q: Aspose.OCR 支援手寫文字嗎？**  
 **A:** 支援，引擎內建多種語言的手寫辨識模型，準確度與印刷文字相當。
 
@@ -159,19 +151,12 @@ try {
 
 ---
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR 24.12 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-07-04  
+**測試環境：** Aspose.OCR 24.12 for Java  
+**作者：** Aspose  
 
 ## 相關教學
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

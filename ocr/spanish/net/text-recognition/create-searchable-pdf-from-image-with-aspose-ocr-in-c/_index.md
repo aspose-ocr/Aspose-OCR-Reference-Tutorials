@@ -22,10 +22,6 @@ title: Crear PDF buscable a partir de una imagen con Aspose OCR en C#
 url: /es/net/text-recognition/create-searchable-pdf-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable a partir de una imagen con Aspose OCR en C#
 
 ¿Alguna vez necesitaste **crear un PDF buscable** a partir de una foto escaneada pero no sabías por dónde empezar? No estás solo—los desarrolladores preguntan constantemente, “¿Cómo convierto un JPG en un PDF que realmente pueda buscarse?” La buena noticia es que Aspose OCR hace que todo el proceso sea pan comido. En esta guía te mostraremos exactamente cómo **convertir una imagen a PDF**, extraer el texto y obtener un documento buscable que puedes enviar a cualquiera.
@@ -191,8 +187,3 @@ Si deseas **convertir imagen a PDF** en lote, simplemente pasa una lista de ruta
 Siéntete libre de experimentar—cambiar el idioma, ajustar los límites de memoria o encadenar múltiples imágenes en un solo documento. Las posibilidades son infinitas, y Aspose OCR mantiene el trabajo pesado oculto detrás de un código limpio y fácil de leer.
 
 ¿Tienes más preguntas sobre la extracción de texto o la conversión de formatos? Deja un comentario, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

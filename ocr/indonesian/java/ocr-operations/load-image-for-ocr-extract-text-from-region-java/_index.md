@@ -53,10 +53,6 @@ title: Memuat gambar untuk OCR, mengekstrak teks dari wilayah – Java
 url: /id/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # memuat gambar untuk OCR, mengekstrak teks dari wilayah – Java
 
 Pernah membutuhkan **memuat gambar untuk OCR** tetapi tidak yakin bagaimana membatasi pemindaian hanya pada bagian yang Anda butuhkan? Anda tidak sendirian. Dalam banyak proyek dunia nyata—seperti faktur, formulir, atau kartu identitas—Anda hanya ingin **mengekstrak teks dari wilayah** yang benar‑benar berisi data, bukan seluruh gambar.
@@ -230,14 +226,8 @@ Simpan file Java, jalankan `mvn compile exec:java -Dexec.mainClass=RoiOcr`, dan 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

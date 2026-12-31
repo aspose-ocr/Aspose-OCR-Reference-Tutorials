@@ -22,10 +22,6 @@ title: Python으로 이미지 OCR 수행 – 완전 가이드
 url: /ko/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 이미지에서 OCR 수행 – 완전 가이드
 
 이미지 파일에서 **perform OCR on image** 를 수행해야 했지만 모델 다운로드나 GPU 메모리 정리 단계에서 막힌 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 광학 문자 인식과 대형 언어 모델을 결합하려 할 때 이 장벽에 부딪힙니다.  
@@ -39,7 +35,7 @@ url: /ko/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## 필요 사항
 
 - Python 3.9 이상 (예제는 3.11에서 테스트됨)  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr` 로 설치)  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-net` 로 설치)  
 - **download HuggingFace model python** 단계에 필요한 인터넷 연결  
 - 속도 향상이 필요하다면 CUDA 호환 GPU (선택 사항이지만 권장)  
 
@@ -199,8 +195,3 @@ OCR 단계를 `for` 루프로 감싸고 `cleaned_result.text` 를 리스트에 �
 다음 단계는? Qwen 2.5 모델을 더 큰 LLaMA 변형으로 교체해 보거나, 다양한 포스트‑프로세서를 실험하거나, 정리된 출력을 검색 가능한 Elasticsearch 인덱스로 통합해 보세요. 가능성은 무궁무진하며, 이제 탄탄한 기반을 갖추었습니다.
 
 행복한 코딩 되세요, 그리고 여러분의 OCR 파이프라인이 언제나 깨끗하고 메모리 친화적이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

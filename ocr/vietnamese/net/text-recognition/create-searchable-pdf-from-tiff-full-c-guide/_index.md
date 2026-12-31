@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm từ TIFF – Hướng dẫn C# đầy đ
 url: /vi/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm từ TIFF – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tệp TIFF đã quét nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi họ cần một tài liệu PDF/A‑2b có thể được các công cụ tìm kiếm lập chỉ mục. Trong hướng dẫn này, chúng tôi sẽ đi qua đoạn mã chính xác mà bạn cần, giải thích lý do mỗi dòng quan trọng, và chỉ cho bạn cách **chuyển đổi tiff sang pdf** mà không mất bất kỳ văn bản nào.
@@ -183,8 +179,6 @@ namespace SearchablePdfDemo
 
 ## Tổng quan trực quan
 
-![Tạo PDF có thể tìm kiếm từ ví dụ TIFF](https://example.com/images/create-searchable-pdf.png "Tạo PDF có thể tìm kiếm từ ví dụ TIFF")
-
 *Ảnh chụp màn hình cho thấy PDF được mở trong Acrobat với thanh tìm kiếm làm nổi bật văn bản đã tìm được.*
 
 ---
@@ -228,8 +222,3 @@ Chúng ta vừa **tạo PDF có thể tìm kiếm** từ một TIFF đa trang b�
 Bước tiếp theo? Hãy thử xử lý một loạt hoá đơn, thử nghiệm các cài đặt ngôn ngữ khác nhau, hoặc kết hợp quy trình này với hệ thống quản lý tài liệu. Khi bạn đã biết cách **create searchable pdf** ở quy mô, không gì là không thể.
 
 Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến, hãy để lại bình luận. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

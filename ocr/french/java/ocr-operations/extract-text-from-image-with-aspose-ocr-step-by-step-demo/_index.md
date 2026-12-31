@@ -24,10 +24,6 @@ title: Extraire du texte à partir d’une image avec Aspose OCR – Démonstrat
 url: /fr/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d’une image avec Aspose OCR – Démonstration étape par étape
 
 Vous avez déjà eu besoin d’**extraire du texte d’une image** sans savoir par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils abordent pour la première fois la numérisation de tickets ou la vérification d’identités. La bonne nouvelle ? Avec Aspose OCR, vous pouvez charger une image, définir la région exacte où se trouve le texte, et récupérer les caractères en quelques lignes seulement.
@@ -209,8 +205,3 @@ Nous venons de parcourir un **aspose ocr tutorial** complet montrant comment **e
 * **Post‑traitement** — appliquer des expressions régulières ou du fuzzy matching pour corriger les particularités de l’OCR.
 
 Testez ces idées, ajustez le rectangle selon vos propres documents, et vous disposerez rapidement d’un pipeline d’extraction de texte robuste. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

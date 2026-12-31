@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Zpracovávejte ručně psané poznámky v Pythonu pomocí Aspose OCR – naučte
   se rychle extrahovat text z jpg obrázků.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Zpracování ručně psaných poznámek v Pythonu – Průvodce ručním 
 url: /cs/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování ručně psaných poznámek v Pythonu – Průvodce ručním OCR
 
 Pokud potřebujete **zpracovat ručně psané poznámky** v Pythonu, tento průvodce vám přesně ukáže, jak na to. Ať už jsou poznámky na naskenovaném účtence, na fotografii tabule ve třídě nebo na rychlém selfie seznamu úkolů, naučíte se **jak extrahovat text** z těchto obrázků bez námahy.
@@ -43,8 +39,6 @@ Provedeme vás každým krokem — import knihovny Aspose OCR, načtení JPG
 *Požadavky*: nainstalovaný Python 3.8+, platná licence Aspose OCR (nebo bezplatná zkušební verze) a soubor obrázku pojmenovaný `handwritten_notes.jpg` ve vašem projektovém adresáři.
 
 ---
-
-![Příklad zpracování ručně psaných poznámek](https://example.com/handwritten-notes.png "zpracování ručně psaných poznámek")
 
 *Alt text: proces ručně psaných poznámek – ukázkový obrázek zobrazující ručně psaný text připravený pro OCR.*
 
@@ -203,8 +197,3 @@ Nyní máte robustní, end‑to‑end řešení pro **process handwritten notes*
 Odtud můžete experimentovat s různými technikami předzpracování obrázků, zvýšit práh důvěry nebo rozšířit řešení na dávkové zpracování stovek poznámek. Možnosti jsou neomezené a kód, který jste se právě naučili, je vaším startovacím bodem.
 
 *Šťastné programování a ať se vaše ručně psané poznámky konečně stanou prohledávatelným textem!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

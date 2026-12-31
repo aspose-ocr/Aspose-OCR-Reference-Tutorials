@@ -23,10 +23,6 @@ title: Ekstrak Teks dari PDF dengan Mesin OCR Python – Panduan Langkah-demi-La
 url: /id/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari PDF dengan Mesin OCR Python – Tutorial Lengkap
 
 Pernah perlu **mengekstrak teks dari PDF** tetapi file-nya hanya berupa gambar yang dipindai? Anda tidak sendirian. Dalam banyak proyek dunia nyata PDF yang Anda terima tidak memiliki teks yang dapat dipilih, jadi satu‑satunya cara adalah **membaca PDF dengan OCR**.  
@@ -260,8 +256,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 - Mengintegrasikan dengan `pdf2image` untuk pra‑memproses PDF yang memiliki tata letak kompleks.  
 
 Cobalah pada batch faktur multi‑halaman, sesuaikan ambang kepercayaan, dan lihat seberapa cepat Anda dapat mengubah PDF yang dipindai menjadi teks yang dapat dicari dan diedit. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat mencoba OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

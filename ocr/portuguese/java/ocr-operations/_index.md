@@ -10,12 +10,6 @@ url: /pt/java/ocr-operations/
 weight: 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconhecer Texto PDF com Aspose.OCR para Java
 
 ## Introdução
@@ -154,13 +148,6 @@ Aprenda a extrair texto de arquivos PNG usando Aspose OCR em Java, com passo a p
 Aprenda a extrair texto de arquivos PNG usando Aspose OCR em Java, passo a passo, com dicas de configuração e otimização.
 ### [Como reconhecer texto de imagens PNG com OCR em Java](./how-to-recognize-text-png-images-with-java-ocr/)
 Aprenda a reconhecer texto em imagens PNG usando OCR em Java, passo a passo, com dicas de configuração e otimização.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ## Perguntas Frequentes
 

@@ -52,10 +52,6 @@ title: التعرف على النص من الصورة باستخدام C# OCR �
 url: /ar/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام C# OCR – مثال كامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكن لم تكن متأكدًا أي مكتبة C# تختار؟ لست وحدك—المطورون يواصلون السؤال، “كيف أحول صورة لعلامة إلى نص قابل للتحرير؟” الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك الحصول على **مثال c# ocr** كامل يعمل.
@@ -270,8 +266,3 @@ class Program
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

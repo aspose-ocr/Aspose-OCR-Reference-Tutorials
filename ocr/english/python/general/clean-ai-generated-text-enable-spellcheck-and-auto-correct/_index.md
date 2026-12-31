@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Clean AI generated text instantly with built‑in spell‑check. Learn how
   to enable spellcheck, apply post processor, and auto correct AI text in minutes.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -22,10 +22,6 @@ tags:
 title: Clean AI Generated Text – Enable Spellcheck and Auto‑Correct
 url: /python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Enable Spellcheck and Auto‑Correct
 
@@ -170,8 +166,6 @@ This keeps memory usage low and still delivers the same **clean ai generated tex
 
 Below is a simple flow diagram illustrating the process from raw output to cleaned text.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text workflow
 
 ## Recap: Why This Matters
@@ -193,8 +187,3 @@ Feel free to experiment: swap the built‑in spell‑check with an external API,
 ---
 
 *Happy coding! If you run into any quirks while **cleaning AI generated text**, drop a comment below or ping me on Twitter. Let’s keep those outputs sparkling.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีทำให้ภาพตรงใน C# – คู่ม�
 url: /th/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพใน C# – คู่มือฉบับสมบูรณ์โดยใช้ Aspose OCR
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ที่สแกนออกมามีมุมเอียงแปลก ๆ? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อพยายามดึงข้อความจากใบเสร็จ, ใบแจ้งหนี้, หรือบันทึกมือ. ข่าวดีคือด้วย Aspose OCR คุณสามารถแก้ไขการหมุนของภาพและดึงข้อความที่สะอาดและค้นหาได้ในเพียงไม่กี่บรรทัด.
@@ -212,8 +208,3 @@ namespace DeskewDemo
 - ทดลองใช้การตั้งค่า OCR ต่าง ๆ เช่น `ocrEngine.Settings.Language` หรือ `ocrEngine.Settings.RecognitionMode` เพื่อปรับปรุงความแม่นยำสำหรับเอกสารที่ไม่ใช่ภาษาอังกฤษ.
 
 ลองใช้งาน, ปรับแต่งการตั้งค่า, และให้เอนจินทำงานหนักแทนคุณ. อย่างเช่นเคย, หากคุณเจอปัญหาหรือมีการปรับปรุงที่ฉลาดอยากแบ่งปัน, ฝากคอมเมนต์ด้านล่าง. โค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

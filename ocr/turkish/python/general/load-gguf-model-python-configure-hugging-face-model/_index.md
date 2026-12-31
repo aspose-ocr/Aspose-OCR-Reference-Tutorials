@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Aspose AI ile GGUF modelini Python'da hızlıca yükleyin ve Hugging Face
   modelini optimal performans için yapılandırırken model bağlam boyutunu nasıl artıracağınızı
   öğrenin.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size
@@ -56,17 +56,11 @@ title: GGUF Modelini Python’da Yükle – Hugging Face Modelini Yapılandır
 url: /tr/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GGUF Model Python Yükleme – Hugging Face Modelini Yapılandırma
 
 GGUF model python'ı belirsiz CLI araçlarıyla uğraşmadan nasıl **load GGUF model python** yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede en büyük engel, kuantize edilmiş bir GGUF dosyasını yerel makinede verimli çalıştırabilmektir, özellikle uzun istemler için daha büyük bir bağlam penceresine ihtiyacınız olduğunda.  
 
 Bu öğreticide, Aspose AI SDK kullanarak Python’da bir GGUF modelini nasıl **load GGUF model python** yükleyeceğinizi, **increase model context size** nasıl artıracağınızı ve **how to configure Hugging Face model** parametrelerini nasıl yapılandıracağınızı adım adım göstereceğiz, böylece GPU’nuzdan her tokenı çıkarabilirsiniz. Gereksiz ayrıntı yok, sadece bugün kopyalayıp yapıştırabileceğiniz tam, çalıştırılabilir bir örnek.
-
-![Load GGUF model python diagram](placeholder.png "Load GGUF model python diagram")
 
 ## Oluşturacağınız Şey
 
@@ -218,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Java’da Aspose.OCR Lisansını Ayarlama ve Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Akıştan Görüntü Metni Çıkarma](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

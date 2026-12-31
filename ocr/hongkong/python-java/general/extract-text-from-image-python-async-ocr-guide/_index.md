@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Aspose OCR 於 Python 從圖像提取文字。學習如何在短短幾分鐘內使用非同步程式碼將掃描圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -16,10 +16,6 @@ tags:
 title: 從圖像提取文字 Python – 非同步 OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從圖像提取文字（Python） – 非同步 OCR 指南
 
@@ -37,8 +33,6 @@ url: /zh-hant/python-java/general/extract-text-from-image-python-async-ocr-guide
 - 基本的 `asyncio` 概念（若不熟悉也沒關係，我們會逐步說明）
 
 不需要額外的系統相依性；Aspose OCR 已將所有必要組件打包。
-
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## 步驟 1 – 建立非同步輔助函式  
 
@@ -185,8 +179,3 @@ if __name__ == "__main__":
 - 結合 FastAPI 等 Web 框架，打造 RESTful OCR 服務。
 
 祝開發順利，享受將掃描圖像轉換為可搜尋、可編輯文字的樂趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

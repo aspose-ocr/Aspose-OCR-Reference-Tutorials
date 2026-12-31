@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Извлекайте текст из изображений с помощью Python OCR. Узнайте об автоматическом
   определении языка, параллельной обработке и пакетном распознавании в кратком руководстве.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -44,10 +44,6 @@ title: Извлечение текста из изображений в Python 
 url: /ru/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # извлечение текста из изображений в Python – Полное руководство по OCR
 
 Задумывались ли вы когда‑нибудь, как **извлечь текст из изображений** без ручного ввода каждого слова? Вы не одиноки. Будь то оцифровка старых чеков, создание поискового архива документов или просто игра с крутыми AI‑трюками, способность извлекать текст из картинок — это обязательный навык для любого разработчика Python сегодня.
@@ -72,8 +68,6 @@ url: /ru/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. Базовое знакомство с функциями и циклами Python.
 
 Вот и всё — без тяжёлых зависимостей, без магии GPU, просто чистый Python.
-
-![пример извлечения текста из изображений](https://example.com/ocr-demo.png "Скриншот, показывающий вывод извлечения текста из изображений")
 
 *Alt text: скриншот демонстрации извлечения текста из изображений*
 
@@ -268,8 +262,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображений с помощью OCR‑операции в папках](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

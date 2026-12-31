@@ -50,10 +50,6 @@ title: Java에서 Aspose OCR 라이선스 적용 – OCR 워터마크 제거
 url: /ko/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose OCR 라이선스 적용 – OCR 워터마크 제거
 
 무료 체험판을 사용해 보면 모든 스캔 이미지에 회색 “Aspose Evaluation” 오버레이가 찍히는 것을 경험했을 겁니다. 이 워터마크는 가장 깔끔한 문서조차 비전문적으로 보이게 만들죠.  
@@ -256,8 +252,3 @@ Java 환경에서 **Aspose OCR 라이선스를 적용**하고 모든 처리 이�
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

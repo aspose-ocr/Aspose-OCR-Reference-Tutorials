@@ -24,10 +24,6 @@ title: Cómo realizar OCR en C# – Guía completa con preprocesamiento
 url: /es/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en C# – Guía completa con pre‑procesamiento
 
 ¿Alguna vez te has preguntado **cómo realizar OCR** en un escaneo borroso y torcido sin pasar horas ajustando configuraciones? No estás solo. En muchos proyectos del mundo real la imagen de origen es ruidosa, sesgada o simplemente de bajo contraste, y alimentarla directamente a un motor OCR suele producir basura.  
@@ -218,8 +214,3 @@ Ahora sabes **cómo realizar OCR** en C# con una cadena de pre‑procesamiento r
 ¿Listo para el próximo desafío? Prueba experimentando con diferentes niveles de filtro, añade un paso de binarización, o integra detección de idioma para manejar recibos multilingües. El mismo patrón funciona para identificaciones, pasaportes e incluso notas manuscritas—simplemente cambia los filtros que tengan sentido para las particularidades visuales que encuentres.
 
 Si encontraste útil esta guía, dale una estrella en GitHub, compártela con un compañero, o deja un comentario abajo. ¡Feliz codificación, y que tu OCR siempre sea nítido!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tekst herkennen uit afbeelding met Aspose OCR Java – Complete gids
 url: /nl/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst herkennen uit afbeelding met Aspose OCR Java – Complete gids
 
 Heb je ooit **tekst uit afbeelding moeten herkennen** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. In veel real‑world projecten—denk aan het scannen van bonnetjes, het digitaliseren van formulieren, of het halen van bijschriften uit screenshots—het verkrijgen van schone, ruwe tekst uit een bitmap is een dagelijkse klus.  
@@ -206,8 +202,3 @@ We hebben je zojuist laten zien hoe je **recognize text from image** kunt gebrui
 Vervolgens wil je misschien **extract text from image** in bulk verkennen, experimenteren met taalanwijzingen, of de output integreren in een zoekindex. Wat je ook kiest, de hier behandelde fundamentele principes houden je OCR‑pipeline betrouwbaar en gemakkelijk te onderhouden.
 
 Heb je een eigen draai die je probeert? Laat gerust een reactie achter of deel je eigen **Aspose OCR Java example**. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

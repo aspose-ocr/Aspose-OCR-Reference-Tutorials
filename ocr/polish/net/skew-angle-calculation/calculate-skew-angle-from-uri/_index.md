@@ -72,10 +72,6 @@ url: /pl/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić dokładność OCR – oblicz kąt pochylenia z URI
 
 ## Wprowadzenie
@@ -204,15 +200,8 @@ A: Odwołaj się do [dokumentacji](https://reference.aspose.com/ocr/net/) po szc
 **Testowano z:** Aspose.OCR for .NET 24.11  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Oblicz kąt pochylenia dla wstępnego przetwarzania obrazu OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/net/ocr-optimization/)
 - [Popraw dokładność OCR za pomocą sprawdzania pisowni w obrazach](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

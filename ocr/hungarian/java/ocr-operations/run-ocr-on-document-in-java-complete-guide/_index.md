@@ -51,10 +51,6 @@ title: OCR futtatása dokumentumon Java-ban – Teljes útmutató
 url: /hu/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása dokumentumon Java‑ban – Teljes útmutató
 
 Valaha szükséged volt **OCR futtatására dokumentum** fájlokon, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár régi archívumokat digitalizálsz, akár beolvasott űrlapokból nyersz adatot, a képekből megbízható szöveg kinyerése gyakori nehézség.
@@ -233,8 +229,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
 - [Hogyan ismerjünk fel TIFF‑et Aspose.OCR for Java‑val](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

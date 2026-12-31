@@ -42,10 +42,6 @@ title: OCR İlgi Bölgesi – Python'da Dikdörtgenden Metin Çıkarma
 url: /tr/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR İlgi Bölgesi – Python’da Dikdörtgenden Metin Çıkarma
 
 Hiç **ocr region of interest** bir taranmış faturanın belirli bir kısmını tüm sayfayı motorun içine vermeden çıkarmayı düşündünüz mü? İlk defa bulanık bir makbuzu elinize alıp “Sağ alt köşede bir yerde bulunan tutarı nasıl çıkarırım?” diye düşünüyorsanız yalnız değilsiniz. İyi haber, OCR kütüphanesine tam olarak nerede bakması gerektiğini söyleyebilir, böylece hız ve doğruluğu büyük ölçüde artırabilirsiniz.
@@ -224,16 +220,8 @@ Temelleri kavradığınıza göre, iş akışını genişletmeyi düşünün: ba
 
 Bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi OCR’lamalar!
 
-![ocr bölgesi örneği](https://example.com/ocr_roi_example.png "ocr bölgesi örneği")
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

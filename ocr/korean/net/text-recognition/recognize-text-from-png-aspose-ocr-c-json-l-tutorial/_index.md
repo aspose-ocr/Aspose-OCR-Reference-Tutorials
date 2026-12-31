@@ -23,10 +23,6 @@ title: png에서 텍스트 인식 – Aspose OCR C# JSON‑L 튜토리얼
 url: /ko/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png에서 텍스트 인식 – 전체 Aspose OCR C# 가이드
 
 Ever needed to **png에서 텍스트 인식** files but weren’t sure which library would give you clean, line‑by‑line results? You’re not alone. In many small‑business apps the receipt lives as a PNG image, and pulling out the amount, date, or merchant name is a daily pain point.  
@@ -232,8 +228,3 @@ We’ve just shown you how to **recognize text from png** files using Aspose OCR
 Give it a try with a few sample receipts, tweak the confidence threshold, and you’ll see how quickly a noisy stack of images turns into structured data ready for analytics. When you’re comfortable, explore batch processing or add a tiny ML model to classify expense categories automatically.
 
 Got questions, or discovered a clever tweak? Drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

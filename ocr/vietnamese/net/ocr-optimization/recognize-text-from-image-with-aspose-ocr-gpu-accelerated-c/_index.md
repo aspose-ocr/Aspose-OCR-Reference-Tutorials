@@ -23,10 +23,6 @@ title: Nhận dạng văn bản từ hình ảnh với Aspose OCR – Hướng d
 url: /vi/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn C# đầy đủ tăng tốc bằng GPU
 
 Bạn đã bao giờ cần **recognize text from image** nhưng thấy phiên bản CPU chậm rãi đến mức đau đầu? Có thể bạn đang cố **extract text from receipt** và độ trễ đang làm giảm trải nghiệm người dùng. Tin tốt là bạn không cần chấp nhận hiệu năng chậm—gói GPU của Aspose OCR có thể tăng tốc quá trình, và mã chỉ vài dòng.
@@ -183,10 +179,3 @@ Bây giờ bạn đã có một **complete, runnable example** cho thấy cách 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa luồng video trực tiếp vào `GpuOcrEngine` để quét biên lai thời gian thực, hoặc tích hợp kết quả vào API kế toán. Không gì là không thể khi bạn kết hợp OCR GPU nhanh với thiết kế C# sạch sẽ.
 
 *Chúc lập trình vui vẻ, và chúc OCR của bạn luôn nhanh chóng!* 
-
-![ảnh chụp demo nhận dạng văn bản từ hình ảnh](placeholder-image.png "ví dụ nhận dạng văn bản từ hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

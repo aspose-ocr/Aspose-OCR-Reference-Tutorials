@@ -23,10 +23,6 @@ title: OCR พื้นฐานด้วย Python – แปลงไฟล์
 url: /th/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – แปลง TIFF เป็นข้อความด้วย AI Post‑Processing
 
 กำลังมองหาวิธีทำ **basic ocr python** บนเอกสารสแกนของคุณหรือไม่? ในคู่มือนี้เราจะอธิบายขั้นตอนการแปลงไฟล์ TIFF ให้เป็นข้อความที่สะอาดและค้นหาได้โดยใช้ Aspose OCR และ AI post‑processor  
@@ -46,7 +42,7 @@ url: /th/python/general/basic-ocr-python-convert-tiff-to-text/
 ### Prerequisites
 
 - Python 3.8+ ติดตั้งบนเครื่องของคุณ  
-- แพคเกจ `aspose-ocr` (`pip install aspose-ocr`)  
+- แพคเกจ `aspose-ocr` (`pip install aspose-ocr-python-net`)  
 - ตัวเลือก: GPU ที่มี VRAM อย่างน้อย 4 GB หากต้องการ **set GPU layers**; หากไม่มีโค้ดจะสลับไปใช้ CPU โดยอัตโนมัติ  
 
 ---
@@ -195,8 +191,3 @@ ocr_ai.free_resources()
 - เพิ่ม UI ด้วย Flask หรือ FastAPI เพื่อให้ผู้ใช้ที่ไม่เชี่ยวชาญสามารถอัปโหลดไฟล์และรับข้อความที่ทำความสะอาดได้ทันที  
 
 Happy coding, and may your OCR results always be crisp and zero‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

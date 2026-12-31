@@ -55,10 +55,6 @@ title: Προσθήκη εξάρτησης Aspose OCR Maven για εξαγωγ�
 url: /el/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εξάρτησης Aspose OCR Maven για εξαγωγή κειμένου από εικόνα σε Java
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνα σε Java** γρήγορα και αξιόπιστα, η προσθήκη της εξάρτησης Aspose OCR Maven είναι ο πιο απλός τρόπος για να ξεκινήσετε. Είτε δημιουργείτε μια γραμμή επεξεργασίας τιμολογίων, ένα αναζητήσιμο αρχείο, είτε ένα κινητό backend που διαβάζει χειρόγραφες φόρμες, η βιβλιοθήκη σας παρέχει μια έτοιμη μηχανή OCR με ενσωματωμένο ορθογραφικό έλεγχο, επιλογή γλώσσας και υποστήριξη προσαρμοσμένου λεξικού. Σε αυτό το tutorial θα δείτε πώς να προσθέσετε την εξάρτηση Maven, να διαμορφώσετε τη μηχανή και να ανακτήσετε καθαρό, διορθωμένο κείμενο από οποιαδήποτε υποστηριζόμενη μορφή εικόνας.
@@ -225,11 +221,6 @@ Files.write(Paths.get("output.txt"), correctedText.getBytes(StandardCharsets.UTF
 **Δοκιμή με:** Aspose OCR 24.10 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -317,11 +308,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Εξαγωγή κειμένου από εικόνες – Βασικά OCR για Java](/ocr/java/ocr-basics/)
 - [εικόνα σε κείμενο java: Μετατροπή εικόνας σε κείμενο με Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Εκτέλεση OCR σε εικόνα με Java – Πλήρης οδηγός Aspose OCR](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

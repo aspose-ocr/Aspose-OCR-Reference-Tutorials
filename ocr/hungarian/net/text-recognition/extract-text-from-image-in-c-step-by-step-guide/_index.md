@@ -24,10 +24,6 @@ title: Kép szövegének kinyerése C#-ban – Lépésről lépésre útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből C#‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Hogyan konvertáljak JPG‑t szöveggé anélkül, hogy adatot küldenék a felhőbe?” A jó hír, hogy az Aspose OCR egy teljesen offline megoldást kínál, amely közvetlenül a .NET alkalmazásodban működik.
@@ -63,8 +59,6 @@ Magas szinten a folyamat a következőképpen néz ki:
 4. **Kiírjuk** a kinyert szöveget a konzolra, vagy átadjuk a saját munkafolyamatodnak.
 
 Az alábbi egyszerű diagram szemlélteti az adatáramlást:
-
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="kép szövegének kinyerése Aspose OCR segítségével C#‑ban"}
 
 *A diagram csak illusztráció; a tényleges munka a kódban történik.*
 
@@ -227,8 +221,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

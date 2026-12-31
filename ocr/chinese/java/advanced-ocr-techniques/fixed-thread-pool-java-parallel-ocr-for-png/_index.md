@@ -53,10 +53,6 @@ title: Fixed thread pool java – PNG 的并行 OCR
 url: /zh/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 固定线程池 Java – PNG 并行 OCR
 
 如果您需要**加速对大量 PNG 文件的 OCR**，**固定线程池 Java** 能为您提供所需的并发，同时保持资源使用可预测。在本教程中，您将学习如何并行**从 PNG 中提取文本**，将**扫描页面的文本**转换为干净的字符串，并正确**关闭执行器服务**以使您的应用程序优雅退出。您将看到该方法为何在多核 CPU 上可扩展，以及 Aspose OCR 如何使实现变得简洁。
@@ -245,10 +241,3 @@ A: 安全，只要在首次使用后避免修改其配置，引擎即被设计�
 - [在 Java 中创建固定线程池用于并行 OCR](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [Java 批量图像 OCR 快速从 PNG 文件提取文本](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [在 Java 中将图像转换为文本的批量 OCR 处理指南](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

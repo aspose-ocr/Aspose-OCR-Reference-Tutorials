@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python에서 OCR을 사용하는 방법 – OCR용 이미지 로드, 영역 내 텍스트 인식, 그리고 영역 텍스트를 빠르게 추출하는
   방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -28,10 +28,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: 'OCR 파이썬 사용 방법: 이미지 로드 및 영역 텍스트 추출'
 url: /ko/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Python 사용 방법: 이미지 로드 및 영역 텍스트 추출
 
@@ -236,8 +230,3 @@ A: 각 페이지를 먼저 이미지로 변환(`pdf2image` 등 사용)한 뒤, �
 - [이미지에서 텍스트 추출하기 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형을 준비하여 이미지에서 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR 사용법: .NET용 이미지 전처리 OCR 필터](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

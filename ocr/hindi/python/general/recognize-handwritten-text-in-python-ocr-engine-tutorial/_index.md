@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Python के OCR इंजन का उपयोग करके हस्तलेखित पाठ को पहचानें। जानें कि छवि
   से टेक्स्ट कैसे निकालें, हस्तलेख मोड कैसे चालू करें, और हस्तलेखित नोट्स को जल्दी
   पढ़ें।
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Python में हस्तलिखित पाठ को पहचानें – OCR इंजन ट्यूटोरियल
 url: /hi/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में हस्तलिखित पाठ को पहचानें – OCR इंजन ट्यूटोरियल
 
@@ -153,8 +149,6 @@ Meeting notes:
 
 ## त्वरित विज़ुअल रीकैप
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *ऊपर की इमेज एक सामान्य हस्तलिखित नोट दिखाती है जिसे हमारा स्क्रिप्ट साधारण टेक्स्ट में बदल सकता है।*
 
 ## पूर्ण कार्यशील उदाहरण (एक‑फ़ाइल स्क्रिप्ट)
@@ -199,8 +193,3 @@ python handwriting_ocr.py
 - **UI integration:** Flask या FastAPI के साथ मिलाकर वेब‑आधारित अपलोड सर्विस बनाएं।
 
 क्या आपके पास किसी विशेष **image format** के बारे में सवाल है या मॉडल ट्यून करने में मदद चाहिए? नीचे कमेंट करें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

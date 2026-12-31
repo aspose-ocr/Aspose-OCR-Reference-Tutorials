@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Python'da özel bir post‑işlemci kullanarak OCR hatalarını nasıl düzelteceğinizi
   öğrenin. Kayıt yapmayı, OCR metnini temizlemeyi, yapılandırılmış çıktıyı yönetmeyi
   ve model kaynaklarını serbest bırakmayı öğrenin.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -37,10 +37,6 @@ tags:
 title: Python'da özel bir post‑işlemci ile OCR hatalarını nasıl düzeltirsiniz
 url: /tr/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da özel bir post‑processor ile OCR hatalarını düzeltme
 
@@ -277,7 +273,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## Sonra Ne Öğrenmelisiniz?
 
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve birbir
 - [Python'da Aspose AI ile özel bir OCR post‑processor oluşturun](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Özel bir OCR Post Processor ile OCR Metnini Temizleme – Tam Python Rehberi](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Aspose AI post‑processor ile OCR doğruluğunu nasıl artırabilirsiniz](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

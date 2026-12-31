@@ -23,10 +23,6 @@ title: Hogyan ismerjünk fel kézírást Pythonban – Teljes útmutató
 url: /hu/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel kézírást Pythonban – Teljes útmutató
 
 Valaha szükséged volt **hogyan ismerjünk fel kézírást** egy Python projektben, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Kivonhatok szöveget egy beolvasott jegyzetből?” A jó hír, hogy a modern OCR könyvtárak ezt gyerekjátékra változtatják. Ebben az útmutatóban végigvezetünk a **kézírás felismerésének** folyamatán az Aspose OCR használatával, és megtanulod, hogyan **vonj ki kézírásos szöveget** megbízhatóan.
@@ -38,7 +34,7 @@ Mindent lefedünk a könyvtár telepítésétől a megbízhatósági küszöbök
 ## Amire szükséged lesz
 
 - **Python 3.9+** (a legújabb stabil verzió a legjobb)  
-- **Aspose.OCR for Python via .NET** – telepítsd a `pip install aspose-ocr` paranccsal  
+- **Aspose.OCR for Python via .NET** – telepítsd a `pip install aspose-ocr-python-net` paranccsal  
 - Egy **kézírásos kép** (JPEG/PNG), amelyet fel szeretnél dolgozni  
 - Opcionálisan: egy virtuális környezet a függőségek rendezett tartásához  
 
@@ -56,7 +52,7 @@ Először is szükségünk van magára az OCR motorra. Az Aspose egy tiszta API-
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -152,7 +148,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -272,8 +268,3 @@ Természetesen. A `recognize_handwriting` függvény állapotmentes, így töké
 A következő lépésben felfedezheted a **handwritten text recognition python** lehetőségeit többnyelvű jegyzetekhez, vagy kombinálhatod az OCR-t természetes nyelvfeldolgozással, hogy automatikusan összefoglalja a megbeszélések jegyzeteit. A lehetőségek végtelenek – próbáld ki, és hagyd, hogy a kódod életre keltse a firkókat.
 
 Boldog kódolást, és nyugodtan tedd fel kérdéseidet a megjegyzésekben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

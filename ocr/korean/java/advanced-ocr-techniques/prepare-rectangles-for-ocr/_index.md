@@ -35,12 +35,6 @@ url: /ko/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR에서 페이지 사각형 인식을 통해 OCR 정확도 향상 방법
 
 ## 빠른 답변
@@ -173,10 +167,3 @@ import java.util.ArrayList;
 - [Aspose.OCR 감지 영역 모드로 Java 이미지에서 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java 예제 – 이미지에서 라인 인식](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java 광학 문자 인식: 특정 페이지 OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

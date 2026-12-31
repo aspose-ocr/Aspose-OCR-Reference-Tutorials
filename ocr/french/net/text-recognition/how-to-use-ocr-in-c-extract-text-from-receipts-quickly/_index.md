@@ -24,10 +24,6 @@ title: Comment utiliser l'OCR en C# – Extraire rapidement le texte des reçus
 url: /fr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment utiliser l'OCR en C# – Extraire rapidement le texte des reçus
 
 Vous vous êtes déjà demandé **comment utiliser l'OCR** pour extraire des données directement d’une photo d’un ticket de supermarché ? Vous n’êtes pas seul. Dans de nombreuses applications pour petites entreprises, le goulot d’étranglement consiste à transformer un PNG flou en texte structuré exploitable.  
@@ -53,8 +49,6 @@ Nous passerons en revue tout ce que vous devez savoir :
 * Une image de ticket d’exemple – `receipt.png` convient parfaitement, mais tout format raster courant fonctionnera.  
 
 Si vous avez déjà tout cela, c’est parti.
-
-![exemple d'utilisation d'OCR](https://example.com/ocr-receipt.png "exemple d'utilisation d'OCR")
 
 ## Étape 1 : Installer Aspose.OCR et créer un nouveau projet
 
@@ -225,8 +219,3 @@ R : Lancez une boucle `Parallel.ForEach` et réutilisez une seule instance de 
 
 **Q : Cela fonctionne‑t‑il avec des photos mobiles prises sous un angle ?**  
 R : Le moteur inclut une correction de base de l’inclinaison, mais pour des images fortement penchées vous pouvez pré‑traiter avec une bibliothèque de traitement d’image (par ex., OpenCV) afin de redresser le ticket au préalable.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

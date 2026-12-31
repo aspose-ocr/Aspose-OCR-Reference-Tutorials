@@ -62,10 +62,6 @@ url: /zh-hant/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# 範例 – 使用 Aspose OCR 在 .NET 中辨識文字影像
 
 ## 介紹
@@ -180,15 +176,8 @@ A: 雖然 Aspose.OCR 主要針對印刷文字，但您可在呼叫 `RecognizeIma
 **測試版本：** Aspose.OCR 24.12 for .NET  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.OCR 進行語言選擇的影像文字擷取 C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [擷取文字影像 – OCR 設定](/ocr/net/ocr-settings/)
 - [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

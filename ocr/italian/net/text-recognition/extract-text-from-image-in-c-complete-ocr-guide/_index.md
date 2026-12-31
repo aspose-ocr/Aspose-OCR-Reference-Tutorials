@@ -25,10 +25,6 @@ title: Estrai testo da un'immagine in C# – Guida completa all'OCR
 url: /it/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine in C# – Guida completa OCR
 
 Ti è mai capitato di dover **estrarre testo da un'immagine** senza sapere quale libreria gestisse un enorme TIFF senza bloccarsi? Non sei solo. In molti progetti reali—pensa alla digitalizzazione di fatture o all'archiviazione di libri scansionati—la capacità di caricare un'immagine per l'OCR e poi riconoscere il testo da un TIFF diventa rapidamente una funzionalità decisiva.
@@ -45,8 +41,6 @@ In questa guida percorreremo una soluzione pratica che fa esattamente questo usa
 - (Opzionale) Una GPU che supporti CUDA 11+ – se non ne possiedi una, la libreria passerà automaticamente alla modalità CPU.
 
 Tutto qui. Iniziamo.
-
-![Estrai testo da immagine usando Aspose OCR in C#](image-placeholder.png "Estrai testo da immagine usando Aspose OCR in C#")
 
 ## Passo 1: Estrarre testo da immagine – Inizializzare il motore OCR
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Ora disponi di un esempio completo, end‑to‑end, che **estrae testo da file immagine** usando Aspose OCR in C#. Caricando l’immagine per l’OCR, invocando il motore per riconoscere testo da TIFF e gestendo scenari GPU vs. CPU, questo tutorial ti fornisce una base pronta per la produzione che puoi adattare a fatture, passaporti o qualsiasi documento scansionato.
 
 Qual è il prossimo passo? Prova a sostituire il TIFF con un PDF multi‑pagina, sperimenta con language pack personalizzati, o indirizza l’output verso una pipeline di elaborazione del linguaggio naturale per l’estrazione automatica dei dati. Il cielo è il limite—buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

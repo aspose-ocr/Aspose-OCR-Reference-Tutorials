@@ -24,10 +24,6 @@ title: Ví dụ Aspose OCR – Chuyển đổi văn bản hình ảnh sang JSON 
 url: /vi/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ví dụ aspose ocr – Chuyển đổi văn bản hình ảnh sang JSON trong C#
 
 Bạn đã bao giờ cần một **aspose ocr example** không chỉ đọc được hình ảnh mà còn xuất ra JSON gọn gàng để xử lý tiếp không? Bạn không phải là người duy nhất. Trong nhiều dự án—tự động hoá hoá đơn, quét biên lai, hoặc thậm chí lưu trữ tài liệu đơn giản—các nhà phát triển đều gặp cùng một rào cản: “Làm sao để lấy kết quả OCR vào định dạng mà API của tôi yêu thích?”  
@@ -220,8 +216,6 @@ The example focuses on a single image, but you can loop through each page image,
 - **JSON size:** If you only need the text, drop the `Regions` property to keep the payload tiny.  
 - **Version check:** This tutorial was tested with Aspose.OCR 23.9.0; newer versions keep the same API surface, but always glance at the release notes for breaking changes.
 
-![Mẫu đầu ra JSON OCR – ví dụ aspose ocr](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Kết luận
 
 Chúng ta đã đi qua một **aspose ocr example** hoàn chỉnh, đọc một hình ảnh, trích xuất văn bản và ghi kết quả vào file JSON bằng C# thuần. Giải pháp tự chứa, sẵn sàng cho môi trường production và dễ mở rộng—bất kể bạn muốn thêm hỗ trợ ngôn ngữ, điều chỉnh ngưỡng tin cậy, hay đưa JSON vào một dịch vụ downstream.
@@ -229,8 +223,3 @@ Chúng ta đã đi qua một **aspose ocr example** hoàn chỉnh, đọc một 
 Nếu bạn đang tìm bước tiếp theo, hãy thử nối tutorial này với một **C# OCR tutorial** tải JSON lên Azure Cognitive Search, hoặc thử nghiệm trích xuất bảng từ hoá đơn. Khi đã có JSON trong tay, mọi khả năng đều mở ra.
 
 Có ý tưởng nào muốn chia sẻ? Để lại bình luận, fork repo, hoặc nhắn tôi trên GitHub. Chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

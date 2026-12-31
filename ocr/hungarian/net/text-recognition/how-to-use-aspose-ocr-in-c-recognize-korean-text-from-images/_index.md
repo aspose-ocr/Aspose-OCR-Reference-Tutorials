@@ -25,10 +25,6 @@ title: Hogyan használjuk az Aspose OCR-t C#-ban – Koreai szöveg felismerése
 url: /hu/net/text-recognition/how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose OCR-t C#-ban – Koreai szöveg felismerése képekről
 
 Gondoltad már valaha, **hogyan használjuk az Aspose**-t a koreai karakterek kinyerésére egy fényképről? Lehet, hogy van egy képernyőképed egy utcajelzésről, egy beolvasott nyugtáról vagy egy mémről, amit kereshető szöveggé kellene alakítani. A jó hír, hogy az Aspose OCR ezt gyerekjátékként teszi, és nem kell alacsony szintű képfeldolgozási trükkökkel vesződni.
@@ -205,8 +201,3 @@ Mostanában bemutattuk, **hogyan használjuk az Aspose**-t **képszöveg konvert
 Most már beillesztheted ezt a kódrészletet nagyobb munkafolyamatokba – kötegelt feldolgozás, dokumentumarchiválás vagy akár valós‑időben működő fordító alkalmazások. Szeretnél továbbmenni? Próbáld ki az Aspose `Image.Preprocess()` metódusait, kísérletezz különböző nyelvekkel, vagy integráld a kimenetet az Azure Cognitive Services fordítással.
 
 Van még kérdésed a **koreai szöveg felismerésével** vagy más Aspose funkciókkal kapcsolatban? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

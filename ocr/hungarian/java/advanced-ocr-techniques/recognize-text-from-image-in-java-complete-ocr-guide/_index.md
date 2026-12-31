@@ -53,10 +53,6 @@ title: Képről szöveg felismerése Java-ban – teljes OCR útmutató
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről Java-ban – teljes OCR útmutató
 
 Ha Java alkalmazásban **szöveg felismerése képről** szükséges, ez a tutorial pontosan megmutatja, hogyan. A útmutató végére képes leszel szöveget kinyerni képfájlokból, javítani az OCR pontosságát, és PNG eszközökön OCR-t futtatni többmagos és GPU támogatással.
@@ -218,8 +214,6 @@ Mivel a motor már többmagos és GPU támogatásra van beállítva, ez a ciklus
 
 Az összes elemet egyesítve, itt egy önálló osztály, amelyet be tudsz másolni egy IDE-be, hozzáadni a megfelelő Maven függőséget, és azonnal futtatni:
 
-
-
 ## Mit érdemes következőként megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -227,8 +221,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Szöveg kinyerése képről Java-val az Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Kép konvertálása szöveggé az Aspose.OCR-rel](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

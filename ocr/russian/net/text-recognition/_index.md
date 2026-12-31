@@ -7,10 +7,6 @@ weight: 21
 url: /ru/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста
 
 ## Введение
@@ -39,7 +35,6 @@ url: /ru/net/text-recognition/
 
 ### [How to use OCR in C# with image recognition](./how-to-use-ocr-in-c-with-image-recognition/)
 
-
 ### [Создать поисковый PDF из изображения в C# – пошаговое руководство](./create-searchable-pdf-from-image-in-c-step-by-step-guide/)
 Научитесь преобразовывать изображения в PDF с поддержкой поиска, используя Aspose.OCR в C#. Пошаговое руководство для .NET-разработчиков.
 
@@ -52,7 +47,6 @@ url: /ru/net/text-recognition/
 
 ## Учебники по распознаванию текста
 ### [How to convert JPG to text in C# with Aspose OCR](./how-to-convert-jpg-to-text-in-c-with-aspose-ocr/)
-
 
 ### [Получите выбор для распознанных символов в распознавании изображений OCR](./get-choices-for-recognized-characters/)
 Усовершенствуйте свои .NET-приложения с помощью Aspose.OCR для точного распознавания символов. Следуйте нашему пошаговому руководству, чтобы получить варианты выбора распознанных символов при распознавании изображений.
@@ -1110,10 +1104,3 @@ url: /ru/net/text-recognition/
 Как выполнить OCR на PNG‑изображениях с Aspose OCR в C#.
 
 ### [Как выполнить OCR на PNG‑изображениях с Aspose OCR в C#](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

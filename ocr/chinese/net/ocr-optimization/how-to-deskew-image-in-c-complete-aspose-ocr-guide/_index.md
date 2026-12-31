@@ -51,10 +51,6 @@ title: 如何在 C# 中校正图像倾斜 – 完整的 Aspose.OCR 指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中校正图像倾斜 – 完整的 Aspose.OCR 指南
 
 是否曾想过 **如何在将图像文件输入 OCR 引擎之前进行倾斜校正**？你并不孤单。扫描的文档常常出现倾斜，而这微小的旋转会严重影响识别结果。好消息是？使用 Aspose.OCR，你只需几行 C# 代码就能将图像拉直（deskew）并进行清理。
@@ -278,8 +274,3 @@ Total: $1,250.00
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

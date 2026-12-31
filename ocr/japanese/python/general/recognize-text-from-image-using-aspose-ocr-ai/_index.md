@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-06
 description: Aspose OCRで画像からテキストを認識する – OCR用に画像を読み込む方法と、PythonでAIポストプロセッシングを使用して画像に対してOCRを実行する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -67,10 +67,6 @@ tags:
 title: Aspose OCR と AI を使用して画像からテキストを認識する
 url: /ja/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR と AI を使用した画像からのテキスト認識
 
@@ -274,8 +270,3 @@ Happy coding, and may your OCR results always be crystal‑clear!
 - [Aspose OCR を使用した画像からのテキスト抽出 – 手順別ガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [画像をテキストに変換 – URL から画像に対して OCR を実行](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

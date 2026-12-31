@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -60,12 +60,6 @@ title: Image to Text Java – Mengonversi Gambar ke Teks dan Mengambil Persegi P
 url: /id/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Gambar ke Teks Java – Mengonversi Gambar ke Teks dan Mengambil Persegi Panjang Area Teks
 
@@ -166,8 +160,6 @@ for (Rectangle r : rectResult) {
 ### Langkah 5: Dapatkan Persegi Panjang dengan Area Teks
 Ambil persegi panjang pembatas untuk setiap paragraf (atau tipe area lainnya). Langkah ini mengembalikan koleksi objek `Rectangle` yang secara tepat melingkupi blok teks yang terdeteksi, memungkinkan Anda menyorot atau memproses lebih lanjut bagian‑bagian individual.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Masalah Umum & Pemecahan Masalah
 
 | Gejala | Penyebab Kemungkinan | Solusi |
@@ -208,10 +200,3 @@ Dalam **aspose ocr java tutorial** ini Anda belajar cara **convert image to text
 - [Ekstrak Gambar Teks – Dasar OCR dengan Aspose.OCR untuk Java](/ocr/java/ocr-basics/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

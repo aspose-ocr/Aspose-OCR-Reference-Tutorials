@@ -53,10 +53,6 @@ title: สกัดข้อความจากภาพด้วย Aspose OC
 url: /th/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากภาพด้วย Aspose OCR – การสอน Java ฉบับสมบูรณ์
 
 เคยต้องการ **สกัดข้อความจากภาพ** แต่ไม่แน่ใจว่าห้องสมุดใดจะให้ความเร็วและความแม่นยำที่คุณต้องการหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการ—เช่น การสแกนใบแจ้งหนี้, การแปลงใบเสร็จเป็นดิจิทัล, หรือการจัดเก็บเอกสารหลายภาษา—ความสามารถในการดึงอักขระออกจากรูปภาพโดยตรงเป็นตัวเปลี่ยนเกมอย่างแท้จริง
@@ -296,8 +292,3 @@ ocrEngine.setLanguage(detected);
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

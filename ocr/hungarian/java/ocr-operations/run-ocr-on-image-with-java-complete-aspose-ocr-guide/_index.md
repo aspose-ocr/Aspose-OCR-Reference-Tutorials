@@ -24,13 +24,6 @@ title: OCR futtatása képen Java-val – Teljes Aspose OCR útmutató
 url: /hu/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Java-val – Teljes Aspose OCR útmutató
 
 Valaha szükséged volt **OCR futtatása képen** fájlok futtatására, de nem tudtad, hol kezdj hozzá? Lehet, hogy van néhány PNG képernyőfotód, amelyek hindi szöveget tartalmaznak, és azon tűnődsz, hogy a Java ki tudja-e nyerni a szavakat anélkül, hogy hatalmas gépi tanulási környezetre lenne szükség. A jó hír: meg tudod, és meglepően egyszerű az Aspose OCR használatával.
@@ -204,8 +197,3 @@ Most bemutattuk, hogyan **OCR futtatása képen** fájlokat használhatunk az As
 Készen állsz a következő kihívásra? Próbáld megcserélni a `Language.HINDI`‑t `Language.AUTO`‑ra, és adj egy vegyes írású dokumentumot, vagy kísérletezz PDF bemenettel (az Aspose OCR PDF‑et is támogat). Ezt a kódrészletet be is illesztheted egy Spring Boot REST végpontra, hogy OCR‑t webszolgáltatásként biztosíts.
 
 Boldog kódolást, és legyenek a képeid mindig olvashatóak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 如何在 Java 中使用 OCR 和 GPU 识别文本图像
 url: /zh/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR 和 GPU 识别文本图像
 
 是否曾想过 **如何使用 OCR** 从图片中提取文本，而无需编写成千上万行代码？你并不孤单。在许多项目中——发票扫描、收据处理，或仅仅是数字化旧文档——开发者需要一种可靠的方式来 **识别文本图像** 文件，尤其是经常包含干净、高分辨率图形的 PNG。  
@@ -168,8 +164,6 @@ A: 是的——免费试用可用于开发和测试，付费许可证可去除�
 
 如对 OCR、GPU 加速或 Aspose 功能有更多疑问，欢迎留言或查阅官方 Aspose OCR 文档获取更深入的自定义选项。祝编码愉快！ 🚀
 
-![如何使用 OCR 的示意图](https://example.com/images/ocr-gpu-diagram.png "如何使用 OCR 的示意图")
-
 ---
 
 **最后更新：** 2026-09-18  
@@ -249,11 +243,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [使用 Aspose.OCR 检测区域模式从 Java 图像提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose.OCR 通过语言进行图像文本 OCR 的方法](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Java 中预处理图像 OCR 提升准确性并提取文本](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

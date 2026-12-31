@@ -21,10 +21,6 @@ title: Aspose OCRでフィルターを使用する方法 – テキスト抽出�
 url: /ja/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR でフィルターを使用する方法 – テキスト抽出を向上させる
 
 画像からテキストを読み取る際に、**フィルターの使い方**でよりクリーンな結果を得られるか気になったことはありませんか？あなたは一人ではありません。ノイズの多いレシートや傾いたスキャン画像が OCR の出力を乱すことに、多くの開発者が壁にぶつかります。朗報は、Aspose OCR がカスタム画像処理コードを書かずに **OCR の精度を大幅に向上** させる前処理フィルターをいくつか提供していることです。
@@ -164,8 +160,6 @@ Total         $4.45
 
 ## ビジュアルサマリー
 
-![フィルター適用後に抽出されたテキストを示す OCR エンジン出力のスクリーンショット](https://example.com/ocr-output.png "フィルター使用後の OCR 出力")
-
 *Alt text: フィルター適用後に抽出されたテキストを示す OCR エンジン出力のスクリーンショット.*
 
 ---
@@ -214,8 +208,3 @@ Aspose OCR は PDF やマルチページ TIFF を処理できます。各ペ�
 これらすべてのトピックは、**フィルターの使い方** と **OCR 前処理ステップ** という共通基盤に基づいており、データパイプラインをクリーンかつ信頼性の高いものに保ちます。
 
 *Happy coding! フィルターの組み合わせで壁にぶつかったり、面白いアイデアがあればコメントで共有してください。会話を続けましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

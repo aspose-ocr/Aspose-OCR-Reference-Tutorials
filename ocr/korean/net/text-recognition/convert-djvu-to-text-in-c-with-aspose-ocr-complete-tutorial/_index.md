@@ -22,10 +22,6 @@ title: Aspose OCR을 사용한 C#에서 Djvu를 텍스트로 변환 – 완전 �
 url: /ko/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose OCR을 사용한 Djvu 텍스트 변환 – 완전 가이드
 
 **Djvu를 텍스트로 변환**해야 하는데 어떤 라이브러리를 써야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 DjVu 문서에서 검색 가능한 문자열을 추출하려다 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 저수준 픽셀 조작 없이도 **이미지에서 텍스트 인식**을 손쉽게 할 수 있습니다—DjVu도 포함됩니다.
@@ -42,8 +38,6 @@ url: /ko/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete
 * Visual Studio 2022 또는 선호하는 C# 편집기
 
 그게 전부입니다—특별한 것이 필요하지 않아요. 위 항목만 갖추면 Djvu를 텍스트로 변환할 준비가 된 것입니다.
-
-![Djvu를 텍스트로 변환 예시](image-placeholder.png "Aspose OCR이 DjVu 파일에서 텍스트를 추출하는 스크린샷")
 
 ## Step 1: Aspose.OCR NuGet 패키지 설치
 
@@ -197,8 +191,3 @@ class DjvuMultiPageDemo
 ---
 
 *코딩 즐겁게! 문제가 생기면 아래 댓글에 남겨 주세요—함께 해결해 봅시다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

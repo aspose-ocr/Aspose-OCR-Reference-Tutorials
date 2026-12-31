@@ -22,10 +22,6 @@ title: c# OCR útmutató – Szöveg kinyerése JPEG képekből
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-jpeg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Szöveg kinyerése JPEG képekből
 
 Valaha szükséged volt egy **c# OCR tutorial**-ra, hogy szöveget nyerj ki egy beolvasott nyugtából vagy egy dokumentum fényképéből? Nem vagy egyedül. Sok valós alkalmazásban—költségkövetők, automatizált adatbevitel, vagy akár egy gyors jegyzetkészítő eszköz—szükséged lesz arra, hogy **extract text from JPEG** fájlokból valós időben.
@@ -40,8 +36,6 @@ Ebben az útmutatóban egy teljes, azonnal futtatható megoldást adunk. Megtanu
 - Egy minta JPEG kép, például `receipt.jpg`, egy olyan mappában elhelyezve, amelyre hivatkozhatsz.
 
 Ennyi. Ha már van Visual Studio-d, nyiss egy új konzolprojektet, és készen állsz a másolás‑beillesztésre.
-
-![c# OCR tutorial példa, amely egy nyugta képet dolgoz fel](https://example.com/placeholder.jpg "c# OCR tutorial példa")
 
 *(Alt text: c# OCR tutorial – képernyőkép az OCR motor nyugta kép feldolgozásáról)*
 
@@ -163,8 +157,3 @@ Most már van egy **c# OCR tutorial**, amely végigvezet a JPEG nyugtából szö
 - **Váltás egy másik OCR szolgáltatóra** – a legtöbb kereskedelmi SDK hasonló osztályokat (`Engine`, `Config`, `Result`) tesz elérhetővé, így a tanult minta könnyen átvihető.
 
 Próbáld ki, finomítsd a beállításokat, és meglátod, milyen gyorsan válhat az OCR egy megbízható része a C# eszköztáradnak. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

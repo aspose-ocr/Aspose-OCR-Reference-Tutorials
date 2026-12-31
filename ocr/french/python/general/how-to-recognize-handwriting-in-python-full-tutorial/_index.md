@@ -22,10 +22,6 @@ title: Comment reconnaître l'écriture manuscrite en Python – Tutoriel comple
 url: /fr/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment reconnaître l'écriture manuscrite en Python – Tutoriel complet
 
 Vous avez déjà eu besoin de **comment reconnaître l'écriture manuscrite** dans un projet Python mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul — les développeurs demandent constamment « Puis‑je extraire du texte d'une note numérisée ? ». La bonne nouvelle, c’est que les bibliothèques OCR modernes rendent cela très simple. Dans ce guide, nous allons parcourir **comment reconnaître l'écriture manuscrite** en utilisant Aspose OCR, et vous apprendrez également à **extraire du texte manuscrit** de façon fiable.
@@ -37,7 +33,7 @@ Nous couvrirons tout, de l'installation de la bibliothèque à l'ajustement des 
 ## Ce dont vous aurez besoin
 
 - **Python 3.9+** (la dernière version stable fonctionne le mieux)  
-- **Aspose.OCR for Python via .NET** – installez avec `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installez avec `pip install aspose-ocr-python-net`  
 - Une **image manuscrite** (JPEG/PNG) que vous souhaitez traiter  
 - Optionnel : un environnement virtuel pour garder les dépendances propres  
 
@@ -55,7 +51,7 @@ Tout d’abord, nous avons besoin du moteur OCR lui‑même. Aspose fournit une 
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ Nous avons couvert **comment reconnaître l'écriture manuscrite** en Python du 
 Ensuite, vous pourrez explorer la **reconnaissance de texte manuscrit python** pour des notes multilingues, ou combiner l’OCR avec le traitement du langage naturel pour résumer automatiquement les comptes‑rendus de réunion. Le ciel est la limite — essayez et laissez votre code donner vie aux griffonnages.
 
 Bon codage, et n’hésitez pas à poser vos questions dans les commentaires !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

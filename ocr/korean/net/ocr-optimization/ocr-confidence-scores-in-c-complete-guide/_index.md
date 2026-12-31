@@ -30,10 +30,6 @@ title: C#에서 OCR 신뢰도 점수 – 완전 가이드
 url: /ko/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 신뢰도 점수 – 완전 가이드
 
 이미지에서 텍스트를 *추출*해야 할 때 **OCR confidence scores**가 궁금했던 적 있나요? 비용 추적을 위해 **read receipt image** 파일을 읽고 엔진이 확신하지 못하는 문자들을 알고 싶을 수도 있습니다. 좋은 소식은? Aspose.OCR을 사용하면 몇 줄의 C# 코드만으로 JPG에서 신뢰도 백분율, 경계 상자, 그리고 일반 텍스트를 가져올 수 있습니다.
@@ -81,7 +77,7 @@ using Aspose.OCR.Models;
 
 ## 단계 2 – OCR 신뢰도 점수 및 OCR 경계 상자 가져오기
 
-이것이 튜토리얼의 핵심입니다. 각 인식된 문자에 **confidence score**와 **bounding box**(문자를 둘러싼 사각형)가 포함되도록 엔진을 구성합니다. H2 헤더 자체가 주요 키워드를 포함하고 있어 SEO 규칙을 만족합니다.
+이것이 튜토리얼의 핵심입니다. 각 인식된 문자에 **confidence score**와 **bounding box**(문자를 둘러싼 사각형)가 포함되도록 엔진을 구성합니다.
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -258,8 +254,3 @@ foreach (var file in System.IO.Directory.GetFiles(folder, "*.jpg"))
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지 인식에서 인식된 문자에 대한 OCR 문자 선택 가져오기](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [이미지 인식에서 JSON 결과를 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,8 @@ schemas:
   - answer: Check the image resolution (≥300 dpi is ideal) and consider enabling binarization.
       Also, verify that the correct language is set.
     question: What if the OCR returns garbled characters?
-  - answer: 'Yes. `result.getWords()` returns a collection where each `OcrWord` has
-      a `getConfidence()` method. ## Conclusion You now have a solid **java ocr example**
-      that demonstrates how to **load image ocr**, **recognize text java**, and **extract
-      text aspose** from a JPEG file. The snippet runs out‑of‑the‑b'
+  - answer: Yes. `result.getWords()` returns a collection where each `OcrWord` has
+      a `getConfidence()` method.
     question: Is there a way to get confidence scores for each word?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: जावा OCR उदाहरण – छवि लोड करें और Aspose के साथ पाठ पहचानें
 url: /hi/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR उदाहरण – Aspose के साथ छवि लोड करें और टेक्स्ट पहचानें
 
@@ -231,8 +225,3 @@ A: हाँ। `result.getWords()` एक कलेक्शन लौटात
 - [Aspose OCR के साथ टेक्स्ट इमेज पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ इमेज से टेक्स्ट निकालें (Java)](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR BufferedImage का उपयोग करके Java में इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

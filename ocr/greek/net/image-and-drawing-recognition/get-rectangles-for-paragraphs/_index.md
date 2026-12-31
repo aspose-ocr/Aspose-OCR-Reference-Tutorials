@@ -10,10 +10,6 @@ url: /el/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Ορθογώνια για Παραγράφους στην OCR Αναγνώριση Εικόνας
 
 ## Εισαγωγή
@@ -128,10 +124,3 @@ rectangles.ForEach(a => Console.WriteLine($"x:{a.X} y:{a.Y} width:{a.Width} heig
 **Τελευταία ενημέρωση:** 2025-12-17  
 **Δοκιμασμένο με:** Aspose.OCR 24.11 για .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

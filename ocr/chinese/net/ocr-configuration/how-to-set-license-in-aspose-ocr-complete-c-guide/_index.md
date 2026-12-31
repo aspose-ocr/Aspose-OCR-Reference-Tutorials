@@ -20,10 +20,6 @@ title: 如何在 Aspose OCR 中设置许可证 – 完整 C# 指南
 url: /zh/net/ocr-configuration/how-to-set-license-in-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose OCR 中设置许可证 – 完整 C# 指南
 
 在 Aspose OCR 中设置许可证是开发者常见的难题。在本教程中，我们将逐步演示如何设置许可证、将其嵌入为资源以及从流中加载——让您能够在没有恼人的试用模式水印的情况下开始 OCR。
@@ -223,8 +219,3 @@ Recognized text:
 我们展示了在 Aspose OCR 中 **how to set license** 的三种可靠技术：从文件加载、将 `.lic` 嵌入为资源以及通过流应用。遵循代码示例，注意常见陷阱，您的 OCR 引擎即可全速运行——没有试用水印，也没有意外。
 
 祝编码愉快，愿您的 OCR 结果清晰如晶！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

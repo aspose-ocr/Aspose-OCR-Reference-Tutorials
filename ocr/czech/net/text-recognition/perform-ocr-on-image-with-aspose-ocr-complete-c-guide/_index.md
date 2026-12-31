@@ -30,10 +30,6 @@ title: Provést OCR na obrázku s Aspose.OCR – Kompletní průvodce C#
 url: /cs/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku s Aspose.OCR – Kompletní průvodce v C#  
 
 Už jste se někdy zamýšleli, jak **perform OCR on image** soubory, aniž byste strávili hodiny hledáním správné knihovny? Podle mé zkušenosti Aspose.OCR dělá celý proces jako procházku v parku, zejména když potřebujete **extract text from png** soubory psané cyrilicí.  
@@ -41,8 +37,6 @@ Už jste se někdy zamýšleli, jak **perform OCR on image** soubory, aniž byst
 V tomto tutoriálu projdeme reálným příkladem, který nejen **convert image to text**, ale také vám ukáže, jak **recognize text from png** a **read Russian text** spolehlivě. Na konci budete mít připravenou konzolovou aplikaci, která vytiskne výsledek OCR přímo do konzole.
 
 ---
-
-![pracovní diagram provádění OCR na obrázku](image-placeholder.png "pracovní diagram provádění OCR na obrázku")
 
 ## Provádění OCR na obrázku – Krok za krokem implementace
 
@@ -173,8 +167,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznat text z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Převod obrázku na text – Provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

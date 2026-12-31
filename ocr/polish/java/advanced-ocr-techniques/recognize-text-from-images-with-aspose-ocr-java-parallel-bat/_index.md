@@ -59,10 +59,6 @@ title: Rozpoznawanie tekstu z obrazów przy użyciu Aspose OCR – Przewodnik po
 url: /pl/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazów – Aspose OCR Java Parallel Batch Tutorial
 
 Zastanawiałeś się kiedyś, jak **rozpoznawać tekst z obrazów** w sposób, który nie blokuje interfejsu użytkownika? Może masz folder pełen skanów, zrzutów ekranu lub mieszankę plików PNG i JPEG i potrzebujesz tekstu jak najszybciej. Dobra wiadomość? Dzięki Aspose OCR dla Javy możesz uruchomić wielowątkowy batch, który **wyodrębnia tekst z png** (i innych formatów), a Ty możesz wypić kawę.
@@ -322,8 +318,3 @@ Miłego kodowania i niech Twoje wyodrębnianie tekstu będzie szybkie i precyzyj
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

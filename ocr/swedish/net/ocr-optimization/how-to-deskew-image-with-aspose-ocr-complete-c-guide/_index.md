@@ -23,10 +23,6 @@ title: Hur du räta upp en bild med Aspose OCR – Komplett C#-guide
 url: /sv/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur att räta upp bild med Aspose OCR – Komplett C#-guide
 
 Har du någonsin undrat **hur man räta upp bild** innan du matar den till en OCR-motor? Du är inte ensam—snedvridna skanningar, foton tagna i en vinkel, eller till och med lätt sneda PDF-filer kan störa vilket text‑igenkänningsbibliotek som helst.  
@@ -208,8 +204,3 @@ Redo för nästa utmaning? Prova att kedja ihop flera bilder för att skapa ett 
 Har du frågor om en specifik filtyp eller behöver hjälp med att justera `ContrastBoost`‑värdet? Lämna en kommentar nedan eller bege dig till Aspose‑forumen. Lycka till med kodandet, och må din OCR alltid vara prick‑perfekt!  
 
 ![Diagram som visar originalsned bild till vänster och den räta, rengjorda resultatet till höger](deskew-diagram.png "Diagram som visar originalsned bild och räta resultat – exempel på hur man räta upp bild")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

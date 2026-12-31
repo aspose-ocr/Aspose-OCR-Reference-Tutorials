@@ -24,10 +24,6 @@ title: Så använder du Aspose – Extrahera kvittodata från bilder i C#
 url: /sv/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Aspose – Extrahera kvittodata från bilder i C#
 
 Har du någonsin undrat **how to use Aspose** för att hämta strukturerad information från ett foto av ett kvitto? Du är inte ensam. Oavsett om du bygger en utgiftsspårningsapp eller automatiserar fakturainmatning, är smärtan densamma: du har en PNG eller JPEG, och du behöver butiksnamnet, datumet och totalbeloppet utan manuell inmatning.
@@ -248,8 +244,3 @@ I den här guiden gick vi igenom **how to use Aspose** för att **load receipt i
 Nästa steg? Försök att mata in de extraherade värdena i en databas, generera en PDF‑sammanfattning av kvittot, eller till och med mata dem i en maskininlärningsmodell för kostnadsklassificering. Du kan också experimentera med andra strukturerade dokumenttyper som fakturor eller fraktetiketter—Asposes `ExtractInvoiceData` fungerar på ett mycket liknande sätt.
 
 Har du frågor om specialfall eller vill se hur man hanterar flersidiga PDF‑filer? Lämna en kommentar eller kolla den officiella Aspose.OCR‑dokumentationen för avancerade scenarier. Lycka till med kodandet, och njut av enkelheten med **how to use Aspose** för kvittoautomatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

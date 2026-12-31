@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Pelajari cara mendeteksi bahasa dari gambar dan mengekstrak teks menggunakan
   OCR dalam Python. Tutorial langkah demi langkah yang mencakup deteksi bahasa otomatis
   dan ekstraksi teks.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -51,10 +51,6 @@ tags:
 title: Cara Mendeteksi Bahasa dari Gambar dengan OCR – Panduan Python Lengkap
 url: /id/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mendeteksi Bahasa dari Gambar dengan OCR – Panduan Python Lengkap
 
@@ -287,17 +283,10 @@ Punya pertanyaan tentang kasus edge, atau ingin berbagi contoh penggunaan keren?
 
 ![cara mendeteksi bahasa dari gambar](ocr-demo.png "Tangkapan layar yang menunjukkan cara mendeteksi bahasa dari gambar menggunakan Python OCR")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Menggunakan AspOCR: Filter Pra‑proses OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

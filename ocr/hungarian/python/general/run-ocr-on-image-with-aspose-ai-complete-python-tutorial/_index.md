@@ -36,10 +36,6 @@ title: OCR futtatása képen az Aspose AI-val – Teljes Python oktatóanyag
 url: /hu/python/general/run-ocr-on-image-with-aspose-ai-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen az Aspose AI‑val – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **run OCR on image** fájlokon anélkül, hogy alacsony szintű API‑kkal küzdenél? Nem vagy egyedül. Sok projektben – számlafeldolgozás, nyugták beolvasása vagy régi dokumentumok digitalizálása – a képből tiszta, kereshető szöveg kinyerése az első, és gyakran legnehezebb lépés.
@@ -62,7 +58,7 @@ Ennyi—nincs nehéz OCR motor, nincs külső felhőhívás, csak egyetlen pip t
 Nyiss egy terminált, és futtasd:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A csomag betölti a mag OCR motorját, valamint a könnyű `aspose.ocr` névteret, amelyet az egész útmutató során használni fogunk.
@@ -246,11 +242,5 @@ Sikeresen **run OCR on image** fájlokon használtuk az Aspose OCR‑t, bemutatt
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR for .NET‑tel](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

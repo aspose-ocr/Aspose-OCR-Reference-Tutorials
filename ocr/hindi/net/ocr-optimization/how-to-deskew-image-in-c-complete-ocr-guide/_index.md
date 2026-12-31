@@ -23,10 +23,6 @@ title: C# में छवि को डेस्क्यू कैसे क�
 url: /hi/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू कैसे करें – पूर्ण OCR गाइड
 
 क्या आपको OCR चलाने से पहले **how to deskew image** करने की ज़रूरत पड़ी है, लेकिन यह नहीं पता था कि कौन से फ़िल्टर लागू करें? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब स्रोत फोटो थोड़ा तिरछा या शोरयुक्त होता है। अच्छी खबर? कुछ ही C# लाइनों और Aspose.OCR के साथ आप इमेज को सीधा, साफ़ कर सकते हैं, और अंत में इमेज से टेक्स्ट को प्रभावशाली सटीकता के साथ निकाल सकते हैं।
@@ -236,8 +232,3 @@ Aspose.OCR PDF पेजों को इमेज के रूप में �
 ---
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

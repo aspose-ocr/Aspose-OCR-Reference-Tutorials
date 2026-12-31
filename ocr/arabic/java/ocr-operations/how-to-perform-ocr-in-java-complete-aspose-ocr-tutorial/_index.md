@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في جافا – دليل Aspose OCR الكا�
 url: /ar/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في جافا – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على ملف PNG دون التعامل مع معالجة الصور منخفضة المستوى؟ لست وحدك. في العديد من المشاريع—مسح الفواتير، رقمنة الإيصالات، أو ببساطة استخراج النص من لقطات الشاشة—يحتاج المطورون إلى طريقة موثوقة **لتعرف النص من صورة**. الخبر السار؟ مع Aspose OCR لجافا يمكنك **تحويل الصورة إلى نص** في بضع أسطر من الشيفرة.
@@ -223,8 +219,3 @@ public class AsposeOcrDemo {
 لا تتردد في تجربة لغات مختلفة، إعدادات DPI، ومعالجة الدُفعات—هذه التعديلات غالبًا ما تُحدث الفارق بين نموذج أولي غير مستقر وحل جاهز للإنتاج. إذا أعجبك هذا الدليل، اطلع على شروحاتنا حول **معالجة الصور مسبقًا لـ OCR** و**دمج نتائج OCR مع Elasticsearch** لأرشفة مستندات قابلة للبحث.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

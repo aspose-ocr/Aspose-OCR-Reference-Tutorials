@@ -47,10 +47,6 @@ url: /ja/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 後処理 – 文字選択を取得
 
 ## はじめに
@@ -185,22 +181,25 @@ Aspose は **開発者単位**、**サイト全体**、**クラウドベース**
 
 はい、Aspose のウェブサイトから完全機能の無料トライアルをダウンロードできます。トライアル版はすべての機能を含み、文字選択機能を制限なく評価できます。出力に評価ステータスを示す透かしが付くだけです。
 
-## 追加 FAQ（AI 向け）
+### Q6: OCR 後処理はどのように OCR 精度を向上させますか？
 
-**Q: OCR 後処理はどのように OCR 精度を向上させますか？**  
-A: 認識文字リストで返される代替文字を調べ、コンテキストに応じたルール（例: 辞書チェック）を適用して最も可能性の高いグリフを選択することで、誤認識を減らします。
+認識文字リストで返される代替文字を調べ、コンテキストに応じたルール（例: 辞書チェック）を適用して最も可能性の高いグリフを選択することで、誤認識を減らします。
 
-**Q: 認識文字リストを上位 3 つの選択肢だけに絞れますか？**  
-A: はい、各 `char[]` を走査し、最初の 3 要素（最も信頼度の高い代替）を使用します。
+### Q7: 認識文字リストを上位 3 つの選択肢だけに絞れますか？
 
-**Q: `RecognitionCharactersList` はすべての言語で利用可能ですか？**  
-A: このリストはすべてのサポート言語で生成されますが、代替の豊富さは `RecognitionSettings` で設定された言語モデルに依存します。
+はい、各 `char[]` を走査し、最初の 3 要素（最も信頼度の高い代替）を使用します。
 
-**Q: このチュートリアルはどの .NET バージョンに対応していますか？**  
-A: コードは .NET Framework 4.6 以上、.NET Core 3.1、.NET 5、.NET 6 以上で動作します。
+### Q8: `RecognitionCharactersList` はすべての言語で利用可能ですか？
 
-**Q: さらに多くの Aspose OCR サンプルはどこで見つけられますか？**  
-A: 公式の Aspose ドキュメントと GitHub リポジトリに、追加のサンプルと完全な **Aspose OCR チュートリアル** コレクションが含まれています。
+このリストはすべてのサポート言語で生成されますが、代替の豊富さは `RecognitionSettings` で設定された言語モデルに依存します。
+
+### Q9: このチュートリアルはどの .NET バージョンに対応していますか？
+
+コードは .NET Framework 4.6 以上、.NET Core 3.1、.NET 5、.NET 6 以上で動作します。
+
+### Q10: さらに多くの Aspose OCR サンプルはどこで見つけられますか？
+
+公式の Aspose ドキュメントと GitHub リポジトリに、追加のサンプルと完全な **Aspose OCR チュートリアル** コレクションが含まれています。
 
 ## 結論
 
@@ -212,15 +211,8 @@ A: 公式の Aspose ドキュメントと GitHub リポジトリに、追加の�
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.OCR for .NET を使用した画像からのテキスト抽出方法](/ocr/net/text-recognition/get-recognition-result/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET による OCR 最適化](/ocr/net/ocr-optimization/)
 - [許可文字の指定 OCR – Aspose.OCR for .NET の使用](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

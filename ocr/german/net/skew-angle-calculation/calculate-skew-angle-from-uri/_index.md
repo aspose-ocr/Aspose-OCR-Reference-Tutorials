@@ -72,10 +72,6 @@ url: /de/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die OCR-Genauigkeit verbessert – Schrägwinkel aus URI berechnen
 
 ## Einführung
@@ -200,19 +196,12 @@ A: Siehe die [documentation](https://reference.aspose.com/ocr/net/) für detaill
 
 ---
 
-**Last Updated:** 2026-08-17  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Zuletzt aktualisiert:** 2026-08-17  
+**Getestet mit:** Aspose.OCR for .NET 24.11  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 
 - [Schrägwinkel für OCR-Bildvorverarbeitung berechnen](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Text aus Bild extrahieren – OCR-Optimierung mit Aspose.OCR für .NET](/ocr/net/ocr-optimization/)
 - [OCR-Genauigkeit mit Rechtschreibprüfung in Bildern verbessern](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

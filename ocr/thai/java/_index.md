@@ -52,10 +52,6 @@ url: /th/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ Aspose OCR Java – คำแนะนำและตัวอย่างครบถ้วน
 
 ## บทนำ
@@ -137,20 +133,12 @@ A: ใช้ workflow **ocr pdf to text**: โหลด PDF ด้วย `OcrEng
 **Q: วิธีใดช่วยปรับปรุงความแม่นยำของ OCR สำหรับสแกนที่มีสัญญาณรบกวน?**  
 A: ทำการประมวลผลภาพล่วงหน้า (ไบนารี, กำจัดสัญญาณรบกวน), คำนวณและแก้ไขเอียง, และระบุภาษาที่ถูกต้องก่อนทำการจดจำ
 
-**Last Updated:** 2026-07-04  
-**Tested With:** Aspose.OCR for Java 24.12  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-04  
+**ทดสอบด้วย:** Aspose.OCR for Java 24.12  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [รับรู้ข้อความจากภาพด้วย Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธีตั้งค่าใบอนุญาตและตรวจสอบใบอนุญาต Aspose.OCR ใน Java](/ocr/java/ocr-basics/set-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

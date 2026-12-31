@@ -21,10 +21,6 @@ title: 如何使用 Aspose —— 在 C# 中从图像提取收据数据
 url: /zh/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose – 从图像中提取收据数据（C#）
 
 是否曾想过 **how to use Aspose** 从收据照片中提取结构化信息？你并非唯一。无论是构建费用跟踪应用还是自动化发票录入，痛点都是相同的：你有一张 PNG 或 JPEG，需要商家名称、日期和总金额，而不想手动输入。
@@ -245,8 +241,3 @@ namespace ReceiptExtractor
 下一步？尝试将提取的值写入数据库，生成 PDF 收据摘要，甚至将其输入机器学习模型进行费用分类。你还可以尝试其他结构化文档类型，如发票或运单——Aspose 的 `ExtractInvoiceData` 以非常相似的方式工作。
 
 对边缘情况有疑问或想了解如何处理多页 PDF？请留言或查阅官方 Aspose.OCR 文档获取高级案例。祝编码愉快，尽情享受 **how to use Aspose** 在收据自动化中的简便！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

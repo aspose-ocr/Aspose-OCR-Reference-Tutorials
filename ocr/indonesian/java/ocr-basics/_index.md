@@ -10,10 +10,6 @@ url: /id/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Gambar Teks – Dasar-dasar OCR
 
 ## Pendahuluan
@@ -160,13 +156,6 @@ Panduan langkah demi langkah untuk melakukan OCR pada gambar menggunakan Aspose.
 
 ---
 
-**Last Updated:** 2025-12-08  
-**Tested With:** Aspose.OCR for Java 24.11  
-**Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Terakhir Diperbarui:** 2025-12-08  
+**Diuji Dengan:** Aspose.OCR for Java 24.11  
+**Penulis:** Aspose

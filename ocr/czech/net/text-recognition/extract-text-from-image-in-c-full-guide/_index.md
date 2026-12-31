@@ -19,10 +19,6 @@ title: Extrahování textu z obrázku v C# – Kompletní průvodce
 url: /cs/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v C# – Kompletní průvodce
 
 Potřebujete **extrahovat text z obrázku** rychle a spolehlivě? S Aspose OCR to můžete udělat během několika řádků C#. Také vám ukážeme, jak **přidat konzolový logger**, abyste mohli sledovat, jak OCR engine tiše oznamuje svůj postup přímo ve vašem terminálu.
@@ -287,8 +283,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

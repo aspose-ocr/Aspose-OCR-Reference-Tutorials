@@ -24,10 +24,6 @@ title: Jak zlepšit přesnost OCR v C# – kompletní průvodce
 url: /cs/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit přesnost OCR v C# – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak zlepšit OCR**, když text, který potřebujete, vypadá rozmazaně, nakřivo nebo je prostě šumivý? Nejste v tom sami. V reálných projektech často rozmazané foto účtenky nebo naskenovaná smlouva přináší zkreslené znaky, pokud neprovedete několik dalších kroků.  
@@ -171,8 +167,3 @@ Nyní máte konkrétní, end‑to‑end příklad, který ukazuje **jak zlepšit
 Odtud můžete zkoumat pokročilejší témata, jako jsou vlastní slovníky, dávkové zpracování nebo integrace OCR pipeline do cloudové funkce. Nebojte se experimentovat—například vyzkoušejte jinou kombinaci filtrů nebo vyměňte Aspose za jinou knihovnu a podívejte se, jak se výsledky liší.
 
 **Šťastné programování a ať vaše OCR vždy čte čistě!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

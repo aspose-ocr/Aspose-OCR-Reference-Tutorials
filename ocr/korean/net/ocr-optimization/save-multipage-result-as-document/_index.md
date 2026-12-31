@@ -15,10 +15,6 @@ url: /ko/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지를 PDF C# 로 변환 – 다중 페이지 OCR 결과 저장
 
 ## 소개
@@ -160,10 +156,3 @@ A: 예, 이 라이브러리는 Azure Functions, AWS Lambda 등 .NET 런타임이
 **마지막 업데이트:** 2026-04-29  
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

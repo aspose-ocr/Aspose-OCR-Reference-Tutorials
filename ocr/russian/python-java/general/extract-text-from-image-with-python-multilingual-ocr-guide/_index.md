@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Извлечение текста из изображения с помощью Aspose OCR в Python. Узнайте,
   как извлекать текст, преобразовывать изображение в текст и загружать изображение
   для OCR с поддержкой нескольких языков.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -25,10 +25,6 @@ title: Извлечение текста из изображения с помо
   OCR
 url: /ru/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # извлечение текста из изображения с помощью Python – Руководство по многоязычному OCR
 
@@ -221,10 +217,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 Счастливого кодинга, и пусть ваши OCR‑конвейеры всегда работают точно!  
 
 ---  
-
-![Снимок экрана извлечённого многоязычного текста – пример извлечения текста из изображения](image-placeholder.png "пример извлечения текста из изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

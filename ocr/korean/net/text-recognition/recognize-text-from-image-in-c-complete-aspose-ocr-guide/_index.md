@@ -22,10 +22,6 @@ title: C#에서 이미지의 텍스트 인식 – 완전한 Aspose OCR 가이드
 url: /ko/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식 – 전체 C# Aspose OCR 튜토리얼
 
 이미 **recognize text from image** 해야 하는데 어떤 라이브러리가 신뢰할 수 있는 결과를 줄지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 스캔한 청구서, 오래된 DJVU 파일, 혹은 단순한 PNG 스크린샷을 다루든, 정확한 문자를 추출하는 일은 마치 고대 문자를 해독하는 듯한 느낌일 수 있습니다.
@@ -218,8 +214,3 @@ for (int i = 0; i < stream.PageCount; i++)
 - 추출된 텍스트를 검색 가능한 PDF 로 변환하기 위해 Aspose의 PDF 변환 기능 활용.
 
 DPI를 조정하고 다양한 이미지 포맷을 실험해 보면서 OCR 엔진이 무거운 작업을 대신하도록 해보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

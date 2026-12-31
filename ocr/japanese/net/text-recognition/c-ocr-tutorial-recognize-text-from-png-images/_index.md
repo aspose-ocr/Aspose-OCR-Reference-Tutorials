@@ -20,10 +20,6 @@ title: C# OCRチュートリアル：PNG画像からテキストを認識する
 url: /ja/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR チュートリアル – PNG 画像からテキストを認識する
 
 スキャンした請求書を数行のコードで編集可能なテキストに変換できる **c# ocr tutorial** が欲しいことはありませんか？ あなたは一人ではありません。請求書自動化ツールを構築している場合でも、スクリーンショットからデータを抽出しようとしている場合でも、PNG 画像からテキストを認識することは一般的な課題です。このガイドでは、画像ファイルからテキストを抽出する方法、キリル文字言語モジュールを自動的にロードする方法、結果をコンソールに出力する方法を示す、完全に実行可能なサンプルをステップバイステップで解説します。
@@ -209,8 +205,3 @@ dotnet run
 エラーが発生した場合（DLL が見つからない、キリルモジュール取得時のタイムアウト、予期しない文字など）は、上記の「Common Variations & Edge Cases」表を参照してください。また、コードコメントに記載された Aspose の公式ドキュメントも、より高度なカスタマイズに向けた有力な情報源です。
 
 Happy coding、そして OCR の結果が常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

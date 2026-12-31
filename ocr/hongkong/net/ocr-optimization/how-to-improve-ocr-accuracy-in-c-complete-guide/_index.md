@@ -20,10 +20,6 @@ title: 如何在 C# 中提升 OCR 準確度 – 完整指南
 url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中提升 OCR 準確度 – 完整指南
 
 有沒有想過 **how to improve OCR**，當你需要的文字看起來模糊、傾斜或是雜訊太多時？你並不孤單。在真實專案中，收據的晃動照片或掃描的合約常常會產生亂碼，除非你多做幾個步驟。  
@@ -181,8 +177,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 接下來你可以探索更進階的主題，例如自訂字典、批次處理，或將 OCR 流程整合至雲端函式。盡情實驗——或許可以嘗試不同的濾鏡組合，或改用其他函式庫，觀察結果差異。
 
 **祝程式開發順利，願你的 OCR 永遠讀得乾淨！**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

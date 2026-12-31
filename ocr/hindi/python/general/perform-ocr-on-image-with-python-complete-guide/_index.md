@@ -23,10 +23,6 @@ title: Python के साथ इमेज पर OCR करें – पू�
 url: /hi/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python के साथ इमेज पर OCR करें – पूर्ण गाइड
 
 क्या आपको कभी **perform OCR on image** फ़ाइलों पर OCR करना पड़ा लेकिन मॉडल‑डाउनलोड या GPU‑मेमोरी क्लीन‑अप चरण पर अटक गए? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या पहली बार ऑप्टिकल कैरेक्टर रिकग्निशन को बड़े लैंग्वेज मॉडल के साथ मिलाते समय आती है।  
@@ -40,7 +36,7 @@ url: /hi/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## आपको क्या चाहिए
 
 - Python 3.9 या नया (उदाहरण 3.11 पर परीक्षण किया गया था)  
-- `aspose-ocr` पैकेज (`pip install aspose-ocr` के माध्यम से स्थापित करें)  
+- `aspose-ocr` पैकेज (`pip install aspose-ocr-python-net` के माध्यम से स्थापित करें)  
 - एक इंटरनेट कनेक्शन **download HuggingFace model python** चरण के लिए  
 - एक CUDA‑संगत GPU यदि आप गति वृद्धि चाहते हैं (वैकल्पिक लेकिन अनुशंसित)  
 
@@ -200,8 +196,3 @@ OCR स्टेप्स को एक `for` लूप में रैप क�
 अगले कदम? Qwen 2.5 मॉडल को एक बड़े LLaMA वैरिएंट से बदलें, विभिन्न पोस्ट‑प्रोसेसर के साथ प्रयोग करें, या साफ़ किए गए आउटपुट को सर्चेबल Elasticsearch इंडेक्स में इंटीग्रेट करें। संभावनाएँ अनंत हैं, और अब आपके पास एक ठोस आधार है जिस पर आप निर्माण कर सकते हैं।
 
 कोडिंग का आनंद लें, और आपकी OCR पाइपलाइन हमेशा साफ़ और मेमोरी‑फ्रेंडली रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

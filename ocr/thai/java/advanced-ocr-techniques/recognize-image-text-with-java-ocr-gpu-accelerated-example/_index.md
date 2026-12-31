@@ -22,10 +22,6 @@ title: จดจำข้อความในภาพด้วย Java OCR –
 url: /th/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความในภาพด้วย Java OCR – ตัวอย่างที่เร่งด้วย GPU
 
 เคยต้องการ **recognize image text** จาก PNG ขนาดมหาศาลแต่พบว่าเวอร์ชัน CPU ทำงานช้าไหม? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ โครงการจริง—เช่นการสแกนใบแจ้งหนี้หรือการเก็บเอกสารประวัติศาสตร์—ขนาดภาพอาจใหญ่โตและเครื่องมือ OCR เริ่มต้นไม่สามารถตามได้  
@@ -230,8 +226,3 @@ public class GpuExample {
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองป้อนโฟลเดอร์ของใบเสร็จสแกนเข้าไปใน pipeline เดียวกัน หรือทดลองใช้ `TextRegion` API ของ Aspose เพื่อรักษาเลย์เอาต์เดิมไว้ หากเจอปัญหาใด ๆ ฟอรั่มของ Aspose และ Javadoc เป็นแหล่งข้อมูลที่ดี—แค่จำพื้นฐานที่เราอธิบายไว้ที่นี่  
 
 ขอให้เขียนโค้ดอย่างสนุกสนานและ OCR ของคุณเร็วเหมือนสายฟ้า!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: บทเรียน OCR แบบอะซิงค์ – Python async
 url: /th/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR Tutorial – Python asyncio กับ Aspose OCR
 
 เคยสงสัยไหมว่าจะแสดงการรู้จำอักขระด้วยแสง (OCR) อย่างไรโดยไม่บล็อกแอปของคุณ? ใน **async OCR tutorial** คุณจะได้เห็นตรงนั้น—การสกัดข้อความแบบไม่บล็อกโดยใช้ `asyncio` ของ Python และไลบรารี Aspose OCR  
@@ -69,7 +65,7 @@ url: /th/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 เริ่มต้นด้วยการดึงแพคเกจ Aspose OCR จาก PyPI. เปิดเทอร์มินัลและรัน:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** หากคุณทำงานภายใน virtual environment (แนะนำอย่างยิ่ง), ให้เปิดใช้งานมันก่อน. สิ่งนี้ทำให้การพึ่งพาแยกจากกันและหลีกเลี่ยงการชนกันของเวอร์ชัน.  
@@ -229,11 +225,5 @@ async def safe_async_ocr(image_path):
 
 ## คุณควรเรียนรู้อะไรต่อไป?
 
-- [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – การรู้จำอักขระด้วยแสง](/ocr/english/)
 - [วิธี OCR ข้อความในภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

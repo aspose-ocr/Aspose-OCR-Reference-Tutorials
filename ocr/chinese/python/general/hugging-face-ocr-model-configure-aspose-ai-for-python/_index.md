@@ -31,10 +31,6 @@ title: Hugging Face OCR 模型：在 Python 中配置 Aspose AI
 url: /zh/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCR 模型：配置 Aspose AI for Python
 
 如果您需要在 Python 项目中使用 Hugging Face OCR 模型，本教程将展示如何配置 OCR、附加拼写检查后处理器，并干净地释放资源。您将看到一个完整、可运行的示例，演示如何将 Aspose AI 助手与 OCR 引擎集成。
@@ -46,7 +42,7 @@ url: /zh/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 在开始之前，请确保您具备：
 
 * 已安装 Python 3.8 或更高版本。
-* 拥有 Aspose OCR 许可证（或试用密钥），并通过 `pip install aspose-ocr` 安装 `aspose-ocr` 包。
+* 拥有 Aspose OCR 许可证（或试用密钥），并通过 `pip install aspose-ocr-python-net` 安装 `aspose-ocr` 包。
 * 有可访问互联网的环境，以便可选地从 Hugging Face 下载模型。
 * 如果计划在 GPU 上运行层，请准备支持 CUDA 的 GPU（可选）。
 
@@ -57,7 +53,7 @@ url: /zh/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 首先安装 SDK，然后导入管理 AI 助手和模型配置的类。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python
@@ -220,17 +216,3 @@ ai_helper.free_resources()
 * **性能调优** – 尝试不同的 `gpu_layers` 值，或切换到更大的 transformer 模型以获得更高的准确率。
 
 欢迎将代码适配到您的工作流，并在下方评论区分享您发现的改进。祝编码愉快！
-
-
-## 接下来您应该学习什么？
-
-以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式。每个资源都提供完整的可运行代码示例和逐步解释。
-
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Wie man OCR-Ergebnisse mit Aspose OCR und Hugging Face korrigiert – Schritt‑für‑Schritt‑Anleitung](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

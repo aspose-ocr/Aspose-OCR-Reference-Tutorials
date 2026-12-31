@@ -24,10 +24,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản từ hình �
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong C# – Trích Xuất Văn Bản Từ Hình Ảnh Nhanh Chóng
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** khi cần lấy từ ngữ ra khỏi một bức ảnh chưa? Có thể bạn có một hoá đơn đã quét, một ảnh chụp màn hình của biển hiệu, hoặc một trang báo tiếng Hindi và không thể sao chép‑dán văn bản. Đó là một kịch bản *trích xuất văn bản từ hình ảnh* điển hình, và tin tốt là bạn không cần dịch vụ đám mây hay bằng tiến sĩ về thị giác máy tính.
@@ -226,10 +222,3 @@ Chúng ta đã bao quát **cách sử dụng OCR** trong C# từ việc cài đ�
 Hãy thử với một gói ngôn ngữ khác, dùng ảnh độ phân giải cao hơn, hoặc đóng gói logic vào một dịch vụ web. Bầu trời là giới hạn, và bạn đã có nền tảng vững chắc, đáng tin cậy để xây dựng.
 
 ---
-
-![how to use OCR on a sample JPG image](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

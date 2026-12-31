@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Convertir PDF a texto con OCR en Python. Aprende a extraer texto de PDF,
   realizar procesamiento OCR por lotes y cargar PDF para OCR en unos pocos pasos sencillos.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -55,10 +55,6 @@ title: Convertir PDF a Texto con OCR de Python – Guía Completa
 url: /es/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir PDF a Texto con Python OCR – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **convertir PDF a texto** sin esfuerzo? Tal vez tengas una pila de contratos escaneados, facturas o artículos de investigación y necesites la versión en texto plano para indexación o análisis. La buena noticia es que unas pocas líneas de Python pueden hacer el trabajo pesado por ti.
@@ -73,8 +69,6 @@ En este tutorial recorreremos una solución práctica que no solo **convert pdf 
 - Manejar casos límite comunes como archivos grandes, PDFs encriptados y documentos multilingües.
 
 Sin herramientas GUI pesadas, sin copiar manualmente—solo código puro que puedes integrar en una canalización CI o una utilidad de escritorio.
-
-![Convertir PDF a Texto usando Python OCR](https://example.com/images/convert-pdf-to-text.png "Convertir PDF a Texto usando Python OCR")
 
 ## Requisitos Previos
 
@@ -273,8 +267,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Cómo hacer OCR de PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

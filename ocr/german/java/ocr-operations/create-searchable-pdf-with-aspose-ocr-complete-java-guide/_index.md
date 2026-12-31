@@ -56,10 +56,6 @@ title: Durchsuchbares PDF mit Aspose OCR erstellen – Vollständiger Java-Leitf
 url: /de/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen durchsuchbarer PDF mit Aspose OCR – Vollständiger Java-Leitfaden
 
 Haben Sie jemals **durchsuchbare PDFs** aus einem gescannten Beleg erstellen müssen, waren sich aber nicht sicher, welche Bibliothek das bewältigen kann? Sie sind nicht allein – viele Entwickler stoßen auf dasselbe Problem, wenn sie versuchen, ein einfaches Bild in ein PDF zu verwandeln, das Sie tatsächlich durchsuchen können.  
@@ -255,8 +251,6 @@ Jetzt können Sie die Belegverarbeitung automatisieren, gescannte Verträge arch
 
 Haben Sie weitere Fragen zu **aspose ocr pdf** oder möchten Sie tiefer in die PDF‑Anpassung einsteigen? Hinterlassen Sie einen Kommentar, und happy coding!  
 
-![create searchable pdf example](https://example.com/images/create-searchable-pdf.png "Screenshot, der ein durchsuchbares PDF zeigt, das von Aspose OCR erzeugt wurde")
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -264,8 +258,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF-Text erkennen – OCR-Operationen mit Aspose.OCR für Java](/ocr/english/java/ocr-operations/)
 - [OCR-Erkennung von PDF-Dokumenten in Aspose.OCR für Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [OCR-Erkennung von PDF-Dokumenten in Aspose.OCR für Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

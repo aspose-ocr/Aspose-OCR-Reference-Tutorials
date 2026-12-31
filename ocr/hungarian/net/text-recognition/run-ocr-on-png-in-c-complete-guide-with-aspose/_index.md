@@ -25,10 +25,6 @@ title: OCR futtatása PNG-en C#-ban – Teljes útmutató az Aspose-szal
 url: /hu/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása PNG-n C#-ban – Teljes útmutató az Aspose-szal
 
 Valaha szükséged volt **run OCR on PNG** fájlok futtatására, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik, *how to extract text* magas felbontású képernyőképekből, nyugtákból vagy beolvasott diagramokból. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldáson vezetünk végig, amely lehetővé teszi, hogy **run OCR on PNG** segítségével az Aspose.OCR könyvtárat használva, tiszta C#-ban.
@@ -235,8 +231,6 @@ Igen – a `ocrEngine.RecognizeWithDetails()` egy `OcrResult` objektumok gyűjte
 
 <img src="https://example.com/ocr-output.png" alt="OCR futtatása PNG példakimenet, amely a kinyert számla szöveget mutatja">
 
-*Az alt szöveg tartalmazza az elsődleges kulcsszót, ezzel megfelelve az SEO követelményeknek.*
-
 ## Következtetés
 
 Most már egy stabil **run OCR on PNG** munkafolyttal rendelkezel, amely az Aspose.OCR-rel azonnal működik. Ennek a **OCR tutorial C#**-nek a követésével képes vagy **how to extract text**, **read text PNG**, és **recognize text PNG** néhány kódsorral. A motor GPU támogatása, a nyelvi betöltés és az egyszerű API egyaránt ideális megoldássá teszi minden .NET fejlesztő számára, aki képeket kereshető szöveggé szeretne alakítani.
@@ -244,8 +238,3 @@ Most már egy stabil **run OCR on PNG** munkafolyttal rendelkezel, amely az Aspo
 Mi a következő? Próbáld ki a `LanguageModel.English` helyett egy másik nyelvre cserélni, kísérletezz a `PreprocessOptions`-szel zajos beolvasásokhoz, vagy integráld az eredményt egy teljes szöveges kereső indexbe. A lehetőségek végtelenek, és a most írt kód újrahasználható alapot nyújt minden ilyen kalandhoz.
 
 Ha bármilyen problémába ütközöl, hagyj megjegyzést alább vagy nézd meg az Aspose dokumentációt a mélyebb konfigurációs lehetőségekért. Boldog kódolást, és élvezd a makacs PNG-k szerkeszthető szöveggé alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

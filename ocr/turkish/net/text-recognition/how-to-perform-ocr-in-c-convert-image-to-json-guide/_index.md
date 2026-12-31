@@ -23,10 +23,6 @@ title: C#'ta OCR Nasıl Yapılır – Görüntüyü JSON'a Dönüştürme Rehber
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Görüntüyü JSON'a Dönüştürme Kılavuzu
 
 C# kullanarak bir makbuz, fatura veya herhangi bir taranmış belgede **OCR nasıl yapılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, metni *ve* düzeni koruyarak saatlerce özel ayrıştırıcılar yazmadan çıkarmaları gerektiğinde bir duvara çarpar.  
@@ -240,8 +236,3 @@ C#'ta **OCR nasıl yapılır** konusunu baştan sona ele aldık, **görseli JSON
 Sırada ne var? JSON'ı bir veritabanına beslemeyi, bir UI'de sınırlama kutularını görselleştirmeyi veya toplu işleme için birden fazla OCR çalıştırmasını zincirlemeyi deneyin. Ayrıca el yazısı tanıma veya barkod algılama gibi diğer Aspose özellikleriyle de deney yapabilirsiniz—her ikisi de aynı işlem hattına doğal olarak uyar.
 
 Herhangi bir sorunla karşılaşırsanız, “Load Image File C#” bölümündeki sorun giderme ipuçlarına tekrar göz atın veya gelişmiş ayarlar için Aspose'un kapsamlı belgelerini inceleyin. Kodlamaktan keyif alın ve görüntüleri yapılandırılmış verilere dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

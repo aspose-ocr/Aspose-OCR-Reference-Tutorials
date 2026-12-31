@@ -22,10 +22,6 @@ title: Jak przetwarzać obrazy OCR w partiach – szybki przewodnik po wyodrębn
 url: /pl/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetwarzać obrazy OCR wsadowo – szybki przewodnik po wyodrębnianiu tekstu z plików JPEG
 
 Zastanawiałeś się kiedyś, **jak przetwarzać obrazy OCR wsadowo** bez pisania osobnego skryptu dla każdego pliku? Nie jesteś sam. W wielu projektach — skanowanie faktur, digitalizacja archiwów czy moderacja treści — musimy wyciągnąć tekst z dziesiątek lub setek plików JPEG jednocześnie. Dobra wiadomość jest taka, że można to zrobić kilkoma liniami Pythona, a otrzymasz wielokrotnego użytku silnik, który możesz wstawić do dowolnego potoku.
@@ -210,8 +206,3 @@ Teraz wiesz, **jak przetwarzać obrazy OCR wsadowo** i niezawodnie **wyodrębnia
 Gotowy na kolejny krok? Spróbuj zamienić bibliotekę `ocr` na Tesseract, poeksperymentuj z różnym wstępnym przetwarzaniem obrazu (progowanie, skalowanie) lub przekaż wyodrębniony tekst do modelu przetwarzania języka naturalnego w celu automatycznej kategoryzacji. Niebo jest granicą, a Ty masz solidne podstawy, na których możesz budować.
 
 Miłego kodowania i niech Twoje partie OCR będą zawsze wolne od błędów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Afbeelding naar JSON converteren – C# OCR-tutorial voor kassabonnen
 url: /nl/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding naar JSON converteren – C# OCR‑tutorial voor bonnetjes
 
 Heb je ooit **een afbeelding naar JSON moeten converteren** maar wist je niet waar te beginnen? In deze gids lopen we stap voor stap door een volledige C# OCR‑tutorial die een foto van een bon neemt, de tekst herkent en een nette JSON‑payload oplevert.  
@@ -186,8 +182,6 @@ Als je een fout krijgt zoals *401 Unauthorized*, controleer dan of je API‑sleu
 
 ## Visueel overzicht
 
-![Diagram showing the flow from image file → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt‑tekst:* *convert image to json‑stroomdiagram dat de stappen in deze tutorial illustreert.*
 
 ## Samenvatting
@@ -209,8 +203,3 @@ De belangrijkste punten zijn:
 Voel je vrij om te experimenteren met verschillende afbeeldingsformaten (PNG, TIFF) of probeer de **process receipt with OCR**‑stroom op mobiel gemaakte foto’s. De mogelijkheden zijn eindeloos zodra je een betrouwbare manier hebt om **afbeelding naar JSON te converteren**.
 
 Heb je vragen of loop je ergens vast? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

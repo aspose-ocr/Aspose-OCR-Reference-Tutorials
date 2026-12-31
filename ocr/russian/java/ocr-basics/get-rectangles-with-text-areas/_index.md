@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -60,12 +60,6 @@ title: Image to Text Java – Преобразование изображени�
 url: /ru/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Изображение в Текст Java – Преобразование изображения в текст и получение прямоугольников областей текста
 
@@ -165,8 +159,6 @@ for (Rectangle r : rectResult) {
 ### Шаг 5: Получить прямоугольники с областями текста
 Получите ограничивающие прямоугольники для каждого абзаца (или других типов областей). Этот шаг возвращает коллекцию объектов `Rectangle`, точно охватывающих обнаруженные блоки текста, позволяя выделять или дополнительно обрабатывать отдельные секции.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Распространённые проблемы и устранение неполадок
 
 | Симптом | Вероятная причина | Решение |
@@ -207,10 +199,3 @@ CODE_BLOCK_PLACEHOLDER_5_END
 - [Извлечение текста из изображений – Основы OCR с Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [Извлечение текста из изображения Java с Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Преобразование изображения в текст в Java с использованием Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

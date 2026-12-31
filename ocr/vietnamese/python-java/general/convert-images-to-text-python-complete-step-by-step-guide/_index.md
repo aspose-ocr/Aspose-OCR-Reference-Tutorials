@@ -46,10 +46,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản Python – Hướng Dẫn C
 url: /vi/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản Python – Hướng Dẫn Toàn Diện Từng Bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **convert images to text python** mà không phải săn lùng hàng tá thư viện? Bạn không phải là người duy nhất. Dù bạn đang số hoá các biên lai cũ, trích xuất dữ liệu từ hoá đơn đã quét, hay xây dựng một kho lưu trữ PDF có thể tìm kiếm, việc biến ảnh thành các tệp văn bản thuần là công việc hằng ngày của nhiều nhà phát triển.
@@ -97,7 +93,7 @@ source venv/bin/activate
 Aspose.OCR là một thư viện thương mại, nhưng nó đi kèm với một wheel kiểu NuGet miễn phí mà bạn có thể tải từ PyPI. Chạy lệnh sau trong môi trường ảo đã kích hoạt:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nếu gặp lỗi quyền, thêm cờ `--user` hoặc chạy lệnh với `sudo` (chỉ dành cho Linux/macOS). Sau khi cài đặt, bạn sẽ thấy một thông báo giống như:
@@ -251,11 +247,5 @@ Có câu hỏi, hoặc gặp vấn đề với một loại tệp cụ thể? H�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

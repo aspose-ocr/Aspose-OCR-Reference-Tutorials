@@ -34,10 +34,6 @@ title: OCR futtatása képen Python segítségével – lépésről lépésre ú
 url: /hu/python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Python‑ban – lépésről‑lépésre útmutató
 
 Ha **OCR‑t kell futtatnod képfájlokon** Pythonban, ez az útmutató végigvezet a teljes munkafolyamaton. Megtanulod, hogyan **nyerj ki szöveget a képből**, alkalmazz **OCR szövegkorrekciót**, és **javítsd az OCR pontosságát** néhány sor kóddal.
@@ -56,7 +52,7 @@ Mielőtt elkezdenéd, győződj meg róla, hogy:
 A szükséges könyvtárak telepíthetők pip‑pel:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Használj virtuális környezetet (`python -m venv .venv`), hogy a függőségek izoláltak maradjanak.
@@ -243,17 +239,8 @@ Most már tudod, hogyan **futtass OCR‑t képen** Pythonban, hogyan nyerd ki a 
 
 Nyugodtan kísérletezz különböző kép‑előfeldolgozási technikákkal, különböző utófeldolgozókkal vagy alternatív OCR motorokkal. Az alapminta – **OCR futtatása képen → szöveg kinyerése a képből → OCR szövegkorrekció → OCR pontosság javítása** – változatlan marad, erős alapot biztosítva bármely dokumentum‑digitalizációs projekthez.
 
-
 ## Mit kellene legközelebb megtanulnod?
-
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

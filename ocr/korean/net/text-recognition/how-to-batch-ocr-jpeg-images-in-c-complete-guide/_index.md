@@ -23,10 +23,6 @@ title: C#에서 JPEG 이미지 일괄 OCR하는 방법 – 완전 가이드
 url: /ko/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 JPEG 이미지 일괄 OCR 처리 방법 – 완전 가이드
 
 폴더에 가득 찬 사진들을 각각 별도의 프로그램을 만들지 않고 **일괄 OCR** 하는 방법이 궁금하셨나요? 이 가이드에서는 Aspose.OCR을 사용해 JPEG 파일을 **일괄 OCR** 하는 정확한 방법을 보여드리며, 몇 줄의 코드만으로 **jpg에서 텍스트 추출** 및 **jpg를 txt로 변환** 할 수 있습니다.  
@@ -256,8 +252,3 @@ class Program
 언어를 바꾸거나 GPU를 끄거나 텍스트를 데이터베이스에 파이프하는 등 자유롭게 실험해 보세요. 핵심 패턴은 동일하며, 이제 탄탄한 기반 위에 원하는 기능을 추가하면 됩니다.
 
 코딩 즐겁게, OCR 파이프라인이 언제나 빠르고 정확하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

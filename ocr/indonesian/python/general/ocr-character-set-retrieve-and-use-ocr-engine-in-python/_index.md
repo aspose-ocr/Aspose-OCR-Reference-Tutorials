@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Panduan set karakter OCR: pelajari cara menggunakan mesin OCR untuk
   menampilkan karakter yang didukung untuk skrip Latin dan Cyrillic dengan contoh
   Python lengkap.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Set Karakter OCR – Mengambil dan Menggunakan Mesin OCR di Python
 url: /id/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Set Karakter OCR – Mengambil dan Menggunakan Mesin OCR di Python
 
@@ -202,8 +198,6 @@ Pola ini mencegah data sampah masuk ke pipeline hilir, titik masalah umum saat m
 
 Menggabungkan semuanya, berikut satu skrip yang dapat Anda salin‑tempel dan jalankan:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -211,8 +205,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
 - [Pemrosesan Pasca OCR – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cara Mengatur Nilai Ambang pada Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

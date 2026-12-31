@@ -24,10 +24,6 @@ title: Jak provádět dávkové OCR v C# – Kompletní programovací průvodce
 url: /cs/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět dávkové OCR v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli **jak provádět dávkové OCR** hromady naskenovaných faktur, aniž byste museli psát samostatný skript pro každý soubor? Nejste v tom sami. V mnoha reálných projektech není problém samotná přesnost OCR, ale obrovské množství obrázků – často TIFFů – které je třeba převést na prohledávatelný text.  
@@ -294,8 +290,3 @@ Odtud můžete zkoumat:
 - Přidání **zpracování chyb** pro poškozené TIFFy nebo problémy s oprávněními.
 
 Vyzkoušejte to,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

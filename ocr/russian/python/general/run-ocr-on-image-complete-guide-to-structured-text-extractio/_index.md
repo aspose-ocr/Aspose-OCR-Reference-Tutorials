@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Узнайте, как выполнять OCR на изображении и извлекать текст с координатами,
   используя структурированное распознавание OCR. Включён пошаговый код на Python.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -24,10 +24,6 @@ title: Запуск OCR на изображении – Полное рук�
   текста
 url: /ru/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Запуск OCR на изображении – Полное руководство по извлечению структурированного текста
 
@@ -158,8 +154,6 @@ img.show()
 
 ![run OCR on image пример, показывающий ограничительные рамки](/images/ocr-bounding-boxes.png "run OCR on image – наложение ограничительных рамок")
 
-Текст alt выше содержит **основное ключевое слово**, удовлетворяя требованиям SEO для атрибутов alt изображений.
-
 ---
 
 ## Почему структурированное OCR‑распознавание превосходит простое извлечение текста
@@ -249,8 +243,3 @@ if __name__ == "__main__":
 Что дальше? Попробуйте заменить движок `aocr` на другую библиотеку (Tesseract, EasyOCR) и посмотрите, чем отличаются их структурированные выводы. Поэкспериментируйте с разными стратегиями пост‑обработки, например, проверкой орфографии или пользовательскими regex‑фильтрами, чтобы повысить точность в вашем домене. А если вы строите более крупный конвейер, рассмотрите возможность сохранения пар `(text, bounds)` в базе данных для последующего анализа.
 
 Счастливого кодинга, и пусть ваши OCR‑проекты всегда будут точными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Kínai szöveg felismerése JPG-ből az Aspose OCR-rel
 url: /hu/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kínai szöveg felismerése JPG-ből az Aspose OCR-rel
 
 Szükséged volt már **kínai szöveg felismerésére** egy JPG fájlból, de nem tudtad, hol kezdjed? Nem vagy egyedül — számos fejlesztő ütközik ebbe a problémába többnyelvű szkennelő alkalmazások építésekor. A jó hír, hogy az Aspose OCR-val ez gyerekjáték, még akkor is, ha offline kell dolgoznod.
@@ -224,8 +220,3 @@ Most már tudod, hogyan **kínai szöveg felismerése** egy JPG fájlból az Asp
 Mi a következő lépés? Próbálj meg egy képköteget feldolgozni ugyanazzal a motorral, kísérletezz különböző nyelvi csomagokkal, vagy integráld az OCR‑lépést egy ASP .NET Web API‑ba, hogy a felhasználók feltölthessék a képeket, és helyben megkapják a lefordított szöveget. A határ csak a képzeleted, ha megbízható OCR‑t kombinálsz a modern .NET eszközökkel.
 
 Boldog kódolást, és nyugodtan írj kommentet, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

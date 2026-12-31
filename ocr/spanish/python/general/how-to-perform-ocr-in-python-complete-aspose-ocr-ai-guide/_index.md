@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Aprende cómo realizar OCR en Python y descubre la mejor manera de cargar
   la imagen para OCR, luego mejora la precisión con el post‑procesamiento de IA de
   Aspose.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -56,10 +56,6 @@ title: Cómo realizar OCR en Python – Guía completa de Aspose OCR y IA
 url: /es/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo realizar OCR en Python – Guía completa de Aspose OCR & IA
 
 ¿Alguna vez te has preguntado **cómo realizar OCR** en Python sin luchar con trucos de imágenes de bajo nivel? No estás solo. En este tutorial recorreremos la carga de una imagen para OCR, la extracción de texto plano y luego puliremos la salida con el post‑procesador de IA de Aspose. Al final tendrás un script listo para usar que convierte escaneos ruidosos en texto limpio y buscable—sin servicios adicionales requeridos.
@@ -80,7 +76,7 @@ Si alguno de estos te resulta desconocido, no te alarmes—instalar el SDK es un
 Abre una terminal y ejecuta:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -287,8 +283,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo usar AspOCR: filtros de preprocesamiento de imagen OCR para .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extraer texto de imagen en C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

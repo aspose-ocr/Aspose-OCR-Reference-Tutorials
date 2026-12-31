@@ -21,10 +21,6 @@ title: aspose OCR 範例 – 使用 C# 將圖像文字轉換為 JSON
 url: /zh-hant/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr 範例 – 將影像文字轉換為 JSON（C#）
 
 有沒有需要一個 **aspose ocr example**，不僅能讀取影像，還能輸出整齊的 JSON 供後續處理？你並不孤單。在許多專案——發票自動化、收據掃描，甚至簡單的文件歸檔——開發者都會遇到同樣的問題：「如何把 OCR 結果轉成我的 API 喜歡的格式？」  
@@ -217,8 +213,6 @@ string plainJson = JsonSerializer.Serialize(
 - **JSON 大小：** 若只需要文字，可移除 `Regions` 屬性，以縮小傳輸負載。  
 - **版本檢查：** 本教學在 Aspose.OCR 23.9.0 測試通過；較新版本仍保有相同 API，但務必查看發行說明以防止相容性變更。
 
-![範例 OCR JSON 輸出 – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON 預覽")
-
 ## 結論
 
 我們已完整示範一個 **aspose ocr example**，它能讀取影像、提取文字，並使用純 C# 將結果寫入 JSON 檔案。此解決方案自給自足、可投入生產，且易於擴充——無論是加入語言支援、調整信心門檻，或將 JSON 輸入下游服務。
@@ -226,8 +220,3 @@ string plainJson = JsonSerializer.Serialize(
 如果你想要更進一步，可將本教學與 **C# OCR tutorial** 結合，將 JSON 上傳至 Azure Cognitive Search，或嘗試從發票中擷取表格。有了 JSON，無限可能等你開發。
 
 有任何想法想分享嗎？留下評論、fork 此 repo，或在 GitHub 上私訊我。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

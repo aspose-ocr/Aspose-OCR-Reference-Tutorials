@@ -13,10 +13,6 @@ url: /th/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าจำนวนเธรดเพื่อปรับปรุงความแม่นยำของ OCR
 
 ## บทนำ
@@ -128,10 +124,3 @@ Setting the **Threads Count** is a simple yet powerful way to **improve OCR accu
 **อัปเดตล่าสุด:** 2026-04-29  
 **ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

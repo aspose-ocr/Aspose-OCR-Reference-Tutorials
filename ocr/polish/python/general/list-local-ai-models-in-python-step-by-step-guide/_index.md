@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Szybko wypisz lokalne modele AI w Pythonie. Dowiedz się, jak zweryfikować
   inicjalizację, uruchomić automatyczne pobieranie modelu i sprawdzić katalog modelu,
   korzystając z przejrzystych przykładów kodu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Wymień lokalne modele AI w Pythonie – przewodnik krok po kroku
 url: /pl/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lista lokalnych modeli AI w Pythonie – przewodnik krok po kroku
 
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lista modeli uczenia maszynowego w Pythonie – szybki przewodnik](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

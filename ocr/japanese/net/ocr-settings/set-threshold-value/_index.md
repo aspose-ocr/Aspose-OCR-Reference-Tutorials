@@ -67,12 +67,6 @@ url: /ja/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR画像認識でしきい値を設定する
 
 Aspose.OCR for .NETのエキサイティングな世界へようこそ！このチュートリアルでは、OCR画像認識における **しきい値の設定方法** を学び、Aspose.OCRの機能を深く掘り下げます——.NETアプリケーションで光学文字認識を簡単にする強力なツールです。経験豊富な開発者でも、これから始める方でも、ステップバイステップで案内し、OCRの精度を向上させ、画像OCR結果を自信を持って認識できるようにします。
@@ -201,21 +195,24 @@ A4: 支援や議論のために [Aspose.OCR forum](https://forum.aspose.com/c/oc
 
 A5: すべての機能を利用するには、購入ページ [here](https://purchase.aspose.com/buy) にアクセスしてください。
 
-## よくある質問
+### Q: しきい値を変更すると言語サポートに影響しますか？
 
-**Q: しきい値を変更すると言語サポートに影響しますか？**  
 A: いいえ。しきい値は画像の二値化にのみ影響し、言語認識は変更されません。
 
-**Q: 画像解析に基づいてしきい値を動的に設定できますか？**  
+### Q: 画像解析に基づいてしきい値を動的に設定できますか？
+
 A: はい。最適な値（例: Otsu 法を使用）を計算し、`RecognizeImage` を呼び出す前に `ThresholdValue` に割り当てることができます。
 
-**Q: クラウド API でもしきい値設定は利用できますか？**  
+### Q: クラウド API でもしきい値設定は利用できますか？
+
 A: クラウド版でも JSON リクエストペイロードで `ThresholdValue` をサポートしています。
 
-**Q: しきい値を指定しない場合のデフォルトは何ですか？**  
+### Q: しきい値を指定しない場合のデフォルトは何ですか？
+
 A: Aspose.OCR は適応アルゴリズムを使用し、自動的に適切なしきい値を選択します。
 
-**Q: しきい値を高くすれば常に結果が向上しますか？**  
+### Q: しきい値を高くすれば常に結果が向上しますか？
+
 A: 必ずしもそうではありません。値が高すぎると薄い文字が消えてしまいます。特定の画像セットでさまざまな値をテストしてください。
 
 ## 結論
@@ -233,10 +230,3 @@ A: 必ずしもそうではありません。値が高すぎると薄い文字�
 - [OCR画像認識設定 - 無視する文字の指定](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [画像をテキストに変換 – URLから画像でOCRを実行](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Aspose OCRで複数言語のテキスト画像を認識](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Chuyển đổi TIFF sang Văn bản trong C# – Trích xuất Văn bả
 url: /vi/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi TIFF sang Văn bản trong C# – Trích xuất Văn bản từ Hình ảnh Quét
 
 Cần **chuyển đổi TIFF sang văn bản trong C#**? Bạn không phải là người duy nhất đang vật lộn với các hình ảnh quét đa trang mà cứng đầu không muốn trở thành các chuỗi có thể tìm kiếm.  
@@ -233,8 +229,3 @@ namespace TiffToTextDemo
 ```
 
 Lưu lại dưới tên `Program.cs`, chạy `dotnet run`, và xem văn bản
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

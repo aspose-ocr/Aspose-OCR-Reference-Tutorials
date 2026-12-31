@@ -23,10 +23,6 @@ title: Jak vyrovnat sklon obrázku pro OCR – Průvodce předzpracováním v Ja
 url: /cs/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat obrázek pro OCR – Průvodce předzpracováním v Javě
 
 Už jste se někdy ptali, **jak vyrovnat obrázek** soubory, které vyjdou ze skeneru pod divným úhlem? Nejste jediní – mnoho vývojářů narazí na tento problém, když se snaží extrahovat text z dokumentů plných obrázků. Dobrá zpráva? S několika řádky Javy a Aspose OCR můžete obrázek narovnat, odšumět a získat čistý text bez námahy.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Proč je to důležité:** `DeskewFilter` analyzuje geometrii obrázku, odhaduje úhel rotace a otočí bitmapu zpět na úroveň horizontu. Bez tohoto kroku většina OCR engine‑ů považuje šikmé písmena za zcela odlišné glyfy, což snižuje vaše úsilí o **zlepšení přesnosti OCR**.
 
 > **Tip:** Pokud pracujete s dokumenty, které mohou být vzhůru nohama, povolte příznak `setAutoRotate` na `DeskewFilter` (k dispozici v novějších verzích Aspose). Automaticky otočí o 180° podle potřeby.
-
-![Diagram ukazující před a po rotaci – jak vyrovnat obrázek](https://example.com/deskew-diagram.png "příklad, jak vyrovnat obrázek")
 
 *Text alternativy obrázku: příklad, jak vyrovnat obrázek*
 
@@ -176,8 +170,3 @@ Co dál? Zvažte tyto rozšíření:
 Vyzkoušejte tyto nápady, experimentujte s různými silami filtrů a brzy budete mít pevný pipeline pro jakýkoli projekt digitalizace dokumentů.
 
 *Šťastné kódování! Pokud narazíte na problém, zanechte komentář níže – pomohu vám doladit parametry vyrovnání a odšumění.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

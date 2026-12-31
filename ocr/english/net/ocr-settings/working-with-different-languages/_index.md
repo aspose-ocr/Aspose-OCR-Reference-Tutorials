@@ -59,10 +59,6 @@ schemas:
       the image (contrast enhancement, noise removal) before calling `RecognizeImage`.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr c# example – Recognize Text Image with Aspose OCR in .NET
 
 ## Introduction
@@ -179,15 +175,8 @@ A: While Aspose.OCR focuses on printed text, you can boost results by pre‑proc
 **Tested With:** Aspose.OCR 24.12 for .NET  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text Images – OCR Settings](/ocr/net/ocr-settings/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

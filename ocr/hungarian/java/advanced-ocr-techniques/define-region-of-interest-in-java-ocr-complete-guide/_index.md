@@ -51,10 +51,6 @@ title: Hogyan adja hozzá a Java OCR Maven függőséget és határozza meg a RO
 url: /hu/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhatja hozzá a Java OCR Maven függőséget és definiálja a ROI-t
 
 Ha **szöveget szeretne felismerni Java-ban**, de korlátozni akarja a beolvasást egy kép egy meghatározott részére, az első lépés az **java ocr maven dependency** hozzáadása az Aspose OCR-hez. Ez az útmutató végigvezet a Maven artefakt hozzáadásán, a érdeklődési terület (ROI) konfigurálásán, és a kívánt szöveg kinyerésén—tökéletes nyugták, számlák vagy bármely olyan dokumentum feldolgozásához, ahol a releváns szöveg előre meghatározott helyen található.
@@ -204,10 +200,3 @@ ROI text: TOTAL $12.34
 - [Szöveg kinyerése képből Aspose Ocr Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Java példa: szöveg kinyerése egy régióból](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [Kép betöltése OCR-hez: szöveg kinyerése régióból Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#でJPEG画像を一括OCRする方法 – 完全ガイド
 url: /ja/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で JPEG 画像をバッチ OCR する方法 – 完全ガイド
 
 フォルダー内の多数の画像を、ファイルごとに別々のプログラムを書かずに **バッチ OCR** したいと思ったことはありませんか？このガイドでは、Aspose.OCR を使って JPEG ファイルを **バッチ OCR** する方法を具体的に示します。数行のコードで **jpg からテキストを抽出** し、**jpg を txt に変換** できます。  
@@ -255,8 +251,3 @@ C# と Aspose.OCR を使って JPEG 画像のコレクションを **バッチ O
 言語を変える、GPU をオフにする、テキストをデータベースに流し込むなど、自由に実験してください。基本パターンは変わりませんので、これを土台にさまざまな OCR パイプラインを構築できます。
 
 コーディングを楽しんで、あなたの OCR パイプラインが常に高速かつ正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /fr/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire du texte d'un png à l'aide de l'OCR sans détection de zone de texte
 
 ## Introduction
@@ -131,39 +127,38 @@ Ce processus en deux étapes vous permet d'appliquer la même logique OCR au con
 
 ## Questions fréquemment posées
 
-### Q1 : Aspose.OCR est‑il compatible avec tous les formats d'image ?
+### Q1: Aspose.OCR est‑il compatible avec tous les formats d'image ?
 
-R1 : Aspose.OCR prend en charge une variété de formats d'image, dont PNG, JPEG, GIF et BMP. Consultez la [documentation](https://reference.aspose.com/ocr/net/) pour la liste complète.
+R1: Aspose.OCR prend en charge une variété de formats d'image, dont PNG, JPEG, GIF et BMP. Consultez la [documentation](https://reference.aspose.com/ocr/net/) pour la liste complète.
 
-### Q2 : Puis‑je utiliser Aspose.OCR pour des applications de bureau et web ?
+### Q2: Puis‑je utiliser Aspose.OCR pour des applications de bureau et web ?
 
-R2 : Oui, Aspose.OCR pour .NET fonctionne aussi bien dans les applications de bureau, web que cloud‑based .NET.
+R2: Oui, Aspose.OCR pour .NET fonctionne aussi bien dans les applications de bureau, web que cloud‑based .NET.
 
-### Q3 : Existe‑t‑il un essai gratuit pour Aspose.OCR ?
+### Q3: Existe‑t‑il un essai gratuit pour Aspose.OCR ?
 
-R3 : Absolument. Vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/) pour évaluer la bibliothèque avant l'achat.
+R3: Absolument. Vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.com/) pour évaluer la bibliothèque avant l'achat.
 
-### Q4 : Comment obtenir le support technique pour Aspose.OCR ?
+### Q4: Comment obtenir le support technique pour Aspose.OCR ?
 
-R4 : Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour poser vos questions et interagir avec la communauté.
+R4: Visitez le [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) pour poser vos questions et interagir avec la communauté.
 
-### Q5 : Des licences temporaires sont‑elles disponibles pour Aspose.OCR ?
+### Q5: Des licences temporaires sont‑elles disponibles pour Aspose.OCR ?
 
-R5 : Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) pour des tests ou évaluations à court terme.
+R5: Oui, vous pouvez obtenir une licence temporaire [ici](https://purchase.aspose.com/temporary-license/) pour des tests ou évaluations à court terme.
 
-## Questions fréquentes supplémentaires
-
-**Q : Comment **reconnaître du texte** à partir d'un PDF multipage ?**  
+### Q6: Comment reconnaître du texte à partir d'un PDF multipage ?
 R : Convertissez chaque page du PDF en image (par ex. PNG) et exécutez la même méthode `RecognizeImage` sur chaque page.
 
-**Q : Aspose.OCR prend‑il en charge **l'extraction de texte .net** pour les notes manuscrites ?**  
+### Q7: Aspose.OCR prend‑il en charge l'extraction de texte .net pour les notes manuscrites ?
 R : Le moteur inclut la reconnaissance manuscrite, mais les résultats dépendent de la qualité de l'image et de la lisibilité de l'écriture.
 
-**Q : Quelle est la meilleure façon d'**extraire du texte d'un png** en masse ?**  
+### Q8: Quelle est la meilleure façon d'extraire du texte d'un png en masse ?
 R : Écrivez une boucle qui parcourt tous les fichiers PNG d'un dossier, appelle `RecognizeImage` pour chacun, et stocke le résultat dans un CSV ou une base de données.
 
-**Q : Puis‑je personnaliser le moteur OCR pour améliorer la précision d'une police spécifique ?**  
-R : Oui, vous pouvez affiner la reconnaissance en définissant les propriétés `Language` et `RecognitionOptions` sur l'instance `AsposeOcr`.
+### Q9: Puis‑je personnaliser le moteur OCR pour améliorer la précision d'une police spécifique ?
+
+R9: Oui, vous pouvez affiner la reconnaissance en définissant les propriétés `Language` et `RecognitionOptions` sur l'instance `AsposeOcr`.
 
 ## Conclusion
 
@@ -174,10 +169,3 @@ En suivant ces étapes, vous savez maintenant **comment utiliser l'OCR** dans un
 **Dernière mise à jour :** 2026-02-22  
 **Testé avec :** Aspose.OCR pour .NET 24.11  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

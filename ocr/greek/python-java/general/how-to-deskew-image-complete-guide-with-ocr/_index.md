@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να διορθώνετε την κλίση της εικόνας, να αναγνωρίζετε κείμενο
   από εικόνα και να δημιουργείτε μια αλυσίδα προεπεξεργασίας εικόνας για την αφαίρεση
   θορύβου από τη σάρωση και τη μετατροπή της σαρωμένης εικόνας σε κείμενο.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -24,10 +24,6 @@ tags:
 title: Πώς να διορθώσετε την κλίση της εικόνας – Πλήρης οδηγός με OCR
 url: /el/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Διορθώσετε την Κλίση μιας Εικόνας – Πλήρης Οδηγός με OCR
 
@@ -203,8 +199,3 @@ print(recognized_text)
 ---
 
 *Καλό κώδικα! Αν αντιμετωπίσετε πρόβλημα, αφήστε ένα σχόλιο παρακάτω—θα χαρώ να σας βοηθήσω να βελτιώσετε τη διαδικασία.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Unduh model OCR dengan cepat menggunakan Aspose OCR Python. Pelajari
   cara mengatur direktori model, mengonfigurasi jalur model, dan cara mengunduh model
   dalam beberapa baris.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -23,10 +23,6 @@ tags:
 title: Unduh model OCR dengan Aspose OCR Python – Panduan Langkah demi Langkah
 url: /id/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download ocr model – Tutorial Lengkap Aspose OCR Python
 
@@ -147,8 +143,6 @@ Berikut diagram sederhana yang menunjukkan alur dari konfigurasi hingga model si
 
 ![diagram alur download ocr model yang menunjukkan konfigurasi, unduhan otomatis, dan jalur lokal](/images/download-ocr-model-flow.png)
 
-*Alt text mencakup kata kunci utama untuk SEO.*
-
 ---
 
 ## Variasi Umum & Cara Menanganinya
@@ -250,8 +244,3 @@ Kami baru saja membahas proses lengkap untuk **download ocr model** menggunakan 
 Selanjutnya, Anda mungkin ingin mengeksplorasi pemanggilan OCR sebenarnya (`ocr_ai.recognize_image(...)`) atau mencoba model Hugging Face lain untuk meningkatkan akurasi. Bagaimanapun, fondasi yang Anda bangun di sini—konfigurasi yang jelas, unduhan otomatis, dan verifikasi path—akan memudahkan integrasi di masa depan.
 
 Punya pertanyaan tentang kasus khusus, atau ingin berbagi bagaimana Anda menyesuaikan direktori model untuk deployment cloud? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

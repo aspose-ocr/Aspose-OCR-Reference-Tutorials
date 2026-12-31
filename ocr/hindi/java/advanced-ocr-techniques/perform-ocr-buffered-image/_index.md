@@ -68,10 +68,6 @@ url: /hi/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में इमेज को टेक्स्ट में बदलें: BufferedImage पर Aspose.OCR के साथ OCR
 
 ## परिचय
@@ -171,29 +167,12 @@ Load the image into a `BufferedImage` using `ImageIO.read(File)`. This method su
 | गड़बड़ अक्षर | गलत भाषा सेटिंग्स | `RecognizePage` से पहले `api.setLanguage(Language.<desired>)` का उपयोग करें |
 | बड़ी इमेज पर धीमी प्रदर्शन | इमेज रिज़ॉल्यूशन बहुत अधिक | इमेज को रिसाइज़ करें या API को स्केल्ड `BufferedImage` पास करें |
 
-## अक्सर पूछे जाने वाले प्रश्न (अतिरिक्त)
-
-**Q1: क्या Aspose.OCR कई भाषाओं को संभाल सकता है?**  
-A: हां – यह बॉक्स से ही 70+ भाषाओं को सपोर्ट करता है। लक्ष्य भाषा `api.setLanguage(Language.English)` (या कोई अन्य समर्थित भाषा) से सेट करें।
-
-**Q2: क्या Aspose.OCR विभिन्न इमेज फॉर्मेट्स के साथ संगत है?**  
-A: बिल्कुल। PNG, JPEG, BMP, TIFF, और GIF सभी समर्थित हैं।
-
-**Q3: Aspose.OCR कितनी बार अपडेट होता है?**  
-A: Aspose नियमित अपडेट जारी करता है। नवीनतम रिलीज़ नोट्स [डॉक्यूमेंटेशन पेज](https://reference.aspose.com/ocr/java/) पर देखें।
-
-**Q4: क्या मैं खरीदने से पहले Aspose.OCR आज़मा सकता हूँ?**  
-A: हां – एक मुफ्त ट्रायल उपलब्ध है [यहाँ](https://releases.aspose.com/)।
-
-**Q5: Aspose.OCR के लिए कम्युनिटी सपोर्ट कहाँ मिल सकता है?**  
-A: चर्चा में शामिल हों [Aspose.OCR फोरम](https://forum.aspose.com/c/ocr/16) पर।
-
 ## FAQ – जावा OCR ट्यूटोरियल के लिए त्वरित संदर्भ
 
-**Q: **java ocr tutorial** शुरू करने का सबसे आसान तरीका क्या है?**  
+**Q: java ocr tutorial शुरू करने का सबसे आसान तरीका क्या है?**  
 A: JDK इंस्टॉल करें, Aspose.OCR JAR को प्रोजेक्ट में जोड़ें, और ऊपर दिखाए गए तीन‑चरण कोड पैटर्न का पालन करें।
 
-**Q: क्या मैं इस तरीके से **process scanned documents** को बल्क में प्रोसेस कर सकता हूँ?**  
+**Q: क्या मैं इस तरीके से process scanned documents को बल्क में प्रोसेस कर सकता हूँ?**  
 A: हां। डायरेक्टरी में फ़ाइलों पर लूप चलाएँ, वही `AsposeOCR` इंस्टेंस पुन: उपयोग करें, और प्रत्येक परिणाम एकत्र करें।
 
 **Q: अंग्रेजी टेक्स्ट के लिए भाषा सेट करनी चाहिए?**  
@@ -205,24 +184,32 @@ A: इंजन हल्का है; सामान्य इमेज (<2�
 **Q: प्रोडक्शन में लाइसेंसिंग कैसे संभालें?**  
 A: `AsposeOCR` इंस्टेंस बनाने से पहले `License license = new License(); license.setLicense("Aspose.OCR.lic");` से अपना लाइसेंस फ़ाइल लोड करें।
 
+**Q: क्या Aspose.OCR कई भाषाओं को संभाल सकता है?**  
+हां – यह बॉक्स से ही 70+ भाषाओं को सपोर्ट करता है। लक्ष्य भाषा `api.setLanguage(Language.English)` (या कोई अन्य समर्थित भाषा) से सेट करें।
+
+**Q: क्या Aspose.OCR विभिन्न इमेज फॉर्मेट्स के साथ संगत है?**  
+बिल्कुल। PNG, JPEG, BMP, TIFF, और GIF सभी समर्थित हैं।
+
+**Q: Aspose.OCR कितनी बार अपडेट होता है?**  
+Aspose नियमित अपडेट जारी करता है। नवीनतम रिलीज़ नोट्स [डॉक्यूमेंटेशन पेज](https://reference.aspose.com/ocr/java/) पर देखें।
+
+**Q: क्या मैं खरीदने से पहले Aspose.OCR आज़मा सकता हूँ?**  
+हां – एक मुफ्त ट्रायल उपलब्ध है [यहाँ](https://releases.aspose.com/)।
+
+**Q: Aspose.OCR के लिए कम्युनिटी सपोर्ट कहाँ मिल सकता है?**  
+चर्चा में शामिल हों [Aspose.OCR फोरम](https://forum.aspose.com/c/ocr/16) पर।
+
 ---
 
 **अंतिम अपडेट:** 2026-07-18  
 **परीक्षित संस्करण:** Aspose.OCR for Java 24.11 (लेखन समय पर नवीनतम)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/java/ocr-basics/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

@@ -23,10 +23,6 @@ title: Ejecutar OCR en PNG con C# – Guía completa con Aspose
 url: /es/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ejecutar OCR en PNG con C# – Guía completa con Aspose
 
 ¿Alguna vez necesitaste **ejecutar OCR en PNG** pero no sabías por dónde empezar? No estás solo—los desarrolladores preguntan constantemente *cómo extraer texto* de capturas de pantalla de alta resolución, recibos o diagramas escaneados. En este tutorial recorreremos una solución práctica, de extremo a extremo, que te permite **ejecutar OCR en PNG** usando la biblioteca Aspose.OCR, todo en C# puro.
@@ -233,8 +229,6 @@ Sí—`ocrEngine.RecognizeWithDetails()` devuelve una colección de objetos `Ocr
 
 <img src="https://example.com/ocr-output.png" alt="Ejemplo de salida de ejecutar OCR en PNG mostrando texto de factura extraído">
 
-*El texto alternativo incluye la palabra clave principal, cumpliendo con los requisitos SEO.*
-
 ## Conclusión
 
 Ahora tienes un flujo de trabajo sólido para **ejecutar OCR en PNG** que funciona listo para usar con Aspose.OCR. Siguiendo este **tutorial OCR C#**, puedes **cómo extraer texto**, **leer texto PNG**, y **reconocer texto PNG** en solo unas pocas líneas de código. El soporte GPU del motor, la carga de idiomas y la API sencilla lo convierten en una solución preferida para cualquier desarrollador .NET que necesite convertir imágenes en texto buscable.
@@ -242,8 +236,3 @@ Ahora tienes un flujo de trabajo sólido para **ejecutar OCR en PNG** que funcio
 ¿Qué sigue? Prueba cambiar `LanguageModel.English` por otro idioma, experimenta con `PreprocessOptions` para escaneos ruidosos, o integra el resultado en un índice de búsqueda de texto completo. Las posibilidades son infinitas, y el código que acabas de escribir es una base reutilizable para todas esas aventuras.
 
 Si encuentras algún problema, deja un comentario abajo o consulta la documentación de Aspose para opciones de configuración más avanzadas. ¡Feliz codificación y disfruta convirtiendo esos obstinados PNGs en texto editable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

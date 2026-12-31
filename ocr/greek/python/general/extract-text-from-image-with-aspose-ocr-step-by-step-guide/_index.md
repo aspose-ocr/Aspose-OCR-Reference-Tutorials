@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Μάθετε πώς να διορθώνετε σφάλματα OCR και να εξάγετε κείμενο από εικόνα
   χρησιμοποιώντας το Aspose OCR σε Python. Αυτός ο οδηγός δείχνει πώς να φορτώνετε
   εικόνα για OCR και να καθαρίζετε τα αποτελέσματα.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -24,10 +24,6 @@ title: Πώς να διορθώσετε σφάλματα OCR – Εξαγωγή 
   – Οδηγός βήμα‑προς‑βήμα
 url: /el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Διορθώσετε Σφάλματα OCR – Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα
 
@@ -56,7 +52,7 @@ url: /el/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-gui
 
 ### Βήμα 1: Εγκατάσταση Aspose OCR και του AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -202,11 +198,6 @@ python extract_invoice.py
 ---
 
 ![Extract text from image example](extract_text_image.png "Extract text from image with Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

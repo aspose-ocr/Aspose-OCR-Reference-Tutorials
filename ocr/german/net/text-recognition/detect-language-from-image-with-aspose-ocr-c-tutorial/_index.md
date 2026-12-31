@@ -23,10 +23,6 @@ title: Sprache aus Bild mit Aspose OCR erkennen – C#‑Tutorial
 url: /de/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprache aus Bild erkennen – Vollständiger C# Leitfaden
 
 Haben Sie schon einmal **Sprache aus Bild erkennen** müssen und sich gefragt, warum Ihre OCR‑Ergebnisse wirr aussehen? Sie sind nicht allein; Screenshots mit gemischten Sprachen sind ein häufiges Ärgernis für Entwickler, die an Dokumenten‑Automatisierung arbeiten. In diesem Tutorial führen wir Sie Schritt für Schritt durch eine praktische Lösung, die nicht nur **Sprache aus Bild erkennen**, sondern auch **Text aus Bild extrahieren** mit Aspose OCR ermöglicht, und das alles bei klar strukturiertem und wiederverwendbarem Code.
@@ -155,8 +151,3 @@ Wir haben ein komplettes, ausführbares Beispiel durchgearbeitet, das zeigt, wie
 Probieren Sie es mit Ihren eigenen Screenshots aus, experimentieren Sie mit unterschiedlichen Bildqualitäten und lassen Sie die Engine die schwere Arbeit übernehmen. Sollten Sie auf Eigenheiten stoßen, helfen Ihnen die obigen Tipps, ohne größere Hindernisse weiterzukommen.
 
 Viel Spaß beim Coden und mögen Ihre OCR‑Ergebnisse immer punktgenau sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

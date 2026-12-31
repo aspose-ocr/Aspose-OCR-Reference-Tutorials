@@ -24,10 +24,6 @@ title: كيفية إجراء OCR للغة العربية في C# – دليل ش
 url: /ar/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الحروف العربية في C# – دليل كامل
 
 هل احتجت يومًا إلى **كيفية التعرف الضوئي على الحروف العربية** لكن شعرت بالحيرة عند سؤال “من أين أبدأ؟” لست وحدك. قد يكون التعرف الضوئي على الحروف العربية صعبًا بسبب النص من اليمين إلى اليسار، والروابط الحرفية، ومجموعة الأحرف الغنية. الخبر السار؟ باستخدام Aspose OCR يمكنك استخراج النص العربي من صورة ببضع أسطر من كود C#.
@@ -206,8 +202,3 @@ ocrEngine.RightToLeft = true;
 جرّبه مع صورك الخاصة—سواء كانت علامة شارع، إيصالًا، أو عقدًا ممسوحًا. بمجرد أن ترى الأحرف العربية تظهر في وحدة التحكم، ستدرك أنك أتقنت الأجزاء الأساسية لـ **التعرف الضوئي على اللغة العربية**.
 
 هل لديك أسئلة، أو اكتشفت تعديلًا ذكيًا؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

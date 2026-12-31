@@ -36,10 +36,6 @@ title: วิธีใช้ OCR ใน C# เพื่อสกัดข้อ�
 url: /th/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# เพื่อดึงข้อความ Cyrillic
 
 หากคุณต้องการ **how to use OCR** ใน C# เพื่อดึงข้อความ Cyrillic จากเอกสารที่สแกน คู่มือนี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วนพร้อมใช้งาน คุณยังจะได้เรียนรู้วิธี **preprocess image for OCR** และวิธี **convert image to PDF** หรือ **convert image to HTML** หลังจากที่ข้อความได้รับการจดจำแล้ว
@@ -176,8 +172,3 @@ class Program
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

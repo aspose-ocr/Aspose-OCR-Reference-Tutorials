@@ -67,10 +67,6 @@ url: /cs/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text v Javě: OCR na BufferedImage s Aspose.OCR
 
 ## Úvod
@@ -191,10 +187,10 @@ A: Připojte se k diskuzi na [fóru Aspose.OCR](https://forum.aspose.com/c/ocr/1
 
 ## FAQ – Rychlý přehled pro Java OCR tutoriál
 
-**Q: Jaký je nejjednodušší způsob, jak zahájit **java ocr tutorial**?**  
+**Q: Jaký je nejjednodušší způsob, jak zahájit java ocr tutorial?**  
 A: Nainstalujte JDK, přidejte Aspose.OCR JAR do svého projektu a postupujte podle tří‑krokového kódu uvedeného výše.
 
-**Q: Můžu tento přístup použít k **process scanned documents** hromadně?**  
+**Q: Můžu tento přístup použít k process scanned documents hromadně?**  
 A: Ano. Procházejte soubory v adresáři, znovu použijte stejnou instanci `AsposeOCR` a shromažďujte jednotlivé výsledky.
 
 **Q: Potřebuji nastavit jazyk pro anglický text?**  
@@ -212,18 +208,11 @@ A: Načtěte soubor licence pomocí `License license = new License(); license.se
 **Testováno s:** Aspose.OCR for Java 24.11 (nejnovější v době psaní)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/java/ocr-basics/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekce oblastí](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

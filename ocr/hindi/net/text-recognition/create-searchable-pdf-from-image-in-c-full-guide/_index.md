@@ -25,10 +25,6 @@ title: C# में इमेज से सर्चेबल PDF बनाए�
 url: /hi/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से सर्चेबल PDF बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **सर्चेबल PDF** फ़ाइलें कुछ स्कैन की गई तस्वीरों से बनानी पड़ी हैं? आप अकेले नहीं हैं—कानूनी टीमें, एकाउंटेंट और डेवलपर्स सभी इस समस्या का सामना करते हैं जब वे कागज़ी कॉन्ट्रैक्ट को ऐसा बनाना चाहते हैं जिसे आप Ctrl‑F से खोज सकें।  
@@ -249,8 +245,3 @@ class Program
 इसे अपने कॉन्ट्रैक्ट, इनवॉइस या किसी भी स्कैन डॉक्यूमेंट के साथ आज़माएँ। एक बार इस फ्लो में महारत हासिल कर लेने के बाद, आप आसानी से **convert scanned document** बैच, **extract text from scan**, और **perform OCR on image** को किसी भी डाउनस्ट्रीम डेटा‑प्रोसेसिंग टास्क में लागू कर पाएँगे।
 
 यदि आपको कोई समस्या आती है या ऑटोमेशन के लिए नए आइडिया हैं, तो नीचे कमेंट करें। Happy coding, और उन काग़ज़ी ढेरों को सर्चेबल डिजिटल एसेट्स में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

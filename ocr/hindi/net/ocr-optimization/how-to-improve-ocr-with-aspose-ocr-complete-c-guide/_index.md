@@ -24,10 +24,6 @@ title: Aspose OCR के साथ OCR को कैसे सुधारें
 url: /hi/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ OCR को कैसे सुधारें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to improve OCR** परिणामों के बारे में जब इंजन मेडिकल जार्गन या प्रोडक्ट कोड को लगातार गलत पढ़ता है? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में आउट‑ऑफ़‑द‑बॉक्स मॉडल डोमेन‑स्पेसिफिक शब्दों को मिस करता है, जिससे **improve OCR accuracy** में निराशाजनक गिरावट आती है।  
@@ -44,8 +40,6 @@ url: /hi/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 - Visual Studio, VS Code, या कोई भी एडिटर जो आपको पसंद हो
 
 कोई अतिरिक्त OCR मॉडल नहीं, कोई बाहरी API नहीं—सिर्फ Aspose OCR और कुछ ही लाइनें C# की।
-
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – कस्टम डिक्शनरी कार्रवाई में")
 
 *छवि वैकल्पिक पाठ: “how to improve OCR example showing custom dictionary usage in Aspose OCR.”*
 
@@ -253,8 +247,3 @@ class CustomDictionaryExample
 अब आपके पास **how to improve OCR** का ठोस उत्तर है Aspose OCR के कस्टम डिक्शनरी फीचर का उपयोग करके। इंजन को वह शब्दावली देकर जो वह नहीं जानता, आप **improve OCR accuracy** को इंजन बदलने या क्लाउड सेवाओं के लिए भुगतान किए बिना बढ़ा सकते हैं।  
 
 इसे अपने डेटा सेट पर आज़माएँ—मेडिकल टर्म्स को लीगल जार्गन, प्रोडक्ट SKU, या किसी भी निचे लेक्सिकॉन से बदलें जो आपको चाहिए। वही पैटर्न लागू होता है, और आप तुरंत देखेंगे
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

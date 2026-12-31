@@ -25,10 +25,6 @@ title: Skapa sökbar PDF med Aspose OCR – Steg‑för‑steg‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF – Komplett Aspose OCR‑handledning
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad TIFF men inte vetat var du ska börja? Du är inte ensam. I många kontorsarbetsflöden är förmågan att **läsa av text från bild** och bädda in teckensnitt i PDF en avgörande funktion, särskilt när du måste uppfylla PDF/A‑2b‑krav för arkivering.  
@@ -201,8 +197,6 @@ Varje idé bygger på kärnkoncepten **ocr image to pdf**, **recognize text from
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Bildtext: create searchable pdf‑arbetsflödesdiagram som illustrerar OCR, teckensnitts­inbäddning och PDF/A‑2b‑utdata.*
 
 ---
@@ -216,8 +210,3 @@ Varje idé bygger på kärnkoncepten **ocr image to pdf**, **recognize text from
 - Verifiera teckensnitts­inbäddning och efterlevnad om så behövs.
 
 Det är hela historien. Du har nu ett pålitligt, produktionsklart sätt att **convert scanned image to pdf**, där texten är sökbar och dokumentet är framtidssäkrat. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

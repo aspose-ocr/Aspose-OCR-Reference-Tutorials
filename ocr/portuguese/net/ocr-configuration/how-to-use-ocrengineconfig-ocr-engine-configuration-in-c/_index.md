@@ -56,10 +56,6 @@ title: Como usar OcrEngineConfig – Configuração do mecanismo OCR em C#
 url: /pt/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar OcrEngineConfig – Configuração do Motor OCR em C#
 
 Como usar OcrEngineConfig é uma pergunta comum entre desenvolvedores que precisam de controle granular sobre seus pipelines de OCR. Seja processando faturas digitalizadas, digitalizando manuscritos árabes históricos ou construindo um scanner multilíngue, dominar a configuração do motor OCR pode economizar tempo e dores de cabeça.
@@ -219,7 +215,6 @@ Agora você pode adaptar esse padrão de **configuração do motor OCR** para ou
 
 Se encontrar algum obstáculo, revise a seção de solução de problemas acima ou consulte a documentação do SDK para flags adicionais (por exemplo, escalonamento DPI, modos de segmentação de página). Boa codificação, e que seus pipelines OCR sejam rápidos, precisos e totalmente sob seu controle!
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -227,8 +222,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

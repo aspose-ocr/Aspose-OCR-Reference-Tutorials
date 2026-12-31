@@ -21,10 +21,6 @@ title: 如何在 Java 中使用 OCR – 從圖像提取文字並進行拼寫校�
 url: /zh-hant/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 OCR – 從圖片提取文字並進行拼寫校正
 
 有沒有想過 **如何使用 OCR** 把模糊的收據照片變成乾淨、可搜尋的文字？你並不孤單。無論是支出追蹤應用、發票數位化流程，或是快速筆記腳本，從圖片取得可靠文字往往是第一道關卡。
@@ -209,8 +205,3 @@ A: 完全可以——若需要原始 OCR 輸出供後續處理，只要設定 `s
 祝程式開發順利，願你的 OCR 結果永遠比咖啡污漬的收據還要乾淨！
 
 ![如何使用 OCR 圖示：圖片 → OCR 引擎 → 校正後文字流程]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

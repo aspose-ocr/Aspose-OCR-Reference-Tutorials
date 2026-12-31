@@ -56,10 +56,6 @@ title: Utwórz instancję AsposeAI w Pythonie – zwięzły przewodnik OCR
 url: /pl/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz instancję AsposeAI w Pythonie – zwięzły przewodnik OCR
 
 Jeśli potrzebujesz **utworzyć instancję AsposeAI** w Pythonie, ten tutorial przeprowadzi Cię przez dokładne kroki. Niezależnie od tego, czy budujesz potok przetwarzania dokumentów, czy eksperymentujesz z OCR, zobaczysz, jak uruchomić obiekt zarówno z ustawieniami domyślnymi, jak i z własnym callbackiem logowania.
@@ -83,7 +79,7 @@ Posiadanie tych wymagań zapewnia, że kod uruchomi się bez dodatkowej konfigur
 Pierwszą rzeczą jest dodanie oficjalnego SDK Aspose OCR do swojego środowiska. Pakiet nosi nazwę `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Dlaczego to ważne:** Koło `aspose-ocr` zawiera klasę `AsposeAI` oraz wszystkie natywne zależności potrzebne do OCR na urządzeniu. Pominięcie tego kroku skutkuje `ImportError`, gdy próbujesz zaimportować `AsposeAI`.
@@ -204,11 +200,4 @@ Jeśli plik jest nieobecny lub obraz nie jest obsługiwany, logger wyemituje ost
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

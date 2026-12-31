@@ -22,10 +22,6 @@ title: Como fazer OCR em lote em C# – Converter TIFF multipágina em texto
 url: /pt/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote em C# – Converter TIFF de várias páginas para texto
 
 Já se perguntou **como fazer OCR em lote** em uma pilha de páginas escaneadas sem precisar escrever um loop para cada imagem? Você não está sozinho. Em muitos projetos — pense em processamento de notas fiscais ou digitalização de arquivos — a necessidade de **converter TIFF para texto** surge diariamente, e fazer isso página por página rapidamente se torna um pesadelo.
@@ -253,8 +249,3 @@ Cobremos **como fazer OCR em lote** em um TIFF de várias páginas usando Aspose
 Pronto para o próximo passo? Experimente combinar essa abordagem com uma biblioteca de geração de PDF para produzir PDFs pesquisáveis, ou conecte a saída a um banco de dados para arquivos pesquisáveis. Você também pode experimentar outros formatos de imagem (PNG, JPEG) trocando `Image.FromMultiPageFile` por `Image.FromFile`.
 
 Tem mais perguntas sobre OCR, licenciamento ou otimização de desempenho? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

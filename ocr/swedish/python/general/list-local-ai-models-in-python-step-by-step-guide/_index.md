@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Lista lokala AI-modeller i Python snabbt. Lär dig hur du verifierar initiering,
   triggar automatisk modellnedladdning och kontrollerar modellkatalogen med tydliga
   kodexempel.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Lista lokala AI-modeller i Python – steg‑för‑steg guide
 url: /sv/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lista lokala AI-modeller i Python – steg‑för‑steg guide
 
@@ -251,8 +247,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [lista maskininlärningsmodeller med Python – Snabbguide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista maskininlärningsmodeller i Python – Snabbguide](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista över maskininlärningsmodeller med Python – Snabbguide](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

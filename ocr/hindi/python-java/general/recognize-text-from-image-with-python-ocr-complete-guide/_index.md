@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR इंजन का उपयोग करके छवि से टेक्स्ट पहचानें – रसीद से टेक्स्ट
   निकालना सीखें और मिनटों में OCR की सटीकता सुधारें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -46,10 +46,6 @@ tags:
 title: Python OCR के साथ छवि से पाठ को पहचानें – पूर्ण गाइड
 url: /hi/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेक्स्ट पहचानें Python OCR – पूर्ण गाइड
 
@@ -240,8 +236,3 @@ if __name__ == "__main__":
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR में आयतें तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

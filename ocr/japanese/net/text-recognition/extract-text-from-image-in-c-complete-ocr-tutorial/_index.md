@@ -21,10 +21,6 @@ title: C#で画像からテキストを抽出する – 完全OCRチュートリ
 url: /ja/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像からテキストを抽出 – 完全OCRチュートリアル
 
 画像から **画像からテキストを抽出** する必要があったことはありますか、しかしどのライブラリが速度 *と* 精度の両方を提供するか分からなかったことはありませんか？ あなたは一人ではありません—多くの開発者が文書デジタル化パイプラインを構築する際にこの壁にぶつかります。良いニュースは、Aspose OCR を使用すれば、事実上すべてのビットマップからテキストを取得でき、数行のコードで GPU 加速がバックグラウンドで動作します。
@@ -200,8 +196,3 @@ A: `RecognizeImage` を呼び出す前に `ocrEngine.Language = OcrLanguage.Span
 次のチャレンジに挑みますか？ GPU フラグをオフにして性能差を確認したり、PNG や JPEG など異なる画像フォーマットで実験してみてください。可能性は無限です—ハッピーコーディング！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

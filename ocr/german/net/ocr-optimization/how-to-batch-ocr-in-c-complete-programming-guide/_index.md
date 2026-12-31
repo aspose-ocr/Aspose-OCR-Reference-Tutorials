@@ -24,10 +24,6 @@ title: Wie man OCR in C# stapelweise ausführt – Vollständiger Programmierlei
 url: /de/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man batch OCR in C# – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man batch OCR** auf einen Berg gescannter Rechnungen anwendet, ohne für jede Datei ein separates Skript zu schreiben? Sie sind nicht allein. In vielen realen Projekten liegt das Problem nicht in der OCR‑Genauigkeit selbst, sondern im schieren Volumen an Bildern – oft TIFFs – die in durchsuchbaren Text umgewandelt werden müssen.  
@@ -294,8 +290,3 @@ Von hier aus könnten Sie folgendes erkunden:
 - **error handling** hinzufügen für beschädigte TIFFs oder Berechtigungsprobleme.
 
 Viel Spaß beim Ausprobieren,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

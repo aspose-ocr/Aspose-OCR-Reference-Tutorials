@@ -25,10 +25,6 @@ title: Μετατροπή εικόνας σε JSON – Οδηγός OCR σε C# 
 url: /el/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή εικόνας σε JSON – C# OCR Tutorial για αποδείξεις
 
 Έχετε ποτέ χρειαστεί να **convert image to JSON** αλλά δεν ήξερες από πού να ξεκινήσεις; Σε αυτόν τον οδηγό θα σας καθοδηγήσουμε βήμα‑βήμα σε ένα πλήρες, end‑to‑end C# OCR tutorial που παίρνει μια φωτογραφία από μια απόδειξη, αναγνωρίζει το κείμενο και παράγει ένα καθαρό JSON payload.  
@@ -186,8 +182,6 @@ Custom JSON output:
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα που δείχνει τη ροή από αρχείο εικόνας → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *convert image to json flow diagram illustrating the steps covered in this tutorial.*
 
 ## Σύνοψη
@@ -209,8 +203,3 @@ Custom JSON output:
 Μη διστάσετε να πειραματιστείτε με διαφορετικές μορφές εικόνας (PNG, TIFF) ή να δοκιμάσετε τη ροή **process receipt with OCR** σε φωτογραφίες που έχουν ληφθεί με κινητό. Ο ουρανός είναι το όριο μόλις έχετε έναν αξιόπιστο τρόπο να **convert image to JSON**.
 
 Έχετε ερωτήσεις ή αντιμετωπίσατε πρόβλημα; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

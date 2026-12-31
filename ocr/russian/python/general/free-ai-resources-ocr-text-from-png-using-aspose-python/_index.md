@@ -23,10 +23,6 @@ title: 'Бесплатные ресурсы ИИ: OCR‑текст из PNG с �
 url: /ru/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Бесплатные AI‑ресурсы: OCR‑текст из PNG с помощью Aspose Python
 
 Когда‑нибудь задумывались, как извлечь текст из PNG без оплаты облачных сервисов? **Бесплатные AI‑ресурсы** делают это возможным, а с Aspose OCR Python вы можете выполнить всё локально в несколько строк кода. В этом руководстве мы пройдём весь конвейер — распознавание текста из PNG, загрузку модели Hugging Face и освобождение бесплатных AI‑ресурсов после завершения.
@@ -36,7 +32,7 @@ url: /ru/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ## Что понадобится
 
 - **Python 3.9+** — код использует подсказки типов, но работает и в более ранних версиях 3.x.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) — ядро OCR‑движка.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) — ядро OCR‑движка.  
 - **Доступ в Интернет** при первом запуске скрипта — он скачивает модель с Hugging Face.  
 - **GPU** (необязательно) — мы установим `gpu_layers=20`, чтобы модель работала быстрее при наличии CUDA.
 
@@ -208,8 +204,3 @@ This is a simple text from a PNG image.
 - **Интеграция с FastAPI:** откройте OCR‑эндпоинт как микросервис, по‑прежнему используя только бесплатные AI‑ресурсы.  
 
 Если вам интересно, **как извлечь текст** из PDF вместо PNG
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

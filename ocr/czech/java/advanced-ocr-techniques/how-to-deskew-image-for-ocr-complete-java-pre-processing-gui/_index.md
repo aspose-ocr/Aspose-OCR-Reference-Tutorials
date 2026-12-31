@@ -62,10 +62,6 @@ title: Jak zlepšit přesnost OCR v Javě – průvodce deskew obrázku a předz
 url: /cs/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit přesnost OCR v Javě – vyrovnání obrazu a průvodce předzpracováním
 
 Pokud potřebujete **zlepšit přesnost OCR v Javě** projekty, které pracují se skenovanými fakturami, ručně psanými formuláři nebo archivovanými novinami, první věc, kterou je třeba řešit, je zkosení obrazu. Nakloněný sken zmátne algoritmy segmentace řádků, což vede k chybějícím znakům a nákladné ruční korekci. V tomto tutoriálu se naučíte, jak narovnat, vyčistit a binarizovat obrázky pomocí Aspose OCR pro Java a poté extrahovat spolehlivý text z formulářů během několika řádků kódu.
@@ -203,10 +199,7 @@ Pokud chcete vidět vyčištěný obrázek před OCR, můžete jej exportovat:
                  .save("cleaned_form.png");
 ```
 
-![jak vyrovnat obraz příklad](https://example.com/cleaned_form.png "Výsledek jak vyrovnat obraz pomocí Aspose OCR")
 [jak vyrovnat obraz příklad](https://example.com/cleaned_form.png "Výsledek jak vyrovnat obraz pomocí Aspose OCR")
-
-**Alt text** obsahuje primární klíčové slovo, splňuje SEO požadavek a pomáhá čtečkám obrazovky.
 
 ## Shrnutí – co jsme probrali  
 
@@ -260,10 +253,3 @@ A: Ano, podporuje **50+ jazyků**, včetně arabštiny, čínštiny a hindštiny
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

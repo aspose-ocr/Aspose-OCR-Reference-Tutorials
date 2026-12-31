@@ -57,10 +57,6 @@ title: แยกข้อความจากรูปภาพด้วย Asp
 url: /th/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพ – Aspose OCR Java Parallel Batch Tutorial
 
 เคยสงสัยไหมว่าจะ **recognize text from images** อย่างไรโดยที่ไม่ทำให้ UI ของคุณค้าง? บางทีคุณอาจมีโฟลเดอร์ที่เต็มไปด้วยสแกน, ภาพหน้าจอ, หรือแม้แต่ไฟล์ PNG และ JPEG ผสมกัน, และคุณต้องการข้อความโดยเร็วที่สุด. ข่าวดี? ด้วย Aspose OCR for Java คุณสามารถสร้างแบตช์แบบหลายเธรดที่ **extracts text from png** (และรูปแบบอื่น) ขณะคุณดื่มกาแฟ.
@@ -316,8 +312,3 @@ public class ParallelBatchDemo {
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – คู่มือ OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

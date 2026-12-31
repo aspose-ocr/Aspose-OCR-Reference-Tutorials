@@ -47,10 +47,6 @@ title: Εξαγωγή κειμένου από εικόνα Java – Πλήρης
 url: /el/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου από εικόνα Java – Πλήρης Οδηγός OCR
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να διαβάσουν Malayalam, Hindi ή οποιοδήποτε μη‑λατινικό σύστημα γραφής από μια εικόνα. Τα καλά νέα; Με το Aspose OCR μπορείτε να το κάνετε σε λίγες γραμμές, και αυτό το **java ocr tutorial** θα σας δείξει ακριβώς πώς.
@@ -218,11 +214,6 @@ public class LanguageOcrExample {
 **Δοκιμή με:** Aspose.OCR 23.10 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -259,11 +250,3 @@ System.out.println(ocrResult.getText());
 - [Παράδειγμα Aspose Ocr Java Εξαγωγή Κειμένου από Εικόνα με GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Ανίχνευση Γλώσσας Εικόνας με Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Εξαγωγή Κειμένου από Φόρμα με Aspose Ocr Java Πλήρης Οδηγός](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

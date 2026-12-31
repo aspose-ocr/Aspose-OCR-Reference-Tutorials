@@ -51,10 +51,6 @@ title: แยกข้อความจากภาพใน Java – คู่
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความจากรูปภาพใน Java – คู่มือ OCR ฉบับสมบูรณ์
 
 หากคุณต้องการ **จดจำข้อความจากรูปภาพ** ในแอปพลิเคชัน Java คู่มือนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด เมื่อเสร็จสิ้นคุณจะสามารถดึงข้อความจากไฟล์รูปภาพ, ปรับปรุงความแม่นยำของ OCR, และทำ OCR บนไฟล์ PNG ด้วยการสนับสนุนหลายคอร์และ GPU
@@ -216,8 +212,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 รวมทุกอย่างเข้าด้วยกัน นี่คือคลาสที่เป็นอิสระที่คุณสามารถคัดลอก‑วางลงใน IDE, เพิ่ม dependency ของ Maven ที่เหมาะสม, แล้วรันได้ทันที:
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณเอง
@@ -225,8 +219,3 @@ try (Stream<Path> files = Files.list(dir)) {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

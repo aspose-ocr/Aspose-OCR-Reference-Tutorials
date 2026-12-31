@@ -22,10 +22,6 @@ title: Jak extrahovat OCR text v C# – Kompletní průvodce krok po kroku
 url: /cs/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat OCR text v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak extrahovat OCR** z naskenovaného formuláře, aniž byste strávili hodiny psaním vlastních parserů? Nejste v tom sami. V mnoha reálných projektech—například zpracování faktur, skenování pasů nebo digitalizace starých archivů—potřebujete spolehlivý způsob, jak získat text z obrazového souboru. Dobrá zpráva? S Aspose.OCR to můžete udělat během několika řádků C#.
@@ -231,10 +227,3 @@ Právě jste se naučili **jak extrahovat OCR** text z obrázku pomocí C#. Inic
 Jste připraveni na další krok? Zkuste nasadit dávku naskenovaných faktur do stejného pipeline, experimentujte s různými jazykovými balíčky nebo integrujte JSON výstup do prohledávatelné databáze. Možnosti jsou neomezené a kód, který jste právě napsali, je startovací platformou.
 
 Pokud vám tento průvodce přišel užitečný, neváhejte ho sdílet s kolegy, dát hvězdičku repozitáři nebo zanechat komentář se svými úspěšnými OCR příběhy. Šťastné kódování!
-
-![how to extract ocr example](https://example.com/ocr-demo.png "how to extract ocr example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

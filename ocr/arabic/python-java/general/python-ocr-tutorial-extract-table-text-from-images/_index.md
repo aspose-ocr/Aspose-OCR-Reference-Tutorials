@@ -22,10 +22,6 @@ title: 'دورة OCR بايثون: استخراج نص الجدول من الص�
 url: /ar/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بلغة بايثون: استخراج نص الجدول من الصور
 
 هل احتجت يومًا إلى **python ocr tutorial** يوضح لك فعليًا كيفية استخراج جدول من نموذج ممسوح ضوئيًا؟ لست وحدك. معظم الدروس تتوقف عند استخراج النص العام، مما يتركك تتساءل كيف تعزل شبكة البيانات التي تهمك.
@@ -54,7 +50,7 @@ url: /ar/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 أولًا: تحتاج إلى مكتبة Aspose OCR. الحزمة موجودة على PyPI، لذا أمر `pip` واحد يكفي.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 الآن استورد الوحدة وأي مساعدات تحتاجها.
@@ -153,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -230,8 +226,3 @@ Aspose OCR يمكنه إرجاع `region_result.words` حيث يحتوي كل ك
 ---
 
 *برمجة سعيدة! إذا واجهتك أي صعوبات، اترك تعليقًا أدناه—سأكون سعيدًا بمساعدتك على تحسين عملية الاستخراج.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

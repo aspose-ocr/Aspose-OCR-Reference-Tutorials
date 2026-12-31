@@ -71,12 +71,6 @@ url: /nl/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batchtekst extraheren uit afbeeldingen met Aspose.OCR voor .NET
 
 ## Inleiding
@@ -215,10 +209,3 @@ Gefeliciteerd! Je hebt met succes geleerd **how to batch OCR images** met een li
 - [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Tekst extraheren uit afbeeldingen – OCR‑instellingen met Aspose.OCR](/ocr/net/ocr-settings/)
 - [Hoe AspOCR te gebruiken: afbeelding‑OCR‑filters pre‑processen voor .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

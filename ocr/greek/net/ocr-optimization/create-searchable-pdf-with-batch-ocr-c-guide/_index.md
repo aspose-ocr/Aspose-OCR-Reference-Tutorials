@@ -25,10 +25,6 @@ title: Δημιουργία αναζητήσιμου PDF με μαζική OCR �
 url: /el/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναζητήσιμου pdf με batch OCR – Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο pdf** αρχεία από ένα βουνό σαρωμένων εικόνων αλλά να έχετε κολλήσει στο πρώτο βήμα; Δεν είστε μόνοι—οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν ασχολούνται με ακατάστατες σαρώσεις, άνισες σελίδες ή απλώς μαζική μετατροπή.  
@@ -210,8 +206,3 @@ All files processed. Searchable PDFs are ready.
 Επόμενα βήματα; Δοκιμάστε να προσθέσετε ένα προσαρμοσμένο σχήμα ονομασίας, να συνδέσετε ένα πλαίσιο καταγραφής για τη λήψη βαθμών εμπιστοσύνης OCR, ή να πειραματιστείτε με άλλα `ImageFilters` όπως το `Sharpen()` για αχνό κείμενο. Το API του Aspose OCR είναι αρκετά ευέλικτο ώστε να εξελίσσεται με τις ανάγκες σας.
 
 Καλή προγραμματιστική δουλειά, και εύχομαι τα PDF σας να είναι πάντα αναζητήσιμα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

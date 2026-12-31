@@ -16,10 +16,6 @@ url: /el/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Εξαγωγή Κειμένου από Εικόνες – Ρυθμίσεις OCR με Aspose.OCR  
 
 ## Εισαγωγή  
@@ -144,9 +140,3 @@ A: Η βιβλιοθήκη διαχειρίζεται άνετα εικόνες 
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/net/ocr-optimization/)
 - [Ορισμός Αριθμού Νημάτων για Βελτίωση Ακρίβειας OCR σε .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

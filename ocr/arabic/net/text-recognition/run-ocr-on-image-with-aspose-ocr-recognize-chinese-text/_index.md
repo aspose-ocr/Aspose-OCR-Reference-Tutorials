@@ -23,10 +23,6 @@ title: تشغيل OCR على الصورة باستخدام Aspose OCR – الت
 url: /ar/net/text-recognition/run-ocr-on-image-with-aspose-ocr-recognize-chinese-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشغيل OCR على الصورة – دليل C# كامل للنص الصيني
 
 هل احتجت يوماً إلى **run OCR on image** للملفات لكنك لم تكن متأكدًا أي مكتبة ستتعامل مع الصينية المبسطة دون عناء؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون **recognize Chinese text** وينتهي بهم الأمر إلى تمزيق شعرهم بسبب مشاكل الترميز.  
@@ -211,8 +207,3 @@ class Program
 هل لديك أسئلة حول تعديل إعدادات OCR أو التعامل مع نصوص أخرى؟ اترك تعليقًا، وتمنياتنا لك بالبرمجة السعيدة! 
 
 ![Run OCR on image example](image.png "Run OCR on image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

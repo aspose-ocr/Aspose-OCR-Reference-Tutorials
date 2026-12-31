@@ -22,10 +22,6 @@ title: التعرف على نص PNG باستخدام Aspose OCR – دليل ب�
 url: /ar/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png with Aspose OCR – دليل Python الكامل
 
 هل احتجت إلى **recognize text png** ملفات ولكن لم تكن متأكدًا من أي مكتبة ستقرأ حرفيات السيريلي؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون استخراج النص من ملفات الصور التي تحتوي على نصوص غير لاتينية.  
@@ -50,7 +46,7 @@ url: /ar/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - `aspose-ocr` و `aspose-storage` الحزم، يمكنك تثبيتها عبر pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **نصيحة احترافية:** إذا كنت تستخدم بيئة افتراضية، فعّلها أولاً—هذا يحافظ على تنظيم الاعتمادات.
@@ -194,8 +190,3 @@ def ocr_folder(folder_path: str, output_folder: str):
 الآن لديك حل شامل من البداية إلى النهاية لمعالجة ملفات **recognize text png** باستخدام Aspose OCR، واكتشاف **detect cyrillic characters** تلقائيًا، واستخراج **extract text from image** للمعالجة اللاحقة. السكريبت جاهز للتنفيذ، سهل التوسيع، ويتضمن خطوة تحقق سريعة لضمان قدرتك على **read cyrillic letters** بشكل صحيح.
 
 ما الخطوة التالية؟ جرّب تمرير ناتج OCR إلى واجهة برمجة تطبيقات للترجمة، أو دمجه مع مولّد PDF لإنشاء مستندات قابلة للبحث. يمكنك أيضًا استكشاف الوحدات الأخرى لـ Aspose—مثل `aspose.pdf`—لدمج النص المستخرج مباشرةً في ملفات PDF. استمر في التجربة، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

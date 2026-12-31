@@ -31,10 +31,6 @@ title: Nhận dạng văn bản tiếng Trung bằng .NET OCR – Hướng dẫn
 url: /vi/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản tiếng Trung bằng .NET OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản tiếng Trung** từ một tài liệu đã quét nhưng không muốn gặp độ trễ mạng? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một công cụ quét biên lai đa ngôn ngữ hay một ứng dụng bảo tồn di sản, khả năng **trích xuất văn bản từ hình ảnh** cục bộ thực sự là một yếu tố thay đổi cuộc chơi.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [nhận dạng hình ảnh văn bản với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

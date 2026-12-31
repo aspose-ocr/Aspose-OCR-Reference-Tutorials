@@ -23,10 +23,6 @@ title: Hur man batchar OCR i C# – Extrahera text från bilder snabbt
 url: /sv/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch-OCR:ar i C# – Fullständig steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man batch-OCR:ar** en hel mapp med bilder utan att skriva ett separat program för varje fil? Du är inte ensam. Många utvecklare stöter på problem när de behöver extrahera text från dussintals—eller till och med tusentals—skannade sidor, kvitton eller skärmdumpar. Den goda nyheten? Med Aspose.OCR kan du automatisera hela kedjan, **extrahera text från bilder**, och **konvertera bilder till txt** med bara några få rader.
@@ -221,8 +217,3 @@ Om du är nyfiken på efterbearbetning, kolla in handledningarna “Parsing OCR 
 ---
 
 **Lycklig kodning!** Känn dig fri att justera parallellismen, lägga till fler förbehandlingssteg, eller paketera hela grejen i en Windows‑service för kontinuerlig övervakning. Himlen är gränsen när du kombinerar Aspose.OCR:s batch‑funktioner med lite .NET‑ingeniositet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

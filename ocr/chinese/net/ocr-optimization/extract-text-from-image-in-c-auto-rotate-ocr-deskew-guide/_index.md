@@ -21,10 +21,6 @@ title: 在 C# 中从图像提取文本 – 自动旋转 OCR 与去倾斜指南
 url: /zh/net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（C#） – 自动旋转 OCR 与去倾斜指南
 
 是否曾经需要**从图像中提取文本**，但文件却以奇怪的角度出现？这是一种常见的麻烦——尤其是当你处理扫描的发票、拍摄的收据或倾斜的 PDF 时。好消息是，你不必自己编写自定义旋转算法。通过使用 Aspose OCR 内置的 *auto rotate OCR* 功能，你可以让引擎自动校正图片，然后在一步完成**从图像中提取文本**。
@@ -208,8 +204,3 @@ class Program
 欢迎尝试更大批量、不同语言，甚至将输出集成到可搜索的 PDF 中。一旦 OCR 引擎承担了繁重的工作，可能性就无限。
 
 **准备提升你的文档处理流程了吗？** 获取代码，指向你的扫描件，观察旋转角度消失。如果遇到任何问题，请在下方留言——祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-12
 description: 如何在 Python 中使用 AsposeAI 快速初始化 AI、启用自动下载、设置模型路径并配置 GPU 层。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -47,10 +47,6 @@ tags:
 title: 如何通过自动下载和 GPU 层初始化 AI
 url: /zh/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用自动下载和 GPU 层初始化 AI
 
@@ -249,7 +245,6 @@ Model is ready for inference.
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -257,8 +252,3 @@ Model is ready for inference.
 - [Python 机器学习模型列表 – 快速指南](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [如何去倾斜图像 – GPU 加速 OCR 指南](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [如何设置线程数以提升 .NET OCR 准确率](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

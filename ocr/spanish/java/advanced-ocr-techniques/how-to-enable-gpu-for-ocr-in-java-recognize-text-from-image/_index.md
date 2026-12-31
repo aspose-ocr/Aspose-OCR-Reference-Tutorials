@@ -68,10 +68,6 @@ title: Cómo habilitar GPU para OCR en Java – Reconocer texto de imagen rápid
 url: /es/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar GPU para OCR en Java – Reconocer texto de imagen rápidamente
 
 Activar la aceleración GPU en una aplicación OCR de Java puede reducir el tiempo de procesamiento de forma drástica, especialmente cuando necesitas extraer texto de imágenes grandes o lotes de alto volumen. En este tutorial aprenderás **cómo habilitar GPU**, cómo **reconocer texto de imagen** y los pasos exactos para **extraer texto de PNG** usando la biblioteca Aspose OCR. También revisaremos opciones de pre‑procesamiento de imágenes que mejoran la precisión y responderemos preguntas comunes sobre “cómo reconocer texto” a lo largo del camino.
@@ -287,17 +283,12 @@ Hemos recorrido **cómo habilitar GPU** para Aspose OCR en Java, mostrado **cóm
 
 ¿Listo para el siguiente paso? Prueba cambiar el modelo inglés predeterminado por uno multilingüe, o experimenta con pipelines de preprocesamiento personalizados para recibos ruidosos. El cielo es el límite—especialmente cuando tienes una GPU haciendo el trabajo pesado.
 
-**Last Updated:** 2026-08-22  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose
+**Última actualización:** 2026-08-22  
+**Probado con:** Aspose OCR for Java 24.10  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Reconocer texto de imagen con Aspose OCR tutorial completo Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cómo establecer la licencia Aspose OCR y verificarla en Java](/ocr/java/ocr-basics/set-license/)
 - [Extraer texto de imagen Java con Aspose.OCR modo detectar áreas](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

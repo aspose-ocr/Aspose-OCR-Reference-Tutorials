@@ -26,10 +26,6 @@ title: استخراج النص من الصور بصيغة PNG باستخدام C
 url: /ar/net/ocr-optimization/extract-text-images-from-pngs-with-c-batch-ocr-using-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صور PNG باستخدام C# – OCR دفعي باستخدام Aspose OCR
 
 هل احتجت يوماً إلى **استخراج النص من الصور** في مجلد يحتوي على ملفات PNG ممسوحة ضوئياً لكن شعرت بالتعثر عند سؤال “كيف أجعل العملية سريعة؟”؟ لست وحدك. في العديد من المشاريع الواقعية، يحتاج المطورون إلى **تحديد الحد الأقصى للتوازي** بحيث يتم معالجة عشرات الصفحات في ثوانٍ بدلاً من دقائق.  
@@ -217,8 +213,3 @@ class BatchExample
 ما الخطوة التالية؟ جرّب استبدال قائمة PNG بحلقة `Directory.GetFiles` ديناميكية، جرب أعداد خيوط مختلفة، أو وجه المخرجات إلى PDF قابل للبحث. النمط نفسه يتوسع لمئات الصفحات مع سطر برمجي إضافي قليل جدًا.
 
 لديك أسئلة أو حالة حافة معقدة؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

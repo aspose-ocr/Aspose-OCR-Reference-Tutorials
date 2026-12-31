@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Nhận dạng văn bản viết tay nhanh chóng bằng Aocr. Tìm hiểu cách bật tiện
   ích viết tay, tải hình ảnh để OCR và trích xuất văn bản từ hình ảnh.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -48,10 +48,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Nhận dạng văn bản viết tay bằng Aocr – Hướng dẫn Python đầy đủ
 url: /vi/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # nhận dạng văn bản viết tay với Aocr – Hướng dẫn Python đầy đủ
 
@@ -270,8 +265,3 @@ Có thêm câu hỏi hoặc muốn chia sẻ kết quả? Hãy để lại bình
 - [Trích xuất văn bản từ ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách trích xuất văn bản từ ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích xuất văn bản từ ảnh Java với Aspose.OCR chế độ Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

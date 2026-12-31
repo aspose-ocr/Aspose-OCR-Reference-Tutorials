@@ -47,10 +47,6 @@ title: Jak extrahovat text z PNG v Javě pomocí paralelního OCR
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z PNG v Javě pomocí paralelního OCR
 
 Pokud potřebujete **extrahovat text z PNG** souborů rychle a spolehlivě, jste na správném místě. Ať už digitalizujete faktury, převádíte snímky obrazovky na prohledávatelné záznamy, nebo budujete rozsáhlý archiv, převod obrázků na text je kritickým krokem. V tomto tutoriálu získáte kompletní, připravený Java příklad, který používá vestavěný paralelní engine Aspose OCR k **extrahování textu z PNG** souborů ve velkém měřítku.
@@ -284,11 +280,3 @@ Pokud jste narazili na nějaké problémy nebo máte nápady, jak tento tutoriá
 - [Aspose OCR Java Příklad Převod Obrázku na Text Rychle](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Převod Obrázků na Text v Java Dávkové OCR Zpracování Průvodce](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose OCR Java Příklad Extrahování Textu z Obrázku s GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/java/ocr-operations/extract-text-from-image-with-aspose-ocr-step-by-step-demo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – пошаговая демонстрация
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этим, когда впервые берутся за сканирование чеков или проверку удостоверений личности. Хорошая новость? С Aspose OCR вы можете загрузить изображение, определить точный регион, где находится текст, и извлечь символы всего в несколько строк.
@@ -211,8 +207,3 @@ ocrEngine.getEngineOptions().setBinarizationMethod(BinarizationMethod.Otsu);
 * **Post‑processing** – применять регулярные выражения или нечёткое сопоставление для очистки артефактов OCR.
 
 Попробуйте эти идеи, подкорректируйте прямоугольник под свои документы, и у вас будет надёжный конвейер извлечения текста в кратчайшие сроки. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: 이미지를 교정하고 대비를 높여 빠르게 일반 텍스트를 얻는 방법을 배워보세요. 단계별 파이썬 코드와 텍스트 추출 팁이 포함되어
   있습니다.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -20,10 +20,6 @@ tags:
 title: 이미지 기울기 보정 방법 – GPU 가속 OCR 가이드
 url: /ko/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지 기울기 보정 방법 – GPU‑Accelerated OCR 가이드
 
@@ -199,8 +195,3 @@ python deskew_and_ocr.py
 자신의 영수증 몇 장으로 시도해 보고, 대비 수준을 조정한 뒤 OCR이 무거운 작업을 수행하도록 해보세요. 문제가 발생하면 위의 엣지 케이스 표를 다시 확인하세요—대부분의 문제는 작은 조정만으로 해결됩니다.
 
 코딩 즐겁게 하시고, 이미지가 언제나 똑바르고 밝게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

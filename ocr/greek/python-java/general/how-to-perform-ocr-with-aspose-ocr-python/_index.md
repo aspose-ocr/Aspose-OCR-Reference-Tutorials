@@ -59,10 +59,6 @@ title: Πώς να εκτελέσετε OCR με το Aspose OCR Python
 url: /el/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR με Aspose OCR Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε απόδειξη, τιμολόγιο ή οποιοδήποτε σαρωμένο έγγραφο χρησιμοποιώντας Python; Δεν είστε ο μόνος. Σε πολλά πραγματικά έργα, η εξαγωγή κειμένου από εικόνες είναι το πρώτο βήμα προς την αυτοματοποίηση, την ανάλυση ή την αρχειοθέτηση.  
@@ -84,7 +80,7 @@ url: /el/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 | Απαίτηση | Γιατί είναι σημαντικό |
 |----------|------------------------|
 | Python 3.8+ | Aspose OCR’s wheels target modern interpreters |
-| `aspose-ocr` package (`pip install aspose-ocr`) | Πακέτο `aspose-ocr` που εκτελεί την κύρια λειτουργία |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | Πακέτο `aspose-ocr` που εκτελεί την κύρια λειτουργία |
 | A sample image (e.g., `receipt.tif`) | Δείγμα εικόνας (π.χ., `receipt.tif`) |
 | Basic `json` knowledge | Βασικές γνώσεις `json` |
 
@@ -273,11 +269,5 @@ if __name__ == "__main__":
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑Βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Χρησιμοποιήσετε Aspose OCR για Αποτέλεσμα JSON στην Αναγνώριση Εικόνας](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Πώς να Εκτελέσετε Εξαγωγή Κειμένου από Εικόνα από Ροή Χρησιμοποιώντας Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

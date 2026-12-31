@@ -23,10 +23,6 @@ title: Hogyan mentse el a JSON-t OCR-ből C#‑ban – Lépésről lépésre út
 url: /hu/net/text-recognition/how-to-save-json-from-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a JSON-t OCR‑ből C#‑ban – Teljes útmutató
 
 A JSON mentése OCR‑eredményekből C#‑ban gyakori igény, amikor beolvasott papírokat strukturált adatokként szeretnénk felhasználni. Ebben az útmutatóban pontosan megmutatjuk, hogyan lehet képből szöveget kinyerni, JSON‑ná konvertálni, és végül C#‑os stílusban fájlba írni – felesleges szócséplés nélkül, csak egy működő megoldás.
@@ -251,8 +247,3 @@ Ezek a gyors ellenőrzések gördülékennyé teszik a **write json file c#** mu
 Most, hogy tudja **hogyan mentse el a JSON‑t**, érdemes lehet:
 
 - **Tárolja a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

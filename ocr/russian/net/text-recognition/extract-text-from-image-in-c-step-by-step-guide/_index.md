@@ -24,10 +24,6 @@ title: Извлечение текста из изображения в C# –
 url: /ru/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения в C# – Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не знали, какую библиотеку выбрать? Вы не одиноки — разработчики постоянно задают вопрос: «Как преобразовать JPG в текст, не отправляя данные в облако?» Хорошая новость в том, что Aspose OCR предоставляет полностью офлайн‑решение, работающее прямо внутри вашего .NET приложения.
@@ -63,8 +59,6 @@ url: /ru/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 4. **Вывести** извлечённую строку в консоль или передать её в ваш рабочий процесс.
 
 Ниже представлена быстрая схема, иллюстрирующая поток данных:
-
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
 
 *Диаграмма носит лишь иллюстративный характер; реальную работу выполняет код.*
 
@@ -227,8 +221,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

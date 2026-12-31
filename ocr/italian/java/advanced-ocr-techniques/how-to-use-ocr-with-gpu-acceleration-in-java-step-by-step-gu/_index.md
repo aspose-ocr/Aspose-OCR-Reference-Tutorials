@@ -52,10 +52,6 @@ title: Come riconoscere un'immagine di testo con OCR e GPU in Java
 url: /it/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riconoscere l'immagine di testo con OCR e GPU in Java
 
 Ti sei mai chiesto **come usare OCR** per estrarre testo da un'immagine senza scrivere milioni di righe di codice? Non sei l'unico. In molti progetti—scansione di fatture, elaborazione di ricevute o semplicemente digitalizzare vecchi documenti—gli sviluppatori hanno bisogno di un modo affidabile per **riconoscere immagini di testo** file, soprattutto PNG che spesso contengono grafiche pulite e ad alta risoluzione.  
@@ -172,13 +168,11 @@ Ora che hai padroneggiato **recognize text image** e **extract text from PNG**, 
 
 Hai altre domande su OCR, accelerazione GPU o le funzionalità di Aspose? Sentiti libero di lasciare un commento o esplorare la documentazione ufficiale di Aspose OCR per opzioni di personalizzazione più approfondite. Buon coding! 🚀
 
-![diagramma di utilizzo OCR](https://example.com/images/ocr-gpu-diagram.png "diagramma di utilizzo OCR")
-
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.10  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-09-18  
+**Testato con:** Aspose OCR for Java 24.10  
+**Autore:** Aspose  
 
 ```java
 // Step 1: Create the OCR engine
@@ -253,11 +247,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Estrai testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Come OCRizzare testo immagine con lingua usando Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Preprocessare immagine OCR in Java per aumentare precisione ed estrarre testo](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

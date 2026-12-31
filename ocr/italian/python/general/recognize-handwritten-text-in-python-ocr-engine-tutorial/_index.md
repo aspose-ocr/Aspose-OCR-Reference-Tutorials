@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Riconosci il testo scritto a mano usando il motore OCR di Python. Scopri
   come estrarre il testo da un'immagine, attivare la modalità scrittura a mano e leggere
   rapidamente gli appunti scritti a mano.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Riconoscere il testo scritto a mano in Python – Tutorial sul motore OCR
 url: /it/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # riconoscere il testo scritto a mano in Python – OCR Engine Tutorial
 
@@ -153,8 +149,6 @@ Se stai elaborando centinaia di note in batch, chiama `ocr_engine.dispose()` al 
 
 ## Riepilogo visivo rapido
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *L'immagine sopra mostra una tipica nota scritta a mano che il nostro script può trasformare in testo semplice.*
 
 ## Esempio completo funzionante (script a file unico)
@@ -199,8 +193,3 @@ In un unico script autonomo puoi passare da una foto sfocata di uno scarabocchio
 - **Integrazione UI:** Combinalo con Flask o FastAPI per offrire un servizio di upload basato sul web.
 
 Hai domande su un formato immagine specifico o hai bisogno di aiuto per ottimizzare il modello? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

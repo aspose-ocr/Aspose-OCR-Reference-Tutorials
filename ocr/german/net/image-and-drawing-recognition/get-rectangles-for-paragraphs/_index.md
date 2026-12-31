@@ -10,10 +10,6 @@ url: /de/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechtecke für Absätze in der OCR‑Bilderkennung extrahiert
 
 ## Einführung
@@ -128,10 +124,3 @@ In diesem Tutorial haben wir gezeigt, **wie man Rechtecke** für Absätze mit As
 **Zuletzt aktualisiert:** 2025-12-17  
 **Getestet mit:** Aspose.OCR 24.11 für .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

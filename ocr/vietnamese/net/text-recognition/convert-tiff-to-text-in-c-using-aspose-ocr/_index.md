@@ -21,10 +21,6 @@ title: Chuyển đổi TIFF sang Văn bản trong C# bằng Aspose OCR
 url: /vi/net/text-recognition/convert-tiff-to-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi TIFF sang Văn bản trong C# bằng Aspose OCR
 
 Cần **chuyển đổi TIFF sang văn bản** trong C#? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi trích xuất các chuỗi có thể đọc được từ các tệp TIFF đa trang. Tin tốt là Aspose OCR C# giúp công việc này gần như không đau đầu, và bạn có thể **hiển thị văn bản OCR** trên console hoặc đưa nó vào hệ thống khác trong vài giây.
@@ -217,8 +213,3 @@ Tất cả các mở rộng này dựa trên mẫu cốt lõi mà chúng ta vừ
 Chúng ta đã đi qua một giải pháp C# hoàn chỉnh để **chuyển đổi TIFF sang văn bản** bằng Aspose OCR C#. Mã tạo một `OcrEngine`, tùy chọn tải giấy phép, đọc TIFF đa trang, chạy OCR và **hiển thị văn bản OCR** từng trang. Với ví dụ đầy đủ được cung cấp, bạn có thể đưa nó vào bất kỳ dự án .NET nào và bắt đầu trích xuất văn bản ngay lập tức.
 
 Có câu hỏi về hiệu năng, hỗ trợ ngôn ngữ, hoặc tích hợp với các sản phẩm Aspose khác? Hãy để lại bình luận bên dưới—chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

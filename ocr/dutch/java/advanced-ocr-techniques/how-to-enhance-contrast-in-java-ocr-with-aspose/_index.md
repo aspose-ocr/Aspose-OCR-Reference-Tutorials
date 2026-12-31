@@ -64,10 +64,6 @@ title: Hoe het contrast te verbeteren in Java OCR met Aspose
 url: /nl/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Contrast te Versterken in Java OCR met Aspose
 
 Heb je je ooit afgevraagd **hoe je contrast kunt verbeteren** tijdens het uitvoeren van OCR op een wankele, ruisende foto? Je bent niet de enige. In veel real‑world projecten—denk aan het scannen van bonnetjes met een mobiele telefoon of het extraheren van gegevens uit gescande formulieren— is de ruwe afbeelding allesbehalve perfect. Gelukkig biedt Aspose OCR voor Java een nette preprocessing‑pipeline die **tekst uit afbeelding kan herkennen** zelfs wanneer de bron eruitziet als een slechte selfie.
@@ -227,17 +223,10 @@ Klaar voor de volgende uitdaging? Probeer een batch PDF‑bestanden te verwerken
 
 Heb je vragen of een cool use‑case? Laat een reactie achter, en happy coding!
 
-
 ## Wat Moet Je Hierna Leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Herken tekst in afbeelding met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hoe de scheefhoek te berekenen in Java met Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

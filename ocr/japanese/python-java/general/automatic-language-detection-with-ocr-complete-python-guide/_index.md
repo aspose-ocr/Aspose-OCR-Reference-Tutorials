@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: OCRでの自動言語検出が簡単に。画像OCRの読み込み方法、自動言語検出の有効化、テキスト画像の認識を数ステップで学びましょう。
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -48,10 +48,6 @@ tags:
 title: OCRによる自動言語検出 – 完全Pythonガイド
 url: /ja/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCRによる自動言語検出 – 完全Pythonガイド
 
@@ -211,8 +207,6 @@ python automatic_language_detection_ocr.py
 
 ## ビジュアル概要
 
-![自動言語検出の例出力](https://example.com/auto-lang-detect.png "自動言語検出")
-
 *Alt text:* 検出された言語コードと抽出された多言語テキストを示す自動言語検出の例出力。
 
 ---
@@ -234,8 +228,3 @@ python automatic_language_detection_ocr.py
 - [Aspose.OCRを使用した言語付き画像テキストのOCR方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCRを使用したC#での言語選択付き画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCRで複数言語のテキスト画像を認識](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

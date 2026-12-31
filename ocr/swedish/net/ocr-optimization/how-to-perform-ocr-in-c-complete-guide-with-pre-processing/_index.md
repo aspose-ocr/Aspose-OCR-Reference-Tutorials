@@ -23,10 +23,6 @@ title: Hur man utför OCR i C# – Komplett guide med förbehandling
 url: /sv/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR i C# – Komplett guide med förbehandling
 
 Har du någonsin undrat **hur man utför OCR** på en suddig, sned bild utan att spendera timmar på att justera inställningarna? Du är inte ensam. I många verkliga projekt är källbilden brusig, sned eller helt enkelt lågkontrast, och att mata in den direkt i en OCR‑motor ger vanligtvis skräp.  
@@ -207,8 +203,3 @@ Du vet nu **hur man utför OCR** i C# med en robust förbehandlingskedja som **p
 Klar för nästa utmaning? Prova att experimentera med olika filternivåer, lägg till ett binariseringsteg, eller integrera språkdetection för att hantera flerspråkiga kvitton. Samma mönster fungerar för ID‑kort, pass och även handskrivna anteckningar—byt bara ut de filter som passar de visuella egenskaperna du stöter på.
 
 Om du fann den här guiden användbar, ge den en stjärna på GitHub, dela den med en kollega, eller lämna en kommentar nedan. Lycka till med kodandet, och må din OCR alltid vara skarp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: كيفية تصحيح انحراف الصورة في C# – دليل Aspo
 url: /ar/net/ocr-optimization/how-to-deskew-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تقوم بتصحيح ميل الصورة في C# – دليل Aspose.OCR الكامل
 
 هل تساءلت يومًا **كيف تصحح ميل ملفات الصورة** قبل تمريرها إلى محرك OCR؟ لست وحدك. غالبًا ما تصل المستندات الممسوحة ضوئيًا مائلة، وهذا الميل الصغير يمكن أن يضعف نتائج التعرف. الخبر السار؟ باستخدام Aspose.OCR يمكنك تعديل (تصحيح) وتنظيف الصور ببضع أسطر من C# فقط.
@@ -282,8 +278,3 @@ Total: $1,250.00
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -9,10 +9,6 @@ url: /de/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus PNG mit OCR ohne Texterkennungsbereich extrahieren
 
 ## Einführung
@@ -151,19 +147,20 @@ A4: Besuchen Sie das [Aspose.OCR‑Forum](https://forum.aspose.com/c/ocr/16), um
 
 A5: Ja, Sie können eine temporäre Lizenz [hier](https://purchase.aspose.com/temporary-license/) für kurzfristige Tests oder Evaluierungen erhalten.
 
-## Weitere häufig gestellte Fragen
+### Q6: Wie kann ich Text aus einem mehrseitigen PDF erkennen?
 
-**F: Wie kann ich Text aus einem mehrseitigen PDF erkennen?**  
-A: Convert each PDF page to an image (e.g., PNG) and run the same `RecognizeImage` method on each page.
+A6: Convert each PDF page to an image (e.g., PNG) and run the same `RecognizeImage` method on each page.
 
-**F: Unterstützt Aspose.OCR **text extraction .net** für handschriftliche Notizen?**  
+### Q7: Unterstützt Aspose.OCR text extraction .net für handschriftliche Notizen?
 A: Die Engine enthält Handschriftenerkennung, jedoch hängen die Ergebnisse von der Bildqualität und der Klarheit der Handschrift ab.
 
-**F: Was ist der beste Weg, um Text aus PNG‑Dateien in großen Mengen zu extrahieren?**  
-A: Write a loop that enumerates all PNG files in a folder, calls `RecognizeImage` for each, and stores the output in a CSV or database.
+### Q8: Was ist der beste Weg, um Text aus PNG‑Dateien in großen Mengen zu extrahieren?
 
-**F: Kann ich die OCR‑Engine anpassen, um die Genauigkeit für eine bestimmte Schriftart zu verbessern?**  
-A: Ja, Sie können die Erkennung verfeinern, indem Sie die Eigenschaften `Language` und `RecognitionOptions` der `AsposeOcr`‑Instanz setzen.
+A8: Write a loop that enumerates all PNG files in a folder, calls `RecognizeImage` for each, and stores the output in a CSV or database.
+
+### Q9: Kann ich die OCR‑Engine anpassen, um die Genauigkeit für eine bestimmte Schriftart zu verbessern?
+
+A9: Ja, Sie können die Erkennung verfeinern, indem Sie die Eigenschaften `Language` und `RecognitionOptions` der `AsposeOcr`‑Instanz setzen.
 
 ## Fazit
 
@@ -174,10 +171,3 @@ Durch das Befolgen dieser Schritte wissen Sie jetzt, **wie man OCR** in einer .N
 **Zuletzt aktualisiert:** 2026-02-22  
 **Getestet mit:** Aspose.OCR für .NET 24.11  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Javaで画像からテキストを抽出する – Java OCRチュート�
 url: /ja/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像からテキストを抽出する – 完全OCRガイド
 
 Javaで **画像からテキストを抽出** したいと思ったことはありませんか？ ただ、どこから始めればいいか分からないこともあるでしょう。あなただけではありません—開発者はスキャンした看板、レシート、手書きメモを検索可能な文字列に変換しようとするたびに、同じ壁にぶつかります。  
@@ -227,8 +223,3 @@ Java で **画像からテキストを抽出** できるようになったので
 本稿では、**画像からテキストを抽出** する完全な Java の例を通して、**load image for OCR** の方法、言語設定の構成、そして **use OCR in Java** で可読文字列を取得する手順を示しました。このスニペットは自己完結型で、エラーを適切に処理し、最小限の手間で任意の Java プロジェクトに組み込めます。  
 
 ぜひ試してみて、言語コードを調整すれば、スキャンした文書を検索可能なデータに変換できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

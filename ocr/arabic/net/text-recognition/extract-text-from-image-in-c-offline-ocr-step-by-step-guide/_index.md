@@ -26,10 +26,6 @@ title: استخراج النص من الصورة في C# – دليل خطوة �
 url: /ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل خطوة بخطوة لـ OCR دون اتصال
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن تطبيقك لا يمكنه الاعتماد على اتصال بالإنترنت؟ ربما تقوم ببناء ماسح ضوئي آمن يعمل على جهاز معزول، أو ترغب ببساطة في تجنب تقلبات الكمون. في كلتا الحالتين، الخبر السار هو أن Aspose.OCR يتيح لك **التعرف على النص من ملفات png** بالكامل دون اتصال.  
@@ -171,8 +167,6 @@ image = image.ConvertToGrayscale();
 
 ## نظرة بصرية
 
-![مخطط يوضح تدفق OCR دون اتصال – استخراج النص من الصورة → تحميل الصورة لـ OCR → التعرف على النص من png → إخراج النص](https://example.com/ocr-flow.png "سير عمل استخراج النص من الصورة")
-
 *التوضيح يبرز المراحل الأربع الرئيسية التي يغطيها هذا الدليل.*
 
 ## الخاتمة
@@ -182,8 +176,3 @@ image = image.ConvertToGrayscale();
 ما التالي؟ جرّب استبدال حزمة اللغة الإنجليزية بحزمة أخرى، جرب تمهيد الصورة (العتبة، تصحيح الميل)، أو مرّر مخرجات OCR إلى خط أنابيب معالجة اللغة الطبيعية لتحليل المشاعر. لا حدود لما يمكنك تحقيقه عندما تجمع OCR دون اتصال مع أدوات .NET الحديثة.
 
 برمجة سعيدة، ولتكن مسحاتك دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

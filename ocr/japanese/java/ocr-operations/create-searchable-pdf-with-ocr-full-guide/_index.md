@@ -41,10 +41,6 @@ title: OCRで検索可能なPDFを作成する – 完全ガイド
 url: /ja/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCRで検索可能なPDFを作成 – 完全ガイド
 
 バッチでスキャンした画像から **create searchable PDF** を作成したいと思ったことはありませんか？同じ壁にぶつかる開発者は多いです。出力が巨大で読めない塊になってしまうことがよくあります。
@@ -61,8 +57,6 @@ url: /ja/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 **前提条件** – Java 8以上がインストールされていること、対応するOCR SDK（コードはABBYY FineReader Engine APIを使用していますが、`setOutputFormat` と `setPdfCompression` を提供する任意のライブラリでも概念は同じです）。IntelliJ IDEA や Eclipse といったIDEがあると便利ですが、シンプルなテキストエディタでも構いません。
 
 ---
-
-![検索可能なPDFのワークフロー](image-placeholder.png "スキャン画像から最終PDFまでの create searchable pdf プロセスを示す図")
 
 ## Step 1: OCRエンジンを **Create Searchable PDF** に設定
 
@@ -212,8 +206,3 @@ searchable.save("YOUR_DIRECTORY/searchable-from-pdf.pdf");
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

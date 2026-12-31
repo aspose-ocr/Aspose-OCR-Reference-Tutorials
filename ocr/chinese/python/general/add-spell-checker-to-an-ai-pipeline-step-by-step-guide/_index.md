@@ -50,10 +50,6 @@ title: 为 AI 流程添加拼写检查器——一步步指南
 url: /zh/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 AI 流水线添加拼写检查器 – 步骤指南
 
 如果你需要 **为 AI 流水线添加拼写检查器**，本教程将手把手教你如何实现。你将看到如何设置后处理器、添加后处理，并以最少的代码量实现拼写检查。
@@ -200,7 +196,6 @@ if __name__ == "__main__":
 
 尝试不同的配置并与社区分享你的发现。祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式。每个资源都提供了完整可运行的代码示例和逐步解释。
@@ -208,8 +203,3 @@ if __name__ == "__main__":
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

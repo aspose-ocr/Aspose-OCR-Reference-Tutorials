@@ -23,10 +23,6 @@ title: استخراج النص من الصورة في C# – دليل OCR غير
 url: /ar/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – دليل C# الكامل للـ OCR غير المتزامن
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي واجهة برمجة تطبيقات (API) تختار؟ لست وحدك. في العديد من المشاريع الواقعية—مثل ماسحات الفواتير، تطبيقات الإيصالات، أو أدوات النظرة السريعة—تُعد القدرة على استخراج النص من صورة مطلبًا يوميًا.  
@@ -49,8 +45,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 - صورة عينة PNG/JPG (`input.png`) موجودة في مجلد يمكنك الإشارة إليه.
 
 لا توجد مكتبات إضافية مطلوبة—Aspose يتولى الجزء الأكبر من المعالجة.
-
-![مثال لاستخراج النص من الصورة](https://example.com/ocr-result.png "لقطة شاشة تُظهر النص المستخرج – استخراج النص من الصورة")
 
 ## الخطوة 1 – تثبيت Aspose.OCR وإعداد المشروع
 
@@ -221,8 +215,3 @@ else
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال الصورة بملف PDF، أو تجربة لغات مختلفة، أو توجيه مخرجات OCR إلى فهرس بحث. الاحتمالات لا حصر لها، ومع نمط الـ async لن تحجز الخيط الرئيسي بينما يتم تنفيذ المعالجة الثقيلة في الخلفية.
 
 برمجة سعيدة، ولتكن صورك دائمًا واضحة بما يكفي للحصول على OCR دقيق!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

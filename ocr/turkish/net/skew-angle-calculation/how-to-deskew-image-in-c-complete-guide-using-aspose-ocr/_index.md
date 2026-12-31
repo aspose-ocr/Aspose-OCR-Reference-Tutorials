@@ -25,10 +25,6 @@ title: C#'ta Görüntüyü Eğrilik Düzeltme (Deskew) Nasıl Yapılır – Aspo
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüyü Düzleştirme – Aspose OCR Kullanarak Tam Kılavuz
 
 Bir tarayıcıdan gelen ve garip bir açıyla taranmış **görüntüyü nasıl düzleştireceğinizi** hiç merak ettiniz mi? Yalnız değilsiniz—çok sayıda geliştirici, makbuz, fatura ya da el yazısı notlardan metin çıkarmaya çalışırken bu sorunu yaşıyor. İyi haber şu ki, Aspose OCR sayesinde görüntü döndürmesini düzeltebilir ve sadece birkaç satır kodla temiz, aranabilir metin elde edebilirsiniz.
@@ -215,8 +211,3 @@ Artık Aspose OCR kullanarak **görüntüyü nasıl düzleştireceğinizi** ve
 - `ocrEngine.Settings.Language` veya `ocrEngine.Settings.RecognitionMode` gibi farklı OCR ayarlarıyla denemeler yaparak İngilizce dışı belgelerde doğruluğu artırmak.  
 
 Deneyin, ayarları ince ayarlayın ve motorun ağır işi halletmesine izin verin. Her zaman olduğu gibi bir sorunla karşılaşırsanız ya da akıllı bir iyileştirme paylaşmak isterseniz, aşağıya yorum bırakın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

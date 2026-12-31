@@ -50,10 +50,6 @@ title: تمكين تسريع GPU للتعرف الضوئي على الأحرف �
 url: /ar/net/ocr-optimization/enable-gpu-acceleration-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين تسريع GPU OCR – دليل C# كامل
 
 هل تساءلت يوماً كيف **تمكن من تمكين تسريع GPU OCR** في مشروع C# دون أن تشعر بالإحباط؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج نص عالي السرعة من مسح ضوئي كبير، خاصةً ملفات TIF. الخبر السار؟ باستخدام Aspose.OCR يمكنك **تمكين تسريع GPU OCR**، **تعيين لغة OCR**، و**التعرف على النص من صور TIF** ببضع أسطر فقط.
@@ -251,8 +247,3 @@ class GpuDemo
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

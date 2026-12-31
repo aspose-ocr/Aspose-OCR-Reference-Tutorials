@@ -24,10 +24,6 @@ title: Durchsuchbare PDF erstellen – Java-OCR-Anleitung
 url: /de/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF erstellen – Java OCR Leitfaden
 
 Haben Sie jemals **create searchable PDF**‑Dateien aus einem Stapel gescannter Bücher erstellen müssen, sind aber schon beim ersten Schritt gescheitert? Sie sind nicht allein. Die meisten Entwickler stoßen auf dasselbe Problem, wenn ihre PDFs wie statische Bilder aussehen und von Suchwerkzeugen nicht indiziert werden können. Die gute Nachricht: Mit ein paar Zeilen Java und einer OCR‑Engine, die Ihre GPU nutzen kann, verwandeln Sie bild‑nur PDFs im Handumdrehen in vollständig durchsuchbare Dokumente.
@@ -240,10 +236,3 @@ Von hier aus können Sie weitergehen:
 Probieren Sie es aus, passen Sie die Einstellungen an Ihre Hardware an und lassen Sie die durchsuchbaren PDFs die schwere Arbeit übernehmen. Viel Spaß beim Coden!  
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="Workflow‑Diagramm für durchsuchbares PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

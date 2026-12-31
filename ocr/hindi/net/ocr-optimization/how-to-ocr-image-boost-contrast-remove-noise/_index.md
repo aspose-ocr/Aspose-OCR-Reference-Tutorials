@@ -23,10 +23,6 @@ title: 'इमेज को OCR कैसे करें: कंट्रास
 url: /hi/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज OCR कैसे करें – C# में कंट्रास्ट बढ़ाएँ और शोर हटाएँ
 
 क्या आपने कभी **इमेज OCR कैसे करें** उन फ़ाइलों को लेकर सोचा है जो तिरछी, धुंधली या पढ़ने में मुश्किल हैं? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे रसीदों को स्कैन करना या पुराने दस्तावेज़ों को डिजिटल बनाना—में कच्ची तस्वीरें कभी भी परिपूर्ण नहीं होतीं। अच्छी खबर? कुछ ही पंक्तियों के C# कोड और Aspose OCR के साथ आप **इमेज शोर हटाना**, **इमेज कंट्रास्ट बढ़ाना**, और अंत में **टेक्स्ट इमेज निकालना** बिना किसी परेशानी के कर सकते हैं।
@@ -144,8 +140,3 @@ Thank you for your business!
 
 ### क्या इसे वेब API में चलाया जा सकता है?  
 बिल्कुल। वही लॉजिक ASP.NET Core कंट्रोलर में रैप करें, `IFormFile` स्वीकार करें, और OCR परिणाम को JSON के रूप में रिटर्न करें। `Image` ऑब्जेक्ट्स को डिस्पोज़ करना न भूलें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

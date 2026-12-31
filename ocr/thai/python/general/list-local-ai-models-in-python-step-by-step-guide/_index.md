@@ -3,7 +3,7 @@ category: general
 date: 2026-08-15
 description: แสดงรายการโมเดล AI ที่อยู่ในเครื่องด้วย Python อย่างรวดเร็ว เรียนรู้วิธีตรวจสอบการเริ่มต้น,
   เรียกการดาวน์โหลดโมเดลอัตโนมัติ, และตรวจสอบไดเรกทอรีของโมเดลด้วยตัวอย่างโค้ดที่ชัดเจน.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -34,10 +34,6 @@ tags:
 title: แสดงรายการโมเดล AI ในเครื่องด้วย Python – คู่มือแบบขั้นตอนต่อขั้นตอน
 url: /th/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # รายการโมเดล AI ภายในเครื่องใน Python – คู่มือขั้นตอนต่อขั้นตอน
 
@@ -251,8 +247,3 @@ Model directory: /home/user/.ai/models
 - [list machine learning models with Python – Quick Guide](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

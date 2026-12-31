@@ -24,10 +24,6 @@ title: Aspose OCR के साथ C# में इमेज को टेक्
 url: /hi/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को टेक्स्ट में बदलें – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज को टेक्स्ट में बदलने** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कौनसी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई डेवलपर्स को पहली बार इमेज फ़ाइलों से टेक्स्ट निकालने की कोशिश में दिक्कत आती है, विशेषकर JPEGs में जहाँ फ़ॉन्ट्स और शोर दोनों होते हैं।  
@@ -196,10 +192,3 @@ namespace ImageToTextDemo
 * **Azure Search के साथ इंटीग्रेशन** – तेज़ डॉक्यूमेंट रिट्रीवल के लिए निकाले गए स्ट्रिंग्स को इंडेक्स करें।
 
 इसे आज़माएँ, सेटिंग्स को समायोजित करें, और OCR को आपके लिए भारी काम करने दें। कोडिंग का आनंद लें!  
-
-![इमेज को टेक्स्ट में बदलने का उदाहरण](placeholder-image.png){alt="इमेज को टेक्स्ट में बदलने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

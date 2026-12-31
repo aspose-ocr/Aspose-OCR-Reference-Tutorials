@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Obtenez rapidement les caractères pris en charge par l'OCR en utilisant
   la bibliothèque aocr. Apprenez à lister les caractères OCR, à définir les langues
   et à déboguer votre moteur OCR en Python.
-draft: false
+draft: true
 keywords:
 - get OCR supported characters
 - OCR engine Python
@@ -47,10 +47,8 @@ schemas:
   - answer: 'Absolutely. Use `ord(ch)` inside a list comprehension: ```python code_points
       = [hex(ord(ch)) for ch in supported_chars] ```'
     question: Can I get the Unicode code point for each character?
-  - answer: 'aocr includes an `ARABIC` enum. The character list will contain Arabic
-      glyphs, but you may need to enable RTL rendering in your downstream UI. ---
-      ## Conclusion You now know **how to get OCR supported characters** using the
-      aocr library in Python, how to switch between **supported OCR languages**, a'
+  - answer: aocr includes an `ARABIC` enum. The character list will contain Arabic
+      glyphs, but you may need to enable RTL rendering in your downstream UI.
     question: What about right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -60,10 +58,6 @@ tags:
 title: Obtenez les caractères pris en charge par l’OCR en Python – Guide complet
 url: /fr/python/general/get-ocr-supported-characters-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Obtenir les caractères pris en charge par l’OCR en Python – Guide complet
 
@@ -286,8 +280,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Spécifier les caractères autorisés OCR – Utilisation d’Aspose.OCR pour .NET](/ocr/english/net/ocr-settings/specify-allowed-characters/)
 - [Comment OCR du texte d’image avec langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Post‑traitement OCR – Obtenir les choix de caractères](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何在 C# 中對阿拉伯語進行 OCR – 步驟指南
 url: /zh-hant/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR 阿拉伯文 – 完整程式指南
 
 有沒有想過在 .NET 應用程式中 **如何 OCR 阿拉伯文**？在本教學中，我們將逐步說明如何使用 Aspose OCR 從影像 **擷取阿拉伯文字**。無論你是要打造多語言掃描器，或只是需要將阿拉伯標示抓取到資料庫，只要有正確的元件，整個流程相當簡單。
@@ -215,8 +211,3 @@ foreach (var file in Directory.GetFiles("images", "*.jpg"))
 ---
 
 *祝程式開發順利！若遇到問題，歡迎在下方留言或參考 Aspose.OCR 文件以取得更深入的設定說明。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

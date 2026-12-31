@@ -56,10 +56,6 @@ url: /th/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการแก้ไขการเอียงของภาพ – คำนวณมุมเอียงสำหรับ OCR
 
 ยินดีต้อนรับสู่โลกของ Aspose.OCR สำหรับ .NET, ไลบรารีที่ทรงพลังซึ่งช่วยให้คุณเพิ่ม **ocr image preprocessing** ลงในโครงการ C# ของคุณโดยตรง. ในบทแนะนำนี้เราจะสาธิต **how to deskew image** โดยการคำนวณมุมเอียงของภาพ, ขั้นตอนสำคัญที่ช่วย **improve(s) OCR accuracy** อย่างมาก. เมื่อจบคุณจะเข้าใจกระบวนการทำงานทั้งหมด, ตั้งแต่การโหลดภาพไปจนถึงการดึงค่าการหมุนและนำไปใช้กับเอกสารของคุณ.
@@ -185,11 +181,10 @@ A: แน่นอน! ดาวน์โหลดไฟล์ไบนารี
 
 ---
 
-**Last Updated:** 2026-05-24  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-24  
+**ทดสอบด้วย:** Aspose.OCR 24.11 for .NET  
+**ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -200,8 +195,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [บทแนะนำการจดจำภาพ c# – คำนวณมุมเอียงจากสตรีม](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [วิธีใช้ OCR – คำนวณมุมเอียงจาก URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [การเตรียมภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

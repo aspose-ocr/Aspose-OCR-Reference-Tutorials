@@ -25,10 +25,6 @@ title: Hogyan futtassunk OCR-t az Aspose OCR-rel C#-ban – Teljes útmutató
 url: /hu/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t az Aspose OCR-rel C#‑ban – Teljes útmutató
 
 Ha kíváncsi vagy arra, **hogyan futtassunk OCR-t** egy nyugta képen C#‑ban, jó helyen jársz. Ebben az útmutatóban végigvezetünk a **szöveg kinyerése képből** folyamaton, majd **kép konvertálása JSON‑ra** vagy **kép konvertálása XML‑re** az Aspose OCR‑rel – mindezt egyetlen, önálló programban.
@@ -254,8 +250,3 @@ Most, hogy már **szöveg kinyerése** és strukturált adatot kapsz, gondolj ez
 - Az Aspose OCR‑t egy gépi tanulási modellel kombinálni, hogy automatikusan kategorizálja a költségtípusokat.
 
 Nyugodtan kísérletezz – cseréld le a `receipt.png`‑t számlákra, névjegykártyákra vagy kézírásos jegyzetekre. Ugyanaz a minta működik mindenhol
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

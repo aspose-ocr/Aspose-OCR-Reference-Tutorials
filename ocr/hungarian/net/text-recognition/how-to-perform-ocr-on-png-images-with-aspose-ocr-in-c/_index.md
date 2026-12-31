@@ -54,10 +54,6 @@ title: Hogyan végezzünk OCR-t PNG képeken az Aspose.OCR segítségével C#-ba
 url: /hu/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t PNG képeken az Aspose.OCR használatával C#-ban
 
 Ha **hogyan végezzünk OCR-t** egy PNG fájlon, ez az útmutató megmutatja a pontos lépéseket a PNG szöveggé konvertálásához az Aspose.OCR használatával. Akár cirill szöveget szeretne kinyerni beolvasott dokumentumokból, akár egyszerűen szöveget felismerni PNG képernyőképekről, a megoldás azonnal működik, és csak néhány C# sorra van szükség.
@@ -315,8 +311,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsük le az Aspose.OCR modellt és nyerjünk ki szöveget PNG-ből C#-ban](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [Hogyan végezzünk OCR-t C#-ban – Cirill szöveg felismerése az Aspose segítségével](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [Hogyan végezzünk kötegelt OCR-t C#-ban – Gyors módszer PNG fájlok szövegének kinyerére](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

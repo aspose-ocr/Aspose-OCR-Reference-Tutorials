@@ -30,10 +30,6 @@ title: PDF-tekst OCR extraheren in Python – Complete stap‑voor‑stap gids
 url: /nl/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-tekst OCR extraheren in Python – Complete stapsgewijze gids
 
 Heb je ooit **extract pdf text OCR** nodig gehad, maar wist je niet welke bibliotheek multi‑page PDF's zonder gedoe kon verwerken? Je bent niet de enige. In veel real‑world projecten—denk aan juridische contracten, gescande facturen of gearchiveerde rapporten—het verkrijgen van schone, doorzoekbare tekst uit een PDF is een onmisbare vaardigheid.
@@ -60,7 +56,7 @@ In deze tutorial lopen we een **python ocr example** door die **convert pdf to t
 Voordat er code wordt uitgevoerd, heb je het Aspose.OCR‑pakket nodig. Het wordt gedistribueerd via PyPI, dus één pip‑opdracht doet het werk.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Als je werkt binnen een virtuele omgeving (sterk aanbevolen), activeer deze eerst om afhankelijkheden geïsoleerd te houden.
@@ -155,7 +151,7 @@ Door alles samen te voegen, hier is het volledige, zelfstandige script dat je ku
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -213,11 +209,5 @@ Als je problemen ondervindt, controleer dan of de PDF daadwerkelijk rasterafbeel
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst uit afbeeldingen extraheren – OCR‑basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Hoe OCR‑tekst van afbeelding met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

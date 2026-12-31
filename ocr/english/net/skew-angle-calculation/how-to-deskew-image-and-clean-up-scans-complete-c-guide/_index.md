@@ -23,10 +23,6 @@ title: How to Deskew Image and Clean Up Scans – Complete C# Guide
 url: /net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Full C# OCR Tutorial
 
 Ever wondered **how to deskew image** files that look like they’ve been taken from a wobbly scanner? You’re not alone. Most developers hit that snag when the source TIFF is a bit crooked, and the OCR results end up a mess. The good news? With a couple of lines of C# you can straighten the picture, squash the grainy background, and pull clean, searchable text straight out of the file.
@@ -206,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![how to deskew image example](https://example.com/deskew-demo.png "how to deskew image example")
-
 *Image alt text:* **how to deskew image example** – shows a before/after of a rotated TIFF corrected by AutoDeskewFilter.
 
 ---
@@ -219,8 +213,3 @@ We’ve covered **how to deskew image** files, **how to reduce noise**, and the 
 Ready for the next step? Try swapping `AutoDeskewFilter` for `AutoRotateFilter` if your documents are upside‑down, or experiment with `ContrastEnhancementFilter` for faded prints. The same pattern—engine → filters → load → recognize—holds for all Aspose OCR scenarios, so you can reuse this skeleton for PDFs, PNGs, or even camera photos.
 
 Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

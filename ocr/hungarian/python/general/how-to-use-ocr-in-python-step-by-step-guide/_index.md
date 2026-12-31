@@ -50,10 +50,6 @@ title: Hogyan használjuk az OCR-t Pythonban – lépésről lépésre útmutat�
 url: /hu/python/general/how-to-use-ocr-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t Pythonban – lépésről‑lépésre útmutató
 
 Ha **hogyan használjunk OCR-t** szeretnél a beolvasott dokumentumok vagy képernyőképek szerkeszthető szöveggé alakításához, ez az útmutató egy teljes megoldást mutat be Pythonban. Megtanulod, hogyan ismerj fel szöveget képről, hogyan nyerj ki szöveget képről, hogyan konvertálj képet szöveggé, és hogyan tisztítsd meg az OCR‑szöveget egy könnyű AI utófeldolgozóval.
@@ -233,11 +229,4 @@ Nyugodtan igazítsd a kódot a saját munkafolyamatodhoz, és engedd, hogy a tis
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API‑k további funkcióit, és alternatív implementációs megközelítéseket fedezhess fel saját projektjeidben.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

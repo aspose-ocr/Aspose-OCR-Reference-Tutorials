@@ -24,10 +24,6 @@ title: Αναγνώριση Πολυγλωσσικού Κειμένου σε C# 
 url: /el/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Πολυγλωσσικού Κειμένου σε C# με Aspose OCR – Πλήρης Οδηγός
 
 Ποτέ χρειάστηκε **πολυγλωσσική αναγνώριση κειμένου** σε μια εφαρμογή .NET αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι ο μόνος—οι προγραμματιστές ρωτούν συνεχώς πώς να *εξάγουν κείμενο από εικόνα* που περιέχει τόσο λατινικούς όσο και κυριλλικούς χαρακτήρες. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από τη λύση με Aspose OCR, καλύπτοντας τα πάντα από **load image for OCR** μέχρι **run OCR recognition** και τελικά **recognize Cyrillic characters** αξιόπιστα.
@@ -245,8 +241,3 @@ class Program
 ---
 
 ![Diagram showing multilingual text recognition flow – load image, set languages, run OCR, get text](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

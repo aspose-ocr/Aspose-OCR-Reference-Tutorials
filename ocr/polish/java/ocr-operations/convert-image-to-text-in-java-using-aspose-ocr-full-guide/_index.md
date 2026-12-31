@@ -30,10 +30,6 @@ title: Konwertuj obraz na tekst w Javie przy użyciu Aspose OCR – pełny przew
 url: /pl/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie obrazu na tekst w Javie przy użyciu Aspose OCR – pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **convert image to text** bez zmagania się z niskopoziomowymi sztuczkami przetwarzania obrazu? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą wyodrębnić tekst z plików skanów lub dużych dokumentów TIFF, szczególnie gdy źródło pochodzi ze strumienia, a nie z prostego ścieżki pliku.  
@@ -220,8 +216,6 @@ Co dalej? Spróbuj podać silnikowi OCR pliki PDF, eksperymentuj z ustawieniami 
 
 Masz pytania lub trudny obraz, który odmawia współpracy? zostaw komentarz poniżej i szczęśliwego kodowania! 
 
-![Diagram przedstawiający przepływ od pliku obrazu → InputStream → OcrEngine → wyjście tekstowe – convert image to text](https://example.com/convert-image-to-text-diagram.png "diagram przepływu convert image to text")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -229,8 +223,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyodrębnić tekst z tiff przy użyciu Aspose.OCR dla Javy](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Konwertowanie obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

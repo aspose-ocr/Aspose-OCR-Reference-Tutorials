@@ -24,10 +24,6 @@ title: Como corrigir a inclinação de imagem com Aspose OCR – Guia Completo e
 url: /pt/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como corrigir inclinação de imagem com Aspose OCR – Guia Completo C#
 
 Já se perguntou **como corrigir inclinação de imagem** antes de enviá‑la para um motor OCR? Você não está sozinho — digitalizações inclinadas, fotos tiradas em ângulo ou até PDFs levemente tortos podem atrapalhar qualquer biblioteca de reconhecimento de texto.
@@ -209,8 +205,3 @@ Pronto para o próximo desafio? Tente encadear várias imagens para criar um flu
 Tem perguntas sobre um tipo de arquivo específico ou precisa de ajuda para ajustar o valor `ContrastBoost`? Deixe um comentário abaixo ou acesse os fóruns da Aspose. Feliz codificação, e que seu OCR esteja sempre impecável!  
 
 ![Diagrama mostrando a imagem original inclinada à esquerda e o resultado corrigido e limpo à direita](deskew-diagram.png "Diagrama mostrando a imagem original inclinada e o resultado corrigido – exemplo de como corrigir inclinação de imagem")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

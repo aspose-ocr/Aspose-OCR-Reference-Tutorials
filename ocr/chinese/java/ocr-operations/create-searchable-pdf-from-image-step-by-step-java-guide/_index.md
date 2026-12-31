@@ -21,10 +21,6 @@ title: 从图像创建可搜索 PDF – 步骤详解 Java 指南
 url: /zh/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像创建可搜索 PDF – 完整 Java 教程
 
 是否曾经需要从扫描的照片 **create searchable PDF**，却不确定该选哪个库？你并不孤单。在许多项目中——比如费用报表自动化或数字归档——将普通图像转换为可以实际搜索的 PDF 是一个改变游戏规则的功能。
@@ -187,10 +183,3 @@ Searchable PDF created.
 准备好下一步了吗？尝试批量处理一整文件夹的扫描收据，或将此工作流与云存储触发器（AWS Lambda、Azure Functions）结合，实现文档摄取流水线的自动化。可能性无限——尽情实验吧！
 
 如果遇到任何问题或有改进想法，欢迎在下方留言。祝编码愉快！  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "创建可搜索 PDF 流程图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

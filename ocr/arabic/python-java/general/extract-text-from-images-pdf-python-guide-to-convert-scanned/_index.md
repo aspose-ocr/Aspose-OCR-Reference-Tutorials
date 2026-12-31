@@ -33,10 +33,6 @@ title: استخراج النص من ملفات PDF الصور – دليل با�
 url: /ar/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من ملفات PDF التي تحتوي على صور – دليل بايثون لتحويل المستندات الممسوحة ضوئياً إلى نص
 
 هل احتجت يوماً إلى **استخراج النص من ملفات PDF التي تحتوي على صور** دون قضاء ساعات في إعادة الكتابة؟ في هذا الدليل سنوضح لك كيفية **تحويل المستندات الممسوحة ضوئياً إلى نص** باستخدام سير عمل OCR غير متزامن بسيط في بايثون.  
@@ -51,8 +47,6 @@ url: /ar/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - سحب النتائج، ربطها بالملفات المصدر، وطباعة مخرجات نظيفة.  
 
 **المتطلبات المسبقة**: بايثون 3.8+، فهم أساسي لـ `asyncio` أو `concurrent.futures`، ومكتبة OCR توفر فئة `OcrEngine` مشابهة للمثال (مثل Aspose.OCR، أو غلاف Tesseract، أو غلاف مخصص). لا حاجة لإعدادات معقدة—فقط قم بتثبيت المكتبة وستكون جاهزاً.
-
-![استخراج النص من ملفات PDF التي تحتوي على صور](https://example.com/placeholder.png "لقطة شاشة لمخرجات OCR – استخراج النص من ملفات PDF التي تحتوي على صور")
 
 ## استخراج النص من ملفات PDF التي تحتوي على صور – إعداد محرك OCR
 
@@ -208,11 +202,5 @@ if __name__ == "__main__":
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

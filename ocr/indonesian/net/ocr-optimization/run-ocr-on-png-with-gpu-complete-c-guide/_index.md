@@ -24,10 +24,6 @@ title: Jalankan OCR pada PNG dengan GPU – Panduan Lengkap C#
 url: /id/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jalankan OCR pada PNG dengan GPU – Panduan Lengkap C#
 
 Pernah membutuhkan **run OCR on PNG** file tetapi merasa terhambat oleh kinerja? Anda tidak sendirian. Dalam banyak alur kerja dunia nyata, satu PNG beresolusi tinggi dapat memperlambat mesin OCR yang hanya menggunakan CPU, mengubah apa yang seharusnya menjadi pencarian cepat menjadi penantian selama satu menit.  
@@ -268,8 +264,3 @@ Dari sini Anda dapat:
 Ingat, kuncinya bukan hanya kode tetapi memahami mengapa setiap pengaturan penting. Ketika Anda tahu cara **set GPU memory limit** dan kapan harus beralih ke CPU, Anda akan membangun solusi OCR yang dapat diskalakan dengan elegan.
 
 Ada pertanyaan tentang ukuran PNG tertentu, TIFF multi‑halaman, atau cara mengatasi error GPU? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

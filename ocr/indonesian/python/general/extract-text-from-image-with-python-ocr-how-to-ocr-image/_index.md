@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Ekstrak teks dari gambar menggunakan pustaka aocr Python. Pelajari cara
   melakukan OCR pada gambar, memuat gambar untuk OCR, dan mengenali karakter khusus
   hanya dalam beberapa baris.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Ekstrak Teks dari Gambar dengan Python OCR – Cara Melakukan OCR pada Gambar
 url: /id/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ekstrak Teks dari Gambar dengan Python OCR – Cara OCR Gambar
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Contoh output ekstrak teks dari gambar](https://example.com/ocr-output.png "Contoh output ekstrak teks dari gambar")
 
 > **Catatan:** Pemanggilan `print` menggunakan enkoding UTF‑8 secara default di Python modern, jadi Anda seharusnya melihat karakter khusus dengan benar di sebagian besar terminal. Jika Anda mendapatkan output yang rusak, atur konsol Anda ke UTF‑8 atau tulis string ke file dengan `encoding='utf-8'`.
 
@@ -292,8 +285,3 @@ Cobalah, sesuaikan pengaturan bahasa, dan saksikan data Anda menjadi dapat dicar
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

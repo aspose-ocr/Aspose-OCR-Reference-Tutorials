@@ -63,10 +63,6 @@ title: OCR végrehajtása képen az Aspose OCR Java-val – Teljes lépésről�
 url: /hu/python-java/general/perform-ocr-on-image-with-aspose-ocr-java-complete-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Aspose OCR Java‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha is szükséged volt **OCR végrehajtására képen** fájlokon, de nem tudtad, melyik könyvtár ad megbízható eredményt anélkül, hogy rengeteg konfigurációra lenne szükség? Nem vagy egyedül. Sok valós projektben – gondolj útlevél beolvasására, számlák digitalizálására vagy szöveg kinyerésére képernyőképekből – a szöveg gyors felismerése a képadatokból igazi játékváltó.
@@ -257,7 +253,6 @@ Mi a következő lépés? Próbáld meg az OCR kimenetet egy keresőindexbe bet�
 
 Van kérdésed vagy egy szokatlan esetbe ütköztél? Írj egy megjegyzést alább – jó kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -265,8 +260,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan nyerj ki szöveget képről URL‑ről az Aspose.OCR for Java használatával](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Kép konvertálása szöveggé Java‑ban az Aspose.OCR BufferedImage‑el](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Szöveg kinyerése képről Java‑ban az Aspose.OCR Detect Areas Mode‑val](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

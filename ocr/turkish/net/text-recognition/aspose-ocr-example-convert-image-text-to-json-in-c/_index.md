@@ -23,10 +23,6 @@ title: aspose ocr örneği – Görüntü Metnini C#'ta JSON'a Dönüştür
 url: /tr/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Görüntü Metnini JSON'a Dönüştürme C#'ta
 
 Ever needed an **aspose ocr example** that not only reads an image but also spits out tidy JSON for downstream processing? You’re not alone. In many projects—invoice automation, receipt scanning, or even simple document archiving—developers hit the same wall: “How do I get the OCR result into a format my API loves?”  
@@ -219,8 +215,6 @@ The example focuses on a single image, but you can loop through each page image,
 - **JSON boyutu:** Sadece metne ihtiyacınız varsa, yükü küçültmek için `Regions` özelliğini kaldırın.  
 - **Sürüm kontrolü:** Bu öğretici Aspose.OCR 23.9.0 ile test edilmiştir; daha yeni sürümler aynı API yapısını korur, ancak kırılma değişiklikleri için her zaman sürüm notlarına göz atın.
 
-![Örnek OCR JSON çıktısı – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON önizlemesi")
-
 ## Sonuç
 
 We’ve walked through a complete **aspose ocr example** that reads an image, extracts its text, and writes the result to a JSON file using pure C#. The solution is self‑contained, production‑ready, and easy to extend—whether you want to add language support, tweak confidence thresholds, or feed the JSON into a downstream service.
@@ -228,8 +222,3 @@ We’ve walked through a complete **aspose ocr example** that reads an image, ex
 If you’re looking for the next step, try chaining this tutorial with a **C# OCR tutorial** that uploads the JSON to Azure Cognitive Search, or experiment with extracting tables from invoices. The sky’s the limit once you have the JSON in hand.
 
 Got a twist you’d like to share? Drop a comment, fork the repo, or ping me on GitHub. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

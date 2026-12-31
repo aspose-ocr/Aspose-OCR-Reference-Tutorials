@@ -22,10 +22,6 @@ title: Hur man batch-OCR – Extrahera text från skanningar effektivt
 url: /sv/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så batchar du OCR – Extrahera text från skanningar effektivt
 
 Har du någonsin undrat **hur man batchar OCR** en hög med skannade PDF-filer utan att förlora förståndet? Du är inte ensam—utvecklare frågar ständigt, *“Hur kan jag extrahera text från skanningar på en gång?”* Det goda nyheterna är att några rader Python kan förvandla den tråkiga uppgiften till en smidig, automatiserad pipeline.
@@ -49,8 +45,6 @@ I den här handledningen går vi igenom en komplett, färdig‑att‑köra lösn
 | Skrivrättigheter för mål‑mappen | Sparar JSON‑resultat |
 
 Om du redan har detta, toppen—låt oss dyka in.
-
-![hur man batch OCR arbetsflöde](image-placeholder.png){alt="hur man batch OCR arbetsflöde"}
 
 ## Steg 1 – Initiera OCR‑motorn (hur man batch OCR)
 
@@ -226,8 +220,3 @@ Du bör se den råa OCR‑extraherade texten skriven till konsolen.
 Vi har precis gått igenom **hur man batchar OCR** för en hel katalog med skannade bilder och **extraherar text från skanningar** till rena, maskinläsbara JSON‑filer. Tillvägagångssättet är medvetet enkelt: konfigurera motorn en gång, peka på en mapp och låt biblioteket sköta det tunga arbetet. Härifrån kan du:
 
 - Anslut JSON‑filen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

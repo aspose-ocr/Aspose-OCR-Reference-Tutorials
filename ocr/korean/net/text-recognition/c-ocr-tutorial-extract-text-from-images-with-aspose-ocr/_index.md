@@ -23,10 +23,6 @@ title: c# OCR 튜토리얼 – Aspose OCR을 사용하여 이미지에서 텍스
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 튜토리얼 – Aspose OCR로 이미지에서 텍스트 추출
 
 Ever needed a **c# ocr tutorial** that actually works on a real‑world PNG file? Maybe you’re building a receipt‑scanner, a multilingual form processor, or just curious how to turn a picture of text into a searchable string. Whatever the case, you’re in the right spot.
@@ -254,8 +250,6 @@ If the image is blank or unreadable, the engine returns an empty string—handle
 
 이미지가 비어 있거나 읽을 수 없는 경우, 엔진은 빈 문자열을 반환합니다—진행하기 전에 `string.IsNullOrWhiteSpace(extractedText)` 로 해당 경우를 처리하세요.
 
-## Frequently Asked Questions (FAQs)
-
 ## 자주 묻는 질문 (FAQs)
 
 **Q: Aspose.OCR이 손글씨 텍스트를 지원하나요?**  
@@ -282,10 +276,3 @@ Next steps? Try feeding the OCR output into a search index, feed it to a transla
 Happy coding, and don’t forget to experiment with different image qualities—your OCR engine will thank you! 
 
 코딩을 즐기세요, 그리고 다양한 이미지 품질을 실험하는 것을 잊지 마세요—OCR 엔진이 감사할 것입니다!
-
-![c# ocr 튜토리얼 – 혼합 스크립트 PNG에서 OCR 출력 예시](placeholder-image.png "c# ocr 튜토리얼 – OCR 결과 스크린샷")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

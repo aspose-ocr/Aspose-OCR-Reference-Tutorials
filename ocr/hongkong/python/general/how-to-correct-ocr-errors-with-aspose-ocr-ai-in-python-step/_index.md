@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-07
 description: 使用 Aspose OCR AI 在 Python 中校正 OCR 錯誤——快速 int8 模型與精準 Qwen2.5 校正說明（開發者專用）
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR AI 在 Python 中校正 OCR 錯誤 – 步驟指�
 url: /zh-hant/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR AI 在 Python 中校正 OCR 錯誤
 
 有沒有想過 **如何校正 OCR** 輸出而不需要花上數小時手動編輯？你並不孤單。依我的經驗，大多數開發者都會遇到同樣的障礙：OCR 引擎產生充滿錯別字的文字，導致後續邏輯停滯不前。
@@ -32,8 +28,6 @@ url: /zh-hant/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-pyt
 在本教學中，我們將示範一個完整且可執行的解決方案，說明 **如何校正 OCR**，使用 Aspose OCR AI Python SDK。首先會使用輕量的 **int8 量化** 模型進行快速、低記憶體的修正，之後再切換到功能更強大的 **Qwen2.5** 模型，以處理較長且噪聲較多的段落。過程中我們也會涵蓋 **OCR 後處理**、GPU 加速技巧，以及可能遇到的常見陷阱。
 
 > **專業提示：** 若只需要清理少量文字，快速模型通常能同時節省時間與 GPU 記憶體。將較重的模型留給大量批次處理使用。
-
-![說明如何使用 Aspose OCR AI 模型校正 OCR 的工作流程圖](https://example.com/ocr-correction-workflow.png "顯示如何使用 Aspose AI 模型校正 OCR 的圖示")
 
 ## 您將學到的內容
 
@@ -226,8 +220,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -45,10 +45,6 @@ title: Hogyan aktiváljuk a GPU-t az OCR-hez Java-ban – teljes útmutató
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban – teljes útmutató
 
 Ha **hogyan engedélyezzük a GPU-t** szeretnéd az OCR csővezetékedhez, és drámaian csökkenteni a feldolgozási időt, a megfelelő helyen jársz. A GPU gyorsítás a szövegkinyerés nehéz feladatait a CPU-ról a grafikus kártyára helyezi át, ami különösen értékes, ha nagy felbontású szkennelésekkel dolgozol vagy ezrek oldalait dolgozod fel kötegelt módon.
@@ -247,9 +243,3 @@ A naplók megmutatják, hogy a natív CUDA kernelek sikeresen betöltődtek-e.
 - [Szövegkép felismerése Aspose OCR GPU Java használatával](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Szöveg kinyerése képből Aspose OCR Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Kötegelt képes OCR Java-ban – Szöveg kinyerése PNG fájlokból gyorsan](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

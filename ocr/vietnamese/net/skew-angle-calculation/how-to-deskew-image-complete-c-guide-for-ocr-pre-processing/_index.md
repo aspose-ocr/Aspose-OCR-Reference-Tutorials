@@ -22,10 +22,6 @@ title: Cách loại bỏ độ nghiêng của ảnh – Hướng dẫn C# toàn 
 url: /vi/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xử Lý Độ Méo Ảnh – Hướng Dẫn C# Đầy Đủ cho Tiền Xử Lý OCR
 
 Bạn đã bao giờ tự hỏi **cách xử lý độ méo ảnh** khi các file quét ra trông như một tấm thiệp lệch? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, ảnh nguồn bị nghiêng, nhiễu, hoặc có nền lốm đốm, khiến OCR gặp khó khăn.  
@@ -207,8 +203,3 @@ Chúng ta đã đi qua **cách xử lý độ méo ảnh** từng bước, trìn
 Sẵn sàng cho thử thách tiếp theo? Hãy thử đưa một thư mục các PDF đã quét vào pipeline này, hoặc thử nghiệm các thiết lập giảm nhiễu khác nhau để xem chúng ảnh hưởng đến điểm tin cậy như thế nào. Càng chơi nhiều với các tham số, bạn sẽ càng hiểu rõ sự đánh đổi giữa tốc độ và độ chính xác.
 
 Có câu hỏi hoặc ảnh khó chịu vẫn không hợp? Để lại bình luận bên dưới, chúng ta sẽ cùng khắc phục. Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong sáng như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hogyan futtassunk OCR-t egy űrlapon – szöveg kinyerése a képből
 url: /hu/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan futtassunk ocr-t egy űrlapon – szöveg kinyerése képből
 
 Gondoltad már, **hogyan futtassunk ocr-t** egy beolvasott dokumentumon anélkül, hogy órákat töltenél el ismeretlen könyvtárakkal kísérletezve? Nem vagy egyedül. Sok projektben – legyen szó számlák digitalizálásáról, szerződések archiválásáról vagy kézzel írott űrlapok adatainak kinyeréséről – a **szöveg kinyerése képből** fájlokból mindennapi problémát jelent.
@@ -152,8 +148,3 @@ Már lefedtük mindazt, amire szükséged van a **how to run ocr** egy beolvasot
 Következő lépések? Próbáld ki a JPEG helyett egy többoldalas TIFF-et, kísérletezz különböző bizalmi küszöbökkel, vagy integráld a kimenetet egy adatbázisba az automatikus adatbevitelhez. A lehetőségek olyan széleskörűek, mint a feldolgozni kívánt dokumentumok.
 
 További kérdéseid vannak az OCR-rel, a képelőfeldolgozással vagy a licenceléssel kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Αναγνώριση κειμένου από εικόνα σε C# – Π�
 url: /el/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Κειμένου από Εικόνα σε C# – Πλήρης Οδηγός Μηχανής OCR
 
 Κάποτε χρειάστηκε να **αναγνωρίσετε κείμενο από εικόνα** αλλά δεν ήξερες ποια βιβλιοθήκη C# να επιλέξεις; Δεν είσαι μόνος σου—οι προγραμματιστές αντιμετωπίζουν συνεχώς το πρόβλημα του να μετατρέπουν σαρωμένες αποδείξεις, στιγμιότυπα οθόνης ή χειρόγραφα σημειώματα σε αναζητήσιμο κείμενο. Τα καλά νέα; Με μια σύγχρονη **OCR engine C#** μπορείς να το κάνεις με λίγες γραμμές κώδικα, και στη συνέχεια **να μετατρέψεις την εικόνα σε JSON** ή **να μετατρέψεις την εικόνα σε XML** για επεξεργασία downstream.
@@ -256,8 +252,3 @@ Total: $1,234.56
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

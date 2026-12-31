@@ -22,10 +22,6 @@ title: Extrahování textu z obrázku v C# – Kompletní příklad Aspose OCR
 url: /cs/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# – Kompletní příklad Aspose OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna udrží vaši UI responzivní? Nejste v tom sami. V mnoha desktopových nebo webových aplikacích se při volání těžké OCR rutiny celý vlákno zamrzne – dokud neobjevíte asynchronní možnosti Aspose OCR.  
@@ -222,8 +218,6 @@ class AsyncOcrExample
 
 Pokud máte rádi vizuální pomůcky, zde je rychlý diagram (jen pro ilustraci). Alt text je úmyslně optimalizován pro SEO:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *Alt text obsahuje hlavní klíčové slovo, pomáhá jak vyhledávačům, tak AI asistentům pochopit obrázek.*
 
 ## Shrnutí – Proč je tento přístup skvělý
@@ -246,8 +240,3 @@ Každé z těchto témat staví na stejných základních konceptech, které jsm
 ---
 
 *Šťastné programování! Pokud jste narazili na nějaké podivnosti při pokusu o extrahování textu z obrázku, zanechte komentář níže — pokusíme se to společně vyřešit.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

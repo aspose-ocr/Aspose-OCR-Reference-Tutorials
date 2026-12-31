@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Jak provést OCR obrázku v Pythonu a extrahovat text z obrázku. Naučte
   se převést poznámku na text pomocí příkladu OCR v Pythonu s využitím Aspose OCR
   Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Jak provést OCR obrázku v Pythonu – Převést ručně psanou poznámku na text
 url: /cs/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provést OCR obrázku v Pythonu – Převod ručně psané poznámky na text
 
@@ -286,8 +282,3 @@ A: Zkuste předzpracování obrázku: zvýšte kontrast, aplikujte median filtr 
 ## Závěr
 
 Odpověděli jsme na hlavní otázku **jak provést OCR obrázku** v Pythonu, ukázali, jak **extrahovat text z obrázku**, a představili praktický způsob, jak **převést poznámku na text** pomocí stručného **python OCR příkladu**. Přepnutím enginu do
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

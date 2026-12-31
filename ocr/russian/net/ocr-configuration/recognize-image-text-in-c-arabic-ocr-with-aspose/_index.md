@@ -24,10 +24,6 @@ title: распознавание текста изображения в C# –
 url: /ru/net/ocr-configuration/recognize-image-text-in-c-arabic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста на изображении в C# – арабский OCR с Aspose
 
 Когда‑то вам нужно было **распознать текст на изображении** с чеком, написанным на арабском, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при работе со скриптами, читаемыми справа налево. В этом руководстве мы пройдем полный, готовый к запуску пример OCR на C#, который извлекает арабский текст, автоматически скачивает необходимую языковую модель и выводит результат в консоль.
@@ -217,8 +213,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - Расширить решение на другие языки, читаемые справа налево, такие как иврит или персидский.
 
 Попробуйте, настройте параметры предобработки и позвольте OCR выполнить тяжёлую работу. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

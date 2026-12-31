@@ -46,10 +46,6 @@ title: Извлечение текста из изображения java с п�
 url: /ru/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения Java с помощью Aspose OCR – руководство
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но в итоге вы парсили всю картинку, тратя процессорное время и получая шумные результаты? Вы не одиноки. Во многих реальных приложениях — подумайте о сканерах счетов, считывателях паспортов или формах ввода данных — вам важна лишь небольшая часть полей, а не весь холст.  
@@ -300,8 +296,3 @@ A: Да. Aspose OCR предлагает бесплатную пробную в�
 - [Извлечение текста из изображения Java с Aspose.OCR в режиме обнаружения областей](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Предобработка изображения OCR в Java для повышения точности извлечения текста](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Определение языка изображения с помощью Aspose OCR Java — руководство](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

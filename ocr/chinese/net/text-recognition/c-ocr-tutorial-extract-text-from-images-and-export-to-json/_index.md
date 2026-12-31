@@ -20,10 +20,6 @@ title: C# OCR 教程 – 从图像提取文本并导出为 JSON
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 从图像提取文本并导出为 JSON
 
 是否曾想过如何在不花费数小时编写自定义解析器的情况下，从扫描的发票中提取文本？你并不孤单。在本 **c# OCR 教程** 中，我们将向你展示如何为 OCR 加载图像、运行识别引擎，然后 **将 JSON 写入文件**，以便将数据馈送到下游系统。
@@ -210,8 +206,3 @@ class JsonExportDemo
 在本 **c# OCR 教程** 中，我们逐步演示了如何 **加载图像进行 OCR**、**提取文本**、将结果转化为 **OCR 图像到 JSON** 负载，最后 **将 JSON 写入文件**。完整代码示例可直接嵌入任何 .NET 项目，配套的解释帮助你将方案适配到真实业务场景。
 
 尝试使用自己的收据或发票进行实验——调整图像预处理、切换不同语言，观察 JSON 输出的变化。如遇到问题，可回顾上表中的陷阱或在下方留言。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

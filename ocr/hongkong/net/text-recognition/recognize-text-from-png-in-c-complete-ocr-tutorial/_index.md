@@ -47,10 +47,6 @@ title: 在 C# 中從 PNG 識別文字 – 完整 OCR 教學
 url: /zh-hant/net/text-recognition/recognize-text-from-png-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中辨識 PNG 文字 – 完整 OCR 教學
 
 曾經需要在 C# 應用程式中 **辨識 PNG 文字** 檔案，但不確定該怎麼做嗎？你並不孤單。在本指南中，我們將逐步說明如何載入 OCR 圖像、**將影像轉換為文字**，以及最後**從影像中擷取文字**——全部使用即插即用的輕量級 OCR 引擎。
@@ -257,8 +253,3 @@ class Program
 - [使用 Aspose.OCR .NET 從影像擷取文字](/ocr/english/net/image-and-drawing-recognition/)
 - [使用 Aspose.OCR 以語言選擇擷取 C# 影像文字](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 OCR – 在未偵測文字區域的情況下辨識影像](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

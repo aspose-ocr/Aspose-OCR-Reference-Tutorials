@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tanulja meg, hogyan töltsön be modellt a Hugging Face‑ről az Aspose AI‑val,
   és állítson be GPU rétegeket a gyorsabb következtetéshez. Teljes Python példa lépésről‑lépésre
   magyarázattal.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -52,10 +52,6 @@ tags:
 title: Hogyan töltsünk be modellt a Hugging Face-ről az Aspose AI segítségével
 url: /hu/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan töltsünk be modellt a Hugging Face-ről az Aspose AI-val
 
@@ -253,8 +249,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képből szöveg kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan állítsuk be az Aspose OCR licencet és ellenőrizzük Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-eljük a képszöveget nyelv szerint az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

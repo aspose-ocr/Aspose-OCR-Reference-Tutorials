@@ -21,10 +21,6 @@ title: معالجة مسبقة لتقنية OCR للصور في جافا – ت�
 url: /ar/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة صورة OCR في جافا – دليل شامل
 
 هل واجهت صعوبة في **معالجة صورة OCR** لأن مسحاتك تبدو كفوضى من البقع والنص المائل؟ لست وحدك. معظم المطورين يصطدمون بالحائط عندما تكون الصورة الخام مليئة بالضوضاء أو مائلة أو ذات تباين منخفض، وتنتج محرك OCR نصًا غير مفهوم بدلاً من الجمل المتوقعة.  
@@ -221,8 +217,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 ما الخطوة التالية؟ جرّب ميزات ما قبل المعالجة الأخرى مثل `setBinarizationThreshold` للصور الثنائية، أو ربط عدة صور في مهمة دفعة واحدة. يمكنك أيضًا دمج النتيجة مع Apache Tika للفهرسة، أو تمريرها إلى نموذج لغة لتحليل المشاعر. السماء هي الحد عندما تتقن أساسيات **كيفية معالجة OCR**.
 
 هل لديك أسئلة حول نوع ملف معين أو لغة معينة؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

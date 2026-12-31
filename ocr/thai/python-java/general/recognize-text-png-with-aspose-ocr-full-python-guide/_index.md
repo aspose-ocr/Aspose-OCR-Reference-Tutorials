@@ -22,10 +22,6 @@ title: จดจำข้อความจาก PNG ด้วย Aspose OCR �
 url: /th/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำข้อความ png ด้วย Aspose OCR – คู่มือ Python ฉบับเต็ม
 
 เคยต้องการ **recognize text png** แต่ไม่แน่ใจว่าห้องสมุดใดจะอ่านอักษร Cyrillic ได้จริงหรือไม่ไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อต้องดึงข้อความจากไฟล์ภาพที่มีสคริปต์ที่ไม่ใช่ละติน  
@@ -50,7 +46,7 @@ url: /th/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - แพคเกจ `aspose-ocr` และ `aspose-storage` ซึ่งสามารถติดตั้งผ่าน pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **เคล็ดลับระดับมืออาชีพ:** หากคุณใช้ virtual environment ให้เปิดใช้งานก่อน—จะช่วยให้การจัดการ dependencies เป็นระเบียบมากขึ้น
@@ -171,8 +167,6 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## ภาพประกอบ
 
-ด้านล่างเป็นภาพหน้าจอขนาดเล็กของผลลัพธ์คอนโซล ข้อความ alt มีคีย์เวิร์ดหลักเพื่อให้สอดคล้องกับข้อกำหนด SEO
-
 ![ตัวอย่างการ recognize text png](path/to/console_screenshot.png "ผลลัพธ์คอนโซลหลังรันสคริปต์ OCR – recognize text png")
 
 ---
@@ -198,8 +192,3 @@ def ocr_folder(folder_path: str, output_folder: str):
 คุณมีโซลูชันครบวงจรเพื่อ **recognize text png** ด้วย Aspose OCR, ตรวจจับอักขระ **cyrillic characters** อัตโนมัติ, และ **extract text from image** สำหรับการประมวลผลต่อไป สคริปต์พร้อมรัน, ขยายง่าย, และมีขั้นตอนตรวจสอบสั้น ๆ เพื่อให้แน่ใจว่าคุณสามารถ **read cyrillic letters** ได้อย่างถูกต้อง
 
 ต่อไปทำอะไร? ลองส่งผลลัพธ์ OCR ไปยัง API แปลภาษา, หรือรวมกับตัวสร้าง PDF เพื่อสร้างเอกสารที่ค้นหาได้ คุณอาจสนใจโมดูลอื่นของ Aspose—เช่น `aspose.pdf`—เพื่อฝังข้อความที่ดึงมาโดยตรงลงใน PDF. ทดลองต่อไปและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

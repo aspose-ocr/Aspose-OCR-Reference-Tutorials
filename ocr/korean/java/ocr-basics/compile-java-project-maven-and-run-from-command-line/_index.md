@@ -46,10 +46,6 @@ title: Maven으로 Java 프로젝트를 컴파일하고 명령줄에서 실행�
 url: /ko/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven으로 Java 프로젝트 컴파일 및 명령줄에서 실행하기
 
 터미널에서 **compile java project maven**을 수행하고 결과 클래스를 직접 실행해야 한다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 튜토리얼이 끝날 때쯤에는 오래된 아티팩트를 정리하고, 소스 코드를 컴파일하며, 단일 Maven 명령 체인을 사용해 **execute java class command line**을 수행할 수 있게 됩니다.
@@ -204,8 +200,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [Java에서 OCR 사용 방법 – 완전한 단계별 가이드](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Java로 이미지에서 OCR 실행 – 완전한 Aspose OCR 가이드](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Java에서 Aspose OCR로 OCR 수행 방법 – 단계별 가이드](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

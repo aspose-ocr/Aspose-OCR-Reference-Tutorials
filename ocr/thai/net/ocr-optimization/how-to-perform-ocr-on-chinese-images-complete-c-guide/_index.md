@@ -22,10 +22,6 @@ title: วิธีทำ OCR บนภาพภาษาจีน – คู่
 url: /th/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR บนรูปภาพภาษาจีน – คู่มือ C# ฉบับสมบูรณ์  
 
 เคยสงสัย **วิธีทำ OCR** บนรูปที่มีอักขระภาษาจีนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอป—สแกนใบเสร็จ, ดิจิไทซ์ตำราเรียน, หรือสร้างเครื่องมือค้นหาหลายภาษา—การดึงข้อความที่สะอาดจากภาพเป็นฟีเจอร์ที่สำคัญต่อความสำเร็จ  
@@ -259,8 +255,3 @@ Contains only Simplified Chinese? True
 ## สรุป  
 
 เราได้อธิบาย **how to perform OCR** บนรูปภาพภาษาจีนตั้งแต่ต้นจนจบ, แสดงวิธี **extract Chinese text**, **convert the result to an ePub**, และนำเสนอเคล็ดลับหลายอย่าง  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

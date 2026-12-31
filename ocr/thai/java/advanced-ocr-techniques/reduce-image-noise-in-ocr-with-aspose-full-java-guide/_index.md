@@ -54,10 +54,6 @@ title: Image preprocessing สำหรับ OCR ด้วย Aspose ใน Jav
 url: /th/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพสำหรับ OCR ด้วย Aspose ใน Java – คู่มือ
 
 หากคุณเคยพยายามดึงข้อความจากการสแกนที่มีสัญญาณรบกวน คุณคงรู้ว่า ความแม่นยำของ OCR จะลดลงอย่างรวดเร็ว **การเตรียมภาพสำหรับ OCR** คือชุดขั้นตอนที่ทำความสะอาดรูปภาพก่อนที่เอนจินการจดจำจะทำงาน – การลบจุดรบกวน, การทำให้หน้าที่เอียงตรง, และการเพิ่มความคมชัดของคอนทราสต์ ในบทแนะนำนี้เราจะเดินผ่านตัวอย่าง Java ที่ทำงานได้เต็มรูปแบบ เพื่อแสดงวิธีใช้ฟิลเตอร์เหล่านั้นกับ Aspose OCR, เหตุผลที่แต่ละฟิลเตอร์สำคัญ, และผลลัพธ์ที่คุณคาดหวังได้
@@ -180,11 +176,7 @@ Thank you for your business!
 
 ## สรุปภาพโดยรวม  
 
-![ภาพตัวอย่างที่แสดงสัญญาณรบกวนก่อนการประมวลผล – ตัวอย่างการลดสัญญาณรบกวนของภาพ](https://example.com/images/noisy-scan.png "ลดสัญญาณรบกวนของภาพ")
-
 [ภาพตัวอย่างที่แสดงสัญญาณรบกวนก่อนการประมวลผล – ตัวอย่างการลดสัญญาณรบกวนของภาพ](https://example.com/images/noisy-scan.png "ลดสัญญาณรบกวนของภาพ")
-
-ข้อความ alt ด้านบนมี **คีย์เวิร์ดหลัก** เพื่อให้สอดคล้องกับ SEO และอธิบายภาพสำหรับการเข้าถึง
 
 ## คำถามที่พบบ่อย (FAQs)
 
@@ -227,9 +219,3 @@ A: ใช่ ลิขสิทธิ์ Aspose OCR ที่ถูกต้อ�
 - [Recognize Text Image With Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Reduce Image Noise In Ocr With Aspose Full Java Guide](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Java'da Paralel İşleme ile Toplu OCR Nasıl Yapılır
 url: /tr/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Toplu OCR Nasıl Yapılır – Tam Kılavuz
 
 On binlerce PNG ekran görüntüsüyle karşı karşıya kaldığınızda **toplu OCR nasıl yapılır** diye merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, tek‑resim demosu çalıştıktan ve gerçek iş yükü—yüzlerce dosya—CPU'yu boğmaya başladığında bir duvara çarpar.  
@@ -215,8 +211,3 @@ Denemeye devam edin—JPEG'lere geçin, DPI'yi ayarlayın ya da gerçek‑zamanl
 Kodlamanın tadını çıkarın, OCR boru hatlarınız kahve makineniz kadar hızlı çalışsın! 🚀
 
 ![Paralel OCR iş akışını gösteren diyagram – birden fazla CPU çekirdeği üzerinde toplu OCR nasıl yapılır]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

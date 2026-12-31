@@ -48,10 +48,6 @@ url: /nl/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorverwerken van afbeelding-OCR met Aspose.OCR-filters voor .NET
 
 ## Introductie
@@ -190,11 +186,3 @@ A5: Zeker! Volg de stappen die in de tutorial zijn beschreven, en u zult Aspose.
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [Bereken scheefhoek voor OCR‑afbeeldingsvoorverwerking](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hoe het aantal threads in te stellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

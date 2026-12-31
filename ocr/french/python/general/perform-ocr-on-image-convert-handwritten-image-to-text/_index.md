@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Effectuez la reconnaissance optique de caractères (OCR) sur une image
   et extrayez le texte manuscrit d’une photo. Apprenez comment convertir une image
   manuscrite, extraire le texte d’un JPG et reconnaître le texte d’une photo.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -25,10 +25,6 @@ title: Effectuer la reconnaissance optique de caractères sur une image – Conv
   une image manuscrite en texte
 url: /fr/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Effectuer une OCR sur une image – Extraction de texte manuscrit Full‑Stack
 
@@ -225,8 +221,3 @@ Nous venons de parcourir un exemple concret de comment **effectuer une OCR sur u
 À partir d'ici, vous pourriez **extraire du texte de fichiers jpg** en masse, alimenter la sortie dans une application de prise de notes, ou la combiner avec la synthèse vocale pour l'accessibilité. Le ciel est la limite, et le code ci‑dessus vous fournit une base solide pour expérimenter.
 
 Vous avez une variante à partager — peut‑être un format de fichier différent ou une astuce de prétraitement originale ? Laissez un commentaire, et continuons la discussion. Bon codage, et profitez de transformer ces griffonnages en or numérique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Java'da Görüntü OCR'ını Ön İşleme – Doğruluğu Artırın ve Me
 url: /tr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Görüntü OCR Ön İşleme – Tam Kılavuz
 
 Hiç **preprocess image OCR** yaparken taramalarınızın lekeler ve eğik metinlerle dolu bir karmaşa gibi görünmesiyle mücadele ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, ham görüntü gürültülü, eğik ya da düşük kontrast olduğunda duvara çarpar ve OCR motoru beklenen cümleler yerine anlamsız karakterler üretir.  
@@ -221,8 +217,3 @@ Aspose OCR kullanarak Java’da **preprocess image OCR** yapmanın pratik bir yo
 Sırada ne var? `setBinarizationThreshold` gibi ikili görüntüler için diğer ön işleme özelliklerini deneyin ya da birden fazla görüntüyü tek bir toplu işte zincirleyin. Sonucu Apache Tika ile indeksleyebilir veya bir dil modeli ile duygu analizi yapabilirsiniz. **how to preprocess OCR** temellerini kavradıktan sonra sınır yoktur.
 
 Belirli bir dosya türü ya da dil hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

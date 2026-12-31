@@ -53,12 +53,6 @@ url: /it/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riconoscere la tabella nel riconoscimento OCR delle immagini
 
 ## Introduzione
@@ -181,32 +175,26 @@ R4: Unitevi al [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) per connett
 
 R5: Sì, potete accedere alla prova gratuita [qui](https://releases.aspose.com/) per esplorare le funzionalità prima di effettuare un acquisto.
 
-## Domande frequenti
+### Q6: L'API funziona con .NET Core?
 
-**D: L'API funziona con .NET Core?**  
-R: Assolutamente. Aspose.OCR è pienamente compatibile con .NET Core, .NET 5 e versioni successive.
+R6: Assolutamente. Aspose.OCR è pienamente compatibile con .NET Core, .NET 5 e versioni successive.
 
-**D: Posso elaborare più tabelle in una singola immagine?**  
-R: Sì. Iterando su `RecognitionResult` è possibile estrarre ciascuna tabella rilevata separatamente.
+### Q7: Posso elaborare più tabelle in una singola immagine?
 
-**D: È possibile esportare la tabella riconosciuta in CSV?**  
-R: Dopo aver ottenuto `result.RecognitionText`, potete analizzare righe e colonne e scriverle in un file CSV usando le classi I/O standard di .NET.
+R7: Sì. Iterando su `RecognitionResult` è possibile estrarre ciascuna tabella rilevata separatamente.
+
+### Q8: È possibile esportare la tabella riconosciuta in CSV?
+
+R8: Dopo aver ottenuto `result.RecognitionText`, potete analizzare righe e colonne e scriverle in un file CSV usando le classi I/O standard di .NET.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-06-19  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 
 - [Come estrarre testo da un'immagine usando Aspose.OCR per .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Come eseguire OCR su un'immagine – Eseguire OCR su immagine nel riconoscimento OCR delle immagini](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Rozpoznawanie tekstu PDF za pomocą Aspose OCR w Javie – Kompletny prze
 url: /pl/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu PDF przy użyciu Aspose OCR w Javie – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **recognize pdf text**, ale nie byłeś pewien, która biblioteka zapewni zarówno szybkość, jak i dokładność? Nie jesteś jedyny. W wielu projektach — myśl o przetwarzaniu faktur, przeszukiwalnych archiwach lub eksploracji danych — uzyskanie czystego, przeszukiwalnego tekstu z PDF‑a jest niezbędną umiejętnością.  
@@ -41,8 +37,6 @@ Dobrą wiadomością jest to, że Aspose OCR for Java sprawia, że **recognize p
 - IDE lub edytor tekstu, z którym czujesz się komfortowo (IntelliJ, Eclipse, VS Code…).
 
 To wszystko. Bez ciężkich silników OCR, bez natywnych binarek, tylko czysta Java.
-
-![Diagram procesu OCR rozpoznającego tekst PDF](https://example.com/ocr-flow.png "Diagram procesu OCR rozpoznającego tekst PDF")
 
 *Tekst alternatywny obrazu: diagram pokazujący, jak Aspose OCR rozpoznaje tekst PDF ze zeskanowanych stron.*
 
@@ -210,8 +204,3 @@ Właśnie przeszliśmy przez kompletny **java ocr example**, który pokazuje, ja
 Co dalej? Spróbuj przekazać wyodrębniony tekst do indeksu wyszukiwania, potoku przetwarzania języka naturalnego lub prostego podświetlacza słów kluczowych. Możesz także eksperymentować z różnymi językami, dostosować ustawienia DPI lub zintegrować kod z mikroserwisem Spring Boot do OCR na żądanie.
 
 Jeśli napotkasz jakiekolwiek problemy — np. problem z pamięcią przy ogromnych PDF‑ach lub język, który nie jest rozpoznawany — zostaw komentarz poniżej. Szczęśliwego kodowania i ciesz się przekształcaniem uciążliwych zeskanowanych PDF‑ów w przeszukiwalne złoto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

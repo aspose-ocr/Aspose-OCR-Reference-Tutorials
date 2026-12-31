@@ -25,10 +25,6 @@ title: Créer un PDF interrogeable en C# – Guide étape par étape
 url: /fr/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable en C# – Tutoriel complet
 
 Vous avez déjà eu besoin de **créer un PDF interrogeable** à partir d’un document numérisé mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsque leur flux de travail nécessite une archive interrogeable plutôt qu’une simple image. La bonne nouvelle ? En quelques lignes de C# et Aspose OCR, vous pouvez transformer n’importe quel TIFF numérisé (ou autre image) en un fichier PDF/A‑2b immédiatement interrogeable et prêt pour l’extraction de texte.
@@ -191,8 +187,3 @@ Nous venons de couvrir comment **créer des PDF interrogeables** en C# avec Aspo
 Et après ? Essayez de traiter des dizaines de TIFF en lot, expérimentez différentes langues d’OCR, ou intégrez le résultat dans un système de gestion de documents. Vous pouvez également explorer l’ajout de filigranes, de signatures numériques, ou la compression du PDF final pour gagner en efficacité de stockage.
 
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème, ou à partager comment vous avez étendu cet exemple dans vos propres projets. Bon codage, et profitez de transformer ces scans statiques en PDF interrogeables et pérennes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

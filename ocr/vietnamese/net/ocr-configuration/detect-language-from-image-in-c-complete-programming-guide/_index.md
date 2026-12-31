@@ -52,10 +52,8 @@ schemas:
   - answer: Not with Aspose.OCR alone. Convert PDF pages to images first (e.g., using
       Aspose.PDF) then feed them to the OCR engine.
     question: Can I process PDFs directly?
-  - answer: 'For clean, high‑resolution images the accuracy is >95% for supported
-      languages. Noise, skew, or mixed scripts can lower it. ## Conclusion We’ve just
-      built a tiny yet powerful tool that **detect language from image** and **recognize
-      text from image C#** using Aspose.OCR. The steps are straightforward'
+  - answer: For clean, high‑resolution images the accuracy is >95% for supported languages.
+      Noise, skew, or mixed scripts can lower it.
     question: How accurate is the automatic detection?
   type: FAQPage
 tags:
@@ -65,10 +63,6 @@ tags:
 title: Phát hiện ngôn ngữ từ hình ảnh bằng C# – Hướng dẫn lập trình toàn diện
 url: /vi/net/ocr-configuration/detect-language-from-image-in-c-complete-programming-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Phát hiện ngôn ngữ từ hình ảnh trong C# – Hướng dẫn lập trình đầy đủ
 
@@ -308,8 +302,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

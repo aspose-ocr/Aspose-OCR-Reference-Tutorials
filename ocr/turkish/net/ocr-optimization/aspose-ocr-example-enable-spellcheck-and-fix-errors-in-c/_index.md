@@ -25,10 +25,6 @@ title: Aspose OCR Örneği – C#'ta Yazım Denetimini Etkinleştir ve Hataları
 url: /tr/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Örneği – C#'ta Yazım Denetimini Etkinleştir ve Hataları Düzelt
 
 Ever needed an **Aspose OCR örneği** that not only reads text from an image but also cleans up those pesky spelling mistakes? You're not the only one. In many real‑world projects the raw OCR output is riddled with typos, especially when the source image contains low‑contrast fonts or handwritten notes.  
@@ -209,8 +205,3 @@ Artık **tam bir Aspose OCR example**'a sahipsiniz; bu örnek **spellcheck'in na
 Bir sonraki adıma hazır mısınız? Dili İspanyolcaya değiştirin, çok sayfalı bir PDF besleyin veya çıktıyı aranabilir bir Azure Cognitive Search indeksine entegre edin. Aynı desen geçerlidir—sadece dil bayrağını ayarlayın ve belki özel sözlüğü genişletin.
 
 Bu rehberi faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya aşağıya bir yorum bırakın. Kodlamanız keyifli olsun ve OCR sonuçlarınız her zaman hatasız olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

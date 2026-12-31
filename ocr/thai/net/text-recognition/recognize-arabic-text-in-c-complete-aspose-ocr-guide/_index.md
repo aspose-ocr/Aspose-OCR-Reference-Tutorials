@@ -30,10 +30,6 @@ title: รู้จำข้อความอาหรับใน C# – ค�
 url: /th/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความอาหรับใน C# – คู่มือ Aspose.OCR ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะรับรู้ข้อความอาหรับ** ในรูปภาพโดยไม่ต้องพิมพ์ด้วยมือ? คุณไม่ได้อยู่คนเดียว—นักพัฒนาที่สร้างสแกนเนอร์ใบแจ้งหนี้, แชทบอทหลายภาษา, หรือเครื่องมือจัดเก็บเอกสารมักเจออุปสรรคนี้บ่อยครั้ง ข่าวดีคือ? ด้วย Aspose.OCR คุณสามารถ **ดึงข้อความจากไฟล์รูปภาพ** ได้ด้วยไม่กี่บรรทัดของโค้ด และไลบรารียังจัดการกับปัญหา RTL (ขวาไปซ้าย) ให้คุณโดยอัตโนมัติ
@@ -207,8 +203,3 @@ System.Console.WriteLine($"Text saved to {outputPath}");
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Come correggere l'inclinazione di un'immagine in C# con Aspose OCR – Gu
 url: /it/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine in C# – Tutorial completo su Aspose OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** proveniente da uno scanner leggermente fuori asse? Non sei l'unico. In molti progetti reali l'immagine di partenza è inclinata di qualche grado, presenta rumore sale‑e‑pepe e deve comunque essere letta come testo semplice.  
@@ -53,8 +49,6 @@ Tutto qui. Nessun motore OCR aggiuntivo, nessuna DLL nativa, solo un riferimento
 ## Come correggere l'inclinazione di un'immagine – Panoramica passo‑passo
 
 Di seguito suddividiamo il processo in passaggi logici. Ogni passaggio ha un titolo chiaro, uno snippet di codice e un breve paragrafo “perché” così da comprendere la motivazione dietro la chiamata.
-
-![esempio di come correggere l'inclinazione di un'immagine](https://example.com/deskew-demo.png "come correggere l'inclinazione di un'immagine")
 
 ---
 
@@ -253,8 +247,3 @@ Da qui potresti esplorare:
 - Integrare il rilevamento della lingua per documenti multilingue.
 
 Prova queste idee e sentiti libero di regolare i parametri dei filtri per adattarli alle tue scansioni specifiche. Buona programmazione, e che le tue immagini siano sempre perfettamente dritte!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

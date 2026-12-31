@@ -23,10 +23,6 @@ title: التعرف على نص PDF باستخدام Aspose OCR في Java – د
 url: /ar/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص PDF باستخدام Aspose OCR في Java – دليل كامل
 
 هل احتجت يومًا إلى **recognize pdf text** لكن لم تكن متأكدًا أي مكتبة ستوفر لك السرعة والدقة معًا؟ لست وحدك. في العديد من المشاريع—مثل معالجة الفواتير، الأرشيفات القابلة للبحث، أو استخراج البيانات—الحصول على نص نظيف وقابل للبحث من ملف PDF هو مهارة أساسية.  
@@ -41,8 +37,6 @@ url: /ar/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete
 - بيئة تطوير متكاملة أو محرر نصوص تشعر بالراحة معه (IntelliJ، Eclipse، VS Code…).
 
 هذا كل شيء. لا محركات OCR ضخمة، لا ثنائيات أصلية، فقط Java صافية.
-
-![مخطط عملية OCR للتعرف على نص PDF](https://example.com/ocr-flow.png "مخطط عملية OCR للتعرف على نص PDF")
 
 *نص بديل للصورة: مخطط يوضح كيفية تعرف Aspose OCR على نص PDF من الصفحات الممسوحة ضوئيًا.*
 
@@ -210,8 +204,3 @@ public class MultiCoreExample {
 ما التالي؟ جرّب إمداد النص المستخرج إلى فهرس بحث، أو خط أنابيب معالجة لغة طبيعية، أو مميز كلمات بسيط. يمكنك أيضًا تجربة لغات مختلفة، تعديل إعدادات DPI، أو دمج الكود في خدمة مصغرة Spring Boot لتوفير OCR عند الطلب.
 
 إذا واجهت أي مشاكل—مثل مشكلة الذاكرة مع ملفات PDF الضخمة أو لغة غير مدعومة—اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل ملفات PDF الممسوحة الصعبة إلى ذهب قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

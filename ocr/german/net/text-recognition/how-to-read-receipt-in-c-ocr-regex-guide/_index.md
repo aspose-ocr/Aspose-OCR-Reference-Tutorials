@@ -22,10 +22,6 @@ title: Wie man Quittungen in C# liest – OCR + Regex‑Anleitung
 url: /de/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Quittungen in C# liest – OCR + Regex Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Quittungen** aus Bildern liest, ohne jede Zeile manuell einzugeben? In vielen Kleinunternehmer‑Apps müssen Sie den Gesamtbetrag aus einem Foto einer Quittung extrahieren, und das manuell zu tun, macht die Automatisierung sinnlos. Die gute Nachricht? Mit Aspose OCR können Sie die Engine die schwere Arbeit erledigen lassen, dann findet ein einfacher regulärer Ausdruck den Gesamtbetrag. In diesem Tutorial gehen wir Schritt für Schritt durch **process receipt with OCR**, extrahieren den Betrag mit Regex und erhalten einen sofort nutzbaren Gesamtwert.
@@ -305,8 +301,3 @@ Wir haben **how to read receipt** Bilder in C# mit Aspose OCR behandelt und an
 Bereit für den nächsten Schritt? Versuchen Sie, die Lösung zu erweitern, um einzelne Positionen zu extrahieren, die Steuer automatisch zu berechnen oder sie mit einer Ausgaben‑Tracking‑API zu integrieren. Und wenn Sie auf eine Quittung stoßen, die das Muster bricht, denken Sie daran, dass der **regex find total** Ansatz nur ein Ausgangspunkt ist – Sie können das Muster jederzeit an Ihre spezifische Region anpassen.
 
 Viel Spaß beim Coden, und möge Ihre Quittungs‑Verarbeitung schnell, genau und vollständig automatisiert sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 如何在 Python 中對圖片進行 OCR 並提取文字。學習使用 Aspose OCR Cloud 的 Python OCR 範例將筆記轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Python 中對圖像進行 OCR – 將手寫筆記轉換為文字
 url: /zh-hant/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Python 中 OCR 圖像 – 將手寫筆記轉換為文字
 
@@ -280,8 +276,3 @@ A: 嘗試對圖像做前處理：提升對比、套用中值濾波或二值化�
 ## 結論
 
 我們已回答在 Python 中 **how to OCR image** 的核心問題，示範了如何 **extract text from image**，並展示了使用簡潔的 **python OCR example** 來 **convert note to text** 的實用方法。透過切換引擎至
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

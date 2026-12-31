@@ -62,10 +62,6 @@ title: Hogyan állítsuk be az Aspose licencet C#‑ban – lépésről‑lépé
 url: /hu/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be az Aspose licencet C#‑ban – lépésről‑lépésre útmutató
 
 Ha **set Aspose license in C#**‑t szeretnél beállítani anélkül, hogy egy laza `.lic` fájlt hagynál a végrehajtható mellé, jó helyen vagy. A licenc beágyazása az assembly‑be rendezett telepítést biztosít, megvédi a licencet a véletlen elvesztéstől, és garantálja, hogy az OCR motor minden alkalommal teljes licenc módban fusson. Ebben az útmutatóban megtanulod, hogyan ágyazd be a licencfájlt, hogyan szerezd meg a manifest erőforrás‑streamet, és hogyan alkalmazd a licencet az `OcrEngine`‑re – mindezt tisztán C#‑ban.
@@ -303,9 +299,3 @@ License active: True
 - [Beágyazott erőforrás olvasása .NET-ben – Teljes útmutató az Aspose L beállításához](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Hogyan alkalmazz licencet az Aspose OCR‑ban – lépésről‑lépésre C útmutató](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Hogyan végezz kötegelt OCR‑t C‑ben az Aspose OCR motorral](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

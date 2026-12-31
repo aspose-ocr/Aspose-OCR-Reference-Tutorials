@@ -20,10 +20,6 @@ title: C#でバッチOCRを行う方法 – 画像からテキストを抽出す
 url: /ja/net/ocr-optimization/how-to-batch-ocr-in-c-complete-guide-for-extracting-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR を実行する方法 – 画像からテキストを抽出する完全ガイド
 
 何度も別々に呼び出すことなく、数十枚のスキャンページを **バッチ OCR** したいと思ったことはありませんか？ あなたは一人ではありません。請求書の自動化、アーカイブのデジタル化、あるいは単にスクリーンショットからデータを取得するなど、多くのプロジェクトで開発者は大量に **画像からテキストを抽出** する信頼できる方法を必要としています。  
@@ -240,8 +236,3 @@ PNG ファイルの **バッチ OCR** ができるようになったので、次
 Aspose.OCR を使用して C# で **バッチ OCR** を実行する方法を解明しました。このチュートリアルでは **画像からテキストを抽出** する手順、特に **PNG ファイルからテキストを認識** する方法、そして **バッチ OCR 処理** を速度と信頼性のためにチューニングする方法を示しました。完全なコード、各設定の解説、実用的なヒントを備えているので、領収書のデジタル化、古いマニュアルのアーカイブ、検索可能な画像リポジトリの構築など、あらゆるプロジェクトにすぐに組み込めます。
 
 ぜひ試してみて、並列度を調整したり言語を切り替えたりして、テキスト抽出パイプラインを実感してください。問題が発生したり、さらなる最適化のアイデアがあれば、遠慮なくコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

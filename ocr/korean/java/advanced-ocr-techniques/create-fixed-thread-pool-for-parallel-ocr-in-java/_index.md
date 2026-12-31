@@ -49,10 +49,6 @@ title: Java에서 parallel OCR을 위한 fixed thread pool 생성 방법
 url: /ko/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 병렬 OCR을 위한 고정 스레드 풀 생성 방법
 
 OCR 작업을 가속화하기 위해 **create fixed thread pool java**가 필요하다면, 여기가 바로 적절한 곳입니다. 단일 스레드 OCR은 처리할 이미지가 수십 장에 달할 때 쉽게 병목 현상이 됩니다. 병렬로 실행되는 워커 스레드 풀을 구성하면 전체 처리 시간을 크게 줄이면서 CPU 사용량을 제어할 수 있습니다. 이 가이드는 이미지에서 텍스트를 추출하고, OCR을 효율적으로 실행하며, 시스템에 과부하를 주지 않고 image to text java 변환을 수행하는 방법을 단계별로 안내합니다.
@@ -269,10 +265,3 @@ public class ParallelOcrTutorial {
 - [PNG용 고정 스레드 풀 Java 병렬 OCR](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Java OCR 병렬 처리로 이미지에서 텍스트 인식](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR Java 예제: 병렬로 TIFF에서 텍스트 추출](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /fr/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la valeur du seuil dans la reconnaissance d'images OCR
 
 Bienvenue dans le monde passionnant d’Aspose.OCR pour .NET ! Dans ce tutoriel, vous apprendrez **comment définir le seuil** dans la reconnaissance d'images OCR, en explorant les capacités d’Aspose.OCR — un outil puissant qui rend la reconnaissance optique de caractères simple dans les applications .NET. Que vous soyez un développeur chevronné ou que vous débutiez, nous vous guiderons étape par étape afin d’améliorer la précision de l’OCR et de reconnaître les résultats OCR d’image en toute confiance.
@@ -202,22 +196,25 @@ R4 : Rejoignez la communauté sur le [forum Aspose.OCR](https://forum.aspose.c
 
 R5 : Pour débloquer toutes les fonctionnalités, rendez‑vous sur la page d’achat [ici](https://purchase.aspose.com/buy).
 
-## Questions fréquemment posées
+### Q: Le changement de seuil affecte‑t‑il la prise en charge des langues ?
 
-**Q : Le changement de seuil affecte‑t‑il la prise en charge des langues ?**  
-R : Non. Le seuil n’influence que la binarisation de l’image ; la reconnaissance des langues reste inchangée.
+R: Non. Le seuil n’influence que la binarisation de l’image ; la reconnaissance des langues reste inchangée.
 
-**Q : Puis‑je définir le seuil dynamiquement en fonction de l’analyse de l’image ?**  
-R : Oui. Vous pouvez calculer une valeur optimale (p. ex., en utilisant la méthode d’Otsu) et l’assigner à `ThresholdValue` avant d’appeler `RecognizeImage`.
+### Q: Puis‑je définir le seuil dynamiquement en fonction de l’analyse de l’image ?
 
-**Q : Le réglage du seuil est‑il disponible dans l’API cloud ?**  
-R : La version cloud prend également en charge `ThresholdValue` via le corps de la requête JSON.
+R: Oui. Vous pouvez calculer une valeur optimale (p. ex., en utilisant la méthode d’Otsu) et l’assigner à `ThresholdValue` avant d’appeler `RecognizeImage`.
 
-**Q : Quelle est la valeur du seuil par défaut si je n’en spécifie pas ?**  
-R : Aspose.OCR utilise un algorithme adaptatif qui sélectionne automatiquement un seuil adapté.
+### Q: Le réglage du seuil est‑il disponible dans l’API cloud ?
 
-**Q : Un seuil plus élevé améliore‑t‑il toujours les résultats ?**  
-R : Pas nécessairement. Une valeur trop élevée peut effacer les caractères faibles. Testez différentes valeurs pour votre jeu d’images spécifique.
+R: La version cloud prend également en charge `ThresholdValue` via le corps de la requête JSON.
+
+### Q: Quelle est la valeur du seuil par défaut si je n’en spécifie pas ?
+
+R: Aspose.OCR utilise un algorithme adaptatif qui sélectionne automatiquement un seuil adapté.
+
+### Q: Un seuil plus élevé améliore‑t‑il toujours les résultats ?
+
+R: Pas nécessairement. Une valeur trop élevée peut effacer les caractères faibles. Testez différentes valeurs pour votre jeu d’images spécifique.
 
 ## Conclusion
 
@@ -234,10 +231,3 @@ Félicitations pour avoir terminé ce tutoriel complet sur Aspose.OCR pour .NET�
 - [Paramètres de reconnaissance d'images OCR - Spécifier les caractères ignorés](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convertir l'image en texte – Effectuer l'OCR sur une image depuis une URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Reconnaître le texte d'une image avec Aspose OCR pour plusieurs langues](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

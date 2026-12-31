@@ -23,10 +23,6 @@ title: استخراج النص من النموذج باستخدام Aspose OCR �
 url: /ar/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من نموذج باستخدام Aspose OCR – دليل خطوة بخطوة
 
 هل احتجت يومًا إلى **استخراج النص من نموذج** لكن الصفحة بأكملها كانت فوضى صاخبة؟ لست وحدك—المطورون يتعاملون باستمرار مع ملفات PDF، الفواتير الممسوحة، أو الاستطلاعات المكتوبة يدويًا حيث يهم حقل واحد فقط. الخبر السار؟ يمكنك إخبار Aspose OCR بالتركيز فقط على الجزء الذي يهمك، متجاهلًا البقية.  
@@ -244,8 +240,3 @@ using (var conn = new SqlConnection(connectionString))
 ## الخلاصة
 
 أصبح لديك الآن طريقة قوية وجاهزة للإنتاج **لاستخراج النص من نموذج** باستخدام Aspose OCR. من خلال التركيز على مستطيل محدد
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

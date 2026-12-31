@@ -49,10 +49,6 @@ title: How to Use Aspose OCR to Extract Text from JPG Offline
 url: /net/text-recognition/how-to-use-aspose-ocr-to-extract-text-from-jpg-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose OCR to Extract Text from JPG Offline
 
 Ever wondered **how to use aspose** OCR when you’re stuck on a train with spotty Wi‑Fi? You’re not the only one. Pulling text out of a JPG without a network call is a common pain point, especially for batch‑processing scanned documents in a secure environment.
@@ -234,14 +230,8 @@ Next, you might want to:
 
 Got questions about edge cases, performance tuning, or integrating with other Aspose products? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
 
 - [How to Use Aspose to Recognize Image from Stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

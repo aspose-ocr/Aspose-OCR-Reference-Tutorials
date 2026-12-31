@@ -30,10 +30,6 @@ title: ASP.NET Core में OCR कैसे करें – पूर्ण 
 url: /hi/net/text-recognition/how-to-perform-ocr-in-asp-net-core-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core में OCR कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to perform OCR** को एक आधुनिक वेब API के अंदर बिना सिरदर्द के कैसे किया जाए? आप अकेले नहीं हैं। डेवलपर्स को लगातार उपयोगकर्ताओं को एक तस्वीर—शायद रसीद, पासपोर्ट स्कैन, या हाथ से लिखा नोट—ड्रॉप करने देना पड़ता है और JSON में कच्चा टेक्स्ट वापस प्राप्त करना होता है।  
@@ -237,8 +233,3 @@ public async Task<IActionResult> BatchUpload([FromForm] List<IFormFile> files)
 - [इमेज को OCR कैसे करें – OCR इमेज रिकग्निशन में इमेज पर OCR करें](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [OCR इमेज रिकग्निशन में स्ट्रीम से इमेज को पहचानने के लिए Aspose का उपयोग कैसे करें](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू कैसे सेट करें](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 이미지 파일 로드 및 GPU OCR을 사용한 영수증 텍�
 url: /ko/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU OCR을 사용한 C#에서 이미지 파일 로드 및 영수증 텍스트 추출
 
 영수증에서 **이미지 파일을 로드**하고 정확한 텍스트를 추출하고 싶었지만 OCR 단계에서 막혔던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 앱—경비 추적기, 재고 시스템, 혹은 간단한 영수증 스캔 봇—에서 영수증 이미지를 빠르게 읽는 능력은 큰 차이를 만들 수 있습니다.  
@@ -231,8 +227,3 @@ gpuEngine.Language = OcrLanguage.French;
 기본을 마스터했으니 다음을 탐색해 보세요:
 
 * **OCR 정확도 미세 조정** – `gpuEngine.RecognitionOptions`의 `EnableDeskew` 또는 `ContrastEnhancement`와 같은 옵션을 실험해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

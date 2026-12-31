@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Jak przetwarzać wyniki OCR i wyodrębniać tekst z współrzędnymi. Poznaj
   rozwiązanie krok po kroku, wykorzystujące strukturalny wynik i korektę AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Jak przetwarzać wyniki OCR – wyodrębnić tekst z współrzędnymi w Pythonie
 url: /pl/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak przetwarzać wyniki OCR – wyodrębnić tekst z współrzędnymi w Pythonie
 
@@ -257,8 +253,3 @@ Jeśli masz zainstalowane rzeczywiste biblioteki, skrypt przetworzy twój `input
 Masz teraz solidny, kompleksowy przepis na **jak przetwarzać OCR** i niezawodne **wyodrębnianie tekstu z współrzędnymi**. Dzięki włączeniu strukturalnego wyjścia, przekazaniu wyniku przez warstwę korekcji AI i zachowaniu oryginalnych ramek ograniczających, możesz przekształcić zaszumione skany OCR w czysty, świadomy przestrzennie tekst gotowy do dalszych zadań, takich jak generowanie PDF, automatyzacja wprowadzania danych czy nakładki rzeczywistości rozszerzonej.
 
 Gotowy na kolejny krok? Spróbuj zamienić stub AI na wywołanie OpenAI `gpt‑4o‑mini`, lub zintegrować pipeline z FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

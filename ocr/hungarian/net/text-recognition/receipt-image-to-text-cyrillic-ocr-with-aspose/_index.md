@@ -25,10 +25,6 @@ title: nyugta kép szöveggé – cirill OCR az Aspose-szal
 url: /hu/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nyugta kép szöveggé – cirill OCR az Aspose-szal
 
 Szükséged volt már arra, hogy **nyugta képet szöveggé** alakíts, de a karakterek mind cirill írásban vannak? Nem vagy egyedül ezzel a problémával. Sok kiskereskedelmi vagy könyvelő alkalmazásban a nyugták orosz, bolgár vagy szerb betűkkel jelennek meg, és mégis egy tiszta, kereshető sztringre van szükséged.  
@@ -218,8 +214,3 @@ Futtasd a programot (`dotnet run` a projekt mappájából), és kapsz egy `.txt`
 Most már van egy szilárd, vég‑től‑végig megoldásod a **nyugta kép szöveggé** átalakítására – kifejezetten cirill írásra – az Aspose OCR segítségével. Megmutattuk, hogyan **hozd létre az OCR motort**, **töltsd be a képet OCR-hez**, **nyerd ki a cirill szöveget**, és **ismerd fel a cirill karaktereket** néhány C# sorral.  
 
 Mi a következő lépés? Próbáld ki egy mappa nyugtáinak feldolgozását, kísérletezz az `ImagePreprocessor`‑ral a pontosság növelése érdekében, vagy kombináld az OCR kimenetet egy adatbázissal az automatikus könyveléshez. Ha más ábécékkel is dolgoznod kell, cseréld le a  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

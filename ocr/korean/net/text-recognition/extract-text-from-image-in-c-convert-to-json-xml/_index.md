@@ -25,10 +25,6 @@ title: C#에서 이미지의 텍스트 추출 – JSON 및 XML로 변환
 url: /ko/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지에서 텍스트 추출 – JSON 및 XML로 변환
 
 .NET 프로젝트에서 **이미지에서 텍스트를 추출**해야 했지만 “실제로 데이터를 어떻게 가져오지?” 라는 부분에서 막힌 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션—예를 들어 청구서 처리, 영수증 스캔, 배지 검증—에서 사진에서 원시 문자를 추출하는 것이 첫 번째이자 중요한 단계입니다.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 보다 넓은 언어 집합은
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

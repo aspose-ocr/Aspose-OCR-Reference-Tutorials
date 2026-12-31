@@ -48,10 +48,6 @@ title: كيفية التعرف الضوئي على النص في ملفات PDF 
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على النص في ملفات PDF باستخدام بايثون – دليل كامل
 
 هل تساءلت يومًا **how to OCR PDF** عن ملفات PDF دون عناء؟ لست وحدك؛ عدد لا يحصى من المطورين يواجهون نفس المشكلة عند محاولة تحويل الصفحات الممسوحة ضوئيًا إلى نص قابل للبحث. الخبر السار؟ ببضع أسطر من بايثون يمكنك تحميل PDF للتعرف الضوئي على النص، تشغيل OCR على صفحات PDF، واستخراج سلاسل نظيفة قابلة للتعديل في ثوانٍ.
@@ -204,8 +200,3 @@ for pdf_path in pdf_folder.glob("*.pdf"):
 - [كيفية التعرف الضوئي على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [التعرف على نص PDF – عمليات OCR مع Aspose.OCR للـ Java](/ocr/english/java/ocr-operations/)
 - [تحويل الصور إلى PDF C# – حفظ نتيجة OCR متعددة الصفحات](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

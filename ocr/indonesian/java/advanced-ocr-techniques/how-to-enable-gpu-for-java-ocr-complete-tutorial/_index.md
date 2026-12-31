@@ -24,10 +24,6 @@ title: cara mengaktifkan GPU untuk OCR Java – Tutorial Lengkap
 url: /id/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengaktifkan gpu untuk Java OCR – Tutorial Lengkap
 
 Pernah bertanya-tanya **how to enable gpu** ketika Anda mencoba mengekstrak teks dari sebuah gambar? Jika Anda pernah harus menjalankan OCR pada pemindaian resolusi tinggi dan merasakan CPU melambat drastis, Anda tidak sendirian. Dalam panduan ini kami akan membahas **java ocr tutorial** yang tidak hanya menunjukkan cara mengekstrak teks tetapi juga memperlihatkan cara tercepat untuk **recognize text image java**‑style dengan mengaktifkan dukungan GPU eksperimental.
@@ -231,8 +227,3 @@ Kami telah membahas **how to enable gpu** untuk alur kerja Java OCR, menelusuri 
 Apa selanjutnya? Coba proses sekumpulan gambar dalam loop, bereksperimen dengan bahasa yang berbeda, atau gabungkan ini dengan Apache Tika untuk mengindeks teks yang diekstrak secara otomatis. Tidak ada batasan ketika Anda menggabungkan OCR yang dipercepat GPU dengan pustaka Java lainnya.
 
 Ada pertanyaan tentang **how to extract text** dari gambar yang sulit, atau ingin tahu lebih banyak tentang trik **recognize text image java**? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Text extrahieren OCR – Vollständiger Leitfaden mit Aspose OCR
 url: /de/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Vollständige Anleitung mit Aspose OCR
 
 Haben Sie jemals **extract text ocr** aus einem wackeligen Scan extrahieren müssen, waren sich aber nicht sicher, warum die Ergebnisse wie Kauderwelsch aussahen? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn das Bild schräg, verrauscht oder einfach nur kontrastarm ist. Die gute Nachricht ist, dass ein paar Konfigurationsanpassungen ein unordentliches Bild in sauberen, durchsuchbaren Text verwandeln können. In diesem Tutorial führen wir Sie durch ein vollständiges End‑to‑End‑Beispiel, das zeigt, wie man **improve ocr accuracy** verbessert, **load image ocr** lädt, **preprocess image ocr** durchführt und schließlich einen OCR‑Scan mit Aspose OCR für Python ausführt.
@@ -37,7 +33,7 @@ Am Ende dieses Leitfadens haben Sie ein ausführbares Skript, das ein gescanntes
 ## Was Sie benötigen
 
 - **Python 3.8+** (die neueste stabile Version funktioniert am besten)
-- **Aspose.OCR for Python via .NET** – Installation mit `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – Installation mit `pip install aspose-ocr-python-java`
 - Eine **Lizenzdatei** (`Aspose.OCR.Java.lic`), falls Sie eine erworben haben (die kostenlose Testversion funktioniert zum Testen)
 - Ein Bild, das Sie verarbeiten möchten (z. B. `skewed_scanned_doc.jpg`)
 
@@ -170,8 +166,3 @@ Wir haben behandelt, wie man **extract text ocr** mit Aspose OCR für Python ver
 - **Erforschen Sie die Batch‑Verarbeitung** für Hunderte von Scans – verpacken Sie die Schritte in einer Funktion und übergeben Sie ihr einen Ordner mit Bildern.
 
 Passen Sie den Code gerne an, fügen Sie eigenes Logging hinzu oder binden Sie ihn in eine größere Dokumenten‑Management‑Pipeline ein. Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Szöveg felismerése képről Java-ban – Teljes Aspose OCR helyesírás
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének felismerése Java-ban – Teljes Aspose OCR helyesírás-ellenőrzési útmutató
 
 Valaha is szükséged volt **recognize text from image**-re, de aggódtál, hogy a kimenet tele lesz helyesírási hibákkal? Nem vagy egyedül. Sok nyugta‑olvasási vagy dokumentum‑digitalizálási projektben a nyers OCR szöveg úgy néz ki, mintha egy álmos macska gépelt volna. A jó hír? Az Aspose OCR-rel ezt a zajos kimenetet tiszta, helyesírás-ellenőrzött szöveggé alakíthatod – közvetlenül Java-ban.
@@ -276,8 +272,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Kép szövegének felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből URL-ről az Aspose.OCR for Java segítségével](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

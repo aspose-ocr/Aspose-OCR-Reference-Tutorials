@@ -48,10 +48,6 @@ title: Aspose OCR Kullanarak Görüntüyü Aranabilir PDF'ye Dönüştürme – 
 url: /tr/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Aranabilir PDF'ye Dönüştürme Aspose OCR – Tam C# Kılavuzu
 
 Hiç **görüntüyü aranabilir PDF'ye dönüştürmek** isteyip, hem OCR hem de PDF/A‑2b standartlarını destekleyen bir kütüphanenin hangisi olduğunu bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok kurumsal iş akışında—sözleşme arşivleme ya da fatura dijitalleştirme gibi—tarama yoluyla elde edilen bir resmi, uyumlu bir şekilde metin‑aranabilir PDF'ye dönüştürme yeteneği gerçek bir oyun‑değiştiricidir.
@@ -285,8 +281,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

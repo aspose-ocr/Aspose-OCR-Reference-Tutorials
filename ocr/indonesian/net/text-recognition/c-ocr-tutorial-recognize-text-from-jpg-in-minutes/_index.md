@@ -22,10 +22,6 @@ title: Tutorial OCR C# – Mengenali Teks dari JPG dalam Hitungan Menit
 url: /id/net/text-recognition/c-ocr-tutorial-recognize-text-from-jpg-in-minutes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Mengenali Teks dari JPG dalam Hitungan Menit
 
 Pernah membutuhkan **c# ocr tutorial** yang benar‑benar membawa Anda dari nol hingga membaca teks dalam file JPEG? Anda tidak sendirian. Baik Anda sedang membangun pemindai paspor, pencatat struk, atau sekadar penasaran tentang cara mengekstrak kata‑kata dari gambar, panduan ini menunjukkan secara tepat cara **mengenali teks dari jpg** menggunakan Aspose.OCR.  
@@ -233,8 +229,3 @@ Selanjutnya Anda dapat mengeksplor:
 - Mengintegrasikan langkah OCR ke dalam web API untuk pemrosesan gambar secara real‑time.
 
 Silakan bereksperimen dengan kualitas gambar yang berbeda, tambahkan pra‑pemrosesan (penghilangan noise, binarisasi), atau gabungkan output dengan basis data untuk arsip yang dapat dicari. Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีทำ OCR ใน C# – ดึงข้อความอา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-arabic-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – ดึงข้อความภาษาอาหรับจากรูปภาพ
 
 เคยสงสัย **วิธีทำ OCR** บนใบแจ้งหนี้ภาษาอาหรับหรือเอกสารสแกนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องดึงอักขระภาษาอาหรับออกจากบิตแมพ ข่าวดีคือด้วยเพียงไม่กี่บรรทัดของ C# คุณก็สามารถจดจำข้อความจากไฟล์รูปภาพ, แปลงรูปเป็นข้อความ, และในที่สุด **ดึงข้อความภาษาอาหรับ** เพื่อการประมวลผลต่อไปได้
@@ -228,8 +224,3 @@ namespace ArabicOcrDemo
 หากคุณเจออุปสรรคใด ๆ หรืออยากแบ่งปันวิธีที่คุณปรับใช้รูปแบบนี้ในโปรเจกต์ของคุณ โปรดแสดงความคิดเห็นได้เลย ขอให้สนุกกับการเขียนโค้ด!  
 
 ![how to perform OCR example](images/ocr_flow.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

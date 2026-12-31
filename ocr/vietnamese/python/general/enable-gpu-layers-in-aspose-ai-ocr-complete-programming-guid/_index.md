@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Kích hoạt các lớp GPU để tăng tốc Aspose AI OCR. Tìm hiểu cách tải mô
   hình từ HuggingFace, cấu hình mô hình LLM và cải thiện độ chính xác của OCR bằng
   xử lý hậu kỳ.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -30,10 +30,6 @@ tags:
 title: Kích hoạt các lớp GPU trong Aspose AI OCR – Hướng dẫn lập trình toàn diện
 url: /vi/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kích hoạt các lớp GPU trong Aspose AI OCR – Hướng dẫn lập trình đầy đủ
 
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

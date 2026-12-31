@@ -23,10 +23,6 @@ title: Extrahovat text z obrázku v C# – Kompletní průvodce OCR
 url: /cs/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v C# – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale výsledek vypadal jako nesmysl? Nejste v tom sami. V mnoha reálných aplikacích – například skenování účtenek, digitalizace poznámek nebo migrace starých dokumentů – získání čistého textu z obrázku je první a často nejnáročnější překážka.
@@ -234,8 +230,3 @@ Pokud vás zajímá, jak převést extrahované řetězce na prohledávatné PDF
 ## Závěr
 
 Právě jsme ukázali pragmatický způsob, jak **extrahovat text z obrázku** v C# pomocí Aspose OCR, a zároveň jsme ukázali, jak **načíst obrázek pro OCR**, **zlepšit přesnost OCR** a **opravit chyby OCR** pomocí vestavěného kontroloru pravopisu a malého regexu pro čištění. Kompletní příklad funguje hned po instalaci, vyžaduje pouze jeden NuGet balíček a lze jej rozšířit tak, aby vyhovoval prakticky jakémukoli scénáři digitalizace dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 在 C# 中为 OCR 设置 GPU 设备 – 完整编程指南
 url: /zh/net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 OCR 设置 GPU 设备 – 完整编程指南
 
 需要 **设置 GPU 设备** 以加速 OCR 处理吗？本指南将手把手教您如何使用 Aspose OCR 设置 GPU 设备，然后仅用几行代码从收据图片中提取文本。
@@ -232,8 +228,3 @@ class GpuDemo
 如有任何问题，欢迎留言讨论，祝编码愉快！
 
 ![展示如何为 OCR 处理设置 GPU 设备的示意图](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

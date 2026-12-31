@@ -22,10 +22,6 @@ title: C#에서 Aspose OCR을 사용하여 손글씨 텍스트 인식
 url: /ko/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 사용하여 손글씨 텍스트 인식하기
 
 식료품 목록 사진에서 **손글씨 텍스트를 인식**해야 했지만 결과가 의미 없는 글자처럼 보인 적이 있나요? 당신만 그런 것이 아닙니다—손글씨는 흔히 지저분하고, 대부분의 일반 OCR 도구는 필기체 루프에서 어려움을 겪습니다.  
@@ -209,8 +205,3 @@ else
 **핵심:** 몇 줄의 C# 코드만으로도 JPEG 또는 스캔 문서에서 안정적으로 **손글씨 텍스트를 인식**하여 지저분한 필기를 깔끔하고 검색 가능한 문자열로 변환할 수 있습니다. 한번 시도해 보고 전처리 플래그를 조정하면 메모가 즉시 검색 가능해지는 것을 확인할 수 있습니다.  
 
 코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

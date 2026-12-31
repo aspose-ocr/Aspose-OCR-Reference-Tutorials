@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -62,10 +62,6 @@ title: Python'da OCR'den Sınırlama Kutusu Koordinatlarını Alın – Tam Rehb
 url: /tr/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR’dan Sınır Kutusu Koordinatlarını Al – Tam Kılavuz
 
 Tar scanned bir faturadaki her kelime için **sınır kutusu koordinatlarını** almanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok otomasyon projesinde, metni bir görüntü üzerinde vurgulamak, gizlemek ya da sonraki analizlere beslemek için konumunu bulmanız gerekir. İyi haber? Birkaç satır Python ve Aspose.OCR ile metni **ve** tam konumunu tek bir geçişte elde edebilirsiniz.
@@ -89,7 +85,7 @@ Ayrıca kodu çok sayfalı PDF’ler, farklı görüntü formatları ve özel ko
 
 - Makinenizde Python 3.8+ yüklü olmalı.  
 - Aktif bir Aspose.OCR for Python lisansı ya da ücretsiz deneme (kütüphane lisanssız da çalışır ancak filigran ekler).  
-- `pip install aspose-ocr` (PyPI üzerindeki paket adı).  
+- `pip install aspose-ocr-python-java` (PyPI üzerindeki paket adı).  
 - `invoice.png` adlı örnek bir görüntünün, başvurabileceğiniz bir klasörde bulunması.
 
 Hepsi bu—ağır çerçeveler, dış hizmetler yok. Hadi başlayalım.
@@ -101,7 +97,7 @@ Hepsi bu—ağır çerçeveler, dış hizmetler yok. Hadi başlayalım.
 İlk olarak Aspose OCR paketinin ve yerleşik `json` modülünün kullanılabilir olduğundan emin olun. `json` modülü Python ile birlikte gelir, bu yüzden sadece Aspose’u kurmamız yeterli.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Şimdi bunları betiğinizde içe aktarın:
@@ -298,18 +294,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalarla tam çalışan kod örnekleri içerir.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

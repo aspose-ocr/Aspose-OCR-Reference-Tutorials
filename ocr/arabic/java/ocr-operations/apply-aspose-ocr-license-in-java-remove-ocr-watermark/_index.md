@@ -52,10 +52,6 @@ title: تطبيق ترخيص Aspose OCR في جافا – إزالة العلا�
 url: /ar/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق ترخيص Aspose OCR في Java – إزالة علامة مائية OCR
 
 هل تساءلت يومًا كيف **تطبيق ترخيص Aspose OCR** في مشروع Java دون مواجهة علامة التقييم المزعجة؟ لست وحدك. في اللحظة التي تجرب فيها النسخة التجريبية المجانية، يتم وضع طابع على كل صورة ممسوحة بالمسح الضوئي بطبقة رمادية “Aspose Evaluation”، ويمكن أن تجعل حتى أنقى المستند يبدو غير مهني.  
@@ -258,8 +254,3 @@ public class LicenseIntegrationTest {
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/english/java/ocr-basics/set-license/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [حساب زاوية الانحراف باستخدام Aspose OCR Java – دليل كامل](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

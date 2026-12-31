@@ -22,10 +22,6 @@ title: Wie man OCR in C# verwendet – Text schnell aus PNG-Bildern extrahieren
 url: /de/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-png-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# verwendet – Text schnell aus PNG‑Bildern extrahieren
 
 Haben Sie sich jemals gefragt, **wie man OCR** verwendet, um Text aus ein paar PNG‑Screenshots zu extrahieren? Vielleicht haben Sie gescannte Quittungen, Rechnungen oder UI‑Mock‑Ups und benötigen den Text in einem durchsuchbaren Format. Die gute Nachricht? Mit Aspose.OCR können Sie Bilder in Text umwandeln – und das mit nur wenigen Zeilen asynchronen C#‑Codes.  
@@ -233,8 +229,3 @@ Probieren Sie es mit Ihren eigenen Dokumenten, experimentieren Sie mit verschied
 - **Integration mit Azure Cognitive Services**, falls Sie cloud‑basiertes OCR mit zusätzlichen Funktionen benötigen.  
 
 Fühlen Sie sich frei, einen Kommentar zu hinterlassen, wenn Sie auf Probleme stoßen, oder zu teilen, wie Sie diesen Basis‑Workflow erweitert haben. Viel Spaß beim Coden!   (Image: ![Beispielausgabe zur Verwendung von OCR](/images/ocr-result.png){.align-center alt="Beispielausgabe zur Verwendung von OCR"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

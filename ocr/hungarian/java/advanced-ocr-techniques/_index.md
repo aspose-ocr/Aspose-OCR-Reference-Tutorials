@@ -7,10 +7,6 @@ weight: 22
 url: /hu/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejlett OCR technikák
 
 ## Bevezetés
@@ -286,10 +282,3 @@ Ismerje fel a szöveget képről Java-ban az Aspose OCR segítségével, részle
 
 ### [Szöveg felismerése képről Java-ban – teljes OCR útmutató](./recognize-text-from-image-in-java-complete-ocr-guide/)
 Teljes körű útmutató a képről történő szövegfelismeréshez Java-ban, magas pontosságú OCR technikákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

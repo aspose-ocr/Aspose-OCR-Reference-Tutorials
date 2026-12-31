@@ -48,10 +48,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Szöveg felismerése képről Java használatával – GPU OCR útmutató
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Képek szövegének felismerése Java-val – GPU OCR útmutató
 
@@ -267,14 +262,8 @@ V: Az Aspose OCR >95 % pontosságot jelent tiszta, 300 DPI-s beolvasásokná
 
 ## Összegzés
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Képek szövegének kinyerése Java-val Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR-ozzunk képszöveget nyelvvel az Aspose.OCR segítségével](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Créer un PDF consultable à partir d'une image numérisée – Guide C#
 url: /fr/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir d’une image numérisée – Guide C#
 
 Vous avez déjà eu besoin de **créer des fichiers PDF consultables** à partir de contrats papier, de reçus ou d’archives anciennes ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu’un client remet une pile de scans TIFF et attend un PDF consultable en livrable final.  
@@ -185,8 +181,3 @@ Expérimentez avec ces idées, et vous deviendrez rapidement la référence pour
 ### TL;DR
 
 Vous savez maintenant comment **créer des fichiers PDF consultables** à partir d’images numérisées en utilisant Aspose OCR en C#. Le processus est : initialiser le moteur, charger l’image, exécuter l’OCR, et enregistrer avec `PdfSearchable`. Ajustez les paramètres de langue, DPI et compression pour gérer les cas particuliers, et vous êtes prêt à **convertir des images numérisées**, **extraire du texte d’une image**, et même **convertir des TIFF en PDF** à grande échelle. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

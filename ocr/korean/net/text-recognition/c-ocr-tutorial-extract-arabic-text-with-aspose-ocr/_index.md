@@ -23,10 +23,6 @@ title: c# OCR 튜토리얼 – Aspose OCR로 아랍어 텍스트 추출
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 튜토리얼 – Aspose OCR로 아라비아어 텍스트 추출
 
 아라비아어 표지판을 사진에서 실제로 추출하는 **c# ocr tutorial**이 필요했던 적 있나요? 혼자가 아닙니다. 많은 프로젝트에서 가장 큰 장애물은 라이브러리가 아니라 엔진이 오른쪽에서 왼쪽으로 쓰는 스크립트를 읽을 수 있을 만큼 이미지를 깨끗하게 만드는 것입니다. 이 가이드는 바로 실행 가능한 솔루션을 제공하고, 각 설정이 왜 중요한지 설명하며, **extract arabic text**를 신뢰성 있게 수행하는 방법을 보여줍니다.
@@ -222,8 +218,3 @@ class ArabicDemo
 자유롭게 실험해 보세요: 다양한 노이즈 제거 수준을 시도하고, 고해상도 스캔을 입력하거나 번역 API와 결합해 보세요. 핵심 패턴—초기화, 전처리, 인식, 표시—은 언어나 소스에 관계없이 동일하게 유지됩니다.
 
 혼합 스크립트 문서 처리에 대한 질문이 있거나 라이선스에 대한 조언이 필요하시면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

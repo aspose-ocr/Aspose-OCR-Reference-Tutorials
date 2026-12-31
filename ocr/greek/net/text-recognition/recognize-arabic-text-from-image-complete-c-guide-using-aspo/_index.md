@@ -64,10 +64,6 @@ title: Αναγνώριση αραβικού κειμένου από εικόν�
 url: /el/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-using-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση αραβικού κειμένου από εικόνα – Πλήρης Οδηγός C# με χρήση Aspose OCR
 
 Ποτέ χρειάστηκε να **αναγνωρίσετε αραβικό κείμενο από εικόνα** αλλά νιώσατε κολλημένοι στην πρώτη γραμμή κώδικα; Δεν είστε οι μόνοι. Σε πολλές πραγματικές εφαρμογές—σκανάρες αποδείξεων, μεταφραστές πινακίδων ή πολυγλωσσικά chatbots—η ακριβής εξαγωγή αραβικών χαρακτήρων είναι απαραίτητο χαρακτηριστικό.
@@ -83,8 +79,6 @@ url: /el/net/text-recognition/recognize-arabic-text-from-image-complete-c-guide-
 - Ιδέες για επόμενα βήματα όπως επεξεργασία σε batch και ενσωμάτωση UI.
 
 Δεν απαιτείται προηγούμενη εμπειρία με OCR· αρκεί μια βασική κατανόηση του C# και ένα .NET development περιβάλλον (Visual Studio, Rider ή το CLI). Ας ξεκινήσουμε.
-
-![recognize arabic text from image using Aspose OCR](https://example.com/images/arabic-ocr.png "recognize arabic text from image using Aspose OCR")
 
 ## Προαπαιτούμενα
 
@@ -298,8 +292,3 @@ Vietnamese: Hoá đơn: 12345
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python aocr 라이브러리로 이미지에서 텍스트를 추출하세요 – 배치 OCR을 배우고, 인쇄 모드 인식을 설정하며, AI
   후처리기를 추가합니다.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR batch
@@ -46,10 +46,9 @@ schemas:
   - answer: Absolutely—just replace `aocr.RecognitionMode.PRINTED` with `aocr.RecognitionMode.HANDWRITTEN`.
       Expect a slower run time but better results on cursive notes.
     question: Can I change the recognition mode to handwritten?
-  - answer: 'The library ships with language packs. Install the desired language module
+  - answer: The library ships with language packs. Install the desired language module
       (`pip install aocr-lang-fr` for French, etc.) and set `ocr_batch.language =
-      "fr"` before running. ## Next Steps and Related Topics - **Parallel processing:**
-      Wrap the batch execution in a `concurrent.futures.ThreadPoolExecuto'
+      "fr"` before running.
     question: What if I need multilingual support?
   type: FAQPage
 tags:
@@ -59,10 +58,6 @@ tags:
 title: Python을 사용하여 aocr OCR 배치로 이미지에서 텍스트 추출
 url: /ko/python/general/extract-text-from-images-in-python-using-aocr-ocr-batch/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 aocr OCR 배치를 사용해 이미지에서 텍스트 추출하기
 
@@ -320,17 +315,10 @@ A: 라이브러리는 언어 팩을 제공합니다. 원하는 언어 모듈을 
 
 이제 탄탄한 OCR 배치 스크립트를 갖추었습니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하는 주제로, 완전한 코드 예제와 단계별 설명을 포함하고 있어 API 기능을 마스터하고 다양한 구현 방식을 직접 프로젝트에 적용하는 데 도움이 됩니다.
 
 - [Aspose OCR을 사용해 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에 대한 OCR 작업으로 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET에서 리스트를 이용해 이미지 배치 OCR 수행](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

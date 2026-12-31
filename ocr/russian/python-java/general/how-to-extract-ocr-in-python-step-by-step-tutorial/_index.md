@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: как извлечь OCR из изображений с помощью Python – пример OCR на Python,
   показывающий, как загрузить изображение для OCR и извлечь текст из чека.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -22,10 +22,6 @@ tags:
 title: Как извлечь OCR в Python – пошаговое руководство
 url: /ru/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # как извлечь OCR в Python – Полное руководство
 
@@ -204,8 +200,3 @@ python ocr_receipt.py
 Мы только что прошли полный **python OCR example**, показывающий **how to extract OCR** текст из изображения чека, фильтрацию символов с низкой достоверностью и вывод чистого результата. Шаги просты, код автономен, а подход достаточно гибок для масштабирования до больших проектов.
 
 Попробуйте на своих чеках, поиграйте с порогом достоверности и затем перейдите к пакетной обработке. Если столкнётесь с особенностями — например, слабым логотипом или необычным шрифтом — вспомните советы по пограничным случаям выше. Приятного кодинга и пусть ваши OCR‑конвейеры всегда работают точно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách tải gói ngôn ngữ OCR cho tiếng Nga – Hướng dẫn đầ
 url: /vi/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải gói ngôn ngữ OCR cho tiếng Nga – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách tải dữ liệu ngôn ngữ OCR** để ứng dụng của mình có thể đọc văn bản Cyrillic chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản đầu tiên là đưa gói ngôn ngữ phù hợp vào, đặc biệt khi bạn cần **nhận dạng ký tự tiếng Nga** mà không phải kết nối internet mỗi lần.  
@@ -186,8 +182,3 @@ Nếu bạn quan tâm đến các chiến lược **tải gói ngôn ngữ** cho
 ---
 
 *Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ khó khăn nào khi cố gắng **tải gói ngôn ngữ OCR** hoặc cần trợ giúp với một hình ảnh cụ thể, hãy để lại bình luận bên dưới. Tôi sẽ trả lời bạn nhanh hơn tốc độ một mạng nơ-ron suy luận nhãn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

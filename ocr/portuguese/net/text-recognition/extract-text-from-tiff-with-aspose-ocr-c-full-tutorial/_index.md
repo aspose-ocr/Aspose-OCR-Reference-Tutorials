@@ -20,10 +20,6 @@ title: Extrair Texto de TIFF com Aspose OCR C# – Tutorial Completo
 url: /pt/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de TIFF – Tutorial Completo Aspose OCR C#
 
 Já precisou **extrair texto de TIFF** imagens mas não tinha certeza de qual biblioteca confiar? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo ao tentar extrair texto pesquisável de TIFFs de várias páginas, especialmente quando o desempenho importa.
@@ -252,10 +248,3 @@ Todas essas extensões estão ligadas à ideia central de **extrair texto de TIF
 ---
 
 *Feliz codificação! Se você encontrar algum problema, deixe um comentário abaixo – farei o possível para ajudá‑lo a ajustar o pipeline OCR.*
-
-![Extract text from TIFF using Aspose OCR](https://example.com/images/extract-text-from-tiff.png "Extract text from TIFF using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

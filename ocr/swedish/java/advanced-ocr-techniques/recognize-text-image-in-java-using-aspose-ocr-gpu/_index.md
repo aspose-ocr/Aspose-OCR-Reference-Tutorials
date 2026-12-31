@@ -30,10 +30,6 @@ title: igenkänna text i bild i Java med Aspose OCR + GPU
 url: /sv/java/advanced-ocr-techniques/recognize-text-image-in-java-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen textbild i Java med Aspose OCR + GPU
 
 Har du någonsin undrat hur man känner igen textbild i en Java‑applikation utan att belasta CPU:n till max? Du är inte ensam—utvecklare jagar ständigt snabbare, mer pålitliga OCR‑pipelines. I den här handledningen går vi igenom en komplett, GPU‑accelererad lösning som låter dig extrahera text från en JPG‑bild på ett ögonblick.
@@ -186,8 +182,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [igenkänna textbild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extrahera text från bild i Java med Aspose.OCR Detect Areas‑läge](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

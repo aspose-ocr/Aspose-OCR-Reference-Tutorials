@@ -57,10 +57,6 @@ title: Wie man OCR mit Aspose OCR Python durchführt
 url: /de/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR mit Aspose OCR Python durchführt
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einer Quittung, Rechnung oder einem beliebigen gescannten Dokument mit Python durchführt? Sie sind nicht allein. In vielen realen Projekten ist das Extrahieren von Text aus Bildern der erste Schritt zu Automatisierung, Analytik oder Archivierung.  
@@ -82,7 +78,7 @@ Vorkenntnisse mit Aspose sind nicht erforderlich; Sie benötigen lediglich eine 
 | Anforderung | Warum es wichtig ist |
 |-------------|----------------------|
 | Python 3.8+ | Die Wheels von Aspose OCR zielen auf moderne Interpreter ab |
-| `aspose-ocr` Paket (`pip install aspose-ocr`) | Die Kernbibliothek, die die schwere Arbeit erledigt |
+| `aspose-ocr` Paket (`pip install aspose-ocr-python-java`) | Die Kernbibliothek, die die schwere Arbeit erledigt |
 | Ein Beispielbild (z. B. `receipt.tif`) | Wir benötigen etwas, das in die Engine eingespeist wird |
 | Grundkenntnisse in `json` | Wir werden die OCR‑Ausgabe in ein Python‑Dict parsen |
 
@@ -271,11 +267,5 @@ Das Ausführen dieses Codes liefert dieselbe prägnante Ausgabe wie zuvor,
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Aspose OCR für JSON‑Ergebnis in der Bild­erkennung verwendet](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Wie man Bild‑Textextraktion aus einem Stream mit Aspose OCR durchführt](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

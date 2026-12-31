@@ -30,10 +30,6 @@ title: Vytvořte prohledávatelný PDF pomocí Aspose OCR – kompletní program
 url: /cs/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Aspose OCR – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného obrázku, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé řeší OCR projekty. Dobrou zprávou je, že Aspose OCR dělá celý proces – načtení obrázku, vylepšení snímku pro lepší výsledky a nakonec uložení prohledávatelného PDF – poměrně jednoduchý.
@@ -198,8 +194,3 @@ Máte otázky nebo narazíte na problém? Zanechte komentář a šťastné progr
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

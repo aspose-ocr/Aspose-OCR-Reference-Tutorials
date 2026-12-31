@@ -23,10 +23,6 @@ title: C# में OCR कैसे चलाएँ – Aspose OCR के स�
 url: /hi/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR चलाने का तरीका – Aspose OCR के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **OCR कैसे चलाएँ** और फोटो से टेक्स्ट निकालें बिना सिर दर्द हुए? आप अकेले नहीं हैं। चाहे आप इनवॉइस को डिजिटल बना रहे हों, रसीदें स्कैन कर रहे हों, या सिर्फ एक सर्चेबल PDF बनाना चाहते हों, इमेज से टेक्स्ट निकालना कई डेवलपर्स की रोज़मर्रा की जरूरत है।  
@@ -243,8 +239,3 @@ class Program
 अगला कदम? PDF पेज़ फीड करना, विभिन्न भाषाओं (उदाहरण: `ocrEngine.Config.Language = "spa"` स्पेनिश के लिए) के साथ प्रयोग करना, या इस फ्लो को वेब API में इंटीग्रेट करना जो अपलोड्स को ऑन‑द‑फ़्लाई प्रोसेस करे। संभावनाएँ असीमित हैं, और हमने जिन टूल्स की चर्चा की है, उनके साथ आप किसी भी OCR चुनौती को आसानी से संभाल सकते हैं।
 
 हैप्पी कोडिंग, और आपका टेक्स्ट हमेशा साफ़ और आपका OCR तेज़ रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

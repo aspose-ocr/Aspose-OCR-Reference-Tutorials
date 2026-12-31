@@ -26,10 +26,6 @@ title: Πώς να διορθώσετε την κλίση μιας εικόνα�
 url: /el/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διορθώσετε την κλίση μιας εικόνας σε C# – Πλήρης οδηγός με χρήση Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση μιας εικόνας** που βγήκε από σαρωτή κεκλιμένη σε περίεργη γωνία; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να εξάγουν κείμενο από αποδείξεις, τιμολόγια ή χειρόγραφα σημειώματα. Τα καλά νέα είναι ότι με το Aspose OCR μπορείτε να διορθώσετε την περιστροφή της εικόνας και να εξάγετε καθαρό, αναζητήσιμο κείμενο με λίγες μόνο γραμμές.
@@ -216,8 +212,3 @@ namespace DeskewDemo
 - Πειραματισμός με διαφορετικές ρυθμίσεις OCR όπως `ocrEngine.Settings.Language` ή `ocrEngine.Settings.RecognitionMode` για βελτίωση της ακρίβειας σε έγγραφα μη‑Αγγλικής γλώσσας.
 
 Δοκιμάστε το, προσαρμόστε τις ρυθμίσεις και αφήστε τη μηχανή να κάνει το δύσκολο έργο. Όπως πάντα, αν συναντήσετε κάποιο πρόβλημα ή έχετε μια έξυπνη βελτιστοποίηση να μοιραστείτε, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

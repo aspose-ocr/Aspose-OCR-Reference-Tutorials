@@ -22,10 +22,6 @@ title: Jak wyprostować obraz w C# przy użyciu Aspose OCR – pełny przewodnik
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz w C# – Kompletny samouczek Aspose OCR
 
 Zastanawiałeś się kiedyś, **jak prostować obraz** pochodzący ze skanera, który jest nieco przechylony? Nie jesteś sam. W wielu rzeczywistych projektach źródłowe zdjęcie jest odchylone o kilka stopni, pokryte szumem „sól‑i‑pieprz” i nadal musi zostać odczytane jako zwykły tekst.  
@@ -50,8 +46,6 @@ To wszystko. Bez dodatkowych silników OCR, bez natywnych DLL‑ów, tylko jedno
 ## Jak prostować obraz – przegląd krok po kroku
 
 Poniżej dzielimy proces na logiczne etapy. Każdy krok ma wyraźny nagłówek, fragment kodu i krótki akapit „dlaczego”, abyś zrozumiał uzasadnienie wywołania.
-
-![przykład prostowania obrazu](https://example.com/deskew-demo.png "przykład prostowania obrazu")
 
 ---
 
@@ -250,8 +244,3 @@ Od tego momentu możesz rozważyć:
 - Integrację wykrywania języka dla dokumentów wielojęzycznych.
 
 Wypróbuj te pomysły i śmiało dostosowuj parametry filtrów do własnych skanów. Powodzenia w kodowaniu i niech Twoje obrazy zawsze będą idealnie proste!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

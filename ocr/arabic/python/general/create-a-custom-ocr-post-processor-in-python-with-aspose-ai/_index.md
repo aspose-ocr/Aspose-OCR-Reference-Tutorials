@@ -41,10 +41,6 @@ title: إنشاء معالج ما بعد التعرف الضوئي على الح
 url: /ar/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء معالج ما بعد OCR مخصص في بايثون باستخدام Aspose AI
 
 إذا كنت بحاجة إلى **إنشاء معالج ما بعد OCR مخصص** في بايثون، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose OCR AI. ستتعرف على كيفية تمكين تنزيل النموذج تلقائيًا، تعريف دالة معالج ما بعد OCR، تسجيلها، وتشغيل سير عمل OCR المحسن.
@@ -56,7 +52,7 @@ url: /ar/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose
 قبل كتابة أي كود، قم بتثبيت حزمة Aspose OCR AI الرسمية من PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 تتضمن الحزمة الفئة `AsposeAI`، التي تدير النماذج وتوفر نقطة توصيل للمعالجة المخصصة بعد OCR.
@@ -209,11 +205,4 @@ print(enhanced)   # Output: SMAPLE TXT
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
 
-- [كيفية تسجيل AI مع Aspose OCR – مثال على مسجل مخصص](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [تحويل الصورة إلى نص: استخراج النص من الصورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [معالجة ما بعد OCR – الحصول على خيارات الأحرف](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

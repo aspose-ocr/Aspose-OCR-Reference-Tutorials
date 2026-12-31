@@ -20,10 +20,6 @@ title: 從位元組載入圖像 – 完整 Python OCR 指南
 url: /zh-hant/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從位元組載入圖像 – 完整的 Python OCR 指南
 
 是否曾經需要在 Python 中 **load image from bytes**，卻不確定如何從中取得文字？你並不孤單。在許多實務專案中，你會收到原始位元組串流的圖像——例如 API 回應、訊息佇列或資料庫 BLOB——接下來通常要 **extract text from image**。  
@@ -45,7 +41,7 @@ url: /zh-hant/python-java/general/load-image-from-bytes-complete-python-ocr-guid
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 或更新版 | 現代語法，較佳的 `io.BytesIO` 處理 |
-| `asposeocrjava` 套件（透過 `pip install aspose-ocr`） | 提供範例中使用的 `OcrEngine` 類別 |
+| `asposeocrjava` 套件（透過 `pip install aspose-ocr-python-java`） | 提供範例中使用的 `OcrEngine` 類別 |
 | `requests` 函式庫 | 簡化從遠端端點下載圖像 |
 | 網際網路連線（用於圖像 URL） | 示範會從 `example.com` 取得範例圖像 |
 
@@ -166,7 +162,7 @@ if __name__ == "__main__":
 | `OcrEngine` 拋出 `FileNotFoundError` | 位元組串流為空（可能是 404） | 確認 URL 並檢查 `response.status_code` |
 | 輸出出現亂碼 | 圖像格式不受支援或過度壓縮 | 在 OCR 前將圖像轉為 PNG/JPEG，或使用 `engine.setResolution(300)` 提升 DPI |
 | 信心分數低 | 圖像品質差（模糊、對比低） | 在送入串流前使用 OpenCV（`cv2.threshold`）進行前處理 |
-| `ImportError: No module named asposeocrjava` | 套件未安裝 | `pip install aspose-ocr` 並確保使用正確的虛擬環境 |
+| `ImportError: No module named asposeocrjava` | 套件未安裝 | `pip install aspose-ocr-python-java` 並確保使用正確的虛擬環境 |
 
 ### 擴充至批次處理
 
@@ -208,8 +204,3 @@ for txt in texts:
 --- 
 
 *祝程式開發愉快，願你的位元組永遠轉換成可讀文字！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

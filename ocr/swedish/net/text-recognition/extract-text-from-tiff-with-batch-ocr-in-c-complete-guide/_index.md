@@ -23,10 +23,6 @@ title: Extrahera text från TIFF med batch‑OCR i C# – Komplett guide
 url: /sv/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från TIFF – Komplett guide för batch-OCR
 
 Har du någonsin behövt **extrahera text från TIFF**‑filer men känt dig fast vid batch‑bearbetningsdelen? Du är inte ensam. I många dokument‑automatiseringsprojekt kan hantering av dussintals högupplösta TIF‑bilder snabbt bli en flaskhals—särskilt när du vill ha live‑feedback på framsteg.  
@@ -245,8 +241,3 @@ Vi har just demonstrerat hur man **extraherar text från TIFF**‑filer effektiv
 Härifrån kan du integrera utdata i databaser, generera sökbara PDF‑filer eller föra texten in i downstream‑NLP‑pipelines. Himlen är gränsen—experimentera med språkinställningar, DPI‑justeringar och parallell exekvering för att passa din specifika arbetsbelastning.  
 
 Har du frågor eller vill dela hur du anpassade batchen? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

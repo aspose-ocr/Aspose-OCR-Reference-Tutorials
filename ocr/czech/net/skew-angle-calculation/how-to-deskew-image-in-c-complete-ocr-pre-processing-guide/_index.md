@@ -23,10 +23,6 @@ title: Jak vyrovnat sklon obrázku v C# – Kompletní průvodce předzpracován
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat obrázek v C# – Kompletní průvodce předzpracováním OCR
 
 Už jste se někdy zamýšleli **jak vyrovnat obrázek** před tím, než jej předáte OCR enginu? Nejste v tom jediní. Naskenované dokumenty jsou často nakřivo, šumivé nebo s nízkým kontrastem, což ztěžuje jakýkoli pokus o rozpoznání textu.  
@@ -257,8 +253,3 @@ Probrali jsme **jak vyrovnat obrázek** pomocí Aspose.OCR, předvedli kompletn�
 Další kroky? Vyzkoušejte experimentovat s různými silami filtrů, přidejte `BinarizationFilter` pro čistý černobílý výstup, nebo předávejte vyčištěný obrázek do následného NLP pipeline. Stejný vzor funguje stejně pro účtenky, pasy i historické dokumenty.
 
 Máte další otázky ohledně **jak používat OCR** v jiných jazycích nebo frameworkech? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

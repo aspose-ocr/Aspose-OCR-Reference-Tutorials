@@ -47,10 +47,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة – دليل خط
 url: /ar/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث – دليل C# كامل
 
 هل تساءلت يومًا كيف **create searchable PDF** من فاتورة ممسوحة ضوئيًا دون قضاء ساعات في أداة رسومية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل صورة إلى PDF يبدو كالأصل ويسمح للمستخدمين بنسخ النص أو البحث فيه.
@@ -237,8 +233,3 @@ namespace SearchablePdfDemo
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

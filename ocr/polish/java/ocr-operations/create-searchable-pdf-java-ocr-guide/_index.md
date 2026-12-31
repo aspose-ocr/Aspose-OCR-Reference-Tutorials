@@ -25,10 +25,6 @@ title: Utwórz przeszukiwalny PDF – przewodnik po OCR w Javie
 url: /pl/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF – przewodnik Java OCR
 
 Czy kiedykolwiek musiałeś **utworzyć przeszukiwalny PDF** z stosu zeskanowanych książek, ale utknąłeś już przy pierwszym kroku? Nie jesteś sam. Większość programistów napotyka ten sam problem, gdy ich PDF‑y wyglądają jak statyczne obrazy i nie mogą być indeksowane przez narzędzia wyszukujące. Dobra wiadomość? Kilka linijek Java oraz silnik OCR, który potrafi korzystać z Twojego GPU, pozwoli zamienić te PDF‑y zawierające jedynie obrazy w w pełni przeszukiwalne dokumenty w mgnieniu oka.
@@ -241,10 +237,3 @@ Od tego momentu możesz rozważyć:
 Wypróbuj, dopasuj ustawienia do swojego sprzętu i pozwól przeszukiwalnym PDF‑om wykonać ciężką pracę za Ciebie. Szczęśliwego kodowania!  
 
 ---
-
-![Utworzenie przeszukiwalnego PDF diagram](https://example.com/images/create-searchable-pdf.png "Utworzenie przeszukiwalnego PDF przykład"){: alt="diagram przepływu tworzenia przeszukiwalnego pdf"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

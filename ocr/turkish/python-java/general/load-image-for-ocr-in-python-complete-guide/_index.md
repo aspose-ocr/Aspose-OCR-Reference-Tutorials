@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python'da OCR için görüntüyü nasıl yükleyeceğinizi ve görüntüden metni
   nasıl çıkaracağınızı öğrenin. Bu adım adım öğretici, OCR kütüphanesini verimli bir
   şekilde nasıl kullanacağınızı gösterir.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - extract text from image python
@@ -30,10 +30,6 @@ tags:
 title: Python'da OCR için Görüntü Yükleme – Tam Rehber
 url: /tr/python-java/general/load-image-for-ocr-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da OCR için Görüntü Yükleme – Tam Kılavuz
 
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Görüntü OCR – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Yapma](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

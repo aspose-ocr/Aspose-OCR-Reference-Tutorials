@@ -33,10 +33,6 @@ title: Πώς να κάνετε OCR χειρόγραφου κειμένου σε
 url: /el/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR χειρόγραφου κειμένου σε Python – Αναγνώριση Χειρόγραφου Κειμένου
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR χειρόγραφου κειμένου** απευθείας από μια φωτογραφία του σημειωματάριου σας; Δεν είστε μόνοι. Σε πολλά έργα—είτε ψηφιοποιείτε πρακτικά συναντήσεων είτε δημιουργείτε μια εφαρμογή σημειώσεων—**η αναγνώριση χειρόγραφου κειμένου** είναι το κομμάτι που λείπει και μετατρέπει μια ακατάστατη εικόνα σε αναζητήσιμα δεδομένα.
@@ -55,7 +51,7 @@ url: /el/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-t
 Μπορείτε να εγκαταστήσετε τη βιβλιοθήκη Aspose OCR με pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Συμβουλή:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον, ενεργοποιήστε το πρώτα (`python -m venv venv && source venv/bin/activate`) για να αποφύγετε τη ρύπανση των παγκόσμιων site‑packages.
@@ -226,8 +222,3 @@ if __name__ == "__main__":
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Πώς να εξάγετε κείμενο από εικόνα προετοιμάζοντας ορθογώνια στο OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

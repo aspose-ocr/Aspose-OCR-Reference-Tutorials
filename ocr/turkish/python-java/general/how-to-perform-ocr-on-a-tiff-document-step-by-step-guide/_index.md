@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR'yi hızlı ve doğru bir şekilde nasıl gerçekleştireceğinizi öğrenin.
   Belge üzerinde OCR çalıştırmayı, TIFF'ten metin çıkarmayı, OCR için görüntü yüklemeyi
   ve Python'da OCR dilini ayarlamayı öğrenin.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - run ocr on document
@@ -23,10 +23,6 @@ tags:
 title: TIFF Belgesinde OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/python-java/general/how-to-perform-ocr-on-a-tiff-document-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # TIFF Belgesi Üzerinde OCR Nasıl Yapılır – Tam Kılavuz
 
@@ -220,8 +216,3 @@ Konsolda bir önizleme görmeli ve tam transkripsiyonu içeren `extracted_text.t
 Denemekten çekinmeyin: iş parçacığı sayısını ayarlayın, dilleri değiştirin veya OCR çıktısını bir doğal dil işleme hattına besleyin. Temelleri kavradıktan sonra sınır yoktur.
 
 Daha fazla sorunuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar dengan Java – Panduan Langkah de
 url: /id/java/ocr-operations/create-searchable-pdf-from-image-with-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar dengan Java – Tutorial Pemrograman Lengkap
 
 Pernah membutuhkan untuk **membuat PDF yang dapat dicari** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus menanyakan cara mengubah PNG menjadi PDF yang sebenarnya dapat Anda cari. Dalam panduan ini kami akan melangkah melalui langkah‑langkah tepat, menggunakan Aspose OCR untuk Java, untuk mengonversi gambar menjadi dokumen PDF yang sepenuhnya dapat dicari. Pada akhir tutorial Anda akan memiliki solusi siap pakai yang menangani konversi *image to searchable PDF*, dan Anda akan memahami mengapa setiap pengaturan penting.
@@ -47,8 +43,6 @@ Kami akan membahas semuanya: pustaka yang diperlukan, penjabaran kode per kode, 
 > - Gambar PNG yang ingin Anda ubah menjadi PDF (resolusi apa pun dapat, tetapi 300 dpi ideal).  
 
 Jika Anda memiliki semua itu, mari kita mulai.
-
-![Contoh PDF yang Dapat Dicari](image-placeholder.png "Buat PDF yang dapat dicari dari PNG menggunakan Aspose OCR")
 
 ## Langkah 1: Tambahkan Aspose OCR untuk Java ke Proyek Anda
 
@@ -197,8 +191,3 @@ Kami baru saja **membuat PDF yang dapat dicari** dari gambar PNG menggunakan Jav
 Langkah selanjutnya? Coba konversi seluruh folder gambar dengan loop `for‑each` sederhana, atau bereksperimen dengan fitur *java ocr pdf* seperti deteksi barcode. Anda juga dapat menjelajahi Aspose PDF untuk menambahkan watermark atau menggabungkan beberapa PDF yang dapat dicari menjadi satu laporan.  
 
 Punya pertanyaan tentang nuansa *png to pdf java* atau detail lisensi Aspose OCR? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

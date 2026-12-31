@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: hoe OCR uit afbeeldingen te extraheren met Python – een Python OCR‑voorbeeld
   dat laat zien hoe je een afbeelding laadt voor OCR en tekst van een bon extraheert.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -22,10 +22,6 @@ tags:
 title: Hoe OCR in Python te extraheren – Stapsgewijze tutorial
 url: /nl/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hoe ocr te extraheren in Python – Complete gids
 
@@ -204,8 +200,3 @@ Elk van deze onderwerpen verwerkt vanzelf onze secundaire zoekwoorden: *python o
 We hebben zojuist een volledige **python ocr example** doorlopen die laat zien **hoe ocr te extraheren** uit een bonafbeelding, lage‑vertrouwelijke symbolen filtert, en schone resultaten oplevert. De stappen zijn simpel, de code is zelf‑voorzienend, en de aanpak is flexibel genoeg om zich aan te passen aan grotere projecten.
 
 Probeer het met je eigen bonnen, pas de vertrouwensdrempel aan, en schaal vervolgens op naar batch‑verwerking. Als je tegen eigenaardigheden aanloopt—zoals een vaag logo of een ongewoon lettertype—onthoud dan de bovenstaande randgevallen‑tips. Veel programmeerplezier, en moge je OCR‑pijplijnen altijd accuraat zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

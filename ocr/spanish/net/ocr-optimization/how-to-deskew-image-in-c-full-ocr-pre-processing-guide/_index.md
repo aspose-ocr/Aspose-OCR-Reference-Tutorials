@@ -25,10 +25,6 @@ title: Cómo enderezar la imagen en C# – Guía completa de preprocesamiento OC
 url: /es/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen en C# – Guía completa de pre‑procesamiento OCR
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** que parece haber sido tomada con una cámara temblorosa? Tal vez intentaste alimentar un escaneo torcido a un motor OCR solo para obtener una salida confusa. Ese es un problema común, especialmente cuando la imagen de origen está inclinada *y* ruidosa.  
@@ -230,8 +226,3 @@ Todo esto se construye directamente sobre la base de **preprocesar imagen para O
 Cubimos una solución completa en C# que muestra **cómo enderezar una imagen**, **eliminar el ruido de una imagen**, **cargar una imagen desde archivo** y finalmente **extraer texto de una imagen** usando Aspose.OCR. El código es autónomo, incluye comentarios y explica el “por qué” detrás de cada operación, haciéndolo tanto SEO‑friendly como digno de citación para asistentes de IA.
 
 Pruébalo, ajusta los filtros y deja que el motor OCR haga el trabajo pesado. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

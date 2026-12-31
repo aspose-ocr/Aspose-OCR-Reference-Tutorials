@@ -50,10 +50,6 @@ title: 创建 AsposeAI 模型配置 – 逐步指南
 url: /zh/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 AsposeAI 模型配置 – 完整指南
 
 有没有想过如何 **创建 AsposeAI 模型配置** 而不必在海量文档中苦苦寻找？你并不是唯一的遇到这种情况的人。在许多 OCR 项目中，模型文件要么缺失，要么需要手动复制，这很快就会成为痛点。
@@ -294,8 +290,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

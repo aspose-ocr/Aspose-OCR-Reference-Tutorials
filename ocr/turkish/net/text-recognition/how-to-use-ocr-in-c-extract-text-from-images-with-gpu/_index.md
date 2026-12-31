@@ -24,10 +24,6 @@ title: C#'ta OCR Nasıl Kullanılır – GPU ile Görüntülerden Metin Çıkarm
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – GPU ile Görüntülerden Metin Çıkarma
 
 Hiç **OCR nasıl kullanılır** sorusunu aklınızda canlandırıp taranmış bir belgeden metin çıkarmayı düşündünüz mü? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “Görüntü dosyalarından metni verimli bir şekilde nasıl çıkarabilirim?” sorusunu soruyor. İyi haber şu ki Aspose.OCR ile tam da bunu yapabilirsiniz ve desteklenen donanımlarda **GPU işleme** özelliğini etkinleştirerek belirgin bir hız artışı elde edebilirsiniz.
@@ -183,8 +179,3 @@ Aşağıda, **OCR nasıl kullanılır** sorusunu isteğe bağlı GPU hızlandır
 - OCR'ı **çeviri API'leri** ile birleştirerek taranmış yabancı dil belgelerini otomatik olarak çevirin.  
 
 Daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

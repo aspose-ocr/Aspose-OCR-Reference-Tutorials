@@ -24,10 +24,6 @@ title: Aspose OCR ile OCR'ı Nasıl Geliştirirsiniz – Tam C# Rehberi
 url: /tr/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile OCR'ı Nasıl Geliştirirsiniz – Tam C# Kılavuzu
 
 Hiç **OCR'ı nasıl geliştirebileceğinizi** merak ettiniz mi, motor tıbbi jargonları ya da ürün kodlarını sürekli yanlış okuduğunda? Tek başınıza değilsiniz. Birçok gerçek‑dünya projesinde kutudan çıktığı haliyle model alan‑spesifik kelimeleri kaçırıyor ve bu da **OCR doğruluğunu artırma** konusunda hayal kırıklığına yol açıyor.  
@@ -44,8 +40,6 @@ Bu öğreticide, Aspose OCR'e özel bir sözlük ekleyerek **OCR'ı nasıl geli�
 - Visual Studio, VS Code veya istediğiniz herhangi bir editör
 
 Ek OCR modelleri yok, harici API'ler yok—sadece Aspose OCR ve birkaç satır C#.
-
-![OCR'ı nasıl geliştirebileceğiniz örneği](https://example.com/placeholder.png "OCR'ı nasıl geliştirebileceğiniz örneği – özel sözlük eylemde")
 
 *Görsel alt metni: “Aspose OCR'de özel sözlük kullanımını gösteren OCR'ı nasıl geliştirebileceğiniz örneği.”*
 
@@ -251,8 +245,3 @@ Bunu uygun şekilde hazırlanmış bir görüntüde çalıştırmak, temiz ve s�
 Artık Aspose OCR'nin özel sözlük özelliğini kullanarak **OCR'ı nasıl geliştirebileceğiniz** konusunda somut bir cevabınız var. Motorun eksik olduğu kelime hazinesini ona sağlayarak, motoru değiştirmeden ya da bulut hizmetleri için ödeme yapmadan **OCR doğruluğunu artırırsınız**.
 
 Kendi veri setlerinizde bir deneyin—tıbbi terimleri yasal jargon, ürün SKU'ları ya da ihtiyacınız olan herhangi bir niş sözlükle değiştirin. Aynı desen geçerlidir ve anında sonuçları göreceksiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

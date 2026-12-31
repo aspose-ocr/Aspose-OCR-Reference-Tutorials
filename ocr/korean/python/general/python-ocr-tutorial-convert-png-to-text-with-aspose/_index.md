@@ -53,10 +53,6 @@ title: 'Python OCR 튜토리얼: Aspose를 사용하여 PNG를 텍스트로 변�
 url: /ko/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 튜토리얼: Aspose를 사용한 PNG를 텍스트로 변환
 
 PNG 이미지를 편집 가능한 텍스트로 변환하는 **python OCR 튜토리얼**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. Aspose OCR 라이브러리를 설치하고, 이미지를 로드하고, 인식 엔진을 실행하고, 결과를 출력하는 과정을 몇 단계만에 확인할 수 있습니다.
@@ -80,7 +76,7 @@ PNG 이미지를 편집 가능한 텍스트로 변환하는 **python OCR 튜토�
 첫 번째 단계는 라이브러리를 환경에 추가하는 것입니다. Aspose는 pip을 통해 설치할 수 있는 순수 Python 패키지를 제공합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tip:** 가상 환경(`python -m venv venv`)을 사용하면 다른 프로젝트와 의존성을 분리할 수 있습니다.
@@ -208,7 +204,7 @@ for page_path in ["page1.png", "page2.png", "page3.png"]:
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -255,15 +251,8 @@ python python_ocr_tutorial.py
 
 코딩을 즐기시고, 이미지를 검색 가능하고 편집 가능한 텍스트로 변환하는 경험을 만끽하세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하고, 추가 API 기능을 마스터하며, 프로젝트에 적용할 수 있는 다양한 구현 방식을 제공합니다.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

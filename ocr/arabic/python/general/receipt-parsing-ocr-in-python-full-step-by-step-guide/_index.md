@@ -30,10 +30,6 @@ title: تحليل الفواتير باستخدام OCR في بايثون – د
 url: /ar/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل الفواتير باستخدام OCR في بايثون – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا كيف تحول إيصال سوبرماركت غير واضح إلى JSON نظيف يمكن البحث فيه؟ **تحليل الفواتير باستخدام OCR** هو الجواب، ولا تحتاج إلى شهادة دكتوراه في رؤية الحاسوب لتجعلها تعمل. في هذا الدرس سنستعرض مثالًا عمليًا **python ocr example** يقوم بتحميل صورة، تشغيل التعرف على النص المهيكل، وإخراج سلسلة JSON منسقة بشكل جميل—مثالي لتغذيته إلى برامج المحاسبة أو خطوط التحليل.
@@ -202,11 +198,5 @@ Happy coding!
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

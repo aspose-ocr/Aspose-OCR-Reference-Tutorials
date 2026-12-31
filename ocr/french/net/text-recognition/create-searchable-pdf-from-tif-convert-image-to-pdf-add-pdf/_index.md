@@ -25,10 +25,6 @@ title: Créer un PDF consultable à partir de TIF – Convertir l'image en PDF, 
 url: /fr/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir de TIF – Guide complet C# Walkthrough
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d'une facture numérisée mais vous ne saviez pas comment garder le texte consultable et les métadonnées du fichier bien organisées ? Vous n'êtes pas seul. Dans de nombreux projets d'automatisation, le PDF doit être à la fois lisible par machine et correctement balisé avec des informations telles que le titre, l'auteur et les seuils de confiance.  
@@ -194,8 +190,3 @@ Exécutez le programme (`dotnet run` ou appuyez sur **F5** dans Visual Studio) e
 Toutes ces extensions s’appuient sur le modèle de base que nous venons de couvrir : **créer un PDF consultable**, **convertir une image en PDF**, et **ajouter des métadonnées PDF**.
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez la documentation Aspose.OCR pour les dernières mises à jour de l’API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

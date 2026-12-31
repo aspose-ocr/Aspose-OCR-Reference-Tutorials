@@ -60,15 +60,9 @@ title: วิธีใช้ OCR ใน Java – ตัวอย่าง Aspose
 url: /th/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java – ตัวอย่าง Aspose OCR ฉบับสมบูรณ์
 
 หากคุณต้องการ **รับข้อความ OCR** จากเอกสารที่สแกนและสงสัย **วิธีใช้ OCR** ในโครงการ Java คุณมาถูกที่แล้ว ไม่ว่าจะเป็นการอัตโนมัติการประมวลผลใบแจ้งหนี้, การสกัดข้อมูลจากใบเสร็จหลายภาษา, หรือการแปลงแบบฟอร์มที่เขียนด้วยมือให้เป็นข้อความที่ค้นหาได้ ขั้นตอนแรกคือการเปลี่ยนภาพให้เป็นอักขระที่แก้ไขได้ บทแนะนำนี้จะพาคุณผ่าน **java OCR example** ที่สร้างด้วย Aspose OCR สำหรับ Java แสดงวิธี **load image OCR**, ตั้งค่าภาษา, และ **extract text scanned image** ด้วยเพียงไม่กี่บรรทัดของโค้ด.
-
-![แผนภาพแสดงวิธีรับข้อความ OCR จากภาพโดยใช้ Aspose OCR Java](https://example.com/ocr-flowchart.png "แผนผังการไหลของการรับข้อความ OCR")
 
 ## คำตอบสั้น
 - **ไลบรารีใดทำงานดีที่สุดสำหรับ Java OCR?** Aspose OCR for Java ให้การสนับสนุนหลายภาษาและความแม่นยำสูงโดยอัตโนมัติ.  
@@ -266,11 +260,3 @@ A: ใช่, Aspose OCR สำหรับ Java เป็นอิสระแ�
 - [แปลงรูปภาพเป็นข้อความ Java ตัวอย่าง Aspose OCR ฉบับสมบูรณ์](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [โหลดรูปภาพสำหรับ OCR ด้วย Aspose OCR Java คู่มือฉบับสมบูรณ์](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [วิธีสกัดข้อความจากรูปภาพจาก URL ด้วย Aspose.OCR สำหรับ Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: 在 ASP.NET Core 中识别图像文字 – 上传进行 OCR
 url: /zh/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ASP.NET Core 中识别图像文字 – 完整教程
 
 是否曾经需要在 Web API 中 **recognize text from image**（识别图像文字），却不知从何入手？你并不孤单。在许多项目中——比如发票扫描器、收据跟踪器，甚至是一个简单的 “read‑me” 功能——获得可靠的 OCR 结果是一项必备技能。
@@ -62,8 +58,6 @@ url: /zh/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-f
 - 了解如何扩展该解决方案（多语言、图像预处理等）。  
 
 **Prerequisites**: .NET 6 或更高版本，Visual Studio 2022（或 VS Code），以及 Aspose.OCR 许可证（免费试用可用于测试）。如果您已具备这些条件，下面开始吧。
-
-![识别图像文字工作流图](https://example.com/ocr-workflow.png "识别图像文字工作流")
 
 ## 在 ASP.NET Core 中如何识别图像文字
 
@@ -212,8 +206,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [如何使用 Aspose OCR 从流中执行图像文字提取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [从图像提取文字 – 使用 Aspose.OCR for .NET 的 OCR 优化](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 的语言选择提取图像文字 C# 示例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

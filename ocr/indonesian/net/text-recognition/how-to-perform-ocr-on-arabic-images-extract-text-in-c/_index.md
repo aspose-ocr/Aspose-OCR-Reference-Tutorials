@@ -24,10 +24,6 @@ title: Cara Melakukan OCR pada Gambar Arab – Ekstrak Teks dengan C#
 url: /id/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR pada Gambar Arab – Ekstrak Teks dalam C#  
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada gambar Arab tanpa membuat kepala Anda berhamburan? Anda bukan satu-satunya—para pengembang terus menemui kendala ketika mereka harus membaca teks gambar yang ditulis dalam skrip kanan‑ke‑kiri.  
@@ -222,8 +218,3 @@ Anda kini tahu **bagaimana cara melakukan OCR** pada gambar Arab, bagaimana **me
 Siap untuk tantangan berikutnya? Coba ganti bahasa ke Inggris, beri PDF, atau integrasikan output dengan API terjemahan. Anda juga dapat mengeksplor **ekstrak teks jpg** secara paralel menggunakan `Parallel.ForEach` untuk dataset yang sangat besar.
 
 Punya pertanyaan tentang kasus tepi, penyetelan performa, atau perpustakaan alternatif? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: วิธีตั้งค่าภาษาเพื่อ OCR แล�
 url: /th/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าภาษาให้กับ OCR และสกัดข้อความลายมือ – คู่มือฉบับเต็ม
 
 เคยสงสัย **วิธีตั้งค่าภาษา** ให้กับเครื่อง OCR ของคุณเพื่อให้เข้าใจอักขระที่ต้องการหรือไม่? บางครั้งคุณอาจมีรูปภาพรายการซื้อของ, บันทึกการประชุม, หรือแผนภาพที่ดูไม่ชัดเจนและไม่สามารถดึงข้อความออกมาได้ ข่าวดีคือ? คุณไม่จำเป็นต้องมีปริญญาเอกด้านคอมพิวเตอร์วิทัศน์—แค่บรรทัดโค้ด Python ไม่กี่บรรทัดและตั้งค่าให้ถูกต้อง
@@ -216,8 +212,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 ต่อไปลองทดลองใช้ language pack ต่าง ๆ, ประมวลผลชุดของโฟลเดอร์ภาพ, หรือบูรณาการตรรกะนี้เข้าสู่เว็บเซอร์วิสที่คืนค่าเป็น JSON พื้นฐานยังคงเหมือนเดิมและความยืดหยุ่นของไลบรารี `ocr` ทำให้คุณปรับใช้ได้กับเกือบทุกกรณี
 
 มีคำถามเกี่ยวกับกรณีขอบ, ประสิทธิภาพ, หรือการขยายสคริปต์ไปยังภาษาอื่น ๆ? แสดงความคิดเห็นหรือทักมาที่ GitHub – Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

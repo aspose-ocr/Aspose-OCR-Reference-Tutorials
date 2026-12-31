@@ -51,10 +51,6 @@ title: C# के साथ इमेज पर OCR करें – पूर्
 url: /hi/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ इमेज पर OCR करें – पूर्ण चरण-दर-चरण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज पर OCR** फ़ाइलों को भारी GUI के बिना कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप रसीदों को डिजिटल बना रहे हों, स्कैन किए गए फ़ॉर्म से डेटा निकाल रहे हों, या सिर्फ PNG को खोज योग्य टेक्स्ट में बदलना चाहते हों, C# की कुछ लाइनों से काम हो जाता है।
@@ -234,8 +230,3 @@ engine.Save("output.docx", new WordSaveOptions { PreserveLayout = true });
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR के साथ लाइन पहचानें](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Bersihkan teks AI yang dihasilkan secara instan dengan pemeriksa ejaan
   bawaan. Pelajari cara mengaktifkan pemeriksa ejaan, menerapkan pemroses pasca, dan
   otomatis memperbaiki teks AI dalam hitungan menit.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -25,10 +25,6 @@ tags:
 title: Bersihkan Teks yang Dihasilkan AI – Aktifkan Pemeriksa Ejaan dan Koreksi Otomatis
 url: /id/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Teks AI yang Dihasilkan Bersih – Aktifkan Pemeriksaan Ejaan dan Koreksi Otomatis
 
@@ -173,8 +169,6 @@ Ini menjaga penggunaan memori rendah dan tetap memberikan kualitas **clean ai ge
 
 Berikut diagram alur sederhana yang menggambarkan proses dari output mentah ke teks yang dibersihkan.
 
-![alur kerja teks ai yang dihasilkan bersih](https://example.com/images/clean-ai-text-workflow.png "Diagram yang menunjukkan bagaimana output AI mentah melewati post‑processor pemeriksaan ejaan menjadi clean ai generated text")
-
 *Alt text:* alur kerja teks ai yang dihasilkan bersih
 
 ## Ringkasan: Mengapa Ini Penting
@@ -196,8 +190,3 @@ Silakan bereksperimen: ganti pemeriksaan ejaan bawaan dengan API eksternal, atau
 ---
 
 *Selamat coding! Jika Anda menemukan keanehan saat **cleaning AI generated text**, tinggalkan komentar di bawah atau hubungi saya di Twitter. Mari kita jaga output tetap bersinar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

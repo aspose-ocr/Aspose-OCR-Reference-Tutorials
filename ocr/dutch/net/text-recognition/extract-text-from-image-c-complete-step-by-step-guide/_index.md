@@ -24,10 +24,6 @@ title: Tekst uit afbeelding extraheren C# – Complete stap‑voor‑stap gids
 url: /nl/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeelding C# – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **tekst uit afbeelding C#** kunt extraheren zonder te worstelen met laag‑niveau pixelverwerking? Je bent niet de enige. In veel projecten—factuurscanning, bondigitalisatie, of gewoon screenshots omzetten in doorzoekbare tekst—is het kunnen halen van woorden uit een afbeelding een onmisbare vaardigheid.
@@ -43,8 +39,6 @@ In deze tutorial lopen we een praktische oplossing door met behulp van de Aspose
 * Hoe je de output verifieert en integreert in grotere workflows.
 
 **Prerequisites** – je hebt .NET 6 of later nodig, Visual Studio 2022 (of een andere editor naar keuze), en een afbeeldingsbestand dat je wilt verwerken. Ervaring met OCR is niet vereist.
-
-![voorbeeld van tekst extraheren uit afbeelding c#](https://example.com/placeholder.png "screenshot van tekst extraheren uit afbeelding c#")
 
 ## Stap 1: Installeer het Aspose.OCR NuGet‑pakket
 
@@ -189,8 +183,3 @@ Elk van deze uitbreidingen bouwt voort op de hier behandelde kernconcepten, en z
 ---
 
 *Happy coding!* Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de Aspose.OCR‑documentatie voor geavanceerde configuratie‑opties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

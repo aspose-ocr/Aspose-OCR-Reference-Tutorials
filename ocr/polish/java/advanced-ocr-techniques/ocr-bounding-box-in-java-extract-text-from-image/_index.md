@@ -32,10 +32,6 @@ title: Ramka ograniczająca OCR w Javie – Wyodrębnij tekst z obrazu
 url: /pl/java/advanced-ocr-techniques/ocr-bounding-box-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Bounding Box w Javie – Wyodrębnianie tekstu z obrazu
 
 Zastanawiałeś się kiedyś, jak uzyskać **ocr bounding box** dla każdego fragmentu tekstu na obrazie w Javie? W tym samouczku pokażemy, jak **extract text from image** plików, **read text from image**, a także zobaczyć **ocr confidence score** podczas **recognize text from jpg** plików. Krótką odpowiedzią jest: kilka linii kodu z użyciem nowoczesnej biblioteki OCR oraz krótkie wyjaśnienie, dlaczego każde wywołanie ma znaczenie.
@@ -183,7 +179,7 @@ public class OcrBoundingBoxDemo {
 
         // ==== Step 2: Load the JPEG you want to read ====
         File imageFile = new File("YOUR_DIRECTORY
-
+```
 
 ## Co warto nauczyć się dalej?
 
@@ -192,8 +188,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu Java z Aspose.OCR Tryb wykrywania obszarów](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR dla Java](/ocr/english/java/ocr-basics/)
 - [Jak rozpoznawać tekst na obrazie z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

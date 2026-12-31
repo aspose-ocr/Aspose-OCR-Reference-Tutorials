@@ -23,10 +23,6 @@ title: c# OCR-tutorial – Batch OCR-verwerking voor gescande TIFF's
 url: /nl/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Batch OCR Verwerking voor Gescande TIFFs
 
 Heb je je ooit afgevraagd hoe je **tekst uit gescande documenten** kunt **extraheren** zonder alles handmatig te typen? Dat is precies wat een **c# OCR tutorial** kan oplossen. In deze gids lopen we stap voor stap door het converteren van een multi‑page TIFF naar doorzoekbare tekst met één enkele, nette aanroep—perfect voor batch OCR verwerking.
@@ -188,8 +184,3 @@ Nu heb je een handig `multipage.txt` naast de originele afbeelding—perfect voo
 Voel je vrij om te experimenteren—verwissel je eigen afbeeldingsbestanden, pas het output‑formaat aan, of koppel de resultaten aan een database. De mogelijkheden zijn eindeloos zodra je de basisprincipes van OCR in C# onder de knie hebt.
 
 Happy coding, en moge je scans altijd scherp zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: كيفية استخدام مثال aspose ocr java لإنشاء PDF قا�
 url: /ar/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام مثال Aspose OCR Java لإنشاء PDF قابل للبحث
 
 هل تساءلت يومًا كيف يمكنك **create searchable pdf** ملفات من مجموعة من الصور الممسوحة ضوئيًا؟ لست وحدك — يواجه العديد من المطورين هذه العقبة عندما يحتاجون إلى مستندات قابلة للبحث للنص لأغراض الأرشفة أو الامتثال. الخبر السار هو أنه باستخدام بضع أسطر من Java و Aspose OCR يمكنك تحويل أي PDF ممسوح ضوئيًا إلى PDF قابل للبحث بالكامل في ثوانٍ. يوضح هذا البرنامج التعليمي مثال **aspose ocr java example** الذي يشرح الإعداد، وضبط DPI واللغة، واستدعاء التحويل النهائي.
@@ -78,7 +74,6 @@ url: /ar/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 
 ---
 
-![مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 [مثال إنشاء PDF قابل للبحث](image-placeholder.png "مثال إنشاء PDF قابل للبحث")
 
 ## نظرة عامة على إنشاء PDF قابل للبحث
@@ -236,11 +231,3 @@ System.out.println("Text layer detected: " + hasText);
 - [كيفية التعرف الضوئي على مستندات PDF باستخدام Aspose.OCR لـ Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [الحصول على نص OCR في Java مثال كامل Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [إنشاء PDF قابل للبحث من صورة باستخدام دليل OCR Java](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

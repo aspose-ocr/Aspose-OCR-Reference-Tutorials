@@ -51,10 +51,6 @@ url: /hu/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR utófeldolgozás – karakterválasztások lekérése
 
 ## Bevezetés
@@ -182,22 +178,20 @@ Segítséget kaphat az Aspose hivatalos közösségi fórumán a [Aspose.OCR fó
 ### Q5: Elérhető ingyenes próba az Aspose.OCR for .NET-hez?
 Igen, a teljes funkcionalitású ingyenes próba letölthető az Aspose weboldaláról. A próbaverzió minden funkciót tartalmaz, lehetővé téve a karakter‑választási képességek korlátlan kiértékelését, és csak a kimenetben jelenik meg vízjel, amely a kiértékelési állapotot jelzi.
 
-## Kiegészítő GYIK (AI‑barát)
+### Q6: Hogyan javítja az OCR utófeldolgozás az OCR pontosságát?
+Az alternatív karakterek, a felismerési karakterlista által visszaadott karakterek vizsgálatával kontextus‑érzékeny szabályokat (pl. szótár‑ellenőrzések) alkalmazhat, hogy a legvalószínűbb glifet válassza, ezáltal csökkentve a félreolvasásokat.
 
-**Q: Hogyan javítja az OCR utófeldolgozás az OCR pontosságát?**  
-A: Az alternatív karakterek, a felismerési karakterlista által visszaadott karakterek vizsgálatával kontextus‑érzékeny szabályokat (pl. szótár‑ellenőrzések) alkalmazhat, hogy a legvalószínűbb glifet válassza, ezáltal csökkentve a félreolvasásokat.
+### Q7: Szűrhetem a felismerési karakterlistát csak a három legjobb választásra?
+Igen, iteráljon minden `char[]` elemen, és használja az első három elemet, amelyek a legmagasabb bizalomú alternatívákat képviselik.
 
-**Q: Szűrhetem a felismerési karakterlistát csak a három legjobb választásra?**  
-A: Igen, iteráljon minden `char[]` elemen, és használja az első három elemet, amelyek a legmagasabb bizalomú alternatívákat képviselik.
+### Q8: Elérhető a `RecognitionCharactersList` minden nyelvre?
+A lista minden támogatott nyelvre fel van töltve; azonban az alternatívák gazdagsága változhat a `RecognitionSettings`‑ben beállított nyelvi modell függvényében.
 
-**Q: Elérhető a `RecognitionCharactersList` minden nyelvre?**  
-A: A lista minden támogatott nyelvre fel van töltve; azonban az alternatívák gazdagsága változhat a `RecognitionSettings`‑ben beállított nyelvi modell függvényében.
+### Q9: Mely .NET verziók kompatibilisek ezzel az oktatóanyaggal?
+A kód működik .NET Framework 4.6+, .NET Core 3.1, .NET 5 és .NET 6+ verziókkal.
 
-**Q: Mely .NET verziók kompatibilisek ezzel az oktatóanyaggal?**  
-A: A kód működik .NET Framework 4.6+, .NET Core 3.1, .NET 5 és .NET 6+ verziókkal.
-
-**Q: Hol találhatok további Aspose OCR példákat?**  
-A: A hivatalos Aspose dokumentáció és a GitHub tároló további példákat, valamint a teljes **Aspose OCR tutorial** gyűjteményt tartalmazza.
+### Q10: Hol találhatok további Aspose OCR példákat?
+A hivatalos Aspose dokumentáció és a GitHub tároló további példákat, valamint a teljes **Aspose OCR tutorial** gyűjteményt tartalmazza.
 
 ## Következtetés
 
@@ -205,19 +199,12 @@ Ebben a **Aspose OCR oktatóanyagban** megvizsgáltuk, hogyan **kérhetjük le a
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Utolsó frissítés:** 2026-08-12  
+**Tesztelve:** Aspose.OCR 24.11 for .NET  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

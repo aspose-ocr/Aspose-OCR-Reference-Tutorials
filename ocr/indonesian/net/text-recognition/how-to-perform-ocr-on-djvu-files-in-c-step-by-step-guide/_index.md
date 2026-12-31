@@ -24,10 +24,6 @@ title: Cara Melakukan OCR pada File DjVu di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/how-to-perform-ocr-on-djvu-files-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR pada File DjVu di C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara melakukan OCR** pada dokumen DjVu tanpa menggaruk kepala? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus **mengenali teks dari gambar** yang berada di dalam kontainer DjVu. Kabar baiknya? Dengan beberapa baris C# dan pustaka Aspose OCR, Anda dapat mengekstrak teks tersembunyi itu dalam sekejap.
@@ -262,8 +258,3 @@ Menjalankan skrip ini akan membuat `sample_extracted.txt` dengan konten tiap hal
 ## Kesimpulan
 
 Kami telah membahas **cara melakukan OCR** pada file DjVu dari awal hingga akhir, mengeksplorasi cara **mengenali teks dari gambar**, serta teknik **mengonversi DjVu ke teks**. Selamat mencoba!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

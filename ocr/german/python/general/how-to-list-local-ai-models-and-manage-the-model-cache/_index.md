@@ -57,10 +57,6 @@ title: Wie man lokale KI-Modelle auflistet und den Modell‑Cache verwaltet
 url: /de/python/general/how-to-list-local-ai-models-and-manage-the-model-cache/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man lokale KI-Modelle auflistet und den Modell‑Cache verwaltet
 
 Wenn Sie **lokale KI-Modelle auflisten** müssen, zeigt Ihnen diese Anleitung einen zuverlässigen Weg, den Cache zu inspizieren, den Ordner zu finden, in dem Modelle gespeichert werden, und zu bestätigen, dass die KI‑Engine bereit zum Ausführen ist. Egal, ob Sie eine Entwicklungsumgebung debuggen oder ein Tool bauen, das die Verfügbarkeit von Modellen meldet – die nachfolgenden Schritte decken alles ab, was Sie benötigen.
@@ -276,14 +272,7 @@ Passen Sie das Skript an Ihre Umgebung an, experimentieren Sie mit zusätzlichen
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Features zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [How to Display Info – List Local Models, Name, Size, Last Used](/ocr/english/python/general/how-to-display-info-list-local-models-name-size-last-used/)
 - [list cached models – how to view cache folder and show cache directory](/ocr/english/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/)
 - [how to delete files in Python – clear model cache tutorial](/ocr/english/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

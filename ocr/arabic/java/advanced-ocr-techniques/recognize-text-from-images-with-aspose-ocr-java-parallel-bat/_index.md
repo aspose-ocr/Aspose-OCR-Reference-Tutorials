@@ -57,10 +57,6 @@ title: التعرف على النص من الصور باستخدام Aspose OCR 
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصور – دليل Aspose OCR Java للمعالجة المتوازية
 
 هل تساءلت يومًا كيف **تتعرف على النص من الصور** بطريقة لا تُجمد واجهة المستخدم؟ ربما لديك مجلد مليء بالمسحات، لقطات الشاشة، أو حتى مزيج من ملفات PNG و JPEG، وتحتاج النص بأسرع وقت. الخبر السار؟ مع Aspose OCR for Java يمكنك تشغيل دفعة متعددة الخيوط **تستخرج النص من png** (وباقي الصيغ) بينما تحتسي قهوتك.
@@ -320,8 +316,3 @@ public class ParallelBatchDemo {
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [كيفية OCR نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل OCR كامل لـ Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'Cara Menggunakan OCR: Mengekstrak Teks dari Gambar dengan Python'
 url: /id/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR: Mengekstrak Teks dari Gambar dengan Python
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** ketika Anda memiliki screenshot berantakan atau kwitansi yang dipindai? Anda tidak sendirian—para pengembang terus-menerus perlu mengambil teks yang dapat dibaca dari gambar, terutama PNG yang berasal dari aplikasi seluler atau unggahan web. Dalam tutorial ini kami akan membimbing Anda melalui contoh lengkap yang dapat dijalankan yang menunjukkan cara **mengekstrak teks dari file gambar**, **mengenali teks dari aset PNG**, dan bahkan **memuat gambar untuk OCR** hanya dengan beberapa baris Python.
@@ -46,8 +42,6 @@ Di beberapa bagian berikut kami akan:
 Jika Anda nyaman dengan Python dasar, Anda siap. Tidak diperlukan pengalaman OCR sebelumnya, meskipun sekilas melihat dokumentasi pustaka tidak ada salahnya.
 
 ---
-
-![Cara menggunakan OCR pada gambar PNG](placeholder.png "Cara menggunakan OCR pada gambar PNG – panduan langkah demi langkah")
 
 ## Cara Menggunakan OCR – Memuat Gambar dan Mengenali Teks {#how-to-use-ocr}
 
@@ -269,8 +263,3 @@ Dari sini Anda dapat:
 - Menambahkan pasca‑pemrosesan (misalnya pembersihan regex, pemeriksaan ejaan) untuk meningkatkan akurasi.
 
 Ingat, kualitas OCR bergantung pada kejernihan gambar, paket bahasa yang tepat, dan kadang‑kadang sedikit pra‑pemrosesan—jadi bereksperimenlah
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

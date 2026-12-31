@@ -19,10 +19,6 @@ title: Hur man kör OCR med Aspose – Komplett guide för att lägga till en ef
 url: /sv/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kör OCR med Aspose – Komplett guide för att lägga till en postprocessor
 
 Har du någonsin undrat **hur man kör OCR** på ett foto utan att kämpa med dussintals bibliotek? Du är inte ensam. I den här handledningen går vi igenom en Python‑lösning som inte bara kör OCR utan också visar **hur man lägger till en postprocessor** för att öka noggrannheten med Asposes AI‑modell.  
@@ -244,10 +240,3 @@ Härifrån kan du utforska:
 - Skala lösningen med ett kö‑system för batch‑behandling av tusentals bilder.
 
 Ge det ett försök, justera parametrarna, och låt AI:n göra det tunga arbetet för dina OCR‑projekt. Lycka till med kodandet!  
-
-![Diagram som visar OCR‑motorn som matar in en bild, sedan skickar råresultat till AI‑postprocessorn, slutligen producerar korrigerad text – hur man kör OCR med Aspose och post‑processar](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

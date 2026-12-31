@@ -49,10 +49,6 @@ title: Aspose OCR Javaでフォームからテキストを抽出する – 完�
 url: /ja/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java でフォームからテキストを抽出 – 完全ガイド
 
 スキャンしたフォームから **フォームからテキストを抽出** したいが、必要なフィールドだけをどうやって対象にすればよいか分からないことはありませんか？ あなたは一人ではありません。ほとんどの開発者が、ノイズの多い背景や不要な余白があるスキャン画像に壁をぶつかります。良いニュースは、Aspose OCR for Java を使えば、特定の矩形にフォーカスし、回転を自動補正し、数行のコードでクリーンなテキストを取得できることです。
@@ -248,8 +244,3 @@ John Doe
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

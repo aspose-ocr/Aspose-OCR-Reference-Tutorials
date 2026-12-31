@@ -54,10 +54,6 @@ url: /hu/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni képekből az Aspose.OCR for .NET segítségével
 
 ## Bevezetés
@@ -162,19 +158,12 @@ Fedezze fel az Aspose.OCR for .NET erejét OCR Beállítások oktatóanyagainkka
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-08  
+**Tesztelve:** Aspose.OCR for .NET 24.11  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 
 - [Kép szövegének kinyerése – OCR optimalizálás az Aspose.OCR for .NET segítségével](/ocr/net/ocr-optimization/)
 - [Kép szövegének kinyerése – OCR beállítások](/ocr/net/ocr-settings/)
 - [Kép OCR előfeldolgozása Aspose.OCR szűrőkkel .NET számára](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

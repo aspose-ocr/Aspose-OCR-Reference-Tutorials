@@ -24,10 +24,6 @@ title: Kereshető PDF létrehozása Java OCR-rel – Lépésről lépésre útmu
 url: /hu/java/ocr-operations/create-searchable-pdf-with-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása Java OCR-rel – Lépésről lépésre útmutató
 
 Valaha is szükséged volt **kereshető PDF** létrehozására egy halom beolvasott képből, de nem tudtad, hol kezdj hozzá? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor először papírarchívumokat digitalizál. A jó hír, hogy néhány Java sorral és az Aspose OCR-rel **át tudod alakítani a beolvasott PDF-et** egy teljesen kereshető dokumentummá percek alatt.
@@ -215,8 +211,3 @@ Most, hogy egyetlen fájlon **beolvasott PDF-et** tudsz konvertálni, fontold me
 
 * **Kötegelt feldolgozás** – Egy PDF könyvtáron iterálj, egyetlen `PdfOcrConverter` példányt újrahasználva a kezdési terhelés csökkentése érdekében.  
 * **Egyéni OCR beállítások** – DPI beállítása, zajcsökkentés engedélyezése, vagy  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

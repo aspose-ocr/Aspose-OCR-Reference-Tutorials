@@ -30,10 +30,6 @@ title: Vyčistěte OCR text pomocí vlastního postprocesoru OCR – Kompletní 
 url: /cs/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyčistit OCR text pomocí vlastního OCR post procesoru – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **vyčistit OCR text**, ale surový výstup vás neustále trápil zalomení řádků, nadbytečnými mezerami a znaky s nízkou důvěrou? Nejste v tom sami. V mnoha reálných pipelinech OCR engine předává blok textu spolu s konfidenčním skóre a vy musíte zjistit, jak z toho udělat něco užitečného.  
@@ -260,11 +256,5 @@ Neváhejte kód upravit, experimentovat s různými prahy důvěry nebo sdílet 
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak rozpoznat obdélníky stránky pro OCR rozpoznávání textu v Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

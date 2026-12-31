@@ -4,7 +4,7 @@ date: 2026-04-26
 description: πώς να χρησιμοποιήσετε OCR σε σαρωμένα PDF, να εξάγετε κείμενο από PDF,
   να εκτελέσετε OCR σε PDF και να μετατρέψετε το σαρωμένο PDF σε αναζητήσιμα αρχεία
   σε λίγα βήματα.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -25,10 +25,6 @@ tags:
 title: πώς να χρησιμοποιήσετε OCR – Εξαγωγή κειμένου από PDF με Python
 url: /el/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # πώς να χρησιμοποιήσετε OCR – Εξαγωγή κειμένου από PDF με Python
 
@@ -227,8 +223,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![παράδειγμα χρήσης OCR](/images/ocr_workflow.png "χρήση OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

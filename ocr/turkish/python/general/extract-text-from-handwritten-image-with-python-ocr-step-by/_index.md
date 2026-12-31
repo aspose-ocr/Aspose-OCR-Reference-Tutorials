@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python OCR kullanarak el yazısı görüntüsünden metin çıkarın. El yazısı
   fotoğrafını hızlı ve güvenilir bir şekilde metne dönüştürmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -29,17 +29,11 @@ title: Python OCR ile El Yazısı Görüntüsünden Metin Çıkarma – Adım Ad
 url: /tr/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # El Yazısı Görüntüsünden Metin Çıkarma Python OCR ile – Adım Adım Kılavuz
 
 Telefonunuzdan çektiğiniz bir fotoğrafta **el yazısı metni nasıl tanıyacağınızı** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede—ders notlarını dijitalleştiriyor ya da imzalı formlardan veri çekiyor olun—**el yazısı görüntüsünden metin çıkarmak** için hızlı ve sorunsuz bir çözüme ihtiyacınız var.  
 
 Bu öğreticide, popüler bir Python OCR kütüphanesini kullanarak **el yazısı fotoğrafını metne dönüştürmenin** tam olarak nasıl yapılacağını gösteren eksiksiz, çalıştırmaya hazır bir örnek üzerinden adım adım ilerleyeceğiz. Belirsiz referanslar yok, sadece somut kod, açıklamalar ve bugün kopyalayıp yapıştırabileceğiniz ipuçları.
-
-![el yazısı görüntüsünden metin çıkarma](https://example.com/placeholder-handwritten.jpg "el yazısı görüntüsünden metin çıkarma")
 
 ## Gereksinimler
 
@@ -208,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Tanıma](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [OCR Kullanımı - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

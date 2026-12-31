@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose OCR untuk Mengenali Teks Cina – Panduan Lengkap
 url: /id/net/text-recognition/how-to-use-aspose-ocr-to-recognize-chinese-text-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose OCR untuk Mengenali Teks Mandarin – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menggunakan Aspose** untuk tugas OCR tanpa harus bergantung pada layanan cloud? Anda tidak sendirian. Banyak pengembang membutuhkan cara yang andal untuk **mengenali teks Mandarin**, mengambil data dari halaman yang dipindai, dan bahkan beralih bahasa secara dinamis. Dalam tutorial ini kami akan membimbing Anda melalui contoh lengkap end‑to‑end yang menunjukkan **cara menggunakan Aspose** untuk mengekstrak teks dari sebuah gambar, **mengunduh paket bahasa Hindi**, dan **mengonversi halaman menjadi teks**—semua secara offline.
@@ -202,8 +198,3 @@ Kami telah membahas **cara menggunakan Aspose** untuk **mengenali teks Mandarin*
 Setelah memiliki dasar yang kuat, Anda dapat memperluas solusi untuk memproses batch folder, mengintegrasikan dengan API ASP.NET, atau menggabungkannya dengan layanan terjemahan untuk alur kerja multibahasa. Langit adalah batasnya—coba bahasa lain, sesuaikan opsi pra‑proses, dan saksikan akurasi OCR Anda meningkat.
 
 Punya pertanyaan lebih lanjut atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

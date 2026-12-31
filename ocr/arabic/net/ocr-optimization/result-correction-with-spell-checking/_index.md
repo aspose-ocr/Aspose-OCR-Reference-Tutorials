@@ -15,10 +15,6 @@ url: /ar/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحسين دقة OCR مع التدقيق الإملائي في الصور
 
 عند العمل مع التعرف الضوئي على الأحرف (OCR)، الهدف النهائي هو **تحسين دقة OCR** بحيث يتطابق النص المستخرج مع الصورة الأصلية تمامًا. الكلمات المكتوبة بشكل خاطئ هي مصدر شائع للأخطاء، خاصة عندما تكون الصورة المصدر مشوشة أو تحتوي على خطوط غير عادية. تقدم Aspose.OCR لـ .NET قدرات تدقيق إملائي مدمجة لا تصحح هذه الأخطاء فحسب، بل تتيح لك أيضًا توسيع المحرك بقواميس مخصصة. في هذا البرنامج التعليمي ستتعلم كيفية استخدام التدقيق الإملائي لتعزيز نتائج OCR، وسترى المخرجات قبل وبعد، وتكتشف كيفية تخصيص عملية التصحيح وفقًا لاحتياجات لغتك المحددة.
@@ -168,10 +164,3 @@ A5: زر [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) للحصول عل
 **آخر تحديث:** 2026-04-29  
 **تم الاختبار مع:** Aspose.OCR for .NET latest version  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

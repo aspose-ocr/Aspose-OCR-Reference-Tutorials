@@ -24,13 +24,6 @@ title: 'Cara Menggunakan Aspose: Mengenali Teks Tangan dari Gambar'
 url: /id/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose: Mengenali Teks Tulisan Tangan dari Gambar
 
 Pernah perlu **membaca catatan tulisan tangan** yang ada di dalam foto tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian—para pengembang terus berjuang mengubah sketsa rapat yang buram menjadi teks yang dapat dicari. Kabar baiknya? **Cara menggunakan Aspose** untuk pekerjaan ini cukup sederhana, terutama dengan pustaka Aspose OCR untuk Python.
@@ -43,7 +36,7 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut di mesin Anda:
 
 - Python 3.8 atau yang lebih baru (kode menggunakan f‑strings, jadi versi lebih lama tidak akan berfungsi)
 - Lisensi Aspose OCR yang aktif atau kunci evaluasi sementara (paket Handwritten adalah add‑on terpisah)
-- Paket `aspose-ocr` terpasang via `pip install aspose-ocr`
+- Paket `aspose-ocr` terpasang via `pip install aspose-ocr-python-net`
 - Contoh gambar (`meeting.jpg`) yang berisi catatan tulisan tangan yang jelas
 
 Jika ada yang terdengar asing, jangan panik—menginstal paket dan mendapatkan kunci percobaan hanya memakan satu menit.
@@ -56,7 +49,7 @@ Pertama, mari pasang pustaka ke sistem kita dan impor kelas yang diperlukan.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -185,8 +178,3 @@ Siap untuk tantangan berikutnya? Cobalah mengalirkan output OCR ke basis data ya
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

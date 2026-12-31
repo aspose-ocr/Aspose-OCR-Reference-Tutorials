@@ -22,10 +22,6 @@ title: قراءة ملف ثنائي جافا – تحميل بايتات الت�
 url: /ar/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة ملف ثنائي Java – تحميل بايتات الترخيص لـ Aspose OCR
 
 هل احتجت يوماً إلى **قراءة ملف ثنائي Java** عند التعامل مع ترخيص لمكتبة طرف ثالث؟ لست وحدك. يواجه معظم مطوري Java هذه المشكلة عندما يحاولون تمرير ملف `.lic` إلى محرك OCR، والحيل المعتادة للملفات النصية لا تنفع.  
@@ -237,8 +233,3 @@ Failed to load license file: License file not found at: YOUR_DIRECTORY/Aspose.OC
 من هنا يمكنك الانتقال إلى مهام OCR الفعلية—استخراج النص من ملفات PDF، الصور، أو المستندات الممسوحة ضوئيًا—مع الثقة أن طبقة الترخيص لن تعيقك. إذا رغبت في استكشاف مواضيع ذات صلة، اطلع على دروس حول **Java FileInputStream**، **معالجة البيانات الثنائية Java**، و**قراءة ملف الترخيص Java** لمكتبات أخرى.
 
 برمجة سعيدة، ولتكن نتائج OCR واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

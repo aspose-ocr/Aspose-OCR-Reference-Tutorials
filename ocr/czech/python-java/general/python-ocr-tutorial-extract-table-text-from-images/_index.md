@@ -22,10 +22,6 @@ title: 'Python OCR tutoriál: Extrahujte text tabulky z obrázků'
 url: /cs/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál: Extrahování textu tabulky z obrázků
 
 Už jste někdy potřebovali **python ocr tutorial**, který vám skutečně ukáže, jak vytáhnout tabulku ze skenovaného formuláře? Nejste v tom sami. Většina tutoriálů končí u obecného extrahování textu a nechává vás hádat, jak izolovat tu přehlednou mřížku dat, kterou potřebujete.  
@@ -54,7 +50,7 @@ Pokud to máte, pojďme se ponořit—žádné zbytečnosti, jen praktický kód
 Nejprve potřebujete knihovnu Aspose OCR. Balíček je na PyPI, takže jediný příkaz `pip` stačí.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nyní importujte modul a všechny potřebné pomocníky.
@@ -153,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -230,8 +226,3 @@ Každé z těchto rozšíření staví na základních konceptech pokrytých v t
 ---
 
 *Šťastné kódování! Pokud narazíte na problémy, zanechte komentář níže—rád vám pomohu doladit extrakci.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

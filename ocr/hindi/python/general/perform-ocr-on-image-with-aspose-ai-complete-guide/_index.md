@@ -46,10 +46,6 @@ title: Aspose AI के साथ छवि पर OCR करें – पू�
 url: /hi/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें Aspose AI के साथ – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज पर OCR** फ़ाइलों को बिना भारी लाइब्रेरीज़ के झंझट के कैसे किया जाए? कई वास्तविक‑दुनिया के ऐप्स में आपको केवल स्कैन किए गए इनवॉइस या रसीद से टेक्स्ट निकालना होता है, और फिर शायद स्पेल‑चेकर से उसे साफ़ करना होता है। अच्छी खबर यह है कि Aspose AI इसे बहुत आसान बना देता है, और आप एक ही, पढ़ने योग्य स्क्रिप्ट में **इमेज से साधारण टेक्स्ट निकाल** सकते हैं।
@@ -237,11 +233,5 @@ ai.free_resources()
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर करने में मदद करेंगे।
 
-- [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR को JSON परिणाम के साथ इमेज रिकग्निशन में कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज को पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

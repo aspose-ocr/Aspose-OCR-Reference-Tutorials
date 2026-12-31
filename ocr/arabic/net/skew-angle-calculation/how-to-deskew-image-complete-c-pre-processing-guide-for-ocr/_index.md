@@ -24,10 +24,6 @@ title: كيفية تصحيح ميل الصورة – دليل شامل لمعا�
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تُصحح انحراف الصورة – دليل شامل لمعالجة ما قبل الـ OCR بلغة C#
 
 هل تساءلت يومًا **كيف تُصحح انحراف الصورة** قبل تمريرها إلى محرك OCR؟ لست وحدك. في العديد من السيناريوهات الواقعية—العقود الممسوحة، الإيصالات، أو النسخ القديمة—النص يكون مائلًا قليلًا، الصورة تبدو مشوشة، والتباين غير متساوٍ. الخبر السار؟ بضع أسطر من كود C# يمكنها أن تُعيد الصورة إلى وضعها المستقيم، تُزيل الضوضاء، وتزيد التباين، لتمنح الـ OCR أساسًا قويًا.
@@ -222,8 +218,3 @@ class PreprocessDemo
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال `ContrastFilter` بـ `BinarizeFilter` لتلاحظ كيف يؤثر التحويل إلى أبيض‑أسود على النتائج، أو جرب `ResizeFilter` لتزويد المحرك بصورة ذات دقة أعلى. النمط نفسه ينطبق بغض النظر عن الفلاتر التي تختارها، لذا لديك أساس مرن لجميع مشاريع OCR المستقبلية.
 
 هل لديك أسئلة حول معالجة ملفات PDF، OCR متعدد اللغات، أو دمج هذا في API بـ ASP.NET؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

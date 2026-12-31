@@ -20,10 +20,6 @@ title: Python OCR 教程 – 使用 Aspose 从图像提取文本
 url: /zh/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教程 – 使用 Aspose 从图像中提取文本
 
 有没有想过如何在不花费数小时编写自定义正则表达式的情况下，从模糊的收据或扫描的表单中提取文本？你并不孤单。在本 **python ocr tutorial** 中，我们将演示如何加载用于 OCR 的图像、在 Python 中执行 OCR，最后使用 Aspose OCR 库识别收据文件中的文本。  
@@ -33,7 +29,7 @@ url: /zh/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## 您需要的条件
 
 - Python 3.8 或更高（代码使用类型提示，建议使用较新的解释器）
-- 通过 `pip install aspose-ocr` 安装 `asposeocrjava` 包
+- 通过 `pip install aspose-ocr-python-java` 安装 `asposeocrjava` 包
 - 示例图像——例如包含典型商店收据的 `receipt_noisy.jpg`
 - （可选）使用虚拟环境以保持依赖整洁
 
@@ -45,7 +41,7 @@ url: /zh/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -166,7 +162,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -203,8 +199,6 @@ if __name__ == "__main__":
 
 运行脚本后，应该在控制台显示收据内容，并创建包含相同数据的 `receipt_output.txt`。
 
-![Python OCR 教程 – 示例收据输出](https://example.com/receipt_output.png "python ocr 教程 示例")
-
 *图片替代文字:* **python ocr tutorial – sample receipt output**
 
 ## 回顾与后续步骤
@@ -220,8 +214,3 @@ if __name__ == "__main__":
 对处理多页 PDF 或非拉丁文字有疑问吗？留下评论——乐意帮助！
 
 **准备提升您的文档自动化水平吗？** 获取代码，尝试不同的图像，让 OCR 引擎完成繁重的工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

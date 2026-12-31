@@ -23,10 +23,6 @@ title: Hogyan végezzünk kötegelt OCR-t PNG képeken C#-ban – Teljes útmuta
 url: /hu/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR‑t PNG képeken C#‑ben – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t** egy mappában lévő képernyőképeken anélkül, hogy egyesével megnyitnád a fájlokat? Nem vagy egyedül – a fejlesztők folyamatosan kérdezik, hogyan lehet kötegelt OCR‑t alkalmazni nagy mennyiségű PNG‑re, különösen, ha a cél a szöveg kinyerése a PNG fájlokból a további elemzéshez.  
@@ -186,8 +182,3 @@ Most már áttekintettük, **hogyan végezzünk kötegelt OCR‑t** PNG képeken
 Mi a következő? Próbáld ki egy másik OCR szolgáltatóra cserélni, adj hozzá több szálas utófeldolgozást (pl. helyesírás‑ellenőrzés), vagy tápláld a `.txt` fájlokat egy keresőindexbe. A lehetőségek végtelenek, miután elsajátítottad a kötegelt munkafolyamatot.  
 
 Van egy saját trükköd, amit megosztanál? Írj egy megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

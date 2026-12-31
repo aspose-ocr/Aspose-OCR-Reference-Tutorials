@@ -61,10 +61,6 @@ title: Python'da OCR Doğruluğunu Artırma – Tam Kılavuz
 url: /tr/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Doğruluğunu Artırma – Tam Kılavuz
 
 Metin taradığınızda garip semboller, ürün kodları ya da marka adları içeriyorsa **OCR doğruluğunu artırmanın** yollarını hiç merak ettiniz mi? Yalnız değilsiniz. Birçok projede varsayılan motor sadece anlamsız karakterler üretir ve bu gerçek bir verimlilik kaybıdır.
@@ -81,7 +77,7 @@ Bu öğreticide, **OCR dilini ayarlama**, **görüntüyü OCR için yükleme**, 
 ### Ön Koşullar
 
 - Makinenizde yüklü Python 3.8 veya daha yeni bir sürüm.  
-- `aspose-ocr` paketi (`pip install aspose-ocr` ile kurulur).  
+- `aspose-ocr` paketi (`pip install aspose-ocr-python-java` ile kurulur).  
 - Okumak istediğiniz metni içeren örnek bir görüntü (`technical_doc.png`).  
 - Python’a temel aşinalık—fantezi bir şey gerekmez.
 
@@ -95,7 +91,7 @@ Bu öğreticide, **OCR dilini ayarlama**, **görüntüyü OCR için yükleme**, 
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -303,17 +299,10 @@ Sorularınız veya tuhaf bir kenar durumunuz mu var? Aşağıya yorum bırakın,
 
 ![improve OCR accuracy
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose OCR ile Çoklu Dillerde Metin Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [OCR Görüntü Tanımasında Eşik Değeri Nasıl Ayarlanır](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

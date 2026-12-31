@@ -45,10 +45,6 @@ title: Επεξεργασία OCR κατά παρτίδες σε Python – Πλ
 url: /el/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία OCR σε Παρτίδες με Python – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ **επεξεργασία OCR σε παρτίδες** αλλά δεν ήσασταν σίγουροι πώς να την εκτελέσετε αποδοτικά σε δεκάδες σαρωμένες σελίδες; Δεν είστε μόνοι—οι προγραμματιστές συχνά συναντούν εμπόδια όταν προσπαθούν να εξάγουν κείμενο από παρτίδα εικόνων χωρίς να υπερφορτώνουν την CPU.  
@@ -228,8 +224,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## Οπτική Επισκόπηση
 
-![Διάγραμμα ροής επεξεργασίας OCR σε παρτίδες](image-placeholder.png "Διάγραμμα που απεικονίζει τα βήματα επεξεργασίας OCR σε παρτίδες")
-
 *Κείμενο alt εικόνας:* *Διάγραμμα ροής επεξεργασίας OCR σε παρτίδες που δείχνει τη δημιουργία λίστας αρχείων, την παράλληλη εκτέλεση OCR και τη σύνοψη των αποτελεσμάτων.*
 
 ---
@@ -252,11 +246,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικό θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Επεξεργαστείτε OCR Εικόνες σε Παρτίδα με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

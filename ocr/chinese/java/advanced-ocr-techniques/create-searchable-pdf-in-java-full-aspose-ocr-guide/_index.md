@@ -59,10 +59,6 @@ title: 在 Java 中创建可搜索 PDF – 完整的 Aspose OCR 指南
 url: /zh/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建可搜索 PDF – 完整 Aspose OCR 指南
 
 是否曾想过 **直接在 Java 中创建可搜索 PDF**，而不需要使用数十个命令行工具？你并不孤单。许多开发者在需要将扫描的 PDF 转换为可文本搜索的文档时会卡住，尤其是当源 PDF 跨越多页时。
@@ -191,10 +187,6 @@ Aspose OCR 能直接在 PDF 中嵌入识别的文字层，将平面图像文件�
 
 下面是一张简易流程图，映射每一步与对应的代码块，帮助你直观看到输入 PDF 如何经过预处理、OCR，最终成为可搜索文档。
 
-![创建可搜索 PDF 流程图](https://example.com/flow-diagram.png "创建可搜索 PDF 流程图")
-
-*Alt 文本包含主要关键词，以满足图片 SEO 要求。*
-
 ---
 
 ## 常见问题与边缘情况
@@ -269,8 +261,3 @@ public class FullFeatureDemo {
 - [识别 PDF 文本 – Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [在 Aspose.OCR for Java 中进行 PDF 文档的 OCR 识别](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

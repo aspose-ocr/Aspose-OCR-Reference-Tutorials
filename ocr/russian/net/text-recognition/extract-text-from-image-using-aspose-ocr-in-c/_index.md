@@ -82,10 +82,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR на C#
 
 Если вам нужно **извлечь текст из изображения** в .NET‑приложении, это руководство проведёт вас через полное, готовое к запуску решение. Вы увидите, как **загрузить изображение для OCR**, выбрать правильный языковой модуль, запустить OCR‑движок и, наконец, **преобразовать изображение в текст** всего несколькими строками C#.
@@ -264,8 +260,3 @@ string cleaned = result.Text
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Извлечение текста из изображения – оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Как выполнить извлечение текста из изображения из потока с использованием Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

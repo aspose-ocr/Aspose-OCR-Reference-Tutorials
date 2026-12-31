@@ -22,10 +22,6 @@ title: สกัดข้อความจากภาพใน C# – แป�
 url: /th/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้องการ **สกัดข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใด? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อมีภาพ PNG, ใบแจ้งหนี้ที่สแกน, หรือป้ายหลายภาษาและต้องการแปลงพิกเซลเป็นข้อความที่สามารถค้นหาได้  
@@ -48,8 +44,6 @@ url: /th/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 - แพ็กเกจ NuGet **Aspose.OCR** (ติดตั้งด้วย `dotnet add package Aspose.OCR`)  
 
 ถ้าคุณมีทั้งหมดนี้แล้ว, ไปกันเลย
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## ขั้นตอนที่ 1 – โหลดรูปภาพสำหรับ OCR
 
@@ -220,8 +214,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองนำสตริงที่สกัดไปใส่ในดัชนีการค้นหา, แปลด้วย Azure Cognitive Services, หรือสร้าง PDF ที่ค้นหาได้ด้วยเลเยอร์ข้อความเดียวกัน ความเป็นไปได้ไม่มีที่สิ้นสุด, และคุณมีพื้นฐานที่แข็งแกร่งสำหรับโครงการ **c# image to text** ใด ๆ
 
 ทดลองปรับแต่ง, เปลี่ยนการตั้งค่าภาษา, หรือผสานสแนปนี้เข้ากับแอปพลิเคชันที่ใหญ่ขึ้น หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

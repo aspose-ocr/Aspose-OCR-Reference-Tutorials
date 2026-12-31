@@ -23,10 +23,6 @@ title: OCR के साथ PDF से टेक्स्ट निकाले�
 url: /hi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के साथ PDF से टेक्स्ट निकालें – पूर्ण Python गाइड
 
 क्या आपको कभी **PDF से टेक्स्ट निकालना** पड़ा, लेकिन फ़ाइल सिर्फ स्कैन की हुई इमेज थी? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में मिलने वाले PDF केवल इमेज होते हैं, इसलिए साधारण “read PDF” कॉल कुछ भी नहीं लौटाता। यहीं पर OCR काम आता है, और आज हम आपको बिल्कुल **PDF टेक्स्ट कैसे निकालें** यह Aspose OCR for Python का उपयोग करके दिखाएंगे।
@@ -43,8 +39,6 @@ url: /hi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "PDF से टेक्स्ट निकालें")
-
 *Image alt text: “Python में Aspose OCR इंजन का उपयोग करके PDF से टेक्स्ट निकालें”*
 
 ## Step 1 – Install and Import Aspose OCR
@@ -52,7 +46,7 @@ url: /hi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 कोड चलाने से पहले आपको लाइब्रेरी चाहिए। Aspose OCR एक pure‑Python व्हील के रूप में आता है, इसलिए एक ही `pip` कमांड से काम बन जाता है।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 अब मॉड्यूल इम्पोर्ट करें। इम्पोर्ट लाइन थोड़ी अजीब लग सकती है (`aspose.ocr as aocr`) लेकिन यह नेमस्पेस को साफ़ रखती है।
@@ -205,7 +199,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *What if my PDF is password‑protected?* | Call `ocr_engine.load_image("file.pdf", password="secret")`. The engine will decrypt before rasterizing. |
 | *Can I process multiple PDFs in a batch?* | Absolutely. Wrap the `extract_words` call in a loop over a list of file paths. |
-| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *How do I improve low confidence scores?* | Preprocess the PDF pages (increase DPI, apply binarization) before loading, or enable `ocr_engine.image_preprocessing = True`. |
 
 ## Next Steps – Going Beyond Basic Extraction
@@ -226,8 +220,3 @@ if __name__ == "__main__":
 हमने एक पूर्ण, एंड‑टू‑एंड समाधान को कवर किया है जो आपको **OCR के साथ PDF से टेक्स्ट निकालने** की अनुमति देता है। PDF को OCR के लिए लोड करके, स्ट्रक्चर्ड रिकॉग्निशन चलाकर, और पेज, ब्लॉक, लाइन, शब्द के माध्यम से इटरैट करके, आपको न केवल रॉ टेक्स्ट मिलता है बल्कि प्रति‑शब्द confidence भी मिलता है—गुणवत्ता नियंत्रण के लिए अत्यंत आवश्यक।  
 
 स्क्रिप्ट को अपनी जरूरतों के अनुसार कस्टमाइज़ करें, प्री‑प्रोसेसिंग जोड़ें, या इसे बड़े डॉक्यूमेंट‑प्रोसेसिंग वर्कफ़्लो में इंटीग्रेट करें। यदि कोई अजीब व्यवहार मिले, तो नीचे कमेंट करें; Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Aspose OCR와 Hugging Face 모델을 사용하여 이미지에서 OCR을 수행합니다. Hugging Face 모델을
   다운로드하고, 청구서에서 텍스트를 추출하며, GPU 자원을 해제하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -30,10 +30,6 @@ tags:
 title: Aspose OCR 및 LLM으로 이미지 OCR 수행 – 완전 가이드
 url: /ko/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에 대한 OCR 수행 – Aspose OCR & LLM 완전 가이드
 
@@ -247,8 +243,3 @@ engine.dispose()
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET을 활용한 이미지 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [URL에서 이미지 OCR 수행 – 이미지에서 텍스트 변환](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

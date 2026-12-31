@@ -31,10 +31,6 @@ title: C#에서 콘솔 로거를 만들고 OCR 텍스트 맞춤법 검사를 하
 url: /ko/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 콘솔 로거와 OCR 텍스트 맞춤법 검사 만들기
 
 스캔한 문서를 처리하면서 진단 출력을 위한 **콘솔 로거**가 필요하다면, 이 가이드는 완전한 솔루션을 제공합니다. 튜토리얼을 마치면 **내장 맞춤법 검사 후처리기**를 사용해 **OCR 텍스트를 교정**할 수 있게 됩니다. Aspose AI SDK를 활용합니다.
@@ -183,8 +179,3 @@ The quick brown fox jumps over the lazy dog.
 - [Aspose.OCR for .NET를 사용하여 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR을 이용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR 배치 처리로 검색 가능한 PDF 만들기 – C# 가이드](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

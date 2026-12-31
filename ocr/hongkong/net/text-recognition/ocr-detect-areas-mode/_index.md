@@ -74,10 +74,6 @@ url: /zh-hant/net/text-recognition/ocr-detect-areas-mode/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提升 OCR 準確度 – 在 OCR 圖像辨識中的偵測區域模式
 
 ## 簡介
@@ -217,8 +213,6 @@ A: 是的，您可透過 [free trial license](https://releases.aspose.com/) 來�
 **測試環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```csharp
 using System;
 using System.IO;
@@ -255,8 +249,3 @@ Console.WriteLine("OCRDetectAreasMode executed successfully");
 - [如何透過在 OCR 中準備矩形來抽取影像文字](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [如何使用 Aspose.OCR for .NET 從影像抽取表格](/ocr/net/text-recognition/recognize-table/)
 - [如何使用拼字檢查提升影像中的 OCR 準確度](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

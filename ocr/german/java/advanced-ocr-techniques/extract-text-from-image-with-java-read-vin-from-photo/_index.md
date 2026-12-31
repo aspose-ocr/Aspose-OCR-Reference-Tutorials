@@ -52,10 +52,6 @@ title: Aspose OCR read VIN in Java – Fahrzeug-Identifikationsnummer schnell ex
 url: /de/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR VIN in Java lesen – Fahrzeug‑Identifikationsnummer schnell extrahieren
 
 Wenn Sie **eine Fahrzeug-Identifikationsnummer (VIN) aus einem Foto lesen** müssen und in Java arbeiten, sind Sie hier genau richtig. In diesem Tutorial führen wir Sie durch die Verwendung von **Aspose OCR read VIN**, um die 17‑zeichenlange VIN‑Zeichenkette aus einem Bild zu extrahieren, die Region, die sie enthält, zu isolieren und das Ergebnis zu validieren. Egal, ob Sie ein Flotten‑Management‑Dashboard oder ein einmaliges VIN‑Lookup‑Tool erstellen, die nachfolgenden Schritte bieten Ihnen eine zuverlässige, produktionsbereite Lösung.
@@ -260,24 +256,16 @@ Was kommt als Nächstes? Versuchen Sie, dieses Snippet in einen Spring Boot‑Mi
 
 Viel Spaß beim Programmieren, und möge Ihre OCR stets kristallklar sein! 
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 23.8  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-12-23  
+**Getestet mit:** Aspose OCR for Java 23.8  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bildvorverarbeitung Ocr in Java zur Genauigkeitssteigerung – Text extrahieren](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Text aus Bildern mit Aspose.OCR extrahieren – erlaubte Zeichen](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

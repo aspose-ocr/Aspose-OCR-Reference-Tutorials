@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-28
 description: 如何使用 OCR 識別圖像中的手寫文字。學習提取手寫文字、轉換手寫圖像，快速獲得乾淨的結果。
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -19,10 +19,6 @@ tags:
 title: 如何使用 OCR 識別手寫文字 – 完整指南
 url: /zh-hant/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 OCR 識別手寫文字 – 完整指南
 
@@ -132,7 +128,7 @@ else:
 
 ## 視覺概覽
 
-以下是一張示意圖，說明工作流程——從拍攝的筆記到乾淨的文字。alt 文字包含主要關鍵字，提升圖片 SEO 效果。
+以下是一張示意圖，說明工作流程——從拍攝的筆記到乾淨的文字。
 
 ![如何在手寫筆記圖像上使用 OCR](/images/handwritten_ocr_flow.png "如何在手寫筆記圖像上使用 OCR")
 
@@ -214,8 +210,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 我們示範了 **how to use OCR** 以識別手寫文字、提取文字，並將結果潤飾成可用的字串。完整腳本已備妥，工作流程逐步說明，且提供常見邊緣情況的檢查清單。拍下一張下次會議的筆記照片，放入腳本，即可讓機器代替你打字。  
 
 祝開發順利，願你的筆記永遠清晰可讀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

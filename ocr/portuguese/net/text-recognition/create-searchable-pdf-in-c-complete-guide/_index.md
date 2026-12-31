@@ -24,10 +24,6 @@ title: Criar PDF pesquisável em C# – Guia completo
 url: /pt/net/text-recognition/create-searchable-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em C# – Guia Completo
 
 Já precisou **criar PDF pesquisável** a partir de um documento escaneado, mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores enfrentam o mesmo obstáculo ao lidar com arquivos TIFF e OCR. Neste tutorial, vamos percorrer uma solução prática que permite **gerar PDF a partir de imagem**, incorporar a foto original para uma pesquisabilidade perfeita e concluir com um fluxo de trabalho limpo de **OCR para PDF C#**.  
@@ -259,8 +255,3 @@ Sinta‑se à vontade para ajustar o `PdfExportOptions` (compressão, versão do
 Tem dúvidas sobre escalar isso para milhares de arquivos ou integrá‑lo a uma API ASP.NET? Deixe um comentário abaixo ou me chame no GitHub — feliz codificação!  
 
 ![Exemplo de PDF pesquisável](/images/searchable-pdf.png "Exemplo de PDF pesquisável")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

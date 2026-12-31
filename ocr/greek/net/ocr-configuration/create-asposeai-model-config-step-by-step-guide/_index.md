@@ -55,10 +55,6 @@ title: Δημιουργία διαμόρφωσης μοντέλου AsposeAI –
 url: /el/net/ocr-configuration/create-asposeai-model-config-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Διαμόρφωσης Μοντέλου AsposeAI – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε τη διαμόρφωση μοντέλου AsposeAI** χωρίς να σκάβετε μέσα σε ατέλειωτη τεκμηρίωση; Δεν είστε μόνοι. Σε πολλά έργα OCR τα αρχεία μοντέλου λείπουν ή πρέπει να τα αντιγράψετε χειροκίνητα, κάτι που γρήγορα γίνεται πρόβλημα.  
@@ -281,8 +277,3 @@ The quick brown fox jumps over the lazy dog.
 - [Πώς να Εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Προεπεξεργασία Φίλτρων Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Cara Mengaktifkan GPU di Mesin OCR C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengaktifkan GPU di Mesin OCR C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengaktifkan GPU** saat Anda menjalankan beban kerja OCR di C#? Anda bukan satu-satunya—para pengembang terus-menerus menemui kendala pemrosesan hanya CPU yang lambat, terutama dengan pemindaian resolusi tinggi.  
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara OCR Gambar – Lakukan OCR pada Gambar dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Cara Menggunakan Aspose untuk Mengenali Gambar dari Stream dalam Pengenalan Gambar OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Cara Mengatur Nilai Ambang dalam Pengenalan Gambar OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

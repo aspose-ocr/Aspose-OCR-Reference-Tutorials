@@ -52,10 +52,6 @@ title: Java'da Aspose OCR Lisansını Uygulayın – OCR Filigranını Kaldırı
 url: /tr/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Aspose OCR Lisansını Uygulama – OCR Su İşaretini Kaldırma
 
 Hiç **Aspose OCR lisansını** bir Java projesinde korkunç değerlendirme su işaretine takılmadan nasıl uygulayacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Ücretsiz deneme sürümünü denediğiniz anda, taranan her görüntü gri “Aspose Evaluation” kaplamasıyla damgalanıyor ve en temiz belge bile profesyonel olmayan bir izlenim bırakabiliyor.  
@@ -258,8 +254,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

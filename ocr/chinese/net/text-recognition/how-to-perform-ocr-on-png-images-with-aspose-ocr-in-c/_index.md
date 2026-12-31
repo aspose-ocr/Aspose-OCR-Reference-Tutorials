@@ -50,10 +50,6 @@ title: 如何在 C# 中使用 Aspose.OCR 对 PNG 图像进行 OCR
 url: /zh/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR 在 C# 中对 PNG 图像执行 OCR
 
 如果您需要 **如何执行 OCR** 对 PNG 文件进行处理，本指南将向您展示使用 Aspose.OCR 将 PNG 转换为文本的完整步骤。无论是从扫描文档中提取西里尔文文本，还是仅仅识别 PNG 截图中的文字，解决方案开箱即用，只需几行 C# 代码即可实现。
@@ -311,8 +307,3 @@ namespace OcrDemo
 - [如何下载 Aspose.OCR 模型并在 C# 中从 PNG 提取文本](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [如何在 C# 中执行 OCR – 使用 Aspose 识别西里尔文](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [如何在 C# 中批量 OCR – 快速提取 PNG 文件文本](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

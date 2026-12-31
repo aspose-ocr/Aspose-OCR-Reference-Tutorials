@@ -32,10 +32,6 @@ title: Распознавание чеков с помощью OCR в Python �
 url: /ru/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разбор чеков с помощью OCR в Python – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, как превратить размытый чек из супермаркета в чистый, пригодный для поиска JSON? **Receipt parsing OCR** — это ответ, и вам не нужен доктор философии в области компьютерного зрения, чтобы заставить его работать. В этом руководстве мы пройдем практический **python ocr example**, который загружает изображение, выполняет структурированное распознавание текста и выводит красиво отформатированную строку JSON — идеально подходит для передачи в бухгалтерское программное обеспечение или аналитические конвейеры.
@@ -204,11 +200,5 @@ print(json_str)
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как выполнить OCR изображения – OCR в распознавании изображений](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Как использовать AspOCR: предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

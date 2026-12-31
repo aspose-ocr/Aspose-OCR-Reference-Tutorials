@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Czyszczenie tekstu generowanego przez AI natychmiastowo dzięki wbudowanemu
   sprawdzaniu pisowni. Dowiedz się, jak włączyć sprawdzanie pisowni, zastosować post‑procesor
   i automatycznie poprawić tekst AI w kilka minut.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: Oczyść tekst generowany przez AI – włącz sprawdzanie pisowni i autokorektę
 url: /pl/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Oczyszczony tekst generowany przez AI – Włącz sprawdzanie pisowni i autokorektę
 
@@ -172,8 +168,6 @@ To utrzymuje niskie zużycie pamięci i nadal dostarcza tę samą jakość **cle
 
 Poniżej prosty diagram przepływu ilustrujący proces od surowego wyniku do oczyszczonego tekstu.
 
-![przepływ oczyszczonego tekstu generowanego przez AI](https://example.com/images/clean-ai-text-workflow.png "Diagram pokazujący, jak surowy wynik AI przechodzi przez post‑processor sprawdzania pisowni, aby stać się clean ai generated text")
-
 *Tekst alternatywny:* clean ai generated text workflow
 
 ## Podsumowanie: Dlaczego to ważne
@@ -195,8 +189,3 @@ Krótko mówiąc, **clean ai generated text** nie jest tylko miłym dodatkiem �
 ---
 
 *Miłego kodowania! Jeśli napotkasz jakiekolwiek problemy podczas **cleaning AI generated text**, zostaw komentarz poniżej lub napisz do mnie na Twitterze. Utrzymujmy te wyniki w świetności.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

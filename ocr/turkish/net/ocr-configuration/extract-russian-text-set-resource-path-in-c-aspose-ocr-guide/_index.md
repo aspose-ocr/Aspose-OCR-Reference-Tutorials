@@ -23,10 +23,6 @@ title: Rusça metni çıkar ve C#'ta kaynak yolunu ayarla – Aspose OCR rehberi
 url: /tr/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract russian text & set resource path in C# – Aspose OCR guide
 
 Hiç taranmış bir pasaporttan **russian text** (Rusça metin) çıkarmak istediniz ama nereden başlayacağınızı bilmiyor muydunuz? Bu öğreticide, Aspose OCR kullanarak Rusça metin çıkarma, kaynak yolunu ayarlama ve resmi doğru şekilde yükleme sürecini adım adım göstereceğiz, böylece Rus pasaport verilerini anında okuyabilirsiniz.
@@ -241,8 +237,3 @@ Bu fikirlerin her biri, burada ele aldığımız temel adımlara dayanır: kayna
 Bu rehberde, Aspose OCR kullanarak bir pasaport görüntüsünden **extract russian text** yapmayı, **set resource path** ayarlamaktan **load image ocr** ve sonunda **read russian passport** verilerini elde etmeye kadar adım adım gösterdik. Kopyala‑yapıştır‑hazır kod, dakikalar içinde çalışmaya başlamanızı sağlarken, sorun giderme ipuçları da yaygın çıkmazlardan kaçınmanıza yardımcı olur.
 
 Örneği istediğiniz gibi özelleştirin, farklı görüntü kaliteleriyle deney yapın veya çıktıyı daha büyük bir kimlik‑doğrulama hattına entegre edin. Bir sorunla karşılaşırsanız, kontrol listesini tekrar gözden geçirin veya aşağıya yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

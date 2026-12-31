@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten en scans opschonen – Complete C#‑gids
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Volledige C# OCR Tutorial
 
 Heb je je ooit afgevraagd **hoe je een afbeelding kunt rechtzetten** die eruitziet alsof ze van een wiebelige scanner is genomen? Je bent niet de enige. De meeste ontwikkelaars lopen tegen dit probleem aan wanneer de bron‑TIFF een beetje scheef staat, en de OCR‑resultaten een rommel worden. Het goede nieuws? Met een paar regels C# kun je de foto rechtzetten, de korrelige achtergrond onderdrukken en schone, doorzoekbare tekst rechtstreeks uit het bestand halen.
@@ -195,8 +191,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![voorbeeld van afbeelding rechtzetten](https://example.com/deskew-demo.png "voorbeeld van afbeelding rechtzetten")
-
 *Afbeeldings‑alt‑tekst:* **voorbeeld van afbeelding rechtzetten** – toont een vóór/na van een gedraaide TIFF gecorrigeerd door AutoDeskewFilter.
 
 ## Conclusie
@@ -206,8 +200,3 @@ We hebben **hoe je een afbeelding rechtzet**, **hoe je ruis vermindert**, en de 
 Klaar voor de volgende stap? Probeer `AutoDeskewFilter` te vervangen door `AutoRotateFilter` als je documenten ondersteboven staan, of experimenteer met `ContrastEnhancementFilter` voor vervaagde afdrukken. Hetzelfde patroon—engine → filters → load → recognize—geldt voor alle Aspose OCR‑scenario's, zodat je dit skelet kunt hergebruiken voor PDF’s, PNG’s of zelfs camerafoto’s.
 
 Veel plezier met coderen, en moge je OCR altijd nauwkeurig zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

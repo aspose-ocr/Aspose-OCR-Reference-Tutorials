@@ -9,10 +9,6 @@ url: /ko/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 이미지 인식에서 단락을 위한 사각형 추출 방법
 
 ## 소개
@@ -127,10 +123,3 @@ A: 커뮤니티 지원 및 토론을 위해 [Aspose.OCR 포럼](https://forum.as
 **마지막 업데이트:** 2025-12-17  
 **테스트 환경:** Aspose.OCR 24.11 for .NET  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Live OCR Tutorial: Обнаружение текста в видео с 
 url: /ru/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR Tutorial: Обнаружение текста в видео с помощью C#
 
 Когда‑нибудь вам нужен был **live OCR tutorial**, который действительно работает с видеопотоком? Возможно, вы создаёте приложение для умной камеры или наложение реального времени для перевода и застряли на вопросе «как извлечь текст из каждого кадра?». Хорошая новость — вам не придётся изобретать велосипед. В этом руководстве мы пройдём полный, готовый к запуску пример, который **устанавливает язык OCR**, захватывает кадры с камеры и **обнаруживает текст в видеопотоке** на лету.
@@ -266,8 +262,3 @@ Live OCR session ended.
 - • Полная программа выше готова к запуску и служит надёжной основой для любого проекта по обнаружению текста в реальном времени.
 
 Попробуйте, настройте конвейер предобработки и наблюдайте, как ваше приложение начинает читать мир кадр за кадром. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

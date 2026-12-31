@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Naučte se, jak měřit dobu inference v Pythonu, načíst model GGUF z Hugging
   Face a optimalizovat využití GPU pro rychlejší výsledky.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Měření doby inferencí – Načíst model GGUF a optimalizovat GPU
 url: /cs/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Měření doby inference – Načtení GGUF modelu a optimalizace GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![diagram měření doby inference](https://example.com/measure-inference-time.png){alt="diagram měření doby inference"}
 
 ## Krok 1: Načtení GGUF modelu – Konfigurace modelu HuggingFace
 
@@ -219,8 +213,3 @@ Další kroky, které můžete zvážit:
 - Spojení modelu se skutečným OCR pipeline místo dummy textu, který jsme zde použili.
 
 Šťastné programování a ať vaše latence zůstane vždy nízká!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Tekstafbeelding herkennen met Python OCR – Complete gids
 url: /nl/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekstafbeelding herkennen met Python OCR – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **tekstafbeelding** in een Python‑script kunt herkennen zonder een zwaar framework te gebruiken? Je bent niet de enige. Veel ontwikkelaars hebben een snelle manier nodig om *image OCR* te laden van een screenshot, een gescande bon of een eenvoudige PNG en de tekst terug te krijgen.  
@@ -240,19 +236,9 @@ We hebben zojuist een compacte, productie‑klare manier doorlopen om **tekstafb
 
 Probeer het met je eigen screenshots, experimenteer met beeld‑pre‑processing, en je zult al snel tekst uit elke PNG kunnen extraheren die je tegenkomt. Vragen? Laat een reactie achter — happy OCRing!  
 
-![recognize text image example](placeholder.png)
-
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

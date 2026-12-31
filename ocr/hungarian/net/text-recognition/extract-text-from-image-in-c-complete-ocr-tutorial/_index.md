@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből C#-ban – Teljes OCR útmutató
 url: /hu/net/text-recognition/extract-text-from-image-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése C#‑ban – Teljes OCR útmutató
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár biztosítja a sebességet *és* a pontosságot? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával a dokumentum‑digitalizációs folyamatok építésekor. A jó hír? Az Aspose OCR segítségével gyakorlatilag bármely bitmapből ki tudod nyerni a szöveget, és néhány kódsorral a GPU gyorsítás is a háttérben működik.
@@ -205,8 +201,3 @@ Most már egy alapos **C# OCR útmutató** áll a rendelkezésedre, amely pontos
 Készen állsz a következő kihívásra? Próbáld meg kikapcsolni a GPU kapcsolót, hogy lásd a teljesítménykülönbséget, vagy kísérletezz különböző képfájlformátumokkal, például PNG‑vel vagy JPEG‑el. A lehetőségek végtelenek – jó kódolást!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

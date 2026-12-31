@@ -25,10 +25,6 @@ title: Trích xuất văn bản tiếng Nga & đặt đường dẫn tài nguyê
 url: /vi/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract russian text & set resource path in C# – Aspose OCR guide
 
 Bạn đã bao giờ cần **trích xuất văn bản tiếng Nga** từ một hộ chiếu được quét nhưng không biết bắt đầu từ đâu? Trong hướng dẫn này, chúng tôi sẽ dẫn bạn qua toàn bộ quy trình — cách trích xuất văn bản tiếng Nga bằng Aspose OCR, cách thiết lập đường dẫn tài nguyên, và cách tải ảnh đúng cách để bạn có thể đọc dữ liệu hộ chiếu tiếng Nga trong nháy mắt.
@@ -243,8 +239,3 @@ Mỗi ý tưởng đều dựa trên các bước cốt lõi chúng ta đã đ�
 Trong hướng dẫn này, chúng tôi đã chỉ cho bạn cách **extract russian text** từ ảnh hộ chiếu bằng Aspose OCR, từng bước — từ **set resource path** đến **load image ocr** và cuối cùng là **read russian passport**. Mã nguồn hoàn chỉnh, có thể sao chép‑dán, giúp bạn khởi động trong vài phút, và các mẹo khắc phục sự cố giúp tránh những dead‑end phổ biến.
 
 Hãy tự do tùy chỉnh ví dụ, thử nghiệm với các chất lượng ảnh khác nhau, hoặc tích hợp kết quả vào quy trình xác thực danh tính lớn hơn. Nếu gặp khó khăn, hãy xem lại danh sách kiểm tra hoặc để lại bình luận bên dưới — chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

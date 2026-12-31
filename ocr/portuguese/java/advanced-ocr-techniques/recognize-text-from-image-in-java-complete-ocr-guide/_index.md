@@ -53,10 +53,6 @@ title: reconhecer texto de imagem em Java – guia completo de OCR
 url: /pt/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem em Java – guia completo de OCR
 
 Se você precisa **reconhecer texto de imagem** em uma aplicação Java, este tutorial mostra exatamente como fazer. Ao final do guia você será capaz de extrair texto de arquivos de imagem, melhorar a precisão do OCR e executar OCR em ativos PNG com suporte a multi‑core e GPU.
@@ -218,8 +214,6 @@ Como o motor já está configurado para multi‑core e GPU, este loop pode proce
 
 Juntando tudo, aqui está uma classe autônoma que você pode copiar‑colar em uma IDE, adicionar a dependência Maven correta e executar imediatamente:
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -227,8 +221,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como fazer OCR de texto de imagem com idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrair texto de imagem Java com Aspose.OCR modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [imagem para texto java: Converter imagem para texto com Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

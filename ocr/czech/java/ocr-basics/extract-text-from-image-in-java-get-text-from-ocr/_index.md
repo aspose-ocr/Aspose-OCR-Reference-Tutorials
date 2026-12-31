@@ -58,10 +58,6 @@ title: Extrahovat text z obrázku v Javě – Získat text pomocí OCR
 url: /cs/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku v Javě – Získat text z OCR
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, kterou knihovnu pro Javu zvolit? Nejste v tom sami. Ať už digitalizujete účtenky, získáváte sériová čísla z fotografií produktů, nebo si jen hrajete na zábavný vedlejší projekt, převod obrázku na editovatelný text je běžná překážka.
@@ -284,8 +280,3 @@ Prošli jsme vším, co potřebujete k **extrahování textu z obrázku** pomoc�
 - [rozpoznat textový obrázek pomocí Aspose OCR – Kompletní Java OCR tutoriál](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Jak OCR obrázkový text s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Převést obrázek na text v Javě pomocí Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

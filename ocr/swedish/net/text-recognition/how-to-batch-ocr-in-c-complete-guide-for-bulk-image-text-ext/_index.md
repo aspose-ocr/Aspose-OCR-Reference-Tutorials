@@ -23,10 +23,6 @@ title: Hur man batchar OCR i C# – Komplett guide för massutdrag av bildtext
 url: /sv/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så batch‑OCR – En full‑featured C#‑handledning
 
 Har du någonsin undrat **hur man batch‑OCR** en hel mapp med bilder utan att skriva en separat rutin för varje fil? Du är inte ensam. I många verkliga projekt—tänk fakturabehandling, arkivering av skannade böcker eller massdigitalisering av kvitton—behöver utvecklare ett snabbt, pålitligt sätt att extrahera text från dussintals eller till och med tusentals bilder.  
@@ -41,8 +37,6 @@ I den här guiden går vi igenom ett komplett, färdigt‑att‑köra‑exempel 
 - Hantera vanliga kantfall som filtyper som inte stöds, tomma mappar och Unicode‑tecken.  
 
 **Förutsättningar** – Du behöver .NET 6+ (eller .NET Framework 4.7.2+), Visual Studio 2022 eller någon annan IDE du föredrar, samt en giltig Aspose.OCR‑licens (gratis provversion fungerar för demo). Inga andra tredjepartsbibliotek krävs.
-
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
 
 ## Steg 1: Installera Aspose.OCR och skapa ett nytt konsolprojekt
 
@@ -307,8 +301,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Slutsats
 
 Du har nu en **komplett, produktionsklar lösning för hur man batch‑OCR** med C#. Handledningen täckte allt från installation av Aspose.OCR, initiering av motorn, bearbetning av en hel mapp till export av en CSV‑sammanfattning
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

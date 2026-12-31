@@ -43,10 +43,6 @@ title: OCR érdeklődési terület – Szöveg kinyerése téglalapból Pythonba
 url: /hu/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR érdeklődési terület – Szöveg kinyerése téglalapból Pythonban
 
 Gondolkodtál már azon, hogyan **ocr region of interest** egy beolvasott számla adott részén anélkül, hogy az egész oldalt betáplálnád a motorba? Nem vagy az első, aki egy homályos nyugtán ülve azt kérdezi: „Hogyan nyerjem ki az összeget, ami valahol a jobb alsó sarokban van?” A jó hír, hogy megmondhatod az OCR könyvtárnak, pontosan hol keressen, ezzel drámaian növelve a sebességet és a pontosságot.
@@ -225,16 +221,8 @@ Miután elsajátítottad az alapokat, gondolkodj a munkafolyamat bővítésén: 
 
 Ha elakadsz, írj egy megjegyzést alul – jó OCR‑ozást!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
-
 ## Mit tanulj meg legközelebb?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

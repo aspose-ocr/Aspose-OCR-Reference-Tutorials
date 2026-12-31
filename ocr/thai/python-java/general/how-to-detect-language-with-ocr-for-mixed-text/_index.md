@@ -22,10 +22,6 @@ title: วิธีตรวจจับภาษาโดยใช้ OCR ส�
 url: /th/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตรวจจับภาษาใน OCR สำหรับข้อความผสม
 
 การตรวจจับภาษาในภาพด้วย Aspose OCR เป็นความท้าทายทั่วไปเมื่อทำงานกับเอกสารหลายภาษา คุณเคยสงสัย **วิธีดึงข้อความจากภาพ** ที่มีทั้งภาษาอังกฤษและฝรั่งเศสในหน้าเดียวกันหรือไม่? ในบทแนะนำนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งจะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องใช้ OCR อย่างไรเพื่อระบุภาษา ดึงข้อความออกมา และจัดการกับสถานการณ์ข้อความหลายภาษาโดยไม่ต้องลำบาก
@@ -138,8 +134,3 @@ Total: $1,250.00
 - ลงลึกในกรณี **OCR ภาษาผสม** ที่ซับซ้อนกว่า เช่น เอกสารที่สลับระหว่างสามหรือมากกว่าภาษา
 
 ปรับแต่งโค้ดของคุณ ทดลองกับภาพของคุณเอง แล้วปล่อยให้ engine ทำงานหนัก หากเจอปัญหาใด ๆ คอมเมนต์ไว้ด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

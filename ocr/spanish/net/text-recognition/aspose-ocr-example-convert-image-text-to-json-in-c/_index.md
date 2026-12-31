@@ -24,10 +24,6 @@ title: Ejemplo de Aspose OCR – Convertir texto de imagen a JSON en C#
 url: /es/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ejemplo de aspose ocr – Convertir texto de imagen a JSON en C#
 
 ¿Alguna vez necesitaste un **aspose ocr example** que no solo lea una imagen sino que también devuelva un JSON ordenado para su procesamiento posterior? No estás solo. En muchos proyectos—automatización de facturas, escaneo de recibos o incluso archivado sencillo de documentos—los desarrolladores se topan con la misma pregunta: “¿Cómo obtengo el resultado del OCR en un formato que mi API adore?”  
@@ -220,8 +216,6 @@ El ejemplo se centra en una sola imagen, pero puedes iterar sobre cada página, 
 - **Tamaño del JSON:** Si solo necesitas el texto, elimina la propiedad `Regions` para mantener la carga útil pequeña.  
 - **Verificación de versión:** Este tutorial se probó con Aspose.OCR 23.9.0; versiones más recientes mantienen la misma superficie de API, pero siempre revisa las notas de la versión por cambios disruptivos.
 
-![Ejemplo de salida JSON de OCR – ejemplo de aspose ocr](https://example.com/sample-ocr-json.png "Vista previa del JSON del ejemplo de aspose ocr")
-
 ## Conclusión
 
 Hemos recorrido un **aspose ocr example** completo que lee una imagen, extrae su texto y escribe el resultado en un archivo JSON usando puro C#. La solución es autónoma, lista para producción y fácil de ampliar—ya sea que quieras añadir soporte de idioma, ajustar umbrales de confianza o alimentar el JSON a un servicio posterior.
@@ -229,8 +223,3 @@ Hemos recorrido un **aspose ocr example** completo que lee una imagen, extrae su
 Si buscas el siguiente paso, prueba encadenar este tutorial con un **C# OCR tutorial** que suba el JSON a Azure Cognitive Search, o experimenta extrayendo tablas de facturas. El cielo es el límite una vez que tienes el JSON en mano.
 
 ¿Tienes una variante que quieras compartir? Deja un comentario, haz fork del repositorio o envíame un mensaje en GitHub. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

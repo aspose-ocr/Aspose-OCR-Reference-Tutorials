@@ -24,10 +24,6 @@ title: 'c# OCR tutoriál: Extrahování textu z obrázků (WebP, fotografie) –
 url: /cs/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutoriál – Extrahování textu z obrázků (WebP, Fotografie)
 
 Už jste někdy potřebovali **extrahovat text z obrázku** souborů, ale nebyli jste si jisti, kde začít v C#? Možná máte screenshot ve formátu WebP, JPEG účtenky nebo naskenovanou stránku PDF a chcete jen slova uvnitř. V tomto **c# OCR tutoriálu** projdeme kompletním, připraveným k běhu příkladem, který čte text z fotografie, zpracovává WebP a další moderní formáty a převádí obrázek na prostý text – vše během několika řádků.
@@ -240,8 +236,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Převod obrázku na text** pomocí **Tesseract** pro multiplatformní projekty.  
 - **Extrahování textu z PDF** renderováním každé stránky na obrázek.  
 - **Dávkový OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

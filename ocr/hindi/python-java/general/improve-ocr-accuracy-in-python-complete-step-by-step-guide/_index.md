@@ -44,10 +44,6 @@ title: Python में OCR की सटीकता बढ़ाएँ – प
 url: /hi/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में OCR सटीकता सुधारें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **OCR सटीकता सुधारने** की कोशिश की है और फिर भी गड़बड़ आउटपुट मिला है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब समस्या आती है जब मूल छवि शोरयुक्त, तिरछी, या बस कम‑कॉन्ट्रास्ट वाली होती है। अच्छी खबर? कुछ प्री‑प्रोसेसिंग ट्रिक्स धुंधली स्क्रीनशॉट को साफ, मशीन‑पढ़ने योग्य टेक्स्ट में बदल सकती हैं।
@@ -248,11 +244,5 @@ if __name__ == "__main__":
 
 ## आगे आप क्या सीखें?
 
-- [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

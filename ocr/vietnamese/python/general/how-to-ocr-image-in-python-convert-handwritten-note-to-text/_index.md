@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Cách OCR ảnh trong Python và trích xuất văn bản từ ảnh. Học cách chuyển
   ghi chú thành văn bản với ví dụ OCR Python sử dụng Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Cách OCR hình ảnh trong Python – Chuyển ghi chú viết tay thành văn bản
 url: /vi/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách OCR Hình ảnh trong Python – Chuyển Ghi chú viết tay thành Văn bản
 
@@ -267,8 +263,3 @@ A: Hãy thử tiền xử lý hình ảnh: tăng độ tương phản, áp dụn
 ## Kết luận
 
 Chúng tôi đã trả lời câu hỏi cốt lõi **how to OCR image** trong Python, trình bày cách **extract text from image**, và cho thấy cách thực tế để **convert note to text** bằng một **python OCR example** ngắn gọn. Bằng cách chuyển engine sang
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

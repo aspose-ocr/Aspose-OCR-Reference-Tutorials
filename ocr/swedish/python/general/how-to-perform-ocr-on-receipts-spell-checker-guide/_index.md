@@ -47,10 +47,6 @@ title: Hur man utför OCR på kvitton – Guide för stavningskontroll
 url: /sv/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utför OCR på kvitton – Stavningskontrollguide
 
 Har du någonsin undrat **hur man utför OCR** på ett kvitto utan att rycka upp håret? Du är inte ensam. I många verkliga appar—utgiftsspårare, bokföringsverktyg eller till och med en enkel inköpslisteskanner—behöver du **extrahera text från kvitto**-bilder och se till att texten är läsbar. De goda nyheterna? Med några rader Python och Aspose AI kan du få en ren, stavningskontrollerad sträng på några sekunder.
@@ -242,11 +238,5 @@ Lycka till med kodningen, och må dina kvitton alltid vara läsbara!
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
-- [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hur man använder AspOCR: Förbehandla bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

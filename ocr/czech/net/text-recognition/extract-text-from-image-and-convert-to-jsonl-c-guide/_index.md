@@ -20,10 +20,6 @@ title: Extrahujte text z obrázku a převěďte jej do JSONL – Průvodce C#
 url: /cs/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku a převod do JSONL – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale nebyli jste si jisti, která knihovna vám poskytne čistý, strukturovaný výstup? Nejste v tom sami. V mnoha projektech zpracování účtenek nebo digitalizace dokumentů je úzkým místem převod bitmapy na prohledávatelný text *a* strojově čitelný formát.
@@ -47,8 +43,6 @@ Dobrá zpráva? S Aspose OCR můžete **extrahovat text z obrázku** a pomocí
 - IDE nebo editor dle vašeho výběru — Visual Studio, VS Code, Rider atd.
 
 Žádné složité nastavení, žádné externí služby, jen pár NuGet balíčků.
-
-![Extrahování textu z obrázku pomocí C# s Aspose OCR](https://example.com/assets/ocr-sample.png)
 
 *Alt text: extrahování textu z obrázku pomocí C# s Aspose OCR*
 
@@ -251,8 +245,3 @@ Nyní máte robustní end‑to‑end řešení pro **extrahování textu z obrá
 Vyzkoušejte to s vlastními účtenkami, fakturami nebo naskenovanými formuláři — sledujte, jak OCR engine během několika sekund převádí pixely na prohledávatelná, řádkově strukturovaná data. Pokud narazíte na okrajové případy (např. šikmé skeny nebo vícejazyčný text), vraťte se k sekci *RecognitionOptions* a upravte jazyk nebo předzpracování.
 
 Šťastné programování a ať jsou vaše datové pipeline vždy čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

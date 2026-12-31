@@ -48,10 +48,6 @@ title: Μεταγλώττιση έργου Java με Maven και εκτέλεσ
 url: /el/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγγραφή java project maven και εκτέλεση από τη γραμμή εντολών
 
 Αν χρειάζεστε να **compile java project maven** και να εκκινήσετε την προκύπτουσα κλάση απευθείας από ένα τερματικό, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Στο τέλος του tutorial θα μπορείτε να καθαρίσετε τα παλιά artifacts, να compile τον πηγαίο κώδικα, και να **execute java class command line** χρησιμοποιώντας μια ενιαία αλυσίδα εντολών Maven.
@@ -206,8 +202,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.aspose.ocr.examples.SimpleOcrD
 - [Πώς να χρησιμοποιήσετε OCR σε Java – Πλήρης οδηγός βήμα‑βήμα](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Εκτέλεση OCR σε εικόνα με Java – Πλήρης οδηγός Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Πώς να εκτελέσετε OCR με Aspose OCR σε Java – Οδηγός βήμα‑βήμα](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Liệt kê các mô hình học máy với Python – Hướng dẫn nhan
 url: /vi/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # liệt kê các mô hình học máy – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **liệt kê các mô hình học máy** đã được cài đặt trên máy tính của mình chưa? Có thể bạn đang gỡ lỗi một pipeline, hoặc chỉ muốn xác nhận rằng phiên bản đúng của mô hình có sẵn trước khi bắt đầu đào tạo. Tin tốt là bạn không cần phải dò tìm trong các thư mục hay đoán mò bằng các thủ thuật dòng lệnh — Python có thể cho bạn biết chính xác những gì có sẵn, ngay từ script của bạn.
@@ -182,8 +178,3 @@ Chúng ta vừa khám phá cách **liệt kê các mô hình học máy** bằng
 Nếu bạn muốn tích hợp sâu hơn, hãy xem tài liệu của thư viện để tìm các hàm như `install()`, `remove()`, hoặc `update()` — chúng cho phép bạn quản lý vòng đời của tài sản AI một cách lập trình.
 
 *Chúc bạn lập trình vui! Nếu hướng dẫn này đã giúp bạn liệt kê được các mô hình, hãy thoải mái chia sẻ các chỉnh sửa của mình trong phần bình luận. Càng biết nhiều về việc quản lý danh mục mô hình AI, dự án của chúng ta sẽ càng suôn sẻ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

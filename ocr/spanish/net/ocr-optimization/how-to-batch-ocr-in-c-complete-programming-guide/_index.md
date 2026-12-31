@@ -24,10 +24,6 @@ title: Cómo procesar OCR por lotes en C# – Guía completa de programación
 url: /es/net/ocr-optimization/how-to-batch-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR por lotes en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo hacer OCR por lotes** en una montaña de facturas escaneadas sin escribir un script separado para cada archivo? No eres el único. En muchos proyectos del mundo real el punto crítico no es la precisión del OCR en sí, sino el enorme volumen de imágenes —a menudo TIFFs— que deben convertirse en texto buscable.  
@@ -292,8 +288,3 @@ A partir de aquí podrías explorar:
 - Añadir **manejo de errores** para TIFFs corruptos o problemas de permisos.
 
 Pruébalo,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

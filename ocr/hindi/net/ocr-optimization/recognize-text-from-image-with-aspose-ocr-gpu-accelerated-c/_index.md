@@ -23,10 +23,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट पह
 url: /hi/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण GPU‑त्वरित C# गाइड
 
 क्या आपको **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन CPU संस्करण बहुत धीमा लगा? शायद आप **रसीद से टेक्स्ट निकालने** की कोशिश कर रहे हैं और लेटेंसी आपके यूज़र अनुभव को नुकसान पहुँचा रही है। अच्छी खबर यह है कि आपको धीमी परफ़ॉर्मेंस से समझौता नहीं करना पड़ेगा—Aspose OCR का GPU पैकेज प्रक्रिया को टर्बो‑चार्ज कर सकता है, और कोड केवल कुछ लाइनों का है।
@@ -183,10 +179,3 @@ catch (GpuDeviceNotFoundException)
 अगली चुनौती के लिए तैयार हैं? `GpuOcrEngine` में लाइव वीडियो स्ट्रीम फीड करके रियल‑टाइम रसीद स्कैनिंग आज़माएँ, या परिणाम को बुककीपिंग API में इंटीग्रेट करें। तेज़ GPU OCR को साफ़ C# डिज़ाइन के साथ मिलाकर संभावनाएँ असीम हैं।
 
 *हैप्पी कोडिंग, और आपका OCR हमेशा तेज़ रहे!*
-
-![इमेज से टेक्स्ट पहचानें डेमो स्क्रीनशॉट](placeholder-image.png "इमेज से टेक्स्ट पहचानें उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

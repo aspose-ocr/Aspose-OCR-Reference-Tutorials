@@ -23,10 +23,6 @@ title: Text aus Bild in Java extrahieren – Java OCR‑Tutorial
 url: /de/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in Java extrahieren – Vollständiger OCR-Leitfaden
 
 Haben Sie jemals **Text aus einem Bild extrahieren** müssen, wussten aber nicht, wo Sie in Java anfangen sollen? Sie sind nicht allein – Entwickler stoßen ständig an diese Hürde, wenn sie gescannte Schilder, Quittungen oder handgeschriebene Notizen in durchsuchbare Zeichenketten umwandeln wollen.  
@@ -230,8 +226,3 @@ Jedes dieser Themen baut auf den Kernkonzepten dieses **java ocr tutorial** auf,
 Wir haben ein vollständiges Java‑Beispiel durchgearbeitet, das **Text aus Bild extrahiert**, und gezeigt, wie man **Bild für OCR lädt**, Spracheinstellungen konfiguriert und **OCR in Java** nutzt, um lesbare Zeichenketten zu erhalten. Das Snippet ist eigenständig, behandelt Fehler elegant und kann mit minimalem Aufwand in jedes Java‑Projekt eingebunden werden.  
 
 Probieren Sie es aus, passen Sie den Sprachcode an, und schon bald verwandeln Sie gescannte Dokumente in durchsuchbare Daten – ganz ohne Schweiß. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Créer un PDF interrogeable avec Aspose OCR en C#
 url: /fr/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable avec Aspose OCR en C#
 
 Vous avez déjà eu besoin de **créer des PDF consultables** à partir d’une pile de documents numérisés ? Vous n’êtes pas le seul — de nombreuses équipes luttent pour transformer des PDF uniquement image en ressources recherchables par texte. La bonne nouvelle ? Avec Aspose OCR, vous pouvez **convertir un PDF numérisé** en une version entièrement consultable en quelques lignes de code C#. Dans ce guide, nous parcourrons tout le processus, de l’ajout d’OCR au PDF à l’**activation de l’accélération GPU** pour un gain de vitesse.
@@ -227,8 +223,6 @@ Cet extrait montre que vous avez réellement **converti un pdf en format consult
 
 ## Exemple d’image
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Texte alternatif :* **exemple de création de pdf consultable** montrant la vue avant (numérisée) et après (consultable).
 
 ---
@@ -239,8 +233,3 @@ Cet extrait montre que vous avez réellement **converti un pdf en format consult
 - **Support linguistique avancé :** Explorez `ocrEngine.Language = Language.Multilingual` pour les documents contenant des scripts mixtes.
 - **Nettoyage post‑OCR :** Utilisez `TextFragmentAbsorber` d’Aspose.PDF pour corriger les erreurs d’OCR courantes (ex. : « 0 » vs « O »).
 - **Sécurité**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

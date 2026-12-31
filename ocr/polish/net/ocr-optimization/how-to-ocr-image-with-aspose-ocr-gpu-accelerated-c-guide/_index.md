@@ -26,10 +26,6 @@ title: Jak wykonać OCR obrazu przy użyciu Aspose OCR – przewodnik C# przyspi
 url: /pl/net/ocr-optimization/how-to-ocr-image-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR obrazu przy użyciu Aspose OCR – przewodnik przyspieszony GPU w C#
 
 Zastanawiałeś się kiedyś **jak wykonać OCR obrazu**, gdy plik jest ogromnym skanem 300 DPI i potrzebujesz wyników w kilka sekund? Nie jesteś sam — programiści nieustannie walczą z wolnymi silnikami OCR działającymi wyłącznie na CPU, szczególnie przy obrazach wysokiej rozdzielczości. Dobra wiadomość? Aspose OCR pozwala wykorzystać GPU, dramatycznie skracając czas przetwarzania przy zachowaniu wysokiej dokładności.
@@ -50,8 +46,6 @@ dotnet add package Aspose.OCR
 ```
 
 Nie są wymagane dodatkowe biblioteki natywne; Aspose dołącza środowisko uruchomieniowe CUDA za Ciebie.
-
-![diagram jak wykonać OCR obrazu](image-placeholder.png "Diagram ilustrujący przyspieszoną GPU pipeline OCR – jak wykonać OCR obrazu")
 
 ## Krok 1: Utwórz silnik OCR i ustaw identyfikator urządzenia GPU  
 
@@ -189,8 +183,3 @@ Wypróbuj kod na kilku różnych plikach — spróbuj rozmazanego paragonu, bły
 Następnie możesz zbadać **batch processing** (pętla po folderze skanów) lub zintegrować wynik OCR z **indeksem wyszukiwania** dla szybkiego odnajdywania dokumentów. Oba tematy naturalnie rozwijają koncepcje przedstawione w tym przewodniku i są doskonałymi projektami następnymi.
 
 Powodzenia w kodowaniu i niech Twoje pipeline’y OCR będą szybkie i bezbłędne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

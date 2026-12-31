@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: 在 OCR 中定义感兴趣区域，以从身份证上提取西班牙语文本。了解如何加载图像进行 OCR 并高效指定 ROI。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -27,10 +27,6 @@ title: 在 OCR 中定义感兴趣区域 – 完整的 Python 教程
 url: /zh/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 OCR 中定义感兴趣区域 – 完整 Python 教程
 
 有没有想过如何**在 OCR 中定义感兴趣区域**，只读取图像中实际需要的部分？在本教程中，我们将一步步演示这一过程，并展示如何**加载图像进行 OCR**，以及仅用几行 Python 代码从身份证上提取西班牙语文本。  
@@ -48,8 +44,6 @@ url: /zh/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 不需要任何 OCR 先前经验——只需一个可用的 Python 3 环境以及一张你想测试的身份证 JPEG。
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Define region of interest example showing a highlighted rectangle on an ID card image"}
 
 ## 第一步：安装并导入 OCR 库
 
@@ -205,8 +199,3 @@ if __name__ == "__main__":
 - [如何通过准备矩形在 OCR 中提取图像文本](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [使用 Aspose.OCR 的语言选择在 C# 中提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

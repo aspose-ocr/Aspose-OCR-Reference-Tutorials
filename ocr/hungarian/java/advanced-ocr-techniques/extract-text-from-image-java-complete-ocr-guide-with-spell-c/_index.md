@@ -75,10 +75,6 @@ title: 'Aspose OCR Java példa: szöveg kinyerése képből'
 url: /hu/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java példa: szöveg kinyerése képből
 
 Valaha szükséged volt **extract text from image java**-ra, de a kimenet tele volt helyesírási hibákkal? Nem vagy egyedül. Beolvasott nyugták, zajos képernyőképek és alacsony felbontású PDF-ek mind rendezetlen eredményeket adnak, és a legtöbb fejlesztő manuálisan tisztítja a szöveget.  
@@ -286,19 +282,11 @@ Próbáld ki a saját beolvasott anyagaiddal, állítsd be a DPI‑t, és kísé
 
 ---
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-11-17  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Szöveg felismerése képből Java-ban – teljes Aspose OCR helyesírás](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR példa – kép betöltése és szöveg felismerése Aspose-szal](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

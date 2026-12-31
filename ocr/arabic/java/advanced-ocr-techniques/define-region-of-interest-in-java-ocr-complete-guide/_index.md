@@ -50,10 +50,6 @@ title: كيفية إضافة اعتماد Java OCR Maven وتحديد ROI
 url: /ar/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة اعتماد Maven لـ Java OCR وتحديد ROI
 
 إذا كنت تحتاج إلى **التعرف على النص في Java** ولكنك تريد تحديد الفحص إلى جزء معين من الصورة، فإن الخطوة الأولى هي إضافة **java ocr maven dependency** لـ Aspose OCR. يشرح هذا الدليل كيفية إضافة قطعة Maven، وتكوين منطقة الاهتمام (ROI)، واستخراج النص المطلوب—مثالي لمعالجة الإيصالات، الفواتير، أو أي مستند حيث يكون النص ذو الصلة في موقع يمكن التنبؤ به.
@@ -198,10 +194,3 @@ ROI text: TOTAL $12.34
 - [استخراج النص من صورة باستخدام دليل Aspose Ocr Java السريع](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [مثال Aspose Ocr Java استخراج النص من منطقة](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [تحميل صورة لاستخراج النص من منطقة باستخدام Ocr Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

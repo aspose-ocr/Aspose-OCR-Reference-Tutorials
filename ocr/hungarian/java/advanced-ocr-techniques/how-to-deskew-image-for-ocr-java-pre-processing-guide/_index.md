@@ -23,10 +23,6 @@ title: Hogyan állítsuk egyenesre a képet OCR-hez – Java előfeldolgozási �
 url: /hu/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korrigáljuk a kép dőlését OCR-hez – Java előfeldolgozási útmutató
 
 Valaha is elgondolkodtál azon, **hogyan korrigáljuk a kép dőlését** olyan fájloknál, amelyek a szkennertől furcsa szögben jönnek ki? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor szöveget próbál kinyerni kép‑intenzív dokumentumokból. A jó hír? Néhány Java‑sor és az Aspose OCR segítségével kiegyenesítheted, zajtalaníthatod, és tiszta szöveget nyerhetsz ki anélkül, hogy izzadnál.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Miért fontos:** A `DeskewFilter` elemzi a kép geometriáját, becsli a forgatási szöget, és visszaforgatja a bitmapet egy szintbe. Enélkül a legtöbb OCR motor a ferde betűket teljesen más glifként kezeli, ami lecsökkenti a **javítani az OCR pontosságát** erőfeszítéseidet.
 > 
 > **Pro tipp:** Ha olyan dokumentumokkal dolgozol, amelyek fejjel lefelé is lehetnek, engedélyezd a `setAutoRotate` flag-et a `DeskewFilter`‑n (újabb Aspose kiadásokban elérhető). Automatikusan 180°‑ot fordít, ha szükséges.
-
-![Diagram showing before and after rotation – how to deskew image example](https://example.com/deskew-diagram.png "hogyan korrigáljuk a kép dőlését példa")
 
 *Image alt text: hogyan korrigáljuk a kép dőlését példa*
 
@@ -176,8 +170,3 @@ Mi a következő? Fontold meg ezeket a kiterjesztéseket:
 Próbáld ki ezeket az ötleteket, kísérletezz különböző szűrőerősségekkel, és hamarosan egy szilárd csővezetéked lesz bármely dokumentum‑digitalizációs projekthez.
 
 *Boldog kódolást! Ha elakadsz, hagyj egy megjegyzést alul – segítek finomhangolni a deskew és denoise paramétereket.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

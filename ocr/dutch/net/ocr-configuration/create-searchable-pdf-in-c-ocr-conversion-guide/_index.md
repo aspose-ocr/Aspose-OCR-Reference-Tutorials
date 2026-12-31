@@ -25,10 +25,6 @@ title: Zoekbare PDF maken in C# – OCR-conversiegids
 url: /nl/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken in C# – Complete OCR‑conversiegids
 
 Heb je ooit een **zoekbare pdf** moeten maken van een gescand document, maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een stapel PDF‑s of afbeeldingen hebben die eruitzien als foto's in plaats van echte tekst.  
@@ -206,8 +202,3 @@ Nu je weet hoe je **zoekbare pdf** kunt **creëren** met Aspose OCR, kun je verd
 
 - **Programma’s om tekst uit de gegenereerde PDF te extraheren** met `Aspose.Pdf` – perfect voor het bouwen van doorzoekbare indexen.  
 - **Batch‑conversiepijplijnen** die een map monitoren voor
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

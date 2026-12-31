@@ -50,10 +50,6 @@ title: Notizen in Text umwandeln – Fehler beheben mit Aspose OCR
 url: /de/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notizen in Text umwandeln – Fehler mit Aspose OCR beheben
 
 Wenn Sie **Notizen in Text umwandeln** müssen und es leid sind, OCR-Fehler von Hand zu korrigieren, sind Sie hier richtig. Handgeschriebene‑zu‑Text‑Pipelines interpretieren Buchstaben häufig falsch, lassen Zeichen weg oder vertauschen ähnliche Symbole, sodass Sie ein verrauschtes Ergebnis erhalten, das mühsame Bereinigung erfordert. Die integrierte Rechtschreibprüfungs‑Engine von Aspose OCR extrahiert automatisch **sauberen Text** und kann mit einem **benutzerdefinierten Wörterbuch** für domänenspezifische Vokabulare erweitert werden. In diesem **Java OCR‑Tutorial** führen wir Sie durch ein komplettes, ausführbares Beispiel, das ein gescanntes Bild Ihrer Notizen lädt, OCR ausführt und polierten, durchsuchbaren Text zurückgibt.
@@ -269,10 +265,3 @@ Fühlen Sie sich frei, das Beispiel anzupassen, eigene Wörterbücher hinzuzufü
 - [Wie man ein Bild in Java handgeschriebene Notizen mit Rechtschreibprüfung OCRt](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Bildsprache erkennen mit Aspose OCR Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Text aus Bild in Java extrahieren – vollständiger OCR‑Leitfaden mit Rechtschreibprüfung](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

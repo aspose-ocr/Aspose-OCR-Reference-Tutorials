@@ -22,10 +22,6 @@ title: c# OCR příklad – Extrahovat text z obrázků pomocí Aspose OCR
 url: /cs/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr příklad – Extrahování textu z obrázků pomocí Aspose OCR
 
 Už jste se někdy zamýšleli, jak **extrahovat text z obrázku c#** projekty, aniž byste si trhali vlasy? Možná máte hromadu naskenovaných účtenek, vícejazyčných PDF nebo několik snímků obrazovky, které potřebujete prohledávat. Dobrá zpráva? S jediným **c# ocr příkladem** můžete během několika sekund převést tyto obrázky na editovatelné řetězce.
@@ -251,8 +247,3 @@ Pokud máte chuť na více, zkuste:
 - Experimentování s vlastnostmi `Config` pro jemné doladění přesnosti u nízkokvalitních skenů.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

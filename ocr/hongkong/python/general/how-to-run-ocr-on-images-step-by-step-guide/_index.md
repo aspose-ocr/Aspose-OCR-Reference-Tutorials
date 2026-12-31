@@ -20,10 +20,6 @@ title: 如何在圖片上執行 OCR – 步驟指南
 url: /zh-hant/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何執行 OCR – 完整教學，實現精準文字擷取
 
 有沒有想過 **如何在充滿錯別字的螢幕截圖** 上執行 OCR？你並不孤單。在許多專案中，開發者需要從掃描文件、收據，甚至 meme 中抽取乾淨、可搜尋的文字，而原始輸出往往雜亂不堪。好消息是，只要幾行 Python 程式碼，就能載入影像、執行 OCR 引擎，然後使用 AI 增強的後處理器提升結果。
@@ -196,10 +192,3 @@ python ocr_demo.py
 想挑戰更高階的應用嗎？試著把 **extract text from image** 整合到可搜尋的資料庫，或自行設計符合領域需求的後處理規則。只要管好整條管線，錯別字幾乎不會再漏過。
 
 祝開發順利！🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

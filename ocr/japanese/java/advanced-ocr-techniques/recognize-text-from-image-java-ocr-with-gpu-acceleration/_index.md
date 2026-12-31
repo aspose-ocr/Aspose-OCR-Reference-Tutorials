@@ -22,10 +22,6 @@ title: 画像からテキストを認識 – GPUアクセラレーション対�
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識 – Java OCR と GPU 加速
 
 画像からテキストを認識しようとして文字化けしたことはありませんか？ あなただけではありません。領収書のデジタル化、パスポートのスキャン、製品ラベルからのデータ抽出など、さまざまなプロジェクトで OCR の品質はパイプライン全体の成否を左右します。  
@@ -201,8 +197,3 @@ public class GpuExample {
 次の課題に挑みますか？この OCR パイプラインをデータベースへの挿入と連結したり、結果を自然言語処理モデルに渡して自動分類に利用したりしてみてください。可能性は無限で、コアパターンは **OCR 用に画像を読み込む → GPU を有効化 → 認識 → 抽出** のままです。
 
 問題が発生した場合は、CUDA ドライバーのバージョンを再確認し、Aspose OCR JAR が使用している JDK と一致しているか確認し、各バッチ処理後にエンジンを必ず dispose してください。コーディングを楽しんで、OCR が常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

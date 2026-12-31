@@ -24,10 +24,6 @@ title: Πώς να εκτελέσετε OCR σε C# – Οδηγός βήμα‑
 url: /el/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε C# – Πλήρες Προγραμματιστικό Εγχειρίδιο
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια φωτογραφία που μόλις τραβήξατε με το τηλέφωνό σας; Ίσως χρειάζεστε το κείμενο από μια πινακίδα δρόμου σε ένα JPEG για μια εφαρμογή πλοήγησης, ή έχετε μια σειρά σαρωμένων συμβάσεων και θέλετε να τις μετατρέψετε σε αναζητήσιμο κείμενο. Συνοπτικά, θέλετε να *εξάγετε κείμενο από εικόνα* χωρίς να στέλνετε τίποτα στο σύννεφο.
@@ -248,8 +244,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 Μη διστάσετε να πειραματιστείτε με τις ρυθμίσεις γλώσσας, να επεξεργαστείτε φακέλους παρτίδας, ή να συνδέσετε την έξοδο με ένα web API. Το OCR είναι ένα δομικό στοιχείο· η πραγματική δύναμη έρχεται όταν το ενσωματώνετε σε μεγαλύτερες ροές εργασίας.
 
 Καλή προγραμματιστική δουλειά, και οι εικόνες σας να είναι πάντα kristall‑klares! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Exécuter l'OCR sur une image – Guide complet C#
 url: /fr/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exécuter l'OCR sur une image – Guide complet C#
 
 Vous avez déjà eu besoin de **exécuter l'OCR sur une image** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce mur lorsqu'ils essaient pour la première fois de lire du texte à partir de données d'image. La bonne nouvelle, c’est qu’avec quelques lignes de C# vous pouvez extraire du texte de scans de reçus, de PDF ou de n’importe quelle photo que vous leur lancez. Dans ce guide, nous parcourrons un exemple complet, prêt à l’emploi, qui montre également comment **load image for OCR**, exploiter l’accélération GPU et limiter la consommation de mémoire en toute sécurité.
@@ -86,8 +82,6 @@ Aucun service externe requis — seulement une bibliothèque locale et une i
 Si vous n’avez pas de GPU, le code reviendra simplement en mode CPU — pas de souci.
 
 ---
-
-![Exemple de sortie d'OCR sur image](https://example.com/ocr-output.png "Exécution de l'OCR sur une image – exemple de sortie console")
 
 *Texte alternatif : Exemple de sortie d'OCR sur image montrant le texte du reçu reconnu.*
 
@@ -226,8 +220,3 @@ Essayez avec plusieurs mises en page de reçus, ajustez la configuration, et vou
 - [Extraire le texte d’une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire le texte d’une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Comment extraire le texte d’une image en préparant des rectangles dans l’OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

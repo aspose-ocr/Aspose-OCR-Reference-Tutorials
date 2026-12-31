@@ -51,10 +51,6 @@ title: Criar PDF pesquisável com Python – Guia passo a passo
 url: /pt/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável com Python – Guia passo a passo
 
 Já se perguntou como **criar PDF pesquisável** a partir de uma página escaneada sem lidar com dezenas de ferramentas? Você não está sozinho. Em muitos fluxos de trabalho de escritório, um TIFF ou JPEG escaneado chega a uma unidade compartilhada, e a pessoa seguinte precisa copiar‑colar o texto manualmente — doloroso, propenso a erros e desperdiça tempo.  
@@ -64,14 +60,14 @@ Neste tutorial vamos percorrer uma solução limpa e programática que permite *
 ## O que você precisará
 
 - Python 3.9+ (qualquer versão recente funciona)
-- Pacotes `aspose-ocr` e `aspose-pdf` (instalados via `pip install aspose-ocr aspose-pdf`)
+- Pacotes `aspose-ocr` e `aspose-pdf` (instalados via `pip install aspose-ocr-python-java aspose-pdf`)
 - Um arquivo de imagem escaneada (`.tif`, `.png`, `.jpg` ou até mesmo uma página PDF que seja apenas uma imagem)
 - Uma quantidade modesta de RAM (o motor OCR é leve; até um laptop lida com ele)
 
 > **Dica profissional:** Se você estiver no Windows, a maneira mais fácil de obter os pacotes é executar o comando em uma janela do PowerShell elevada.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Agora que os pré‑requisitos foram resolvidos, vamos mergulhar no código.
@@ -229,14 +225,8 @@ Tem mais perguntas sobre **how to run OCR** em outras linguagens ou frameworks? 
 
 ![Diagrama mostrando o fluxo de imagem escaneada → motor OCR → PDF pesquisável (create searchable pdf)](searchable-pdf-flow.png "Diagrama de fluxo criar PDF pesquisável")
 
-
 ## O que você deve aprender a seguir?
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

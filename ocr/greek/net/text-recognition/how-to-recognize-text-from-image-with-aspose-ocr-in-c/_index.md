@@ -36,10 +36,6 @@ title: Πώς να αναγνωρίσετε κείμενο από εικόνα �
 url: /el/net/text-recognition/how-to-recognize-text-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνα με Aspose.OCR – πλήρες C# tutorial
 
 Αν χρειάζεστε να αναγνωρίσετε κείμενο από εικόνα σε ένα έργο .NET, αυτό το tutorial σας παρουσιάζει μια έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να ρυθμίσετε τη μηχανή OCR, να επιλέξετε το σωστό module γλώσσας και να εξάγετε τους χαρακτήρες που εντοπίστηκαν. Το παράδειγμα δείχνει επίσης πώς να μετατρέψετε εικόνα σε κείμενο για μια κυριλλική εικόνα, καλύπτοντας την κοινή περίπτωση ανάγνωσης αρχείων εικόνας με κυριλλικό κείμενο.
@@ -207,8 +203,3 @@ Recognised text:
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [pipeline προεπεξεργασίας OCR – Πώς να αναγνωρίσετε κείμενο από εικόνα σε C#](/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

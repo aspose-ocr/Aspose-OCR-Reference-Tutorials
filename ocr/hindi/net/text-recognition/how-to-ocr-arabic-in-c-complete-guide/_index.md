@@ -23,10 +23,6 @@ title: C# में अरबी का OCR कैसे करें – पू
 url: /hi/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Arabic OCR कैसे करें – पूर्ण गाइड
 
 क्या आपको कभी **how to OCR Arabic** करने की ज़रूरत पड़ी लेकिन “मैं कहाँ से शुरू करूँ?” पर अटक गए? आप अकेले नहीं हैं। OCR for Arabic दाएँ‑से‑बाएँ स्क्रिप्ट, लिगेचर और समृद्ध कैरेक्टर सेट के कारण जटिल लग सकता है। अच्छी खबर? Aspose OCR के साथ आप कुछ ही C# कोड लाइनों में इमेज से Arabic टेक्स्ट निकाल सकते हैं।
@@ -203,8 +199,3 @@ ocrEngine.RightToLeft = true;
 अपने स्वयं के चित्रों के साथ इसे आज़माएँ—चाहे वह सड़क संकेत हो, रसीद हो, या स्कैन किया हुआ कॉन्ट्रैक्ट। जब आप कंसोल में Arabic कैरेक्टर दिखते देखेंगे, तो आप जानेंगे कि आपने **arabic language OCR** के आवश्यक हिस्सों में महारत हासिल कर ली है।
 
 कोई प्रश्न हैं, या कोई चतुर बदलाव पाया? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

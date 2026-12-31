@@ -21,10 +21,6 @@ title: Perform OCR on PDF with Aspose OCR – Complete Guide
 url: /net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on PDF with Aspose OCR – Complete Guide
 
 Ever needed to **perform OCR on PDF** files but weren’t sure where to start? You’re not alone. In many real‑world projects—think automated invoice processing or digitizing archived reports—being able to extract text from a scanned PDF is a must.  
@@ -262,8 +258,3 @@ All of these extensions still rely on the core ability to **load PDF for OCR**, 
 We’ve covered everything you need to **perform OCR on PDF** files using Aspose OCR in C#. From installing the library, loading the PDF, assigning per‑page languages, running the recognition engine, to finally **extract text from PDF** and save it, the tutorial gives you a self‑contained, production‑ready solution.  
 
 Feel free to experiment with parallel processing, different language combos, or even combine the OCR text with other document‑processing libraries. If you hit a snag, check the troubleshooting table above or drop a comment—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

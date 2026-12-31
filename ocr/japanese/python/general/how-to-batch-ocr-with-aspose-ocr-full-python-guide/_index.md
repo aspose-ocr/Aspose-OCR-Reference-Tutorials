@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR と AI スペルチェックを使用して画像をバッチ OCR する方法。画像からテキストを抽出し、スペルチェックを適用し、AI
   リソースを無料で利用して OCR エラーを修正する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCRでバッチOCRを行う方法 – 完全Pythonガイド
 url: /ja/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCRでバッチOCRを行う方法 – 完全Pythonガイド
 
@@ -206,8 +202,3 @@ ai_processor.free_resources()
 バッチOCRは面倒な作業である必要はありません。Aspose OCR と軽量AIモデルを組み合わせることで、**画像からテキストを抽出**、**スペルチェックを適用**、**OCRエラーを修正**、そして **AIリソースをきれいに解放** するワンストップソリューションが手に入ります。テストフォルダでスクリプトを試し、ハードウェアに合わせて GPU レイヤー数を調整すれば、数分で本番レベルのパイプラインが完成します。
 
 モデルの調整や PDF の取り扱い、Web サービスへの統合について質問がありますか？ コメントを残すか、GitHub で ping してください。コーディングを楽しんで、正確な OCR を手に入れましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

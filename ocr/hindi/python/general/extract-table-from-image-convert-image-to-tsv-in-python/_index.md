@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके छवि से तालिका निकालें। जानें कैसे तालिका निकाली
   जाए, छवि को TSV में परिवर्तित किया जाए, और OCR तालिका छवि Python तकनीकों में निपुण
   बनें।
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -46,10 +46,6 @@ tags:
 title: इमेज से टेबल निकालें – पायथन में इमेज को TSV में बदलें
 url: /hi/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # छवि से तालिका निकालें – Python में छवि को TSV में बदलें
 
@@ -261,7 +257,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## आगे आप क्या सीखें?
 
@@ -270,8 +266,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

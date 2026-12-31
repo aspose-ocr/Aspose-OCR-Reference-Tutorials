@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Chuyển đổi ghi chú viết tay thành văn bản nhanh chóng với Python. Học
   cách trích xuất văn bản từ hình ảnh bằng OCR và kích hoạt nhận dạng viết tay trong
   vài bước.
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -51,8 +51,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Chuyển ghi chú viết tay sang văn bản bằng công cụ OCR Python
 url: /vi/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Chuyển Ghi Chú Bằng Tay Thành Văn Bản Sử Dụng Động Cơ OCR Python
 
@@ -215,8 +210,6 @@ Nếu bạn muốn xem đầu ra OCR được phủ lên trên ảnh gốc, nhi�
 
 ![Kết quả OCR viết tay hiển thị các hộp bao quanh các từ đã nhận dạng – chuyển ghi chú bằng tay thành văn bản](/images/handwritten_ocr_result.png)
 
-*Văn bản thay thế bao gồm từ khóa chính cho SEO.*
-
 ## Câu Hỏi Thường Gặp
 
 **Q: Điều này có hoạt động trên máy tính bảng hoặc ảnh chụp bằng điện thoại không?**  
@@ -261,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Trích Xuất Văn Bản Từ Hình Ảnh Với Aspose OCR – Hướng Dẫn Từng Bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản – Thực Hiện OCR Trên Hình Ảnh Từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách OCR Văn Bản Hình Ảnh Với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

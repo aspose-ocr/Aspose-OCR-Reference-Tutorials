@@ -29,10 +29,6 @@ title: Jak provést OCR v C# – převést obrázek na text pomocí Aspose OCR
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-text-with-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **how to perform OCR** v aplikaci C# bez boje s nízkoúrovňovým zpracováním obrazu? Nejste sami. Mnoho vývojářů potřebuje spolehlivý způsob, jak **convert image to text**, zejména při práci s naskenovanými dokumenty nebo fotografiemi účtenek. V tomto tutoriálu projdeme přesně kroky, jak načíst obrázek pro OCR, spustit rozpoznávací engine a nakonec přečíst extrahovaný text — vše s Aspose OCR.
@@ -234,8 +230,3 @@ Neváhejte zanechat komentář, pokud narazíte na problém nebo objevíte chytr
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Jak provést OCR na obrázku – provést OCR na obrázku v OCR rozpoznávání obrázků](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

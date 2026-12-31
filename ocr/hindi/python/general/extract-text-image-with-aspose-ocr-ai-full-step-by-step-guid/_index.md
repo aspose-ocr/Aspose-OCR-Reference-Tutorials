@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Aspose OCR और AI का उपयोग करके टेक्स्ट इमेज निकालें। इमेज OCR लोड करना
   सीखें, OCR की सटीकता बढ़ाएँ, OCR त्रुटियों को सुधारें, और AI संसाधनों को कुशलतापूर्वक
   मुक्त करें।
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -63,10 +63,6 @@ title: Aspose OCR और AI के साथ टेक्स्ट इमेज 
 url: /hi/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR & AI के साथ टेक्स्ट इमेज निकालें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **टेक्स्ट इमेज** की सामग्री को क्लाउड सेवाओं पर बहुत खर्च किए बिना कैसे निकाला जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब कच्चा OCR आउटपुट एक गड़बड़ mess जैसा दिखता है, खासकर शोरयुक्त स्कैन में।  
@@ -99,7 +95,7 @@ url: /hi/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-
 लाइब्रेरीज़ को इस तरह इंस्टॉल करें:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -284,8 +280,3 @@ def fix_with_formatting(text, _):
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

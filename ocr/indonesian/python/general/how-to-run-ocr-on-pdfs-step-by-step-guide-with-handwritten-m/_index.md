@@ -24,10 +24,6 @@ title: Cara Menjalankan OCR pada PDF – Panduan Langkah-demi-Langkah dengan Mod
 url: /id/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada PDF – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada PDF multi‑bahasa yang berisi tulisan tangan berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan surat‑surat bersejarah—ekstraksi teks biasa tidak cukup. Panduan ini menunjukkan secara tepat cara menjalankan OCR pada PDF, memuat PDF OCR, beralih ke mode OCR tulisan tangan, dan kemudian memoles hasilnya dengan **model OCR Hugging Face** untuk perbaikan ejaan dan tata bahasa.
@@ -49,8 +45,6 @@ Kami akan membahas semua yang Anda perlukan: mulai dari menginstal Aspose OCR Cl
 - Membersihkan sumber daya AI untuk menghindari kebocoran memori  
 
 Jika Anda pernah mencoba mesin OCR standar dan mendapatkan teks tak terbaca pada catatan tulisan tangan, flag “handwritten OCR mode” adalah pengubah permainan yang Anda lewatkan. Dan berkat model Hugging Face, Anda juga akan mendapatkan penyempurnaan kelas profesional tanpa meninggalkan lingkungan Python Anda.
-
-![diagram alur cara menjalankan OCR](https://example.com/ocr-workflow.png "cara menjalankan OCR")
 
 *Image alt text: diagram alur cara menjalankan OCR*
 
@@ -194,8 +188,3 @@ Cobalah dengan dokumen Anda sendiri, eksperimen dengan model yang berbeda, atau 
 - Selami lebih dalam teknik kuantisasi Hugging Face untuk memperkecil ukuran model lebih jauh.
 
 Selamat bereksperimen dengan OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

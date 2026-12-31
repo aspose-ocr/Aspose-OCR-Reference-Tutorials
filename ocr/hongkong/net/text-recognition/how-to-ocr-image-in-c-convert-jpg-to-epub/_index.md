@@ -20,10 +20,6 @@ title: 如何在 C# 中對圖片進行 OCR – 將 JPG 轉換為 ePub
 url: /zh-hant/net/text-recognition/how-to-ocr-image-in-c-convert-jpg-to-epub/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中 OCR 圖像 – 將 JPG 轉換為 ePub
 
 有沒有想過直接在 C# 主控台應用程式中 **OCR 圖像** 檔案？你並不是唯一有此疑問的人。許多開發者在需要從照片中提取文字，並將文字打包成可閱讀的 ePub 書籍時，常會卡關。
@@ -177,8 +173,3 @@ class EpubExportDemo
 對特定圖像格式有疑問，或想看多頁 ePub 範例嗎？留下評論，我很樂意協助。祝程式開發順利，享受將圖片變成書本的樂趣！  
 
 ![how to OCR image example](/images/ocr-image-to-epub.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Jak wyodrębnić tekst z obrazu przy użyciu Aspose OCR w Javie
 url: /pl/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z obrazu przy użyciu Aspose OCR w Javie
 
 Jeśli potrzebujesz **wyodrębnić tekst z obrazu** plików zawierających mieszankę znaków angielskich, ukraińskich i arabskich, Aspose OCR czyni to proste. W tym samouczku zobaczysz kompletny, gotowy do uruchomienia przykład, który pokazuje, jak **załadować obraz do OCR**, włączyć *wielojęzyczne OCR* i w końcu **uruchomić OCR na obrazie**, aby uzyskać czysty, czytelny tekst. Kroki są wyjaśnione prostym językiem, tak abyś rozumiał zarówno *co* zrobić, jak i *dlaczego* to ma znaczenie.
@@ -295,11 +291,3 @@ Co dalej? Wypróbuj te pomysły:
 - [Załaduj obraz do OCR w Javie – przewodnik krok po kroku](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Automatyczne wykrywanie języka w OCR Java – przewodnik krok po kroku](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Jak włączyć GPU dla OCR w Javie – wyodrębnianie tekstu z obrazu](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

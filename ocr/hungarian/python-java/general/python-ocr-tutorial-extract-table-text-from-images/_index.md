@@ -24,10 +24,6 @@ title: 'Python OCR útmutató: Táblázatszöveg kinyerése képekből'
 url: /hu/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR Bemutató: Táblázatszöveg Kinyerése Képekből
 
 Valaha is szükséged volt egy **python ocr tutorial**-ra, amely valóban megmutatja, hogyan lehet egy táblázatot kihúzni egy beolvasott űrlapról? Nem vagy egyedül. A legtöbb bemutató csak az általános szövegkinyerésnél áll meg, és arra hagy, hogy kitaláld, hogyan izoláld azt a rendezett adatrácsot, amelyre szükséged van.  
@@ -56,7 +52,7 @@ Ha megvannak ezek, merüljünk el—nincs felesleges részlet, csak gyakorlati k
 Először is: szükséged van az Aspose OCR könyvtárra. A csomag a PyPI-n elérhető, így egyetlen `pip` parancs elég.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Most importáld a modult és a szükséges segédfüggvényeket.
@@ -155,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -232,8 +228,3 @@ Ezek a kiterjesztések mind az ebben a **python ocr tutorial**-ban lefedett alap
 ---
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, írj egy megjegyzést alább—szívesen segítek a kinyerés finomhangolásában.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

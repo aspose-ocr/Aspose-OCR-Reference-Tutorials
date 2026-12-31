@@ -61,10 +61,6 @@ title: Zvyšte přesnost OCR s Aspose OCR a AI postprocesorem
 url: /cs/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR pomocí Aspose OCR a AI post‑processoru
 
 Chcete **zlepšit přesnost OCR** bez utrácení peněz za drahé cloudové služby? V tomto tutoriálu vás provedeme tím, jak **načíst obrázek pro OCR**, spustit Aspose OCR a **extrahovat OCR tabulky**, přičemž využijeme AI kontrolu pravopisu jako post‑processor k vyčištění výsledků.  
@@ -85,7 +81,7 @@ Pokud jste někdy zírali na nesrozumitelný text po skenování a pomysleli si:
 
 ## Zlepšení přesnosti OCR – kompletní workflow
 
-Níže je kompletní, spustitelný skript. Zkopírujte jej do souboru s názvem `ocr_enhance.py` a spusťte po instalaci balíčků Aspose (`pip install aspose-ocr aspose-ai`). Kód je úmyslně podrobný: každý řádek je okomentován, abyste pochopili *proč* to děláme, ne jen *co* děláme.
+Níže je kompletní, spustitelný skript. Zkopírujte jej do souboru s názvem `ocr_enhance.py` a spusťte po instalaci balíčků Aspose (`pip install aspose-ocr-python-net aspose-ai`). Kód je úmyslně podrobný: každý řádek je okomentován, abyste pochopili *proč* to děláme, ne jen *co* děláme.
 
 ```python
 # ocr_enhance.py
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Zlepšení přesnosti OCR pomocí kontroly pravopisu v obrázcích](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Zlepšení přesnosti OCR – režim detekce oblastí v OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

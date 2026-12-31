@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Python OCR-handledning som visar hur man extraherar text från en bild
   med Aspose OCR Cloud. Lär dig att ladda en bild för OCR och konvertera bilden till
   vanlig text på några minuter.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -22,10 +22,6 @@ tags:
 title: Python OCR-handledning – Extrahera text från bilder
 url: /sv/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR-handledning – Extrahera text från bilder
 
@@ -225,8 +221,3 @@ Nu när du har bemästrat **python ocr tutorial**, överväg att utforska:
 Känn dig fri att experimentera: prova olika bildformat, justera kontrasten eller byta språk. OCR‑landskapet är brett, och de färdigheter du just har lärt dig är en solid grund för alla dokument‑automatiseringsprojekt.
 
 Lycka till med kodandet, och må din text alltid vara läsbar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

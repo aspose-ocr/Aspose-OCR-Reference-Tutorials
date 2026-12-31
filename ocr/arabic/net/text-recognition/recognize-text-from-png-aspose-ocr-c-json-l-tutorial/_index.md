@@ -23,10 +23,6 @@ title: التعرف على النص من PNG – دليل Aspose OCR C# JSON‑L
 url: /ar/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG – دليل Aspose OCR الكامل لـ C#
 
 هل احتجت يومًا إلى **التعرف على النص من PNG** لكنك لم تكن متأكدًا أي مكتبة ستعطيك نتائج نظيفة سطرًا بسطر؟ لست وحدك. في العديد من تطبيقات الأعمال الصغيرة، تكون الإيصال صورة PNG، واستخراج المبلغ أو التاريخ أو اسم التاجر هو نقطة ألم يومية.  
@@ -244,8 +240,3 @@ class JsonLExample
 جرّبه مع بعض الإيصالات التجريبية، عدّل عتبة الثقة، وسترى كيف يتحول كومة من الصور المشوشة إلى بيانات منظمة جاهزة للتحليل. عندما تشعر بالراحة، استكشف معالجة الدفعات أو أضف نموذج ML صغير لتصنيف فئات النفقات تلقائيًا.
 
 هل لديك أسئلة أو اكتشفت تعديلًا ذكيًا؟ اترك تعليقًا أدناه — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

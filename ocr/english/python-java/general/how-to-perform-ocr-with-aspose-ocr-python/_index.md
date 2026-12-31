@@ -57,10 +57,6 @@ title: How to Perform OCR with Aspose OCR Python
 url: /python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Perform OCR with Aspose OCR Python
 
 Ever wondered **how to perform OCR** on a receipt, invoice, or any scanned document using Python? You're not the only one. In many real‑world projects, extracting text from images is the first step toward automation, analytics, or archiving.  
@@ -82,7 +78,7 @@ No prior experience with Aspose is required; just a working Python 3 environme
 | Requirement | Why it matters |
 |-------------|----------------|
 | Python 3.8+ | Aspose OCR’s wheels target modern interpreters |
-| `aspose-ocr` package (`pip install aspose-ocr`) | The core library that performs the heavy lifting |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | The core library that performs the heavy lifting |
 | A sample image (e.g., `receipt.tif`) | We need something to feed into the engine |
 | Basic `json` knowledge | We'll parse the OCR output into a Python dict |
 
@@ -267,17 +263,9 @@ if __name__ == "__main__":
 
 Running this gives you the same concise output as earlier,
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

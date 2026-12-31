@@ -22,10 +22,6 @@ title: オフラインで中国語テキストを認識する – 完全C#ガイ
 url: /ja/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オフラインで中国語テキストを認識する – 完全 C# ガイド
 
 スキャンした文書から **中国語テキストを認識** したいが、アプリがインターネットに接続できない環境で動作する必要がありますか？ 同じ壁にぶつかっているのはあなただけではありません。多くの企業やエッジデバイスのシナリオでは、ネットワークがファイアウォールで遮断されているか、単に利用できません。そのため OCR エンジンを完全にオフラインで動作させる必要があります。
@@ -204,8 +200,3 @@ Aspose.OCR を使って **中国語テキストを完全オフラインで認識
 ---  
 
 ![認識された中国語テキストを示すコンソール出力のスクリーンショット](/images/recognize-chinese-text-console.png "認識された中国語テキストのコンソール出力")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

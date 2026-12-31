@@ -44,10 +44,6 @@ title: Cara Mendapatkan OCR di Java – Panduan Lengkap untuk Mengekstrak Teks M
 url: /id/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan OCR di Java – Panduan Lengkap untuk Mengekstrak Teks Mentah
 
 Pernah bertanya-tanya **cara mendapatkan OCR** hasil tanpa pembersihan otomatis dari pustaka? Mungkin Anda sedang menangani catatan tulisan tangan dan membutuhkan karakter persis yang dilihat mesin, bukan versi “cantik”. Dalam tutorial ini kami akan menunjukkan contoh langsung yang memperlihatkan **cara mendapatkan OCR** output, cara **mengekstrak teks mentah**, dan mengapa Anda mungkin ingin **mematikan koreksi ejaan** saat mengenali teks tulisan tangan. Pada akhir tutorial Anda juga akan tahu **cara memuat gambar** ke dalam mesin Aspose OCR tanpa masalah.
@@ -282,8 +278,3 @@ Cobalah itu, dan jangan ragu meninggalkan pertanyaan di kolom komentar. Selamat 
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [mengenali gambar teks dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

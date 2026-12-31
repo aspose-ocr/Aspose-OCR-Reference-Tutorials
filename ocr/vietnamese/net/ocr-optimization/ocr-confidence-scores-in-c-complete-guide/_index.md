@@ -31,10 +31,6 @@ title: Điểm tin cậy OCR trong C# – Hướng dẫn toàn diện
 url: /vi/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điểm tin cậy OCR trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi cách **điểm tin cậy OCR** khi cần *trích xuất văn bản từ hình ảnh* chưa? Có thể bạn đang cố **đọc hình ảnh biên lai** để theo dõi chi phí và muốn biết ký tự nào mà engine không chắc chắn. Tin tốt? Với Aspose.OCR, bạn có thể lấy phần trăm tin cậy, hộp bao và văn bản thuần từ một tệp JPG chỉ trong vài dòng C#.
@@ -82,7 +78,7 @@ These namespaces give you access to `OcrEngine`, `OcrOptions`, and the result ty
 
 ## Bước 2 – Lấy điểm tin cậy OCR và hộp bao OCR
 
-This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph). The H2 header itself contains the primary keyword, satisfying the SEO rule.
+This is the heart of the tutorial. We’ll configure the engine so that each recognized character comes with a **confidence score** and a **bounding box** (the rectangle that encloses the glyph).
 
 ```csharp
 // Step 2: Initialize the OCR engine and request detailed output
@@ -259,8 +255,3 @@ Happy coding, and may your confidence scores always stay high!
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách lấy các lựa chọn ký tự OCR cho các ký tự đã nhận dạng trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية تشغيل OCR على ملفات PDF – دليل خطوة ب�
 url: /ar/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على ملفات PDF – دليل كامل
 
 هل تساءلت يومًا **كيف تشغّل OCR** على ملف PDF متعدد اللغات يحتوي على خط يد فوضوي؟ لست وحدك. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير أو أرشفة الرسائل التاريخية—استخراج النص العادي ليس كافيًا. يوضح لك هذا الدليل بالضبط كيفية تشغيل OCR على ملفات PDF، تحميل PDF OCR، التبديل إلى وضع OCR للخط اليدوي، ثم تحسين النتائج باستخدام **نموذج OCR من Hugging Face** لتصحيح الإملاء والقواعد.
@@ -52,8 +48,6 @@ url: /ar/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 إذا جربت محرك OCR عادي وحصلت على نص غير مفهوم في الملاحظات المكتوبة بخط اليد، فإن علمية **وضع OCR للخط اليدوي** هي ما كنت تفتقده. وبفضل نموذج Hugging Face، ستحصل أيضًا على صقل احترافي دون مغادرة بيئة Python الخاصة بك.
 
 ---
-
-![مخطط سير عمل تشغيل OCR](https://example.com/ocr-workflow.png "مخطط سير عمل تشغيل OCR")
 
 *نص بديل للصورة: مخطط سير عمل تشغيل OCR*
 
@@ -219,8 +213,3 @@ spell_corrector.free_resources()
 - تعمّق في تقنيات تقليل حجم النماذج في Hugging Face لتصغير حجم النموذج أكثر.
 
 تمنياتنا لك ببرمجة OCR ممتعة!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

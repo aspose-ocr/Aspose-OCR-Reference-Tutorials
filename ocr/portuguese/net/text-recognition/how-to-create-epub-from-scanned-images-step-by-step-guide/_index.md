@@ -24,10 +24,6 @@ title: Como criar ePub a partir de imagens escaneadas – Guia passo a passo
 url: /pt/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar ePub a partir de Imagens Escaneadas – Tutorial Completo em C#
 
 Já se perguntou **como criar ePub** a partir de uma foto de uma página de livro? Você não está sozinho. Muitos desenvolvedores precisam transformar livros de papel legados em arquivos digitais ePub, mas o processo costuma parecer montar um quebra‑cabeça sem a imagem de referência.  
@@ -286,9 +282,3 @@ Em seguida, experimente ampliar o tutorial: adicione um índice, incorpore as di
 --- 
 
 *Imagem ilustrando o fluxo de trabalho (texto alternativo: “como criar epub a partir de imagem escaneada usando Aspose OCR e bibliotecas ePub”)*  
-![como criar epub a partir de imagem escaneada usando Aspose OCR e bibliotecas ePub](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

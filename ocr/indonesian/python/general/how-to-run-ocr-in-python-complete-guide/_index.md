@@ -45,10 +45,6 @@ title: Cara Menjalankan OCR di Python – Panduan Lengkap
 url: /id/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR di Python – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana menjalankan OCR** pada sekumpulan PDF yang dipindai tanpa menghabiskan berjam‑jam mengatur parameter? Anda tidak sendirian. Dalam banyak proyek, rintangan pertama hanyalah mendapatkan teks yang dapat diandalkan dari sebuah gambar, dan perbedaan antara hasil yang goyah dan ekstraksi yang bersih seringkali bergantung pada beberapa langkah cerdas.
@@ -291,8 +287,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Menggunakan OCR - Teknik Lanjutan dengan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Tingkatkan Akurasi OCR – Mode Deteksi Area dalam OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

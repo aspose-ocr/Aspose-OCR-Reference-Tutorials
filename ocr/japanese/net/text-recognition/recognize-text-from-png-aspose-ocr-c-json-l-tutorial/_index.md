@@ -21,10 +21,6 @@ title: PNGからテキストを認識する – Aspose OCR C# JSON‑L チュー
 url: /ja/net/text-recognition/recognize-text-from-png-aspose-ocr-c-json-l-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from png – Full Aspose OCR C# Guide
 
 PNG ファイルから **テキストを認識** したいけれど、どのライブラリが行単位できれいに結果を出してくれるか分からない、ということはありませんか？ 小規模ビジネスアプリでは、領収書が PNG 画像として保存されており、金額・日付・店舗名を抜き出すのが日々の課題です。
@@ -242,8 +238,3 @@ Aspose OCR を使って **PNG からテキストを認識** し、**領収書か
 サンプル領収書で試し、信頼度閾値を調整すれば、ノイズだらけの画像スタックが構造化データに変わります。慣れたらバッチ処理や、費用カテゴリを自動分類する小さな機械学習モデルの組み込みにも挑戦してみてください。
 
 質問や便利なカスタマイズがあれば、下のコメントでぜひ共有してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

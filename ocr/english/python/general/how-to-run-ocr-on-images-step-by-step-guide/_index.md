@@ -22,10 +22,6 @@ title: How to Run OCR on Images – Step‑by‑Step Guide
 url: /python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR – Complete Tutorial for Accurate Text Extraction
 
 Ever wondered **how to run OCR** on a screenshot that’s riddled with typos? You’re not alone. In many projects, developers need to pull clean, searchable text from scanned documents, receipts, or even memes, and the raw output can be messy. The good news? With a few lines of Python you can load an image, run the OCR engine, and then boost the results with an AI‑enhanced post‑processor.  
@@ -198,10 +194,3 @@ You now know **how to run OCR** on any picture, from loading the image to extrac
 Ready for the next challenge? Try integrating **extract text from image** into a searchable database, or experiment with custom post‑processing rules tailored to your domain. The sky’s the limit, and with the right pipeline you’ll rarely see a typo slip through again.
 
 Happy coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,17 +51,11 @@ title: Aspose OCRで画像をテキストに変換 – バッチ処理ガイド
 url: /ja/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCRで画像をテキストに変換 – 完全ガイド
 
 各ファイルを手動で開くことなく、**画像をテキストに変換**する方法を考えたことがありますか？ あなたは一人ではありません。多くの開発者は、特に出力要件が各文書の最初の行だけである場合、スケールで**OCRで画像を処理**する必要があるときに壁にぶつかります。
 
 このチュートリアルでは、Aspose OCR の `BatchRecognizer` を使用して **バッチ OCR 処理** を実行し、進行状況イベントにフックし、最終的にすべての画像の **最初の行テキストを出力** する実用的なエンドツーエンド ソリューションを順を追って解説します。余計な説明は省き、すぐにコンソール アプリに貼り付けて実行できるコードだけを提供します。
-
-> ![Aspose OCRを使用した画像のテキスト変換](https://example.com/convert-images-to-text.png "Aspose OCRで画像をテキストに変換するイラスト")
 
 ## 学べること
 
@@ -203,8 +197,3 @@ Meeting Minutes – 2024
 - [Aspose.OCR for .NETでリストを使用したバッチOCR画像処理方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [フォルダー上でOCR操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCRを使用した言語選択付きC#で画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

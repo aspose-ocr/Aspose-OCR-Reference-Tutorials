@@ -24,10 +24,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Hướng dẫn Async C# đầy đủ
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc nên chọn API nào? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi có một tệp TIFF lớn hoặc PDF đã quét và muốn trích xuất các từ nhanh chóng. Tin tốt là gì? Với Aspose OCR, bạn có thể **nhận dạng văn bản từ hình ảnh** chỉ trong vài dòng C#—và thực hiện một cách bất đồng bộ để giao diện người dùng của bạn luôn phản hồi.
@@ -202,8 +198,3 @@ Chúc lập trình vui vẻ, và mong ảnh của bạn luôn rõ nét!
 - Tìm hiểu cách **trích xuất văn bản từ tài liệu** PDF bằng Aspose.PDF.  
 - Khám phá các cài đặt OCR đặc thù cho ngôn ngữ đa dạng.  
 - Tích hợp luồng OCR async vào ASP.NET Core Web API để xử lý tài liệu ngay tại chỗ.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,12 +57,6 @@ url: /th/java/ocr-operations/perform-ocr-detect-areas-mode/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java image to text โดยใช้ Aspose.OCR Detect Areas Mode
 
 ## บทนำ
@@ -214,10 +208,3 @@ A: มี, คุณสามารถหาการสนับสนุนแ
 - [จดจำข้อความจากภาพด้วย Aspose Ocr Full Java Ocr Tutorial](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [แปลงภาพเป็นข้อความ – จดจำข้อความจากภาพและดึงสี่เหลี่ยมพื้นที่ข้อความ](/ocr/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

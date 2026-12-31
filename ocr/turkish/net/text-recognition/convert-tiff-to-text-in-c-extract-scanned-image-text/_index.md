@@ -22,10 +22,6 @@ title: C# ile TIFF'i Metne Dönüştür – Tarama Görüntüsü Metnini Çıkar
 url: /tr/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'i Metne Dönüştür – C#'ta Tarama Görüntüsü Metnini Çıkarma
 
 C#'ta **TIFF'i metne dönüştürmek** mi istiyorsunuz? Çok sayfalı taranmış görüntülerle, aranabilir metinlere dönüşmeyi reddedenlerle yalnız değilsiniz.  
@@ -219,8 +215,3 @@ namespace TiffToTextDemo
 ```
 
 `Program.cs` olarak kaydedin, `dotnet run` komutunu çalıştırın ve metni izleyin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

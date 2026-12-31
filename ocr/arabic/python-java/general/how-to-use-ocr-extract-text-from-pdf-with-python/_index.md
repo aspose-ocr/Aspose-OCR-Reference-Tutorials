@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية استخدام تقنية OCR على ملفات PDF الممسوحة ضوئياً، استخراج النص من
   PDF، تشغيل OCR على PDF، وتحويل PDF الممسوح إلى ملفات قابلة للبحث في بضع خطوات.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: كيفية استخدام OCR – استخراج النص من PDF باستخدام بايثون
 url: /ar/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخدام OCR – استخراج النص من PDF باستخدام Python
 
@@ -224,8 +220,3 @@ python ocr_pdf.py YOUR_DIRECTORY/contract.pdf -o YOUR_DIRECTORY/contract_searcha
 ![مثال على كيفية استخدام OCR](/images/ocr_workflow.png "كيفية استخدام OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

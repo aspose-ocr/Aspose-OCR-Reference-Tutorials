@@ -38,10 +38,6 @@ title: Cara melakukan OCR pada gambar menggunakan Aspose OCR dan AI post‑proce
 url: /id/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan OCR pada gambar menggunakan Aspose OCR dan AI post‑processor di Python
 
 Jika Anda perlu **perform OCR on image** file di Python, tutorial ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan belajar cara **load image for OCR**, menjalankan mesin Aspose OCR, dan **recognize text from receipt** dokumen dengan post‑processing berbasis AI opsional.
@@ -53,7 +49,7 @@ Kami akan membahas setiap langkah, mulai dari menginstal SDK hingga melepaskan s
 Sebelum Anda memulai, pastikan Anda memiliki:
 
 - Python 3.8+ terinstal  
-- Aspose OCR untuk Python via pip (`pip install aspose-ocr`)  
+- Aspose OCR untuk Python via pip (`pip install aspose-ocr-python-net`)  
 - Akses internet untuk mengunduh model AI opsional  
 - Contoh gambar kwitansi (`receipt.png`) ditempatkan di direktori yang diketahui  
 
@@ -62,7 +58,7 @@ Tidak diperlukan layanan eksternal tambahan; kode dijalankan secara lokal dan me
 ## Langkah 1: Instal paket yang diperlukan
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Paket `aspose-ocr` berisi kelas `OcrEngine` dan post‑processor `AsposeAI` yang akan kami gunakan untuk **perform OCR on image** file.
@@ -226,11 +222,5 @@ Selamat coding!
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
-- [Konversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cara Melakukan OCR di C# – Ekstrak Teks dari Gambar Menggunakan Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

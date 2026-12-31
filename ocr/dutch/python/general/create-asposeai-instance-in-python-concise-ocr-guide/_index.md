@@ -55,10 +55,6 @@ title: Maak een AsposeAI‑instantie in Python – beknopte OCR‑gids
 url: /nl/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een AsposeAI‑instantie in Python – beknopte OCR‑gids
 
 Als je een **AsposeAI‑instantie** in Python moet **maken**, leidt deze tutorial je stap voor stap door het proces. Of je nu een document‑verwerkingspipeline bouwt of experimenteert met OCR, je ziet hoe je het object kunt opzetten met zowel de standaardinstellingen als een aangepaste logging‑callback.
@@ -80,7 +76,7 @@ Het hebben van deze vereisten zorgt ervoor dat de code zonder extra configuratie
 Het eerste wat je moet doen is de officiële Aspose OCR SDK aan je omgeving toevoegen. Het pakket heet `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Waarom dit belangrijk is:** Het `aspose-ocr`‑wheel bevat de `AsposeAI`‑klasse en alle native afhankelijkheden die nodig zijn voor OCR op het apparaat. Als je deze stap overslaat, krijg je een `ImportError` wanneer je probeert `AsposeAI` te importeren.
@@ -201,11 +197,4 @@ Als het bestand ontbreekt of de afbeelding niet wordt ondersteund, zal de logger
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar tekst converteren: Tekst extraheren uit afbeelding met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Hoe AI te loggen met Aspose OCR – Voorbeeld van aangepaste logger](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Hoe afbeeldingstekst OCR‑en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

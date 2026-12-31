@@ -24,10 +24,6 @@ title: Cách OCR PDF trong C# – Hướng dẫn từng bước
 url: /vi/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** trực tiếp từ ứng dụng C# của mình chưa? Có thể bạn có một đống hoá đơn đã quét và cần trích xuất văn bản mà không phải sao chép thủ công. Đó là một vấn đề phổ biến, đặc biệt khi các PDF là dạng hình ảnh và việc trích xuất văn bản truyền thống không hoạt động.  
@@ -253,10 +249,3 @@ Bây giờ bạn đã có một câu trả lời toàn diện, đầu‑tới‑
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa kết quả OCR vào công cụ tìm kiếm toàn văn như Lucene.NET, hoặc tạo PDF có thể tìm kiếm bằng cách phủ lên văn bản đã nhận dạng lên các hình ảnh gốc. Không có giới hạn, và bạn đã có công cụ để thực hiện.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

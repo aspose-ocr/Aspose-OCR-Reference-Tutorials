@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Tanulja meg, hogyan listázhatja a gyorsítótárazott AI modelleket az AI
   SDK Pythonban. Tartalmaz lépéseket a modell gyorsítótár könyvtárának lekéréséhez
   és a helyi AI modellek hatékony kezeléséhez.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: Gyorsítótárazott AI modellek listázása Pythonban – Teljes útmutató
 url: /hu/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Gyorsítótárazott AI modellek listázása Pythonban – Teljes útmutató
 
@@ -165,8 +160,6 @@ Windows alatt például `C:\Users\you\AppData\Local\ai\models` formátumban jele
 ---
 
 ## Vizuális összefoglaló
-
-![Diagram showing how to list cached AI models, retrieve their names, and locate the cache directory](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Diagram, amely bemutatja a **gyorsítótárazott AI modellek listázásának** folyamatát az AI SDK használatával Pythonban.
 
@@ -312,8 +305,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

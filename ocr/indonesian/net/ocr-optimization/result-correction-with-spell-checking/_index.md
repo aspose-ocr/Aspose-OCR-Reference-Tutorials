@@ -15,10 +15,6 @@ url: /id/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tingkatkan Akurasi OCR dengan Pemeriksaan Ejaan pada Gambar
 
 Saat Anda bekerja dengan Optical Character Recognition (OCR), tujuan utama adalah untuk **meningkatkan akurasi OCR** sehingga teks yang diekstrak cocok dengan gambar asli secara sempurna. Kata yang salah eja merupakan sumber kesalahan yang umum, terutama ketika gambar sumber berisik atau menggunakan font yang tidak biasa. Aspose.OCR untuk .NET menawarkan kemampuan pemeriksaan ejaan bawaan yang tidak hanya memperbaiki kesalahan tersebut tetapi juga memungkinkan Anda memperluas mesin dengan kamus khusus. Dalam tutorial ini Anda akan belajar cara menggunakan pemeriksaan ejaan untuk meningkatkan hasil OCR, melihat output sebelum‑dan‑sesudah, serta menemukan cara menyesuaikan proses koreksi sesuai kebutuhan bahasa Anda.
@@ -168,10 +164,3 @@ A5: Kunjungi [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16) untuk dukunga
 **Terakhir Diperbarui:** 2026-04-29  
 **Diuji Dengan:** Aspose.OCR untuk .NET versi terbaru  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

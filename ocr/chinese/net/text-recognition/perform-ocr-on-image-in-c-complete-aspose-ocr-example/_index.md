@@ -42,10 +42,6 @@ title: 在 C# 中对图像进行 OCR – 完整的 Aspose OCR 示例
 url: /zh/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像执行 OCR – 完整的 Aspose OCR 示例
 
 是否曾经需要在 C# 控制台应用中**对图像文件执行 OCR**，但不确定如何提取文本并整齐地保存？你并不是唯一遇到这种情况的人。在许多自动化流程中——比如发票数字化或多语言文档归档——将图片转换为可搜索文本并随后**c# write json file**，是一项真正的生产力提升。
@@ -269,7 +265,6 @@ JSON saved to C:\Projects\OcrDemo\result.json
 
 动手试一试，调整语言设置，观察 OCR 准确率的提升。如遇问题，请查阅 Aspose.OCR 文档或在下方留言——祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能并探索替代实现方式，每篇都提供完整的可运行代码示例和逐步解释。
@@ -277,8 +272,3 @@ JSON saved to C:\Projects\OcrDemo\result.json
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

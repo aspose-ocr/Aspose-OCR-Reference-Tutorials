@@ -30,10 +30,6 @@ title: Özel OCR Son İşlemci ile OCR Metnini Temizleme – Tam Python Kılavuz
 url: /tr/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel OCR Son İşlemcisi ile OCR Metnini Temizleme – Tam Python Rehberi
 
 Hiç **OCR metnini temizleme** ihtiyacı duydunuz mu, ancak ham çıktı satır sonları, gereksiz boşluklar ve düşük güvenilirlikli karakterler yüzünden sorun çıkarıyordu? Tek başınıza değilsiniz. Gerçek dünyadaki birçok işlem hattında OCR motoru size bir metin yığını ve bir güven skoru verir ve bunu nasıl faydalı bir şeye dönüştüreceğinizi siz bulmak zorundasınız.  
@@ -260,11 +256,5 @@ Kodu istediğiniz gibi ayarlamaktan, farklı güven eşikleri denemekten veya ge
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım kod örnekleri içerir.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Recognize Page Rectangles for OCR Text Recognition in Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

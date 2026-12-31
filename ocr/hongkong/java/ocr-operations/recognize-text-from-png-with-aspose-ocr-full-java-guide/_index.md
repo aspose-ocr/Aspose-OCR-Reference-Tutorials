@@ -18,10 +18,6 @@ title: 使用 Aspose OCR 從 PNG 識別文字 – 完整 Java 指南
 url: /zh-hant/java/ocr-operations/recognize-text-from-png-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 辨識文字 – 完整 Java 教學
 
 是否曾需要 **從 png 讀取文字**，卻不確定哪個函式庫能妥善處理多語言混合的情況？你並不孤單——許多開發者在必須讀取收據、護照或多語言標示時，都會卡在這裡。
@@ -217,8 +213,3 @@ public class MixedLangExample {
 現在你已掌握一個完整的端到端範例，展示如何 **從 png 辨識文字**、**從影像擷取文字**，以及 **啟用自動語言偵測** 以處理多語言內容。程式碼已完整、說明涵蓋「如何」與「為什麼」，且提供了預期輸出供你驗證在本機是否正常運作。
 
 有其他使用情境嗎？歡迎留言、分享你的發現，或探索上方的後續步驟。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

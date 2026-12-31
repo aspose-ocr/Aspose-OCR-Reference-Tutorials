@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Wykonaj OCR na PDF przy użyciu Pythona — dowiedz się, jak załadować PDF
   do OCR, wyodrębnić tekst z stron PDF i efektywnie podglądać rozpoznany tekst.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -49,10 +49,6 @@ tags:
 title: Przeprowadź OCR na PDF za pomocą Pythona – Kompletny przewodnik
 url: /pl/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wykonaj OCR na PDF za pomocą Pythona – Kompletny przewodnik
 
@@ -302,8 +298,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wykonać OCR PDF w .NET z Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Jak wykonać ekstrakcję tekstu z obrazu ze strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Javy](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

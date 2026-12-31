@@ -51,10 +51,6 @@ title: Δημιουργία Αναζητήσιμου PDF με Python – Οδη�
 url: /el/python-java/general/create-searchable-pdf-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF με Python – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη σελίδα χωρίς να χρειάζεται να χειρίζεστε δεκάδες εργαλεία; Δεν είστε μόνοι. Σε πολλές εργασιακές ροές, ένα σαρωμένο TIFF ή JPEG αποθηκεύεται σε κοινόχρηστο δίσκο, και το επόμενο άτομο πρέπει να αντιγράψει‑επικολλήσει το κείμενο χειροκίνητα—πρόσφορο, επιρρεπές σε σφάλματα και χρονοβόρο.  
@@ -64,14 +60,14 @@ url: /el/python-java/general/create-searchable-pdf-with-python-step-by-step-guid
 ## Τι Θα Χρειαστεί
 
 - Python 3.9+ (οποιαδήποτε πρόσφατη έκδοση λειτουργεί)
-- `aspose-ocr` and `aspose-pdf` packages (εγκαθίστανται μέσω `pip install aspose-ocr aspose-pdf`)
+- `aspose-ocr` and `aspose-pdf` packages (εγκαθίστανται μέσω `pip install aspose-ocr-python-java aspose-pdf`)
 - Ένα αρχείο σαρωμένης εικόνας (`.tif`, `.png`, `.jpg`, ή ακόμη και μια σελίδα PDF που είναι μόνο εικόνα)
 - Μέτρια ποσότητα RAM (η μηχανή OCR είναι ελαφριά· ακόμη και ένα laptop το διαχειρίζεται)
 
 > **Συμβουλή:** Αν χρησιμοποιείτε Windows, ο πιο εύκολος τρόπος για να αποκτήσετε τα πακέτα είναι να εκτελέσετε την εντολή σε ένα ανυψωμένο παράθυρο PowerShell.
 
 ```bash
-pip install aspose-ocr aspose-pdf
+pip install aspose-ocr-python-java aspose-pdf
 ```
 
 Τώρα που οι προαπαιτήσεις έχουν καλυφθεί, ας βουτήξουμε στον κώδικα.
@@ -229,14 +225,8 @@ pdf_save_options.compression = "None"
 
 ![Διάγραμμα που δείχνει τη ροή από σαρωμένη εικόνα → μηχανή OCR → αναζητήσιμο PDF (create searchable pdf)](searchable-pdf-flow.png "Create searchable pdf flow diagram")
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σειρά;
 
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Μετατροπή Εικόνων σε PDF C# – Αποθήκευση Αποτελέσματος OCR Πολλαπλών Σελίδων](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

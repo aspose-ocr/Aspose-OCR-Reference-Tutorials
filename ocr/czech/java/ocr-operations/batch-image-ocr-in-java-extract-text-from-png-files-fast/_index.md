@@ -23,10 +23,6 @@ title: Dávkový OCR obrázků v Javě – Rychle extrahujte text z PNG souborů
 url: /cs/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hromadné OCR obrázků v Javě – Rychlé získání textu z PNG souborů
 
 Už jste někdy potřebovali spustit **hromadné OCR obrázků** na složku PNG skenů, ale obávali jste se rychlosti? Nejste v tom sami. V mnoha reálných projektech—digitalizace faktur, archivace naskenovaných knih nebo zpracování účtenek—vývojáři musí **extrahovat text z PNG** obrázků rychle a spolehlivě.  
@@ -225,8 +221,3 @@ Jste připraveni na další krok? Zkuste přepnout jazyk na francouzštinu, expe
 Šťastné programování a ať je vaše extrakce textu rychlá a přesná! 
 
 ![Diagram ukazující paralelní OCR pracovníky zpracovávající více PNG souborů](/images/batch-ocr-diagram.png){: .center alt="Diagram zpracování hromadného OCR obrázků"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

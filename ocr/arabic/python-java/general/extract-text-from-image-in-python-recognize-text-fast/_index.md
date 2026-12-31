@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: استخراج النص من الصورة باستخدام OCR في بايثون. تعلّم كيفية التعرف على
   النص من الصورة، تحميل الصورة للـ OCR، وتعيين لغة الـ OCR في بضع أسطر فقط.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image
@@ -29,10 +29,6 @@ tags:
 title: استخراج النص من الصورة في بايثون – التعرف على النص بسرعة
 url: /ar/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج النص من الصورة باستخدام بايثون – التعرف على النص بسرعة
 
@@ -199,8 +195,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

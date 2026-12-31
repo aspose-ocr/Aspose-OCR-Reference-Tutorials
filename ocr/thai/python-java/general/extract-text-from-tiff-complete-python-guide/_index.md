@@ -19,10 +19,6 @@ title: ดึงข้อความจากไฟล์ TIFF – คู่ม
 url: /th/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจาก TIFF – คู่มือ Python ฉบับสมบูรณ์
 
 ต้องการ **ดึงข้อความจากภาพ TIFF** ในโปรเจกต์ Python ของคุณหรือไม่? คู่มือนี้จะแสดงวิธี **แปลง TIFF เป็นข้อความ** ด้วยไลบรารี Aspose OCR และทำให้เข้าใจง่ายแม้สำหรับผู้เริ่มต้น  
@@ -53,7 +49,7 @@ url: /th/python-java/general/extract-text-from-tiff-complete-python-guide/
 สิ่งแรกที่ต้องทำคือให้ได้แพ็กเกจ `aspose-ocr` ซึ่งโฮสต์บน PyPI ดังนั้นการติดตั้งด้วย `pip` ธรรมดาก็เพียงพอ
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อแยกการพึ่งพาออกจากกัน มันช่วยป้องกันการชนกันของเวอร์ชันกับโปรเจกต์อื่นที่คุณอาจกำลังทำอยู่
@@ -256,11 +252,4 @@ python extract_tiff_text.py /path/to/your/input.tif
 
 ---
 
-![Diagram showing the OCR flow from TIFF file to extracted text](https://example.com/placeholder-image.png "ดึงข้อความจาก TIFF ด้วย Python")
-
 *ข้อความแทนภาพ: ดึงข้อความจาก TIFF ด้วย Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

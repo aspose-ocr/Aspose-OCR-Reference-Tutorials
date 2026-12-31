@@ -24,10 +24,6 @@ title: Come raddrizzare l'immagine ed estrarre il testo in C# – Guida completa
 url: /it/net/ocr-optimization/how-to-deskew-image-and-extract-text-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine ed estrarre testo in C# – Guida completa
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** prima di passarla a un motore OCR? Non sei solo. Una scansione storta può trasformare un'estrazione di testo perfetta in un gioco di indovinelli, soprattutto quando l'immagine è anche rumorosa o a basso contrasto. In questo tutorial vedremo passo passo come raddrizzare, pulire e illuminare un'immagine così da poter **estrarre testo dall'immagine** in modo affidabile. Lungo il percorso tratteremo anche **come rimuovere il rumore**, **come aumentare il contrasto** e infine **come estrarre il testo** usando Aspose.OCR.
@@ -42,8 +38,6 @@ Alla fine di questa guida avrai un programma C# pronto all'uso che prende un PNG
 - Qualsiasi IDE ti piaccia—Visual Studio, Rider o VS Code vanno bene.
 
 Questo è tutto. Nessuna libreria nativa aggiuntiva, nessun servizio esterno.
-
-![esempio di come correggere l'inclinazione dell'immagine – prima e dopo l'elaborazione](image-placeholder.png)
 
 *(Testo alternativo dell'immagine: esempio di come correggere l'inclinazione dell'immagine – prima e dopo l'elaborazione)*
 
@@ -242,8 +236,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

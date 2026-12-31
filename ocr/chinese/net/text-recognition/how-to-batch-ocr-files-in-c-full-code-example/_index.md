@@ -22,10 +22,6 @@ title: 如何在 C# 中批量 OCR 文件 – 完整代码示例
 url: /zh/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批量 OCR 文件 – 完整指南
 
 是否曾想过 **如何批量 OCR** 一堆 PDF 和图像扫描文件，而不必为每个文件单独编写循环？你并不孤单。大多数开发者在一次性处理数十页文本时都会遇到这个难题。好消息是？使用 Aspose OCR，你可以将文件集合一次性传递给同一个引擎，让它完成繁重的工作。
@@ -213,8 +209,3 @@ class Program
 - **替代库**：如果你在寻找开源方案，可比较 Aspose OCR 与 Tesseract.NET——两者都能 **提取扫描 pdf 中的文本**，但在授权方式和开箱即用的准确度上有所不同。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

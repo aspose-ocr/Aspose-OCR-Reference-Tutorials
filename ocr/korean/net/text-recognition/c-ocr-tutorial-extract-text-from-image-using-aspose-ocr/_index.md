@@ -22,10 +22,6 @@ title: c# OCR 튜토리얼 – Aspose OCR을 사용하여 이미지에서 텍스
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 튜토리얼 – Aspose OCR을 사용한 이미지에서 텍스트 추출
 
 이미지 파일에서 **텍스트를 추출**하는 방법을 고민해 본 적 있나요? 실제 애플리케이션에서는 스캔한 청구서를 읽거나, 사진에서 일련 번호를 추출하거나, 단순히 JPG를 검색 가능한 텍스트로 변환해야 할 때가 많습니다. 이 **c# ocr tutorial**에서는 Aspose OCR 라이브러리를 사용해 정확히 어떻게 하는지 보여주며, *recognize text from jpg*와 *convert image to text* 사이의 미묘한 차이점도 다룹니다.
@@ -238,8 +234,6 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 
 ![c# OCR tutorial console output showing extracted text](/images/ocr-console.png)
 
-*Alt text includes the primary keyword to satisfy SEO.*
-
 ## Common Questions & Edge Cases
 
 **Q: Does this work on PDFs?**  
@@ -257,8 +251,3 @@ A: Aspose offers a fully functional evaluation mode with a watermark. For produc
 ## Conclusion
 
 당신은 이제 **c# OCR 튜토리얼**을 마쳤습니다. Aspose OCR을 설치하고 엔진을 초기화한 뒤 **extracting text from image** 파일—특히 JPEG—을 추출하는 전체 과정을 익혔으니, 이제 원하는 곳에 바로 적용해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

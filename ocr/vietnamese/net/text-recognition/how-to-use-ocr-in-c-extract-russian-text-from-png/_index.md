@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản tiếng Nga t
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-russian-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng OCR trong C# – Trích xuất văn bản tiếng Nga từ PNG
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** trong dự án .NET mà không phải mất hàng tuần tìm kiếm thư viện phù hợp chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế, chúng ta cần **đọc văn bản từ PNG**, chuyển những bức ảnh đó thành các chuỗi có thể tìm kiếm, và đôi khi phải lấy các ký tự Cyrillic cho việc xử lý ngôn ngữ tiếng Nga.
@@ -225,8 +221,3 @@ Bước tiếp theo?
 - Kết nối đầu ra với dịch vụ dịch thuật hoặc chỉ mục tìm kiếm để làm cho ứng dụng của bạn thực sự đa ngôn ngữ.
 
 Có câu hỏi về việc xử lý các bản scan nhiễu hoặc tích hợp OCR vào API web? Hãy để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

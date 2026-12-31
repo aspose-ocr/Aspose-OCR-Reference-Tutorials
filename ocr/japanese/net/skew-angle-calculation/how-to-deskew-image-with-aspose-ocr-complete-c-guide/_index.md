@@ -21,10 +21,6 @@ title: Aspose OCRで画像の傾き補正を行う方法 – 完全C#ガイド
 url: /ja/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像のデスクュー – 完全な C# ガイド
 
 画像のデスクューは、傾いた写真からテキストを抽出しようとする際によくあるハードルです。**preprocess image for OCR** に苦労したことがあるなら、**reduces noise** した上で **recognize text from image** できる、きれいで真っ直ぐなファイルの重要性が分かるでしょう。  
@@ -207,8 +203,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 以下はプレースホルダーイラストで、左側に元の傾いた画像、右側にデスクューおよびデノイズされた画像を示しています。
 
-![画像のデスクュー – 前後処理の比較](https://example.com/deskew-before-after.png "画像のデスクュー例")
-
 *Alt text:* 画像のデスクュー – 元画像と処理後画像の視覚的比較。
 
 ## 結論
@@ -216,8 +210,3 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 本稿では Aspose OCR を使用した **how to deskew image**、ノイズ除去による **preprocess image for OCR**、そして C# での **recognize text from image** のクリーンな方法を解説しました。`AdaptiveDeskewFilter`、`NoiseReductionFilter`、およびオプションの `ColorChannelFilter` を連結することで、実際の写真の多くで機能する堅牢なパイプラインが得られます。  
 
 次は何でしょうか？赤チャンネルフィルタを別のものに置き換えてみてください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

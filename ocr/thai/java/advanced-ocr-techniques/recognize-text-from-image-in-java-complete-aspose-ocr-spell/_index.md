@@ -55,10 +55,6 @@ title: แปลงข้อความจากรูปภาพใน Java �
 url: /th/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน Java – คู่มือ Aspose OCR ตรวจสอบการสะกดแบบครบถ้วน
 
 เคยต้องการ **recognize text from image** แต่กังวลว่าผลลัพธ์จะเต็มไปด้วยการพิมพ์ผิดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการสแกนใบเสร็จหรือดิจิไทซ์เอกสาร ข้อความ OCR ดิบดูเหมือนพิมพ์โดยแมวที่ง่วงนอน ข่าวดีคือ? ด้วย Aspose OCR คุณสามารถเปลี่ยนข้อมูลที่เต็มไปด้วยเสียงรบกวนให้เป็นข้อความที่สะอาดและตรวจสอบการสะกด—โดยตรงใน Java  
@@ -273,8 +269,3 @@ Total: $12.99
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: تحويل صورة OCR إلى إكسل – دليل شامل لتحوي�
 url: /ar/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – دليل كامل لتحويل الجداول الممسوحة ضوئياً إلى Excel
 
 هل تساءلت يوماً كيف تقوم بـ **OCR image to Excel** دون قضاء ساعات في كتابة البيانات يدوياً؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يسلمهم العميل جدولاً ممسوحاً ضوئياً ويتوقعون جدول بيانات مرتب. الخبر السار؟ ببضع أسطر من C# و Aspose.OCR يمكنك تحويل تلك الصورة إلى مصنف Excel نظيف في ثوانٍ.
@@ -230,8 +226,3 @@ class ExcelOutputExample
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

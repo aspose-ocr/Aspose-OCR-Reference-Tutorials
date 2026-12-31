@@ -24,10 +24,6 @@ title: exemplo Aspose OCR – Converter texto de imagem para JSON em C#
 url: /pt/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Converter Texto de Imagem para JSON em C#
 
 Já precisou de um **aspose ocr example** que não só leia uma imagem, mas também gere um JSON organizado para processamento posterior? Você não está sozinho. Em muitos projetos—automação de faturas, digitalização de recibos ou até arquivamento simples de documentos—os desenvolvedores se deparam com a mesma barreira: “Como obtenho o resultado do OCR em um formato que minha API aceita?”  
@@ -220,8 +216,6 @@ O exemplo foca em uma única imagem, mas você pode percorrer cada página, exec
 - **Tamanho do JSON:** Se precisar apenas do texto, descarte a propriedade `Regions` para manter a carga útil pequena.  
 - **Verificação de versão:** Este tutorial foi testado com Aspose.OCR 23.9.0; versões mais recentes mantêm a mesma superfície de API, mas sempre confira as notas de lançamento para mudanças incompatíveis.
 
-![Sample OCR JSON output – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Conclusão
 
 Percorremos um **aspose ocr example** completo que lê uma imagem, extrai seu texto e grava o resultado em um arquivo JSON usando puro C#. A solução é autônoma, pronta para produção e fácil de estender—seja para adicionar suporte a idiomas, ajustar limites de confiança ou alimentar o JSON em um serviço downstream.
@@ -229,8 +223,3 @@ Percorremos um **aspose ocr example** completo que lê uma imagem, extrai seu te
 Se você está buscando o próximo passo, experimente encadear este tutorial com um **C# OCR tutorial** que envie o JSON para o Azure Cognitive Search, ou experimente extrair tabelas de faturas. O céu é o limite quando você tem o JSON em mãos.
 
 Tem alguma variação que gostaria de compartilhar? Deixe um comentário, faça um fork do repositório ou me chame no GitHub. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: ocr pdf multi halaman – Konversi ke HTML dengan C# Aspose OCR
 url: /id/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr multi page pdf – Konversi ke HTML dengan C# Aspose OCR
 
 Pernah membutuhkan untuk **ocr multi page pdf** file tetapi tidak yakin bagaimana mempertahankan tata letak aslinya? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika mereka mencoba mengekstrak teks dari PDF sambil mempertahankan kolom, tabel, dan gambar.  
@@ -205,8 +201,6 @@ Sekarang klien mana pun dapat POST sebuah PDF dan menerima array string HTML—s
 
 ## Gambaran Visual
 
-Below is a schematic of the flow (primary keyword appears in the alt text for SEO):
-
 ![diagram alur konversi ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "diagram alur konversi ocr multi page pdf")
 
 *Diagram menunjukkan: Muat PDF → Atur output HTML → Recognize → Simpan HTML per‑halaman.*
@@ -233,8 +227,3 @@ Membuka file apa pun di Chrome menampilkan replika yang setia dari halaman sumbe
 Anda kini memiliki solusi lengkap yang siap produksi untuk file **ocr multi page pdf**, **convert pdf to html**, dan **extract text from pdf** menggunakan Aspose OCR dalam C#. Pendekatan ini menangani dokumen yang dilindungi kata sandi, batch besar, dan bahkan terintegrasi dengan mulus ke dalam web API, memberikan fondasi fleksibel untuk pipeline pemrosesan dokumen apa pun.
 
 Apa selanjutnya? Cobalah menambahkan langkah pasca‑pemrosesan yang menghapus CSS yang tidak diperlukan, atau alirkan HTML ke pengindeks mesin pencari. Anda juga dapat bereksperimen dengan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

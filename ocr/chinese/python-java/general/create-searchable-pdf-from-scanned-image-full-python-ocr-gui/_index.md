@@ -28,10 +28,6 @@ title: 从扫描图像创建可搜索的 PDF – 完整的 Python OCR 指南
 url: /zh/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从扫描图像创建可搜索 PDF – 完整 Python OCR 指南
 
 是否曾想过 **从扫描图片创建可搜索 PDF** 而不必购买昂贵的软件？你并不孤单。在许多办公室，PDF 只是一张平面图像——难以搜索，无法复制粘贴，合规审计时更是噩梦。好消息是，只需几行 Python 代码，就能把静态 PNG 转换为完整的可搜索 PDF，过程比想象中更简单。
@@ -53,8 +49,6 @@ url: /zh/python-java/general/create-searchable-pdf-from-scanned-image-full-pytho
 ## 创建可搜索 PDF – 概览
 
 下面是我们将实现的步骤的高级流程图。  
-
-![创建可搜索 PDF 工作流图](https://example.com/flowchart.png "创建可搜索 PDF 工作流图")
 
 *Alt text: 创建可搜索 PDF 工作流图，展示引擎初始化、图像加载、OCR 识别、PDF 转换以及文件写入。*
 
@@ -266,7 +260,6 @@ python create_searchable_pdf.py
 
 你应该会看到
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步使用 API 功能或探索替代实现方式。每篇资源都提供完整可运行的代码示例和逐步解释。
@@ -274,8 +267,3 @@ python create_searchable_pdf.py
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

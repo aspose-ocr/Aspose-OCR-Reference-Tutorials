@@ -23,10 +23,6 @@ title: Känn igen PDF‑text med Aspose OCR i Java – Komplett guide
 url: /sv/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna pdf-text med Aspose OCR i Java – Komplett guide
 
 Har du någonsin behövt **recognize pdf text** men varit osäker på vilket bibliotek som ger både hastighet och noggrannhet? Du är inte ensam. I många projekt—tänk fakturabehandling, sökbara arkiv eller datamining—är det en nödvändig färdighet att få ren, sökbar text ur en PDF.
@@ -41,8 +37,6 @@ Den goda nyheten är att Aspose OCR för Java gör det enkelt att **recognize pd
 - En IDE eller textredigerare du är bekväm med (IntelliJ, Eclipse, VS Code…).
 
 Det är allt. Inga tunga OCR‑motorer, inga inhemska binärer, bara ren Java.
-
-![Diagram över OCR‑processen som känner igen pdf‑text](https://example.com/ocr-flow.png "Diagram över OCR‑processen som känner igen pdf‑text")
 
 *Bildtext: diagram som visar hur Aspose OCR känner igen pdf‑text från skannade sidor.*
 
@@ -210,8 +204,3 @@ Vi har just gått igenom ett komplett **java ocr example** som visar hur man **r
 Vad blir nästa steg? Försök mata in den extraherade texten i ett sökindex, en naturlig språk‑behandlingspipeline eller en enkel nyckelords‑markör. Du kan också experimentera med olika språk, justera DPI‑inställningarna eller integrera koden i en Spring Boot‑mikrotjänst för OCR på begäran.
 
 Om du stöter på problem—kanske ett minnesproblem med enorma PDF‑filer eller ett språk som inte känns igen—lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla envisa skannade PDF‑filer till sökbar guld!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR 및 AI로 OCR을 개선하는 방법 – 단계별 가이드
 url: /ko/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR를 개선하는 방법 – Aspose OCR 및 AI 전체 튜토리얼
 
 노이즈가 많은 청구서나 저해상도 영수증을 스캔할 때 **OCR를 개선하는 방법**을 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 OCR이 출력하는 원시 텍스트는 오타, 누락된 문자, 혹은 완전한 난독화가 뒤섞여 있는 경우가 많습니다. 좋은 소식은? Aspose OCR과 AI 후처리기를 결합하면 기존 파이프라인을 교체하지 않고도 정확도를 크게 높일 수 있다는 것입니다.
@@ -44,7 +40,7 @@ url: /ko/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide
 **전제 조건** – Python 3.8+ 및 활성 Aspose OCR 라이선스(또는 무료 체험)가 필요합니다. 패키지는 다음 명령으로 설치합니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 그게 전부입니다. 바로 시작해 보겠습니다.
@@ -176,8 +172,3 @@ ai_engine.free_resources()
 다음 단계가 준비되셨나요? 샘플 청구서를 손글씨 양식으로 교체해 보거나, 더 큰 모델을 실험해 보거나, 이 흐름을 웹 서비스에 통합해 실시간 업로드를 처리해 보세요. 가능성은 무한하며, 핵심 패턴—원시 OCR ➜ AI 교정—은 언제나 동일합니다.
 
 행복한 코딩 되세요, 그리고 OCR이 언제나 사람처럼 읽히길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

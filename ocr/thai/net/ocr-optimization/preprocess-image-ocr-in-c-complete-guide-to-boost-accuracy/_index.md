@@ -22,10 +22,6 @@ title: การเตรียมภาพ OCR ใน C# – คู่มือ
 url: /th/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเตรียมภาพ OCR ใน C# – คู่มือฉบับสมบูรณ์เพื่อเพิ่มความแม่นยำ
 
 เคยสงสัยไหมว่า **preprocess image OCR** จะทำอย่างไรให้การสกัดข้อความแม่นยำ? คุณไม่ได้เป็นคนเดียว ภาพที่มีเสียงรบกวนหรือเอียงอาจทำให้เครื่อง OCR ที่สมบูรณ์กลายเป็นเกมเดา ซึ่งน่าหงุดหงิดเมื่อคุณต้องการข้อมูลที่เชื่อถือได้อย่างรวดเร็ว ในบทแนะนำนี้เราจะพาไปผ่านโซลูชันเชิงปฏิบัติที่ไม่เพียงแต่ *loads image C#* แต่ยัง **improve OCR accuracy** ด้วยการใช้ฟิลเตอร์อัจฉริยะก่อนที่คุณจะ **run OCR on image** ไฟล์
@@ -179,8 +175,3 @@ Aspose.OCR มาพร้อมกับฟิลเตอร์หลากห
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้ OCR ของคุณใสเหมือนคริสตัล!
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

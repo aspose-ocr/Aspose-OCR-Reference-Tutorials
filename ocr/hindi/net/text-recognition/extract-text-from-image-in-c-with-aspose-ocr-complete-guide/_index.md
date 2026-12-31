@@ -42,10 +42,6 @@ title: Aspose OCR के साथ C# में इमेज से टेक्
 url: /hi/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ इमेज से टेक्स्ट निकालें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज से टेक्स्ट निकालना** बिना कस्टम न्यूरल नेटवर्क लिखे कैसे संभव है? आप अकेले नहीं हैं। चाहे वह स्कैन किया गया इनवॉइस हो, स्क्रीनशॉट हो, या व्हाइटबोर्ड की धुंधली फोटो, इसे एडिटेबल टेक्स्ट में बदलना एक आम जरूरत है। इस ट्यूटोरियल में हम आपको दिखाएंगे कि **bmp फ़ाइलों से टेक्स्ट पढ़ना** और **फ़ोटो फ़ाइलों पर OCR चलाना** Aspose OCR के async API का उपयोग करके कैसे किया जाता है।
@@ -264,9 +260,6 @@ Extract Text from Image
 
 यदि आपको कोई दिक्कत आती है या सुधार के लिए आइडिया है, तो नीचे कमेंट करके बताएं। Happy coding! 
 
-![इमेज से टेक्स्ट निकालें Aspose OCR के साथ C# में](https://example.com/placeholder-image.png "इमेज से टेक्स्ट निकालें Aspose OCR के साथ C# में")
-
-
 ## अगला आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
@@ -274,8 +267,3 @@ Extract Text from Image
 - [Aspose.OCR के साथ भाषा चयन के साथ इमेज टेक्स्ट निकालें C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose OCR का उपयोग करके स्ट्रीम से इमेज टेक्स्ट एक्सट्रैक्शन](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

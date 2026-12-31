@@ -32,10 +32,6 @@ title: C#'ta El Yazısı Metni Tanıma – Tam Adım Adım Kılavuz
 url: /tr/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # El Yazısı Metni Tanıma C# – Tam Adım‑Adım Kılavuz
 
 El yazısı metni **tanımanız** gerektiğinde ama hangi API'yi seçeceğinizden emin olmadığınız oldu mu? Yalnız değilsiniz—el yazısı notlar her yerde, toplantı karalamalarından sınıf tahtalarına kadar, ve bunları aranabilir dizelere dönüştürmek sihir gibi hissettirebilir.  
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Görüntüden Metin Çıkarma – Aspose.OCR ile Satır Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR'da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/net/text-recognition/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose OCR – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào đáng tin cậy? Trong dự án gần đây, tôi cần một cách đáng tin cậy để lấy các ghi chú viết tay từ những tệp JPEG nhiễu, và Aspose OCR đã chứng tỏ là một lựa chọn vững chắc. Trong hướng dẫn này, bạn sẽ thấy cách **tạo engine OCR**, **tải hình ảnh cho OCR**, **áp dụng bộ lọc median**, và cuối cùng **chạy nhận dạng OCR** để có được đầu ra văn bản sạch sẽ.
@@ -194,8 +190,3 @@ Nếu muốn tiến xa hơn, hãy thử:
 - Kết hợp với `Tesseract` để có giải pháp hybrid khi Aspose gặp khó khăn với một số phông chữ nhất định.
 
 Hãy thoải mái thử nghiệm, điều chỉnh các tham số bộ lọc, và chia sẻ kết quả của bạn trong phần bình luận. Chúc lập trình vui vẻ, và hy vọng hình ảnh của bạn luôn đọc được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

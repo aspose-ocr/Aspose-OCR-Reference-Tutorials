@@ -18,10 +18,6 @@ title: 如何 OCR TIFF – 在 Java 中串流大型 TIFF 並提取文字瓦片
 url: /zh-hant/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何 OCR TIFF – 在 Java 中串流大型 TIFF 並提取文字區塊
 
 有沒有想過 **how to ocr tiff** 檔案太大而無法一次載入記憶體？你並非唯一遇到此問題的人。許多開發者在 TIFF 影像被切割成數十個區塊時卡住，而一般的 `ocrEngine.recognize()` 呼叫會直接失效。  
@@ -224,8 +220,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 接下來的步驟？試著將 `"en"` 換成其他語言，或改用不同的影像格式（`.png`、`.jpg`）。你也可以直接把 OCR 結果寫入搜尋索引或 PDF 產生器。模式不變：串流 → 拼接 → 辨識。
 
 對於需要處理上百個區塊的擴充需求，或在錯誤處理上有疑問，歡迎在下方留言，我們一起討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

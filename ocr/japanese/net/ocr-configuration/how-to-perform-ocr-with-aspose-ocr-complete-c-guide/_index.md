@@ -49,10 +49,6 @@ title: Aspose.OCRでOCRを実行する方法 – 完全なC#ガイド
 url: /ja/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCRでOCRを実行する方法 – 完全なC#ガイド
 
 大量の定型コードを書かずに、スキャンした請求書で **OCRを実行する方法** を知りたくありませんか？ あなたは一人ではありません。画像からテキストを抽出する必要があるとき、多くの開発者が壁にぶつかります。特に、下流のフォーマットがJSONである必要がある場合はなおさらです。
@@ -228,8 +224,3 @@ JSON ファイルを開くと、抽出されたテキストが次の処理にす
 - [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET 用 Aspose.OCR で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

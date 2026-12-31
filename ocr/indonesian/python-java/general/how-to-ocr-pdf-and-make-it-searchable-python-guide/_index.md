@@ -24,10 +24,6 @@ title: Cara OCR PDF dan Membuatnya Dapat Dicari – Panduan Python
 url: /id/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF dan Membuatnya Dapat Dicari – Panduan Python
 
 Pernah bertanya-tanya **bagaimana cara OCR PDF** tanpa menghabiskan banyak uang untuk perangkat lunak komersial? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka perlu mengubah kontrak yang dipindai, faktur, atau PDF berbasis gambar apa pun menjadi dokumen yang dapat dicari. Kabar baik? Dengan beberapa baris Python dan Aspose OCR Anda dapat mengonversi PDF yang dipindai, mengekstrak teks PDF, dan akhirnya membuat PDF dapat dicari dalam hitungan menit.
@@ -57,7 +53,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Setelah paket terinstal, Anda dapat mulai menulis skrip.
@@ -218,10 +214,3 @@ Cobalah pada kontrak, faktur, atau makalah riset arsip Anda sendiri. Setelah And
 Punya pertanyaan lebih lanjut tentang **ocr scanned pdf python** atau membutuhkan bantuan memecahkan masalah pemindaian yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="how to ocr pdf example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

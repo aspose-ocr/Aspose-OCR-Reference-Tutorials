@@ -29,10 +29,6 @@ title: Rozpoznawanie tekstu na obrazie przy użyciu Python OCR – Kompletny prz
 url: /pl/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie obrazu tekstowego w Python OCR – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **rozpoznać obraz tekstowy** w skrypcie Pythona bez wprowadzania ciężkiego frameworka? Nie jesteś sam. Wielu programistów potrzebuje szybkiego sposobu na *załadowanie obrazu OCR* zrzutu ekranu, zeskanowanego paragonu lub prostego pliku PNG i uzyskanie tekstu z powrotem.  
@@ -240,19 +236,9 @@ Właśnie przeszliśmy przez kompaktowy, gotowy do produkcji sposób na **rozpoz
 
 Wypróbuj go na własnych zrzutach ekranu, baw się przetwarzaniem obrazu i wkrótce będziesz wyodrębniać tekst z dowolnego PNG, który poddasz. Masz pytania? zostaw komentarz — powodzenia w OCR!  
 
-![przykład rozpoznawania obrazu tekstowego](placeholder.png)
-
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które budują na technikach przedstawionych w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak wykonać wyodrębnianie tekstu obrazu z strumienia przy użyciu Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Konwertuj obraz na tekst – Wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

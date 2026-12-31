@@ -36,10 +36,6 @@ title: Κατεβάστε όλους τους πόρους στο C# – οδη�
 url: /el/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη όλων των πόρων σε C# – οδηγός προφόρτωσης περιουσιακών στοιχείων
 
 Αν χρειάζεστε **λήψη όλων των πόρων** πριν ξεκινήσει η εφαρμογή σας, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση. Η προφόρτωση περιουσιακών στοιχείων μειώνει την καθυστέρηση κατά την πρώτη εκτέλεση και εγγυάται ότι τα απαιτούμενα μοντέλα, όπως οι μηχανές OCR, είναι διαθέσιμα όταν ο χρήστης υποβάλει ένα αίτημα.
@@ -230,8 +226,3 @@ All download operations completed.
 - [Πώς να εξάγετε OCR – Ρύθμιση OCR](/ocr/english/net/ocr-configuration/)
 - [Πώς να ορίσετε αριθμό νημάτων για βελτίωση της ακρίβειας OCR στο .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Πώς να επεξεργαστείτε σε παρτίδες εικόνες OCR με λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

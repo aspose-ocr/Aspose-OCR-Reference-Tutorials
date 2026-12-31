@@ -24,10 +24,6 @@ title: Cách chỉnh nghiêng ảnh — Hướng dẫn tiền xử lý OCR từn
 url: /vi/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Deskew Image — Hướng Dẫn Xử Lý Trước OCR Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to deskew image** các tệp ảnh trước khi đưa chúng vào một engine OCR chưa? Có thể bạn đã quét một loạt biên lai, và các trang trông như đang nghiêng một chút, hoặc bản quét bị điểm nhiễu ngẫu nhiên. Đó là một vấn đề phổ biến—các hình ảnh nghiêng, nhiễu làm cho việc nhận dạng văn bản gặp khó khăn.  
@@ -161,8 +157,3 @@ Hãy thoải mái thử nghiệm: thử các chiến lược denoise khác nhau,
 - **Bộ lọc nâng cao** – như `setContrastStretch` hoặc `setBinarization` cho các bản quét có độ tương phản thấp.  
 
 Có thêm câu hỏi? Để lại bình luận, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

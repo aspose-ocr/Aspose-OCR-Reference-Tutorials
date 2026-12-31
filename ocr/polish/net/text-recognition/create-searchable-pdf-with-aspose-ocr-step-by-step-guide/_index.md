@@ -25,10 +25,6 @@ title: Tworzenie przeszukiwalnego PDF za pomocą Aspose OCR – Przewodnik krok 
 url: /pl/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz przeszukiwalny PDF – Kompletny samouczek Aspose OCR
 
 Czy kiedykolwiek potrzebowałeś **create searchable PDF** z zeskanowanego pliku TIFF, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu procesach biurowych możliwość **recognize text from image** i osadzenia czcionek w PDF jest kluczowa, szczególnie gdy musisz spełnić wymogi zgodności PDF/A‑2b dla archiwizacji.  
@@ -201,8 +197,6 @@ Każda z tych koncepcji opiera się na podstawowych pojęciach **ocr image to pd
 
 ---
 
-![Diagram przedstawiający przepływ od zeskanowanego obrazu → silnika OCR → PDF/A‑2b z osadzonymi czcionkami](https://example.com/flow-diagram.png "przepływ pracy create searchable pdf")
-
 *Tekst alternatywny obrazu: diagram przepływu create searchable pdf ilustrujący OCR, osadzanie czcionek i wyjście PDF/A‑2b.*
 
 ---
@@ -216,8 +210,3 @@ Każda z tych koncepcji opiera się na podstawowych pojęciach **ocr image to pd
 - Zweryfikuj osadzenie czcionek i zgodność, jeśli to konieczne.
 
 To już cała historia. Masz teraz niezawodny, gotowy do produkcji sposób na **convert scanned image to pdf**, zapewniający, że tekst jest przeszukiwalny, a dokument pozostaje przyszłościowy. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

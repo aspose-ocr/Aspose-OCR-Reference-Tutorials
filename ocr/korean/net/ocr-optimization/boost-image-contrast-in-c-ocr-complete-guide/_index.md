@@ -22,10 +22,6 @@ title: C# OCR에서 이미지 대비 향상 – 완전 가이드
 url: /ko/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR에서 이미지 대비 향상 – 완전 가이드
 
 흔들리는 스캔에서 **이미지 대비를 높이는** 시도를 해본 적 있나요? 텍스트가 뒤죽박죽이 되죠. 여러분만 그런 것이 아닙니다. 많은 실제 프로젝트에서 사진이 회전되고, 잡음이 많으며, 전반적으로 흐릿해 OCR이 제대로 동작하지 못합니다. 좋은 소식은? 몇 개의 적절한 필터만으로 그 혼란을 깨끗하고 읽기 쉬운 텍스트로 바꿀 수 있다는 것입니다. 이 튜토리얼에서는 Aspose OCR을 C#에서 사용하여 **이미지 대비를 높이고**, **이미지 잡음을 제거하며**, **OCR 정확도를 향상**시키는 방법을 정확히 안내합니다. 마지막까지 하면 **이미지 OCR 로드**, 파이프라인 실행, 그리고 오래된 질문 “**how to OCR C#**?”에 대한 답을 쉽게 알 수 있게 됩니다.
@@ -244,8 +240,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 다음 단계는? 더 세밀한 제어가 필요하면 `ContrastBoostFilter`를 `GammaCorrectionFilter`로 교체해 보세요. 또는 **언어별 사전**을 실험하여 정확도를 더욱 높일 수 있습니다. 인식 전에 정리된 이미지를 디스크에 저장(`inputImage.Save("cleaned.png")`)해 두면 디버깅에 유용합니다.
 
 파이프라인을 여러분의 데이터에 맞게 자유롭게 조정하고, 코딩을 즐기세요! 문제가 발생하면 아래에 댓글을 남겨 주세요—함께 해결해 봅시다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

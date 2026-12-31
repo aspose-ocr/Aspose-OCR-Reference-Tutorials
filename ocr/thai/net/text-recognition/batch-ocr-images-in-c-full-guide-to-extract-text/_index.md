@@ -22,10 +22,6 @@ title: OCR รูปภาพเป็นชุดใน C# – คู่มื�
 url: /th/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำ OCR รูปภาพเป็นชุดใน C# – คู่มือเต็มเพื่อสกัดข้อความ
 
 เคยต้องการ **batch OCR images** แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อลอง **extract text from images** เป็นจำนวนมากครั้งแรก ข่าวดีคือด้วยไม่กี่บรรทัดของ C# และ Aspose.OCR คุณสามารถแปลงโฟลเดอร์ที่เต็มไปด้วยรูปภาพให้เป็นไฟล์ `.txt` ที่เรียบร้อยได้อย่างรวดเร็ว
@@ -148,7 +144,7 @@ Thank you for your business!
 **Q: นี้ทำงานบน Linux ได้หรือไม่?**  
 A: แน่นอน. Aspose.OCR รองรับหลายแพลตฟอร์ม, และ API `System.IO` ที่ใช้ที่นี่เป็นแบบ OS‑agnostic. เพียงปรับเส้นทางโฟลเดอร์ (`/home/user/images`).
 
-**Q: ถ้าฉันต้องการ **read files from directory** อย่างเรียกซ้ำ จะทำอย่างไร?**  
+**Q: ถ้าฉันต้องการ read files from directory อย่างเรียกซ้ำ จะทำอย่างไร?**  
 A: เปลี่ยน `SearchOption.TopDirectoryOnly` เป็น `SearchOption.AllDirectories`. ระวังปัญหาการอนุญาตในโฟลเดอร์ที่ลึกกว่า
 
 **Q: OCR มีความแม่นยำแค่ไหน?**  
@@ -163,8 +159,3 @@ A: ความแม่นยำขึ้นอยู่กับคุณภ�
 ขอให้สนุกกับการเขียนโค้ด, และขอให้ชุด OCR ของคุณปราศจากข้อผิดพลาด!
 
 ![แผนภาพของกระบวนการ OCR รูปภาพเป็นชุด](batch-ocr-images-diagram.png "ขั้นตอนการทำงานของ Batch OCR images")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

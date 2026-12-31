@@ -23,10 +23,6 @@ title: التعرف على النص من صورة في C# – كيفية الت�
 url: /ar/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من صورة في C# – كيفية التعرف على اللغة الكانادا باستخدام Aspose OCR
 
 هل احتجت يومًا إلى **التعرف على النص من صورة** لكن اللغة كانت شيئًا غريبًا مثل الكانادا؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء تطبيقات مسح متعددة اللغات. الخبر السار؟ مع Aspose.OCR يمكنك تنزيل حزمة لغة الكانادا مرة واحدة ثم تشغيل OCR بالكامل دون اتصال. في هذا الدرس سنستعرض العملية بالكامل، من جلب موارد اللغة إلى استخراج نص الكانادا من صورة.
@@ -196,8 +192,6 @@ class Program
 
 فيما يلي لقطة سريعة لمخرجات وحدة التحكم التي يجب أن تتوقعها بعد تشغيل ناجح.
 
-![مخرجات التعرف على النص من صورة](https://example.com/ocr-output.png "مثال على التعرف على النص من صورة")
-
 *تظهر الصورة وحدة التحكم وهي تطبع سلسلة الكانادا المعترف بها.*
 
 ## الخلاصة
@@ -207,8 +201,3 @@ class Program
 ما الخطوات التالية؟ جرّب **extract Kannada text from image** في مهمة دفعة، دمج المحرك في نقطة نهاية ASP.NET Core، أو جرب خيارات المعالجة المسبقة لزيادة الدقة في المسحات منخفضة الجودة. السماء هي الحد عندما تجمع بين مكتبة OCR قوية وقليل من إبداع C#.
 
 برمجة سعيدة، ولتكن صورك دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

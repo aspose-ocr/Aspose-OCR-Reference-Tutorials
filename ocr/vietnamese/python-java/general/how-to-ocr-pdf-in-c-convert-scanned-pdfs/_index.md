@@ -25,10 +25,6 @@ title: Cách OCR PDF trong C# – Chuyển đổi PDF đã quét
 url: /vi/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF trong C# – Chuyển Đổi PDF Quét
 
 Bạn đã bao giờ cần **how to OCR PDF** nhưng lại gặp khó khăn với một tệp quét không hợp tác? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như số hoá hoá đơn hoặc lưu trữ các báo cáo lịch sử—bạn sẽ có một đống hình ảnh ẩn trong một PDF, và cách duy nhất để làm chúng có thể tìm kiếm được là chạy OCR trên chúng.  
@@ -202,10 +198,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑tới‑cu�
 Bước tiếp theo? Hãy thử nối quy trình này với hệ thống quản lý tài liệu, hoặc thử nghiệm các ngôn ngữ khác (`engine.Language = OcrLanguage.French;`). Bạn cũng có thể khám phá xử lý hàng loạt nhiều file trong một thư mục—chỉ cần lặp lại các bước với một thể hiện `engine` mới mỗi lần.
 
 Chúc lập trình vui vẻ, và hy vọng các PDF của bạn luôn có thể tìm kiếm! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

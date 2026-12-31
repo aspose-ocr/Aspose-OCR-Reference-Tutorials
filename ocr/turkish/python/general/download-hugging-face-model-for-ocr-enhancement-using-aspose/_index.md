@@ -4,7 +4,7 @@ date: 2026-05-31
 description: OCR doğruluğunu artırmak için Hugging Face modelini indirin. Doğru yazım
   AI sonrası işlemcisini öğrenin ve Python'da OCR sonuçlarını nasıl geliştireceğinizi
   keşfedin.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai
@@ -48,10 +48,6 @@ tags:
 title: Aspose OCR kullanarak OCR Geliştirmesi için Hugging Face Modelini İndirin
 url: /tr/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR Kullanarak OCR Geliştirme için Hugging Face Modelini İndirin
 
@@ -265,8 +261,3 @@ Sorularınız veya ilginç bir kullanım senaryonuz mu var? Yorum bırakın ve s
 - [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR for .NET ile OCR Sonuçlarını Alma](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR ile .NET'te PDF OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

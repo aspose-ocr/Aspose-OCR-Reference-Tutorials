@@ -30,10 +30,6 @@ title: Python में रसीद पार्सिंग OCR – पूर�
 url: /hi/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रसीद पार्सिंग OCR इन पायथन – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि धुंधली सुपरमार्केट रसीद को साफ़, खोज योग्य JSON में कैसे बदला जाए? **Receipt parsing OCR** इसका उत्तर है, और इसे काम करने के लिए आपको कंप्यूटर विज़न में पीएच.डी. की ज़रूरत नहीं है। इस ट्यूटोरियल में हम एक व्यावहारिक **python ocr example** के माध्यम से चलते हैं जो एक इमेज लोड करता है, संरचित टेक्स्ट रिकग्निशन चलाता है, और एक सुंदर फ़ॉर्मेटेड JSON स्ट्रिंग आउटपुट करता है—बुककीपिंग सॉफ़्टवेयर या एनालिटिक्स पाइपलाइन में फ़ीड करने के लिए बिल्कुल उपयुक्त।
@@ -202,11 +198,5 @@ Happy coding!
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

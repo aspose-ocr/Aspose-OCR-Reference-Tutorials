@@ -28,10 +28,6 @@ title: Java에서 이미지 자동 기울기 보정 – 완전한 Aspose OCR 가
 url: /ko/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지 자동 기울기 보정 – 완전한 Aspose OCR 가이드
 
 OCR을 실행하기 전에 **auto deskew image** 파일을 어떻게 자동으로 기울기 보정할 수 있는지 궁금해 본 적 있나요? 기울어진 테이블 위에서 영수증을 찍었거나, 스캔된 양식이 약간 기울어져서 텍스트 추출이 엉망이 된 경우가 있을 겁니다. 특히 후속 처리에 신뢰할 수 있는 **extract text OCR** 결과가 필요할 때 흔히 겪는 문제입니다.
@@ -213,7 +209,6 @@ Thank you for your business!
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 관련된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -221,8 +216,3 @@ Thank you for your business!
 - [Aspose.OCR을 사용한 Java에서 기울기 각도 계산 방법](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Aspose OCR로 이미지 텍스트 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode로 Java에서 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

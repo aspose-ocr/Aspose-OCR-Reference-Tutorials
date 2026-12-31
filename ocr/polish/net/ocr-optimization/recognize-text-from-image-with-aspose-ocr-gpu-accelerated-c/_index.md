@@ -25,10 +25,6 @@ title: Rozpoznawanie tekstu z obrazu przy użyciu Aspose OCR – przyspieszony G
 url: /pl/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznawanie tekstu z obrazu – Kompletny przewodnik C# przyspieszony GPU
 
 Czy kiedykolwiek potrzebowałeś **rozpoznawać tekst z obrazu**, ale wersja CPU była wyjątkowo wolna? Może próbujesz **wyodrębnić tekst z paragonu** i opóźnienia psują doświadczenie użytkownika. Dobrą wiadomością jest to, że nie musisz godzić się na niską wydajność — pakiet GPU Aspose OCR może przyspieszyć proces, a kod zajmuje zaledwie kilka linii.
@@ -185,10 +181,3 @@ Masz teraz **kompletny, działający przykład**, który pokazuje, jak **rozpozn
 Gotowy na kolejne wyzwanie? Spróbuj podać strumień wideo na żywo do `GpuOcrEngine` w celu skanowania paragonów w czasie rzeczywistym lub zintegrować wynik z API księgowym. Nie ma granic, gdy połączysz szybki OCR GPU z czystym projektem w C#.
 
 *Miłego kodowania i niech Twój OCR będzie zawsze szybki!* 
-
-![zrzut ekranu demonstracji rozpoznawania tekstu z obrazu](placeholder-image.png "przykład rozpoznawania tekstu z obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

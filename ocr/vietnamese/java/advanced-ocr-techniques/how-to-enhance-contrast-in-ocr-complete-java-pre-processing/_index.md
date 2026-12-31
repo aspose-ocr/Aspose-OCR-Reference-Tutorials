@@ -23,10 +23,6 @@ title: Cách Tăng Độ Tương Phản trong OCR – Hướng Dẫn Toàn Diệ
 url: /vi/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tăng Độ Tương Phản trong OCR – Hướng Dẫn Tiền Xử Lý Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tăng độ tương phản** để engine OCR của mình thực sự đọc được văn bản thay vì tạo ra những ký tự vô nghĩa chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi ảnh nguồn tối, nghiêng, hoặc đầy các đốm nhiễu, và kết quả là một lỗi “recognize text from image” gây bực bội.  
@@ -155,9 +151,7 @@ Nếu kết quả vẫn mờ, hãy cân nhắc điều chỉnh các tham số c�
 
 ## Bước 5 – Kiểm Tra Trực Quan: Trước & Sau (Tùy Chọn)
 
-Thấy mới tin. Dưới đây là một hình minh họa placeholder so sánh file gốc với phiên bản đã xử lý. Văn bản alt đề cập rõ ràng từ khóa chính cho SEO.
-
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
+Thấy mới tin. Dưới đây là một hình minh họa placeholder so sánh file gốc với phiên bản đã xử lý.
 
 *Nếu bạn chạy mã trên ảnh của mình, bạn sẽ nhận thấy sự cải thiện đáng kể trong khả năng đọc.*
 
@@ -209,8 +203,3 @@ Nếu bạn tò mò về các thủ thuật nâng cao ảnh khác—như ngưỡ
 ### Chúc Lập Trình Vui Vẻ!
 
 Bây giờ bạn đã biết **cách tăng độ tương phản** và toàn bộ câu chuyện tiền xử lý biến một bản scan lộn xộn thành văn bản sạch, có thể tìm kiếm được. Để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cách bạn tùy chỉnh pipeline cho dự án của mình. Hãy tiếp tục cuộc trò chuyện về OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

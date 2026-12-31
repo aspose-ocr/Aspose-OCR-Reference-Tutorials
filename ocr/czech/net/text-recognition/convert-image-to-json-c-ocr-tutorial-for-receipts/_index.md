@@ -25,10 +25,6 @@ title: Převod obrázku do JSON – C# OCR tutoriál pro účtenky
 url: /cs/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na JSON – C# OCR tutoriál pro účtenky
 
 Už jste někdy potřebovali **převést obrázek na JSON**, ale nevedeli jste, kde začít? V tomto průvodci vás provedeme kompletním, end‑to‑end C# OCR tutoriálem, který vezme fotografii účtenky, rozpozná text a vytvoří úhledný JSON payload.  
@@ -186,8 +182,6 @@ Pokud dostanete chybu jako *401 Unauthorized*, zkontrolujte, zda je váš API kl
 
 ## Vizualizace
 
-![Diagram zobrazující tok od souboru obrázku → OCR klient → JSON odpověď → vlastní parsování → finální JSON výstup](https://example.com/ocr-flow-diagram.png "převod obrázku na json")
-
 *Alt text:* *diagram převodu obrázku na json znázorňující kroky popsané v tomto tutoriálu.*
 
 ## Shrnutí
@@ -209,8 +203,3 @@ Klíčové body jsou:
 Klidně experimentujte s různými formáty obrázků (PNG, TIFF) nebo vyzkoušejte **process receipt with OCR** tok na mobilně pořízených fotografiích. Možnosti jsou neomezené, jakmile máte spolehlivý způsob, jak **převést obrázek na JSON**.
 
 Máte otázky nebo narazili na problém? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

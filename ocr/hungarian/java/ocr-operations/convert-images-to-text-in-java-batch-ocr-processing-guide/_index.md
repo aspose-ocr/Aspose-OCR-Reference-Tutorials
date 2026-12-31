@@ -55,15 +55,9 @@ title: Hogyan lehet szöveget kinyerni png-ből Java-ban – kötegelt OCR útmu
 url: /hu/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet szöveget kinyerni png-ből Java-ban – kötegelt OCR útmutató
 
 Ha valaha is **szöveget kellett kinyerni png** fájlokból, de nem tudtad, hogyan skálázhatod a műveletet egy csomó kép fölé, jó helyen vagy. Sok fejlesztő egyetlen kép OCR hívással kezd, és gyorsan teljesítménykorlátokba ütközik, amikor a mappa tucatnyi vagy akár száz fájlra nő. Az Aspose OCR for Java segítségével egy robusztus kötegelt OCR csővezetéket hozhatsz létre, amely bejár egy könyvtárat, csak a kívánt képtípusokat szűri, párhuzamosan futtatja a felismerést, és az eredményeket ugyanabban a sorrendben adja vissza, mint a forrásfájlok. A végére egy kész Java kódrészletet kapsz, amely megbízhatóan és hatékonyan kezeli a **kötegelt OCR feldolgozást**.
-
-![Képek szöveggé konvertálása példa](https://example.com/convert-images-to-text.png "Képernyőkép a Java konzol kimenetéről, amely a PNG fájlokból konvertált szöveget mutatja")
 
 ## Gyors válaszok
 - **Melyik könyvtár kezeli az OCR-t?** Aspose OCR for Java.
@@ -279,11 +273,6 @@ V: Igen. A `ParallelRecognizer` létrehozásakor add meg a kívánt maximális s
 **Tesztelve:** Aspose OCR for Java 24.10  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -440,11 +429,3 @@ public class BatchParallelExample {
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Read Text From Image In Java Complete Aspose Ocr Guide](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

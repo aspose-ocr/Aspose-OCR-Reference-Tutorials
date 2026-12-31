@@ -23,10 +23,6 @@ title: Wyodrębnij tabelę z dokumentu – Przewodnik Python krok po kroku
 url: /pl/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tabeli z dokumentu – Kompletny samouczek Pythona
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tabelę z dokumentu**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten sam problem, gdy w PDF‑ach dane ukryte są w tabelach. W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, które nie tylko pokaże **jak odczytać tabele z pdf**‑ów, ale także zademonstruje **jak iterować wiersze tabeli**, aby móc przekazać dane tam, gdzie ich potrzebujesz.
@@ -213,8 +209,3 @@ Kolejne kroki, które możesz rozważyć:
 - Użycie tego samego pipeline’u do **zapisu tabel z powrotem do nowego PDF‑a** (przepływ odwrotny).  
 
 Wypróbuj skrypt na kilku własnych PDF‑ach i zobacz, jak szybko możesz zamienić statyczne tabele w dane gotowe do działania. Powodzenia w wyodrębnianiu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

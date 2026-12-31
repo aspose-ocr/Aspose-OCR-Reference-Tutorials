@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Learn how to deskew image, recognize text from image and build an image
   preprocessing pipeline to remove noise from scan and convert scanned image to text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -22,10 +22,6 @@ tags:
 title: How to Deskew Image – Complete Guide with OCR
 url: /python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to Deskew Image – Complete Guide with OCR
 
@@ -201,8 +197,3 @@ Feel free to experiment with different thresholds, denoise radii, or even swap t
 ---
 
 *Happy coding! If you run into trouble, drop a comment below—I'll be glad to help you fine‑tune the pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

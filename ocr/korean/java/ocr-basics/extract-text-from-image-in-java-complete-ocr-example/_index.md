@@ -22,10 +22,6 @@ title: Java에서 이미지 텍스트 추출 – 완전한 OCR 예제
 url: /ko/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 이미지에서 텍스트 추출 – 완전한 OCR 예제
 
 머리카락을 뽑을 정도로 **extract text from image** 파일을 추출하는 방법이 궁금하셨나요? 스캔한 청구서가 쌓여 있고 빠르게 숫자를 얻어야 할 수도 있습니다. 제 경험에 따르면 가장 쉬운 방법은 전용 OCR 라이브러리에 무거운 작업을 맡기는 것입니다. 이 튜토리얼에서는 Aspose OCR for Java를 사용하여 일반적인 청구서 이미지에서 *how to extract text* 를 보여주며, **java ocr example** 을 통해 OCR 텍스트를 출력하고 이를 다운스트림 시스템에 파이프할 수 있습니다.
@@ -217,8 +213,3 @@ engine.setLanguage(OcrLanguage.Spanish); // or OcrLanguage.English, etc.
 다음 단계는? ROI를 라인 아이템 테이블까지 확장해 보거나, 다양한 언어 설정을 실험하거나, 추출된 문자열을 검색 가능한 PDF를 생성하는 라이브러리에 전달해 보세요. OCR과 최신 Java 도구를 결합하면 가능성은 무한합니다.
 
 다른 문서 유형에서 **how to extract text**에 대한 질문이 있거나 특이한 레이아웃에 맞게 ROI를 조정하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

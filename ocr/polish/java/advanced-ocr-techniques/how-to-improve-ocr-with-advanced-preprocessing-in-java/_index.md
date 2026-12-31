@@ -22,10 +22,6 @@ title: Jak poprawić OCR dzięki zaawansowanemu przetwarzaniu wstępnemu w Javie
 url: /pl/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić OCR przy użyciu zaawansowanego przetwarzania wstępnego w Javie
 
 Zastanawiałeś się kiedyś **jak poprawić OCR**, gdy twoje skany wyglądają jak bałagan? Być może dokument jest obrócony, pokryty ziarnistymi artefaktami lub po prostu ma zbyt niski kontrast, aby go odczytać. Dobra wiadomość jest taka, że kilka kroków przetwarzania wstępnego może zamienić nieostry obraz w czysty, maszynowo‑czytelny tekst — bez magii.
@@ -207,8 +203,3 @@ Masz więcej pytań o triki OCR lub potrzebujesz pomocy przy integracji tego roz
 ![Jak poprawić przetwarzanie wstępne OCR](/images/ocr-preprocess-example.png "jak poprawić OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

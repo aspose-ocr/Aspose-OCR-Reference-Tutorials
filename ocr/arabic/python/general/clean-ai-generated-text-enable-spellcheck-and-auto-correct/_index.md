@@ -4,7 +4,7 @@ date: 2026-03-26
 description: نظّف النص المُولَّد بالذكاء الاصطناعي فورًا باستخدام المدقق الإملائي
   المدمج. تعلّم كيفية تفعيل المدقق الإملائي، وتطبيق المعالج اللاحق، وتصحيح النص الذكي
   تلقائيًا في دقائق.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: نص مُولَّد بالذكاء الاصطناعي نظيف – تمكين التدقيق الإملائي والتصحيح التلقائي
 url: /ar/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # نص AI المُولد النظيف – تمكين التدقيق الإملائي والتصحيح التلقائي
 
@@ -172,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 فيما يلي مخطط تدفق بسيط يوضح العملية من المخرجات الخام إلى النص المنقّى.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "مخطط يوضح كيف يمر ناتج AI الخام عبر معالج ما بعد التدقيق الإملائي ليصبح clean ai generated text")
-
 *نص بديل:* clean ai generated text workflow
 
 ## خلاصة: لماذا هذا مهم
@@ -195,8 +189,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *برمجة سعيدة! إذا واجهت أي شذوذ أثناء **cleaning AI generated text**، اترك تعليقًا أدناه أو راسلني على تويتر. لنحافظ على مخرجاتنا لامعة.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

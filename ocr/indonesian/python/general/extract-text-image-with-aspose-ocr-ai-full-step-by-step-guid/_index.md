@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Ekstrak teks gambar menggunakan Aspose OCR dan AI. Pelajari cara memuat
   OCR gambar, meningkatkan akurasi OCR, memperbaiki kesalahan OCR, dan membebaskan
   sumber daya AI secara efisien.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -63,10 +63,6 @@ title: Ekstrak Teks Gambar dengan Aspose OCR & AI – Panduan Langkah-demi-Langk
 url: /id/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks Gambar dengan Aspose OCR & AI – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya bagaimana cara **extract text image** tanpa menghabiskan banyak biaya pada layanan cloud? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika output OCR mentah terlihat berantakan, terutama pada pemindaian yang berisik.  
@@ -99,7 +95,7 @@ Pada akhir Anda akan memiliki pola solid yang dapat Anda gunakan kembali untuk f
 Install the libraries with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -284,8 +280,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

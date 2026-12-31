@@ -22,10 +22,6 @@ title: 'บทเรียน OCR ด้วย C#: วิธีดึงข้�
 url: /th/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – ดึงข้อความจากรูปภาพ (WebP, Photo)
 
 เคยต้องการ **extract text from image** ไฟล์แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรใน C#? บางทีคุณอาจมีภาพหน้าจอ WebP, JPEG ของใบเสร็จ, หรือหน้า PDF ที่สแกนและคุณแค่ต้องการคำภายใน. ใน **c# OCR tutorial** นี้ เราจะพาไปผ่านตัวอย่างที่สมบูรณ์พร้อมรันที่อ่านข้อความจากรูปถ่าย, รองรับ WebP และฟอร์แมตสมัยใหม่อื่น ๆ, และแปลงภาพเป็นข้อความธรรมดา—ทั้งหมดในไม่กี่บรรทัด.
@@ -238,8 +234,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Convert image to text** ด้วย **Tesseract** สำหรับโครงการข้ามแพลตฟอร์ม.  
 - **Extract text from PDF** โดยเรนเดอร์แต่ละหน้าเป็นภาพก่อน.  
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

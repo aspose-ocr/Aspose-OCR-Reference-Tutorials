@@ -7,10 +7,6 @@ weight: 21
 url: /zh/net/text-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字识别
 
 ## 介绍
@@ -871,10 +867,3 @@ url: /zh/net/text-recognition/
 ### [如何在 C# 中使用 OCR – 从图像识别文字](./how-to-use-ocr-in-c-with-image-recognition/)
 使用 Aspose.OCR 在 C# 中实现图像识别，帮助您快速获取并处理图像中的文字信息。
 ### [如何在 C# 中使用 OCR – 对 PNG 图像执行 OCR](./how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

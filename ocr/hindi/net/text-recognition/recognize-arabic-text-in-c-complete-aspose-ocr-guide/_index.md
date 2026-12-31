@@ -32,10 +32,6 @@ title: C# में अरबी टेक्स्ट को पहचाने
 url: /hi/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में अरबी टेक्स्ट को पहचानें – पूर्ण Aspose.OCR गाइड
 
 क्या आपने कभी सोचा है कि फोटो में **अरबी टेक्स्ट को** मैन्युअल टाइप किए बिना कैसे **पहचानें**? आप अकेले नहीं हैं—इनवॉइस स्कैनर, बहुभाषी चैटबॉट या अभिलेखीय टूल बनाते डेवलपर्स अक्सर इस समस्या का सामना करते हैं। अच्छी खबर? Aspose.OCR के साथ आप कुछ ही कोड लाइनों में **छवि से टेक्स्ट निकाल** सकते हैं, और लाइब्रेरी आपके लिए दाएँ‑से‑बाएँ (RTL) की जटिलताओं का भी ध्यान रखती है।
@@ -209,8 +205,3 @@ System.Console.WriteLine($"Text saved to {outputPath}");
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [एकाधिक भाषाओं के लिए Aspose OCR के साथ टेक्स्ट इमेज पहचानें](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

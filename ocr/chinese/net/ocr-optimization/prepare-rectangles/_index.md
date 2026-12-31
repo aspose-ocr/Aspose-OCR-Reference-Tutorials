@@ -42,12 +42,6 @@ url: /zh/net/ocr-optimization/prepare-rectangles/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用矩形从图像提取文本 – OCR 指南
 
 ## 介绍
@@ -213,10 +207,3 @@ foreach (string s in result.RecognitionAreasText)
 - [如何在 OCR 图像识别中为段落提取矩形](/ocr/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/)
 - [如何进行 OCR 图像识别 – 在 OCR 图像识别中对图像执行 OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

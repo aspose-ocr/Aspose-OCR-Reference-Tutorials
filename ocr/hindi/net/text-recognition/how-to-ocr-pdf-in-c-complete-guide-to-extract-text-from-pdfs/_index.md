@@ -24,10 +24,6 @@ title: C# में PDF को OCR कैसे करें – PDFs से ट
 url: /hi/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF को OCR कैसे करें – PDFs से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to OCR PDF in C#** जब आपके पास एक स्कैन किया हुआ कॉन्ट्रैक्ट है जो कॉपी‑पेस्ट नहीं होने देता? आप अकेले नहीं हैं; कई डेवलपर्स को यह समस्या आती है जब वे इमेज‑आधारित PDFs को सर्चेबल टेक्स्ट में बदलने की कोशिश करते हैं। इस गाइड में हम पूरी प्रक्रिया को चरण‑दर‑चरण देखेंगे—कोई अस्पष्ट संदर्भ नहीं, सिर्फ ठोस कोड जिसे आप आज ही एक .NET प्रोजेक्ट में डाल सकते हैं। चाहे आप **extract text from pdf**, **convert pdf to text**, या सिर्फ **recognize pdf pages** करना चाहते हों, हमने सब कवर किया है।
@@ -42,8 +38,6 @@ url: /hi/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 - आपका पसंदीदा IDE (Visual Studio, Rider, या VS Code) – कोई भी चलेगा।
 
 कोई अतिरिक्त लाइब्रेरी आवश्यक नहीं है; Aspose PDF पार्सिंग और OCR दोनों को अंदरूनी रूप से संभालता है।  
-
-![एक स्कैन किए गए PDF को साधारण टेक्स्ट में बदलने की प्रक्रिया दिखाने वाला आरेख – how to ocr pdf प्रक्रिया चित्रण](https://example.com/ocr-pdf-diagram.png "how to ocr pdf आरेख")
 
 ## Step 1: Initialise the OCR Engine — Set Language and Options  
 
@@ -211,8 +205,3 @@ class Program
 ### TL;DR
 
 अब आपके पास Aspose OCR का उपयोग करके **how to OCR PDF in C#** का एक स्पष्ट, एंड‑टू‑एंड उदाहरण है। कोड प्रत्येक पेज को पहचानता है, टेक्स्ट निकालता है, और उसे एक व्यवस्थित `.txt` फ़ाइल में लिखता है—आर्काइविंग, इंडेक्सिंग, या सर्च इंजन में फीड करने के लिए आदर्श। भाषा सेटिंग्स को समायोजित करें, पासवर्ड हैंडल करें, या बड़े पैमाने पर प्रोसेसिंग के लिए स्केल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

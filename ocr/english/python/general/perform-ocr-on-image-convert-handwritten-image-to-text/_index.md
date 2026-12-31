@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Perform OCR on image and extract handwritten text from a photo. Learn
   how to convert handwritten image, extract text from jpg, and recognize text from
   photo.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -22,10 +22,6 @@ tags:
 title: Perform OCR on Image – Convert Handwritten Image to Text
 url: /python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Perform OCR on Image – Full‑Stack Handwritten Text Extraction
 
@@ -222,8 +218,3 @@ We’ve just walked through a concrete example of how to **perform OCR on image*
 From here you might **extract text from jpg** files in bulk, feed the output into a note‑taking app, or combine it with speech synthesis for accessibility. The sky’s the limit, and the code above gives you a solid foundation to experiment.
 
 Got a twist you’d like to share—maybe a different file format or a quirky preprocessing trick? Drop a comment, and let’s keep the conversation going. Happy coding, and enjoy turning those scribbles into digital gold!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

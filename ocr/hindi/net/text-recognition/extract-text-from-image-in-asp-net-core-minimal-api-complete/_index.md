@@ -55,10 +55,6 @@ title: ASP.NET Core Minimal API में छवि से पाठ न�
 url: /hi/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in ASP.NET Core Minimal API – Complete Guide
 
 क्या आपने कभी सोचा है कि **छवि से टेक्स्ट निकालना** बिना भारी फ्रेमवर्क के कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तेज़ तरीका चाहिए जहाँ उपयोगकर्ता एक तस्वीर ड्रॉप कर सके और तुरंत कच्चे अक्षर प्राप्त कर सके, चाहे वह रसीद स्कैन करना हो, हाथ से लिखे नोट्स को डिजिटल बनाना हो, या सर्च इंडेक्स को पावर देना हो।
@@ -296,8 +292,3 @@ PDF हैंडलिंग, बैच प्रोसेसिंग, या G
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

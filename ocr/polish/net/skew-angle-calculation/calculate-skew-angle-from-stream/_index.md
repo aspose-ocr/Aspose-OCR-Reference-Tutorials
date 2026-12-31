@@ -65,10 +65,6 @@ url: /pl/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć kąt pochylenia z strumienia w C# – Poradnik rozpoznawania obrazu
 
 ## Wprowadzenie
@@ -191,11 +187,3 @@ A: Społeczność Aspose.OCR na [forum](https://forum.aspose.com/c/ocr/16) to ś
 - [Obliczanie kąta pochylenia dla wstępnego przetwarzania obrazu OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Jak używać OCR – Obliczanie kąta pochylenia z URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Jak używać AspOCR: Filtry wstępnego przetwarzania obrazu OCR dla .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

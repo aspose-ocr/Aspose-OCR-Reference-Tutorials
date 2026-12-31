@@ -59,10 +59,6 @@ title: Aspose OCR C# उदाहरण – GPU सक्षम करें, �
 url: /hi/net/ocr-optimization/aspose-ocr-c-example-enable-gpu-set-memory-limit-process-tif/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# उदाहरण – GPU सक्षम करें, मेमोरी सीमा सेट करें और TIF इमेज प्रोसेस करें
 
 क्या आपने कभी सोचा है कि **Aspose OCR C# example** कोड से जब बड़े‑पैमाने पर TIFF स्कैन के साथ काम किया जाए तो अधिकतम प्रदर्शन कैसे निकाला जाए? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे अभिलेखों को डिजिटल बनाना या हाई‑रिज़ॉल्यूशन रसीदों से डेटा निकालना—में बाधा OCR एल्गोरिद्म नहीं, बल्कि हार्डवेयर उपयोग है।
@@ -279,8 +275,3 @@ class GpuDemo
 - [Aspose.OCR .NET का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/image-and-drawing-recognition/)
 - [Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR के साथ भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

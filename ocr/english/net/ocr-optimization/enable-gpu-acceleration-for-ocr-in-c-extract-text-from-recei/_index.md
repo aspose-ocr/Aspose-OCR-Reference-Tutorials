@@ -24,10 +24,6 @@ title: Enable GPU Acceleration for OCR in C# – Extract Text from Receipts
 url: /net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable GPU Acceleration for OCR in C# – Extract Text from Receipts
 
 Ever wondered how to **enable GPU acceleration** when running OCR on a receipt image? You're not the only one. Many developers hit a wall when their CPU‑bound OCR pipelines crawl, especially with high‑resolution scans.  
@@ -224,10 +220,3 @@ Each of these builds on the same foundation—**load image for OCR**, **select G
 We’ve walked through a complete C# console app that **enables GPU acceleration** for Aspose.OCR, **loads image for OCR**, **selects GPU device**, and finally **extracts text from receipt** by **recognizing text from image**. The code is ready to run, the concepts are explained, and you have a clear path to extend the solution for batch processing or deeper data extraction.
 
 Give it a try with your own receipts, tweak the language settings, and watch the performance jump. If you hit any snags, feel free to leave a comment—happy coding! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

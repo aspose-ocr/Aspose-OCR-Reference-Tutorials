@@ -23,10 +23,6 @@ title: Распознавание текста с изображения в Java
 url: /ru/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание текста с изображения в Java – Полный OCR‑урок
 
 Когда‑нибудь вам нужно было **распознать текст с изображения**, но вы не знали, какая Java‑библиотека справится с этой задачей? Вы не одиноки. Многие разработчики сталкиваются с тем же, когда пытаются извлечь данные из отсканированных счетов‑фактур или чеков.  
@@ -234,8 +230,3 @@ for (OcrWord word : ocrResult.getWords()) {
 Что дальше? Попробуйте расширить решение:
 
 - Разобрать распознанный текст на структурированные поля (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

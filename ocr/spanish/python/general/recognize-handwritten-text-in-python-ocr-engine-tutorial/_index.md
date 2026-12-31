@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Reconocer texto manuscrito usando el motor OCR de Python. Aprende cómo
   extraer texto de una imagen, activar el modo manuscrito y leer notas manuscritas
   rápidamente.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Reconocer texto manuscrito en Python – Tutorial del motor OCR
 url: /es/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconocer texto manuscrito en Python – Tutorial del motor OCR
 
@@ -151,8 +147,6 @@ Si estás procesando cientos de notas en lote, llama a `ocr_engine.dispose()` de
 
 ## Recapitulación visual rápida
 
-![ejemplo de reconocimiento de texto manuscrito](https://example.com/handwritten-note.png "ejemplo de reconocimiento de texto manuscrito")
-
 *La imagen anterior muestra una nota manuscrita típica que nuestro script puede convertir en texto plano.*
 
 ## Ejemplo completo funcional (script de un solo archivo)
@@ -197,8 +191,3 @@ En un único script autocontenido puedes pasar de una foto borrosa de un garabat
 - **Integración UI:** Combínalo con Flask o FastAPI para ofrecer un servicio de carga web.
 
 ¿Tienes preguntas sobre un formato de imagen en particular o necesitas ayuda afinando el modelo? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /zh-hant/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for .NET 批次從影像提取文字
 
 ## 介紹
@@ -213,10 +207,3 @@ A: 歡迎在 [Aspose.OCR Forum](https://forum.aspose.com/c/ocr/16) 尋求社群�
 - [如何使用 Aspose.OCR for .NET 從影像提取文字](/ocr/net/text-recognition/get-recognition-result/)
 - [從影像提取文字 – Aspose.OCR OCR 設定](/ocr/net/ocr-settings/)
 - [如何使用 AspOCR：.NET 影像 OCR 前置過濾器](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

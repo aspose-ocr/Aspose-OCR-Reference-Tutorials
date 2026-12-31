@@ -33,10 +33,6 @@ title: Jak spustit OCR na obrázku pomocí Aspose OCR a zvýšit přesnost
 url: /cs/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na obrázku s Aspose OCR a zvýšit přesnost
 
 Pokud potřebujete **spustit OCR na obrázku** soubory v Pythonu, tento průvodce vám ukáže kompletní, připravený workflow pro produkci. Uvidíte, jak nakonfigurovat OCR model, extrahovat text z obrázků faktur a zlepšit přesnost OCR pomocí AI post‑processoru od Aspose.
@@ -57,7 +53,7 @@ Zpracování naskenovaných faktur je častý problém – surové OCR často vr
 Prvním krokem je přidat knihovnu Aspose OCR do vašeho prostředí. Balíček obsahuje AI model a post‑processor, který budete později potřebovat.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Spuštěním tohoto příkazu nainstalujete `asposeocr`, který poskytuje třídu `AsposeAI` používanou k **konfiguraci OCR modelu** nastavení, jako jsou automatické stahování a spuštění pouze na CPU.
@@ -237,10 +233,3 @@ Experimentováním s těmito nápady proměníte jednoduchou OCR ukázku na robu
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Extrahovat text z obrázku pomocí Aspose OCR – Průvodce krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Převod obrázku na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

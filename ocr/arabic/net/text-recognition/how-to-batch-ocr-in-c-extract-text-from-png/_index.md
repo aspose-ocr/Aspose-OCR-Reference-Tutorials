@@ -23,10 +23,6 @@ title: كيفية تنفيذ OCR دفعيًا في C# – استخراج الن�
 url: /ar/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR دفعيًا في C# – استخراج النص من PNG
 
 هل تساءلت يومًا **كيف تقوم بـ OCR دفعي** لمجموعة من لقطات الشاشة دون كتابة برنامج منفصل لكل ملف؟ لست وحدك. في العديد من المشاريع ننتهي بمجموعة من عشرات ملفات PNG التي تحتاج إلى استخراج نصها، والقيام بذلك ملفًا بملف أمر مرهق.  
@@ -89,8 +85,6 @@ var imagePaths = new List<string>
 ```
 
 استبدل `YOUR_DIRECTORY` بالمسار الفعلي للمجلد. إذا كان لديك مجموعة ديناميكية، يمكنك أيضًا استخدام `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` وإدخال النتيجة في القائمة. النقطة الأساسية هي أن **استخراج النص من PNG** هو مجرد إمداد الطابور بأسماء الملفات الصحيحة.
-
-![مخطط سير عمل OCR دفعي](https://example.com/placeholder.png "مخطط يوضح كيفية تنفيذ OCR دفعيًا لمجموعة من ملفات PNG")
 
 *نص بديل للصورة: مخطط سير عمل OCR دفعي*
 
@@ -222,8 +216,3 @@ lic.SetLicense("Aspose.OCR.lic");
 لا تتردد في تعديل التوازي، أو استبدال مصادر الصور الخاصة بك، أو ربط النتائج بفهرس بحث. السماء هي الحد عندما تتقن **كيفية تنفيذ OCR دفعي** في C#.
 
 برمجة سعيدة، ولتكن عمليات OCR سريعة وخالية من الأخطاء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

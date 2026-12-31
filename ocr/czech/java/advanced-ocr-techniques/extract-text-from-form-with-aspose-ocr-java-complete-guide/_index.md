@@ -50,10 +50,6 @@ title: Extrahování textu z formuláře pomocí Aspose OCR Java – Kompletní 
 url: /cs/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z formuláře pomocí Aspose OCR Java – Kompletní průvodce
 
 Už jste někdy potřebovali **extrahovat text z formuláře**, ale nebyli jste si jisti, jak zaměřit jen na pole, která vás zajímají? Nejste sami – většina vývojářů narazí na stejný problém, když naskenovaný formulář obsahuje šumivé pozadí nebo nechtěné okraje. Dobrá zpráva? S Aspose OCR pro Java můžete zaměřit konkrétní obdélník, automaticky opravit rotaci a získat čistý text během několika řádků.
@@ -231,8 +227,3 @@ Co dál? Zkuste rozšířit ROI tak, aby zachytil více polí, experimentujte s 
 - [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR Detekcí oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

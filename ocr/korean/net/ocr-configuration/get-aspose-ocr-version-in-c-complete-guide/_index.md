@@ -57,10 +57,6 @@ title: C#에서 Aspose OCR 버전 가져오기 – 완전 가이드
 url: /ko/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR 버전 가져오기 – 완전 가이드
 
 .NET 프로젝트 안에서 **Aspose OCR 버전**을 가져오는 방법이 궁금하셨나요? 버전 불일치를 해결하거나, 프로덕션에서 실행 중인 정확한 라이브러리 빌드를 로그에 남기고 싶을 때도 있겠죠. 어떤 이유든, 여기서 답을 찾으실 수 있습니다.
@@ -285,8 +281,3 @@ C# 환경에서 **Aspose OCR 버전**을 가져오는 방법—**Aspose OCR 라�
 - [Aspose.OCR for .NET에서 OCR 결과 가져오기](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR을 사용한 언어 선택 이미지 텍스트 추출 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET에서 List를 이용한 이미지 배치 OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan végezzünk OCR-t az Aspose.OCR-rel – Teljes C# útmutató
 url: /hu/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t az Aspose.OCR-rel – Teljes C# útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan végezzünk OCR-t** egy beolvasott számlán anélkül, hogy rengeteg sablonkódot írnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor szöveget kell kinyerni képekből, különösen ha a downstream formátumnak JSON-nak kell lennie a könnyű felhasználás érdekében.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose OCR-t JSON eredményhez képfelismerésben](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan nyerjünk ki szöveget képből az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

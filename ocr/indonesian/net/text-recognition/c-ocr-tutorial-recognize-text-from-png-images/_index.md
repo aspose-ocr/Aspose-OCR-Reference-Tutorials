@@ -22,10 +22,6 @@ title: 'Tutorial OCR C#: Mengenali Teks dari Gambar PNG'
 url: /id/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Mengenali Teks dari Gambar PNG
 
 Pernah membutuhkan **c# ocr tutorial** yang dapat mengubah faktur yang dipindai menjadi teks yang dapat diedit hanya dalam beberapa baris kode? Anda tidak sendirian. Baik Anda sedang membangun alat otomatisasi penagihan atau hanya mencoba mengambil data dari tangkapan layar, mengenali teks dari gambar PNG adalah titik sakit yang umum. Dalam panduan ini kami akan membahas contoh lengkap yang siap dijalankan yang menunjukkan *cara mengekstrak teks dari gambar*, secara otomatis memuat modul bahasa Cyrillic, dan mencetak hasilnya ke konsol.
@@ -209,8 +205,3 @@ Dari sini Anda dapat memperluas: mengintegrasikan output OCR ke basis data, meng
 Jika Anda menemui masalah—apakah itu DLL yang hilang, timeout jaringan saat mengambil modul Cyrillic, atau karakter tak terduga—kembali ke tabel “Variasi Umum & Kasus Tepi”. Dan tentu saja, dokumentasi Aspose (tertaut dalam komentar kode) adalah langkah selanjutnya yang solid untuk kustomisasi lebih dalam.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

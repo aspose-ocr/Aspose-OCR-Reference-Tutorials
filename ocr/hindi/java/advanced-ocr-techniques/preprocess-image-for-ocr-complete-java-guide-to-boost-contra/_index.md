@@ -64,10 +64,6 @@ title: OCR को सुधारने का तरीका – Java मे�
 url: /hi/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR के लिए छवि को पूर्व‑प्रसंस्करण – पूर्ण Java गाइड
 
 क्या आपको कभी **OCR के लिए छवि को पूर्व‑प्रसंस्करण** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन‑से सेटिंग्स वास्तव में फर्क डालते हैं? आप अकेले नहीं हैं। अधिकांश डेवलपर्स एक छवि को OCR इंजन में डालते हैं और जादू की उम्मीद करते हैं, लेकिन गड़बड़ आउटपुट मिलते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, अंत‑से‑अंत उदाहरण के माध्यम से चलेंगे जो **छवि कंट्रास्ट को बढ़ाता** है, **कंट्रास्ट लेवल** को समायोजित करता है, और अंत में **छवि से टेक्स्ट पहचानता** है Aspose OCR for Java का उपयोग करके।
@@ -271,11 +267,3 @@ Hello World!
 - [Aspose OCR Java गाइड के साथ छवि से टेक्स्ट निकालें](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Aspose OCR GPU Java का उपयोग करके टेक्स्ट छवि पहचानें](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [बड़ी छवियों से टेक्स्ट पहचानने के लिए OCR इंजन Java बनाएं](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

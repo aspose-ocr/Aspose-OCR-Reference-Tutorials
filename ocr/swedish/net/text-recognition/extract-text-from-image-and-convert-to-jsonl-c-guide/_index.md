@@ -20,10 +20,6 @@ title: Extrahera text från bild och konvertera till JSONL – C#‑guide
 url: /sv/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från bild och konvertera till JSONL – Komplett C#-handledning
 
 Har du någonsin behövt **extrahera text från bild** men varit osäker på vilket bibliotek som ger dig ren, strukturerad output? Du är inte ensam. I många kvitto‑behandlings‑ eller dokument‑digitaliseringsprojekt är flaskhalsen att omvandla en bitmap till sökbar text *och* ett maskin‑läsbart format.  
@@ -47,8 +43,6 @@ Den goda nyheten? Med Aspose OCR kan du **extrahera text från bild** och, med
 - En IDE eller editor du föredrar—Visual Studio, VS Code, Rider, osv.
 
 Ingen tung installation, inga externa tjänster, bara ett fåtal NuGet‑paket.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: extrahera text från bild med C# och Aspose OCR*
 
@@ -251,8 +245,3 @@ Du har nu en solid, end‑to‑end‑lösning för **extrahering av text från b
 Prova med dina egna kvitton, fakturor eller skannade formulär—se OCR‑motorn förvandla pixlar till sökbar, rad‑strukturerad data på sekunder. Om du stöter på kantfall (t.ex. snedvridna skanningar eller flerspråkig text), gå tillbaka till *RecognitionOptions*-avsnittet och justera språk eller förbehandlingssteg.
 
 Lycka till med kodandet, och må dina datapipelines alltid vara rena!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Verbeter OCR-nauwkeurigheid met Aspose OCR & AI-nabewerker
 url: /nl/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter OCR‑nauwkeurigheid met Aspose OCR & AI Post‑Processor
 
 Wil je **OCR‑nauwkeurigheid verbeteren** zonder veel geld uit te geven aan dure cloudservices? In deze tutorial laten we je zien hoe je **een afbeelding laadt voor OCR**, Aspose OCR uitvoert, en **OCR‑tabellen extraheert** terwijl je een AI‑spell‑check post‑processor gebruikt om de resultaten op te schonen.  
@@ -85,7 +81,7 @@ Geen zware afhankelijkheden nodig naast Aspose OCR en Aspose AI, en een basi
 
 ## OCR‑nauwkeurigheid verbeteren – Volledige workflow
 
-Hieronder staat het volledige, uitvoerbare script. Kopieer‑en‑plak het in een bestand met de naam `ocr_enhance.py` en voer het uit nadat je de Aspose‑pakketten hebt geïnstalleerd (`pip install aspose-ocr aspose-ai`). De code is opzettelijk uitgebreid: elke regel is gecommentarieerd zodat je begrijpt *waarom* we het doen, niet alleen *wat* we doen.
+Hieronder staat het volledige, uitvoerbare script. Kopieer‑en‑plak het in een bestand met de naam `ocr_enhance.py` en voer het uit nadat je de Aspose‑pakketten hebt geïnstalleerd (`pip install aspose-ocr-python-net aspose-ai`). De code is opzettelijk uitgebreid: elke regel is gecommentarieerd zodat je begrijpt *waarom* we het doen, niet alleen *wat* we doen.
 
 ```python
 # ocr_enhance.py
@@ -297,8 +293,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [OCR‑nauwkeurigheid verbeteren met spell‑checking in afbeeldingen](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR‑nauwkeurigheid verbeteren – Detect Areas‑modus in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

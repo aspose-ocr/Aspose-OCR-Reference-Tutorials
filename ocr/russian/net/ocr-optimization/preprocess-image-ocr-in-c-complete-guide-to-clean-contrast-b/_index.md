@@ -26,10 +26,6 @@ title: Предобработка изображений для OCR в C# – 
 url: /ru/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображений OCR – Чистый, повышенный контрастом извлечение текста на C#
 
 Когда‑нибудь вам приходилось **предобрабатывать изображение OCR**, потому что исходное фото искривлено, шумное или просто трудно читаемо? Вы не одиноки. Во многих реальных проектах — например сканирование чеков, оцифровка старых документов или передача данных в конвейер машинного обучения — исходное изображение редко бывает идеально отшлифовано.  
@@ -227,9 +223,3 @@ class Program
 ---
 
 *Изображение, иллюстрирующее конвейер предобработки*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

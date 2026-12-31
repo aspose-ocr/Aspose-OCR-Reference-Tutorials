@@ -20,10 +20,6 @@ title: 'Aspose OCR Java Örneği: Bir Bölgeden Metin Çıkarma'
 url: /tr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Örneği: Bir Bölgeden Metin Çıkarma
 
 Bir görüntüden sadece ihtiyacınız olan kısmı almanızı sağlayan bir **Aspose OCR Java örneği** mi arıyorsunuz? Bu rehberde **OCR için bir görüntü yüklemeyi** ve **bir bölgeden metin çıkarmayı** adım adım inceleyeceğiz; fatura numaraları, form alanları veya daha büyük bir resmin içinde gizli herhangi bir veri parçası için mükemmeldir.
@@ -166,8 +162,3 @@ Bu adımlar aynı temel kavramları—**OCR için görüntü yükleme**, **bir b
 ---
 
 *Kodlamaktan keyif alın! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da topluluğun zorlayıcı düzenler için gerçek dünya ipuçlarını paylaştığı Aspose forumlarını kontrol edin.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

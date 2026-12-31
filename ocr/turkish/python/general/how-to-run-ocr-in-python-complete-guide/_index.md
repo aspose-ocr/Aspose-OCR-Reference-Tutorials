@@ -44,10 +44,6 @@ title: Python'da OCR Nasıl Çalıştırılır – Tam Rehber
 url: /tr/python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da OCR Nasıl Çalıştırılır – Tam Kılavuz
 
 Hiç **OCR nasıl çalıştırılır** sorusunu, ayarlar üzerinde saatler harcamadan toplu taranmış PDF'lerde merak ettiniz mi? Yalnız değilsiniz. Birçok projede ilk engel, bir görüntüden güvenilir metin elde etmektir ve titiz bir geçiş ile temiz bir çıkarım arasındaki fark genellikle birkaç akıllı adıma dayanır.
@@ -290,8 +286,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı yakın 
 - [Aspose.OCR Kullanarak Görüntü Metnini Dil Seçimiyle OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR ile Java’da Gelişmiş OCR Teknikleri](/ocr/english/java/advanced-ocr-techniques/)
 - [OCR Doğruluğunu Artır – Alanları Algıla Modu](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

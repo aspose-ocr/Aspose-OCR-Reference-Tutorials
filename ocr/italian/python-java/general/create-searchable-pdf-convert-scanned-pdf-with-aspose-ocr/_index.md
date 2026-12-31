@@ -25,10 +25,6 @@ title: Crea PDF ricercabile – Converti PDF scansionato con Aspose OCR
 url: /it/python-java/general/create-searchable-pdf-convert-scanned-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile – Guida Passo‑Passo  
 
 Ti è mai capitato di dover **create searchable PDF** da una pila di pagine scansionate ma non sapevi da dove cominciare? Non sei solo—la maggior parte degli sviluppatori si imbatte in questo ostacolo quando la prima scansione arriva sul loro server.  
@@ -47,7 +43,7 @@ Nessun servizio esterno, nessuna magia nascosta—solo puro Python e l'API di As
 ## Prerequisiti  
 
 * Python 3.8 o versioni successive.  
-* Pacchetto `aspose-ocr` – installalo con `pip install aspose-ocr`.  
+* Pacchetto `aspose-ocr` – installalo con `pip install aspose-ocr-python-java`.  
 * Un file PDF scansionato (o un PDF che contiene solo immagini).  
 * Familiarità di base con lo scripting Python.  
 
@@ -235,8 +231,3 @@ Ora hai una soluzione completa, end‑to‑end, per **create searchable PDF** us
 Successivamente, potresti voler esplorare gli scenari di **convert image pdf** dove la sorgente è una serie di JPEG inseriti in un PDF, o approfondire l'OCR specifico per lingua per migliorare la precisione nei documenti multilingue. In ogni caso, il modello rimane lo stesso: imposta le opzioni, esegui `recognize()`, e salva.  
 
 Sentiti libero di sperimentare—cambia il range di pagine, modifica il DPI, o inserisci un dizionario personalizzato. Se incontri problemi, lascia un commento qui sotto o consulta la documentazione ufficiale di Aspose per le ultime novità dell'API. Buon OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

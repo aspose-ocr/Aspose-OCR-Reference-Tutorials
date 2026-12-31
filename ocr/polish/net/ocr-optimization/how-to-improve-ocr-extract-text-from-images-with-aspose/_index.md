@@ -22,10 +22,6 @@ title: Jak poprawić OCR – wyodrębnić tekst z obrazów przy użyciu Aspose
 url: /pl/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić OCR – wyodrębnić tekst z obrazów przy użyciu Aspose
 
 Zastanawiałeś się kiedyś **jak poprawić OCR**, gdy źródłowe zdjęcie jest ziarniste, przekrzywione lub po prostu zaszumione? Nie jesteś jedyny. W wielu rzeczywistych projektach rozmazany paragon lub przechylona karta identyfikacyjna mogą całkowicie wyprowadzić standardowy silnik OCR z równowagi.  
@@ -195,8 +191,3 @@ Kolejne kroki? Spróbuj zmienić siłę `Denoise`, eksperymentuj z innymi filtra
 ---  
 
 ![przykład poprawy OCR](/images/aspose-ocr-example.png "poprawa OCR – przed i po zastosowaniu filtru")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

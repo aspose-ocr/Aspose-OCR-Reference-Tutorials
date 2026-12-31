@@ -55,10 +55,6 @@ title: Aspose OCR GPU kullanarak görüntüden metin tanıma
 url: /tr/net/ocr-optimization/recognize-text-from-image-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma Aspose OCR GPU ile
 
 Hiç **görüntüden metin tanıma** yaparken binlerce satır kod yazmak zorunda kalmak zorunda hissettiniz mi? Tek başınıza değilsiniz. İster harcama raporları için fişleri tarıyor olun, ister el yazısı notları aranabilir PDF'lere dönüştürmek isteyin, bir resimden temiz düz metin elde etmek yaygın bir ihtiyaçtır.
@@ -256,8 +252,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /ko/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.OCR 필터로 이미지 OCR 전처리
 
 ## 소개
@@ -187,11 +183,3 @@ A5: 물론입니다! 튜토리얼에 제시된 단계를 따라 하면 .NET 프�
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/net/ocr-optimization/)
 - [OCR 이미지 전처리를 위한 기울기 각도 계산](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [.NET에서 OCR 정확도 향상을 위한 스레드 수 설정 방법](/ocr/net/ocr-settings/set-threads-count/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

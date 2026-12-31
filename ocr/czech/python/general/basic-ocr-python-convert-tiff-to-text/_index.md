@@ -23,10 +23,6 @@ title: základní OCR v Pythonu – převod TIFF na text
 url: /cs/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – Převod TIFF na Text s AI Post‑Processingem
 
 Hledáte způsob, jak provést **basic ocr python** na vašich naskenovaných dokumentech? V tomto průvodci vás provedeme převodem souboru TIFF na čistý, prohledávatelný text pomocí Aspose OCR a AI post‑processoru.  
@@ -46,7 +42,7 @@ Na konci tohoto tutoriálu budete mít jeden, znovupoužitelný Python skript, k
 ### Požadavky
 
 - Python 3.8+ nainstalovaný na vašem počítači.  
-- `aspose-ocr` balíček (`pip install aspose-ocr`).  
+- `aspose-ocr` balíček (`pip install aspose-ocr-python-net`).  
 - Volitelné: GPU s alespoň 4 GB VRAM, pokud chcete **set GPU layers**; jinak kód automaticky přejde na CPU.
 
 ---
@@ -194,8 +190,3 @@ Neváhejte experimentovat: vyzkoušejte jinou kvantizaci (`float16` pro vyšší
 - Přidání UI s Flask nebo FastAPI, aby ne‑technickí uživatelé mohli nahrávat soubory a okamžitě získat vyčištěný text.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy ostré a bez nul!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

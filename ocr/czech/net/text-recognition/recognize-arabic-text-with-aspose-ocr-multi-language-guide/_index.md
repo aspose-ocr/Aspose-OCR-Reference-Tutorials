@@ -26,10 +26,6 @@ title: Rozpoznat arabský text pomocí Aspose OCR – průvodce pro více jazyk�
 url: /cs/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat arabský text pomocí Aspose OCR – Kompletní vícejazyčný tutoriál
 
 Už jste někdy potřebovali **rozpoznat arabský text** z fotografie, ale nebyli jste si jisti, která knihovna to zvládne bez masivní konfigurace? Nejste v tom sami. V mnoha reálných aplikacích — např. skenery účtenek, překladače značek nebo vícejazyční chatboty — je získání čistých arabských znaků z obrázku první a často nejtěžší krok.
@@ -231,9 +227,3 @@ Jste připraveni na další krok? Zkuste předávat rozpoznané řetězce do př
 --- 
 
 *Ilustrační obrázek (volitelný)*  
-![příklad rozpoznání arabského textu](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

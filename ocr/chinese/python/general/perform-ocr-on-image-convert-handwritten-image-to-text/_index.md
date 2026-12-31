@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 对图像进行 OCR 并从照片中提取手写文字。了解如何将手写图像转换、从 JPG 中提取文字以及识别照片中的文字。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -19,10 +19,6 @@ tags:
 title: 对图像进行 OCR – 将手写图像转换为文本
 url: /zh/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 执行 OCR on Image – 全栈手写文本提取
 
@@ -219,8 +215,3 @@ Meeting notes:
 接下来，你可以 **extract text from jpg** 文件批量处理、将输出导入记笔记应用，或结合语音合成提升可访问性。上面的代码为你提供了坚实的实验基础。
 
 有什么新思路想分享——比如不同的文件格式或奇特的预处理技巧？欢迎留言，让我们一起讨论。祝编码愉快，享受把涂鸦变成数字金矿的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

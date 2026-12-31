@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: วิธีแก้ไขข้อผิดพลาด OCR ด้วย Aspose OCR AI ใน Python – โมเดล int8 ที่เร็วและการแก้ไข
   Qwen2.5 ที่แม่นยำอธิบายสำหรับนักพัฒนา
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: วิธีแก้ไขข้อผิดพลาด OCR ด้ว�
 url: /th/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขข้อผิดพลาด OCR ด้วย Aspose OCR AI ใน Python
 
 เคยสงสัยไหมว่า **วิธีแก้ไข OCR** อย่างไรโดยไม่ต้องใช้เวลาหลายชั่วโมงในการแก้ไขด้วยมือ? คุณไม่ได้เป็นคนเดียว ในประสบการณ์ของผม นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกัน: เครื่อง OCR ส่งออกข้อความที่เต็มไปด้วยข้อผิดพลาด และตรรกะต่อมาหยุดทำงาน  
@@ -34,8 +30,6 @@ url: /th/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 ในบทแนะนำนี้เราจะเดินผ่านโซลูชันที่สมบูรณ์และสามารถรันได้ ซึ่งแสดง **วิธีแก้ไข OCR** ด้วย Aspose OCR AI Python SDK เราจะเริ่มด้วยโมเดล **int8 quantization** ที่มีน้ำหนักเบาสำหรับการแก้ไขที่รวดเร็วและใช้หน่วยความจำน้อย แล้วสลับไปใช้โมเดล **Qwen2.5** ที่มีประสิทธิภาพมากขึ้นสำหรับย่อหน้าที่ยาวและมีเสียงรบกวน ระหว่างทางเราจะครอบคลุม **OCR postprocessing**, เคล็ดลับการเร่งความเร็วด้วย GPU, และข้อผิดพลาดทั่วไปที่คุณอาจเจอ
 
 > **Pro tip:** หากคุณต้องการทำความสะอาดเพียงไม่กี่คำ โมเดลที่เร็วจะช่วยคุณประหยัดทั้งเวลาและหน่วยความจำ GPU ได้มาก เก็บโมเดลหนักไว้สำหรับการประมวลผลเป็นกลุ่ม
-
-![แผนภาพการทำงานที่แสดงวิธีแก้ไข OCR ด้วยโมเดล Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "แผนภาพแสดงวิธีแก้ไข OCR ด้วยโมเดล Aspose AI models")
 
 ## สิ่งที่คุณจะได้เรียนรู้
 
@@ -228,8 +222,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

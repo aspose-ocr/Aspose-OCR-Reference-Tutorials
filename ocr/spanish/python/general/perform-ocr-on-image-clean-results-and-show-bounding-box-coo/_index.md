@@ -25,10 +25,6 @@ title: Realizar OCR en la imagen – Resultados limpios y mostrar coordenadas de
 url: /es/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar OCR en Imagen – Resultados Limpios y Mostrar Coordenadas de Cuadro Delimitador
 
 ¿Alguna vez necesitaste **realizar OCR en archivos de imagen** pero obtuviste texto desordenado y no sabías dónde se encuentra cada palabra en la foto? No estás solo. En muchos proyectos—digitalización de facturas, escaneo de recibos o extracción simple de texto—obtener la salida bruta de OCR es solo el primer obstáculo. ¿La buena noticia? Puedes limpiar esa salida y ver instantáneamente las coordenadas del cuadro delimitador de cada región sin escribir mucho código repetitivo.
@@ -45,8 +41,6 @@ En esta guía recorreremos **cómo extraer OCR**, ejecutar un **cómo limpiar OC
 > **Consejo profesional:** Si usas Tesseract, la función `pytesseract.image_to_data` ya te proporciona cuadros delimitadores. Puedes envolver su resultado en un pequeño adaptador que imite la API `engine.recognize` mostrada a continuación.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "ejemplo de realizar OCR en imagen")
 
 *Texto alternativo: diagrama que muestra cómo realizar OCR en una imagen y visualizar las coordenadas del cuadro delimitador*
 
@@ -180,8 +174,3 @@ Acabas de aprender **cómo realizar OCR en imagen**, limpiar la salida cruda y *
 Si encuentras particularidades, recuerda que la mayor ventaja proviene de un sólido paso de post‑procesamiento; una cadena limpia es mucho más fácil de manejar que un volcado bruto de caracteres.
 
 ¡Feliz codificación, y que tus pipelines de OCR siempre estén ordenados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

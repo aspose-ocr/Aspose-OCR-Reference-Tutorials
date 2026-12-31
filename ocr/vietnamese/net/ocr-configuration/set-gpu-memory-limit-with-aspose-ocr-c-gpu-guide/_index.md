@@ -24,10 +24,6 @@ title: Đặt giới hạn bộ nhớ GPU với Aspose OCR – Hướng dẫn GP
 url: /vi/net/ocr-configuration/set-gpu-memory-limit-with-aspose-ocr-c-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt giới hạn bộ nhớ GPU với Aspose OCR – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **đặt giới hạn bộ nhớ GPU** cho một công việc OCR mà không biết bắt đầu từ đâu chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi GPU hết bộ nhớ trong quá trình xử lý các biên lai hoặc hoá đơn độ phân giải cao. Tin tốt là hỗ trợ GPU của Aspose OCR cho phép bạn giới hạn việc sử dụng bộ nhớ chỉ với vài dòng code, giúp ứng dụng của bạn ổn định và vẫn tận hưởng tốc độ tăng tốc phần cứng.
@@ -214,10 +210,3 @@ Chúng tôi vừa trình diễn cách **đặt giới hạn bộ nhớ GPU** khi
 Tiếp theo? Hãy thử nghiệm với các ảnh lớn hơn, ngôn ngữ khác, hoặc thậm chí song song hoá nhiều instance `OcrEngine`—chỉ cần nhớ giữ `MaxMemory` của mỗi instance trong giới hạn tổng VRAM. Nếu bạn thấy hướng dẫn này hữu ích, hãy chia sẻ với đồng nghiệp hoặc để lại bình luận nếu gặp bất kỳ vấn đề nào.
 
 Chúc lập trình vui vẻ, và hy vọng GPU của bạn luôn mát!
-
-![set gpu memory limit example](placeholder-image.png "set gpu memory limit example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

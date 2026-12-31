@@ -63,10 +63,6 @@ title: Tingkatkan Akurasi OCR dengan Aspose OCR – Panduan Python Lengkap
 url: /id/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tingkatkan Akurasi OCR dengan Aspose OCR – Panduan Lengkap Python
 
 Pernahkah Anda perlu **meningkatkan akurasi OCR** tetapi hasilnya tetap terlihat seperti omong kosong? Anda bukan satu-satunya. Baik Anda mendigitalkan faktur lama atau mengekstrak data dari kwitansi multibahasa, mesin OCR yang tidak stabil dapat mengubah tugas sederhana menjadi mimpi buruk.
@@ -285,11 +281,5 @@ Punya pertanyaan tentang kasus tepi atau ingin berbagi penyetelan Anda? Tinggalk
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

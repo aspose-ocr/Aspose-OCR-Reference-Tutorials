@@ -23,10 +23,6 @@ title: Cómo enderezar una imagen para OCR – Guía completa en C#
 url: /es/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enderezar una imagen para OCR – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo enderezar una imagen** antes de enviarla a un motor OCR? No estás solo—la mayoría de los desarrolladores se topan con el mismo obstáculo cuando una foto escaneada está ligeramente inclinada, ruidosa o simplemente es difícil de leer. ¿La buena noticia? Con Aspose OCR puedes enderezar, limpiar y luego extraer el texto en unas pocas líneas de C#.
@@ -226,8 +222,3 @@ Desde la primera línea de código hasta la salida final limpia, los pasos son s
 ¡Feliz codificación, y que tus imágenes estén siempre perfectamente rectas! 
 
 ![Illustration of a corrected document after deskewing](deskewed_example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

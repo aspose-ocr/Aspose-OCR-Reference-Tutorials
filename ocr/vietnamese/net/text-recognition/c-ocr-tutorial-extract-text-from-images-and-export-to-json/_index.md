@@ -22,10 +22,6 @@ title: Hướng dẫn OCR bằng C# – Trích xuất văn bản từ hình ản
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn c# OCR – Trích xuất văn bản từ hình ảnh và xuất ra JSON
 
 Bạn có bao giờ tự hỏi làm thế nào để trích xuất văn bản từ một hóa đơn đã quét mà không phải tốn hàng giờ viết các bộ phân tích tùy chỉnh? Bạn không đơn độc. Trong **c# OCR tutorial** chúng tôi sẽ chỉ cho bạn cách tải một hình ảnh để OCR, chạy engine nhận dạng, và sau đó **write JSON to file** để bạn có thể đưa dữ liệu vào các hệ thống downstream.
@@ -212,8 +208,3 @@ Mỗi mở rộng này dựa trên các khái niệm cốt lõi chúng ta đã �
 Trong **c# OCR tutorial** này chúng tôi đã đi qua mọi bước cần thiết để **load image for OCR**, **how to extract text**, chuyển đổi kết quả thành payload **OCR image to JSON**, và cuối cùng **write JSON to file**. Ví dụ code đầy đủ đã sẵn sàng đưa vào bất kỳ dự án .NET nào, và các giải thích cung cấp ngữ cảnh để bạn tùy chỉnh giải pháp cho các tình huống thực tế.
 
 Hãy thử với bộ biên lai hoặc hóa đơn của riêng bạn—tinh chỉnh tiền xử lý ảnh, thử nghiệm các ngôn ngữ khác nhau, và quan sát JSON đầu ra phát triển. Nếu gặp khó khăn, hãy xem lại bảng cạm bẫy hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

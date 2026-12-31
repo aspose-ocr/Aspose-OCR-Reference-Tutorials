@@ -28,10 +28,8 @@ schemas:
   - answer: Check the image resolution (≥300 dpi is ideal) and consider enabling binarization.
       Also, verify that the correct language is set.
     question: What if the OCR returns garbled characters?
-  - answer: 'Yes. `result.getWords()` returns a collection where each `OcrWord` has
-      a `getConfidence()` method. ## Conclusion You now have a solid **java ocr example**
-      that demonstrates how to **load image ocr**, **recognize text java**, and **extract
-      text aspose** from a JPEG file. The snippet runs out‑of‑the‑b'
+  - answer: Yes. `result.getWords()` returns a collection where each `OcrWord` has
+      a `getConfidence()` method.
     question: Is there a way to get confidence scores for each word?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: ตัวอย่าง OCR ด้วย Java – โหลดภาพและจดจำข้อความด้วย Aspose
 url: /th/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ตัวอย่าง Java OCR – โหลดภาพและจดจำข้อความด้วย Aspose
 
@@ -231,8 +225,3 @@ A: มี. `result.getWords()` คืนคอลเลกชันที่แ�
 - [จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Java OCR ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

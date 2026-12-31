@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Chuyển sang JSON
 url: /vi/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Chuyển sang JSON & XML
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** trong một dự án .NET nhưng cảm thấy bế tắc ở câu hỏi “làm sao tôi thực sự lấy dữ liệu ra?” Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như xử lý hoá đơn, quét biên lai, hoặc xác thực thẻ—việc lấy các ký tự thô từ một bức ảnh là bước đầu tiên, quan trọng.  
@@ -286,8 +282,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 Be aware that broader language sets may
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

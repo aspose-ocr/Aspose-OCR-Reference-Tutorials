@@ -53,10 +53,6 @@ title: Processamento em lote de OCR em C# – Guia completo para extrair texto d
 url: /pt/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processamento em lote de OCR em C# – Guia completo para extrair texto de imagens
 
 Já se perguntou como fazer **processamento em lote de OCR** em C# sem escrever um loop separado para cada imagem? Você não está sozinho. Quando você tem dezenas — ou até centenas — de recibos digitalizados, faturas ou notas manuscritas, alimentar manualmente cada arquivo para um motor de OCR rapidamente se torna um pesadelo.  
@@ -272,8 +268,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Extrair Texto de Imagens Usando Operação OCR em Pastas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Como Processar Imagens OCR em Lote com Lista no Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Como Extrair Texto de Arquivos ZIP Usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

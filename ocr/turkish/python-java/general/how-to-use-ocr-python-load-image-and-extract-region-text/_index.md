@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Python'da OCR nasıl kullanılır – OCR için görüntüyü nasıl yükleyeceğinizi,
   bölgede metni nasıl tanıyacağınızı ve bölge metnini hızlıca nasıl çıkaracağınızı
   öğrenin.
-draft: false
+draft: true
 keywords:
 - how to use ocr
 - load image for ocr
@@ -29,10 +29,8 @@ schemas:
   - answer: Absolutely. Define a list of `Rectangle` objects—one per field—and loop
       over them, storing each result in a dictionary.
     question: Can I extract multiple fields at once?
-  - answer: 'Convert each page to an image first (using `pdf2image` or similar), then
-      apply the same region‑based extraction per page. --- ## Wrapping Up In this
-      tutorial we covered **how to use OCR** in Python to load an image, recognize
-      text in a specific region, and extract that region’s text—perfect for pull'
+  - answer: Convert each page to an image first (using `pdf2image` or similar), then
+      apply the same region‑based extraction per page.
     question: Does this work on multi‑page PDFs?
   type: FAQPage
 tags:
@@ -42,10 +40,6 @@ tags:
 title: 'OCR Python Nasıl Kullanılır: Görüntüyü Yükle ve Bölge Metnini Çıkar'
 url: /tr/python-java/general/how-to-use-ocr-python-load-image-and-extract-region-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Python Kullanımı: Görüntüyü Yükleme ve Bölge Metnini Çıkarma
 
@@ -237,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Görüntüden Metin Çıkarma – Aspose OCR ile Adım‑Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR’da Dikdörtgen Hazırlayarak Görüntüden Metin Çıkarma](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [AspOCR Kullanımı: .NET için Görüntü OCR Filtrelerini Ön‑İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

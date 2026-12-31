@@ -22,10 +22,6 @@ title: Extraer texto de PNG – Leer texto de una imagen con OCR
 url: /es/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de PNG – Leer texto de una imagen con OCR
 
 ¿Alguna vez necesitaste **extraer texto de PNG** pero no estabas seguro de qué biblioteca te daría resultados fiables? No eres el único: los desarrolladores preguntan constantemente, “¿Cómo leo texto de archivos de imagen como recibos sin escribir una red neuronal personalizada?” La buena noticia es que Aspose OCR hace el trabajo pesado por ti, e incluso puedes activar la GPU para obtener un impulso de velocidad.
@@ -250,8 +246,3 @@ Hemos cubierto cómo **extraer texto de archivos PNG** usando Aspose OCR, demost
 Siéntete libre de experimentar—OCR es una herramienta sorprendentemente flexible una vez que sabes qué perillas girar. Si encuentras algún obstáculo, deja un comentario abajo o consulta la referencia de la API de Aspose OCR para profundizar.
 
 ¡Feliz codificación y que disfrutes convirtiendo esos rebeldes recibos PNG en texto buscable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

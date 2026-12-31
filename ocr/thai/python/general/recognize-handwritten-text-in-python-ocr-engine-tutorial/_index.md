@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: จดจำข้อความที่เขียนด้วยมือโดยใช้ OCR engine ของ Python. เรียนรู้วิธีดึงข้อความจากภาพ,
   เปิดโหมดการเขียนด้วยมือ, และอ่านโน้ตที่เขียนด้วยมือได้อย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: จดจำข้อความลายมือใน Python – บทเรียนเครื่องมือ OCR
 url: /th/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความลายมือใน Python – บทแนะนำ OCR Engine
 
@@ -151,8 +147,6 @@ Meeting notes:
 
 ## สรุปภาพอย่างรวดเร็ว
 
-![ตัวอย่างการจดจำข้อความลายมือ](https://example.com/handwritten-note.png "ตัวอย่างการจดจำข้อความลายมือ")
-
 *ภาพด้านบนแสดงบันทึกลายมือทั่วไปที่สคริปต์ของเราสามารถแปลงเป็นข้อความธรรมดาได้*
 
 ## ตัวอย่างทำงานเต็มรูปแบบ (สคริปต์ไฟล์เดียว)
@@ -197,8 +191,3 @@ python handwriting_ocr.py
 - **UI integration:** ผสานกับ Flask หรือ FastAPI เพื่อให้บริการอัปโหลดผ่านเว็บ
 
 มีคำถามเกี่ยวกับรูปแบบไฟล์ภาพใดเป็นพิเศษหรืออยากปรับแต่งโมเดล? แสดงความคิดเห็นด้านล่างได้เลย, แล้วขอให้เขียนโค้ดสนุกนะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

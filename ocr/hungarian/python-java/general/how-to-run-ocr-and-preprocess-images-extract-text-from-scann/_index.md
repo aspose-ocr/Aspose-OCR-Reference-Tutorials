@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan hajtsunk végre OCR-t egy beolvasott űrlapon, tanuljuk meg a kép
   előfeldolgozását a zaj csökkentése érdekében, és gyorsan nyerjünk ki szöveget a
   képből.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -23,10 +23,6 @@ title: Hogyan futtassunk OCR-t és előfeldolgozzuk a képeket – Szöveg kinye
   űrlapokból
 url: /hu/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan futtassuk az OCR‑t – Teljes útmutató a képek szövegének kinyeréséhez
 
@@ -176,8 +172,3 @@ Ezek a kiegészítések lehetővé teszik, hogy a megoldást egyetlen űrlapról
 Áttekintettük, **hogyan futtassuk az OCR‑t** a kezdetektől a végéig, bemutattuk, **hogyan előfeldolgozzuk a képet** a **zajcsökkentés** érdekében, és demonstráltuk, **hogyan nyerjünk ki szöveget a képből** egy tiszta, reprodukálható szkripttel. A fő tanulság? Néhány egyszerű szűrő – a binarizálás és a medián elmosás – egy zajos beolvasást megbízható adatforrássá alakíthat, órákat takarítva meg a kézi tisztítást.
 
 Próbáld ki a szkriptet a saját dokumentumaiddal, finomítsd a küszöböket, és figyeld, ahogy a pontosság nő. Amikor készen állsz, fedezd fel a kötegelt feldolgozást vagy integráld a kimenetet egy adatbázisba a kereshető archívumokhoz. Boldog kódolást, és legyen az OCR mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

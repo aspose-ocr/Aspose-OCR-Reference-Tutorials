@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: เตรียมภาพสำหรับ OCR ด้วยการหมุนอัตโนมัติ, การทำไบนารีและการลดสัญญาณรบกวนใน
   Python. รับผลลัพธ์ JSON ที่มีโครงสร้างโดยใช้เครื่องมือ OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -52,10 +52,6 @@ tags:
 title: การเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับสมบูรณ์
 url: /th/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Preprocess Image for OCR – คู่มือ Python ฉบับสมบูรณ์
 
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ดึงข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

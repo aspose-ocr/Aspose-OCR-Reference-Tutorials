@@ -23,10 +23,6 @@ title: 'การสอน OCR สด: ตรวจจับข้อควา�
 url: /th/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ Live OCR: ตรวจจับข้อความในวิดีโอด้วย C#
 
 เคยต้องการ **live OCR tutorial** ที่ทำงานได้จริงบนวิดีโอฟีดหรือไม่? บางทีคุณอาจกำลังสร้างแอปกล้องอัจฉริยะหรือโอเวอร์เลย์การแปลแบบเรียลไทม์และติดอยู่ที่ “จะดึงข้อความจากแต่ละเฟรมอย่างไร?” ข่าวดีคือคุณไม่ต้องสร้างใหม่จากศูนย์ ในคู่มือนี้เราจะพาคุณผ่านตัวอย่างที่สมบูรณ์และสามารถรันได้ ซึ่ง **sets OCR language**, ดึงเฟรมจากกล้อง, และ **detects text video** สตรีมแบบเรียลไทม์
@@ -265,8 +261,3 @@ Live OCR session ended.
 - โปรแกรมเต็มที่แสดงด้านบนพร้อมรันและเป็นฐานที่มั่นคงสำหรับโครงการตรวจจับข้อความแบบเรียลไทม์ใด ๆ.
 
 ลองทำดู ปรับแต่ง pipeline การเตรียมข้อมูลล่วงหน้า แล้วดูแอปของคุณเริ่มอ่านโลกทีละเฟรม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

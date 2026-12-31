@@ -44,10 +44,6 @@ title: 如何使用批次 OCR 從 Java 圖像中提取文字
 url: /zh-hant/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用批次 OCR 從圖像提取文字
 
 如果您需要快速 **從圖像提取文字**，且不想為每個檔案寫迴圈，批次 OCR 就是答案。在許多實務專案中，您會收到一整個資料夾的掃描檔——PNG 收據、JPG 截圖或多頁 TIFF——必須將它們轉換成可搜尋的文字。Aspose OCR 只需一次方法呼叫，即可同時處理 PNG、JPG 與 TIFF 檔案，為您節省開發時間與 CPU 資源。
@@ -302,11 +298,3 @@ A: 單一圖像檔案最高支援 200 MB；若檔案更大，請先分割後�
 - [從圖像提取文字 – Java OCR 基礎](/ocr/java/ocr-basics/)
 - [如何在 Java 中批次 OCR 完整指南 – 提取文字](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [在 Java 中前處理圖像 OCR 提升準確度 – 提取文字](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

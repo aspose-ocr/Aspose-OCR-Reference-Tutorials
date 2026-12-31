@@ -23,10 +23,6 @@ title: Cách chỉnh nghiêng ảnh và nâng cao độ chính xác OCR trong C#
 url: /vi/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Hướng Lại Hình Ảnh và Tăng Độ Chính Xác OCR trong C#
 
 **How to deskew image** là một rào cản phổ biến mỗi khi bạn cần trích xuất văn bản từ một bức ảnh không được căn chỉnh hoàn hảo. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải ảnh, tiền xử lý, và cuối cùng **recognize text image** bằng chuỗi bộ lọc mạnh mẽ của Aspose.OCR.
@@ -188,8 +184,3 @@ A: Chắc chắn. Đặt mã trong vòng lặp `foreach (var path in Directory.G
 Chúng tôi đã trình bày **how to deskew image** một cách lập trình, đi qua bước **load image OCR**, áp dụng một quy trình **preprocess image OCR** mạnh mẽ, và cuối cùng **recognize text image** với Aspose.OCR. Bằng cách tinh chỉnh các bộ lọc và tùy chọn phóng to hoặc làm sắc nét, bạn có thể **improve OCR accuracy** cho nhiều tình huống thực tế.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử tích hợp quy trình này vào một Web API, hoặc thử nghiệm nhận dạng ghi chú viết tay bằng cách thêm `new BinarizationFilter()` trước khi định hướng lại. Khả năng là vô hạn—chúc bạn lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

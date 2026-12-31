@@ -39,10 +39,6 @@ url: /vi/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR PDF trong .NET với Aspose.OCR (cách OCR PDF)
 
 ## Giới thiệu
@@ -174,15 +170,8 @@ A: Bạn có thể tạo PDF có thể tìm kiếm mới bằng cách phủ lớ
 **Kiểm tra với:** Aspose.OCR 24.11 for .NET  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách trích xuất bảng từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

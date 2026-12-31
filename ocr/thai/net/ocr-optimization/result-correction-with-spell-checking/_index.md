@@ -14,10 +14,6 @@ url: /th/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ด้วยการตรวจสอบการสะกดในภาพ
 
 เมื่อคุณทำงานกับ Optical Character Recognition (OCR) เป้าหมายสูงสุดคือ **ปรับปรุงความแม่นยำของ OCR** เพื่อให้ข้อความที่สกัดออกมาตรงกับภาพต้นฉบับอย่างสมบูรณ์ คำที่สะกดผิดเป็นแหล่งที่มาของข้อผิดพลาดทั่วไป โดยเฉพาะเมื่อภาพต้นฉบับมีสัญญาณรบกวนหรือใช้ฟอนต์แปลกใหม่ Aspose.OCR for .NET มีความสามารถในการตรวจสอบการสะกดในตัวที่ไม่เพียงแต่แก้ไขข้อผิดพลาดเหล่านั้น แต่ยังให้คุณขยายเครื่องมือด้วยพจนานุกรมที่กำหนดเองได้ ในบทเรียนนี้คุณจะได้เรียนรู้วิธีใช้การตรวจสอบการสะกดเพื่อเพิ่มผลลัพธ์ของ OCR ดูผลลัพธ์ก่อนและหลังการแก้ไข และค้นพบวิธีปรับกระบวนการแก้ไขให้ตรงกับความต้องการของภาษาของคุณ
@@ -164,13 +160,6 @@ A5: เยี่ยมชม [Aspose.OCR forum](https://forum.aspose.com/c/ocr/1
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR for .NET latest version  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**อัปเดตล่าสุด:** 2026-04-29  
+**ทดสอบด้วย:** Aspose.OCR for .NET latest version  
+**ผู้เขียน:** Aspose  

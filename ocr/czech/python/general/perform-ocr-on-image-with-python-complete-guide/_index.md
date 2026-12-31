@@ -22,10 +22,6 @@ title: Proveďte OCR na obrázku pomocí Pythonu – kompletní průvodce
 url: /cs/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku pomocí Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **perform OCR on image** soubory, ale uvízli jste ve stáhnutí modelu nebo při úklidu GPU paměti? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé zkusí spojit optické rozpoznávání znaků s velkými jazykovými modely.  
@@ -39,7 +35,7 @@ V tomto tutoriálu projdeme jedním, end‑to‑end řešením, které **downloa
 ## Co budete potřebovat
 
 - Python 3.9 nebo novější (příklad byl testován na 3.11)  
-- `aspose-ocr` balíček (instalujte pomocí `pip install aspose-ocr`)  
+- `aspose-ocr` balíček (instalujte pomocí `pip install aspose-ocr-python-net`)  
 - Internetové připojení pro krok **download HuggingFace model python**  
 - GPU kompatibilní s CUDA, pokud chcete zvýšit rychlost (volitelné, ale doporučené)  
 
@@ -199,8 +195,3 @@ Právě jsme vám ukázali, jak **perform OCR on image** soubory v Pythonu, auto
 Další kroky? Zkuste vyměnit model Qwen 2.5 za větší variantu LLaMA, experimentujte s různými post‑processory nebo integrujte vyčištěný výstup do prohledávatelného Elasticsearch indexu. Možnosti jsou neomezené a nyní máte solidní základ, na kterém můžete stavět.
 
 Šťastné kódování a ať jsou vaše OCR pipeline vždy čisté a paměťově přátelské!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

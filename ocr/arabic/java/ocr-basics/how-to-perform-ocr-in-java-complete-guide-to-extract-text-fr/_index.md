@@ -45,10 +45,6 @@ title: كيفية تنفيذ OCR في جافا – دليل كامل لاستخ�
 url: /ar/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في جافا – دليل كامل لاستخراج النص من الصور
 
 هل تساءلت يومًا **how to perform OCR** على صورة التقطتها بهاتفك؟ لست وحدك. سواء كنت تبني تطبيقًا لمسح الفواتير أو تحتاج فقط لاستخراج النص من ملف PDF ممسوح، فإن **how to perform OCR** في Java هي مهارة تُجني ثمارها بسرعة. في هذا الدرس سنستعرض مثالًا عمليًا **extracts text from image**، **converts image to text**، وحتى نوضح لك كيفية **read text from jpg** ببضع أسطر من الشيفرة.
@@ -237,8 +233,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

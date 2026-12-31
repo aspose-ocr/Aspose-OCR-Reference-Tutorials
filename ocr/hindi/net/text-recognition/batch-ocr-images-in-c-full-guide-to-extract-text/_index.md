@@ -24,10 +24,6 @@ title: C# में बैच OCR इमेज – टेक्स्ट नि�
 url: /hi/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में बैच OCR इमेजेज – टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आपको कभी **batch OCR images** करने की ज़रूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे पहली बार **extract text from images** बड़े पैमाने पर करने की कोशिश करते हैं। अच्छी खबर यह है कि कुछ ही लाइनों के C# और Aspose.OCR के साथ आप तस्वीरों से भरे फ़ोल्डर को तुरंत साफ़ `.txt` फ़ाइलों में बदल सकते हैं।
@@ -150,7 +146,7 @@ Thank you for your business!
 **Q: क्या यह Linux पर काम करता है?**  
 A: बिल्कुल। Aspose.OCR क्रॉस‑प्लेटफ़ॉर्म है, और यहाँ उपयोग किए गए `System.IO` API OS‑अग्नॉस्टिक हैं। केवल फ़ोल्डर पाथ को समायोजित करें (`/home/user/images`)।
 
-**Q: अगर मुझे **read files from directory** को रेकर्सिवली चाहिए तो?**  
+**Q: अगर मुझे read files from directory को रेकर्सिवली चाहिए तो?**  
 A: `SearchOption.TopDirectoryOnly` को `SearchOption.AllDirectories` में बदलें। गहरे फ़ोल्डरों में अनुमति समस्याओं का ध्यान रखें।
 
 **Q: OCR की सटीकता कितनी है?**  
@@ -165,8 +161,3 @@ A: सटीकता इमेज की क्वालिटी, फ़ॉन
 कोडिंग का आनंद लें, और आपकी OCR बैचेज त्रुटि‑मुक्त रहें!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: วิธีจดจำข้อความจากไฟล์ PNG �
 url: /th/java/ocr-operations/how-to-recognize-text-from-png-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำข้อความจากไฟล์ PNG ใน Java ด้วย Aspose OCR
 
 หากคุณต้องการ **จดจำข้อความจาก PNG** ในแอปพลิเคชัน Java, บทแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน. เมื่อจบคู่มือคุณจะสามารถ **ดึงข้อความจากภาพ**, แปลงภาพสแกนเป็นข้อความ, และ **โหลดภาพสำหรับ OCR** ด้วยไลบรารี Aspose OCR.
@@ -194,8 +190,3 @@ Hello World
 - [ตัวอย่าง Java OCR – โหลดภาพและจดจำข้อความด้วย Aspose](/ocr/english/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [OCR ภาพแบบชุดใน Java – ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [ดึงข้อความจากภาพ java ด้วย Aspose OCR – คู่มือ](/ocr/english/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

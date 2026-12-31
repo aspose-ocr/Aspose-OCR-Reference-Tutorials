@@ -30,10 +30,6 @@ title: Criar PDF pesquisável com Aspose OCR – Guia completo de programação
 url: /pt/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável com Aspose OCR – Guia de Programação Completo
 
 Já precisou **criar PDF pesquisável** a partir de uma imagem escaneada, mas não sabia por onde começar? Você não está sozinho — muitos desenvolvedores encontram essa barreira ao iniciar projetos de OCR. A boa notícia é que o Aspose OCR torna todo o pipeline — carregar a imagem, aprimorar a foto para obter melhores resultados e, finalmente, salvar um PDF pesquisável — bastante simples.
@@ -202,8 +198,3 @@ Tem dúvidas ou encontrou algum obstáculo? Deixe um comentário, e feliz codifi
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

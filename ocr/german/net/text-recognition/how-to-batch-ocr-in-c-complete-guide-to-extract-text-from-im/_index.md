@@ -24,10 +24,6 @@ title: Wie man Batch-OCR in C# durchführt – Vollständige Anleitung zum Extra
 url: /de/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# stapelt – Komplettanleitung zum Extrahieren von Text aus Bildern
 
 Haben Sie sich jemals gefragt, **wie man OCR stapelt**, um ein Dutzend gescannter Belege zu verarbeiten, ohne für jede Datei ein separates Programm zu schreiben? Sie sind nicht allein. In vielen realen Projekten ist das schnelle und zuverlässige **Extrahieren von Text aus Bildern** ein täglicher Schmerzpunkt.  
@@ -192,8 +188,3 @@ All diese Erweiterungen basieren weiterhin auf derselben **c# OCR engine**, die 
 Sie haben gerade gelernt, **wie man OCR stapelt** in C# mit Aspose’s `OcrEngine`. Indem Sie die Engine einmal erstellen, eine Liste von Bilddateien vorbereiten und `RecognizeBatch` mit einem einfachen Vorschau‑Callback aufrufen, können Sie effizient **Text aus Bildern** in großem Maßstab **extrahieren**. Passen Sie die Engine‑Einstellungen für höhere Genauigkeit an, fügen Sie Fehlerbehandlung hinzu, und Sie haben eine produktionsreife Pipeline für **stapelte Text‑Extraktion**.
 
 Viel Spaß beim Coden und möge Ihre OCR‑Ausführung schnell und fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีแก้การเอียงของภาพ – ค�
 url: /th/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพ – คู่มือการเตรียมข้อมูลล่วงหน้าภาษา C# สำหรับ OCR อย่างครบถ้วน
 
 เคยสงสัย **วิธีแก้ไขการเอียงของภาพ** ก่อนนำเข้าไปยังเครื่อง OCR หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์จริง—สัญญาที่สแกน, ใบเสร็จ, หรือสำเนาโบราณ—ข้อความมักจะเอียงเล็กน้อย, ภาพดูมีเม็ดสี, และคอนทราสต์กระจัดกระจาย ข่าวดีคือ? เพียงไม่กี่บรรทัดของโค้ด C# ก็สามารถทำให้ภาพตรง, กำจัดนอยส์, และเพิ่มคอนทราสต์ ทำให้ OCR ของคุณมีพื้นฐานที่มั่นคง
@@ -220,8 +216,3 @@ class PreprocessDemo
 พร้อมก้าวต่อไปหรือยัง? ลองเปลี่ยน `ContrastFilter` เป็น `BinarizeFilter` เพื่อดูว่าการแปลงเป็นสีขาว‑ดำส่งผลอย่างไร, หรือทดลองใช้ `ResizeFilter` เพื่อป้อนภาพความละเอียดสูงเข้าสู่ engine. รูปแบบเดียวกันใช้ได้กับฟิลเตอร์ใดก็ได้, ดังนั้นคุณจึงมีพื้นฐานที่ยืดหยุ่นสำหรับโครงการ OCR ทั้งหมดในอนาคต
 
 มีคำถามเกี่ยวกับการจัดการ PDF, OCR หลายภาษา, หรือการรวมเข้ากับ ASP.NET API? แสดงความคิดเห็นด้านล่างและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ tags:
 title: Aspose OCR tutorial – extrahujte text z obrázků s vysokou přesností
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR tutoriál – přesné získávání textu z obrázků
 
 Pokud chcete rychle a přesně získat text z obrázků nebo naskenovaných dokumentů, **Aspose OCR tutorial** je vaším průvodcem. V tomto návodu uvidíte, jak Aspose.OCR umožňuje vývojářům .NET i Java převádět obrázky na prohledávatelný, editovatelný text – ať už vytváříte systém pro správu dokumentů, nástroj pro automatizaci zadávání dat nebo mobilní skenovací aplikaci. Zjistíte, proč tato knihovna vyniká, prozkoumáte nejužitečnější zdroje a získáte praktické tipy, jak okamžitě dosáhnout nejlepších výsledků.
@@ -117,29 +113,27 @@ Aspose.OCR podporuje **30+ jazyků**, včetně složitých skriptů jako arabšt
 - Zkušební nebo licencovaný balíček Aspose.OCR stažený z webu Aspose.  
 
 ## Tutoriály Aspose.OCR pro .NET
-{{% alert color="primary" %}}
-Odemkněte plný potenciál rozpoznávání OCR obrázků s Aspose.OCR pro .NET. Od přesného výpočtu úhlu sklonu po rozpoznávání textu a optimalizaci, naše komplexní tutoriály poskytují krok‑za‑krokem vedení. Zvýšte přesnost a efektivitu svých projektů bez námahy, zajistěte bezproblémovou integraci špičkových OCR funkcí. Ponořte se do světa Aspose.OCR pro .NET a revolučně změňte svůj proces extrakce textu.
-{{% /alert %}}
+> [!NOTE]
+> Odemkněte plný potenciál rozpoznávání OCR obrázků s Aspose.OCR pro .NET. Od přesného výpočtu úhlu sklonu po rozpoznávání textu a optimalizaci, naše komplexní tutoriály poskytují krok‑za‑krokem vedení. Zvýšte přesnost a efektivitu svých projektů bez námahy, zajistěte bezproblémovou integraci špičkových OCR funkcí. Ponořte se do světa Aspose.OCR pro .NET a revolučně změňte svůj proces extrakce textu.
 
 Zde jsou odkazy na některé užitečné zdroje:
 
-- [Výpočet úhlu sklonu]({{< relref "net/skew-angle-calculation" >}})
-- [Rozpoznávání obrázků a kresby]({{< relref "net/image-and-drawing-recognition" >}})
-- [Rozpoznávání textu]({{< relref "net/text-recognition" >}})
-- [Konfigurace OCR]({{< relref "net/ocr-configuration" >}})
-- [Optimalizace OCR]({{< relref "net/ocr-optimization" >}})
-- [Nastavení OCR]({{< relref "net/ocr-settings" >}})
+- [Výpočet úhlu sklonu](net/skew-angle-calculation/)
+- [Rozpoznávání obrázků a kresby](net/image-and-drawing-recognition/)
+- [Rozpoznávání textu](net/text-recognition/)
+- [Konfigurace OCR](net/ocr-configuration/)
+- [Optimalizace OCR](net/ocr-optimization/)
+- [Nastavení OCR](net/ocr-settings/)
 
 ## Tutoriály Aspose.OCR pro Java
-{{% alert color="primary" %}}
-Uvolněte sílu extrakce textu v Java aplikacích s Aspose.OCR! Naše stránka s Java tutoriály je vaším vstupem k snadnému zvládnutí OCR schopností. Ponořte se do komplexních průvodců pokrývajících rozpoznávání textu, konfiguraci a optimalizaci. Zvýšte své Java projekty tím, že odemknete přesnost a efektivitu Aspose.OCR, zajistíte bezproblémovou integraci a přesné výsledky. Prozkoumejte tutoriály ještě dnes a posilte své Java aplikace špičkovou OCR technologií.
-{{% /alert %}}
+> [!NOTE]
+> Uvolněte sílu extrakce textu v Java aplikacích s Aspose.OCR! Naše stránka s Java tutoriály je vaším vstupem k snadnému zvládnutí OCR schopností. Ponořte se do komplexních průvodců pokrývajících rozpoznávání textu, konfiguraci a optimalizaci. Zvýšte své Java projekty tím, že odemknete přesnost a efektivitu Aspose.OCR, zajistíte bezproblémovou integraci a přesné výsledky. Prozkoumejte tutoriály ještě dnes a posilte své Java aplikace špičkovou OCR technologií.
 
 Zde jsou odkazy na některé užitečné zdroje:
 
-- [Základy OCR]({{< relref "java/ocr-basics" >}})
-- [Operace OCR]({{< relref "java/ocr-operations" >}})
-- [Pokročilé OCR techniky]({{< relref "java/advanced-ocr-techniques" >}})
+- [Základy OCR](java/ocr-basics/)
+- [Operace OCR](java/ocr-operations/)
+- [Pokročilé OCR techniky](java/advanced-ocr-techniques/)
 
 ## Běžné problémy a řešení
 | Problém | Typická příčina | Rychlé řešení |
@@ -177,10 +171,3 @@ A: Převěďte každou stránku PDF na obrázek (např. pomocí Aspose.PDF) a po
 **Poslední aktualizace:** 2026-12-23  
 **Testováno s:** Aspose.OCR latest release (as of 2026)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /ja/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の OCR 方法 – OCR 画像認識で画像を OCR する
 
 ## Introduction
@@ -135,13 +131,6 @@ A: はい、[free trial](https://releases.aspose.com/) ページから完全機�
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**最終更新日:** 2026-02-22  
+**テスト環境:** Aspose.OCR for .NET 24.12 (latest at time of writing)  
+**作者:** Aspose  

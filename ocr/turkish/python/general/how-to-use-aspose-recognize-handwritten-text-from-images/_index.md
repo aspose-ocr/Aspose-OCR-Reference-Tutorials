@@ -23,10 +23,6 @@ title: 'Aspose Nasıl Kullanılır: Görsellerden El Yazısı Metni Tanıma'
 url: /tr/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Nasıl Kullanılır: Görüntülerden El Yazısı Metni Tanıma
 
 Hiç bir fotoğraf içinde bulunan **el yazısı notları** okumanız gerekti ama nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz—geliştiriciler sürekli bulanık bir toplantı taslağını aranabilir metne dönüştürmekle uğraşıyor. İyi haber? Bu iş için **Aspose nasıl kullanılır** oldukça basit, özellikle Python için Aspose OCR kütüphanesiyle.
@@ -37,7 +33,7 @@ Bu öğreticide el yazısı bir görüntüyü temiz, düzenlenebilir metne dön�
 
 - Python 3.8 ve üzeri (kod f‑string kullanıyor, bu yüzden daha eski sürümler yeterli değil)
 - Aktif bir Aspose OCR lisansı veya geçici bir değerlendirme anahtarı (Handwritten paketi ayrı bir eklentidir)
-- `aspose-ocr` paketinin `pip install aspose-ocr` ile kurulmuş olması
+- `aspose-ocr` paketinin `pip install aspose-ocr-python-net` ile kurulmuş olması
 - Açık el yazısı notlar içeren bir örnek görüntü (`meeting.jpg`)
 
 Eğer bunlardan herhangi biri size yabancı geliyorsa, panik yapmayın—paketi kurmak ve deneme anahtarı almak sadece bir dakika sürer.
@@ -50,7 +46,7 @@ Eğer bunlardan herhangi biri size yabancı geliyorsa, panik yapmayın—paketi 
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -179,8 +175,3 @@ Bir sonraki meydan okumaya hazır mısınız? OCR çıktısını aranabilir bir 
 ---
 
 ![Aspose OCR örneği nasıl kullanılır](/images/aspose-ocr-handwriting.png "Aspose OCR ile el yazısı notları okuma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

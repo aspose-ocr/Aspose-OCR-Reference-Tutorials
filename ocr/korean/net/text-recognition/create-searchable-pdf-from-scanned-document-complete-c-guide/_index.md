@@ -22,10 +22,6 @@ title: 스캔한 문서에서 검색 가능한 PDF 만들기 – 완전 C# 가�
 url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스캔 문서에서 검색 가능한 PDF 만들기 – 완전 C# 가이드
 
 종이 스캔본에서 **검색 가능한 PDF**를 만들어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 이미지 전용 PDF를 처음 마주했을 때 바로 이 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose OCR만 있으면 **스캔된 PDF 변환**, 숨겨진 텍스트 추출, 그리고 일반 PDF처럼 동작하는 파일을 만들 수 있다는 점입니다.
@@ -40,8 +36,6 @@ url: /ko/net/text-recognition/create-searchable-pdf-from-scanned-document-comple
 - 선호하는 IDE (Visual Studio, Rider, VS Code 등)  
 
 이것만 있으면 됩니다—외부 서비스도 없고 복잡한 명령줄 도구도 필요 없습니다. 바로 시작해봅시다.
-
-![검색 가능한 PDF 예시](https://example.com/create-searchable-pdf.png "검색 가능한 PDF 예시")
 
 ## 1단계 – 프로젝트 설정 및 Aspose.OCR 설치
 
@@ -242,8 +236,3 @@ C#에서 **검색 가능한 PDF**를 만들기 위해 필요한 모든 과정을
 다음 단계는 무엇인가요? 백그라운드 서비스에서 배치 처리해 보거나, 맞춤형 이미지 전처리를 실험하거나, 추출된 텍스트를 전체 텍스트 검색 엔진에 연결해 보세요. **PDF OCR 방법**을 마스터하면 가능성은 무한합니다.
 
 이 가이드가 도움이 되었다면 공유하고, 사용 사례를 댓글로 남기거나 PDF 조작 및 문서 자동화에 관한 다른 튜토리얼도 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

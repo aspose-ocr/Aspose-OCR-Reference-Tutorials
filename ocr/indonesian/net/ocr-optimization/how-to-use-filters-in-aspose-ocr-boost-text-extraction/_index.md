@@ -24,10 +24,6 @@ title: Cara Menggunakan Filter di Aspose OCR – Tingkatkan Ekstraksi Teks
 url: /id/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Filter di Aspose OCR – Tingkatkan Ekstraksi Teks
 
 Pernah bertanya‑tanya **cara menggunakan filter** untuk mendapatkan hasil yang lebih bersih saat membaca teks dari gambar? Anda tidak sendirian—banyak pengembang mengalami kesulitan ketika struk atau pemindaian yang berisik dan miring mengacaukan output OCR mereka. Kabar baiknya, Aspose OCR menyediakan sejumlah filter pra‑pemrosesan yang dapat secara dramatis **meningkatkan akurasi OCR** tanpa menulis kode pemrosesan gambar khusus.
@@ -167,8 +163,6 @@ Anda akan melihat sesuatu yang sangat mirip, dengan sedikit kesalahan ketik. Tan
 
 ## Ringkasan Visual
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *Alt text: Screenshot of OCR engine output showing extracted text after applying filters.*
 
 ---
@@ -219,8 +213,3 @@ Semua topik ini berlandaskan pada **cara menggunakan filter** dan **langkah pra�
 ---
 
 *Selamat coding! Jika Anda menemukan kendala atau memiliki kombinasi filter cerdas untuk dibagikan, tinggalkan komentar di bawah. Mari terus berdiskusi.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

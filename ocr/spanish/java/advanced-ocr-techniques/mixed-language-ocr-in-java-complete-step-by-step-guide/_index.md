@@ -56,10 +56,6 @@ title: OCR multilingüe en Java – Guía completa paso a paso
 url: /es/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de idioma mixto en Java – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **mixed language OCR** pero no estabas seguro de cómo lograrlo en Java? No eres el único. Ya sea que estés digitalizando documentos antiguos que alternan entre inglés y malayalam, o construyendo una aplicación escáner que soporta varios scripts, el desafío es real. En este tutorial te mostraremos exactamente cómo **get OCR text** de un bitmap que contiene ambos idiomas, usando un flujo de trabajo conciso de **image to text Java**.
@@ -237,8 +233,6 @@ mixed-ocr-demo/
 
 Tener todo el diseño del proyecto en el artículo facilita a los lectores copiar la estructura en su IDE y ejecutarlo al instante.
 
-![salida del ejemplo de OCR de idioma mixto](https://example.com/assets/mixed-ocr-output.png "salida del ejemplo de OCR de idioma mixto")
-
 *Texto alternativo de la imagen:* salida del ejemplo de OCR de idioma mixto – muestra texto en inglés y malayalam extraído de la misma imagen.
 
 ## Recapitulación y próximos pasos
@@ -264,8 +258,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Extraer texto de imágenes – conceptos básicos de OCR con Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Cómo OCR texto de imagen con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [reconocer texto de imagen con Aspose OCR – Tutorial completo de OCR en Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

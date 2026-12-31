@@ -22,10 +22,6 @@ title: Cách cải thiện OCR bằng tiền xử lý nâng cao trong Java
 url: /vi/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện OCR với Tiền Xử Lý Nâng Cao trong Java
 
 Bạn đã bao giờ tự hỏi **cách cải thiện OCR** khi các bản quét của bạn trông lộn xộn chưa? Có thể tài liệu bị xoay, bị nhiễu hạt, hoặc chỉ đơn giản là độ tương phản quá thấp để đọc. Tin tốt là một vài bước tiền xử lý có thể biến một hình ảnh mờ nhạt thành văn bản sạch, có thể đọc được bởi máy—không cần phép thuật.
@@ -201,8 +197,3 @@ Có thêm câu hỏi nào về các mẹo OCR hoặc cần trợ giúp tích h�
 ![Cách cải thiện tiền xử lý OCR](/images/ocr-preprocess-example.png "cách cải thiện ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

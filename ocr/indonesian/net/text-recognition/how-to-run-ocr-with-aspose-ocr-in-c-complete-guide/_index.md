@@ -23,10 +23,6 @@ title: Cara Menjalankan OCR dengan Aspose OCR di C# – Panduan Lengkap
 url: /id/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menjalankan OCR dengan Aspose OCR di C# – Panduan Lengkap
 
 Jika Anda bertanya-tanya **cara menjalankan OCR** pada gambar struk menggunakan C#, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas **mengekstrak teks dari gambar** dan kemudian **mengonversi gambar ke JSON** atau **mengonversi gambar ke XML** dengan Aspose OCR—semua dalam satu program yang berdiri sendiri.
@@ -252,8 +248,3 @@ Sekarang Anda dapat **mengekstrak teks** dan mendapatkan data terstruktur, perti
 - Gabungkan Aspose OCR dengan model machine‑learning untuk mengkategorikan tipe pengeluaran secara otomatis.
 
 Silakan bereksperimen—ganti `receipt.png` dengan faktur, kartu nama, atau catatan tulisan tangan. Pola yang sama bekerja di seluruh
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

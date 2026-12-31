@@ -50,10 +50,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: 使用 Aspose.OCR 对 PDF 进行 OCR – 完整 C# 指南
 url: /zh/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Aspose.OCR 对 PDF 执行 OCR – 完整 C# 指南
 
@@ -166,8 +161,6 @@ Console.WriteLine("Searchable PDF created.");
 `Binary` 属性保存了原始 PDF 字节。如果你在构建 API，也可以直接将其流式返回给网页响应。
 
 ---
-
-![展示 OCR 转换流程以创建可搜索 PDF 的示意图](https://example.com/ocr-flow.png "执行 OCR 于 PDF 的流程图")
 
 *图片替代文字：执行 OCR 于 PDF 的流程图，说明如何将扫描的 PDF 转换为可搜索的 PDF。*
 
@@ -288,7 +281,6 @@ class PdfOcrDemo
 
 我们已经向你展示了 **如何使用 Aspose.OCR 对 PDF 执行 OCR**，将扫描的 PDF 转换为完整可搜索的 PDF，并且还介绍了将普通图像转换为可搜索 PDF 的方法。代码
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -296,8 +288,3 @@ class PdfOcrDemo
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

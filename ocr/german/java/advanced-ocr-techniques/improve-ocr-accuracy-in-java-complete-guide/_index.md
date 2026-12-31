@@ -32,10 +32,9 @@ schemas:
       to 1.6f. If the problem persists, consider applying a **binary threshold** (binarization)
       before OCR – many libraries expose a `setBinarization(true)` option.
     question: The output still contains stray symbols. What now?
-  - answer: 'Convert each page to an image (using Apache PDFBox, for instance) and
+  - answer: Convert each page to an image (using Apache PDFBox, for instance) and
       loop over the pages, re‑using the same `OcrEngine` instance but resetting the
-      image each iteration. --- ## Conclusion You’ve just learned how to **improve
-      OCR accuracy** in Java by correctly **load image OCR**, apply deskew, denoi'
+      image each iteration.
     question: How do I handle multi‑page PDFs?
   type: FAQPage
 tags:
@@ -46,10 +45,6 @@ tags:
 title: OCR-Genauigkeit in Java verbessern – Vollständiger Leitfaden
 url: /de/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR‑Genauigkeit in Java verbessern – Komplett‑Anleitung
 
@@ -254,14 +249,8 @@ Wenn Sie auf ein Problem stoßen oder einen cleveren Trick haben, hinterlassen S
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

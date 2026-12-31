@@ -21,10 +21,6 @@ title: C#'ta OCR Nasıl Kullanılır – Görüntüden Metni Asenkron Olarak Ç�
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Kullanılır – Görüntüden Metni Asenkron Olarak Çıkarma
 
 Hiç bir makbuz, fatura veya taranmış bir formda **how to use OCR** yapmanız gerekti ve bulduğunuz kod örneklerinin ya eksik ya da senkron dünyada takılı kaldığını merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek‑dünyadaki uygulamada **extract text from image** yaparken UI'yı dondurmak istemezsiniz ve tanıma için doğru dili seçme esnekliğine de sahip olmak istersiniz.  
@@ -210,8 +206,3 @@ Tek bir, bağımsız script içinde artık resimlerden, makbuzlardan veya herhan
 Bir sonraki adıma hazır mısınız? `OcrLanguage.English`'i başka bir dille değiştirin, farklı görüntü formatlarıyla deney yapın veya çıktıyı basit bir veritabanına bağlayın. Olasılıklar, okumanız gereken belgeler kadar geniştir.  
 
 Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Como Desinclinar Imagem – Guia Completo em C# para Pré‑processamento
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem – Guia Completo em C# para Pré‑processamento OCR
 
 Já se perguntou **how to deskew image** arquivos que saíram de um scanner parecendo um cartão-postal torto? Você não está sozinho. Em muitos projetos do mundo real as imagens de origem estão inclinadas, ruidosas ou atormentadas por um fundo manchado, e isso faz o OCR tropeçar.  
@@ -209,8 +205,3 @@ Cobrimos **how to deskew image** passo a passo, mostramos **how to remove backgr
 Pronto para o próximo desafio? Experimente alimentar uma pasta de PDFs escaneados neste pipeline, ou teste diferentes configurações de redução de ruído para ver como elas afetam as pontuações de confiança. Quanto mais você brincar com os parâmetros, melhor entenderá os trade‑offs entre velocidade e precisão.
 
 Tem dúvidas ou uma imagem complicada que ainda não colabora? Deixe um comentário abaixo e vamos solucionar juntos. Boa codificação, e que seus resultados de OCR sejam sempre cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

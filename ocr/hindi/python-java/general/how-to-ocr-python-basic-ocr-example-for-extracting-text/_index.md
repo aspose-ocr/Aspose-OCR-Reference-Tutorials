@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'Python में OCR कैसे करें: बुनियादी OCR उदाहरण का उपयोग करके छवि से टेक्स्ट
   निकालना और TIFF फ़ाइल को पढ़ना सीखें। तेज़, चलाने योग्य कोड शामिल है।'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Python में OCR कैसे करें – टेक्स्ट निकालने के लिए बेसिक OCR उदाहरण
 url: /hi/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # पायथन में OCR कैसे करें – टेक्स्ट निकालने के लिए बेसिक OCR उदाहरण
 
@@ -187,8 +183,3 @@ Your scanned document’s text appears here, line by line.
 कोई सवाल है एज केस, लैंग्वेज पैक्स, या परफ़ॉर्मेंस ट्यूनिंग के बारे में? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

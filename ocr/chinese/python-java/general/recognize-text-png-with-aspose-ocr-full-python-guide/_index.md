@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 识别 PNG 文本 – 完整 Python 指南
 url: /zh/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png with Aspose OCR – 完整 Python 指南
 
 是否曾经需要 **recognize text png** 文件，但不确定哪个库能够真正读取西里尔字母？你并不孤单——许多开发者在尝试从包含非拉丁字符的图像文件中提取文本时都会遇到这个问题。  
@@ -50,7 +46,7 @@ url: /zh/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guid
 - `aspose-ocr` 和 `aspose-storage` 包，可通过 pip 安装：
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** 如果你使用虚拟环境，请先激活它——这可以保持依赖整洁。
@@ -171,7 +167,7 @@ def ocr_folder(folder_path: str, output_folder: str):
 
 ## 图片示例
 
-下面是一张控制台输出的微型截图。alt 文本包含主要关键词，满足 SEO 要求。
+下面是一张控制台输出的微型截图。
 
 ![recognize text png example](path/to/console_screenshot.png "Console output after running the OCR script – recognize text png")
 
@@ -198,8 +194,3 @@ def ocr_folder(folder_path: str, output_folder: str):
 现在，你已经拥有一个完整、端到端的解决方案，可使用 Aspose OCR 处理 **recognize text png** 文件，自动 **detect cyrillic characters**，并 **extract text from image** 供后续处理。脚本已准备好运行，易于扩展，并包含快速验证步骤，以确保能够正确 **read cyrillic letters**。
 
 接下来可以做什么？尝试将 OCR 输出送入翻译 API，或与 PDF 生成器结合，创建可搜索的文档。你也可以探索 Aspose 的其他模块——例如 `aspose.pdf`——将提取的文本直接嵌入 PDF。持续实验，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

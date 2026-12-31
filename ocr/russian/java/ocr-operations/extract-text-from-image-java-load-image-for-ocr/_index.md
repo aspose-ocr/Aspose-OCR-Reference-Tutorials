@@ -23,10 +23,6 @@ title: Извлечение текста из изображения на Java 
 url: /ru/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – Полное руководство
 
 Когда‑нибудь вам нужно было **extract text from image java**, но вы не знали, какую библиотеку выбрать? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются load image for OCR и получают необработанный текст в формате, который трудно использовать.  
@@ -220,11 +216,4 @@ public class JsonExportExample {
 
 ---
 
-![извлечение текста из изображения java](placeholder-image.png "извлечение текста из изображения java")
-
 *Рисунок: Визуальное представление конвейера OCR — от файла изображения к JSON‑выводу.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

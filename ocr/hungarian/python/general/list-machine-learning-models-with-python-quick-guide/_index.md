@@ -24,10 +24,6 @@ title: Gépi tanulási modellek listázása Pythonban – Gyors útmutató
 url: /hu/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gépi tanulási modellek listázása – Teljes Python útmutató
 
 Gondolkodtál már azon, hogyan **listázhatod a gépi tanulási modelleket**, amelyek már telepítve vannak a munkaállomásodon? Lehet, hogy egy pipeline-t hibakeresel, vagy egyszerűen csak meg akarod erősíteni, hogy a modell megfelelő verziója jelen van, mielőtt elkezdenéd a tanítást. A jó hír, hogy nem kell mappákban keresgélned vagy parancssori trükkökkel találgatnod – a Python pontosan megmondja, mi érhető el, közvetlenül a szkriptből.
@@ -186,8 +182,3 @@ Ha mélyebb integráció érdekel, nézd meg a könyvtár dokumentációját oly
 ---
 
 *Boldog kódolást! Ha ez az útmutató segített a modellek listázásában, nyugodtan oszd meg saját módosításaidat a kommentekben. Minél többet tudunk az AI modellkészletek kezeléséről, annál gördülékenyebben fognak haladni projektjeink.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

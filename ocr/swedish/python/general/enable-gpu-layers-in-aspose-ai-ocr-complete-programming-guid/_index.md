@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Aktivera GPU‑lager för att snabba upp Aspose AI OCR. Lär dig hur du laddar
   ner modellen från HuggingFace, konfigurerar LLM‑modellen och förbättrar OCR‑noggrannheten
   med efterbehandling.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -30,10 +30,6 @@ tags:
 title: Aktivera GPU-lager i Aspose AI OCR – Komplett programmeringsguide
 url: /sv/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aktivera GPU-lager i Aspose AI OCR – Komplett programmeringsguide
 
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 
 - [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Förbättra OCR‑noggrannhet – Detektera områden‑läge i OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

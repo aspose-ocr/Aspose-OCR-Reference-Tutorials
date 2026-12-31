@@ -21,10 +21,6 @@ title: Pythonで機械学習モデルを一覧化 – クイックガイド
 url: /ja/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 機械学習モデルの一覧 – 完全な Python チュートリアル
 
 ワークステーションにすでにインストールされている **機械学習モデルの一覧** を取得したことはありますか？ パイプラインのデバッグ中だったり、トレーニングを始める前に正しいバージョンのモデルが存在するか確認したいだけだったりするかもしれません。良いニュースは、フォルダを探し回ったりコマンドラインのトリックで推測したりする必要はなく、Python だけでスクリプトから直接利用可能なものを正確に教えてくれるということです。
@@ -185,8 +181,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *Happy coding! If this guide helped you list your models, feel free to share your own tweaks in the comments. The more we know about handling AI model inventories, the smoother our projects will run.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

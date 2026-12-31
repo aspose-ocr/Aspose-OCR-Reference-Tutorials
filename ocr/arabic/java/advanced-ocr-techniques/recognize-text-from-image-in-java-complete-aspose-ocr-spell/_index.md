@@ -56,10 +56,6 @@ title: التعرف على النص من الصورة في جافا – دليل
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة في جافا – دليل كامل لتصحيح إملائي باستخدام Aspose OCR
 
 هل احتجت يوماً إلى **التعرف على النص من الصورة** لكنك كنت قلقاً من أن يكون الناتج مليئاً بالأخطاء الإملائية؟ لست وحدك. في العديد من مشاريع مسح الفواتير أو رقمنة المستندات يبدو النص الخام الناتج عن OCR كأنه كتبته قطة نائمة. الخبر السار؟ باستخدام Aspose OCR يمكنك تحويل هذا الفوضى إلى نص نظيف ومصحح إملائياً — مباشرة داخل جافا.
@@ -274,8 +270,3 @@ Total: $12.99
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -19,17 +19,11 @@ title: Extrahovat text z HEIC – Kompletní Java průvodce
 url: /cs/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z HEIC – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli, jak **extrahovat text z HEIC** souborů, aniž byste je nejprve převáděli na JPEG nebo PNG? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jim mobilní aplikace předá fotografii ve formátu `.heic` a potřebují vložený text pro indexování nebo analytiku. Dobrá zpráva? S Aspose OCR pro Javu můžete **extrahovat text z HEIC** přímo – není potřeba žádný další krok převodu.
 
 V tomto tutoriálu vám také ukážeme, jak **převést HEIC na text** v jedné čisté pipeline, takže můžete vložit kód do libovolného Java projektu a začít dnes získávat řetězce z těchto vysoce efektivních obrázků.
-
-![příklad extrakce textu z HEIC](https://example.com/placeholder.png "příklad extrakce textu z HEIC")
 
 ## Co se naučíte
 
@@ -246,8 +240,3 @@ Nyní můžete:
 Dále můžete zkoumat **vložením výsledku OCR do prohledávatelného indexu** (např. Elasticsearch) nebo **přidáním předzpracování obrázku** pro zvýšení přesnosti u nízkokontrastních HEIC fotografií. Možnosti jsou neomezené—experimentujte, měřte a iterujte.
 
 Máte otázky nebo narazíte na obtížný HEIC soubor? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

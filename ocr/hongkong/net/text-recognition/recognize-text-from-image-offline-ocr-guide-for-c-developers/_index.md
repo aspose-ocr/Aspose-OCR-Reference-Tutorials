@@ -19,10 +19,6 @@ title: 圖像文字辨識 – C# 開發者離線 OCR 指南
 url: /zh-hant/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字 – 完整離線 OCR 教學
 
 有沒有需要 **recognize text from image** 但你的應用程式無法依賴網路連線？亦或你正在開發在堅固平板上運行的現場服務工具，或是資料絕不能離開裝置的安全環境。在這些情況下，離線 OCR 引擎就是答案。  
@@ -187,8 +183,3 @@ Data: 01.01.2023
 準備好接受下一個挑戰了嗎？試著將波蘭語換成英文，加入簡單的 `System.Drawing` 前處理步驟，或把輸出整合成可搜尋的 PDF。只要有核心建構塊，未來的可能性無限。
 
 祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

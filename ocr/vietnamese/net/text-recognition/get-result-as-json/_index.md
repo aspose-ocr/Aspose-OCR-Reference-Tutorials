@@ -10,10 +10,6 @@ url: /vi/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Kết Quả dưới Dạng JSON trong Nhận Diện Ảnh OCR
 
 ## Giới thiệu
@@ -127,10 +123,3 @@ Bằng cách thực hiện các bước trên, bạn đã biết **cách sử d�
 **Tác giả:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

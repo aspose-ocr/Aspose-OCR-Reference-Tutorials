@@ -22,10 +22,6 @@ title: How to Deskew Image for OCR – Step‑by‑Step C# Guide
 url: /net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image – Complete C# OCR Tutorial
 
 Ever wondered **how to deskew image** so your OCR engine actually reads the text? You're not the only one. In many real‑world projects—scanned receipts, photographed contracts, or blurry receipts from a phone camera—the picture isn’t perfectly upright. A tilted page throws off the character recognizer, and the result is a jumble of nonsense.
@@ -249,8 +245,3 @@ Each of these can be slotted into the same `FilterBuilder` chain, giving you a m
 ## Conclusion
 
 We’ve covered everything you need to know about **how to deskew image** for OCR, why adjusting contrast is a cheap yet powerful way to **improve OCR accuracy**, and how to **recognize text from image** using a clean, reusable
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose OCR के साथ C# में टेक्स्ट कैस�
 url: /hi/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ टेक्स्ट कैसे पहचानें – पूर्ण मार्गदर्शन
 
 क्या आपने कभी फोटो से **टेक्स्ट कैसे पहचानें** इस बारे में सोचा है बिना सिर खुजलाए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए गए रसीदों, आईडी कार्डों, या स्क्रीनशॉट्स से स्ट्रिंग्स निकालने की ज़रूरत पड़ने पर रुकावट आती है, और उन्हें नहीं पता कि कौन सा API चुनें या मूल्यांकन सीमाओं के भीतर कैसे रहें।  
@@ -193,8 +189,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 अगले कदम के लिए तैयार हैं? PDFs को फीड करने की कोशिश करें (पहले प्रत्येक पेज को इमेज में बदलें), अन्य भाषाओं के साथ प्रयोग करें, या इस स्निपेट को ASP.NET Core API में इंटीग्रेट करें जो JSON रिस्पॉन्स देता है। आसमान ही सीमा है—बस इवैल्यूएशन कोटा पर नज़र रखें।
 
 हैप्पी कोडिंग, और आपका OCR हमेशा सटीक रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

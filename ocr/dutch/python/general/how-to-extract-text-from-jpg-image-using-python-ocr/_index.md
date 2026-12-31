@@ -33,10 +33,6 @@ title: Hoe tekst uit een JPG-afbeelding te extraheren met Python OCR
 url: /nl/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst uit JPG-afbeelding te extraheren met Python OCR
 
 Als je snel **tekst uit een JPG-afbeelding** wilt extraheren, laat deze gids je een volledige Python-werkwijze zien die basis‑OCR combineert met AI‑gestuurde correctie. Aan het einde van de tutorial heb je een kant‑klaar script dat schone, doorzoekbare tekst levert van elke JPG‑foto.
@@ -214,10 +210,4 @@ Veel plezier met coderen, en geniet van het omzetten van afbeeldingen naar doorz
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Afbeelding naar Tekst Converteren: Tekst uit Afbeelding Extraheren met Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hoe OCR op Facturen uit te voeren – Tekst uit Afbeelding extraheren met Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: OCR d'image en HTML en C# – Guide complet de programmation
 url: /fr/net/text-recognition/ocr-image-to-html-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to HTML en C# – Guide complet de programmation
 
 Vous êtes‑vous déjà demandé comment **OCR image to HTML** sans vous arracher les cheveux ? Vous n'êtes pas seul. De nombreux développeurs doivent **extraire du texte à partir de PNG** et transformer ce texte en HTML bien structuré pour l'affichage web ou le traitement en aval.  
@@ -295,7 +291,6 @@ N'hésitez pas à expérimenter avec des packs de langues, l'injection de CSS pe
 
 Bon codage, et que vos conversions OCR soient toujours précises ! 🚀
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -303,8 +298,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment extraire du texte d'une image avec Aspose.OCR pour .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Comment extraire du texte d'une image en préparant des rectangles dans l'OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

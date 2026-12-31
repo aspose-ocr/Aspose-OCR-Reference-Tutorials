@@ -24,10 +24,6 @@ title: Obrázek účtenky na text – cyrilické OCR s Aspose
 url: /cs/net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # obrázek účtenky na text – Cyrillic OCR s Aspose
 
 Už jste někdy potřebovali převést **obrázek účtenky na text**, ale všechny znaky jsou cyrilice? Nejste jediní, kdo nad tím přemýšlí. V mnoha maloobchodních nebo účetních aplikacích jsou účtenky v ruštině, bulharštině nebo srbštině a přesto chcete čistý, prohledávatelný řetězec.  
@@ -217,8 +213,3 @@ Spusťte program (`dotnet run` ze složky projektu) a získáte soubor `.txt` s 
 Nyní máte robustní end‑to‑end řešení pro převod **obrázku účtenky na text** – konkrétně pro cyrilické skripty – pomocí Aspose OCR. Probrali jsme, jak **vytvořit OCR engine**, **načíst obrázek pro OCR**, **extrahovat cyrilický text** a **rozpoznat cyrilické znaky** během několika řádků C#.  
 
 Další kroky? Zkuste zpracovat složku s účtenkami, pohrát si s `ImagePreprocessor` pro zvýšení přesnosti, nebo spojit výstup OCR s databází pro automatizovanou účetní evidenci. Pokud potřebujete pracovat s jinými abecedami, vyměňte `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

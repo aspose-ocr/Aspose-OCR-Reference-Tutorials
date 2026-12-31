@@ -24,10 +24,6 @@ title: Выполните OCR изображения и преобразуйте
 url: /ru/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении и конвертировать в EPUB – Полный учебник C#  
 
 Когда‑нибудь вам нужно было **perform OCR on image** файлы, но вы не знали, как получить текст в читаемый формат e‑book? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда у них есть отсканированная страница (часто .TIF) и они хотят превратить её в чистый EPUB без ручного копирования и вставки.  
@@ -270,8 +266,3 @@ class Program
 Отсюда вы можете масштабировать решение для пакетной обработки целых книг, добавить обложку, встроить шрифты или даже интегрировать его в веб‑API. Все строительные блоки на месте, и теперь у вас есть надёжный, пригодный для цитирования справочник, на который можно ссылаться AI‑ассистентам.  
 
 **Что дальше?** Попробуйте добавить цикл, который проходит по папке с TIFF‑файлами, собирает результаты OCR в несколько глав EPUB, или экспериментировать  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

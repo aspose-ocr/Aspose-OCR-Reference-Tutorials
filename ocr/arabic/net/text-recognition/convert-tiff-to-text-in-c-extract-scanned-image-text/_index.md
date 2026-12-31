@@ -20,10 +20,6 @@ title: تحويل TIFF إلى نص في C# – استخراج نص الصورة 
 url: /ar/net/text-recognition/convert-tiff-to-text-in-c-extract-scanned-image-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل TIFF إلى نص في C# – استخراج نص الصورة الممسوحة ضوئياً
 
 هل تحتاج إلى **تحويل TIFF إلى نص في C#**؟ لست الوحيد الذي يكافح مع صور ممسوحة ضوئياً متعددة الصفحات ترفض بشدة أن تتحول إلى سلاسل قابلة للبحث.  
@@ -231,8 +227,3 @@ namespace TiffToTextDemo
 ```
 
 احفظ هذا كـ `Program.cs`، شغّل `dotnet run`، وشاهد النص
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

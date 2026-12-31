@@ -10,10 +10,6 @@ url: /de/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild OCR‑t – OCR auf Bild in der OCR‑Bilderkennung durchführen
 
 ## Einführung
@@ -140,10 +136,3 @@ Durch Befolgen der obigen Schritte wissen Sie jetzt **wie man ein Bild OCR‑t**
 **Zuletzt aktualisiert:** 2026-02-22  
 **Getestet mit:** Aspose.OCR für .NET 24.12 (zum Zeitpunkt der Erstellung)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

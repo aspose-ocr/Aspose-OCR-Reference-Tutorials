@@ -48,10 +48,6 @@ title: Aspose.OCR का उपयोग करके जावा में OCR
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.OCR के साथ GPU को सक्षम करने का तरीका
 
 यदि आपको जावा में OCR के लिए **GPU को कैसे सक्षम करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरणों के माध्यम से ले जाता है। GPU एक्सेलेरेशन को सक्षम करने से आप **छवि पाठ को पहचान** कई गुना तेज़ी से कर सकते हैं, जो बड़ी मात्रा में **JPG फ़ाइलों से टेक्स्ट निकालने** के लिए आवश्यक है। हम **फ़िल्टर कैसे जोड़ें**, **भाषा कैसे सेट करें**, और अंतिम परिणाम प्राप्त करने के बारे में भी चर्चा करेंगे।
@@ -316,8 +312,3 @@ mvn compile exec:java -Dexec.mainClass=com.example.HelloWorldOcr
 - [जावा में Aspose OCR का उपयोग करके इमेज से टेक्स्ट पढ़ने का तरीका – पूर्ण गाइड](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR करना](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [जावा में Aspose OCR के साथ इमेज OCR को प्रीप्रोसेस करें – सटीकता बढ़ाएँ और टेक्स्ट निकालें](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

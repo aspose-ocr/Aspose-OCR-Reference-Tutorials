@@ -21,10 +21,6 @@ title: 在 C# 中进行图像 OCR 预处理 – 提升准确率的完整指南
 url: /zh/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中预处理图像 OCR – 提升准确率的完整指南
 
 有没有想过如何 **预处理图像 OCR**，让文本提取精准无误？你并不孤单。噪声大、倾斜的照片会把本来完美的 OCR 引擎变成猜测游戏，这在你需要快速获取可靠数据时尤其让人沮丧。在本教程中，我们将一步步演示一个实用方案，既能 **加载图像 C#**，又能通过智能滤镜 **提升 OCR 准确率**，在 **对图像运行 OCR** 之前进行预处理。
@@ -182,8 +178,3 @@ Aspose.OCR 附带多种滤镜：`GammaCorrectionFilter`、`ColorInversionFilter`
 祝编码愉快，愿你的 OCR 永远清晰如晶！
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "OCR 预处理步骤示意图")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

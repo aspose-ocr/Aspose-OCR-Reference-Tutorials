@@ -24,10 +24,6 @@ title: Chuyển đổi hình ảnh thành văn bản với Aspose OCR – Hướ
 url: /vi/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản với Aspose OCR – Hướng Dẫn C# Từng Bước
 
 Bạn đã bao giờ cần **chuyển đổi hình ảnh thành văn bản** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều lập trình viên gặp khó khăn khi hình ảnh chứa các ký tự không phải Latin như Cyrillic. Trong tutorial này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh, sẵn sàng chạy, cho bạn thấy cách đăng ký mô-đun ngôn ngữ, tải hình ảnh cho OCR, và cuối cùng trích xuất văn bản từ hình ảnh bằng Aspose OCR cho .NET.
@@ -239,11 +235,4 @@ Sẵn sàng cho bước tiếp theo? Hãy thử chuyển đổi PDF đa trang, t
 
 ---
 
-![ví dụ chuyển đổi hình ảnh thành văn bản](image-placeholder.png "ví dụ chuyển đổi hình ảnh thành văn bản")
-
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

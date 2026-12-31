@@ -26,10 +26,6 @@ title: Jak przeprowadzić OCR przy użyciu Aspose OCR – przewodnik C# przyspie
 url: /pl/net/ocr-optimization/how-to-perform-ocr-with-aspose-ocr-gpu-accelerated-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wykonać OCR – przyspieszone GPU‑Accelerated C# Tutorial
 
 Kiedykolwiek potrzebowałeś wykonać OCR na ogromnym skanie TIFF i zastanawiałeś się, dlaczego trwa to wiecznie? Nie jesteś jedyny. W tym przewodniku pokażemy Ci **jak wykonać OCR** na obrazie wysokiej rozdzielczości, wykorzystując GPU, a na koniec otrzymasz gotowy do uruchomienia program w C#, który w mgnieniu oka wyodrębnia tekst z plików tiff.
@@ -206,8 +202,3 @@ Wszystkie te rozszerzenia nadal **use gpu ocr**, gdy ma to sens, utrzymując Tw�
 Teraz wiesz **jak wykonać OCR** na plikach TIFF wysokiej rozdzielczości przy użyciu Aspose OCR i przyspieszenia GPU, i możesz pewnie **extract text from tiff** w ułamku czasu, który potrzebowałby jedynie CPU. Pełny, gotowy do kopiowania przykład demonstruje cały przepływ — od włączenia GPU po wypisanie czasu przetwarzania i finalnego tekstu.
 
 Wypróbuj go, dostosuj ustawienia językowe i spróbuj przetworzyć partię stron. Jeśli napotkasz problemy, wróć do tabeli „Using GPU OCR for Faster Processing” — większość kwestii jest tam opisana. Szczęśliwego kodowania i ciesz się przyspieszeniem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tekst uit afbeelding extraheren in C# – Async OCR‑tutorial
 url: /nl/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Complete C# Async OCR-gids
 
 Heb je ooit **tekst uit een afbeelding** moeten halen, maar wist je niet welke API je moest kiezen? Je bent niet de enige. In veel real‑world projecten—denk aan factuurscanners, kassabon‑apps of snelle‑kijk‑hulpmiddelen—is de mogelijkheid om tekst uit een foto te halen een dagelijkse vereiste.  
@@ -50,8 +46,6 @@ In deze tutorial laten we je precies zien hoe je **tekst uit een afbeelding** ku
 - Een voorbeeld‑PNG/JPG‑afbeelding (`input.png`) geplaatst in een map die je kunt refereren.
 
 Er zijn geen extra bibliotheken nodig—Aspose doet het zware werk.
-
-![Voorbeeld van tekst uit afbeelding extraheren](https://example.com/ocr-result.png "Schermafbeelding die geëxtraheerde tekst toont – tekst uit afbeelding extraheren")
 
 ## Stap 1 – Installeer Aspose.OCR en zet het project op
 
@@ -222,8 +216,3 @@ Je hebt nu een solide, end‑to‑end voorbeeld dat laat zien hoe je **tekst uit
 Klaar voor de volgende stap? Probeer een PDF te gebruiken, experimenteer met verschillende talen, of pipe de OCR‑output naar een zoekindex. De mogelijkheden zijn praktisch eindeloos, en met het async‑patroon blokkeer je je hoofdthread niet terwijl het zware werk op de achtergrond gebeurt.
 
 Happy coding, en moge je afbeeldingen altijd scherp genoeg zijn voor nauwkeurige OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

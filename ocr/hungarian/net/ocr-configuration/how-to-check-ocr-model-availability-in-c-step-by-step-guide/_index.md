@@ -24,10 +24,6 @@ title: Hogyan ellenőrizheted az OCR modell elérhetőségét C#-ban – Lépés
 url: /hu/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ellenőrizhetjük az OCR modell elérhetőségét C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ellenőrizhetjük az OCR** modell elérhetőségét, mielőtt egy beolvasást indítanál? Lehet, hogy egy többnyelvű alkalmazást építesz, és nem akarod, hogy a felhasználó hosszú letöltésre várjon a futásidőben. A jó hír, hogy az Aspose.OCR-val egyszerűen átvizsgálhatod a helyi gyorsítótárat, és szükség esetén automatikusan elindíthatod a letöltést.  
@@ -205,8 +201,3 @@ Nyugodtan kísérletezz más nyelvekkel – csak cseréld le a `Language.Hindi`�
 ---
 
 *Boldog kódolást! Ha bármi nem világos, írj egy megjegyzést alább, és együtt megoldjuk.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

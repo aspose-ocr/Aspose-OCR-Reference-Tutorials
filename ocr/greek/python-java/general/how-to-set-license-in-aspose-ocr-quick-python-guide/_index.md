@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Μάθετε πώς να ορίσετε την άδεια στο Aspose OCR και πώς να την επαληθεύσετε
   με ένα σύντομο script Python. Ακολουθήστε οδηγίες βήμα‑βήμα για άνετη ενεργοποίηση
   χωρίς προβλήματα.
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license
@@ -22,10 +22,6 @@ tags:
 title: Πώς να ορίσετε την άδεια στο Aspose OCR – Γρήγορος οδηγός Python
 url: /el/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να ορίσετε άδεια στο Aspose OCR – Σύντομος οδηγός Python
 
@@ -191,8 +187,3 @@ Pro tip: τυλίξτε την κλήση `set_license` σε ένα δικό τ�
 Καλύψαμε όλη τη διαδικασία του **πώς να ορίσετε άδεια** για το Aspose OCR, δείξαμε **πώς να επαληθεύσετε άδεια**, και σας δώσαμε ένα πλήρες, εκτελέσιμο script που εκτυπώνει “License OK”. Με την προληπτική διαχείριση σφαλμάτων και τη χρήση μεταβλητών περιβάλλοντος, διατηρείτε την εφαρμογή σας ασφαλή και ανθεκτική.
 
 Έχετε περισσότερες ερωτήσεις σχετικά με OCR, αδειοδότηση ή ενσωμάτωση του Aspose σε μεγαλύτερο pipeline; Αφήστε ένα σχόλιο, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

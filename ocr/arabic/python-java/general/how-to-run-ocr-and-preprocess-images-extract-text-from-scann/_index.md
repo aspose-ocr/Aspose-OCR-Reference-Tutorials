@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية تشغيل OCR على نموذج ممسوح ضوئياً، وتعلم كيفية معالجة الصورة مسبقاً
   لتقليل الضوضاء، واستخراج النص من الصورة بسرعة.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - how to preprocess image
@@ -22,10 +22,6 @@ title: كيفية تشغيل التعرف الضوئي على الأحرف وم�
   النماذج الممسوحة ضوئيًا
 url: /ar/python-java/general/how-to-run-ocr-and-preprocess-images-extract-text-from-scann/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تشغيل OCR – دليل كامل لاستخراج النص من الصور
 
@@ -175,8 +171,3 @@ Amount: $123.45
 غطّينا **كيفية تشغيل OCR** من البداية إلى النهاية، وأظهرنا **كيفية معالجة الصورة** لتقليل الضوضاء، وبيّنّا **كيفية استخراج النص من الصورة** باستخدام سكريبت نظيف وقابل لإعادة الاستخدام. الفكرة الأساسية؟ بعض الفلاتر البسيطة—التثنّي والتمويه المتوسط—يمكنها تحويل مسح ضوضائي إلى مصدر بيانات موثوق، مما يوفر لك ساعات من التنظيف اليدوي.
 
 جرّب السكريبت مع مستنداتك الخاصة، عدّل العتبات، وشاهد الدقة ترتفع. عندما تكون جاهزًا، استكشف المعالجة الدفعية أو دمج النتيجة في قاعدة بيانات لأرشفة قابلة للبحث. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

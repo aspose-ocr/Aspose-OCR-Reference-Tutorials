@@ -49,10 +49,6 @@ url: /zh/java/ocr-operations/recognize-pdf/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for Java 将 PDF 转换为文本
 
 ## 简介
@@ -202,11 +198,3 @@ static void printResult(RecognitionResult result) {
 - [提取文本图像 – 使用 Aspose.OCR for Java 的 OCR 基础](/ocr/java/ocr-basics/)
 - [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

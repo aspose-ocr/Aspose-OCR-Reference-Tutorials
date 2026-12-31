@@ -49,10 +49,6 @@ title: Cách bật GPU và trích xuất văn bản từ hình ảnh trong Java
 url: /vi/java/advanced-ocr-techniques/how-to-enable-gpu-and-extract-text-from-images-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU và trích xuất văn bản từ hình ảnh trong Java
 
 Nếu bạn cần **cách bật GPU** cho nhận dạng ký tự quang học, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bằng cách bật tăng tốc GPU, bạn có thể **nhận dạng văn bản từ tệp hình ảnh** nhanh hơn nhiều lần so với chỉ dùng CPU. Ví dụ sử dụng Aspose OCR cho Java, nhưng các khái niệm áp dụng cho bất kỳ thư viện OCR nào hỗ trợ GPU.
@@ -239,8 +235,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

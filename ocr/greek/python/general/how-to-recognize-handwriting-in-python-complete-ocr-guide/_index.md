@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Μάθετε πώς να αναγνωρίζετε το χειρόγραφο με το Python OCR. Αυτό το παράδειγμα
   Python OCR σας καθοδηγεί στη διαδικασία εξαγωγής χειρόγραφου κειμένου και φόρτωσης
   εικόνας για OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text
@@ -43,10 +43,6 @@ tags:
 title: Πώς να αναγνωρίζετε το χειρόγραφο σε Python – Πλήρης οδηγός OCR
 url: /el/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Αναγνωρίσετε Χειρόγραφο σε Python – Πλήρης Οδηγός OCR
 
@@ -214,8 +210,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

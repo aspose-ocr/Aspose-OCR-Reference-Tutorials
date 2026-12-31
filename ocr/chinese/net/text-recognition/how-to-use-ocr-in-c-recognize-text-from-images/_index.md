@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR —— 识别图像中的文字
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 从图像识别文本
 
 是否曾好奇 **如何使用 OCR** 将截图转换为可编辑文本？你并不孤单。许多开发者在需要 *从图像识别文本* 时会遇到瓶颈，因为缺少清晰、可直接运行的示例。  
@@ -214,10 +210,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 我们已经介绍了在 C# 中 **如何使用 OCR**，从加载许可证到提取干净、可搜索的文本。按照上述步骤，你可以 **从图像识别文本**、**从图像提取文本**，并轻松 **将图像转换为文本**，同时掌握 **加载图像流** 的模式，使代码在未来的数据源上保持灵活。
 
 准备好迎接下一个挑战了吗？尝试添加感兴趣区域裁剪、集成 Azure Blob 存储，或将 OCR 输出馈入自然语言处理管道。没有限制，而你现在拥有坚实的基础可供构建。
-
-![展示 OCR 流程的示意图：加载许可证 → 创建引擎 → 加载图像流 → 识别 → 输出文本](image-placeholder.png "如何使用 OCR 识别图像中的文本")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

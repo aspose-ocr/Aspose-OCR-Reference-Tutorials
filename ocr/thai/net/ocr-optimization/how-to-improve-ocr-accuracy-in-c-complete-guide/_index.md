@@ -22,10 +22,6 @@ title: วิธีเพิ่มความแม่นยำของ OCR �
 url: /th/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับปรุงความแม่นยำของ OCR ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีปรับปรุง OCR** เมื่อข้อความที่ต้องการดูเบลอ, เอียง, หรือมีสัญญาณรบกวนมากหรือไม่? คุณไม่ได้อยู่คนเดียว ในโครงการจริง ๆ ภาพถ่ายใบเสร็จที่สั่นหรือสัญญาแบบสแกนมักให้ตัวอักษรเป็นกากถ้าคุณไม่ทำขั้นตอนเพิ่มเติมบางอย่าง  
@@ -183,8 +179,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 จากนี้คุณสามารถสำรวจหัวข้อขั้นสูงเช่น พจนานุกรมกำหนดเอง, การประมวลผลแบบแบตช์, หรือการรวม pipeline OCR เข้าไปในฟังก์ชันคลาวด์ ลองทดลองดู — อาจเปลี่ยนชุดตัวกรองหรือสลับ Aspose กับไลบรารีอื่นเพื่อดูผลลัพธ์ที่แตกต่าง  
 
 **ขอให้เขียนโค้ดสนุกและ OCR ของคุณอ่านได้อย่างสะอาด!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

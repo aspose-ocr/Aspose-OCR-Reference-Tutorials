@@ -23,10 +23,6 @@ title: C#'ta OCR Modeli Kullanılabilirliğini Nasıl Kontrol Edersiniz – Adı
 url: /tr/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta OCR Modeli Kullanılabilirliğini Nasıl Kontrol Edilir – Tam Kılavuz
 
 Hiç **OCR modelinin kullanılabilirliğini nasıl kontrol edeceğinizi** bir tarama yapmadan önce merak ettiniz mi? Belki çok dilli bir uygulama geliştiriyorsunuz ve kullanıcının çalışma zamanında büyük bir indirme beklemesini istemiyorsunuz. İyi haber, Aspose.OCR yerel önbelleği incelemeyi ve gerekirse otomatik olarak indirme başlatmayı çocuk oyuncağı haline getiriyor.  
@@ -204,8 +200,3 @@ Diğer dillerle denemeler yapmaktan çekinmeyin—sadece `Language.Hindi` yerine
 ---
 
 *Kodlamanın tadını çıkarın! Eğer bir şey belirsiz geliyorsa, aşağıya yorum bırakın, birlikte çözelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

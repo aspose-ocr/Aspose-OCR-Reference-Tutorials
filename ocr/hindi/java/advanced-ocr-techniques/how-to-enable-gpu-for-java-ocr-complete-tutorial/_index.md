@@ -24,10 +24,6 @@ title: Java OCR के लिए GPU कैसे सक्षम करें �
 url: /hi/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU को Java OCR के लिए कैसे सक्षम करें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी **GPU को कैसे सक्षम करें** इस बारे में सोचा है जब आप किसी तस्वीर से टेक्स्ट निकालने की कोशिश कर रहे हों? अगर आपको कभी हाई‑रेज़ोल्यूशन स्कैन पर OCR चलाना पड़ा और CPU धीमा पड़ गया, तो आप अकेले नहीं हैं। इस गाइड में हम एक **java ocr tutorial** के माध्यम से दिखाएंगे कि टेक्स्ट कैसे निकाला जाए और साथ ही सबसे तेज़ तरीका भी बताएंगे **recognize text image java**‑स्टाइल में, जिसमें प्रयोगात्मक GPU सपोर्ट को चालू किया जाता है।
@@ -231,8 +227,3 @@ Aspose OCR इमेज स्ट्रीम्स के साथ काम �
 अगला क्या? इमेज की बैच को लूप में प्रोसेस करने की कोशिश करें, विभिन्न भाषाओं के साथ प्रयोग करें, या Apache Tika के साथ मिलाकर निकाले गए टेक्स्ट को ऑटोमैटिकली इंडेक्स करें। GPU‑त्वरित OCR को अन्य Java लाइब्रेरीज़ के साथ जोड़ने पर संभावनाएँ असीमित हैं।
 
 क्या आपके पास **ट्रिकी इमेज से टेक्स्ट निकालने** के बारे में सवाल हैं, या **recognize text image java** ट्रिक्स के बारे में अधिक जानना चाहते हैं? नीचे कमेंट करें, और हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

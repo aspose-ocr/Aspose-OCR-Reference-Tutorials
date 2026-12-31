@@ -23,10 +23,6 @@ title: Aspose OCR로 OCR을 향상시키는 방법 – 완전한 C# 가이드
 url: /ko/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR로 OCR 향상하기 – 완전 C# 가이드
 
 엔진이 의료 용어 또는 제품 코드를 계속 오인식할 때 OCR 결과를 **how to improve OCR** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 기본 모델이 도메인‑특화 단어를 놓쳐 **improve OCR accuracy**가 크게 떨어지는 실망스러운 상황이 발생합니다.  
@@ -43,8 +39,6 @@ url: /ko/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 - Visual Studio, VS Code 또는 원하는 편집기
 
 추가 OCR 모델이나 외부 API는 필요 없습니다—Aspose OCR과 몇 줄의 C#만 있으면 됩니다.
-
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
 
 *Image alt text: “Aspose OCR에서 사용자 정의 사전 사용을 보여주는 how to improve OCR example.”*
 
@@ -252,8 +246,3 @@ class CustomDictionaryExample
 이제 Aspose OCR의 사용자 정의 사전 기능을 활용한 **how to improve OCR**에 대한 구체적인 답을 얻었습니다. 엔진에 누락된 어휘를 제공함으로써 엔진을 교체하거나 클라우드 서비스를 비용을 지불하지 않아도 **improve OCR accuracy**를 향상시킬 수 있습니다.
 
 자신의 데이터셋에 적용해 보세요—의료 용어를 법률 용어, 제품 SKU, 혹은 필요한 어떤 전문 어휘로 교체하면 됩니다. 동일한 패턴이 적용되며 즉시 효과를 확인할 수 있습니다
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Görüntüde OCR Çalıştır – Tam Python OCR Örneği
 url: /tr/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image – Complete Python OCR Example
 
 Hiç **görüntüde OCR çalıştırma** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Tek değilsiniz; birçok geliştirici taranmış belgelerden metin çıkarmaya ilk kez başladığında bu engelle karşılaşır. Bu öğreticide **Python OCR örneği** üzerinden **PNG dosyalarından metin tanıma**, **OCR için görüntü yükleme** ve **görüntüden kelimeleri güven puanlarıyla çıkarma** işlemlerini sadece birkaç satır kodla nasıl yapacağınızı göstereceğiz.
@@ -235,8 +231,3 @@ Bu uzantıların her biri, burada oluşturduğumuz temelin üzerine inşa ediler
 ### TL;DR
 
 Kısa ve öz bir **python OCR örneği** gösterdik; bu örnek **OCR için görüntü yükleme**, **görüntüde OCR çalıştırma** ve **görüntüden kelimeleri çıkarma** işlemlerini güven puanlarıyla raporlayarak gerçekleştiriyor. Tam script çalıştırılmaya hazır ve artık **PNG'den metin tanıma** (veya diğer formatlar) ihtiyacı olan herhangi bir projeye uyarlayabilirsiniz. Deneyin, güven eşiklerini ayarlayın ve uygulamalarınızın dakikalar içinde metin‑bilinçli hâle gelmesini izleyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Aspose OCR ile Resimden Metin Tanıma – Tam C# Rehberi
 url: /tr/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # resimden metin tanıma – Tam C# Aspose OCR Eğitimi
 
 Resimden metin tanıma ihtiyacı hiç duydunuz mu ama hangi kütüphanenin gerçekten işi yapacağını bilmiyor muydunuz? Yalnız değilsiniz. Gerçek dünya uygulamalarında—fatura tarayıcıları, makbuz okuyucular veya çok dilli işaret çeviri araçları gibi—JPEG veya PNG'den karakterleri çekebilme yeteneği kesinlikle hayati öneme sahiptir.  
@@ -218,8 +214,3 @@ Artık Aspose OCR kullanarak C#'ta **resimden metin tanıma** için eksiksiz, u�
 > **Sonraki adımlar** – Karışık betik belgelerini işlemek için `OcrLanguage.Hindi` yerine `OcrLanguage.Multilingual` deneyin, ya da yöntemi bir ASP.NET Core API'ye entegre ederek kullanıcıların anında resim yüklemesini sağlayın. Ayrıca `OcrResult` meta verilerini keşfederek aranabilir PDF'ler oluşturabilir veya metni bir çeviri hizmetine besleyebilirsiniz.
 
 Herhangi bir tuhaflıkla karşılaşırsanız, aşağıya yorum bırakın veya Aspose OCR forumlarını kontrol edin. Kodlamaktan keyif alın ve görüntüleriniz her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

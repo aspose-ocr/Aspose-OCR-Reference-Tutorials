@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aspose OCR ile özel bir günlükleyici kullanarak AI'yi nasıl kaydedeceğinizi
   öğrenin. Bu kılavuz, özel bir günlükleyici örneğini, Aspose OCR'yi nasıl içe aktaracağınızı
   ve özel günlükleyiciyi nasıl ayarlayacağınızı kapsar.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Aspose OCR ile AI'yi Günlüğe Kaydetme – Özel Günlükleyici Örneği
 url: /tr/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR ile AI Günlüğü Nasıl Tutulur – Özel Logger Örneği
 
@@ -232,8 +228,3 @@ Keyifli kodlamalar, ve loglarınız OCR sonuçlarınız kadar net olsun!
 ---
 
 ![how to log ai screenshot](image.png "how to log ai örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

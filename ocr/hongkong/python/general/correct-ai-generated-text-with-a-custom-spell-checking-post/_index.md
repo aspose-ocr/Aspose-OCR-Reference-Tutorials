@@ -45,10 +45,6 @@ title: 使用自訂拼寫檢查後處理器校正 AI 產生的文字
 url: /zh-hant/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 正確校正 AI 產生文字的自訂拼寫檢查後處理器
 
 如果你需要 **校正 AI 產生的文字**，本指南會示範在 Python 中以簡潔方式完成。透過 **套用拼寫檢查文字** 作為後處理器，你可以自動清除語言模型可能產生的錯字或文法失誤。
@@ -216,16 +212,8 @@ if __name__ == "__main__":
 
 盡情嘗試可選設定，並將你的改進與社群分享吧！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能並在專案中嘗試其他實作方式。
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

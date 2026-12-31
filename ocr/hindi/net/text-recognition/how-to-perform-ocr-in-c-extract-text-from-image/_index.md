@@ -23,10 +23,6 @@ title: C# में OCR कैसे करें – छवि से टेक
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – इमेज से टेक्स्ट निकालें
 
 C# में OCR करने का तरीका डेवलपर्स के लिए एक सामान्य प्रश्न है जिन्हें **चित्र फ़ाइलों से टेक्स्ट पढ़ना** होता है। इस गाइड में हम आपको `OcrEngine` लाइब्रेरी का उपयोग करके इमेज से टेक्स्ट निकालने की प्रक्रिया दिखाएंगे, जिससे कुछ ही कोड लाइनों में चित्रों को खोज योग्य स्ट्रिंग्स में बदल सकते हैं।  
@@ -249,8 +245,3 @@ class Program
 कोई सवाल या ऐसी इमेज है जो सहयोग नहीं कर रही? नीचे कमेंट करें, और मिलकर ट्रबलशूट करें। हैप्पी कोडिंग!  
 
 ![OCR करने का उदाहरण](images/ocr-example.png "OCR करने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

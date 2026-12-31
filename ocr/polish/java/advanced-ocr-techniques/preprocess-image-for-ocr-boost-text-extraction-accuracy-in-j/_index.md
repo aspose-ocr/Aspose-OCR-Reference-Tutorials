@@ -26,10 +26,6 @@ title: Wstępne przetwarzanie obrazu dla OCR – zwiększ dokładność wyodręb
 url: /pl/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazu pod OCR – Kompletny przewodnik w Javie
 
 Czy kiedykolwiek próbowałeś **przetworzyć obraz pod OCR** i wciąż otrzymałeś zniekształcony wynik? Nie jesteś sam. W wielu projektach rzeczywistych surowe skany lub zdjęcia z telefonu zawierają pochylenie, szum lub niski kontrast, które zakłócają nawet najinteligentniejszy silnik rozpoznawania. Dobra wiadomość? Krótka pipeline przetwarzania — de‑skew, denoise, binarize — może dramatycznie **poprawić dokładność OCR**.
@@ -218,8 +214,3 @@ Opanowując workflow **przetwarzania obrazu pod OCR**, odkryjesz, że wyodrębni
 ---
 
 *Gotowy, aby zwiększyć wydajność swojego pipeline OCR? Pobierz kod, dostosuj filtry i obserwuj rosnącą dokładność. Jeśli napotkasz problem, zostaw komentarz poniżej — miłego kodowania!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

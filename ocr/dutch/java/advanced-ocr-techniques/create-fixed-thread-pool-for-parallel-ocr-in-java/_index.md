@@ -49,10 +49,6 @@ title: Hoe maak je een vaste threadpool in Java voor parallelle OCR
 url: /nl/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een vaste threadpool in Java voor parallelle OCR
 
 Als je **create fixed thread pool java** moet gebruiken om OCR‑taken te versnellen, ben je op de juiste plek. Single‑threaded OCR wordt snel een knelpunt wanneer je tientallen afbeeldingen moet verwerken. Door een pool van werkthread‑s te starten die parallel draaien, kun je de totale verwerkingstijd drastisch verkorten terwijl je het CPU‑gebruik onder controle houdt. Deze gids leidt je door het extraheren van tekst uit afbeeldingen, het efficiënt uitvoeren van OCR, en het omzetten van afbeelding naar tekst java zonder je systeem te overbelasten.
@@ -269,10 +265,3 @@ public class ParallelOcrTutorial {
 - [Vaste threadpool Java Parallel OCR voor PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [Tekst herkennen uit afbeelding met Java OCR parallel verwerken](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [Aspose OCR Java voorbeeld tekst extraheren uit TIFF met parallel](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

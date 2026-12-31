@@ -20,10 +20,6 @@ title: Python OCR 教學：從圖像中提取表格文字
 url: /zh-hant/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教學：從圖像中提取表格文字
 
 有沒有需要一個實際示範如何從掃描表單中提取表格的 **python ocr tutorial**？你並不是唯一有此需求的人。大多數教學只停留在一般文字提取，讓你不知道如何將關注的整齊資料格子分離出來。  
@@ -52,7 +48,7 @@ url: /zh-hant/python-java/general/python-ocr-tutorial-extract-table-text-from-im
 First things first: you need the Aspose OCR library. The package is on PyPI, so a single `pip` command does the trick.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Now import the module and any helpers you’ll need.
@@ -151,7 +147,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -228,10 +224,3 @@ Each of these extensions builds on the core concepts covered in this **python oc
 ---
 
 *Happy coding! If you hit any snags, drop a comment below—I'll be glad to help you fine‑tune the extraction.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

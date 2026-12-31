@@ -24,10 +24,6 @@ title: Hoe OCR uit te voeren in C# – Tekst extraheren uit afbeelding met Aspos
 url: /nl/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in C# – Tekst extraheren uit afbeelding met Aspose OCR
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een gescande factuur of een foto van een bord? Je bent niet de enige. In veel real‑world projecten moet je **tekst uit afbeelding** bestanden extraheren, of het nu een bon, een paspoortscan of een handgeschreven notitie is. Het goede nieuws? Met Aspose.OCR kun je dit doen in een paar regels C#‑code, en je leert zelfs hoe je **Hindi‑tekst kunt herkennen** terwijl je bezig bent.
@@ -200,8 +196,3 @@ We hebben **hoe je OCR kunt uitvoeren** in C# met Aspose.OCR laten zien, gedemon
 Vervolgens kun je `Language.Hindi` vervangen door een andere taal, of de OCR‑output doorvoeren in een natural‑language‑processing‑pipeline om facturen automatisch te categoriseren. De mogelijkheden zijn eindeloos, en het kernpatroon blijft hetzelfde: **tekst uit afbeelding** lezen, en vervolgens doen wat jouw applicatie nodig heeft met die tekst.
 
 Heb je vragen over randgevallen, prestatie‑optimalisatie of licenties? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

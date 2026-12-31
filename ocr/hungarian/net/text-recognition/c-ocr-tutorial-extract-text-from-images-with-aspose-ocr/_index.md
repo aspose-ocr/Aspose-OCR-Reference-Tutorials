@@ -25,10 +25,6 @@ title: c# OCR útmutató – Szöveg kinyerése képekből az Aspose OCR-rel
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Szöveg kinyerése képekből az Aspose OCR-rel
 
 Valaha szükséged volt egy **c# ocr tutorial**-ra, ami valóban működik egy valós PNG fájlon? Lehet, hogy egy nyugtavizsgáló, egy többnyelvű űrlapfeldolgozó rendszert építesz, vagy egyszerűen csak kíváncsi vagy, hogyan lehet egy szöveges képet kereshető karakterlánccá alakítani. Bármelyik is legyen, jó helyen vagy.
@@ -220,10 +216,3 @@ Most befejeztük a **c# ocr tutorial**‑t, amely végigvezet a **extracting tex
 Következő lépések? Próbáld meg az OCR kimenetet egy keresőindexbe betáplálni, egy fordítási szolgáltatásba, vagy kombináld az Azure Cognitive Services‑szel a még gazdagabb adatfolyamatokért. A lehetőségek határtalanok, ha már elsajátítottad a kép‑szöveggé konvertálás alapjait C#‑ban.
 
 Boldog kódolást, és ne felejts el különböző képminőségekkel kísérletezni – az OCR motorod meg fogja köszönni!
-
-![c# ocr tutorial – példa az OCR kimenetre egy vegyes‑írású PNG‑n](placeholder-image.png "c# ocr tutorial – OCR eredmény képernyőképe")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

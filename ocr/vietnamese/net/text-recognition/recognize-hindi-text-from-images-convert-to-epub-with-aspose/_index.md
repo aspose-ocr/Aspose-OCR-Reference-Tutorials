@@ -26,10 +26,6 @@ title: Nhận dạng văn bản Hindi từ hình ảnh – Chuyển sang ePub v�
 url: /vi/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản Hindi – Từ Hình ảnh tới ePub trong C#
 
 Bạn đã bao giờ cần **nhận dạng văn bản Hindi** trong một trang quét nhưng không muốn mất hàng giờ gõ thủ công? Bạn không phải là người duy nhất. Trong nhiều dự án địa phương hoá, các nhà phát triển gặp đúng tình huống này: một bitmap đầy các ký tự Devanagari phải trở thành văn bản có thể tìm kiếm hoặc một cuốn sách điện tử di động.  
@@ -226,8 +222,3 @@ Bây giờ bạn đã biết cách **nhận dạng văn bản Hindi** từ một
 Bước tiếp theo? Hãy thử đưa một PDF đa trang vào cùng quy trình, thử nghiệm các định dạng xuất khác nhau (PDF, DOCX), hoặc tích hợp bước OCR vào một API web để người dùng có thể tải lên hình ảnh ngay lập tức. Các khả năng là vô tận, và mẫu cơ bản—tải → nhận dạng → xuất—vẫn không thay đổi.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn rõ ràng như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

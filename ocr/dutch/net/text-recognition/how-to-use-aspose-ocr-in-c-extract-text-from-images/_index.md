@@ -30,10 +30,6 @@ title: Hoe Aspose OCR in C# te gebruiken – Tekst uit afbeeldingen extraheren
 url: /nl/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose OCR te gebruiken in C# – Tekst extraheren uit afbeeldingen
 
 Heb je je ooit afgevraagd **hoe je Aspose** kunt gebruiken om woorden uit een foto van een document te halen? Je bent niet de eerste die zich daarover buigt. In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door dat precies laat zien hoe je tekst uit afbeeldingen kunt extraheren, OCR op afbeeldingen in een batch kunt uitvoeren, en zelfs tekst van scans kunt herkennen met slechts een paar regels C#.
@@ -134,8 +130,6 @@ Terms and Conditions
 
 Dat is het zoete punt—**hoe je Aspose** kunt gebruiken om een stapel gescande PDF’s of JPEG’s om te zetten in doorzoekbare, bewerkbare tekst.
 
-![Hoe Aspose OCR voorbeeldoutput](image-placeholder.png "Hoe Aspose OCR voorbeeldoutput")
-
 *Afbeeldings‑alt‑tekst: “Hoe Aspose OCR voorbeeldoutput toont herkende tekst van scans.”*
 
 ## Optioneel: Nauwkeurigheid bijstellen – Wanneer **tekst uit afbeeldingen extraheren** een boost nodig heeft
@@ -221,7 +215,6 @@ We hebben een compleet, productie‑klaar voorbeeld doorlopen dat beantwoordt aa
 
 Probeer het, pas de configuratie‑vlaggen aan, en al snel zet je bergen papier om in doorzoekbare gegevens.
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -229,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Tekst uit afbeeldingen extraheren met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Tekst uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

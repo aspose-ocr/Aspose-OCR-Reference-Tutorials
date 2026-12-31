@@ -43,10 +43,6 @@ title: Vytvořte prohledávatelný PDF s OCR – kompletní průvodce
 url: /cs/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF s OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** z dávky naskenovaných obrázků, ale nebyli jste si jisti, jaká nastavení změnit? Nejste v tom sami – většina vývojářů narazí na stejný problém, když výstup skončí jako obrovská, nečitelné hromady.  
@@ -63,8 +59,6 @@ V tomto tutoriálu projdeme čistým, end‑to‑end příkladem, který vám p�
 **Požadavky** – Java 8+ nainstalovaná, kompatibilní OCR SDK (kód používá ABBYY FineReader Engine API, ale koncepty platí pro jakoukoli knihovnu nabízející `setOutputFormat` a `setPdfCompression`). IDE jako IntelliJ IDEA nebo Eclipse usnadní práci, ale stačí i jednoduchý textový editor.
 
 ---
-
-![Create searchable PDF workflow](image-placeholder.png "Diagram ukazující proces vytvoření prohledávatelného pdf z naskenovaných obrázků až po finální PDF")
 
 ## Krok 1: Nastavte OCR engine na **Create Searchable PDF**
 
@@ -214,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rozpoznání textu v PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Převod obrázků do PDF C# – Uložení vícestránkového OCR výsledku](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

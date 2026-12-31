@@ -24,10 +24,6 @@ title: Создать поисковый PDF из PNG – Полное руко
 url: /ru/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из PNG – Полное руководство на Java
 
 Когда‑то вам нужно было **создать поисковый pdf** из отсканированного изображения, но вы не знали, с чего начать? Вы не одиноки — разработчики постоянно сталкиваются с этой задачей при построении конвейеров управления документами. Хорошая новость: с несколькими строками кода на Java и Aspose OCR вы можете **конвертировать изображение в pdf**, добавить скрытый текст и получить полностью поисковый документ.
@@ -193,8 +189,3 @@ Searchable PDF created at: YOUR_DIRECTORY/output.pdf
 Что дальше? Попробуйте обработать пакет отсканированных счетов в цикле, сохранить скрытый текст в базе данных для полнотекстового поиска или поэкспериментировать с разными языками и предобработкой изображений. Та же схема работает и для других форматов — просто замените входной файл, и вы сможете **image to searchable pdf** в считанные минуты.
 
 Есть вопросы или возникли трудности? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

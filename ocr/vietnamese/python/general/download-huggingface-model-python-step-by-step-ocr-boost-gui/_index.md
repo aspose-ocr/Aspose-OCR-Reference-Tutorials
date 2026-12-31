@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Tìm hiểu cách tải mô hình HuggingFace bằng Python và trích xuất văn bản
   từ hình ảnh bằng Python trong khi cải thiện độ chính xác OCR bằng Python với Aspose
   OCR Cloud.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python
@@ -24,10 +24,6 @@ tags:
 title: tải mô hình huggingface python – Hướng dẫn tăng cường OCR từng bước
 url: /vi/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # tải mô hình huggingface python – Hướng dẫn nâng cao OCR toàn diện
 
@@ -184,8 +180,3 @@ Chúng ta vừa đi qua một ví dụ hoàn chỉnh, từ đầu đến cuối,
 Tiếp theo bạn muốn làm gì? Thử thay mô hình HuggingFace khác, khám phá các gói ngôn ngữ khác, hoặc đưa văn bản đã làm sạch vào pipeline NLP tiếp theo (ví dụ: trích xuất thực thể cho các mục hoá đơn). Không giới hạn, và nền tảng bạn vừa xây dựng đã vững chắc.
 
 Có câu hỏi hoặc ảnh khó mà OCR vẫn gặp khó khăn? Để lại bình luận bên dưới, chúng ta cùng khắc phục. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

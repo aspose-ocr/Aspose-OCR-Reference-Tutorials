@@ -22,17 +22,11 @@ title: 使用 Aspose OCR 從掃描圖像建立可搜尋的 PDF
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從掃描圖像建立可搜尋 PDF
 
 是否曾需要 **建立可搜尋 PDF**，卻只拿到紙本發票卻不知從何下手？使用 Aspose OCR，只要幾行 C# 程式碼就能 **建立可搜尋 PDF**——不需要外部服務，也不必手動複製貼上。
 
 在本教學中，我們將一步步說明如何 **將掃描的 pdf** 轉換成完整可搜尋的 PDF，解釋每個步驟的原因，並示範如果你只想要原始字串而非 PDF 輸出，如何 **從 pdf 中擷取文字**。完成後，你將擁有一段可重複使用的程式碼，解決「只有影像的 PDF」問題，並提供一些邊緣情況的處理技巧。
-
-![create searchable pdf using Aspose OCR](image-placeholder.png "create searchable pdf using Aspose OCR")
 
 ## 需要的環境
 
@@ -201,8 +195,3 @@ A: 免費試用版每份文件上限 20 頁。購買正式授權後即無此限�
 ## 結論
 
 現在你已掌握如何 **create searchable PDF**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

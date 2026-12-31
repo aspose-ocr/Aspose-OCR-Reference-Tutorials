@@ -23,10 +23,6 @@ title: C#에서 OCR로부터 JSON 저장하는 방법 – 완전한 단계별 �
 url: /ko/net/ocr-configuration/how-to-save-json-from-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR로 JSON 저장하기 – 완전 단계별 가이드
 
 그림에서 추출한 텍스트를 포함한 **JSON을 저장하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 *이미지에서 텍스트 추출* 데이터를 얻은 뒤 깔끔하게 포맷된 JSON 파일로 저장해야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? 올바른 구성 요소만 갖추면 해결책은 꽤 직관적입니다.
@@ -303,8 +299,3 @@ class JsonExportExample
 - 파일에 쓰는 대신 JSON을 웹 API로 직접 스트리밍하기(`HttpClient` 사용).
 
 한번 시도해 보고 옵션을 조정해 보세요. OCR 데이터를 활용해 여러분이 만들고 있는 어떤 애플리케이션에도 적용할 수 있습니다. 질문이 있으면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

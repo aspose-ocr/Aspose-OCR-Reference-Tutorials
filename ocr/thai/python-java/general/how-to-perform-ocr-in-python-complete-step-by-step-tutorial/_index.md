@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: เรียนรู้วิธีทำ OCR ด้วย Python และจดจำข้อความจากไฟล์รูปภาพ คู่มือนี้แสดงวิธีดึงข้อความจากไฟล์
   PNG และแปลงรูปภาพเป็นข้อความอย่างรวดเร็ว.
-draft: false
+draft: true
 keywords:
 - how to perform ocr
 - recognize text from image
@@ -22,10 +22,6 @@ title: วิธีทำ OCR ด้วย Python – คู่มือขั�
 url: /th/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน Python – คู่มือขั้นตอนเต็ม  
 
 เคยสงสัย **วิธีทำ OCR** บนรูปภาพที่คุณถ่ายด้วยโทรศัพท์ของคุณหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาทั่วโลกต้องการวิธีที่เชื่อถือได้ในการจดจำข้อความจากไฟล์รูปภาพโดยไม่ต้องต่อสู้กับไลบรารีเนทีฟที่ซับซ้อน  
@@ -42,8 +38,6 @@ url: /th/python-java/general/how-to-perform-ocr-in-python-complete-step-by-step-
 **Prerequisites** – คุณต้องมี Python 3.8+ และแพ็กเกจ `ocr` (ติดตั้งได้ด้วย `pip install ocr`). ไม่ต้องใช้เครื่องมือภายนอกอื่นใด  
 
 ---  
-
-![ตัวอย่างการทำ OCR](https://example.com/ocr-demo.png "วิธีทำ OCR ใน Python – แสดงข้อความที่จดจำได้")  
 
 *ข้อความแทนรูปภาพ: วิธีทำ OCR ใน Python – ตัวอย่างผลลัพธ์*  
 
@@ -176,8 +170,3 @@ python run_ocr.py
 เราได้ครอบคลุมทุกอย่างที่คุณต้องรู้เพื่อ **วิธีทำ OCR** ใน Python: เปิดใช้งานไลเซนส์ทดลอง, สร้างเอนจิน, โหลด PNG, รันการจดจำ, และพิมพ์ผลลัพธ์ ด้วยเพียงไม่กี่บรรทัดคุณก็สามารถ **recognize text from image**, **extract text from PNG**, และ **convert image to text** สำหรับแอปพลิเคชันต่อไปได้  
 
 ลองใช้งาน ปรับ DPI หรือการตั้งค่าภาษา แล้วปล่อยให้เอนจินทำงานหนักให้คุณเอง โชคดีในการเขียนโค้ด!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Establezca el directorio de modelos y descargue los modelos automáticamente
   con AsposeAI. Aprenda a almacenar en caché los modelos de forma eficiente en solo
   unos pocos pasos.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -47,10 +47,6 @@ tags:
 title: Establecer el directorio del modelo en AsposeAI – Guía completa
 url: /es/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Configurar el Directorio de Modelos en AsposeAI – Guía Completa
 
@@ -257,8 +253,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cómo Configurar la Licencia y Verificar la Licencia de Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Establecer el Número de Hilos para Mejorar la Precisión de OCR en .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Cómo Configurar el Valor de Umbral en el Reconocimiento de Imágenes OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

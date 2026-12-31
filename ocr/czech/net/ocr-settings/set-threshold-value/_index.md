@@ -68,12 +68,6 @@ url: /cs/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte hodnotu prahu v rozpoznávání obrazu OCR
 
 Vítejte ve vzrušujícím světě Aspose.OCR pro .NET! V tomto tutoriálu se naučíte **jak nastavit práh** v rozpoznávání obrazu OCR, ponoříte se do možností Aspose.OCR – výkonného nástroje, který usnadňuje optické rozpoznávání znaků v aplikacích .NET. Ať už jste zkušený vývojář nebo teprve začínáte, provedeme vás každým krokem, abyste mohli zlepšit přesnost OCR a s jistotou rozpoznávat výsledky OCR obrazu.
@@ -233,10 +227,3 @@ Gratulujeme k dokončení tohoto komplexního tutoriálu o Aspose.OCR pro .NET! 
 - [Nastavení rozpoznávání obrazu OCR – specifikovat ignorované znaky](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Převést obrázek na text – provést OCR na obrázku z URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [rozpoznat textový obrázek s Aspose OCR pro více jazyků](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

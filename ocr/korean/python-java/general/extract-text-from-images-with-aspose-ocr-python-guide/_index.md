@@ -23,10 +23,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – Python 가이드
 url: /ko/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR를 사용한 이미지에서 텍스트 추출 – Python 가이드
 
 이미지에서 **텍스트를 추출**해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다—개발자들은 스캔한 PDF, 잡음이 섞인 스크린샷, 혹은 사진으로 찍은 영수증을 검색 가능하고 편집 가능한 문자열로 변환하는 번거로움을 지속적으로 겪고 있습니다.
@@ -67,7 +63,7 @@ source ocr-env/bin/activate   # On Windows: ocr-env\Scripts\activate
 Aspose는 OCR 엔진을 PyPI를 통해 배포하므로 단일 `pip` 명령으로 설치할 수 있습니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **팁:** 버전을 고정(e.g., `aspose-ocr==22.12`)하면 나중에 예상치 못한 파괴적 변경을 방지할 수 있습니다.
@@ -253,8 +249,3 @@ python batch_ocr.py
 다음 단계가 준비되셨나요? 이 OCR 파이프라인을 PDF 병합기와 결합해 검색 가능한 PDF를 만들거나, 클라우드 스토리지 트리거에 연결해 업로드된 모든 스캔을 즉시 처리하도록 해보세요. 가능성은 무한하며, 이제 탄탄한 기반을 갖추었습니다.
 
 질문이나 개선 아이디어가 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

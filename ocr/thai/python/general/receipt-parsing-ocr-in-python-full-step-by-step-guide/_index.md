@@ -30,10 +30,6 @@ title: การแยกใบเสร็จด้วย OCR ใน Python –
 url: /th/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงใบเสร็จรับเงินด้วย OCR ใน Python – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่าจะทำให้ใบเสร็จซูเปอร์มาร์เก็ตที่เบลอกลายเป็น JSON ที่สะอาดและค้นหาได้? **Receipt parsing OCR** คือคำตอบ และคุณไม่จำเป็นต้องมีปริญญาเอกด้านคอมพิวเตอร์วิชั่นเพื่อให้มันทำงานได้ ในบทเรียนนี้เราจะพาคุณผ่าน **python ocr example** ที่โหลดภาพ, ทำการจดจำข้อความแบบโครงสร้าง, และส่งออกเป็นสตริง JSON ที่จัดรูปแบบอย่างสวยงาม—เหมาะสำหรับนำเข้าไปยังซอฟต์แวร์บัญชีหรือสายงานวิเคราะห์ข้อมูล
@@ -202,11 +198,5 @@ Happy coding!
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานแบบต่าง ๆ ในโปรเจคของคุณ
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

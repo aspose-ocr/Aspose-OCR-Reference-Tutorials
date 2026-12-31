@@ -24,10 +24,6 @@ title: 'Πώς να κάνετε OCR PDF με το Aspose: Μετατροπή, �
 url: /el/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR σε PDF με Aspose: Μετατροπή, Εξαγωγή & Αναζήτηση
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR σε PDF** αρχεία χωρίς να ξοδέψετε μια περιουσία σε υπηρεσίες τρίτων; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε αυτοματοποίηση τιμολογίων, αρχειοθέτηση παλαιών εγγράφων ή απλώς το να κάνετε ένα σαρωμένο συμβόλαιο αναζητήσιμο—χρειάζεστε έναν αξιόπιστο τρόπο να εξάγετε κείμενο από τις εικόνες που κρύβονται μέσα στα PDF.
@@ -268,8 +264,3 @@ namespace AsposeOcrDemo
 - Συνδυασμός OCR με APIs περίληψης AI για γρήγορη δημιουργία περιλήψεων μεγάλων συμβάσεων.
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές ώστε να ταιριάζουν στο σενάριό σας, και αφήστε την αυτοματοποίηση να κάνει τη βαριά δουλειά. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

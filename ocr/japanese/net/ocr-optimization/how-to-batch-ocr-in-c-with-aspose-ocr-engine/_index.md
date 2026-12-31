@@ -51,10 +51,6 @@ title: .NET を使用した C# で Aspose OCR GPU を使ってバッチ OCR を�
 url: /ja/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と .NET を使用した Aspose OCR GPU によるバッチ OCR の方法
 
 もし数百枚のスキャンページを迅速に **バッチ OCR** したい場合、Aspose OCR GPU エンジンは画像や TIFF ファイルからテキストを一括で認識する高速で信頼性の高い方法を提供します。このガイドでは、.NET プロジェクトの設定方法、GPU 加速の有効化、そして自分でボイラープレートコードを書かずに画像フォルダー全体を処理する手順を紹介します。
@@ -287,8 +283,3 @@ class GpuBatchDemo
 
 - [GPU 加速で画像からテキスト抽出する C の OCR 使用方法](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Aspose OCR GPU 加速 C で画像からテキストを認識する](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Meningkatkan Kontras dalam OCR – Tutorial Lengkap C#
 url: /id/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Kontras dalam OCR – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara meningkatkan kontras** dalam OCR sehingga pemindaian yang buram tiba‑tiba menjadi sangat jelas? Anda tidak sendirian. Dalam banyak proyek dunia nyata, peningkatan kontras yang sederhana dapat menjadi perbedaan antara string yang berantakan dan teks yang dapat dibaca dengan sempurna.  
@@ -235,8 +231,3 @@ Kami telah membahas **cara meningkatkan kontras** dalam pipeline OCR, mendemonst
 Jangan ragu untuk bereksperimen—sesuaikan parameter filter, ganti dengan filter Aspose lainnya, atau integrasikan kode ini ke dalam layanan pengambilan dokumen yang lebih besar. Konsep yang Anda pelajari di sini dapat diterapkan pada skenario .NET OCR apa pun, baik Anda memindai kwitansi, memproses paspor, atau membangun arsip yang dapat dicari.
 
 Masih ada pertanyaan? Tinggalkan komentar, coba tutorial berikutnya tentang “Batch OCR with Aspose”, atau jelajahi dokumentasi resmi Aspose.OCR untuk fitur lanjutan seperti paket bahasa dan kamus kustom. Selamat coding, dan nikmati kejelasan baru dalam hasil OCR Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Extrahování textu z TIFF pomocí Aspose OCR Java – průvodce
 url: /cs/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z TIFF pomocí Aspose OCR Java – Průvodce
 
 Už jste někdy potřebovali **extrahovat text z TIFF** souborů a proces vám připadal pomalý jako šnek? Nejste jediní. Když hodíte více‑stránkový TIFF do jednovláknového OCR enginu, čekání může působit nekonečně – zejména v scénáři hromadného zpracování.
@@ -161,8 +157,6 @@ Po spuštění demoverze byste měli vidět extrahovaný text ohraničený znač
 
 Demo s jedním souborem je skvělé pro učení, ale v praxi často potřebujete dávkové zpracování. Níže je lehká rozšíření, která prochází adresář, vytvoří thread‑pool a spustí OCR engine na každém souboru současně. To ukazuje **paralelní OCR zpracování** na úrovni aplikace.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -170,8 +164,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahování textu z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Extrahování textu z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

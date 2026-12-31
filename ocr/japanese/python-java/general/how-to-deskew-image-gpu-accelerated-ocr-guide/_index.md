@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-02
 description: 画像の傾きを補正し、コントラストを強化してテキストを素早く取得する方法を学びましょう。ステップバイステップのPythonコードとテキスト抽出のコツが含まれています。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -19,10 +19,6 @@ tags:
 title: 画像の傾き補正方法 – GPU 加速 OCR ガイド
 url: /ja/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像のデスクュー – GPU 加速 OCR ガイド
 
@@ -196,8 +192,3 @@ GPU 加速 OCR エンジンを用いた **画像のデスクュー** 方法、�
 自分のレシートで試し、コントラストレベルを微調整し、OCR に任せてみてください。問題が発生したら、上記のエッジケース表を参照すればほとんどの課題は調整で解決できます。
 
 コーディングを楽しんで、画像が常にまっすぐで明るくありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

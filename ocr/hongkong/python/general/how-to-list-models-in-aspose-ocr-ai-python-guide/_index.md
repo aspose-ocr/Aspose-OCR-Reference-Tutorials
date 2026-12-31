@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-07
 description: 如何使用 Python 列出 Aspose OCR AI 的模型 – 學習取得模型路徑、檢查已安裝的模型，並在數秒內獲取 Python 模型清單。
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Aspose OCR AI 中列出模型 – Python 指南
 url: /zh-hant/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Aspose OCR AI 中列出模型 – Python 指南
 
@@ -225,11 +221,4 @@ A: 使用 `list_remote()` 查看 Aspose 是否提供特定語言的模型。若�
 
 祝開發順利，願你的模型清單永遠保持最新！
 
-![如何列出模型截圖](https://example.com/images/how-to-list-models.png "如何列出模型")
-
 *圖片替代文字:* **如何列出模型截圖**（符合主要關鍵字需求）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

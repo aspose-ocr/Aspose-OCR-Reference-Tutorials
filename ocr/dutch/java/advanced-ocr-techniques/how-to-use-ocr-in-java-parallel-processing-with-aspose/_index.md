@@ -49,10 +49,6 @@ title: Hoe OCR op PDF in Java uit te voeren met parallel processing
 url: /nl/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR op PDF in Java uit te voeren met parallelle verwerking
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt gebruiken om tekst uit een gescand document te halen zonder moeite? In deze tutorial leer je hoe je **OCR PDF**-taken in Java kunt uitvoeren met de ingebouwde parallelle verwerking van Aspose OCR. De aanpak werkt voor zowel PDF- als TIFF-bronnen, verkort de verwerkingstijd drastisch en geeft je fijnmazige controle over het gebruik van threads. Aan het einde heb je een kant-en-klare Java‑klasse die afbeeldings­tekst kan extraheren uit elke gescande PDF of meer‑pagina‑TIFF in een fractie van de tijd die een enkel‑threaded oplossing nodig zou hebben.
@@ -237,8 +233,8 @@ A: Voor afbeeldingen onder 300 dpi daalt de nauwkeurigheid tot ongeveer 80 %
 **Q: Is een commerciële licentie vereist voor productiegebruik?**  
 A: Ja, een geldige Aspose‑licentie verwijdert evaluatielimieten en maakt volledige prestatie‑functies zoals parallelle verwerking mogelijk.
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
+**Laatst bijgewerkt:** 2026-10-24  
+**Getest met:** Aspose.OCR 24.10 for Java  
 **Auteur:** Aspose  
 
 ```xml
@@ -337,10 +333,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Hoe OCR in Java gebruiken om tekst uit PDF te extraheren met Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [PDF-tekst herkennen met Aspose OCR in Java – Complete gids](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Hoe GPU voor OCR in Java inschakelen – Tekst uit afbeelding extraheren](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

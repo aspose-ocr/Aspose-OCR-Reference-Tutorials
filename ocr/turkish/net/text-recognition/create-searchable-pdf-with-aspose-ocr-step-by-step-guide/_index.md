@@ -25,10 +25,6 @@ title: Aspose OCR ile Aranabilir PDF Oluşturma – Adım Adım Kılavuz
 url: /tr/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluşturma – Tam Aspose OCR Öğreticisi
 
 Hiç taranmış bir TIFF'ten **aranabilir PDF** oluşturmanız gerekti, ancak nereden başlayacağınızı bilmiyor muydunuz? Yalnız değilsiniz. Birçok ofis iş akışında **görüntüden metin tanıma** ve PDF içinde fontları gömmek, özellikle arşivleme için PDF/A‑2b uyumluluğunu karşılamanız gerektiğinde kritik bir özelliktir.  
@@ -201,8 +197,6 @@ Bu fikirlerin her biri, **ocr image to pdf**, **recognize text from image** ve *
 
 ---
 
-![Tarama görüntüsünden → OCR motoruna → gömülü fontlarla PDF/A‑2b'ye akışı gösteren diyagram](https://example.com/flow-diagram.png "aranabilir pdf iş akışı")
-
 *Görsel alt metni: aranabilir pdf iş akışı diyagramı, OCR, font gömme ve PDF/A‑2b çıktısını gösterir.*
 
 ---
@@ -216,8 +210,3 @@ Bu fikirlerin her biri, **ocr image to pdf**, **recognize text from image** ve *
 - Gerekirse font gömme ve uyumluluğu doğrulayın.
 
 İşte bu kadar. Artık **convert scanned image to pdf** yaparken metnin aranabilir olduğundan ve belgenin geleceğe dayanıklı olduğundan emin olabilirsiniz. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

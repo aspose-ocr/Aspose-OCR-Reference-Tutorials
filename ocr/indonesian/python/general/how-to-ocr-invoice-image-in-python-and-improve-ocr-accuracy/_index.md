@@ -33,10 +33,6 @@ title: Cara melakukan OCR pada gambar faktur di Python dan meningkatkan akurasi 
 url: /id/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR gambar faktur di Python dan meningkatkan akurasi OCR
 
 Jika Anda perlu **ocr invoice image** dalam proyek Python, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Dengan menambahkan post‑processor AI ringan, Anda akan **improve OCR accuracy** tanpa harus membayar layanan cloud, berkat **free AI resources**.  
@@ -59,7 +55,7 @@ Sebelum Anda memulai, pastikan Anda memiliki:
 Aspose OCR untuk Python didistribusikan melalui PyPI. Instal bersama dengan `torch` (yang diperlukan untuk model AI) menggunakan pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Wheel `torch` akan secara otomatis memilih build CPU‑only, yang sesuai dengan pengaturan `gpu_layers=0` kami. Tidak diperlukan driver GPU, sehingga pengaturan tetap ringan dan sepenuhnya ramah **free AI resources**.
@@ -231,17 +227,9 @@ Dari sini Anda dapat menjelajahi:
 
 Selamat coding, dan nikmati peningkatan keandalan pemrosesan faktur!
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="Diagram yang menunjukkan pipeline pemrosesan gambar faktur OCR dengan post‑processor AI"}
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara mengenali teks dari gambar python dengan Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Konversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: Cara Mengekstrak Teks dari Gambar dengan Mesin OCR di](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

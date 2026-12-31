@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF z TIFF – Kompletní C# průvodce
 url: /cs/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z TIFF – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného TIFF, ale nebyli jste si jisti, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tento problém, když potřebují dokument PDF/A‑2b, který může být indexován vyhledávači. V tomto tutoriálu projdeme přesně kód, který potřebujete, vysvětlíme, proč je každý řádek důležitý, a ukážeme vám, jak **převést tiff na pdf** bez ztráty textu.
@@ -183,8 +179,6 @@ namespace SearchablePdfDemo
 
 ## Vizualizace
 
-![Příklad vytvoření prohledávatelného PDF z TIFF](https://example.com/images/create-searchable-pdf.png "Příklad vytvoření prohledávatelného PDF z TIFF")
-
 *Snímek obrazovky ukazuje PDF otevřené v Acrobat s vyhledávacím panelem zvýrazňujícím nalezený text.*
 
 ---
@@ -228,8 +222,3 @@ Právě jsme **vytvořili prohledávatelné PDF** z více‑stránkového TIFF p
 Další kroky? Zkuste zpracovat dávku faktur, experimentovat s různými jazykovými nastaveními nebo zkombinovat tento workflow s dokumentovým systémem. Možnosti jsou neomezené, jakmile budete vědět, jak **vytvořit prohledávatelné pdf** ve velkém měřítku.
 
 Pokudazíte na nějaké potíže nebo máte nápady na vylepšení, neváhejte zanechat komentář. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

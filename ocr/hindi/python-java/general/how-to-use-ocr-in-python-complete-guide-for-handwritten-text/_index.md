@@ -4,7 +4,7 @@ date: 2026-06-25
 description: छवियों से हस्तलेखित पाठ निकालने के लिए OCR का उपयोग कैसे करें। चरण‑दर‑चरण
   सीखें कि हस्तलेखित पाठ को कैसे पहचानें, छवि फ़ाइलों पर OCR चलाएँ, और उच्च‑विश्वास
   परिणामों को फ़िल्टर करें।
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Python में OCR का उपयोग कैसे करें – हस्तलिखित पाठ के लिए पूर्ण मार्गदर्शिका
 url: /hi/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR का उपयोग कैसे करें – हस्तलिखित पाठ के लिए पूर्ण गाइड
 
@@ -260,8 +256,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: png에서 텍스트 읽기 – Aspose OCR로 키릴 문자 텍스트 추�
 url: /ko/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # png에서 텍스트 읽기 – Aspose OCR로 키릴 문자 추출
 
 png 파일에서 텍스트를 **읽고** 키릴 문자를 추출해야 하나요? 이 가이드에서는 Aspose OCR을 사용하여 png에서 텍스트를 읽고, 키릴 문자를 추출하며, **이미지를 텍스트로 변환**하는 방법을 C# 몇 줄로 보여드립니다.  
@@ -193,8 +189,3 @@ class Program
 다양한 이미지로 시도해 보고 `Settings` 옵션을 실험해 보세요. 그러면 애플리케이션이 검색 가능하고 다국어를 지원하며 훨씬 더 똑똑해지는 것을 확인할 수 있습니다.
 
 코딩을 즐기세요, 문제가 발생하면 언제든 댓글을 남겨 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

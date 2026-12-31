@@ -23,10 +23,6 @@ title: Baca File Biner Java – Muat Byte Lisensi untuk Aspose OCR
 url: /id/python-java/general/read-binary-file-java-load-license-bytes-for-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baca File Biner Java – Muat Byte Lisensi untuk Aspose OCR
 
 Pernah perlu **read binary file Java** saat menangani lisensi untuk perpustakaan pihak ketiga? Anda tidak sendirian. Kebanyakan pengembang Java mengalami masalah ini ketika mereka mencoba memasukkan file `.lic` ke dalam mesin OCR, dan trik file teks biasa tidak cukup.
@@ -238,8 +234,3 @@ Anda sekarang tahu cara **read binary file Java** untuk memuat lisensi Aspose OC
 Dari sini Anda dapat melanjutkan ke tugas OCR sebenarnya—mengekstrak teks dari PDF, gambar, atau bahkan dokumen yang dipindai—dengan yakin bahwa lapisan lisensi tidak akan menghalangi Anda. Jika Anda penasaran dengan topik terkait, lihat tutorial tentang **Java FileInputStream**, **binary data handling Java**, dan **read license file Java** untuk perpustakaan lain.
 
 Selamat coding, semoga hasil OCR Anda jernih seperti kristal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

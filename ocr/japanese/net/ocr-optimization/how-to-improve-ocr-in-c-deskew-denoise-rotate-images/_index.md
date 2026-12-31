@@ -21,10 +21,6 @@ title: C#でOCRを改善する方法 – 傾き補正、ノイズ除去、画像
 url: /ja/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Improve OCR in C# – Deskew, Denoise & Rotate Images
 
 不規則で粒子が多いスキャン画像を扱うとき、**how to improve OCR** の結果が気になったことはありませんか？ あなたは一人ではありません。画像が傾いていたり、ノイズが多すぎると OCR エンジンが意味不明な文字列を返す壁にぶつかる開発者は多いです。朗報です！ C# の数行のコードで、ページを自動的に水平にし、ノイズを除去し、認識精度を大幅に向上させることができます。
@@ -177,8 +173,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 以下は、生画像からクリーンテキストへ至るフローを示す簡易図です。  
 
-![how to improve OCR example – preprocessing flowchart](https://example.com/ocr-flowchart.png)
-
 *Alt text*: **how to improve OCR example – preprocessing flowchart showing deskew and denoise steps**
 
 ## Frequently Asked Questions
@@ -207,8 +201,3 @@ If you’re interested in **c# deskew image** techniques beyond Aspose, check ou
 ---
 
 That’s it! You now have a solid, production‑ready approach to **how to improve OCR** in C#. Play with the settings, throw in a few more images, and watch the recognition quality climb. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

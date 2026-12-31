@@ -22,10 +22,6 @@ title: كيفية تحسين التباين في OCR – دليل C# الكام�
 url: /ar/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين التباين في OCR – دليل C# كامل
 
 هل تساءلت يومًا **كيف يمكن تحسين التباين** في OCR بحيث يتحول المسح الضبابي إلى صورة واضحة كالكريستال؟ لست وحدك. في العديد من المشاريع الواقعية، يمكن أن يكون تعزيز التباين البسيط هو الفارق بين سلسلة مشوشة ونص مقروء تمامًا.  
@@ -233,8 +229,3 @@ ocrEngine.LoadImage("temp.png");
 لا تتردد في التجربة—عدّل معلمات الفلاتر، استبدلها بفلترات Aspose أخرى، أو دمج هذا الكود في خدمة استيعاب مستندات أكبر. المفاهيم التي تعلمتها هنا قابلة للنقل إلى أي سيناريو .NET OCR، سواء كنت تمسح إيصالات، أو تعالج جوازات سفر، أو تبني أرشيفًا قابلاً للبحث.
 
 هل لديك أسئلة أخرى؟ اترك تعليقًا، جرّب الدرس التالي حول “Batch OCR with Aspose”، أو استكشف وثائق Aspose.OCR الرسمية للحصول على ميزات متقدمة مثل حزم اللغات والقواميس المخصصة. برمجة سعيدة، واستمتع بالوضوح الجديد في نتائج OCR الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

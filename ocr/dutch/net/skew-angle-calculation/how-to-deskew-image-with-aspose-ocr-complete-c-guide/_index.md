@@ -25,10 +25,6 @@ title: Hoe een afbeelding rechtzetten met Aspose OCR – Complete C#‑gids
 url: /nl/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten met Aspose OCR – Complete C# Gids
 
 Een afbeelding rechtzetten is een veelvoorkomend obstakel wanneer je tekst wilt extraheren uit een scheve foto. Als je ooit hebt geworsteld met **preprocess image for OCR**, zul je een schoon, rechtgetrokken bestand waarderen dat ook **reduces noise** voordat je **recognize text from image**.
@@ -207,8 +203,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Hieronder staat een placeholder‑illustratie die de originele scheve afbeelding links toont en de rechtgezette, gedenoiseerde versie rechts.
 
-![Hoe een afbeelding rechtzetten – vóór en na verwerking](https://example.com/deskew-before-after.png "voorbeeld van hoe een afbeelding rechtzetten")
-
 *Alt‑tekst:* hoe een afbeelding rechtzetten – visuele vergelijking van origineel vs. bewerkte afbeelding.
 
 ## Conclusie
@@ -216,8 +210,3 @@ Hieronder staat een placeholder‑illustratie die de originele scheve afbeelding
 We hebben **how to deskew image** behandeld met Aspose OCR, hebben **preprocess image for OCR** met ruisreductie doorgenomen, en een nette manier getoond om **recognize text from image** in C# uit te voeren. Door `AdaptiveDeskewFilter`, `NoiseReductionFilter` en een optionele `ColorChannelFilter` te combineren, krijg je een robuuste pipeline die werkt op de meeste real‑world foto’s.
 
 Wat is de volgende stap? Probeer de rode kanaalfilter te vervangen door
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

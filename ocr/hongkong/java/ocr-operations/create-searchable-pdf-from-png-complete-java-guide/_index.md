@@ -21,10 +21,6 @@ title: 從 PNG 建立可搜尋 PDF – 完整 Java 指南
 url: /zh-hant/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 建立可搜尋 PDF – 完整 Java 指南
 
 是否曾需要從掃描圖片 **create searchable pdf**，卻不知從何開始？你並非唯一遇到此問題的人——開發者在建構文件管理流程時常會碰到這道牆。好消息是？只要幾行 Java 程式碼加上 Aspose OCR，即可 **convert image to pdf**，嵌入隱藏文字，最終得到一個完美可搜尋的文件。
@@ -194,8 +190,3 @@ Searchable PDF created at: YOUR_DIRECTORY/output.pdf
 接下來可以怎麼做？試著將一批掃描發票放入迴圈處理，將隱藏文字儲存至資料庫以支援全文搜尋，或嘗試不同語言與影像前處理技巧。相同的模式亦適用於其他格式——只要更換輸入檔，即可快速實現 **image to searchable pdf**。
 
 有任何問題或遇到困難嗎？在下方留言，我們會盡快回應，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

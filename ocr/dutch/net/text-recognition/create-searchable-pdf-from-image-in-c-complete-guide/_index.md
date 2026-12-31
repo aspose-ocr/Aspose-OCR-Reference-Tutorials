@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF van afbeelding in C# – Complete gids
 url: /nl/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van afbeelding in C# – Complete gids
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een gescand contract, maar wist je niet waar te beginnen? Je bent niet alleen; veel ontwikkelaars lopen tegen deze muur aan wanneer ze voor het eerst met OCR‑gedreven workflows werken. Het goede nieuws is dat je met een paar regels C# en Aspose OCR elke bitmap (TIFF, JPEG, PNG…) in enkele seconden kunt omzetten naar een doorzoekbare PDF.  
@@ -239,8 +235,3 @@ We hebben net **doorzoekbare pdf** gemaakt van een afbeelding met C# en Aspose�
 
 * Probeer een hele map scans om te zetten naar één samengevoegde doorzoekbare PDF.  
 * Experimenteer met de encryptiefuncties van Aspose PDF om
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

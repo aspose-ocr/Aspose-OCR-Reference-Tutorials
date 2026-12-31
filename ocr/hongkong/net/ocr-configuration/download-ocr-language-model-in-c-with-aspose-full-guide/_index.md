@@ -20,11 +20,6 @@ title: 在 C# 中使用 Aspose 下載 OCR 語言模型 – 完整指南
 url: /zh-hant/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 下載 OCR 語言模型 – 完整 Aspose OCR 指南
 
 是否曾需要即時 **下載 OCR 語言模型** 檔案，但不確定如何自動化此流程？您並不孤單。許多開發者在嘗試支援阿拉伯文、印地文、俄文或其他任何語系時，若不手動搜尋資源包，往往會卡住。
@@ -41,8 +36,6 @@ url: /zh-hant/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose
 - 每種語言模型首次下載時需要的網際網路連線  
 
 如果您已具備上述條件，我們即可跳過「如果沒有」的說明，直接進入主題。
-
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
 
 ## 步驟 1 – 透過 NuGet 安裝 Aspose.OCR
 
@@ -235,8 +228,3 @@ namespace AsposeOcrDemo
 - **結合 Azure Blob Storage**，在多台伺服器間共享快取模型。  
 
 歡迎自行實驗、加入自訂錯誤處理，甚至貢獻一個封裝下載與快取邏輯的函式庫供團隊使用。祝開發愉快，享受流暢的 OCR 體驗！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

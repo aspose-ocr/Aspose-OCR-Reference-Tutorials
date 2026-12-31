@@ -25,10 +25,6 @@ title: Cara Menggunakan OCR di C# – Memproses Batch Gambar PNG dengan Aspose O
 url: /id/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Memproses Batch Gambar PNG dengan Aspose OCR
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengambil teks dari sekumpulan file PNG tanpa menulis rutinitas terpisah untuk masing‑masing? Anda tidak sendirian. Banyak pengembang mengalami kesulitan ketika mereka harus **mengekstrak teks PNG** secara massal, terutama ketika gambar berada dalam sebuah folder dan Anda harus menyalakan mesin OCR untuk setiap file.  
@@ -218,8 +214,3 @@ Anda kini tahu **cara menggunakan OCR** di C# untuk **mengekstrak teks PNG**, **
 Siap untuk langkah selanjutnya? Coba ganti output konsol dengan laporan CSV, bereksperimen dengan akselerasi GPU, atau alirkan teks OCR ke indeks pencarian. Kemungkinannya tak terbatas, dan pola inti—inisialisasi sekali, jalankan paralel, tangani error dengan elegan—akan melayani Anda dengan baik dalam pipeline pemrosesan gambar apa pun.
 
 Happy coding, and may your OCR jobs be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

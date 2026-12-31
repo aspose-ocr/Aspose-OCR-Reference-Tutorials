@@ -60,10 +60,6 @@ title: Aspose OCR के लिए GPU को कैसे सक्षम क�
 url: /hi/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के लिए GPU कैसे सक्षम करें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी Aspose OCR का उपयोग करते समय **how to enable GPU** के बारे में सोचा है? आप अकेले नहीं हैं—बड़े दस्तावेज़ मात्रा को संभालने वाले डेवलपर्स अक्सर प्रदर्शन की बाधाओं का सामना करते हैं क्योंकि OCR इंजन CPU पर फंसा रहता है। अच्छी खबर? GPU एक्सेलेरेशन को चालू करना काफी सरल है, और यह प्रत्येक पृष्ठ से सेकंड्स बचा सकता है। इस गाइड में हम **how to enable GPU** को समझेंगे, **batch OCR processing** चलाएंगे, पहचाने गए टेक्स्ट को निकालेंगे, और सही GPU डिवाइस भी चुनेंगे। अंत तक आप **how to use Aspose** को तेज़ OCR टेक्स्ट एक्सट्रैक्शन के लिए जान पाएँगे।
@@ -307,8 +303,3 @@ A: इंजन इमेज डेटा को स्ट्रीम करत
 - [GPU एक्सेलेरेशन के साथ C में OCR का उपयोग कैसे करें – इमेज से टेक्स्ट निकालें](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Aspose OCR GPU C गाइड के साथ इमेज से टेक्स्ट निकालें](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Aspose OCR के साथ बैकग्राउंड हटाएँ – पूर्ण GPU गाइड](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

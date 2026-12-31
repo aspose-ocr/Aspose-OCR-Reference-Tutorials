@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüyü Düzleştirme – Tam C# Rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüyü Düzeltme – Tam C# Kılavuzu
 
 Bir OCR motoruna vermeden önce **görüntüyü nasıl düzeltir** (deskew) merak ettiniz mi? Tek başınıza değilsiniz—eğik taramalar, açıyla çekilmiş fotoğraflar veya hafifçe yamuk PDF'ler bile herhangi bir metin‑tanıma kütüphanesini şaşırtabilir.  
@@ -209,8 +205,3 @@ Bir sonraki meydan okumaya hazır mısınız? Birden fazla görüntüyü zincirl
 Belirli bir dosya türü hakkında sorunuz mu var ya da `ContrastBoost` değerini ayarlamakta yardıma mı ihtiyacınız var? Aşağıya yorum bırakın ya da Aspose forumlarını ziyaret edin. İyi kodlamalar, OCR’unuz her zaman kusursuz olsun!  
 
 ![Orijinal eğik görüntünün solda ve düzeltilmiş, temizlenmiş sonucun sağda gösterildiği diyagram](deskew-diagram.png "Orijinal eğik görüntü ve düzeltilmiş sonuç diyagramı – görüntüyü düzeltme örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

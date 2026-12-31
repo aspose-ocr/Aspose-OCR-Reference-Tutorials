@@ -23,10 +23,6 @@ title: OCR รูปภาพแบบชุดใน Java – ดึงข้�
 url: /th/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR รูปภาพแบบชุดใน Java – ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว
 
 เคยต้องการทำ **batch image OCR** บนโฟลเดอร์ที่มีไฟล์ PNG สแกน แต่กังวลเรื่องความเร็วหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น การแปลงใบแจ้งหนี้เป็นดิจิทัล, การเก็บรักษาหนังสือสแกน, หรือการประมวลผลใบเสร็จ—นักพัฒนาต้อง **extract text from PNG** อย่างรวดเร็วและเชื่อถือได้  
@@ -227,8 +223,3 @@ A: Yes—just package the JAR with the Aspose library and deploy to AWS Lambda, 
 Happy coding, and may your text extraction be swift and spot‑on! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="แผนภาพการประมวลผล OCR ขนานกับไฟล์ PNG หลายไฟล์"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

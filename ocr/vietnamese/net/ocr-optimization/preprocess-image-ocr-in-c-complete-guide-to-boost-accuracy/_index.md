@@ -25,10 +25,6 @@ title: Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn toàn diện 
 url: /vi/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn toàn diện để nâng cao độ chính xác
 
 Bạn đã bao giờ tự hỏi làm thế nào để **preprocess image OCR** sao cho việc trích xuất văn bản đạt độ chính xác cao? Bạn không phải là người duy nhất. Một bức ảnh nhiễu, lệch góc có thể biến một công cụ OCR hoàn hảo thành một trò chơi đoán, và điều đó thật gây bực bội khi bạn cần dữ liệu đáng tin cậy nhanh chóng. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ *loads image C#* mà còn **improve OCR accuracy** bằng cách áp dụng các bộ lọc thông minh trước khi bạn **run OCR on image** các tệp.
@@ -186,8 +182,3 @@ Hãy thử với các bản scan nhiễu của bạn—điều chỉnh các tham
 Chúc lập trình vui vẻ, và chúc OCR của bạn luôn rõ ràng như pha lê!
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

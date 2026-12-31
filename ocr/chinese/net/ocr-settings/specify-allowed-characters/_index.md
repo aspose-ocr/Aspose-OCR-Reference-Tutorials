@@ -62,10 +62,6 @@ url: /zh/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何改进 OCR – 使用 Aspose.OCR for .NET 设置允许的字符
 
 在本教程中，您将了解在使用 Aspose.OCR for .NET 时通过 **指定允许的字符** 来 **改进 OCR** 结果。将 OCR 引擎限制在已知的白名单（例如仅数字）可提升准确率，缩短处理时间，并消除不需要的符号。无论是提取序列号、发票 ID 还是表计读数，下面的步骤都能让您在几分钟内应用此技术。
@@ -210,10 +206,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR 图像识别设置 - 指定忽略字符](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [使用 Aspose.OCR 过滤器进行图像 OCR 预处理 for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [如何在 OCR 图像识别中设置阈值](/ocr/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

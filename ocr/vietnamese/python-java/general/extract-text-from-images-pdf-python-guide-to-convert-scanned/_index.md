@@ -33,10 +33,6 @@ title: Trích xuất văn bản từ PDF hình ảnh – Hướng dẫn Python �
 url: /vi/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PDF Hình ảnh – Hướng dẫn Python để Chuyển Đổi Tài liệu Quét thành Văn bản
 
 Bạn đã bao giờ cần **trích xuất văn bản từ pdf hình ảnh** mà không phải mất hàng giờ gõ lại? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **chuyển đổi tài liệu quét thành văn bản** bằng một quy trình OCR bất đồng bộ đơn giản trong Python.  
@@ -51,8 +47,6 @@ Nếu bạn từng nhìn chằm chằm vào một đống PDF đã quét và ngh
 - Lấy kết quả về, ghép chúng với các file nguồn, và in ra đầu ra sạch sẽ.  
 
 **Yêu cầu trước**: Python 3.8+, hiểu biết cơ bản về `asyncio` hoặc `concurrent.futures`, và một thư viện OCR cung cấp lớp `OcrEngine` tương tự như trong ví dụ (ví dụ: Aspose.OCR, wrapper Tesseract, hoặc wrapper tùy chỉnh). Không cần cài đặt phức tạp—chỉ cần cài thư viện và bạn đã sẵn sàng.
-
-![trích xuất văn bản từ pdf hình ảnh](https://example.com/placeholder.png "Ảnh chụp màn hình kết quả OCR – trích xuất văn bản từ pdf hình ảnh")
 
 ## Trích xuất Văn bản từ PDF Hình ảnh – Cài Đặt Engine OCR
 
@@ -208,11 +202,5 @@ Có cách tiếp cận nào bạn muốn chia sẻ—có thể là OCR trên ghi
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

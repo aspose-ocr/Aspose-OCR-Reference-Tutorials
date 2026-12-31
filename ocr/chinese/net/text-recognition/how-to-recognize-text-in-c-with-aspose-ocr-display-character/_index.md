@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR 在 C# 中识别文本 – 显示字符计数并�
 url: /zh/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 在 C# 中识别文本 – 完整演练
 
 有没有想过 **如何识别文本**，而不至于抓狂？你并不是唯一的。许多开发者在需要从扫描收据、身份证或截图中提取字符串时会遇到瓶颈，他们不知道该选哪个 API，也不清楚如何在评估限制内使用。
@@ -189,8 +185,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 准备好下一步了吗？尝试处理 PDF（先将每页转换为图像），尝试其他语言，或将此代码片段集成到返回 JSON 响应的 ASP.NET Core API 中。没有限制——只要关注评估配额即可。
 
 祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

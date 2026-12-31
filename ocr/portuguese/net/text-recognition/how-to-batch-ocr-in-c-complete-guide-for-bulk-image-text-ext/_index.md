@@ -25,10 +25,6 @@ title: Como fazer OCR em lote em C# – Guia completo para extração de texto d
 url: /pt/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR em lote – Um tutorial completo em C#
 
 Já se perguntou **como fazer OCR em lote** em uma pasta inteira de imagens sem escrever uma rotina separada para cada arquivo? Você não está sozinho. Em muitos projetos do mundo real — pense em processamento de faturas, arquivamento de livros digitalizados ou digitalização em massa de recibos — os desenvolvedores precisam de uma maneira rápida e confiável de extrair texto de dezenas ou até milhares de imagens.  
@@ -43,8 +39,6 @@ Neste guia vamos percorrer um exemplo completo, pronto‑para‑executar, que mo
 - Lidar com casos comuns, como tipos de arquivo não suportados, pastas vazias e caracteres Unicode.  
 
 **Pré‑requisitos** – Você precisa de .NET 6+ (ou .NET Framework 4.7.2+), Visual Studio 2022 ou qualquer IDE de sua preferência, e uma licença válida do Aspose.OCR (a versão de avaliação gratuita funciona para demonstrações). Nenhuma outra biblioteca de terceiros é necessária.
-
-![diagrama de como fazer OCR em lote](https://example.com/ocr-flow.png "diagrama de fluxo de como fazer OCR em lote")
 
 ## Etapa 1: Instalar o Aspose.OCR e criar um novo projeto de console
 
@@ -309,8 +303,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Conclusão
 
 Agora você tem uma **solução completa e pronta para produção de como fazer OCR em lote** usando C#. O tutorial abordou tudo, desde a instalação do Aspose.OCR, inicialização do motor, processamento de uma pasta inteira, até a exportação de um resumo em CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

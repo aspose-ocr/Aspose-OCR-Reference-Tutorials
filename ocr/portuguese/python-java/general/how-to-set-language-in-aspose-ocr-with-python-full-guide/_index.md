@@ -50,10 +50,6 @@ title: Como definir o idioma no Aspose OCR com Python – Guia completo
 url: /pt/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Definir o Idioma no Aspose OCR com Python – Guia Completo
 
 Definir o idioma no Aspose OCR usando Python costuma ser o primeiro passo para obter resultados precisos. Neste tutorial, vamos mostrar como definir o idioma, como usar OCR e como extrair texto de uma imagem PNG — tudo em um único script executável.
@@ -75,7 +71,7 @@ Sem frameworks pesados, sem Docker — apenas Python puro e a biblioteca Aspose 
 Primeiro de tudo, você precisa da biblioteca na sua máquina. Abra um terminal e execute:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Se você tem uma licença, coloque `Aspose.OCR.Java.lic` (sim, a licença Java funciona para Python) em um local seguro e carregue‑a assim:
@@ -259,11 +255,5 @@ Tem dúvidas sobre um idioma específico ou precisa de ajuda para depurar uma im
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: contoh OCR c# – Ekstrak Teks dari Gambar dengan Aspose OCR
 url: /id/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # contoh c# ocr – Ekstrak Teks dari Gambar dengan Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **extract text from image c#** proyek tanpa membuat frustasi? Mungkin Anda memiliki sekumpulan struk yang dipindai, PDF multibahasa, atau beberapa tangkapan layar yang perlu dapat dicari. Kabar baiknya? Dengan satu **c# ocr example** Anda dapat mengubah gambar tersebut menjadi string yang dapat diedit dalam hitungan detik.
@@ -270,8 +266,3 @@ Jika Anda ingin lebih, coba:
 - Mencoba properti `Config` untuk menyetel akurasi pada scan beresolusi rendah.
 
 Selamat coding, dan semoga hasil OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

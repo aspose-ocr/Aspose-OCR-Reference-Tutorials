@@ -30,10 +30,6 @@ title: วิธีเปิดใช้งาน GPU ในเครื่อ�
 url: /th/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU ใน C# OCR Engine – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** เมื่อคุณกำลังรันงาน OCR ด้วย C# หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาการประมวลผลที่ช้าเมื่อใช้ CPU อย่างเดียว โดยเฉพาะกับการสแกนความละเอียดสูง  
@@ -216,7 +212,6 @@ Console.ReadKey();
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบต่าง ๆ ในโปรเจกต์ของคุณ
@@ -224,8 +219,3 @@ Console.ReadKey();
 - [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [วิธีใช้ Aspose เพื่อจดจำรูปภาพจากสตรีมใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

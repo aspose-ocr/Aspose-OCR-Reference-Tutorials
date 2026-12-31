@@ -32,10 +32,6 @@ title: Java'da Aspose OCR + GPU ile metin görüntüsünü tanıma
 url: /tr/java/advanced-ocr-techniques/recognize-text-image-in-java-using-aspose-ocr-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR + GPU ile metin görüntüsü tanıma
 
 CPU'nuzu durma noktasına getirmeden bir Java uygulamasında metin görüntüsü tanıma nasıl yapılır hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli daha hızlı ve daha güvenilir OCR boru hatları peşinde. Bu öğreticide, JPG bir resimden anında metin çıkaran tam bir GPU‑hızlandırmalı çözümü adım adım inceleyeceğiz.
@@ -188,8 +184,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ilgili ko
 - [Aspose OCR ile metin görüntüsü tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR BufferedImage Kullanarak Java'da Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

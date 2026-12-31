@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből C#-ban – Teljes OCR útmutató
 url: /hu/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése C#‑ban – Teljes OCR útmutató
 
 Valaha szükséged volt **képről szöveg kinyerésére**, de az eredmények értelmetlennek tűntek? Nem vagy egyedül. Sok valós alkalmazásban – gondolj a nyugtaolvasásra, jegyzetek digitalizálására vagy régi dokumentumok migrálására – a tiszta szöveg kinyerése a képből az első, és gyakran legnehezebb akadály.
@@ -236,8 +232,3 @@ Ha érdekel, hogyan alakíthatók a kinyert karakterláncok kereshető PDF‑ekk
 ## Összegzés
 
 Most bemutattuk, hogyan lehet pragmatikus módon **képről szöveget kinyerni** C#‑ban az Aspose OCR használatával, miközben megmutattuk, hogyan **betöltsünk képet OCR‑hez**, **javítsuk az OCR pontosságát**, és **javítsuk az OCR hibákat** egy beépített helyesírás‑ellenőrzővel és egy kis regex tisztítással. A teljes példa azonnal fut, csak egy NuGet csomagra van szükség, és szinte bármilyen dokumentum‑digitalizációs forgatókönyvre kiterjeszthető.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

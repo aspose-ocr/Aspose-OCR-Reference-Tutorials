@@ -22,10 +22,6 @@ title: C#でアラビア語をOCRする方法 – 完全プログラミングガ
 url: /ja/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でアラビア語OCRを行う方法 – 完全プログラミングガイド
 
 スキャンしたドキュメントから **how to ocr arabic** を、設定をいじくる時間をかけずに抽出したいと思ったことはありませんか？ あなただけではありません—開発者はアラビア文字が文字化けしたり、まったく表示されなかったりして壁にぶつかります。 良いニュースは、Aspose OCR を使えば、アラビア語の画像を数行のコードでクリーンで検索可能なテキストに変換できることです。
@@ -208,8 +204,3 @@ class ArabicDemo
 - ワークフローを ASP.NET Core API に統合し、クライアントが画像をアップロードして JSON 形式のテキストを受け取れるようにする。
 
 ぜひ試してみて、チーム内でのアラビア語 OCR の第一人者になりましょう。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

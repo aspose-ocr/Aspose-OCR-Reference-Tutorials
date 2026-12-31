@@ -51,10 +51,6 @@ title: 'Python OCR 튜토리얼: PNG 이미지에서 텍스트 추출'
 url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 튜토리얼 – PNG 이미지에서 텍스트 추출
 
 영수증 스크린샷을 편집 가능한 텍스트로 변환할 수 있는 **python ocr tutorial**이 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 실제 프로젝트에서 우리는 *read text image* 파일을 빠르게 읽어야 하며, 직접 수행하는 것이 매번 GUI에서 복사‑붙여넣기 하는 것보다 낫습니다.  
@@ -271,11 +267,5 @@ python ocr_extract.py ./sample.png
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

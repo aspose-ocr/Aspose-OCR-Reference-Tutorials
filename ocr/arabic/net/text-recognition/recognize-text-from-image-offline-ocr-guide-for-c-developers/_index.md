@@ -23,10 +23,6 @@ title: التعرف على النص من الصورة – دليل OCR غير ا
 url: /ar/net/text-recognition/recognize-text-from-image-offline-ocr-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – دليل OCR كامل بدون اتصال بالإنترنت
 
 هل احتجت يوماً إلى **التعرف على النص من الصورة** لكن تطبيقك لا يمكنه الاعتماد على اتصال بالإنترنت؟ ربما تبني أداة خدمة ميدانية تعمل على أجهزة لوحية متينة، أو بيئة آمنة لا يجب أن تغادر البيانات الجهاز أبداً. في هذه الحالات، محرك OCR بدون اتصال هو الحل.
@@ -191,8 +187,3 @@ Data: 01.01.2023
 هل أنت مستعد للتحدي التالي؟ جرّب استبدال اللغة البولندية بالإنجليزية، أضف خطوة معالجة مسبقة بسيطة باستخدام `System.Drawing`، أو دمج الناتج في ملف PDF قابل للبحث. السماء هي الحد، ولديك اللبنات الأساسية للوصول إليها.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

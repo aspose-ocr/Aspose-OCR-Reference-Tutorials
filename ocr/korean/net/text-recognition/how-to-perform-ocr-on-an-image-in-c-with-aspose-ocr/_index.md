@@ -34,10 +34,6 @@ title: Aspose.OCR을 사용하여 C#에서 이미지에 OCR 수행하는 방법
 url: /ko/net/text-recognition/how-to-perform-ocr-on-an-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.OCR을 사용하여 이미지에 OCR 수행하는 방법
 
 .NET 애플리케이션에서 **이미지에 OCR을 수행**해야 하는 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. **OCR용 이미지 로드**, 키릴 문자 인식, 그리고 **JPG 파일에서 텍스트 추출**을 저수준 이미지 처리 코드를 작성하지 않고도 수행하는 방법을 확인할 수 있습니다.
@@ -221,8 +217,3 @@ class Program
 - [Aspose.OCR을 사용한 언어 선택이 가능한 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지를 텍스트로 변환 – URL에서 이미지에 OCR 수행](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [.NET용 Aspose.OCR을 사용한 이미지 텍스트 추출 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

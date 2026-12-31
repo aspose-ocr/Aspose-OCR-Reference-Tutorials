@@ -23,10 +23,6 @@ title: Java OCR के साथ छवि पाठ को पहचाने�
 url: /hi/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR के साथ इमेज टेक्स्ट पहचान – GPU‑त्वरित उदाहरण
 
 क्या आपको कभी बड़े PNG से **इमेज टेक्स्ट पहचान** करनी पड़ी लेकिन CPU संस्करण बहुत धीमा लगा? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया पाइपलाइन—जैसे इनवॉइस स्कैनिंग या ऐतिहासिक दस्तावेज़ों का अभिलेख—में इमेज का आकार बहुत बड़ा हो सकता है, और डिफ़ॉल्ट OCR इंजन इसे संभाल नहीं पाता।  
@@ -231,8 +227,3 @@ public class GpuExample {
 अगले कदम के लिए तैयार हैं? स्कैन किए गए रसीदों के फ़ोल्डर को उसी पाइपलाइन में फीड करने की कोशिश करें, या Aspose के `TextRegion` API के साथ प्रयोग करें ताकि मूल लेआउट बना रहे। और यदि आपको कोई समस्या आती है, तो Aspose फोरम और Javadoc उत्कृष्ट संसाधन हैं—बस यहाँ कवर किए गए मूल बातें याद रखें।  
 
 कोडिंग का आनंद लें, और आपका OCR बिजली की गति से तेज़ हो!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C# ile Görüntü OCR Ön İşleme – Tam Adım Adım Rehber
 url: /tr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü OCR Ön İşleme – Tam Adım‑Adım Kılavuz
 
 Hiç **görüntü OCR ön işleme** yapmanız gerekti ve taradığınız fotoğraflar bozuk metin döndürdü mü? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—makbuzlar, kimlik kartları veya el yazısı notlar gibi—ham görüntü doğrudan tanıma için nadiren hazırdır. İyi haber? Birkaç basit ön işleme adımı doğruluğu büyük ölçüde artırabilir ve tümünü C# ile Aspose.OCR kullanarak yapabilirsiniz.
@@ -244,8 +240,3 @@ Farklı fotoğraflarla deneyin, filter yarıçapını oynayın ve tanıma doğru
 İyi kodlamalar, OCR’nuz her zaman temiz okunsun! 
 
 ![preprocess image OCR example](/images/preprocess-image-ocr.png "preprocess image OCR – before and after processing")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

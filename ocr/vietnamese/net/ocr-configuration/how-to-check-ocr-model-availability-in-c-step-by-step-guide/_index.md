@@ -23,10 +23,6 @@ title: Cách Kiểm Tra Tính Sẵn Sàng của Mô Hình OCR trong C# – Hư�
 url: /vi/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Kiểm Tra Tính Sẵn Sàng Của Mô Hình OCR trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách kiểm tra OCR** mô hình có sẵn trước khi thực hiện quét chưa? Có thể bạn đang xây dựng một ứng dụng đa ngôn ngữ và không muốn người dùng phải chờ tải xuống lớn trong thời gian chạy. Tin tốt là Aspose.OCR giúp việc kiểm tra bộ nhớ đệm cục bộ và, nếu cần, tự động kích hoạt tải xuống trở nên rất dễ dàng.  
@@ -204,8 +200,3 @@ Bạn có thể thử nghiệm với các ngôn ngữ khác—chỉ cần thay `
 ---
 
 *Chúc lập trình vui vẻ! Nếu có gì chưa rõ, hãy để lại bình luận bên dưới và chúng tôi sẽ giải đáp cùng bạn.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

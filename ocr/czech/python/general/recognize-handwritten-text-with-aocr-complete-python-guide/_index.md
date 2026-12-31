@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Rozpoznávejte ručně psaný text rychle pomocí Aocr. Naučte se, jak povolit
   doplněk pro ručně psaný text, načíst obrázek pro OCR a extrahovat text z obrázku.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -49,10 +49,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: Rozpoznání ručně psaného textu pomocí Aocr – Kompletní průvodce v Pythonu
 url: /cs/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Rozpoznání rukopisu pomocí Aocr – Kompletní průvodce v Pythonu
 
@@ -271,8 +266,3 @@ Máte další otázky nebo chcete sdílet své výsledky? Zanechte komentář n�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

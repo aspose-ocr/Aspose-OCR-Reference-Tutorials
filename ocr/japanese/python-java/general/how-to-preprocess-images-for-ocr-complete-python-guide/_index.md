@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Python を使った OCR 用画像の前処理方法。Otsu 法で画像を二値化する方法、スキャンした文書の傾きを補正する方法、そしてドイツ語テキストの
   OCR 精度を向上させる方法を学びます。
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -48,10 +48,6 @@ tags:
 title: OCRのための画像前処理方法 – 完全Pythonガイド
 url: /ja/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 用画像前処理の完全ガイド（Python）
 
@@ -224,8 +220,3 @@ Happy coding, and may your OCR be ever accurate!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

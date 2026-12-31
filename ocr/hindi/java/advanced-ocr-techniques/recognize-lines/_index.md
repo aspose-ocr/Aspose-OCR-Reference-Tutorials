@@ -67,12 +67,6 @@ url: /hi/java/advanced-ocr-techniques/recognize-lines/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java उदाहरण – छवियों में पंक्तियों की पहचान
 
 ## परिचय
@@ -213,10 +207,3 @@ A: हाँ। Aspose वेबसाइट [here](https://releases.aspose.co
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ Java में छवि से पाठ निकालें](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके छवियों से पाठ निकालें – अनुमत अक्षर](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Aspose.OCR BufferedImage का उपयोग करके Java में छवि को पाठ में बदलें](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

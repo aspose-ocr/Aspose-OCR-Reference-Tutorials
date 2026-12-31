@@ -24,10 +24,6 @@ title: C# में छवि को सीधा करना और OCR की
 url: /hi/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज को डेस्क्यू और OCR सटीकता बढ़ाएँ
 
 **How to deskew image** वह सामान्य बाधा है जब आपको ऐसी फोटो से टेक्स्ट निकालना हो जो पूरी तरह से सीधी नहीं है। इस गाइड में हम इमेज को लोड करने, उसे प्री‑प्रोसेस करने, और अंत में **recognize text image** को Aspose.OCR के शक्तिशाली फ़िल्टर चेन से करने की प्रक्रिया को समझेंगे।
@@ -191,8 +187,3 @@ A: बिल्कुल। कोड को `foreach (var path in Directory.Get
 अगली चुनौती के लिए तैयार हैं? इस पाइपलाइन को वेब API में इंटीग्रेट करें, या डेस्क्यू से पहले `new BinarizationFilter()` जोड़कर हाथ‑लिखित नोट्स की पहचान आज़माएँ। संभावनाएँ अनंत हैं—हैप्पी कोडिंग!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

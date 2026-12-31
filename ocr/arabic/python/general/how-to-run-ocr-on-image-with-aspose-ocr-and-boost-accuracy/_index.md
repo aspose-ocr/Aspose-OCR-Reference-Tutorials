@@ -34,10 +34,6 @@ title: كيفية تشغيل OCR على صورة باستخدام Aspose OCR و�
 url: /ar/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على صورة باستخدام Aspose OCR وتعزيز الدقة
 
 إذا كنت بحاجة إلى **run OCR on image** ملفات في Python، يوضح لك هذا الدليل سير عمل كامل وجاهز للإنتاج. ستتعرف على كيفية تكوين نموذج OCR، استخراج النص من صور الفواتير، وتحسين دقة OCR باستخدام معالج Aspose AI اللاحق. معالجة الفواتير الممسوحة ضوئياً هي نقطة ألم شائعة—غالبًا ما يُعيد OCR الخام كلمات مكتوبة بشكل خاطئ أو أرقامًا مكسورة. بنهاية هذا الدرس ستحصل على سكريبت جاهز للتنفيذ يُقدم استخراج نص أنظف وأكثر موثوقية، وستفهم لماذا كل خطوة من خطوات التكوين مهمة.
@@ -56,7 +52,7 @@ url: /ar/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accura
 أول شيء يجب عليك فعله هو إضافة مكتبة Aspose OCR إلى بيئتك. الحزمة تتضمن نموذج AI ومعالج ما بعد المعالجة الذي ستحتاجه لاحقًا.  
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 تنفيذ هذا الأمر يثبت `asposeocr`، الذي يوفر الفئة `AsposeAI` المستخدمة لت **configure OCR model** الإعدادات مثل التنزيلات التلقائية والتنفيذ على وحدة المعالجة المركزية فقط.
@@ -232,10 +228,3 @@ python process_invoice.py
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 - [كيفية تشغيل OCR على الفواتير – استخراج النص من صورة باستخدام Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [تحويل الصورة إلى نص: استخراج النص من صورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

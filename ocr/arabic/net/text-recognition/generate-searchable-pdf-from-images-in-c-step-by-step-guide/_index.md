@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من الصور في C# – د�
 url: /ar/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من الصور في C# – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئيًا لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يلتقون بـ OCR لأول مرة. الخبر السار؟ مع Aspose OCR يمكنك **استخراج النص من الصورة**، **إخراج نص عادي**، و**تحويل الصورة إلى PDF** ببضع أسطر من C#.
@@ -43,8 +39,6 @@ url: /ar/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-s
 - نصائح للتعامل مع دفعات كبيرة، الأخطاء الشائعة، وأين يمكنك تعديل الإعدادات للحصول على دقة أفضل.
 
 > **المتطلبات المسبقة** – تحتاج إلى .NET 6+ (أو .NET Framework 4.7+)، Visual Studio 2022 (أو أي محرر)، ورخصة Aspose OCR (أو نسخة تجريبية مجانية). لا توجد مكتبات طرف ثالث أخرى مطلوبة.
-
-![مثال على PDF قابل للبحث تم إنشاؤه](image-placeholder.png "مثال على PDF قابل للبحث تم إنشاؤه")
 
 ## الخطوة 1: تثبيت Aspose OCR وإنشاء المحرك
 
@@ -216,8 +210,3 @@ else
 ---
 
 **برمجة سعيدة!** إذا صادفت أي مشاكل، اترك تعليقًا أدناه أو راجع وثائق Aspose OCR لمزيد من التفاصيل. مشروعك التالي—سواء كان فواتير، أرشفة، أو بناء قاعدة معرفة قابلة للبحث—أصبح أسهل بكثير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

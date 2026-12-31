@@ -56,10 +56,6 @@ title: Java'da tablo OCR nasıl yapılır – Tam Adım Adım Rehber
 url: /tr/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da tablo OCR nasıl yapılır – Tam Adım‑Adım Kılavuz
 
 Hiç bir taranmış belgeden tüm sayfayı belleğe almadan **how to ocr table** yapmayı merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede—fatura işleme veya eski PDF'lerden veri taşıma gibi—yalnızca tablo bölgesi önemlidir, geri kalan ise sadece gürültüdür.  
@@ -221,7 +217,6 @@ Bir sonraki meydan okumaya hazır mısınız? OCR sonucunu CSV'ye dışa aktarma
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalı eksiksiz çalışan kod örnekleri içerir.
@@ -229,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR'da OCR Metin Tanıması İçin Sayfa Dikdörtgenlerini Tanıma](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

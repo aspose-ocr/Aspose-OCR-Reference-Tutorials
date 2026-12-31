@@ -22,10 +22,6 @@ title: Aspose OCR ile JPG'den Çince metni tanıma
 url: /tr/net/text-recognition/recognize-chinese-text-from-jpg-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'den Çince Metin Tanıma Aspose OCR ile
 
 Bir JPG dosyasından **çince metin tanıma** ihtiyacı duydunuz ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—çok sayıda geliştirici çok dilli tarama uygulamaları oluştururken bu engelle karşılaşıyor. İyi haber, Aspose OCR bunu çok kolay hâle getiriyor, hatta çevrim dışı çalışmanız gerektiğinde bile.
@@ -223,8 +219,3 @@ Aspose OCR kullanarak bir JPG dosyasından **çince metin tanıma** nasıl yapı
 Sırada ne var? Aynı motoru bir dizi görüntüyle beslemeyi deneyin, farklı dil paketleriyle deney yapın veya OCR adımını bir ASP .NET Web API'ye entegre edin; böylece kullanıcılar resim yükleyebilir ve anında çevrilmiş metin alabilir. Güvenilir OCR'yi modern .NET araçlarıyla birleştirdiğinizde sınır yoktur.
 
 Kodlamaktan keyif alın, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Aspose OCR Java ile büyük belgelerde OCR nasıl çalıştırılır
 url: /tr/java/advanced-ocr-techniques/how-to-run-ocr-on-large-documents-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Büyük Belgelerde Aspose OCR Java ile OCR Nasıl Çalıştırılır  
 
 Çok sayfalı taramalarda OCR çalıştırmak, tüm bellek ve CPU'yu tüketen uzun süren işler anlamına geliyordu. Bugün Aspose OCR for Java'nın yerleşik çok çekirdekli motorunu kullanarak büyük bir TIFF dosyasında birkaç saniye içinde **how to run OCR** yapabilirsiniz. Bu kılavuz, sizi her adımda yönlendirir, her ayarın neden önemli olduğunu açıklar ve TIFF dosyalarından metni verimli bir şekilde çıkarırken uygulamanızın yanıt vermesini nasıl sağlayacağınızı gösterir.  
@@ -242,10 +238,3 @@ Farklı görüntü formatlarıyla deney yapın, iş parçacığı sayısını ay
 - [Aspose OCR Java Hızlı Kılavuzu ile Görüntüden Metin Çıkarma](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)  
 - [Java'da Toplu Görüntü OCR'ı PNG Dosyalarından Hızlı Metin Çıkarma](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)  
 - [Java OCR için GPU'yu Etkinleştirme ve Görüntüden Metin Tanıma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

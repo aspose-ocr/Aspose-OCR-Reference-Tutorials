@@ -22,10 +22,6 @@ title: C#で検索可能なPDFを作成 – 画像からPDFへのOCR
 url: /ja/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で検索可能なPDFを作成 – 画像からPDFへのOCR
 
 スキャンした文書から **検索可能なPDFを作成** する必要があったが、どこから始めればよいかわからなかったことはありませんか？ あなただけではありません。多くのオフィスワークフローでは、検索可能なPDFが、行き止まりのファイルと検索可能なアーカイブの違いを生みます。
@@ -183,8 +179,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![検索可能なPDFの例](placeholder-image.png){: .align-center alt="検索可能なPDFの例"}
-
 *上のスクリーンショットは、隠しテキスト層が有効になった状態でビューアで開かれた検索可能な PDF を示しています。*
 
 ---
@@ -238,8 +232,3 @@ C# を使用して TIFF 画像から **検索可能なPDF** を作成するた�
 
 * **Convert TIFF to PDF** を使用して検索不可のアーカイブを作成（OCR ステップを省略）。  
 * **image to searchable pdf** を実験的に試す
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

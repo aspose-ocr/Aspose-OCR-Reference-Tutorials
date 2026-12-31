@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatische taaldetectie in OCR eenvoudig gemaakt. Leer hoe je afbeelding‑OCR
   laadt, automatische taaldetectie inschakelt en tekst in een afbeelding herkent in
   slechts een paar stappen.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Automatische taaldetectie met OCR – Complete Python‑gids
 url: /nl/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Automatische Taalherkenning met OCR – Complete Python Gids
 
@@ -215,8 +211,6 @@ Je zou de taalcodes moeten zien gevolgd door de geëxtraheerde tekst, net als de
 
 ## Visueel Overzicht
 
-![automatische taalherkenning voorbeeldoutput](https://example.com/auto-lang-detect.png "automatische taalherkenning")
-
 *Alt‑tekst:* automatische taalherkenning voorbeeldoutput die gedetecteerde taalcodes en geëxtraheerde meertalige tekst toont.
 
 ---
@@ -238,8 +232,3 @@ Voel je vrij om te experimenteren met verschillende afbeeldingsformaten (`.jpg`,
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [tekst uit afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

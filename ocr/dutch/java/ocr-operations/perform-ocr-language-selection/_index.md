@@ -75,10 +75,6 @@ url: /nl/java/ocr-operations/perform-ocr-language-selection/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR scheefcorrectie en taalselectie uit te voeren met Aspose.OCR
 
 ## Introductie
@@ -291,10 +287,3 @@ Je hebt nu gezien hoe je **tekst uit een afbeelding kunt extraheren** met Aspose
 - [Hoe de scheefhoek in Java te berekenen met Aspose.OCR](/ocr/java/ocr-basics/calculate-skew-angle/)
 - [Hoe afbeeldings‑tekst OCR‑en met taal met Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [OCR van PDF‑documenten herkennen in Aspose.OCR voor Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

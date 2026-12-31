@@ -49,10 +49,6 @@ title: Cara Menggunakan OCR di Python – Ekstrak Teks dari Gambar
 url: /id/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di Python – Mengekstrak Teks dari Gambar
 
 Pernah bertanya-tanya **bagaimana cara menggunakan OCR** dalam proyek Python? Anda tidak sendirian. Baik Anda sedang membuat pemindai struk, pengarsip dokumen, atau sekadar penasaran tentang mengubah tangkapan layar menjadi teks yang dapat diedit, kemampuan untuk **mengekstrak teks dari gambar** merupakan pengubah permainan.
@@ -68,14 +64,12 @@ Dalam tutorial ini kami akan membahas seluruh proses—dari menginstal pustaka A
 - Paket Aspose OCR yang diinstal melalui `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - File gambar yang ingin Anda proses—misalnya gunakan `sample-multi-lang.png` sebagai demo.
 
 Menyiapkan prasyarat ini akan membuat alur berjalan lancar dan menghindari kejutan “module not found” di kemudian hari.
-
-![Cara menggunakan OCR di Python alur kerja](https://example.com/ocr-workflow.png "Cara menggunakan OCR di Python – ilustrasi langkah demi langkah")
 
 *Teks alt gambar: Diagram yang menunjukkan cara menggunakan OCR di Python untuk mengekstrak teks dari sebuah gambar.*
 
@@ -264,11 +258,5 @@ Ada pertanyaan tentang menangani font yang rumit, meningkatkan kinerja, atau lis
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

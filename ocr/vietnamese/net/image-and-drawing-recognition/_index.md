@@ -9,10 +9,6 @@ url: /vi/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Aspose.OCR .NET
 
 ## Giới thiệu
@@ -104,10 +100,3 @@ A: Không, một giấy phép Aspose.OCR duy nhất bao phủ tất cả các n�
 **Cập nhật lần cuối:** 2025-12-17  
 **Đã kiểm tra với:** Aspose.OCR 24.11 for .NET  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

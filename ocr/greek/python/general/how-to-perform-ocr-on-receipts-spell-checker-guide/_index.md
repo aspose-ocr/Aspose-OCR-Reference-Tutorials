@@ -47,10 +47,6 @@ title: Πώς να εκτελέσετε OCR σε αποδείξεις – Οδη
 url: /el/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Αποδείξεις – Οδηγός Ελέγχου Ορθογραφίας
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια απόδειξη χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Σε πολλές πραγματικές εφαρμογές—εφαρμογές παρακολούθησης εξόδων, λογιστικά εργαλεία ή ακόμη και ένας απλός σαρωτής λίστας αγορών—πρέπει να **εξάγετε κείμενο από απόδειξη** εικόνες και να διασφαλίσετε ότι το κείμενο είναι αναγνώσιμο. Τα καλά νέα; Με λίγες γραμμές Python και Aspose AI μπορείτε να αποκτήσετε μια καθαρή, ορθογραφικά ελεγμένη συμβολοσειρά σε δευτερόλεπτα.
@@ -242,11 +238,5 @@ Thank you for shopping!
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Πώς να Χρησιμοποιήσετε AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

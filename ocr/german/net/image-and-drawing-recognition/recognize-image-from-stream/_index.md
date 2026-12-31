@@ -71,10 +71,6 @@ url: /de/net/image-and-drawing-recognition/recognize-image-from-stream/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Bild‑zu‑Text‑Konvertierung aus einem Stream mit Aspose OCR durchführt
 
 In diesem Tutorial lernen Sie, wie Sie einen rohen Bild‑Stream in durchsuchbaren, editierbaren Text umwandeln, indem Sie **Aspose.OCR für .NET** verwenden. Egal, ob Sie eine Dokument‑Verarbeitungspipeline aufbauen, die Dateneingabe automatisieren oder einfach nur mit OCR experimentieren – die nachfolgenden Schritte führen Sie von einem PNG‑Stream zu einem sauberen String in nur wenigen Zeilen C#‑Code.
@@ -191,15 +187,8 @@ Sie haben nun die **Bild‑zu‑Text‑Konvertierung** aus einem Stream mit Aspo
 **Getestet mit:** Aspose.OCR 24.12 für .NET  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Bild in Text konvertieren – OCR auf Bild von URL ausführen](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wie man Bild OCR‑t – OCR auf Bild in OCR‑Bild‑Erkennung ausführen](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/net/ocr-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

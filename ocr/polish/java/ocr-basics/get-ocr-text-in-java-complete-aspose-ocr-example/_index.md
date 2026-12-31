@@ -62,15 +62,9 @@ title: Jak używać OCR w Javie – kompletny przykład Aspose OCR
 url: /pl/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – kompletny przykład Aspose OCR
 
 Jeśli potrzebujesz **get OCR text** z zeskanowanego dokumentu i zastanawiasz się **how to use OCR** w projekcie Java, trafiłeś we właściwe miejsce. Niezależnie od tego, czy automatyzujesz przetwarzanie faktur, wyodrębniasz dane z wielojęzycznych paragonów, czy konwertujesz odręczne formularze na tekst przeszukiwalny, pierwszym krokiem jest przekształcenie obrazu w edytowalne znaki. Ten tutorial przeprowadza Cię przez **java OCR example** zbudowany przy użyciu Aspose OCR for Java, pokazując jak **load image OCR**, skonfigurować ustawienia języka i **extract text scanned image** przy użyciu kilku linijek kodu.
-
-![Schemat blokowy pokazujący, jak uzyskać tekst OCR z obrazu przy użyciu Aspose OCR Java](https://example.com/ocr-flowchart.png "Diagram przepływu uzyskiwania tekstu OCR")
 
 ## Szybkie odpowiedzi
 - **What library works best for Java OCR?** Aspose OCR for Java zapewnia wysoką dokładność i obsługę wielu języków od razu po instalacji.  
@@ -268,10 +262,3 @@ Pokazaliśmy **how to use OCR** w Javie z Aspose OCR, obejmując konfigurację z
 - [Konwertuj obraz na tekst Java – kompletny przykład Aspose OCR](/ocr/java/ocr-basics/convert-image-to-text-java-complete-aspose-ocr-example/)
 - [Załaduj obraz do OCR przy użyciu Aspose OCR Java – kompletny przewodnik](/ocr/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/)
 - [Jak wyodrębnić tekst z obrazu z URL przy użyciu Aspose.OCR dla Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

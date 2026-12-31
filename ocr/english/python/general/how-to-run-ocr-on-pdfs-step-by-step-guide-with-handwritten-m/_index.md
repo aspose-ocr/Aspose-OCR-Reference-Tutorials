@@ -22,10 +22,6 @@ title: How to Run OCR on PDFs – Step‑by‑Step Guide with Handwritten Mode
 url: /python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR on PDFs – Complete Tutorial
 
 Ever wondered **how to run OCR** on a multi‑language PDF that contains messy handwriting? You're not alone. In many real‑world projects—think invoice digitization or archival of historic letters—plain text extraction just isn’t enough. This guide shows you exactly how to run OCR on PDFs, load PDF OCR, switch to handwritten OCR mode, and then polish the results with a **Hugging Face OCR model** for spelling and grammar fixes.
@@ -51,8 +47,6 @@ We'll walk through everything you need: from installing the Aspose OCR Cloud SDK
 If you’ve ever tried a vanilla OCR engine and got gibberish on handwritten notes, the “handwritten OCR mode” flag is the game‑changer you’ve been missing. And thanks to the Hugging Face model, you’ll also get a professional‑grade polish without leaving your Python environment.
 
 ---
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *Image alt text: how to run OCR workflow diagram*
 
@@ -218,8 +212,3 @@ Give it a spin with your own documents, experiment with different models, or int
 - Dive deeper into Hugging Face quantization techniques to shrink model size even further.
 
 Happy OCR hacking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: TIFF OCR 방법 – 대용량 TIFF 스트리밍 및 Java에서 텍스트 
 url: /ko/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to ocr tiff – 대용량 TIFF 스트리밍 및 텍스트 타일 추출 (Java)
 
 한 번에 메모리로 로드하기엔 너무 큰 **how to ocr tiff** 파일을 처리해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 TIFF 이미지가 수십 개의 타일로 나뉘어 있을 때, 일반적인 `ocrEngine.recognize()` 호출이 바로 멈추는 상황에 부딪히곤 합니다.  
@@ -226,8 +222,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 다음 단계는? `"en"` 을 다른 언어 코드로 바꾸어 보거나, 다른 이미지 포맷(`.png`, `.jpg`)을 실험해 보세요. OCR 결과를 바로 검색 인덱스나 PDF 생성기로 넘겨도 좋습니다. 패턴은 동일합니다: 스트리밍 → 이어 붙이기 → 인식.
 
 타일 수백 개로 확장하는 방법이나 오류 처리에 대한 도움이 필요하면 아래 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

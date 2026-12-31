@@ -23,10 +23,6 @@ title: Jak wykonywać OCR wsadowo – Efektywne wyodrębnianie tekstu ze skanów
 url: /pl/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać batch OCR – Efektywne wyodrębnianie tekstu ze skanów
 
 Zastanawiałeś się kiedyś **how to batch OCR** góry zeskanowanych PDF‑ów bez utraty zdrowia? Nie jesteś sam — programiści ciągle pytają: *„Jak mogę wyodrębnić tekst ze skanów w jednym kroku?”* Dobra wiadomość jest taka, że kilka linijek Pythona może zamienić tę żmudną czynność w płynną, zautomatyzowaną pipeline.
@@ -50,8 +46,6 @@ W tym tutorialu przejdziemy krok po kroku przez kompletną, gotową do uruchomie
 | Uprawnienia do zapisu w folderze wyjściowym | Zapis wyników JSON |
 
 Jeśli już masz to wszystko, świetnie — zanurzmy się.
-
-![how to batch OCR workflow](image-placeholder.png){alt="jak wykonać batch OCR"}
 
 ## Krok 1 – Inicjalizacja silnika OCR (how to batch OCR)
 
@@ -227,8 +221,3 @@ Powinieneś zobaczyć surowy tekst wyodrębniony przez OCR wypisany w konsoli.
 Właśnie omówiliśmy **how to batch OCR** całego katalogu zeskanowanych obrazów i **extract text from scans** do czystych, maszynowo czytelnych plików JSON. Podejście jest celowo proste: skonfiguruj silnik raz, wskaż folder i pozwól bibliotece wykonać ciężką pracę. Stąd możesz:
 
 - Podłączyć JSON
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

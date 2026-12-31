@@ -25,10 +25,6 @@ title: Hướng dẫn OCR C# – Trích xuất văn bản tiếng Ả Rập bằ
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-arabic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Trích xuất văn bản tiếng Ả Rập với Aspose OCR
 
 Bạn đã bao giờ cần một **c# ocr tutorial** thực sự có thể lấy được các ký hiệu tiếng Ả Rập từ ảnh mà không phải “đau đầu” không? Bạn không phải là người duy nhất. Trong nhiều dự án, rào cản lớn nhất không phải là thư viện—mà là làm sao để ảnh đủ sạch để engine có thể đọc được chữ viết từ phải sang trái. Hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy, giải thích lý do mỗi thiết lập quan trọng, và chỉ cho bạn cách **extract arabic text** một cách đáng tin cậy.
@@ -220,8 +216,3 @@ Bạn đã có một **c# ocr tutorial** vững chắc, cho thấy cách **extra
 Hãy thoải mái thử nghiệm: thay đổi mức độ denoise, đưa vào các bản scan độ phân giải cao, hoặc kết hợp với API dịch thuật. Mẫu cơ bản—khởi tạo, tiền xử lý, nhận dạng, hiển thị—vẫn giống nhau, bất kể ngôn ngữ hay nguồn ảnh.
 
 Có câu hỏi về xử lý tài liệu hỗn hợp ngôn ngữ, hoặc cần tư vấn về giấy phép? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

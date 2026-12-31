@@ -61,10 +61,6 @@ title: Java에서 OCR 정확도를 향상시키는 방법 – 이미지 deskew �
 url: /ko/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 정확도 향상 방법 – 이미지 디스큐 및 전처리 가이드
 
 스캔된 청구서, 손글씨 양식 또는 보관된 신문을 다루는 **OCR 정확도 향상 Java** 프로젝트가 필요하다면, 먼저 해결해야 할 것은 이미지 기울기입니다. 기울어진 스캔은 라인‑세그멘테이션 알고리즘을 혼란스럽게 하여 문자 누락 및 비용이 많이 드는 수동 수정으로 이어집니다. 이 튜토리얼에서는 Aspose OCR for Java를 사용하여 이미지를 바로잡고, 정리하고, 이진화하는 방법을 배우고, 몇 줄의 코드만으로 양식에서 신뢰할 수 있는 텍스트를 추출하는 방법을 배웁니다.
@@ -202,10 +198,7 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![디스큐 이미지 예시](https://example.com/cleaned_form.png "Aspose OCR을 사용한 디스큐 이미지 결과")
 [디스큐 이미지 예시](https://example.com/cleaned_form.png "Aspose OCR을 사용한 디스큐 이미지 결과")
-
-**alt 텍스트**에 주요 키워드를 포함시켜 SEO 요구사항을 충족하고 스크린 리더가 읽을 수 있도록 합니다.
 
 ## 요약 – 다룬 내용  
 
@@ -257,10 +250,3 @@ A: 예, **50+ 언어**를 지원하며, 아랍어, 중국어, 힌디어 등을 �
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

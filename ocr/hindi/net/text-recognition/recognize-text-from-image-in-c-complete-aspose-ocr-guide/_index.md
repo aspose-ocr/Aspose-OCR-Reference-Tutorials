@@ -24,10 +24,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण C# Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी विश्वसनीय परिणाम देगी? आप अकेले नहीं हैं। चाहे आप स्कैन किए गए इनवॉइस, ऐतिहासिक DJVU फ़ाइलों, या एक साधारण PNG स्क्रीनशॉट से निपट रहे हों, सटीक अक्षरों को निकालना प्राचीन लिपि को डिकोड करने जैसा महसूस हो सकता है।
@@ -220,8 +216,3 @@ for (int i = 0; i < stream.PageCount; i++)
 - निकाले गए टेक्स्ट को सर्चेबल PDFs में बदलने के लिए Aspose की PDF कन्वर्ज़न का उपयोग करना।
 
 इसे आज़माएँ, DPI को समायोजित करें, विभिन्न इमेज फ़ॉर्मेट के साथ प्रयोग करें, और OCR इंजन को आपका भारी काम करने दें। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

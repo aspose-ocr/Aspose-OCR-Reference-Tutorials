@@ -24,10 +24,6 @@ title: Cara melakukan OCR batch di C# – Ekstrak teks dari PNG
 url: /id/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan batch OCR di C# – Ekstrak teks dari PNG
 
 Pernah bertanya-tanya **bagaimana melakukan batch OCR** pada sekumpulan screenshot tanpa menulis program terpisah untuk tiap file? Anda tidak sendirian. Dalam banyak proyek kami berakhir dengan puluhan PNG yang perlu teksnya diambil, dan melakukannya satu‑per‑satu sangat merepotkan.  
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Ganti `YOUR_DIRECTORY` dengan path folder yang sebenarnya. Jika Anda memiliki kumpulan dinamis, Anda juga dapat menggunakan `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` dan memasukkan hasilnya ke dalam daftar. Intinya, **ekstrak teks dari PNG** hanyalah soal memberi nama file yang tepat ke antrian.
-
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
 
 *Image alt text: diagram alur kerja batch OCR*
 
@@ -223,8 +217,3 @@ Anda kini memiliki solusi **cara melakukan batch OCR** lengkap di C# yang dapat 
 Silakan sesuaikan paralelisme, ganti sumber gambar Anda, atau sambungkan hasilnya ke indeks pencarian. Langit adalah batasnya ketika Anda menguasai **cara melakukan batch OCR** di C#.
 
 Selamat coding, semoga proses OCR Anda cepat dan bebas error!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

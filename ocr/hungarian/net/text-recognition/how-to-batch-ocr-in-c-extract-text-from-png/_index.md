@@ -24,10 +24,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#‑ban – Szöveg kinyerése PNG‑
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#-ban – Szöveg kinyerése PNG-ből
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR-t** egy halom képernyőképen anélkül, hogy minden egyes fájlhoz külön programot írnál? Nem vagy egyedül. Sok projektben tucatnyi PNG-vel dolgozunk, amelyeknek a szövegét ki kell nyerni, és egyesével végrehajtani ez fájdalmas.
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Cseréld le a `YOUR_DIRECTORY`-t a tényleges mappaútvonalra. Ha dinamikus halmazod van, használhatod a `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")`-t is, és az eredményt betáplálhatod a listába. A lényeg, hogy a **szöveg kinyerése PNG-ből** csupán a megfelelő fájlnevek sorba állítását jelenti.
-
-![Hogyan végezzünk kötegelt OCR munkafolyamat](https://example.com/placeholder.png "Diagram, amely bemutatja, hogyan végezzünk kötegelt OCR-t PNG-fájlok gyűjteményén")
 
 *Kép alternatív szöveg: hogyan végezzünk kötegelt OCR munkafolyamat diagram*
 
@@ -223,8 +217,3 @@ Most már van egy teljes **hogyan végezzünk kötegelt OCR** megoldás C#-ban, 
 Nyugodtan finomhangold a párhuzamosságot, cseréld ki a saját képforrásaidra, vagy csatlakoztasd az eredményeket egy keresőindexhez. A határ csak a képzeleted, ha elsajátítod a **hogyan végezzünk kötegelt OCR**-t C#-ban.
 
 Boldog kódolást, és legyenek az OCR futásaid gyorsak és hibamentesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

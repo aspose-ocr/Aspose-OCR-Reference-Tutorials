@@ -25,10 +25,6 @@ title: Extrahování textu z obrázku v C# – Kompletní průvodce krok za krok
 url: /cs/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale uvízli jste u otázky „jak to vlastně udělat?“? Nejste v tom sami. Ať už jde o nákupní účtenku, naskenovanou smlouvu nebo screenshot ruského cedule, převod vizuálních dat na editovatelný text může působit jako kouzlo.  
@@ -210,8 +206,3 @@ Každý z těchto kroků staví na základních konceptech, které jsme probrali
 Prošli jsme kompletním pracovním tokem pro extrahování textu z obrázku v C#: vytvoření OCR enginu, stažení ruského jazykového balíčku, výběr jazyka, rozpoznání textu z obrázku účtenky a nakonec vytištění výsledku. Tento stručný příklad ukazuje, jak **převést obrázek na text**, **načíst obrázek účtenky**, **rozpoznat ruský text** a **rozpoznat text ze souboru** bez externích služeb či složitého nastavení.
 
 Vyzkoušejte to – zaměňte vlastní obrázky, pohrávejte si s různými jazyky a uvidíte, jak rychle se OCR může stát silnou součástí vašeho .NET nástroje. Pokud narazíte na problém, vraťte se k sekci s řešením potíží nebo zanechte komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

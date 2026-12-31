@@ -52,10 +52,6 @@ title: โหลด URL ใบอนุญาต OCR ใน Java – ลบล�
 url: /th/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลด URL ใบอนุญาต OCR ใน Java – ลบลายน้ำรุ่นทดลอง
 
 เคยต้องการ **load OCR license URL** ในโครงการ Java แต่ยังคงเห็นลายน้ำรุ่นทดลองที่น่ารำคาญในทุกผลลัพธ์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ระดับองค์กร ลายน้ำไม่เพียงดูไม่เป็นมืออาชีพ—มันอาจทำให้กระบวนการทำงานต่อเนื่องเสียหายได้  
@@ -233,8 +229,3 @@ Happy coding, and may your OCR results stay clean and watermark‑free!
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

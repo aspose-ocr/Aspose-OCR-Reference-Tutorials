@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Cara menggunakan OCR untuk mengenali teks tulisan tangan dalam gambar.
   Pelajari cara mengekstrak teks tulisan tangan, mengonversi gambar tulisan tangan,
   dan mendapatkan hasil yang bersih dengan cepat.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: Cara Menggunakan OCR untuk Mengenali Teks Tangan – Panduan Lengkap
 url: /id/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Menggunakan OCR untuk Mengenali Teks Tertulis Tangan – Panduan Lengkap
 
@@ -136,7 +132,7 @@ else:
 
 ## Gambaran Visual
 
-Di bawah ini adalah gambar placeholder yang menggambarkan alur kerja—dari catatan yang difoto hingga teks bersih. Teks alt berisi kata kunci utama, menjadikan gambar SEO‑friendly.
+Di bawah ini adalah gambar placeholder yang menggambarkan alur kerja—dari catatan yang difoto hingga teks bersih.
 
 ![cara menggunakan OCR pada gambar catatan tulisan tangan](/images/handwritten_ocr_flow.png "cara menggunakan OCR pada gambar catatan tulisan tangan")
 
@@ -218,8 +214,3 @@ Semua ide ini tetap berpusat pada konsep inti **mengenali teks tulisan tangan**,
 Kami menunjukkan **cara menggunakan OCR** untuk mengenali teks tulisan tangan, mengekstraknya, dan memoles hasil menjadi string yang dapat digunakan. Skrip lengkap siap dijalankan, alur kerja dijelaskan langkah demi langkah, dan Anda kini memiliki daftar periksa untuk kasus edge umum. Ambil foto catatan rapat berikutnya, masukkan ke skrip, dan biarkan mesin yang mengetik untuk Anda.  
 
 Selamat coding, semoga catatan Anda selalu terbaca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

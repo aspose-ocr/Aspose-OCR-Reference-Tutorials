@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Rozpoznávejte ručně psaný text pomocí OCR enginu v Pythonu. Naučte se,
   jak extrahovat text z obrázku, zapnout režim pro ručně psaný text a rychle číst
   ručně psané poznámky.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Rozpoznání rukopisného textu v Pythonu – tutoriál OCR enginu
 url: /cs/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # rozpoznávání ručně psaného textu v Pythonu – OCR Engine Tutorial
 
@@ -151,8 +147,6 @@ Pokud zpracováváte stovky poznámek najednou, po dokončení zavolejte `ocr_en
 
 ## Rychlé vizuální shrnutí
 
-![příklad rozpoznání ručně psaného textu](https://example.com/handwritten-note.png "příklad rozpoznání ručně psaného textu")
-
 *Obrázek výše ukazuje typickou ručně psanou poznámku, kterou náš skript dokáže převést na prostý text.*
 
 ## Kompletní funkční příklad (jednosouborový skript)
@@ -197,8 +191,3 @@ V jediném, samostatném skriptu můžete přejít od rozmazané fotografie sch�
 - **Integrace UI:** Kombinujte s Flask nebo FastAPI pro nabídku webové služby nahrávání.  
 
 Máte otázky ohledně konkrétního formátu obrázku nebo potřebujete pomoc s laděním modelu? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

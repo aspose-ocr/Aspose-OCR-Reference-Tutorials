@@ -48,10 +48,6 @@ title: 'Tutorial OCR C#: Ekstrak Teks dari Resi PNG dengan Aspose'
 url: /id/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial c# OCR – Ekstrak Teks dari Resi PNG dengan Aspose
 
 Pernah membutuhkan **c# OCR tutorial** yang benar‑benar menyelesaikan pekerjaan tanpa harus terus‑menerus Googling? Anda berada di tempat yang tepat. Dalam panduan ini kami akan **load image file c#**, **recognize png text**, dan **read receipt OCR** results, sambil menunjukkan cara **perform OCR image** processing dengan Aspose OCR.
@@ -211,8 +207,3 @@ Selamat coding, dan semoga resi Anda selalu dapat dibaca!
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Menggunakan OCR - Mengenali Gambar tanpa Deteksi Area Teks](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

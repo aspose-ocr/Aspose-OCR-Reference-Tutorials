@@ -50,10 +50,6 @@ title: Mengenali Teks dari Gambar di C# – Contoh OCR Lengkap
 url: /id/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks dari Gambar di C# – Contoh OCR Lengkap
 
 Pernah bertanya-tanya bagaimana cara **recognize text from image** dalam aplikasi C# tanpa harus menggaruk-garuk kepala karena pemindaian yang buram? Anda tidak sendirian. Baik Anda mendigitalkan kwitansi, mengekstrak data dari formulir, atau sekadar bermain dengan trik gambar berbasis AI, mendapatkan hasil OCR yang bersih bergantung pada pra‑pemrosesan yang tepat—pikirkan auto deskew image dan pengurangan noise.  
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menggunakan AspOCR: Filter Pra‑Pemrosesan Gambar OCR untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

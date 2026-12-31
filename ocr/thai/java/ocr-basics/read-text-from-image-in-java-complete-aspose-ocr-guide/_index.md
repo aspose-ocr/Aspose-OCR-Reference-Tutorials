@@ -67,10 +67,6 @@ title: วิธีใช้ image to text java กับ Aspose OCR คู่�
 url: /th/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ image to text java กับคู่มือ Aspose OCR
 
 เคยต้อง **อ่านข้อความจากรูปภาพ** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักถามว่า “จะทำอย่างไรให้แปลง image to text ได้โดยไม่ต้องบิดหัว?” ข่าวดีคือด้วย Aspose OCR for Java คุณสามารถทำ **image to text java** ได้เพียงไม่กี่บรรทัดของโค้ด ใน **java OCR tutorial** นี้เราจะเดินผ่านกระบวนการทั้งหมด ตั้งแต่การโหลดไฟล์ PNG จนถึงการได้ผลลัพธ์ที่สะอาดและตรวจสอบการสะกดคำ  
@@ -159,7 +155,6 @@ Aspose OCR ถือแต่ละหน้าว่าเป็นภาพภ
 
 การรันนี้จะ **recognize text from picture** ไฟล์, **convert image to text**, และสุดท้าย **perform OCR on PNG** (หรือรูปแบบที่รองรับ) พร้อมเขียนทุกอย่างลงใน `ocr-output.txt`
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *ภาพด้านบนเป็นเพียงการอธิบายแนวคิดการสกัดข้อความจากรูปภาพ; งาน OCR จริงทำในโค้ด*
@@ -207,11 +202,6 @@ Aspose OCR ถือแต่ละหน้าว่าเป็นภาพภ
 **อัปเดตล่าสุด:** 2026-11-04  
 **ทดสอบด้วย:** Aspose OCR for Java 24.11  
 **ผู้เขียน:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.ocr.*;
@@ -315,11 +305,3 @@ public class FullOcrDemo {
 - [Java Ocr Example Load Image And Recognize Text With Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java Convert Image To Html Full Step By Step Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

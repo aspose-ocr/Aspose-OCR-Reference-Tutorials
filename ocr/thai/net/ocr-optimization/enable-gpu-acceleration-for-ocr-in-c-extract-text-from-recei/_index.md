@@ -23,10 +23,6 @@ title: เปิดใช้งานการเร่งความเร็�
 url: /th/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานการเร่งความเร็ว GPU สำหรับ OCR ใน C# – ดึงข้อความจากใบเสร็จ
 
 เคยสงสัยไหมว่า **เปิดใช้งานการเร่งความเร็ว GPU** อย่างไรเมื่อทำ OCR บนภาพใบเสร็จ? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อ pipeline OCR ที่ทำงานบน CPU ช้าโดยเฉพาะกับสแกนความละเอียดสูง.  
@@ -223,10 +219,3 @@ foreach (var file in Directory.GetFiles("receipts", "*.jpg"))
 เราได้อธิบายแอปคอนโซล C# ที่สมบูรณ์ซึ่ง **เปิดใช้งานการเร่งความเร็ว GPU** สำหรับ Aspose.OCR, **โหลดภาพสำหรับ OCR**, **เลือกอุปกรณ์ GPU**, และสุดท้าย **ดึงข้อความจากใบเสร็จ** โดย **จดจำข้อความจากภาพ**. โค้ดพร้อมรันแล้ว แนวคิดอธิบายครบถ้วน และคุณมีเส้นทางที่ชัดเจนในการขยายโซลูชันเพื่อการประมวลผลเป็นชุดหรือการสกัดข้อมูลเชิงลึก.
 
 ลองใช้กับใบเสร็จของคุณเอง ปรับการตั้งค่าภาษา แล้วดูการเพิ่มประสิทธิภาพ หากเจออุปสรรคใด ๆ อย่าลังเลที่จะฝากความคิดเห็น—ขอให้สนุกกับการเขียนโค้ด! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

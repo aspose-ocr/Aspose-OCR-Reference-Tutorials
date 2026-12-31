@@ -23,10 +23,6 @@ title: C# में JPG से टेक्स्ट पहचानें – �
 url: /hi/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG से टेक्स्ट को पहचानें C# में – पूर्ण OCR ट्यूटोरियल
 
 क्या आपको कभी **JPG फ़ाइलों से टेक्स्ट को पहचानने** की ज़रूरत पड़ी, लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी चुनें? आप अकेले नहीं हैं। कई डेवलपर्स पहली बार इमेज फ़ाइलों से टेक्स्ट निकालने की कोशिश करते समय इस समस्या का सामना करते हैं, ख़ासकर जब स्रोत JPEG हो।  
@@ -176,8 +172,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? सटीकता बढ़ाने के लिए इमेज प्री‑प्रोसेसिंग जोड़ें, या Aspose की मल्टी‑लैंग्वेज OCR क्षमताओं का अन्वेषण करें। यदि आप कहीं अटकते हैं, तो आधिकारिक Aspose.OCR डॉक्यूमेंटेशन देखें या नीचे कमेंट करें—हैप्पी कोडिंग!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

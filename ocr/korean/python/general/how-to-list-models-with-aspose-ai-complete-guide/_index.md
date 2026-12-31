@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Aspose AI로 모델을 나열하고 자동 다운로드를 활성화하며 Python에서 Hugging Face 모델을 다운로드하는 방법.
   캐시를 설정하고 오늘 바로 Aspose AI를 사용하기 시작하려면 이 단계별 튜토리얼을 따라하세요.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -48,10 +48,6 @@ tags:
 title: Aspose AI로 모델 목록을 나열하는 방법 – 완전 가이드
 url: /ko/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose AI로 모델 목록을 나열하는 방법 – 완전 가이드
 
@@ -281,8 +277,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.OCR for .NET에서 리스트로 OCR 이미지 일괄 처리 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Java에서 Aspose OCR 라이선스를 설정하고 확인하는 방법](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR for .NET에서 이미지에서 텍스트 추출하는 방법](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

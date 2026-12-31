@@ -26,10 +26,6 @@ title: Améliorer la précision de l'OCR en Java – Guide complet d'Aspose OCR
 url: /fr/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer la précision de l'OCR en Java – Guide complet Aspose OCR
 
 Vous êtes‑vous déjà demandé pourquoi vos résultats d'OCR ressemblent à l'écriture d'un tout‑petit ? Si vous luttez contre des lettres manquantes, des mots incorrects ou simplement du charabia, vous n'êtes pas seul. **Improve OCR accuracy** est la première chose que la plupart des développeurs recherchent lorsque l'extraction de texte semble peu fiable.  
@@ -234,8 +230,3 @@ Vous devriez voir le texte multilingue corrigé affiché dans la console.
 ## Conclusion
 
 Nous venons de **improve OCR**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

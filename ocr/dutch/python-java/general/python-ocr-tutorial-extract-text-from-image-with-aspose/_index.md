@@ -23,10 +23,6 @@ title: Python OCR-tutorial – Tekst uit afbeelding extraheren met Aspose
 url: /nl/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR‑tutorial – Tekst extraheren uit afbeelding met Aspose
 
 Heb je je ooit afgevraagd hoe je de tekst uit een wazige bon of een gescande formulier kunt halen zonder uren te besteden aan eigen regexes? Je bent niet de enige. In deze **python ocr tutorial** lopen we stap voor stap door het laden van een afbeelding voor OCR, het uitvoeren van OCR in Python, en tenslotte het herkennen van tekst uit bonbestanden met de Aspose OCR‑bibliotheek.  
@@ -36,7 +32,7 @@ Aan het einde van deze gids heb je een kant‑klaar script dat elk ondersteund a
 ## Wat je nodig hebt
 
 - Python 3.8 of nieuwer (de code maakt gebruik van type‑hints, dus een recente interpreter is het beste)
-- `asposeocrjava`‑pakket geïnstalleerd via `pip install aspose-ocr`
+- `asposeocrjava`‑pakket geïnstalleerd via `pip install aspose-ocr-python-java`
 - Een voorbeeldafbeelding — bijvoorbeeld `receipt_noisy.jpg` die een typische kassabon bevat
 - (Optioneel) Een virtuele omgeving om afhankelijkheden netjes te houden
 
@@ -48,7 +44,7 @@ Zorg er eerst voor dat het Aspose OCR‑pakket beschikbaar is. Importeer vervolg
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ Hieronder vind je het complete script dat alles samenbrengt. Kopieer‑en plak h
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Het uitvoeren van het script moet de inhoud van de bon in je console tonen en tevens `receipt_output.txt` aanmaken met dezelfde gegevens.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "voorbeeld van python ocr tutorial")
-
 *Afbeeldings‑alt‑tekst:* **Python OCR‑tutorial – voorbeeld van kassabonoutput**
 
 ## Samenvatting & Volgende stappen
@@ -223,8 +217,3 @@ Wat nu? Overweeg om Aspose Imaging‑filters te combineren om scans met weinig c
 Vragen over het verwerken van meer‑pagina‑PDF’s of niet‑Latijnse scripts? Laat een reactie achter — ik help graag!  
 
 **Klaar om je documentautomatisering naar een hoger niveau te tillen?** Pak de code, experimenteer met verschillende afbeeldingen, en laat de OCR‑engine het zware werk doen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

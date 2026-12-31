@@ -52,10 +52,6 @@ title: C# में Aspose.OCR का उपयोग करके PNG छवि
 url: /hi/net/text-recognition/how-to-perform-ocr-on-png-images-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG छवियों पर Aspose.OCR के साथ C# में OCR कैसे करें
 
 यदि आपको PNG फ़ाइल पर **OCR कैसे करें** करने की आवश्यकता है, तो यह गाइड Aspose.OCR का उपयोग करके PNG को टेक्स्ट में बदलने के सटीक चरण दिखाता है। चाहे आप स्कैन किए गए दस्तावेज़ों से Cyrillic टेक्स्ट निकाल रहे हों या केवल PNG स्क्रीनशॉट से टेक्स्ट पहचान रहे हों, यह समाधान तुरंत काम करता है और केवल कुछ ही पंक्तियों के C# कोड की आवश्यकता होती है।
@@ -311,8 +307,3 @@ namespace OcrDemo
 - [C# में Aspose.OCR मॉडल डाउनलोड करें और PNG से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/)
 - [C# में OCR कैसे करें – Aspose के साथ Cyrillic टेक्स्ट पहचानें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [C# में बैच OCR कैसे करें – PNG फ़ाइलों से तेज़ी से टेक्स्ट निकालें](/ocr/english/net/ocr-optimization/how-to-batch-ocr-in-c-fast-way-to-extract-text-png-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

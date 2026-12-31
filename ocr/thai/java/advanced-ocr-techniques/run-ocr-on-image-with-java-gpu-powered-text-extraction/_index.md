@@ -23,10 +23,6 @@ title: เรียกใช้ OCR บนภาพด้วย Java – กา�
 url: /th/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on Image with Java – GPU Powered Text Extraction
 
 เคยต้อง **run OCR on image** แต่ไม่รู้ว่าจะเริ่มต้นอย่างไรใน Java หรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องดึงข้อความจากใบเสร็จสแกนหรือภาพ PNG screenshot ครั้งแรก  
@@ -204,8 +200,3 @@ TOTAL           $8.30
 Happy coding, and may your receipts always be readable!  
 
 ![ตัวอย่างการ run OCR บนภาพ](/images/run-ocr-on-image.png "run OCR on image – ตัวอย่าง Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

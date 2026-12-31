@@ -53,10 +53,6 @@ title: OCR végrehajtása ROI-n Java-ban – Teljes Aspose OCR útmutató
 url: /hu/java/advanced-ocr-techniques/perform-ocr-on-roi-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása ROI-n Java‑ban – Teljes Aspose OCR útmutató
 
 Gondolkodtál már azon, hogyan **perform OCR on ROI** Java‑ban? Nem vagy egyedül – a fejlesztők állandóan kérdezik, *„Hogyan tudom csak a számla táblázatrészét kinyerni anélkül, hogy az egész képet beolvasnám?”* Ebben az útmutatóban pontosan bemutatjuk, hogyan **perform OCR on ROI** az Aspose OCR használatával, és megmutatjuk, hogyan **recognize text in region** különböző nyelvek egymás mellett megjelenésekor.
@@ -256,8 +252,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan ismerjük fel az oldal téglalapjait OCR szövegfelismeréshez az Aspose.OCR‑ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Szöveg kinyerése képből Java‑val az Aspose.OCR Detect Areas Mode‑ban](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR‑eljük a képszöveget nyelv használatával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

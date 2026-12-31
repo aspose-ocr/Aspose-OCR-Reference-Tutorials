@@ -21,10 +21,6 @@ title: 在 C# 中從圖像提取文字 – 完整離線 OCR 指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 完整離線 OCR 教學
 
 是否曾需要 **從圖像提取文字**，卻擔心網路延遲或授權限制？你並不孤單。許多開發者在應用必須在受限環境中執行，同時又需要可靠的 OCR 時，常會卡關。好消息是：使用 Aspose OCR，你可以在本機完整執行整個流程，**從圖像提取文字**，完全不需要連線網際網路。
@@ -198,8 +194,3 @@ class OfflineDemo
 接下來可以嘗試處理 PDF、掃描多頁文件，或將輸出與搜尋索引結合。掌握離線 OCR 後，未來的可能性無限。
 
 祝開發順利，願你的圖像永遠清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#でバッチOCRを行う方法 – 画像からテキストを抽出す
 url: /ja/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でバッチ OCR を行う方法 – 画像からテキストを抽出する完全ガイド
 
 スキャンした領収書を何十枚も **バッチ OCR** したいのに、ファイルごとに別々のプログラムを書かなければならないと悩んだことはありませんか？ あなただけではありません。実務のプロジェクトでは、**画像からテキストを抽出** する必要が日々の痛みとなっています。  
@@ -188,8 +184,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 Aspose の `OcrEngine` を使って C# で **バッチ OCR** を行う方法を学びました。エンジンを一度作成し、画像ファイルのリストを用意して `RecognizeBatch` をシンプルなプレビューコールバックと共に呼び出すだけで、スケールに応じた **画像からテキストを抽出** が効率的に実現できます。エンジン設定で精度を上げ、エラーハンドリングを加えれば、**バッチテキスト抽出** 用の本番レベルパイプラインが完成します。
 
 Happy coding, and may your OCR runs be swift and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

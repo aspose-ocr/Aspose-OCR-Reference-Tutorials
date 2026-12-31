@@ -53,10 +53,6 @@ title: Utwórz przeszukiwalny PDF ze skanowanych obrazów – przewodnik po OCR 
 url: /pl/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z zeskanowanych obrazów – Przewodnik OCR w Javie
 
 Zastanawiałeś się kiedyś, jak **utworzyć przeszukiwalny PDF** ze stosu zeskanowanych stron, nie wydając fortuny na usługi zewnętrzne? Nie jesteś sam. Wielu programistów napotyka ten sam problem, gdy muszą **przekonwertować zeskanowane pliki PDF** na coś, co ich użytkownicy naprawdę mogą przeszukiwać.  
@@ -247,8 +243,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

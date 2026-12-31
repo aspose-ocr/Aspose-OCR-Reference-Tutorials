@@ -21,10 +21,6 @@ title: 即時 OCR 教學：使用 C# 偵測影片中的文字
 url: /zh-hant/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Live OCR 教學：使用 C# 在影片中偵測文字
 
 有沒有需要一個實際可在影片串流上運作的 **live OCR 教學**？也許你正在開發智慧相機應用程式或即時翻譯疊加層，卻卡在「如何從每一幀抓取文字？」好消息是，你不需要重新發明輪子。本指南將逐步示範一個完整、可執行的範例，**設定 OCR 語言**、從相機擷取影格，並即時 **偵測影片文字**。
@@ -265,8 +261,3 @@ Live OCR session ended.
 - 上述完整程式已可直接執行，是任何即時文字偵測專案的堅實基礎。
 
 試著跑一次，調整前處理管線，讓你的應用程式逐幀讀取世界。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

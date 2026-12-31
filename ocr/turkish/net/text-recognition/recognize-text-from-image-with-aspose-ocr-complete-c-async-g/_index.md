@@ -24,10 +24,6 @@ title: Aspose OCR ile görüntüden metin tanıma – Tam C# Asenkron Kılavuzu
 url: /tr/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-async-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam C# Async Kılavuzu
 
 Hiç **görüntüden metin tanıma** yapmak istediniz ama hangi API'yi seçeceğinize karar veremediniz mi? Yalnız değilsiniz. Birçok geliştirici, büyük bir TIFF ya da taranmış bir PDF'e sahip olduklarında kelimeleri hızlıca çıkarmak istediklerinde bir çıkmaza giriyor. İyi haber? Aspose OCR ile **görüntüden metin tanıma** işlemini birkaç C# satırıyla yapabilir ve bunu asenkron olarak gerçekleştirerek UI'nizin yanıt vermeye devam etmesini sağlayabilirsiniz.
@@ -202,8 +198,3 @@ Daha ileri gitmek mi istiyorsunuz? Tanınan dizeyi aranabilir bir PDF’ye dön�
 - Aspose.PDF ile **belgeden metin çıkarma** PDF'lerini öğrenin.  
 - Çok dilli taramalar için dil‑özelliği OCR ayarlarını keşfedin.  
 - Async OCR akışını bir ASP.NET Core Web API'ye entegre ederek anlık belge işleme yapın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

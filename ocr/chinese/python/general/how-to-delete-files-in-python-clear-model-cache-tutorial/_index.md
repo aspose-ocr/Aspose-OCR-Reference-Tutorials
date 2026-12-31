@@ -20,17 +20,11 @@ title: 如何在 Python 中删除文件——清除模型缓存教程
 url: /zh/python/general/how-to-delete-files-in-python-clear-model-cache-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中删除文件 – 清理模型缓存教程
 
 Ever wondered **how to delete files** that you no longer need, especially when they’re cluttering a model cache directory? You’re not alone; many developers hit this snag when they experiment with large language models and end up with a mountain of *.gguf* files.  
 
 In this guide we’ll show you a concise, ready‑to‑run solution that not only teaches **how to delete files** but also explains **clear model cache**, **list directory files python**, **filter files by extension**, and **delete file python** in a safe, cross‑platform way. By the end you’ll have a one‑liner script you can drop into any project, plus a handful of tips for handling edge cases.
-
-![how to delete files illustration](https://example.com/clear-cache.png "how to delete files in Python")
 
 ## 如何在 Python 中删除文件 – 清理模型缓存
 
@@ -199,8 +193,3 @@ We’ve walked through **how to delete files** in Python with a focus on clearin
 Next steps? Try adapting the script to other extensions (e.g., `.bin` or `.ckpt`) or integrate it into a larger cleanup routine that runs after every model download. You might also explore `pathlib` for a more object‑oriented feel, or schedule the script with `cron`/`Task Scheduler` to keep your workspace tidy automatically.
 
 Got questions about edge cases, or want to see how this works on Windows vs. Linux? Drop a comment below, and happy cleaning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

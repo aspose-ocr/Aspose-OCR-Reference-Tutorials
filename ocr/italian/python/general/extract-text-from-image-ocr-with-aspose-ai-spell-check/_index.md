@@ -25,10 +25,6 @@ title: Estrai testo da immagine – OCR con Aspose AI Spell‑Check
 url: /it/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # estrarre testo da immagine – Guida completa OCR & Spell‑Check
 
 Ti è mai capitato di dover **estrarre testo da immagine** ma non eri sicuro quale libreria ti offrisse sia velocità che precisione? Non sei l'unico. In molti progetti reali—pensa all'elaborazione di fatture, alla digitalizzazione di ricevute o alla scansione di contratti—ottenere testo pulito e ricercabile da un'immagine è il primo ostacolo.
@@ -42,7 +38,7 @@ Alla fine di questa guida sarai in grado di **riconoscere testo da immagini di f
 ## Di cosa avrai bisogno
 
 - Python 3.9 o versioni successive (il codice usa type hints ma funziona anche su versioni 3.x precedenti)
-- Pacchetti `aspose-ocr` e `aspose-ai` (installali con `pip install aspose-ocr aspose-ai`)
+- Pacchetti `aspose-ocr` e `aspose-ai` (installali con `pip install aspose-ocr-python-net aspose-ai`)
 - Una GPU abilitata CUDA è opzionale; lo script tornerà alla CPU se non ne trova una.
 - Un'immagine di esempio, ad es. `sample_invoice.png`, posizionata in una cartella a cui puoi fare riferimento.
 
@@ -223,8 +219,3 @@ Salva il file, regola il percorso della tua immagine ed esegui `python extract_t
 In questo tutorial abbiamo mostrato come **estrarre testo da immagine** usando Aspose OCR, configurare un piccolo modello AI, applicare un post‑processore di correzione ortografica e rilasciare in modo sicuro le **risorse GPU**. Il flusso di lavoro copre tutto, dal caricamento dell'immagine alla pulizia finale, fornendoti una pipeline affidabile per scenari di **riconoscimento testo da fattura**.
 
 Passi successivi? Prova a sostituire il correttore ortografico con un modello personalizzato di estrazione di entità
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

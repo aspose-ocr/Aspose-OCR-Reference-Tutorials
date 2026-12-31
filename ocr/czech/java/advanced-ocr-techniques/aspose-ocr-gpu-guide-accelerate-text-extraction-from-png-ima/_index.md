@@ -23,10 +23,6 @@ title: 'Průvodce aspose OCR GPU: Zrychlete extrakci textu z PNG obrázků'
 url: /cs/java/advanced-ocr-techniques/aspose-ocr-gpu-guide-accelerate-text-extraction-from-png-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr gpu – Rychlé a spolehlivé získávání textu z PNG obrázků
 
 Chcete zvýšit výkon svého OCR pomocí **aspose ocr gpu**? S Aspose OCR GPU můžete **rozpoznávat text z obrázku** mnohem rychleji využitím grafické karty s podporou CUDA. Představte si zpracování vysoce rozlišeného PNG během několika sekund místo minut – už nebudete čekat na výsledek.  
@@ -216,7 +212,7 @@ Pokud GPU není přítomna, uvidíte místo toho na posledním řádku „CPU“
 
 ## Vizualizace
 
-Níže je rychlý diagram toku dat – od načtení PNG po získání čistého textu. Alt text obrázku obsahuje hlavní klíčové slovo pro SEO.
+Níže je rychlý diagram toku dat – od načtení PNG po získání čistého textu.
 
 ![aspose ocr gpu workflow – načtení obrázku, povolení GPU, rozpoznání textu]  
 
@@ -242,8 +238,3 @@ Tyto rozšíření prohloubí vaše ovládání **gpu accelerated ocr** a otevř
 ---
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže – rád vám pomohu s řešením.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

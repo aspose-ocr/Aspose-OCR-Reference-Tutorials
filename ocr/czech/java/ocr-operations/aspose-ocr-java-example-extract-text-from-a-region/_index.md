@@ -20,10 +20,6 @@ title: 'Aspose OCR Java příklad: Extrahování textu z oblasti'
 url: /cs/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java příklad: Extrahování textu z oblasti
 
 Hledáte **Aspose OCR Java příklad**, který vám umožní získat jen tu část, kterou potřebujete z obrázku? V tomto průvodci projdeme **načítání obrázku pro OCR** a **extrahování textu z oblasti**, což je ideální pro čísla faktur, pole formulářů nebo jakýkoli kus dat skrytý uvnitř většího obrázku.
@@ -166,8 +162,3 @@ Každý z těchto kroků přirozeně zahrnuje stejné základní koncepty—**na
 ---
 
 *Šťastné kódování! Pokud narazíte na problémy, zanechte komentář níže nebo navštivte Aspose fóra, kde komunita sdílí praktické úpravy pro složité rozvržení.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

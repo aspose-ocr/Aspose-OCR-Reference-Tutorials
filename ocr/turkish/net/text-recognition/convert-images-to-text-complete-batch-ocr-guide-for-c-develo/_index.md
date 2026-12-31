@@ -24,10 +24,6 @@ title: Görüntüleri Metne Dönüştür – C# Geliştiricileri için Tam Toplu
 url: /tr/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüleri Metne Dönüştür – C# Geliştiricileri için Tam Batch OCR Rehberi
 
 Hiç **görüntüleri metne dönüştürmek** gerektiğinde “tüm klasörü nasıl işlerim?” sorusu karşısında takılmış mıydınız? Yalnız değilsiniz. Gerçek dünyadaki birçok projede—fatura dijitalleştirme, fiş arşivleme ya da el yazısı notları tarama gibi—geliştiricilerin **görüntülerden toplu olarak metin çıkarması** gerekir, tek tek dosya üzerinden değil.  
@@ -208,8 +204,3 @@ Aspose’un batch OCR yeteneklerini kullanarak **görüntüleri metne dönüşt�
 Sonraki adımlar? Oluşturulan `.txt` dosyalarını **Lucene.NET** gibi bir tam‑metin arama motoruna bağlayın ya da duygu analizi için bir makine‑öğrenme boru hattına besleyin. Ayrıca **OCR çıktısını metin olarak** CSV, JSON gibi diğer formatlarda kaydetmeyi keşfederek veri modellerinize daha iyi uyum sağlayabilirsiniz.
 
 Kodlamaktan keyif alın, ve görüntüleriniz her zaman temiz, aranabilir metne dönüşsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

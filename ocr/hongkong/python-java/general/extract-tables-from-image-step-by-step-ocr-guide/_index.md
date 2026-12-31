@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 使用 Python OCR 從影像中提取表格並將影像轉換為試算表。學習如何載入影像進行 OCR、讀取表格以及提取表格資料。
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -19,10 +19,6 @@ tags:
 title: 從圖像提取表格 – 步驟式 OCR 指南
 url: /zh-hant/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 從圖像提取表格 – 完整 OCR 教學
 
@@ -253,8 +249,3 @@ Row2Col1   Row2Col2   Row2Col3
 接下來可以嘗試把 PDF 頁面先轉成圖像再套用，或是測試不同語言與字型。你也可以直接把 DataFrame 輸入資料庫或報表工具——想像力是唯一的限制。
 
 如果你覺得本指南對你有幫助，歡迎分享、為提供 SDK 的倉庫加星，或在下方留言分享你的技巧。祝開發順利，願你的表格永遠能被完美解析！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

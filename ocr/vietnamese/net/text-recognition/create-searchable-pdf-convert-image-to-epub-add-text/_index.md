@@ -25,10 +25,6 @@ title: Tạo PDF có thể tìm kiếm – Chuyển hình ảnh sang EPUB & Thê
 url: /vi/net/text-recognition/create-searchable-pdf-convert-image-to-epub-add-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm – Chuyển đổi hình ảnh sang EPUB & Thêm Văn bản
 
 Bạn muốn **tạo PDF có thể tìm kiếm** từ một biên lai đã quét hoặc bất kỳ hình ảnh nào? Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn cách tạo PDF có thể tìm kiếm bằng Aspose OCR đồng thời **chuyển đổi hình ảnh sang EPUB** và **thêm lớp văn bản có thể tìm kiếm**—tất cả trong một dự án C# duy nhất.  
@@ -179,8 +175,3 @@ Nếu bạn mở PDF trong Adobe Acrobat và xem **File → Properties →
 ## Câu hỏi thường gặp & Trường hợp đặc biệt
 
 **Q: Điều này có hoạt động với các ngôn ngữ không phải tiếng Anh không?**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

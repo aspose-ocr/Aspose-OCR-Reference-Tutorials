@@ -21,10 +21,6 @@ title: Aspose の使い方 – C# で画像から領収書データを抽出す�
 url: /ja/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose の使い方 – C# で画像から領収書データを抽出する
 
 領収書の写真から構造化された情報を取得する方法として **Aspose の使い方** を考えたことはありませんか？ あなただけではありません。経費管理アプリを作る場合でも、請求書入力を自動化する場合でも、同じ課題があります。PNG や JPEG があり、手入力せずに店舗名、日付、合計金額が欲しいということです。
@@ -245,8 +241,3 @@ namespace ReceiptExtractor
 次のステップは？ 抽出した値をデータベースに保存したり、PDF の領収書サマリーを生成したり、さらには機械学習モデルに渡して経費分類に利用したりしてみてください。請求書や出荷ラベルなど他の構造化ドキュメントタイプでも試すことができます—Aspose の `ExtractInvoiceData` も非常に似た方法で動作します。
 
 エッジケースに関する質問や、マルチページ PDF の扱い方を知りたい場合はコメントを残すか、公式の Aspose.OCR ドキュメントで高度なシナリオを確認してください。コーディングを楽しんで、領収書自動化の **Aspose の使い方** のシンプルさを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

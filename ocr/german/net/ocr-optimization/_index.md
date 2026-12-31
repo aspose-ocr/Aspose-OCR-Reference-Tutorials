@@ -10,10 +10,6 @@ url: /de/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Optimierung
 
 ## Einführung
@@ -309,10 +305,3 @@ A: Aspose bietet unbefristete und Abonnement‑Lizenzen an. Wählen Sie das Mode
 **Zuletzt aktualisiert:** 2025-12-22  
 **Getestet mit:** Aspose.OCR for .NET (neueste stabile Version)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

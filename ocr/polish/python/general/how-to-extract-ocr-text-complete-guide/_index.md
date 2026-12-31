@@ -24,13 +24,6 @@ title: Jak wyodrębnić tekst OCR – Kompletny przewodnik
 url: /pl/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst OCR – Kompletny samouczek programistyczny
 
 Zastanawiałeś się kiedyś **jak wyodrębnić OCR** ze zeskanowanego dokumentu, nie kończąc z bałaganem literówek i przerwanych linii? Nie jesteś sam. W wielu projektach w rzeczywistym świecie surowy wynik silnika OCR wygląda jak pomieszany akapit, a jego czyszczenie przypomina żmudne zadanie.  
@@ -277,8 +270,4 @@ def final_cleanup(structured: StructuredResult) -> str:
         for line in block.lines:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -21,10 +21,6 @@ title: スキャンしたファイルから検索可能なPDFを作成する –
 url: /ja/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 検索可能なPDFを作成 – 完全なC#チュートリアル
 
 スキャンしたページの山から **検索可能なPDFを作成** したことがありますか？古い契約書をデジタル化しているか、Windows Explorer でPDFを検索可能にしたいだけかもしれません。いずれにせよ、**スキャンしたpdfを変換**して実際に検索できる形にしたいと考えているでしょう。  
@@ -249,8 +245,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 これで、任意のスキャンドキュメントを **create searchable pdf** の傑作に変えるための、完全で本番環境対応のレシピが手に入りました。OCR エンジンの設定、ソースの読み込み、認識の実行、結果の保存という全パイプライン（生画像から検索可能でテキスト抽出可能な PDF へ）を網羅しました。  
 自分のファイルで試してみて、DPI や言語設定を調整すれば、
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

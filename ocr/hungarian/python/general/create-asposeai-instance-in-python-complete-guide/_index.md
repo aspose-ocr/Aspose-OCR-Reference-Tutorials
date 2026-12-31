@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Hozzon létre gyorsan egy AsposeAI példányt Pythonban, amely magában foglalja
   az alapértelmezett modellkonfigurációt és egy egyéni naplózási visszahívást a jobb
   betekintés érdekében.
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -48,10 +48,6 @@ tags:
 title: AsposeAI példány létrehozása Pythonban – Teljes útmutató
 url: /hu/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # AsposeAI példány létrehozása Pythonban – Teljes útmutató
 
@@ -222,14 +218,8 @@ Ezek mind a most felépített alapra épülnek, lehetővé téve, hogy egy egysz
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

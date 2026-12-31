@@ -47,10 +47,6 @@ title: PythonでPNGからテキストを認識する – 完全OCRエンジン�
 url: /ja/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGからテキストを認識する Python – 完全なOCRエンジンガイド
 
 PNGファイルから**テキストを認識**したいことはありませんか？どのPythonライブラリを選べば良いか迷っていませんか？あなたは一人ではありません。スキャンしたマニュアルをデジタル化したり、製品ラベルからシリアル番号を抽出したり、技術文書画像からデータを取り出したりする場合、信頼できるOCRパイプラインは手作業でのコピーペーストに費やす時間を大幅に削減できます。
@@ -74,7 +70,7 @@ PNGファイルから**テキストを認識**したいことはありません�
 まずは実際に処理を行うライブラリが必要です。Aspose OCR for Python via .NET は商用オプションで、箱から出すだけで高精度を実現しますが、`pytesseract` のようなオープンソース代替でも同様のパターンが使えます。例を自己完結させるため、ここでは Aspose OCR を使用します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **プロのコツ:** Windows で権限エラーが出た場合は、管理者権限で PowerShell を起動するか、コマンド末尾に `--user` を付けて実行してください。
@@ -276,17 +272,11 @@ def main():
     result = run_ocr(engine, img)
 
     # ----
-
+```
 
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を試したりする際に役立ちます。
 
-- [Aspose OCR で画像からテキストを抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR を使用したストリームからの画像テキスト抽出方法](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [画像を URL から取得して OCR を実行 – Image to Text 変換](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

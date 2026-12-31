@@ -28,10 +28,6 @@ title: Aspose OCR ile ROI'de metni tanıma – Java Öğreticisi
 url: /tr/java/ocr-operations/recognize-text-in-roi-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI içinde metni tanıma – Aspose OCR – Java Öğreticisi
 
 ROI içinde **metni tanıma** ihtiyacı hiç duydunuz mu ama sadece ihtiyacınız olan kısmı nasıl izole edeceğinizi bilemediniz mi? Yalnız değilsiniz. Tarama formundan bir isim alanı çekiyor ya da bir etiketten seri numarası alıyor olun, OCR'yi belirli bir alana odaklamak zaman kazandırır ve doğruluğu artırır.
@@ -201,14 +197,8 @@ Kendi formlarınızla deneyin, koordinatları ayarlayın ve yakında taranmış 
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Aspose.OCR'da OCR Metin Tanıma için Sayfa Dikdörtgenlerini Nasıl Tanıyabilirsiniz](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Görüntüyü Metne Dönüştür – Görüntüden Metni Tanı ve Metin Alanı Dikdörtgenlerini Al](/ocr/english/java/ocr-basics/get-rectangles-with-text-areas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

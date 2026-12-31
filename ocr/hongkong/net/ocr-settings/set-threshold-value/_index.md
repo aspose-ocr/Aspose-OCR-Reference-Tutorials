@@ -67,12 +67,6 @@ url: /zh-hant/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 OCR 圖像辨識的閾值
 
 歡迎來到 Aspose.OCR for .NET 的精彩世界！在本教學中，您將學習 **如何設定閾值** 於 OCR 圖像辨識，深入了解 Aspose.OCR 的功能——這是一個讓 .NET 應用程式中的光學字符辨識變得輕而易舉的強大工具。無論您是資深開發者還是剛起步，我們都會一步步帶領您，提升 OCR 準確度，並自信地辨識圖像 OCR 結果。
@@ -200,22 +194,25 @@ A4：加入[Aspose.OCR 論壇](https://forum.aspose.com/c/ocr/16)社群以獲得
 
 A5：欲解鎖全部功能，請前往[此處](https://purchase.aspose.com/buy)購買。
 
-## 常見問題
+### Q: 變更閾值會影響語言支援嗎？
 
-**Q：變更閾值會影響語言支援嗎？**  
-A：不會。閾值僅影響圖像二值化，語言辨識不受影響。
+A: 不會。閾值僅影響圖像二值化，語言辨識不受影響。
 
-**Q：我可以根據圖像分析動態設定閾值嗎？**  
-A：可以。您可計算最佳值（例如使用 Otsu 方法），並在呼叫 `RecognizeImage` 前指派給 `ThresholdValue`。
+### Q: 我可以根據圖像分析動態設定閾值嗎？
 
-**Q：雲端 API 是否支援閾值設定？**  
-A：雲端版本亦可透過 JSON 請求負載使用 `ThresholdValue`。
+A: 可以。您可計算最佳值（例如使用 Otsu 方法），並在呼叫 `RecognizeImage` 前指派給 `ThresholdValue`。
 
-**Q：如果未指定閾值，預設值是多少？**  
-A：Aspose.OCR 會使用自適應演算法自動選擇合適的閾值。
+### Q: 雲端 API 是否支援閾值設定？
 
-**Q：較高的閾值是否一定會提升結果？**  
-A：未必。過高的數值可能抹除淡薄字元。請針對您的圖像集測試不同值。
+A: 雲端版本亦可透過 JSON 請求負載使用 `ThresholdValue`。
+
+### Q: 如果未指定閾值，預設值是多少？
+
+A: Aspose.OCR 會使用自適應演算法自動選擇合適的閾值。
+
+### Q: 較高的閾值是否一定會提升結果？
+
+A: 未必。過高的數值可能抹除淡薄字元。請針對您的圖像集測試不同值。
 
 ## 結論
 
@@ -232,10 +229,3 @@ A：未必。過高的數值可能抹除淡薄字元。請針對您的圖像集�
 - [OCR 圖像辨識設定 - 指定忽略字符](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR 圖像](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose OCR 辨識多語言文字圖像](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Jak rychle provést OCR a převést obrázek na text. Naučte se rozpoznávat
   speciální znaky, extrahovat text z obrázku a načíst obrázek pro OCR pomocí kompletního
   příkladu v Pythonu.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -23,10 +23,6 @@ tags:
 title: Jak provést OCR v Pythonu – krok za krokem průvodce
 url: /cs/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provést OCR v Pythonu – krok za krokem
 
@@ -229,8 +225,3 @@ Co dál? Vyzkoušejte:
 - Integraci OCR kroku do Flask API, aby ho mohly volat i jiné služby.  
 
 Pokud narazíte na nějaké nejasnosti, komunita kolem většiny OCR knihoven je aktivní — hledejte “ocr library language pack installation” nebo zanechte komentář níže. Šťastné kódování a užívejte si převod obrázků na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

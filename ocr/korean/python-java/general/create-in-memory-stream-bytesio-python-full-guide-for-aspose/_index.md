@@ -52,10 +52,6 @@ title: Python에서 메모리 내 스트림 BytesIO 생성 – Aspose OCR 라이
 url: /ko/python-java/general/create-in-memory-stream-bytesio-python-full-guide-for-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In‑Memory 스트림 BytesIO Python 만들기 – Aspose OCR 라이선스 완전 가이드
 
 파일 시스템을 건드리지 않고 라이선스를 직접 라이브러리에 전달하려면 **create in‑memory stream BytesIO Python**이 필요했나요? 당신만 그런 것이 아닙니다. Aspose OCR Python SDK를 사용할 때, 많은 개발자들이 라이선스를 디스크에서 로드하려다 보니 “license file not found” 오류에 걸립니다.
@@ -228,10 +224,4 @@ WordsLicense().setLicenseFromStream(license_stream)
 다음 튜토리얼은 이 가이드에서 보여준 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 자료는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 적용할 다양한 구현 방식을 탐색하도록 돕습니다.
 
 - [Aspose OCR을 사용하여 스트림에서 이미지 텍스트 추출하기](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-- [Aspose OCR로 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

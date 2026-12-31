@@ -23,10 +23,6 @@ title: Ladda bild för OCR i Java – Steg‑för‑steg guide
 url: /sv/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda bild för OCR i Java – Komplett programmeringsguide
 
 Har du någonsin behövt **ladda bild för OCR** men inte varit säker på vilka anrop du ska göra? Du är inte ensam – de flesta utvecklare stöter på den muren när den första bilden anländer och OCR‑motorn ser förvirrad ut. Den goda nyheten är att lösningen är ganska enkel när du känner till rätt steg.
@@ -202,8 +198,3 @@ Du har nu ett komplett, körbart exempel som demonstrerar hur du **laddar bild f
 Nästa steg är att experimentera med olika bildformat (TIFF, BMP) eller lägga till ett förbehandlingssteg med OpenCV för att förbättra noggrannheten på brusiga skanningar. Och om du är nyfiken på att hantera flera sidor, utöka loopen i `RoiOcrExample` så att den itererar över sidindex.
 
 Lycka till med kodandet, och må dina OCR‑resultat alltid vara kristallklara!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Como usar o Aspose: reconhecer texto manuscrito em imagens'
 url: /pt/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Aspose: Reconhecer Texto Manuscrito a partir de Imagens
 
 Já precisou **ler notas manuscritas** que estão dentro de uma foto, mas não sabia por onde começar? Você não está sozinho—desenvolvedores lutam constantemente para transformar um esboço de reunião borrado em texto pesquisável. A boa notícia? **Como usar Aspose** para essa tarefa é bastante simples, especialmente com a biblioteca Aspose OCR para Python.
@@ -40,7 +36,7 @@ Antes de mergulharmos, certifique‑se de que tem o seguinte na sua máquina:
 
 - Python 3.8 ou mais recente (o código usa f‑strings, então versões mais antigas não funcionam)
 - Uma licença ativa do Aspose OCR ou uma chave de avaliação temporária (o pacote Handwritten é um add‑on separado)
-- O pacote `aspose-ocr` instalado via `pip install aspose-ocr`
+- O pacote `aspose-ocr` instalado via `pip install aspose-ocr-python-net`
 - Uma imagem de exemplo (`meeting.jpg`) que contém notas manuscritas claras
 
 Se algum desses itens lhe for desconhecido, não entre em pânico—instalar o pacote e obter uma chave de teste leva apenas um minuto.
@@ -53,7 +49,7 @@ Primeiro, vamos colocar a biblioteca no nosso sistema e importar as classes nece
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -182,8 +178,3 @@ Pronto para o próximo desafio? Experimente alimentar a saída do OCR em um banc
 ---
 
 ![exemplo de como usar aspose OCR](/images/aspose-ocr-handwriting.png "como usar aspose OCR para ler notas manuscritas")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

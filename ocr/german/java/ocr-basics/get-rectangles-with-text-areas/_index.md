@@ -37,7 +37,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -58,12 +58,6 @@ title: Image to Text Java – Bild in Text umwandeln und Textbereich-Rechtecke a
 url: /de/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bild zu Text Java – Bild in Text konvertieren und Textbereich‑Rechtecke ermitteln
 
@@ -163,8 +157,6 @@ for (Rectangle r : rectResult) {
 ### Schritt 5: Rechtecke mit Textbereichen erhalten
 Rufen Sie die Begrenzungsrechtecke für jeden Absatz (oder andere Bereichstypen) ab. Dieser Schritt gibt eine Sammlung von `Rectangle`‑Objekten zurück, die die erkannten Textblöcke exakt umschließen und es Ihnen ermöglichen, einzelne Abschnitte hervorzuheben oder weiter zu verarbeiten.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Häufige Probleme & Fehlerbehebung
 
 | Symptom | Wahrscheinliche Ursache | Lösung |
@@ -205,10 +197,3 @@ In diesem **aspose ocr java tutorial** haben Sie gelernt, wie man **Bild in Text
 - [Text aus Bildern extrahieren – OCR‑Grundlagen mit Aspose.OCR für Java](/ocr/java/ocr-basics/)
 - [Text aus Bild in Java extrahieren mit Aspose.OCR Detect Areas‑Modus](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bild in Text konvertieren in Java mit Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

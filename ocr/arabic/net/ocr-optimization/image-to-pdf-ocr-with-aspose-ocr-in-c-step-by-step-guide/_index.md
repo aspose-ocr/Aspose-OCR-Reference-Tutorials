@@ -38,10 +38,6 @@ title: 'تحويل الصورة إلى PDF باستخدام OCR من Aspose في
 url: /ar/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى PDF باستخدام OCR من Aspose OCR في C#: دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تحويل الصورة إلى PDF باستخدام OCR** في تطبيق .NET، يوضح لك هذا الدليل بالضبط كيفية تحميل صورة للـ OCR، ومعالجتها مسبقًا، وتصدير النص المُعترف به كملف PDF قابل للبحث. سترى مثالًا كاملًا *Aspose OCR C#* يستخراج النص السيريلي من صورة ويحفظ النتيجة كملف PDF.
@@ -235,8 +231,3 @@ namespace ImageToPdfOcrDemo
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [كيفية تنفيذ OCR في C# – استخراج النص من الصورة باستخدام Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [كيفية استخراج النص من الصورة باستخدام Aspose.OCR لـ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

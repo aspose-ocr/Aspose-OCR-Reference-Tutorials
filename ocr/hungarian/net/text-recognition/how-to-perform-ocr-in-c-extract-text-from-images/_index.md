@@ -58,10 +58,6 @@ title: Hogyan végezzünk OCR-t C#-ban – szöveg kinyerése képekből
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#‑ban – szöveg kinyerése képekből
 
 Ha szükséged van arra, hogy **how to perform OCR** egy .NET alkalmazásban, ez a tutorial egy teljes, azonnal futtatható megoldást nyújt. Az Aspose.OCR használatával **extract text from image** fájlokból, **convert image to text**, és **recognize text from JPEG** néhány kódsorral megvalósítható.
@@ -243,8 +239,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Use OCR in C# – Extract Text from Image Files](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Perform OCR in C# – Extract Text and Write JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

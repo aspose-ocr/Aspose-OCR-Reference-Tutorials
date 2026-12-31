@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 設定模型目錄，並使用 AsposeAI 自動下載模型。只需幾個步驟，即可學習如何有效快取模型。
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -43,10 +43,6 @@ tags:
 title: 在 AsposeAI 中設定模型目錄 – 完整指南
 url: /zh-hant/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 AsposeAI 中設定模型目錄 – 完整指南
 
@@ -251,8 +247,3 @@ except Exception as e:
 - [如何在 Java 中設定與驗證 Aspose.OCR 授權](/ocr/english/java/ocr-basics/set-license/)
 - [在 .NET 中設定執行緒數以提升 OCR 準確度](/ocr/english/net/ocr-settings/set-threads-count/)
 - [如何在 OCR 影像辨識中設定閾值](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hoe een afbeelding te deskewen voor OCR – Java-preprocessinggids
 url: /nl/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten voor OCR – Java Pre‑Processing Gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding** die scheef van een scanner komt, recht kunt zetten? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze tekst uit beeld‑zware documenten willen halen. Het goede nieuws? Met een paar regels Java en Aspose OCR kun je de afbeelding rechtzetten, ruis verwijderen en schone tekst extraheren zonder al te veel gedoe.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Waarom dit belangrijk is:** De `DeskewFilter` analyseert de geometrie van de afbeelding, schat de rotatiehoek en draait de bitmap terug naar een horizontaal niveau. Zonder deze stap behandelen de meeste OCR‑engines scheve letters als volledig andere glyphs, waardoor je **OCR‑nauwkeurigheid verbeteren** inspanningen ten onder gaan.
 
 > **Pro tip:** Als je te maken hebt met documenten die mogelijk ondersteboven staan, schakel dan de `setAutoRotate`‑vlag in op de `DeskewFilter` (beschikbaar in nieuwere Aspose‑releases). Deze draait automatisch 180° wanneer nodig.
-
-![Diagram dat vóór‑ en na‑rotatie toont – hoe een afbeelding rechtzetten](https://example.com/deskew-diagram.png "voorbeeld van hoe een afbeelding rechtzetten")
 
 *Afbeeldings‑alt‑tekst: voorbeeld van hoe een afbeelding rechtzetten*
 
@@ -178,8 +172,3 @@ Probeer die ideeën, experimenteer met verschillende filtersterktes, en je hebt 
 ---
 
 *Happy coding! Als je een probleem tegenkomt, laat dan een reactie achter—ik help je graag de deskew‑ en denoise‑parameters af te stemmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

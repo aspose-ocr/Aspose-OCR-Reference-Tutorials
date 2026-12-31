@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Extrair texto de imagem usando OCR em Python. Aprenda como carregar a
   imagem para OCR, realizar OCR em Python e converter o recibo para JSON em alguns
   passos simples.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for OCR
@@ -55,10 +55,6 @@ tags:
 title: Extrair texto de imagem em Python – Guia completo de OCR
 url: /pt/python/general/extract-text-from-image-in-python-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrair Texto de Imagem em Python – Guia Completo de OCR
 
@@ -257,8 +253,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Como extrair tabela de imagem usando Aspose.OCR para .NET](/ocr/english/net/text-recognition/recognize-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

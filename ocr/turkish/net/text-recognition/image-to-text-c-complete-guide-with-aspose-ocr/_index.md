@@ -49,10 +49,6 @@ title: Resimden Metne C# – Aspose OCR ile Tam Rehber
 url: /tr/net/text-recognition/image-to-text-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text C# – Complete Guide with Aspose OCR
 
 Hiç **image to text C#** dönüşümünü düşük‑seviye piksel analiziyle uğraşmadan nasıl yapabileceğinizi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici taranmış PNG'lerden veya PDF'lerden metin çıkarmak zorunda ve genellikle “bir sinir ağı yazmak” yaklaşımı aşırıya kaçıyor. Bu öğreticide, Aspose.OCR kullanarak PNG dosyalarından metin çıkarmanın, **set OCR language** ayarlamanın ve taranmış sayfaları okumanın temiz, üretim‑hazır bir yolunu göstereceğiz.
@@ -268,8 +264,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Aspose OCR için GPU'yu nasıl etkinleştirirsiniz – eksiksiz öğretic
 url: /tr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR için GPU'yu nasıl etkinleştirirsiniz – tam öğretici
 
 Aspose OCR kullanırken **GPU'yu nasıl etkinleştirirsiniz** diye hiç merak ettiniz mi? Tek başınıza değilsiniz—büyük belge hacimleriyle uğraşan geliştiriciler, OCR motoru CPU'ya takıldığı için performans sınırlarına çarpıyor. İyi haber? GPU hızlandırmasını açmak oldukça basit ve her sayfadan birkaç saniye tasarruf sağlayabilir. Bu rehberde **GPU'yu nasıl etkinleştirirsiniz**, **toplu OCR işleme** çalıştırmayı, tanınan metni çıkarmayı ve hatta doğru GPU cihazını seçmeyi adım adım göstereceğiz. Sonunda **Aspose'u** ışık hızında OCR metin çıkarımı için nasıl kullanacağınızı öğreneceksiniz.
@@ -310,18 +306,12 @@ C: Motor görüntü verisini akış olarak işler, bu yüzden GPU belleğini tü
 
 ---
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 for .NET  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-08  
+**Test Edilen:** Aspose.OCR 23.10 for .NET  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 
 - [C'de OCR Kullanımı ve GPU Hızlandırmalı Görüntülerden Metin Çıkarma](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Aspose OCR GPU C Kılavuzu ile Görüntüden Metin Çıkarma](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Aspose OCR ile Arka Planı Kaldırma - Tam GPU Kılavuzu](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

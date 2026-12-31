@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – レシートからテキストを素早
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – レシートからテキストをすばやく抽出
 
 食料品のレシートの写真から直接データを取得する方法として **OCR の使い方** を考えたことはありますか？ あなただけではありません。多くの小規模ビジネスアプリでは、ぼやけた PNG を実際に扱える構造化テキストに変換することがボトルネックになっています。  
@@ -47,8 +43,6 @@ url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-qui
 * サンプルのレシート画像 – `receipt.png` で問題ありませんが、一般的なラスタ形式であればどれでも構いません。  
 
 これらが揃っているなら、素晴らしいです – さっそく始めましょう。
-
-![OCR の使用例](https://example.com/ocr-receipt.png "OCR の使用例")
 
 ## 手順 1: Aspose.OCR をインストールし新しいプロジェクトを作成
 
@@ -224,8 +218,3 @@ A: `Parallel.ForEach` ループを立ち上げ、単一の `OcrEngine` インス
 
 **Q: 角度がついたモバイル写真でも動作しますか？**  
 A: エンジンには基本的なデスキュー機能が含まれていますが、画像が大きく傾いている場合は、画像処理ライブラリ（例: OpenCV）で事前に補正し、レシートを真っ直ぐにしてから処理すると良いでしょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

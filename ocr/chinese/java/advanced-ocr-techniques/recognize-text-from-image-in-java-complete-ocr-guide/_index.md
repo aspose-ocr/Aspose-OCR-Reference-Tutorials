@@ -50,10 +50,6 @@ title: 在 Java 中识别图像文字 – 完整 OCR 指南
 url: /zh/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 识别图像中的文字 – 完整 OCR 指南
 
 如果你需要在 Java 应用中 **识别图像中的文字**，本教程将手把手教你实现。阅读完本指南后，你将能够从图像文件中提取文字、提升 OCR 准确率，并在支持多核和 GPU 的情况下对 PNG 资源执行 OCR。
@@ -215,8 +211,6 @@ try (Stream<Path> files = Files.list(dir)) {
 
 将所有内容整合后，下面是一个可直接复制到 IDE、添加相应 Maven 依赖并立即运行的自包含类：
 
-
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在已有技术之上进一步深入。每篇资源都提供完整可运行的代码示例，并配有逐步解释，助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -224,8 +218,3 @@ try (Stream<Path> files = Files.list(dir)) {
 - [如何使用 Aspose.OCR 进行语言识别的图像 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [使用 Aspose.OCR 检测区域模式从 Java 提取图像文字](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java：使用 Aspose.OCR 将图像转换为文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

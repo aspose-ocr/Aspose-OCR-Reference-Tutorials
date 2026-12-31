@@ -20,10 +20,6 @@ title: 如何在 C# 中进行 OCR – 完整的预处理指南
 url: /zh/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 完整指南与预处理
 
 有没有想过 **如何在模糊、倾斜的扫描件上执行 OCR** 而不需要花费数小时调整设置？你并不孤单。在许多真实项目中，源图像噪声大、倾斜或对比度低，直接将其输入 OCR 引擎通常会得到一堆乱码。  
@@ -214,8 +210,3 @@ A: Process one page at a time and release the bitmap (`bitmap.Dispose()`) after 
 准备好迎接下一个挑战了吗？尝试不同的过滤器级别，加入二值化步骤，或集成语言检测以处理多语言收据。同样的模式同样适用于身份证、护照乃至手写笔记——只需根据视觉特性替换相应的过滤器。
 
 如果你觉得本指南有帮助，请在 GitHub 上给它加星，分享给同事，或在下方留言。祝编码愉快，愿你的 OCR 永远清晰！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR GPU – Panduan Lengkap C#
 url: /id/net/ocr-configuration/extract-text-from-image-with-aspose-ocr-gpu-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR GPU – Panduan Lengkap C# 
 
 Pernahkah Anda perlu **mengekstrak teks dari gambar** tetapi terhambat pada titik di mana kinerja menjadi penting? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika OCR menjadi bottleneck. Dalam tutorial ini kami akan menunjukkan secara tepat cara mengekstrak teks dari gambar menggunakan runtime GPU Aspose OCR, memuat gambar dari file, dan bahkan mengatur batas memori GPU untuk kontrol sumber daya yang lebih ketat.
@@ -263,8 +259,3 @@ Apa selanjutnya? Pertimbangkan:
 Silakan sesuaikan kode dengan skenario Anda—apakah Anda membangun pipeline digitalisasi dokumen, aplikasi terjemahan waktu nyata, atau layanan pemindaian struk. Dasar-dasarnya tetap sama: inisialisasi mesin GPU, kelola memori dengan bijak, dan selalu verifikasi kepercayaan.
 
 Ada pertanyaan atau mengalami masalah? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

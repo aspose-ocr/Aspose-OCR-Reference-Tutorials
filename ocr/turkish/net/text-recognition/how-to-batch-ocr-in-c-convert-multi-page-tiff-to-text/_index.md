@@ -22,10 +22,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Çok Sayfalı TIFF'i Metne Dönüşt
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Çok Sayfalı TIFF'i Metne Dönüştürme
 
 Hiç **toplu OCR**'un bir yığın taranmış sayfayı nasıl işleyebileceğini, her görüntü için ayrı bir döngü yazmadan merak ettiniz mi? Tek başına değilsiniz. Birçok projede—örneğin fatura işleme ya da arşiv dijitalleştirme—**TIFF'i metne dönüştürme** ihtiyacı her gün karşımıza çıkıyor ve tek tek sayfa tek tek işlemek kısa sürede bir kabusa dönüşebiliyor.
@@ -253,8 +249,3 @@ Aspose OCR kullanarak C# ile çok sayfalı bir TIFF'i **toplu OCR** ile nasıl
 Bir sonraki adıma hazır mısınız? Bu yaklaşımı bir PDF oluşturma kütüphanesiyle birleştirerek aranabilir PDF'ler üretin ya da çıktıyı bir veritabanına kaydedip arşivlenebilir bir sistem oluşturun. `Image.FromMultiPageFile` yerine `Image.FromFile` kullanarak diğer görüntü formatları (PNG, JPEG) ile de deneyler yapabilirsiniz.
 
 OCR, lisanslama ya da performans ayarlamaları hakkında daha fazla sorunuz varsa aşağıya yorum bırakın, iyi kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

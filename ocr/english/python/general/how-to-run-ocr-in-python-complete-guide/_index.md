@@ -44,10 +44,6 @@ title: How to Run OCR in Python – Complete Guide
 url: /python/general/how-to-run-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Run OCR in Python – Complete Guide
 
 Ever wondered **how to run OCR** on a batch of scanned PDFs without spending hours tweaking settings? You're not alone. In many projects the first hurdle is simply getting reliable text out of an image, and the difference between a shaky pass and a clean extraction often comes down to a couple of smart steps.
@@ -283,17 +279,10 @@ If you’re curious about the next steps, consider the following enhancements:
 2. **Language models** – Swap the simple difflib heuristic for a call to OpenAI’s `gpt‑4o` or a locally hosted LLaMA model to get richer contextual corrections.
 3. **Export formats** – Write the corrected structure to a searchable PDF
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-28
 description: Pythonで画像を前処理し、OCRの精度を向上させよう。完全な画像前処理パイプラインを学び、OCR結果を改善し、キリル文字の画像からテキストを抽出します。
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -48,10 +48,6 @@ tags:
 title: OCR用画像前処理 – 完全Pythonガイド
 url: /ja/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 用画像前処理 – 完全 Python ガイド
 
@@ -282,8 +278,3 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

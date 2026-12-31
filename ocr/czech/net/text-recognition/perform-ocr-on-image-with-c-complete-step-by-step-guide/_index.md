@@ -51,10 +51,6 @@ title: Proveďte OCR na obrázku pomocí C# – Kompletní průvodce krok za kro
 url: /cs/net/text-recognition/perform-ocr-on-image-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku pomocí C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli, jak **provést OCR na obrázku** souborech bez zdlouhavých těžkopádných GUI? Nejste v tom sami. Ať už digitalizujete účtenky, získáváte data ze skenovaných formulářů, nebo jen potřebujete převést PNG na prohledávatelný text, několik řádků C# to zvládne.
@@ -234,8 +230,3 @@ Máte otázky ohledně zpracování více‑stránkových TIFF, nebo chcete věd
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahovat text z obrázku – rozpoznat řádek pomocí Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

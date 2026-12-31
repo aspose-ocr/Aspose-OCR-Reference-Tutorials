@@ -4,7 +4,7 @@ date: 2026-04-26
 description: hogyan lehet OCR-t kinyerni képekből Python használatával – egy python
   OCR példa, amely bemutatja, hogyan töltsünk be képet OCR-hez, és hogyan nyerjünk
   ki szöveget egy nyugtából.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -23,10 +23,6 @@ tags:
 title: Hogyan lehet OCR-t kinyerni Pythonban – Lépésről lépésre útmutató
 url: /hu/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hogyan kell OCR-t kinyerni Pythonban – Teljes útmutató
 
@@ -205,8 +201,3 @@ Ezek a témák természetesen beépítik a másodlagos kulcsszavainkat: *python 
 Most egy teljes **python ocr example**-t vettünk át, amely bemutatja, **hogyan kell OCR-t kinyerni** egy nyugta képből, kiszűri az alacsony biztonságú szimbólumokat, és tiszta eredményt ad. A lépések egyszerűek, a kód önálló, és a megközelítés elég rugalmas ahhoz, hogy nagyobb projektekhez is alkalmazkodjon.
 
 Próbáld ki a saját nyugtáiddal, állítsd be a biztonsági küszöböt, majd méretezz fel kötegelt feldolgozásra. Ha furcsaságokba ütközöl – például halvány logó vagy szokatlan betűtípus – emlékezz a fenti szélsőséges esetek tippeire. Boldog kódolást, és legyen az OCR csővezeted mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

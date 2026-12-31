@@ -23,10 +23,6 @@ title: 使用 Aspose OCR 建立可搜尋 PDF – 步驟指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立可搜尋 PDF – 完整 Aspose OCR 教學
 
 是否曾需要從掃描的 TIFF **建立可搜尋 PDF**，卻不知從何著手？您並不孤單。在許多辦公流程中，**從影像辨識文字** 並在 PDF 中嵌入字型是一項關鍵功能，尤其在必須符合 PDF/A‑2b 存檔標準時更是如此。
@@ -199,8 +195,6 @@ class Program
 
 ---
 
-![顯示從掃描影像 → OCR 引擎 → 具嵌入字型的 PDF/A‑2b 流程圖](https://example.com/flow-diagram.png "create searchable pdf 工作流程")
-
 *圖片替代文字：create searchable pdf 工作流程圖，說明 OCR、字型嵌入與 PDF/A‑2b 輸出。*
 
 ---
@@ -214,8 +208,3 @@ class Program
 - 如有需要，驗證字型嵌入與相容性。
 
 以上就是全部內容。您現在擁有可靠且可投入生產環境的 **convert scanned image to pdf** 方法，確保文字可搜尋且文件具未來相容性。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

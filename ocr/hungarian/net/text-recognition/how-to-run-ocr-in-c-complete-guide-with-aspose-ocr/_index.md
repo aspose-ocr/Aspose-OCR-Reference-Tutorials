@@ -24,10 +24,6 @@ title: Hogyan futtassunk OCR-t C#-ban – Teljes útmutató az Aspose OCR-rel
 url: /hu/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t C#‑ban – Teljes útmutató az Aspose OCR-rel
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy fényképen, és a szöveget kinyerjük anélkül, hogy a hajunkat húznánk ki? Nem vagy egyedül. Akár számlákat digitalizálsz, bizonylatokat szkennelsz, vagy csak egy kereshető PDF‑et akarsz létrehozni, a képről szöveg kinyerése mindennapi szükséglet sok fejlesztő számára.
@@ -244,8 +240,3 @@ A program futtatása kiírja a képről kinyert tiszta szöveget, bemutatva egy 
 Következő lépések? Próbáld meg PDF oldalakat betáplálni, kísérletezz különböző nyelvekkel (állítsd be a `ocrEngine.Config.Language = "spa"`‑t spanyolhoz), vagy integráld ezt a folyamatot egy web‑API‑ba, amely a feltöltéseket valós időben dolgozza fel. A lehetőségek végtelenek, és a bemutatott eszközökkel jól fel vagy vértezve, hogy bármilyen OCR kihívást megoldj.
 
 Boldog kódolást, és legyen a szöveged mindig tiszta, az OCR‑ed pedig gyors!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

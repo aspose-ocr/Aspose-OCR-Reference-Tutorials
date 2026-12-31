@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Konwertuj obraz na tekst przy użyciu Aspose OCR i oczyść tekst OCR w
   stylu Pythona. Dowiedz się, jak wyodrębnić tekst z obrazu i przetworzyć go w jednym
   skrypcie.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -25,10 +25,6 @@ tags:
 title: Konwertuj obraz na tekst w Pythonie – Pełny przewodnik krok po kroku
 url: /pl/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Konwertowanie obrazu na tekst – Kompletny samouczek Pythona
 
@@ -267,8 +263,3 @@ Jeśli szukasz kolejnego kroku, rozważ:
 * Przechowywanie wyników w bazie wektorowej w celu wyszukiwania semantycznego.
 
 Wypróbuj, baw się parametrami modelu i niech pipeline OCR‑do‑tekst stanie się stałym elementem Twojego zestawu narzędzi do pozyskiwania danych. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

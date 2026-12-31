@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-16
 description: IDカードからスペイン語テキストを抽出するために、OCRの関心領域（ROI）を定義します。OCR用に画像を読み込む方法と、ROIを効率的に指定する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -27,10 +27,6 @@ title: OCRで関心領域を定義する – 完全なPythonチュートリア�
 url: /ja/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR における関心領域の定義 – 完全な Python チュートリアル
 
 画像の中で実際に必要な部分だけを読み取るために **define region of interest in OCR** を行う方法を考えたことはありますか？このチュートリアルでは、その手順を詳しく解説し、さらに **load image for OCR** の方法と、Python の数行で ID カードからスペイン語テキストを抽出する方法をご紹介します。  
@@ -48,8 +44,6 @@ url: /ja/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 OCR の事前知識は不要です――Python 3 環境とテストしたい ID カードの JPEG があれば始められます。
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="関心領域の例：IDカード画像上にハイライトされた矩形を示す"}
 
 ## ステップ 1: OCR ライブラリのインストールとインポート
 
@@ -205,8 +199,3 @@ if __name__ == "__main__":
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR を使用した言語選択付き C# で画像テキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像からテキストを抽出 – .NET 用 Aspose.OCR の OCR 最適化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

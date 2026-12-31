@@ -23,10 +23,6 @@ title: Trích xuất văn bản từ hình ảnh – Hướng dẫn OCR C# toàn
 url: /vi/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh – Hướng dẫn đầy đủ C# OCR
 
 Bạn đã bao giờ cần **extract text from image** nhưng kết quả lại đầy lỗi chưa? Có thể ảnh hơi rung, nền ồn ào, hoặc văn bản hơi nghiêng. Theo kinh nghiệm của tôi, những sai sót nhỏ này là nguyên nhân chính gây ra kết quả OCR kém. Tin tốt là gì? Với một vài bước tiền xử lý—như áp dụng noise reduction và deskew—bạn có thể **improve OCR accuracy** một cách đáng kể mà không cần thay đổi một dòng mã nhận dạng nào.
@@ -249,8 +245,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử đổi ngôn ngữ, thử nghi�
 Có câu hỏi, hoặc gặp trường hợp lạ? Để lại bình luận bên dưới; tôi sẵn sàng giúp bạn tinh chỉnh quy trình. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn rõ nét!
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

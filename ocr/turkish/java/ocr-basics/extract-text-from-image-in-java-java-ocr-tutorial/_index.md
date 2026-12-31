@@ -23,10 +23,6 @@ title: Java'da Görüntüden Metin Çıkarma – Java OCR Öğreticisi
 url: /tr/java/ocr-basics/extract-text-from-image-in-java-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Çıkarma Java’da – Tam OCR Rehberi
 
 Java’da **görüntüden metin çıkarma** ihtiyacı hiç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler taranmış işaretler, makbuzlar veya el yazısı notları aranabilir dizelere dönüştürürken sürekli bu duvara çarpıyor.  
@@ -226,8 +222,3 @@ Bu konular, bu **java ocr tutorial**’da ele alınan temel kavramlar üzerine i
 Java’da **görüntüden metin çıkarma** yapan tam bir örnek üzerinden geçtik; **OCR için görüntü yükleme**, dil ayarlarını yapılandırma ve **Java’da OCR kullanma** adımlarını adım adım gösterdik. Parçacık bağımsız, hataları zarifçe ele alıyor ve minimal çabayla herhangi bir Java projesine eklenebiliyor.  
 
 Deneyin, dil kodunu ayarlayın ve kısa sürede taranmış belgeleri arama yapılabilir verilere dönüştürün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

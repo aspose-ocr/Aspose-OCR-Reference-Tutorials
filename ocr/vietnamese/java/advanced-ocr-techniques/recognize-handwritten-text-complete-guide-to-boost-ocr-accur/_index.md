@@ -51,10 +51,6 @@ title: Cách chạy OCR trên hình ảnh và nhận dạng văn bản viết ta
 url: /vi/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chạy OCR trên hình ảnh và nhận dạng văn bản viết tay
 
 Bạn đã bao giờ cần **nhận dạng văn bản viết tay** từ một bức ảnh nhưng luôn nhận được kết quả vô nghĩa? Bạn không phải là người duy nhất. Trong nhiều dự án—ứng dụng thu nhận biên lai, ứng dụng ghi chú, hoặc công cụ lưu trữ—OCR viết tay có thể giống như việc truy đuổi một mục tiêu đang di chuyển.  
@@ -297,11 +293,6 @@ A: Cần giấy phép thương mại từ nhà cung cấp OCR cho triển khai s
 **Kiểm tra với:** Example OCR Library 3.2.1 (Java)  
 **Tác giả:** Aspose
 
-
-
-
-
-
 ```java
 config.setAutoRotate(true);
 ```
@@ -320,11 +311,3 @@ for (String path : imagePaths) {
 - [Ví dụ Aspose Ocr Java Nhận dạng Văn bản Từ Hình ảnh Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Tiền xử lý Hình ảnh Ocr trong Java Tăng Độ chính xác Trích xuất Văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Cách Bật GPU cho Ocr trong Java Nhận dạng Văn bản Từ Hình ảnh](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: C# में OCR के लिए इमेज को प्रीप्�
 url: /hi/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR के लिए इमेज प्रीप्रोसेस करना – पूर्ण Aspose OCR गाइड
 
 क्या आपने कभी सोचा है कि **preprocess image for OCR** कैसे करें ताकि इंजन हर अक्षर को बिनाअवरोध पढ़े? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे स्कैन किए हुए रसीदें, धुंधली आईडी फ़ोटो, या घुमा हुआ इनवॉइस—कच्ची तस्वीर काम नहीं करती। अच्छी खबर? Aspose OCR लाइब्रेरी के साथ आप कुछ ही लाइनों में तस्वीर को साफ़, डेस्क्यू और डीनॉइज़ कर सकते हैं, फिर उसे OCR इंजन को सटीक परिणामों के लिए दे सकते हैं।
@@ -216,8 +212,3 @@ Hello World
 ## निष्कर्ष
 
 हमने अभी-अभी C# में Aspose का उपयोग करके **preprocess image for OCR** कैसे किया, यह कवर किया।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: C#で画像の傾き補正を行う方法 – 完全OCR前処理ガイド
 url: /ja/net/ocr-optimization/how-to-deskew-image-in-c-full-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像の傾きを補正する方法 – 完全 OCR 前処理ガイド
 
 揺れるカメラで撮影したかのように見える画像の**傾き補正**方法を考えたことはありませんか？歪んだスキャンを OCR エンジンに渡して、文字化けした出力が得られたことがあるかもしれません。これは特に、画像が傾いていて*かつ*ノイズが多い場合に頻繁に起こる問題です。
@@ -225,8 +221,3 @@ class Program
 C# で **画像の傾き補正**、**画像からノイズ除去**、**ファイルから画像を読み込む**、そして最終的に **画像からテキストを抽出** する完全なソリューションを紹介しました。コードは自己完結型でコメント付き、各操作の「なぜ」を解説しているため、SEO にもフレンドリーで AI アシスタントの引用にも適しています。
 
 ぜひ試してみて、フィルタを調整しながら OCR エンジンに重い処理を任せてください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

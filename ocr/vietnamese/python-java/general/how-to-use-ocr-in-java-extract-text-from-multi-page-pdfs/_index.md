@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong Java – Trích xuất văn bản từ PDF đ
 url: /vi/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR trong Java – Trích Xuất Văn Bản từ PDF Đa Trang
 
 **Cách sử dụng OCR** trong một dự án Java? Nếu bạn từng cần trích xuất văn bản từ các tệp PDF mà không dựa vào lớp văn bản nội bộ của PDF, bạn đang ở đúng chỗ. Hướng dẫn này sẽ dẫn bạn qua một giải pháp hoàn chỉnh, có thể chạy được, **nhận dạng văn bản từ PDF**, chuyển PDF sang văn bản, và thậm chí xử lý một **OCR đa trang PDF** chỉ với một lần gọi.
@@ -51,8 +47,6 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 Đó là tất cả—không cần engine OCR bổ sung, không cần binary gốc, chỉ một JAR và giấy phép.
 
 ---
-
-![cách sử dụng ocr ví dụ](https://example.com/ocr-demo.png "Cách sử dụng OCR trong Java – tổng quan trực quan quy trình")
 
 *Văn bản thay thế hình ảnh: cách sử dụng OCR trong Java – tổng quan trực quan về việc tải, nhận dạng và xuất văn bản.*
 
@@ -215,8 +209,3 @@ Bạn giờ đã có một đoạn mã hoàn chỉnh, sẵn sàng cho môi trư�
 Nếu gặp bất kỳ khó khăn nào, diễn đàn Aspose là nơi tốt để đặt câu hỏi, và tài liệu API cung cấp chi tiết đầy đủ về mọi phương thức được sử dụng ở đây.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến những bản scan cứng đầu thành văn bản có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

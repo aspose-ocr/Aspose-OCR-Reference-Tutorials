@@ -50,10 +50,6 @@ title: Perform OCR on Image in C# – Complete Aspose Guide
 url: /net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Perform OCR on Image in C# – Complete Aspose Guide
 
 Ever needed to **perform OCR on image** files but weren't sure which .NET library would give you clean, structured results? You're not alone—developers constantly ask how to **recognize text from image** assets, especially when dealing with invoices or receipts. In this tutorial we'll walk through a hands‑on example that not only **loads image for OCR**, but also **extracts text from invoice** data and **writes JSON to file** for downstream processing.
@@ -250,17 +246,10 @@ Ready for the next step? Try swapping out the PNG with a JPEG, experiment with d
 
 Happy coding, and may your OCR results always be crisp and accurate!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

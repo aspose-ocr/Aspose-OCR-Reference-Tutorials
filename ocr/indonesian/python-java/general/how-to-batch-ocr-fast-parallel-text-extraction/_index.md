@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: cara melakukan OCR batch secara efisien menggunakan Python—pelajari cara
   mengekstrak teks dari gambar dan konversi OCR PDF dengan pemrosesan paralel.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'cara melakukan OCR batch: ekstraksi teks paralel cepat'
 url: /id/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cara melakukan batch ocr: ekstraksi teks paralel cepat
 
@@ -163,8 +159,6 @@ Jika Anda tahu sebagian besar beban kerja Anda adalah PDF, Anda dapat mengalokas
 
 ## Gambaran Visual (opsional)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Diagram ini menggambarkan alur dari penemuan file → pembuatan batch → eksekusi paralel → agregasi hasil.*
 
 ## Skrip Lengkap yang Dapat Anda Salin‑Tempel
@@ -242,8 +236,3 @@ Dari sini Anda dapat:
 * Mengganti thread pool bawaan dengan `asyncio` jika perpustakaan OCR Anda menawarkan API async.  
 
 Terus bereksperimen—ganti dengan Tesseract, Azure Cognitive Services, atau Google Vision, dan Anda akan melihat pola yang sama berlaku. Selamat mencoba OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

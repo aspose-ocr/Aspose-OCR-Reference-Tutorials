@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: เรียนรู้วิธีการทำ OCR บน PDF และเพิ่มความแม่นยำของ OCR ด้วยโมเดล Hugging
   Face ตั้งค่าทีละขั้นตอน โหลด PDF เพื่อทำ OCR และกำหนดค่าโมเดล Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: ทำ OCR บน PDF – คู่มือครบถ้วนเพื่อเพิ่มความแม่นยำ
 url: /th/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # run OCR on PDF – คู่มือฉบับสมบูรณ์เพื่อเพิ่มความแม่นยำ
 
@@ -189,8 +185,6 @@ Total Amount: $1,234.56
 
 ## Optional: Visualizing the Process
 
-ด้านล่างเป็นแผนภาพง่าย ๆ ที่สรุปขั้นตอนการทำงาน ข้อความแทนที่ (alt text) มีคีย์เวิร์ดหลักเพื่อรองรับ SEO
-
 ![Diagram showing steps to run OCR on PDF and improve OCR accuracy with an AI post‑processor](run-ocr-on-pdf-diagram.png)
 
 ---
@@ -256,8 +250,3 @@ LLM จะยังคงช่วยปรับปรุงความแม�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

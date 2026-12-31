@@ -35,10 +35,6 @@ title: Hoe tekst‑PNG‑afbeeldingen te herkennen met Java OCR
 url: /nl/java/ocr-operations/how-to-recognize-text-png-images-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Herken tekst PNG‑afbeeldingen met Java OCR
 
 Als je **tekst PNG**‑bestanden moet herkennen in een Java‑applicatie, laat deze tutorial je een complete, kant‑klaar oplossing zien. Je ziet hoe je een afbeelding laadt, OCR uitvoert en de geëxtraheerde string weergeeft — allemaal in slechts een paar regels code.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Leer hoe je tekst uit PNG‑afbeeldingen herkent met Aspose OCR in Java – Tekst efficiënt extraheren](/ocr/english/java/ocr-operations/how-to-recognize-text-from-png-images-using-aspose-ocr-in-ja/)
 - [Batch‑afbeelding OCR in Java – Tekst snel extraheren uit PNG‑bestanden](/ocr/english/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Tekst extraheren uit afbeelding – PNG naar tekst converteren in Java](/ocr/english/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

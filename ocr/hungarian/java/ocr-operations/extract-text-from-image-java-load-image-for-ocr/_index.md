@@ -24,10 +24,6 @@ title: szöveg kinyerése képből Java – kép betöltése OCR-hez
 url: /hu/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text from image java – Teljes útmutató
 
 Valaha szükséged volt **extract text from image java**-ra, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor megpróbálja **load image for OCR**-t, és a nyers szöveget egy nehezen feldolgozható formátumban kapja vissza.  
@@ -220,11 +216,4 @@ Próbáld ki, finomhangold a beállításokat a saját dokumentumaidhoz, és hag
 
 ---
 
-![extract text from image java](placeholder-image.png "extract text from image java")
-
 *Figure: Visual representation of the OCR pipeline – from image file to JSON output.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

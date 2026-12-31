@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Python으로 OCR을 위한 이미지 전처리로 정확도를 높이세요. 전체 이미지 전처리 파이프라인을 배우고, OCR 결과를 개선하며,
   키릴 문자 이미지에서 텍스트를 추출합니다.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -50,10 +50,6 @@ tags:
 title: OCR을 위한 이미지 전처리 – 완전한 파이썬 가이드
 url: /ko/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR용 이미지 전처리 – 완전한 Python 가이드
 
@@ -277,17 +273,10 @@ Ready for the next challenge? Try swapping the language model to Arabic, experim
 
 Happy coding, and may your OCR results be ever crystal‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

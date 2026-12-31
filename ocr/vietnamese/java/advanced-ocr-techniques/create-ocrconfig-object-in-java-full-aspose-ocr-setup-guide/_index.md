@@ -30,10 +30,6 @@ title: Tạo Đối Tượng OCRConfig trong Java – Hướng Dẫn Cài Đặt
 url: /vi/java/advanced-ocr-techniques/create-ocrconfig-object-in-java-full-aspose-ocr-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Đối Tượng OCRConfig trong Java – Hướng Dẫn Thiết Lập Aspose OCR Đầy Đủ
 
 Bạn đã bao giờ cần **tạo đối tượng OCRConfig** trong Java nhưng không chắc nên bật thuộc tính nào trước không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cố gắng bật chế độ đánh giá của Aspose OCR đồng thời giữ ngân sách xử lý trong tầm kiểm soát.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Đặt License và Xác Minh License Aspose.OCR trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Trích Xuất Văn Bản từ Hình Ảnh Java với Chế Độ Phát Hiện Vùng của Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [OCR Nhận Dạng Tài Liệu PDF trong Aspose.OCR cho Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

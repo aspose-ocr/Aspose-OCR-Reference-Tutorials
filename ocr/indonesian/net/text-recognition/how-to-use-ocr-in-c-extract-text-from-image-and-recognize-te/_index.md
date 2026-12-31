@@ -24,10 +24,6 @@ title: Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar dan Mengenali Tek
 url: /id/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-and-recognize-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR di C# – Ekstrak Teks dari Gambar dan Mengenali Teks dari Foto
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengambil kata‑kata dari screenshot, struk yang dipindai, atau foto acak yang Anda ambil dengan ponsel? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata kita perlu mengubah gambar menjadi teks yang dapat dicari, dan melakukannya secara lokal—tanpa koneksi internet yang tidak stabil—bisa terasa seperti teka‑teki.
@@ -272,8 +268,3 @@ Teks sebenarnya akan berbeda tergantung pada konten gambar, tetapi Anda seharusn
 Kami telah membahas **cara menggunakan OCR** di C# dari awal hingga akhir—mengonfigurasi mesin, memuat sumber daya bahasa, dan akhirnya **mengenali teks dari foto** atau **JPG** tanpa pernah menyentuh internet. Dengan mengikuti langkah‑langkah di atas Anda dapat **mengekstrak teks dari gambar**, **menjalankan OCR pada aset gambar**, dan menangani jebakan umum yang sering membuat pemula kebingungan.
 
 Siap untuk tantangan berikutnya? Cobalah memberi mesin halaman PDF yang telah dikonversi menjadi gambar, atau bereksperimen dengan paket bahasa lain untuk melihat bagaimana skor confidence berubah. Anda mungkin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

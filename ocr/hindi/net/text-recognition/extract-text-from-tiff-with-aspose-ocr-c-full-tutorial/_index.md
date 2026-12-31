@@ -20,10 +20,6 @@ title: Aspose OCR C# के साथ TIFF से टेक्स्ट नि�
 url: /hi/net/text-recognition/extract-text-from-tiff-with-aspose-ocr-c-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF से टेक्स्ट निकालें – पूर्ण Aspose OCR C# ट्यूटोरियल
 
 क्या आपको कभी **TIFF से टेक्स्ट निकालने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि किस लाइब्रेरी पर भरोसा किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को मल्टी‑पेज TIFFs से सर्चेबल टेक्स्ट निकालने में दिक्कत आती है, खासकर जब प्रदर्शन महत्वपूर्ण हो।
@@ -250,10 +246,3 @@ A: बिल्कुल। `Console.WriteLine` को `StreamWriter` से ब
 ---
 
 *कोडिंग का आनंद लें! यदि आपको कोई अजीब बात मिलती है, तो नीचे टिप्पणी छोड़ें – मैं OCR पाइपलाइन को फाइन‑ट्यून करने में पूरी मदद करूँगा।* 
-
-![Aspose OCR का उपयोग करके TIFF से टेक्स्ट निकालें](https://example.com/images/extract-text-from-tiff.png "Aspose OCR का उपयोग करके TIFF से टेक्स्ट निकालें")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

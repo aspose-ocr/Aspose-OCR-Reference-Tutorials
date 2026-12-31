@@ -68,10 +68,6 @@ title: Aspose OCR के साथ इमेज से टेबल निका
 url: /hi/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेबल निकालें – पूर्ण C# गाइड
 
 क्या आपको कभी **इमेज से टेबल निकालने** की ज़रूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं; कई डेवलपर्स स्कैन किए हुए इनवॉइस या रसीदों को उपयोगी डेटा में बदलने की कोशिश में इस समस्या का सामना करते हैं। अच्छी खबर? Aspose OCR के साथ आप **इमेज को टेबल में बदल** सकते हैं सिर्फ कुछ ही लाइनों के C# कोड में।
@@ -338,8 +334,3 @@ class Program
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेबल कैसे निकालें](/ocr/english/net/text-recognition/recognize-table/)
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for .NET के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

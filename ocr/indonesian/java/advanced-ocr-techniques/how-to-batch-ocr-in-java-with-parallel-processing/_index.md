@@ -25,10 +25,6 @@ title: Cara Melakukan OCR Batch di Java dengan Pemrosesan Paralel
 url: /id/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di Java – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** ketika Anda memiliki puluhan tangkapan layar PNG yang menatap kembali? Anda tidak sendirian. Kebanyakan pengembang menemui hambatan begitu demo satu‑gambar berhasil dan beban kerja nyata—ratusan file—mulai membebani CPU.  
@@ -218,8 +214,3 @@ Terus bereksperimen—ganti dengan JPEG, sesuaikan DPI, atau bahkan alirkan fram
 Selamat coding, semoga pipeline OCR Anda berjalan secepat mesin kopi Anda! 🚀
 
 ![Diagram yang menunjukkan alur kerja OCR paralel – cara batch OCR di beberapa core CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

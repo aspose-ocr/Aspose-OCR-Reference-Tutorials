@@ -30,10 +30,6 @@ title: Hướng dẫn giấy phép Aspose OCR – Hướng dẫn cài đặt Jav
 url: /vi/java/ocr-operations/aspose-ocr-license-tutorial-java-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Cấp phép Aspose OCR – Hướng dẫn Cài đặt Java
 
 Bạn đã bao giờ tự hỏi làm thế nào để **Aspose OCR License Tutorial** hoạt động mà không gặp lỗi ở thời gian chạy? Bạn không phải là người duy nhất—nhiều nhà phát triển Java gặp khó khăn lần đầu khi cố gắng áp dụng tệp giấy phép Aspose OCR của họ.  
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to extract text from tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

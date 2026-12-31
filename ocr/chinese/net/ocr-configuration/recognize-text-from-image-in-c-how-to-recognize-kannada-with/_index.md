@@ -20,10 +20,6 @@ title: 在 C# 中从图像识别文本 – 如何使用 Aspose OCR 识别卡纳�
 url: /zh/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像识别文本 – 使用 Aspose OCR 识别卡纳达语
 
 是否曾经需要 **从图像识别文本**，但语言是像卡纳达语这样的小众语言？你并不是唯一遇到这个问题的开发者——在构建多语言扫描应用时，很多人都会碰到这种困扰。好消息是：使用 Aspose.OCR，你只需下载一次卡纳达语言包，随后即可完全离线进行 OCR。本文将手把手演示整个流程，从获取语言资源到从图片中提取卡纳达文本。
@@ -193,8 +189,6 @@ class Program
 
 下面是成功运行后控制台输出的快速截图示例。
 
-![recognize text from image output](https://example.com/ocr-output.png "recognize text from image example")
-
 *图片展示了控制台打印出的卡纳达字符串。*
 
 ## 结论
@@ -204,8 +198,3 @@ class Program
 接下来可以尝试在批处理任务中 **extract Kannada text from image**，将引擎集成到 ASP.NET Core 接口，或通过预处理选项提升低质量扫描的识别率。只要结合强大的 OCR 库和一点 C# 创意，想象空间无限。
 
 祝编码愉快，愿你的图像始终清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как включить GPU для Java OCR – пошаговое рук
 url: /ru/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить GPU для Java OCR – пошаговое руководство
 
 Если вы ищете **how to enable GPU** при извлечении текста из изображений с помощью Java, вы попали в нужное место. Ускорение с помощью GPU может сократить время обработки OCR с нескольких секунд до доли секунды, особенно при сканировании высокого разрешения. В этом руководстве мы пройдем установку Aspose OCR, настройку GPU‑устройства и запуск полной программы извлечения текста, которая надежно работает как на машинах с поддержкой GPU, так и только с CPU.
@@ -140,7 +136,6 @@ implementation 'com.aspose:aspose-ocr:23.9'
 
 > **Pro tip:** Если вы тестируете на ноутбуке без дискретного GPU, вы всё равно можете запустить код; движок автоматически переключится на CPU.
 
-![как включить gpu иллюстрация](placeholder.png "Диаграмма, показывающая конвейер Java OCR с ускорением GPU – как включить gpu")
 [как включить gpu иллюстрация](placeholder.png "Диаграмма, показывающая конвейер Java OCR с ускорением GPU – как включить gpu")
 
 ## Шаг 2 – Создать OCR‑движок и загрузить изображение (extract text from image)
@@ -259,11 +254,6 @@ A: Для продакшн‑развертываний требуется ко�
 **Тестировано с:** Aspose OCR 24.11 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -281,11 +271,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [Пример Aspose OCR Java: извлечение текста из изображения с GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Распознавание текста из изображения Java OCR с ускорением GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Учебник по ускоренному GPU OCR на Java: руководство по быстрому преобразованию изображения в текст](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

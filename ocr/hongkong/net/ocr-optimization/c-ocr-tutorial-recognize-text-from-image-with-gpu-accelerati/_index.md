@@ -21,10 +21,6 @@ title: C# OCR 教學 – 使用 GPU 加速辨識圖像文字
 url: /zh-hant/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教學 – 使用 GPU 加速辨識圖像文字
 
 是否曾經需要一個**c# OCR 教學**，能真正完成任務而不必無止盡的反覆試驗？也許你正盯著一張高解析度的發票，想知道如何在幾秒鐘內**從發票中擷取文字**。好消息是，你不需要重新發明輪子——Aspose.OCR 為你提供乾淨、GPU 加速的 API，幫你完成繁重的工作。
@@ -277,8 +273,3 @@ namespace GpuOcrDemo
 ```
 
 **執行它** (` 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

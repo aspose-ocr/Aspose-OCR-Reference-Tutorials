@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Python을 사용해 PDF에 OCR을 수행하기—OCR을 위해 PDF를 로드하는 방법, PDF 페이지에서 텍스트를 추출하는
   방법, 그리고 인식된 텍스트를 효율적으로 미리 보는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -49,10 +49,6 @@ tags:
 title: Python으로 PDF에서 OCR 수행하기 – 완전 가이드
 url: /ko/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDF에서 Python으로 OCR 수행 – 완전 가이드
 
@@ -302,8 +298,3 @@ A: 물론 가능합니다. `aocr` 호출 부분을 `pytesseract.image_to` 등으
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

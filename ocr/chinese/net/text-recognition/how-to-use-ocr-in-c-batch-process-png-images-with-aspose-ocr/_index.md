@@ -22,10 +22,6 @@ title: 如何在 C# 中使用 OCR – 使用 Aspose OCR 批量处理 PNG 图像
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 使用 Aspose OCR 批量处理 PNG 图像
 
 是否曾想过 **如何使用 OCR** 从一堆 PNG 文件中提取文本，而不必为每个文件单独编写例程？你并不孤单。许多开发者在需要 **提取 PNG 文本** 时会遇到瓶颈，尤其是当图像位于同一个文件夹中，需要为每个文件启动 OCR 引擎时。
@@ -215,8 +211,3 @@ class Program
 准备好下一步了吗？尝试将控制台输出改为 CSV 报表，实验 GPU 加速，或将 OCR 文本导入搜索索引。可能性无限，而“初始化一次、并行运行、优雅处理错误”的核心模式将在任何图像处理流水线中为你提供坚实基础。
 
 祝编码愉快，愿你的 OCR 任务快速且无错误！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose OCR を使用して画像から言語を検出する – C# チュ
 url: /ja/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像から言語を検出 – 完全な C# ガイド
 
 画像から言語を検出する必要があり、OCR の結果が文字化けしていると不思議に思ったことはありませんか？ あなただけではありません；混在した言語のスクリーンショットは、文書自動化に取り組む開発者にとって一般的な頭痛の種です。このチュートリアルでは、**detect language from image** だけでなく、Aspose OCR で **extract text from image** も行えるハンズオンのソリューションを順を追って解説し、コードを明確かつ再利用可能に保ちます。
@@ -153,8 +149,3 @@ Aspose OCR はマッピングできない文字を単に無視し、該当領�
 自分のスクリーンショットで試してみて、さまざまな画像品質で実験し、エンジンに重い処理を任せてください。問題が発生した場合でも、上記のヒントがあれば大きな障壁なく前進できるはずです。
 
 コーディングを楽しんで、OCR の結果が常に的確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

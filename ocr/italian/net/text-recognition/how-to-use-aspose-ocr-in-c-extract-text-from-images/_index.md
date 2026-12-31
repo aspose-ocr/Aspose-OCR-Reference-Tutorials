@@ -29,10 +29,6 @@ title: Come utilizzare Aspose OCR in C# – Estrarre testo dalle immagini
 url: /it/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare Aspose OCR in C# – Estrarre testo dalle immagini
 
 Ti sei mai chiesto **come usare Aspose** per estrarre parole da una foto di un documento? Non sei il primo a grattarsi la testa per questo. In questo tutorial percorreremo un esempio pratico, end‑to‑end, che ti mostra esattamente come estrarre testo dalle immagini, eseguire OCR su immagini in batch e persino riconoscere testo da scansioni con poche righe di C#.
@@ -133,8 +129,6 @@ Terms and Conditions
 
 Questo è il punto ideale—**come usare Aspose** per trasformare una pila di PDF o JPEG scansionati in testo ricercabile e modificabile.
 
-![How to Use Aspose OCR example output](image-placeholder.png "How to Use Aspose OCR example output")
-
 *Testo alternativo immagine: “Esempio di output di Aspose OCR che mostra il testo riconosciuto dalle scansioni.”*
 
 ## Opzionale: Ottimizzare la precisione – Quando **estrarre testo dalle immagini** richiede una spinta
@@ -220,17 +214,10 @@ Abbiamo percorso un esempio completo, pronto per la produzione, che risponde all
 
 Provalo, modifica le impostazioni di configurazione e presto trasformerai montagne di carta in testo ricercabile.
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Estrarre testo da immagini usando operazione OCR su cartelle](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Estrarre testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

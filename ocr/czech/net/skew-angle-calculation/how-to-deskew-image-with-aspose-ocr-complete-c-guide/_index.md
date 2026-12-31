@@ -23,10 +23,6 @@ title: Jak vyrovnat obrázek pomocí Aspose OCR – Kompletní průvodce C#
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyrovnat zkosení obrázku s Aspose OCR – Kompletní průvodce v C#
 
 Vyrovnání zkosení obrázku je běžná překážka, když se snažíte získat text ze zkosené fotografie. Pokud jste někdy bojovali s **preprocess image for OCR**, oceníte čistý, narovnaný soubor, který také **redukuje šum** před tím, než **recognize text from image**.  
@@ -208,8 +204,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Níže je ukázková ilustrace, kde vlevo vidíte původní zkosený obrázek a vpravo vyrovnanou, denoizovanou verzi.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* jak vyrovnat zkosení obrázku – vizuální srovnání originálu a zpracovaného obrázku.
 
 ## Závěr
@@ -217,8 +211,3 @@ Níže je ukázková ilustrace, kde vlevo vidíte původní zkosený obrázek a 
 Probrali jsme **how to deskew image** pomocí Aspose OCR, prošli **preprocess image for OCR** s redukcí šumu a ukázali čistý způsob, jak **recognize text from image** v C#. Řetězením `AdaptiveDeskewFilter`, `NoiseReductionFilter` a volitelného `ColorChannelFilter` získáte robustní pipeline, která funguje na většině reálných fotografií.
 
 Co dál? Vyzkoušejte výměnu filtru červeného kanálu za
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

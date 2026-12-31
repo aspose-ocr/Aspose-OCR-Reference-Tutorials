@@ -68,10 +68,6 @@ title: كيفية تمكين GPU لتقنية OCR في Java – التعرف ع�
 url: /ar/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين وحدة معالجة الرسومات (GPU) لتقنية OCR في جافا – التعرف على النص من الصورة بسرعة
 
 ## إجابات سريعة
@@ -292,8 +288,3 @@ Total: $1,234.56
 - [التعرف على نص الصورة باستخدام Aspose OCR كامل دليل Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [كيفية ضبط ترخيص Aspose OCR والتحقق منه في جافا](/ocr/java/ocr-basics/set-license/)
 - [استخراج النص من صورة جافا باستخدام Aspose.OCR وضع كشف المناطق](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

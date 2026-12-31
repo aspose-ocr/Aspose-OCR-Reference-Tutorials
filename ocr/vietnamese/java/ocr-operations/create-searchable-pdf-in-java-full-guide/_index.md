@@ -53,10 +53,6 @@ title: Tạo PDF có thể tìm kiếm trong Java – Hướng dẫn đầy đ�
 url: /vi/java/ocr-operations/create-searchable-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ các hình ảnh đã quét nhưng không chắc thư viện nào cho phép bạn làm điều đó mà không phải viết một lượng lớn mã lặp lại? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cố chuyển một PNG của biên lai thành PDF mà bạn thực sự có thể tìm kiếm.
@@ -257,8 +253,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Nhận dạng văn bản PDF – Các thao tác OCR với Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR nhận dạng tài liệu PDF trong Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

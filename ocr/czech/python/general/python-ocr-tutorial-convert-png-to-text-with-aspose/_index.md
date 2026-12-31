@@ -54,10 +54,6 @@ title: 'Python OCR tutoriál: převod PNG na text pomocí Aspose'
 url: /cs/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutoriál: převod PNG na text pomocí Aspose
 
 Pokud potřebujete **python OCR tutorial**, který převádí PNG obrázek na editovatelný text, tento průvodce vám poskytne kompletní, připravené‑k‑spuštění řešení. Uvidíte, jak nainstalovat knihovnu Aspose OCR, načíst obrázek, spustit rozpoznávací engine a vytisknout výsledky — v několika stručných krocích.
@@ -79,7 +75,7 @@ Nemusíte mít samostatný OCR engine ani externí binární soubory — Asp
 Prvním krokem je přidání knihovny do vašeho prostředí. Aspose poskytuje čistě‑Python balíček, který lze nainstalovat pomocí pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tip:** Použijte virtuální prostředí (`python -m venv venv`), aby byly závislosti izolovány od ostatních projektů.
@@ -207,7 +203,7 @@ Spojením všech kroků dohromady získáte samostatný program, který můžete
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -258,10 +254,4 @@ Dále zvažte:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Python OCR Tutorial: Extract Table Text from Images](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,10 +10,6 @@ url: /vi/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ png bằng OCR mà không cần phát hiện vùng văn bản
 
 ## Giới thiệu
@@ -151,19 +147,18 @@ A4: Truy cập [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16) đ�
 
 A5: Có, bạn có thể nhận giấy phép tạm thời [tại đây](https://purchase.aspose.com/temporary-license/) cho việc thử nghiệm hoặc đánh giá ngắn hạn.
 
-## Additional Frequently Asked Questions
-
-**Q: Làm thế nào tôi có thể **cách nhận dạng văn bản** từ PDF đa trang?**  
+### Q6: Làm thế nào tôi có thể cách nhận dạng văn bản từ PDF đa trang?
 A: Chuyển mỗi trang PDF thành một hình ảnh (ví dụ, PNG) và chạy cùng phương thức `RecognizeImage` trên mỗi trang.
 
-**Q: Aspose.OCR có hỗ trợ **text extraction .net** cho ghi chú viết tay không?**  
+### Q7: Aspose.OCR có hỗ trợ text extraction .net cho ghi chú viết tay không?
 A: Engine bao gồm nhận dạng viết tay, nhưng kết quả phụ thuộc vào chất lượng hình ảnh và độ rõ nét của chữ viết tay.
 
-**Q: Cách tốt nhất để **extract text from png** các tệp hàng loạt là gì?**  
+### Q8: Cách tốt nhất để extract text from png các tệp hàng loạt là gì?
 A: Viết một vòng lặp duyệt tất cả các tệp PNG trong một thư mục, gọi `RecognizeImage` cho mỗi tệp và lưu kết quả vào CSV hoặc cơ sở dữ liệu.
 
-**Q: Tôi có thể tùy chỉnh engine OCR để cải thiện độ chính xác cho một phông chữ cụ thể không?**  
-A: Có, bạn có thể tinh chỉnh nhận dạng bằng cách đặt các thuộc tính `Language` và `RecognitionOptions` trên đối tượng `AsposeOcr`.
+### Q9: Tôi có thể tùy chỉnh engine OCR để cải thiện độ chính xác cho một phông chữ cụ thể không?
+
+A9: Có, bạn có thể tinh chỉnh nhận dạng bằng cách đặt các thuộc tính `Language` và `RecognitionOptions` trên đối tượng `AsposeOcr`.
 
 ## Kết luận
 
@@ -174,10 +169,3 @@ Bằng cách thực hiện các bước này, bạn đã biết **cách sử d�
 **Cập nhật lần cuối:** 2026-02-22  
 **Kiểm tra với:** Aspose.OCR for .NET 24.11  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

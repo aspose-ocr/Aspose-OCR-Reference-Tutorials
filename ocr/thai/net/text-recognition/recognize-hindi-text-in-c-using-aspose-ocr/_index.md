@@ -23,10 +23,6 @@ title: รู้จำข้อความฮินดีใน C# ด้วย
 url: /th/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความฮินดีใน C# ด้วย Aspose OCR
 
 เคยต้องการ **recognize hindi text** จากใบเสร็จที่สแกน แต่ไม่แน่ใจว่าห้องสมุดใดสามารถจัดการสคริปต์ที่ไม่ใช่ละตินได้หรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอุปสรรคที่ใหญ่ที่สุดไม่ได้อยู่ที่เอนจิน OCR เอง—แต่คือการหาวิธี *set OCR language* เพื่อให้โมเดลที่ถูกต้องถูกดาวน์โหลดและแคช
@@ -175,8 +171,6 @@ class LanguageModuleExample
 
 ## ภาพรวมเชิงภาพ (optional)
 
-![แผนภาพการจดจำข้อความฮินดี](https://example.com/recognize-hindi-text-diagram.png "แผนภาพแสดงกระบวนการจดจำข้อความฮินดีด้วย Aspose OCR")
-
 *ข้อความแทน:* *แผนภาพการจดจำข้อความฮินดี* – รูปภาพแสดงการเริ่มต้นเอนจิน, การตั้งค่าภาษา, การดาวน์โหลดทรัพยากร, และการสกัดข้อความ.
 
 ---
@@ -215,8 +209,3 @@ class LanguageModuleExample
 จากนี้คุณสามารถทดลองทำ batch processing, ผสานรวม API แปลภาษา, หรือแม้แต่สร้างสแกนเนอร์เดสก์ท็อปขนาดเล็กที่ดึงข้อมูลฮินดีจากใบเสร็จโดยอัตโนมัติ.
 
 มีคำถามเกี่ยวกับการจัดการสแกนคุณภาพต่ำหรือการรวมหลายแพ็คเกจภาษา? ฝากคอมเมนต์ไว้ แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

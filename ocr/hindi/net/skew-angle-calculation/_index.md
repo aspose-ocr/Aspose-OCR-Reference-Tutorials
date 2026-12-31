@@ -7,10 +7,6 @@ weight: 20
 url: /hi/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # तिरछा कोण गणना
 
 ## परिचय
@@ -61,9 +57,3 @@ Aspose OCR का उपयोग करके C# में इमेज को 
 .NET के लिए Aspose OCR का उपयोग करके इमेज को डेस्क्यू करने की पूरी प्रक्रिया सीखें, C# कोड उदाहरणों के साथ।
 ### [OCR घुमाए गए दस्तावेज़ ट्यूटोरियल – C# में ऑटो स्क्यू और रोटेशन फ़िक्स](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 .NET के लिए Aspose.OCR के साथ घुमाए गए दस्तावेज़ों में स्वचालित स्क्यू सुधार और रोटेशन ठीक करना सीखें।
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

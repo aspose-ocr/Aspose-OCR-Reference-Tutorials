@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: แปลงภาพเป็นข้อความด้วย Aspose OCR และทำความสะอาดข้อความ OCR ด้วย Python
   เรียนรู้วิธีดึงข้อความจากภาพและประมวลผลต่อในสคริปต์เดียว.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -23,10 +23,6 @@ tags:
 title: แปลงรูปภาพเป็นข้อความด้วย Python – คู่มือเต็มขั้นตอน
 url: /th/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # แปลงรูปภาพเป็นข้อความ – คำแนะนำ Python ฉบับสมบูรณ์
 
@@ -265,8 +261,3 @@ spell_checker.free_resources()
 * เก็บผลลัพธ์ในฐานข้อมูลเวกเตอร์เพื่อการค้นหาเชิงความหมาย  
 
 ลองใช้, ปรับแต่งพารามิเตอร์ของโมเดล, แล้วให้ pipeline OCR‑to‑text กลายเป็นเครื่องมือสำคัญในกระบวนการนำเข้าข้อมูลของคุณ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Jak použít OCR k extrakci ručně psaného textu z obrázků. Naučte se krok
   za krokem, jak rozpoznávat ručně psaný text, spouštět OCR na souborech obrázků a
   filtrovat výsledky s vysokou důvěryhodností.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -55,10 +55,6 @@ tags:
 title: Jak použít OCR v Pythonu – Kompletní průvodce pro ručně psaný text
 url: /cs/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak používat OCR v Pythonu – Kompletní průvodce ručně psaným textem
 
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

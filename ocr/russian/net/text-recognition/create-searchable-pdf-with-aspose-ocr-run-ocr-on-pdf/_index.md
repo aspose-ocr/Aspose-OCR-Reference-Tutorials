@@ -53,10 +53,6 @@ title: Создайте PDF с поисковым текстом с помощь
 url: /ru/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Aspose OCR – Запуск OCR на PDF
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из стопки отсканированных документов? Вы не одиноки. Во многих офисных процессах единственное, что стоит между вами и полностью‑поисковым архивом, — несколько строк кода, которые выполняют OCR на страницах PDF.  
@@ -289,8 +285,3 @@ Searchable PDF created at: C:\Docs\handbook_searchable.pdf
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [كيفية إجراء OCR لملف PDF في .NET باستخدام Aspose.OCR](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

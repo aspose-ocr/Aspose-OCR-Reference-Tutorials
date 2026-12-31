@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: วิธีการเตรียมภาพล่วงหน้าสำหรับ OCR ด้วย Python เรียนรู้การทำไบนาไรซ์ภาพด้วย
   Otsu วิธีการแก้เอียงเอกสารสแกน และเพิ่มความแม่นยำของ OCR สำหรับข้อความภาษาเยอรมัน
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -49,10 +49,6 @@ tags:
 title: วิธีเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับเต็ม
 url: /th/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับสมบูรณ์
 
@@ -225,8 +221,3 @@ The following tutorials cover closely related topics that build on the technique
 - [สกัดข้อความจากรูปภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีตั้งค่าค่าธรณีใน OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [วิธี OCR รูปภาพ – ทำ OCR บนรูปภาพใน OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

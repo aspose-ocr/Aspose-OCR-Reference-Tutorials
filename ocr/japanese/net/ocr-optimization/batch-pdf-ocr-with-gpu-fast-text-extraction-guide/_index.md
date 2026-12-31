@@ -21,10 +21,6 @@ title: GPUでバッチPDF OCR – 高速テキスト抽出ガイド
 url: /ja/net/ocr-optimization/batch-pdf-ocr-with-gpu-fast-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU を使用したバッチ PDF OCR – 高速テキスト抽出ガイド
 
 大量の文書処理を高速化するために **GPU を使用したバッチ PDF OCR** を実行する必要がありますか？本ガイドでは、Aspose.OCR の **GPU 加速 OCR** エンジンを使って **PDF からテキストを抽出**する方法を紹介します。何千もの請求書を処理する場合でも、法的アーカイブをスキャンする場合でも、OCR 言語を設定し GPU を起動することで、数分、場合によっては数時間も作業時間を短縮できます。
@@ -231,8 +227,6 @@ dotnet run
 
 ---
 
-![Batch PDF OCR GPU processing diagram](https://example.com/image.png "Batch PDF OCR with GPU")
-
 *画像の代替テキスト: **Batch PDF OCR with GPU** 処理図（PDF → GPU OCR → テキスト出力）*
 
 ---
@@ -254,8 +248,3 @@ dotnet run
 ぜひ自分のデータセットで試してみてください。言語リストを調整したり、別の GPU デバイスを指定したり、ロジックをバックグラウンドサービスにラップしたりしてみましょう。高性能 OCR と最新の .NET ツールを組み合わせれば、可能性は無限です。
 
 質問や本稿で取り上げていないエッジケースがあれば、コメントを残すか Aspose フォーラムで Issue をオープンしてください。コーディングを楽しみながら、OCR が高速かつエラーなく走ることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

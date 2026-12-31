@@ -9,10 +9,6 @@ url: /ar/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج النص من png باستخدام OCR دون كشف منطقة النص
 
 ## مقدمة
@@ -173,10 +169,3 @@ A5: نعم، يمكنك الحصول على ترخيص مؤقت [here](https://p
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.OCR for .NET 24.11  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

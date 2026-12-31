@@ -68,10 +68,6 @@ title: دليل كيفية استخدام image to text java مع Aspose OCR
 url: /ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام image to text java مع دليل Aspose OCR
 
 هل احتجت يومًا إلى **قراءة النص من صورة** لكن لم تكن متأكدًا من أين تبدأ؟ أنت لست وحدك—المطورون يسألون باستمرار، “كيف يمكنني تحويل image to text دون أن أفقد صبري؟” الخبر السار هو أنه مع Aspose OCR for Java يمكنك إنجاز **image to text java** في بضع أسطر من الشيفرة فقط. في هذا **java OCR tutorial** سنستعرض العملية بالكامل، من تحميل ملف PNG إلى الحصول على ناتج نظيف مع تدقيق إملائي.  
@@ -151,7 +147,6 @@ url: /ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 
 تشغيل هذا سيقوم بـ **recognize text from picture** للملفات، **convert image to text**، وأخيرًا **perform OCR on PNG** (أو أي صيغة مدعومة) مع كتابة كل شيء إلى `ocr-output.txt`.
 
-![قراءة النص من صورة باستخدام Aspose OCR](https://example.com/placeholder-image.png "قراءة النص من صورة باستخدام Aspose OCR")
 [قراءة النص من صورة باستخدام Aspose OCR](https://example.com/placeholder-image.png "قراءة النص من صورة باستخدام Aspose OCR")
 
 *الصورة أعلاه توضح فقط فكرة استخراج النص من صورة؛ عمل OCR الفعلي يحدث في الشيفرة.*
@@ -195,11 +190,6 @@ url: /ar/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 **آخر تحديث:** 2026-11-04  
 **تم الاختبار مع:** Aspose OCR for Java 24.11  
 **المؤلف:** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.ocr.*;
@@ -303,11 +293,3 @@ public class FullOcrDemo {
 - [مثال Java OCR تحميل صورة والتعرف على النص باستخدام Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [اكتشاف لغة الصورة مع دليل Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose OCR Java تحويل الصورة إلى HTML دليل خطوة بخطوة كامل](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

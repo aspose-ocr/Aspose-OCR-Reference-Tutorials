@@ -27,10 +27,6 @@ title: Cách Nhận Dạng Văn Bản Từ Hình Ảnh trong C# – Hướng D�
 url: /vi/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhận Diện Văn Bản Từ Hình Ảnh – Hướng Dẫn Toàn Diện Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách nhận diện văn bản từ hình ảnh** khi tệp rất lớn và CPU của bạn như đang kẹt trong giao thông? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như quét hoá đơn hoặc lưu trữ tài liệu hàng loạt—điểm nghẽn thường là bước OCR, chứ không phải các phần còn lại của quy trình.
@@ -229,10 +225,7 @@ Hãy thử, điều chỉnh batch size, và quan sát tốc độ OCR của bạ
 
 Có câu hỏi hay hình ảnh khó xử lý? Để lại bình luận bên dưới, chúng ta cùng giải quyết. Chúc bạn lập trình vui vẻ!  
 
-
-
 ![cách nhận diện văn bản từ hình ảnh bằng Aspose OCR GPU](ocr_gpu_example.png)
-
 
 ## What Should You Learn Next?
 
@@ -241,8 +234,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: OCR में रुचि के क्षेत्र (ROI) को परिभाषित करें ताकि आईडी कार्ड से स्पेनिश
   टेक्स्ट निकाला जा सके। जानें कि OCR के लिए इमेज कैसे लोड करें और ROI को प्रभावी
   ढंग से कैसे निर्दिष्ट करें।
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -30,10 +30,6 @@ title: OCR में रुचि के क्षेत्र को परि�
 url: /hi/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR में रुचि का क्षेत्र निर्धारित करें – पूर्ण Python ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **define region of interest in OCR** कैसे निर्धारित करें ताकि आप केवल उस भाग को पढ़ें जिसकी आपको वास्तव में जरूरत है? इस ट्यूटोरियल में हम आपको ठीक वही दिखाएंगे, साथ ही दिखाएंगे कि **load image for OCR** कैसे करें और कुछ ही Python लाइनों में एक ID कार्ड से स्पेनिश टेक्स्ट निकालें।  
@@ -51,8 +47,6 @@ url: /hi/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 कोई पूर्व OCR विशेषज्ञता आवश्यक नहीं—बस एक कार्यशील Python 3 वातावरण और एक JPEG ID कार्ड की फ़ाइल चाहिए जिसे आप परीक्षण करना चाहते हैं।
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="रुचि के क्षेत्र का उदाहरण, जिसमें ID कार्ड छवि पर हाइलाइटेड आयत दिखाया गया है"}
 
 ## चरण 1: OCR लाइब्रेरी स्थापित करें और इम्पोर्ट करें
 
@@ -208,8 +202,3 @@ if __name__ == "__main__":
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách thực hiện OCR hàng loạt trong C# – Chuyển đổi TIFF đ
 url: /vi/net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện OCR hàng loạt trong C# – Chuyển đổi TIFF đa trang sang Văn bản
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR hàng loạt** cho một đống trang quét mà không cần viết vòng lặp cho mỗi ảnh chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—như xử lý hoá đơn hoặc số hoá lưu trữ—công việc **chuyển đổi TIFF sang văn bản** xuất hiện hàng ngày, và việc thực hiện từng trang một nhanh chóng trở thành cơn ác mộng.
@@ -254,8 +250,3 @@ Chúng ta đã tìm hiểu **cách thực hiện OCR hàng loạt** cho TIFF đa
 Sẵn sàng cho bước tiếp theo? Hãy kết hợp phương pháp này với thư viện tạo PDF để tạo PDF có thể tìm kiếm, hoặc đưa kết quả vào cơ sở dữ liệu để lưu trữ có thể tra cứu. Bạn cũng có thể thử các định dạng ảnh khác (PNG, JPEG) bằng cách thay `Image.FromMultiPageFile` bằng `Image.FromFile`.
 
 Có thêm câu hỏi về OCR, giấy phép, hoặc tối ưu hiệu năng? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

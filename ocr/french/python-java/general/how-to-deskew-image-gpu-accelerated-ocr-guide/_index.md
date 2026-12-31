@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Apprenez à redresser les images et à augmenter le contraste pour obtenir
   rapidement du texte brut. Comprend du code Python étape par étape et des conseils
   pour extraire le texte.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -23,10 +23,6 @@ tags:
 title: Comment redresser une image – Guide OCR accéléré par GPU
 url: /fr/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment redresser une image – Guide OCR accéléré par GPU
 
@@ -202,8 +198,3 @@ Nous avons parcouru **comment redresser une image** à l’aide d’un moteur OC
 Essayez avec quelques-uns de vos propres reçus, ajustez le niveau de contraste, et laissez l’OCR faire le gros du travail. Si vous rencontrez des particularités, revenez au tableau des cas limites ci‑dessus — la plupart des problèmes se résolvent avec un petit ajustement.
 
 Bon codage, et que vos images soient toujours droites et lumineuses !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

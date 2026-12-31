@@ -23,10 +23,6 @@ title: c# OCR-handledning – Känn igen text från bild med GPU-acceleration
 url: /sv/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Känn igen text från bild med GPU-acceleration
 
 Har du någonsin behövt en **c# ocr tutorial** som faktiskt får jobbet gjort utan oändliga försök‑och‑fel? Kanske stirrar du på en högupplöst faktura och undrar hur du **extract text from** på några sekunder. Den goda nyheten är att du inte behöver uppfinna hjulet på nytt—Aspose.OCR ger dig ett rent, GPU‑accelererat API som sköter det tunga lyftet åt dig.
@@ -277,8 +273,3 @@ namespace GpuOcrDemo
 ```
 
 **Run it** (`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

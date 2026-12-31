@@ -48,10 +48,6 @@ title: कस्टम स्पेल‑चेकिंग पोस्ट‑�
 url: /hi/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम स्पेल‑चेकिंग पोस्ट‑प्रोसेसर के साथ AI द्वारा उत्पन्न टेक्स्ट को सुधारें
 
 यदि आपको **AI द्वारा उत्पन्न टेक्स्ट को सुधारना** है, तो यह गाइड आपको Python में इसे करने का संक्षिप्त तरीका दिखाता है। **स्पेल‑चेकिंग टेक्स्ट लागू करके** एक पोस्ट‑प्रोसेसर के रूप में, आप स्वचालित रूप से भाषा मॉडल द्वारा उत्पन्न किसी भी टाइपो या व्याकरणिक त्रुटियों को साफ़ कर सकते हैं।
@@ -223,11 +219,4 @@ if __name__ == "__main__":
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन तरीकों का अन्वेषण कर सकें।
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

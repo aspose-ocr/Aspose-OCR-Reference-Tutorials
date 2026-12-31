@@ -44,10 +44,6 @@ title: OCR de sous-titres vidéo en C# – Guide complet
 url: /fr/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR de sous-titres vidéo en C# – Guide complet
 
 Vous avez déjà eu besoin de **video subtitle ocr** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Que vous numérisiez des enregistrements de cours, extrayiez les sous-titres de vidéos de formation, ou soyez simplement curieux de lire du texte à partir d’une vidéo, ce tutoriel vous montre exactement comment le faire avec C# et Aspose.OCR.  
@@ -273,8 +269,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

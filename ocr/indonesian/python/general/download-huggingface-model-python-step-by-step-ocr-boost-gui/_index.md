@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Pelajari cara mengunduh model HuggingFace Python dan mengekstrak teks
   dari gambar Python sambil meningkatkan akurasi OCR Python dengan Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python
@@ -23,10 +23,6 @@ tags:
 title: Unduh model HuggingFace Python – Panduan OCR Boost Langkah demi Langkah
 url: /id/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download huggingface model python – Tutorial Lengkap Peningkatan OCR
 
@@ -183,8 +179,3 @@ Kami baru saja menelusuri contoh lengkap end‑to‑end yang menunjukkan cara **
 Apa selanjutnya? Coba ganti dengan model HuggingFace yang berbeda, bereksperimen dengan paket bahasa lain, atau masukkan teks yang sudah dibersihkan ke pipeline NLP lanjutan (misalnya, ekstraksi entitas untuk item baris faktur). Tidak ada batasan, dan fondasi yang baru saja Anda bangun sudah kuat.
 
 Ada pertanyaan atau gambar rumit yang masih membuat OCR gagal? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

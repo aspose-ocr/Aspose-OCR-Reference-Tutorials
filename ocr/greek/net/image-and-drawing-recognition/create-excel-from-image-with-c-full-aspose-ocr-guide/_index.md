@@ -25,10 +25,6 @@ title: Δημιουργία Excel από εικόνα με C# – Πλήρης �
 url: /el/net/image-and-drawing-recognition/create-excel-from-image-with-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από Εικόνα με C# – Πλήρης Οδηγός Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε excel από εικόνα** αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν δουλεύουν με σαρωμένα τιμολόγια, αποδείξεις ή πίνακες που έχουν εξαχθεί από PDF. Τα καλά νέα είναι ότι με το Aspose.OCR μπορείτε να **μετατρέψετε εικόνα σε excel** με λίγες μόνο γραμμές C# — χωρίς χειροκίνητη αντιγραφή‑επικόλληση.
@@ -197,8 +193,3 @@ ocrResult.SaveAsExcel("YOUR_DIRECTORY/raw_text.xlsx", ExcelExportOptions.SingleC
 Τώρα μπορείτε να **convert image to excel**, **extract table from image**, και ακόμη να διαχειριστείτε ακατέργαστες μετατροπές κειμένου με ελάχιστη προσπάθεια. Στο επόμενο βήμα, δοκιμάστε να συνδέσετε αυτή τη ρουτίνα με μια υπηρεσία παρακολούθησης φακέλων ώστε κάθε νέο σαρωμένο τιμολόγιο που τοποθετείται σε φάκελο να μετατρέπεται αυτόματα σε υπολογιστικό φύλλο. Ή εξερευνήστε το Aspose.Cells για να μορφοποιήσετε το παραγόμενο βιβλίο εργασίας προγραμματιστικά.
 
 Έχετε περισσότερες ερωτήσεις για OCR, αυτοματοποίηση Excel ή οτιδήποτε άλλο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

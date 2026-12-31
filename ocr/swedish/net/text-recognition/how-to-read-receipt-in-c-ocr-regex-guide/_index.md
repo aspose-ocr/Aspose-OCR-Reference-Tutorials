@@ -22,10 +22,6 @@ title: Hur man läser kvitto i C# – OCR + Regex‑guide
 url: /sv/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man läser kvitto i C# – OCR + Regex‑guide
 
 Har du någonsin undrat **hur man läser kvitto** bilder utan att manuellt skriva in varje rad? I många småföretagsappar behöver du hämta totalsumman från ett foto av ett kvitto, och att göra det för hand undergräver automatiseringens syfte. De goda nyheterna? Med Aspose OCR kan du låta motorn göra det tunga arbetet, och sedan hittar ett enkelt reguljärt uttryck totalen. I den här handledningen går vi igenom **process receipt with OCR**, extraherar beloppet med regex och får ett färdigt totalvärde att använda.
@@ -305,8 +301,3 @@ Vi har gått igenom **how to read receipt**‑bilder i C# med Aspose OCR, och 
 Redo för nästa steg? Försök att utöka lösningen för att hämta enskilda radposter, beräkna skatt automatiskt, eller integrera med ett utgiftsspårnings‑API. Och om du stöter på ett kvitto som bryter mönstret, kom ihåg att **regex find total**‑metoden bara är en startpunkt—du kan alltid justera mönstret för att passa din specifika region.
 
 Lycka till med kodningen, och må din kvittobearbetning vara snabb, exakt och helt automatiserad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

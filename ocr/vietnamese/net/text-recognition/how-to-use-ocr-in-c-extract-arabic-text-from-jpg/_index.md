@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong C# – Trích xuất văn bản tiếng Ả R
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-extract-arabic-text-from-jpg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Trích xuất văn bản tiếng Ả Rập từ JPG
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** khi có một bức ảnh chứa văn bản tiếng Ả Rập lưu trên ổ cứng chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một rào cản: họ có một tệp JPEG, cần lấy ra các từ bên trong, và không muốn tự viết một mạng nơ‑ron từ đầu.  
@@ -186,8 +182,3 @@ Nếu bạn muốn thử các ngôn ngữ khác, chỉ cần thay đổi giá tr
 ### TL;DR
 
 Bạn đã biết **cách sử dụng OCR** trong C# để **trích xuất văn bản tiếng Ả Rập** từ một JPEG, hiệu quả **nhận dạng văn bản từ hình ảnh** và **chuyển đổi JPG sang văn bản**. Ví dụ đầy đủ, có thể chạy ngay ở trên minh họa mọi bước, từ cài đặt gói NuGet tới in chuỗi cuối cùng. Lấy một ảnh mẫu, dán mã, và xem phép màu xảy ra—không cần dịch vụ bên ngoài. Chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

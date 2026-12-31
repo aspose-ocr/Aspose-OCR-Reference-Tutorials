@@ -26,10 +26,6 @@ title: Hogyan javítható az OCR az Aspose OCR és AI segítségével – Lépé
 url: /hu/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan javítsuk az OCR‑t – Teljes Aspose OCR & AI útmutató
 
 Gondolkodtál már azon, **hogyan javítsuk az OCR** eredményeket zajos számlák vagy alacsony felbontású nyugták beolvasásakor? Nem vagy egyedül. Sok valós projektben a nyers szöveg, amit az OCR ad, tele van elírásokkal, hiányzó karakterekkel vagy egyszerűen csak érthetetlen szöveggel. A jó hír? Az Aspose OCR‑t az AI poszt‑processzorral kombinálva drámaian növelheted a pontosságot anélkül, hogy meg kellene változtatnod a meglévő folyamatot.
@@ -47,7 +43,7 @@ Ebben az útmutatóban egy gyakorlati példán keresztül mutatjuk be, **hogyan 
 **Előfeltételek** – Szükséged van Python 3.8+ verzióra és egy aktív Aspose OCR licencre (vagy ingyenes próbaverzióra). A csomag telepítése:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Ennyi. Merüljünk el benne.
@@ -179,8 +175,3 @@ Most már van egy komplett, vég‑től‑végig példád, amely megmutatja, **h
 Készen állsz a következő lépésre? Próbáld ki a mintaszámlát egy kézzel írott űrlappal, kísérletezz egy nagyobb modellel, vagy integráld ezt a folyamatot egy webszolgáltatásba, amely valós időben dolgozza fel a feltöltéseket. A lehetőségek végtelenek, és a központi minta – nyers OCR ➜ AI javítás – változatlan marad.
 
 Boldog kódolást, és legyen az OCR‑d mindig emberi szintű!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

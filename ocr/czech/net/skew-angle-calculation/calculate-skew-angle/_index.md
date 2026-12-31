@@ -56,10 +56,6 @@ url: /cs/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek – Vypočítat úhel naklonění pro OCR
 
 Vítejte ve světě Aspose.OCR pro .NET, výkonné knihovny, která vám umožní přidat **ocr image preprocessing** přímo do vašich C# projektů. V tomto tutoriálu ukážeme **jak narovnat obrázek** výpočtem jeho úhlu naklonění, což je klíčový krok, který dramaticky **zlepšuje přesnost OCR**. Na konci pochopíte celý workflow, od načtení obrázku po získání hodnoty rotace a její aplikaci na váš dokument.
@@ -189,7 +185,6 @@ Gratulujeme! Nyní víte **jak narovnat obrázek** výpočtem jeho úhlu naklon�
 **Testováno s:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -200,8 +195,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Tutoriál rozpoznávání obrazu – Vypočítat úhel naklonění ze streamu](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Jak použít OCR – Vypočítat úhel naklonění z URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Předzpracování OCR obrazu s filtry Aspose.OCR pro .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

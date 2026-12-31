@@ -10,10 +10,6 @@ url: /fr/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration ROC
 
 ## Introduction
@@ -59,8 +55,6 @@ Débloquez la puissance de la reconnaissance d'images OCR en .NET avec Aspose.OC
 Explorez le vaste potentiel d'Aspose.OCR pour .NET en effectuant sans effort la reconnaissance d'images OCR avec des listes. Ce tutoriel améliore non seulement l'extraction de texte mais augmente également la productivité dans la gestion de jeux de données diverses. Découvrez l'efficacité de l'OCR avec les opérations sur listes.
 
 ## Tutoriels de configuration OCR
-
-
 
 ### [OCROopération avec archive dans la reconnaissance d'images OCR](./ocr-operation-with-archive/)
 Libérez le potentiel de l'OCR dans les applications .NET avec Aspose.OCR. Apprenez à extraire le texte des images d'archives étape par étape.
@@ -189,10 +183,3 @@ R : Oui, l’objet `OcrResult` fournit des valeurs de confiance que vous pouvez
 **Dernière mise à jour :** 21/12/2025
 **Testé avec :** Aspose.OCR 24.11 pour .NET
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Jak używać OCR w C# – wyodrębniaj tekst z obrazów z przyspieszeniem
 url: /pl/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak używać OCR** w projekcie .NET bez pisania tysięcy linii kodu? Może zeskanowałeś ogromny plik TIFF i potrzebujesz tekstu szybko, albo po prostu chcesz policzyć znaki dla pulpitu raportowego. Tak czy inaczej, trafiłeś we właściwe miejsce. W tym tutorialu przeprowadzimy Cię przez proces wyodrębniania tekstu z obrazu, wyświetlania liczby znaków oraz przyspieszenia całego procesu za pomocą **GPU acceleration OCR** – wszystko przy użyciu biblioteki **C# Aspose OCR**.
@@ -304,8 +300,3 @@ Od tego punktu możesz rozbudować projekt — zapisywać tekst w bazie danych, 
 - Skalowanie rozwiązania w Azure Functions lub AWS Lambda z instancjami obsługującymi GPU.  
 
 Wypróbuj, popełnij błędy i udoskonalaj. Tak powstają prawdziwe projekty OCR. Powodzenia w kodowaniu i niech Twoje skany zawsze będą czytelne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

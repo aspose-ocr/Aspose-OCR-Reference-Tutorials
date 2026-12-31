@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Извлеките текст из изображения с рукописным текстом с помощью Python
   OCR. Узнайте, как быстро и надёжно преобразовать фотографию рукописного текста в
   обычный текст.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -31,17 +31,11 @@ title: Извлечение текста из рукописного изобр�
 url: /ru/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из рукописного изображения с помощью Python OCR – Пошаговое руководство
 
 Когда‑нибудь задавались вопросом **как распознавать рукописный текст** на фотографии, сделанной на вашем телефоне? Вы не одиноки. Во многих проектах — будь то оцифровка конспектов лекций или извлечение данных из подписанных форм — вам нужно **извлекать текст из рукописного изображения** быстро и без проблем.  
 
 В этом руководстве мы пройдём через полностью готовый к запуску пример, который покажет, как **преобразовать рукописную фотографию в текст** с помощью популярной библиотеки Python OCR. Никаких расплывчатых ссылок, только конкретный код, объяснения и советы, которые вы можете скопировать‑вставить уже сегодня.
-
-![извлечение текста из рукописного изображения](https://example.com/placeholder-handwritten.jpg "извлечение текста из рукописного изображения")
 
 ## Что вам понадобится
 
@@ -210,8 +204,3 @@ if __name__ == "__main__":
 - [Извлечение текста из изображения с помощью Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Как использовать OCR — распознавание изображения без определения текстовой области](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

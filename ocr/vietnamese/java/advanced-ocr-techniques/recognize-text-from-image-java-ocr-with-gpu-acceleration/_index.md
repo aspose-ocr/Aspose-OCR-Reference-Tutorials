@@ -25,10 +25,6 @@ title: Nhận dạng văn bản từ hình ảnh – OCR Java với tăng tốc 
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản từ hình ảnh – Java OCR với Tăng tốc GPU
 
 Bạn đã bao giờ cố gắng nhận dạng văn bản từ hình ảnh mà kết quả lại bị rối loạn chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang số hoá hoá đơn, quét hộ chiếu, hay trích xuất dữ liệu từ nhãn sản phẩm—chất lượng OCR có thể quyết định thành bại của toàn bộ quy trình.
@@ -204,8 +200,3 @@ Chúng ta vừa bao quát mọi thứ cần thiết để **nhận dạng văn b
 Sẵn sàng cho thử thách tiếp theo? Hãy kết nối pipeline OCR này với việc chèn vào cơ sở dữ liệu, hoặc đưa kết quả vào mô hình xử lý ngôn ngữ tự nhiên để phân loại tự động. Các khả năng là vô hạn, và mẫu cơ bản—**tải ảnh cho OCR → bật GPU → nhận dạng → trích xuất**—vẫn không thay đổi.
 
 Nếu gặp khó khăn, hãy kiểm tra lại phiên bản driver CUDA, đảm bảo JAR Aspose OCR tương thích với JDK của bạn, và nhớ giải phóng engine sau mỗi lô. Chúc lập trình vui vẻ, và chúc OCR của bạn luôn chính xác!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

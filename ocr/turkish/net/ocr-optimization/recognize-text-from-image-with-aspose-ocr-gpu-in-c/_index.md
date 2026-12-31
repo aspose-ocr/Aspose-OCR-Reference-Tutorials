@@ -20,10 +20,6 @@ title: C#'ta Aspose OCR GPU ile görüntüden metin tanıma
 url: /tr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU ile Görüntüden Metin Tanıma – Tam Kılavuz
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama dosya devasa yüksek çözünürlüklü bir TIFF miydi? Yalnız değilsiniz. Gerçek dünyadaki birçok projede, arşivleri taramak veya faturaları işlemek, sıradan OCR kütüphanelerinin zorlandığı büyük .tif dosyalarıyla sonuçlanır.  
@@ -200,10 +196,3 @@ Artık Aspose OCR'nun GPU motorunu kullanarak **görüntüden metin tanıma** 
 Sonraki adımda, OCR çıktısını **son‑işleme** (yazım denetimi, fatura numaralarının regex ile çıkarılması vb.) keşfetmek veya sonucu aranabilir arşivler için bir veritabanına entegre etmek isteyebilirsiniz. Diğer formatlarla merak ediyorsanız, aynı boru hattına bir JPEG veya PNG besleyin—API format bağımsızdır.
 
 GPU seçimi, dil paketleri veya bunu günde yüzlerce sayfaya ölçeklendirme hakkında sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-![OCR boru hattını gösteren diyagram; yüksek çözünürlüklü bir TIFF GPU motoruna beslenir ve tanınan metin çıktısı üretilir – görüntüden metin tanıma](https://example.com/ocr-pipeline.png "Aspose OCR GPU motoru kullanarak görüntüden metin tanıma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

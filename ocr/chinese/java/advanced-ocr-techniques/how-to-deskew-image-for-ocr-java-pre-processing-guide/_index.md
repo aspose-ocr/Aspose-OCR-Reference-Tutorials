@@ -20,10 +20,6 @@ title: 如何对图像进行去倾斜以用于 OCR – Java 预处理指南
 url: /zh/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何对图像进行去倾斜以进行 OCR – Java 预处理指南
 
 有没有想过 **如何去倾斜图像** 文件在扫描仪中出现奇怪角度的情况？你并不是唯一遇到这个问题的人——许多开发者在尝试从大量图像文档中提取文本时都会卡在这一步。好消息是？只需几行 Java 代码和 Aspose OCR，就能将图像校正、去噪并提取出干净的文本，轻松搞定。
@@ -79,8 +75,6 @@ public class PreprocessDemo {
 > **为什么这很重要：** `DeskewFilter` 会分析图像的几何形状，估算旋转角度，并将位图旋转回水平。没有这一步，大多数 OCR 引擎会把倾斜的字母当作完全不同的字形，从而让你的 **提升 OCR 准确率** 工作陷入困境。
 
 > **小技巧：** 如果文档可能出现倒置，开启 `DeskewFilter` 的 `setAutoRotate` 标志（在新版 Aspose 中可用）。它会在需要时自动翻转 180°。
-
-![展示旋转前后对比的示意图 – 如何去倾斜图像](https://example.com/deskew-diagram.png "如何去倾斜图像示例")
 
 *图片说明文字：如何去倾斜图像示例*
 
@@ -175,8 +169,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 ---
 
 *祝编码愉快！如果遇到问题，欢迎在下方留言——我会帮助你微调去倾斜和去噪参数。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

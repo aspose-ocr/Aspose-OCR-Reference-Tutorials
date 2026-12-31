@@ -62,10 +62,6 @@ url: /ko/net/ocr-settings/specify-allowed-characters/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 향상 방법 – Aspose.OCR for .NET에서 허용 문자 설정
 
 이 튜토리얼에서는 Aspose.OCR for .NET을 사용할 때 **허용 문자를 지정**하여 **OCR 결과를 향상**시키는 방법을 알아봅니다. OCR 엔진을 알려진 화이트리스트(예: 숫자만)로 제한하면 정확도가 높아지고 처리 시간이 단축되며 원치 않는 기호가 제거됩니다. 시리얼 번호, 청구서 ID, 계량기 판독값 등을 추출할 때 아래 단계만 따라 하면 몇 분 안에 이 기술을 적용할 수 있습니다.
@@ -205,11 +201,3 @@ Console.WriteLine("SpecifyAllowedCharacters executed successfully");
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/net/ocr-settings/set-threshold-value/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Java에서 OCR을 얻는 방법 – 원시 텍스트 추출 완전 가이
 url: /ko/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 OCR 얻는 방법 – 원시 텍스트 추출 완전 가이드
 
 라이브러리의 자동 정리 없이 **how to get OCR** 결과가 궁금하셨나요? 손글씨 메모를 다루고 있고 엔진이 본 정확한 문자들이 필요할 수도 있습니다, “예쁘게 출력된” 버전이 아니라. 이 튜토리얼에서는 **how to get OCR** 출력 방법, **extract raw text** 방법, 그리고 손글씨 텍스트를 인식할 때 **turn off spell correction** 을 왜 해야 하는지를 단계별로 보여드립니다. 마지막까지 진행하면 **how to load image** 파일을 Aspose OCR 엔진에 문제 없이 로드하는 방법도 알게 됩니다.
@@ -282,8 +278,3 @@ Java에서 **how to get OCR** 원시 결과를 얻는 방법, **turn off spell c
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas 모드로 Java 이미지에서 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR로 텍스트 이미지 인식 – 전체 Java OCR 튜토리얼](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

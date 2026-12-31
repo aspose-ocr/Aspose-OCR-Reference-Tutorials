@@ -25,10 +25,6 @@ title: Provést OCR na obrázku v C# – Kompletní průvodce Aspose OCR
 url: /cs/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku v C# – Kompletní průvodce Aspose OCR
 
 Už jste někdy potřebovali **provádět OCR na obrázku** soubory, ale nebyli jste si jisti, kterou knihovnu zvolit pro projekt v C#? Nejste v tom sami. V mnoha reálných aplikacích—například skenery účtenek, čtečky vícejazyčných značek nebo digitalizace archivů—je schopnost **extrahovat text z obrázku** rychle skutečným průlomem.  
@@ -43,8 +39,6 @@ V tomto tutoriálu projdeme praktickým příkladem, který přesně ukazuje, ja
 - Jak **extrahovat text z obrázku** a zobrazit jej, čímž získáte připravený řetězec pro další zpracování.  
 
 > **Požadavek:** .NET 6.0 nebo novější, Visual Studio (nebo jakékoli C# IDE) a NuGet balíček Aspose OCR. Předchozí zkušenost s OCR není nutná.
-
-![příklad provádění OCR na obrázku](https://example.com/placeholder-image.png "příklad provádění OCR na obrázku")
 
 ## Krok 1: Instalace NuGet balíčku Aspose OCR
 
@@ -197,8 +191,3 @@ Právě jsme ukázali, jak **provádět OCR na obrázku** pomocí Aspose OCR v C
 Od semene můžete chtít prozkoumat hromadné zpracování, integrovat výstup OCR s překladovým API nebo uložit výsledky do prohledávatelné databáze. Ať už je váš další krok jakýkoli, základní vzor zůstává stejný: inicializovat engine, nastavit jazyk, předat mu obrázek a přečíst text.
 
 Máte další otázky ohledně OCR, vícejazyčné podpory nebo ladění výkonu? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

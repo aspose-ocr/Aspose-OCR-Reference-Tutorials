@@ -52,10 +52,6 @@ title: إنشاء PDF قابل للبحث في جافا – دليل كامل
 url: /ar/java/ocr-operations/create-searchable-pdf-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في Java – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من صور ممسوحة ضوئياً لكنك لم تكن متأكدًا أي مكتبة ستمكنك من ذلك دون كومة من الشيفرة المتكررة؟ أنت لست وحدك. كثير من المطورين يواجهون هذه المشكلة عندما يحاولون تحويل صورة PNG لإيصال إلى PDF يمكنك فعلاً البحث فيه.
@@ -230,8 +226,3 @@ Searchable PDF created.
 - [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [كيفية تنفيذ OCR على PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

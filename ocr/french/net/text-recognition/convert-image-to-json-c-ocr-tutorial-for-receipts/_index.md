@@ -25,10 +25,6 @@ title: Convertir une image en JSON – Tutoriel OCR en C# pour les reçus
 url: /fr/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une image en JSON – Tutoriel OCR C# pour les reçus
 
 Vous avez déjà eu besoin de **convertir une image en JSON** sans savoir par où commencer ? Dans ce guide, nous vous accompagnons pas à pas à travers un tutoriel complet OCR en C# qui prend une photo d’un reçu, reconnaît le texte et génère un payload JSON propre.  
@@ -186,8 +182,6 @@ Si vous obtenez une erreur du type *401 Unauthorized*, vérifiez que votre clé 
 
 ## Vue d’ensemble visuelle
 
-![Diagramme montrant le flux du fichier image → client OCR → réponse JSON → parsing personnalisé → sortie JSON finale](https://example.com/ocr-flow-diagram.png "convertir image en json")
-
 *Texte alternatif :* *diagramme du flux convertir image en json illustrant les étapes couvertes dans ce tutoriel.*
 
 ## Récapitulatif
@@ -209,8 +203,3 @@ Les points clés sont :
 N’hésitez pas à expérimenter avec différents formats d’image (PNG, TIFF) ou à tester le flux **traiter un reçu avec OCR** sur des photos prises avec un mobile. Le ciel est la limite une fois que vous disposez d’une méthode fiable pour **convertir une image en JSON**.
 
 Des questions ou un problème ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

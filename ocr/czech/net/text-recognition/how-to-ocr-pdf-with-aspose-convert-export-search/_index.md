@@ -24,10 +24,6 @@ title: 'Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání'
 url: /cs/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR PDF pomocí Aspose: převod, export a vyhledávání
 
 Už jste se někdy zamýšleli **jak provést OCR PDF** soubory, aniž byste museli utrácet jmění za služby třetích stran? Nejste sami. V mnoha projektech – ať už jde o automatizaci faktur, archivaci starých dokumentů nebo jen o zpřístupnění naskenované smlouvy pro vyhledávání – potřebujete spolehlivý způsob, jak získat text z obrázků skrytých v PDF.
@@ -272,8 +268,3 @@ Další kroky, které můžete prozkoumat:
 - Kombinace OCR s AI sumarizačními API pro rychlé shrnutí dlouhých smluv.
 
 Vyzkoušejte to, upravte možnosti podle svých potřeb a nechte automatizaci udělat těžkou práci. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

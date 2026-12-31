@@ -30,10 +30,6 @@ title: Stampa Formattata di JSON in Python – Guida Completa alla Formattazione
 url: /it/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pretty Print JSON Python – Guida completa alla formattazione e conversione
 
 Ti è mai capitato di **pretty print JSON Python** e ti sei chiesto perché l'output appare sempre come un'unica riga illeggibile? Non sei solo. In molti progetti la stringa JSON grezza è un groviglio, rendendo il debug come cercare un ago in un pagliaio.  
@@ -305,8 +301,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cómo usar Aspose OCR para obtener resultados JSON en reconocimiento de imágenes](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Wie man Aspose OCR für JSON‑Ergebnisse bei der Bilderkennung verwendet](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

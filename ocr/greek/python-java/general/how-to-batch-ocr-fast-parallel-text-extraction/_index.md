@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: πώς να εκτελείτε μαζική OCR αποδοτικά με Python — μάθετε να εξάγετε κείμενο
   από εικόνες και μετατροπή PDF OCR με παράλληλη επεξεργασία.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'Πώς να κάνετε ομαδική OCR: γρήγορη παράλληλη εξαγωγή κειμένου'
 url: /el/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # πώς να κάνετε batch ocr: γρήγορη παράλληλη εξαγωγή κειμένου
 
@@ -163,8 +159,6 @@ Batch result:
 
 ## Οπτική Επισκόπηση (προαιρετικό)
 
-![how to batch ocr workflow diagram](https://example.com/ocr-workflow.png "how to batch ocr workflow")
-
 *Το διάγραμμα απεικονίζει τη ροή από την ανακάλυψη αρχείων → δημιουργία batch → παράλληλη εκτέλεση → συγκέντρωση αποτελεσμάτων.*
 
 ## Πλήρες Script που Μπορείτε να Αντιγράψετε‑Κολλήσετε
@@ -242,8 +236,3 @@ if __name__ == "__main__":
 * Να αντικαταστήσετε το ενσωματωμένο thread pool με `asyncio` αν η βιβλιοθήκη OCR προσφέρει async APIs.  
 
 Συνεχίστε να πειραματίζεστε—αντικαταστήστε το Tesseract, Azure Cognitive Services, ή Google Vision, και θα δείτε ότι το ίδιο μοτίβο ισχύει. Καλή OCR‑εξαγωγή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

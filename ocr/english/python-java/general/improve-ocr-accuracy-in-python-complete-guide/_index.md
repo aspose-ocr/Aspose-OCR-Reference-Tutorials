@@ -60,10 +60,6 @@ title: Improve OCR Accuracy in Python – Complete Guide
 url: /python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Improve OCR Accuracy in Python – Complete Guide
 
 Ever wondered how to **improve OCR accuracy** when the text you’re scanning contains weird symbols, product codes, or brand names? You’re not alone. In many projects the default engine just spits out gibberish, and that’s a real productivity killer.
@@ -80,7 +76,7 @@ In this tutorial we’ll walk through a practical, end‑to‑end example that s
 ### Prerequisites
 
 - Python 3.8 or newer installed on your machine.  
-- `aspose-ocr` package (install via `pip install aspose-ocr`).  
+- `aspose-ocr` package (install via `pip install aspose-ocr-python-java`).  
 - A sample image (`technical_doc.png`) that contains the text you want to read.  
 - Basic familiarity with Python—nothing fancy required.
 
@@ -94,7 +90,7 @@ First things first—let’s get the library into our environment and import the
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -302,17 +298,10 @@ Got questions or a weird edge case? Drop a comment below, and happy coding!
 
 ![improve OCR accuracy
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

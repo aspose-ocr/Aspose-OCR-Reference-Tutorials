@@ -58,10 +58,6 @@ title: Come eseguire l'OCR con Aspose OCR Python
 url: /it/python-java/general/how-to-perform-ocr-with-aspose-ocr-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR con Aspose OCR Python
 
 Ti sei mai chiesto **come eseguire OCR** su una ricevuta, fattura o qualsiasi documento scansionato usando Python? Non sei l'unico. In molti progetti reali, estrarre testo dalle immagini è il primo passo verso l'automazione, l'analisi o l'archiviazione.  
@@ -83,7 +79,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose; basta un ambiente Pyth
 | Requisito | Perché è importante |
 |-------------|----------------|
 | Python 3.8+ | Le wheel di Aspose OCR sono destinate a interpreti moderni |
-| `aspose-ocr` package (`pip install aspose-ocr`) | La libreria core che esegue il lavoro pesante |
+| `aspose-ocr` package (`pip install aspose-ocr-python-java`) | La libreria core che esegue il lavoro pesante |
 | Un'immagine di esempio (ad es. `receipt.tif`) | Ci serve qualcosa da fornire al motore |
 | Conoscenza di base di `json` | Parseremo l'output OCR in un dict Python |
 
@@ -272,11 +268,5 @@ Eseguendo questo otterrai lo stesso output conciso di prima,
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come usare Aspose OCR per risultato JSON nel riconoscimento immagini](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Come eseguire l'estrazione di testo da immagine da stream usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

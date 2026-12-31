@@ -50,10 +50,6 @@ title: Convertir les notes en texte – corriger les erreurs avec Aspose OCR
 url: /fr/java/advanced-ocr-techniques/ocr-handwritten-notes-fix-errors-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des notes en texte – corriger les erreurs avec Aspose OCR
 
 Si vous devez **convertir des notes en texte** et que vous en avez assez de corriger manuellement les erreurs d’OCR, vous êtes au bon endroit. Les pipelines de notes manuscrites vers texte interprètent souvent mal les lettres, omettent des caractères ou échangent des symboles similaires, vous laissant avec une sortie bruitée qui nécessite un nettoyage fastidieux. Le moteur de vérification orthographique intégré d’Aspose OCR **extrait automatiquement du texte propre** et peut être étendu avec un **dictionnaire personnalisé** pour des vocabulaires spécifiques à un domaine. Dans ce **tutoriel Java OCR** nous parcourrons un exemple complet et exécutable qui charge une image numérisée de vos notes, exécute l’OCR et renvoie un texte poli et interrogeable.
@@ -269,10 +265,3 @@ N’hésitez pas à ajuster l’exemple, ajouter vos propres dictionnaires et pa
 - [Comment OCR une image en Java de notes manuscrites avec vérification orthographique](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Détecter la langue d’une image avec le tutoriel Aspose OCR Java](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Extraire du texte d’une image Java Guide complet OCR avec vérification orthographique](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

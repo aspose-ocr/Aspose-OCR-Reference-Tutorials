@@ -24,10 +24,6 @@ title: Szöveg kinyerése képből C#-ban – Teljes Aspose OCR példa
 url: /hu/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből C#‑ban – Teljes Aspose OCR példa
 
 Valaha szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár tartja a felhasználói felületet reagálóképessé? Nem vagy egyedül. Sok asztali vagy webes alkalmazásban már a nehéz OCR rutin meghívásakor az egész szál megfagy—amíg fel nem fedezed az Aspose OCR aszinkron képességeit.  
@@ -224,8 +220,6 @@ class AsyncOcrExample
 
 Ha szereted a vizuális segédeszközöket, itt egy gyors diagram (csak illusztrációként). Az alt szöveg szándékosan SEO‑ra optimalizált:
 
-![extract text from image using Aspose OCR](image-placeholder.png "Diagram showing async OCR flow to extract text from image")
-
 *Az alt szöveg tartalmazza az elsődleges kulcsszót, segítve ezzel a keresőmotorokat és az AI asszisztenseket a kép megértésében.*
 
 ## Összefoglalás – Miért nagyszerű ez a megközelítés
@@ -248,8 +242,3 @@ Ezek a témák mind ugyanazokra az alapvető koncepciókra épülnek, amelyeket 
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkoztál a képből történő szöveg kinyerése közben, hagyj megjegyzést alább—oldjuk meg együtt.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

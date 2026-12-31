@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Naucz się prostować obraz, rozpoznawać tekst z obrazu i budować pipeline
   przetwarzania obrazu, aby usuwać szumy ze skanu oraz konwertować zeskanowany obraz
   na tekst.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Jak prostować obraz – Kompletny przewodnik z OCR
 url: /pl/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak deskewować obraz – Kompletny przewodnik z OCR
 
@@ -202,8 +198,3 @@ Teraz, gdy wiesz **jak deskewować obraz** i masz solidny **image preprocessing 
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej — chętnie pomogę dopracować pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: ตัวอย่าง Aspose OCR – คู่มือขั้นต
 url: /th/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวอย่าง Aspose OCR – คู่มือเต็ม C# 
 
 เคยสงสัยไหมว่า **aspose ocr example** ทำงานอย่างไรเมื่อคุณต้องการดึงข้อความจากใบแจ้งหนี้ที่สแกน? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ นักพัฒนาต้องเผชิญกับอุปสรรคเดียวกัน: การแปลงรูปภาพของเอกสารให้เป็นข้อความที่สามารถค้นหาและแก้ไขได้โดยไม่ต้องเขียนเอนจินการจดจำเอง  
@@ -85,8 +81,6 @@ url: /th/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 5. **Write** JSON ไปยังดิสก์เพื่อใช้ในภายหลัง.  
 
 ด้านล่างเป็นแผนภาพที่แสดงกระบวนการ  
-
-![aspose ocr example workflow diagram](https://example.com/ocr-workflow.png "aspose ocr example workflow")
 
 *Image alt text: workflow ตัวอย่าง aspose ocr แสดงการสร้าง engine, การโหลดภาพ, การจดจำ, การแปลงเป็น JSON, และการบันทึกไฟล์.*
 
@@ -259,8 +253,3 @@ namespace AsposeOcrDemo
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

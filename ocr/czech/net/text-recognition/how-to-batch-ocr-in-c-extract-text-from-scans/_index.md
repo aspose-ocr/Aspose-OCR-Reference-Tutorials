@@ -23,10 +23,6 @@ title: Jak provádět dávkové OCR v C# – Extrahovat text ze skenů
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět dávkové OCR v C# – Extrahovat text ze skenů
 
 Už jste se někdy zamýšleli **jak provádět dávkové OCR**, když máte složku plnou naskenovaných PDF nebo JPEG? Nejste jediní, kdo se dívá na horu obrázků a přemýšlí: „Musí existovat rychlejší způsob, jak získat text.“ V tomto tutoriálu projdeme praktické řešení, které vám nejen umožní **extrahovat text ze skenů**, ale také urychlí proces pomocí GPU akcelerace a paralelismu.
@@ -237,8 +233,3 @@ Co dál? Vyzkoušejte tyto nápady:
 - **Zabalit konzolovou aplikaci do Windows služby** pro kontinuální sledování složky pro vkládání.
 
 Neváhejte experimentovat, ladit úroveň paralelismu nebo vyměnit jazykový model. Pokud narazíte na problémy, zanechte komentář níže – šťastné OCRování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

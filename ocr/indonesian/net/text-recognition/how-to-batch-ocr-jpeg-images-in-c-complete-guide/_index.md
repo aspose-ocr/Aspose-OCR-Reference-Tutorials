@@ -25,10 +25,6 @@ title: Cara Batch OCR Gambar JPEG di C# – Panduan Lengkap
 url: /id/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR Gambar JPEG di C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara batch OCR** sebuah folder penuh gambar tanpa menulis program terpisah untuk setiap file? Pada panduan ini kami akan menunjukkan **cara batch OCR** file JPEG menggunakan Aspose.OCR, sehingga Anda dapat **mengekstrak teks dari jpg** dan **mengonversi jpg ke txt** hanya dengan beberapa baris kode.  
@@ -258,8 +254,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan langkah selanjutnya berikut:
 Silakan bereksperimen—ganti bahasa, matikan GPU, atau alirkan teks ke basis data. Pola dasarnya tetap sama, dan kini Anda memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding, semoga pipeline OCR Anda selalu cepat dan akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

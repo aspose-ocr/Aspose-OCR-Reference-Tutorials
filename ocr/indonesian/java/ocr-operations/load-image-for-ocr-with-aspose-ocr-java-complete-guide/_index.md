@@ -31,10 +31,6 @@ title: Muat Gambar untuk OCR dengan Aspose OCR Java – Panduan Lengkap
 url: /id/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Gambar untuk OCR dengan Aspose OCR Java – Panduan Lengkap
 
 Perlu **memuat gambar untuk OCR** dalam aplikasi Java? Anda bukan satu‑satunya yang kebingungan tentang hal itu. Untungnya, Aspose OCR untuk Java membuat seluruh proses hampir tanpa rasa sakit, terutama ketika Anda menambahkan koreksi ejaan.
@@ -170,8 +166,3 @@ Selamat coding, dan semoga hasil OCR Anda selalu jernih!
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

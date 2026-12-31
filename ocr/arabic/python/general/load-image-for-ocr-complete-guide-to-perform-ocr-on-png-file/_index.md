@@ -4,7 +4,7 @@ date: 2026-06-25
 description: حمّل صورة للتعرف الضوئي على الأحرف وقم بتنفيذ التعرف الضوئي على الأحرف
   على ملف PNG باستخدام دليل Python خطوة بخطوة مع aocr. تعلم تصحيح الأخطاء وتسجيل الأحداث
   وأفضل الممارسات.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -45,10 +45,6 @@ title: تحميل الصورة للتعرف الضوئي على الأحرف –
   الأحرف على ملفات PNG
 url: /ar/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحميل صورة لإجراء OCR – دليل شامل لأداء OCR على ملفات PNG
 
@@ -248,8 +244,3 @@ if __name__ == "__main__":
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية إجراء OCR على صورة – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

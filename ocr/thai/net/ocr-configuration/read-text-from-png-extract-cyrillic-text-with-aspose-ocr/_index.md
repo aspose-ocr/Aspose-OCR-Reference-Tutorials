@@ -22,10 +22,6 @@ title: อ่านข้อความจาก PNG – แยกข้อค�
 url: /th/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านข้อความจาก png – แยกข้อความ Cyrillic ด้วย Aspose OCR
 
 ต้องการ **อ่านข้อความจาก png** ไฟล์และดึงอักขระ Cyrillic หรือไม่? ในคู่มือนี้เราจะแสดงวิธีอ่านข้อความจาก png ด้วย Aspose OCR, แยกข้อความ Cyrillic, และ **แปลงภาพเป็นข้อความ** ด้วยเพียงไม่กี่บรรทัดของ C#.  
@@ -193,8 +189,3 @@ class Program
 ลองใช้กับภาพต่าง ๆ, ทดลองกับตัวเลือก `Settings`, และดูแอปพลิเคชันของคุณกลายเป็นที่ค้นหาได้, รองรับหลายภาษา, และฉลาดยิ่งขึ้น.  
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลังเลที่จะแสดงความคิดเห็นหากคุณเจออุปสรรค!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

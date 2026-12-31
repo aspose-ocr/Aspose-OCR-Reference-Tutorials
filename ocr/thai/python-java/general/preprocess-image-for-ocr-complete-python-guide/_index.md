@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: ทำการเตรียมภาพสำหรับ OCR ด้วย Python เพื่อเพิ่มความแม่นยำ เรียนรู้กระบวนการเตรียมภาพอย่างเต็มรูปแบบ
   ปรับปรุงผลลัพธ์ของ OCR และสกัดข้อความจากภาพที่เป็นภาษาซิริลิก
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - how to improve OCR accuracy
@@ -50,10 +50,6 @@ tags:
 title: การเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับสมบูรณ์
 url: /th/python-java/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # การเตรียมภาพสำหรับ OCR – คู่มือ Python ฉบับสมบูรณ์
 
@@ -284,8 +280,3 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [คำนวณมุมเอียงสำหรับการเตรียมภาพ OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [วิธีตั้งค่า Threshold Value ในการจดจำภาพ OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

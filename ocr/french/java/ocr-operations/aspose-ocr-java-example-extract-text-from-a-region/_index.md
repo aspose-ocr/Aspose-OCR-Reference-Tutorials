@@ -20,10 +20,6 @@ title: 'Exemple Aspose OCR Java : Extraire du texte d’une région'
 url: /fr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java Example : Extraire du texte d'une région
 
 Vous cherchez un **exemple Aspose OCR Java** qui vous permette d'extraire uniquement la partie dont vous avez besoin d'une image ? Dans ce guide, nous verrons comment **charger une image pour l’OCR** et **extraire du texte d’une région**, idéal pour les numéros de facture, les champs de formulaire ou tout autre morceau de donnée caché dans une image plus grande.
@@ -154,8 +150,3 @@ Maintenant que vous disposez d’un **exemple Aspose OCR Java** solide pour l’
 Chacune de ces étapes implique naturellement les mêmes concepts de base — **charger l’image pour l’OCR**, **extraire du texte d’une région**, et gérer les résultats — vous trouverez donc la transition fluide.
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consultez les forums Aspose où la communauté partage des ajustements concrets pour les mises en page complexes.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

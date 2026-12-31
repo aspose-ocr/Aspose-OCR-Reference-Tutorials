@@ -22,10 +22,6 @@ title: छवि से टेक्स्ट पहचानें – पू�
 url: /hi/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट पहचानें – पूर्ण Aspose OCR Java ट्यूटोरियल
 
 क्या आपको कभी **छवि से टेक्स्ट पहचानना** पड़ा है लेकिन “मैं इसे कैसे करूँ?” भाग में अटक गए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे इनवॉइस स्कैनिंग, आईडी वेरिफिकेशन, या सिर्फ फोटो से कैप्शन निकालना—एक JPEG से विश्वसनीय टेक्स्ट निकालना यूनिकॉर्न का पीछा करने जैसा लग सकता है।  
@@ -193,8 +189,3 @@ Aspose OCR PDF स्ट्रीम भी स्वीकार कर सक�
 - सामान्य OCR त्रुटियों (जैसे “0” बनाम “O”) को साफ़ करने के लिए रेगुलर एक्सप्रेशन का उपयोग करके **पोस्ट‑प्रोसेसिंग**।
 
 कोडिंग का आनंद लें, और आपके OCR परिणाम हमेशा क्रिस्टल‑क्लियर रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

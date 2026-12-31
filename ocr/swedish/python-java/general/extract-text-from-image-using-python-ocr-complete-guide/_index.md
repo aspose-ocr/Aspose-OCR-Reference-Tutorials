@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extrahera text från en bild med Python OCR på några minuter. Upptäck
   flerspråkig bild‑OCR, automatisk språkdetektering i OCR och hur du exakt extraherar
   OCR‑text.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Extrahera text från bild med Python OCR – Komplett guide
 url: /sv/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahera text från bild med Python OCR – Komplett guide
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Känn dig fri att ersätta `multilang_page.png` med vilken bild som helst som innehåller text på andra språk—tack vare **auto detect language OCR**, kommer skriptet fortfarande ge dig en rimlig språktagg och motsvarande text.
 
-![Exempel på extrahering av text från bild](https://example.com/ocr-sample.png "Extrahera text från bild")
-
 ## Slutsats
 
 Du vet nu exakt **hur man extraherar OCR‑text** från en bild, hur man aktiverar **auto detect language OCR**, och hur man hanterar **multilingual image OCR**‑scenarier med minimal kod. Genom att skapa en OCR‑motorninstans, slå på automatisk språkdetection och anropa `recognize_image` kan du pålitligt hämta både språkidentifieraren och den råa texten.
@@ -211,8 +205,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Konvertera bild till text – Utför OCR på bild från URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [igenkänna textbild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

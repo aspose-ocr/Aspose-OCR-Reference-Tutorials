@@ -22,10 +22,6 @@ title: 在 C# OCR 中提升图像对比度 – 完整指南
 url: /zh/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# OCR 中提升图像对比度 – 完整指南
 
 有没有尝试在模糊的扫描图像上 **提升图像对比度**，结果却得到乱码？你并不孤单。在许多真实项目中，图片会出现旋转、噪声，甚至显得暗淡，这会导致 OCR 失效。好消息是？只需几个恰当的滤镜，就能把这种混乱转化为干净、可读的文本。在本教程中，我们将逐步演示如何使用 Aspose OCR 在 C# 中 **提升图像对比度**、**去除图像噪声**，以及 **提升 OCR 准确率**。结束时，你将会知道如何 **加载图像 OCR**，运行管道，并最终轻松回答那句老问题 “**how to OCR C#**”。  
@@ -230,8 +226,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 下一步？如果需要更细致的控制，可将 `ContrastBoostFilter` 替换为 `GammaCorrectionFilter`，或尝试使用 **语言特定的词典** 来进一步提升准确率。你也可以在识别前将清理后的图像保存到磁盘（`inputImage.Save("cleaned.png")`），这对调试非常有帮助。
 
 欢迎根据自己的数据自行调整管道，祝编码愉快！如果遇到任何奇怪的问题，欢迎在下方留言——我们一起排查。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

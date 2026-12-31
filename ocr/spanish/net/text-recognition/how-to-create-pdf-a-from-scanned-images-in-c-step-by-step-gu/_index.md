@@ -22,10 +22,6 @@ title: Cómo crear PDF/A a partir de imágenes escaneadas en C# – Guía paso a
 url: /es/net/text-recognition/how-to-create-pdf-a-from-scanned-images-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear PDF/A a partir de imágenes escaneadas en C# – Tutorial completo
 
 ¿Alguna vez te has preguntado **cómo crear PDF/A** a partir de una foto escaneada sin buscar herramientas de línea de comandos poco conocidas? No estás solo. En muchos proyectos de gestión de documentos surge la necesidad de **convertir imagen a PDF** manteniendo el archivo buscable, y el requisito de cumplimiento (PDF/A‑2b) puede sentirse como una bola curva.  
@@ -142,8 +138,6 @@ class Program
 }
 ```
 
-![Código C# para crear PDF/A a partir de una imagen escaneada usando Aspose OCR](https://example.com/placeholder-image.png "Código C# para crear PDF/A a partir de una imagen escaneada usando Aspose OCR")
-
 ### Resultado esperado
 
 Running the program prints a confirmation line, and the resulting `archived-document.pdf`:
@@ -218,8 +212,3 @@ Desde aquí puedes:
 Siéntete libre de experimentar con la configuración de idiomas, opciones de preprocesamiento o incluso incrustar metadatos personalizados. El único límite es la especificación PDF—y tu imaginación.
 
 ¿Tienes una variante que te gustaría compartir? Deja un comentario, o envíame un mensaje en GitHub. ¡Feliz codificación y disfruta de tus PDFs recién archivados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

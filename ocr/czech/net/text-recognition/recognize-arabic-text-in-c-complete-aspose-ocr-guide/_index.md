@@ -32,10 +32,6 @@ title: Rozpoznat arabský text v C# – Kompletní průvodce Aspose.OCR
 url: /cs/net/text-recognition/recognize-arabic-text-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání arabského textu v C# – Kompletní průvodce Aspose.OCR
 
 Už jste se někdy ptali, jak **rozpoznat arabský text** na fotografii, aniž byste jej museli ručně přepisovat? Nejste sami – vývojáři, kteří vytvářejí skenery faktur, vícejazyčné chatboty nebo archivní nástroje, se s tímto problémem setkávají neustále. Dobrá zpráva? S Aspose.OCR můžete **extrahovat text z obrázku** pomocí několika řádků kódu a knihovna se dokonce postará o zvláštnosti pravoto‑levého (RTL) směru pro vás.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznat text z obrázku s Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

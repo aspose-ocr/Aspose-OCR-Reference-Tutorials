@@ -31,10 +31,6 @@ title: OCR‑vertrouwensscores in C# – Complete gids
 url: /nl/net/ocr-optimization/ocr-confidence-scores-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑vertrouwensscores in C# – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **OCR‑vertrouwensscores** kunt krijgen wanneer je *tekst uit een afbeelding moet extraheren*? Misschien probeer je **ontvangstbewijsafbeeldingen** te lezen voor onkostenregistratie en wil je weten welke tekens de engine onzeker maakt. Het goede nieuws? Met Aspose.OCR kun je vertrouwenspercentages, begrenzingskaders en platte tekst uit een JPG halen in slechts een paar regels C#.
@@ -254,14 +250,8 @@ Happy coding, en moge je vertrouwensscores altijd hoog blijven!
 
 ![Console output showing OCR confidence scores and bounding boxes for a receipt
 
-
 ## Wat moet je hierna leren?
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Get OCR Character Choices for Recognized Characters in Image Recognition](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

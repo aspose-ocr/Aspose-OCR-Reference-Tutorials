@@ -36,10 +36,6 @@ title: Πώς να εκτελέσετε OCR σε εικόνα σε C# χρησι
 url: /el/net/text-recognition/how-to-perform-ocr-on-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε OCR σε εικόνα σε C# χρησιμοποιώντας το Aspose.OCR
 
 Αν χρειάζεστε **να εκτελέσετε OCR σε εικόνα** σε αρχεία σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει μια πλήρη λύση. Χρησιμοποιώντας το Aspose.OCR μπορείτε γρήγορα **να αναγνωρίσετε κείμενο από εικόνα** αρχεία όπως JPG και να εμφανίσετε το αποτέλεσμα σε ένα παράθυρο κονσόλας.
@@ -233,8 +229,3 @@ class Program
 - [Extract Text from Image in C# – Complete Aspose OCR Guide](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

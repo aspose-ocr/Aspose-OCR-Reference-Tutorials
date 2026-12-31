@@ -45,10 +45,6 @@ title: Trích xuất văn bản từ hình ảnh Java – Hướng dẫn OCR đ�
 url: /vi/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh Java – Hướng dẫn OCR hoàn chỉnh
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** nhưng không chắc thư viện nào nên chọn? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn này khi họ lần đầu cố gắng đọc Malayalam, Hindi, hoặc bất kỳ ký tự không‑Latinh nào từ một bức ảnh. Tin tốt? Với Aspose OCR bạn có thể thực hiện trong vài dòng mã, và hướng dẫn này sẽ chỉ cho bạn cách thực hiện.
@@ -216,11 +212,6 @@ Hãy thử với các ngôn ngữ khác nhau, xử lý hàng loạt, hoặc tíc
 **Kiểm tra với:** Aspose.OCR 23.10 for Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -257,11 +248,3 @@ System.out.println(ocrResult.getText());
 - [Ví dụ Aspose Ocr Java Trích xuất Văn bản từ Hình ảnh với GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Phát hiện Ngôn ngữ Hình ảnh với Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Trích xuất Văn bản từ Form với Aspose Ocr Java Hướng dẫn hoàn chỉnh](/ocr/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

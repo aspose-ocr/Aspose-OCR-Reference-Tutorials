@@ -23,10 +23,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Asynchroniczny tutorial OCR
 url: /pl/net/text-recognition/extract-text-from-image-in-c-async-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny przewodnik C# Async OCR
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, które API wybrać? Nie jesteś sam. W wielu rzeczywistych projektach — pomyśl o skanerach faktur, aplikacjach do paragonów czy narzędziach szybkiego podglądu — możliwość wyciągnięcia tekstu ze zdjęcia jest codziennym wymogiem.  
@@ -49,8 +45,6 @@ W tym samouczku pokażemy Ci dokładnie, jak **wyodrębnić tekst z obrazu** prz
 - Przykładowy obraz PNG/JPG (`input.png`) umieszczony w folderze, do którego możesz odwołać się.
 
 Nie są wymagane dodatkowe biblioteki — Aspose zajmuje się ciężką pracą.
-
-![Extract text from image example](https://example.com/ocr-result.png "Screenshot showing extracted text – extract text from image")
 
 ## Krok 1 – Zainstaluj Aspose.OCR i skonfiguruj projekt
 
@@ -221,8 +215,3 @@ Masz teraz solidny, kompleksowy przykład, który pokazuje, jak **wyodrębnić t
 Gotowy na kolejny krok? Spróbuj zamienić obraz na PDF, eksperymentuj z różnymi językami lub przekieruj wynik OCR do indeksu wyszukiwania. Możliwości są praktycznie nieograniczone, a dzięki wzorcowi async nie blokujesz głównego wątku, gdy ciężka praca odbywa się w tle.
 
 Miłego kodowania i niech Twoje obrazy zawsze będą wystarczająco ostre, aby zapewnić dokładny OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Come correggere gli errori OCR usando un post‑processore personalizzato
   in Python. Impara a registrare, pulire il testo OCR, gestire l'output strutturato
   e rilasciare le risorse del modello.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -37,10 +37,6 @@ tags:
 title: Come correggere gli errori OCR con un post‑processore personalizzato in Python
 url: /it/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come correggere gli errori OCR con un post‑processor personalizzato in Python
 
@@ -218,8 +214,6 @@ Implementare questi consigli ti aiuta a mantenere una base di codice pulita e ga
 
 Di seguito trovi uno script autonomo che collega tutti i passaggi. Eseguilo con `python ocr_fix_pipeline.py`.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -227,8 +221,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Create a custom OCR post‑processor in Python with Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Clean OCR Text with a Custom OCR Post Processor – Full Python Guide](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [How to improve OCR accuracy with Aspose AI post‑processor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

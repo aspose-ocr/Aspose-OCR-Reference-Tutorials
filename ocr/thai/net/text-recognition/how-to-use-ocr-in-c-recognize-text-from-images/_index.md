@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – การจดจำข้อความจากรูปภาพ
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อแปลงภาพหน้าจอให้เป็นข้อความที่แก้ไขได้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้อง *จดจำข้อความจากรูปภาพ* แต่ไม่มีตัวอย่างที่ชัดเจนและพร้อมใช้งาน  
@@ -234,10 +230,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Spanish;
 พร้อมสำหรับความท้าทายต่อไปหรือยัง? ลองเพิ่มการครอปส่วนที่สนใจ, ผสานกับ Azure Blob storage, หรือส่งผลลัพธ์ OCR ไปยัง pipeline การประมวลผลภาษาธรรมชาติ ไม่จำกัดอะไรเลย และตอนนี้คุณมีพื้นฐานที่มั่นคงเพื่อสร้างต่อ
 
 ---
-
-![แผนภาพแสดงกระบวนการ OCR: โหลดไลเซนส์ → สร้างเอนจิน → โหลด image stream → จดจำ → แสดงข้อความผลลัพธ์](image-placeholder.png "วิธีใช้ OCR เพื่อจดจำข้อความจากรูปภาพ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

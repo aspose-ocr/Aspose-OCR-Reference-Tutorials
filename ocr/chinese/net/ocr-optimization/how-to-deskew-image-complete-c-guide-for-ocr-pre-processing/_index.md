@@ -20,10 +20,6 @@ title: 如何去除图像倾斜 – 完整的 C# OCR 预处理指南
 url: /zh/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 – 完整的 C# OCR 预处理指南
 
 是否曾经好奇 **如何校正图像倾斜** 的扫描文件会以奇怪的角度出现？你并不是唯一遇到这种情况的开发者；在把照片喂给 OCR 引擎时，很多人都会卡在这一步。好消息是，只需几行 C# 代码和 Aspose OCR，就能在一个整洁的流水线中完成校正、去噪和提升对比度——无需 Photoshop。
@@ -212,8 +208,3 @@ Hello World!
 有疑问或遇到仍然不配合的顽固图像？在下方留言，我们一起排查。祝编码愉快！
 
 ![如何校正图像倾斜示例](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

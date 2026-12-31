@@ -24,10 +24,6 @@ title: c# OCR tutorial – wsadowe przetwarzanie OCR dla zeskanowanych plików T
 url: /pl/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Przetwarzanie wsadowe OCR dla zeskanowanych plików TIFF
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst ze zeskanowanych dokumentów** bez ręcznego przepisywania wszystkiego? To właśnie **c# OCR tutorial** może rozwiązać. W tym przewodniku przeprowadzimy konwersję wielostronicowego TIFF‑a na przeszukiwalny tekst przy użyciu jednego, czystego wywołania — idealnego do przetwarzania wsadowego OCR.
@@ -191,8 +187,3 @@ Te elementy pozwalają zautomatyzować wprowadzanie danych, umożliwić pełnote
 Śmiało eksperymentuj — podmieniaj własne pliki obrazów, dostosowuj format wyjścia lub podłącz wyniki do bazy danych. Nie ma granic, gdy opanujesz podstawy OCR w C#.
 
 Miłego kodowania i niech Twoje skany zawsze będą ostre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Java OCR Maven 依存関係の追加方法と ROI の定義
 url: /ja/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR Maven 依存関係を追加し、ROI を定義する方法
 
 Java でテキストを**recognize text in Java**したいが、画像の特定部分にスキャンを限定したい場合、最初のステップは Aspose OCR 用の **java ocr maven dependency** を追加することです。このチュートリアルでは、Maven アーティファクトの追加、関心領域 (ROI) の設定、目的のテキスト抽出の手順を案内します—領収書、請求書、またはテキストが予測可能な位置にある任意の文書の処理に最適です。
@@ -205,10 +201,3 @@ ROI text: TOTAL $12.34
 - [Aspose Ocr Java クイックガイドで画像からテキストを抽出](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Java の例：領域からテキストを抽出](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [画像をロードして OCR で領域からテキストを抽出（Java）](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

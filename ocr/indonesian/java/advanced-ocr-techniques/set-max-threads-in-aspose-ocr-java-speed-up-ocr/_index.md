@@ -22,10 +22,6 @@ title: atur thread maksimum di Aspose OCR Java – Percepat OCR
 url: /id/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set max threads in Aspose OCR Java – Speed up OCR
 
 Pernah bertanya-tanya bagaimana cara **set max threads** saat menggunakan Aspose OCR di Java? Menetapkan max threads memungkinkan Anda **speed up OCR** dan **extract text image** file jauh lebih cepat pada mesin multi‑core. Pada tutorial ini kami akan membahas contoh lengkap yang siap dijalankan, menunjukkan cara mengonfigurasi pemrosesan paralel, mengapa hal itu penting, dan apa yang dapat Anda harapkan sebagai output.
@@ -183,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Visual Overview
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *Screenshot menampilkan panel `ProcessingSettings` tempat Anda dapat menyesuaikan jumlah thread dan mengaktifkan tiling.*
 
 ---
@@ -213,8 +207,3 @@ Jika Anda melebihi jumlah core fisik secara signifikan, OS akan melakukan contex
 
 1. **Profile First** – Jalankan baseline tanpa pengaturan paralel, lalu aktifkan `setMaxParallelThreads` dan bandingkan waktu.  
 2. **Batch Process** – Jika Anda memiliki puluhan gambar, alirkan mereka secara berurutan melalui `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

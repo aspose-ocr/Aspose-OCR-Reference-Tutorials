@@ -22,10 +22,6 @@ title: วิธีทำ OCR แบบแบตช์ใน C# – คู่ม
 url: /th/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ Batch OCR ใน C# – คู่มือครบวงจรสำหรับการสกัดข้อความจากรูปภาพ
 
 เคยสงสัยไหมว่า **how to batch OCR** ใบเสร็จสแกนหลายสิบใบโดยไม่ต้องเขียนโปรแกรมแยกสำหรับแต่ละไฟล์? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ความต้องการ **extract text from images** อย่างรวดเร็วและเชื่อถือได้เป็นปัญหาประจำวัน  
@@ -190,8 +186,3 @@ YOUR_DIRECTORY/doc3.tif: Shipping Manifest – Batch 07 – Items:
 คุณเพิ่งเรียนรู้ **how to batch OCR** ใน C# ด้วย `OcrEngine` ของ Aspose โดยการสร้างเอนจินครั้งเดียว, เตรียมรายการไฟล์รูปภาพ, และเรียก `RecognizeBatch` พร้อมคอลแบ็กแสดงตัวอย่างสั้น ๆ คุณสามารถ **extract text from images** ได้อย่างมีประสิทธิภาพในระดับใหญ่ ปรับตั้งค่าเอนจินเพื่อความแม่นยำสูงขึ้น, เพิ่มการจัดการข้อผิดพลาด, แล้วคุณก็มีไพป์ไลน์พร้อมผลิตสำหรับ **batch text extraction**  
 
 ขอให้เขียนโค้ดอย่างสนุกและขอให้การทำ OCR ของคุณเร็วและปราศจากข้อผิดพลาด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

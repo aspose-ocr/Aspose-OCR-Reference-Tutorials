@@ -31,10 +31,6 @@ title: Meluruskan Gambar Secara Otomatis di Java – Panduan Lengkap Aspose OCR
 url: /id/java/ocr-operations/auto-deskew-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Deskew Image di Java – Panduan Lengkap Aspose OCR
 
 Pernah bertanya-tanya bagaimana cara **auto deskew image** file sebelum menjalankan OCR? Mungkin Anda memotret sebuah kwitansi di atas meja yang miring, atau formulir yang dipindai datang dengan kemiringan halus, dan ekstraksi teks menjadi berantakan. Itu adalah masalah umum, terutama ketika Anda membutuhkan hasil **extract text OCR** yang dapat diandalkan untuk proses selanjutnya.
@@ -216,7 +212,6 @@ Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumenta
 
 ![Diagram illustrating automatic deskew of a tilted image before OCR extraction – auto deskew image process](auto-deskew-diagram.png "auto deskew image workflow")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -224,8 +219,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara menghitung sudut skew java menggunakan Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [mengenali teks gambar dengan Aspose OCR – Tutorial Java OCR Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

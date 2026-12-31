@@ -22,10 +22,6 @@ title: Aspose OCR में लाइसेंस फ़्लैग जां�
 url: /hi/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइसेंस फ़्लैग जाँचें – C# में Aspose OCR लाइसेंसिंग सत्यापित करें
 
 क्या आपने कभी सोचा है कि **check license flag** को Aspose OCR के लिए अनगिनत दस्तावेज़ों में खोदे बिना कैसे जाँचें? आप अकेले नहीं हैं। कई डेवलपर्स इस बात जानने की कोशिश में अटक जाते हैं कि उनका एप्लिकेशन पूर्ण लाइसेंस के साथ चल रहा है या मूल्यांकन मोड में फँसा हुआ है। अच्छी खबर? यह C# में एक‑लाइनर है, और आपको परिणाम तुरंत दिखेगा।
@@ -227,8 +223,3 @@ Press any key to exit...
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें। हैप्पी कोडिंग, और आपका OCR हमेशा पूरी तरह लाइसेंस्ड रहे! 
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

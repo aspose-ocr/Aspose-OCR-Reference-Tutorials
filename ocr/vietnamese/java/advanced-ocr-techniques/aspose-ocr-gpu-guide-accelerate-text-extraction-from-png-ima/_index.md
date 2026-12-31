@@ -24,10 +24,6 @@ title: 'Hướng dẫn aspose OCR GPU: Tăng tốc trích xuất văn bản từ
 url: /vi/java/advanced-ocr-techniques/aspose-ocr-gpu-guide-accelerate-text-extraction-from-png-ima/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr gpu – Trích xuất Văn bản Nhanh, Đáng Tin Cậy từ Ảnh PNG
 
 Bạn muốn tăng hiệu suất OCR với **aspose ocr gpu**? Với Aspose OCR GPU bạn có thể **nhận dạng văn bản từ hình ảnh** nhanh hơn rất nhiều nhờ tận dụng card đồ họa hỗ trợ CUDA. Hãy tưởng tượng xử lý một PNG độ phân giải cao trong vài giây thay vì vài phút—không còn chờ đợi kết quả nữa.  
@@ -217,7 +213,7 @@ Nếu không có GPU, bạn sẽ thấy “CPU” ở dòng cuối.
 
 ## Tổng Quan Trực Quan
 
-Dưới đây là sơ đồ nhanh về luồng dữ liệu—from tải PNG tới nhận lại văn bản thuần. Văn bản alt của ảnh chứa từ khóa chính cho SEO.
+Dưới đây là sơ đồ nhanh về luồng dữ liệu—from tải PNG tới nhận lại văn bản thuần.
 
 ![luồng công việc aspose ocr gpu – tải hình ảnh, bật GPU, nhận dạng văn bản]  
 
@@ -243,8 +239,3 @@ Những mở rộng này sẽ giúp bạn thành thạo **gpu accelerated ocr** 
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới—tôi sẽ sẵn sàng hỗ trợ bạn khắc phục.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

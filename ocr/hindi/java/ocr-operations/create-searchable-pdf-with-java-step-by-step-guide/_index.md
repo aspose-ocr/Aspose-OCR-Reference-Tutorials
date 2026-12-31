@@ -24,10 +24,6 @@ title: जावा के साथ खोज योग्य PDF बनाए�
 url: /hi/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Searchable PDF बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **searchable PDF** बनाना पड़ा है किसी कागज़ स्कैन से, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं; कई डेवलपर्स इस समस्या का सामना करते हैं जब उनके वर्कफ़्लो को टेक्स्ट‑सर्चेबल दस्तावेज़ों की जरूरत होती है, न कि स्थैतिक इमेज़ की। अच्छी खबर? कुछ ही लाइनों के Java कोड और Aspose OCR के साथ आप किसी भी स्कैन किए गए PDF को पूरी तरह searchable बना सकते हैं—बिना मैन्युअल OCR टूल्स के।
@@ -198,8 +194,3 @@ A: DPI बढ़ाएँ, भाषा बदलें, या Aspose.Imaging �
 अगला कदम? Aspose PDF के साथ **how to convert pdf** को अन्य फ़ॉर्मैट्स (DOCX, HTML) में बदलें, या **extract text from pdf** को नैचरल‑लैंग्वेज प्रोसेसिंग टास्क्स के लिए गहराई से एक्सप्लोर करें। आज आप जो searchable PDFs बनाते हैं, वे कल के पावरफ़ुल सर्च इंजन, डेटा‑माइनिंग स्क्रिप्ट्स, और एक्सेसिबल डॉक्यूमेंट आर्काइव्स की बुनियाद बनेंगे।
 
 Happy coding, and may your PDFs always be searchable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

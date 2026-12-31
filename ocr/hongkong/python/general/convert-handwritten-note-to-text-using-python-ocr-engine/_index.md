@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python 快速將手寫筆記轉換為文字。學習如何使用 OCR 從圖像提取文字，並在幾個步驟內啟用手寫辨識。
-draft: false
+draft: true
 keywords:
 - convert handwritten note to text
 - extract text from image using ocr
@@ -47,8 +47,7 @@ schemas:
     question: Can I recognize signatures?
   - answer: '`pytesseract` excels at printed text but often struggles with cursive.
       Engines that expose a dedicated *handwritten* mode (like the one we used) usually
-      incorporate a deep‑learning model trained on pen‑stroke datasets. ## Recap:
-      From Image to Editable String We’ve covered the entire pipeline to **co'
+      incorporate a deep‑learning model trained on pen‑stroke datasets.'
     question: How does this differ from `pytesseract`?
   type: FAQPage
 tags:
@@ -58,10 +57,6 @@ tags:
 title: 使用 Python OCR 引擎將手寫筆記轉換為文字
 url: /zh-hant/python/general/convert-handwritten-note-to-text-using-python-ocr-engine/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python OCR 引擎將手寫筆記轉換為文字
 
@@ -211,8 +206,6 @@ for file, txt in batch_results.items():
 
 ![手寫 OCR 結果顯示辨識文字的邊框 – 將手寫筆記轉換為文字](/images/handwritten_ocr_result.png)
 
-*Alt 文字包含主要關鍵字以利 SEO。*
-
 ## 常見問題
 
 **Q: 這在平板或手機拍攝的照片上也能使用嗎？**  
@@ -257,8 +250,3 @@ A: `pytesseract` 在印刷文字上表現優異，但對草寫常有困難。提
 - [使用 Aspose OCR 從圖像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [使用 Aspose.OCR 依語言 OCR 圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

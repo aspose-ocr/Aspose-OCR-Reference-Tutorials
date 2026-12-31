@@ -53,10 +53,6 @@ title: Jak provést převod obrazu na text v Javě pomocí Aspose OCR
 url: /cs/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést převod obrazu na text v Javě pomocí Aspose OCR
 
 Pokud potřebujete **image to text java** a také zjistit, jaký jazyk obrázek obsahuje, Aspose OCR to usnadňuje. V tomto tutoriálu se naučíte, jak nakonfigurovat engine, povolit automatické rozpoznávání jazyka, extrahovat prohledávatelný text z PNG a získat kód detekovaného jazyka – vše bez psaní vlastního modelu strojového učení.
@@ -328,10 +324,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

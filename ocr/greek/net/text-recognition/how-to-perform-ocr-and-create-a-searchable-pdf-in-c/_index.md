@@ -26,10 +26,6 @@ title: Πώς να κάνετε OCR και να δημιουργήσετε έν�
 url: /el/net/text-recognition/how-to-perform-ocr-and-create-a-searchable-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR και να Δημιουργήσετε ένα Αναζητήσιμο PDF σε C#
 
 Κάποτε χρειάστηκε να **εκτελέσετε OCR** σε ένα σαρωμένο έγγραφο αλλά δεν ήξερες πώς να μετατρέψεις το αποτέλεσμα σε αναζητήσιμο PDF; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν δουλεύουν με παλιά αρχεία TIFF ή PDF που περιέχουν μόνο εικόνες. Τα καλά νέα; Με λίγες γραμμές C# και τη βιβλιοθήκη Aspose.OCR, μπορείς να μετατρέψεις ένα TIFF ή οποιαδήποτε εικόνα σε πλήρως αναζητήσιμο PDF σε δευτερόλεπτα.
@@ -198,8 +194,3 @@ Console.WriteLine("First page text snippet: " + extracted.Substring(0, 100));
 Από εκεί μπορείς να πειραματιστείς με ρυθμίσεις γλώσσας, μαζική επεξεργασία μεγάλων αρχείων, ή να συνδυάσεις το αποτέλεσμα με άλλες εργασίες διαχείρισης PDF. Το ίδιο μοτίβο λειτουργεί για **tiff to searchable pdf**, **searchable pdf from image**, και ακόμη για σαρωμένα PDF.
 
 Έτοιμος για την επόμενη πρόκληση; Δοκίμασε να ενσωματώσεις OCR σε ένα web API ώστε οι χρήστες να ανεβάζουν σαρώσεις και να λαμβάνουν άμεσα αναζητήσιμα PDFs, ή εξερεύνησε OCR σε χειρόγραφες σημειώσεις χρησιμοποιώντας τις προχωρημένες ρυθμίσεις του `OcrEngine`. Οι δυνατότητες είναι απεριόριστες—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

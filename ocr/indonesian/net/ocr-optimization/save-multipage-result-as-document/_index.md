@@ -15,10 +15,6 @@ url: /id/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multipage
 
 ## Pendahuluan
@@ -160,10 +156,3 @@ Anda kini memiliki alur kerja lengkap yang siap produksi untuk **mengonversi gam
 **Terakhir Diperbarui:** 2026-04-29  
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

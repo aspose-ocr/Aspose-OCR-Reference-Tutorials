@@ -21,10 +21,6 @@ title: Aspose を使用したアラビア語テキストの OCR 方法 – C# OC
 url: /ja/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用した OCR アラビア文字の利用方法 – C# OCR サンプル
 
 Aspose を使用した OCR アラビア文字の利用方法は、看板やレシート、右から左へ書かれたグラフィックから可読文字を抽出したいときによくある質問です。ぼやけた店舗の写真を見て「文字が意味不明に見える」ことに悩んだことがあるなら、あなたは一人ではありません。このチュートリアルでは、**c# ocr example** を使って画像ファイルからテキストを抽出し、Aspose OCR ライブラリでアラビア文字を確実に認識する方法を順を追って解説します。
@@ -210,7 +206,7 @@ Aspose OCR は PDF から抽出したビットマップでも動作します。�
 
 ![Aspose OCR の使用例](/images/aspose-ocr-arabic.png "Aspose OCR の使用例 – C# コードスクリーンショット")
 
-上記のスクリーンショットは、フルサンプル実行後のコンソール出力を示しています。alt テキストに主要キーワードを含め、SEO 要件を満たしています。
+上記のスクリーンショットは、フルサンプル実行後のコンソール出力を示しています。
 
 ## よくある質問
 
@@ -218,8 +214,3 @@ Aspose OCR は PDF から抽出したビットマップでも動作します。�
 A: はい、Aspose.OCR は .NET Framework 4.5 以上をサポートしています。適切な DLL を参照すれば問題なく動作します。
 
 **Q: 画像がグレースケールの場合はどうすればいいですか**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

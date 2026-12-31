@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Μάθετε πώς να κάνετε OCR στην Python και να εξάγετε εύκολα κείμενο από
   εικόνα, να διαβάζετε κείμενο από σάρωση ή να εξάγετε κείμενο από τιμολόγιο χρησιμοποιώντας
   ένα απλό OcrEngine.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Πώς να κάνετε OCR στην Python – Εξαγωγή κειμένου γρήγορα
 url: /el/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να Εκτελέσετε OCR σε Python – Εξαγωγή Κειμένου Γρήγορα
 
@@ -229,8 +225,3 @@ if __name__ == "__main__":
 Τι ακολουθεί; Δοκιμάστε να τροφοδοτήσετε μια δέσμη αρχείων σε βρόχο, πειραματιστείτε με διαφορετικές γλώσσες, ή συνδέστε το αποτέλεσμα με μια βιβλιοθήκη δημιουργίας PDF για να δημιουργήσετε PDF με δυνατότητα αναζήτησης. Ο ουρανός είναι το όριο, και ο κώδικας που μόλις είδατε είναι μια στιβαρή βάση εκκίνησης.
 
 Έχετε ερωτήσεις σχετικά με συγκεκριμένη μορφή αρχείου ή χρειάζεστε βοήθεια για ρύθμιση των ορίων εμπιστοσύνης; Αφήστε ένα σχόλιο παρακάτω — χαρούμενοι να σας βοηθήσουμε να βελτιώσετε τη γραμμή OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C# ile OCR Kullanarak Görüntüden Aranabilir PDF Oluşturma – Tam Kı
 url: /tr/net/text-recognition/create-searchable-pdf-from-image-with-ocr-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden OCR ile Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tarayıcıdan alınmış faturalar, makbuzlar ya da el yazısı notlardan **aranabilir PDF** dosyaları oluşturmanız gerektiğinde hiç zorlandınız mı? Tek başınıza değilsiniz—geliştiriciler belge‑yönetim hatları oluştururken bu engelle sık sık karşılaşıyor. İyi haber? Aspose.OCR ile **görüntüyü PDF’ye dönüştürebilir**, orijinal resmi gömebilir ve çıktı DPI’sını kontrol edebilirsiniz; hepsi birkaç C# satırıyla.
@@ -194,8 +190,3 @@ Kenarlık durumları, lisanslama veya performans ayarları hakkında soruların�
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

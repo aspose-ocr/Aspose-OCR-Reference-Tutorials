@@ -10,10 +10,6 @@ url: /nl/net/text-recognition/get-result-as-json/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verkrijg resultaat als JSON in OCR‑beeldherkenning
 
 ## Inleiding
@@ -127,10 +123,3 @@ Door deze stappen te volgen, weet je nu **hoe je Aspose** OCR kunt gebruiken om 
 **Auteur:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

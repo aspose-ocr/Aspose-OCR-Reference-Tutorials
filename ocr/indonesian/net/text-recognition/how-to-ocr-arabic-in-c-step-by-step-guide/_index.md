@@ -25,10 +25,6 @@ title: Cara OCR Bahasa Arab di C# – Panduan Langkah demi Langkah
 url: /id/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR Bahasa Arab di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya **cara OCR Bahasa Arab** dalam aplikasi .NET? Dalam tutorial ini kami akan membahas langkah‑langkah tepat untuk **mengekstrak teks Arab** dari sebuah gambar menggunakan Aspose OCR. Baik Anda sedang membangun pemindai multibahasa atau hanya perlu mengambil tanda Arab ke dalam basis data, prosesnya cukup sederhana setelah Anda memiliki komponen yang tepat.
@@ -219,8 +215,3 @@ Setiap topik tersebut berlandaskan pada konsep inti yang sama yaitu **load image
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi Aspose.OCR untuk opsi konfigurasi yang lebih mendalam.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

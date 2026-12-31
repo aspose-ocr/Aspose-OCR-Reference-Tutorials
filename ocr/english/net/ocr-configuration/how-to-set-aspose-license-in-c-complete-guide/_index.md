@@ -63,10 +63,6 @@ title: How to set Aspose license in C# – step‑by‑step guide
 url: /net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set Aspose license in C# – step‑by‑step guide
 
 If you need to **set Aspose license in C#** without leaving a loose `.lic` file next to your executable, you’re in the right place. Embedding the license inside your assembly keeps deployments tidy, protects the license from accidental loss, and guarantees the OCR engine runs in fully‑licensed mode every time. In this tutorial you’ll learn how to embed the license file, retrieve the manifest resource stream, and apply the license to `OcrEngine` – all in pure C#.
@@ -299,9 +295,3 @@ License active: True
 - [Read Embedded Resource In Net Complete Guide To Set Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [How To Apply License In Aspose Ocr Step By Step C Guide](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [How To Batch Ocr In C With Aspose Ocr Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

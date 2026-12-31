@@ -53,10 +53,6 @@ title: Java’da görüntüden metin tanıma – tam OCR rehberi
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden metin tanıma Java’da – tam OCR rehberi
 
 Java uygulamasında **görüntüden metin tanıma** ihtiyacınız varsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Rehberin sonunda görüntü dosyalarından metin çıkarabilecek, OCR doğruluğunu artırabilecek ve çok çekirdekli ve GPU desteğiyle PNG varlıkları üzerinde OCR çalıştırabileceksiniz.
@@ -218,8 +214,6 @@ Motor zaten çok çekirdekli ve GPU için yapılandırıldığı için, bu döng
 
 Her şeyi bir araya getirerek, IDE'ye kopyalayıp yapıştırabileceğiniz, uygun Maven bağımlılığını ekleyebileceğiniz ve hemen çalıştırabileceğiniz bağımsız bir sınıf:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -227,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Modu ile Java’da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [image to text java: Aspose.OCR ile Görüntüyü Metne Dönüştürme](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

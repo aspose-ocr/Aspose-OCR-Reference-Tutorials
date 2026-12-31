@@ -28,10 +28,6 @@ title: OCR licenc betöltése Pythonban – Teljes lépésről‑lépésre útmu
 url: /hu/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR licenc betöltése Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondoltad már, hogyan **load OCR license**‑t lehet betölteni az alkalmazás újraindítása nélkül? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a licencfájl futás közben megváltozik, és elkerülhetetlen hibákat próbál megoldani. Ebben az útmutatóban végigvezetünk a pontos kódon, amellyel betöltheted az OCR licencet, majd **apply updated license**‑t alkalmazhatod menet közben, és végül **set license file**‑t helyesen állíthatod be, hogy az OCR motorod boldog maradjon.
@@ -186,8 +182,6 @@ Most már van egy újrahasználható segédfüggvényed, amely **set license fil
 
 ## Vizualizált összefoglaló
 
-![Diagram, amely bemutatja, hogyan töltsd be az OCR licencet Pythonban és alkalmazz friss licencet újraindítás nélkül](https://example.com/images/load-ocr-license-diagram.png "OCR licenc betöltési munkafolyamat")
-
 *Alt text:* **Diagram, amely bemutatja, hogyan töltsd be az OCR licencet Pythonban** – a kép ábrázolja a folyamatot az első `set_license` hívástól a friss licenc alkalmazásáig és a validitás ellenőrzéséig.
 
 ---
@@ -207,8 +201,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állíts be Aspose OCR licencet és ellenőrizd Java-ban](/ocr/english/java/ocr-basics/set-license/)
 - [Hogyan OCR-elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerj ki szöveget TIFF-ből Aspose.OCR Java-hoz](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

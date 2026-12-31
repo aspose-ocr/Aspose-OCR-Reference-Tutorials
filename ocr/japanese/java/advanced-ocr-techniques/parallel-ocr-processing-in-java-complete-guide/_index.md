@@ -43,10 +43,6 @@ title: Javaでの並列OCR処理 – 完全ガイド
 url: /ja/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java における並列 OCR 処理 – 完全ガイド
 
 大量のマルチページ TIFF ファイルをスケールさせる方法が分からず、**並列 OCR 処理**が必要だったことはありませんか？ あなただけではありません—開発者は数百ページに及ぶドキュメントの単一スレッドスキャンが遅いことに常に頭を悩ませています。
@@ -66,8 +62,6 @@ url: /ja/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-g
 外部サービスは不要、隠された魔法もなし—今日すぐに実行できる純粋な Java コードだけです。
 
 ---
-
-![Parallel OCR processing architecture diagram "Parallel OCR processing architecture diagram"](https://example.com/parallel-ocr-diagram.png "Parallel OCR processing architecture diagram")
 
 *Alt text: Parallel OCR processing アーキテクチャ図（複数のスレッドが TIFF 画像のページを処理する様子）*
 
@@ -221,8 +215,3 @@ Java で **並列 OCR 処理** パイプラインを構築し、**TIFF からテ
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

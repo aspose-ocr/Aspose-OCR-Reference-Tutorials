@@ -13,10 +13,6 @@ keywords:
 - custom OCR dictionary
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Improve OCR Accuracy with Spell Checking in Images
 
 When you work with Optical Character Recognition (OCR), the ultimate goal is to **improve OCR accuracy** so that the extracted text matches the original image perfectly. Misspelled words are a common source of errors, especially when the source image is noisy or contains unusual fonts. Aspose.OCR for .NET offers built‑in spell‑checking capabilities that not only correct those mistakes but also let you extend the engine with custom dictionaries. In this tutorial you’ll learn how to use spell checking to boost OCR results, see the before‑and‑after output, and discover how to tailor the correction process to your specific language needs.
@@ -166,10 +162,3 @@ A5: Visit the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) for communit
 **Last Updated:** 2026-04-29  
 **Tested With:** Aspose.OCR for .NET latest version  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-01-12
 description: OCR nasıl yapılır ve görüntü hızlıca metne dönüştürülür. Özel karakterleri
   tanımayı, görüntüden metin çıkarmayı ve tam bir Python örneğiyle OCR için görüntüyü
   yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - convert image to text
@@ -22,10 +22,6 @@ tags:
 title: Python'da OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/python/general/how-to-perform-ocr-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python’da OCR Nasıl Yapılır – Adım‑Adım Kılavuz
 
@@ -228,8 +224,3 @@ Sırada ne var? Şunları deneyin:
 - OCR adımını bir Flask API’sine entegre edip diğer hizmetlerin kullanımına açın.  
 
 Herhangi bir sorunla karşılaşırsanız, çoğu OCR kütüphanesinin aktif bir topluluğu vardır — “ocr library language pack installation” gibi anahtar kelimelerle arama yapın ya da aşağıya yorum bırakın. Kodlamanın tadını çıkarın, ve resimleri aranabilir metne dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

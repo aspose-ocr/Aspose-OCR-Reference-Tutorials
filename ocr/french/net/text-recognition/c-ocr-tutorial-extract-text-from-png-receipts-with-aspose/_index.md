@@ -48,10 +48,6 @@ title: 'c# tutoriel OCR : Extraire le texte des reçus PNG avec Aspose'
 url: /fr/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR c# – Extraire du texte des reçus PNG avec Aspose
 
 Vous avez déjà eu besoin d'un **c# OCR tutorial** qui fonctionne réellement sans passer des heures à googler ? Vous êtes au bon endroit. Dans ce guide, nous allons **load image file c#**, **recognize png text**, et **read receipt OCR** results, tout en vous montrant comment **perform OCR image** processing avec Aspose OCR.
@@ -211,8 +207,3 @@ Bon codage, et que vos reçus soient toujours lisibles !
 - [Extraire le texte d'image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraire du texte d'image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
 - [Comment utiliser l'OCR - Reconnaître une image sans détection de zone de texte](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

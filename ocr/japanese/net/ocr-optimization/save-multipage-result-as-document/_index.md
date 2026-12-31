@@ -14,10 +14,6 @@ url: /ja/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像をPDFに変換 C# – 複数ページのOCR結果を保存
 
 ## はじめに
@@ -160,10 +156,3 @@ A: はい、ランタイムがバージョン要件を満たす限り、Azure Fu
 **最終更新日:** 2026-04-29  
 **テスト環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

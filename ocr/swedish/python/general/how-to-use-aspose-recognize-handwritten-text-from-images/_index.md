@@ -23,10 +23,6 @@ title: 'Hur man använder Aspose: Känn igen handskriven text från bilder'
 url: /sv/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose: Känna igen handskriven text från bilder
 
 Har du någonsin behövt **läsa handskrivna anteckningar** som finns i ett foto men inte vet var du ska börja? Du är inte ensam—utvecklare kämpar ständigt med att omvandla en suddig mötesritning till sökbar text. Den goda nyheten? **How to use Aspose** för detta jobb är ganska enkelt, särskilt med Aspose OCR‑biblioteket för Python.
@@ -37,7 +33,7 @@ I den här handledningen går vi igenom hur man konverterar en handskriven bild 
 
 - Python 3.8 eller nyare (koden använder f‑strings, så äldre versioner räcker inte).
 - En aktiv Aspose OCR‑licens eller en tillfällig utvärderingsnyckel (Handwritten‑paketet är ett separat tillägg).
-- Paketet `aspose-ocr` installerat via `pip install aspose-ocr`
+- Paketet `aspose-ocr` installerat via `pip install aspose-ocr-python-net`
 - En exempelbild (`meeting.jpg`) som innehåller tydliga handskrivna anteckningar
 
 Om något av detta låter obekant, panik inte—att installera paketet och skaffa en provnyckel tar bara en minut.
@@ -50,7 +46,7 @@ Först, låt oss få biblioteket på vårt system och importera de nödvändiga 
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -177,8 +173,3 @@ Vi har gått igenom hela arbetsflödet för **how to use Aspose** för att **rec
 Redo för nästa utmaning? Försök att mata OCR‑utdata i en sökbar databas, eller kombinera den med en transkriptionstjänst för att skapa ett fulltextarkiv av alla dina mötesklotter. Möjligheterna är oändliga, och Aspose gör det tunga arbetet smärtfritt.
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

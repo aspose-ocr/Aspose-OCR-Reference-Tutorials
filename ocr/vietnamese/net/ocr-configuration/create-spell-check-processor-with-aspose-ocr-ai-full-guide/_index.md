@@ -63,10 +63,6 @@ title: Tạo Bộ Xử Lý Kiểm Tra Chính Tả với Aspose OCR AI – Hướ
 url: /vi/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bộ Xử Lý Kiểm Tra Chính Tả với Aspose OCR AI – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **tạo bộ xử lý kiểm tra chính tả** cho quy trình OCR của mình nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá tài liệu, đầu ra OCR thô thường chứa rất nhiều lỗi chính tả, và việc sửa chúng thủ công làm mất đi mục đích của tự động hoá.
@@ -298,8 +294,6 @@ This is an example
 
 Nếu mô hình cần được tải về, bạn sẽ thấy một dòng log ngắn như:
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập tới các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -307,8 +301,3 @@ Các hướng dẫn sau đây đề cập tới các chủ đề liên quan ch�
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

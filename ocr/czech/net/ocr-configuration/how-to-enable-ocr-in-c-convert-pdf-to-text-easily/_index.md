@@ -23,10 +23,6 @@ title: Jak povolit OCR v C# – Snadno převést PDF na text
 url: /cs/net/ocr-configuration/how-to-enable-ocr-in-c-convert-pdf-to-text-easily/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit OCR v C# – Jednoduše převést PDF na text
 
 Jak povolit OCR v C# je otázka, kterou si klade mnoho vývojářů, když potřebují získat text z PDF souborů. Pokud jste někdy zírali na naskenovanou fakturu a přemýšleli *„Jak získat ten text, aniž bych ho musel přepisovat?“*, jste na správném místě. V tomto tutoriálu projdeme kompletní, připravené řešení, které nejen ukazuje **jak povolit OCR**, ale také demonstruje **jak převést PDF na text**, **jak extrahovat text** z vícejazyčných dokumentů a **jak rozpoznat obsah PDF** pomocí C#.
@@ -219,8 +215,3 @@ Probrali jsme **jak povolit OCR** v C#, ukázali vám, jak **převést PDF na te
 Další kroky? Zkuste přidat jazykové příznaky pro čínštinu nebo korejštinu, pohrát si s `ImageProcessingOptions` pro špinavé skeny, nebo nasměrovat extrahovaný text do pipeline zpracování přirozeného jazyka. Všechny tyto rozšíření stále spočívají na stejném základním principu: **jak povolit OCR** správně na začátku.
 
 Šťastné kódování a ať jsou vaše PDF vždy prohledávatelná!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Hindi-Text aus Bildern mit Aspose OCR extrahieren – Komplettanleitung
 url: /de/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi-Text aus Bildern mit Aspose OCR extrahieren – Komplettanleitung
 
 Haben Sie jemals **Hindi-Text** aus einem Foto extrahieren müssen, waren sich aber nicht sicher, welcher Bibliothek Sie vertrauen können? Mit Aspose OCR können Sie **Hindi-Text** in nur wenigen Zeilen C# extrahieren und das SDK die schwere Arbeit erledigen lassen.  
@@ -208,8 +204,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

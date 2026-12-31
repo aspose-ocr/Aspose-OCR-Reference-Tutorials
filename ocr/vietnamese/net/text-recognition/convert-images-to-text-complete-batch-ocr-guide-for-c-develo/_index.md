@@ -25,10 +25,6 @@ title: Chuyển Đổi Hình Ảnh Thành Văn Bản – Hướng Dẫn OCR Hàn
 url: /vi/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành Văn Bản – Hướng Dẫn OCR Hàng Loạt Hoàn Chỉnh cho Các Nhà Phát Triển C#  
 
 Bạn đã bao giờ cần **convert images to text** nhưng cảm thấy bế tắc ở câu hỏi “làm sao tôi xử lý toàn bộ thư mục?” chưa? Bạn không đơn độc. Trong nhiều dự án thực tế—như số hoá hoá đơn, lưu trữ biên nhận, hoặc thậm chí quét ghi chú viết tay—các nhà phát triển phải **extract text from images** hàng loạt, không phải từng tệp một.  
@@ -209,8 +205,3 @@ Chúng tôi đã bao phủ mọi thứ bạn cần để **convert images to tex
 Bước tiếp theo? Hãy thử nối các tệp `.txt` đã tạo vào một công cụ tìm kiếm toàn văn như **Lucene.NET**, hoặc đưa chúng vào pipeline machine‑learning để phân tích cảm xúc. Bạn cũng có thể khám phá **save OCR as text** ở các định dạng khác (CSV, JSON) để phù hợp hơn với mô hình dữ liệu downstream.
 
 Chúc lập trình vui vẻ, và hy vọng các hình ảnh của bạn luôn chuyển thành văn bản sạch, có thể tìm kiếm!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Laden Sie Bild‑OCR schnell mit Python. Lernen Sie, wie man eine OCR‑Engine
   erstellt, Fehler behandelt und Text in einer Schritt‑für‑Schritt‑Anleitung extrahiert.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -22,10 +22,6 @@ tags:
 title: Bild laden OCR – OCR‑Engine in Python erstellen – Vollständiger Leitfaden
 url: /de/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bild‑OCR laden – OCR‑Engine in Python erstellen
 
@@ -246,8 +242,3 @@ Denke daran: Eine robuste OCR‑Lösung hängt nicht nur von der gewählten Bibl
 - Integriere die OCR‑Ausgabe in eine Datenbank oder einen Suchindex für Dokumenten‑Retrieval‑Anwendungsfälle.
 
 Hast du Fragen oder bist auf einen kniffligen Edge‑Case gestoßen? Hinterlasse unten einen Kommentar und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

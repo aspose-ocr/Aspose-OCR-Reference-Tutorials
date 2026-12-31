@@ -64,10 +64,6 @@ title: Cách trích xuất văn bản từ JPG bằng hướng dẫn OCR C#
 url: /vi/net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ JPG bằng hướng dẫn OCR C# 
 
 Nếu bạn cần trích xuất văn bản từ các hình ảnh JPG trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ tải một hình ảnh để OCR, đặt ngôn ngữ OCR và lấy văn bản đã nhận dạng bằng Aspose.OCR — tất cả trong một chương trình C# độc lập.
@@ -299,8 +295,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh trong C# – OCR Offline với Aspose (Hướng dẫn từng bước)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Trích xuất Văn bản từ Hình ảnh trong C# – Hướng dẫn Aspose OCR đầy đủ](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

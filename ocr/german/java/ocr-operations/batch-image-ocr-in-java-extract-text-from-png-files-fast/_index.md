@@ -23,10 +23,6 @@ title: Batch-Bild-OCR in Java – Text schnell aus PNG-Dateien extrahieren
 url: /de/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch Image OCR in Java – Text schnell aus PNG‑Dateien extrahieren
 
 Hatten Sie schon einmal das Bedürfnis, **Batch‑Image‑OCR** auf einem Ordner mit PNG‑Scans auszuführen, waren sich aber wegen der Geschwindigkeit unsicher? Sie sind nicht allein. In vielen realen Projekten – Rechnungsdigitalisierung, Archivierung gescannter Bücher oder Verarbeitung von Quittungen – müssen Entwickler **Text aus PNG**‑Bildern schnell und zuverlässig **extrahieren**.  
@@ -227,8 +223,3 @@ Bereit für den nächsten Schritt? Wechseln Sie die Sprache zu Französisch, exp
 Viel Spaß beim Coden und möge Ihre Textextraktion schnell und präzise sein! 
 
 ![Diagram showing parallel OCR workers handling multiple PNG files](/images/batch-ocr-diagram.png){: .center alt="Diagramm, das parallele OCR‑Worker zeigt, die mehrere PNG‑Dateien verarbeiten"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

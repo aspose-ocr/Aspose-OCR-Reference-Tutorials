@@ -24,10 +24,6 @@ title: PNG'den Metin Çıkarma – Tam C# Toplu OCR Öğreticisi
 url: /tr/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG'den Metin Çıkarma – Tam C# Toplu OCR Öğreticisi
 
 Hiç **PNG'den metin çıkarma** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, ekran görüntüsü klasöründe OCR yapmaya ilk kez çalıştığında bu duvara çarpar. İyi haber şu ki, birkaç satır C# ve Aspose OCR ile görüntüleri metne dönüştürebilir, PNG dosyalarını okuyabilir, görüntüler üzerinde döngü kurabilir ve her şeyi tek seferde toplu‑işlem yapabilirsiniz.  
@@ -275,8 +271,3 @@ Bir sonraki adımları merak ediyorsanız, şunları deneyin:
 
 - Diğer formatlar (JPG, BMP) için **görüntüleri metne dönüştür**  
 - ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

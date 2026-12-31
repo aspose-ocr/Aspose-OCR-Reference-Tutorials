@@ -24,10 +24,6 @@ title: استخراج النص من الصورة باستخدام C# – دلي�
 url: /ar/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – دليل OCR الكامل
 
 هل احتجت يوماً إلى **extract text from image** لكن النتائج كانت مليئة بالأخطاء؟ لست وحدك؛ صورة مشوشة أو مائلة يمكن أن تحول حتى أفضل محرك OCR إلى لعبة تخمين. الخبر السار؟ مع بعض خطوات ما قبل المعالجة يمكنك تحسين الدقة بشكل كبير والحصول أخيراً على نص نظيف وقابل للبحث.
@@ -44,8 +40,6 @@ url: /ar/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 هذا كل شيء. لا مكتبات إضافية، ولا أطر معالجة صور ثقيلة. Aspose.OCR يأتي مع فلاتر مدمجة تغطي أكثر المشاكل شيوعاً.
 
 ---
-
-![مخطط يوضح خط أنابيب OCR – تحميل الصورة، ما قبل المعالجة، التعرف، إخراج النص](https://example.com/ocr-pipeline.png "استخراج النص من الصورة باستخدام Aspose OCR")
 
 *نص بديل للصورة: توضيح خط أنابيب Aspose OCR لاستخراج النص من الصورة.*
 
@@ -228,8 +222,3 @@ class OcrDemo
 هل أنت مستعد للتحدي التالي؟ جرّب إدخال النص المستخرج في فهرس بحث نص كامل، أو جرب مع الملاحظات المكتوبة يدوياً بتعديل قوة الـ denoise. السماء هي الحد عندما تتقن أساسيات ما قبل معالجة OCR.
 
 إذا وجدت هذا الدليل مفيداً، أعطه نجمة على GitHub، شاركه مع زميل، أو اترك تعليقاً أدناه. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

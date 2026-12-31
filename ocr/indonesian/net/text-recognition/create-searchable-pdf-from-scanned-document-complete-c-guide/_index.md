@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari Dokumen Pindai – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Dokumen yang Dipindai – Panduan Lengkap C#
 
 Pernah perlu **membuat PDF yang dapat dicari** dari hasil pemindaian kertas tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan yang sama ketika pertama kali menghadapi tumpukan PDF yang hanya berisi gambar. Kabar baiknya, dengan beberapa baris kode C# dan Aspose OCR Anda dapat **mengonversi PDF yang dipindai**, mengekstrak teks tersembunyi, dan menghasilkan file yang berperilaku seperti PDF asli mana pun.  
@@ -42,8 +38,6 @@ Dalam tutorial ini kami akan membahas seluruh proses—cara **mengenali teks PDF
 - IDE favorit (Visual Studio, Rider, atau VS Code)  
 
 Itu saja—tanpa layanan eksternal, tanpa alat baris perintah yang berantakan. Mari kita mulai.
-
-![Buat contoh PDF yang dapat dicari](https://example.com/create-searchable-pdf.png "buat contoh pdf yang dapat dicari")
 
 ## Langkah 1 – Siapkan Proyek Anda dan Instal Aspose.OCR
 
@@ -244,8 +238,3 @@ Kami telah membahas semua yang Anda perlukan untuk **membuat PDF yang dapat dica
 Apa selanjutnya? Coba proses batch dalam layanan latar belakang, bereksperimen dengan pra‑pemrosesan gambar khusus, atau beri input teks yang diekstrak ke mesin pencari full‑text. Langit adalah batasnya setelah Anda menguasai dasar **cara OCR PDF**.  
 
 Jika Anda menemukan panduan ini bermanfaat, bagikan, tinggalkan komentar dengan kasus penggunaan Anda, atau jelajahi tutorial lain kami tentang manipulasi PDF dan otomatisasi dokumen. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

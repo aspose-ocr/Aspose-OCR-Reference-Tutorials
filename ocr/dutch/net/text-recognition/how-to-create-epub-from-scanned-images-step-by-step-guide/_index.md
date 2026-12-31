@@ -25,10 +25,6 @@ title: Hoe maak je een ePub van gescande afbeeldingen – Stapsgewijze gids
 url: /nl/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe ePub te maken van gescande afbeeldingen – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je ePub kunt maken** van een foto van een boekpagina? Je bent niet de enige. Veel ontwikkelaars moeten legacy papieren boeken omzetten naar digitale ePub‑bestanden, maar het proces voelt vaak als een puzzel zonder afbeelding.  
@@ -287,9 +283,3 @@ Probeer nu de tutorial uit te breiden: voeg een inhoudsopgave toe, embed de orig
 --- 
 
 *Afbeelding die de workflow illustreert (alt‑tekst: “hoe ePub te maken van gescande afbeelding met Aspose OCR en ePub bibliotheken”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

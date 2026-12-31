@@ -52,10 +52,6 @@ title: Estrai il testo dal modulo con Aspose OCR Java – Guida completa
 url: /it/java/advanced-ocr-techniques/extract-text-from-form-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da un modulo con Aspose OCR Java – Guida completa
 
 Hai mai avuto bisogno di **estrarre testo da un modulo** ma non eri sicuro di come mirare solo ai campi che ti interessano? Non sei solo—la maggior parte degli sviluppatori si imbatte nello stesso ostacolo quando un modulo scansionato presenta uno sfondo rumoroso o margini indesiderati. La buona notizia? Con Aspose OCR per Java puoi concentrarti su un rettangolo specifico, correggere automaticamente la rotazione e ottenere testo pulito in poche righe.
@@ -251,8 +247,3 @@ Qual è il prossimo passo? Prova ad ampliare la ROI per catturare più campi, sp
 - [Estrai immagini di testo – Nozioni di base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Estrai testo da immagine Java con Aspose.OCR modalità rilevamento aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Come fare OCR su testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak extrahovat text z JPG obrázku pomocí OCR v Pythonu
 url: /cs/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z JPG obrázku pomocí Python OCR
 
 Pokud potřebujete rychle **extrahovat text z JPG obrázku**, tento průvodce vám ukáže kompletní workflow v Pythonu, který kombinuje základní OCR s korekcí řízenou AI. Na konci tutoriálu budete mít připravený skript, který poskytne čistý, prohledávatelný text z libovolné JPG fotografie.
@@ -215,10 +211,4 @@ Zde můžete:
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Převést obrázek na text: Extrahovat text z obrázku pomocí Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Jak spustit OCR na fakturách – Extrahovat text z obrázku pomocí Pythonu](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Guide du jeu de caractères OCR : apprenez à utiliser le moteur OCR pour
   répertorier les caractères pris en charge pour les scripts latin et cyrillique avec
   des exemples Python complets.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Jeu de caractères OCR – Récupérer et utiliser le moteur OCR en Python
 url: /fr/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jeu de caractères OCR – Récupérer et utiliser le moteur OCR en Python
 
@@ -227,7 +223,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Que devriez‑vous apprendre ensuite ?
 
@@ -236,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Tutoriel Aspose OCR – Reconnaissance optique de caractères](/ocr/english/)
 - [Post‑traitement OCR – Obtenir les choix de caractères](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Comment définir la valeur de seuil dans la reconnaissance d’image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

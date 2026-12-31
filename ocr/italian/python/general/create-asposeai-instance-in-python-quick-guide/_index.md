@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Crea facilmente un'istanza di AsposeAI in Python. Scopri come configurare
   la libreria Aspose AI con impostazioni predefinite e un callback di logging opzionale.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -56,10 +56,6 @@ tags:
 title: Crea un'istanza AsposeAI in Python – Guida rapida
 url: /it/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Crea un'istanza AsposeAI in Python – Guida rapida
 
@@ -266,8 +262,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Estrai testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF Documents with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

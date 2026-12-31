@@ -46,10 +46,6 @@ title: วิธีดึงข้อความจากรูปภาพใ�
 url: /th/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากรูปภาพใน Java ด้วยการทำ OCR แบบเป็นชุด
 
 หากคุณต้องการ **ดึงข้อความจากรูปภาพ** อย่างรวดเร็วโดยไม่ต้องเขียนลูปสำหรับแต่ละไฟล์ การทำ OCR แบบเป็นชุด (batch OCR) คือคำตอบ ในหลายโครงการจริง ๆ คุณอาจได้รับโฟลเดอร์ที่เต็มไปด้วยสแกน—ใบเสร็จ PNG, ภาพหน้าจอ JPG, หรือไฟล์ TIFF หลายหน้า—และคุณต้องแปลงเป็นข้อความที่ค้นหาได้ Aspose OCR ช่วยให้คุณทำเช่นนั้นได้ด้วยการเรียกเมธอดเดียวที่ประมวลผลไฟล์ PNG, JPG, และ TIFF พร้อมกัน ประหยัดทั้งเวลาในการพัฒนาและการใช้ CPU
@@ -291,20 +287,12 @@ A: รองรับไฟล์รูปภาพแต่ละไฟล์�
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested with:** Aspose OCR 24.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-18  
+**ทดสอบด้วย:** Aspose OCR 24.9 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 
 - [Extract Text from Images – OCR Basics for Java](/ocr/java/ocr-basics/)
 - [How To Batch Ocr In Java Complete Guide To Extract Text From](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

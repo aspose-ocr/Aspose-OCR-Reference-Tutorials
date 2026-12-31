@@ -14,10 +14,6 @@ url: /zh-hant/net/ocr-optimization/save-multipage-result-as-document/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將圖像轉換為 PDF C# – 儲存多頁 OCR 結果
 
 ## 簡介
@@ -159,10 +155,3 @@ A: 可以，該函式庫可在任何 .NET 執行環境上運作，包括 Azure F
 **最後更新:** 2026-04-29  
 **測試環境:** Aspose.OCR 24.11 for .NET  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

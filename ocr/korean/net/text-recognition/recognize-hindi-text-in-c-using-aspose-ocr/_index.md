@@ -23,10 +23,6 @@ title: Aspose OCR를 사용하여 C#에서 힌디어 텍스트 인식
 url: /ko/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR을 사용하여 힌디어 텍스트 인식하기
 
 스캔한 영수증에서 **힌디어 텍스트를 인식**해야 했지만, 비라틴 스크립트를 처리할 수 있는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 가장 큰 장애물은 OCR 엔진 자체가 아니라, 올바른 모델이 다운로드되고 캐시되도록 *set OCR language*를 설정하는 방법을 찾는 것입니다.
@@ -175,8 +171,6 @@ class LanguageModuleExample
 
 ## 시각적 개요 (선택 사항)
 
-![힌디어 텍스트 인식 흐름도](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR을 사용한 힌디어 텍스트 인식 흐름을 보여주는 다이어그램")
-
 *Alt text:* *힌디어 텍스트 인식 흐름도* – 이 이미지는 엔진 초기화, 언어 설정, 리소스 다운로드 및 텍스트 추출을 보여줍니다.
 
 ---
@@ -215,8 +209,3 @@ class LanguageModuleExample
 여기서부터 배치 처리 실험, 번역 API 통합, 혹은 영수증에서 힌디어 데이터를 자동으로 추출하는 작은 데스크톱 스캐너 구축까지 시도해 볼 수 있습니다.
 
 저품질 스캔 처리나 다중 언어 팩 결합에 대한 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: 내장된 맞춤법 검사기로 AI 생성 텍스트를 즉시 정리하세요. 맞춤법 검사를 활성화하고, 후처리기를 적용하며, AI 텍스트를
   몇 분 안에 자동 교정하는 방법을 알아보세요.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -22,10 +22,6 @@ tags:
 title: AI 생성 텍스트 정리 – 맞춤법 검사 및 자동 교정 활성화
 url: /ko/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Enable Spellcheck and Auto‑Correct
 
@@ -170,8 +166,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 아래는 원시 출력에서 정제된 텍스트로 변환되는 과정을 보여주는 간단한 흐름도입니다.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt text:* clean ai generated text workflow
 
 ## Recap: Why This Matters
@@ -193,8 +187,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! If you run into any quirks while **cleaning AI generated text**, drop a comment below or ping me on Twitter. Let’s keep those outputs sparkling.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

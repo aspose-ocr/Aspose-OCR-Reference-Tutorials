@@ -45,10 +45,6 @@ title: Elaborazione OCR batch in Python – Guida completa alla programmazione
 url: /it/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione OCR Batch in Python – Guida Completa alla Programmazione
 
 Ti è mai capitato di aver bisogno di **elaborazione OCR batch** ma non sapevi come eseguirla in modo efficiente su decine di pagine scansionate? Non sei l'unico: gli sviluppatori spesso si trovano di fronte a un ostacolo quando cercano di estrarre testo da un lotto di immagini senza sovraccaricare la CPU.  
@@ -227,8 +223,6 @@ Esegui lo script con `python batch_ocr.py` e osserva il terminale riempirsi di s
 
 ## Panoramica Visiva
 
-![Diagramma del flusso di elaborazione OCR batch](image-placeholder.png "Diagramma che illustra i passaggi dell'elaborazione OCR batch")
-
 *Testo alternativo immagine:* *Diagramma del flusso di elaborazione OCR batch che mostra la creazione della lista file, l'esecuzione OCR parallela e la sintesi dei risultati.*
 
 ---
@@ -249,14 +243,7 @@ Hai domande su impostazioni di lingua, pre‑processing delle immagini o distrib
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre Testo da Immagine con Aspose OCR – Guida Passo‑per‑Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come Eseguire OCR Batch su Immagini con Lista in Aspose.OCR per .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Estrarre Testo da Immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

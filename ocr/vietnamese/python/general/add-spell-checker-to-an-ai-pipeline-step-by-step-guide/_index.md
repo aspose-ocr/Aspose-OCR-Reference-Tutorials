@@ -53,10 +53,6 @@ title: Thêm bộ kiểm tra chính tả vào quy trình AI – hướng dẫn t
 url: /vi/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bộ kiểm tra chính tả vào quy trình AI – hướng dẫn từng bước
 
 Nếu bạn cần **thêm bộ kiểm tra chính tả** vào một quy trình AI, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn sẽ thấy cách thiết lập bộ xử lý hậu xử lý, thêm hậu xử lý, và áp dụng kiểm tra chính tả với lượng mã tối thiểu.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cải thiện độ chính xác OCR bằng kiểm tra chính tả trong hình ảnh](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Xử lý hậu OCR – Lấy các lựa chọn ký tự](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

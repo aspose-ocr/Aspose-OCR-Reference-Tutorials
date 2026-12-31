@@ -27,10 +27,6 @@ title: Enmascarar números de tarjetas de crédito en la salida OCR – Guía co
 url: /es/python/general/mask-credit-card-numbers-in-ocr-output-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enmascarar números de tarjetas de crédito – Guía completa de Python
 
 ¿Alguna vez necesitaste **enmascarar números de tarjetas de crédito** en texto que proviene directamente de un motor OCR? No eres el único. En industrias reguladas, exponer un PAN completo (Primary Account Number) puede meterte en problemas con los auditores de cumplimiento PCI. ¿La buena noticia? Con unas pocas líneas de Python y el hook de post‑procesamiento de AsposeAI, puedes ocultar automáticamente los ocho dígitos del medio y mantenerte en el lado seguro.
@@ -45,7 +41,7 @@ En este tutorial recorreremos un escenario del mundo real: ejecutar OCR sobre un
 - Formas de extender el patrón para múltiples formatos de tarjetas o números internacionales.  
 - Salida esperada y cómo verificar que el enmascaramiento funcionó.
 
-> **Requisitos previos** – Debes contar con un entorno Python 3 funcional, el paquete Aspose.AI for OCR instalado (`pip install aspose-ocr`), y una imagen de muestra (p. ej., `receipt.png`) que contenga un número de tarjeta de crédito. No se requieren otros servicios externos.
+> **Requisitos previos** – Debes contar con un entorno Python 3 funcional, el paquete Aspose.AI for OCR instalado (`pip install aspose-ocr-python-net`), y una imagen de muestra (p. ej., `receipt.png`) que contenga un número de tarjeta de crédito. No se requieren otros servicios externos.
 
 ---
 
@@ -262,10 +258,3 @@ Acabamos de mostrarte cómo **enmascarar números de tarjetas de crédito** en r
 ¿Listo para el siguiente paso? Prueba combinar este enmascarado con una rutina de **inserción en base de datos** que almacene solo los últimos cuatro dígitos como referencia, o integra un **procesador por lotes** que escanee una carpeta completa de recibos durante la noche. También podrías explorar otras tareas de **post‑processing OCR** como la estandarización de direcciones o la detección de idioma—cada una sigue el mismo patrón que usamos aquí.
 
 ¿Tienes preguntas sobre casos límite, rendimiento o cómo adaptar el código a otra biblioteca OCR? Deja un comentario abajo y mantengamos la conversación. ¡Feliz codificación y mantente seguro!  
-
-![Diagram illustrating how mask credit card numbers works in an OCR pipeline](https://example.com/images/ocr-mask-flow.png "Diagram of OCR post‑processing masking flow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

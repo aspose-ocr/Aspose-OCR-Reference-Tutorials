@@ -26,10 +26,6 @@ title: Как исправить наклон изображения с помо
 url: /ru/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как исправить наклон изображения с помощью Aspose OCR – Полное руководство на C#  
 
 Задумывались ли вы когда‑нибудь **как исправить наклон изображения** перед передачей его в OCR‑движок? Вы не одиноки — наклонённые сканы, фотографии, снятые под углом, или даже слегка кривые PDF могут сбить с толку любую библиотеку распознавания текста.  
@@ -211,8 +207,3 @@ class DeskewOcrDemo
 Есть вопросы о конкретном типе файлов или нужна помощь с настройкой значения `ContrastBoost`? Оставьте комментарий ниже или загляните на форумы Aspose. Приятного кодинга, и пусть ваш OCR всегда будет безупречным!  
 
 ![Диаграмма, показывающая оригинальное наклонённое изображение слева и исправленное, очищенное изображение справа](deskew-diagram.png "Диаграмма, показывающая оригинальное наклонённое изображение и исправленный результат – пример того, как исправить наклон изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

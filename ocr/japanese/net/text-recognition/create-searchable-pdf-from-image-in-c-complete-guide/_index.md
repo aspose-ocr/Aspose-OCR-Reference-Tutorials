@@ -21,10 +21,6 @@ title: C#で画像から検索可能なPDFを作成する – 完全ガイド
 url: /ja/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像から検索可能なPDFを作成する – 完全ガイド
 
 スキャンした契約書から **searchable PDF** を作成する必要があったことはありませんか？でも、どこから始めればいいか分からないことも多いでしょう。最初に OCR 主導のワークフローに取り組む開発者の多くがこの壁にぶつかります。良いニュースは、数行の C# と Aspose OCR を使えば、任意のビットマップ（TIFF、JPEG、PNG…）を数秒で検索可能な PDF に変換できるということです。  
@@ -238,8 +234,3 @@ C# と Aspose OCR を使用して画像から **create searchable pdf** を作
 
 * スキャンしたフォルダ全体を 1 つの統合検索可能 PDF に変換してみてください。  
 * Aspose PDF の暗号化機能を試してみる
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

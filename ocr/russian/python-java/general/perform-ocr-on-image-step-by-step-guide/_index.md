@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Выполняйте OCR на изображении, чтобы быстро извлекать текст. Узнайте,
   как загрузить изображение для OCR, создать OCR‑движок и повысить точность распознавания
   с помощью языковых настроек.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: Выполните OCR на изображении – пошаговое руководство
 url: /ru/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Выполнение OCR на изображении – Полный программный учебник
 
@@ -232,8 +228,3 @@ if __name__ == "__main__":
 | **Неправильный язык** | Язык по умолчанию может быть не английским | Вызовите `engine.setLanguage("eng")` перед `recognize()` |
 | **Отсутствие терминов в словаре** | Специфические слова искажаются | Добавьте их через `setDictionary`, как показано в Шаге 3 |
 | **Blacklisted characters cause |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

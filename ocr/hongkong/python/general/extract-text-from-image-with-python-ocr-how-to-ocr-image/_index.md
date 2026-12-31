@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-31
 description: 使用 Python 的 aocr 函式庫從圖像中提取文字。學習如何對圖像進行 OCR、載入圖像進行 OCR，並僅用幾行程式碼即可辨識特殊字元。
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -39,10 +39,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -52,10 +50,6 @@ tags:
 title: 使用 Python OCR 從圖片提取文字 – 如何對圖片進行 OCR
 url: /zh-hant/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Python OCR 從圖像提取文字 – 如何 OCR 圖像
 
@@ -162,7 +156,6 @@ print(recognized_text)
 ```
 
 *圖像範例：*  
-![Extract text from image example output](https://example.com/ocr-output.png "Extract text from image example output")
 
 > **注意：** 在現代 Python 中，`print` 會預設使用 UTF‑8 編碼，因此大多數終端機應能正確顯示特殊字元。如果出現亂碼，請將控制台設定為 UTF‑8，或使用 `encoding='utf-8'` 將字串寫入檔案。
 
@@ -290,8 +283,3 @@ A: 當然可以。將 `main` 函式包在 `Path(folder).glob("*.png")` 的迴圈
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從圖像提取文字 – 使用 Aspose.OCR 進行 .NET OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

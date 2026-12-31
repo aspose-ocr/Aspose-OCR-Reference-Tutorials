@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Resimdeki metni hızlı bir şekilde çıkarmak için OCR gerçekleştirin. OCR
   için resmi nasıl yükleyeceğinizi, OCR motoru oluşturmayı ve dil seçenekleriyle OCR
   doğruluğunu artırmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: Görselde OCR Yap – Adım Adım Kılavuz
 url: /tr/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüde OCR Yap – Tam Programlama Öğreticisi
 
@@ -232,8 +228,3 @@ Betik çalıştırın ve konsolu izleyin. “OCR Output” bloğunu raporunuzun 
 | **Yanlış dil** | Varsayılan dil İngilizce dışındaki bir dil olarak ayarlanmış olabilir | `recognize()`'den önce `engine.setLanguage("eng")` çağırın |
 | **Eksik sözlük terimleri** | Alan‑özgü kelimeler bozulur | Step 3'te gösterildiği gibi `setDictionary` ile ekleyin |
 | **Blacklisted characters cause** |  |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

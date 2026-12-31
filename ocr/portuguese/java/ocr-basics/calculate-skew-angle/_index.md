@@ -65,12 +65,6 @@ url: /pt/java/ocr-basics/calculate-skew-angle/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como girar documento digitalizado e calcular o ângulo de inclinação em Java usando Aspose.OCR
 
 ## Introdução
@@ -192,9 +186,9 @@ Agora você tem uma receita completa e pronta para produção de **como girar do
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Última atualização:** 2026-06-19  
+**Testado com:** Aspose.OCR for Java 24.12 (latest at time of writing)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
@@ -231,10 +225,3 @@ try {
     e1.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

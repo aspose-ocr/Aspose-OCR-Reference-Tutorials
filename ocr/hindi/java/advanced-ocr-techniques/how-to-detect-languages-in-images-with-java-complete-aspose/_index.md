@@ -61,10 +61,8 @@ schemas:
       API that works out‑of‑the‑box for Java. Tesseract requires you to load language
       packs manually and doesn’t provide a simple `getDetectedLanguages()` method.
     question: How does this differ from using Tesseract?
-  - answer: 'Convert the PDF page to an image first (e.g., using Aspose PDF or any
-      PDF‑to‑image library), then feed the resulting PNG/JPEG to the OCR engine. ---
-      ## Pro Tips for Production Use 1. **Cache the `OcrEngine` instance** when processing
-      many images in a batch. Creating a new engine per image adds overh'
+  - answer: Convert the PDF page to an image first (e.g., using Aspose PDF or any
+      PDF‑to‑image library), then feed the resulting PNG/JPEG to the OCR engine.
     question: My image is a PDF page—can I still use this?
   type: FAQPage
 tags:
@@ -74,10 +72,6 @@ tags:
 title: जावा के साथ छवियों में भाषाओं का पता कैसे लगाएँ – पूर्ण Aspose OCR गाइड
 url: /hi/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # छवियों में भाषाओं का पता कैसे लगाएँ Java के साथ – पूर्ण Aspose OCR गाइड
 
@@ -304,17 +298,10 @@ A: पहले PDF पेज को किसी इमेज फ़ॉर्�
 
 Happy coding, and may your applications always read the world correctly!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

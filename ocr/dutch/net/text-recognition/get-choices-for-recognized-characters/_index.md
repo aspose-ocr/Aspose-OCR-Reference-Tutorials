@@ -49,10 +49,6 @@ url: /nl/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-nabewerking – tekenkeuzes ophalen
 
 ## Inleiding
@@ -187,22 +183,25 @@ Je kunt hulp krijgen via het officiële Aspose‑community‑forum op [Aspose.OC
 
 Ja, er is een volledig functionele gratis proefversie beschikbaar voor download vanaf de Aspose‑website. De proefversie bevat alle functies, waardoor je de tekenkeuze‑mogelijkheden onbeperkt kunt evalueren, en er wordt alleen een watermerk in de output geplaatst om de evaluatiestatus aan te geven.
 
-## Aanvullende FAQ (AI‑vriendelijk)
+### Q6: Hoe verbetert OCR‑nabewerking de OCR‑nauwkeurigheid?
 
-**Q: Hoe verbetert OCR‑nabewerking de OCR‑nauwkeurigheid?**  
-A: Door de alternatieve tekens die worden geretourneerd in de herkennings‑tekenlijst te onderzoeken, kun je context‑bewuste regels toepassen (bijv. woordenboekcontroles) om het meest waarschijnlijke glyph te selecteren, waardoor mis‑herkenningen worden verminderd.
+Door de alternatieve tekens die worden geretourneerd in de herkennings‑tekenlijst te onderzoeken, kun je context‑bewuste regels toepassen (bijv. woordenboekcontroles) om het meest waarschijnlijke glyph te selecteren, waardoor mis‑herkenningen worden verminderd.
 
-**Q: Kan ik de herkennings‑tekenlijst filteren tot alleen de top drie keuzes?**  
-A: Ja, iterate over elke `char[]` en gebruik de eerste drie elementen, die de hoogste‑vertrouwensalternatieven vertegenwoordigen.
+### Q7: Kan ik de herkennings‑tekenlijst filteren tot alleen de top drie keuzes?
 
-**Q: Is de `RecognitionCharactersList` beschikbaar voor alle talen?**  
-A: De lijst wordt gevuld voor alle ondersteunde talen; echter kan de rijkdom aan alternatieven variëren afhankelijk van het taalmodel dat is geconfigureerd in `RecognitionSettings`.
+Ja, iterate over elke `char[]` en gebruik de eerste drie elementen, die de hoogste‑vertrouwensalternatieven vertegenwoordigen.
 
-**Q: Welke .NET‑versies zijn compatibel met deze tutorial?**  
-A: De code werkt met .NET Framework 4.6+, .NET Core 3.1, .NET 5 en .NET 6+.
+### Q8: Is de `RecognitionCharactersList` beschikbaar voor alle talen?
 
-**Q: Waar kan ik meer Aspose OCR‑voorbeelden vinden?**  
-A: De officiële Aspose‑documentatie en de GitHub‑repository bevatten extra voorbeelden en de volledige **Aspose OCR‑tutorial**‑collectie.
+De lijst wordt gevuld voor alle ondersteunde talen; echter kan de rijkdom aan alternatieven variëren afhankelijk van het taalmodel dat is geconfigureerd in `RecognitionSettings`.
+
+### Q9: Welke .NET‑versies zijn compatibel met deze tutorial?
+
+De code werkt met .NET Framework 4.6+, .NET Core 3.1, .NET 5 en .NET 6+.
+
+### Q10: Waar kan ik meer Aspose OCR‑voorbeelden vinden?
+
+De officiële Aspose‑documentatie en de GitHub‑repository bevatten extra voorbeelden en de volledige **Aspose OCR‑tutorial**‑collectie.
 
 ## Conclusie
 
@@ -214,15 +213,8 @@ In deze **Aspose OCR‑tutorial** hebben we onderzocht hoe je **OCR‑tekenkeuze
 **Getest met:** Aspose.OCR 24.11 for .NET  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe tekst uit afbeelding extraheren met Aspose.OCR voor .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [Specificeer toegestane tekens OCR – Gebruik van Aspose.OCR voor .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

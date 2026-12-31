@@ -49,10 +49,6 @@ title: 在 Java 中從圖像擷取文字 – 完整 OCR 指南
 url: /zh-hant/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（Java） – 完整 OCR 指南
 
 是否曾需要 **extract text from image**（從圖像中提取文字），卻不確定該選擇哪個 Java 函式庫？你並不孤單。無論是數位化收據、掃描 PDF，或是建立可搜尋的檔案庫，從 PNG 中抽取文字都是許多開發者每天面對的痛點。
@@ -318,8 +314,3 @@ public class OcrDemo {
 - [使用 Aspose.OCR 偵測區域模式的 Java 圖像文字提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java 圖像轉文字：使用 Aspose.OCR 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [如何使用 Aspose.OCR 以語言執行圖像文字 OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

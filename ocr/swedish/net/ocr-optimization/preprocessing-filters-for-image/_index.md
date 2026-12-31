@@ -48,10 +48,6 @@ url: /sv/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild-OCR med Aspose.OCR-filter för .NET
 
 ## Introduktion
@@ -189,10 +185,3 @@ A5: Absolut! Följ stegen i handledningen så integrerar du Aspose.OCR sömlöst
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
 - [Beräkna skevhetsvinkel för OCR‑bildförbehandling](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet i .NET](/ocr/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

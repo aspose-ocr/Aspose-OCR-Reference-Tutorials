@@ -48,10 +48,6 @@ title: Crear PDF buscable a partir de una imagen – Guía completa paso a paso
 url: /es/net/ocr-configuration/create-searchable-pdf-from-an-image-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable – Tutorial completo de C# 
 
 ¿Alguna vez te has preguntado cómo **crear PDF buscable** a partir de una factura escaneada sin pasar horas en una herramienta GUI? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan convertir una imagen en un PDF que tanto se vea como el original y permita a los usuarios copiar o buscar el texto.  
@@ -238,8 +234,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a imagen – Realizar OCR en imagen en reconocimiento de imágenes OCR](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

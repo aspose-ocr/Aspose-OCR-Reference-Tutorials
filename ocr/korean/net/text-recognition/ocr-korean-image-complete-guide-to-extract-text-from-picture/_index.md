@@ -23,10 +23,6 @@ title: 'OCR 한국 이미지: 사진에서 텍스트를 추출하는 완전 가�
 url: /ko/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – Complete Guide to Extract Text from Pictures
 
 한글 이미지에 **OCR**을 적용해야 하는데, 어느 라이브러리가 한글을 안정적으로 처리할 수 있을지 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 한국어 표지판, 메뉴, 스캔 문서에서 **텍스트 추출 방법**을 찾다 막히곤 합니다.  
@@ -224,8 +220,3 @@ Aspose OCR은 수직 방향을 자동으로 감지하지만, 최상의 결과를
 **Ready to level up?** `Language.Korean`을 `Language.Arabic`이나 `Language.Tamil` 등으로 바꿔 보면 동일 파이프라인이 **이미지에서 텍스트 인식**을 다른 스크립트에서도 어떻게 수행하는지 확인할 수 있습니다. 혹은 `ocrEngine.Config` 속성을 조정해 노이즈가 많은 스캔에 맞게 성능을 미세 조정해 보세요.
 
 Happy coding, and may your OCR results always be crisp and accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

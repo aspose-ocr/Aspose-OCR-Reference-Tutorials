@@ -22,10 +22,6 @@ title: Wie man ROI in Python OCRt – Wie man die Vorverarbeitung einstellt
 url: /de/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ROI in Python OCRt – Wie man die Vorverarbeitung einstellt
 
 Haben Sie sich jemals gefragt, **wie man ROI OCRt** in einem verrauschten Rechnungsbild, ohne die gesamte Seite in den Speicher zu laden? Sie sind nicht allein. In vielen realen Projekten benötigen wir nur ein paar Felder – Kundenname, Adresse, Summen – sodass das Scannen des gesamten Dokuments übertrieben ist.  
@@ -39,7 +35,7 @@ Am Ende dieses Leitfadens haben Sie ein sofort ausführbares Skript, das spezifi
 ## Was Sie benötigen
 
 - **Python 3.8+** (der Code funktioniert mit jeder aktuellen Version)  
-- **Aspose OCR for Python via .NET** – Installation mit `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – Installation mit `pip install aspose-ocr-python-java`  
 - Ein Beispielbild (z. B. `invoice.png`) in einem Ordner, den Sie referenzieren können  
 - Grundlegende Kenntnisse von Python‑Funktionen und objektorientierter Syntax  
 
@@ -210,8 +206,3 @@ Sie haben nun ein vollständiges, ausführbares Beispiel, das **zeigt, wie man R
 Bereit für den nächsten Schritt? Passen Sie die ROI‑Koordinaten für einen anderen Dokumenttyp an oder experimentieren Sie mit zusätzlichen Vorverarbeitungs‑Flags wie `sharpen` oder `noise_reduction`. Die Flexibilität von Aspose OCR ermöglicht es Ihnen, die Pipeline an praktisch jede Bildqualität anzupassen.
 
 Wenn Sie auf ein Problem stoßen, prüfen Sie die Konsolenausgabe auf leere Regionen und überarbeiten Sie die Vorverarbeitungseinstellungen. Viel Spaß beim Coden, und möge Ihre OCR stets präzise sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

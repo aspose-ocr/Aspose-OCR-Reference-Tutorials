@@ -30,10 +30,6 @@ title: Converti immagine in testo in Java usando Aspose OCR – Guida completa
 url: /it/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti immagine in testo in Java usando Aspose OCR – Guida completa
 
 Ti sei mai chiesto come **convertire immagine in testo** senza lottare con trucchi di elaborazione delle immagini a basso livello? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono estrarre testo da file di scansione o grandi documenti TIFF, soprattutto quando la sorgente proviene da uno stream anziché da un semplice percorso file.  
@@ -220,9 +216,6 @@ Cosa fare dopo? Prova a fornire al motore OCR dei PDF, sperimenta le impostazion
 
 Hai domande o un'immagine difficile che si rifiuta di collaborare? Lascia un commento qui sotto, e buona programmazione! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -230,8 +223,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come estrarre testo da tiff con Aspose.OCR per Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Converti immagine in testo in Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Come fare OCR del testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

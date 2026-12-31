@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Vytvořte prohledávatelný PDF v Pythonu pomocí OCR – naučte se, jak převést
   obrázek na PDF, rozpoznat text v PDF a automatizovat svůj pracovní postup.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -54,10 +54,6 @@ tags:
 title: Vytvořte prohledávatelný PDF v Pythonu – kompletní průvodce OCR
 url: /cs/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Vytvoření prohledávatelného PDF v Pythonu – Kompletní průvodce OCR
 
@@ -297,8 +293,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Rozpoznat text PDF – OCR operace s Aspose.OCR pro Java](/ocr/english/java/ocr-operations/)
 - [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků na PDF C# – Uložit více‑stránkový OCR výsledek](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Tingkatkan Akurasi OCR di Python – Panduan Lengkap Langkah demi Langkah
 url: /id/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tingkatkan Akurasi OCR di Python – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah mencoba **meningkatkan akurasi OCR** hanya untuk mendapatkan output yang berantakan? Anda tidak sendirian. Kebanyakan pengembang menemui kendala ketika gambar mentah berisik, miring, atau hanya kontras rendah. Kabar baiknya? Beberapa trik pra‑pemrosesan dapat mengubah screenshot yang buram menjadi teks bersih yang dapat dibaca mesin.
@@ -248,11 +244,5 @@ Punya pertanyaan tentang tipe gambar tertentu atau ingin tahu cara mengintegrasi
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-- [Extract Text from Image with Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
 - [Cara Extract Text from Image dengan Menyiapkan Rectangle di OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

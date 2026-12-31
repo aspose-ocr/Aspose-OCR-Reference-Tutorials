@@ -22,10 +22,6 @@ title: How to Set Language for OCR and Extract Handwritten Text – Complete Gui
 url: /python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Language for OCR and Extract Handwritten Text – Complete Guide
 
 Ever wondered **how to set language** on your OCR engine so it actually understands the characters you need? Maybe you’ve got a photo of a grocery list, a meeting note, or a sketchy‑looking diagram and you just can’t get the text out. The good news? You don’t need a PhD in computer vision—just a few lines of Python and the right flags.
@@ -221,8 +217,3 @@ We’ve covered **how to set language** on an OCR engine, turned on the handwrit
 Next, try experimenting with different language packs, batch‑process a folder of images, or integrate this logic into a web service that returns JSON results. The fundamentals stay the same, and the flexibility of the `ocr` library means you can adapt to almost any use case.
 
 Got questions about edge cases, performance, or extending the script to other languages? Drop a comment or ping me on GitHub – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

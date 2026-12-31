@@ -24,10 +24,6 @@ title: Ανίχνευση γλώσσας εικόνας σε C# – Πλήρης
 url: /el/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση γλώσσας εικόνας σε C# – Πλήρης Οδηγός για OCR & Εξαγωγή Κειμένου
 
 Έχετε χρειαστεί ποτέ να ανιχνεύσετε τη γλώσσα μιας εικόνας πριν εξάγετε το κείμενο; Δεν είστε οι μόνοι. Σε πολλές πραγματικές εφαρμογές—σκεφτείτε σαρωτές αποδείξεων ή πολυγλωσσικούς αναγνώστες πινακίδων—πρέπει πρώτα να γνωρίζετε *ποια* γλώσσα περιέχει η εικόνα, ώστε να μπορείτε με ασφάλεια να εξάγετε τους χαρακτήρες.  
@@ -42,8 +38,6 @@ url: /el/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-t
 - Ένα αγαπημένο IDE (Visual Studio, Rider, VS Code—επιλέξτε ό,τι σας βολεύει).
 
 Αυτό είναι όλο. Αν έχετε ήδη αυτά τα στοιχεία, μπορείτε να περάσετε κατευθείαν στον κώδικα.
-
-![ανίχνευση γλώσσας εικόνας χρησιμοποιώντας Aspose OCR σε C#](https://example.com/aspose-ocr-demo.png "ανίχνευση γλώσσας εικόνας χρησιμοποιώντας Aspose OCR σε C#")
 
 ## Βήμα 1: Ρύθμιση του OCR Engine (ανίχνευση γλώσσας εικόνας)
 
@@ -241,8 +235,3 @@ All done! You've successfully detected image language and extracted text.
 Στο επόμενο βήμα, δοκιμάστε να αντικαταστήσετε το `Language.Ukrainian` με άλλες υποστηριζόμενες γλώσσες ή στείλτε το αποτέλεσμα OCR σε ένα API μετάφρασης. Θέλετε να επεξεργαστείτε PDFs ή σαρωμένα έγγραφα; Το ίδιο pattern ισχύει—απλώς τροφοδοτήστε ένα bitmap που εξάγεται από τη σελίδα PDF.  
 
 Νιώστε ελεύθεροι να πειραματιστείτε, να μοιραστείτε τα ευρήματά σας ή να θέσετε ερωτήσεις στα σχόλια. Καλή προγραμματιστική δουλειά, και εύχομαι τα OCR projects σας να είναι πάντα ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

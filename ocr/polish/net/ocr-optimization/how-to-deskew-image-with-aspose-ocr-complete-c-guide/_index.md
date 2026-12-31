@@ -23,10 +23,6 @@ title: Jak wyprostować obraz przy użyciu Aspose OCR – Kompletny przewodnik C
 url: /pl/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wyprostować obraz przy użyciu Aspose OCR – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś **jak wyprostować obraz** przed przekazaniem go do silnika OCR? Nie jesteś jedyny — przechylone skany, zdjęcia zrobione pod kątem lub nawet lekko krzywe pliki PDF mogą zakłócić działanie każdej biblioteki rozpoznającej tekst.  
@@ -208,8 +204,3 @@ Gotowy na kolejny wyzwanie? Spróbuj połączyć wiele obrazów, aby stworzyć w
 Masz pytania dotyczące konkretnego typu pliku lub potrzebujesz pomocy przy dostosowywaniu wartości `ContrastBoost`? Dodaj komentarz poniżej lub odwiedź fora Aspose. Szczęśliwego kodowania i niech Twoje OCR zawsze będzie na najwyższym poziomie!  
 
 ![Diagram przedstawiający oryginalny przechylony obraz po lewej i wyprostowany, wyczyszczony wynik po prawej](deskew-diagram.png "Diagram przedstawiający oryginalny przechylony obraz i wyprostowany wynik – przykład jak wyprostować obraz")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

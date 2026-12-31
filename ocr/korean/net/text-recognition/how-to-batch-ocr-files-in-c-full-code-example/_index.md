@@ -24,10 +24,6 @@ title: C#에서 파일을 일괄 OCR하는 방법 – 전체 코드 예제
 url: /ko/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 파일을 배치 OCR하는 방법 – 완전 가이드
 
 수십 개의 PDF와 이미지 스캔을 각각 루프를 작성하지 않고 **배치 OCR** 하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 한 번에 수십 페이지의 텍스트를 추출해야 할 때 이 문제에 부딪힙니다. 좋은 소식은? Aspose OCR을 사용하면 파일 컬렉션을 하나의 엔진에 전달하고 무거운 작업을 맡길 수 있습니다.  
@@ -215,8 +211,3 @@ class Program
 - **대안 라이브러리**: 오픈소스 옵션을 찾는다면 Tesseract.NET과 비교해 보세요—두 라이브러리 모두 **스캔된 pdf에서 텍스트 추출**이 가능하지만 라이선스와 기본 정확도에서 차이가 있습니다.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Πώς να εξάγετε κείμενο από PNG σε Java χρησι
 url: /el/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από PNG σε Java χρησιμοποιώντας παράλληλο OCR
 
 Αν χρειάζεστε να **εξάγετε κείμενο από PNG** αρχεία γρήγορα και αξιόπιστα, βρίσκεστε στο σωστό μέρος. Είτε ψηφιοποιείτε τιμολόγια, είτε μετατρέπετε στιγμιότυπα οθόνης σε αναζητήσιμα αρχεία, είτε δημιουργείτε ένα μεγάλης κλίμακας αρχείο, η μετατροπή εικόνων σε κείμενο είναι ένα κρίσιμο βήμα. Σε αυτό το tutorial θα λάβετε ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα Java που χρησιμοποιεί τη ενσωματωμένη παράλληλη μηχανή του Aspose OCR για **εξαγωγή κειμένου από PNG** αρχείων σε κλίμακα.
@@ -294,10 +290,3 @@ A: Ναι. Η διαμόρφωση `ParallelOptions` εξασφαλίζει ασ
 - [Παράδειγμα Aspose Ocr Java Μετατροπή Εικόνας σε Κείμενο Γρήγορα](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Οδηγός Επεξεργασίας Batch OCR σε Java για Μετατροπή Εικόνων σε Κείμενο](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Παράδειγμα Aspose Ocr Java Εξαγωγή Κειμένου από Εικόνα με GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 在 C# 中将图像转换为文本 – 完整的 Aspose OCR 指南
 url: /zh/net/text-recognition/convert-image-to-text-in-c-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将图像转换为文本 – 完整的 Aspose OCR 指南
 
 是否曾想过在 C# 应用程序中**convert image to text**，而不必与底层图像处理纠缠？你并不是唯一有此需求的人。无论是构建收据扫描器、文档归档系统，还是仅仅想从截图中提取文字，能够从图像文件中读取文本都是一个非常实用的技巧。
@@ -250,7 +246,6 @@ class CompleteImageToText
 
 下一步
 
-
 ## What Should You Learn Next?
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的其他实现方式，每篇都提供完整可运行的代码示例和逐步说明。
@@ -258,8 +253,3 @@ class CompleteImageToText
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

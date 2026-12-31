@@ -30,10 +30,6 @@ title: Parsing Struk OCR di Python – Panduan Lengkap Langkah demi Langkah
 url: /id/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsing Resi OCR di Python – Panduan Langkah‑ demi‑Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana mengubah resi supermarket yang buram menjadi JSON yang bersih dan dapat dicari? **Receipt parsing OCR** adalah jawabannya, dan Anda tidak memerlukan gelar PhD dalam computer vision untuk membuatnya bekerja. Dalam tutorial ini kami akan membahas contoh **python ocr example** praktis yang memuat gambar, menjalankan pengenalan teks terstruktur, dan menghasilkan string JSON yang diformat dengan rapi—sempurna untuk dimasukkan ke dalam perangkat lunak pembukuan atau pipeline analitik. Kami juga akan menjawab pertanyaan penting: **how to extract receipt** data secara andal, bahkan ketika pemindaian tidak sempurna. Pada akhir tutorial Anda akan memiliki skrip yang dapat digunakan kembali dan dapat dimasukkan ke dalam proyek Python apa pun, baik Anda sedang membangun aplikasi keuangan pribadi atau sistem pelacakan pengeluaran tingkat perusahaan.
@@ -198,11 +194,5 @@ Selamat coding!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

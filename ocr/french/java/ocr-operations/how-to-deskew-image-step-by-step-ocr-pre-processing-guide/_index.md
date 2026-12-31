@@ -24,10 +24,6 @@ title: Comment redresser une image — Guide de prétraitement OCR étape pa
 url: /fr/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image — Tutoriel complet de pré‑traitement OCR
 
 Vous êtes-vous déjà demandé **comment redresser une image** avant de la soumettre à un moteur OCR ? Peut‑être avez‑vous scanné un lot de reçus, et les pages semblent légèrement inclinées, ou le scan est parsemé de points aléatoires. C’est un problème fréquent — des images penchées et bruyantes font échouer la reconnaissance de texte.  
@@ -165,8 +161,3 @@ N’hésitez pas à expérimenter : essayez différentes stratégies de débru
 - **Filtres avancés** – comme `setContrastStretch` ou `setBinarization` pour les scans à faible contraste.  
 
 Des questions supplémentaires ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

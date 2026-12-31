@@ -4,7 +4,7 @@ date: 2026-06-25
 description: تعلم كيفية إجراء التعرف الضوئي على الأحرف (OCR) باستخدام بايثون واكتشف
   أفضل طريقة لتحميل الصورة للتعرف الضوئي على الأحرف، ثم عزّز الدقة باستخدام المعالجة
   اللاحقة للذكاء الاصطناعي من Aspose.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - load image for OCR
@@ -57,10 +57,6 @@ title: كيفية تنفيذ OCR في بايثون – دليل Aspose الكا�
 url: /ar/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR في بايثون – دليل Aspose OCR و AI الكامل
 
 هل تساءلت يومًا **كيفية إجراء OCR** في بايثون دون التعقيد مع حيل الصور منخفضة المستوى؟ لست وحدك. في هذا الدرس سنستعرض تحميل صورة لإجراء OCR، واستخراج النص العادي، ثم تحسين النتيجة باستخدام معالج Aspose AI اللاحق. في النهاية ستحصل على سكريبت جاهز للاستخدام يحول المسحات الضوضائية إلى نص نظيف قابل للبحث—بدون الحاجة إلى خدمات إضافية.
@@ -83,7 +79,7 @@ url: /ar/python/general/how-to-perform-ocr-in-python-complete-aspose-ocr-ai-guid
 افتح الطرفية واكتب:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -290,8 +286,3 @@ for filename in os.listdir("invoices"):
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام AspOCR: مرشحات تحسين صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [استخراج نص الصورة بـ C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

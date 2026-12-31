@@ -24,10 +24,6 @@ title: 'Πώς να χρησιμοποιήσετε το Aspose: Αναγνώρι
 url: /el/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose: Αναγνώριση Χειρόγραφου Κειμένου από Εικόνες
 
 Κάποτε χρειάστηκε να **διαβάσετε χειρόγραφες σημειώσεις** που βρίσκονται μέσα σε μια φωτογραφία αλλά δεν ξέρατε από πού να ξεκινήσετε; Δεν είστε μόνοι—οι προγραμματιστές αντιμετωπίζουν συνεχώς το πρόβλημα του να μετατρέψουν ένα θολό σκίτσο συνάντησης σε αναζητήσιμο κείμενο. Το καλό νέο; **Πώς να χρησιμοποιήσετε το Aspose** για αυτή τη δουλειά είναι αρκετά απλό, ειδικά με τη βιβλιοθήκη Aspose OCR για Python.
@@ -40,7 +36,7 @@ url: /el/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 - Python 3.8 ή νεότερο (ο κώδικας χρησιμοποιεί f‑strings, οπότε οι παλαιότερες εκδόσεις δεν επαρκούν)
 - Ένα ενεργό license Aspose OCR ή ένα προσωρινό κλειδί αξιολόγησης (το πακέτο Handwritten είναι ξεχωριστό πρόσθετο)
-- Το πακέτο `aspose-ocr` εγκατεστημένο μέσω `pip install aspose-ocr`
+- Το πακέτο `aspose-ocr` εγκατεστημένο μέσω `pip install aspose-ocr-python-net`
 - Μια δείγμα εικόνας (`meeting.jpg`) που περιέχει σαφείς χειρόγραφες σημειώσεις
 
 Αν κάποιο από αυτά σας είναι άγνωστο, μην ανησυχείτε—η εγκατάσταση του πακέτου και η λήψη κλειδιού δοκιμής διαρκεί μόλις ένα λεπτό.
@@ -53,7 +49,7 @@ url: /el/python/general/how-to-use-aspose-recognize-handwritten-text-from-images
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -182,8 +178,3 @@ if __name__ == "__main__":
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

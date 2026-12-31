@@ -53,10 +53,6 @@ title: Fixed thread pool java – OCR ขนานสำหรับ PNG
 url: /th/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fixed thread pool java – OCR ขนานสำหรับ PNG
 
 หากคุณต้องการ **เร่งความเร็ว OCR บนชุดไฟล์ PNG ขนาดใหญ่**, **fixed thread pool java** จะให้การทำงานพร้อมกันที่คุณต้องการพร้อมกับการใช้ทรัพยากรที่คาดการณ์ได้ ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **ดึงข้อความจากภาพ PNG** อย่างขนาน, **แปลงข้อความจากหน้าที่สแกน** ให้เป็นสตริงที่สะอาด, และการ **ปิดการทำงานของ executor service** อย่างถูกต้องเพื่อให้แอปพลิเคชันของคุณออกจากการทำงานอย่างราบรื่น คุณจะเห็นว่าทำไมวิธีนี้จึงขยายได้บน CPU แบบหลายคอร์และ Aspose OCR ทำให้การนำไปใช้เป็นเรื่องง่าย
@@ -228,19 +224,12 @@ A: ใช่, เอนจิ้นออกแบบให้เป็น threa
 
 ---
 
-**Last updated:** 2026-12-07  
-**Tested with:** Aspose.OCR 23.9 for Java  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-12-07  
+**ทดสอบด้วย:** Aspose.OCR 23.9 for Java  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Fixed Thread Pool สำหรับ OCR ขนานใน Java](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [OCR รูปภาพเป็นชุดใน Java ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [แปลงภาพเป็นข้อความใน Java คู่มือการประมวลผล OCR แบบชุด](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

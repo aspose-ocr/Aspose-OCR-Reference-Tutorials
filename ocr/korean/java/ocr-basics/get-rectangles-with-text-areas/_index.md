@@ -36,7 +36,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -57,12 +57,6 @@ title: Image to Text Java – 이미지를 텍스트로 변환하고 텍스트 �
 url: /ko/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 추출 Java – 이미지에서 텍스트 변환 및 텍스트 영역 사각형 가져오기
 
@@ -167,8 +161,6 @@ for (Rectangle r : rectResult) {
 
 각 단락(또는 다른 영역 유형)에 대한 경계 사각형을 가져옵니다. 이 단계는 감지된 텍스트 블록을 정확히 둘러싼 `Rectangle` 객체 컬렉션을 반환하여 개별 섹션을 강조하거나 추가로 처리할 수 있게 합니다.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## 일반적인 문제 및 해결 방법
 
 | 증상 | 가능한 원인 | 해결 방법 |
@@ -209,10 +201,3 @@ A: 예, 이 라이브러리는 스레드 안전(thread‑safe)하며 더 나은 
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/java/ocr-basics/)
 - [Aspose.OCR 감지 영역 모드로 Java 이미지에서 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR BufferedImage를 사용한 Java 이미지 텍스트 변환](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

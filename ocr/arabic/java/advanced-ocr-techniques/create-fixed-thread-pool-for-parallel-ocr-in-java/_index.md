@@ -49,10 +49,6 @@ title: كيفية إنشاء fixed thread pool في Java للـ OCR المتوا
 url: /ar/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مجموعة مؤشرات ثابتة في Java للـ OCR المتوازي
 
 إذا كنت بحاجة إلى **create fixed thread pool java** لتسريع مهام OCR، فأنت في المكان الصحيح. يصبح الـ OCR أحادي الخيط عنق زجاجة بسرعة عندما يكون لديك العشرات من الصور للمعالجة. من خلال إنشاء مجموعة من خيوط العمل التي تعمل بالتوازي، يمكنك تقليل وقت المعالجة الإجمالي بشكل كبير مع الحفاظ على استهلاك المعالج تحت السيطرة. يشرح هذا الدليل كيفية استخراج النص من الصور، تشغيل OCR بكفاءة، وتحويل الصورة إلى نص java دون إغراق نظامك.
@@ -271,10 +267,3 @@ public class ParallelOcrTutorial {
 - [مجموعة مؤشرات ثابتة Java OCR متوازي للـ PNG](/ocr/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/)
 - [التعرف على النص من الصورة باستخدام Java OCR معالجة متوازية](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/)
 - [مثال Aspose OCR Java استخراج النص من TIFF مع التوازي](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

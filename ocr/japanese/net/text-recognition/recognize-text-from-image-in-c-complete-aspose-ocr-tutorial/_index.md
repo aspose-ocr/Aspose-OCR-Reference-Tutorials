@@ -19,10 +19,6 @@ title: C#で画像からテキストを認識する – 完全なAspose OCRチ�
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像からテキストを認識する – 完全 Aspose OCR チュートリアル
 
 画像からテキストを **認識** したいと思ったことはありませんか？しかし、速度と精度の両方を提供してくれるライブラリがどれか分からない…という方は多いです。開発者は常に「カスタムのニューラルネットを作らずにスキャンからテキストを抽出するにはどうすればいいか？」と質問します。良いニュースは、Aspose OCR がその重い処理を担い、GPU 拡張を使えばプロセスをターボチャージできるということです。
@@ -219,8 +215,3 @@ A: 多くのベンチマークで、Aspose OCR は特に低解像度スキャン
 ![画像からテキストを認識](/images/ocr-sample.png "画像からテキストを認識する例")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ url: /nl/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Hoek van scheefstand berekenen voor OCR
 
 Welkom in de wereld van Aspose.OCR voor .NET, een krachtige bibliotheek die je in staat stelt **ocr image preprocessing** direct toe te voegen aan je C#-projecten. In deze tutorial laten we zien **hoe je een afbeelding rechtzet** door de scheefstandhoek te berekenen, een cruciale stap die de **OCR-accuracy aanzienlijk verbetert**. Aan het einde begrijp je de volledige workflow, van het laden van een afbeelding tot het ophalen van de rotatiewaarde en het toepassen ervan op je document.
@@ -189,7 +185,6 @@ Gefeliciteerd! Je weet nu **hoe je een afbeelding rechtzet** door de scheefstand
 **Getest met:** Aspose.OCR 24.11 for .NET  
 **Auteur:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -200,8 +195,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Afbeeldingsherkenningstutorial – Scheefstandhoek berekenen vanuit stream](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Hoe OCR te gebruiken – Scheefstandhoek berekenen vanuit URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Afbeelding OCR voorbewerken met Aspose.OCR-filters voor .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

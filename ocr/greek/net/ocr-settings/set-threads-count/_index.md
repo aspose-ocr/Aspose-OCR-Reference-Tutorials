@@ -14,10 +14,6 @@ url: /el/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τον αριθμό νημάτων για βελτίωση της ακρίβειας OCR
 
 ## Εισαγωγή
@@ -129,10 +125,3 @@ Console.WriteLine(result.RecognitionText);
 **Τελευταία ενημέρωση:** 2026-04-29  
 **Δοκιμή με:** Aspose.OCR 24.11 for .NET  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

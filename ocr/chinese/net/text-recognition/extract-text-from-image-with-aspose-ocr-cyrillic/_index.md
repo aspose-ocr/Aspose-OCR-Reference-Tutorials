@@ -49,10 +49,6 @@ title: 使用 Aspose OCR 从图像中提取文本 – 西里尔文
 url: /zh/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从图像中提取文本 – 西里尔文
 
 是否曾想过在图像中包含西里尔字符时**从图像中提取文本**？你并不孤单。在许多项目中——无论是扫描护照、数字化旧档案，还是构建多语言聊天机器人——你都会遇到需要从图片中自动提取西里尔文本而不进行手动复制粘贴的场景。
@@ -195,8 +191,6 @@ public static class CyrillicOcrDemo
 
 在 `Main()` 中调用 `CyrillicOcrDemo.RecognizeCyrillic();`，即可在控制台看到提取出的西里尔字符。
 
-![从图像中提取文本示例](https://example.com/ocr-screenshot.png "显示使用 Aspose OCR 从图像中提取文本的截图")
-
 *图片说明：“显示使用 Aspose OCR 从图像中提取文本的截图”* —— 这满足了主要关键词的图片 alt 要求。
 
 ## 处理常见边缘情况
@@ -252,8 +246,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

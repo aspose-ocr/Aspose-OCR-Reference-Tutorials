@@ -24,10 +24,6 @@ title: Aspose ile C#'ta OCR Doğruluğunu Artırın – Adım Adım Kılavuz
 url: /tr/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile OCR Doğruluğunu Artırma – Adım‑Adım Kılavuz
 
 Tarama belgelerinden metin çıkarırken **OCR doğruluğunu artırmanın** yollarını hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede OCR motoru gürültü, eğik sayfalar veya Latin dışı alfabeler nedeniyle kafası karışır ve sonuç, kullanılabilir veri yerine anlamsız bir karışım olur.  
@@ -170,8 +166,3 @@ Bu rehberde, Aspose.OCR kullanarak PNG dosyalarından metin okurken **OCR doğru
 Kendi görsellerinizle kodu deneyin, ön‑işleme filtreleriyle oynayın ve küçük ayarların doğruluk üzerindeki büyük etkisini hemen göreceksiniz. PDF, TIFF ya da çok sayfalı belgelerle mi çalışıyorsunuz? Aynı prensipler geçerli—tek yapmanız gereken uygun akışı `Recognize` metoduna beslemek.
 
 İyi kodlamalar, OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 이미지 기울기 보정 방법 – OCR 전처리를 위한 완벽 가�
 url: /ko/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – OCR 전처리를 위한 완전 가이드
 
 왜곡된 스캐너에서 촬영한 것처럼 보이는 **이미지 기울기 보정 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 **이미지에서 텍스트 추출**하기 전에 가장 먼저 해야 할 일은 그 흔들림을 바로 잡는 것입니다.  
@@ -222,8 +218,3 @@ show_comparison(raw_image, preprocessed)
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR을 사용한 C# 이미지 텍스트 추출 및 언어 선택](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [이미지 OCR 방법 – OCR 이미지 인식에서 이미지에 OCR 수행](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

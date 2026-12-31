@@ -45,10 +45,6 @@ title: Python OCR 教學 – 使用 GPU 加速辨識影像文字
 url: /zh-hant/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教學 – 使用 GPU 加速辨識影像文字
 
 有沒有想過如何在 Python 程式中 **recognize image text**，而不需要花上數小時調整設定？你並不是唯一有此疑問的人。在本篇 **python ocr tutorial** 中，我們將示範一個乾淨、端對端的方式，從高解析度圖片中擷取西班牙文文字，並加入 GPU 加速，使整個過程快如閃電。
@@ -270,17 +266,9 @@ print(final_text)
 
 **預期輸出（範例）：**
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從影像擷取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言辨識影像文字的方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [在 Aspose.OCR 中辨識頁面矩形以進行文字辨識](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

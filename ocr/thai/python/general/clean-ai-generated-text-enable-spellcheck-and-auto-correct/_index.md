@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: ทำความสะอาดข้อความที่สร้างโดย AI ได้ทันทีด้วยการตรวจสอบการสะกดในตัว เรียนรู้วิธีเปิดใช้งานการตรวจสอบการสะกด,
   ใช้ตัวประมวลผลหลังการแปลง, และแก้ไขอัตโนมัติข้อความ AI ภายในไม่กี่นาที.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -22,10 +22,6 @@ tags:
 title: ทำความสะอาดข้อความที่สร้างโดย AI – เปิดใช้งานการตรวจสอบการสะกดและการแก้ไขอัตโนมัติ
 url: /th/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำความสะอาดข้อความที่สร้างโดย AI – เปิดใช้งานการตรวจสอบการสะกดและการแก้ไขอัตโนมัติ
 
@@ -170,8 +166,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 ด้านล่างเป็นไดอะแกรมกระบวนการง่าย ๆ ที่แสดงขั้นตอนจากผลลัพธ์ดิบไปจนถึงข้อความที่ทำความสะอาดแล้ว
 
-![กระบวนการทำความสะอาดข้อความที่สร้างโดย AI](https://example.com/images/clean-ai-text-workflow.png "แผนภาพแสดงว่าข้อความดิบจาก AI ผ่าน post‑processor ตรวจสอบการสะกดเพื่อกลายเป็น clean ai generated text")
-
 *ข้อความแทน:* clean ai generated text workflow
 
 ## สรุป: ทำไมเรื่องนี้ถึงสำคัญ
@@ -193,8 +187,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! หากคุณเจอปัญหาใด ๆ ขณะ **cleaning AI generated text** ฝากคอมเมนต์ด้านล่างหรือทวีตหาเราใน Twitter กันเถอะ เราจะทำให้ผลลัพธ์ของคุณเปล่งประกายต่อไป*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

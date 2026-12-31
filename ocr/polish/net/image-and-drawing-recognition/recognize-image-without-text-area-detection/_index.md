@@ -10,10 +10,6 @@ url: /pl/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z pliku png przy użyciu OCR bez wykrywania obszaru tekstowego
 
 ## Wstęp
@@ -151,19 +147,24 @@ O4: Odwiedź [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16), aby zadawać
 
 O5: Tak, możesz uzyskać tymczasową licencję [here](https://purchase.aspose.com/temporary-license/) na krótkoterminowe testy lub ocenę.
 
-## Dodatkowe najczęściej zadawane pytania
+### P6: Jak mogę
 
-**P: Jak mogę **how to recognize text** z wielostronicowego PDF?**  
+O6: how to recognize text** z wielostronicowego PDF?**
 O: Przekonwertuj każdą stronę PDF na obraz (np. PNG) i uruchom tę samą metodę `RecognizeImage` na każdej stronie.
 
-**P: Czy Aspose.OCR obsługuje **text extraction .net** dla notatek odręcznych?**  
+### P7: Czy Aspose.OCR obsługuje
+
+O7: text extraction .net** dla notatek odręcznych?**
 O: Silnik zawiera rozpoznawanie pisma odręcznego, ale wyniki zależą od jakości obrazu i czytelności pisma.
 
-**P: Jaki jest najlepszy sposób na **extract text from png** pliki w hurtowym trybie?**  
+### P8: Jaki jest najlepszy sposób na
+
+O8: extract text from png** pliki w hurtowym trybie?**
 O: Napisz pętlę, która enumeruje wszystkie pliki PNG w folderze, wywołuje `RecognizeImage` dla każdego i zapisuje wynik w CSV lub bazie danych.
 
-**P: Czy mogę dostosować silnik OCR, aby poprawić dokładność dla konkretnej czcionki?**  
-O: Tak, możesz precyzyjnie dostroić rozpoznawanie, ustawiając właściwości `Language` i `RecognitionOptions` w instancji `AsposeOcr`.
+### P9: Czy mogę dostosować silnik OCR, aby poprawić dokładność dla konkretnej czcionki?
+
+O9: Tak, możesz precyzyjnie dostroić rozpoznawanie, ustawiając właściwości `Language` i `RecognitionOptions` w instancji `AsposeOcr`.
 
 ## Podsumowanie
 
@@ -171,13 +172,6 @@ Postępując zgodnie z tymi krokami, teraz wiesz **how to use OCR** w środowisk
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR for .NET 24.11  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Ostatnia aktualizacja:** 2026-02-22  
+**Testowano z:** Aspose.OCR for .NET 24.11  
+**Autor:** Aspose  

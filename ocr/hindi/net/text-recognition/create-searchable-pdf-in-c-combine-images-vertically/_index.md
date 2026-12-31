@@ -23,10 +23,6 @@ title: C# में खोज योग्य PDF बनाएं – छवि�
 url: /hi/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सर्चेबल PDF बनाएं – इमेजेज़ को वर्टिकली कॉम्बाइन करें
 
 क्या आपको कभी **create searchable PDF** कुछ स्कैन किए गए PNGs से बनाना पड़ा लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई दस्तावेज़‑ऑटोमेशन प्रोजेक्ट्स में सबसे बड़ी समस्या इमेज फ़ाइलों के एक ढेर को एक साफ़, सर्चेबल PDF में बदलना है जिसे आप इंडेक्स और शेयर कर सकें।  
@@ -221,8 +217,3 @@ canvas.Save("combined_manual.png");
 इसे आज़माएँ, विभिन्न फ़िल्टरों के साथ प्रयोग करें, और देखें आपका दस्तावेज़‑ऑटोमेशन पाइपलाइन कितना स्मूद हो जाता है। यदि आपको कोई अजीब समस्या मिले, तो टिप्पणी छोड़ें—हैप्पी कोडिंग!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

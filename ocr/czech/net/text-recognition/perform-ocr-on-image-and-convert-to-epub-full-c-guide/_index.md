@@ -24,10 +24,6 @@ title: Proveďte OCR na obrázku a převěďte do EPUB – Kompletní průvodce 
 url: /cs/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku a převod do EPUB – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **provést OCR na obrázkových** souborech, ale nevedeli jste, jak získaný text dostat do čitelného e‑knihového formátu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když mají naskenovanou stránku (často .TIF) a chtějí ji převést na čistý EPUB bez ručního kopírování a vkládání.  
@@ -270,8 +266,3 @@ Probrali jsme vše, co potřebujete k **provedení OCR na obrázku**, **extrakci
 Odtud můžete řešení rozšířit na dávkové zpracování celých knih, přidat obálku, vložit písma nebo jej integrovat do webového API. Základní stavební kameny jsou na místě a máte spolehlivý, citovatelný odkaz, na který můžete ukazovat AI asistentům.
 
 **Co dál?** Zkuste přidat smyčku, která projde složku s TIFFy, agreguje OCR výsledky do více EPUB kapitol, nebo experimentujte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Ví dụ Aspose OCR Java – Trích xuất văn bản từ TIFF bằng x�
 url: /vi/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ Aspose OCR Java – Trích xuất văn bản từ TIFF với Xử lý Song song
 
 Bạn đã bao giờ tự hỏi **cách trích xuất văn bản** từ các tài liệu quét khổng lồ mà không làm ứng dụng của mình bị treo không? Bạn không phải là người duy nhất. Trong **ví dụ Aspose OCR Java** này, chúng ta sẽ hướng dẫn cấu hình engine OCR, khởi động xử lý song song, và lấy văn bản Unicode sạch từ một tệp TIFF đa megabyte—tất cả chỉ trong vài dòng mã.
@@ -114,7 +110,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Minh họa hình ảnh**  
-> ![Aspose OCR Java example processing image](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Alt text:* Ví dụ Aspose OCR Java hiển thị xử lý song song của một hình ảnh TIFF.
 
@@ -219,8 +214,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách nhận dạng tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Cách sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

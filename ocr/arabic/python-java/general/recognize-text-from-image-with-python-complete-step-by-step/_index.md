@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: التعرف على النص من الصورة باستخدام OCR في بايثون. تعلّم كيفية تحميل الصورة
   للـ OCR، وضبط وضع الدقة العالية، وتشغيل التعرف على النص لتحويل الصورة إلى نص.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -43,10 +43,6 @@ tags:
 title: التعرف على النص من الصورة باستخدام بايثون – دليل كامل خطوة بخطوة
 url: /ar/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص من الصورة – دليل Python OCR الكامل
 
@@ -259,8 +255,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

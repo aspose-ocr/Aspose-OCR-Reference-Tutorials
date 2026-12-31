@@ -46,10 +46,9 @@ schemas:
   - answer: You could, but remember other services may need CPU cycles. A good rule
       of thumb is “total cores – 1” for dedicated OCR workers.
     question: My server has 8 cores—should I set `setMaxThreads(8)`?
-  - answer: 'Check that the image isn’t completely white, that you set the correct
+  - answer: Check that the image isn’t completely white, that you set the correct
       language, and that the resolution is at least 200 DPI. Low‑quality scans often
       need pre‑processing (deskew, contrast boost) before feeding them to Aspose OCR.
-      --- ## Wrap‑Up We’ve just **extracted text from scanned image** files u'
     question: What if the OCR result is empty?
   type: FAQPage
 tags:
@@ -60,10 +59,6 @@ tags:
 title: Extrair Texto de Imagem Escaneada em Java – Guia Completo de OCR da Aspose
 url: /pt/java/advanced-ocr-techniques/extract-text-from-scanned-image-in-java-complete-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrair Texto de Imagem Digitalizada – Guia Completo do Aspose OCR
 
@@ -263,8 +258,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como reconhecer tiff com Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: วิธีดึงข้อความจากภาพด้วย 
 url: /th/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากภาพด้วย Aspose OCR ที่เร่งด้วย GPU
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** สำหรับ OCR และรับผลลัพธ์ทันทีจากรูปถ่ายหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการคอมพิวเตอร์วิชันขั้นตอนที่เป็นคอขวดคือขั้นตอน OCR โดยเฉพาะเมื่อคุณทำงานกับไฟล์ PNG ความละเอียดสูง ข่าวดีคือ Aspose OCR ให้คุณเปิดการเร่งด้วย GPU เพียงบรรทัดเดียวของโค้ด ซึ่งสามารถลดเวลาการประมวลผลได้อย่างมาก ในคู่มือนี้คุณจะได้เรียนรู้ **ดึงข้อความจากภาพ** ไฟล์, **จดจำข้อความจาก PNG**, **อ่านข้อความจากรูปถ่าย** และในที่สุด **แปลงภาพเป็นข้อความ** ด้วยไลบรารี Aspose OCR
@@ -261,10 +257,3 @@ GPU used: true
 - [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java ดึงข้อความจากภาพ](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [จดจำข้อความจากภาพโดยใช้ Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [OCR ภาพแบบแบตช์ใน Java ดึงข้อความจากไฟล์ PNG อย่างรวดเร็ว](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

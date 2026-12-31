@@ -21,10 +21,6 @@ title: 如何在 C# 中提升 OCR 效能 – 去斜、去噪與旋轉圖像
 url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中提升 OCR – 斜率校正、去噪與旋轉影像
 
 有沒有想過在處理參差不齊、顆粒感的掃描檔時，**如何改進 OCR** 的結果？你並不孤單。大多數開發者在 OCR 引擎因為來源影像傾斜或充滿雜點而返回亂碼時，會卡住。好消息是，只要幾行 C# 程式碼，就能自動校正頁面、去除噪點，提升辨識準確度。
@@ -177,8 +173,6 @@ Console.WriteLine("OCR text saved to output.txt");
 
 以下是一張快速示意圖，說明從原始影像到清理後文字的流程。  
 
-![how to improve OCR example – 前處理流程圖，展示 deskew 與 denoise 步驟](https://example.com/ocr-flowchart.png)
-
 ## 常見問題
 
 **Q: 這能用於 JPEG 或 PNG 嗎？**  
@@ -205,8 +199,3 @@ A: 有，像是 Tesseract 等函式庫可與開源的 deskew 工具結合使用�
 ---
 
 就這樣！你現在擁有一套穩固、可投入生產的 **how to improve OCR** 在 C# 的解決方案。盡情調整設定、加入更多影像，即可見辨識品質提升。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

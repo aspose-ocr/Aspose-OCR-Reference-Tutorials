@@ -25,10 +25,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik krok po krok
 url: /pl/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale utknąłeś przy problemie „jak to właściwie zrobić?”? Nie jesteś jedyny. Niezależnie od tego, czy to paragon spożywczy, zeskanowana umowa, czy zrzut ekranu rosyjskiego znaku, przekształcenie tych danych wizualnych w edytowalny tekst może wydawać się magią.  
@@ -210,8 +206,3 @@ Każdy z nich opiera się na podstawowych koncepcjach, które omówiliśmy, wię
 Przeszliśmy cały przepływ pracy wyodrębniania tekstu z obrazu w C#: tworzenie silnika OCR, pobieranie rosyjskiego pakietu językowego, wybór języka, rozpoznawanie tekstu z obrazu paragonu i ostateczne wypisanie wyniku. Ten zwięzły przykład pokazuje, jak **convert image to text**, **read receipt image**, **recognize russian text** i **recognize text from file** bez usług zewnętrznych i skomplikowanej konfiguracji.  
 
 Spróbuj — wymień własne obrazy, eksperymentuj z różnymi językami i zobacz, jak szybko OCR może stać się potężnym elementem Twojego zestawu narzędzi .NET. Jeśli napotkasz problem, wróć do sekcji rozwiązywania problemów lub zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

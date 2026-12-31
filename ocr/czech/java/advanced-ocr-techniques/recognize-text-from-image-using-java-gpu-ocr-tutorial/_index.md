@@ -47,10 +47,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Rozpoznání textu z obrázku pomocí Javy – GPU OCR tutoriál
 url: /cs/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Rozpoznání textu z obrázku pomocí Java – GPU OCR tutoriál
 
@@ -238,7 +233,7 @@ Pokud OCR engine nedokáže najít GPU, uvidíte varování v konzoli, ale progr
 
 ## Často kladené otázky  
 
-**Q: Můžu toto použít k **extrahování textu z TIFF** souborů, které obsahují více stránek?**  
+**Q: Můžu toto použít k extrahování textu z TIFF souborů, které obsahují více stránek?**  
 A: Ano. Načtěte každou stránku pomocí `new OcrImage("file.tif", pageIndex)` uvnitř smyčky a poté výsledky spojte.
 
 **Q: Co když nemám GPU?**  
@@ -261,8 +256,3 @@ A: Aspose OCR uvádí >95 % přesnost na čistých skenech s 300 DPI. Pro š
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/english/java/ocr-basics/)
 - [Extrahovat text z obrázku v Javě s Aspose.OCR Detekční oblastí](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

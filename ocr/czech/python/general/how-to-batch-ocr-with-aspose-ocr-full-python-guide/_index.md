@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Jak dávkově provádět OCR obrázků pomocí Aspose OCR a AI pravopisné kontroly.
   Naučte se extrahovat text z obrázků, použít pravopisnou kontrolu, využít bezplatné
   AI zdroje a opravit chyby OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Jak provádět dávkové OCR pomocí Aspose OCR – Kompletní průvodce v Pythonu
 url: /cs/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak provádět hromadné OCR pomocí Aspose OCR – Kompletní průvodce v Pythonu
 
@@ -208,8 +204,3 @@ Odtud můžete:
 Hromadné OCR nemusí být obtížné. Využitím Aspose OCR spolu s lehkým AI modelem získáte **komplexní řešení**, které **extrahuje text z obrázků**, **aplikuje pravopisnou kontrolu**, **opravuje OCR chyby** a **čistě uvolňuje AI zdroje**. Vyzkoušejte skript na testovací složce, upravte počet GPU vrstev podle vašeho hardwaru a během několika minut budete mít připravený pipeline pro produkci.
 
 Máte otázky ohledně ladění modelu, práce s PDF nebo integrace do webové služby? Zanechte komentář níže nebo mě kontaktujte na GitHubu. Šťastné kódování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

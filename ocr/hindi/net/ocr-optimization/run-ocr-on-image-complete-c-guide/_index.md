@@ -53,10 +53,6 @@ title: छवि पर OCR चलाएँ – पूर्ण C# गाइड
 url: /hi/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR चलाएँ – पूर्ण C# गाइड
 
 क्या आपको **इमेज पर OCR चलाने** की ज़रूरत पड़ी है लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं; कई डेवलपर्स पहली बार इमेज डेटा से टेक्स्ट पढ़ने की कोशिश करते समय इस समस्या का सामना करते हैं। अच्छी बात यह है कि कुछ ही लाइनों के C# कोड से आप रसीद स्कैन, PDF या किसी भी तस्वीर से टेक्स्ट निकाल सकते हैं। इस गाइड में हम एक पूर्ण, तैयार‑चलाने‑योग्य उदाहरण के माध्यम से दिखाएंगे कि **OCR के लिए इमेज लोड** कैसे करें, GPU एक्सेलेरेशन का उपयोग कैसे करें, और मेमोरी उपयोग को सुरक्षित रूप से कैसे सीमित रखें।
@@ -85,8 +81,6 @@ url: /hi/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 यदि आपके पास GPU नहीं है, तो कोड स्वचालित रूप से CPU मोड में फॉल्बैक हो जाएगा—कोई चिंता नहीं।
 
 ---
-
-![इमेज पर OCR चलाने का उदाहरण आउटपुट](https://example.com/ocr-output.png "इमेज पर OCR – सैंपल कंसोल आउटपुट")
 
 *Alt text: इमेज पर OCR चलाने का उदाहरण आउटपुट, जिसमें पहचानी गई रसीद का टेक्स्ट दिखाया गया है।*
 
@@ -225,8 +219,3 @@ Thank you!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Kép előfeldolgozása OCR-hez – Növeld a pontosságot előfeldolgozá
 url: /hu/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép előfeldolgozása OCR-hez – Pontosság növelése előfeldolgozással
 
 Gondolkodtál már azon, miért néznek úgy ki az OCR eredményeid, mint egy összegabalyodott kusza, pedig a forráskép rendben van? A legtöbb esetben a bűnös a képen belül rejtőzik – ferdeség, zaj, alacsony kontraszt – olyan dolgok, amelyek még a legokosabb felismerőt is összezavarják. **Preprocess image for OCR** és drámai minőségjavulást fogsz látni.  
@@ -227,15 +223,8 @@ public class PreprocessDemo {
 
 Mentsd el `PreprocessDemo.java` néven, add hozzá az Aspose OCR JAR-t az osztályútvonalhoz (vagy deklaráld Mavenben), és futtasd:
 
-
-
 ## Mit érdemes még megtanulni?
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Aspose を使用した Java OCR のコントラストを強化する方�
 url: /ja/java/advanced-ocr-techniques/how-to-enhance-contrast-in-java-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCRでコントラストを強化する方法（Aspose）
 
 揺れたノイズの多い写真で OCR を実行しながら **コントラストを強化する方法** を考えたことがありますか？ あなただけではありません。実際のプロジェクトでは、たとえばモバイルでレシートをスキャンしたり、スキャンしたフォームからデータを抽出したりする際、元画像は決して完璧ではありません。幸い、Aspose OCR for Java は、ソースが不鮮明な自撮り写真のような場合でも **画像からテキストを認識** できる整然とした前処理パイプラインを提供します。
@@ -230,8 +226,3 @@ public class FilterPipelineDemo {
 - [Aspose OCR で画像からテキストを認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR を使用した Java での傾き角度計算方法](/ocr/english/java/ocr-basics/calculate-skew-angle/)
 - [Aspose.OCR Detect Areas モードで Java から画像のテキスト抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

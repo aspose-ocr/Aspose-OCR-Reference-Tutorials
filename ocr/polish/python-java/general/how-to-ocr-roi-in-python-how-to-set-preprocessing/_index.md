@@ -23,10 +23,6 @@ title: Jak wykonać OCR ROI w Pythonie – Jak ustawić przetwarzanie wstępne
 url: /pl/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR ROI w Pythonie – Jak ustawić przetwarzanie wstępne
 
 Zastanawiałeś się kiedyś **jak wykonać OCR ROI** na zaszumionym obrazie faktury bez wczytywania całej strony do pamięci? Nie jesteś jedyny. W wielu rzeczywistych projektach potrzebujemy tylko kilku pól — nazwy klienta, adresu, sum — więc skanowanie całego dokumentu jest przesadą.  
@@ -40,7 +36,7 @@ Po zakończeniu tego przewodnika będziesz mieć gotowy do uruchomienia skrypt, 
 ## Czego będziesz potrzebować
 
 - **Python 3.8+** (kod działa na każdej nowszej wersji)  
-- **Aspose OCR for Python via .NET** – zainstaluj przy pomocy `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – zainstaluj przy pomocy `pip install aspose-ocr-python-java`  
 - Przykładowy obraz (np. `invoice.png`) umieszczony w folderze, do którego możesz odwołać się  
 - Podstawowa znajomość funkcji Pythona i składni obiektowo‑zorientowanej  
 
@@ -209,8 +205,3 @@ Masz teraz kompletny, gotowy do uruchomienia przykład, który pokazuje **jak wy
 Gotowy na kolejny krok? Spróbuj dostosować współrzędne ROI dla innego typu dokumentu lub eksperymentuj z dodatkowymi flagami przetwarzania wstępnego, takimi jak `sharpen` czy `noise_reduction`. Elastyczność Aspose OCR pozwala dostosować pipeline do praktycznie każdej jakości obrazu.
 
 Jeśli napotkasz problem, sprawdź wyjście konsoli pod kątem pustych regionów i wróć do ustawień przetwarzania wstępnego. Szczęśliwego kodowania i niech Twój OCR będzie zawsze dokładny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ismerje fel gyorsan a szöveget a képen, megtanulva, hogyan töltsön be
   képet OCR-hez, és hogyan nyerjen ki adatot egy meghatározott területről. Kövesse
   ezt a gyakorlati útmutatót.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -24,10 +24,6 @@ tags:
 title: Szöveg felismerése képről – Lépésről lépésre Python OCR útmutató
 url: /hu/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # szöveg felismerése képről – Teljes Python OCR útmutató
 
@@ -200,8 +196,3 @@ Ezután érdemes felfedezni:
 - Átváltás felhőalapú OCR szolgáltatásra (Google Vision, Azure Computer Vision), ha nagyobb megbízhatóságra van szükség nagy méretekben.
 
 Próbáld ki, finomítsd a téglalap koordinátáit a saját űrlapeidhez, és nézd meg, ahogy az automatizálás átveszi a feladatot. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

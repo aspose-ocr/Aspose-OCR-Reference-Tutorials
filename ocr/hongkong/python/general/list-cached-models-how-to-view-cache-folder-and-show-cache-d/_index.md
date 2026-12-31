@@ -21,10 +21,6 @@ title: 列出已快取模型 – 如何檢視快取資料夾及顯示快取目�
 url: /zh-hant/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列出快取模型 – 快速指南：檢視快取目錄
 
 你是否曾好奇如何在工作站上 **list cached models** 而不必在隱蔽的資料夾中搜尋？你並非唯一有此疑問的人。許多開發者在需要確認哪些 AI 模型已經本地儲存時會卡住，尤其當磁碟空間緊張時。好消息是？只要幾行程式碼，你就能同時 **list cached models** 與 **show cache directory**，完整掌握快取資料夾的情況。
@@ -198,8 +194,6 @@ if __name__ == "__main__":
 
 ## 視覺概覽
 
-![列出快取模型截圖](https://example.com/images/list-cached-models.png "列出快取模型 – 顯示模型與快取路徑的主控台輸出")
-
 *Alt text:* *列出快取模型 – 主控台輸出顯示已快取模型名稱與快取目錄路徑。*
 
 ## 結論
@@ -209,8 +203,3 @@ if __name__ == "__main__":
 接下來，你可以探索以程式方式 **how to clear the cache**，或將這些呼叫整合到更大的部署流水線中，以在啟動推論工作前驗證模型可用性。無論哪種方式，你現在都有信心管理本地 AI 模型儲存的基礎。
 
 對特定 AI SDK 有疑問嗎？在下方留言，我們祝你快取愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

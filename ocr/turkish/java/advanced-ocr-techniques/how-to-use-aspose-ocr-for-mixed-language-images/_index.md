@@ -23,10 +23,6 @@ title: Aspose OCR'yi Karışık Dil Görüntülerinde Nasıl Kullanılır
 url: /tr/java/advanced-ocr-techniques/how-to-use-aspose-ocr-for-mixed-language-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'yi Karışık Dil Görsellerinde Nasıl Kullanılır
 
 Bir resimde aynı anda birden fazla dil bulunduğunda **how to use Aspose**'yi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, bir görsel İngilizce, Rusça, Hintçe veya başka bir betik karıştırdığında sık sık bir engelle karşılaşıyor. İyi haber, Aspose OCR bunu sorunsuz bir şekilde yönetiyor ve dil kümesini daraltarak **recognize text from image** işlemini daha hızlı yapabilirsiniz.
@@ -225,8 +221,3 @@ Sonraki adımlar? Şunları deneyin:
 * Motoru bir Spring Boot REST uç noktasına entegre ederek istemcilerin görüntü yükleyip anında çıkarılan metni almasını sağlamak.
 
 Kodlamaktan keyif alın, ve OCR işlem hatlarınız hızlı, doğru ve çok dilli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

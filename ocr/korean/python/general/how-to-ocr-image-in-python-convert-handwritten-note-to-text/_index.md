@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python에서 이미지 OCR을 수행하고 이미지에서 텍스트를 추출하는 방법. Aspose OCR Cloud를 사용한 파이썬
   OCR 예제로 메모를 텍스트로 변환하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python에서 이미지 OCR하는 방법 – 손글씨 메모를 텍스트로 변환
 url: /ko/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 이미지 OCR하기 – 손글씨 노트를 텍스트로 변환하기
 
@@ -284,8 +280,3 @@ A: 이미지 전처리를 시도해 보세요: 대비를 높이거나, 중간값
 ## 결론
 
 우리는 **Python에서 이미지 OCR** 하는 핵심 질문에 답하고, **이미지에서 텍스트 추출** 방법을 시연했으며, 간결한 **python OCR example**을 통해 **메모를 텍스트로 변환**하는 실용적인 방식을 보여주었습니다. 엔진을 손글씨 모드로 전환하고, 위에서 소개한 스크립트를 활용하면 바로 적용이 가능합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-08-12
 description: AsposeAI kullanarak Python'da AI'yı hızlı bir şekilde başlatma, otomatik
   indirmeyi etkinleştirme, model yolunu ayarlama ve GPU katmanlarını yapılandırma.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -50,10 +50,6 @@ tags:
 title: AI'yi otomatik indirme ve GPU katmanlarıyla nasıl başlatılır
 url: /tr/python/general/how-to-initialize-ai-with-automatic-download-and-gpu-layers/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # AI'yi otomatik indirme ve GPU katmanlarıyla başlatma
 
@@ -252,17 +248,10 @@ Bu konular, burada ele alınan yapılandırma kavramları üzerine inşa edilir 
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Python ile Makine Öğrenimi Modelleri Listesi – Hızlı Kılavuz](/ocr/indonesian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Görüntüyü Düzleştirme – GPU Hızlandırmalı OCR Kılavuzu](/ocr/english/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/)
 - [.NET'te OCR Doğruluğunu Artırmak İçin İş Parçacığı Sayısını Ayarlama](/ocr/english/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

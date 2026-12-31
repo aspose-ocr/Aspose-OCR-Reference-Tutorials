@@ -57,10 +57,6 @@ title: ใช้คอร์ CPU ทั้งหมดใน Java – ตั้�
 url: /th/java/ocr-basics/use-all-cpu-cores-in-java-set-thread-pool-size-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ทุกคอร์ของ CPU ใน Java – คู่มือเต็มการกำหนดค่าพูลเธรด
 
 เคยสงสัยไหมว่า **จะใช้ทุกคอร์ของ CPU** ในแอปพลิเคชัน Java อย่างไรโดยไม่ต้องทำให้ซับซ้อนเกินไป? คุณไม่ได้เป็นคนเดียว เมื่อคุณสร้าง worker เบื้องหลังหรือ pipeline การประมวลผลข้อมูล จำนวนเธรดเริ่มต้นมักจะทำให้พลังการประมวลผลส่วนใหญ่ไม่ได้ถูกใช้  
@@ -258,8 +254,3 @@ Fixed task 3 on pool-2-thread-4
 - [How to Use OCR - Advanced Techniques with Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

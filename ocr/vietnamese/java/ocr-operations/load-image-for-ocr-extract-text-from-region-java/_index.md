@@ -53,10 +53,6 @@ title: tải ảnh cho OCR, trích xuất văn bản từ vùng – Java
 url: /vi/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tải ảnh để OCR, trích xuất văn bản từ vùng – Java
 
 Bạn đã bao giờ **tải ảnh để OCR** nhưng không chắc làm sao để giới hạn việc quét chỉ ở phần bạn quan tâm? Bạn không đơn độc. Trong nhiều dự án thực tế—như hoá đơn, mẫu đơn, hoặc thẻ ID—bạn chỉ muốn **trích xuất văn bản từ vùng** chứa dữ liệu, không phải toàn bộ bức ảnh.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

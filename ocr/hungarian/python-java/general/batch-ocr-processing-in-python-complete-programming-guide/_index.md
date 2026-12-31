@@ -45,10 +45,6 @@ title: Kötegelt OCR feldolgozás Pythonban – Teljes programozási útmutató
 url: /hu/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kötegelt OCR feldolgozás Pythonban – Teljes programozási útmutató
 
 Valaha szükséged volt **kötegelt OCR feldolgozásra**, de nem tudtad, hogyan futtathatod hatékonyan tucatnyi beolvasott oldalon? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor megpróbálnak szöveget kinyerni egy képkötegből anélkül, hogy leterhelnék a CPU-t.  
@@ -227,8 +223,6 @@ Futtasd a szkriptet a `python batch_ocr.py` paranccsal, és figyeld, ahogy a ter
 
 ## Vizuális áttekintés
 
-![Kötegelt OCR feldolgozási folyamatábra](image-placeholder.png "Ábra, amely bemutatja a kötegelt OCR feldolgozási lépéseket")
-
 *Image alt text:* *Kötegelt OCR feldolgozási folyamatábra, amely a fájllista létrehozását, a párhuzamos OCR végrehajtást és az eredmények összegzését mutatja.*
 
 ---
@@ -251,11 +245,5 @@ Van kérdésed a nyelvi beállításokkal, a képek előfeldolgozásával vagy a
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd a további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan kötegeld az OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR .NET-ben](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: ライブOCRチュートリアル：C#で動画内のテキストを検�
 url: /ja/net/text-recognition/live-ocr-tutorial-detect-text-in-video-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ライブ OCR チュートリアル: C# でビデオ内のテキストを検出する
 
 実際にビデオフィード上で動作する **ライブ OCR チュートリアル** が欲しかったことはありませんか？ スマートカメラアプリやリアルタイム翻訳オーバーレイを作っていて、各フレームからテキストを取得する方法で詰まっているかもしれません。良いニュースは、ゼロから作り直す必要はないということです。このガイドでは、**OCR 言語を設定し**、カメラからフレームを取得し、**テキスト ビデオ ストリームをリアルタイムで検出**する完全な実行可能サンプルを順を追って解説します。
@@ -265,8 +261,3 @@ Live OCR session ended.
 - 上記プログラムはすぐに実行可能で、リアルタイム文字検出プロジェクトの堅実な土台となります。
 
 ぜひ試してみて、前処理パイプラインを調整しながら、アプリがフレームごとに世界を読み取る様子を体感してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

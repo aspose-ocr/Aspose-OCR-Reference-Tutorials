@@ -51,10 +51,6 @@ title: Cara mengekstrak teks dari gambar dengan Aspose OCR GPU di Java
 url: /id/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak teks dari gambar dengan Aspose OCR GPU di Java
 
 Jika Anda pernah mencoba **mengekstrak teks dari gambar** dalam aplikasi Java dan menemukan CPU kewalahan dengan pemindaian resolusi tinggi, Anda tidak sendirian. Banyak pengembang mengalami bottleneck kinerja saat memproses dokumen besar. Aspose OCR untuk Java menghilangkan hambatan tersebut dengan memungkinkan Anda menjalankan OCR pada GPU, secara dramatis mengurangi waktu pemrosesan. Dalam tutorial ini Anda akan melihat contoh lengkap yang siap dijalankan yang menunjukkan cara mengatur lisensi, mengaktifkan percepatan GPU, dan **set gpu device id** ketika ada beberapa kartu grafis.
@@ -273,20 +269,12 @@ A: Ganti JAR lama dengan yang baru dan perbarui nomor versi dependensi Maven/Gra
 **Q: Apakah ada cara untuk mendapatkan koordinat bounding‑box untuk setiap kata?**  
 A: Ya—`OcrResult` menyediakan informasi tata letak, termasuk bounding box tingkat kata, ketika Anda mengaktifkan opsi `setIncludeLayout(true)`.
 
-**Last Updated:** 2026-10-30  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-30  
+**Diuji Dengan:** Aspose OCR for Java 24.11  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Mengenali Teks Dari Gambar Java Ocr Dengan Akselerasi GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Cara Mengaktifkan GPU Untuk OCR di Java Ekstrak Teks Dari Gambar](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Ekstrak Teks Dari Gambar Dengan Aspose Ocr Java Panduan Cepat](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

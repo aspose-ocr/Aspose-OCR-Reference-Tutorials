@@ -57,10 +57,6 @@ title: Tekst herkennen uit afbeelding in Java – Complete Aspose OCR spellingsc
 url: /nl/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst herkennen van afbeelding in Java – Complete Aspose OCR Spell‑Check Gids
 
 Heb je ooit **tekst van afbeelding herkennen** nodig gehad, maar maak je je zorgen dat de output vol typfouten zit? Je bent niet de enige. In veel bon‑scan‑ of document‑digitaliseringsprojecten ziet de ruwe OCR‑tekst eruit alsof het is getypt door een slaperige kat. Het goede nieuws? Met Aspose OCR kun je die rommelige dump omzetten in schone, spell‑checked tekst—direct in Java.
@@ -275,8 +271,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [tekst van afbeelding herkennen met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe tekst uit afbeelding van URL extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

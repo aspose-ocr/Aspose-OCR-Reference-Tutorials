@@ -23,10 +23,6 @@ title: Cách Đặt Ngôn Ngữ cho OCR và Trích Xuất Văn Bản Viết Tay 
 url: /vi/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Ngôn Ngữ cho OCR và Trích Xuất Văn Bản Viết Tay – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách đặt ngôn ngữ** cho engine OCR để nó thực sự hiểu các ký tự bạn cần chưa? Có thể bạn có một bức ảnh danh sách mua sắm, ghi chú cuộc họp, hoặc một sơ đồ vẽ tay và không thể lấy được văn bản. Tin tốt là gì? Bạn không cần bằng tiến sĩ về thị giác máy tính—chỉ cần vài dòng Python và các flag phù hợp.
@@ -218,8 +214,3 @@ Chúng ta đã tìm hiểu **cách đặt ngôn ngữ** cho OCR engine, bật fl
 Tiếp theo, hãy thử nghiệm với các gói ngôn ngữ khác nhau, xử lý batch một thư mục ảnh, hoặc tích hợp logic này vào dịch vụ web trả về kết quả JSON. Các nguyên tắc cơ bản vẫn không thay đổi, và tính linh hoạt của thư viện `ocr` cho phép bạn thích nghi với hầu hết mọi trường hợp sử dụng.
 
 Có câu hỏi về các trường hợp ngoại lệ, hiệu năng, hoặc mở rộng script sang ngôn ngữ khác? Để lại bình luận hoặc nhắn tin cho tôi trên GitHub – chúc bạn lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

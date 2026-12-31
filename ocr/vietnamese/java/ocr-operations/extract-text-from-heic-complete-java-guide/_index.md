@@ -19,17 +19,11 @@ title: Trích xuất văn bản từ HEIC – Hướng dẫn Java đầy đủ
 url: /vi/java/ocr-operations/extract-text-from-heic-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ HEIC – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **trích xuất văn bản từ HEIC** mà không cần chuyển đổi sang JPEG hoặc PNG không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi một ứng dụng di động cung cấp cho họ một ảnh `.heic` và họ cần văn bản nhúng để lập chỉ mục hoặc phân tích. Tin tốt là gì? Với Aspose OCR cho Java, bạn có thể **trích xuất văn bản từ HEIC** trực tiếp—không cần bước chuyển đổi thêm.  
 
 Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **chuyển đổi HEIC sang văn bản** trong một pipeline duy nhất, sạch sẽ, để bạn có thể chèn mã vào bất kỳ dự án Java nào và bắt đầu lấy chuỗi từ những hình ảnh hiệu suất cao này ngay hôm nay.
-
-![extract text from heic example](https://example.com/placeholder.png "extract text from heic example")
 
 ## Những gì bạn sẽ học
 
@@ -247,8 +241,3 @@ Bây giờ bạn có thể:
 Tiếp theo, bạn có thể khám phá **nhúng kết quả OCR vào chỉ mục có thể tìm kiếm** (ví dụ, Elasticsearch) hoặc **thêm tiền xử lý hình ảnh** để tăng độ chính xác trên các ảnh HEIC có độ tương phản thấp. Không có giới hạn—hãy thử nghiệm, đo lường và lặp lại.
 
 Có câu hỏi hoặc gặp tệp HEIC khó xử lý? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

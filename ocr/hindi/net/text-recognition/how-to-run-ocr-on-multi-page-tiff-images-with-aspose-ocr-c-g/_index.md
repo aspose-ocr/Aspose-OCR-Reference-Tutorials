@@ -24,10 +24,6 @@ title: Aspose OCR के साथ मल्टी‑पेज TIFF इमेज
 url: /hi/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ मल्टी‑पेज TIFF इमेजेज पर OCR कैसे चलाएँ
 
 क्या आपने कभी **OCR कैसे चलाएँ** इस बारे में सोचा है कि कई पेजों वाली स्कैन की गई TIFF पर? आप अकेले नहीं हैं—कई डेवलपर्स को पुराने दस्तावेज़ों से सर्चेबल टेक्स्ट निकालने की ज़रूरत पड़ने पर यही समस्या आती है। अच्छी खबर? Aspose OCR के साथ आप कुछ ही C# लाइनों में इमेज फ़ाइलों से टेक्स्ट पहचान सकते हैं, और आपको एक साधारण संयोजित टेक्स्ट मिलेगा जिसे इंडेक्सिंग या आगे की प्रोसेसिंग के लिए तैयार किया जा सकता है।
@@ -240,8 +236,3 @@ A: `OutputFormat = OcrOutputFormat.Pdf` सेट करें और `ocrResult
 अगला कदम तैयार है? इस एप्रोच को फ़ोल्डर‑वॉचर सर्विस के साथ जोड़ें ताकि जब भी इमेज फ़ाइलें ड्रॉप फ़ोल्डर में आएँ, **perform OCR on image** फ़ाइलें ऑटोमैटिकली प्रोसेस हो जाएँ, या आउटपुट को सर्च इंडेक्स में इंटीग्रेट करके तुरंत फुल‑टेक्स्ट सर्च प्राप्त करें। संभावनाएँ अनंत हैं, और आपने अभी जो कोड देखा वह एक ठोस आधार है।
 
 यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें या GitHub पर मुझे पिंग करें। Happy coding, और उन जिद्दी TIFFs को सर्चेबल टेक्स्ट में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

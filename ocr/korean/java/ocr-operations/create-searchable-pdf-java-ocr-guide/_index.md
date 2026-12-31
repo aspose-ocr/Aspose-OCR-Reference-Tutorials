@@ -23,10 +23,6 @@ title: 검색 가능한 PDF 만들기 – Java OCR 가이드
 url: /ko/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 검색 가능한 PDF 만들기 – Java OCR 가이드
 
 스캔한 책들을 한꺼번에 **검색 가능한 PDF** 파일로 만들고 싶었지만 첫 번째 장벽에서 막힌 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 PDF가 정적인 이미지처럼 보여 검색 도구로 색인할 수 없을 때 같은 벽에 부딪힙니다. 좋은 소식은? 몇 줄의 Java 코드와 GPU를 활용할 수 있는 OCR 엔진만 있으면 이미지 전용 PDF를 순식간에 완전한 검색 가능한 문서로 바꿀 수 있다는 것입니다.
@@ -239,10 +235,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 설정을 하드웨어에 맞게 조정하고, 검색 가능한 PDF가 무거운 작업을 대신하도록 해보세요. Happy coding!
 
 ---
-
-![Create searchable PDF diagram](https://example.com/images/create-searchable-pdf.png "Create searchable PDF example"){: alt="검색 가능한 PDF 워크플로우 다이어그램"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

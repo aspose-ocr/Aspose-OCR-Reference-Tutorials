@@ -39,10 +39,6 @@ title: Jak pobrać model OCR i wyodrębnić tekst z pliku PNG przy użyciu Aspos
 url: /pl/net/text-recognition/how-to-download-ocr-model-and-extract-text-from-png-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak pobrać model OCR i wyodrębnić tekst z PNG przy użyciu Aspose.OCR w C#
 
 Jeśli potrzebujesz **pobrać model OCR** dla Aspose.OCR, ten przewodnik pokaże Ci, jak **wyodrębnić tekst z PNG** szybko i niezawodnie. Zobaczysz, jak **przekształcić obraz w tekst**, **rozpoznać tekst z obrazu**, a na koniec **odczytać tekst z obrazu** w czystej aplikacji konsolowej C#.
@@ -241,8 +237,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnij tekst z obrazu w C# – Offline OCR z Aspose (przewodnik krok po kroku)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Wyodrębnij tekst z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

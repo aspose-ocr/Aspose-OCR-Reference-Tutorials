@@ -53,10 +53,6 @@ title: Aspose OCR के साथ PNG से टेक्स्ट निका
 url: /hi/net/text-recognition/extract-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ PNG से टेक्स्ट निकालें – पूर्ण C# गाइड
 
 क्या आपको कभी **PNG से टेक्स्ट निकालने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी साइलिक अक्षरों को आउट‑ऑफ़‑द‑बॉक्स संभाल सकती है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में—जैसे स्वचालित रसीद प्रोसेसिंग या बहुभाषी दस्तावेज़ संग्रह—**इमेज को टेक्स्ट में बदलना** एक दैनिक समस्या है।  
@@ -244,8 +240,3 @@ Console.WriteLine("Text saved to extracted_text.txt");
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR में रेक्टेंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

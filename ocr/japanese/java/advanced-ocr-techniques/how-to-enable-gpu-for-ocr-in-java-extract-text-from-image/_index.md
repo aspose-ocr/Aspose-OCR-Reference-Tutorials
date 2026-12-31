@@ -49,10 +49,6 @@ title: JavaでOCRのGPUを有効にする方法 – 画像からテキストを�
 url: /ja/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRのGPUを有効にする方法 – 画像からテキストを抽出
 
 高解像度の写真でOCRを実行するときに **GPUを有効にする方法** を疑問に思ったことはありませんか？ あなたは一人ではありません。多くのJava開発者は、画像サイズが数メガピクセルを超えるとCPUのみの環境でOCRパイプラインが遅くなる壁にぶつかります。良いニュースは、Aspose OCRでGPUアクセラレーションを有効にするのはとても簡単で、**画像からテキストを抽出** できる時間が大幅に短縮されます。
@@ -242,7 +238,7 @@ A: はい、Metal対応GPUとmacOS用の適切なAspose OCRバイナリがあれ
 **Q: 無料のCommunity Editionは使用できますか？**  
 A: Community EditionはCPUのみの推論を含みます。GPUを利用するにはライセンス版（またはGPUサポートを含むトライアル）が必要です。
 
-**Q: 英語以外の言語で **写真からテキストを認識** する必要がある場合は？**  
+**Q: 英語以外の言語で 写真からテキストを認識 する必要がある場合は？**  
 A: スペイン語なら `ocrEngine.getConfig().setLanguage("spa")`、フランス語なら `"fra"` などと設定します。言語パックはライブラリに同梱されています。
 
 **Q: 各単語の信頼度スコアを取得する方法はありますか？**  
@@ -285,9 +281,3 @@ A: エンジン作成後に `ocrEngine.getConfig().setRequireGpu(true)` を呼�
 - [GPUを構成して画像からテキストを認識する方法](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Aspose OCR GPU Javaを使用して画像のテキストを認識する](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Aspose OCR Javaガイドで画像からテキストを抽出する](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

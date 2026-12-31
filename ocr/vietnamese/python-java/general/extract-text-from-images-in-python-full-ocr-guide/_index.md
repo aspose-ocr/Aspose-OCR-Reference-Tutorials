@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Trích xuất văn bản từ hình ảnh bằng Python OCR. Học cách phát hiện ngôn
   ngữ tự động, xử lý song song và nhận dạng hàng loạt trong một hướng dẫn ngắn gọn.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -44,10 +44,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫ
 url: /vi/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # trích xuất văn bản từ hình ảnh trong Python – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ tự hỏi làm sao **trích xuất văn bản từ hình ảnh** mà không phải gõ lại từng từ chưa? Bạn không phải là người duy nhất. Dù bạn đang số hoá các hoá đơn cũ, xây dựng một kho lưu trữ tài liệu có thể tìm kiếm, hay chỉ đơn giản là thử nghiệm các thủ thuật AI thú vị, khả năng lấy văn bản từ ảnh là kỹ năng cần có cho bất kỳ lập trình viên Python nào ngày nay.
@@ -74,8 +70,6 @@ Trước khi bắt đầu, hãy chắc chắn bạn đã có:
 4. Kiến thức cơ bản về hàm và vòng lặp trong Python.
 
 Đó là tất cả—không có phụ thuộc nặng, không cần GPU, chỉ cần Python thuần.
-
-![trích xuất văn bản từ hình ảnh ví dụ](https://example.com/ocr-demo.png "Ảnh chụp màn hình hiển thị kết quả trích xuất văn bản từ hình ảnh")
 
 *Alt text: ảnh chụp màn hình demo trích xuất văn bản từ hình ảnh*
 
@@ -265,14 +259,8 @@ Mỗi chủ đề này đều dựa trên nền tảng **thư viện OCR Python*
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn hoạt động đầy đủ cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

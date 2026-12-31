@@ -24,10 +24,6 @@ title: Cara Membaca Resi di C# – Panduan Lengkap untuk Mengekstrak Teks dari G
 url: /id/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Struk dalam C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara membaca struk** secara programatis? Mungkin Anda sedang membangun aplikasi pelacakan pengeluaran dan perlu mengambil item baris dari foto struk belanja. Menurut pengalaman saya, titik sakit terbesar adalah mengubah JPEG yang buram menjadi data terstruktur yang dapat Anda gunakan. Kabar baik? Dengan beberapa baris kode C# dan Aspose OCR Anda dapat **extract text from image**, lalu **convert image to JSON** dengan cara yang hampir terasa ajaib.
@@ -269,8 +265,3 @@ Langkah selanjutnya yang mungkin Anda jelajahi:
 - **Swap Aspose OCR** dengan mesin lain (Tesseract, Microsoft Azure OCR) jika lisensi menjadi masalah—tetap gunakan pola “load image file C#” yang sama.
 
 Silakan bereksperimen, memecahkan masalah, dan kemudian kembali ke sini untuk menyegarkan kembali. Jika Anda mengalami kendala, komunitas (dan forum Aspose) adalah tempat yang bagus untuk bertanya. Selamat coding, dan nikmati mengubah struk kertas menjadi data bersih yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

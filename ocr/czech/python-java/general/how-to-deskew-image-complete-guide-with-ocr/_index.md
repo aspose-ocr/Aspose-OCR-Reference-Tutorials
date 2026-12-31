@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Naučte se, jak vyrovnat obrázek, rozpoznat text z obrázku a vytvořit
   pipeline pro předzpracování obrázků, která odstraní šum ze skenu a převede naskenovaný
   obrázek na text.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Jak narovnat obrázek – Kompletní průvodce s OCR
 url: /cs/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak narovnat obrázek – Kompletní průvodce s OCR
 
@@ -202,8 +198,3 @@ Nebojte se experimentovat s různými prahy, poloměry odstraňování šumu neb
 ---
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže – rád vám pomohu doladit pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

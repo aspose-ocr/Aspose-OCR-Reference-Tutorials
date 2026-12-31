@@ -22,10 +22,6 @@ title: Hoe een ontvangstbewijs te lezen in C# – OCR + Regex-gids
 url: /nl/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bon te lezen in C# – OCR + Regex gids
 
 Heb je je ooit afgevraagd **hoe je bon kunt lezen** afbeeldingen zonder elke regel handmatig te typen? In veel kleine‑ondernemingsapps moet je het totaalbedrag uit een foto van een bon halen, en dit handmatig doen ondermijnt het doel van automatisering. Het goede nieuws? Met Aspose OCR kun je de engine het zware werk laten doen, waarna een eenvoudige reguliere expressie het totaal vindt. In deze tutorial lopen we door **bon verwerken met OCR**, halen we het bedrag op met regex, en eindigen we met een kant‑klaar totaalbedrag.
@@ -305,8 +301,3 @@ We hebben behandeld **hoe je bonnen kunt lezen** in C# met Aspose OCR, en verv
 Klaar voor de volgende stap? Probeer de oplossing uit te breiden om individuele regelitems te halen, belasting automatisch te berekenen, of te integreren met een onkosten‑tracking API. En als je een bon tegenkomt die het patroon breekt, onthoud dan dat de **regex find total**‑aanpak slechts een startpunt is—je kunt het patroon altijd aanpassen aan jouw specifieke locale.
 
 Happy coding, en moge je bonverwerking snel, nauwkeurig en volledig geautomatiseerd zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

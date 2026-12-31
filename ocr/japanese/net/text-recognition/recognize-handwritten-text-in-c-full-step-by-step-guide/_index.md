@@ -28,10 +28,6 @@ title: C#で手書きテキストを認識する – 完全ステップバイス
 url: /ja/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で手書き文字を認識する – 完全ステップバイステップガイド
 
 手書き文字を **認識** したいけど、どの API を選べばいいか分からないこと、ありませんか？会議のメモや教室のホワイトボードなど、手書きのノートは至る所にあり、それらを検索可能な文字列に変換できるとまるで魔法のようです。  
@@ -232,7 +228,6 @@ class Program
 
 ![recognize handwritten text example](/images/recognize-handwritten-text.png "Screenshot showing OCR engine recognizing handwritten text")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
@@ -240,8 +235,3 @@ class Program
 - [画像からテキストを抽出 – Aspose.OCR で行を認識](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Aspose.OCR を使った言語選択付き画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [OCR で矩形領域を準備して画像テキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

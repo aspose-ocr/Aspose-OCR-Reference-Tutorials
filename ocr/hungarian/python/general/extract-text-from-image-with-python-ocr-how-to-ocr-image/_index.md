@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Szöveg kinyerése képből a Python aocr könyvtárával. Tanulja meg, hogyan
   végezzen OCR-t egy képen, hogyan töltsön be képet OCR-hez, és hogyan ismerjen fel
   speciális karaktereket néhány sorban.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Szöveg kinyerése képből Python OCR-rel – Hogyan OCR-eljük a képet
 url: /hu/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kép szövegének kinyerése Python OCR-rel – Hogyan OCR-eljünk képet
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Kép példa:*  
-![Kép szövegének kinyerése – minta kimenet](https://example.com/ocr-output.png "Kép szövegének kinyerése – minta kimenet")
 
 > **Megjegyzés:** A `print` hívás alapértelmezés szerint UTF‑8 kódolást használ a modern Pythonban, így a speciális karaktereknek a legtöbb terminálban helyesen kell megjelenniük. Ha torz kimenetet látsz, állítsd a konzolt UTF‑8-ra, vagy írd a sztringet fájlba `encoding='utf-8'` paraméterrel.
 
@@ -294,8 +287,3 @@ Próbáld ki, finomítsd a nyelvi beállításokat, és nézd meg, hogyan válik
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

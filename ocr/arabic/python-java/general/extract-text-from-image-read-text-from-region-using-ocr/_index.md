@@ -33,10 +33,6 @@ title: استخراج النص من الصورة – قراءة النص من ا
 url: /ar/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – قراءة النص من منطقة باستخدام OCR
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن الجزء المحدد فقط هو المهم—مثل المبلغ الإجمالي في الفاتورة؟ لست وحدك. في العديد من المشاريع الواقعية ستجد نفسك بحاجة إلى **قراءة النص من منطقة** بدلاً من تحليل الصورة بأكملها. لحسن الحظ، ببضع أسطر من بايثون يمكنك تحميل صورة للـ OCR، تعريف منطقة اهتمام (ROI)، واستخراج الأحرف التي تحتاجها بالضبط.
@@ -253,11 +249,5 @@ for name, rect in fields.items():
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من الصورة – تحسين OCR مع Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية استخراج النص من الصورة بإعداد مستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

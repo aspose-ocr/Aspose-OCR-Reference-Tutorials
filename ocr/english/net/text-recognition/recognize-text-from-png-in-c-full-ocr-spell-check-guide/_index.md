@@ -20,10 +20,6 @@ title: recognize text from png in C# – Full OCR & Spell‑Check Guide
 url: /net/text-recognition/recognize-text-from-png-in-c-full-ocr-spell-check-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from png – Complete C# OCR & Spell‑Check Tutorial
 
 Ever needed to **recognize text from png** files but weren’t sure which library to pick? You’re not alone; many developers hit that wall when they first tackle image‑based data extraction. The good news? With Aspose OCR you can load an image file in C#, extract the text, and even run a built‑in spell checker—all in a handful of lines.
@@ -229,8 +225,3 @@ Each of these builds on the core steps we covered, letting you turn a simple ima
 We’ve walked through a complete, end‑to‑end example that shows how to **recognize text from png** in C#, **load image file C#** correctly, and then **extract text from image C#** while catching spelling errors. The code is self‑contained, the explanations cover both the “how” and the “why”, and you now have a solid foundation for any OCR‑driven feature you might need.
 
 Give it a spin, tweak the preprocessing options, and see how clean your extracted text can become. If you run into any quirks, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 使用 Aspose 在 Java 中进行 OCR 的图像预处理 – 指南
 url: /zh/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 Java 中进行 OCR 的图像预处理 – 指南
 
 如果你曾尝试从噪声扫描中提取文本，你就会知道 OCR 准确率会多快下降。**Image preprocessing for OCR** 是在识别引擎运行之前清理图像的一系列步骤——去除斑点、校正倾斜页面、增强对比度。在本教程中，我们将演示一个完整的、可运行的 Java 示例，准确展示如何使用 Aspose OCR 应用这些过滤器、每个过滤器的作用以及你可以期待的结果。
@@ -172,11 +168,7 @@ Thank you for your business!
 
 ## 可视化摘要
 
-![示例输入图像，显示处理前的噪声 – 降低图像噪声示例](https://example.com/images/noisy-scan.png "reduce image noise")
-
 [示例输入图像，显示处理前的噪声 – 降低图像噪声示例](https://example.com/images/noisy-scan.png "reduce image noise")
-
-上述 alt 文本包含 **primary keyword**，满足 SEO 要求，同时为可访问性描述了图像。
 
 ## 常见问题解答 (FAQs)
 
@@ -219,8 +211,3 @@ A: 是的。有效的 Aspose OCR 许可证会移除评估限制，启用全速�
 - [使用 Aspose OCR 完整 Java OCR 教程识别文本图像](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose 完整 Java 指南在 OCR 中降低图像噪声](/ocr/java/advanced-ocr-techniques/reduce-image-noise-in-ocr-with-aspose-full-java-guide/)
 - [使用 Aspose.OCR 检测区域模式从图像 Java 提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

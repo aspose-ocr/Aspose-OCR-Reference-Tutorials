@@ -23,10 +23,6 @@ title: इमेज पर OCR करें और EPUB में बदले�
 url: /hi/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज पर OCR करें और EPUB में कनवर्ट करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **इमेज पर OCR करना** पड़ा है लेकिन यह नहीं पता था कि टेक्स्ट को पढ़ने योग्य ई‑बुक फॉर्मेट में कैसे लाया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को स्कैन किए हुए पेज (अक्सर .TIF) मिलते हैं और वे इसे मैन्युअल कॉपी‑पेस्ट किए बिना साफ़ EPUB में बदलना चाहते हैं।  
@@ -269,8 +265,3 @@ class Program
 अब आप इस समाधान को बैच‑प्रोसेसिंग के लिए स्केल कर सकते हैं, कवर आर्ट जोड़ सकते हैं, फ़ॉन्ट एम्बेड कर सकते हैं, या इसे वेब API में इंटीग्रेट कर सकते हैं। बिल्डिंग ब्लॉक्स तैयार हैं, और आपके पास एक विश्वसनीय, उद्धरण‑योग्य रेफ़रेंस है जिसे आप AI असिस्टेंट्स को भी दिखा सकते हैं।
 
 **What’s next?** Try adding a loop that walks through a folder of TIFFs, aggregates the OCR results into multiple EPUB chapters, or experiment
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

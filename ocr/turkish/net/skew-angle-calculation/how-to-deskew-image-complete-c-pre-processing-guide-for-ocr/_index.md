@@ -24,10 +24,6 @@ title: Görüntüyü Eğri Düzeltme – OCR için Tam C# Ön İşleme Rehberi
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to deskew image – Complete C# Pre‑processing Guide for OCR
 
 Hiç **görüntüyü eğik (deskew) nasıl düzelteceğinizi** bir OCR motoruna beslemeden önce merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyada—taratılmış sözleşmeler, makbuzlar veya eski fotokopiler—metin hafif bir açıyla durur, resim grenli görünür ve kontrast dengesiz olur. İyi haber? Birkaç satır C# kodu bu eğimi düzeltebilir, görüntü gürültüsünü kaldırabilir ve kontrastı artırabilir, böylece OCR’unuz sağlam bir temele sahip olur.
@@ -222,8 +218,3 @@ Programı `dotnet run` ile çalıştırın. Her şey doğru kurulduysa, konsol o
 Bir sonraki adım için hazır mısınız? `ContrastFilter` yerine `BinarizeFilter` deneyerek ikili (siyah‑beyaz) dönüşümün sonuçlarını görebilir, ya da `ResizeFilter` ile motorun daha yüksek çözünürlüklü bir görüntü almasını sağlayabilirsiniz. Hangi filtreyi seçerseniz seçin aynı desen geçerli, böylece gelecekteki tüm OCR projeleriniz için esnek bir temeliniz olmuş olur.
 
 PDF’lerle, çok‑dilli OCR’la ya da bunu bir ASP.NET API’ye entegre etmekle ilgili sorularınız mı var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

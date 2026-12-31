@@ -23,10 +23,6 @@ title: Rozpoznání čínského textu offline – kompletní C# OCR tutoriál
 url: /cs/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání čínského textu offline – kompletní tutoriál C# OCR
 
 Už jste někdy potřebovali **rozpoznat čínský text** ze skenovaného PNG, ale vaše aplikace běží na stroji bez internetu? Nejste sami. V mnoha podnikových scénářích – například na serverech oddělených od sítě nebo v terénních zařízeních – spoléhat se na cloudové služby prostě není možnost.  
@@ -201,8 +197,3 @@ Pokud máte zájem o extrahování textu z jiných formátů obrázků, stejný 
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

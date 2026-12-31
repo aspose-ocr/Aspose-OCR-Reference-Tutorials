@@ -23,10 +23,6 @@ title: Aspose OCR के साथ छवि से टेक्स्ट पह
 url: /hi/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ छवि से टेक्स्ट पहचानें – पूर्ण C# गाइड
 
 क्या आपको कभी **छवि से टेक्स्ट पहचानने** की जरूरत पड़ी लेकिन कॉन्फ़िगरेशन विवरणों में फँस गए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब OCR इंजन रनटाइम पर भाषा पैक्स डाउनलोड करने की कोशिश करता है, या जब वे साइन फोटो से चीनी अक्षर नहीं निकाल पाते।  
@@ -200,8 +196,3 @@ class Program
 ऊपर दिया गया पूर्ण, चलाने योग्य कोड एक व्यावहारिक वर्कफ़्लो दर्शाता है जिसे आप वास्तविक प्रोजेक्ट्स में उपयोग कर सकते हैं। यहाँ से, विभिन्न इमेज क्वालिटी के साथ प्रयोग करें, एरर हैंडलिंग जोड़ें, या आउटपुट को बड़े सिस्टम में इंटीग्रेट करें। संभावनाएँ लगभग असीमित हैं।
 
 अन्य भाषाओं, परफ़ॉर्मेंस ट्यून, या क्लाउड डिप्लॉयमेंट के बारे में प्रश्न हैं? बेझिझक टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

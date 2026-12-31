@@ -24,10 +24,6 @@ title: Reconnaître le texte d’un JPG en C# – Tutoriel complet d’OCR
 url: /fr/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaître du texte à partir d'un JPG en C# – Tutoriel OCR complet
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir de fichiers JPG** sans savoir quelle bibliothèque choisir ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient pour la première fois d'extraire du texte d'images, surtout lorsque la source est un JPEG.  
@@ -177,8 +173,3 @@ Vous disposez maintenant d’un **exemple OCR en C#** solide qui **reconnaît du
 Prêt pour le prochain défi ? Essayez d’ajouter un pré‑traitement d’image pour améliorer la précision, ou explorez les capacités multilingues d’Aspose OCR. Si vous rencontrez un obstacle, consultez la documentation officielle d’Aspose.OCR ou laissez un commentaire ci‑dessous—bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

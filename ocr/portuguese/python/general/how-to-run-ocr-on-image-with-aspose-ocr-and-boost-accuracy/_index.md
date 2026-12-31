@@ -33,10 +33,6 @@ title: Como executar OCR em imagem com Aspose OCR e melhorar a precisão
 url: /pt/python/general/how-to-run-ocr-on-image-with-aspose-ocr-and-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como executar OCR em imagem com Aspose OCR e melhorar a precisão
 
 Se você precisa **executar OCR em imagem** arquivos em Python, este guia mostra um fluxo de trabalho completo, pronto para produção. Você verá como configurar o modelo OCR, extrair texto de fotos de faturas e melhorar a precisão do OCR com o pós‑processador de IA da Aspose.
@@ -59,7 +55,7 @@ Nenhuma dependência adicional ao nível do sistema é necessária; o SDK lida c
 A primeira coisa que você deve fazer é adicionar a biblioteca Aspose OCR ao seu ambiente. O pacote inclui o modelo de IA e o pós‑processador que você usará mais adiante.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Executar este comando instala `asposeocr`, que fornece a classe `AsposeAI` usada para **configurar as definições do modelo OCR** como downloads automáticos e execução apenas em CPU.
@@ -239,10 +235,3 @@ Experimentando essas ideias, você transformará uma demonstração simples de O
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [How to Run OCR on Invoices – Extract Text from Image with Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

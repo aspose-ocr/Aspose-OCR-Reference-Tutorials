@@ -49,10 +49,6 @@ title: 如何使用 Aspose.OCR 进行 OCR – 完整 C# 指南
 url: /zh/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.OCR 执行 OCR – 完整 C# 指南
 
 是否曾经想过 **如何执行 OCR** 在扫描的发票上，而无需编写大量的样板代码？你并不孤单。许多开发者在需要从图像中提取文本时会遇到瓶颈，尤其是当下游格式必须是 JSON 以便轻松使用时。
@@ -242,8 +238,3 @@ OCR complete! JSON saved to C:\Invoices\invoice.json
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
 - [使用 Aspose.OCR 提取图像文本（C#）并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [如何使用 Aspose.OCR for .NET 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

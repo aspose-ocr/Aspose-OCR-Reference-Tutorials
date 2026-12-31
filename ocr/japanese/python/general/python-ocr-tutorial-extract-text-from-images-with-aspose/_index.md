@@ -21,10 +21,6 @@ title: Python OCRチュートリアル：Asposeで画像からテキストを抽
 url: /ja/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR チュートリアル – 画像を編集可能なテキストに変換
 
 実際に動作する **python ocr tutorial** をお探しですか？このガイドでは、Aspose OCR を使用して画像からテキストを抽出する方法をステップバイステップで説明しますので、数行で **convert image to text python** スタイルに変換できます。ソースが JPEG、BMP、あるいはキリル文字を含む厄介な PNG であっても、手順は同じです。
@@ -45,7 +41,7 @@ url: /ja/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose
 * `aspose-ocr` パッケージが pip でインストールされていること：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 仮想環境を使用している場合（強く推奨）、まずそれをアクティブにしてください。これにより依存関係が整理され、バージョン衝突を防げます。
@@ -188,8 +184,3 @@ if __name__ == "__main__":
 次は何をすべきか？Aspose をオープンソースの代替品である Tesseract に置き換えて精度を比較したり、OCR ステップを自然言語処理（NLTK、spaCy）と連携させてスキャン文書からエンティティを抽出したりしてみてください。可能性は無限大です。このチュートリアルを身につけた今、探求する準備は整いました。
 
 質問や変わった画像で詰まった場合は、下にコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

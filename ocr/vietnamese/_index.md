@@ -49,10 +49,6 @@ tags:
 title: Hướng dẫn Aspose OCR – trích xuất văn bản từ hình ảnh một cách chính xác
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose OCR – trích xuất văn bản từ hình ảnh một cách chính xác
 
 Nếu bạn muốn trích xuất văn bản từ hình ảnh hoặc tài liệu đã quét một cách nhanh chóng và chính xác, **Aspose OCR tutorial** là lộ trình của bạn. Trong hướng dẫn này, bạn sẽ thấy cách Aspose.OCR hỗ trợ các nhà phát triển .NET và Java chuyển ảnh thành văn bản có thể tìm kiếm và chỉnh sửa — dù bạn đang xây dựng hệ thống quản lý tài liệu, công cụ tự động nhập dữ liệu, hay ứng dụng quét di động. Bạn sẽ khám phá lý do thư viện này nổi bật, tìm hiểu các tài nguyên hữu ích nhất, và nhận được các mẹo thực tế để đạt được kết quả tốt nhất ngay lập tức.
@@ -117,29 +113,27 @@ Aspose.OCR hỗ trợ **hơn 30 ngôn ngữ**, bao gồm các script phức tạ
 - Gói dùng thử hoặc bản có giấy phép Aspose.OCR đã tải xuống từ trang web Aspose.  
 
 ## Các hướng dẫn Aspose.OCR cho .NET
-{{% alert color="primary" %}}
-Khám phá tiềm năng đầy đủ của nhận dạng hình ảnh OCR với Aspose.OCR cho .NET. Từ việc tính toán góc nghiêng chính xác đến nhận dạng và tối ưu hoá văn bản, các hướng dẫn toàn diện của chúng tôi cung cấp hướng dẫn từng bước. Nâng cao độ chính xác và hiệu suất của dự án một cách dễ dàng, đảm bảo tích hợp liền mạch các khả năng OCR tiên tiến. Hãy khám phá thế giới Aspose.OCR cho .NET và cách mạng hoá hành trình trích xuất văn bản của bạn.
-{{% /alert %}}
+> [!NOTE]
+> Khám phá tiềm năng đầy đủ của nhận dạng hình ảnh OCR với Aspose.OCR cho .NET. Từ việc tính toán góc nghiêng chính xác đến nhận dạng và tối ưu hoá văn bản, các hướng dẫn toàn diện của chúng tôi cung cấp hướng dẫn từng bước. Nâng cao độ chính xác và hiệu suất của dự án một cách dễ dàng, đảm bảo tích hợp liền mạch các khả năng OCR tiên tiến. Hãy khám phá thế giới Aspose.OCR cho .NET và cách mạng hoá hành trình trích xuất văn bản của bạn.
 
 Đây là một số liên kết tài nguyên hữu ích:
 
-- [Tính toán góc nghiêng]({{< relref "net/skew-angle-calculation" >}})
-- [Nhận dạng hình ảnh và bản vẽ]({{< relref "net/image-and-drawing-recognition" >}})
-- [Nhận dạng văn bản]({{< relref "net/text-recognition" >}})
-- [Cấu hình OCR]({{< relref "net/ocr-configuration" >}})
-- [Tối ưu hoá OCR]({{< relref "net/ocr-optimization" >}})
-- [Cài đặt OCR]({{< relref "net/ocr-settings" >}})
+- [Tính toán góc nghiêng](net/skew-angle-calculation/)
+- [Nhận dạng hình ảnh và bản vẽ](net/image-and-drawing-recognition/)
+- [Nhận dạng văn bản](net/text-recognition/)
+- [Cấu hình OCR](net/ocr-configuration/)
+- [Tối ưu hoá OCR](net/ocr-optimization/)
+- [Cài đặt OCR](net/ocr-settings/)
 
 ## Các hướng dẫn Aspose.OCR cho Java
-{{% alert color="primary" %}}
-Giải phóng sức mạnh của việc trích xuất văn bản trong các ứng dụng Java với Aspose.OCR! Trang hướng dẫn Java của chúng tôi là cánh cửa giúp bạn nắm vững khả năng OCR một cách dễ dàng. Khám phá các hướng dẫn toàn diện về nhận dạng văn bản, cấu hình và tối ưu hoá. Nâng cao các dự án Java của bạn bằng cách khai thác độ chính xác và hiệu quả của Aspose.OCR, đảm bảo tích hợp liền mạch và kết quả chính xác. Khám phá các hướng dẫn ngay hôm nay và trang bị cho ứng dụng Java của bạn công nghệ OCR hiện đại nhất.
-{{% /alert %}}
+> [!NOTE]
+> Giải phóng sức mạnh của việc trích xuất văn bản trong các ứng dụng Java với Aspose.OCR! Trang hướng dẫn Java của chúng tôi là cánh cửa giúp bạn nắm vững khả năng OCR một cách dễ dàng. Khám phá các hướng dẫn toàn diện về nhận dạng văn bản, cấu hình và tối ưu hoá. Nâng cao các dự án Java của bạn bằng cách khai thác độ chính xác và hiệu quả của Aspose.OCR, đảm bảo tích hợp liền mạch và kết quả chính xác. Khám phá các hướng dẫn ngay hôm nay và trang bị cho ứng dụng Java của bạn công nghệ OCR hiện đại nhất.
 
 Đây là một số liên kết tài nguyên hữu ích:
 
-- [Cơ bản OCR]({{< relref "java/ocr-basics" >}})
-- [Các thao tác OCR]({{< relref "java/ocr-operations" >}})
-- [Kỹ thuật OCR nâng cao]({{< relref "java/advanced-ocr-techniques" >}})
+- [Cơ bản OCR](java/ocr-basics/)
+- [Các thao tác OCR](java/ocr-operations/)
+- [Kỹ thuật OCR nâng cao](java/advanced-ocr-techniques/)
 
 ## Các vấn đề thường gặp và giải pháp
 | Vấn đề | Nguyên nhân thường gặp | Cách khắc phục nhanh |
@@ -175,10 +169,3 @@ A: Chuyển mỗi trang PDF thành hình ảnh (ví dụ: sử dụng Aspose.PDF
 **Cập nhật lần cuối:** 2026-12-23  
 **Kiểm tra với:** Aspose.OCR phiên bản mới nhất (tính đến 2026)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

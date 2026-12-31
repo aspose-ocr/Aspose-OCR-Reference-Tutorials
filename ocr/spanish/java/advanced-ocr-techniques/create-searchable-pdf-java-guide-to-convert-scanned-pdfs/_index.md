@@ -74,10 +74,6 @@ title: Crear searchable PDF – Guía de Java para convertir scanned PDFs
 url: /es/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable – Guía Java para convertir PDFs escaneados
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de una pila de documentos escaneados? Es un dolor de cabeza común: tus PDFs se ven bien, pero no puedes usar *Ctrl + F* para encontrar nada. ¿La buena noticia? Con unas pocas líneas de Java y Aspose OCR puedes convertir esos PDFs solo de imágenes en archivos totalmente buscables, **convertir PDF escaneado** a texto, e incluso reducir el resultado **comprimiendo imágenes PDF**.  
@@ -113,8 +109,6 @@ Aspose OCR soporta **más de 50 idiomas**, puede procesar **hasta 500 págin
 - Un IDE o editor de texto con el que te sientas cómodo (IntelliJ, VS Code, Eclipse…)  
 
 Sin frameworks pesados, sin servicios externos—solo Java puro y un único JAR de terceros.
-
-![crear PDF buscable ejemplo](placeholder-image.png "Ilustración de un PDF buscable creado a partir de un documento escaneado")
 
 [crear PDF buscable ejemplo](placeholder-image.png "Ilustración de un PDF buscable creado a partir de un documento escaneado")
 
@@ -291,11 +285,3 @@ R: Una licencia de evaluación gratuita es suficiente para pruebas; se requiere 
 - [Extraer y reconocer texto PDF usando Aspose.OCR API Java](/ocr/java/ocr-operations/)
 - [Comprimir imágenes PDF con Java Guía completa de OCR por lotes a PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Crear motor OCR Java reconocer texto de imágenes grandes](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

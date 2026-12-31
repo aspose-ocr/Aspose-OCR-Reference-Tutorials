@@ -20,10 +20,6 @@ title: 在 C# 中從圖像辨識文字 – 如何使用 Aspose OCR 辨識卡納�
 url: /zh-hant/net/ocr-configuration/recognize-text-from-image-in-c-how-to-recognize-kannada-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從圖像辨識文字 – 如何使用 Aspose OCR 辨識卡納達文
 
 是否曾需要 **從圖像辨識文字**，但語言是像卡納達這樣的冷門語言？你並不孤單——許多開發者在打造多語言掃描應用時都會遇到這個問題。好消息是：使用 Aspose.OCR，只要下載一次卡納達語言包，就能完全離線執行 OCR。本教學將一步步說明，從取得語言資源到從圖片中擷取卡納達文字的完整流程。
@@ -193,8 +189,6 @@ class Program
 
 以下是成功執行後，Console 輸出的快照範例。
 
-![辨識圖像文字輸出](https://example.com/ocr-output.png "辨識圖像文字範例")
-
 *此圖顯示 Console 印出辨識出的卡納達字串。*
 
 ## 結論
@@ -204,8 +198,3 @@ class Program
 接下來的步驟是什麼？可以嘗試在批次工作中 **從圖像中擷取卡納達文字**、將引擎整合至 ASP.NET Core 端點，或是實驗前處理選項，以提升低品質掃描的準確度。結合強大的 OCR 函式庫與一點 C# 小技巧，未來的可能性無限。
 
 祝開發順利，願你的圖像永遠清晰可辨！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

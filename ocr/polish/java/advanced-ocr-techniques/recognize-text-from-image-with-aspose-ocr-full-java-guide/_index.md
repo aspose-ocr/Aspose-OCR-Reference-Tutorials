@@ -54,10 +54,6 @@ title: Dodaj zależność Aspose OCR Maven, aby wyodrębnić tekst z obrazu w Ja
 url: /pl/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zależność Aspose OCR Maven, aby wyodrębnić tekst z obrazu w Javie
 
 Jeśli potrzebujesz **szybkiego i niezawodnego wyodrębniania tekstu z obrazu w Javie**, dodanie zależności Aspose OCR Maven jest najprostszym sposobem, aby rozpocząć. Niezależnie od tego, czy budujesz pipeline przetwarzania faktur, przeszukiwalne archiwum, czy backend mobilny odczytujący odręczne formularze, biblioteka dostarcza gotowy silnik OCR z wbudowanym sprawdzaniem pisowni, wyborem języka i obsługą własnych słowników. W tym samouczku zobaczysz, jak dodać zależność Maven, skonfigurować silnik i uzyskać czysty, skorygowany tekst z dowolnego obsługiwanego formatu obrazu.
@@ -309,10 +305,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Wyodrębnij tekst z obrazów – Podstawy OCR dla Javy](/ocr/java/ocr-basics/)
 - [obraz do tekstu java: Konwertuj obraz na tekst przy użyciu Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Uruchom OCR na obrazie w Javie – Kompletny przewodnik Aspose OCR](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

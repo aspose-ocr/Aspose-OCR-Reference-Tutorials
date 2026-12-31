@@ -49,10 +49,6 @@ title: 使用 Java 压缩 PDF 图像 – 完整批量 OCR 转 PDF 指南
 url: /zh/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 压缩 PDF 图像 – 完整批量 OCR 转 PDF 指南
 
 是否曾经需要在将一文件夹的 PNG 转换为可搜索的 PDF 时 **压缩 PDF 图像**？你并不是唯一遇到这种情况的人。在许多自动化流水线中，最大的痛点是同时兼顾图像质量、OCR 准确性和最终 PDF 大小。
@@ -284,7 +280,6 @@ name.toLowerCase().endsWith(".bmp")
 
 ![Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output](alt="Diagram of batch OCR workflow showing input images, preprocessing, OCR engine, and compressed PDF output")
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方案。每个资源都提供完整可运行的代码示例和逐步解释。
@@ -292,8 +287,3 @@ name.toLowerCase().endsWith(".bmp")
 - [识别 PDF 文本 – 使用 Aspose.OCR for Java 的 OCR 操作](/ocr/english/java/ocr-operations/)
 - [使用 Aspose OCR 识别文本图像 – 完整 Java OCR 教程](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [使用 Aspose.OCR BufferedImage 将图像转换为文本（Java）](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

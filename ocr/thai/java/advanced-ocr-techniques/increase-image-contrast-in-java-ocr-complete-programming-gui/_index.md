@@ -55,22 +55,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -80,10 +65,6 @@ tags:
 title: เพิ่มความคมชัดของภาพใน Java OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 url: /th/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # เพิ่มคอนทราสต์ของภาพใน Java OCR – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
@@ -106,8 +87,6 @@ url: /th/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 - ตัวอย่างไฟล์ JPEG/PNG ที่มีสัญญาณรบกวนที่คุณต้องการทำ OCR  
 
 ถ้าคุณมีสิ่งเหล่านี้แล้ว ไปต่อกันเลย
-
-![increase image contrast Java OCR example](https://example.com/ocr-contrast.png "increase image contrast")
 
 *ข้อความแทนภาพ: ตัวอย่างการเพิ่มคอนทราสต์ของภาพใน Java OCR*
 
@@ -335,8 +314,3 @@ Builder ของ Aspose รองรับ `addGrayscale()` – เพิ่ม
 
 **ถาม: การลดสัญญาณรบกวนต่างจากการเพิ่มคมอย่างไร?**  
 ตอบ: การลดสัญญาณรบกวนทำให้พิกเซลสุ่มที่ไม่ต้องการเรียบลง, ส่วนการเพิ่มคมทำให้ขอบเส้นชัดเจนขึ้น การทำตามลำดับนี้ (ลดสัญญาณรบกวน → เพิ่มคม) ให้ผลลัพธ์ที่ดีที่สุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

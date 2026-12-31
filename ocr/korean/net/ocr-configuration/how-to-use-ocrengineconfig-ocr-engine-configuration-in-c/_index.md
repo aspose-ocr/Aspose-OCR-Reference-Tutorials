@@ -54,10 +54,6 @@ title: OcrEngineConfig 사용 방법 – C#에서 OCR 엔진 구성
 url: /ko/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OcrEngineConfig 사용 방법 – C#에서 OCR 엔진 구성
 
 OcrEngineConfig 사용 방법은 OCR 파이프라인을 세밀하게 제어해야 하는 개발자들에게 흔히 제기되는 질문입니다. 스캔된 청구서를 처리하든, 역사적인 아랍어 원고를 디지털화하든, 다국어 스캐너를 구축하든, OCR 엔진 구성을 마스터하면 시간과 번거로움을 크게 줄일 수 있습니다.
@@ -224,8 +220,3 @@ OCR 엔진에서 지원한다면 상세 로그를 활성화하고 콘솔에 나�
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

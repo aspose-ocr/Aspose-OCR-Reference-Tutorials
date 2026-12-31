@@ -21,10 +21,6 @@ title: 如何在 C# 中執行 OCR – 逐步指南
 url: /zh-hant/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中執行 OCR – 完整程式教學
 
 有沒有想過 **how to perform OCR** 在你剛用手機拍的照片上？也許你需要從 JPEG 中提取街道標誌文字以供導航應用程式使用，或是手頭有一批掃描過的合約想要轉成可搜尋的文字。簡而言之，你想要 *extract text from image* 而不將任何資料傳到雲端。
@@ -245,8 +241,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 隨意調整語言設定、批次處理資料夾，或將輸出接入 Web API。OCR 是基礎元件；當你將它編織進更大的工作流程時，才能發揮真正的威力。
 
 祝開發愉快，願你的影像永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

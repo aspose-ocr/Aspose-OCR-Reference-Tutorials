@@ -3,7 +3,7 @@ category: general
 date: 2026-03-28
 description: Aspose OCR Cloud를 사용하여 파이썬에서 이미지 텍스트를 추출하는 방법을 보여주는 파이썬 OCR 튜토리얼입니다.
   OCR을 위해 이미지를 로드하고 몇 분 안에 이미지를 일반 텍스트로 변환하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -21,10 +21,6 @@ tags:
 title: Python OCR 튜토리얼 – 이미지에서 텍스트 추출하기
 url: /ko/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR 튜토리얼 – 이미지에서 텍스트 추출
 
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 다양한 이미지 형식, 대비 조정, 언어 전환 등을 실험해 보세요. OCR 분야는 넓고, 지금 익힌 기술은 문서 자동화 프로젝트의 탄탄한 기반이 됩니다.
 
 Happy coding, and may your text always be readable!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

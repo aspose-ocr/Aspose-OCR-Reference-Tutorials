@@ -23,10 +23,6 @@ title: Cách sử dụng đa luồng để tải ảnh cho OCR
 url: /vi/python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Threading Để Tải Ảnh Cho OCR
 
 Bạn có bao giờ tự hỏi **cách sử dụng threading** để tải ảnh cho OCR mà không làm treo ứng dụng của mình không? Đây là một tình huống thường gặp dù bạn đang xây dựng một máy quét desktop, một dịch vụ web, hay một script đơn giản xử lý hàng loạt hình ảnh lớn. Tin tốt là gì? Chỉ cần vài dòng Python và mẫu threading phù hợp, giao diện người dùng của bạn sẽ luôn phản hồi nhanh trong khi engine OCR thực hiện công việc của nó.
@@ -203,8 +199,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

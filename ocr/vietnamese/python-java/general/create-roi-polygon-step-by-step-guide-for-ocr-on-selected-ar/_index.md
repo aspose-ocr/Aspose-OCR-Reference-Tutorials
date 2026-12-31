@@ -22,10 +22,6 @@ title: Tạo đa giác ROI – Hướng dẫn từng bước cho OCR trên khu v
 url: /vi/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo ROI Polygon – Hướng Dẫn Toàn Diện cho OCR trên Vùng Chọn
 
 Bạn đã bao giờ cần **create ROI polygon** để có thể chạy OCR chỉ trên phần ảnh quan trọng chưa? Có thể bạn đang quét biên lai và chỉ cần tổng tiền, hoặc bạn có một mẫu đơn mà chỉ trường chữ ký cần được đọc. Trong những trường hợp đó, **ocr on selected area** giúp tiết kiệm thời gian và tăng độ chính xác.  
@@ -215,8 +211,3 @@ Chúng ta vừa **created ROI polygon** objects, đăng ký chúng với một e
 Hãy thử với ảnh của bạn—điều chỉnh tọa độ, thêm nhiều polygon, hoặc kết nối đầu ra với cơ sở dữ liệu. Khi bạn thành thạo OCR dựa trên vùng, khả năng của bạn sẽ không có giới hạn.  
 
 Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú vị? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

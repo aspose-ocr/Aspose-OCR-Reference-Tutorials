@@ -25,10 +25,6 @@ title: التعرف على النص من الصورة – OCR جافا مع تس
 url: /ar/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة – OCR جافا مع تسريع GPU
 
 هل حاولت يومًا التعرف على النص من صورة وانتهى بك الأمر بنص مشوش؟ لست وحدك. في العديد من المشاريع—سواءً كنت تقوم برقمنة الإيصالات، أو مسح جوازات السفر، أو استخراج البيانات من ملصقات المنتجات—جودة OCR يمكن أن تكون الفاصل بين نجاح أو فشل كامل سير العمل.  
@@ -204,8 +200,3 @@ public class GpuExample {
 هل أنت مستعد للتحدي التالي؟ جرّب ربط خط أنابيب OCR هذا مع إدخال قاعدة بيانات، أو أرسل النتائج إلى نموذج معالجة لغة طبيعية للتصنيف الآلي. الاحتمالات لا حصر لها، والنمط الأساسي—**load image for OCR → enable GPU → recognize → extract**—يبقى كما هو.
 
 إذا واجهت أي مشاكل، تحقق مرة أخرى من نسخة برنامج تشغيل CUDA، تأكد من أن ملف JAR الخاص بـ Aspose OCR يتطابق مع JDK الخاص بك، وتذكر تحرير المحرك بعد كل دفعة. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Předzpracování obrázku pro OCR v C# – Kompletní průvodce Aspose O
 url: /cs/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování obrázku pro OCR v C# – Kompletní průvodce Aspose OCR
 
 Už jste se někdy zamysleli, jak **preprocess image for OCR** tak, aby engine četl každý znak bezchybně? Nejste v tom sami. V mnoha reálných projektech—např. skenované účtenky, rozmazané fotografie ID nebo natočené faktury—surový obrázek prostě nestačí. Dobrá zpráva? S knihovnou Aspose OCR můžete obrázek vyčistit, vyrovnat a odšumět během několika řádků kódu a pak jej předat OCR engine pro perfektní výsledky.
@@ -218,8 +214,3 @@ Pochopení těchto nuancí vám pomůže rozhodnout, **when to preprocess image 
 ## Závěr
 
 Přesně jsme prošli, jak **preprocess image for OCR** v C# pomocí Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

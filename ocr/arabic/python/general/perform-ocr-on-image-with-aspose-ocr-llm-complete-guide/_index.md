@@ -4,7 +4,7 @@ date: 2026-06-06
 description: قم بإجراء التعرف الضوئي على الحروف (OCR) على الصورة باستخدام Aspose OCR
   ونموذج من Hugging Face. تعلم كيفية تنزيل نموذج Hugging Face، استخراج النص من الفاتورة،
   وتحرير موارد وحدة معالجة الرسومات.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -33,10 +33,6 @@ tags:
 title: إجراء التعرف الضوئي على الأحرف في الصورة باستخدام Aspose OCR و LLM – دليل شامل
 url: /ar/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تنفيذ OCR على الصورة باستخدام Aspose OCR و LLM – دليل كامل
 
@@ -255,8 +251,3 @@ engine.dispose()
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Aspose OCR का उपयोग करके छवि से टेक
 url: /hi/net/text-recognition/recognize-text-from-image-using-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज से टेक्स्ट पहचानें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **इमेज से टेक्स्ट कैसे पहचानें** बिना भाषा की अजीबताओं के सिरदर्द के? आप अकेले नहीं हैं। डेवलपर्स अक्सर तब अटक जाते हैं जब तस्वीर में सायरिलिक अक्षर होते हैं, और डिफ़ॉल्ट OCR इंजन बस बकवास आउटपुट देता है। इस ट्यूटोरियल में हम एक हैंड‑ऑन समाधान के माध्यम से चलेंगे जो आपको सेकंडों में साफ़, पढ़ने योग्य टेक्स्ट देगा।
@@ -250,8 +246,3 @@ engine.Language = Language.Arabic;             // For Arabic script
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

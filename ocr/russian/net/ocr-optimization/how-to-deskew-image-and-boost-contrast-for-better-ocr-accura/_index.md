@@ -23,10 +23,6 @@ title: Как выпрямить изображение и увеличить к
 url: /ru/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения и повысить контраст для лучшей точности OCR
 
 Когда‑то задавались вопросом **как исправить наклон изображения** полученного со сканера или смартфона?  
@@ -254,10 +250,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![пример выравнивания изображения](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

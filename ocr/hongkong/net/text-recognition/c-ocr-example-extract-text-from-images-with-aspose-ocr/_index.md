@@ -19,10 +19,6 @@ title: C# OCR 範例 – 使用 Aspose OCR 從圖像提取文字
 url: /zh-hant/net/text-recognition/c-ocr-example-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 範例 – 使用 Aspose OCR 從圖像提取文字
 
 有沒有想過如何在不抓狂的情況下 **extract text from image c#** 專案中提取文字？也許你有一堆掃描收據、多語言 PDF，或是需要可搜尋的螢幕截圖。好消息是，只要一個 **c# ocr example**，就能在幾秒鐘內把圖片轉成可編輯的字串。
@@ -266,8 +262,3 @@ class MultiLangOcr
 - 試玩 `Config` 屬性，針對低解析度掃描進行精細調校。
 
 祝開發順利，願你的 OCR 結果永遠精確！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

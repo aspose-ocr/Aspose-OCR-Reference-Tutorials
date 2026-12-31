@@ -21,10 +21,6 @@ title: 使用 C# 将图像转换为可搜索 PDF – 完整指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将图像创建为可搜索的 PDF – 完整指南
 
 是否曾需要 **创建可搜索的 PDF** 文件来处理几张扫描图片？你并不孤单——法律团队、会计师和开发者在尝试把纸质合同变成可以 Ctrl‑F 搜索的文档时，都会遇到这个难题。
@@ -245,8 +241,3 @@ class Program
 尝试将其应用到你的合同、发票或任何扫描文档上。掌握此流程后，你将轻松实现 **批量转换扫描文档**、**从扫描中提取文本**，以及 **对图像执行 OCR**，以满足后续的数据处理需求。
 
 如果遇到问题或有进一步自动化的想法，欢迎在下方留言。祝编码愉快，享受将纸质堆栈转化为可搜索数字资产的过程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

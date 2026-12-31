@@ -57,10 +57,6 @@ url: /ar/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام OCR – استخراج النص من الصور باستخدام Aspose.OCR
 
 في تطبيقات Java الحديثة، **كيفية استخدام OCR** هو سؤال شائع، خاصة عندما تحتاج إلى تحويل الفواتير الممسوحة ضوئياً، والإيصالات، أو النماذج المطبوعة إلى نص قابل للبحث. يشرح هذا الدليل مثالًا كاملاً لـ **Aspose.OCR for Java**: استخراج النص من الصور، تقييد النتيجة بمجموعة أحرف مخصصة، وتطبيق ترخيص مؤقت للتقييم السريع.
@@ -187,14 +183,8 @@ try {
 **تم الاختبار مع:** Aspose.OCR for Java 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تعيين الترخيص والتحقق من ترخيص Aspose.OCR في Java](/ocr/java/ocr-basics/set-license/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [مثال Aspose OCR Java – التعرف على الأسطر في الصور](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -20,10 +20,6 @@ title: 在 C# 中从 JPG 识别文本 – 完整 OCR 教程
 url: /zh/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别 JPG 文本 – 完整 OCR 教程
 
 是否曾需要 **从 JPG 文件中识别文本**，却不确定该选哪个库？你并不孤单。许多开发者在第一次尝试从图像文件（尤其是 JPEG）提取文本时都会遇到同样的难题。
@@ -173,8 +169,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试加入图像预处理以提升准确率，或探索 Aspose 的多语言 OCR 能力。如果遇到障碍，请查阅官方 Aspose.OCR 文档或在下方留言——祝编码愉快！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tekst herkennen uit afbeelding met Java OCR – Gids voor parallelle verw
 url: /nl/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit afbeelding met Java OCR – Parallelle Verwerkingsgids
 
 Heb je ooit **recognize text from image** bestanden nodig gehad, maar zat je vast in de prestatiekloof? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer een single‑threaded OCR‑engine door multi‑page TIFF‑bestanden kruipt, waardoor een snelle taak verandert in een marathon.  
@@ -181,8 +177,6 @@ OcrResult part1 = engine.recognize();
 
 ## Visuele samenvatting
 
-![tekst herkennen uit afbeelding voorbeeld](image-placeholder.png "tekst herkennen uit afbeelding")
-
 *Alt‑tekst:* “Diagram dat de stroom van **recognize text from image** toont met Java OCR en parallel processing”
 
 ---
@@ -198,8 +192,3 @@ Vervolgens kun je verkennen:
 - Implementeer de oplossing als een microservice achter een REST‑endpoint voor on‑demand OCR.
 
 Probeer het, pas het thread‑aantal aan, en zie hoe veel sneller je pipeline wordt. Als je tegen problemen aanloopt, laat dan een reactie achter—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

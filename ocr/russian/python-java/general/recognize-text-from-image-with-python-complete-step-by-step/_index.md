@@ -4,7 +4,7 @@ date: 2026-06-16
 description: распознавать текст с изображения с помощью Python OCR. Узнайте, как загрузить
   изображение для OCR, установить режим высокой точности и выполнить распознавание
   OCR, чтобы преобразовать изображение в текст.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -44,10 +44,6 @@ tags:
 title: Распознавание текста с изображения с помощью Python — Полное пошаговое руководство
 url: /ru/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # распознавание текста с изображения – Полный учебник по OCR на Python
 
@@ -260,8 +256,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

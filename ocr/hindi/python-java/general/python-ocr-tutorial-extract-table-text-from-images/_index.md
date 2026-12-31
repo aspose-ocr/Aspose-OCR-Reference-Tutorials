@@ -22,10 +22,6 @@ title: 'Python OCR ट्यूटोरियल: छवियों से त
 url: /hi/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR ट्यूटोरियल: छवियों से तालिका टेक्स्ट निकालें
 
 क्या आपको कभी ऐसा **python ocr tutorial** चाहिए था जो वास्तव में दिखाए कि स्कैन किए गए फॉर्म से तालिका कैसे निकाली जाए? आप अकेले नहीं हैं। अधिकांश ट्यूटोरियल सामान्य टेक्स्ट एक्सट्रैक्शन पर ही रुक जाते हैं, जिससे आपको वह साफ़ ग्रिड डेटा अलग करने का अंदाज़ा लगाना पड़ता है जिसकी आपको ज़रूरत है।  
@@ -54,7 +50,7 @@ url: /hi/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 पहले बात: आपको Aspose OCR लाइब्रेरी चाहिए। पैकेज PyPI पर है, इसलिए एक ही `pip` कमांड से हो जाता है।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 अब मॉड्यूल और आवश्यक हेल्पर्स को इम्पोर्ट करें।
@@ -153,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -230,8 +226,3 @@ Aspose OCR `region_result.words` लौटाता है जहाँ प्�
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई दिक्कत आती है, तो नीचे कमेंट छोड़ें—मैं आपको एक्सट्रैक्शन को फाइन‑ट्यून करने में मदद करने के लिए तैयार हूँ।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Μάθημα Async OCR – Python asyncio με Aspose OCR
 url: /el/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκπαίδευση Async OCR – Python asyncio με Aspose OCR
 
 Έχετε αναρωτηθεί ποτέ πώς να εκτελείτε αναγνώριση οπτικών χαρακτήρων χωρίς να μπλοκάρετε την εφαρμογή σας; Σε ένα **async OCR tutorial** θα δείτε ακριβώς αυτό—μη‑μπλοκαριστική εξαγωγή κειμένου χρησιμοποιώντας το `asyncio` της Python και τη βιβλιοθήκη Aspose OCR.  
@@ -72,7 +68,7 @@ url: /el/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 Πρώτα απ’ όλα, πάρτε το πακέτο Aspose OCR από το PyPI. Ανοίξτε ένα τερματικό και τρέξτε:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Αν εργάζεστε μέσα σε εικονικό περιβάλλον (συνιστάται έντονα), ενεργοποιήστε το πρώτα. Αυτό διατηρεί τις εξαρτήσεις απομονωμένες και αποτρέπει συγκρούσεις εκδόσεων.
@@ -232,11 +228,5 @@ async def safe_async_ocr(image_path):
 
 ## Τι Θα Μάθεις Στη Σειρά;
 
-- [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [Πώς να Κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

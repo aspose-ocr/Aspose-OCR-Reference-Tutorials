@@ -37,12 +37,6 @@ url: /ko/java/advanced-ocr-techniques/perform-ocr-on-page/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 특정 페이지 Java – Java 광학 문자 인식 튜토리얼
 
 If you need to **Java에서 이미지에서 텍스트를 추출**, especially when you only care about a single page, this tutorial shows you exactly how to do it with Aspose.OCR. We'll walk through setting up the environment, importing the right packages, and writing the Java code that performs **ocr specific page java** instantly. By the end you’ll understand why targeting a single page can **OCR 성능을 향상**, and you’ll have a reusable snippet for any project that needs precise text extraction.
@@ -141,8 +135,6 @@ A: The library works with Java 8 and later, including Java 11, 17, and newer
 **Q: Any performance tips?**  
 A: Pre‑scale large images to around 300 DPI and strip unnecessary color channels; this can cut CPU time by roughly 40 % per image.
 
-## FAQ (추가)
-
 **Q: Does Aspose.OCR support handwritten text?**  
 A: Yes, the engine includes models for handwritten recognition in several languages, delivering comparable accuracy to printed text.
 
@@ -167,10 +159,3 @@ You’ve now mastered **how to perform OCR specific page java using Aspose.OCR**
 - [Aspose.OCR 감지 영역 모드로 Java 이미지에서 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR에서 OCR 텍스트 인식을 위한 페이지 사각형 인식 방법](/ocr/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose OCR Java 예제 – 이미지에서 라인 인식](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /zh-hant/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正影像 – 計算 OCR 偏斜角度
 
 歡迎來到 Aspose.OCR for .NET 的世界，這是一個強大的函式庫，可讓您直接在 C# 專案中加入 **ocr image preprocessing**。在本教學中，我們將示範如何透過計算偏斜角度來 **校正影像**，這是一個關鍵步驟，可顯著 **提升 OCR 準確度**。最後您將了解完整的工作流程，從載入影像、取得旋轉值到將其套用至文件。
@@ -189,7 +185,6 @@ A: 當然！可從 [free trial version](https://releases.aspose.com/) 下載試�
 **測試環境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -200,8 +195,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# 影像辨識教學 – 從串流計算偏斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [如何使用 OCR – 從 URI 計算偏斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [使用 Aspose.OCR 濾鏡進行 .NET 影像 OCR 前處理](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

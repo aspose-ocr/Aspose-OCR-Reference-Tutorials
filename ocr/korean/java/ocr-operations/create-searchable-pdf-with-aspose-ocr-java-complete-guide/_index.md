@@ -54,10 +54,6 @@ title: Aspose OCR Java를 사용하여 검색 가능한 PDF 만들기 – 완전
 url: /ko/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java로 검색 가능한 PDF 만들기 – 완전 가이드
 
 스캔한 영수증에서 **검색 가능한 PDF**를 만들어야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 정적인 이미지를 실제로 검색할 수 있는 PDF로 바꾸는 것은 청구서, 계약서 또는 모든 종이 기반 워크플로를 다루는 사람에게 게임 체인저가 되는 기술입니다.
@@ -207,8 +203,6 @@ public class SearchablePdfDemo {
 
 ## Visual overview
 
-![검색 가능한 PDF 예제 – 스캔 이미지를 검색 가능한 PDF로 변환하는 Java 코드](https://example.com/create-searchable-pdf.png)
-
 *이미지 대체 텍스트: “OCR 엔진 워크플로를 보여주는 검색 가능한 PDF Java 예제.”*
 
 ## Conclusion
@@ -224,8 +218,3 @@ public class SearchablePdfDemo {
 - [PDF 텍스트 인식 – Aspose.OCR for Java를 사용한 OCR 작업](/ocr/english/java/ocr-operations/)
 - [Aspose.OCR for Java에서 PDF 문서 OCR 인식](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용한 PDF OCR 방법](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

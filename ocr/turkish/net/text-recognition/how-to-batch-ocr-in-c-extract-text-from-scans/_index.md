@@ -23,10 +23,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Taramalardan Metin Çıkarma
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Taramalardan Metin Çıkarma
 
 Ever wondered **how to batch OCR** when you have a folder full of scanned PDFs or JPEGs? You're not the only one staring at a mountain of images and thinking, “There has to be a faster way to pull the text out.” In this tutorial we’ll walk through a practical solution that not only lets you **extract text from scans** but also speeds things up with GPU acceleration and parallelism.
@@ -237,8 +233,3 @@ Sonraki adım ne? Şu fikirleri deneyin:
 - **Konsol uygulamasını bir Windows Servisi** olarak paketleyin, böylece bir bırakma klasörünü sürekli izleyebilirsiniz.
 
 Paralellik seviyesini değiştirmek, dil modelini takas etmek ya da başka deneyler yapmakta özgürsünüz. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi OCRlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

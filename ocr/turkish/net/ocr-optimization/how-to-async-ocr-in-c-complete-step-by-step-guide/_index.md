@@ -23,10 +23,6 @@ title: C#'ta Asenkron OCR Nasıl Yapılır – Tam Adım Adım Kılavuz
 url: /tr/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta async OCR nasıl yapılır – Tam Adım‑Adım Kılavuz
 
 Hiç **C#'ta async OCR nasıl yapılır** sorusunu UI iş parçacığınızı engellemeden merak ettiniz mi? Tek değilsiniz. Tarama belgelerinden metin çekmeniz gerektiğinde ve uygulamanızın yanıt vermeye devam etmesini istediğinizde, asenkron OCR gizli sosunuz olur. Bu öğreticide Aspose OCR ile async OCR gerçekleştirmek için tam adımları gösterecek, her parçanın neden önemli olduğunu açıklayacak ve herhangi bir .NET projesine bırakabileceğiniz çalıştırılabilir bir örnek sunacağız.
@@ -182,8 +178,3 @@ Sonraki adımlar? Bir PDF topluluğunu işleyin, farklı dillerle (`OcrLanguage.
 **Aspose OCR async** hakkında sorularınız mı var ya da kodu kendi senaryonuza göre uyarlamakta yardıma mı ihtiyacınız var? Aşağıya yorum bırakın, mutlu kodlamalar!
 
 ![async OCR tamamlandı ve metin uzunluğunu gösteren konsol çıktısının ekran görüntüsü](/images/async-ocr-output.png "async OCR konsol sonucu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

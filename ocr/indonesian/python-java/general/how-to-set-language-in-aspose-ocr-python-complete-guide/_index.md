@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: cara mengatur bahasa di Aspose OCR Python dan mengekstrak teks dari gambar
   menggunakan kamus khusus. tutorial langkah demi langkah untuk pengembang.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: cara mengatur bahasa di Aspose OCR Python – Panduan Lengkap
 url: /id/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # cara mengatur bahasa di Aspose OCR Python – Panduan Lengkap
 
@@ -173,8 +169,3 @@ Anda kini tahu **cara mengatur bahasa** di Aspose OCR Python, cara **menambahkan
 Siap untuk tantangan berikutnya? Coba ganti `ocr.Language.ENGLISH` dengan `ocr.Language.FRENCH` dan amati peningkatan akurasi pada label berbahasa Prancis. Atau bereksperimen dengan metode `set_user_defined_words` untuk memasukkan seluruh katalog produk—mesin OCR Anda akan memperlakukan setiap entri sebagai kecocokan berkepercayaan tinggi.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

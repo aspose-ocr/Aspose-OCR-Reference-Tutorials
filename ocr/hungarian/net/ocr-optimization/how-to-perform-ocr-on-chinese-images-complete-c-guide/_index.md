@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t kínai képeken – Teljes C# útmutató
 url: /hu/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t kínai képeken – Teljes C# útmutató  
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy olyan képen, amely kínai karaktereket tartalmaz? Nem vagy egyedül. Sok alkalmazásban – számlák beolvasása, tankönyvek digitalizálása vagy többnyelvű keresőmotor építése – a tiszta szöveg kinyerése a képből döntő funkció lehet.  
@@ -261,8 +257,3 @@ Futtasd a programot, nyisd meg az `out.txt`‑t vagy az `out.epub`‑t, és tisz
 ## Összegzés  
 
 Most már megtanultad, **hogyan végezzünk OCR‑t** kínai képeken a kezdetektől a befejezésig, megmutattuk, hogyan **nyerhetünk ki kínai szöveget**, **konvertálhatjuk az eredményt ePub‑ba**, és bemutattunk néhány praktikus trükköt is.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

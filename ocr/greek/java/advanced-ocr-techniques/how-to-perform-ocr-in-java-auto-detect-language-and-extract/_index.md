@@ -25,10 +25,6 @@ title: Πώς να εκτελέσετε OCR σε Java – Αυτόματη αν�
 url: /el/java/advanced-ocr-techniques/how-to-perform-ocr-in-java-auto-detect-language-and-extract/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Java – Αυτόματη Ανίχνευση Γλώσσας και Εξαγωγή Κειμένου
 
 Έχετε ποτέ χρειαστεί να ξέρετε **πώς να εκτελέσετε OCR** σε μια φωτογραφία που συνδυάζει Αγγλικά, Ισπανικά και ίσως κάποια Ιαπωνικά χαρακτήρες; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν αυτό το εμπόδιο όταν οι εφαρμογές τους πρέπει να διαβάζουν κείμενο από σαρωμένα έγγραφα, αποδείξεις ή πολυγλωσσικές πινακίδες.  
@@ -221,8 +217,3 @@ java -cp ".:aspose-ocr-23.10.jar" AutoDetectDemo
 Έχετε μια περίπτωση που δεν καλύπτεται εδώ; Αφήστε ένα σχόλιο και ας το επιλύσουμε μαζί. Καλό κώδικα!  
 
 ![παράδειγμα εκτέλεσης OCR](/images/ocr-demo.png "Στιγμιότυπο οθόνης που δείχνει πώς να εκτελέσετε OCR με Aspose OCR σε Java")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

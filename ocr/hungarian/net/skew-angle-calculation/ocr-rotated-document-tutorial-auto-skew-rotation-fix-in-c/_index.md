@@ -34,10 +34,6 @@ title: OCR elforgatott dokumentum útmutató – Automatikus ferde korrekció é
 url: /hu/net/skew-angle-calculation/ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR elforgatott dokumentum oktató – Teljes útmutató C# fejlesztőknek  
 
 Valaha is belefutottál egy **ocr rotated document tutorial**-ra, amikor egy beolvasott űrlap oldalra állítva vagy ferde érkezett? Nem vagy egyedül. Az ilyen görnyedt képek tönkretehetik a tiszta szövegkinyerést, de a jó hír, hogy az Aspose OCR automatikusan kiegyenesíti őket.  
@@ -273,8 +269,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [ocr dokumentum mód – Területek detektálása mód az OCR képfelismerésben](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR oktató – Optikai karakterfelismerés](/ocr/english/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

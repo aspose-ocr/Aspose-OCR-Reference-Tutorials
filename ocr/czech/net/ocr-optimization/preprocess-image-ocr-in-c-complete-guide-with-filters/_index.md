@@ -23,10 +23,6 @@ title: Předzpracování obrazu pro OCR v C# – Kompletní průvodce s filtry
 url: /cs/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Předzpracování OCR obrazu v C# – Kompletní průvodce s filtry
 
 Už jste někdy měli potíže s **předzpracováním OCR obrazu**, protože vaše skeny jsou šikmé, zrnitější nebo prostě těžko čitelné? Nejste v tom sami. V mnoha reálných projektech může roztřesená fotografie účtenky nebo šumová naskenovaná formulář způsobit, že OCR engine vypíše nesmysly místo užitečných dat.  
@@ -141,8 +137,6 @@ I když byl původní soubor otočen o 10°, měl skvrny a nízký kontrast, fil
 
 Níže je rychlá ilustrace pipeline předzpracování. Diagram není nutný pro spuštění kódu, ale pomáhá vizualizovat tok.
 
-![pipeline předzpracování OCR](https://example.com/ocr-pipeline.png "pipeline předzpracování OCR")
-
 *Alt text: pipeline předzpracování OCR ukazující kroky deskew, denoise, zvýšení kontrastu a adaptivní binarizaci.*
 
 ## Časté otázky a úskalí  
@@ -174,8 +168,3 @@ V tomto průvodci **předzpracujeme OCR obrazu** přidáním série vestavěnýc
 Pamatujte, klíč k dobrému OCR není jen výkonný engine – je to čistý vstup. Snížením šumu obrazu a správným zarovnáním textu dáváte rozpoznávači nejlepší možnou šanci na úspěch.  
 
 Neváhejte experimentovat s hodnotami filtrů, zkoušet různé formáty obrázků nebo kombinovat tento přístup s dalšími knihovnami Aspose. Pokud narazíte na problém, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci Aspose pro podrobnější informace o jednotlivých třídách filtrů. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

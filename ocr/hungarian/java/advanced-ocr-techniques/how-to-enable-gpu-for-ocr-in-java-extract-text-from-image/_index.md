@@ -54,10 +54,6 @@ title: Hogyan engedélyezzük a GPU-t az OCR-hez Java‑ban – Szöveg kinyeré
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t az OCR-hez Java-ban – szöveg kinyerése képből
 
 Gondolkodtál már azon, **hogyan engedélyezzük a GPU-t**, amikor OCR-t futtatsz egy nagy felbontású fényképen? Nem vagy egyedül. Sok Java fejlesztő akad el, amikor OCR csővezetékük csak CPU‑on működik, különösen, ha a kép mérete néhány megapixelen túlra nő. A jó hír? A GPU gyorsítás engedélyezése az Aspose OCR-rel gyerekjáték, és lehetővé teszi, hogy **szöveget nyerjünk ki képből** csak töredéknyi idő alatt.
@@ -247,7 +243,7 @@ A: Igen, amennyiben van Metal‑kompatibilis GPU-d és a megfelelő Aspose OCR b
 **Q: Használhatom az ingyenes Community Edition-t?**  
 A: A Community Edition csak CPU‑csak inferenciát tartalmaz. A GPU feloldásához licencelt verzióra van szükség (vagy egy olyan próbaverzióra, amely tartalmazza a GPU támogatást).
 
-**Q: Mi van, ha **szöveget kell felismertetni fényképről** egy angolon kívüli nyelven?**  
+**Q: Mi van, ha szöveget kell felismertetni fényképről egy angolon kívüli nyelven?**  
 A: Hívd meg `ocrEngine.getConfig().setLanguage("spa")` spanyolhoz, `"fra"` franciához stb. A nyelvi csomagok a könyvtárral együtt vannak.
 
 **Q: Van mód arra, hogy minden szóhoz megbízhatósági pontszámot kapjunk?**  
@@ -276,11 +272,6 @@ Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy term�
 **Tesztelve ezzel:** Aspose OCR for Java 23.10  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- Step 1: Include Aspose OCR for Java -->
 <dependency>
@@ -295,11 +286,3 @@ Készen állsz a következő lépésre? Próbáld meg az OCR kimenetet egy term�
 - [Hogyan konfiguráljuk a GPU-t az OCR szövegfelismeréshez képről](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Szövegfelismerés képről Aspose OCR GPU Java használatával](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Szöveg kinyerése képből Aspose OCR Java útmutatóval](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Tải mô hình Hugging Face để nâng cao độ chính xác OCR. Tìm hiểu bộ xử
   lý hậu kỳ AI chỉnh chính tả và cách cải thiện kết quả OCR trong Python.
-draft: false
+draft: true
 keywords:
 - download hugging face model
 - correct spelling ai
@@ -46,10 +46,6 @@ tags:
 title: Tải mô hình Hugging Face để nâng cao OCR bằng Aspose OCR
 url: /vi/python/general/download-hugging-face-model-for-ocr-enhancement-using-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tải mô hình Hugging Face cho việc nâng cao OCR bằng Aspose OCR
 
@@ -263,8 +259,3 @@ Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình l
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Get OCR Results with Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

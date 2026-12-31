@@ -3,7 +3,7 @@ category: general
 date: 2026-06-28
 description: Tiền xử lý hình ảnh cho OCR với tự động xoay, nhị phân hoá và giảm nhiễu
   trong Python. Nhận đầu ra JSON có cấu trúc bằng cách sử dụng công cụ OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -52,10 +52,6 @@ tags:
 title: Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python đầy đủ
 url: /vi/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tiền xử lý hình ảnh cho OCR – Hướng dẫn Python đầy đủ
 
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn Từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách Đặt Giá trị Ngưỡng trong Nhận dạng Hình ảnh OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

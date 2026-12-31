@@ -24,10 +24,6 @@ title: Πώς να διορθώσετε την κλίση εικόνας με τ
 url: /el/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διορθώσετε την κλίση εικόνας με Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε την κλίση εικόνας** πριν τη δώσετε σε μια μηχανή OCR; Δεν είστε οι μόνοι—κλίσεισμες σάρωση, φωτογραφίες τραβηγμένες υπό γωνία ή ακόμη και ελαφρώς στραβά PDF μπορούν να διαταράξουν οποιαδήποτε βιβλιοθήκη αναγνώρισης κειμένου.  
@@ -209,8 +205,3 @@ class DeskewOcrDemo
 Έχετε ερωτήσεις για συγκεκριμένο τύπο αρχείου ή χρειάζεστε βοήθεια με την τιμή του `ContrastBoost`; Αφήστε ένα σχόλιο παρακάτω ή επισκεφθείτε τα φόρουμ της Aspose. Καλή προγραμματιστική εμπειρία, και να είναι το OCR σας πάντα ακριβές!  
 
 ![Διάγραμμα που δείχνει την αρχική κλινόμενη εικόνα στα αριστερά και το διορθωμένο, καθαρό αποτέλεσμα στα δεξιά](deskew-diagram.png "Διάγραμμα που δείχνει την αρχική κλινόμενη εικόνα και το διορθωμένο αποτέλεσμα – παράδειγμα πώς να διορθώσετε την κλίση εικόνας")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Tekst extraheren uit afbeelding in C# – c# afbeelding naar tekst met As
 url: /nl/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeelding in C# – Complete Aspose OCR-gids
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar wist je niet welke bibliotheek je moest kiezen? Je bent niet de enige. Veel ontwikkelaars komen tegen dit probleem wanneer ze een PNG‑screenshot, een gescande factuur of een meertalige bord hebben en de pixels willen omzetten naar doorzoekbare tekst.  
@@ -51,8 +47,6 @@ Er is geen externe documentatie nodig; alles wat je nodig hebt staat in de code�
 - NuGet‑pakket **Aspose.OCR** (installeren met `dotnet add package Aspose.OCR`)  
 
 Als je dit hebt, duiken we erin.
-
-![Tekst extraheren uit afbeelding met Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "tekst extraheren uit afbeelding met Aspose OCR")
 
 ## Stap 1 – Laad de afbeelding voor OCR
 
@@ -223,8 +217,3 @@ Je hebt zojuist geleerd hoe je **tekst uit een afbeelding** kunt extraheren in C
 Klaar voor de volgende uitdaging? Probeer de geëxtraheerde string in een zoekindex te stoppen, te vertalen met Azure Cognitive Services, of een doorzoekbare PDF te genereren met dezelfde tekstdlaag. De mogelijkheden zijn eindeloos, en je hebt nu een solide basis voor elk **c# image to text**‑project.
 
 Voel je vrij om te experimenteren, taalinstellingen aan te passen, of dit fragment in een grotere applicatie te integreren. Als je ergens vastloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

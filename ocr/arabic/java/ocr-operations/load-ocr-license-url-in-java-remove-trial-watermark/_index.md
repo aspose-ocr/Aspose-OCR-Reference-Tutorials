@@ -52,10 +52,6 @@ title: تحميل عنوان ترخيص OCR في جافا – إزالة الع�
 url: /ar/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل عنوان URL لرخصة OCR في جافا – إزالة علامة التجربة المائية
 
 هل احتجت يومًا إلى **load OCR license URL** في مشروع جافا ولكنك استمرّ في رؤية علامة التجربة المائية المزعجة على كل مخرجات؟ لست وحدك. في العديد من سيناريوهات المؤسسات، لا تبدو العلامة المائية غير احترافية فحسب؛ بل يمكنها حتى أن تعطل سير العمل اللاحق.  
@@ -233,8 +229,3 @@ public class CloudLicenseDemo {
 - [كيفية تعيين الرخصة والتحقق من رخصة Aspose.OCR في جافا](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR لجافا](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [حساب الزاوية المائلة باستخدام Aspose OCR Java – دليل كامل](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

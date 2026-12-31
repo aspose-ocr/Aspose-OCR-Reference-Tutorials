@@ -22,10 +22,6 @@ title: บทเรียน OCR ด้วย Python – แยกข้อค�
 url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – ดึงข้อความจากภาพด้วย Aspose
 
 เคยสงสัยไหมว่าจะแยกข้อความจากใบเสร็จที่เบลอหรือแบบฟอร์มที่สแกนโดยไม่ต้องใช้เวลาหลายชั่วโมงเขียน regex เอง? คุณไม่ได้เป็นคนเดียว ใน **python ocr tutorial** นี้เราจะอธิบายขั้นตอนการโหลดภาพสำหรับ OCR, การทำ OCR ใน Python, และสุดท้ายการจดจำข้อความจากไฟล์ใบเสร็จโดยใช้ไลบรารี Aspose OCR  
@@ -35,7 +31,7 @@ url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## สิ่งที่คุณต้องการ
 
 - Python 3.8 หรือใหม่กว่า (โค้ดใช้ type hints จึงแนะนำให้ใช้ interpreter เวอร์ชันล่าสุด)
-- แพ็กเกจ `asposeocrjava` ติดตั้งด้วย `pip install aspose-ocr`
+- แพ็กเกจ `asposeocrjava` ติดตั้งด้วย `pip install aspose-ocr-python-java`
 - ภาพตัวอย่าง – เช่น `receipt_noisy.jpg` ที่เป็นใบเสร็จร้านค้าทั่วไป
 - (Optional) สภาพแวดล้อมเสมือนเพื่อจัดการ dependencies ให้เป็นระเบียบ
 
@@ -47,7 +43,7 @@ url: /th/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -168,7 +164,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -205,8 +201,6 @@ if __name__ == "__main__":
 
 การรันสคริปต์จะทำให้แสดงเนื้อหาใบเสร็จในคอนโซลและสร้างไฟล์ `receipt_output.txt` ที่มีข้อมูลเดียวกัน
 
-![Python OCR tutorial – ตัวอย่างผลลัพธ์ใบเสร็จ](https://example.com/receipt_output.png "ตัวอย่าง python ocr tutorial")
-
 *ข้อความแทนภาพ:* **python ocr tutorial – ตัวอย่างผลลัพธ์ใบเสร็จ**
 
 ## สรุป & ขั้นตอนต่อไป
@@ -222,8 +216,3 @@ if __name__ == "__main__":
 มีคำถามเกี่ยวกับการจัดการ PDF หลายหน้า หรือสคริปต์ที่ไม่ใช่ละติน? แสดงความคิดเห็นได้—ยินดีช่วยเหลือ!  
 
 **พร้อมที่จะยกระดับการอัตโนมัติเอกสารของคุณหรือยัง?** ดึงโค้ดมา, ทดลองกับภาพต่าง ๆ, แล้วให้ OCR Engine ทำงานหนักให้คุณ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

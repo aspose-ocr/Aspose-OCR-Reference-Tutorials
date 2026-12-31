@@ -24,10 +24,6 @@ title: aspose ocr voorbeeld – Converteer afbeeldingstekst naar JSON in C#
 url: /nl/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Converteer afbeeldingtekst naar JSON in C#
 
 Heb je ooit een **aspose ocr example** nodig gehad die niet alleen een afbeelding leest, maar ook nette JSON genereert voor downstream verwerking? Je bent niet de enige. In veel projecten—factuurautomatisering, bonnen scannen, of zelfs eenvoudige documentarchivering—lopen ontwikkelaars tegen dezelfde muur: “Hoe krijg ik het OCR‑resultaat in een formaat dat mijn API leuk vindt?”  
@@ -220,8 +216,6 @@ Het voorbeeld richt zich op één afbeelding, maar je kunt door elke paginabeeld
 - **JSON‑grootte:** Als je alleen de tekst nodig hebt, laat dan de `Regions`‑eigenschap weg om de payload klein te houden.  
 - **Versie‑check:** Deze tutorial is getest met Aspose.OCR 23.9.0; nieuwere versies behouden dezelfde API‑structuur, maar kijk altijd naar de release‑notes voor breaking changes.
 
-![Voorbeeld OCR JSON‑output – aspose ocr example](https://example.com/sample-ocr-json.png "aspose ocr example JSON preview")
-
 ## Conclusie
 
 We hebben een volledige **aspose ocr example** doorlopen die een afbeelding leest, de tekst eruit haalt, en het resultaat naar een JSON‑bestand schrijft met puur C#. De oplossing is zelfstandig, productie‑klaar, en eenvoudig uit te breiden—of je nu taalondersteuning wilt toevoegen, vertrouwensdrempels wilt aanpassen, of de JSON naar een downstream service wilt sturen.
@@ -229,8 +223,3 @@ We hebben een volledige **aspose ocr example** doorlopen die een afbeelding lees
 Als je op zoek bent naar de volgende stap, probeer dan deze tutorial te combineren met een **C# OCR tutorial** die de JSON uploadt naar Azure Cognitive Search, of experimenteer met het extraheren van tabellen uit facturen. De mogelijkheden zijn eindeloos zodra je de JSON in handen hebt.
 
 Heb je een eigen draai die je wilt delen? Laat een reactie achter, fork de repo, of ping me op GitHub. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

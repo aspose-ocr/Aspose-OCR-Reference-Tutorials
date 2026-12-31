@@ -21,10 +21,6 @@ title: OCR 韓文圖像：從圖片提取文字的完整指南
 url: /zh-hant/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – 完整指南：從圖片提取文字
 
 曾經需要 **OCR Korean image**，卻不確定哪個函式庫能可靠地處理 Hangul 嗎？你並不孤單。許多開發者在嘗試 **how to extract text** 從韓文招牌、菜單或掃描文件時，常常卡住。  
@@ -222,8 +218,3 @@ Aspose OCR 能自動偵測垂直方向，但為取得最佳效果，可能需要
 **Ready to level up?** 嘗試將 `Language.Korean` 換成 `Language.Arabic` 或 `Language.Tamil`，觀察相同流程如何 **recognize text from image** 於其他文字。或是試驗 `ocrEngine.Config` 屬性，以微調噪點掃描的效能。  
 
 祝程式開發順利，願你的 OCR 結果始終清晰且精確！  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

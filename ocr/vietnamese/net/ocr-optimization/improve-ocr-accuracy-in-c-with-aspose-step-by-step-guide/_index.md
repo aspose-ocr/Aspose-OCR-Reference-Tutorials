@@ -25,10 +25,6 @@ title: Cải thiện độ chính xác OCR trong C# với Aspose – Hướng d�
 url: /vi/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện độ chính xác OCR trong C# với Aspose – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi làm sao **cải thiện độ chính xác OCR** khi trích xuất văn bản từ tài liệu đã quét chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, công cụ OCR bị nhầm lẫn bởi nhiễu, trang nghiêng, hoặc bảng chữ cái không phải Latin, và kết quả trông giống như mớ hỗn độn hơn là dữ liệu hữu ích.  
@@ -143,7 +139,7 @@ Nếu kết quả chứa các ký tự lạ, hãy kiểm tra lại rằng bạn 
 
 ## Tổng quan hình ảnh (Tùy chọn)
 
-Nếu bạn muốn một sơ đồ nhanh về luồng, xem hình ảnh dưới đây. Văn bản alt bao gồm từ khóa chính của chúng ta, đáp ứng yêu cầu SEO.
+Nếu bạn muốn một sơ đồ nhanh về luồng, xem hình ảnh dưới đây.
 
 ![Improve OCR accuracy flow diagram](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 
@@ -171,8 +167,3 @@ Chúng ta vừa đi qua một ví dụ hoàn chỉnh, đầu‑cuối, để **c
 Hãy chạy mã với các hình ảnh của riêng bạn, thử nghiệm các bộ lọc tiền xử lý, và bạn sẽ nhanh chóng thấy cách những điều chỉnh nhỏ có thể tạo ra sự khác biệt lớn về độ chính xác. Cần xử lý PDF, TIFF, hay tài liệu đa trang? Các nguyên tắc vẫn áp dụng—chỉ cần cung cấp luồng thích hợp cho `Recognize`.
 
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

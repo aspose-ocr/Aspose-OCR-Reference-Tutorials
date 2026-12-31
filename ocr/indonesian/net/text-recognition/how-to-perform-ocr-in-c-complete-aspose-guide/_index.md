@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di C# – Panduan Lengkap Aspose
 url: /id/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di C# – Panduan Lengkap Aspose
 
 Pernah bertanya-tanya **bagaimana cara melakukan OCR** pada kwitansi yang buram atau foto acak yang Anda ambil dengan ponsel? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata kami perlu **mengenali teks dari foto** file, **membaca teks dari pemindaian** dokumen, atau **mengekstrak teks dari gambar kwitansi** tanpa mengirim data ke layanan cloud.  
@@ -206,8 +202,3 @@ Anda kini memiliki jawaban lengkap, end‑to‑end untuk **bagaimana cara melaku
 Langkah selanjutnya? Coba ganti model bahasa Inggris dengan model tulisan tangan, bereksperimen dengan nilai `BinarizeMethod` yang berbeda, atau integrasikan pemanggilan OCR ke dalam API ASP.NET yang memproses unggahan secara langsung. Kemungkinannya seluas gambar yang Anda beri.  
 
 Masih ada pertanyaan tentang OCR, pra‑pemrosesan gambar, atau pustaka Aspose? Tinggalkan komentar atau jelajahi dokumentasi resmi Aspose.OCR untuk penjelajahan lebih dalam. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

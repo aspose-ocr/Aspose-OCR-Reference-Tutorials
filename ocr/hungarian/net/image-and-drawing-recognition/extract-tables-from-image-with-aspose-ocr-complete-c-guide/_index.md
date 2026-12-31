@@ -68,10 +68,6 @@ title: Képről táblázatok kinyerése az Aspose OCR-rel – Teljes C# útmutat
 url: /hu/net/image-and-drawing-recognition/extract-tables-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről táblázatok kinyerése – Teljes C# útmutató
 
 Valaha is szükséged volt **képről táblázatok kinyerésére**, de nem tudtad, hol kezdj? Nem vagy egyedül; sok fejlesztő szembesül ezzel a problémával, amikor beolvasott számlákat vagy nyugtákat próbál használható adatokra alakítani. A jó hír? Az Aspose OCR-rel **képet táblázattá alakíthatsz** néhány C# sorral.
@@ -338,8 +334,3 @@ Most mutattuk meg, hogyan
 - [Hogyan lehet táblázatot kinyerni képről Aspose.OCR for .NET használatával](/ocr/english/net/text-recognition/recognize-table/)
 - [Szöveg kinyerése képről – OCR optimalizálás Aspose.OCR for .NET segítségével](/ocr/english/net/ocr-optimization/)
 - [Hogyan lehet szöveget kinyerni képről téglalapok előkészítésével az OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

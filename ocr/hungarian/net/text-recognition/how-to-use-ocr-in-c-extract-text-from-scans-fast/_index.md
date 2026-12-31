@@ -25,10 +25,6 @@ title: Hogyan használjunk OCR-t C#-ban – Szöveg gyors kinyerése szkennelés
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése a szkennelésekből gyorsan
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy olvasható szöveget nyerjünk ki egy halom beolvasott TIFF fájlból? Nem vagy egyedül. Sok valós projektben—gondolj csak a számlák digitalizálására, történelmi dokumentumok archiválására, vagy egyszerűen a PDF‑ek kereshetővé tételére—fejlesztőknek megbízható módra van szükségük a **szkennelésekből szöveg kinyerésére**, anélkül, hogy izzadnának.
@@ -261,8 +257,3 @@ class Program
 | **GPU nem észlelhető**, de `UseGpu = true` | A motor csendben visszatér a CPU‑hoz, de a konstrukció után ellenőrizheted az `ocrEngine.IsGpuAvailable` értéket. |
 | **Helytelen nyelvi csomag** torz kimenetet eredményez | Mindig állítsd be explicit módon az `ocrEngine.Language`‑t; az alapértelmezett lehet `Language.Unknown`. |
 | **A fájl útvonal Unicode karaktereket tartalmaz** | Használd a `Path.GetFullPath`‑t a normalizáláshoz, vagy Windows‑on előtagként add hozzá a `@"\\?\"`‑t, ha az útvonalak meghaladják |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

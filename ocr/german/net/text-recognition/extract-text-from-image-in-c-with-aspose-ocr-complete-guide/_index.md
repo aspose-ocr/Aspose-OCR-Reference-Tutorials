@@ -41,10 +41,6 @@ title: Text aus Bild in C# mit Aspose OCR extrahieren – Komplettanleitung
 url: /de/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in C# mit Aspose OCR – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **Text aus Bild** extrahiert, ohne ein eigenes neuronales Netzwerk zu schreiben? Sie sind nicht allein. Egal, ob das Bild eine gescannte Rechnung, ein Screenshot oder das verschwommene Foto einer Whiteboard‑Tafel ist – es in editierbaren Text zu verwandeln, ist ein häufiges Bedürfnis. In diesem Tutorial zeigen wir Ihnen genau, wie Sie **Text aus bmp**‑Dateien lesen und **OCR auf Foto**‑Dateien mit der asynchronen API von Aspose OCR ausführen.
@@ -263,19 +259,10 @@ Was kommt als Nächstes? Wechseln Sie die Sprache zu Französisch, experimentier
 
 Wenn Sie Probleme haben oder Ideen für Verbesserungen, hinterlassen Sie gern einen Kommentar unten. Viel Spaß beim Coden! 
 
-![Text aus Bild mit Aspose OCR in C# extrahieren](https://example.com/placeholder-image.png "Text aus Bild mit Aspose OCR in C#")
-
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

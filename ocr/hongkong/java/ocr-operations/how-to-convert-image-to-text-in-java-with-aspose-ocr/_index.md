@@ -32,10 +32,6 @@ title: 如何在 Java 中使用 Aspose OCR 將圖像轉換為文字
 url: /zh-hant/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 將圖像轉換為文字
 
 如果您需要快速 **convert image to text**，本教學會展示您可以直接複製貼上的完整程式碼，適用於任何 Java 專案。您將學習如何使用 Aspose OCR 函式庫 **read text from image** 檔案、設定 OCR 圖像，並取得辨識後的字串——全部不超過十行程式碼。
@@ -227,8 +223,6 @@ public class SimpleOcrExample {
 
 執行程式後，會在主控台印出擷取的字串，完成 **convert image to text** 工作流程。
 
-![在 Java 中將圖像轉換為文字的工作流程](image-placeholder.png){: .align-center alt="在 Java 中將圖像轉換為文字的工作流程"}
-
 ## 結論
 
 您現在已了解如何在 Java 中使用 Aspose OCR **convert image to text**，從設定圖像（`set image OCR`）到呼叫 `recognize()`，最後 **read text from image**。此範例示範了核心步驟——建立引擎、載入圖像、調整辨識參數與處理結果，同時說明了最常見的邊緣情況。
@@ -246,8 +240,3 @@ public class SimpleOcrExample {
 - [如何在 Java 中使用 Aspose OCR 讀取圖像文字 – 完整指南](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java：使用 Aspose.OCR 將圖像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

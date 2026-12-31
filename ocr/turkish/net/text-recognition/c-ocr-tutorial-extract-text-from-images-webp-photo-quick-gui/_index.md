@@ -23,10 +23,6 @@ title: 'c# OCR öğreticisi: Görsellerden (WebP, Fotoğraf) Metin Çıkarma –
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR öğretici – Görüntülerden Metin Çıkarma (WebP, Fotoğraf)
 
 C#'ta **extract text from image** dosyalarından metin çıkarmak istediğiniz ama nereden başlayacağınızı bilmediğiniz oldu mu? Belki bir WebP ekran görüntünüz, bir makbuzun JPEG'i ya da taranmış bir PDF sayfanız var ve içindeki kelimeleri sadece istiyorsunuz. Bu **c# OCR tutorial** içinde fotoğraftan metin okuyan, WebP ve diğer modern formatları işleyen ve görüntüyü düz metne dönüştüren, birkaç satırda çalışan eksiksiz bir örnek üzerinden ilerleyeceğiz.
@@ -239,8 +235,3 @@ var spanishEngine = OcrEngine.TryCreateFromLanguage(new Language("es-ES"));
 - **Convert image to text** çapraz‑platform projeler için **Tesseract** kullanarak.
 - **Extract text from PDF** önce her sayfayı bir görüntüye render ederek.
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

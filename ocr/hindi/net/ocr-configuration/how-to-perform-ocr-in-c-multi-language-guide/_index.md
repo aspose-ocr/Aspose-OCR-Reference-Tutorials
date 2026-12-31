@@ -22,10 +22,6 @@ title: C# में OCR कैसे करें – बहु‑भाषा �
 url: /hi/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – बहु‑भाषा गाइड
 
 क्या आपने कभी सोचा है **कैसे OCR किया जाए** उन छवियों पर जिनमें एक से अधिक भाषा हो? शायद आपके पास एक रूसी रसीद और एक हिंदी फ़्लायर साथ‑साथ रखे हों, और आपको दोनों का टेक्स्ट बिना अलग‑अलग टूल्स के चाहिए। यह उन सभी के लिए आम समस्या है जो अंतरराष्ट्रीय दस्तावेज़ों से निपटते हैं।  
@@ -233,8 +229,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 कोडिंग का आनंद लें, और आपकी टेक्स्ट‑एक्सट्रैक्शन यात्रा त्रुटि‑रहित हो! 
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

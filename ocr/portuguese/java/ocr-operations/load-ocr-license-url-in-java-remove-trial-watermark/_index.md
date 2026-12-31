@@ -53,10 +53,6 @@ title: Carregar URL da Licença OCR em Java – Remover Marca d'Água de Avalia�
 url: /pt/java/ocr-operations/load-ocr-license-url-in-java-remove-trial-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar URL da Licença OCR em Java – Remover Marca d'Água de Avaliação
 
 Já precisou **load OCR license URL** em um projeto Java, mas continuou vendo aquela irritante marca d'água de avaliação em cada saída? Você não está sozinho. Em muitos cenários corporativos, a marca d'água não só parece pouco profissional—como pode até interromper fluxos de trabalho posteriores.  
@@ -234,8 +230,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como definir licença e verificar a licença Aspose.OCR em Java](/ocr/english/java/ocr-basics/set-license/)
 - [Como extrair texto de imagem a partir de URL usando Aspose.OCR para Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Calcular ângulo inclinado com Aspose OCR Java – Guia completa](/ocr/swedish/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

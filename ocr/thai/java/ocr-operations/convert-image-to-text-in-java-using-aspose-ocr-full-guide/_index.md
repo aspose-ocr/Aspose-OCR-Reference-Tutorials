@@ -29,10 +29,6 @@ title: แปลงรูปภาพเป็นข้อความใน Jav
 url: /th/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose OCR – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **convert image to text** อย่างไรโดยไม่ต้องต่อสู้กับเทคนิคการประมวลผลภาพระดับต่ำ? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องดึงข้อความจากไฟล์สแกนหรือเอกสาร TIFF ขนาดใหญ่ โดยเฉพาะเมื่อแหล่งที่มามาจากสตรีมแทนเส้นทางไฟล์ธรรมดา  
@@ -219,9 +215,6 @@ System.out.println("Text saved to " + outputPath);
 
 มีคำถามหรือรูปภาพที่ยากต่อการประมวลผล? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน! 
 
-![Diagram showing the flow from image file → InputStream → OcrEngine → Text output – convert image to text](https://example.com/convert-image-to-text-diagram.png "convert image to text flow diagram")
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ.
@@ -229,8 +222,3 @@ System.out.println("Text saved to " + outputPath);
 - [วิธีดึงข้อความจาก tiff ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [วิธี OCR ข้อความรูปภาพด้วยภาษาด้วย Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

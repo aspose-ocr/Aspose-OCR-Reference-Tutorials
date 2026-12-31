@@ -29,10 +29,6 @@ title: C#에서 OCR을 위한 이미지 전처리 – 완전한 Aspose OCR 가�
 url: /ko/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR을 위한 이미지 전처리 – 완전한 Aspose OCR 가이드
 
 엔진이 모든 문자를 완벽하게 읽도록 **OCR을 위한 이미지 전처리** 방법이 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 스캔한 영수증, 흐릿한 신분증 사진, 회전된 청구서와 같이 원본 이미지만으로는 충분하지 않은 경우가 많습니다. 좋은 소식은? Aspose OCR 라이브러리를 사용하면 몇 줄의 코드로 이미지를 정리하고, 기울기를 보정하며, 노이즈를 제거한 뒤 OCR 엔진에 넘겨 정확한 결과를 얻을 수 있다는 것입니다.
@@ -219,8 +215,3 @@ Hello World
 ## Conclusion
 
 우리는 C#에서 Aspose를 활용해 **OCR을 위한 이미지 전처리** 방법을 살펴보았습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

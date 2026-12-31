@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Dowiedz się, jak wyświetlić zbuforowane modele AI przy użyciu AI SDK
   w Pythonie. Zawiera kroki umożliwiające pobranie katalogu pamięci podręcznej modeli
   oraz efektywne zarządzanie lokalnymi modelami AI.
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -59,10 +59,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -72,10 +71,6 @@ tags:
 title: Lista zbuforowanych modeli AI w Pythonie – Kompletny przewodnik
 url: /pl/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lista zbuforowanych modeli AI w Pythonie – Kompletny przewodnik
 
@@ -163,8 +158,6 @@ W systemie Windows możesz zobaczyć coś takiego `C:\Users\you\AppData\Local\ai
 ---
 
 ## Podsumowanie wizualne
-
-![Diagram pokazujący, jak wyświetlić listę zbuforowanych modeli AI, pobrać ich nazwy i zlokalizować katalog pamięci podręcznej](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Diagram ilustrujący proces **wyświetlania listy zbuforowanych modeli AI** przy użyciu AI SDK w Pythonie.
 
@@ -310,8 +303,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak przetwarzać wsadowo obrazy OCR przy użyciu List w Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wyodrębnić tekst z archiwów ZIP przy użyciu Aspose.OCR dla .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

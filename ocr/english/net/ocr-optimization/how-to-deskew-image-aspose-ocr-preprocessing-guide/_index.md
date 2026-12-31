@@ -23,10 +23,6 @@ title: how to deskew image – Aspose OCR preprocessing guide
 url: /net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to deskew image – Complete Aspose OCR Guide
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? You're not the only one. A crooked scan or a photo taken at an angle can throw off text recognition, leaving you with garbled output.  
@@ -217,8 +213,3 @@ Ready for the next challenge? Try feeding a multi‑page PDF into the same pipel
 Got questions or a weird edge case? Drop a comment, and let’s troubleshoot together. Happy coding!  
 
 ![how to deskew image example](deskew-example.png "how to deskew image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

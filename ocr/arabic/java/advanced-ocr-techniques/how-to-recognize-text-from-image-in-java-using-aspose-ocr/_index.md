@@ -54,10 +54,6 @@ title: كيفية التعرف على النص من صورة في جافا با�
 url: /ar/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف على النص من صورة في جافا باستخدام Aspose OCR
 
 إذا كنت بحاجة إلى **التعرف على النص من صورة** في تطبيق جافا، فإن هذا الدليل يوضح لك حلاً جاهزًا للتنفيذ. ستتعرف على كيفية استخراج النص من ملفات jpg، تمكين تسريع GPU، وتطبيق تصحيح الإملاء للإجابة على السؤال الشائع *كيف تحسن دقة OCR*.
@@ -231,8 +227,3 @@ public class SimpleOcr {
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

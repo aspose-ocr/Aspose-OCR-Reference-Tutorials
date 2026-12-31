@@ -46,10 +46,6 @@ title: OCR motor inicializálása – Teljes útmutató a PDF szövegkivonáshoz
 url: /hu/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR motor inicializálása – Teljes útmutató a PDF szöveg kinyeréséhez
 
 Valaha is szükséged volt **initialize OCR engine** egy vietnámi számlákból álló csomagra, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok valós projektben az első akadály az, hogy az OCR könyvtárat összekapcsoljuk a PDF-ekkel, különösen ha a nyelvet, az előfeldolgozást vagy egy egyedi szótárat kell finomhangolni.  
@@ -282,17 +278,10 @@ Nyugodtan csővezeted ezt `jq`‑val vagy bármely JSON‑parserrel a struktúra
 
 You’ve just learned **
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

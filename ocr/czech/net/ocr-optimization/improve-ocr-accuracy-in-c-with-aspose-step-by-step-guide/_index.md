@@ -23,10 +23,6 @@ title: Zlepšete přesnost OCR v C# s Aspose – krok za krokem průvodce
 url: /cs/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR v C# s Aspose – krok za krokem průvodce
 
 Už jste se někdy zamysleli, jak **zlepšit přesnost OCR**, když vytahujete text ze skenovaných dokumentů? Nejste jediní. V mnoha reálných projektech se OCR engine zmátne šumem, nakloněnými stránkami nebo ne‑latinskými abecedami a výsledek vypadá spíše jako nesmysl než užitečná data.  
@@ -141,7 +137,7 @@ Pokud výsledek obsahuje cizí symboly, zkontrolujte, že jste povolili správn�
 
 ## Vizualizace (volitelné)
 
-Pokud dáváte přednost rychlému diagramu toku, podívejte se na obrázek níže. Alt text obsahuje naše hlavní klíčové slovo, splňující SEO požadavky.
+Pokud dáváte přednost rychlému diagramu toku, podívejte se na obrázek níže.
 
 ![Diagram toku pro zlepšení přesnosti OCR](/images/ocr-accuracy-flow.png "Diagram ukazující kroky ke zlepšení přesnosti OCR")
 
@@ -169,8 +165,3 @@ Právě jsme prošli kompletním, end‑to‑end příkladem, který **zlepšuje
 Vyzkoušejte kód s vlastními obrázky, experimentujte s předzpracovatelskými filtry a rychle uvidíte, jak malé úpravy mohou mít velký dopad na přesnost. Potřebujete pracovat s PDF, TIFF nebo vícestránkovými dokumenty? Stejné principy platí—stačí předat vhodný stream metodě `Recognize`.
 
 Šťastné kódování a ať jsou vaše OCR výsledky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

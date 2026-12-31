@@ -72,12 +72,6 @@ url: /pl/net/ocr-configuration/ocr-operation-with-list/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wsadowkie wyodrębnianie tekstu z obrazów przy użyciu Aspose.OCR dla .NET
 
 ## Wprowadzenie
@@ -216,10 +210,3 @@ Gratulacje! Pomyślnie nauczyłeś się **jak wykonywać wsadowe OCR obrazów** 
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Wyodrębnianie tekstu z obrazów — ustawienia OCR z Aspose.OCR](/ocr/net/ocr-settings/)
 - [Jak używać AspOCR: przetwarzanie wstępne filtrów OCR obrazu dla .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

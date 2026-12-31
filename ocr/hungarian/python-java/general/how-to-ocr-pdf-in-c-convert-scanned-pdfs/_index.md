@@ -25,10 +25,6 @@ title: Hogyan OCR-elj PDF-et C#-ban – Szkennelt PDF-ek konvertálása
 url: /hu/python-java/general/how-to-ocr-pdf-in-c-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR-elj PDF-et C#‑ban – Szkennelt PDF-ek konvertálása
 
 Valaha szükséged volt **how to OCR PDF**‑re, de egy szkennelt fájl akadt, ami nem akart együttműködni? Nem vagy egyedül. Sok valós projektben – gondolj a számlák digitalizálására vagy a történelmi jelentések archiválására – egy csomó kép kerül egy PDF‑be, és az egyetlen módja, hogy kereshetővé tedd őket, ha OCR‑t futtatsz rajtuk.  
@@ -202,10 +198,3 @@ Most már egy teljes, vég‑végi megoldásod van a **how to OCR PDF** C#‑ban
 Következő lépések? Próbáld meg összekapcsolni ezt a munkafolyamatot egy dokumentumkezelő rendszerrel, vagy kísérletezz különböző nyelvekkel (`engine.Language = OcrLanguage.French;`). Továbbá felfedezheted a kötegelt feldolgozást több fájlra egy mappában – egyszerűen iterálj a lépéseken egy új `engine` példányt használva minden alkalommal.
 
 Boldog kódolást, és legyenek a PDF‑eid mindig kereshetők! 
-
-![How to OCR PDF example showing input and output files](https://example.com/ocr-pdf-demo.png "how to ocr pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

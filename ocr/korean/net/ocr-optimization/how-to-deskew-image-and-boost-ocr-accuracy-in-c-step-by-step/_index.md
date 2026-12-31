@@ -22,10 +22,6 @@ title: C#에서 이미지 기울기 보정 및 OCR 정확도 향상 방법 – �
 url: /ko/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이미지 기울기 보정 및 OCR 정확도 향상 방법
 
 **How to deskew image**는 사진이 완벽하게 정렬되지 않았을 때 텍스트를 추출해야 하는 경우 흔히 마주치는 장애물입니다. 이 가이드에서는 이미지를 로드하고, 전처리한 뒤, Aspose.OCR의 강력한 필터 체인을 사용해 **recognize text image**를 수행하는 과정을 단계별로 살펴보겠습니다.
@@ -189,8 +185,3 @@ A: Absolutely. Wrap the code in a `foreach (var path in Directory.GetFiles(...))
 다음 과제에 도전해 보세요! 이 파이프라인을 웹 API에 통합하거나, 기울기 보정 전에 `new BinarizationFilter()`를 추가해 손글씨 인식을 실험해 보는 등 활용 가능성은 무궁무진합니다. 즐거운 코딩 되세요!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

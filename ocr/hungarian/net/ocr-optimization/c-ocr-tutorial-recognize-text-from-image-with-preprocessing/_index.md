@@ -24,10 +24,6 @@ title: 'c# OCR útmutató: Szöveg felismerése képről előfeldolgozással'
 url: /hu/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Szöveg felismerése képről előfeldolgozással
 
 Valaha is elgondolkodtál, hogyan **szöveg felismerése képről** egy C# alkalmazásban anélkül, hogy hetekig finomítanád a szűrőket? Nem vagy egyedül. Ebben a **c# ocr tutorial**‑ban végigvezetünk egy teljes, azonnal futtatható példán, amely nem csak beolvassa a szöveget, hanem **kép előfeldolgozása OCR-hez** is elvégzi a pontosság növelése érdekében.
@@ -226,8 +222,3 @@ Ebben a **c# ocr tutorial**‑ban mindent lefedtünk, amire szükséged van a **
 Nyugodtan kísérletezz – cseréld ki egy másik szűrőre, finomítsd a kontraszt szintet, vagy integráld az eredményt egy nagyobb adatfolyamba. A koncepciók bármely OCR könyvtárra alkalmazhatók: az előfeldolgozás gyakran a félolvasott számla és a tökéletesen rögzített dokumentum közti különbség.
 
 Van még kérdésed? Talán érdekel a kézírásos szöveg kezelése vagy a több ezer fájl kötegelt feldolgozása. Hagyj megjegyzést, és együtt felfedezzük ezeket a helyzeteket. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

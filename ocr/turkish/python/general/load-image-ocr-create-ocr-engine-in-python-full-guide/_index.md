@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Python ile görüntü OCR'sini hızlıca yükleyin. OCR motoru oluşturmayı,
   hataları yönetmeyi ve adım adım bir öğreticide metin çıkarmayı öğrenin.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Görüntü Yükleme OCR – Python'da OCR Motoru Oluşturma – Tam Kılavuz
 url: /tr/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntü OCR Yükleme – Python'da OCR Motoru Oluşturma
 
@@ -246,8 +242,3 @@ Unutmayın: sağlam OCR sadece seçtiğiniz kütüphane ile ilgili değildir; ay
 - OCR çıktısını bir veritabanına veya belge‑geri getirme senaryoları için bir arama indeksine entegre edin.
 
 Sorularınız veya karşılaştığınız tuhaf bir durum var mı? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

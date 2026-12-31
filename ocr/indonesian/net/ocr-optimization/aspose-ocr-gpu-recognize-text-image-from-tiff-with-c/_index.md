@@ -44,10 +44,6 @@ title: 'Aspose OCR GPU: Mengenali Gambar Teks dari TIFF dengan C#'
 url: /id/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: Mengenali Gambar Teks dari TIFF dengan C#
 
 Pernah bertanya-tanya bagaimana cara **mengenali gambar teks** dari file TIFF besar tanpa membuat CPU Anda melambat? Anda bukan satu-satunya. Dalam banyak alur kerja pemrosesan dokumen, bottlenecknya adalah langkah OCR, terutama ketika Anda memproses gigabyte halaman yang dipindai dengan mesin standar.  
@@ -247,8 +243,3 @@ Punya pertanyaan tentang tipe dokumen tertentu atau butuh bantuan mengintegrasik
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

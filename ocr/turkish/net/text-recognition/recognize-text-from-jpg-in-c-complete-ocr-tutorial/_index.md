@@ -23,10 +23,6 @@ title: C#'ta JPG'den Metin Tanıma – Tam OCR Öğreticisi
 url: /tr/net/text-recognition/recognize-text-from-jpg-in-c-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JPG'den Metin Tanıma C# – Tam OCR Öğreticisi
 
 JPG dosyalarından **metin tanıma** ihtiyacınız oldu ama hangi kütüphaneyi seçeceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle kaynak bir JPEG olduğunda, görüntü dosyalarından metin çıkarmaya ilk kez çalıştıklarında aynı duvara çarpar.  
@@ -176,8 +172,3 @@ Artık **C# OCR örneği** sayesinde **JPG dosyalarından metin tanıma**, **gö
 Bir sonraki meydan okumaya hazır mısınız? Doğruluğu artırmak için görüntü ön‑işleme ekleyin ya da Aspose’un çok‑dilli OCR özelliklerini keşfedin. Bir engelle karşılaşırsanız resmi Aspose.OCR belgelerine bakın veya aşağıya yorum bırakın—iyi kodlamalar!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

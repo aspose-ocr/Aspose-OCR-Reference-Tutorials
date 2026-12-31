@@ -24,10 +24,6 @@ title: Jak vyrovnat obrázek – Kompletní C# průvodce pro předzpracování O
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrázku – Kompletní průvodce v C# pro předzpracování OCR
 
 Už jste se někdy zamýšleli **jak opravit zkosení obrázku**, který po skenování vypadá jako poškozená pohlednice? Nejste sami. V mnoha reálných projektech jsou vstupní snímky nakloněné, šumivé nebo mají nepravidelné pozadí, což OCR ztěžuje.  
@@ -209,8 +205,3 @@ Prošli jsme **jak opravit zkosení obrázku** krok za krokem, ukázali **jak od
 Jste připraveni na další výzvu? Zkuste nasměrovat složku naskenovaných PDF do tohoto pipeline, nebo experimentujte s různými nastaveními odšumění a sledujte, jak ovlivňují skóre důvěry. Čím více si pohráváte s parametry, tím lépe pochopíte kompromisy mezi rychlostí a přesností.
 
 Máte otázky nebo obtížný obrázek, který stále nefunguje? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování a ať jsou vaše OCR výsledky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

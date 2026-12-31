@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -62,10 +62,6 @@ title: Získání souřadnic ohraničujícího rámečku z OCR v Pythonu – Kom
 url: /cs/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání souřadnic ohraničujícího rámečku z OCR v Pythonu – Kompletní průvodce
 
 Už jste někdy potřebovali **získat souřadnice ohraničujícího rámečku** pro každé slovo ve skenované faktuře, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha automatizačních projektech musíte najít text na obrázku, abyste jej mohli zvýraznit, zakrýt nebo předat do následné analytiky. Dobrá zpráva? Několika řádky Pythonu a Aspose.OCR můžete získat jak text, **tak** i jeho přesnou polohu v jednom kroku.
@@ -89,7 +85,7 @@ Také uvidíte, jak přizpůsobit kód pro více‑stránkové PDF, různé form
 
 - Python 3.8+ nainstalovaný na vašem počítači.  
 - Aktivní licence Aspose.OCR pro Python nebo bezplatná zkušební verze (knihovna funguje i bez licence, ale přidá vodoznak).  
-- `pip install aspose-ocr` (název balíčku na PyPI).  
+- `pip install aspose-ocr-python-java` (název balíčku na PyPI).  
 - Vzorek obrázku pojmenovaný `invoice.png` umístěný ve složce, na kterou můžete odkazovat.
 
 To je vše—žádné těžké frameworky, žádné externí služby. Pojďme na to.
@@ -101,7 +97,7 @@ To je vše—žádné těžké frameworky, žádné externí služby. Pojďme na
 Nejprve se ujistěte, že je k dispozici balíček Aspose OCR a vestavěný modul `json`. Modul `json` je součástí Pythonu, takže stačí nainstalovat pouze Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Nyní je importujte ve svém skriptu:
@@ -279,17 +275,9 @@ Nyní uvidíte červené obrysy kolem každého rozpoznaného slova—ideální 
 
 Níže je kompletní, spustitelný příklad, který kombinuje všechny kroky. Uložte jej jako `extract_bboxes.py` a spusťte `python extract_bboxes.py`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak použít Aspose OCR pro JSON výsledek při rozpoznávání obrázku](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak extrahovat text z obrázku přípravou obdélníků v OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

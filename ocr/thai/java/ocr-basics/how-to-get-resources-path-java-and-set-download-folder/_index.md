@@ -32,10 +32,6 @@ title: วิธีรับเส้นทางทรัพยากรใน 
 url: /th/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรับเส้นทาง resources java และตั้งค่าโฟลเดอร์ดาวน์โหลด
 
 หากคุณต้องการ **รับเส้นทาง resources java** สำหรับโครงการที่ดาวน์โหลดไฟล์ คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้วิธีกำหนดโฟลเดอร์ดาวน์โหลดและจัดเก็บตำแหน่งไฟล์ที่ดาวน์โหลดโดยไม่ทิ้งส่วนที่เหลืออยู่
@@ -181,8 +177,3 @@ public class Downloader {
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [How to Enable OCR in Java – Step‑by‑Step Guide](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

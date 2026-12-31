@@ -25,10 +25,6 @@ title: Wie man OCR in C# verwendet – Klartext aus Bildern extrahieren
 url: /de/net/text-recognition/how-to-use-ocr-in-c-extract-plain-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# verwendet – Klaren Text aus Bildern extrahieren
 
 Haben Sie sich jemals gefragt, **wie man OCR** in einem .NET‑Projekt verwendet, ohne mit nativen Bibliotheken zu kämpfen? Vielleicht haben Sie einen Ordner mit gescannten Belegen, ein paar Screenshots mit kyrillischen Beschriftungen oder müssen einfach den Text aus einem JPEG für eine schnelle Analyse extrahieren. Die gute Nachricht ist, dass Aspose OCR diesen gesamten Prozess zum Kinderspiel macht.
@@ -222,8 +218,3 @@ foreach (var line in ocrResult.Lines)
 Wir haben gerade **how to use OCR** in C# behandelt, um **plain text** aus einem JPEG zu **extrahieren**, die Schritte zum **load image for OCR** demonstriert, gezeigt, wie man **recognize text jpg** ausführt, und sogar **Cyrillic text** aus dem Bild herausgezogen. Das Beispiel ist vollständig funktionsfähig, erfordert nur ein einziges NuGet‑Paket und kann erweitert werden, um mehrsprachige Dokumente, Batch‑Jobs oder Echtzeit‑Scanning‑Szenarien zu verarbeiten.
 
 Bereit für die nächste Herausforderung? Versuchen Sie, die kyrillische Sprache durch Arabisch zu ersetzen, experimentieren Sie mit dem `AutoRotate`‑Flag oder integrieren Sie die Ausgabe in einen Suchindex. Die Möglichkeiten sind endlos
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

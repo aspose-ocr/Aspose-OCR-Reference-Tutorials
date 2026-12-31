@@ -32,10 +32,6 @@ title: Buat PDF yang Dapat Dicari dari Gambar di Java – Panduan OCR Batch Leng
 url: /id/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari Gambar di Java – Panduan OCR Batch Lengkap
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari sekumpulan foto hasil pemindaian? Anda tidak sendirian—perusahaan terus-menerus mengubah arsip kertas menjadi PDF yang dapat dicari sehingga data mereka menjadi langsung dapat ditemukan.  
@@ -214,17 +210,10 @@ Cobalah, ubah rantai pra‑pemrosesan, atau ganti paket bahasa dengan bahasa Pra
 
 Jika Anda menemukan kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Java OCR Aspose untuk wawasan API yang lebih mendalam. Selamat coding, semoga PDF Anda selalu dapat dicari!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Mengenali teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/spanish/java/ocr-operations/)
 - [Pengakuan OCR dokumen PDF di Aspose.OCR untuk Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

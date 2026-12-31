@@ -25,10 +25,6 @@ title: Cómo usar Aspose – Extraer datos de recibos de imágenes en C#
 url: /es/net/text-recognition/how-to-use-aspose-extract-receipt-data-from-images-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose – Extraer datos de recibos de imágenes en C#
 
 ¿Alguna vez te has preguntado **cómo usar Aspose** para extraer información estructurada de una foto de un recibo? No eres el único. Ya sea que estés construyendo una aplicación de seguimiento de gastos o automatizando la entrada de facturas, el problema es el mismo: tienes un PNG o JPEG y necesitas el nombre del comercio, la fecha y el importe total sin escribirlo manualmente.
@@ -249,8 +245,3 @@ En esta guía cubrimos **cómo usar Aspose** para **cargar receipt image**, ejec
 ¿Próximos pasos? Intenta introducir los valores extraídos en una base de datos, generar un resumen de recibo en PDF, o incluso alimentarlos a un modelo de aprendizaje automático para clasificación de gastos. También puedes experimentar con otros tipos de documentos estructurados como facturas o etiquetas de envío—`ExtractInvoiceData` de Aspose funciona de manera muy similar.
 
 ¿Tienes preguntas sobre casos límite o quieres ver cómo manejar PDFs de varias páginas? Deja un comentario o consulta la documentación oficial de Aspose.OCR para escenarios avanzados. ¡Feliz codificación, y disfruta de la simplicidad de **cómo usar Aspose** para la automatización de recibos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

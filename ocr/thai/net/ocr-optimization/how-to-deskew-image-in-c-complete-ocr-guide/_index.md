@@ -22,10 +22,6 @@ title: วิธีแก้ไขการเอียงภาพใน C# –
 url: /th/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพใน C# – คู่มือ OCR ฉบับสมบูรณ์
 
 เคยต้องการ **how to deskew image** ก่อนทำ OCR แต่ไม่แน่ใจว่าจะใช้ฟิลเตอร์ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อภาพต้นฉบับเอียงหรือมีสัญญาณรบกวนเล็กน้อย ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.OCR คุณสามารถทำให้ภาพตรงขึ้น ทำความสะอาด และในที่สุดดึงข้อความจากภาพได้ด้วยความแม่นยำที่น่าประทับใจ.
@@ -235,8 +231,3 @@ Aspose.OCR สามารถอ่านหน้า PDF เป็นภาพ�
 --- 
 
 ![ตัวอย่างการแก้ไขการเอียงของภาพ](/images/deskew-example.png "วิธีแก้ไขการเอียงของภาพ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีใช้ฟิลเตอร์ใน Aspose OCR – เพ
 url: /th/net/ocr-optimization/how-to-use-filters-in-aspose-ocr-boost-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Filters ใน Aspose OCR – เพิ่มประสิทธิภาพการสกัดข้อความ
 
 เคยสงสัย **วิธีใช้ filters** เพื่อให้ได้ผลลัพธ์ที่สะอาดขึ้นเมื่อคุณอ่านข้อความจากภาพหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเมื่อใบเสร็จที่มีเสียงรบกวนหรือการสแกนที่เอียงทำให้ผลลัพธ์ OCR ผิดพลาด ข่าวดีคือ Aspose OCR มี filters สำหรับการเตรียมข้อมูลล่วงหน้าที่สามารถ **ปรับปรุงความแม่นยำของ OCR** อย่างมากโดยไม่ต้องเขียนโค้ดประมวลผลภาพเอง
@@ -165,8 +161,6 @@ Total         $4.45
 
 ## สรุปภาพรวม
 
-![Screenshot of OCR engine output showing extracted text after applying filters](https://example.com/ocr-output.png "OCR output after using filters")
-
 *ข้อความแทน: ภาพหน้าจอของเอ็นจิน OCR แสดงข้อความที่สกัดหลังจากใช้ filters*
 
 ---
@@ -217,8 +211,3 @@ Aspose OCR สามารถประมวลผล PDF หรือ TIFF �
 ---
 
 *ขอให้สนุกกับการเขียนโค้ด! หากคุณเจออุปสรรคหรือมีสูตร filter ที่เจ๋งอยากแบ่งปัน, แสดงความคิดเห็นด้านล่างได้เลย. มาต่อยอดความรู้ร่วมกันกันเถอะ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

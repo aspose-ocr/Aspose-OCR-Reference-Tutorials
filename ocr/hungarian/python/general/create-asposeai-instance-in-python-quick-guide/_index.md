@@ -4,7 +4,7 @@ date: 2026-07-30
 description: Könnyen hozzon létre AsposeAI példányt Pythonban. Ismerje meg, hogyan
   állíthatja be az Aspose AI könyvtárat alapértelmezett beállításokkal és egy opcionális
   naplózási visszahívással.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -57,10 +57,6 @@ tags:
 title: AsposeAI példány létrehozása Pythonban – Gyors útmutató
 url: /hu/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # AsposeAI példány létrehozása Pythonban – Gyors útmutató
 
@@ -267,8 +263,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép szövegének kinyerése Aspose OCR-rel – Lépésről‑lépésre útmutató](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Képszöveg OCR-olása nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [PDF dokumentumok OCR-olása az Aspose.OCR Java verziójával](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

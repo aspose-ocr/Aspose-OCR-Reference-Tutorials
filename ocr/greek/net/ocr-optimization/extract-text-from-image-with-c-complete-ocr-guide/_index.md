@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από εικόνα με C# – Πλήρ�
 url: /el/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα – Πλήρης Οδηγός OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα** αλλά τα αποτελέσματα να είναι γεμάτα λάθη; Δεν είστε μόνοι· μια θορυβώδης, λοξή φωτογραφία μπορεί να μετατρέψει ακόμη και τη καλύτερη μηχανή OCR σε παιχνίδι μαντεψιάς. Τα καλά νέα; Με μερικά βήματα προεπεξεργασίας μπορείτε να βελτιώσετε δραματικά την ακρίβεια και να αποκτήσετε καθαρό, αναζητήσιμο κείμενο.
@@ -44,8 +40,6 @@ url: /el/net/ocr-optimization/extract-text-from-image-with-c-complete-ocr-guide/
 Αυτό είναι όλο. Δεν χρειάζονται επιπλέον βιβλιοθήκες, ούτε βαριά πλαίσια επεξεργασίας εικόνας. Το Aspose.OCR έρχεται με ενσωματωμένα φίλτρα που καλύπτουν τα πιο κοινά προβλήματα.
 
 ---
-
-![Diagram showing the OCR pipeline – load image, preprocess, recognize, output text](https://example.com/ocr-pipeline.png "extract text from image using Aspose OCR")
 
 *Image alt text: extract text from image using Aspose OCR pipeline illustration.*
 
@@ -228,8 +222,3 @@ class OcrDemo
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να τροφοδοτήσετε το εξαγόμενο κείμενο σε έναν πλήρη δείκτη αναζήτησης, ή πειραματιστείτε με χειρόγραφες σημειώσεις ρυθμίζοντας τη δύναμη του denoise. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τις βασικές αρχές προεπεξεργασίας OCR.
 
 Αν βρήκατε αυτό το tutorial χρήσιμο, δώστε του ένα αστέρι στο GitHub, μοιραστείτε το με έναν συνάδελφο, ή αφήστε ένα σχόλιο παρακάτω. Καλό coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

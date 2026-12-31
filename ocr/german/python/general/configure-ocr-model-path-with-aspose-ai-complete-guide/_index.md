@@ -35,10 +35,6 @@ title: OCR‑Modellpfad mit Aspose AI konfigurieren – Komplettanleitung
 url: /de/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Modellpfad mit Aspose AI konfigurieren – Vollständige Anleitung
 
 Haben Sie jemals den **OCR‑Modellpfad** konfigurieren müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Projekten ist der Speicherort des Modells eine versteckte Fehlerquelle, besonders wenn Sie automatisches Herunterladen und benutzerdefinierte Nachbearbeitung wünschen. Dieses Tutorial zeigt Ihnen Schritt für Schritt, wie Sie das Modelldirectory festlegen, das Herunterladen bei Bedarf aktivieren und einen spell‑checker‑artigen Nachbearbeiter mit dem **Aspose AI OCR**‑Helper einbinden.
@@ -48,7 +44,7 @@ Wir gehen ein reales Python‑Beispiel durch, erklären, warum jede Zeile wichti
 ## Was Sie benötigen
 
 - Python 3.8+ (der Code funktioniert mit 3.9, 3.10 und neueren Versionen)
-- `aspose-ocr`‑Paket installiert über `pip install aspose-ocr`
+- `aspose-ocr`‑Paket installiert über `pip install aspose-ocr-python-net`
 - Ein Ordner, in dem Sie die Modelldateien zwischenspeichern möchten (z. B. `./models`)
 - Optional eine OCR‑Engine‑Instanz (`ocr`), die ein Roh‑Ergebnisobjekt erzeugen kann
 - Grundlegende Kenntnisse von Funktionen und Dictionaries in Python
@@ -56,12 +52,10 @@ Wir gehen ein reales Python‑Beispiel durch, erklären, warum jede Zeile wichti
 Wenn Ihnen irgendeiner dieser Punkte unbekannt ist, pausieren Sie und installieren Sie das Paket zuerst – kein Problem, führen Sie einfach aus:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Jetzt tauchen wir ein.
-
-![OCR-Modellpfad in Python mit Aspose AI OCR konfigurieren](https://example.com/placeholder-image.png){.align-center width=600 alt="Configure OCR model path in Python using Aspose AI OCR"}
 
 ## Schritt 1: Importieren des Aspose AI OCR‑Helpers – Grundlagen schaffen
 
@@ -204,8 +198,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Text aus Bildern mit Aspose.OCR extrahieren – erlaubte Zeichen](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Wie man Text aus einem Bild‑URL mit Aspose.OCR für Java extrahiert](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

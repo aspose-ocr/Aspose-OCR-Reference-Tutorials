@@ -52,10 +52,6 @@ title: Aspose OCR read VIN in Java – gyorsan kinyeri a vehicle ID number-ot
 url: /hu/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR VIN olvasása Java-ban – járműazonosító szám gyors kinyerése
 
 Ha **járműazonosító számot (VIN) kell beolvasni egy fényképről** Java-ban, jó helyen jár. Ebben az útmutatóban végigvezetjük, hogyan használja az **Aspose OCR read VIN** funkciót a 17 karakteres VIN karakterlánc kinyeréséhez egy képből, a VIN‑t tartalmazó terület izolálásához és az eredmény ellenőrzéséhez. Legyen szó flottakezelő irányítópultról vagy egyszeri VIN‑kereső eszközről, az alábbi lépések megbízható, termelésre kész megoldást nyújtanak.
@@ -273,7 +269,6 @@ Mi a következő? Próbálja meg integrálni ezt a kódrészletet egy Spring Boo
 
 Boldog kódolást, és legyen az OCR‑ja mindig kristálytiszta! 
 
-![szöveg kinyerése képből példa](https://example.com/ocr-demo.png "szöveg kinyerése képből példa")
 [szöveg kinyerése képből példa](https://example.com/ocr-demo.png "szöveg kinyerése képből példa")
 
 ---
@@ -287,10 +282,3 @@ Boldog kódolást, és legyen az OCR‑ja mindig kristálytiszta!
 - [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas Mode](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Kép előfeldolgozása OCR Java-ban a pontosság növelése – Szöveg kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Szöveg kinyerése képekből Aspose.OCR használatával – Engedélyezett karakterek](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

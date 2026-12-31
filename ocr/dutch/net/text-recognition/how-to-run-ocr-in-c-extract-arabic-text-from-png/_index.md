@@ -24,10 +24,6 @@ title: Hoe OCR in C# uit te voeren – Arabische tekst uit PNG extraheren
 url: /nl/net/text-recognition/how-to-run-ocr-in-c-extract-arabic-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren in C# – Arabische tekst uit PNG halen
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt uitvoeren op een afbeelding met Arabische tekens? Je bent niet de enige. Veel ontwikkelaars komen vast te zitten wanneer ze **Arabische tekst** uit een PNG moeten **extraheren**, maar niet weten welke bibliotheek rechts‑naar‑links scripts zonder gedoe ondersteunt.  
@@ -222,8 +218,3 @@ We hebben **hoe je OCR** in C# van begin tot eind uitvoert behandeld, je laten z
 Volgende stappen? Vervang `OcrLanguage.Arabic` door Korean of Serbian Cyrillic om de meertalige kracht van de bibliotheek te ervaren. Experimenteer met de preprocessing‑vlaggen om de nauwkeurigheid op ruisende scans te verhogen, of integreer de OCR‑routine in een web‑API zodat gebruikers afbeeldingen kunnen uploaden en direct tekstresultaten krijgen.
 
 Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

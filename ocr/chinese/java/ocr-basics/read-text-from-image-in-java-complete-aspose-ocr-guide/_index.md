@@ -66,10 +66,6 @@ title: 如何使用 Aspose OCR 的图像转文本 Java 指南
 url: /zh/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 在 Java 中将图像转换为文本指南
 
 Ever needed to **read text from an image** but weren’t sure where to start? You’re not alone—developers constantly ask, “How can I convert image to text without pulling my hair out?” The good news is that with Aspose OCR for Java you can accomplish **image to text java** in just a few lines of code. In this **java OCR tutorial** we’ll walk through the whole process, from loading a PNG file to getting clean, spell‑checked output.  
@@ -157,7 +153,6 @@ Below is the complete program that includes optional tweaks, batch processing, a
 
 Running this will **recognize text from picture** files, **convert image to text**, and finally **perform OCR on PNG** (or any supported format) while writing everything into `ocr-output.txt`.
 
-![使用 Aspose OCR 从图像读取文本](https://example.com/placeholder-image.png "使用 Aspose OCR 从图像读取文本")
 [使用 Aspose OCR 从图像读取文本](https://example.com/placeholder-image.png "使用 Aspose OCR 从图像读取文本")
 
 *上图仅用于说明从图片提取文本的概念；实际的 OCR 工作在代码中完成。*
@@ -205,11 +200,6 @@ Remember:
 **最后更新：** 2026-11-04  
 **测试环境：** Aspose OCR for Java 24.11  
 **作者：** Aspose  
-
-
-
-
-
 
 ```java
 import com.aspose.ocr.*;
@@ -313,11 +303,3 @@ public class FullOcrDemo {
 - [Java Ocr 示例 加载图像并使用 Aspose 识别文本](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [使用 Aspose Ocr Java 教程检测图像语言](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java 将图像转换为 HTML 完整步骤指南](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Szöveg kinyerése képekből Java-ban kötegelt OCR-rel
 url: /hu/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki szöveget képekből Java-ban kötegelt OCR-rel
 
 Ha **szöveg kinyerése képekből** gyorsan és anélkül, hogy minden fájlhoz ciklust írna, a kötegelt OCR a megoldás. Sok valós projektben egy mappát kapunk, amely tele van beolvasott anyagokkal — PNG nyugtákkal, JPG képernyőképekkel vagy többoldalas TIFF‑ekkel — és ezeket kereshető szöveggé kell alakítanunk. Az Aspose OCR pontosan ezt teszi lehetővé egyetlen metódushívással, amely egyszerre dolgozza fel a PNG, JPG és TIFF fájlokat, ezzel fejlesztési időt és CPU‑ciklusokat takarítva meg.
@@ -301,10 +297,3 @@ Az egyedi képfájlok legfeljebb 200 MB méretig támogatottak; nagyobb fájlo
 - [Szöveg kinyerése képekből – OCR alapok Java-hoz](/ocr/java/ocr-basics/)
 - [Hogyan kötegelt OCR-t hajtsunk végre Java-ban – Teljes útmutató a szöveg kinyeréséhez](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Kép előfeldolgozás OCR Java-ban – Pontosság növelése és szöveg kinyerése](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

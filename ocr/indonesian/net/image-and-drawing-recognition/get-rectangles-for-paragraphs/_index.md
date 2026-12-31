@@ -10,10 +10,6 @@ url: /id/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Persegi Panjang untuk Paragraf dalam Pengenalan Gambar OCR
 
 ## Introduction
@@ -128,10 +124,3 @@ Dalam tutorial ini kami telah menunjukkan **cara mengekstrak persegi panjang** u
 **Terakhir Diperbarui:** 2025-12-17  
 **Diuji Dengan:** Aspose.OCR 24.11 for .NET  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

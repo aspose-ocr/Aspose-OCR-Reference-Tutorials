@@ -24,10 +24,6 @@ title: C#'ta Görüntüyü Eğikliği Düzeltme – Tam OCR Rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntüyü Düzeltme – Tam OCR Rehberi
 
 OCR çalıştırmadan önce **görüntüyü nasıl düzeltiriz** gerektiğinde hiç zorlandınız mı, ancak hangi filtreleri uygulayacağınızdan emin değildiniz? Yalnız değilsiniz—birçok geliştirici, kaynak fotoğraf biraz yamuk veya gürültülü olduğunda aynı sorunu yaşıyor. İyi haber? Birkaç C# satırı ve Aspose.OCR ile görüntüyü düzeltebilir, temizleyebilir ve sonunda metni etkileyici bir doğrulukla çıkarabilirsiniz.
@@ -237,8 +233,3 @@ Kodlamaktan keyif alın, ve OCR sonuçlarınız kristal gibi net olsun!
 --- 
 
 ![görüntüyü nasıl düzeltiriz örneği](/images/deskew-example.png "görüntüyü nasıl düzeltiriz")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

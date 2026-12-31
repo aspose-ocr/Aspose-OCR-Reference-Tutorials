@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน Java – แยกข้อความ�
 url: /th/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java – รับรู้ข้อความจากภาพอย่างรวดเร็ว
 
 เคยสงสัย **how to use OCR** เพื่อดึงข้อความออกจากรูปถ่ายของใบเสร็จหรือไม่? บางครั้งคุณอาจลองใช้เครื่องมือออนไลน์หลายตัวแล้วได้ผลลัพธ์เป็นอักขระที่บิดเบี้ยวหรือรูปแบบที่อ่านไม่ออก ข่าวดีคือด้วยโค้ด Java เพียงไม่กี่บรรทัดคุณก็สามารถ **recognize text from image** จากไฟล์ภาพ, **extract text from PNG** ใบเสร็จ, และแม้กระทั่ง **convert receipt to JSON** เพื่อการประมวลผลต่อไปได้  
@@ -239,8 +235,3 @@ Aspose OCR จะตรวจจับและแก้ไขการหมุ
 ต่อไปคุณอาจสำรวจสถานการณ์ขั้นสูง: ส่ง JSON ไปยัง Apache Kafka เพื่อประมวลผลแบบเรียลไทม์, ใช้ regex ดึงยอดรายการ, หรือเชื่อมต่อกับบริการ OCR บนคลาวด์เพื่อสเกลใหญ่ ไม่ว่าคุณจะเลือกทำอะไร พื้นฐานที่คุณเรียนรู้วันนี้จะยังคงเป็นหัวใจ
 
 มีคำถามหรือเจอปัญหาในขณะทำตามขั้นตอน? แสดงความคิดเห็นด้านล่างและเราจะช่วยกันแก้ไข ขอให้สนุกกับการเขียนโค้ดและแปลงภาพใบเสร็จที่ยุ่งยากให้เป็นข้อมูลที่สะอาดและค้นหาได้ง่าย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

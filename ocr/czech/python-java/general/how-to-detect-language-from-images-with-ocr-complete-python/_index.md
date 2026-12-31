@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Naučte se, jak detekovat jazyk z obrázku a extrahovat text pomocí OCR
   v Pythonu. Krok za krokem tutoriál pokrývající automatickou detekci jazyka a extrakci
   textu.
-draft: false
+draft: true
 keywords:
 - how to detect language
 - detect language from image
@@ -50,10 +50,6 @@ tags:
 title: Jak detekovat jazyk z obrázků pomocí OCR – Kompletní průvodce v Pythonu
 url: /cs/python-java/general/how-to-detect-language-from-images-with-ocr-complete-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak detekovat jazyk z obrázků pomocí OCR – Kompletní průvodce v Pythonu
 
@@ -286,17 +282,10 @@ Máte otázky ohledně okrajových případů, nebo chcete sdílet zajímavé po
 
 ![how to detect language from image](ocr-demo.png "Screenshot ukazující, jak detekovat jazyk z obrázku pomocí Python OCR")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Extrahovat text z obrázku pomocí Aspose OCR — Krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak používat AspOCR: Předzpracování filtrů OCR pro .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

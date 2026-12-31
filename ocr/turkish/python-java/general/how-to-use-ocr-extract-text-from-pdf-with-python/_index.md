@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Tarama yapılan PDF'lerde OCR kullanma, PDF'den metin çıkarma, PDF'de
   OCR çalıştırma ve taranmış PDF'yi birkaç adımda aranabilir dosyalara dönüştürme.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract text from pdf
@@ -22,10 +22,6 @@ tags:
 title: OCR nasıl kullanılır – PDF'den Python ile Metin Çıkarma
 url: /tr/python-java/general/how-to-use-ocr-extract-text-from-pdf-with-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Nasıl Kullanılır – PDF'den Metin Çıkarma Python ile
 
@@ -224,8 +220,3 @@ Sırada ne var? Çıkarılan metni bir doğal dil işleme hattına besleyin, ara
 ![how to use OCR example](/images/ocr_workflow.png "how to use OCR")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Texterkennung aus Bildern mit einer Python‑OCR‑Engine – lernen Sie, wie
   Sie Text von Quittungen extrahieren und die OCR‑Genauigkeit in Minuten verbessern.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -46,10 +46,6 @@ tags:
 title: Text aus Bild mit Python OCR erkennen – Komplettanleitung
 url: /de/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Text aus Bild mit Python OCR – Komplettanleitung
 
@@ -242,8 +238,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild extrahieren mit Aspose OCR – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man Text aus Bild extrahiert, indem man Rechtecke in OCR vorbereitet](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Text aus Bild extrahieren – OCR‑Optimierung mit Aspose.OCR für .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

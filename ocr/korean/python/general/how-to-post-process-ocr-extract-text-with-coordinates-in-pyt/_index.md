@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: OCR 결과를 후처리하고 좌표와 함께 텍스트를 추출하는 방법. 구조화된 출력과 AI 교정을 활용한 단계별 솔루션을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -21,10 +21,6 @@ tags:
 title: OCR 후처리 방법 – 파이썬으로 좌표와 함께 텍스트 추출
 url: /ko/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 후처리 방법 – 파이썬에서 좌표와 함께 텍스트 추출
 
@@ -254,8 +250,3 @@ python ocr_postprocess_demo.py
 이제 **OCR 후처리 방법**과 신뢰할 수 있는 **좌표와 함께 텍스트를 추출**하는 완전한 레시피를 갖추었습니다. 구조화된 출력을 활성화하고 결과를 AI 교정 레이어에 통과시켜 원래 경계 상자를 보존함으로써, 잡음이 많은 OCR 스캔을 PDF 생성, 데이터 입력 자동화, 증강 현실 오버레이와 같은 후속 작업에 사용할 수 있는 깨끗하고 공간 정보를 가진 텍스트로 변환할 수 있습니다.
 
 다음 단계가 준비되셨나요? 스텁 AI를 OpenAI `gpt‑4o‑mini` 호출로 교체하거나 파이프라인을 FastAPI에 통합해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: JavaでOCRテキストを読み取る – 並列画像処理の完全ガ�
 url: /ja/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでOCRテキストを読み取る – 並列画像処理の完全ガイド
 
 フォルダーに大量の写真があり、**OCRテキストを読み取る**必要があったのに処理が永遠に終わらないと感じたことはありませんか？ Javaで一度に多数の画像を処理できるかどうか疑問に思うのはあなただけではありません。 良いニュースです。 Aspose OCR を使えば、**画像からテキストを抽出**し、**画像をテキストに変換**でき、さらに数行のコードだけで**並列OCR処理**を起動できます。  
@@ -310,8 +306,3 @@ public class BatchOcrDemo {
 - [画像からテキストを抽出 – Aspose.OCR for Java の OCR 基礎](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [言語を指定して画像テキストを OCR する方法（Aspose.OCR）](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 22
 url: /th/java/advanced-ocr-techniques/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิค OCR ขั้นสูง
 
 ## การแนะนำ
@@ -171,12 +167,6 @@ Aspose.OCR สำหรับ Java เป็นตัวเปลี่ยนเ
 ### [วิธีจดจำข้อความจากรูปภาพใน Java ด้วย Aspose OCR](./how-to-recognize-text-from-image-in-java-using-aspose-ocr/)
 เรียนรู้วิธีจดจำข้อความจากรูปภาพใน Java ด้วย Aspose OCR อย่างละเอียด
 
-
-
-
-
-
-
 ### [วิธีเปิดใช้งาน GPU สำหรับ OCR ใน Java – จดจำข้อความจากรูปภาพ](./how-to-enable-gpu-for-java-ocr-recognize-text-from-image/)
 เรียนรู้วิธีเปิดใช้ GPU เพื่อเพิ่มความเร็วในการทำ OCR บน Java และจดจำข้อความจากรูปภาพได้อย่างแม่นยำ
 ### [วิธีใช้ OCR ใน Java – ดึงข้อความจาก PDF (Aspose OCR)](./how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
@@ -273,10 +263,3 @@ Aspose.OCR สำหรับ Java เป็นตัวเปลี่ยนเ
 
 ### [การจดจำข้อความจากรูปภาพใน Java – คู่มือ OCR ฉบับสมบูรณ์](./recognize-text-from-image-in-java-complete-ocr-guide/)
 เรียนรู้วิธีการจดจำข้อความจากรูปภาพใน Java อย่างครบถ้วนด้วย Aspose.OCR เพื่อผลลัพธ์แม่นยำและง่ายต่อการผสานรวม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

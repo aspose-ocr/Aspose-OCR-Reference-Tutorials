@@ -29,10 +29,6 @@ title: Ładny wydruk JSON w Pythonie – Pełny przewodnik po formatowaniu i kon
 url: /pl/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładne formatowanie JSON w Pythonie – Pełny przewodnik po formatowaniu i konwersji
 
 Czy kiedykolwiek potrzebowałeś **pretty print JSON Python** i zastanawiałeś się, dlaczego wynik zawsze wygląda jak jedna, nieczytelna linia? Nie jesteś sam. W wielu projektach surowy ciąg JSON jest splątanym bałaganem, co sprawia, że debugowanie przypomina szukanie igły w stogu siana.  
@@ -304,8 +300,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak używać Aspose OCR do uzyskiwania wyników JSON w rozpoznawaniu obrazów](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak używać Aspose OCR, aby uzyskać wyniki JSON w rozpoznawaniu obrazów](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Jak używać Aspose OCR do wyników JSON w rozpoznawaniu obrazów](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

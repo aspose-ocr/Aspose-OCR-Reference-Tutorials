@@ -23,10 +23,6 @@ title: Jak používat OCR v C# – Rychle extrahovat text z účtenek
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít OCR v C# – rychle extrahovat text z účtenek
 
 Už jste se někdy zamýšleli, **jak použít OCR** k získání dat přímo z fotografie nákupní účtenky? Nejste v tom sami. V mnoha aplikacích pro malé firmy je úzkým místem převod rozmazaného PNG do strukturovaného textu, se kterým můžete skutečně pracovat.  
@@ -50,8 +46,6 @@ Na konci budete mít samostatný program, který extrahuje text z jakékoli úč
 * Ukázkový obrázek účtenky – `receipt.png` funguje dobře, ale jakýkoli běžný rastrový formát bude stačit.  
 
 Pokud už to máte, skvělé – pojďme na to.
-
-![příklad použití OCR](https://example.com/ocr-receipt.png "příklad použití OCR")
 
 ## Krok 1: Instalace Aspose.OCR a vytvoření nového projektu
 
@@ -222,8 +216,3 @@ A: Spusťte smyčku `Parallel.ForEach` a znovu použijte jedinou instanci `OcrEn
 
 **Q: Funguje to s mobilními fotografiemi pořízenými pod úhlem?**  
 A: Engine obsahuje základní deskewing, ale u výrazně nakloněných obrázků můžete předzpracovat pomocí knihovny pro zpracování obrazu (např. OpenCV), abyste nejprve narovnali účtenku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hoe GPU voor OCR in C# in te schakelen – Stapsgewijze gids
 url: /nl/net/ocr-configuration/how-to-enable-gpu-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe GPU in te schakelen voor OCR in C# – Complete Walkthrough
 
 Heb je je ooit afgevraagd **hoe je GPU** kunt inschakelen bij het gebruik van Aspose OCR? Misschien loop je tegen een prestatie‑limiet aan bij het verwerken van honderden bonnetjes, en kan de CPU het simpelweg niet bijhouden. Het goede nieuws is dat het inschakelen van GPU‑versnelling een fluitje van een cent is, en zodra het aan staat zul je de OCR‑engine door afbeeldingen razendsnel laten gaan.
@@ -200,8 +196,3 @@ Happy coding, en geniet van de extra horsepower die GPU‑versnelling aan je OCR
 ---
 
 ![hoe gpu in te schakelen illustratie](gpu-ocr-diagram.png "hoe gpu in te schakelen illustratie")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

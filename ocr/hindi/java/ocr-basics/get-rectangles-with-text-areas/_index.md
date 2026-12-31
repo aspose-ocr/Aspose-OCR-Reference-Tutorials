@@ -37,7 +37,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -59,12 +59,6 @@ title: Image to Text Java – इमेज को टेक्स्ट मे�
 url: /hi/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज को टेक्स्ट में बदलें जावा – इमेज को टेक्स्ट में बदलें और टेक्स्ट एरिया रेक्टेंगल प्राप्त करें
 
@@ -164,8 +158,6 @@ for (Rectangle r : rectResult) {
 ### चरण 5: टेक्स्ट एरिया के साथ रेक्टेंगल प्राप्त करें
 प्रत्येक पैराग्राफ (या अन्य एरिया टाइप) के बाउंडिंग रेक्टेंगल प्राप्त करें। यह चरण `Rectangle` ऑब्जेक्ट्स का संग्रह लौटाता है जो पहचाने गए टेक्स्ट ब्लॉक्स को सटीक रूप से घेरते हैं, जिससे आप व्यक्तिगत सेक्शन को हाइलाइट या आगे प्रोसेस कर सकते हैं।
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## सामान्य समस्याएँ और ट्रबलशूटिंग
 
 | लक्षण | संभावित कारण | समाधान |
@@ -206,10 +198,3 @@ CODE_BLOCK_PLACEHOLDER_5_END
 - [इमेज से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बुनियादी](/ocr/java/ocr-basics/)
 - [इमेज जावा से टेक्स्ट निकालें Aspose.OCR डिटेक्ट एरिया मोड के साथ](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [जावा में इमेज को टेक्स्ट में बदलें Aspose.OCR BufferedImage का उपयोग करके](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

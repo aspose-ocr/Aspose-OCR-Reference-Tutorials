@@ -20,10 +20,6 @@ title: アラビア語のOCR方法 – C#でアラビア語テキストを抽出
 url: /ja/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arabic の OCR 方法 – 完全 C# ガイド
 
 スキャンした契約書やスクリーンショットから **Arabic を OCR する** 方法を考えたことはありませんか？ あなただけではありません—開発者は常に「PNG から方向性を失わずに Arabic 文字を抽出できるか？」と質問します。短い答えは「はい」で、このガイドでは画像の読み込みから結果の出力までの全プロセスを順を追って説明します。
@@ -194,8 +190,3 @@ OCR の精度は 150 dpi 未満で急激に低下します。Aspose に渡す�
 問題が発生したり、便利な最適化手法があればコメントで共有してください。Happy coding!  
 
 ![how to ocr arabic example](arabic-ocr-example.png){alt="how to ocr arabic example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

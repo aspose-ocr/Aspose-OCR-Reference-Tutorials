@@ -32,10 +32,6 @@ title: Come abilitare la GPU nel motore OCR C# – Guida completa alla programma
 url: /it/net/ocr-optimization/how-to-enable-gpu-in-c-ocr-engine-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare la GPU in un motore OCR C# – Guida completa di programmazione
 
 Ti sei mai chiesto **come abilitare la GPU** quando esegui un carico di lavoro OCR in C#? Non sei l'unico—gli sviluppatori si scontrano costantemente con la lentezza dell'elaborazione solo CPU, soprattutto con scansioni ad alta risoluzione.  
@@ -218,7 +214,6 @@ Se incontri problemi o hai idee per miglioramenti, lascia un commento—buona pr
 
 ---
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -226,8 +221,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come fare OCR su un'immagine – Eseguire OCR su immagine in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Come usare Aspose per riconoscere un'immagine dallo stream in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Come impostare il valore di soglia in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

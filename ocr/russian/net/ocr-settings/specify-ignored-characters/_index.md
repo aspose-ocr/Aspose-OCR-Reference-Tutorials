@@ -7,10 +7,6 @@ weight: 14
 url: /ru/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите игнорируемые символы при распознавании изображений OCR
 
 ## Введение
@@ -106,9 +102,3 @@ Console.WriteLine(result.RecognitionText);
 ### Вопрос 5: Могу ли я приобрести временную лицензию для Aspose.OCR?
 
  О5: Да, если вам нужна временная лицензия, вы можете ее получить.[здесь](https://purchase.aspose.com/temporary-license/) для кратковременного использования.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

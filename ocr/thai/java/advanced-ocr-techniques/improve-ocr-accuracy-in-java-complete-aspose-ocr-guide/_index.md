@@ -23,10 +23,6 @@ title: ปรับปรุงความแม่นยำของ OCR ใ�
 url: /th/java/advanced-ocr-techniques/improve-ocr-accuracy-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับปรุงความแม่นยำของ OCR ใน Java – คู่มือ Aspose OCR ฉบับเต็ม
 
 เคยสงสัยไหมว่าผลลัพธ์ OCR ของคุณดูเหมือนลายมือของเด็กเล็ก? ถ้าคุณกำลังต่อสู้กับการพลาดตัวอักษร, คำที่ผิด, หรือข้อความที่ไม่มีความหมายเลย, คุณไม่ได้อยู่คนเดียว. **การปรับปรุงความแม่นยำของ OCR** คือสิ่งแรกที่นักพัฒนาส่วนใหญ่มองหาเมื่อการสกัดข้อความของพวกเขาไม่เชื่อถือได้.  
@@ -251,8 +247,3 @@ java -cp ".:aspose-ocr-23.12.jar" SpellCorrectionTutorial
 ## สรุป
 
 เราเพิ่ง **improved OCR
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

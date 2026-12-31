@@ -45,10 +45,6 @@ title: Xử lý OCR song song trong Java – Hướng dẫn toàn diện
 url: /vi/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý OCR Song song trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **xử lý OCR song song** nhưng không chắc cách mở rộng cho các tệp TIFF đa trang khổng lồ? Bạn không phải là người duy nhất—các nhà phát triển luôn phải đấu tranh với việc quét chậm một luồng khi tài liệu lên tới hàng trăm trang.  
@@ -68,8 +64,6 @@ Khi hoàn thành hướng dẫn này, bạn sẽ có một chương trình Java 
 Không có dịch vụ bên ngoài, không có phép thuật ẩn—chỉ mã Java thuần túy bạn có thể chạy ngay hôm nay.
 
 ---
-
-![Sơ đồ kiến trúc xử lý OCR song song](https://example.com/parallel-ocr-diagram.png "Sơ đồ kiến trúc xử lý OCR song song")
 
 *Văn bản thay thế: Sơ đồ kiến trúc xử lý OCR song song minh họa nhiều luồng xử lý các trang của một hình ảnh TIFF.*
 
@@ -223,8 +217,3 @@ Có câu hỏi hoặc muốn chia sẻ mẹo tối ưu hiệu năng của mình?
 - [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn OCR Java đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Chuyển Đổi Hình ảnh sang Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

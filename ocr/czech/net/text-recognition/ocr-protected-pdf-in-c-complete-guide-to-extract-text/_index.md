@@ -50,10 +50,6 @@ title: OCR chráněné PDF v C# – Kompletní průvodce extrakcí textu
 url: /cs/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR chráněné PDF v C# – Kompletní průvodce extrakcí textu
 
 Už jste někdy potřebovali **OCR protected pdf** soubory, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na problém, když je PDF zamčené heslem a stále potřebují text uvnitř.  
@@ -284,8 +280,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak provést OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Převod obrázků na PDF C# – Uložit více‑stránkový výsledek OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Jak v .NET použít Aspose.OCR pro PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

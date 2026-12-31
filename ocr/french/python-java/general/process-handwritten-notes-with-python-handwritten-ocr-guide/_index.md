@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Traitez des notes manuscrites en Python avec Aspose OCR – apprenez à
   extraire rapidement le texte des images jpg.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Traiter les notes manuscrites avec Python – Guide d'OCR manuscrite
 url: /fr/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traiter les notes manuscrites avec Python – Guide OCR manuscrit
 
 Si vous devez **traiter des notes manuscrites** en Python, ce guide vous montre exactement comment faire. Que les notes soient sur un reçu numérisé, une photo d’un tableau de classe ou un selfie rapide d’une liste de tâches, vous apprendrez **comment extraire du texte** de ces images sans effort.
@@ -43,8 +39,6 @@ Nous passerons en revue chaque étape — importation de la bibliothèque As
 *Prérequis* : Python 3.8+ installé, une licence Aspose OCR valide (ou un essai gratuit), et un fichier image nommé `handwritten_notes.jpg` dans le dossier de votre projet.
 
 ---
-
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
 
 *Texte alternatif : process handwritten notes – image d’exemple montrant du texte manuscrit prêt pour l’OCR.*
 
@@ -203,8 +197,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **pro
 À partir d’ici, expérimentez différentes techniques de pré‑traitement d’image, augmentez le seuil de confiance ou mettez à l’échelle la solution pour traiter des centaines de notes en lot. Le ciel est la limite, et le code que vous venez d’apprendre est votre rampe de lancement.
 
 *Bon codage, et que vos notes manuscrites deviennent enfin du texte recherchable !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

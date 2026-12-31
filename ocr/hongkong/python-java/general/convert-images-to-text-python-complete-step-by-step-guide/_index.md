@@ -42,10 +42,6 @@ title: 將圖像轉換為文字（Python）— 完整逐步指南
 url: /zh-hant/python-java/general/convert-images-to-text-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換圖片為文字 Python – 完整步驟指南
 
 有沒有想過 **convert images to text python**，卻不想四處搜尋各式各樣的函式庫？你並不是唯一有這個困擾的人。無論是將舊收據數位化、從掃描發票中擷取資料，或是建構可搜尋的 PDF 檔案庫，將圖片轉成純文字檔案都是許多開發者的日常工作。
@@ -93,7 +89,7 @@ source venv/bin/activate
 Aspose.OCR 為商業函式庫，但它提供可從 PyPI 取得的免費 NuGet 風格 wheel。請在已啟動的虛擬環境中執行以下指令：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 如果遇到權限錯誤，可加入 `--user` 參數，或在 Linux/macOS 上以 `sudo` 執行（僅限這兩個平台）。安裝完成後，你應該會看到類似以下的訊息：
@@ -247,11 +243,5 @@ deactivate
 
 ## 接下來該學什麼？
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

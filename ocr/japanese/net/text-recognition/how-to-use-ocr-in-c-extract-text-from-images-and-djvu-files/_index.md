@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – 画像とDJVUファイルからテキ�
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-and-djvu-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを使用する方法 – 画像とDJVUファイルからテキストを抽出する
 
 スキャンしたページから手動で入力せずに単語を抽出する **how to use OCR** を考えたことがありますか？ あなただけではありません。古い本をデジタル化したり、レシートからデータを抽出したりする多くのプロジェクトで、画像からテキストを取得することは日常的な課題です。良いニュースは、Aspose.OCR を使えば、たった数行のコードで、ソースが DJVU ファイルであっても実行できることです。
@@ -182,8 +178,3 @@ DJVU ファイルは本質的に画像のスタックです。各ページを順
 我々は Aspose を使用した C# における **how to use OCR** を徹底的に解説し、画像のロード、**extracting text from image**、**DJVU** ファイルの処理、一般的な問題のトラブルシューティングまで網羅しました。上記の完全な実行可能サンプルは堅実な出発点を提供し、散りばめられたヒントは実務プロジェクトへの適用を助けるでしょう。  
 
 ぜひ試してみて、特定の文書に合わせて設定を調整すれば、スキャンしたページをすぐに検索可能なテキストに変換できます。質問や協力しにくいファイルがあればコメントを残してください—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

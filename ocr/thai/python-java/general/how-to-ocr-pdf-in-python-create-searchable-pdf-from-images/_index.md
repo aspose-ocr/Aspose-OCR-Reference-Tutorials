@@ -47,10 +47,6 @@ title: วิธีทำ OCR PDF ด้วย Python – สร้าง PDF �
 url: /th/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF – แปลงภาพสแกนเป็น PDF ที่ค้นหาได้
 
 เคยสงสัยไหมว่า **วิธีทำ OCR PDF** เมื่อคุณมีเพียงภาพสแกนของใบแจ้งหนี้หรือใบเสร็จ? คุณไม่ได้เป็นคนเดียวที่เป็นเช่นนั้น ในหลายสำนักงาน เอกสารที่เข้ามามักเป็นไฟล์ PNG หรือ JPEG แบน และขั้นตอนต่อไป—การทำให้เนื้อหานั้นสามารถค้นหาได้—ดูเหมือนเป็นกล่องดำ  
@@ -276,8 +272,6 @@ if __name__ == "__main__":
 
 ลองใช้กับใบแจ้งหนี้, ใบเสร็จ, หรือสัญญาที่สแกนของคุณ หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างหรือดูเอกสารอย่างเป็นทางการของ SDK—มักจะมีตัวอย่างเพิ่มเติมมากมาย. Happy coding, และสนุกกับความสามารถใหม่ที่ทำให้ภาพใด ๆ กลายเป็นข้อมูลที่ค้นหาได้ทันที!
 
-![ตัวอย่างวิธีทำ OCR PDF แสดงภาพต้นฉบับและการซ้อนทับ PDF ที่ค้นหาได้](placeholder.png "ตัวอย่างวิธีทำ OCR PDF")
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ต่อ‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโครงการของคุณเอง
@@ -285,8 +279,3 @@ if __name__ == "__main__":
 - [วิธีทำ OCR PDF ด้วย .NET และ Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [จดจำข้อความ PDF – การทำ OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/)
 - [แปลงภาพเป็น PDF C# – บันทึกผลลัพธ์ OCR หลายหน้า](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

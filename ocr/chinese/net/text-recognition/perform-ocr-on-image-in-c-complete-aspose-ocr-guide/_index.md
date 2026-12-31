@@ -21,10 +21,6 @@ title: 在 C# 中对图像执行 OCR – 完整的 Aspose OCR 指南
 url: /zh/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中对图像执行 OCR – 完整的 Aspose OCR 指南
 
 是否曾经需要**对图像执行 OCR**但不确定在 C# 项目中选择哪个库？你并不孤单。在许多实际应用中——比如收据扫描仪、多语言标识读取器或档案数字化——能够快速**从图像中提取文本**是一个改变游戏规则的关键。  
@@ -39,8 +35,6 @@ url: /zh/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 - 如何**从图像中提取文本**并显示它，为后续处理提供可直接使用的字符串。  
 
 > **先决条件：** .NET 6.0 或更高版本，Visual Studio（或任何 C# IDE），以及 Aspose OCR NuGet 包。无需任何 OCR 经验。
-
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
 
 ## 第一步：安装 Aspose OCR NuGet 包
 
@@ -193,8 +187,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 接下来，你可能想探索批量处理、将 OCR 输出与翻译 API 集成，或将结果存入可搜索的数据库。无论下一步做什么，核心模式保持不变：初始化引擎、配置语言、提供图像、读取文本。  
 
 对 OCR、多语言支持或性能调优还有疑问？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Criar PDF pesquisável com Aspose OCR – Guia passo a passo
 url: /pt/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável – Tutorial completo Aspose OCR
 
 Já precisou **criar PDF pesquisável** a partir de um TIFF digitalizado, mas não sabia por onde começar? Você não está sozinho. Em muitos fluxos de trabalho de escritório, a capacidade de **reconhecer texto de imagem** e incorporar fontes no PDF é um recurso decisivo, especialmente quando é necessário atender à conformidade PDF/A‑2b para arquivamento.  
@@ -201,8 +197,6 @@ Cada uma dessas ideias se baseia nos conceitos centrais de **ocr image to pdf**,
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Image alt text: diagrama do fluxo create searchable pdf ilustrando OCR, incorporação de fontes e saída PDF/A‑2b.*
 
 ---
@@ -216,8 +210,3 @@ Cada uma dessas ideias se baseia nos conceitos centrais de **ocr image to pdf**,
 - Verifique a incorporação de fontes e a conformidade, se necessário.
 
 Essa é a história completa. Agora você tem um método confiável e pronto para produção de **convert scanned image to pdf**, garantindo que o texto seja pesquisável e o documento permaneça à prova de futuro. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

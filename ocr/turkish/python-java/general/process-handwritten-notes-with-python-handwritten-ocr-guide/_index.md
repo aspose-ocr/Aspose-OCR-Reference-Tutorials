@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR kullanarak Python'da el yazısı notları işleyin – jpg görüntülerinden
   metni hızlıca nasıl çıkaracağınızı öğrenin.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -22,10 +22,6 @@ title: Python ile El Yazısı Notları İşleyin – El Yazısı OCR Rehberi
 url: /tr/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile El Yazısı Notları İşleme – El Yazısı OCR Rehberi
 
 Python’da **el yazısı notları işlemek** istiyorsanız, bu rehber tam olarak nasıl yapılacağını gösteriyor. Notlar taranmış bir fişte, sınıf tahtası fotoğrafında ya da bir yapılacaklar listesinin hızlı selfie’sinde olsun, **görüntülerden metin çıkarma** işlemini zahmetsizce öğrenebileceksiniz.
@@ -42,8 +38,6 @@ Aspose OCR kütüphanesini içe aktarmaktan JPG dosyasını yüklemeye, motoru �
 *Önkoşullar*: Python 3.8+ yüklü, geçerli bir Aspose OCR lisansı (veya ücretsiz deneme), ve proje klasörünüzde `handwritten_notes.jpg` adlı bir görüntü dosyası.
 
 ---
-
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
 
 *Alt metin: el yazısı notları işleme – OCR için hazır el yazısı metni gösteren örnek görüntü.*
 
@@ -202,8 +196,3 @@ Python ve Aspose OCR kullanarak **el yazısı notları işleme** için sağlam, 
 Şimdi farklı görüntü ön işleme teknikleri deneyin, güven eşiğini yükseltin ya da çözümü yüzlerce notu toplu işlemek için ölçeklendirin. Gökyüzü sınırınız ve yeni öğrendiğiniz kod ise fırlatma platformunuz.
 
 *Kodlamaktan keyif alın, ve el yazısı notlarınız sonunda aranabilir metne dönüşsün!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

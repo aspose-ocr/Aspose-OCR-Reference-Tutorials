@@ -22,10 +22,6 @@ title: Python में हस्तलेख पहचान कैसे क�
 url: /hi/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में हस्तलेख पहचान कैसे करें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **हस्तलेख पहचान कैसे करें** Python प्रोजेक्ट में चाहिए था लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, “क्या मैं स्कैन किए हुए नोट से टेक्स्ट निकाल सकता हूँ?” अच्छी खबर यह है कि आधुनिक OCR लाइब्रेरीज़ इसे बहुत आसान बना देती हैं। इस गाइड में हम **हस्तलेख पहचान कैसे करें** Aspose OCR का उपयोग करके दिखाएंगे, और आप **हस्तलेखित टेक्स्ट निकालना** भी विश्वसनीय रूप से सीखेंगे।
@@ -37,7 +33,7 @@ url: /hi/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## आपको क्या चाहिए
 
 - **Python 3.9+** (सबसे नया स्थिर संस्करण सबसे अच्छा काम करता है)  
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` से इंस्टॉल करें  
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-net` से इंस्टॉल करें  
 - एक **हस्तलेखित इमेज** (JPEG/PNG) जिसे आप प्रोसेस करना चाहते हैं  
 - वैकल्पिक: निर्भरताओं को साफ़ रखने के लिए एक वर्चुअल एनवायरनमेंट  
 
@@ -55,7 +51,7 @@ url: /hi/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ confidence थ्रेशोल्ड को कम करें (`0.5` या 
 आगे आप **हस्तलेखित टेक्स्ट पहचान python** को मल्टी‑लैंग्वेज नोट्स के लिए एक्सप्लोर कर सकते हैं, या OCR को नेचुरल‑लैंग्वेज प्रोसेसिंग के साथ जोड़कर मीटिंग मिनट्स को ऑटो‑समरीज़ कर सकते हैं। संभावनाएँ असीम हैं—एक बार ट्राय करें और अपने कोड को स्क्रिबल्स को जीवन दें।
 
 हैप्पी कोडिंग, और अपने प्रश्न कमेंट्स में पूछने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

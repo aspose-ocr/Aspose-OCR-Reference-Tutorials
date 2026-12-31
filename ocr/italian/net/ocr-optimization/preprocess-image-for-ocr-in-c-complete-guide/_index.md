@@ -51,10 +51,6 @@ title: Preelaborazione dell'immagine per OCR in C# – Guida completa
 url: /it/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preprocess Image for OCR in C# – Guida Completa
 
 Ti sei mai chiesto perché i risultati OCR sembrano un pasticcio anche se la foto di partenza è abbastanza chiara? La verità è che la maggior parte dei motori OCR—compreso Aspose OCR—si aspettano un’immagine pulita e ben allineata. **Preprocess image for OCR** è il primo passo per trasformare una scansione traballante e a basso contrasto in testo nitido e leggibile dalla macchina.
@@ -170,7 +166,6 @@ Qual è il passo successivo? Prova a inviare l’immagine pulita a ulteriori fas
 
 Hai un’immagine difficile che ancora non collabora? Lascia un commento e risolveremo il problema insieme. Buona programmazione, e che i tuoi risultati OCR siano sempre cristallini!
 
-
 ## What Should You Learn Next?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API ed esplorare approcci alternativi di implementazione nei tuoi progetti.
@@ -178,8 +173,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

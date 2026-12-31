@@ -24,10 +24,6 @@ title: Cara Mengoreksi Kemiringan Gambar dan Menjalankan OCR di C# – Panduan L
 url: /id/net/ocr-optimization/how-to-deskew-image-and-run-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar dan Menjalankan OCR di C# – Panduan Lengkap
 
 Jika Anda pernah bertanya-tanya **cara mengoreksi kemiringan gambar** sebelum menjalankan OCR, Anda berada di tempat yang tepat. Pada tutorial ini kami akan memandu Anda meningkatkan kontras, memuat gambar untuk OCR, dan akhirnya **mengekstrak teks dari hasil pemindaian** dengan Aspose OCR.  
@@ -214,8 +210,3 @@ Semua ini dibangun di atas konsep inti yang telah kami bahas: **cara mengoreksi 
 Kami baru saja mendemonstrasikan cara lengkap dan siap produksi untuk **cara mengoreksi kemiringan gambar** dan menjalankan OCR di C#. Dengan menambahkan filter deskew, langkah denoise, peningkatan kontras, dan binarisasi, Anda mendapatkan input bersih yang memungkinkan Aspose OCR secara andal **mengekstrak teks dari hasil pemindaian**.  
 
 Cobalah kode tersebut, sesuaikan parameter filter untuk dokumen Anda sendiri, dan Anda akan melihat seberapa cepat akurasi pengenalan meningkat. Ada pertanyaan? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

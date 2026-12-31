@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách thực hiện OCR trong Python và dễ dàng trích xuất văn bản từ
   hình ảnh, đọc văn bản từ bản quét, hoặc trích xuất văn bản từ hoá đơn bằng OcrEngine
   đơn giản.
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Cách thực hiện OCR trong Python – Trích xuất văn bản nhanh
 url: /vi/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Thực Hiện OCR trong Python – Trích Xuất Văn Bản Nhanh Chóng
 
@@ -231,8 +227,3 @@ Bây giờ bạn đã có một giải pháp toàn diện, đầu‑tới‑cu�
 Tiếp theo là gì? Hãy thử đưa một loạt tệp vào vòng lặp, thử nghiệm với các ngôn ngữ khác nhau, hoặc kết nối đầu ra với thư viện tạo PDF để tạo PDF có thể tìm kiếm. Không gì là không thể, và đoạn mã bạn vừa thấy là một bệ phóng vững chắc.
 
 Có câu hỏi về định dạng tệp cụ thể hoặc cần trợ giúp điều chỉnh ngưỡng tin cậy? Hãy để lại bình luận bên dưới—rất vui được giúp bạn tinh chỉnh quy trình OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

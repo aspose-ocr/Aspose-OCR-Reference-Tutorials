@@ -22,10 +22,6 @@ title: วิธีทำ OCR ภาษาอาหรับ – คู่มื
 url: /th/net/text-recognition/how-to-ocr-arabic-c-guide-to-extract-arabic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ภาษาอาหรับ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีทำ OCR ภาษาอาหรับ** จากสัญญาที่สแกนหรือภาพหน้าจอโดยตรง? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “ฉันสามารถดึงอักขระภาษาอาหรับจากไฟล์ PNG ได้โดยไม่เสียทิศทางหรือไม่?” คำตอบสั้นคือใช่ และคู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมด ตั้งแต่การโหลดภาพจนถึงการพิมพ์ผลลัพธ์  
@@ -196,8 +192,3 @@ OCR ความแม่นยำลดลงอย่างมากเมื�
 หากคุณเจอปัญหาหรือมีการปรับปรุงที่ฉลาดอยากแบ่งปัน, แสดงความคิดเห็นด้านล่างได้เลย. โค้ดดิ้งสนุก!  
 
 ![ตัวอย่างการ OCR ภาษาอาหรับ](arabic-ocr-example.png){alt="ตัวอย่างการ OCR ภาษาอาหรับ"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

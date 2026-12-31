@@ -21,10 +21,6 @@ title: OCR로 PDF에서 텍스트 추출 – 완전한 파이썬 가이드
 url: /ko/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR을 사용한 PDF 텍스트 추출 – 완전한 Python 가이드
 
 PDF에서 텍스트를 **추출**해야 하는데 파일이 단순히 스캔된 이미지일 때가 있나요? 여러분만 그런 문제를 겪는 것이 아닙니다. 실제 프로젝트에서는 받는 PDF가 이미지 전용인 경우가 많아, 단순히 “PDF 읽기”를 호출해도 아무 결과가 나오지 않습니다. 바로 이때 OCR이 필요하고, 오늘은 Aspose OCR for Python을 사용하여 **PDF 텍스트를 추출하는 방법**을 정확히 보여드리겠습니다.
@@ -41,8 +37,6 @@ Aspose OCR 패키지를 설치하고, `OcrEngine`을 생성한 뒤 PDF를 로�
 
 ---
 
-![Aspose OCR을 사용한 PDF 텍스트 추출](https://example.com/placeholder-image.jpg "pdf에서 텍스트 추출")
-
 *이미지 대체 텍스트: “Python에서 Aspose OCR 엔진을 사용하여 pdf에서 텍스트를 추출”*
 
 ## 1단계 – Aspose OCR 설치 및 가져오기
@@ -50,7 +44,7 @@ Aspose OCR 패키지를 설치하고, `OcrEngine`을 생성한 뒤 PDF를 로�
 코드를 실행하기 전에 라이브러리를 먼저 설치해야 합니다. Aspose OCR은 순수 Python 휠 형태로 제공되므로 `pip` 한 줄 명령으로 설치가 가능합니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이제 모듈을 가져옵니다. import 구문이 (`aspose.ocr as aocr`) 다소 특이해 보일 수 있지만, 네임스페이스를 깔끔하게 유지해 줍니다.
@@ -203,7 +197,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *PDF가 비밀번호로 보호되어 있으면 어떻게 하나요?* | `ocr_engine.load_image("file.pdf", password="secret")` 를 호출하면 엔진이 래스터화 전에 복호화합니다. |
 | *여러 PDF를 한 번에 처리할 수 있나요?* | 가능합니다. `extract_words` 호출을 파일 경로 리스트에 대한 루프 안에 넣으면 됩니다. |
-| *추가 언어 팩을 설치해야 하나요?* | 비영어 PDF의 경우 해당 언어 팩을 설치하세요 (`pip install aspose-ocr‑lang‑<lang>`). |
+| *추가 언어 팩을 설치해야 하나요?* | 비영어 PDF의 경우 해당 언어 팩을 설치하세요 (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *신뢰도 점수가 낮을 때 어떻게 개선하나요?* | PDF 페이지를 전처리(해상도(DPI) 높이기, 이진화 적용)하거나 `ocr_engine.image_preprocessing = True` 로 설정하세요. |
 
 ## 다음 단계 – 기본 추출을 넘어
@@ -222,8 +216,3 @@ if __name__ == "__main__":
 우리는 Aspose OCR을 사용해 Python에서 **PDF 텍스트를 추출**하는 완전한 엔드‑투‑엔드 솔루션을 단계별로 살펴보았습니다. PDF를 OCR용으로 로드하고, 구조화된 인식을 수행한 뒤 페이지·블록·라인·단어를 순회함으로써 원시 텍스트뿐 아니라 단어별 신뢰도까지 얻을 수 있어 품질 관리에 필수적입니다.  
 
 스크립트를 자유롭게 수정하고 전처리를 추가하거나 더 큰 문서 처리 워크플로에 연결해 보세요. 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Ekstrak Teks dari Gambar di Java – Dapatkan Teks dari OCR
 url: /id/java/ocr-basics/extract-text-from-image-in-java-get-text-from-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di Java – Dapatkan Teks dari OCR
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi tidak yakin pustaka Java mana yang harus dipilih? Anda tidak sendirian. Baik Anda mendigitalkan kwitansi, mengambil nomor seri dari foto produk, atau sekadar bermain dengan proyek sampingan yang menyenangkan, mengubah gambar menjadi teks yang dapat diedit adalah tantangan umum.
@@ -294,8 +290,3 @@ Kami telah membahas semua yang Anda perlukan untuk **mengekstrak teks dari gamba
 - [Mengenali gambar teks dengan Aspose OCR – Tutorial OCR Java Lengkap](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Konversi Gambar ke Teks di Java menggunakan Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

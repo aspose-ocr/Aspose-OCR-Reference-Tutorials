@@ -24,10 +24,6 @@ title: Aspose OCR ile Görüntüyü Düzeltme – Tam C# Kılavuzu
 url: /tr/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüyü Düzleştirme – Tam C# Kılavuzu
 
 Görüntüyü düzleştirme, eğik bir fotoğraftan metin çıkarmaya çalışırken sıkça karşılaşılan bir engeldir. **OCR için görüntü ön işleme** yaparken zorlanmışsanız, **görüntüyü tanıma** aşamasına geçmeden önce **gürültüyü azaltan** temiz ve düz bir dosyanın ne kadar değerli olduğunu bilirsiniz.  
@@ -209,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Aşağıda, sol tarafta orijinal eğik görüntüyü, sağ tarafta ise düzleştirilmiş ve gürültüsü azaltılmış versiyonu gösteren bir yer tutucu illüstrasyon bulunuyor.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt metin:* how to deskew image – orijinal ve işlenmiş görüntünün görsel karşılaştırması.
 
 ## Sonuç
@@ -218,8 +212,3 @@ Aşağıda, sol tarafta orijinal eğik görüntüyü, sağ tarafta ise düzleşt
 Aspose OCR kullanarak **görüntüyü düzleştirme**, **OCR için görüntü ön işleme** ile gürültü azaltma ve C#’ta **görüntüden metin tanıma** konularını ele aldık. `AdaptiveDeskewFilter`, `NoiseReductionFilter` ve isteğe bağlı `ColorChannelFilter`’ı zincirleyerek, çoğu gerçek dünya fotoğrafında işe yarayan sağlam bir hat elde edersiniz.
 
 Sırada ne var? Kırmızı kanal filtresini şu şekilde değiştirmeyi deneyin:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

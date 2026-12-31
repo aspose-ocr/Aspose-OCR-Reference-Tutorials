@@ -29,10 +29,6 @@ title: Tải giấy phép OCR trong Python – Hướng dẫn chi tiết từng 
 url: /vi/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải giấy phép OCR trong Python – Hướng dẫn chi tiết từng bước
 
 Bạn có bao giờ tự hỏi làm thế nào để **load OCR license** mà không cần khởi động lại ứng dụng của mình không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi tệp giấy phép thay đổi trong quá trình chạy, và họ phải chạy đuổi theo các thông báo lỗi có thể tránh được. Trong hướng dẫn này, chúng tôi sẽ đi qua đoạn mã chính xác mà bạn cần để tải giấy phép OCR, sau đó **apply updated license** ngay lập tức, và cuối cùng **set license file** đúng cách để engine OCR của bạn luôn hoạt động tốt.
@@ -187,8 +183,6 @@ Bây giờ bạn có một helper có thể tái sử dụng, cho phép **set li
 
 ## Tóm tắt bằng hình ảnh
 
-![Sơ đồ cho thấy cách tải giấy phép OCR trong Python và áp dụng giấy phép cập nhật mà không cần khởi động lại](https://example.com/images/load-ocr-license-diagram.png "Quy trình tải giấy phép OCR")
-
 *Alt text:* **Sơ đồ cho thấy cách tải giấy phép OCR trong Python** – hình ảnh mô tả luồng từ lời gọi `set_license` ban đầu đến việc áp dụng giấy phép cập nhật và xác minh tính hợp lệ.
 
 ---
@@ -208,8 +202,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Cách đặt giấy phép Aspose OCR và xác minh trong Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cách OCR văn bản ảnh với ngôn ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách trích xuất văn bản từ tiff với Aspose.OCR cho Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Προεπεξεργασία εικόνας για OCR με αυτόματη περιστροφή, δυαδικοποίηση
   και αποθορυβοποίηση σε Python. Λάβετε δομημένη έξοδο JSON χρησιμοποιώντας μηχανή
   OCR.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -54,10 +54,6 @@ tags:
 title: Προεπεξεργασία εικόνας για OCR – Πλήρης οδηγός Python
 url: /el/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Προεπεξεργασία Εικόνας για OCR – Πλήρης Οδηγός Python
 
@@ -221,8 +217,3 @@ print(f"Structured OCR result saved to {output_path}")
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Πώς να Ορίσετε Τιμή Κατωφλίου στην Αναγνώριση Εικόνας OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

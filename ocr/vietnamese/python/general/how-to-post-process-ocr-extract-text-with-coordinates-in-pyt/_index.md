@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách xử lý hậu kỳ kết quả OCR và trích xuất văn bản kèm tọa độ. Tìm hiểu
   giải pháp từng bước sử dụng đầu ra có cấu trúc và chỉnh sửa bằng AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Cách xử lý hậu kỳ OCR – Trích xuất văn bản kèm tọa độ trong Python
 url: /vi/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Tiền Xử Lý OCR – Trích Xuất Văn Bản Kèm Tọa Độ trong Python
 
@@ -263,8 +259,3 @@ Nếu bạn đã cài đặt các thư viện thực, script sẽ xử lý `inpu
 Bạn đã có một công thức toàn diện, đầu‑cuối‑đầu cho **cách tiền xử lý OCR** và **trích xuất văn bản kèm tọa độ** một cách đáng tin cậy. Bằng cách bật đầu ra có cấu trúc, đưa kết quả qua lớp sửa lỗi AI, và bảo quản các bounding box gốc, bạn có thể biến các bản quét OCR nhiễu thành văn bản sạch, có không gian, sẵn sàng cho các tác vụ downstream như tạo PDF, tự động nhập dữ liệu, hoặc phủ lên thực tế tăng cường.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay thế AI stub bằng một lời gọi OpenAI `gpt‑4o‑mini`, hoặc tích hợp pipeline vào FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

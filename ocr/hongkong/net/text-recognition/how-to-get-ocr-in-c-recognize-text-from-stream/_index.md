@@ -20,10 +20,6 @@ title: 如何在 C# 中取得 OCR – 從串流識別文字
 url: /zh-hant/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中取得 OCR – 從串流辨識文字
 
 有沒有想過 **如何在 .NET 應用程式中取得 OCR** 而不必先將整張圖片儲存到磁碟？你並不孤單。許多開發者需要 **從串流辨識文字**——例如在處理透過網路、相機即時影像或雲端儲存 API 傳送過來的圖片時。  
@@ -270,8 +266,3 @@ static async Task<string> OcrFromAsyncStream(OcrEngine engine, Stream asyncSourc
 - 結合 Azure Functions 或 AWS Lambda，打造無伺服器的文字抽取管線。
 
 祝程式開發順利，願你的串流永遠清晰，OCR 結果完美無瑕！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

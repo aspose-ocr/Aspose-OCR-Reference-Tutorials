@@ -22,10 +22,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg gyors kinyerése PNG képe
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-png-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése PNG képekből gyorsan
 
 Gondolkodtál már azon, **hogyan használjunk OCR-t**, hogy szöveget nyerjünk ki néhány PNG képernyőképből? Lehet, hogy beolvasott nyugtákat, számlákat vagy UI maketteket (mock‑up) szereztél, és a szöveget kereshető formátumban kellene. A jó hír? Az Aspose.OCR-rel néhány sor aszinkron C# kóddal konvertálhatod a képeket szöveggé.  
@@ -233,8 +229,3 @@ Próbáld ki a saját dokumentumaiddal, kísérletezz különböző nyelvekkel, 
 - **Integrálás Azure Cognitive Services‑szel** ha felhőalapú OCR‑ra és extra funkciókra van szükséged.  
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt az alapfolyamatot. Boldog kódolást!   (Image: ![OCR result screenshot showing extracted text](/images/ocr-result.png){.align-center alt="OCR használati példa kimenete"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

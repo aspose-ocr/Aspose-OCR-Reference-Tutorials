@@ -32,10 +32,6 @@ title: Lakukan OCR pada Gambar dengan Aspose.OCR – Panduan Lengkap C#
 url: /id/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Aspose.OCR – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **perform OCR on image** file tanpa menghabiskan berjam‑jam mencari pustaka yang tepat? Menurut pengalaman saya, Aspose.OCR membuat seluruh proses terasa seperti berjalan di taman, terutama ketika Anda perlu **extract text from png** file yang ditulis dalam alfabet Sirilik.  
@@ -43,8 +39,6 @@ Pernah bertanya-tanya bagaimana cara **perform OCR on image** file tanpa menghab
 Dalam tutorial ini kita akan menelusuri contoh dunia nyata yang tidak hanya **convert image to text** tetapi juga menunjukkan cara **recognize text from png** dan **read Russian text** secara andal. Pada akhir tutorial Anda akan memiliki aplikasi konsol siap‑jalankan yang mencetak hasil OCR langsung ke konsol.
 
 ---
-
-![diagram alur melakukan OCR pada gambar](image-placeholder.png "diagram alur melakukan OCR pada gambar")
 
 ## Lakukan OCR pada Gambar – Implementasi Langkah‑per‑Langkah
 
@@ -191,8 +185,3 @@ Tutorial berikut mencakup topik terkait yang memperluas teknik yang ditunjukkan 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Extrahování textu z PDF pomocí OCR enginu v Pythonu – krok za krokem
 url: /cs/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z PDF pomocí OCR Engine Python – Kompletní tutoriál
 
 Už jste někdy potřebovali **extrahovat text z PDF**, ale soubor je jen naskenovaný obrázek? Nejste v tom sami. V mnoha reálných projektech PDF, které obdržíte, neobsahuje žádný vybratelný text, takže jedinou cestou vpřed je **číst PDF s OCR**.  
@@ -260,8 +256,3 @@ Další kroky, které můžete prozkoumat:
 - Integrace s `pdf2image` pro předzpracování PDF, které obsahují složité rozvržení.  
 
 Vyzkoušejte to na dávce faktur s více stránkami, upravte práh důvěry a uvidíte, jak rychle můžete převést naskenované PDF na prohledávatelný, editovatelný text. Pokud narazíte na problémy, zanechte komentář níže – šťastné OCRování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

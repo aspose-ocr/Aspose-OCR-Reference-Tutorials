@@ -26,10 +26,6 @@ title: Arapça Görüntüden Aranabilir PDF Oluşturma – Tam Kılavuz
 url: /tr/net/text-recognition/create-searchable-pdf-from-arabic-image-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arapça Görüntüden Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Tarayıcıdan alınmış bir Arapça faturadan **aranabilir PDF** oluşturmanız gerektiğinde, orijinal görünümü korurken metnin seçilebilir olmasını nasıl sağlayacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok belge‑otomasyon projesinde zorluk sadece bir resmi PDF’ye dönüştürmek değil, aynı zamanda görsel düzeni korumak ve arama motorlarının indeksleyebileceği gizli bir metin katmanı eklemektir.
@@ -258,8 +254,3 @@ Artık **Arapça bir görüntüden aranabilir PDF** oluşturmayı bildiğinize g
 - **Azure Blob Storage entegrasyonu** – oluşturulan PDF’leri doğrudan buluta kaydedip sonraki iş akışları için kullanılabilir hâle getirme.
 
 Bu konular doğal olarak ikincil anahtar kelimeler **convert image to pdf**, **extract** ile de ilişkilidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

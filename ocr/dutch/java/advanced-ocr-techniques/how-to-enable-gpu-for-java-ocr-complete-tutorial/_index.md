@@ -23,10 +23,6 @@ title: hoe GPU in te schakelen voor Java OCR – Complete tutorial
 url: /nl/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe gpu in te schakelen voor Java OCR – Volledige tutorial
 
 Heb je je ooit afgevraagd **hoe gpu in te schakelen** wanneer je tekst uit een afbeelding wilt halen? Als je ooit OCR op een hoge‑resolutie scan moest uitvoeren en de CPU tot stilstand zag komen, ben je niet de enige. In deze gids lopen we een **java ocr tutorial** door die niet alleen laat zien hoe je tekst kunt extraheren, maar ook de snelste manier demonstreert om **recognize text image java**‑stijl te herkennen door experimentele GPU‑ondersteuning in te schakelen.
@@ -212,8 +208,3 @@ We hebben **hoe gpu in te schakelen** voor een Java OCR‑workflow behandeld, ee
 Wat nu? Probeer een batch afbeeldingen via een lus te verwerken, experimenteer met verschillende talen, of combineer dit met Apache Tika om de geëxtraheerde tekst automatisch te indexeren. De mogelijkheden zijn eindeloos wanneer je GPU‑versnelde OCR combineert met andere Java‑bibliotheken.  
 
 Heb je vragen over **hoe tekst te extraheren** uit lastige afbeeldingen, of wil je meer weten over **recognize text image java**‑trucs? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

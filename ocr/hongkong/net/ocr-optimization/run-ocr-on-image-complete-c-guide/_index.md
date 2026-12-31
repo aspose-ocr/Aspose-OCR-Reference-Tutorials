@@ -50,10 +50,6 @@ title: 在圖像上執行 OCR – 完整 C# 指南
 url: /zh-hant/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 完整 C# 指南
 
 有沒有曾經需要 **在圖像上執行 OCR** 檔案，但不知從何開始？你並不孤單；許多開發者在首次嘗試從圖像資料讀取文字時都會碰到這個障礙。好消息是，只要幾行 C# 程式碼，你就能從收據掃描、PDF 或任何圖片中提取文字。在本指南中，我們將逐步示範一個完整、可直接執行的範例，並說明如何 **load image for OCR**、使用 GPU 加速，以及安全地限制記憶體使用量。
@@ -78,8 +74,6 @@ url: /zh-hant/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 | Any C# IDE (Visual Studio, Rider, VS Code) | 方便快速編譯與除錯 |
 
 如果沒有 GPU，程式碼會自動回退至 CPU 模式——不必擔心。
-
-![在圖像上執行 OCR 範例輸出，顯示已辨識的收據文字](https://example.com/ocr-output.png "在圖像上執行 OCR – 範例主控台輸出")
 
 ## 步驟 1：在圖像上�行 OCR – 設定引擎
 
@@ -198,8 +192,3 @@ Thank you!
 - [使用 Aspose.OCR 進行語言選擇的 C# 圖像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/english/net/ocr-optimization/)
 - [如何透過在 OCR 中準備矩形來提取圖像文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ url: /th/net/text-recognition/recognize-pdf/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธี OCR PDF ใน .NET ด้วย Aspose.OCR (how to ocr pdf)
 
 ## บทนำ
@@ -175,15 +171,8 @@ foreach (var result in results)
 **ทดสอบกับ:** Aspose.OCR 24.11 for .NET  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ดึงข้อความจากภาพ C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [แปลงภาพเป็นข้อความ – ทำ OCR บนภาพจาก URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [วิธีดึงตารางจากภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/net/text-recognition/recognize-table/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

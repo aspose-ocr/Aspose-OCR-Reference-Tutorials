@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: 이미지를 빠르게 텍스트로 변환—Python에서 Aspose OCR을 사용해 이미지에서 텍스트를 추출하고 PNG에서 텍스트를
   인식하는 방법을 배워보세요. 단계별 가이드.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: '이미지를 텍스트로 변환: Aspose OCR (Python)으로 이미지에서 텍스트 추출'
 url: /ko/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지를 텍스트로 변환 – 완전한 Python 가이드
 
@@ -240,8 +236,3 @@ engine.language = ocr.Language.French | ocr.Language.English
 다음 단계가 준비되셨나요? 스캔한 영수증이 들어 있는 폴더를 스크립트에 넣어 보거나, OCR 출력을 검색 가능한 SQLite 데이터베이스에 통합해 보세요. 가능성은 무한하며, Aspose OCR 덕분에 신뢰할 수 있는 엔진을 갖게 됩니다.
 
 문제가 발생하면 아래에 댓글을 남기거나 Aspose OCR 문서를 확인해 고급 설정 옵션을 살펴보세요. 코딩을 즐기시고, 사진을 검색 가능한 텍스트로 변환하는 재미를 느끼세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

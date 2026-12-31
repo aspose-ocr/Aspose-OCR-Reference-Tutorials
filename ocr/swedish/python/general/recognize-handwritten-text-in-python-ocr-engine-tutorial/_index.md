@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Känn igen handskriven text med Pythons OCR-motor. Lär dig hur du extraherar
   text från en bild, slår på handskriftsläge och snabbt läser handskrivna anteckningar.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Känn igen handskriven text i Python – OCR-motorhandledning
 url: /sv/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # känna igen handskriven text i Python – OCR Engine Tutorial
 
@@ -150,8 +146,6 @@ Om du bearbetar hundratals anteckningar i ett batch, anropa `ocr_engine.dispose(
 
 ## Snabb visuell återblick
 
-![exempel på att känna igen handskriven text](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *Bilden ovan visar en typisk handskriven anteckning som vårt skript kan omvandla till vanlig text.*
 
 ## Fullt fungerande exempel (en‑filsskript)
@@ -196,8 +190,3 @@ I ett enda, självständigt skript kan du gå från ett suddigt foto av ett möt
 - **UI integration:** Kombinera med Flask eller FastAPI för att erbjuda en webb‑baserad uppladdningstjänst.
 
 Har du frågor om ett specifikt bildformat eller behöver hjälp med att finjustera modellen? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

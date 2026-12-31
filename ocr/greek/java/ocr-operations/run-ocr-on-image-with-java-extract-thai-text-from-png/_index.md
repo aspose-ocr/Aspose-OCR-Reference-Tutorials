@@ -25,10 +25,6 @@ title: Εκτέλεση OCR σε εικόνα με Java – Εξαγωγή τα�
 url: /el/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Εικόνα με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **εκτελέσετε OCR σε εικόνα** απευθείας από κώδικα Java; Ίσως έχετε μια συλλογή από ταϊλανδικές αποδείξεις, σαρωμένα έγγραφα ή στιγμιότυπα οθόνης και χρειάζεστε το κείμενο χωρίς να το πληκτρολογήσετε χειροκίνητα. Αυτό είναι ένα κοινό πρόβλημα, ειδικά όταν η πηγή είναι PNG και η γλώσσα δεν είναι λατινική.
@@ -215,8 +211,3 @@ license.setLicense("Aspose.OCR.lic");
 Δοκιμάστε το με τις δικές σας εικόνες — ρυθμίστε τις παραμέτρους προεπεξεργασίας, πειραματιστείτε με διαφορετικές μορφές αρχείων και δείτε πόσο ανθεκτική είναι η λύση στην πραγματική σας ροή εργασίας.
 
 Καλό κώδικα και εύχομαι τα pipelines OCR σας να είναι πάντα ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

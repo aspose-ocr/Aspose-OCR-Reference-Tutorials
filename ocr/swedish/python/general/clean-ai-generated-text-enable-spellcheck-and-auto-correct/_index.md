@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Rensa AI‑genererad text omedelbart med inbyggd stavningskontroll. Lär
   dig hur du aktiverar stavningskontrollen, använder efterbehandlingsverktyg och automatiskt
   korrigerar AI‑text på några minuter.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: Rensa AI‑genererad text – Aktivera stavningskontroll och autokorrigering
 url: /sv/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Aktivera stavningskontroll och automatisk korrigering
 
@@ -172,8 +168,6 @@ Detta håller minnesanvändningen låg och levererar fortfarande samma **clean a
 
 Nedan är ett enkelt flödesdiagram som illustrerar processen från rå output till rengjord text.
 
-![arbetsflöde för ren AI-genererad text](https://example.com/images/clean-ai-text-workflow.png "Diagram som visar hur rå AI-output passerar genom stavningskontroll‑post‑processorn för att bli ren AI-genererad text")
-
 *Alt text:* arbetsflöde för ren AI-genererad text
 
 ## Sammanfattning: Varför detta är viktigt
@@ -195,8 +189,3 @@ Känn dig fri att experimentera: byt ut den inbyggda stavningskontrollen mot ett
 ---
 
 *Lycklig kodning! Om du stöter på några konstigheter medan du **cleaning AI generated text**, lämna en kommentar nedan eller ping mig på Twitter. Låt oss hålla dessa outputar glänsande.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

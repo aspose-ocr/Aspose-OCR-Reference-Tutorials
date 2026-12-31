@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνα σ�
 url: /el/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με δυνατότητα αναζήτησης από εικόνα σε Java – Οδηγός βήμα προς βήμα
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε PDF με δυνατότητα αναζήτησης** από μια σαρωμένη εικόνα αλλά δεν ήξερες ποιο API να επιλέξεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να μετατρέψουν ένα bitmap σε PDF που μπορείτε πραγματικά να αναζητήσετε. Τα καλά νέα; Με το Aspose OCR μπορείτε να το κάνετε σε λίγες γραμμές, και το αποτέλεσμα φαίνεται ακριβώς όπως η αρχική εικόνα ενώ παραμένει αναζητήσιμο κείμενο.
@@ -241,11 +237,4 @@ public class PdfSearchableUtil {
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub ή αφήστε ένα σχόλιο παρακάτω. Καλή κωδικοποίηση, και απολαύστε τη μετατροπή αυτών των βαρετών σαρώσεων σε πλήρως αναζητήσιμα έγγραφα!  
 
-![Δημιουργία παραδείγματος PDF με δυνατότητα αναζήτησης](placeholder-image.png "παράδειγμα δημιουργίας PDF με δυνατότητα αναζήτησης")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

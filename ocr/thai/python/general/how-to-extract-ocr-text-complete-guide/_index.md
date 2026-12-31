@@ -22,10 +22,6 @@ title: วิธีสกัดข้อความ OCR – คู่มือ�
 url: /th/python/general/how-to-extract-ocr-text-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความ OCR – การสอนโปรแกรมแบบครบถ้วน
 
 เคยสงสัย **วิธีดึง OCR** จากเอกสารสแกนโดยไม่ต้องเจอข้อความที่เต็มไปด้วยการพิมพ์ผิดและบรรทัดที่ขาดหายหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ผลลัพธ์ดิบจากเครื่อง OCR มักดูเหมือนย่อหน้าที่สับสน และการทำความสะอาดมันรู้สึกเหมือนงานบ้าน  
@@ -272,8 +268,4 @@ def final_cleanup(structured: StructuredResult) -> str:
         for line in block.lines:
             txt = re.sub(r"[^\x20-\x7E]", "", line.text)   # strip non‑ASCII
             txt = re.sub(r"\s+", " ", txt).strip
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

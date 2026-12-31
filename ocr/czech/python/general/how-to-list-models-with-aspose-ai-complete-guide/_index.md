@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Jak vypsat modely pomocí Aspose AI, povolit automatické stahování a stáhnout
   model z Hugging Face v Pythonu. Postupujte podle tohoto krok‑za‑krokem tutoriálu,
   nastavte mezipaměť a začněte ještě dnes používat Aspose AI.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -50,10 +50,6 @@ tags:
 title: Jak vypsat modely s Aspose AI – Kompletní průvodce
 url: /cs/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak vypsat modely pomocí Aspose AI – Kompletní průvodce
 
@@ -281,8 +277,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: OCR végrehajtása képen az Aspose.OCR-rel – Teljes C# útmutató
 url: /hu/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen Aspose.OCR‑rel – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **végezz OCR‑t képfájlokon** anélkül, hogy órákat töltenél a megfelelő könyvtár keresésével? Tapasztalatom szerint az Aspose.OCR a teljes folyamatot olyan könnyedé teszi, mintha sétálnál a parkban, különösen, ha **szöveget kell kinyerni png** fájlokból, amelyek cirill betűket tartalmaznak.  
@@ -43,8 +39,6 @@ Gondolkodtál már azon, hogyan **végezz OCR‑t képfájlokon** anélkül, hog
 Ebben az útmutatóban egy valós példán keresztül mutatjuk be, hogyan **konvertáljuk a képet szöveggé**, valamint hogyan **ismerjük fel a szöveget png‑ből** és **olvassuk el az orosz szöveget** megbízhatóan. A végére egy kész, futtatható konzolalkalmazást kapsz, amely az OCR eredményt közvetlenül a konzolra írja.
 
 ---
-
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
 
 ## OCR végrehajtása képen – Lépésről‑lépésre megvalósítás
 
@@ -191,8 +185,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

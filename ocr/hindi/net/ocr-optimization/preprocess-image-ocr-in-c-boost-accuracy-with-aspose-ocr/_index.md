@@ -24,10 +24,6 @@ title: C# में इमेज OCR को प्रीप्रोसेस �
 url: /hi/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज OCR का प्रीप्रोसेसिंग – Aspose OCR के साथ सटीकता बढ़ाएँ
 
 क्या आपने कभी सोचा है कि **preprocess image ocr** कैसे करें ताकि इंजन वास्तव में पेज पर जो है उसे पढ़ सके? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स एक शोरयुक्त, तिरछी स्कैन के साथ काम नहीं कर पाते। अच्छी खबर यह है कि कुछ स्मार्ट प्रीप्रोसेसिंग स्टेप्स एक आपदा‑जैसी इमेज को साफ़, पढ़ने योग्य टेक्स्ट में बदल सकते हैं।
@@ -262,8 +258,3 @@ Invoice #12345 Date: 01/15/2026 Total: $1,250.00
 
 **प्रश्न:** मल्टी‑पेज PDFs को कैसे हैंडल करें?  
 **उत्तर:** प्रत्येक पेज को इमेज में कन्वर्ट करें (Aspose.PDF यह कर सकता है) और उन्हें क्रमवार उसी `OcrEngine` इंस्टेंस में फीड करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

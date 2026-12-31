@@ -23,10 +23,6 @@ title: Как улучшить OCR – извлекать текст из из�
 url: /ru/net/ocr-optimization/how-to-improve-ocr-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как улучшить OCR – извлечение текста из изображений с Aspose
 
 Задумывались ли вы когда‑нибудь **как улучшить OCR** результаты, когда исходное изображение зернистое, наклонённое или просто шумное? Вы не одиноки. Во многих реальных проектах размытый чек или наклонённый удостоверяющий документ могут полностью вывести из строя стандартный OCR‑движок.  
@@ -196,8 +192,3 @@ namespace AsposeOcrDemo
 ---  
 
 ![пример улучшения OCR](/images/aspose-ocr-example.png "улучшение OCR – до и после применения фильтра")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

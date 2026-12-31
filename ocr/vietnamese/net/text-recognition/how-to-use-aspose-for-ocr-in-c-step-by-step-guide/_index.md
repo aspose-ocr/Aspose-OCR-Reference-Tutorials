@@ -25,10 +25,6 @@ title: Cách Sử Dụng Aspose cho OCR trong C# – Hướng Dẫn Từng Bư�
 url: /vi/net/text-recognition/how-to-use-aspose-for-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose cho OCR trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Aspose** cho các tác vụ OCR trong dự án C# chưa? Bạn không phải là người duy nhất—các nhà phát triển liên tục hỏi cách chuyển một bức ảnh của biển hiệu Cyrillic thành văn bản thuần túy, có thể tìm kiếm được. Tin tốt là Aspose.OCR làm cho việc này trở nên dễ dàng, ngay cả khi bạn chưa từng làm việc với các gói ngôn ngữ trước đây.
@@ -192,8 +188,3 @@ Mỗi mục trên đều dựa trên các khái niệm cốt lõi: **load image 
 Chúng tôi đã bao quát mọi thứ bạn cần biết về **how to use aspose** cho OCR trong C#: cài đặt gói, khởi tạo engine, tải hình ảnh, chọn gói ngôn ngữ Russian, chạy nhận dạng, và cuối cùng in ra chuỗi đã trích xuất. **c# ocr example** này là nền tảng vững chắc mà bạn có thể điều chỉnh cho các ngôn ngữ khác, tập dữ liệu lớn hơn, hoặc thậm chí luồng camera thời gian thực.
 
 Hãy thử nghiệm, điều chỉnh nguồn hình ảnh, và xem Aspose biến ảnh thành văn bản có thể tìm kiếm được. Nếu gặp bất kỳ vấn đề nào, hãy quay lại bảng khắc phục sự cố ở trên hoặc để lại bình luận—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

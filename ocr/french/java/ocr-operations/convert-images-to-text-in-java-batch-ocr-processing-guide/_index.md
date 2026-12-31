@@ -55,15 +55,9 @@ title: Comment extraire du texte d'un png en Java – guide OCR par lots
 url: /fr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire du texte d'un PNG en Java – guide OCR par lots
 
 Si vous avez déjà eu besoin d'**extraire du texte d'un png** fichiers mais que vous ne saviez pas comment mettre à l'échelle l'opération au-delà de quelques images, vous êtes au bon endroit. De nombreux développeurs commencent par un appel OCR sur une seule image et rencontrent rapidement des limites de performance lorsque le dossier passe à des dizaines ou des centaines de fichiers. Avec Aspose OCR for Java, vous pouvez mettre en place un pipeline OCR par lots robuste qui parcourt un répertoire, filtre uniquement les types d'images qui vous intéressent, exécute la reconnaissance en parallèle, et renvoie les résultats dans le même ordre que les fichiers source. À la fin de ce guide, vous disposerez d'un extrait Java prêt à l'emploi qui gère le **traitement OCR par lots** de manière fiable et efficace.
-
-![Exemple de conversion d'images en texte](https://example.com/convert-images-to-text.png "Capture d'écran de la sortie console Java montrant le texte converti à partir de fichiers PNG")
 
 ## Réponses rapides
 - **Quelle bibliothèque gère l'OCR ?** Aspose OCR for Java.
@@ -433,10 +427,3 @@ public class BatchParallelExample {
 - [Convertir des images en texte dans le guide de traitement OCR par lots Java](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Lire le texte d'une image en Java – Guide complet Aspose OCR](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Extraire du texte d'images avec Aspose.OCR – Caractères autorisés](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'OCR कोरियन इमेज: चित्रों से टे
 url: /hi/net/text-recognition/ocr-korean-image-complete-guide-to-extract-text-from-picture/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Korean Image – चित्रों से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आपको कभी **OCR Korean image** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी हैंगुल को विश्वसनीय रूप से संभाल सकती है? आप अकेले नहीं हैं। कई डेवलपर्स को बाधा आती है जब वे कोरियन संकेत, मेन्यू, या स्कैन किए गए दस्तावेज़ों से **how to extract text** निकालने की कोशिश करते हैं।  
@@ -224,8 +220,3 @@ Aspose OCR स्वचालित रूप से वर्टिकल ओ�
 **Ready to level up?** `Language.Korean` को `Language.Arabic` या `Language.Tamil` से बदलकर देखें कि वही पाइपलाइन अन्य स्क्रिप्ट्स में **recognize text from image** कैसे करती है। या `ocrEngine.Config` प्रॉपर्टीज़ के साथ प्रयोग करके शोरयुक्त स्कैन के लिए प्रदर्शन को फाइन‑ट्यून करें।  
 
 कोडिंग का आनंद लें, और आपकी OCR परिणाम हमेशा स्पष्ट और सटीक रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

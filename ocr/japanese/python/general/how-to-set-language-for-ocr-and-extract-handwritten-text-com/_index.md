@@ -20,10 +20,6 @@ title: OCRの言語設定と手書き文字の抽出方法 – 完全ガイド
 url: /ja/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR の言語設定と手書き文字抽出 – 完全ガイド
 
 OCR エンジンに **言語を設定** すれば、必要な文字を正しく認識できるか気になったことはありませんか？買い物リストの写真や会議メモ、ぼんやりした図など、テキストが抽出できないことがあるかもしれません。朗報です！コンピュータビジョンの博士号は不要です。Python の数行と正しいフラグさえあれば OK です。
@@ -216,8 +212,3 @@ OCR エンジンへの **言語設定方法**、手書きテキストフラグ�
 次は、別の言語パックで実験したり、フォルダ内の画像をバッチ処理したり、JSON 結果を返す Web サービスに組み込んでみましょう。基本は変わりませんし、`ocr` ライブラリの柔軟性のおかげでほぼすべてのユースケースに適応できます。
 
 エッジケースやパフォーマンス、他言語への拡張について質問があれば、コメントや GitHub で ping してください – Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

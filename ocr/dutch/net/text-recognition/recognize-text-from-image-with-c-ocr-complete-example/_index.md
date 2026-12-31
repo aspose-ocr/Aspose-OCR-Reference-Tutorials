@@ -54,10 +54,6 @@ title: Tekst herkennen uit afbeelding met C# OCR – Volledig voorbeeld
 url: /nl/net/text-recognition/recognize-text-from-image-with-c-ocr-complete-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst van afbeelding herkennen met C# OCR – Volledig voorbeeld
 
 Heb je ooit **tekst van afbeelding herkennen** nodig gehad maar wist je niet welke C#-bibliotheek je moest kiezen? Je bent niet de enige—ontwikkelaars vragen steeds weer: “Hoe zet ik een foto van een bord om in bewerkbare tekst?” Het goede nieuws is dat je met slechts een paar regels code een volledig werkend **c# ocr voorbeeld** kunt laten draaien.
@@ -272,8 +268,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingstekst extraheren C# met taalkeuze met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hoe afbeeldingstekst extraheren uit stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

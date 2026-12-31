@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Πραγματοποιήστε OCR σε εικόνα χρησιμοποιώντας το Aspose OCR και ένα μοντέλο
   Hugging Face. Μάθετε πώς να κατεβάσετε το μοντέλο Hugging Face, να εξάγετε κείμενο
   από τιμολόγιο και να ελευθερώσετε τους πόρους GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -32,10 +32,6 @@ tags:
 title: Εκτελέστε OCR σε εικόνα με το Aspose OCR & LLM – Πλήρης οδηγός
 url: /el/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε Εικόνα με Aspose OCR & LLM – Πλήρης Οδηγός
 
@@ -229,8 +225,3 @@ engine.dispose()
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Μετατροπή Εικόνας σε Κείμενο – Εκτέλεση OCR σε Εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

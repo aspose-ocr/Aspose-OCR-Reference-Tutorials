@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Como fazer OCR em lote de imagens usando Aspose OCR e correção ortográfica
   com IA. Aprenda a extrair texto de imagens, aplicar correção ortográfica, usar recursos
   de IA gratuitos e corrigir erros de OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Como fazer OCR em lote com Aspose OCR – Guia completo em Python
 url: /pt/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Como fazer OCR em lote com Aspose OCR – Guia Completo em Python
 
@@ -208,8 +204,3 @@ A partir daqui você pode:
 Fazer OCR em lote não precisa ser um fardo. Ao combinar Aspose OCR com um modelo de IA leve, você obtém uma **solução tudo‑em‑um** que **extrai texto de imagens**, **aplica verificação ortográfica**, **corrige erros de OCR** e **libera recursos de IA** de forma limpa. Experimente o script em uma pasta de teste, ajuste a contagem de camadas da GPU conforme seu hardware e você terá um pipeline pronto para produção em minutos.
 
 Tem dúvidas sobre ajustar o modelo, lidar com PDFs ou integrar isso a um serviço web? Deixe um comentário abaixo ou me chame no GitHub. Boa codificação, e que seu OCR seja sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

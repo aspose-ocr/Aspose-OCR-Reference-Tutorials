@@ -22,10 +22,6 @@ title: Hur man känner igen handskrift i Python – Fullständig handledning
 url: /sv/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man känner igen handskrift i Python – Fullständig handledning
 
 Har du någonsin behövt **hur man känner igen handskrift** i ett Python‑projekt men inte vetat var du ska börja? Du är inte ensam—utvecklare frågar ständigt: “Kan jag dra ut text från en skannad anteckning?” Den goda nyheten är att moderna OCR‑bibliotek gör detta till en barnlek. I den här guiden går vi igenom **hur man känner igen handskrift** med Aspose OCR, och du får även lära dig att **extrahera handskriven text** på ett pålitligt sätt.
@@ -37,7 +33,7 @@ Vi täcker allt från att installera biblioteket till att justera förtroendesgr
 ## Vad du behöver
 
 - **Python 3.9+** (den senaste stabila versionen fungerar bäst)  
-- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installera med `pip install aspose-ocr-python-net`  
 - En **handskriven bild** (JPEG/PNG) som du vill bearbeta  
 - Valfritt: en virtuell miljö för att hålla beroenden organiserade  
 
@@ -55,7 +51,7 @@ Först och främst behöver vi OCR‑motorn själv. Aspose erbjuder ett rent API
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ Vi har gått igenom **hur man känner igen handskrift** i Python från början t
 Nästa steg kan vara att utforska **handwritten text recognition python** för flerspråkiga anteckningar, eller kombinera OCR med naturlig språkbehandling för att automatiskt sammanfatta mötesprotokoll. Himlen är gränsen—ge det ett försök och låt din kod ge liv åt klotter.
 
 Lycka till med kodandet, och tveka inte att lämna dina frågor i kommentarerna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

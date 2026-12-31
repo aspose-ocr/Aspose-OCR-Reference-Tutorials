@@ -47,10 +47,6 @@ tags:
 title: دليل Aspose OCR – استخراج النص من الصور بدقة عالية
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose OCR – استخراج النص من الصور بدقة
 
 إذا كنت تبحث عن استخراج النص من الصور أو المستندات الممسوحة ضوئياً بسرعة ودقة، فإن **Aspose OCR tutorial** هو خريطة الطريق الخاصة بك. في هذا الدليل ستتعرف على كيفية تمكين Aspose.OCR للمطورين على .NET و Java من تحويل الصور إلى نص قابل للبحث والتحرير—سواء كنت تبني نظام إدارة مستندات، أو أداة أتمتة إدخال بيانات، أو تطبيق مسح ضوئي للهواتف المحمولة. ستكتشف ما الذي يجعل المكتبة مميزة، وتستكشف أكثر الموارد فائدة، وتحصل على نصائح عملية لتحقيق أفضل النتائج فوراً.
@@ -115,25 +111,23 @@ System.out.println(ocrEngine.getText());
 - نسخة تجريبية أو حزمة مرخصة من Aspose.OCR تم تنزيلها من موقع Aspose.
 
 ## دروس Aspose.OCR لـ .NET
-{{% alert color="primary" %}}
-اكتشف الإمكانات الكاملة لتقنية التعرف على الصور عبر OCR باستخدام Aspose.OCR لـ .NET. من حساب زاوية الميل بدقة إلى التعرف على النص وتحسينه، توفر دروسنا الشاملة إرشادات خطوة بخطوة. ارتقِ بدقة وكفاءة مشاريعك بسهولة، مع ضمان دمج سلس لتقنيات OCR المتقدمة. اغمر نفسك في عالم Aspose.OCR لـ .NET وغيّر مسار استخراج النصوص الخاص بك.
-{{% /alert %}}
+> [!NOTE]
+> اكتشف الإمكانات الكاملة لتقنية التعرف على الصور عبر OCR باستخدام Aspose.OCR لـ .NET. من حساب زاوية الميل بدقة إلى التعرف على النص وتحسينه، توفر دروسنا الشاملة إرشادات خطوة بخطوة. ارتقِ بدقة وكفاءة مشاريعك بسهولة، مع ضمان دمج سلس لتقنيات OCR المتقدمة. اغمر نفسك في عالم Aspose.OCR لـ .NET وغيّر مسار استخراج النصوص الخاص بك.
 
-- [حساب زاوية الميل]({{< relref "net/skew-angle-calculation" >}})
-- [التعرف على الصور والرسومات]({{< relref "net/image-and-drawing-recognition" >}})
-- [التعرف على النص]({{< relref "net/text-recognition" >}})
-- [إعدادات OCR]({{< relref "net/ocr-configuration" >}})
-- [تحسين OCR]({{< relref "net/ocr-optimization" >}})
-- [إعدادات OCR]({{< relref "net/ocr-settings" >}})
+- [حساب زاوية الميل](net/skew-angle-calculation/)
+- [التعرف على الصور والرسومات](net/image-and-drawing-recognition/)
+- [التعرف على النص](net/text-recognition/)
+- [إعدادات OCR](net/ocr-configuration/)
+- [تحسين OCR](net/ocr-optimization/)
+- [إعدادات OCR](net/ocr-settings/)
 
 ## دروس Aspose.OCR لـ Java
-{{% alert color="primary" %}}
-أطلق قوة استخراج النص في تطبيقات Java باستخدام Aspose.OCR! صفحة دروس Java هي بوابتك لإتقان قدرات OCR بسهولة. استكشف أدلة شاملة تغطي التعرف على النص، والإعداد، والتحسين. ارتقِ بمشاريع Java الخاصة بك من خلال تمكين الدقة والكفاءة التي يوفرها Aspose.OCR، مع ضمان دمج سلس ونتائج دقيقة. استكشف الدروس اليوم ومكّن تطبيقات Java الخاصة بك بتقنية OCR المتطورة.
-{{% /alert %}}
+> [!NOTE]
+> أطلق قوة استخراج النص في تطبيقات Java باستخدام Aspose.OCR! صفحة دروس Java هي بوابتك لإتقان قدرات OCR بسهولة. استكشف أدلة شاملة تغطي التعرف على النص، والإعداد، والتحسين. ارتقِ بمشاريع Java الخاصة بك من خلال تمكين الدقة والكفاءة التي يوفرها Aspose.OCR، مع ضمان دمج سلس ونتائج دقيقة. استكشف الدروس اليوم ومكّن تطبيقات Java الخاصة بك بتقنية OCR المتطورة.
 
-- [أساسيات OCR]({{< relref "java/ocr-basics" >}})
-- [عمليات OCR]({{< relref "java/ocr-operations" >}})
-- [تقنيات OCR المتقدمة]({{< relref "java/advanced-ocr-techniques" >}})
+- [أساسيات OCR](java/ocr-basics/)
+- [عمليات OCR](java/ocr-operations/)
+- [تقنيات OCR المتقدمة](java/advanced-ocr-techniques/)
 
 ## المشكلات الشائعة والحلول
 | المشكلة | السبب الشائع | الحل السريع |
@@ -169,10 +163,3 @@ System.out.println(ocrEngine.getText());
 **آخر تحديث:** 2026-12-23  
 **تم الاختبار مع:** Aspose.OCR أحدث إصدار (as of 2026)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

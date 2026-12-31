@@ -22,10 +22,6 @@ title: دورة C# OCR – استخراج النص من الصورة باستخ�
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-image-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – استخراج النص من الصورة باستخدام Aspose OCR
 
 هل تساءلت يومًا كيف **استخراج النص من صورة** دون أن تشعر بالإحباط؟ في العديد من التطبيقات الواقعية تحتاج إلى قراءة فاتورة ممسوحة ضوئيًا، استخراج رقم تسلسلي من صورة، أو ببساطة تحويل JPG إلى نص قابل للبحث. هذا **c# ocr tutorial** يوضح لك بالضبط كيفية القيام بذلك، باستخدام مكتبة Aspose OCR، ويغطي أيضًا الفروق الدقيقة بين *recognize text from jpg* و *convert image to text*.
@@ -255,8 +251,3 @@ foreach (string file in Directory.GetFiles(folderPath, "*.jpg"))
 ## الخلاصة
 
 لقد أكملت للتو **c# OCR tutorial** الذي يرشّحك عبر تثبيت Aspose OCR، تهيئة المحرك، و**استخراج النص من صورة** — بما في ذلك JPEGs — حتى تتمكن من *convert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

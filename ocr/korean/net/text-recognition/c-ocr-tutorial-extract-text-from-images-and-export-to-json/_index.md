@@ -21,10 +21,6 @@ title: c# OCR 튜토리얼 – 이미지에서 텍스트 추출 및 JSON으로 �
 url: /ko/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 튜토리얼 – 이미지에서 텍스트 추출 및 JSON으로 내보내기
 
 스캔한 청구서에서 텍스트를 추출하는 데 수시간을 들여 맞춤 파서를 작성하는 것이 궁금했나요? 당신만 그런 것이 아닙니다. 이 **c# OCR 튜토리얼**에서는 OCR용 이미지를 로드하고, 인식 엔진을 실행한 다음 **JSON을 파일에 쓰는** 방법을 정확히 보여드리며, 이를 통해 데이터를 다운스트림 시스템에 전달할 수 있습니다.
@@ -209,8 +205,3 @@ class JsonExportDemo
 이 **c# OCR 튜토리얼**에서는 **load image for OCR**, **how to extract text** 를 수행하고 결과를 **OCR image to JSON** 페이로드로 변환한 뒤 최종적으로 **write JSON to file** 하는 모든 단계를 살펴보았습니다. 완전한 코드 예제는 어떤 .NET 프로젝트에도 바로 삽입할 수 있으며, 설명을 통해 실제 시나리오에 맞게 솔루션을 적용하는 데 필요한 컨텍스트를 제공합니다.
 
 자신만의 영수증이나 청구서 세트로 직접 시도해 보세요—이미지 전처리를 조정하고, 다양한 언어를 실험하며, JSON 출력이 어떻게 변하는지 확인해 보세요. 문제가 발생하면 함정 표를 다시 확인하거나 아래에 댓글을 남기세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

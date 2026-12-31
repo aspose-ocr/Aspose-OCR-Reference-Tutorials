@@ -23,10 +23,6 @@ title: Extrahovat text z obrázku v Javě – kompletní OCR příklad
 url: /cs/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku v Javě – kompletní příklad OCR
 
 Už jste se někdy zamysleli, jak **extrahovat text z obrázku** bez ztráty nervů? Možná máte hromadu naskenovaných faktur a potřebujete rychle získat čísla. Z mé zkušenosti je nejjednodušší nechat těžkou práci na specializované knihovně OCR. Tento tutoriál ukazuje *jak extrahovat text* z typického obrázku faktury pomocí Aspose OCR for Java a dokonce představuje **java ocr example**, který vrací OCR text, který můžete předat do vašeho downstream systému.
@@ -240,8 +236,3 @@ Právě jsme prošli, jak **extrahovat text z obrázku** v Javě pomocí Aspose 
 Další kroky? Rozšiřte ROI tak, aby zahrnovala tabulky položek, experimentujte s různými jazykovými nastaveními nebo předejte extrahované řetězce knihovně pro generování PDF s vyhledávatelným obsahem. Možnosti jsou neomezené, když spojíte OCR s moderními Java nástroji.
 
 Máte další otázky ohledně **jak extrahovat text** z jiných typů dokumentů, nebo potřebujete pomoci s nastavením ROI pro neobvyklé rozvržení? Zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

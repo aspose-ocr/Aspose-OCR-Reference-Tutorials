@@ -31,10 +31,6 @@ title: التعرف على النص من الصورة باستخدام Java OCR 
 url: /ar/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Java OCR – دليل كامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكنك لم تكن متأكدًا أي واجهة برمجة تطبيقات Java ستتعامل مع الصور متعددة اللغات؟ لست وحدك—المطورون يواجهون باستمرار مسحًا متعدد اللغات، إيصالات، أو لافتات تتحدى إعداد لغة واحدة.  
@@ -216,8 +212,3 @@ Bonjour le monde!
 - [كيفية استخراج نص الصورة مع اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR – دليل Java OCR كامل](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

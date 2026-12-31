@@ -45,10 +45,6 @@ url: /zh/net/ocr-optimization/preprocessing-filters-for-image/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR 过滤器对图像 OCR 进行预处理（适用于 .NET）
 
 ## 介绍
@@ -187,10 +183,3 @@ A5: 当然！按照教程中的步骤操作，您即可将 Aspose.OCR 无缝集�
 - [从图像提取文本 – 使用 Aspose.OCR for .NET 进行 OCR 优化](/ocr/net/ocr-optimization/)
 - [计算 OCR 图像预处理的倾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [如何设置线程数以提升 .NET 中的 OCR 准确率](/ocr/net/ocr-settings/set-threads-count/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

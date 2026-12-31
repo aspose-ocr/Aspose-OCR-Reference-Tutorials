@@ -66,10 +66,6 @@ title: Aspose OCR와 함께 image to text java 사용 방법 가이드
 url: /ko/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 가이드를 사용한 이미지에서 텍스트로 변환 Java 사용 방법
 
 이미지에서 **텍스트를 읽어야** 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 종종 “이미지를 텍스트로 변환하려면 어떻게 해야 머리카락을 뽑지 않을 수 있을까?”라고 묻습니다. 좋은 소식은 Aspose OCR for Java를 사용하면 **image to text java**를 몇 줄의 코드만으로 구현할 수 있다는 것입니다. 이번 **java OCR tutorial**에서는 PNG 파일을 로드하고 깨끗하고 맞춤법이 교정된 출력을 얻는 전체 과정을 단계별로 살펴봅니다.
@@ -158,7 +154,6 @@ Aspose OCR은 각 페이지를 내부적으로 이미지로 처리하므로 동�
 
 이 코드를 실행하면 **picture** 파일을 **텍스트로 인식**하고, **이미지를 텍스트로 변환**하며, 최종적으로 **PNG**(또는 지원되는 다른 포맷)에서 **OCR을 수행**하면서 모든 결과를 `ocr-output.txt`에 기록합니다.
 
-![read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 [read text from image using Aspose OCR](https://example.com/placeholder-image.png "read text from image using Aspose OCR")
 
 *위 이미지는 사진에서 텍스트를 추출하는 아이디어를 단순히 보여주는 것이며, 실제 OCR 작업은 코드에서 이루어집니다.*
@@ -203,14 +198,9 @@ Aspose OCR for Java를 사용해 **이미지에서 텍스트를 읽는** 전체 
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose  
-
-
-
-
-
+**마지막 업데이트:** 2026-11-04  
+**테스트 환경:** Aspose OCR for Java 24.11  
+**작성자:** Aspose  
 
 ```java
 import com.aspose.ocr.*;
@@ -314,11 +304,3 @@ public class FullOcrDemo {
 - [Java Ocr Example Load Image And Recognize Text With Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
 - [Detect Language Image With Aspose Ocr Java Tutorial](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
 - [Aspose Ocr Java Convert Image To Html Full Step By Step Guid](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

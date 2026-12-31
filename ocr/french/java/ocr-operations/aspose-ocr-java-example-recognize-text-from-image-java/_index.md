@@ -30,10 +30,6 @@ title: 'exemple Aspose OCR Java : reconnaître du texte à partir d''une image'
 url: /fr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # exemple aspose ocr java : reconnaître du texte à partir d'une image java
 
 Vous êtes-vous déjà demandé comment extraire du texte propre et corrigé d’une image bruitée en Java ? **aspose ocr java example** est le raccourci que vous attendiez. Dans ce guide, nous parcourrons un extrait de code complet qui non seulement lit l’image, mais applique également une correction orthographique pour du contenu en anglais.
@@ -187,8 +183,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Jak zlepšit OCR – Kompletní průvodce pro zvýšení přesnosti
 url: /cs/python/general/how-to-improve-ocr-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR – Kompletní průvodce ke zvýšení přesnosti
 
 Už jste se někdy zamýšleli **jak zlepšit OCR**, když výstup vypadá jako zamotaný nepořádek? Nejste v tom sami. Většina vývojářů narazí na problém, když je surový text z obrázku plný překlepů, chybějících znaků nebo podivných zalomení řádků. Dobrá zpráva? Lehký post‑processor může proměnit ten hlučný výpis v čistý, prohledávatelný text, aniž byste museli měnit svůj OCR engine.
@@ -311,11 +307,5 @@ Probrali jsme kompletní, end‑to‑end recept na **jak zlepšit OCR** výsledk
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich vlastních projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Zlepšit přesnost OCR – režim detekce oblastí v OCR](/ocr/hongkong/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

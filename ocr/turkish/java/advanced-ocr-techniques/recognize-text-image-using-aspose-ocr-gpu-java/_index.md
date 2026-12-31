@@ -51,10 +51,6 @@ title: Java'da Aspose OCR GPU ile görüntüden metin çıkarma
 url: /tr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU ile Java'da Görüntüden Metin Çıkarma
 
 Java uygulamasında **görüntüden metin çıkarma** işlemini denediyseniz ve CPU'nun yüksek çözünürlüklü taramalarda zorlandığını gördüyseniz, yalnız değilsiniz. Birçok geliştirici büyük belgeleri işlerken performans darboğazlarıyla karşılaşıyor. Aspose OCR for Java, OCR'yi GPU'da çalıştırmanıza olanak tanıyarak bu engeli ortadan kaldırır ve işleme süresini büyük ölçüde azaltır. Bu öğreticide, lisansı nasıl ayarlayacağınızı, GPU hızlandırmayı nasıl etkinleştireceğinizi ve birden fazla grafik kartı bulunduğunda **gpu cihaz kimliğini ayarlamayı** gösteren tam, çalıştırmaya hazır bir örnek göreceksiniz.
@@ -284,10 +280,3 @@ C: Evet—`OcrResult`, `setIncludeLayout(true)` seçeneği etkinleştirildiğind
 - [GPU Hızlandırmalı Java OCR ile Görüntüden Metin Tanıma](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Java'da OCR için GPU'yu Etkinleştirme ve Görüntüden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Aspose OCR Java ile Görüntüden Metin Çıkarma Hızlı Kılavuz](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

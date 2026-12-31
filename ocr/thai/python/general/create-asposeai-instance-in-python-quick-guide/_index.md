@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: สร้างอินสแตนซ์ AsposeAI ใน Python อย่างง่าย เรียนรู้วิธีตั้งค่าไลบรารี
   Aspose AI ด้วยการตั้งค่าเริ่มต้นและคอลแบ็กการบันทึกข้อมูลแบบเลือกได้
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -55,10 +55,6 @@ tags:
 title: สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มืออย่างรวดเร็ว
 url: /th/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # สร้างอินสแตนซ์ AsposeAI ใน Python – คู่มือสั้น
 
@@ -265,8 +261,3 @@ With Logging health: True
 - [สกัดข้อความจากภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยละเอียด](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีทำ OCR ข้อความในรูปภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [วิธีทำ OCR เอกสาร PDF ด้วย Aspose.OCR สำหรับ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

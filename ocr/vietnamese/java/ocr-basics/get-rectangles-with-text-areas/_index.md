@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -60,12 +60,6 @@ title: Image to Text Java – Chuyển đổi hình ảnh thành văn bản và 
 url: /vi/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Image to Text Java – Chuyển Hình Ảnh Thành Văn Bản và Lấy Các Hình Chữ Nhật Vùng Văn Bản
 
@@ -166,8 +160,6 @@ for (Rectangle r : rectResult) {
 ### Bước 5: Lấy Các Hình Chữ Nhật với Các Vùng Văn Bản
 Lấy các hình chữ nhật bao quanh mỗi đoạn (hoặc các loại vùng khác). Bước này trả về một tập hợp các đối tượng `Rectangle` bao quanh chính xác các khối văn bản được phát hiện, cho phép bạn làm nổi bật hoặc xử lý tiếp các phần riêng lẻ.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Các vấn đề thường gặp & Khắc phục
 
 | Symptom | Likely Cause | Fix |
@@ -208,10 +200,3 @@ Trong **aspose ocr java tutorial** này, bạn đã học cách **convert image 
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/java/ocr-basics/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Chế độ Phát hiện Vùng của Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Chuyển Hình ảnh thành Văn bản trong Java bằng Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

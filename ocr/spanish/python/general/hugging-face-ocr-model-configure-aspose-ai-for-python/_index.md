@@ -33,10 +33,6 @@ title: 'Modelo OCR de Hugging Face: configura Aspose AI para Python'
 url: /es/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modelo OCR de Hugging Face: configurar Aspose AI para Python
 
 Si necesitas trabajar con un modelo OCR de Hugging Face en un proyecto Python, este tutorial te muestra cómo configurar OCR, adjuntar un post‑procesador de corrección ortográfica y liberar los recursos de forma limpia. Verás un ejemplo completo y ejecutable que integra el asistente Aspose AI con el motor OCR.
@@ -48,7 +44,7 @@ La guía también cubre trampas comunes como archivos de modelo ausentes, selecc
 Antes de comenzar, asegúrate de tener:
 
 * Python 3.8 o superior instalado.  
-* Una licencia de Aspose OCR (o una clave de prueba) y el paquete `aspose-ocr` instalado mediante `pip install aspose-ocr`.  
+* Una licencia de Aspose OCR (o una clave de prueba) y el paquete `aspose-ocr` instalado mediante `pip install aspose-ocr-python-net`.  
 * Acceso a internet para la descarga opcional del modelo desde Hugging Face.  
 * Una GPU con soporte CUDA si planeas ejecutar capas en la GPU (opcional).
 
@@ -59,7 +55,7 @@ No necesitas bibliotecas adicionales para el paso de corrección ortográfica po
 Primero instala el SDK y luego importa las clases que gestionan el asistente AI y la configuración del modelo.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python
@@ -222,16 +218,3 @@ A partir de aquí puedes explorar mejoras adicionales como:
 * **Ajuste de rendimiento** – experimentar con diferentes valores de `gpu_layers` o cambiar a un modelo transformer más grande para mayor precisión.
 
 Siéntete libre de adaptar el código a tu propio flujo de trabajo y compartir cualquier mejora que descubras en la sección de comentarios a continuación. ¡Feliz codificación!
-
-## ¿Qué deberías aprender a continuación?
-
-Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
-
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Paso a paso](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a paso](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a paso](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

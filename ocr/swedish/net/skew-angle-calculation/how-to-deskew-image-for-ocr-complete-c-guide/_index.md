@@ -22,10 +22,6 @@ title: Hur man korrigerar bildens lutning för OCR – Komplett C#-guide
 url: /sv/net/skew-angle-calculation/how-to-deskew-image-for-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man räta upp bild för OCR – Komplett C#-guide
 
 Har du någonsin undrat **how to deskew image** filer innan du matar dem till en OCR-motor? Du är inte ensam—de flesta utvecklare stöter på samma hinder när ett skannat foto är lite snett, brusigt eller helt enkelt svårt att läsa. De goda nyheterna? Med Aspose OCR kan du räta upp, rengöra och sedan hämta texten i några rader C#.
@@ -228,8 +224,3 @@ Redo för nästa utmaning? Prova att lägga till ett **language detection**‑st
 Lycka till med kodningen, och må dina bilder alltid vara perfekt raka! 
 
 ![Illustration av ett korrigerat dokument efter deskewing](deskewed_example.png "hur man räta upp bild")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

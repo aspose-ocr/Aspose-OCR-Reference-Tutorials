@@ -81,10 +81,6 @@ title: 如何在 Java 中使用 Aspose OCR 進行圖像文字辨識
 url: /zh-hant/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖像上執行 OCR – 完整 Java 教程
 
 如果您正在尋找一種可靠的方法在 Java 中 **how to perform OCR** 圖像檔案，您已來對地方。使用 Aspose OCR for Java，您只需幾行程式碼即可從圖像資產提取文字，透過自訂字典提升準確度，並啟用拼寫校正以清除雜訊掃描。本教程將逐步說明每個步驟——從載入圖像進行 OCR 到列印校正後的文字——讓您今天即可將圖像轉文字的轉換整合到應用程式中。
@@ -247,8 +243,6 @@ Aspose OCR 可直接處理點陣格式。對於 PDF，需先將每頁提取為�
 **測試環境：** Aspose OCR 24.12 for Java  
 **作者：** Aspose  
 
-
-
 ## 常見問答
 
 **Q: Aspose OCR 是否需要網際網路連線？**  
@@ -301,11 +295,3 @@ public class SpellCorrectDemo {
 - [Perform Ocr On Image With Aspose Ocr Java Step By Step Guide](/ocr/java/advanced-ocr-techniques/perform-ocr-on-image-with-aspose-ocr-java-step-by-step-guide/)
 - [Preprocess Image Ocr In Java Boost Accuracy Extract Text](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How To Enable Gpu For Ocr In Java Recognize Text From Image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

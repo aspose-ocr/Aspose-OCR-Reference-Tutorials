@@ -62,10 +62,6 @@ title: Mengonversi gambar ke HTML dengan Aspose OCR Java – panduan lengkap lan
 url: /id/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi gambar ke HTML dengan Aspose OCR Java – panduan lengkap langkah demi langkah
 
 Pernah membutuhkan untuk **mengonversi gambar ke HTML** sehingga gambar yang dipindai dapat ditampilkan langsung di browser? Mungkin Anda sedang membangun portal manajemen dokumen dan ingin browser menampilkan tata letak yang diekstrak tanpa harus membuat PDF terlebih dahulu. Menurut pengalaman saya, cara tercepat adalah membiarkan mesin OCR Aspose melakukan pekerjaan berat dan meminta output dalam format HTML.  
@@ -328,19 +324,12 @@ Jika Anda mengalami kendala—mungkin paket bahasa yang hilang atau tata letak y
 
 ---
 
-**Last Updated:** 2026-11-04  
-**Tested With:** Aspose.OCR 23.12 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-11-04  
+**Diuji Dengan:** Aspose.OCR 23.12 for Java  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 
 - [Mengonversi Gambar ke Teks dengan Aspose Ocr Java Panduan Langkah demi Langkah](/ocr/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/)
 - [Ekstrak Teks dari Gambar dengan Aspose Ocr Java Panduan](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Contoh Aspose Ocr Java Mengonversi Gambar ke Teks dengan Cepat](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

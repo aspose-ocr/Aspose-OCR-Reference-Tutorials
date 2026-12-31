@@ -22,10 +22,6 @@ title: 'Hướng dẫn OCR C#: Nhận dạng văn bản từ hình ảnh với t
 url: /vi/net/ocr-optimization/c-ocr-tutorial-recognize-text-from-image-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Nhận dạng văn bản từ hình ảnh với tiền xử lý
 
 Bạn đã bao giờ tự hỏi làm thế nào để **nhận dạng văn bản từ hình ảnh** trong một ứng dụng C# mà không phải mất hàng tuần để tinh chỉnh các bộ lọc? Bạn không phải là người duy nhất. Trong **hướng dẫn c# ocr** này, chúng tôi sẽ hướng dẫn một ví dụ hoàn chỉnh, sẵn sàng chạy mà không chỉ đọc văn bản mà còn **tiền xử lý hình ảnh cho OCR** để tăng độ chính xác.
@@ -222,8 +218,3 @@ Trong **hướng dẫn c# ocr** này chúng ta đã bao quát mọi thứ bạn 
 Hãy thoải mái thử nghiệm — thay bộ lọc, điều chỉnh mức độ tương phản, hoặc tích hợp kết quả vào một pipeline dữ liệu lớn hơn. Các khái niệm này áp dụng cho bất kỳ thư viện OCR nào: tiền xử lý thường là yếu tố quyết định giữa một hoá đơn chỉ đọc được một phần và một tài liệu được nắm bắt hoàn hảo.
 
 Có câu hỏi thêm? Có thể bạn muốn biết cách xử lý văn bản viết tay hoặc xử lý hàng nghìn tệp cùng lúc. Hãy để lại bình luận, chúng tôi sẽ khám phá các kịch bản đó cùng bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

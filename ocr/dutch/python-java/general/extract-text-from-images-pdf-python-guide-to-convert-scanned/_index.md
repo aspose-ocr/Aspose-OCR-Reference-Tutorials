@@ -32,10 +32,6 @@ title: Tekst extraheren uit PDF‑afbeeldingen – Python‑gids voor het conver
 url: /nl/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst extraheren uit afbeeldingen PDF – Python-gids om gescande documenten naar tekst te converteren
 
 Heb je ooit **tekst uit afbeeldingen pdf** moeten **extraheren** zonder uren te hoeven overtypen? In deze gids laten we je zien hoe je **gescande documenten naar tekst** kunt **converteren** met een eenvoudige asynchrone OCR-werkstroom in Python.  
@@ -50,8 +46,6 @@ Als je ooit naar een stapel gescande PDF's hebt gekeken en dacht: “Er moet toc
 - Het ophalen van de resultaten, koppelen aan hun bronbestanden, en het afdrukken van nette output.  
 
 **Voorwaarden**: Python 3.8+, een basisbegrip van `asyncio` of `concurrent.futures`, en een OCR‑bibliotheek die een `OcrEngine`‑klasse exposeert die vergelijkbaar is met die in het voorbeeld (bijv. Aspose.OCR, Tesseract‑wrapper, of een aangepaste wrapper). Geen zware installatie vereist—installeer gewoon de bibliotheek en je bent klaar om te gaan.
-
-![tekst extraheren uit afbeeldingen pdf](https://example.com/placeholder.png "Schermafbeelding van OCR-uitvoer – tekst extraheren uit afbeeldingen pdf")
 
 ## Tekst extraheren uit afbeeldingen PDF – OCR-engine instellen
 
@@ -207,11 +201,5 @@ Heb je een variant die je wilt delen—misschien OCR op handgeschreven notities 
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Tekst extraheren uit afbeeldingen met OCR‑bewerking op mappen](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Tekst extraheren uit afbeeldingen met Aspose.OCR – Toegestane tekens](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -15,10 +15,6 @@ url: /hu/net/ocr-optimization/result-correction-with-spell-checking/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR pontosságának javítása helyesírás-ellenőrzéssel a képeken
 
 Amikor Optikai Karakterfelismeréssel (OCR) dolgozol, a legfőbb cél a **OCR pontosságának javítása**, hogy a kinyert szöveg tökéletesen megegyezzen az eredeti képpel. A helytelenül írt szavak gyakori hibaforrást jelentenek, különösen ha a forráskép zajos vagy szokatlan betűtípusokat tartalmaz. Az Aspose.OCR for .NET beépített helyesírás-ellenőrző funkciókat kínál, amelyek nemcsak kijavítják ezeket a hibákat, hanem lehetővé teszik a motor kiterjesztését egyéni szótárakkal. Ebben az útmutatóban megtanulod, hogyan használhatod a helyesírás-ellenőrzést az OCR eredmények javítására, megtekintheted a javítás előtti és utáni kimenetet, és felfedezheted, hogyan szabhatod testre a javítási folyamatot a saját nyelvi igényeidhez.
@@ -168,10 +164,3 @@ A5: Látogasd meg az [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) köz�
 **Utolsó frissítés:** 2026-04-29  
 **Tesztelve a következővel:** Aspose.OCR for .NET latest version  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

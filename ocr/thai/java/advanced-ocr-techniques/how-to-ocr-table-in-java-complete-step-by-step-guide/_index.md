@@ -54,10 +54,6 @@ title: วิธีทำ OCR ตารางใน Java – คู่มือ�
 url: /th/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธี OCR ตารางใน Java – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธี OCR ตาราง** จากเอกสารสแกนโดยไม่ต้องโหลดทั้งหน้าเข้าหน่วยความจำหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่นการประมวลผลใบแจ้งหนี้หรือการย้ายข้อมูลจาก PDF เก่า—เพียงส่วนตารางที่สำคัญ ส่วนที่เหลือเป็นเพียงเสียงรบกวน  
@@ -235,17 +231,10 @@ public class TableOcrDemo {
 
 ![ตัวอย่างการ OCR ตาราง](ocr-table-diagram.png "ตัวอย่างการ OCR ตาราง")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [วิธีการจดจำสี่เหลี่ยมหน้าเพื่อ OCR Text Recognition ใน Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

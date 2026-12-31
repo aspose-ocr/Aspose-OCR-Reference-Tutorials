@@ -24,10 +24,6 @@ title: Vytvořit prohledávatelný PDF z obrázku pomocí Java OCR
 url: /cs/java/ocr-operations/create-searchable-pdf-from-image-with-java-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku pomocí Java OCR
 
 Už jste někdy potřebovali **vytvořit prohledávatelný PDF** ze skenované faktury, ale nevedeli jste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když chtějí mít PDF, které lze skutečně prohledávat. Dobrá zpráva? S Aspose OCR pro Java můžete **převést obrázek na PDF**, spustit OCR za běhu a získat úhledný prohledávatelný soubor během několika řádků kódu.
@@ -189,8 +185,3 @@ Všechny tyto rozšíření stále vycházejí ze základních konceptů, které
 Prošli jsme kompletním, spustitelným příkladem, který ukazuje, jak **create searchable PDF** z obrázku pomocí Aspose OCR pro Java. Kroky zahrnují inicializaci enginu, volitelné nastavení jazyka (odpověď na „how to set language“), načtení obrázku, provedení OCR, uložení prohledávatelného PDF a volitelně extrakci čistého textu. Také jsme pokryli zpracování více stránek, časté úskalí a nápady na další automatizaci.
 
 Vyzkoušejte to na vlastních účtech, smlouvách nebo rukopisných poznámkách — přeměňte statické obrázky na plně prohledávatelné dokumenty během několika sekund. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

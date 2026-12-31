@@ -24,10 +24,6 @@ title: Hoe OCR op facturen uit te voeren – Tekst uit afbeelding halen met Pyth
 url: /nl/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op facturen – Tekst uit afbeelding halen met Python
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt uitvoeren op een gescande factuur en schone, doorzoekbare tekst kunt krijgen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de ruwe OCR‑uitvoer vol staat met spelfouten, gebroken regeleinden en ontbrekende interpunctie. In deze tutorial lopen we een full‑stack oplossing door die niet alleen **tekst uit afbeelding** extraheert, maar ook **OCR‑nauwkeurigheid verbetert** door post‑processing met een Aspose AI‑model.
@@ -48,7 +44,7 @@ Voordat we **afbeelding kunnen laden voor OCR**, moeten we ervoor zorgen dat de 
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Als je GPU‑versnelling wilt gebruiken, installeer dan `torch` met CUDA‑ondersteuning (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -302,8 +298,3 @@ We hebben behandeld **hoe je OCR uitvoert** op facturen, van het laden van de af
 Probeer het met een paar verschillende factuur‑lay-outs—misschien een handgeschreven bon of een gescande overeenkomst. dezelfde pipeline past zich met minimale aanpassingen aan, wat bewijst dat een goed gestructureerde OCR + AI‑combinatie een veelzijdig hulpmiddel is voor elk document‑automatiseringsproject.
 
 Als je deze gids nuttig vond, overweeg dan om hem te delen met teamgenoten of de repository die de Aspose‑pakketten host een ster te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

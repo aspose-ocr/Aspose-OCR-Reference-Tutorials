@@ -24,10 +24,6 @@ title: Extraer texto de encabezado con OCR usando Python Aspose OCR – Guía pa
 url: /es/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer Texto de Encabezado OCR – Tutorial Completo de Python Aspose OCR
 
 ¿Alguna vez necesitaste **extraer texto de encabezado OCR** de una factura escaneada pero no querías procesar toda la página? No eres el único. En muchos flujos de trabajo reales, el encabezado contiene la información más crítica —número de factura, fecha, nombre del proveedor—, por lo que extraerlo rápidamente puede ahorrar mucho trabajo posterior.
@@ -60,7 +56,7 @@ Al final podrás insertar este código en cualquier proyecto que necesite **extr
 Primero, agrega la biblioteca a tu entorno. El paquete oficial es `aspose-ocr`. Ejecuta esto una vez:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Si estás usando un entorno virtual (altamente recomendado), actívalo antes de instalar. Esto asegura que el paquete no entre en conflicto con otros proyectos.
@@ -242,8 +238,3 @@ Ahora tienes una guía **completa y digna de citar** para **extraer texto de enc
 A continuación, podrías explorar **extraer texto de áreas específicas** para otras zonas como pies de página o líneas de detalle, o combinar este enfoque con un convertidor de PDF a imagen para automatizar pipelines de documentos completos. Las posibilidades son infinitas—solo recuerda mantener tus coordenadas de ROI precisas y tus imágenes en alta resolución.
 
 ¿Tienes un diseño complicado? Compártelo en los comentarios y ajustaremos la ROI juntos. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

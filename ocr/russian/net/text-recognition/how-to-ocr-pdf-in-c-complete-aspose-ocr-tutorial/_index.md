@@ -22,10 +22,6 @@ title: Как выполнить OCR PDF в C# – Полный учебник 
 url: /ru/net/text-recognition/how-to-ocr-pdf-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознать PDF – Полный учебник Aspose OCR для C#
 
 Задумывались ли вы когда‑нибудь **как распознать PDF** файлы, когда встроенный текстовый слой отсутствует или повреждён? Возможно, у вас есть огромная электронная книга, и вам нужно **извлечь текст из PDF** без ручного копирования каждой страницы. В этом учебнике мы пройдём практическое решение, которое делает именно это, используя Aspose OCR для C#. К концу вы сможете **выполнять OCR PDF** на любом документе — большом или маленьком — и получить чистый, индексируемый текст.
@@ -220,8 +216,3 @@ dotnet run > extracted_text.txt
 Попробуйте это на своих PDF, настройте список страниц и посмотрите, как быстро можно превратить нечитаемые сканы в индексируемый текст. Приятного кодирования!
 
 ![как распознать pdf](/images/how-to-ocr-pdf.png "как распознать PDF – пример Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Выполните OCR PDF с помощью Python — узнайте, как загрузить PDF для OCR,
   извлечь текст со страниц PDF и эффективно просмотреть распознанный текст.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -49,10 +49,6 @@ tags:
 title: Выполнить OCR в PDF с помощью Python – Полное руководство
 url: /ru/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Выполнить OCR на PDF с помощью Python – Полное руководство
 
@@ -302,8 +298,3 @@ Recitals: Whereas, the parties desire to ...
 - [Как выполнить OCR PDF в .NET с помощью Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Как извлечь текст из изображения из потока с помощью Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Как извлечь текст из изображения по URL с помощью Aspose.OCR для Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

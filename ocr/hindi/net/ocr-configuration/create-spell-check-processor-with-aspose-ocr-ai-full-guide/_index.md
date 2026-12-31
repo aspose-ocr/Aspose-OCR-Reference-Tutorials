@@ -65,10 +65,6 @@ title: Aspose OCR AI के साथ स्पेल चेक प्रोस�
 url: /hi/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI के साथ Spell Check Processor बनाएं – पूर्ण गाइड
 
 क्या आपको कभी अपने OCR पाइपलाइन के लिए **spell check processor** बनाने की ज़रूरत पड़ी लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं। कई दस्तावेज़‑ऑटोमेशन प्रोजेक्ट्स में कच्चा OCR आउटपुट टाइपो से भरा होता है, और उन्हें मैन्युअल रूप से ठीक करना ऑटोमेशन का उद्देश्य नष्ट कर देता है।
@@ -300,8 +296,6 @@ This is an example
 
 यदि मॉडल को डाउनलोड करना पड़ा, तो आप एक छोटा लॉग लाइन देखेंगे जैसे:
 
-
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -309,8 +303,3 @@ This is an example
 - [इमेज में Spell Checking के साथ OCR सटीकता बढ़ाएँ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ इमेज टेक्स्ट निकालें (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET के लिए Aspose.OCR से इमेज से टेक्स्ट निकालने का तरीका](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

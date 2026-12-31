@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Reconheça texto de imagem rapidamente aprendendo como carregar a imagem
   para OCR e extrair dados de uma região específica. Siga este guia prático.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -23,10 +23,6 @@ tags:
 title: Reconhecer texto a partir de imagem – Tutorial de OCR em Python passo a passo
 url: /pt/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconhecer texto de imagem – Guia Completo de OCR em Python
 
@@ -199,8 +195,3 @@ Em seguida, você pode explorar:
 - Migrar para um serviço de OCR baseado em nuvem (Google Vision, Azure Computer Vision) quando precisar de maior confiabilidade em escala.
 
 Teste, ajuste as coordenadas do retângulo para combinar com seus próprios formulários e veja a automação assumir. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

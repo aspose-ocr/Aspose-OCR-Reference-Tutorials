@@ -48,10 +48,6 @@ title: Cara OCR PDF di Python – Membuat PDF yang Dapat Dicari dari Gambar
 url: /id/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF – Mengubah Gambar Pindai menjadi PDF yang Dapat Dicari
 
 Pernah bertanya-tanya **cara OCR PDF** ketika yang Anda miliki hanya gambar pindai dari faktur atau kwitansi? Anda tidak sendirian. Di banyak kantor, dokumen masuk datang sebagai PNG atau JPEG datar, dan langkah selanjutnya—membuat konten tersebut dapat dicari—terasa seperti kotak hitam.  
@@ -277,18 +273,10 @@ Singkatnya, Anda kini tahu **cara OCR PDF** dengan mengubah gambar sederhana men
 
 Cobalah dengan faktur, kwitansi, atau kontrak pindai Anda sendiri. Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi SDK—biasanya penuh dengan contoh tambahan. Selamat coding, dan nikmati kemampuan baru untuk membuat gambar apa pun langsung dapat dicari! 
 
-![Contoh Cara OCR PDF yang menampilkan gambar asli dan lapisan PDF yang dapat dicari](placeholder.png "Contoh Cara OCR PDF")
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Mengenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [Mengonversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Tanulja meg, hogyan hajtson végre OCR-t egy képen, és hogyan nyerjen
   ki szöveget koordinátákkal a strukturált OCR felismerés segítségével. Lépésről lépésre
   Python kód is mellékelve.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -23,10 +23,6 @@ tags:
 title: Képen OCR futtatása – Teljes útmutató a strukturált szövegkivonáshoz
 url: /hu/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Futtass OCR-t képen – Teljes útmutató a strukturált szövegkivonáshoz
 
@@ -248,8 +244,3 @@ Most már egy szilárd, önálló megoldásod van a **OCR futtatására képen**
 Mi a következő? Próbáld ki a `aocr` motort egy másik könyvtárral (Tesseract, EasyOCR), és nézd meg, hogyan különböznek a strukturált kimeneteik. Kísérletezz különböző utófeldolgozási stratégiákkal, például helyesírás‑ellenőrzéssel vagy egyedi regex‑szűrőkkel, hogy növeld a pontosságot a saját területedhez. Ha nagyobb csővezetéket építesz, fontold meg a `(text, bounds)` párok adatbázisba való tárolását későbbi elemzésekhez.
 
 Boldog kódolást, és legyenek a OCR projektjeid mindig pontosak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

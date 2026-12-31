@@ -25,10 +25,6 @@ title: Cách đọc biên lai trong C# – Hướng dẫn đầy đủ để tr�
 url: /vi/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Hóa Đơn trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to read receipt** ảnh một cách lập trình chưa? Có thể bạn đang xây dựng một ứng dụng theo dõi chi phí và cần trích xuất các mục chi từ một bức ảnh hóa đơn tạp hóa. Theo kinh nghiệm của tôi, điểm đau lớn nhất là biến JPEG mờ thành dữ liệu có cấu trúc mà bạn thực sự có thể sử dụng. Tin tốt là gì? Chỉ với vài dòng C# và Aspose OCR, bạn có thể **extract text from image**, sau đó **convert image to JSON** một cách gần như kỳ diệu.
@@ -270,8 +266,3 @@ Các bước tiếp theo bạn có thể khám phá:
 - **Thay Aspose OCR** bằng engine khác (Tesseract, Microsoft Azure OCR) nếu lo ngại về giấy phép—chỉ cần giữ nguyên mẫu “load image file C#”.
 
 Hãy thoải mái thử nghiệm, phá vỡ, và quay lại đây để làm mới kiến thức. Nếu gặp khó khăn, cộng đồng (và các diễn đàn Aspose) là nơi tuyệt vời để đặt câu hỏi. Chúc lập trình vui vẻ, và tận hưởng việc biến những tờ hóa đơn giấy thành dữ liệu sạch, có thể tìm kiếm được!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

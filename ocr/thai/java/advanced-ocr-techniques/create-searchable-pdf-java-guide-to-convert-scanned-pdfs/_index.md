@@ -72,10 +72,6 @@ title: สร้าง searchable PDF – คู่มือ Java เพื่�
 url: /th/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้ – คู่มือ Java สำหรับแปลง PDF ที่สแกน
 
 เคยต้อง **สร้าง PDF ที่ค้นหาได้** จากกองเอกสารสแกนหรือไม่? มันเป็นปัญหาที่พบบ่อย—PDF ของคุณดูดีแต่คุณไม่สามารถกด *Ctrl + F* เพื่อค้นหาอะไรได้เลย ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ Java และ Aspose OCR คุณสามารถเปลี่ยน PDF ที่เป็นภาพอย่างเดียวให้กลายเป็นไฟล์ที่ค้นหาได้เต็มรูปแบบ, **แปลง PDF ที่สแกน** เป็นข้อความ, และแม้กระทั่งลดขนาดผลลัพธ์โดย **บีบอัดภาพ PDF**  
@@ -111,8 +107,6 @@ Aspose OCR รองรับ **กว่า 50 ภาษา**, สามา�
 - IDE หรือโปรแกรมแก้ไขข้อความที่คุณถนัด (IntelliJ, VS Code, Eclipse…)  
 
 ไม่มีเฟรมเวิร์กหนัก, ไม่มีบริการภายนอก—แค่ Java แท้และ JAR ของบุคคลที่สามเดียว.
-
-![สร้าง PDF ที่ค้นหาได้ ตัวอย่าง](placeholder-image.png "ภาพประกอบของ PDF ที่ค้นหาได้ที่สร้างจากเอกสารสแกน")
 
 [สร้าง PDF ที่ค้นหาได้ ตัวอย่าง](placeholder-image.png "ภาพประกอบของ PDF ที่ค้นหาได้ที่สร้างจากเอกสารสแกน")
 
@@ -289,11 +283,3 @@ Java’s NIO ทำให้การเขียนอาร์เรย์ไ�
 - [สกัดและจดจำข้อความ PDF ด้วย Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [บีบอัดภาพ PDF ด้วย Java Full Batch OCR ไปยังคู่มือ PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [สร้าง OCR Engine Java จดจำข้อความจากภาพขนาดใหญ่](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

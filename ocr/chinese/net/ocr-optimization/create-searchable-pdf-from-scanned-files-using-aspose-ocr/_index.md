@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 将扫描文件转换为可搜索的 PDF
 url: /zh/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 从扫描文件创建可搜索的 PDF
 
 是否曾需要从一堆扫描文档**create searchable PDF**，但不知从何入手？你并不孤单——许多开发者在构建文档管理流水线时都会遇到这个难题。好消息是？使用 Aspose OCR，你可以**convert scanned PDF**，加入 OCR，并仅用几行 C# 代码微调图像质量。
@@ -221,8 +217,3 @@ A: 在加载 PDF 后调用 `ocrEngine.ExtractText();`。它返回一个纯文本
 如果遇到问题或发现巧妙的改进，欢迎留言。祝编码愉快，尽情享受即时可搜索的 PDF 吧！
 
 ![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

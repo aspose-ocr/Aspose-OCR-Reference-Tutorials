@@ -39,10 +39,6 @@ title: Create a custom OCR post‑processor in Python with Aspose AI
 url: /python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a custom OCR post‑processor in Python with Aspose AI
 
 If you need to **create custom OCR post‑processor** logic in Python, this guide shows you exactly how to do it with Aspose OCR AI. You’ll see how to enable automatic model download, define a post‑processor function, register it, and run the enhanced OCR workflow.
@@ -54,7 +50,7 @@ A typical OCR pipeline returns raw text that often requires cleanup—spell‑ch
 Before writing any code, install the official Aspose OCR AI package from PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 The package includes the `AsposeAI` class, which handles model management and provides a hook for custom post‑processing.
@@ -203,17 +199,8 @@ These extensions build on the same `Aspose OCR AI` foundation you’ve just set 
 
 *Happy coding! If you found this tutorial helpful, consider sharing it with teammates or starring the Aspose OCR repository on GitHub.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [How to Log AI with Aspose OCR – Custom Logger Example](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [OCR Post Processing – Get Character Choices](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

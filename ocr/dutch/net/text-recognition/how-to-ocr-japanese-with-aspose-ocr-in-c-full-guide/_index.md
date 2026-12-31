@@ -24,10 +24,6 @@ title: Hoe Japanse tekst OCR'en met Aspose OCR in C# – Volledige gids
 url: /nl/net/text-recognition/how-to-ocr-japanese-with-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR Japans met Aspose OCR in C# – Complete tutorial
 
 Heb je je ooit afgevraagd **hoe je Japans OCR** toepast wanneer een bord, bon of screenshot op je bureau belandt? Je bent niet de enige; veel ontwikkelaars lopen tegen dit obstakel aan bij het bouwen van meertalige apps. In deze gids laten we je precies zien **hoe je Japans OCR** toepast, Japans tekst uit een afbeelding haalt, en die afbeelding omzet in doorzoekbare strings — allemaal met een paar regels C#.
@@ -164,8 +160,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 Je hebt nu een volledige, productieklare oplossing voor **hoe je Japans OCR** toepast met Aspose OCR in C#. Door de vijf stappen te volgen — de engine maken, Japanse ondersteuning inschakelen, de afbeelding laden, OCR uitvoeren en de tekst weergeven — kun je **japanse tekst extraheren**, **afbeelding naar tekst converteren** en **japanse tekens lezen** met slechts een paar regels code. Voel je vrij om te experimenteren met batch‑verwerking, pre‑processing tricks of meertalige ondersteuning om de oplossing af te stemmen op jouw specifieke project.
 
 Veel programmeerplezier, en moge je volgende app moeiteloos elk Japans bord herkennen dat je erin gooit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

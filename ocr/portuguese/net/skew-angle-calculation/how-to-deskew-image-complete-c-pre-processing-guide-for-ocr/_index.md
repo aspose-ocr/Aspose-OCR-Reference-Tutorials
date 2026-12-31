@@ -25,10 +25,6 @@ title: Como desinclinar a imagem – Guia completo de pré‑processamento em C#
 url: /pt/net/skew-angle-calculation/how-to-deskew-image-complete-c-pre-processing-guide-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # como corrigir inclinação de imagem – Guia completo de pré‑processamento C# para OCR
 
 Já se perguntou **como corrigir inclinação de imagem** antes de enviá‑las para um mecanismo de OCR? Você não está sozinho. Em muitos cenários reais—contratos escaneados, recibos ou fotocópias antigas—o texto está em um leve ângulo, a foto parece granulada e o contraste está irregular. A boa notícia? Algumas linhas de código C# podem endireitar essa inclinação, remover o ruído da imagem e melhorar o contraste, proporcionando uma base sólida para o seu OCR.
@@ -223,8 +219,3 @@ Acabamos de cobrir **como corrigir inclinação de imagem** em C# enquanto simul
 Pronto para o próximo passo? Experimente substituir o `ContrastFilter` por um `BinarizeFilter` para ver como a conversão binária (preto‑e‑branco) afeta seus resultados, ou experimente o `ResizeFilter` para alimentar uma imagem de resolução maior ao motor. O mesmo padrão se aplica independentemente dos filtros escolhidos, então você tem uma base flexível para todos os seus futuros projetos de OCR.
 
 Tem dúvidas sobre manipulação de PDFs, OCR multilíngue ou integração em uma API ASP.NET? Deixe um comentário abaixo, e boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

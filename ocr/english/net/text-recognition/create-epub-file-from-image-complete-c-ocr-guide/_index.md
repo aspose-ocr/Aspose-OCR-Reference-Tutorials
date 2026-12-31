@@ -23,10 +23,6 @@ title: Create EPUB File from Image – Complete C# OCR Guide
 url: /net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create EPUB File from Image – Complete C# OCR Guide
 
 Ever needed to **create EPUB file** from a scanned picture but weren't sure where to start? You're not the only one; developers constantly ask, “How do I turn a JPEG of a page into a proper e‑book?”  
@@ -295,8 +291,3 @@ We’ve just shown how to **create EPUB file** from a single image using C#. By 
 Ready for the next challenge? Try adding a cover image, experiment with different OCR languages, or integrate this logic into an ASP.NET API so users can upload pictures and receive EPUBs on the fly. The possibilities for **convert image to epub** are practically endless—go ahead and build something awesome.
 
 Happy coding, and may your e‑books always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

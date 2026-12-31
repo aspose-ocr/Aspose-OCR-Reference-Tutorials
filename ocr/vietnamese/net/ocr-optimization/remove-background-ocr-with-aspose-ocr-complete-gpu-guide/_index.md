@@ -21,10 +21,6 @@ title: Xóa nền OCR bằng Aspose OCR – Hướng dẫn GPU toàn diện
 url: /vi/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remove background ocr với Aspose OCR – Hướng dẫn GPU hoàn chỉnh
 
 Bạn có bao giờ tự hỏi cách **remove background ocr** khi cần trích xuất văn bản từ một bản quét nhiễu không? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, nền hỗn độn làm cho kết quả OCR gần như không đọc được, và quy trình chỉ dùng CPU thường chậm chạp. Hướng dẫn này sẽ cho bạn một cách nhanh, sử dụng GPU để *remove background ocr* và lấy văn bản sạch từ hình ảnh.
@@ -206,8 +202,3 @@ Lưu ảnh đã tiền xử lý ra đĩa bằng `ocrEngine.SavePreprocessedImage
 Bạn vừa thành thạo **remove background ocr** bằng Aspose OCR trên GPU. Bằng cách chọn thiết bị GPU phù hợp, cấu hình pipeline **preprocess image ocr** mục tiêu, và thực hiện bước nhận dạng, bạn có thể đáng tin cậy **extract text image** dữ liệu từ các bản quét nhiễu. Ví dụ hoàn chỉnh, có thể chạy được ở trên cung cấp nền tảng vững chắc để xây dựng các pipeline xử lý tài liệu lớn hơn, dù bạn đang xử lý hợp đồng, hoá đơn, hay ảnh lưu trữ.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp cách này với công cụ chuyển đổi PDF của Aspose để OCR toàn bộ danh mục PDF, hoặc thử nghiệm các luồng GPU song song để đạt tốc độ xử lý lớn. Không giới hạn—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

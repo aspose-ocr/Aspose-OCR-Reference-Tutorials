@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Python OCR का उपयोग करके छवि से तालिकाएँ निकालें और छवि को स्प्रेडशीट
   में बदलें। जानें कि OCR के लिए छवि कैसे लोड करें, तालिकाएँ पढ़ें और तालिका डेटा
   निकालें।
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -22,10 +22,6 @@ tags:
 title: छवि से तालिकाएँ निकालें – चरण‑दर‑चरण OCR गाइड
 url: /hi/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेबल निकालें – पूर्ण OCR ट्यूटोरियल
 
@@ -256,8 +252,3 @@ Row2Col1   Row2Col2   Row2Col3
 अगला क्या? OCR इंजन को एक PDF पेज इमेज के रूप में फीड करने की कोशिश करें, या विभिन्न भाषाओं और फ़ॉन्ट्स के साथ प्रयोग करें। आप DataFrames को सीधे डेटाबेस या रिपोर्टिंग टूल में भी पाइप कर सकते हैं—आपकी कल्पना ही सीमा है।
 
 यदि आपको यह गाइड उपयोगी लगा, तो इसे साझा करने, SDK वाले रिपॉज़िटरी को स्टार देने, या अपने ट्रिक्स के साथ टिप्पणी छोड़ने में संकोच न करें। कोडिंग का आनंद लें, और आपकी टेबल्स हमेशा सही ढंग से पार्स हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

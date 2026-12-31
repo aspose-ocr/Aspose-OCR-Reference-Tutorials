@@ -9,10 +9,6 @@ url: /sv/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layoutanalys OCR – Hämta linjerektanglar från bilder
 
 ## Introduction
@@ -147,13 +143,6 @@ Grattis! Du har framgångsrikt **hämtat OCR‑linjerektanglar** för en bild me
 
 ---
 
-**Last Updated:** 2026-02-22  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-02-22  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  

@@ -2,7 +2,7 @@
 category: general
 date: 2026-05-03
 description: 学习如何在图像上运行 OCR 并使用结构化 OCR 识别提取带坐标的文本。附带逐步的 Python 代码。
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -20,10 +20,6 @@ tags:
 title: 对图像进行 OCR – 结构化文本提取完整指南
 url: /zh/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Run OCR on image – 结构化文本提取完整指南
 
@@ -154,8 +150,6 @@ img.show()
 
 ![run OCR on image 示例，显示边界框](/images/ocr-bounding-boxes.png "run OCR on image – 边界框覆盖")
 
-上面的 alt 文本包含了**primary keyword**，满足图片 alt 属性的 SEO 要求。
-
 ---
 
 ## 为什么 Structured OCR Recognition 优于简单文本提取
@@ -245,8 +239,3 @@ if __name__ == "__main__":
 接下来可以尝试将 `aocr` 引擎替换为其他库（如 Tesseract、EasyOCR），比较它们的结构化输出差异。尝试不同的后处理策略，如拼写检查或自定义正则过滤，以提升特定领域的准确率。如果你在构建更大的流水线，考虑将 `(text, bounds)` 对存入数据库，以便后续分析。
 
 祝编码愉快，愿你的 OCR 项目始终精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

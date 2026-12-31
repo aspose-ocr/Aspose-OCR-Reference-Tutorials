@@ -24,10 +24,6 @@ title: jak provést OCR arabského a hindského textu pomocí Aspose OCR
 url: /cs/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak OCR-ovat arabský a hindský text pomocí Aspose OCR
 
 Už jste se někdy zamysleli nad tím, **jak OCR-ovat arabské** znaky, které běží zprava doleva, a zároveň získat hindské glyfy z účtenky? Nejste sami. Mnoho vývojářů narazí na stejný problém, když potřebují **rozpoznat arabský text** a **rozpoznat hindský text** ve stejném pracovním postupu.  
@@ -177,8 +173,3 @@ From here you might explore:
 * **Hybrid language detection** – poslat surový bitmap do modelu pro detekci jazyka před výběrem enumu.  
 
 Vyzkoušejte to, upravte kroky předzpracování a uvidíte, jak rychle se přesnost OCR zvyšuje. Pokud narazíte na nějaké problémy, dejte
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

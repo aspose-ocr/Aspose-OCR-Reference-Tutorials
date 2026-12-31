@@ -54,10 +54,6 @@ title: Hogyan végezzünk kötegelt OCR-t az Aspose OCR GPU-val C#-ban, .NET has
 url: /hu/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t az Aspose OCR GPU-val C#-ban .NET használatával
 
 Ha gyorsan kell **kötegelt OCR-t** végezni több száz beolvasott oldalon, az Aspose OCR GPU motor egy gyors, megbízható módot biztosít a szöveg felismerésére képekből és TIFF fájlokból egyetlen futtatás során. Ebben az útmutatóban megmutatjuk, hogyan állítsunk be egy .NET projektet, engedélyezzük a GPU gyorsítást, és dolgozzuk fel egy teljes mappában lévő képeket anélkül, hogy saját magunknak egy sor sablonkódot kellene írni.
@@ -226,9 +222,9 @@ Készen állsz a következő kihívásra? Próbáld meg kombinálni az OCR szöv
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
-**Author:** Aspose  
+**Utolsó frissítés:** 2026-09-13  
+**Tesztelve:** Aspose.OCR 24.5 for .NET (CPU & GPU packages)  
+**Szerző:** Aspose  
 
 ```
 C:\OCR\Input\doc1.tif: The quick brown fox jumps over the laz...
@@ -280,8 +276,3 @@ class GpuBatchDemo
 
 - [Hogyan használjuk az OCR-t C#-ban a képek szövegének kinyeréséhez GPU gyorsítással](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Szöveg felismerése képről az Aspose OCR GPU gyorsított C#-ban](/ocr/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

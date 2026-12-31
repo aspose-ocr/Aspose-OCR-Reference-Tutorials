@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: OCRを使用してPDFテキストを抽出する方法。PDFを画像として読み込み、PDFテキストを認識し、シンプルなPython例でPDFからテキストを抽出する方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -20,10 +20,6 @@ tags:
 title: OCRでPDFテキストを抽出する方法 – 完全ステップバイステップガイド
 url: /ja/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCRでPDFテキストを抽出する方法 – 完全ステップバイステップガイド
 
@@ -217,8 +213,3 @@ python extract_pdf_ocr.py
 ![PDF抽出例](images/ocr_flowchart.png){alt="PDF抽出ワークフローダイアグラム"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

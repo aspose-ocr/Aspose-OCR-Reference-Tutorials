@@ -63,10 +63,6 @@ title: Cara meningkatkan OCR – pra-pemrosesan gambar untuk OCR di Java dengan 
 url: /id/java/advanced-ocr-techniques/preprocess-image-for-ocr-complete-java-guide-to-boost-contra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra-pemrosesan gambar untuk OCR – panduan lengkap Java
 
 Pernah membutuhkan untuk **preprocess image for OCR** tetapi tidak yakin pengaturan mana yang benar‑benar berpengaruh? Anda tidak sendirian. Kebanyakan pengembang melemparkan gambar ke mesin OCR dan berharap keajaiban terjadi, hanya untuk mendapatkan output yang berantakan. Dalam tutorial ini kami akan membahas contoh praktis, end‑to‑end yang **meningkatkan kontras gambar**, menyesuaikan **contrast level**, dan akhirnya **recognizes text from image** menggunakan Aspose OCR untuk Java.
@@ -270,10 +266,3 @@ Jalankan kode tersebut, sesuaikan **contrast level**, dan saksikan akurasi menin
 - [Ekstrak Teks Dari Gambar Dengan Panduan Aspose Ocr Java](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
 - [Mengenali Gambar Teks Menggunakan Aspose Ocr Gpu Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Buat Ocr Engine Java Mengenali Teks Dari Gambar Besar](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

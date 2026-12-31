@@ -23,10 +23,6 @@ title: Hogyan vonjunk ki OCR‑szöveget C#‑ban – Teljes lépésről‑lép�
 url: /hu/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan vonjunk ki OCR szöveget C#‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan vonjunk ki OCR**-t egy beolvasott űrlapról anélkül, hogy órákat töltenél egyedi elemzők írásával? Nem vagy egyedül. Sok valós projektben—gondolj csak a számlafeldolgozásra, útlevélolvasásra vagy régi archívumok digitalizálására—szükséged van egy megbízható módra, hogy szöveget nyerj ki egy képfájlból. A jó hír? Az Aspose.OCR segítségével mindezt csak néhány C# sorral megteheted.
@@ -232,10 +228,3 @@ Most megtanultad, **hogyan vonjunk ki OCR** szöveget egy képből C#‑ban. Az 
 Készen állsz a következő lépésre? Próbáld meg egy köteg beolvasott számlát betáplálni ugyanabba a folyamatba, kísérletezz különböző nyelvi csomagokkal, vagy integráld a JSON kimenetet egy kereshető adatbázisba. A határ a csillagos ég, és a kód, amit most írtál, a kiindulópont.
 
 Ha hasznosnak találtad ezt az útmutatót, nyugodtan oszd meg a csapattagokkal, csillagozd meg a repót, vagy hagyj egy megjegyzést a saját OCR sikertörténeteiddel. Boldog kódolást! 
-
-![hogyan vonjunk ki OCR példa](https://example.com/ocr-demo.png "hogyan vonjunk ki OCR példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

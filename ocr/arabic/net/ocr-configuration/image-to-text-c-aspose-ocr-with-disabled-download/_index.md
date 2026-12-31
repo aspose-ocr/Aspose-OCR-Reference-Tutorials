@@ -48,10 +48,6 @@ title: تحويل الصورة إلى نص C# – Aspose OCR مع تعطيل ا�
 url: /ar/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصورة إلى نص C# – دليل Aspose OCR الكامل
 
 هل حاولت يومًا تحويل صورة ممسوحة ضوئيًا إلى نص قابل للتحرير باستخدام **image to text c#**، فقط لتواجه مشكلة عندما تحاول المكتبة تنزيل حزم اللغات تلقائيًا؟ لست وحدك. في العديد من بيئات الإنتاج، سترغب في الحفاظ على العمل دون اتصال—بدون استدعاءات شبكة مفاجئة، دون تأخير مخفي. لهذا السبب يوضح لك هذا الدليل بالضبط كيفية **load image OCR**، وإيقاف ميزة **disable automatic download**، وأخيرًا **extract Cyrillic text** باستخدام Aspose OCR.  
@@ -231,8 +227,3 @@ namespace ImageToTextDemo
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

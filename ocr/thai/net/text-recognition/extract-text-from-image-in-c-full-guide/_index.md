@@ -19,10 +19,6 @@ title: สกัดข้อความจากภาพใน C# – คู�
 url: /th/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดข้อความจากรูปภาพใน C# – คู่มือเต็ม
 
 ต้องการ **สกัดข้อความจากรูปภาพ** อย่างรวดเร็วและเชื่อถือได้หรือไม่? ด้วย Aspose OCR คุณทำได้เช่นนั้นในไม่กี่บรรทัดของ C#  
@@ -272,8 +268,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -21,10 +21,6 @@ title: OCRでPDFからテキストを抽出 – 完全なPythonガイド
 url: /ja/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからテキストを抽出する OCR – 完全な Python ガイド
 
 PDF が単なるスキャン画像だったことがありますか？その壁にぶつかっているのはあなただけではありません。実務で受け取る PDF の多くは画像のみで、単純に「PDF を読む」だけでは何も取得できません。そこで OCR が登場し、今回は Aspose OCR for Python を使って **PDF からテキストを抽出する方法** を詳しくご紹介します。
@@ -41,8 +37,6 @@ PDF が単なるスキャン画像だったことがありますか？その壁�
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "extract text from pdf")
-
 *画像代替テキスト: “Python で Aspose OCR エンジンを使用して PDF からテキストを抽出”*
 
 ## Step 1 – Install and Import Aspose OCR
@@ -50,7 +44,7 @@ PDF が単なるスキャン画像だったことがありますか？その壁�
 コードを実行する前にライブラリが必要です。Aspose OCR は純粋な Python の wheel として提供されているので、`pip` コマンド一つで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 次にモジュールをインポートします。インポート行は `aspose.ocr as aocr` のように見えるかもしれませんが、名前空間をすっきり保つための書き方です。
@@ -203,7 +197,7 @@ if __name__ == "__main__":
 |----------|--------|
 | *What if my PDF is password‑protected?* | Call `ocr_engine.load_image("file.pdf", password="secret")`. The engine will decrypt before rasterizing. |
 | *Can I process multiple PDFs in a batch?* | Absolutely. Wrap the `extract_words` call in a loop over a list of file paths. |
-| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Do I need to install additional language packs?* | For non‑English PDFs, install the appropriate language pack (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *How do I improve low confidence scores?* | Preprocess the PDF pages (increase DPI, apply binarization) before loading, or enable `ocr_engine.image_preprocessing = True`. |
 
 ## Next Steps – Going Beyond Basic Extraction
@@ -224,8 +218,3 @@ if __name__ == "__main__":
 本稿では、Aspose OCR を用いた Python での **PDF からテキストを抽出** のエンドツーエンドソリューションを解説しました。PDF を OCR 用にロードし、構造化認識を実行し、ページ・ブロック・行・単語を順に走査することで、単なるテキストだけでなく単語ごとの信頼度も取得できます。これは品質管理に不可欠です。
 
 スクリプトを自由にカスタマイズしたり、前処理を追加したり、より大規模なドキュメント処理ワークフローに組み込んだりしてください。疑問や問題があればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

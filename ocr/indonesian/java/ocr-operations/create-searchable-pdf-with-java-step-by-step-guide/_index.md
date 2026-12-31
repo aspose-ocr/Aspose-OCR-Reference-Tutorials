@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dengan Java – Panduan Langkah demi Langkah
 url: /id/java/ocr-operations/create-searchable-pdf-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dengan Java – Tutorial Lengkap
 
 Pernah perlu **membuat PDF yang dapat dicari** dari hasil pemindaian kertas tetapi tidak tahu harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami hal yang sama ketika alur kerja mereka membutuhkan dokumen yang dapat dicari teksnya, bukan gambar statis. Kabar baiknya? Dengan beberapa baris Java dan Aspose OCR Anda dapat mengubah PDF yang dipindai menjadi PDF yang sepenuhnya dapat dicari—tanpa perlu alat OCR manual.
@@ -198,8 +194,3 @@ Anda kini tahu cara **membuat PDF yang dapat dicari** dengan Java menggunakan As
 Siap untuk langkah selanjutnya? Jelajahi **cara mengonversi pdf** ke format lain (DOCX, HTML) dengan Aspose PDF, atau selami lebih dalam **mengekstrak teks dari pdf** untuk tugas pemrosesan bahasa alami. PDF yang dapat dicari yang Anda hasilkan hari ini akan menjadi fondasi bagi mesin pencari yang kuat, skrip data‑mining, dan arsip dokumen yang dapat diakses besok.
 
 Selamat coding, semoga PDF Anda selalu dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

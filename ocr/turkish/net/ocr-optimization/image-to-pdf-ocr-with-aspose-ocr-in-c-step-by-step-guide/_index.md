@@ -38,10 +38,6 @@ title: 'C#''ta Aspose OCR ile Görüntüden PDF''ye OCR: adım adım rehber'
 url: /tr/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resimden PDF OCR'ye Aspose OCR ile C#'ta: adım adım rehber
 
 Bir .NET uygulamasında **image to PDF OCR** yapmanız gerekiyorsa, bu rehber size OCR için bir resmi nasıl yükleyeceğinizi, ön işleme tabi tutacağınızı ve tanınan metni aranabilir bir PDF olarak nasıl dışa aktaracağınızı tam olarak gösterir. *Aspose OCR C# örneği* içeren bir örnek göreceksiniz; bu örnek bir görüntüden Kiril alfabesi metnini çıkarır ve sonucu bir PDF dosyası olarak kaydeder.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [C#'ta OCR Nasıl Yapılır – Aspose OCR Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

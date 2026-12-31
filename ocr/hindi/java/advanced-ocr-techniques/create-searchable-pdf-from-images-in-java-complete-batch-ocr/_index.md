@@ -30,10 +30,6 @@ title: जावा में छवियों से खोज योग्�
 url: /hi/java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Images in Java – Complete Batch OCR Guide
 
 क्या आपको कभी **searchable PDF** फ़ाइलें स्कैन की हुई तस्वीरों के ढेर से बनानी पड़ी हैं? आप अकेले नहीं हैं—कंपनियां लगातार कागज़ी अभिलेखों को searchable PDFs में बदलती हैं ताकि उनका डेटा तुरंत खोजा जा सके।  
@@ -219,8 +215,3 @@ mvn clean compile exec:java -Dexec.mainClass="com.example.OcrBatchTutorial"
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

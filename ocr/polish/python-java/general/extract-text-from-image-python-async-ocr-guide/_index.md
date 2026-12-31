@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Wyodrębnij tekst z obrazu w Pythonie przy użyciu Aspose OCR. Dowiedz
   się, jak w kilka minut przekształcić zeskanowany obraz w tekst przy użyciu kodu
   asynchronicznego.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -20,10 +20,6 @@ title: Wyodrębnianie tekstu z obrazu w Pythonie – Asynchroniczny przewodnik O
 url: /pl/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po asynchronicznym OCR
 
 Czy kiedykolwiek potrzebowałeś **extract text from image Python** w skryptach, ale utknąłeś przy części OCR? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy mają zeskanowany dokument i chcą zamienić go w tekst przeszukiwalny, nie wyrywając sobie włosów.
@@ -38,8 +34,6 @@ W tym samouczku przeprowadzimy Cię przez kompletny, działający przykład, kt�
 - Podstawowa znajomość `asyncio` (jeśli nie, nie martw się – wyjaśnimy każdy krok)
 
 Nie są wymagane dodatkowe zależności systemowe; Aspose OCR zawiera wszystko, czego potrzebujesz.
-
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## Krok 1 – Przygotowanie asynchronicznej funkcji pomocniczej  
 
@@ -186,8 +180,3 @@ Masz teraz solidne rozwiązanie **extract text from image Python**, które wykor
 - Integrację z frameworkiem webowym, takim jak FastAPI, w celu stworzenia usługi OCR typu REST.  
 
 Miłego kodowania i ciesz się przekształcaniem zeskanowanych obrazów w przeszukiwalny, edytowalny tekst!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

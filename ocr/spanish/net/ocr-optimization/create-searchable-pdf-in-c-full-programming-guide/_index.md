@@ -25,10 +25,6 @@ title: Crear PDF buscable en C# – Guía completa de programación
 url: /es/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF buscable en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear PDF buscable** a partir de una imagen escaneada pero no sabías por dónde empezar? No estás solo—muchos desarrolladores se topan con el mismo obstáculo cuando intentan convertir un PNG ruidoso en un PDF buscable y archivable. ¿La buena noticia? Con Aspose OCR puedes hacerlo en unas pocas líneas, y también aprenderás a **convertir imagen a PDF**, **establecer metadatos PDF**, y **mejorar la precisión del OCR** mientras lo haces.
@@ -213,8 +209,3 @@ Próximos pasos que podrías considerar:
 Siéntete libre de experimentar, romper cosas y luego arreglarlas—así nace el mejor código. Si encuentras un problema, deja un comentario abajo o revisa los foros de la comunidad de Aspose; la comunidad es bastante receptiva.
 
 ¡Feliz codificación, y disfruta convirtiendo esas escaneos estáticos en PDFs buscables, buscables!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

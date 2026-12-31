@@ -22,10 +22,6 @@ title: Trích xuất bảng từ hình ảnh bằng Aspose OCR – Hướng dẫ
 url: /vi/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất bảng từ hình ảnh – Hướng dẫn đầy đủ C# 
 
 Bạn đã bao giờ cần **extract table from image** nhưng không chắc thư viện nào có thể thực hiện mà không phải thực hiện một đống phân tích thủ công? Bạn không phải là người duy nhất. Trong nhiều dự án xử lý hoá đơn hoặc quét biên lai, điểm đau thực sự là chuyển một bitmap nhiễu thành một bảng có cấu trúc mà hệ thống hạ nguồn của bạn có thể tiêu thụ.  
@@ -271,8 +267,3 @@ Mỗi chủ đề đó tự nhiên sẽ đưa vào các từ khóa phụ như **
 ### Kết luận
 
 Chúng tôi vừa cho bạn thấy cách **extract table from image** bằng Aspose OCR, chuyển bảng đó thành JSON sạch sẽ, và thậm chí giải tuần tự nó thành các đối tượng C#. Mẫu tương tự
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

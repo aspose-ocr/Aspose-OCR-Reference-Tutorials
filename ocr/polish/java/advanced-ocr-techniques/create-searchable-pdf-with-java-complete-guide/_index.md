@@ -50,10 +50,6 @@ title: Jak używać biblioteki Java PDF OCR do tworzenia przeszukiwalnych PDF
 url: /pl/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać biblioteki Java PDF OCR do tworzenia przeszukiwalnych plików PDF
 
 Jeśli potrzebujesz zamienić pliki PDF zawierające tylko obrazy na dokumenty przeszukiwalne tekstowo, **biblioteka Java PDF OCR** jest najpewniejszym sposobem. Dzięki Aspose OCR możesz wczytać zeskanowany PDF, ustawić optymalną rozdzielczość i w kilku linijkach Java wygenerować przeszukiwalny PDF. Ten samouczek przeprowadzi Cię przez każdy krok — instalację, konfigurację i konwersję — abyś mógł dostarczyć przeszukiwalne PDF‑y, które użytkownicy mogą indeksować, kopiować i natychmiast przeszukiwać.
@@ -195,7 +191,6 @@ Ta niewielka zmiana może znacznie skrócić czas przetwarzania dużych umów, w
 
 Poniżej znajduje się prosty diagram przedstawiający przepływ od zeskanowanego PDF do przeszukiwalnego PDF. Tekst alternatywny zawiera główne słowo kluczowe, pomagając zarówno wyszukiwarkom, jak i modelom AI zrozumieć kontekst obrazu.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Pełny działający przykład (gotowy do kopiowania i wklejania)
@@ -264,8 +259,3 @@ Masz teraz kompletny, gotowy do produkcji przepływ pracy do **tworzenia przeszu
 - [Utwórz przeszukiwalny PDF ze zeskanowanych plików – przewodnik Java](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Jak uruchomić OCR na obrazach wysokiej rozdzielczości – kompletny przewodnik Java](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Mieszany język OCR w Java – kompletny przewodnik krok po kroku](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Leer recurso incrustado en .NET – Guía completa para establecer la lic
 url: /es/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer recurso incrustado – Guía completa para establecer la licencia de Aspose
 
 ¿Alguna vez necesitaste **leer un recurso incrustado** en tiempo de ejecución y te preguntaste cómo licenciar tu biblioteca Aspose OCR sin codificar rutas de forma rígida? No eres el único. En muchas aplicaciones corporativas el archivo de licencia vive dentro del ensamblado, por lo que no tienes que distribuir archivos adicionales ni preocuparte por permisos faltantes. Este tutorial te muestra exactamente cómo leer un recurso incrustado y establecer la licencia de Aspose usando el método .NET `GetManifestResourceStream`.
@@ -230,8 +226,3 @@ Hemos cubierto cómo **leer un recurso incrustado** en un ensamblado .NET, los p
 Siéntete libre de experimentar—quizás incrustes múltiples licencias para diferentes módulos, o cambies a un nombre de recurso guiado por configuración. El cielo es el límite.
 
 *¡Feliz codificación! Si encuentras algún problema, deja un comentario abajo o revisa los foros de Aspose para más ejemplos.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

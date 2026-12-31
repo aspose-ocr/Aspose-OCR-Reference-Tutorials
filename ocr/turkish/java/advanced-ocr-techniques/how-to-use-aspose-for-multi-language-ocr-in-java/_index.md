@@ -50,10 +50,6 @@ title: Java'da Aspose OCR ile görüntüden metin çıkarma
 url: /tr/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR ile görselden metin çıkarma
 
 Eğer İngilizce, Ukraynaca ve Arapça karakterlerin karışımını içeren **görselden metin çıkarma** dosyalarına ihtiyacınız varsa, Aspose OCR bunu basit hale getirir. Bu öğreticide, **OCR için görsel yükleme**, *çok‑dilli OCR* etkinleştirme ve sonunda **görselde OCR çalıştırma** yoluyla temiz, okunabilir metin elde etmeyi gösteren tam, çalıştırmaya hazır bir örnek göreceksiniz. Adımlar sade bir dille açıklanmıştır, böylece *ne* yapmanız gerektiğini ve *neden* önemli olduğunu anlarsınız.
@@ -296,11 +292,3 @@ Denemekten, hatalar yapmaktan ve ardından düzeltmekten çekinmeyin—bu, Aspos
 - [Java'da OCR için Görsel Yükleme Adım Adım Kılavuzu](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Java OCR'da Otomatik Dil Algılama Adım Adım Kılavuzu](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Java'da OCR için GPU'yu Etkinleştirme ve Görselden Metin Çıkarma](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

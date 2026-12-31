@@ -4,7 +4,7 @@ date: 2026-07-15
 description: Διαμορφώστε το μοντέλο Aspose OCR και μάθετε πώς να ενεργοποιήσετε την
   αυτόματη λήψη του μοντέλου σε Python. Αναλυτικός οδηγός βήμα‑βήμα με πλήρη κώδικα
   και συμβουλές.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -55,10 +55,6 @@ tags:
 title: Διαμόρφωση του μοντέλου OCR Aspose – Πλήρης οδηγός Python
 url: /el/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Διαμόρφωση μοντέλου Aspose OCR – Πλήρης Οδηγός Python
 
@@ -231,8 +227,3 @@ print(result.text)   # assuming the result object has a `text` attribute
 - [Αποσυμπίεση Κειμένου από Εικόνα με Aspose OCR – Βήμα‑βήμα Οδηγός](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Πώς να Αποσυμπιέσετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Αποσυμπίεση κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

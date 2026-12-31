@@ -25,10 +25,6 @@ title: Cara Menggunakan Aspose OCR di C# – Mengenali Teks Korea dari Gambar
 url: /id/net/text-recognition/how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose OCR di C# – Mengenali Teks Korea dari Gambar
 
 Pernah bertanya-tanya **bagaimana cara menggunakan Aspose** untuk mengambil karakter Korea dari sebuah foto? Mungkin Anda memiliki screenshot tanda jalan, kwitansi yang dipindai, atau meme yang perlu diubah menjadi teks yang dapat dicari. Kabar baiknya, Aspose OCR membuat ini sangat mudah, dan Anda tidak perlu berurusan dengan trik pemrosesan gambar tingkat‑rendah.
@@ -205,8 +201,3 @@ Kami baru saja membahas **cara menggunakan Aspose** untuk **mengonversi teks gam
 Sekarang Anda dapat menyematkan potongan kode ini ke alur kerja yang lebih besar—pemrosesan batch, pengarsipan dokumen, atau bahkan aplikasi terjemahan waktu nyata. Ingin melangkah lebih jauh? Coba tambahkan metode `Image.Preprocess()` dari Aspose, bereksperimen dengan bahasa lain, atau integrasikan output dengan Azure Cognitive Services untuk terjemahan.
 
 Masih ada pertanyaan tentang **mengenali teks Korea** atau fitur Aspose lainnya? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

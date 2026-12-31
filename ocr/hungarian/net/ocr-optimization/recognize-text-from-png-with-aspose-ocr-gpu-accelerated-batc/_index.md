@@ -26,10 +26,6 @@ title: Szöveg felismerése PNG-ből az Aspose OCR segítségével – GPU-gyors
 url: /hu/net/ocr-optimization/recognize-text-from-png-with-aspose-ocr-gpu-accelerated-batc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése png‑ből – Teljes C# GPU‑Gyorsított Kötetes Útmutató
 
 Valaha is szükséged volt **szöveg felismerése png‑ből** képeken, de a folyamatot fájdalmasan lassúnak találtad? Nem vagy egyedül. A legtöbb fejlesztő egy egyszerű OCR hívással kezd, majd egy konzolra bámul, amely úgy lassan halad, mint egy csiga, amikor egy mappa tucatnyi képernyőképet tartalmaz.  
@@ -205,10 +201,3 @@ Most már tudod, hogyan **szöveget felismerj png** fájlokból hatékonyan a GP
 Következő lépések? Próbáld megcserélni a `Recognize` hívást `ocrEngine.RecognizeAsync`-ra, ha nem blokkoló feldolgozásra van szükséged, vagy kísérletezz az Aspose által biztosított különböző kép előfeldolgozási lehetőségekkel (pl. binarizálás). Az OCR eredményeket át is irányíthatod egy adatbázisba vagy kereső indexbe egy teljes szöveges keresési megoldáshoz.
 
 Van kérdésed a többoldalas PDF‑ek kezelésével kapcsolatban, vagy szeretnéd összehasonlítani az Aspose OCR‑t a Tesseract‑tal? Hagyj egy megjegyzést, vagy nézd meg a többi útmutatónkat a **batch OCR C#**, **OCR teljesítmény tippek**, és **GPU‑vezérelt képfeldolgozás** témakörökben. Boldog kódolást!  
-
-![Konzol kimenet, amely a PNG fájlok felismert karakter számlálóját mutatja – szöveg felismerése png‑ből GPU gyorsítással](image-placeholder.png "szöveg felismerése png kimeneti példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

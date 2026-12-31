@@ -42,10 +42,6 @@ title: Python에서 배치 OCR 수행 방법 – 완전한 단계별 가이드
 url: /ko/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 배치 OCR 수행 방법 – 완전 단계별 가이드
 
 스캔한 페이지들을 **배치 OCR** 하면서 UI를 차단하는 루프를 작성하지 않아도 될까 궁금했던 적 있나요? 당신만 그런 것이 아닙니다. 수십 개의 PNG 파일을 하나씩 처리하는 것은 이미지당 1~2초가 걸릴 때 마치 페인트가 마르는 것을 보는 듯한 느낌을 줄 수 있습니다.  
@@ -293,11 +289,5 @@ PNG 파일 컬렉션에 대해 **배치 OCR**을 수행하는 방법을 살펴�
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

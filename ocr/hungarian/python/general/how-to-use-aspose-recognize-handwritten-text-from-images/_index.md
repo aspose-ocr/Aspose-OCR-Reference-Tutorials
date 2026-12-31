@@ -24,10 +24,6 @@ title: 'Hogyan használjuk az Aspose-ot: kézírásos szöveg felismerése képe
 url: /hu/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-ot: kézírásos szöveg felismerése képekből
 
 Valaha is szükséged volt **kézírásos jegyzetek** olvasására, amelyek egy fényképen vannak, de nem tudtad, hol kezdj? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek azzal, hogy egy homályos megbeszéléses vázlatot kereshető szöveggé alakítsanak. A jó hír? **Hogyan használjuk az Aspose-ot** ehhez a feladathoz meglehetősen egyszerű, különösen a Python számára készült Aspose OCR könyvtárral.
@@ -38,7 +34,7 @@ Ebben az útmutatóban végigvezetünk a kézírásos kép tiszta, szerkeszthet�
 
 - Python 3.8 vagy újabb (a kód f‑stringeket használ, ezért a régebbi verziók nem elegendőek)
 - Aktív Aspose OCR licenc vagy ideiglenes értékelő kulcs (a Handwritten csomag egy külön kiegészítő)
-- A `aspose-ocr` csomag telepítve a `pip install aspose-ocr` paranccsal
+- A `aspose-ocr` csomag telepítve a `pip install aspose-ocr-python-net` paranccsal
 - Egy minta kép (`meeting.jpg`), amely tiszta kézírásos jegyzeteket tartalmaz
 
 Ha bármelyik is ismeretlennek tűnik, ne ess pánikba – a csomag telepítése és egy próbaverziós kulcs beszerzése csak egy percet vesz igénybe.
@@ -51,7 +47,7 @@ Először is szerezzük be a könyvtárat a rendszerünkre, és importáljuk a s
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -180,8 +176,3 @@ Készen állsz a következő kihívásra? Próbáld meg az OCR kimenetet egy ker
 ---
 
 ![példa az aspose OCR használatára](/images/aspose-ocr-handwriting.png "hogyan használjuk az aspose OCR-t kézírásos jegyzetek olvasásához")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

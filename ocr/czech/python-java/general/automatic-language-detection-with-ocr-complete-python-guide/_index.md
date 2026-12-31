@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatické rozpoznávání jazyka v OCR je snadné. Naučte se, jak načíst
   obrázek pro OCR, povolit automatické rozpoznávání jazyka a rozpoznat text na obrázku
   během několika kroků.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Automatické rozpoznávání jazyka pomocí OCR – Kompletní průvodce Pythonem
 url: /cs/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Automatické rozpoznávání jazyka pomocí OCR – Kompletní průvodce v Pythonu
 
@@ -215,8 +211,6 @@ Měli byste vidět kód jazyka následovaný extrahovaným textem, stejně jako 
 
 ## Vizualizace
 
-![automatic language detection example output](https://example.com/auto-lang-detect.png "automatic language detection")
-
 *Alt text:* automatický příklad výstupu rozpoznávání jazyka zobrazující detekovaný kód jazyka a extrahovaný vícejazyčný text.
 
 ---
@@ -238,8 +232,3 @@ Nebojte se experimentovat s různými formáty obrázků (`.jpg`, `.tif`) a sled
 - [Jak provést OCR textu na obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Rozpoznat text z obrázku pomocí Aspose OCR pro více jazyků](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

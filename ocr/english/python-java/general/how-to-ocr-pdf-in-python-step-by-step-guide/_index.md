@@ -24,10 +24,6 @@ title: How to OCR PDF in Python – Step‑by‑Step Guide
 url: /python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to OCR PDF in Python – Step‑by‑Step Guide
 
 Ever wondered **how to OCR PDF** when the file is just a picture of a page? You're not the only one. In this tutorial we'll walk through the exact steps to OCR PDF files, extract text from PDF, and turn a scanned PDF into searchable text—all with plain Python code.
@@ -49,7 +45,7 @@ If you’ve already got those, great—let’s get started. If not, installing t
 The first thing you have to do is get the Aspose OCR module onto your machine. The package is called `aspose-ocr`, and you can install it via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv venv`) so your dependencies stay tidy.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 That output proves you’ve successfully **extract text from PDF** and **recognize text from PDF** using Aspose OCR. You can now pipe the strings into a database, a search index, or any downstream NLP pipeline.
-
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 
 *Image alt text:* **how to ocr pdf example** – shows console output of recognized text per page.
 
@@ -210,8 +204,3 @@ You should see console output confirming each page’s text and the location of 
 ## Conclusion
 
 We’ve covered **how to OCR PDF** using Python, demonstrated a clean way to **ocr pdf with python**, showed you how to **extract text from PDF**, explained the mechanics behind **recognize text from PDF**, and finally gave a ready‑to‑use snippet that **convert scanned PDF to text**. The whole process is wrapped
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

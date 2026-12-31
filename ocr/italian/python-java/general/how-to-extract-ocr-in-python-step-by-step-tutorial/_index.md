@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: come estrarre OCR da immagini usando Python – un esempio di OCR in Python
   che mostra come caricare un'immagine per l'OCR ed estrarre il testo da una ricevuta.
-draft: false
+draft: true
 keywords:
 - how to extract ocr
 - python ocr example
@@ -22,10 +22,6 @@ tags:
 title: come estrarre OCR in Python – tutorial passo‑a‑passo
 url: /it/python-java/general/how-to-extract-ocr-in-python-step-by-step-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # come estrarre OCR in Python – Guida completa
 
@@ -204,8 +200,3 @@ Ciascuno di questi argomenti incorpora naturalmente le nostre parole chiave seco
 Abbiamo appena percorso un **python ocr example** completo che mostra **come estrarre OCR** da un'immagine di ricevuta, filtrare i simboli a bassa fiducia e produrre risultati puliti. I passaggi sono semplici, il codice è autonomo e l'approccio è sufficientemente flessibile da adattarsi a progetti più grandi.
 
 Provalo con le tue ricevute, regola la soglia di fiducia e poi scala al batch processing. Se incontri stranezze—come un logo tenue o un font insolito—ricorda i consigli per i casi limite sopra. Buon coding, e che le tue pipeline OCR siano sempre accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

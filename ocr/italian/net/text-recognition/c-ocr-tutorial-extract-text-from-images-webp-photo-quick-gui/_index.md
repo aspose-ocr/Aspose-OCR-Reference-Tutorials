@@ -23,10 +23,6 @@ title: 'c# tutorial OCR: estrarre testo da immagini (WebP, foto) – Guida rapid
 url: /it/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Estrai testo dalle immagini (WebP, foto)
 
 Hai mai avuto bisogno di **estrarre testo da immagini** ma non sapevi da dove cominciare in C#? Forse hai uno screenshot WebP, un JPEG di una ricevuta, o una pagina PDF scannerizzata e vuoi semplicemente le parole al suo interno. In questo **c# OCR tutorial** ti guideremo attraverso un esempio completo, pronto‑da‑eseguire, che legge il testo da una foto, gestisce WebP e altri formati moderni, e converte l'immagine in testo semplice—tutto in poche righe.
@@ -239,8 +235,3 @@ L'API `Windows.Media.Ocr` è disponibile solo su Windows. Su piattaforme non‑W
 - **Convert image to text** using **Tesseract** for cross‑platform projects.  
 - **Extract text from PDF** by rendering each page to an image first.  
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

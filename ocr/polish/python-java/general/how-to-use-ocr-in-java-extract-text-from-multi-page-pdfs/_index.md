@@ -25,10 +25,6 @@ title: Jak używać OCR w Javie – wyodrębnić tekst z wielostronicowych plik�
 url: /pl/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – wyodrębnić tekst z wielostronicowych plików PDF
 
 **Jak używać OCR** w projekcie Java? Jeśli kiedykolwiek potrzebowałeś wyodrębnić tekst z plików PDF bez polegania na wewnętrznej warstwie tekstowej PDF, jesteś we właściwym miejscu. Ten samouczek przeprowadzi Cię przez kompletną, gotową do uruchomienia rozwiązanie, które **rozpoznaje tekst z PDF**, konwertuje PDF na tekst i nawet obsługuje **OCR multi page PDF** jednym wywołaniem.
@@ -47,8 +43,6 @@ Wyobraź sobie, że otrzymujesz zeskanowaną umowę — 12‑stronicowy plik
 * Ważny plik licencji **Aspose OCR** (`Aspose.OCR.Java.lic`). Bez niego biblioteka działa w trybie ewaluacyjnym, co jest w porządku dla szybkiego testu, ale doda znak wodny.
 
 To wszystko — bez dodatkowych silników OCR, bez natywnych binarek, tylko jeden plik JAR i licencja.
-
-![przykład użycia OCR](https://example.com/ocr-demo.png "Jak używać OCR w Javie – wizualny przegląd procesu")
 
 *Tekst alternatywny obrazu: jak używać OCR w Javie – wizualny przegląd ładowania, rozpoznawania i wyprowadzania tekstu.*
 
@@ -195,8 +189,3 @@ Masz teraz kompletny, gotowy do produkcji fragment kodu, który możesz wstawić
 Jeśli napotkasz jakiekolwiek problemy, fora Aspose są świetnym miejscem, aby poprosić o pomoc, a dokumentacja API zawiera wyczerpujące szczegóły na temat każdej użytej tutaj metody.
 
 Szczęśliwego kodowania i ciesz się przekształcaniem tych uciążliwych skanów w tekst możliwy do przeszukiwania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-01-02
 description: تعلم كيفية تسجيل الذكاء الاصطناعي باستخدام Aspose OCR مع مسجل مخصص. يغطي
   هذا الدليل مثالًا على مسجل مخصص، وكيفية استيراد Aspose OCR وتعيين مسجل مخصص.
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -21,10 +21,6 @@ tags:
 title: كيفية تسجيل الذكاء الاصطناعي باستخدام Aspose OCR – مثال على مسجل مخصص
 url: /ar/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تسجيل AI باستخدام Aspose OCR – مثال على مسجل مخصص
 
@@ -230,8 +226,3 @@ def file_logger(message: str):
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: C#'ta Toplu OCR İşleme – Görüntüleri Hızlıca Metne Dönüştür
 url: /tr/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR İşleme – Görüntüleri Hızlıca Metne Dönüştürme
 
 Hiç **toplu OCR işleme** ile her dosya için ayrı bir döngü yazmadan bir klasördeki tüm taramaları nasıl işleyebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—fatura otomasyonu, eski belgelerin arşivlenmesi ya da basit bir kişisel fotoğraf‑metin aracını düşünün—**görüntüleri toplu olarak metne dönüştürmeniz** gerekir.  
@@ -293,8 +289,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET ile Listede Toplu OCR Görüntü İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR for .NET ile ZIP Arşivlerinden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

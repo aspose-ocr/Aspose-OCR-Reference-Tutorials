@@ -49,10 +49,6 @@ title: Come eseguire l'OCR su PDF in Java con parallel processing
 url: /it/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su PDF in Java con elaborazione parallela
 
 Ti sei mai chiesto **come usare l'OCR** per estrarre testo da un documento scansionato senza sforzo? In questo tutorial imparerai come **eseguire OCR su PDF** in Java utilizzando l'elaborazione parallela integrata di Aspose OCR. L'approccio funziona sia per sorgenti PDF che TIFF, riduce drasticamente i tempi di elaborazione e ti offre un controllo dettagliato sull'uso dei thread. Alla fine avrai una classe Java pronta all'uso che può estrarre il testo dalle immagini di qualsiasi PDF scansionato o TIFF multi‑pagina in una frazione del tempo richiesto da una soluzione a thread singolo.
@@ -244,14 +240,9 @@ R: Sì, una licenza Aspose valida rimuove i limiti di valutazione e abilita le f
 
 ---
 
-**Last Updated:** 2026-10-24  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
-
-
-
-
-
+**Ultimo aggiornamento:** 2026-10-24  
+**Testato con:** Aspose.OCR 24.10 for Java  
+**Autore:** Aspose  
 
 ```xml
 <!-- pom.xml -->
@@ -350,11 +341,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Come usare OCR in Java per estrarre testo da PDF con Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [Riconoscere testo PDF con Aspose OCR in Java Guida completa](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Come abilitare GPU per OCR in Java per estrarre testo da immagine](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

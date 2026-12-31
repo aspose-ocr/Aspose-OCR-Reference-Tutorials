@@ -26,10 +26,6 @@ title: Предобработка изображения для OCR – пов�
 url: /ru/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предобработка изображения для OCR – Полное руководство на Java
 
 Пробовали **preprocess image for OCR** и всё равно получали искажённый вывод? Вы не одиноки. Во многих реальных проектах необработанное сканирование или снимок со смартфона содержит наклон, шум или низкий контраст, что сбивает даже самый умный движок распознавания. Хорошая новость? Краткий конвейер предобработки — выравнивание, удаление шума, бинаризация — может значительно **improve OCR accuracy preprocessing**.
@@ -218,8 +214,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *Готовы улучшить ваш OCR‑конвейер? Возьмите код, настройте фильтры и наблюдайте, как растёт точность. Если возникнут проблемы, оставьте комментарий ниже — счастливого кодинга!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

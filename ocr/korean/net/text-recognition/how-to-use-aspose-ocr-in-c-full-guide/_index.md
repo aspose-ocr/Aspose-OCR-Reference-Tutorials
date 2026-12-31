@@ -48,10 +48,6 @@ title: C#에서 Aspose OCR 사용 방법 – 전체 가이드
 url: /ko/net/text-recognition/how-to-use-aspose-ocr-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose OCR 사용 방법 – 전체 가이드
 
 PNG 스크린샷 여러 장에서 텍스트를 추출하는 방법이 궁금하셨나요? 혼자가 아닙니다. 오래된 영수증을 디지털화하거나 스캔된 보고서에서 데이터를 수집하거나 이미지를 검색 가능한 PDF로 변환하려는 경우, C#에서 Aspose OCR을 마스터하면 생산성이 크게 향상됩니다.
@@ -286,8 +282,3 @@ catch (Exception ex)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

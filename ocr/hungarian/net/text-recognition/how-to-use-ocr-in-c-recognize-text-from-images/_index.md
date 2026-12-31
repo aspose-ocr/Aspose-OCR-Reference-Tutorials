@@ -24,14 +24,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg felismerése képekből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-recognize-text-from-images/
 ---
 
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR‑t C#‑ban – Szöveg felismerése képekből
 
 Gondolkodtál már azon, **hogyan használjuk az OCR‑t**, hogy egy képernyőképet szerkeszthető szöveggé alakítsunk? Nem vagy egyedül. Sok fejlesztő elakad, amikor *szöveget kell felismerni képfájlokból*, de nincs kéznél egy világos, azonnal futtatható példa.  
@@ -240,10 +232,3 @@ Tekerd be a felismerési logikát egy ciklusba, és használd ugyanazt az `OcrEn
 Készen állsz a következő kihívásra? Próbáld ki a érdeklődési terület (region‑of‑interest) vágását, integráld az Azure Blob tárolóval, vagy irányítsd az OCR kimenetet egy természetes nyelvi feldolgozási csővezetékbe. A lehetőségek végtelenek, és most már van egy szilárd alapod a további fejlesztéshez.
 
 ---
-
-![Diagram, amely az OCR folyamatát mutatja: licenc betöltése → motor létrehozása → képfolyam betöltése → felismerés → szöveg kimenet](image-placeholder.png "hogyan használjuk az OCR‑t szöveg felismerésére képből")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

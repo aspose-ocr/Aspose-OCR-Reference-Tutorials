@@ -50,10 +50,6 @@ title: Выполнить OCR изображения в Java – Полное �
 url: /ru/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении в Java – Полное пошаговое руководство
 
 Когда‑то вам нужно **perform OCR on image** файлов, но вы не знали, какую Java‑библиотеку выбрать? Вы не одиноки. Будь то сканер чеков, архиватор документов или просто любопытство по поводу превращения картинок в поисковый текст — умение **perform OCR on image** с помощью Java будет полезным.
@@ -310,19 +306,10 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 Экспериментируйте, настраивайте параметры и делитесь результатами. Приятного кодинга, и пусть ваши изображения всегда превращаются в чистый, поисковый текст! 
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

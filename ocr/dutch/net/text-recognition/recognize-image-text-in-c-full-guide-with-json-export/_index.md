@@ -23,10 +23,6 @@ title: Herken afbeeldingstekst in C# – volledige gids met JSON-export
 url: /nl/net/text-recognition/recognize-image-text-in-c-full-guide-with-json-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # herken afbeeldingstekst in C# – Complete stapsgewijze handleiding
 
 Ever needed to **recognize image text** from a scanned receipt but weren’t sure which library to pick? You’re not the only one. In many real‑world apps—expense trackers, invoice processors, even accessibility tools—pulling the words out of a picture is the first hurdle.  
@@ -246,10 +242,3 @@ What’s next? Try swapping Aspose for another engine (Tesseract, Microsoft OCR)
 Got questions about scaling, error handling, or integrating with Azure Functions? Drop a comment or ping me on GitHub. Happy coding, and may your OCR always be crisp! 
 
 ---
-
-![Schermafbeelding van OCR JSON‑output – herken afbeeldingstekst voorbeeld](https://example.com/ocr-example.png "recognize image text example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: 在 C# 中识别图像文字 – 将图像转换为文本
 url: /zh/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从图像识别文本 – 将图像转换为文本
 
 是否曾经需要**从图像识别文本**，但不确定哪个库可以在不支付高额许可证费用的情况下实现？你并不孤单。在本教程中，我们将演示如何使用 Aspose OCR 的免费 Community 模式来**将图像转换为文本**，从 jpg 文件中提取文本，甚至**设置 OCR 语言**以应对多语言场景。
@@ -60,8 +56,6 @@ url: /zh/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-te
 - 能够访问互联网以获取 `Aspose.OCR` NuGet 包
 
 就这么简单——无需额外的 DLL，无需外部服务，纯 C#。
-
-![从图像识别文本示例](https://example.com/ocr-screenshot.png "从图像识别文本示例")
 
 *（该截图显示了识别示例 JPG 后的控制台输出。）*
 
@@ -235,8 +229,3 @@ Hello World!
 - [使用 Aspose.OCR 进行语言选择的 C# 图像文本提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [从图像提取文本 – 使用 Aspose.OCR 进行 .NET OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用Python对图像进行OCR – 完整指南
 url: /zh/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 对图像执行 OCR – 完整指南
 
 是否曾经需要**对图像执行 OCR**但在模型下载或 GPU 内存清理阶段卡住了？你并不是唯一遇到这种情况的人——许多开发者在首次尝试将光学字符识别与大型语言模型结合时都会碰到这个难题。  
@@ -37,7 +33,7 @@ url: /zh/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## 你需要的环境
 
 - Python 3.9 或更高（示例在 3.11 上测试）  
-- `aspose-ocr` 包（通过 `pip install aspose-ocr` 安装）  
+- `aspose-ocr` 包（通过 `pip install aspose-ocr-python-net` 安装）  
 - 用于**下载 HuggingFace 模型 python**步骤的网络连接  
 - 如果想要加速，可选的 CUDA 兼容 GPU（推荐但非必需）  
 
@@ -199,8 +195,3 @@ ocr_engine.dispose()
 下一步？尝试将 Qwen 2.5 模型换成更大的 LLaMA 变体，实验不同的后处理器，或将清理后的输出集成到可搜索的 Elasticsearch 索引中。可能性无限，而你已经拥有了坚实的基础。
 
 祝编码愉快，愿你的 OCR 流水线始终保持干净且显存友好！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

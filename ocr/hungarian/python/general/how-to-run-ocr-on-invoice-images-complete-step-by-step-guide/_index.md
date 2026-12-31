@@ -25,10 +25,6 @@ title: Hogyan futtassunk OCR‑t számlaképeken – Teljes lépésről‑lépé
 url: /hu/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan futtassunk OCR-t számla képeken – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy beolvasott számlán, és kapjunk tiszta, kereshető szöveget anélkül, hogy órákat töltenénk a tisztítással? Nem vagy egyedül. Sok valós projektben a nyers OCR‑kimenet tele van hibákkal – például “O” helyett “0”, “l” helyett “1”, vagy akár teljesen összekevert szavak. A jó hír? Néhány Python sorral nem csak **képfájlokon végezhetünk OCR‑t**, hanem automatikusan **javíthatjuk az OCR‑hibákat** egy könnyű modell segítségével a Hugging Face‑ről.
@@ -50,7 +46,7 @@ Mielőtt belevágnánk, győződj meg róla, hogy rendelkezel a következőkkel:
 A szükséges könyvtárak telepíthetők a következővel:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tipp:** Ha GPU‑n szeretnéd futtatni az LLM‑et, telepítsd a `torch`‑ot CUDA‑támogatással (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -263,8 +259,3 @@ Mi a következő lépés? Próbáld meg kiterjeszteni a folyamatot **kulcsmezők
 Boldog kódolást, és legyen az OCR‑eredményed mindig kristálytiszta!
 
 ![hogyan futtassunk OCR-t egy számla képen](ocr_invoice_example.png "hogyan futtassunk OCR-t egy számla képen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

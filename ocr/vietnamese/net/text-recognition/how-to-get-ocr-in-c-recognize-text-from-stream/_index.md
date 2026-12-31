@@ -23,10 +23,6 @@ title: Cách sử dụng OCR trong C# – Nhận dạng văn bản từ luồng
 url: /vi/net/text-recognition/how-to-get-ocr-in-c-recognize-text-from-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Nhận dạng văn bản từ luồng
 
 Bạn đã bao giờ tự hỏi **cách để có OCR** hoạt động trong một ứng dụng .NET mà không cần lưu toàn bộ hình ảnh vào đĩa không? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần **nhận dạng văn bản từ luồng** — ví dụ khi xử lý các hình ảnh đến qua mạng, nguồn cấp camera, hoặc API lưu trữ đám mây.  
@@ -273,8 +269,3 @@ Hãy thử nghiệm — thay thế `sample.jpg` bằng nguồn cấp camera tr�
 - Kết hợp điều này với Azure Functions hoặc AWS Lambda để tạo pipeline trích xuất văn bản không máy chủ.
 
 Chúc lập trình vui vẻ, và mong các luồng của bạn luôn rõ nét và kết quả OCR luôn hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: PythonでPDFファイルをOCRし、PDFからテキストを抽出し、ストリームベースのアプローチでPDFをテキストに変換する方法を学びましょう。スキャンしたPDFを処理するためのシンプルな手順です。
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -44,10 +44,6 @@ tags:
 title: PythonでPDFをOCRする方法 – PDFからテキストを抽出する完全ガイド
 url: /ja/python-java/general/how-to-ocr-pdf-in-python-complete-guide-to-extract-text-from/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでPDFをOCRする方法 – PDFからテキストを抽出する完全ガイド
 
@@ -257,8 +253,3 @@ python ocr_pdf.py > extracted_text.txt
 - [Aspose.OCR を使用した .NET での PDF OCR 方法](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Aspose.OCR for .NET を使用した画像からのテキスト抽出方法](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

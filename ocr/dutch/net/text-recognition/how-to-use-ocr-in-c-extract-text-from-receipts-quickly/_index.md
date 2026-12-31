@@ -24,10 +24,6 @@ title: Hoe OCR in C# te gebruiken – Haal snel tekst uit bonnen
 url: /nl/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe OCR te gebruiken in C# – Tekst snel extraheren uit kassabonnen
 
 Heb je je ooit afgevraagd **hoe je OCR kunt gebruiken** om gegevens rechtstreeks uit een foto van een kassabon te halen? Je bent niet de enige. In veel kleine‑ondernemingsapps is de bottleneck het omzetten van een wazige PNG naar gestructureerde tekst waarmee je echt kunt werken.  
@@ -53,8 +49,6 @@ Aan het einde heb je een zelfstandige applicatie die de tekst uit elke kassabon 
 * Een voorbeeld‑kassabonafbeelding – `receipt.png` werkt prima, maar elk gangbaar rasterformaat is geschikt.  
 
 Als je die al hebt, geweldig – laten we beginnen.
-
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
 
 ## Stap 1: Installeer Aspose.OCR en maak een nieuw project
 
@@ -225,8 +219,3 @@ A: Gebruik een `Parallel.ForEach`‑lus en hergebruik één `OcrEngine`‑instan
 
 **Q: Werkt dit met mobiele foto’s die onder een hoek zijn genomen?**  
 A: De engine bevat basis‑deskewing, maar bij sterk scheve afbeeldingen kun je eerst een beeldverwerkingsbibliotheek (bijv. OpenCV) gebruiken om de kassabon recht te zetten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

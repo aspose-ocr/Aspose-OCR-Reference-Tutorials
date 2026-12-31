@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tabellen uit een afbeelding extraheren en de afbeelding omzetten naar
   een spreadsheet met Python OCR. Leer hoe je een afbeelding laadt voor OCR, tabellen
   leest en tabelgegevens extraheert.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Tabellen uit afbeelding extraheren – Stapsgewijze OCR-gids
 url: /nl/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Tabellen uit afbeelding extraheren – Complete OCR Tutorial
 
@@ -255,8 +251,3 @@ Je hebt nu een complete, end‑to‑end oplossing voor **extract tables from ima
 Wat nu? Probeer de OCR‑engine een PDF‑pagina te geven die als afbeelding is gerenderd, of experimenteer met verschillende talen en lettertypen. Je kunt de DataFrames ook direct naar een database of rapportagetool sturen—je verbeelding is de enige limiet.
 
 Als je deze gids nuttig vond, deel hem gerust, geef een ster aan de repository die de SDK host, of laat een commentaar achter met je eigen tips. Veel plezier met coderen, en moge je tabellen altijd perfect worden geparseerd!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

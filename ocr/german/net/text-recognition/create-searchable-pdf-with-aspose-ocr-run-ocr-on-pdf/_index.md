@@ -52,10 +52,6 @@ title: Durchsuchbares PDF mit Aspose OCR erstellen – OCR auf PDF anwenden
 url: /de/net/text-recognition/create-searchable-pdf-with-aspose-ocr-run-ocr-on-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbares PDF mit Aspose OCR erstellen – OCR auf PDF ausführen
 
 Haben Sie jemals **durchsuchbare PDF**‑Dateien aus einem Stapel gescannter Dokumente erstellen müssen? Sie sind nicht allein. In vielen Büroabläufen ist das Einzige, was Sie von einem vollständig durchsuchbaren Archiv trennt, ein paar Code‑Zeilen, die OCR auf PDF‑Seiten ausführen.  
@@ -272,8 +268,3 @@ Passen Sie das Beispiel gerne an, integrieren Sie es in Ihre Dokumenten‑Manage
 - [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Wie man OCR auf PDF in .NET mit Aspose.OCR macht](/ocr/spanish/net/text-recognition/recognize-pdf/)
 - [Wie man OCR auf eine PDF‑Datei in .NET mit Aspose.OCR durchführt](/ocr/arabic/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

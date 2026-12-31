@@ -41,10 +41,6 @@ title: PythonでバッチOCRを実行する方法 – 完全ステップバイ�
 url: /ja/python-java/general/how-to-batch-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でバッチ OCR を実行する方法 – 完全ステップバイステップガイド
 
 スキャンしたページの山を **バッチ OCR** したいのに、UI をブロックしてしまうループを書きたくない、と思ったことはありませんか？ あなたは一人ではありません。PNG ファイルを 1 枚ずつ処理するのは、1 枚あたり数秒かかることもあり、まるで絵の具が乾くのを待つように感じられます。  
@@ -290,11 +286,5 @@ PNG ファイルのコレクションに対して **バッチ OCR** を実行す
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能や代替実装アプローチを自分のプロジェクトでマスターできます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

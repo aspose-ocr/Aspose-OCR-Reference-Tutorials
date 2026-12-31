@@ -29,10 +29,6 @@ title: Charger la licence OCR dans Python – Guide complet étape par étape
 url: /fr/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger la licence OCR en Python – Guide complet étape par étape
 
 Vous êtes‑vous déjà demandé comment **charger une licence OCR** sans redémarrer votre application ? Vous n’êtes pas seul. De nombreux développeurs rencontrent un problème lorsque le fichier de licence change en cours d’exécution, et ils se retrouvent à courir après des messages d’erreur qui auraient pu être évités. Dans ce tutoriel, nous passerons en revue le code exact dont vous avez besoin pour charger une licence OCR, puis **appliquer une licence mise à jour** à la volée, et enfin **définir le fichier de licence** correctement afin que votre moteur OCR reste satisfait.
@@ -185,8 +181,6 @@ Vous disposez maintenant d’un utilitaire réutilisable qui peut **définir le 
 
 ## Résumé visuel
 
-![Diagramme montrant comment charger la licence OCR en Python et appliquer une licence mise à jour sans redémarrage](https://example.com/images/load-ocr-license-diagram.png "Flux de travail de chargement de la licence OCR")
-
 *Texte alternatif :* **Diagramme montrant comment charger la licence OCR en Python** – l’image décrit le flux depuis l’appel initial `set_license` jusqu’à l’application d’une licence mise à jour et la vérification de la validité.
 
 ---
@@ -204,8 +198,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir la licence Aspose OCR et la vérifier en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Comment OCR le texte d’une image avec la langue en utilisant Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Comment extraire du texte d’un TIFF avec Aspose.OCR pour Java](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

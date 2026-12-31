@@ -24,10 +24,6 @@ title: Cara menghilangkan kemiringan gambar – Panduan Pra‑pemrosesan OCR Asp
 url: /id/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mengoreksi kemiringan gambar – Panduan Lengkap Aspose OCR
 
 Pernah bertanya‑tanya **cara mengoreksi kemiringan gambar** sebelum memberikannya ke mesin OCR? Anda tidak sendirian. Scan yang miring atau foto yang diambil dengan sudut dapat mengacaukan pengenalan teks, menghasilkan output yang berantakan.  
@@ -218,8 +214,3 @@ Siap untuk tantangan berikutnya? Coba beri file PDF multi‑halaman ke pipeline 
 Punya pertanyaan atau kasus tepi yang aneh? Tinggalkan komentar, dan mari kita selesaikan bersama. Selamat coding!  
 
 ![contoh cara mengoreksi kemiringan gambar](deskew-example.png "contoh cara mengoreksi kemiringan gambar")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

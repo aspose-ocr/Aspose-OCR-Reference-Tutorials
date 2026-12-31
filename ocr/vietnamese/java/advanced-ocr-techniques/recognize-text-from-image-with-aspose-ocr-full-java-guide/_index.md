@@ -54,10 +54,6 @@ title: Thêm phụ thuộc Aspose OCR Maven để trích xuất văn bản hình
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phụ thuộc Aspose OCR Maven để trích xuất văn bản hình ảnh trong Java
 
 Nếu bạn cần **trích xuất văn bản hình ảnh trong Java** một cách nhanh chóng và đáng tin cậy, việc thêm phụ thuộc Aspose OCR Maven là cách đơn giản nhất để bắt đầu. Dù bạn đang xây dựng một pipeline xử lý hoá đơn, một kho lưu trữ có thể tìm kiếm, hay một backend di động đọc các mẫu viết tay, thư viện cung cấp cho bạn một engine OCR sẵn có với tính năng kiểm tra chính tả tích hợp, lựa chọn ngôn ngữ, và hỗ trợ từ điển tùy chỉnh. Trong hướng dẫn này bạn sẽ thấy cách thêm phụ thuộc Maven, cấu hình engine, và lấy văn bản sạch, đã được chỉnh sửa từ bất kỳ định dạng hình ảnh nào được hỗ trợ.
@@ -224,11 +220,6 @@ Hãy thử các bước, khám phá các tùy chọn cấu hình, và bạn sẽ
 **Kiểm tra với:** Aspose OCR 24.10 cho Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -316,11 +307,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR cho Java](/ocr/java/ocr-basics/)
 - [hình ảnh sang văn bản java: Chuyển đổi hình ảnh sang văn bản với Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Chạy OCR trên hình ảnh với Java – Hướng dẫn đầy đủ Aspose OCR](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

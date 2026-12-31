@@ -24,10 +24,6 @@ title: استخراج النص من الصورة باستخدام Aspose OCR –
 url: /ar/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة باستخدام Aspose OCR – دليل C# كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن النتائج كانت مليئة بالأخطاء؟ لست وحدك — فمعظم المطورين يواجهون هذه المشكلة عندما تكون الصورة الأصلية مائلة أو مشوشة أو ذات تباين منخفض. الخبر السار هو أن روتينًا بسيطًا للمعالجة المسبقة يمكنه تحويل لقطة غير مستقرة إلى مصدر نظيف لتقنية OCR، و Aspose OCR يجعل العملية سهلة للغاية.
@@ -211,8 +207,3 @@ foreach (var region in ocrResult.Regions)
 من هنا يمكنك استكشاف فلاتر أكثر تقدمًا، معالجة مستندات متعددة الصفحات، أو دمج نتائج OCR في فهرس بحث. مهما كان اختيارك، فإن النمط الأساسي — التهيئة، المعالجة المسبقة، التعرف، والاستخدام — يبقى هو نفسه.
 
 هل أنت مستعد للارتقاء؟ جرّب إضافة `BinarizationFilter` للمسحات بالأبيض والأسود، أو اربط الإخراج بقاعدة بيانات لإنشاء ملفات PDF قابلة للبحث. برمجة سعيدة، ولتُعيد كل صورة تُدخلها إلى Aspose نصًا واضحًا وقابلًا للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

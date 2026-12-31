@@ -23,10 +23,6 @@ title: C#에서 이미지 텍스트 추출 – 완전한 Aspose OCR 가이드
 url: /ko/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – 완전한 Aspose OCR 가이드
 
 이미 **extract text from image**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 스캔된 PDF, 다중 페이지 TIFF, 사진 기반 영수증을 다룰 때 같은 장벽에 부딪힙니다. 좋은 소식은 Aspose OCR을 사용하면 C# 몇 줄만으로 **scanned document text**를 변환할 수 있다는 것입니다.
@@ -151,8 +147,6 @@ Data tables and figures follow.
 아래는 프로세스를 간단히 나타낸 흐름도입니다.  
 *Alt text:* “Aspose OCR 배치 처리(C#)를 사용해 이미지에서 텍스트를 추출하는 과정을 보여주는 다이어그램”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(정적 사이트에 이 튜토리얼을 게시한다면, placeholder를 실제 SVG 또는 PNG 파일로 교체하세요.)*
 
 ## Frequently Asked Questions
@@ -245,8 +239,3 @@ dotnet run
 다양한 언어를 시도해 보거나, JSON 출력으로 전환하거나, 업로드를 실시간으로 처리하는 웹 API에 이 로직을 통합해 보세요. 핵심 패턴은 동일합니다—로드, 인식, 누적, 저장.
 
 OCR, Aspose 라이선스, 대용량 문서 배치 처리 등에 대해 더 궁금한 점이 있으면 아래에 댓글을 남기거나 Aspose 공식 문서를 참고하세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Java OCR 識別圖像文字 – GPU 加速範例
 url: /zh-hant/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java OCR 識別圖像文字 – GPU 加速範例
 
 是否曾經需要從巨大的 PNG 中 **recognize image text**，但發現 CPU 版執行緩慢？你並非唯一遇到這種情況的人。在許多實務流程中——例如發票掃描或歷史文件的保存——圖像尺寸可能會非常龐大，而預設的 OCR 引擎根本跟不上。  
@@ -228,8 +224,3 @@ public class GpuExample {
 準備好進一步嗎？試著將一個資料夾的掃描收據餵入相同管線，或使用 Aspose 的 `TextRegion` API 來保留原始版面。若遇到任何問題，Aspose 論壇與 Javadoc 都是絕佳資源——只要記得本篇所述的基礎即可。  
 
 祝程式開發順利，願你的 OCR 如閃電般快速！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

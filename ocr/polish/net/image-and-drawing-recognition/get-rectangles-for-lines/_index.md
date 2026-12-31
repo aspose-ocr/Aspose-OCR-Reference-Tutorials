@@ -9,10 +9,6 @@ url: /pl/net/image-and-drawing-recognition/get-rectangles-for-lines/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza układu OCR – Pobieranie prostokątów linii z obrazów
 
 ## Wprowadzenie
@@ -150,10 +146,3 @@ Gratulacje! Pomyślnie **uzyskałeś prostokąty linii OCR** dla obrazu przy uż
 **Ostatnia aktualizacja:** 2026-02-22  
 **Testowano z:** Aspose.OCR 24.11 for .NET  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

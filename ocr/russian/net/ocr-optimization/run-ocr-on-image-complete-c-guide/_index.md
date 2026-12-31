@@ -54,10 +54,6 @@ title: Запуск OCR на изображении – Полное руков�
 url: /ru/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запуск OCR на изображении – Полное руководство C#
 
 Когда‑нибудь вам нужно было **run OCR on image** файлы, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этим, когда впервые пытаются читать текст из данных изображения. Хорошая новость в том, что с несколькими строками C# вы можете извлекать текст из сканов чеков, PDF или любой фотографии. В этом руководстве мы пройдем полный, готовый к запуску пример, который также показывает, как **load image for OCR**, использовать ускорение GPU и безопасно ограничить использование памяти.
@@ -84,8 +80,6 @@ url: /ru/net/ocr-optimization/run-ocr-on-image-complete-c-guide/
 | Any C# IDE (Visual Studio, Rider, VS Code) | Для быстрой компиляции и отладки |
 
 Если у вас нет GPU, код просто переключится в режим CPU — без проблем.
-
-![Пример вывода OCR на изображении](https://example.com/ocr-output.png "Запуск OCR на изображении – пример вывода в консоль")
 
 *Alt text: Пример вывода OCR на изображении, показывающий распознанный текст чека.*
 
@@ -224,8 +218,3 @@ Thank you!
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

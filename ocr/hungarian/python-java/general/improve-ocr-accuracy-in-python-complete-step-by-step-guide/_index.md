@@ -44,10 +44,6 @@ title: OCR pontosságának javítása Pythonban – Teljes lépésről‑lépés
 url: /hu/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR pontosság javítása Pythonban – Teljes lépésről‑lépésre útmutató
 
 Próbáltad már **javítani az OCR pontosságát**, csak hogy összezavart kimenetet kapj? Nem vagy egyedül. A legtöbb fejlesztő elakad, amikor a nyers kép zajos, ferde vagy egyszerűen alacsony kontrasztú. A jó hír? Néhány előfeldolgozási trükkel egy homályos képernyőképet tiszta, gép‑olvasható szöveggé alakíthatunk.
@@ -248,11 +244,5 @@ Van kérdésed egy konkrét kép típussal kapcsolatban, vagy szeretnéd tudni, 
 
 ## Mit érdemes még tanulni?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: จดจำข้อความจากภาพอย่างรวดเร็วโดยเรียนรู้วิธีโหลดภาพเพื่อทำ OCR และดึงข้อมูลจากพื้นที่เฉพาะ
   ตามคู่มือเชิงปฏิบัตินี้
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -22,10 +22,6 @@ tags:
 title: แยกข้อความจากรูปภาพ – บทแนะนำ OCR ด้วย Python ทีละขั้นตอน
 url: /th/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความจากรูปภาพ – คู่มือ Python OCR ฉบับเต็ม
 
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - เปลี่ยนไปใช้บริการ OCR บนคลาวด์ (Google Vision, Azure Computer Vision) เมื่อคุณต้องการความน่าเชื่อถือสูงในระดับสเกล
 
 ลองใช้งาน ปรับพิกัดสี่เหลี่ยมให้ตรงกับฟอร์มของคุณเอง แล้วดูการทำงานอัตโนมัติของคุณทำงานอย่างไร ขอให้เขียนโค้ดสนุกนะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

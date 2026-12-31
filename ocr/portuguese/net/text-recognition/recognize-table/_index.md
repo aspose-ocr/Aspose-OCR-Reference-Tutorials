@@ -52,12 +52,6 @@ url: /pt/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconhecer Tabela em Reconhecimento de Imagem OCR
 
 ## Introdução
@@ -180,16 +174,17 @@ A4: Participe do [fórum Aspose.OCR](https://forum.aspose.com/c/ocr/16) para se 
 
 A5: Sim, você pode acessar a versão de avaliação gratuita [aqui](https://releases.aspose.com/) para explorar os recursos antes de fazer a compra.
 
-## Perguntas Frequentes
+### Q6: A API funciona com .NET Core?
 
-**Q: A API funciona com .NET Core?**  
-A: Absolutamente. Aspose.OCR é totalmente compatível com .NET Core, .NET 5 e versões posteriores.
+A6: Absolutamente. Aspose.OCR é totalmente compatível com .NET Core, .NET 5 e versões posteriores.
 
-**Q: Posso processar várias tabelas em uma única imagem?**  
-A: Sim. Iterando sobre o `RecognitionResult` você pode extrair cada tabela detectada separadamente.
+### Q7: Posso processar várias tabelas em uma única imagem?
 
-**Q: É possível exportar a tabela reconhecida para CSV?**  
-A: Após obter `result.RecognitionText`, você pode analisar as linhas e colunas e gravá‑las em um arquivo CSV usando as classes padrão de I/O do .NET.
+A7: Sim. Iterando sobre o `RecognitionResult` você pode extrair cada tabela detectada separadamente.
+
+### Q8: É possível exportar a tabela reconhecida para CSV?
+
+A8: Após obter `result.RecognitionText`, você pode analisar as linhas e colunas e gravá‑las em um arquivo CSV usando as classes padrão de I/O do .NET.
 
 ---
 
@@ -202,10 +197,3 @@ A: Após obter `result.RecognitionText`, você pode analisar as linhas e colunas
 - [Como Extrair Texto de Imagem Usando Aspose.OCR para .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Como Extrair Texto de Imagem Preparando Retângulos em OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Como Realizar OCR em Imagem – Executar OCR em Imagem no Reconhecimento de Imagem OCR](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

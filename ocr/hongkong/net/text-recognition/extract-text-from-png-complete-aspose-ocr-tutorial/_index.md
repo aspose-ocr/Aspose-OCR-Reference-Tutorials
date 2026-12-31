@@ -20,10 +20,6 @@ title: 從 PNG 提取文字 – 完整 Aspose OCR 教程
 url: /zh-hant/net/text-recognition/extract-text-from-png-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 提取文字 – 完整 Aspose OCR 教學
 
 有沒有曾經需要**從 PNG 提取文字**，卻發現結果充斥著亂碼？你並不孤單。在許多實務專案中——發票、收據或掃描表格——OCR 輸出的品質可能決定自動化流程的成敗。
@@ -214,8 +210,3 @@ Thank you for your business!
 祝程式開發順利，願你的 OCR 永遠精準！ 
 
 ![從 png 提取文字範例](/images/extract-text-from-png.png "從 png 提取文字 – Aspose OCR 示範")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

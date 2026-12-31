@@ -31,10 +31,6 @@ title: ดึงข้อความจากภาพ – อ่านข้�
 url: /th/python-java/general/extract-text-from-image-read-text-from-region-using-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงข้อความจากรูปภาพ – อ่านข้อความจากพื้นที่โดยใช้ OCR
 
 เคยต้องการ **extract text from image** แต่ส่วนที่สำคัญมีแค่บางส่วน—เช่นจำนวนเงินรวมในใบแจ้งหนี้หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ คุณจะพบว่าต้อง **read text from region** แทนการอ่านทั้งภาพทั้งหมด โชคดีที่ด้วยไม่กี่บรรทัดของ Python คุณสามารถโหลดภาพสำหรับ OCR กำหนดพื้นที่สนใจ (ROI) และดึงอักขระที่ต้องการออกมาได้อย่างแม่นยำ
@@ -251,11 +247,5 @@ for name, rect in fields.items():
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
-- [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [ดึงข้อความจากรูปภาพ – การปรับแต่ง OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/)
 - [วิธีดึงข้อความจากรูปภาพโดยเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

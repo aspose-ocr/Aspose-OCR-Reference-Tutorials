@@ -37,10 +37,6 @@ title: Hur man känner igen text från bild med Python och Aspose OCR
 url: /sv/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man känner igen text från bild med Python och Aspose OCR
 
 Om du behöver **igenkänna text från bild med Python**, visar den här handledningen en komplett, färdig‑att‑köra lösning. Genom att använda Aspose OCR tillsammans med en valfri AI‑efterprocessor får du högkvalitativa resultat utan att lämna Python‑ekosystemet. Du får se hur du konfigurerar automatisk modellnedladdning, anger en anpassad cache‑mapp och tillämpar en enkel kapitaliserings‑efterprocessor.
@@ -68,7 +64,7 @@ Innan du börjar, se till att du har:
 Installera SDK:n med:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Proffstips:** Kör installationen i en virtuell miljö för att hålla beroenden isolerade.
@@ -260,11 +256,4 @@ Dessa tillägg låter dig bygga end‑to‑end‑dokument‑processpipelines som
 
 De följande handledningarna täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Hur man kör OCR på fakturor – Extrahera text från bild med Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-- [Konvertera bild till text: Extrahera text från bild med Aspose OCR (Python)](/ocr/swedish/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

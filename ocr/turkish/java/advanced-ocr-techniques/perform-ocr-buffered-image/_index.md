@@ -67,10 +67,6 @@ url: /tr/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Görüntüyü Metne Dönüştürme: BufferedImage Üzerinde Aspose.OCR ile OCR
 
 ## Giriş
@@ -172,23 +168,6 @@ System.out.println("Extracted text: " + result);
 | Bozuk karakterler | Yanlış dil ayarları | `RecognizePage`'den önce `api.setLanguage(Language.<desired>)` kullanın |
 | Büyük görüntülerde yavaş performans | Görüntü çözünürlüğü çok yüksek | Görüntüyü yeniden boyutlandırın veya API'ye ölçeklendirilmiş bir `BufferedImage` gönderin |
 
-## Sık Sorulan Sorular (Ek)
-
-**S1: Aspose.OCR birden fazla dili destekleyebilir mi?**  
-C: Evet – kutudan çıkar çıkmaz 70+ dili destekler. Hedef dili `api.setLanguage(Language.English)` (veya başka bir desteklenen dil) ile ayarlayın.
-
-**S2: Aspose.OCR farklı görüntü formatlarıyla uyumlu mu?**  
-C: Kesinlikle. PNG, JPEG, BMP, TIFF ve GIF tümü desteklenir.
-
-**S3: Aspose.OCR ne sıklıkla güncelleniyor?**  
-C: Aspose düzenli güncellemeler yayınlar. En son sürüm notlarını [belgelendirme sayfasında](https://reference.aspose.com/ocr/java/) kontrol edin.
-
-**S4: Aspose.OCR'yi satın almadan deneyebilir miyim?**  
-C: Evet – ücretsiz deneme [burada](https://releases.aspose.com/) mevcuttur.
-
-**S5: Aspose.OCR için topluluk desteğini nereden alabilirim?**  
-C: [Aspose.OCR forumunda](https://forum.aspose.com/c/ocr/16) tartışmaya katılın.
-
 ## SSS – Java OCR Öğreticisi için Hızlı Referans
 
 **S: **java ocr tutorial**'a başlamak için en kolay yol nedir?**  
@@ -206,24 +185,32 @@ C: Motor hafiftir; tipik görüntüler (<2 MB) bir saniyenin altında işlenir
 **S: Üretimde lisanslamayı nasıl yönetirim?**  
 C: `AsposeOCR` örneğini oluşturmadan önce lisans dosyanızı `License license = new License(); license.setLicense("Aspose.OCR.lic");` ile yükleyin.
 
+**S: Aspose.OCR birden fazla dili destekleyebilir mi?**  
+Evet – kutudan çıkar çıkmaz 70+ dili destekler. Hedef dili `api.setLanguage(Language.English)` (veya başka bir desteklenen dil) ile ayarlayın.
+
+**S: Aspose.OCR farklı görüntü formatlarıyla uyumlu mu?**  
+Kesinlikle. PNG, JPEG, BMP, TIFF ve GIF tümü desteklenir.
+
+**S: Aspose.OCR ne sıklıkla güncelleniyor?**  
+Aspose düzenli güncellemeler yayınlar. En son sürüm notlarını [belgelendirme sayfasında](https://reference.aspose.com/ocr/java/) kontrol edin.
+
+**S: Aspose.OCR'yi satın almadan deneyebilir miyim?**  
+Evet – ücretsiz deneme [burada](https://releases.aspose.com/) mevcuttur.
+
+**S: Aspose.OCR için topluluk desteğini nereden alabilirim?**  
+[Aspose.OCR forumunda](https://forum.aspose.com/c/ocr/16) tartışmaya katılın.
+
 ---
 
 **Son Güncelleme:** 2026-07-18  
 **Test Edilen:** Aspose.OCR for Java 24.11 (yazım anındaki en son sürüm)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Metin Görüntülerini Çıkar – Aspose.OCR for Java ile OCR Temelleri](/ocr/java/ocr-basics/)
 - [Görüntüden Metin Çıkarma Java – Aspose.OCR Detect Areas Modu ile](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

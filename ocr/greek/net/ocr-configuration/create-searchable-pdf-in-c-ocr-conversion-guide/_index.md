@@ -25,10 +25,6 @@ title: Δημιουργία αναζητήσιμου PDF σε C# – Οδηγό�
 url: /el/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναζητήσιμου PDF σε C# – Οδηγός Πλήρους Μετατροπής OCR
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο έγγραφο αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν έχουν μια στοίβα PDF ή εικόνων που φαίνονται σαν φωτογραφίες αντί για πραγματικό κείμενο.  
@@ -206,8 +202,3 @@ namespace SearchablePdfDemo
 
 - **Εξαγωγή κειμένου προγραμματιστικά** από το παραγόμενο PDF χρησιμοποιώντας το `Aspose.Pdf` – ιδανικό για δημιουργία ευρετηρίων αναζήτησης.  
 - **Συμπλέγματα μετατροπής σε παρτίδες** που παρακολουθούν έναν φάκελο για
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

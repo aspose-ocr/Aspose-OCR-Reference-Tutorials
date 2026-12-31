@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Πώς να δημιουργήσετε OCR γρήγορα και αξιόπιστα. Μάθετε να εξάγετε κείμενο
   από εικόνα, να φορτώνετε εικόνα για OCR και να εκτελείτε OCR σε PNG με προσαρμοσμένο
   λεξικό.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Πώς να δημιουργήσετε OCR σε Python – Εξαγωγή κειμένου από εικόνα
 url: /el/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να δημιουργήσετε OCR σε Python – Οδηγός βήμα‑βήμα
 
@@ -237,8 +233,3 @@ python run_ocr.py
 Αν αντιμετωπίσατε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω—χαρούμενοι να βοηθήσουμε. Και μην ξεχάσετε να μοιραστείτε τις ιστορίες επιτυχίας σας· η κοινότητα μαθαίνει καλύτερα από πραγματικά παραδείγματα.  
 
 **Έτοιμοι να αυτοματοποιήσετε τη δουλειά σας;** Πάρτε τον κώδικα, προσαρμόστε τον, και αρχίστε να μετατρέπετε τα pixel σε αναζητήσιμο κείμενο σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

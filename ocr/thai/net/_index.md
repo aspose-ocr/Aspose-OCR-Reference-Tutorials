@@ -52,10 +52,6 @@ url: /th/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีดึงข้อความจากภาพด้วย Aspose.OCR สำหรับ .NET
 
 ## บทนำ
@@ -169,10 +165,3 @@ A: การครอบตัดไปยังพื้นที่ที่�
 - [ดึงข้อความจากภาพ – การเพิ่มประสิทธิภาพ OCR ด้วย Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/)
 - [ดึงข้อความจากภาพ – การตั้งค่า OCR](/ocr/net/ocr-settings/)
 - [เตรียมภาพ OCR ด้วยฟิลเตอร์ Aspose.OCR สำหรับ .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

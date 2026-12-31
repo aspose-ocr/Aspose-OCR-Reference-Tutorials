@@ -23,10 +23,6 @@ title: Buat PDF yang Dapat Dicari dari TIFF – Panduan Lengkap C#
 url: /id/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang dapat dicari dari TIFF – Panduan Lengkap C# 
 
 Pernah membutuhkan untuk **membuat PDF yang dapat dicari** dari TIFF yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang mengalami kendala ini ketika mereka membutuhkan PDF yang dapat dicari untuk pengarsipan atau kepatuhan, dan kabar baiknya solusi ini ternyata sangat sederhana dengan Aspose OCR.
@@ -41,8 +37,6 @@ Dalam tutorial ini kami akan membahas cara mengonversi gambar ke PDF, mengekstra
 - Lingkungan pengembangan (Visual Studio, VS Code, Rider… apa saja).  
 
 Itu saja. Tidak ada SDK tambahan, tidak ada layanan eksternal, dan tidak ada langkah konfigurasi tersembunyi.
-
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
 
 ## Langkah 1 – Inisialisasi Mesin OCR dan Muat Model Bahasa Inggris
 
@@ -240,8 +234,3 @@ Silakan bereksperimen dengan model bahasa yang berbeda, pengaturan DPI, dan leve
 ---
 
 *Selamat coding, semoga PDF Anda selalu dapat dicari!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

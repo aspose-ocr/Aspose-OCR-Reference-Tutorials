@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Cara memperbaiki output OCR dan menjalankan OCR pada gambar menggunakan
   Aspose OCR, kemudian menggunakan model Hugging Face untuk memperbaiki kesalahan.
   Pelajari cara mengenali teks dan memuat gambar untuk OCR.
-draft: false
+draft: true
 keywords:
 - how to correct ocr
 - how to recognize text
@@ -25,10 +25,6 @@ title: Cara Mengoreksi Hasil OCR dengan Aspose OCR dan Hugging Face – Panduan 
   demi Langkah
 url: /id/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Mengoreksi Hasil OCR dengan Aspose OCR dan Hugging Face – Panduan Langkah‑per‑Langkah
 
@@ -255,8 +251,3 @@ Dalam panduan ini kami menunjukkan **bagaimana cara mengoreksi OCR** dengan meng
 Sekarang Anda dapat dengan percaya diri membersihkan catatan tulisan tangan, kwitansi, atau pemindaian berkualitas rendah tanpa harus mengedit setiap baris secara manual. Ingin melangkah lebih jauh? Coba ganti model Qwen dengan varian LLaMA yang lebih besar, atau integrasikan skrip ke dalam API Flask sehingga aplikasi web Anda dapat mengoreksi OCR secara real‑time.  
 
 Punya pertanyaan tentang memuat gambar untuk OCR, menyesuaikan prompt, atau menskalakan solusi? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

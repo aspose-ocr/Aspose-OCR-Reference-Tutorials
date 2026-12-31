@@ -23,10 +23,6 @@ title: Cara Mengenali Tulisan Tangan di Python – Tutorial Lengkap
 url: /id/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenali Tulisan Tangan di Python – Tutorial Lengkap
 
 Pernah membutuhkan **cara mengenali tulisan tangan** dalam proyek Python tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—para pengembang terus bertanya, “Bisakah saya mengambil teks dari catatan yang dipindai?” Kabar baiknya, perpustakaan OCR modern membuat ini sangat mudah. Dalam panduan ini kami akan membahas **cara mengenali tulisan tangan** menggunakan Aspose OCR, dan Anda juga akan belajar **mengekstrak teks tulisan tangan** secara andal.
@@ -38,7 +34,7 @@ Kami akan membahas semuanya mulai dari menginstal perpustakaan hingga menyesuaik
 ## Apa yang Anda Butuhkan
 
 - **Python 3.9+** (versi stabil terbaru paling cocok)  
-- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-net`  
 - Sebuah **gambar tulisan tangan** (JPEG/PNG) yang ingin Anda proses  
 - Opsional: lingkungan virtual untuk menjaga ketergantungan tetap rapi  
 
@@ -54,7 +50,7 @@ Pertama-tama, kita membutuhkan mesin OCR itu sendiri. Aspose menyediakan API yan
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -150,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -270,8 +266,3 @@ Kami telah membahas **cara mengenali tulisan tangan** di Python dari awal hingga
 Selanjutnya, Anda mungkin ingin menjelajahi **handwritten text recognition python** untuk catatan multibahasa, atau menggabungkan OCR dengan pemrosesan bahasa alami untuk secara otomatis merangkum notulen rapat. Tidak ada batasan—cobalah dan biarkan kode Anda memberi kehidupan pada coretan.
 
 Selamat coding, dan silakan tinggalkan pertanyaan Anda di komentar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

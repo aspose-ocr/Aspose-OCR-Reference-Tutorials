@@ -20,10 +20,6 @@ title: Estrai testo da immagine e converti in JSONL – Guida C#
 url: /it/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai testo da immagine e converti in JSONL – Tutorial completo C#
 
 Ti è mai capitato di dover **estrarre testo da immagine** senza sapere quale libreria fornisca un output pulito e strutturato? Non sei solo. In molti progetti di elaborazione di ricevute o di digitalizzazione di documenti il collo di bottiglia è trasformare un bitmap in testo ricercabile *e* in un formato leggibile da macchine.  
@@ -47,8 +43,6 @@ La buona notizia? Con Aspose OCR puoi **estrarre testo da immagine** e, con po
 - Un IDE o editor a tua scelta—Visual Studio, VS Code, Rider, ecc.
 
 Nessuna configurazione complessa, nessun servizio esterno, solo qualche pacchetto NuGet.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: estrarre testo da immagine usando C# con Aspose OCR*
 
@@ -251,8 +245,3 @@ Ora disponi di una soluzione solida, end‑to‑end, per **estrarre testo da imm
 Provalo con le tue ricevute, fatture o moduli scansionati—guarda il motore OCR trasformare pixel in dati ricercabili e strutturati in pochi secondi. Se incontri casi particolari (es. scansioni inclinate o testo multilingue), rivedi la sezione *RecognitionOptions* e regola lingua o passaggi di pre‑elaborazione.
 
 Buon coding, e che le tue pipeline di dati siano sempre pulite!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

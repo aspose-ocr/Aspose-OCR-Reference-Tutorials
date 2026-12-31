@@ -63,10 +63,6 @@ title: Skapa sökbar PDF från skannade filer – Komplett C#-guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från skannade filer – Komplett C#-guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en hög med skannade dokument men varit osäker på var du ska börja? Du är inte ensam. I många kontorsarbetsflöden är konverteringen av en skannad PDF till en sökbar en saknad länk som förvandlar statiska bilder till redigerbar, indexerbar text.  
@@ -258,8 +254,6 @@ Ge den ett försök, justera DPI, byt språkpaket, eller skicka den extraherade 
 
 Känn dig fri att lämna en kommentar om du stöter på problem eller vill dela dina egna förbättringar. Lycka till med kodandet!  
 
-![Flödesdiagram för att skapa sökbar PDF](https://example.com/images/searchable-pdf-flow.png "Flödesdiagram för att skapa sökbar PDF")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -267,8 +261,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidig OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

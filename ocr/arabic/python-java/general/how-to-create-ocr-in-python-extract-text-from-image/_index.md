@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية إنشاء OCR بسرعة وبشكل موثوق. تعلم استخراج النص من الصورة، تحميل
   الصورة للـ OCR، وتشغيل OCR على ملف PNG باستخدام قاموس مخصص.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: كيفية إنشاء OCR في بايثون – استخراج النص من الصورة
 url: /ar/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية إنشاء OCR في بايثون – دليل خطوة بخطوة
 
@@ -234,8 +230,3 @@ python run_ocr.py
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه—سعيد بالمساعدة. ولا تنس مشاركة قصص نجاحك؛ المجتمع يتعلم أفضل من الأمثلة الواقعية.  
 
 **هل أنت مستعد لأتمتة أوراقك؟** احصل على الكود، عدّله، وابدأ بتحويل البكسلات إلى نص قابل للبحث اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

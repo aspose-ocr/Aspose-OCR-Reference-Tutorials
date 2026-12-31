@@ -24,10 +24,6 @@ title: Tingkatkan Kontras Gambar di OCR C# – Panduan Lengkap
 url: /id/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Kontras Gambar dalam OCR C# – Panduan Lengkap
 
 Pernah mencoba **meningkatkan kontras gambar** pada pemindaian yang goyah hanya untuk mendapatkan teks yang berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata gambar diputar, berisik, dan sangat kusam, yang membuat OCR terhambat. Kabar baik? Beberapa filter yang ditempatkan dengan tepat dapat mengubah kekacauan itu menjadi teks yang bersih dan dapat dibaca. Dalam tutorial ini kami akan menjelaskan secara tepat cara **meningkatkan kontras gambar**, **menghilangkan noise gambar**, dan **meningkatkan akurasi OCR** menggunakan Aspose OCR di C#. Pada akhir Anda akan tahu cara **memuat gambar OCR**, menjalankan pipeline, dan akhirnya menjawab pertanyaan lama “**how to OCR C#**?” tanpa berkeringat.
@@ -248,8 +244,3 @@ Kami memulai dengan JPEG yang buram dan diputar, dan melalui pipeline filter yan
 Langkah selanjutnya? Coba ganti `ContrastBoostFilter` dengan `GammaCorrectionFilter` jika Anda membutuhkan kontrol yang lebih halus, atau bereksperimen dengan **kamus khusus bahasa** untuk meningkatkan akurasi lebih tinggi. Anda juga dapat mencoba menyimpan gambar yang telah dibersihkan ke disk (`inputImage.Save("cleaned.png")`) sebelum pengenalan—bagus untuk debugging.
 
 Silakan sesuaikan pipeline dengan data Anda sendiri, dan selamat coding! Jika Anda menemukan keanehan, tinggalkan komentar di bawah—mari kita selesaikan bersama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 如何获取 Java 资源路径并设置下载文件夹
 url: /zh/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何获取 resources path java 并设置下载文件夹
 
 如果你需要 **get resources path java** 来为下载文件的项目提供路径，本指南将展示一个完整、可直接运行的解决方案。你将学习如何配置下载文件夹以及存储已下载文件的位置，避免留下任何遗漏。
@@ -178,8 +174,3 @@ public class Downloader {
 - [如何在 Java 中设置 Aspose OCR 许可证并进行验证](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose OCR 在 Java 中读取图像文本 – 完整指南](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [如何在 Java 中启用 OCR – 步骤指南](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

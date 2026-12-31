@@ -25,10 +25,6 @@ title: Comment redresser une image et améliorer la précision de l’OCR en C# 
 url: /fr/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-in-c-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image et améliorer la précision OCR en C#
 
 **How to deskew image** est un obstacle fréquent chaque fois que vous devez extraire du texte d’une photo qui n’est pas parfaitement alignée. Dans ce guide, nous parcourrons le chargement de l’image, son pré‑traitement, puis **recognize text image** à l’aide de la puissante chaîne de filtres d’Aspose.OCR.
@@ -192,8 +188,3 @@ Nous avons montré **how to deskew image** de façon programmatique, parcouru l�
 Prêt pour le prochain défi ? Essayez d’intégrer ce pipeline dans une API web, ou expérimentez la reconnaissance de notes manuscrites en ajoutant le `new BinarizationFilter()` avant le redressement. Les possibilités sont infinies—bon codage !
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

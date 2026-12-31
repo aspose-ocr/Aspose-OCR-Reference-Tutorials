@@ -29,10 +29,6 @@ title: Comment redresser une image – Guide de prétraitement d'image pour OCR
 url: /fr/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Guide de prétraitement d'image OCR
 
 Vous êtes‑vous déjà demandé **comment redresser une image** afin que votre moteur OCR lise réellement le texte ? Vous n'êtes pas le seul. Un scan incliné peut transformer un document parfait en un fouillis illisible, et la plupart des développeurs rencontrent ce problème au moins une fois.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser AspOCR : filtres de prétraitement d’image OCR pour .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculer l’angle d’inclinaison pour le prétraitement d’image OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Comment définir la valeur de seuil dans la reconnaissance d’image OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

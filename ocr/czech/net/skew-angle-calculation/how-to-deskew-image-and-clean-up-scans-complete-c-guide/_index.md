@@ -23,10 +23,6 @@ title: Jak narovnat obrázek a vyčistit skeny – Kompletní průvodce C#
 url: /cs/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrázku – Kompletní C# OCR tutoriál
 
 Už jste se někdy zamýšleli **jak opravit zkosení obrázku** souborů, které vypadají, jako by byly pořízeny z roztřeseného skeneru? Nejste v tom sami. Většina vývojářů narazí na tento problém, když je zdrojový TIFF trochu šikmý, a výsledky OCR jsou nepořádek. Dobrá zpráva? Pár řádků C# vám umožní narovnat obrázek, potlačit zrnitý podklad a získat čistý, prohledávatelný text přímo ze souboru.
@@ -206,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![příklad opravy zkosení obrázku](https://example.com/deskew-demo.png "příklad opravy zkosení obrázku")
-
 *Text alternativního obrázku:* **příklad opravy zkosení obrázku** – ukazuje před/po otočeném TIFF opraveném pomocí AutoDeskewFilter.
 
 ---
@@ -219,8 +213,3 @@ Probrali jsme **jak opravit zkosení obrázku** souborů, **jak snížit šum**,
 Jste připraveni na další krok? Zkuste nahradit `AutoDeskewFilter` za `AutoRotateFilter`, pokud jsou vaše dokumenty vzhůru nohama, nebo experimentujte s `ContrastEnhancementFilter` pro vybledlé výtisky. Stejný vzor—engine → filtry → načtení → rozpoznání—platí pro všechny scénáře Aspose OCR, takže můžete tento základ znovu použít pro PDF, PNG nebo i fotografie z kamery.
 
 Šťastné programování a ať je vaše OCR vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

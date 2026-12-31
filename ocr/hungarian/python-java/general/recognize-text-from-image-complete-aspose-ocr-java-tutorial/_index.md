@@ -23,10 +23,6 @@ title: szöveg felismerése képből – Teljes Aspose OCR Java útmutató
 url: /hu/python-java/general/recognize-text-from-image-complete-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Teljes Aspose OCR Java útmutató
 
 Valaha is szükséged volt **szöveg felismerése képről**, de elakadtál a „hogyan‑csináljam‑valójában” részben? Nem vagy egyedül. Sok projektben—gondolj csak a számlák beolvasására, személyazonosság ellenőrzésre vagy egyszerűen a képek feliratainak kinyerésére—megbízható szöveget kinyerni egy JPEG‑ből úgy érezheted, mintha egy unikornist üldöznél.  
@@ -196,8 +192,3 @@ Ha kíváncsi vagy a következő lépésekre, fontold meg a következők felfede
 - **Post‑processing** reguláris kifejezésekkel a gyakori OCR hibák (pl. „0” vs „O”) tisztításához.  
 
 Boldog kódolást, és legyen az OCR eredményed mindig kristálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

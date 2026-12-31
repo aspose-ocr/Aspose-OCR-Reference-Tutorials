@@ -22,10 +22,6 @@ title: How to Deskew Image in C# – Complete OCR Guide
 url: /net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Deskew Image in C# – Complete OCR Guide
 
 Ever needed to **how to deskew image** before running OCR, but weren’t sure which filters to apply? You’re not alone—many developers hit the same snag when the source photo is a bit crooked or noisy. The good news? With a few lines of C# and Aspose.OCR you can straighten, clean, and finally extract text from image with impressive accuracy.
@@ -235,8 +231,3 @@ Happy coding, and may your OCR results be crystal‑clear!
 --- 
 
 ![how to deskew image example](/images/deskew-example.png "how to deskew image")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

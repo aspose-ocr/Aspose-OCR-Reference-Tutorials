@@ -22,17 +22,11 @@ title: 在 C# 中创建可搜索的 PDF – 完整指南
 url: /zh/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可搜索 PDF – 完整指南
 
 是否曾经需要从扫描的书籍**创建可搜索 PDF**但不知从何入手？你并不孤单。在许多项目中——法律档案、研究图书馆或仅仅是个人笔记——将光栅 PDF 转换为可搜索的 PDF 是一项必备技能。  
 
 在本教程中，我们将演示一个完整的可运行示例，展示如何使用 Aspose OCR for .NET **将 PDF 转换为可搜索**、**在 PDF 上运行 OCR**，甚至**从 PDF 中提取文本**。完成后，你将拥有一个已保存到磁盘的可搜索 PDF，随时可用于索引或共享。
-
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
 
 ## 你将学习到
 
@@ -203,8 +197,3 @@ A: OCR 引擎会跳过已有可选中文本的页面，从而节省时间。你�
 下一步？尝试添加自定义字体以提升 OCR 准确率，或将工作流集成到 Web API 中，让用户能够上传扫描件并即时获得可搜索的 PDF。你也可以探索其他 Aspose 组件，例如 `Aspose.PDF`，用于在 OCR 之后合并、拆分或添加水印到 PDF。  
 
 祝编码愉快，愿你的 PDF 永远可搜索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR के लिए छवि को डेस्क्यू कैस�
 url: /hi/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – पूर्ण C# OCR ट्यूटोरियल
 
 क्या आपने कभी सोचा है **इमेज को डेस्क्यू कैसे करें** ताकि आपका OCR इंजन वास्तव में टेक्स्ट पढ़ सके? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—स्कैन किए हुए रसीदें, फ़ोटोग्राफ़ किए हुए कॉन्ट्रैक्ट, या फ़ोन कैमरा से ली गई धुंधली रसीदें—में तस्वीर पूरी तरह सीधी नहीं होती। एक झुकी हुई पेज कैरेक्टर रेकग्नाइज़र को ग़लत दिशा में ले जाती है, और परिणाम में बेतुके अक्षर दिखते हैं।
@@ -251,8 +247,3 @@ Meeting Minutes
 ## Conclusion
 
 हमने **इमेज को डेस्क्यू कैसे करें** के बारे में सब कुछ कवर किया, क्यों कॉन्ट्रास्ट समायोजन एक सस्ता लेकिन शक्तिशाली तरीका है **OCR की सटीकता सुधारने** के लिए, और कैसे **इमेज से टेक्स्ट रेकग्नाइज़ करें** एक साफ़, पुन: उपयोग योग्य पाइपलाइन के साथ। 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

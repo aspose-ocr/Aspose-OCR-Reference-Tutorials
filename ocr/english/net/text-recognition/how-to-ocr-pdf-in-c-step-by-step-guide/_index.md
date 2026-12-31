@@ -22,10 +22,6 @@ title: Implement OCR on PDF in C# with Aspose.OCR – Step‑by‑Step Guide
 url: /net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement OCR on PDF in C# with Aspose.OCR – Step‑by‑Step Guide
 
 Ever wondered **how to OCR PDF** files right from your C# application? Maybe you have a stack of scanned invoices and you need to pull the text out without manual copy‑pasting. That's a common pain point, especially when the PDFs are image‑based and traditional text extraction fails.  
@@ -246,10 +242,3 @@ You now have a complete, end‑to‑end answer to **how to OCR PDF** using C#. T
 Ready for the next step? Try feeding the OCR output into a full‑text search engine like Lucene.NET, or generate searchable PDFs by overlaying the recognized text onto the original images. The sky’s the limit, and you’ve just earned the tools to get there.
 
 ---
-
-![how to ocr pdf example](image-placeholder.png "Illustration of OCR processing on a PDF page")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

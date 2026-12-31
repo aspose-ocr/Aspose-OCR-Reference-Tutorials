@@ -23,10 +23,6 @@ title: Toplu OCR Nasıl Yapılır – Taramalardan Metni Verimli Şekilde Çıka
 url: /tr/python-java/general/how-to-batch-ocr-extract-text-from-scans-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toplu OCR Nasıl Yapılır – Taramalardan Metin Verimli Şekilde Çıkarma
 
 Hiç **toplu OCR** yaparak bir dağ taranmış PDF'yi aklınızı kaybetmeden nasıl işleyebileceğinizi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak, *“Taramalardan metni tek seferde nasıl çıkarabilirim?”* sorusunu soruyor. İyi haber şu ki, birkaç satır Python bu zahmetli işi sorunsuz, otomatik bir akışa dönüştürebilir.
@@ -50,8 +46,6 @@ Bu öğreticide, **taramalardan metin çıkaran**, sonuçları JSON olarak kayde
 | Çıktı klasörü için yazma izinleri | JSON sonuçlarını kaydetme |
 
 Eğer bunlara sahipseniz, harika—hadi başlayalım.
-
-![toplu OCR iş akışı](image-placeholder.png){alt="toplu OCR iş akışı"}
 
 ## Adım 1 – OCR Motorunu Başlatma (toplu OCR nasıl yapılır)
 
@@ -227,8 +221,3 @@ Konsolda çıkarılan ham OCR‑metninin yazdırıldığını görmelisiniz.
 **Toplu OCR** ile bir klasördeki tüm taranmış görüntüleri nasıl işleyip **taramalardan metin** çıkarıp temiz, makine‑okunur JSON dosyalarına dönüştürebileceğinizi ele aldık. Yaklaşım kasıtlı olarak basit: motoru bir kez kurun, bir klasöre yönlendirin ve kütüphane ağır işi halletsin. Bundan sonra şunları yapabilirsiniz:
 
 - JSON'u ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo reconocer la escritura a mano en Python – Tutorial completo
 url: /es/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo reconocer escritura a mano en Python – Tutorial completo
 
 ¿Alguna vez necesitaste **cómo reconocer escritura a mano** en un proyecto Python pero no sabías por dónde empezar? No estás solo: los desarrolladores preguntan constantemente, “¿Puedo extraer texto de una nota escaneada?” La buena noticia es que las bibliotecas OCR modernas hacen esto pan comido. En esta guía recorreremos **cómo reconocer escritura a mano** usando Aspose OCR, y también aprenderás a **extraer texto manuscrito** de forma fiable.
@@ -37,7 +33,7 @@ Cubrirémos todo, desde la instalación de la biblioteca hasta ajustar los umbra
 ## Lo que necesitarás
 
 - **Python 3.9+** (la última versión estable funciona mejor)  
-- **Aspose.OCR for Python via .NET** – instala con `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – instala con `pip install aspose-ocr-python-net`  
 - Una **imagen manuscrita** (JPEG/PNG) que quieras procesar  
 - Opcional: un entorno virtual para mantener ordenadas las dependencias  
 
@@ -55,7 +51,7 @@ Primero lo primero, necesitamos el motor OCR en sí. Aspose ofrece una API limpi
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ Hemos cubierto **cómo reconocer escritura a mano** en Python de principio a fin
 A continuación, podrías explorar **handwritten text recognition python** para notas multilingües, o combinar OCR con procesamiento de lenguaje natural para resumir automáticamente actas de reuniones. El cielo es el límite—pruébalo y deja que tu código dé vida a los garabatos.
 
 ¡Feliz codificación, y no dudes en dejar tus preguntas en los comentarios!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

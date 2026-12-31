@@ -23,10 +23,6 @@ title: Создание PDF с возможностью поиска в C# –
 url: /ru/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF в C# – Полное руководство
 
 Когда‑то вам нужно **создать поисковый PDF** из отсканированной книги, но вы не знали, с чего начать? Вы не одиноки. Во многих проектах — юридические архивы, исследовательские библиотеки или просто личные заметки — преобразование растрового PDF в поисковый является обязательным навыком.  
@@ -41,8 +37,6 @@ url: /ru/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 - Советы по работе с многоязычными документами и типичные подводные камни.  
 
 Никаких сложных предварительных условий — только .NET 6 (или новее) и лицензия Aspose OCR (бесплатная пробная версия подходит для тестов). Поехали.
-
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
 
 ## Предварительные требования
 
@@ -204,8 +198,3 @@ for (int i = 0; i < pdfDocument.PageCount; i += batchSize)
 Что дальше? Попробуйте добавить пользовательские шрифты для повышения точности OCR или интегрировать процесс в веб‑API, чтобы пользователи могли загружать сканы и мгновенно получать поисковые PDF. Также можно изучить другие компоненты Aspose, такие как `Aspose.PDF`, для объединения, разбиения или штамповки PDF после OCR.
 
 Счастливого кодинга, и пусть ваши PDF всегда будут поисковыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

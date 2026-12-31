@@ -24,10 +24,6 @@ title: Jak wyprostować obraz przy użyciu Aspose OCR – Kompletny przewodnik C
 url: /pl/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz przy użyciu Aspose OCR – Kompletny przewodnik C#
 
 Prostowanie obrazu to powszechna przeszkoda, gdy próbujesz wyodrębnić tekst ze skośnego zdjęcia. Jeśli kiedykolwiek miałeś problem z **preprocess image for OCR**, docenisz czysty, wyprostowany plik, który dodatkowo **reduces noise** przed **recognize text from image**.  
@@ -209,8 +205,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 Poniżej znajduje się ilustracja zastępcza pokazująca oryginalny skośny obraz po lewej i wyprostowaną, odszumioną wersję po prawej.
 
-![How to deskew image – before and after processing](https://example.com/deskew-before-after.png "how to deskew image example")
-
 *Alt text:* how to deskew image – porównanie wizualne oryginału i przetworzonego obrazu.
 
 ## Podsumowanie
@@ -218,8 +212,3 @@ Poniżej znajduje się ilustracja zastępcza pokazująca oryginalny skośny obra
 Omówiliśmy **how to deskew image** przy użyciu Aspose OCR, przeszliśmy przez **preprocess image for OCR** z redukcją szumów oraz zaprezentowaliśmy czysty sposób na **recognize text from image** w C#. Łącząc `AdaptiveDeskewFilter`, `NoiseReductionFilter` i opcjonalny `ColorChannelFilter`, uzyskasz solidny łańcuch filtrów działający na większości rzeczywistych zdjęć.
 
 Co dalej? Spróbuj zamienić filtr kanału czerwonego na
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hur man ställer in språk i Aspose OCR med Python – Fullständig guide
 url: /sv/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in språk i Aspose OCR med Python – Fullständig guide
 
 Att ställa in språk i Aspose OCR med Python är ofta det första steget för att få korrekta resultat. I den här handledningen går vi igenom hur du ställer in språk, hur du använder OCR och hur du extraherar text från en PNG‑bild – allt i ett körbart skript.
@@ -76,7 +72,7 @@ Inga tunga ramverk, ingen Docker‑gymnastik – bara ren Python och Aspose OCR�
 Först och främst behöver du biblioteket på din maskin. Öppna en terminal och kör:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Om du har en licens, placera `Aspose.OCR.Java.lic` (ja, Java‑licensen fungerar för Python) på ett säkert ställe och ladda den så här:
@@ -260,11 +256,5 @@ Har du frågor om ett specifikt språk eller behöver hjälp med att felsöka en
 
 De följande handledningarna täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

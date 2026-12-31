@@ -19,10 +19,6 @@ title: 使用 Aspose OCR 將圖像轉換為 JSON – 逐步指南
 url: /zh-hant/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 將圖像轉換為 JSON – 步驟指南
 
 是否曾需要將 **convert image to json** 用於下游 API，但不知從何開始？您並不孤單。在許多資料管線情境中，您首先必須 **read text from jpg** 檔案，將原始文字轉換為結構化格式，然後以 JSON 形式傳送。
@@ -173,8 +169,3 @@ class Program
 試著執行一次——將 `form.jpg` 換成掃描的發票、收據，甚至手寫筆記。當您看到 JSON 輸出時，便會體會到有了合適的函式庫，OCR 可以是多麼輕鬆。
 
 有任何問題、特殊情境或下一篇教學的想法嗎？歡迎在下方留言或在 Twitter 上私訊我。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

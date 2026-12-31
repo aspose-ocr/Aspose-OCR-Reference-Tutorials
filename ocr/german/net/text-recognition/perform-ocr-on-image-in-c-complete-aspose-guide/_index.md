@@ -52,10 +52,6 @@ title: OCR auf Bild in C# ausführen – Vollständiger Aspose-Leitfaden
 url: /de/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR auf Bild in C# – Vollständiger Aspose‑Leitfaden
 
 Haben Sie jemals **OCR auf Bild**‑Dateien durchführen müssen, waren sich aber nicht sicher, welche .NET‑Bibliothek Ihnen saubere, strukturierte Ergebnisse liefert? Sie sind nicht allein – Entwickler fragen ständig, wie man **Text aus Bild**‑Assets **erkennt**, insbesondere bei Rechnungen oder Quittungen. In diesem Tutorial führen wir Sie durch ein praktisches Beispiel, das nicht nur **Bild für OCR lädt**, sondern auch **Text aus Rechnungs**‑Daten **extrahiert** und **JSON in Datei schreibt** für die nachgelagerte Verarbeitung.
@@ -259,8 +255,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Aspose OCR für JSON‑Ergebnis bei Bild‑Erkennung verwendet](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Bildtext in C# mit Sprachauswahl extrahieren mittels Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Text aus Bild extrahieren – Zeile mit Aspose.OCR erkennen](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

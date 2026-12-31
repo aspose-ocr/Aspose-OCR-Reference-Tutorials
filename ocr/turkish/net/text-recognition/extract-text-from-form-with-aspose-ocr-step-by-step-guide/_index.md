@@ -23,10 +23,6 @@ title: Aspose OCR ile Formdan Metin Çıkarma – Adım Adım Rehber
 url: /tr/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formdan Metin Çıkarma Aspose OCR – Adım Adım Kılavuz
 
 Hiç **formdan metin çıkarmak** zorunda kaldınız mı ama tüm sayfa gürültülü bir karmaşa mıydı? Tek başınız değilsiniz—geliştiriciler sürekli PDF'lerle, taranmış faturalarla veya yalnızca tek bir alanın önemli olduğu el yazısı anketlerle uğraşıyor. İyi haber? Aspose OCR'a sadece ilgilendiğiniz bölümü göz önünde bulundurmasını, geri kalanını görmezden gelmesini söyleyebilirsiniz.
@@ -244,8 +240,3 @@ Bunu bir arka plan servisi olarak çalıştırmayı planlıyorsanız, mantığı
 ## Sonuç
 
 Artık Aspose OCR kullanarak **formdan metin çıkarma** işlemini üretim‑hazır, sağlam bir şekilde yapabilirsiniz. Belirli bir dikdörtgene odaklanarak
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

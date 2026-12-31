@@ -40,10 +40,6 @@ title: OCR 관심 영역 – 파이썬에서 사각형으로부터 텍스트 추
 url: /ko/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – 사각형에서 텍스트 추출 (Python)
 
 스캔한 청구서의 특정 부분만 OCR에 넣고 전체 페이지를 처리하지 않고도 **ocr region of interest** 하는 방법이 궁금하셨나요? 흐릿한 영수증을 보며 “오른쪽 아래에 있는 금액을 어떻게 추출하지?” 라고 고민한 적이 있다면 당신만이 아닙니다. 좋은 소식은 OCR 라이브러리에게 정확히 어디를 볼지 알려줄 수 있어 속도와 정확성을 크게 높일 수 있다는 점입니다.
@@ -222,16 +218,8 @@ ROI가 잘못 정렬되면 `Amount: 1245.6S` 와 같이 “S” 같은 잡음이
 
 문제가 발생하면 아래에 댓글을 남겨 주세요—즐거운 OCR 작업 되세요!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
-
 ## What Should You Learn Next?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

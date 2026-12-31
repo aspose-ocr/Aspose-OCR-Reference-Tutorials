@@ -75,10 +75,6 @@ title: 'Aspose OCR Java örneği: görüntüden metin çıkarma'
 url: /tr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java örneği: görüntüden metin çıkarma
 
 Hiç **extract text from image java** yapmak zorunda kaldınız mı, ancak çıktı hatalarla doluydu? Yalnız değilsiniz. Taranan fişler, gürültülü ekran görüntüleri ve düşük çözünürlüklü PDF'ler hepsi karışık sonuçlar üretir ve çoğu geliştirici metni manuel olarak temizlemek zorunda kalır.  
@@ -287,10 +283,3 @@ Kendi taramalarınızla deneyin, DPI'yi ayarlayın ve dil paketleriyle denemeler
 
 - [Java'da Görüntüden Metin Tanıma - Tam Aspose OCR Yazım Düzeltme](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR Örneği Görüntü Yükle ve Metni Tanı Aspose ile](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

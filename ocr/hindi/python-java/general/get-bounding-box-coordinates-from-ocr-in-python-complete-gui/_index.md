@@ -29,7 +29,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -61,10 +61,6 @@ title: Python में OCR से बाउंडिंग बॉक्स न�
 url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR से Python में बाउंडिंग बॉक्स कोऑर्डिनेट्स प्राप्त करें – पूर्ण गाइड
 
 क्या आपको कभी स्कैन किए गए इनवॉइस में हर शब्द के **बाउंडिंग बॉक्स कोऑर्डिनेट्स** प्राप्त करने की ज़रूरत पड़ी, लेकिन शुरुआत कैसे करें, समझ नहीं आया? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में, आपको टेक्स्ट को इमेज पर लोकेट करना पड़ता है ताकि उसे हाइलाइट, रिडैक्ट या डाउनस्ट्रीम एनालिटिक्स में फीड किया जा सके। अच्छी खबर? कुछ ही लाइनों के Python कोड और Aspose.OCR के साथ आप टेक्स्ट **और** उसकी सटीक पोजीशन एक ही पास में निकाल सकते हैं।
@@ -88,7 +84,7 @@ url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - आपके मशीन पर Python 3.8+ इंस्टॉल हो।  
 - Aspose.OCR for Python का सक्रिय लाइसेंस या फ्री ट्रायल (लाइब्रेरी लाइसेंस के बिना भी चलती है लेकिन वॉटरमार्क जोड़ती है)।  
-- `pip install aspose-ocr` (PyPI पर पैकेज का नाम)।  
+- `pip install aspose-ocr-python-java` (PyPI पर पैकेज का नाम)।  
 - एक सैंपल इमेज जिसका नाम `invoice.png` हो, जिसे आप किसी फ़ोल्डर में रख सकते हैं।
 
 बस इतना ही—कोई भारी फ्रेमवर्क नहीं, कोई बाहरी सर्विस नहीं। चलिए शुरू करते हैं।
@@ -100,7 +96,7 @@ url: /hi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 सबसे पहले, सुनिश्चित करें कि Aspose OCR पैकेज और बिल्ट‑इन `json` मॉड्यूल उपलब्ध हैं। `json` मॉड्यूल Python के साथ आता है, इसलिए हमें केवल Aspose इंस्टॉल करना है।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 अब इन्हें अपने स्क्रिप्ट में इम्पोर्ट करें:
@@ -313,18 +309,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

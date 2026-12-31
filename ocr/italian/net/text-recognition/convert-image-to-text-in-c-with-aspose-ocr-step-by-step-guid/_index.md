@@ -25,10 +25,6 @@ title: Converti immagine in testo in C# con Aspose OCR – Guida passo passo
 url: /it/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text in C# – Complete Aspose OCR Tutorial
 
 Ti è mai capitato di dover **convertire un'immagine in testo** ma non sapevi quale libreria scegliere? Non sei solo. Molti sviluppatori si trovano in difficoltà quando, per la prima volta, cercano di estrarre testo da file immagine, soprattutto JPEG che contengono una combinazione di font e rumore.  
@@ -195,10 +191,3 @@ Se vuoi approfondire, prova:
 * **Integrazione con Azure Search** – indicizza le stringhe estratte per un rapido recupero dei documenti.
 
 Provalo, modifica le impostazioni e lascia che l'OCR faccia il lavoro pesante per te. Buon coding!  
-
-![convert image to text example](placeholder-image.png){alt="esempio di conversione immagine in testo"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

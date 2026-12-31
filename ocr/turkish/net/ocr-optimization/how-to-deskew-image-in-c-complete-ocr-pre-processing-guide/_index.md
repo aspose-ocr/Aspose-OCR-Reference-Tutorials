@@ -43,10 +43,6 @@ title: C#'ta Görüntüyü Nasıl Düzeltiriz – Tam OCR Ön İşleme Rehberi
 url: /tr/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü C#'ta Düzeltme – Tam OCR Ön İşleme Kılavuzu
 
 Ever wondered **how to deskew image** files before feeding them to an OCR engine? Maybe you’ve tried to recognize text from image only to get garbled output because the photo was taken at an angle. That’s a common pain point, especially when you’re dealing with scanned receipts, forms, or any document that isn’t perfectly flat.
@@ -224,8 +220,3 @@ Tüm bunlar C#'ta 30 satırın altında ve harici yerel bağımlılıklar olmada
 - [Preprocess Image OCR with Aspose.OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

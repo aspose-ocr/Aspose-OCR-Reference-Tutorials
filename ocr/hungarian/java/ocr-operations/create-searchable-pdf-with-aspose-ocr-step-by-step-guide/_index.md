@@ -50,10 +50,6 @@ title: Kereshető PDF létrehozása az Aspose OCR-rel – Lépésről‑lépésr
 url: /hu/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kereshető PDF létrehozása – teljes programozási útmutató
 
 Valaha szükséged volt már **kereshető PDF** fájlok létrehozására beolvasott képekből, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok dokumentum‑intenzív munkafolyamatban egy egyszerű, csak képet tartalmazó PDF halálpontra fut a keresés és az indexelés szempontjából.
@@ -234,8 +230,6 @@ Nyisd meg a `searchable.pdf`‑et bármely PDF‑nézőben, próbáld ki a szöv
 
 ---
 
-![kereshető pdf példa](image-placeholder.png "kereshető pdf példa")
-
 [kereshető pdf példa](image-placeholder.png "kereshető pdf példa")
 
 *A fenti képernyőkép (helyőrző) általában egy PDF‑nézőt mutat, ahol a szöveg kijelölhető egy beolvasott oldalon.*
@@ -292,10 +286,3 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, és jó kódolást!
 - [Kereshető PDF létrehozása PNG‑ből – Teljes Java útmutató](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Hogyan OCR‑elj PDF dokumentumokat az Aspose.OCR for Java‑val](/ocr/java/ocr-operations/recognize-pdf/)
 - [Hogyan OCR‑elj képszöveget nyelvvel az Aspose.OCR használatával](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Aspose OCR ile Görüntüden Metin Çıkarma – Python Rehberi
 url: /tr/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntüden Metin Çıkarma – Python Rehberi
 
 Her zaman **görüntüden metin çıkarma** ihtiyacı duydunuz ama PNG taramasında hangi kütüphanenin güvenilir sonuçlar vereceğinden emin değildiniz mi? Yalnız değilsiniz—birçok geliştirici taranmış PDF'ler veya fiş fotoğraflarıyla çalışırken bu engelle karşılaşıyor. İyi haber? Aspose OCR for Python ile PNG dosyalarından metin tanıyabilir, görüntüyü python‑stilinde metne dönüştürebilir ve sadece birkaç satırla OCR için görüntüyü yükleyebilirsiniz.
@@ -47,7 +43,7 @@ Bu öğreticide, Aspose OCR kullanarak **görüntüden metin çıkarma** işle
 
 - Makinenizde Python 3.8 + yüklü olmalı.
 - Bir Aspose OCR for Python lisansı (veya ücretsiz deneme anahtarı) – lisansı Aspose web sitesinden alabilirsiniz.
-- `aspose-ocr` ve `aspose-storage` paketlerini `pip install aspose-ocr aspose-storage` komutuyla kurmuş olmalısınız.
+- `aspose-ocr` ve `aspose-storage` paketlerini `pip install aspose-ocr-python-java aspose-storage` komutuyla kurmuş olmalısınız.
 - İşlemek istediğiniz bir PNG ya da desteklenen başka bir görüntü dosyası.
 
 Şimdi, derinlemesine inceleyelim.
@@ -217,8 +213,3 @@ Artık Aspose OCR kullanarak Python’da **görüntüden metin çıkarma** iş
 Sonraki adımlar? Betiği bir grup taranmış fişle çalıştırın, sonuçları CSV’ye aktarın ya da OCR adımını daha büyük bir belge‑işleme iş akışına (ör. veritabanını otomatik doldurma) entegre edin. Ayrıca Aspose PDF kütüphanesini keşfederek taranmış PDF'leri aranabilir belgelere dönüştürebilirsiniz—**taralı görüntüden metin okuma** PDF'leriyle uğraşıyorsanız doğal bir genişletme olur.
 
 Kodlamaktan keyif alın, farklı dil ayarları, görüntü ön‑işleme hileleri ya da hatta Aspose OCR ile Tesseract'ı birleştirerek hibrit bir yaklaşım denemekten çekinmeyin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—birlikte sorun giderelim!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: GPU Aspose OCR (Java) kullanarak görüntüden metin tanıma
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-image-with-gpu-aspose-ocr-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU Aspose OCR (Java) ile görüntüden metin tanıma
 
 Java backend'inde **görüntüden metin tanıma** işlemini hızlıca yapmanız gerektiğinde? Aspose OCR’ın GPU hızlandırması sayesinde her taramadan saniyeler kazanabilirsiniz—CPU’nun megabaytlarca pikseli işlemesini beklemek kalmadı. Bu öğreticide GPU'yu nasıl etkinleştireceğinizi, isteğe bağlı **GPU bellek sınırını ayarlamayı**, ve son olarak **OCR için görüntüyü yüklemeyi** adım adım göstereceğiz; böylece sadece birkaç satır kodla temiz bir metin dizesi elde edeceksiniz.
@@ -147,8 +143,3 @@ Gerçek metniniz kaynak görüntüye bağlı olarak farklılık gösterecektir, 
 | **İlk çalıştırmada yavaş performans** | GPU bağlamı başlatma gecikmesi | Gerçek iş yükünden önce küçük bir dummy görüntü işleyerek motoru ısıtın |
 
 Unutmayın, **set gpu memory limit** isteğe bağlıdır ancak 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

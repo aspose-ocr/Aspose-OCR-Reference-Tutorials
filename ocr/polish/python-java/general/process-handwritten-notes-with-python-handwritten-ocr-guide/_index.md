@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Przetwarzaj odręczne notatki w Pythonie przy użyciu Aspose OCR – dowiedz
   się, jak szybko wyodrębnić tekst z obrazów jpg.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Przetwarzaj odręczne notatki w Pythonie – Przewodnik po odręcznym OCR
 url: /pl/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie odręcznych notatek w Pythonie – Przewodnik po OCR odręcznym
 
 Jeśli potrzebujesz **przetwarzać odręczne notatki** w Pythonie, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Niezależnie od tego, czy notatki znajdują się na zeskanowanym paragonie, zdjęciu tablicy w klasie, czy szybkim selfie listy rzeczy do zrobienia, nauczysz się **jak wyodrębnić tekst** z tych obrazów bez wysiłku.
@@ -43,8 +39,6 @@ Przejdziemy przez każdy krok — importowanie biblioteki Aspose OCR, wczytanie 
 *Wymagania wstępne*: zainstalowany Python 3.8+, ważna licencja Aspose OCR (lub darmowa wersja próbna) oraz plik obrazu o nazwie `handwritten_notes.jpg` w folderze projektu.
 
 ---
-
-![Przykład przetwarzania odręcznych notatek](https://example.com/handwritten-notes.png "przetwarzanie odręcznych notatek")
 
 *Tekst alternatywny: przetwarzanie odręcznych notatek – przykładowy obraz pokazujący odręczny tekst gotowy do OCR.*
 
@@ -203,8 +197,3 @@ Masz teraz solidne, kompleksowe rozwiązanie do **przetwarzania odręcznych nota
 Od tego momentu eksperymentuj z różnymi technikami wstępnego przetwarzania obrazu, podnieś próg pewności lub skaluj rozwiązanie, aby przetwarzać setki notatek jednocześnie. Nie ma ograniczeń, a kod, którego się nauczyłeś, jest Twoją platformą startową.
 
 *Szczęśliwego kodowania i niech Twoje odręczne notatki w końcu staną się przeszukiwalnym tekstem!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

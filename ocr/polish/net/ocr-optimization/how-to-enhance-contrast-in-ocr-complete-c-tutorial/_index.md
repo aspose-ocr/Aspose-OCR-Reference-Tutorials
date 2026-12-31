@@ -23,10 +23,6 @@ title: Jak zwiększyć kontrast w OCR – Kompletny poradnik C#
 url: /pl/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zwiększyć kontrast w OCR – Kompletnyczek C#
 
 Zastanawiałeś się kiedyś **jak zwiększyć kontrast** w OCR, aby rozmazane skany nagle stały się krystalicznie czyste? Nie jesteś sam. W wielu rzeczywistych projektach niewielkie zwiększenie kontrastu może być różnicą między zniekształconym ciągiem znaków a idealnie czytelnym tekstem.  
@@ -234,8 +230,3 @@ Przeszliśmy przez **jak zwiększyć kontrast** w pipeline OCR, pokazaliśmy **j
 Śmiało eksperymentuj — dostosowuj parametry filtrów, wymieniaj je na inne filtry Aspose lub integruj ten kod w większej usłudze przetwarzania dokumentów. Koncepcje, które tu poznałeś, są przenośne do każdego scenariusza .NET OCR, niezależnie od tego, czy skanujesz paragony, przetwarzasz paszporty, czy budujesz przeszukiwalne archiwum.  
 
 Masz więcej pytań? zostaw komentarz, wypróbuj kolejny samouczek „Batch OCR with Aspose”, lub zapoznaj się z oficjalną dokumentacją Aspose.OCR, aby poznać zaawansowane funkcje, takie jak pakiety językowe i własne słowniki. Szczęśliwego kodowania i ciesz się nowo odkrytą klarownością wyników OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

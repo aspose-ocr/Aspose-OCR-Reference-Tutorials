@@ -23,10 +23,6 @@ title: C# में छवियों से हिंदी को पहच�
 url: /hi/net/text-recognition/how-to-recognize-hindi-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से हिंदी पहचानने का पूरा ट्यूटोरियल
 
 क्या आपने कभी **इमेज में हिंदी को पहचानने** के बारे में सोचा है C# का उपयोग करके? आप अकेले नहीं हैं—कई डेवलपर्स को स्कैन किए गए दस्तावेज़ों या स्क्रीनशॉट्स से हिंदी अक्षर निकालने की जरूरत पड़ने पर यही समस्या आती है।  
@@ -247,8 +243,3 @@ If you found this guide helpful, give it a star, share it with a teammate, or di
 ---  
 
 ![हिंदी पहचान का उदाहरण](images/hindi_ocr_demo.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

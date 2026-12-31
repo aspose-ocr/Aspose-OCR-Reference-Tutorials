@@ -25,10 +25,6 @@ title: Đọc tài nguyên nhúng trong .NET – Hướng dẫn đầy đủ đ�
 url: /vi/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tài Nguyên Nhúng – Hướng Dẫn Đầy Đủ Đặt Giấy Phép Aspose
 
 Bạn đã bao giờ cần **đọc tài nguyên nhúng** khi chạy và tự hỏi làm thế nào để cấp giấy phép cho thư viện Aspose OCR mà không phải mã cứng đường dẫn? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, tệp giấy phép nằm bên trong assembly nên bạn không cần phải chuyển các tệp bổ sung hoặc lo lắng về quyền truy cập bị thiếu. Hướng dẫn này sẽ chỉ cho bạn cách đọc tài nguyên nhúng và thiết lập giấy phép Aspose bằng phương thức .NET `GetManifestResourceStream`.
@@ -231,8 +227,3 @@ Hãy thoải mái thử nghiệm — có thể bạn sẽ nhúng nhiều giấy 
 ---
 
 *Chúc lập trình vui! Nếu gặp khó khăn, hãy để lại bình luận bên dưới hoặc kiểm tra diễn đàn Aspose để tìm thêm ví dụ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

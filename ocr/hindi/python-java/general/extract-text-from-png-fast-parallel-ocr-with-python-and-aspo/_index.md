@@ -26,10 +26,6 @@ title: PNG से टेक्स्ट निकालें – पाइथ�
 url: /hi/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python-and-aspo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG से टेक्स्ट निकालें – तेज़ समानांतर OCR Python के साथ
 
 क्या आपको कभी **PNG से टेक्स्ट निकालने** की ज़रूरत पड़ी लेकिन सिंगल‑थ्रेडेड OCR बहुत धीमा लग रहा था? आप अकेले नहीं हैं। चाहे आप स्कैन किए हुए रसीदों का ढेर डिजिटाइज़ कर रहे हों या लेक्चर स्लाइड्स को सर्चेबल PDF में बदल रहे हों, अक्सर बॉटलनेक OCR चरण ही होता है।
@@ -53,7 +49,7 @@ url: /hi/python-java/general/extract-text-from-png-fast-parallel-ocr-with-python
 आप Aspose लाइब्रेरीज़ को इस तरह इंस्टॉल कर सकते हैं:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** अपने पैकेजों को अपडेट रखें (`pip list --outdated`) ताकि नवीनतम प्रदर्शन सुधारों का लाभ मिल सके।
@@ -244,8 +240,3 @@ python parallel_ocr.py
 याद रखें, हाई‑परफ़ॉर्मेंस OCR की कुंजी सिर्फ तेज़ इंजन नहीं, बल्कि उस इंजन को इस तरह फ़ीड करना है जो समवर्तीता को अधिकतम करे। यहाँ दिखाए गए पैटर्न से आप दहाईयों या यहाँ तक कि सैकड़ों PNG स्कैन को न्यूनतम कोड बदलाव के साथ हैंडल कर सकते हैं।
 
 Happy coding, और आपके PDFs हमेशा सर्चेबल रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

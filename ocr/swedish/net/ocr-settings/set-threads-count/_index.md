@@ -13,10 +13,6 @@ url: /sv/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in trådräkning för att förbättra OCR‑noggrannhet
 
 ## Introduktion
@@ -125,13 +121,6 @@ Att ställa in **Threads Count** är ett enkelt men kraftfullt sätt att **förb
 
 ---
 
-**Last Updated:** 2026-04-29  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+**Senast uppdaterad:** 2026-04-29  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  

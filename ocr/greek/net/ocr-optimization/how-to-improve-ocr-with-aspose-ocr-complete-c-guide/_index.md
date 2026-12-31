@@ -25,10 +25,6 @@ title: Πώς να βελτιώσετε το OCR με το Aspose OCR – Πλή
 url: /el/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε το OCR με το Aspose OCR – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να βελτιώσετε το OCR** όταν η μηχανή συνεχίζει να διαβάζει λανθασμένα ιατρική ορολογία ή κωδικούς προϊόντων; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα το πρότυπο εκτός κουτιού παραβλέπει λέξεις ειδικού τομέα, οδηγώντας σε απογοητευτική μείωση της **βελτίωσης της ακρίβειας του OCR**.  
@@ -45,8 +41,6 @@ url: /el/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guid
 - Visual Studio, VS Code ή οποιονδήποτε επεξεργαστή προτιμάτε
 
 Χωρίς επιπλέον μοντέλα OCR, χωρίς εξωτερικά API—μόνο Aspose OCR και λίγες γραμμές C#.
-
-![παράδειγμα βελτίωσης OCR](https://example.com/placeholder.png "παράδειγμα βελτίωσης OCR – προσαρμοσμένο λεξικό σε δράση")
 
 *Κείμενο εναλλακτικής εικόνας: “παράδειγμα βελτίωσης OCR που δείχνει τη χρήση προσαρμοσμένου λεξικού στο Aspose OCR.”*
 
@@ -252,8 +246,3 @@ class CustomDictionaryExample
 Τώρα έχετε μια συγκεκριμένη απάντηση στο **πώς να βελτιώσετε το OCR** χρησιμοποιώντας τη λειτουργία προσαρμοσμένου λεξικού του Aspose OCR. Τροφοδοτώντας τη μηχανή με το λεξιλόγιο που λείπει, **βελτιώνετε την ακρίβεια του OCR** χωρίς να αντικαταστήσετε τη μηχανή ή να πληρώσετε για υπηρεσίες cloud.  
 
 Δοκιμάστε το στα δικά σας σύνολα δεδομένων—αντικαταστήστε τους ιατρικούς όρους με νομική ορολογία, SKU προϊόντων ή οποιοδήποτε εξειδικευμένο λεξικό χρειάζεστε. Το ίδιο μοτίβο ισχύει, και θα δείτε άμεσα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

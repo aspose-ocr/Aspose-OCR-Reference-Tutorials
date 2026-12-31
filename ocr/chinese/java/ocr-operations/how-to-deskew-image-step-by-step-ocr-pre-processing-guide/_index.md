@@ -21,10 +21,6 @@ title: 如何去除图像倾斜 — OCR 预处理逐步指南
 url: /zh/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜 — 完整 OCR 预处理教程
 
 是否曾经想过在将 **how to deskew image** 文件提供给 OCR 引擎之前进行处理？也许你已经扫描了一批收据，页面看起来有点倾斜，或者扫描图像上布满了随机的点。这是一个常见的痛点——倾斜、噪声的图片会导致文本识别出错。  
@@ -158,8 +154,3 @@ Median 滤波器用相邻像素的中位数替换每个像素，从而保留边�
 - **高级过滤器** – 如 `setContrastStretch` 或 `setBinarization`，用于低对比度扫描。  
 
 还有其他问题吗？留下评论吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

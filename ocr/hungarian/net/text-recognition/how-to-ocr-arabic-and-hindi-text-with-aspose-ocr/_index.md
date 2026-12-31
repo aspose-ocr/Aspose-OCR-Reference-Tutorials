@@ -24,10 +24,6 @@ title: hogyan OCR-eljük az arab és hindi szöveget az Aspose OCR-rel
 url: /hu/net/text-recognition/how-to-ocr-arabic-and-hindi-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR-eljünk arab és hindi szöveget az Aspose OCR-rel
 
 Valaha is elgondolkodtál **hogyan OCR-eljünk arab** karaktereken, amelyek jobbról balra folyognak, miközben egy nyugtán hindi jeleket is kinyerünk? Nem vagy egyedül. Sok fejlesztő ugyanarra a problémára fut bele, amikor **arab szöveget kell felismerteni** és **hindi szöveget kell felismerteni** ugyanabban a munkafolyamatban.  
@@ -193,8 +189,3 @@ Innen tovább felfedezheted:
 * **Hibrid nyelvfelismerés** – a nyers bitmapet egy nyelvazonosító modellnek adod, mielőtt kiválasztanád az enumot.  
 
 Próbáld ki, finomítsd az előfeldolgozási lépéseket, és gyorsan láthatod, hogy az OCR pontossága emelkedik. Ha bármilyen furcsaságba ütközöl, dobj  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

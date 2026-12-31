@@ -24,10 +24,6 @@ title: 이미지에서 힌디어 텍스트 인식 – Aspose OCR(C#)으로 ePub 
 url: /ko/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindi 텍스트 인식 – 이미지에서 ePub까지 C#으로
 
 스캔한 페이지에서 **Hindi 텍스트를 인식**해야 했지만 수작업으로 입력하는 데 몇 시간을 소비하고 싶지 않으셨나요? 당신만 그런 것이 아닙니다. 많은 현지화 프로젝트에서 개발자들은 바로 이와 같은 상황을 마주합니다: Devanagari 문자로 가득 찬 비트맵을 검색 가능한 텍스트나 휴대용 e‑book으로 변환해야 합니다.  
@@ -224,8 +220,3 @@ class Demo
 다음 단계는? 동일한 파이프라인에 다페이지 PDF를 입력해 보거나, 다른 출력 포맷(PDF, DOCX)을 실험해 보세요. 혹은 OCR 단계를 웹 API에 통합해 사용자가 이미지를 실시간으로 업로드할 수 있게 만들 수도 있습니다. 가능성은 무궁무진하며, 핵심 패턴—로드 → 인식 → 익스포트—은 변하지 않습니다.
 
 행복한 코딩 되시고, OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

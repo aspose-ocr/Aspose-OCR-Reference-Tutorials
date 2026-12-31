@@ -47,10 +47,6 @@ title: JavaでドキュメントのOCRを実行する – 完全ガイド
 url: /ja/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでドキュメントのOCRを実行する – 完全ガイド
 
 ドキュメントファイルに **OCR を実行** したいけど、どこから始めればいいか分からないことはありませんか？ あなたは一人ではありません。古いアーカイブをデジタル化したり、スキャンしたフォームからデータを抽出したりする際に、画像から信頼できるテキストを取得するのは一般的な課題です。
@@ -229,8 +225,3 @@ public class OcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vícejazyčné rozpoznávání textu v C# s Aspose OCR – kompletní pr�
 url: /cs/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání vícejazyčného textu v C# s Aspose OCR – Kompletní průvodce
 
 Už jste někdy potřebovali **rozpoznávání vícejazyčného textu** v .NET aplikaci, ale nevedeli ste, kde začať? Nie ste jediní — vývojáři se neustále ptají, jak *extrahovat text z obrázku* souborů, které obsahují jak latinské, tak cyrilické skripty. V tomto tutoriálu vás provedeme praktickým řešením pomocí Aspose OCR, od **load image for OCR** až po **run OCR recognition** a nakonec **recognize Cyrillic characters** spolehlivě.
@@ -244,8 +240,3 @@ Co dál? Vyzkoušejte rozšíření masky jazyků o další balíčky, jako je `
 ---
 
 ![Diagram showing multilingual text recognition flow – load image, set languages, run OCR, get text](/images/multilingual-ocr-flow.png "Multilingual text recognition flow diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

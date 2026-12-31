@@ -23,10 +23,6 @@ title: Prétraiter l'OCR d'image en C# – Guide complet étape par étape
 url: /fr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prétraitement de l'OCR d'image en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **prétraiter l'OCR d'image** parce que vos photos numérisées renvoient du texte illisible ? Vous n'êtes pas seul. Dans de nombreux projets réels—pensez aux reçus, cartes d'identité ou notes manuscrites—l'image brute n'est jamais prête pour une reconnaissance immédiate. Bonne nouvelle : quelques étapes simples de prétraitement peuvent augmenter la précision de façon spectaculaire, et vous pouvez tout faire en C# avec Aspose.OCR.
@@ -244,8 +240,3 @@ Testez-le avec différentes photos, jouez avec le rayon du filtre, et observez l
 Bon codage, et que votre OCR lise toujours clairement ! 
 
 ![exemple de prétraitement OCR d'image](/images/preprocess-image-ocr.png "prétraitement OCR d'image – avant et après le traitement")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

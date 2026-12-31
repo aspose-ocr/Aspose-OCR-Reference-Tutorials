@@ -22,10 +22,6 @@ title: Jak zlepšit OCR pomocí pokročilého předzpracování v Javě
 url: /cs/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zlepšit OCR pomocí pokročilého předzpracování v Javě
 
 Už jste se někdy zamýšleli **jak zlepšit OCR** výsledky, když vaše skeny vypadají jako nepořádek? Možná je dokument otočený, posetý zrnitými artefakty, nebo je prostě příliš nízký kontrast, aby byl čitelný. Dobrou zprávou je, že několik kroků předzpracování může proměnit nejistý obrázek v čistý, strojově čitelný text – žádná magie není potřeba.
@@ -201,8 +197,3 @@ Máte další otázky ohledně OCR triků nebo potřebujete pomoc s integrací d
 ![Jak zlepšit OCR předzpracování](/images/ocr-preprocess-example.png "jak zlepšit ocr")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

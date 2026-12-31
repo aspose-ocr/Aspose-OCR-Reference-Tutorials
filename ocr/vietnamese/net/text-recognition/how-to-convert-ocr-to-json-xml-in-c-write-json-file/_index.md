@@ -23,10 +23,6 @@ title: Cách chuyển đổi OCR sang JSON & XML trong C# – Ghi tệp JSON
 url: /vi/net/text-recognition/how-to-convert-ocr-to-json-xml-in-c-write-json-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chuyển Đổi OCR sang JSON & XML trong C# – Ghi Tập Tin JSON
 
 **Cách chuyển đổi OCR** kết quả thành một thứ bạn thực sự có thể sử dụng là câu hỏi mà nhiều nhà phát triển đặt ra. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách trích xuất văn bản từ một hình ảnh, chuyển đầu ra OCR thành JSON và XML được định dạng đẹp mắt, và sau đó ghi các tệp này vào đĩa bằng C#.
@@ -192,8 +188,3 @@ Chạy chương trình, và bạn sẽ thấy hai tệp mới—`invoice.json` v
 Bây giờ bạn đã biết **cách chuyển đổi OCR** kết quả thành cả JSON và XML bằng C#. Bằng cách làm theo các bước trên, bạn có thể **trích xuất văn bản từ hình ảnh**, sau đó **ghi tập tin JSON C#** và **ghi tập tin XML C#** chỉ với một vài dòng mã. Cách tiếp cận này nhanh, đáng tin cậy và hoạt động với bất kỳ loại hình ảnh nào mà Aspose.OCR hỗ trợ.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử cung cấp the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

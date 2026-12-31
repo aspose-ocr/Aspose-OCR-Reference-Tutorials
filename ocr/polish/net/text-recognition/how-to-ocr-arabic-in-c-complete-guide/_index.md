@@ -24,10 +24,6 @@ title: Jak wykonać OCR arabskiego w C# – Kompletny przewodnik
 url: /pl/net/text-recognition/how-to-ocr-arabic-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR arabskiego w C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **jak wykonać OCR arabskiego**, ale utknąłeś na pytaniu „od czego zacząć?” Nie jesteś jedyny. OCR dla arabskiego może być trudny ze względu na skrypt od prawej do lewej, ligatury i bogaty zestaw znaków. Dobra wiadomość? Dzięki Aspose OCR możesz wyodrębnić arabski tekst z obrazu w zaledwie kilku linijkach kodu C#.
@@ -206,8 +202,3 @@ Omówiliśmy kompletny **jak wykonać OCR arabskiego** w C#: instalację Aspose�
 Spróbuj z własnymi zdjęciami — niezależnie od tego, czy to znak uliczny, paragon, czy zeskanowany kontrakt. Gdy zobaczysz arabskie znaki w konsoli, będziesz wiedział, że opanowałeś kluczowe elementy **OCR języka arabskiego**.
 
 Masz pytania lub odkryłeś sprytną modyfikację? zostaw komentarz poniżej i szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

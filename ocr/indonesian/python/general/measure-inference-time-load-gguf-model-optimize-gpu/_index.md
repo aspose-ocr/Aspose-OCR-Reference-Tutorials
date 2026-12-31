@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Pelajari cara mengukur waktu inferensi di Python, memuat model GGUF dari
   Hugging Face, dan mengoptimalkan penggunaan GPU untuk hasil yang lebih cepat.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Ukur Waktu Inferensi – Muat Model GGUF & Optimalkan GPU
 url: /id/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ukur Waktu Inferensi – Muat Model GGUF & Optimalkan GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="diagram mengukur waktu inferensi"}
 
 ## Langkah 1: Muat Model GGUF – Konfigurasikan Model HuggingFace
 
@@ -219,8 +213,3 @@ Selanjutnya, Anda mungkin ingin:
 - Menggabungkan model dengan pipeline OCR nyata alih‑alih teks dummy yang kami gunakan di sini.
 
 Selamat coding, semoga angka latensi Anda selalu rendah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

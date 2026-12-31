@@ -25,10 +25,6 @@ title: Crea PDF Ricercabile da Immagine in C# – Guida Completa
 url: /it/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile da Immagine in C# – Guida Completa
 
 Hai mai avuto bisogno di **creare PDF ricercabili** da un gruppo di foto scannerizzate? Non sei solo—team legali, contabili e sviluppatori si trovano tutti di fronte a questo ostacolo quando cercano di trasformare contratti cartacei in qualcosa su cui puoi usare Ctrl‑F.  
@@ -227,8 +223,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **creare PDF ricercabili** da 
 Provalo con i tuoi contratti, fatture o qualsiasi documento scannerizzato. Una volta padroneggiato questo flusso, troverai facile **convertire documenti scannerizzati** in batch, **estrarre testo da scansione**, e **eseguire OCR su immagine** per qualsiasi attività di elaborazione dati a valle.  
 
 Se incontri un problema o hai idee per ulteriori automazioni, lascia un commento qui sotto. Buon coding, e divertiti a trasformare quelle pile di carta in risorse digitali ricercabili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

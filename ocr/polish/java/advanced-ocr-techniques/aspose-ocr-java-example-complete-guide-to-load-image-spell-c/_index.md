@@ -33,10 +33,6 @@ title: Przykład Aspose OCR w Javie – Kompletny przewodnik po ładowaniu obraz
 url: /pl/java/advanced-ocr-techniques/aspose-ocr-java-example-complete-guide-to-load-image-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR Java – Kompletny przewodnik po ładowaniu obrazu, korekcie pisowni i przetwarzaniu OCR
 
 Czy kiedykolwiek potrzebowałeś **przykładu Aspose OCR Java**, który naprawdę działa od razu? Nie jesteś sam — programiści często patrzą na rozmyty zrzut ekranu i zastanawiają się, dlaczego wyodrębniony tekst jest bałaganem. Dobrą wiadomością jest to, że silnik OCR firmy Aspose jest już wyposażony w wbudowaną korektę pisowni i możesz nawet podłączyć własną listę słów. W tym samouczku przeprowadzimy Cię przez ładowanie obrazu OCR, włączanie funkcji korekty, opcjonalne ustawienie własnego słownika oraz ostateczne przetwarzanie obrazu OCR, aby uzyskać czysty, czytelny tekst.
@@ -186,8 +182,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/english/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

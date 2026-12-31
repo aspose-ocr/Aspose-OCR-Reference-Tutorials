@@ -34,12 +34,6 @@ title: Recognize text from images using Aspose.OCR API in C#
 url: /net/text-recognition/how-to-recognize-text-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognize text from image with Aspose.OCR – complete C# tutorial
 
 If you need to recognize text from image in a .NET project, this tutorial shows you a ready‑to‑run solution. You will see how to set up the OCR engine, choose the correct language module, and output the extracted characters. The example also demonstrates how to OCR image to text for a Cyrillic picture, which covers the common case of reading Cyrillic text image files.
@@ -204,13 +198,6 @@ Feel free to experiment with additional languages, larger batches, or post‑pro
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract image text C# with language selection using Aspose.OCR]({{< relref "/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/" >}})
-- [recognize text image with Aspose OCR for multiple languages]({{< relref "/ocr/english/net/ocr-settings/working-with-different-languages/" >}})
-- [ocr preprocessing pipeline – How to Recognize Text from Image in C#]({{< relref "/ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Extract image text C# with language selection using Aspose.OCR](../../../ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
+- [recognize text image with Aspose OCR for multiple languages](../../../ocr/english/net/ocr-settings/working-with-different-languages/)
+- [ocr preprocessing pipeline – How to Recognize Text from Image in C#](../../../ocr/english/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/)

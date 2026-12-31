@@ -29,10 +29,8 @@ schemas:
       to printed fonts or consider a cloud service like Azure Cognitive Services if
       you need high accuracy.
     question: How accurate is the built‑in OCR for handwritten notes?
-  - answer: 'Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
-      or `Ghostscript`) and then feed the bitmap to the OCR engine. --- ## Conclusion
-      You now have a complete, production‑ready **c# ocr example** that can **recognize
-      text image** files, **extract text scan** contents, and **co'
+  - answer: Not out of the box. Convert each PDF page to an image first (using `PdfSharp`
+      or `Ghostscript`) and then feed the bitmap to the OCR engine.
     question: Can I process PDFs directly?
   type: FAQPage
 tags:
@@ -42,10 +40,6 @@ tags:
 title: C#でテキスト画像を認識する – 完全OCRガイド
 url: /ja/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # C# でテキスト画像を認識する – 完全 OCR チュートリアル
 
@@ -202,8 +196,6 @@ Console.WriteLine(text);
 
 ---
 
-![recognize text image example](https://example.com/ocr-demo.png "OCR コンソール出力のスクリーンショット – recognize text image の結果を表示")
-
 *Alt text:* **recognize text image** の結果を示す C# OCR コンソールアプリケーションの出力例。
 
 ---
@@ -236,8 +228,3 @@ Happy coding, and may your scans always be crisp!
 - [Aspose.OCR を使った言語選択付き画像テキスト抽出 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [URL から画像を取得して OCR を実行する – Image to Text](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [OCR で矩形領域を指定して画像テキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

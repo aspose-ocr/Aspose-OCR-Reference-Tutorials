@@ -43,10 +43,6 @@ title: Trích xuất văn bản từ PDF được mã hoá trong Java – Hướ
 url: /vi/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ PDF được mã hóa trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi cách **trích xuất văn bản từ PDF được mã hóa** mà không phải lo lắng chưa? Có thể bạn nhận được một báo cáo được bảo vệ bằng mật khẩu và cần nội dung thô để lập chỉ mục, phân tích, hoặc chỉ để đọc nhanh. Tin tốt là gì? Bạn có thể thực hiện điều này trong Java—không cần giải mã thủ công—bằng cách tận dụng Aspose OCR.
@@ -231,8 +227,3 @@ Nếu bạn muốn tìm hiểu các cách khác để **chuyển PDF sang văn b
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

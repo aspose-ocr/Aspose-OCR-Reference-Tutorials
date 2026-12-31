@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Leer hoe je een afbeelding kunt rechtzetten, tekst uit een afbeelding
   kunt herkennen en een beeldvoorverwerkingspipeline kunt bouwen om ruis uit een scan
   te verwijderen en een gescande afbeelding naar tekst te converteren.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Hoe een afbeelding rechtzetten – Complete gids met OCR
 url: /nl/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe een afbeelding rechtzetten – Complete gids met OCR
 
@@ -202,8 +198,3 @@ Voel je vrij om te experimenteren met verschillende drempelwaarden, denoise‑ra
 ---
 
 *Veel plezier met coderen! Als je tegen problemen aanloopt, laat dan een reactie achter—ik help je graag de pipeline fijn af te stemmen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

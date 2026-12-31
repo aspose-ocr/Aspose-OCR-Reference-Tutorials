@@ -67,10 +67,6 @@ title: كيفية استخدام AsposeAIModelConfig في بايثون لتقن�
 url: /ar/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام AsposeAIModelConfig في بايثون لتقنية OCR مع GPU
 
 إذا كنت بحاجة إلى **كيفية استخدام asposeaimodelconfig** لتعزيز دقة خط أنابيب OCR الخاص بك، فإن هذا الدليل يوضح مثالًا كاملاً وقابلًا للتنفيذ. ستتعرف على كيفية تكوين نموذج HuggingFace، تشغيل جزء منه على الـ GPU، إضافة معالج ما بعد المعالجة بسيط، واسترجاع النص المحسن بالذكاء الاصطناعي—كل ذلك باستخدام Aspose OCR Python SDK.
@@ -216,11 +212,5 @@ finally:
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [How to use AsposeAI for OCR post‑processing in Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

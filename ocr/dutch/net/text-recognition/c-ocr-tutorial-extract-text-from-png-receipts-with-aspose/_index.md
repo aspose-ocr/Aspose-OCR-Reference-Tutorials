@@ -49,10 +49,6 @@ title: 'c# OCR-tutorial: Tekst extraheren uit PNG-bonnen met Aspose'
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Tekst extraheren uit PNG‑bonnen met Aspose
 
 Heb je ooit een **c# OCR tutorial** nodig gehad die echt werkt zonder eindeloos Googelen? Dan ben je hier op het juiste adres. In deze gids **laden we een afbeeldingbestand c#**, **herkennen we png‑tekst**, en **lezen we de bon‑OCR**‑resultaten, terwijl we je laten zien hoe je **perform OCR image**‑verwerking uitvoert met Aspose OCR.
@@ -209,14 +205,8 @@ Voel je vrij om de code aan te passen, meer afbeeldingen toe te voegen, of zelfs
 
 Happy coding, en moge je bonnen altijd leesbaar blijven!
 
-
 ## Gerelateerde tutorials
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use OCR - Recognize Image without Text Area Detection](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

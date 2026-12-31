@@ -50,10 +50,6 @@ title: Jak extrahovat text z obrázku pomocí Aspose OCR v Javě
 url: /cs/java/advanced-ocr-techniques/how-to-use-aspose-for-multi-language-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z obrázku pomocí Aspose OCR v Javě
 
 Pokud potřebujete **extrahovat text z obrázku** soubory, které obsahují směs angličtiny, ukrajinštiny a arabštiny, Aspose OCR to usnadňuje. V tomto tutoriálu uvidíte kompletní, připravený příklad, který ukazuje, jak **načíst obrázek pro OCR**, povolit *vícejazyčné OCR* a nakonec **spustit OCR na obrázku**, aby se získal čistý, čitelný text. Kroky jsou vysvětleny jednoduchým jazykem, takže pochopíte jak *co* dělat, tak *proč* je to důležité.
@@ -296,10 +292,3 @@ Klidně experimentujte, rozbíjejte věci a pak je opravujte—tak skutečně ov
 - [Návod krok za krokem: Načíst obrázek pro OCR v Javě](/ocr/java/ocr-operations/load-image-for-ocr-in-java-step-by-step-guide/)
 - [Návod krok za krokem: Automatická detekce jazyka v Java OCR](/ocr/java/advanced-ocr-techniques/automatic-language-detection-in-java-ocr-step-by-step-guide/)
 - [Jak povolit GPU pro OCR v Javě a extrahovat text z obrázku](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Toplu OCR Görüntüleri – Metin Çıkarma İçin Tam Kılavuz
 url: /tr/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Toplu OCR Görüntüleri – Metin Çıkarma Tam Kılavuzu
 
 Hiç **toplu OCR görüntüleri** işlemek zorunda kaldınız mı ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici, ilk kez **görüntülerden toplu olarak metin çıkarmaya** çalıştığında aynı engelle karşılaşıyor. İyi haber şu ki, birkaç satır C# ve Aspose.OCR ile dolu bir klasörü düzenli `.txt` dosyalarına dönüştürebilirsiniz.
@@ -165,8 +161,3 @@ Sonraki adımlar? WinForms veya WPF ile basit bir UI eklemeyi deneyin, çıktıy
 Kodlamaktan keyif alın, ve OCR toplularınız hatasız olsun!  
 
 ![Toplu OCR görüntüleri sürecinin diyagramı](batch-ocr-images-diagram.png "Toplu OCR görüntüleri iş akışı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

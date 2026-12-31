@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Cepat C#
 url: /id/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Cepat C#
 
 Pernah membutuhkan untuk **extract text from image** tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian—para pengembang terus‑menerus berjuang dengan membaca teks dari file jpg, terutama ketika kontennya dalam skrip non‑Latin. Kabar baik? Dengan Aspose OCR Anda dapat menjalankan OCR pada file gambar hanya dengan beberapa baris kode C#, dan pustaka tersebut mengurus pengunduhan paket bahasa secara otomatis.
@@ -250,8 +246,3 @@ Siap untuk langkah selanjutnya? Coba:
 * Mengintegrasikan alur OCR ke dalam API ASP.NET Core sehingga layanan lain dapat meminta ekstraksi teks sesuai permintaan.  
 
 Selamat coding, semoga gambar Anda selalu cukup tajam untuk OCR yang sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

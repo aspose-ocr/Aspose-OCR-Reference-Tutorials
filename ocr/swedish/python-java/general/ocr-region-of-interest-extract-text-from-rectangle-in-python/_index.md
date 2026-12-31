@@ -43,10 +43,6 @@ title: OCR-område av intresse – Extrahera text från rektangel i Python
 url: /sv/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – Extrahera text från rektangel i Python
 
 Har du någonsin funderat på hur du **ocr region of interest** en specifik del av en skannad faktura utan att mata in hela sidan i motorn? Du är inte den första som stirrar på ett suddigt kvitto och tänker: “Hur extraherar jag beloppet som ligger någonstans i nedre högra hörnet?” Den goda nyheten är att du kan tala om för OCR‑biblioteket exakt var det ska leta, vilket dramatiskt ökar både hastighet och noggrannhet.
@@ -225,16 +221,8 @@ Nu när du behärskar grunderna, fundera på att utöka arbetsflödet: lägg til
 
 Om du stöter på problem, lämna en kommentar nedan – lycka till med OCR‑andet!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
-
 ## Vad bör du lära dig härnäst?
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

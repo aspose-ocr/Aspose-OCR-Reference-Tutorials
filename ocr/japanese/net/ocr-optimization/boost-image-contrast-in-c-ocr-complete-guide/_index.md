@@ -20,10 +20,6 @@ title: C# OCRで画像コントラストを強化する – 完全ガイド
 url: /ja/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# OCR で画像コントラストを強化 – 完全ガイド
 
 揺れたスキャン画像で **画像コントラストを強化** しようとして、文字化けしたことはありませんか？実は多くの実務プロジェクトで、画像は回転していたりノイズが多かったり、全体的に暗くて OCR がうまく動きません。朗報です！適切なフィルタを数個組み合わせるだけで、乱れた画像をきれいで読みやすいテキストに変換できます。このチュートリアルでは、Aspose OCR を使って **画像コントラストを強化**、**画像ノイズを除去**、そして **OCR の精度を向上** させる方法を C# で詳しく解説します。最後まで読めば、**画像 OCR をロード**し、パイプラインを実行し、古くからの疑問 “**how to OCR C#**?” にスムーズに答えられるようになります。
@@ -244,8 +240,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 次のステップは？`ContrastBoostFilter` を `GammaCorrectionFilter` に置き換えて微調整したり、**言語固有の辞書** を活用してさらに精度を高めたりしてみてください。また、認識前に `inputImage.Save("cleaned.png")` でクリーンアップ後の画像を保存すればデバッグに便利です。
 
 パイプラインを自分のデータに合わせてカスタマイズし、楽しいコーディングを！疑問や問題があればコメントで教えてください。一緒に解決しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

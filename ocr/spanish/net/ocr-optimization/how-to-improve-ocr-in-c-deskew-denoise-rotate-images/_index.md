@@ -24,10 +24,6 @@ title: Cómo mejorar OCR en C# – Enderezar, eliminar ruido y rotar imágenes
 url: /es/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo mejorar OCR en C# – Enderezar, eliminar ruido y rotar imágenes
 
 ¿Alguna vez te has preguntado **cómo mejorar OCR** resultados al trabajar con escaneos irregulares y granulosos? No estás solo. La mayoría de los desarrolladores se topan con un muro cuando el motor OCR devuelve basura porque la imagen de origen está inclinada o llena de manchas. ¿La buena noticia? Con solo un par de líneas de C# puedes enderezar automáticamente la página, eliminar el ruido y aumentar la precisión del reconocimiento.
@@ -180,8 +176,6 @@ Ahora tienes un **c# ocr example** completo que no solo mejora la precisión sin
 
 A continuación hay un diagrama rápido que ilustra el flujo desde la imagen cruda hasta el texto limpio.  
 
-![ejemplo de cómo mejorar OCR – diagrama de flujo de preprocesamiento](https://example.com/ocr-flowchart.png)
-
 *Texto alternativo*: **ejemplo de cómo mejorar OCR – diagrama de flujo de preprocesamiento que muestra los pasos de enderezado y eliminación de ruido**
 
 ## Preguntas frecuentes
@@ -210,8 +204,3 @@ Si estás interesado en técnicas de **c# deskew image** más allá de Aspose, r
 ---
 
 ¡Eso es todo! Ahora tienes un enfoque sólido y listo para producción para **how to improve OCR** en C#. Juega con los ajustes, agrega algunas imágenes más y observa cómo la calidad del reconocimiento mejora. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

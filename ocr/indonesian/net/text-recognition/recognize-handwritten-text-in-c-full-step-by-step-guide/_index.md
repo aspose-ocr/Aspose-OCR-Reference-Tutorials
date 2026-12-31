@@ -32,10 +32,6 @@ title: Mengenali Teks Tulis Tangan di C# – Panduan Langkah-demi-Langkah Lengka
 url: /id/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali Teks Tulisan Tangan di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **mengenali teks tulisan tangan** tetapi tidak yakin API mana yang harus dipilih? Anda tidak sendirian—catatan tulisan tangan ada di mana-mana, dari coretan rapat hingga papan tulis kelas, dan mengubahnya menjadi string yang dapat dicari terasa seperti sihir.  
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekstrak Teks dari Gambar – Mengenali Garis dengan Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Mengekstrak Teks dari Gambar dengan Menyiapkan Persegi Panjang dalam OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

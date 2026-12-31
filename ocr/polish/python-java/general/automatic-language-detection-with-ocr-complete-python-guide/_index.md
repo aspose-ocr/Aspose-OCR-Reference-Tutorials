@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Automatyczne wykrywanie języka w OCR stało się proste. Dowiedz się, jak
   wczytać obraz do OCR, włączyć automatyczne wykrywanie języka i rozpoznać tekst na
   obrazie w kilku prostych krokach.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -52,10 +52,6 @@ tags:
 title: Automatyczne wykrywanie języka przy użyciu OCR – Kompletny przewodnik Pythona
 url: /pl/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Automatyczne wykrywanie języka przy użyciu OCR – Kompletny przewodnik w Pythonie
 
@@ -201,8 +197,6 @@ Powinieneś zobaczyć kod języka, po którym następuje wyodrębniony tekst, ta
 
 ## Przegląd wizualny
 
-![przykładowy wynik automatycznego wykrywania języka](https://example.com/auto-lang-detect.png "automatyczne wykrywanie języka")
-
 *Alt text:* przykładowy wynik automatycznego wykrywania języka pokazujący wykryty kod języka i wyodrębniony wielojęzyczny tekst.
 
 ## Zakończenie
@@ -222,8 +216,3 @@ Jeśli jesteś gotów pójść dalej, rozważ:
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wyodrębnij tekst obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [rozpoznaj tekst obrazu przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: image en texte C# – Aspose OCR avec téléchargement désactivé
 url: /fr/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text c# – Guide complet Aspose OCR
 
 Vous avez déjà essayé de transformer une image numérisée en texte modifiable avec **image to text c#**, pour vous heurter à un mur lorsque la bibliothèque tente de télécharger les packs de langues à la volée ? Vous n'êtes pas seul. Dans de nombreux environnements de production, vous voudrez travailler hors ligne — pas d’appels réseau inattendus, pas de latence cachée. C’est pourquoi ce guide vous montre exactement comment **load image OCR**, désactiver la fonction **disable automatic download**, et enfin **extract Cyrillic text** avec Aspose OCR.  
@@ -233,8 +229,3 @@ La précision de l’OCR diminue avec une mauvaise qualité d’image. Pré‑tr
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

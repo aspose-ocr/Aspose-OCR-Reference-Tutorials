@@ -22,10 +22,6 @@ title: دليل OCR بلغة C# – استخراج النص من الصورة
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل OCR بلغة C# – استخراج النص من صورة
 
 هل تساءلت يومًا كيف يمكنك استخراج الكلمات من صورة باستخدام C#؟ لست وحدك. في هذا **دليل OCR بلغة C#** سنستعرض الخطوات الدقيقة التي تحتاجها **لاستخراج النص من صورة**، سواء كانت JPEG أو PNG أو حتى ملفات PDF الممسوحة ضوئيًا.  
@@ -160,8 +156,3 @@ var inputImage = Image.Load(@"YOUR_DIRECTORY/sample.png");
 في هذا **دليل OCR بلغة C#** غطينا كل شيء من تثبيت Aspose.OCR إلى استخراج سلاسل نصية قابلة للقراءة من ملف JPEG. الآن تعرف كيف **استخراج النص من صورة**، **التعرف على النص من jpg**، و**تحويل الصورة إلى نص** ببضع أسطر من الشيفرة.  
 
 جرّب العينة، عدّل اللغة، جرّب نوع ملف مختلف، وسترى سريعًا لماذا يعتبر OCR أداة قوية في تطبيقات C# الحديثة. هل لديك أسئلة أو صورة صعبة لا تتعاون؟ اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

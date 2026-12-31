@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน Java – ดึงข้อความ�
 url: /th/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน Java – ดึงข้อความจาก PDF ด้วย Aspose.OCR
 
 เคยสงสัย **วิธีใช้ OCR** เพื่อแปลง PDF ที่สแกนเป็นข้อความที่ค้นหาได้หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจอปัญหาเมื่อ PDF มาถึงในรูปแบบของภาพหลายๆ หน้า และเครื่องมือดึงข้อความทั่วไปก็ให้ผลลัพธ์เป็นศูนย์ ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ Java และ Aspose.OCR คุณสามารถ **ดึงข้อความจาก PDF**, **แปลง PDF เป็นภาพ**, และ **จดจำ PDF ที่สแกน** ได้ในขั้นตอนเดียวที่ง่ายดาย
@@ -41,8 +37,6 @@ url: /th/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-pdf-with-a
 - IDE หรือโปรแกรมแก้ไขข้อความธรรมดาพร้อมเทอร์มินัล
 
 แค่นั้นเอง ไม่ต้องใช้ Maven, Gradle หรือ dependency เพิ่มเติม—แค่ใส่ Aspose.OCR JAR ลงใน classpath
-
-![ตัวอย่างการใช้ OCR](image-placeholder.png "ตัวอย่างการใช้ OCR")
 
 ## ขั้นตอนที่ 1 – โหลดลิขสิทธิ์ Aspose.OCR (ทำไมต้องทำ)
 
@@ -225,8 +219,3 @@ java -cp ".:path/to/aspose-ocr.jar" PdfOcrDemo
 ---
 
 *ขอให้เขียนโค้ดสนุก! หากเจออุปสรรค—เช่นข้อผิดพลาดลิขสิทธิ์หรือผลลัพธ์เป็น null—แสดงความคิดเห็นด้านล่างได้เลย ฉันพร้อมช่วยดีบักเสมอ*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

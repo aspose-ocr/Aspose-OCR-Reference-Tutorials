@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: Hur man åtgärdar OCR‑fel med en anpassad efterprocessor i Python. Lär
   dig att registrera, rensa OCR‑text, hantera strukturerad output och frigöra modellresurser.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -35,10 +35,6 @@ tags:
 title: Hur man fixar OCR‑fel med en anpassad efterprocessor i Python
 url: /sv/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hur du åtgärdar OCR‑fel med en anpassad efterprocessor i Python
 
@@ -277,7 +273,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## Vad bör du lära dig härnäst?
 
@@ -286,8 +282,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa en anpassad OCR‑efterprocessor i Python med Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Rensa OCR‑text med en anpassad OCR‑efterprocessor – Fullständig Python‑guide](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Hur du förbättrar OCR‑noggrannhet med Aspose AI‑efterprocessor](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

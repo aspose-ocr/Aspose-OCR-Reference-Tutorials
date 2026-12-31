@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF από TIFF – Οδη�
 url: /el/net/text-recognition/create-searchable-pdf-from-tiff-aspose-ocr-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από TIFF – Οδηγός Βήμα‑βήμα με Aspose OCR
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμο PDF** από ένα σαρωμένο TIFF αλλά δεν ήξερες ποια βιβλιοθήκη θα κάνει τη βαριά δουλειά; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης γραφείου καταλήγουμε με ένα σωρό αρχείων TIFF που μοιάζουν με εικόνες, όχι κείμενο. Τα καλά νέα; Με το Aspose OCR μπορείτε να **μετατρέψετε tiff σε pdf**, να εκτελέσετε OCR στην εικόνα και να καταλήξετε με ένα PDF/A‑2b που είναι πλήρως αναζητήσιμο.
@@ -211,8 +207,3 @@ System.IO.File.WriteAllText("text.txt", extractedText);
 ## Συμπέρασμα
 
 Καλύψαμε όλα όσα χρειάζεστε για **δημιουργία αναζητήσιμου PDF** αρχείων από εικόνες TIFF χρησιμοποιώντας το Aspose OCR. Από την εγκατάσταση του πακέτου NuGet, τη φόρτωση του σωστού μοντέλου γλώσσας, μέχρι τη δημιουργία PDF/A‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

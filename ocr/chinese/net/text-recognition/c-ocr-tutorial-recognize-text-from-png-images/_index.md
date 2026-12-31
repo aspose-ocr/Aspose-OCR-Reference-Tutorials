@@ -20,10 +20,6 @@ title: C# OCR 教程：从 PNG 图像中识别文本
 url: /zh/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – 识别 PNG 图像中的文本
 
 是否曾需要一个 **c# ocr tutorial**，只用几行代码就能把扫描的发票转换为可编辑文本？你并不孤单。无论是构建账单自动化工具，还是仅仅想从截图中提取数据，从 PNG 图像中识别文本都是常见的痛点。在本指南中，我们将一步步演示一个完整、可直接运行的示例，展示 *如何从图像文件中提取文本*，自动加载西里尔字母语言模块，并将结果打印到控制台。
@@ -209,8 +205,3 @@ dotnet run
 如果遇到任何问题——比如缺少 DLL、获取西里尔模块时网络超时，或出现意外字符——请回顾 “常见变体与边缘情况” 表格。当然，代码注释中的 Aspose 文档链接也是进一步深度定制的可靠入口。
 
 祝编码愉快，愿你的 OCR 结果始终晶莹剔透！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

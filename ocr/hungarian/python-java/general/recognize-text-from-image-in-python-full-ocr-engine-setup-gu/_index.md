@@ -50,10 +50,6 @@ title: Szöveg felismerése képről Pythonban – Teljes OCR motor beállítás
 url: /hu/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képből Pythonban – Teljes Beállítási Útmutató
 
 Gondolkodtál már azon, hogyan **szöveget lehet felismerni képből** csak néhány Python sorral? Nem vagy egyedül. Legyen szó nyugtavizsgálatról, dokumentumdigitalizálásról vagy egy egyszerű hobbi projektről, a képből történő szövegkivonás egy olyan készség, amely gyorsan megtérül.  
@@ -260,17 +256,9 @@ Mi a következő? Próbáld ki egy mappában lévő nyugták kötegelt feldolgoz
 
 Boldog kódolást, és nyugodtan tegyél fel kérdéseket a megjegyzésekben – semmi sem felülmúlja a közös tanulást!
 
-
 ## Mit Tanulj Meg Következőként?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépés‑ről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

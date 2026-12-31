@@ -52,10 +52,6 @@ title: 如何在 Java 中使用 Aspose OCR 進行圖像文字辨識
 url: /zh-hant/java/advanced-ocr-techniques/how-to-recognize-text-from-image-in-java-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose OCR 識別圖像文字
 
 如果您需要在 Java 應用程式中 **從圖像識別文字**，本教學提供一個可直接執行的解決方案。您將會看到如何從 jpg 檔案擷取文字、啟用 GPU 加速，以及套用拼寫校正，以回應常見的問題 *如何提升 OCR 準確度*。
@@ -229,8 +225,3 @@ public class SimpleOcr {
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [How to Use OCR in Java – Recognize Text from Image Quickly](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/)
 - [Recognize Text from Image with Aspose OCR – Full Java Guide](/ocr/english/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

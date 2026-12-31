@@ -24,10 +24,6 @@ title: c# OCR tutorial – Estrai il testo dalle immagini con accelerazione GPU
 url: /it/net/ocr-optimization/c-ocr-tutorial-extract-text-from-images-with-gpu-acceleratio/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Estrai testo dalle immagini con accelerazione GPU
 
 Hai mai avuto bisogno di un **c# ocr tutorial** che ti porti davvero da una scansione sfocata a testo modificabile senza strapparsi i capelli? Non sei solo. In molti progetti reali ti ritroverai a fissare un enorme file TIFF, chiedendoti come **recognize text from image** rapidamente e con precisione.  
@@ -231,8 +227,3 @@ Buon coding, e che le tue pipeline OCR siano sempre veloci!
 ---
 
 ![Diagram showing the flow of a c# ocr tutorial that loads a TIFF, processes the image using GPU, runs OCR, and outputs text](csharp-ocr-tutorial-diagram.png "c# ocr tutorial diagram – process image using GPU to extract text from tiff")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

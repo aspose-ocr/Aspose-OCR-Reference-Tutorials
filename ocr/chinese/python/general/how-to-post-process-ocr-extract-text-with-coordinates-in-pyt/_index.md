@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 如何后处理 OCR 结果并提取带坐标的文本。学习使用结构化输出和 AI 校正的分步解决方案。
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -20,10 +20,6 @@ tags:
 title: 如何后处理 OCR —— 在 Python 中提取带坐标的文本
 url: /zh/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何后处理 OCR – 在 Python 中提取带坐标的文本
 
@@ -263,8 +259,3 @@ python ocr_postprocess_demo.py
 现在，你已经掌握了一套完整的 **后处理 OCR** 并可靠 **提取带坐标的文本** 的方案。通过启用结构化输出、将结果送入 AI 校正层并保留原始边界框，你可以将嘈杂的 OCR 扫描转化为干净、具空间感知的文本，供 PDF 生成、数据录入自动化或增强现实叠加等下游任务使用。
 
 准备好迈出下一步了吗？尝试将存根 AI 替换为 OpenAI `gpt‑4o‑mini` 调用，或将整个流水线集成到 FastAPI 中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

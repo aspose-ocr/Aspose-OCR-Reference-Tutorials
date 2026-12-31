@@ -22,10 +22,6 @@ title: Extrahování textu z obrázku pomocí Aspose OCR – Kompletní průvodc
 url: /cs/net/text-recognition/extract-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázku pomocí Aspose OCR – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **extrahovat text z obrázku**, ale uvízli jste u otázky „jak vlastně dostat pixely do kódu?“? Nejste v tom sami. V mnoha reálných aplikacích – například skenery účtenek, ověřování ID nebo jen digitalizace ručně psaných poznámek – je získání spolehlivých výsledků OCR klíčovou funkcí.  
@@ -220,8 +216,3 @@ Právě jsme **extrahovali text z obrázku** pomocí Aspose OCR, ukázali, jak
 Jste připraveni na další krok? Vyzkoušejte výměnu tamilského balíčku za jiný jazyk, nebo experimentujte se zpracováním více souborů najednou. Můžete také prozkoumat **image preprocessing utilities** od Aspose, abyste získali ještě vyšší přesnost u obtížných skenů.  
 
 Pokud narazíte na problém, zanechte komentář níže – šťastné programování!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

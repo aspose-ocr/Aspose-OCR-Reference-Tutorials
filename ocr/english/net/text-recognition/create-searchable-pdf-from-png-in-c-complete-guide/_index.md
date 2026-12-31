@@ -22,10 +22,6 @@ title: Create Searchable PDF from PNG in C# – Complete Guide
 url: /net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from PNG in C# – Complete Guide
 
 Need to **create searchable pdf** from a PNG file in C#? You're not alone—many developers hit this roadblock when they want their scanned images to be both viewable **and** text‑searchable. In this tutorial we’ll walk through the whole pipeline: **convert image to pdf**, run OCR to **extract text from png**, and finally save everything as a **PDF/A‑2b** compliant searchable document.  
@@ -38,8 +34,6 @@ By the end you’ll have a single, reusable code snippet that you can drop into 
 > * A valid Aspose OCR license (or a free trial).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Create searchable PDF from PNG using C#"}
 
 ## Step 1 – Install and Reference Aspose OCR for C#
 
@@ -217,8 +211,3 @@ We showed you how to **create searchable pdf** from a PNG using Aspose OCR in 
 4. Save the file and verify the searchable layer.
 
 Give it a spin, tweak the options, and you’ll soon have a robust pipeline for turning any scanned image into an archival‑ready, searchable PDF. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

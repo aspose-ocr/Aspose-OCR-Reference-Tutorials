@@ -61,10 +61,6 @@ title: Zlepšete přesnost OCR pomocí Aspose OCR – Kompletní průvodce v Pyt
 url: /cs/python-java/general/improve-ocr-accuracy-with-aspose-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zlepšení přesnosti OCR pomocí Aspose OCR – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **zlepšit přesnost OCR**, ale výsledky vypadaly jako nesmysly? Nejste v tom sami. Ať už digitalizujete staré faktury nebo získáváte data z vícejazyčných účtenek, nejistý OCR engine může jednoduchý úkol proměnit v noční můru.
@@ -283,11 +279,5 @@ Máte otázky ohledně hraničních případů nebo chcete sdílet své vlastní
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

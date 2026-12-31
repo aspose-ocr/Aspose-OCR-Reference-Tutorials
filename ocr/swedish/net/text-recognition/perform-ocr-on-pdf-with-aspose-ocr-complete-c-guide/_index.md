@@ -51,10 +51,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -65,10 +64,6 @@ tags:
 title: Utför OCR på PDF med Aspose.OCR – Komplett C#‑guide
 url: /sv/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Utför OCR på PDF med Aspose.OCR – Komplett C#-guide
 
@@ -153,8 +148,6 @@ Console.WriteLine("Searchable PDF created.");
 ```
 
 `Binary`‑egenskapen innehåller de råa PDF‑bytena. Du kan också strömma dem direkt till ett webbsvar om du bygger ett API.
-
-![Diagram som visar OCR‑konverteringsflödet för att skapa sökbar PDF](https://example.com/ocr-flow.png "Flödesdiagram för att utföra OCR på PDF")
 
 *Bildtext: Flödesdiagram för att utföra OCR på PDF som illustrerar hur en skannad PDF omvandlas till en sökbar PDF.*
 
@@ -272,8 +265,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

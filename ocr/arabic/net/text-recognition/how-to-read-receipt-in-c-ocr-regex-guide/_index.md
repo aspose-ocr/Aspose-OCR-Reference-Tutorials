@@ -22,10 +22,6 @@ title: كيفية قراءة الإيصال في C# – دليل OCR + Regex
 url: /ar/net/text-recognition/how-to-read-receipt-in-c-ocr-regex-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الإيصال في C# – دليل OCR + Regex
 
 هل تساءلت يومًا **كيف تقرأ الإيصال** من الصور دون كتابة كل سطر يدويًا؟ في العديد من تطبيقات الأعمال الصغيرة تحتاج إلى استخراج المبلغ الإجمالي من صورة الإيصال، والقيام بذلك يدويًا يتعارض مع هدف الأتمتة. الخبر السار؟ باستخدام Aspose OCR يمكنك ترك المحرك يقوم بالعمل الشاق، ثم تعبير عادي بسيط سيحدد الإجمالي. في هذا الدرس سنستعرض **process receipt with OCR**، استخراج المبلغ باستخدام regex، والحصول على قيمة إجمالية جاهزة للاستخدام.
@@ -305,8 +301,3 @@ Match last = matches.Count > 0 ? matches[matches.Count - 1] : null;
 هل أنت مستعد للخطوة التالية؟ جرّب توسيع الحل لاستخراج بنود الفاتورة الفردية، حساب الضريبة تلقائيًا، أو التكامل مع API لتتبع النفقات. وإذا واجهت إيصالًا يكسر النمط، تذكّر أن **regex find total** هو مجرد نقطة انطلاق—يمكنك دائمًا تعديل النمط ليتناسب مع منطقتك.
 
 برمجة سعيدة، ولتكن معالجة الإيصالات سريعة، دقيقة، ومؤتمتة بالكامل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

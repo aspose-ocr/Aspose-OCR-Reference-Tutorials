@@ -24,10 +24,6 @@ title: Wie man PDFs in Python OCRt – Schritt‑für‑Schritt‑Anleitung
 url: /de/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDFs in Python OCR‑t – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man PDFs OCR‑t**, wenn die Datei nur ein Bild einer Seite ist? Sie sind nicht allein. In diesem Tutorial gehen wir die genauen Schritte durch, um PDF‑Dateien zu OCR‑en, Text aus PDFs zu extrahieren und ein gescanntes PDF in durchsuchbaren Text zu verwandeln – alles mit reinem Python‑Code.
@@ -49,7 +45,7 @@ Wenn Sie das bereits haben, super – los geht’s. Wenn nicht, die Installation
 Das Erste, was Sie tun müssen, ist das Aspose OCR‑Modul auf Ihren Rechner zu holen. Das Paket heißt `aspose-ocr` und Sie können es über pip installieren:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro‑Tipp:** Verwenden Sie eine virtuelle Umgebung (`python -m venv venv`), damit Ihre Abhängigkeiten ordentlich bleiben.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Diese Ausgabe beweist, dass Sie erfolgreich **extract text from PDF** und **recognize text from PDF** mit Aspose OCR durchgeführt haben. Sie können die Zeichenketten nun in eine Datenbank, einen Suchindex oder jede nachgelagerte NLP‑Pipeline einspeisen.
-
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 
 *Bild‑Alt‑Text:* **how to ocr pdf example** – zeigt die Konsolenausgabe des erkannten Textes pro Seite.
 
@@ -210,8 +204,3 @@ Sie sollten eine Konsolenausgabe sehen, die den Text jeder Seite bestätigt und 
 ## Fazit
 
 Wir haben gezeigt, **wie man PDFs OCR‑t** mit Python, einen sauberen Weg zu **ocr pdf with python** demonstriert, erklärt, wie man **extract text from PDF** durchführt, die Funktionsweise von **recognize text from PDF** erläutert und schließlich ein einsatzbereites Snippet bereitgestellt, das **convert scanned PDF to text** erledigt. Der gesamte Prozess ist jetzt vollständig abgedeckt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

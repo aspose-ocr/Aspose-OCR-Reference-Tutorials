@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة – دليل Aspo
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة – دليل C# Aspose OCR
 
 هل احتجت يومًا إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئيًا لكن لم تكن متأكدًا من أين تبدأ؟ ربما لديك إيصال بصيغة PNG، أو صورة JPEG لعقد، أو أي صورة نقطية تريد تحويلها إلى PDF يمكنك فعلاً البحث فيه. هذه مشكلة شائعة، خاصةً عندما تتعامل مع مسحات قديمة تجلس غير مستخدمة في مجلد.
@@ -219,8 +215,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## النتيجة البصرية
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *تُظهر اللقطة أعلاه PDF حيث الصورة مرئية، لكن طبقة النص يمكن البحث فيها.*
 
 ## الخلاصة
@@ -230,8 +224,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 ما الخطوة التالية؟ جرّب إضافة علامة مائية، تشفير الـ PDF، أو إمداد النص المستخرج إلى فهرس بحث مثل Elasticsearch. الاحتمالات لا حصر لها، والنمط نفسه—تحميل → التعرف → حفظ—سيخدمك في أي سير عمل يعتمد على OCR.
 
 إذا واجهت أي صعوبات أو لديك حالة استخدام مميزة تريد مشاركتها، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل تلك المسحات العنيدة إلى ذهب قابل للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

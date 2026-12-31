@@ -63,10 +63,6 @@ title: C#'ta Konsol Günlüğü Oluşturma – Otomatik İndirmeyi Etkinleştirm
 url: /tr/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Konsol Günlüğü Oluşturma – Otomatik İndirmeyi Etkinleştirme ve OCR Metnini Düzeltme İçin Tam Kılavuz
 
 Bir .NET konsol uygulamasında **konsol günlüğü oluşturmayı** nasıl yapacağınızı ve aynı zamanda Aspose AI motorunun modelini otomatik olarak indirmesini nasıl sağlayacağınızı hiç merak ettiniz mi? Titrek OCR çıktısıyla mücadele ediyorsanız yalnız değilsiniz. Bu öğreticide basit bir logger kuracağız, AI modeli için **otomatik indirmeyi etkinleştireceğiz** ve sonunda Aspose'un yazım‑denetimi sonrası işlemcisiyle **OCR metnini düzelteceğiz**. Sonunda, üç adımı da gizli bir adım olmadan çalıştıran hazır bir örnek elde edeceksiniz.
@@ -348,17 +344,9 @@ Temelleri kavradığınıza göre şu ek adımları düşünebilirsiniz:
 
 1. **Batch processing**
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

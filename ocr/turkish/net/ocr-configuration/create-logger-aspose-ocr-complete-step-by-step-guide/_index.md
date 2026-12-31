@@ -48,10 +48,6 @@ title: Aspose OCR Günlüğü Oluştur – Tam Adım Adım Kılavuz
 url: /tr/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Logger Aspose OCR Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **logger Aspose OCR** oluşturmanız gerektiğinde, bu logger'ın AI işlem hattında nerede yer aldığından emin olmadınız mı? Yalnız değilsiniz. Birçok gerçek dünyadaki projede OCR motoru ağır işi üstlenir, ancak uygun bir logger olmadan değerli tanılamaları kaçırırsınız, özellikle **Aspose OCR AI** yazım‑denetimi sonrası işlemcisini eklediğinizde.
@@ -286,8 +282,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Aspose OCR Öğreticisi – Optik Karakter Tanıma](/ocr/english/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR ile Dil Seçimi Kullanarak Görüntü Metnini C#'da Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

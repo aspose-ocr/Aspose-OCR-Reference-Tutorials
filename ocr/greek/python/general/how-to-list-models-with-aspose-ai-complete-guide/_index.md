@@ -5,7 +5,7 @@ description: Πώς να εμφανίσετε τη λίστα μοντέλων �
   την αυτόματη λήψη και να κατεβάσετε μοντέλο Hugging Face σε Python. Ακολουθήστε
   αυτό το βήμα‑βήμα οδηγό για να ρυθμίσετε την προσωρινή μνήμη και να αρχίσετε να
   χρησιμοποιείτε το Aspose AI σήμερα.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -51,10 +51,6 @@ tags:
 title: Πώς να απαριθμήσετε μοντέλα με το Aspose AI – Πλήρης οδηγός
 url: /el/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να καταγράψετε μοντέλα με το Aspose AI – Πλήρης Οδηγός
 
@@ -266,8 +262,3 @@ if __name__ == "__main__":
 - [Πώς να Επεξεργαστείτε Μαζικά Εικόνες OCR με Λίστα στο Aspose.OCR για .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Πώς να Ορίσετε Άδεια Aspose OCR και να την Επαληθεύσετε σε Java](/ocr/english/java/ocr-basics/set-license/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: OCR에 GPU 가속을 활성화하고 이미지에서 텍스트를 인식�
 url: /ko/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU 가속을 사용하여 OCR 활성화, 이미지에서 텍스트 인식
 
 OCR 파이프라인에 **GPU 가속을 활성화**해야 한다면, 올바른 곳에 오셨습니다. 이 가이드에서는 Aspose OCR for Java에서 GPU 지원을 켜는 방법, 안전한 메모리 제한을 설정하는 방법, 그리고 PNG 또는 JPEG 파일에서 텍스트를 CPU만 사용할 때보다 훨씬 짧은 시간에 추출하는 방법을 단계별로 보여드립니다.
@@ -88,7 +84,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -246,8 +241,3 @@ A: 물론입니다. Linux 배포판에 적절한 NVIDIA 드라이버와 CUDA 툴
 - [GPU 가속을 사용한 Java OCR 이미지 텍스트 인식](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU와 함께 이미지에서 텍스트 추출하는 Aspose OCR Java 예제](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Java GPU 기반 텍스트 추출로 이미지에서 OCR 실행](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

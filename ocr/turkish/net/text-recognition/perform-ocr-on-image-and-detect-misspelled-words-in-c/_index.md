@@ -31,10 +31,6 @@ title: Görüntüde OCR Yap ve C#'ta Yanlış Yazılmış Kelimeleri Tespit Et
 url: /tr/net/text-recognition/perform-ocr-on-image-and-detect-misspelled-words-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü Üzerinde OCR Yapma ve C#'ta Yazım Hatalı Kelimeleri Tespit Etme
 
 Saçınızı yolmak zorunda kalmadan **perform OCR on image** dosyalarının nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. İster eski mektupları dijitalleştiriyor olun, faturaları tarıyor olun ya da akıllı bir belge iş akışı oluşturuyor olun, resimlerden temiz metin çıkarmak ilk engeldir. İyi haber? Aspose.OCR ile dakikalar içinde bir çözüm oluşturabilirsiniz ve ek olarak aynı çalıştırmada **detect misspelled words** ve **get spelling suggestions** da yapabilirsiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR kullanarak dil seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/image-and-drawing-recognition/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

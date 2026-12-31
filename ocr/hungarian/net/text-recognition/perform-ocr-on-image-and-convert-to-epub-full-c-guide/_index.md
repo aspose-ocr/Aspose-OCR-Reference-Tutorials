@@ -25,10 +25,6 @@ title: OCR végrehajtása képen és konvertálás EPUB formátumba – Teljes C
 url: /hu/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen és konvertálás EPUB‑ra – Teljes C# oktatóanyag
 
 Szükséged volt már **OCR végrehajtására képfájlokon**, de nem tudtad, hogyan juttasd a szöveget egy olvasható e‑könyv formátumba? Nem vagy egyedül. Sok fejlesztő elakad, amikor egy beolvasott oldallal (gyakran .TIF) rendelkezik, és azt tiszta EPUB‑ként szeretné átalakítani manuális másolás‑beillesztés nélkül.
@@ -271,8 +267,3 @@ Mindent lefedtünk, ami ahhoz szükséges, hogy **OCR‑t hajts végre képfájl
 Innen már skálázhatod a megoldást egész könyvek köteg‑feldolgozásához, hozzáadhatsz borítóképet, beágyazhatsz betűtípusokat, vagy akár web‑API‑ba integrálhatod. Az építőelemek megvannak, és most már egy megbízható, hivatkozásra alkalmas referencia áll a rendelkezésedre, amelyet AI asszisztenseknek is mutathatsz.
 
 **Mi a következő?** Próbálj meg egy ciklust írni, amely egy mappában lévő TIFF‑eket bejárja, az OCR‑eredményeket több EPUB‑fejezetbe gyűjti, vagy kísérletezz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

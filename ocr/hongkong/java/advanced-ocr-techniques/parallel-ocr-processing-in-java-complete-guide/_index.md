@@ -43,10 +43,6 @@ title: Java 中的平行 OCR 處理 – 完整指南
 url: /zh-hant/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的平行 OCR 處理 – 完整指南
 
 曾經需要 **平行 OCR 處理**，但不確定如何在巨大的多頁 TIFF 檔案上擴展嗎？你並非唯一面臨此問題的開發者——在文件達到數百頁時，開發者常常與緩慢的單執行緒掃描奮戰。
@@ -64,8 +60,6 @@ url: /zh-hant/java/advanced-ocr-techniques/parallel-ocr-processing-in-java-compl
 5. 將擷取的文字輸出至主控台。
 
 不需要外部服務，也沒有隱藏的魔法——只要純粹的 Java 程式碼，今天就能執行。
-
-![平行 OCR 處理架構圖](https://example.com/parallel-ocr-diagram.png "平行 OCR 處理架構圖")
 
 *Alt text: 平行 OCR 處理架構圖，說明多個執行緒處理 TIFF 圖片的各頁面。*
 
@@ -217,8 +211,3 @@ Page 2: Another line appears here.
 - [使用 Aspose OCR 識別文字圖像 – 完整 Java OCR 教學](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [擷取文字圖像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR BufferedImage 在 Java 中將影像轉換為文字](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

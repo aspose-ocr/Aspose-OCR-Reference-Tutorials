@@ -22,10 +22,6 @@ title: establecer hilos máximos en Aspose OCR Java – Acelerar OCR
 url: /es/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set max threads en Aspose OCR Java – Acelerar OCR
 
 ¿Alguna vez te has preguntado cómo **set max threads** al usar Aspose OCR en Java? Configurar el número máximo de hilos te permite **speed up OCR** y **extract text image** mucho más rápido en máquinas con varios núcleos. En este tutorial recorreremos un ejemplo completo, listo para ejecutar, que muestra exactamente cómo configurar el procesamiento paralelo, por qué es importante y qué puedes esperar como salida.
@@ -183,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Visión general visual
 
-![set max threads configuration in Aspose OCR Java](https://example.com/images/set-max-threads.png "set max threads configuration in Aspose OCR Java")
-
 *La captura muestra el panel `ProcessingSettings` donde puedes ajustar el recuento de hilos y activar/desactivar el tiling.*
 
 ---
@@ -213,8 +207,3 @@ Si superas drásticamente la cantidad de núcleos físicos, el sistema operativo
 
 1. **Perfila primero** – Ejecuta una línea base sin configuraciones paralelas, luego habilita `setMaxParallelThreads` y compara los tiempos.  
 2. **Procesamiento por lotes** – Si tienes decenas de imágenes, aliméntalas secuencialmente a través del mismo `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: C#에서 이미지로 검색 가능한 PDF 만들기 – 전체 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 검색 가능한 PDF 만들기 (C#) – 전체 가이드
 
 스캔한 사진 몇 장으로 **검색 가능한 PDF** 파일을 만들어야 했던 적이 있나요? 당신만 그런 것이 아닙니다—법무팀, 회계사, 개발자 모두 종이 계약서를 Ctrl‑F로 검색할 수 있는 형태로 바꾸려 할 때 이 문제에 부딪힙니다.  
@@ -227,8 +223,3 @@ class Program
 자신의 계약서, 인보이스 또는 기타 스캔 문서에 적용해 보세요. 이 흐름을 마스터하면 **스캔 문서 배치 변환**, **스캔에서 텍스트 추출**, 그리고 **이미지에 OCR 수행**을 손쉽게 수행할 수 있습니다.  
 
 문제가 발생하거나 자동화 아이디어가 있다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 종이 더미를 검색 가능한 디지털 자산으로 바꾸는 재미를 만끽하시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

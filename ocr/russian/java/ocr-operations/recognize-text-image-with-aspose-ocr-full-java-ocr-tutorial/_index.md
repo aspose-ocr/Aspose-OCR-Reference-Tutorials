@@ -26,10 +26,6 @@ title: пример OCR на Java – Распознавание текста н
 url: /ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr example – Распознавание текста на изображении – Полный учебник Aspose OCR Java
 
 Если вы ищете **java ocr example**, который позволяет **извлекать текст из изображений** быстро и надёжно, вы попали по адресу. Во многих реальных проектах самая большая преграда — не сам OCR‑движок, а правильная конфигурация, особенно когда требуется ускорение с помощью GPU и высокая точность. Этот учебник проведёт вас через полностью готовую к запуску программу на Java, показывающую **how to preprocess OCR**, использующую fluent‑builder Aspose OCR и даже намекающую на создание **searchable PDF with OCR** позже.
@@ -57,8 +53,6 @@ url: /ru/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 - **A sample high‑resolution image** (`sample-highres.png`) разместите в папке, к которой можете обратиться, например `C:/ocr-demo/`.
 
 Это всё — никаких дополнительных нативных бинарных файлов или сложных конфигурационных файлов.
-
-![Diagram showing OCR pipeline for recognize text image using Aspose OCR Java](https://example.com/ocr-pipeline.png "распознавание текста на изображении с использованием Aspose OCR Java")
 
 *Текст альтернативного изображения: распознавание текста на изображении с использованием Aspose OCR Java*
 
@@ -202,11 +196,6 @@ A: Перечисление `PreprocessFilter` включает такие ва�
 
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose.OCR 23.10 for Java  
-**Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+**Последнее обновление:** 2026-02-27  
+**Тестировано с:** Aspose.OCR 23.10 for Java  
+**Автор:** Aspose  

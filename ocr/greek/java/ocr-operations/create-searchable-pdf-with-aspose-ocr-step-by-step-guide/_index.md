@@ -51,10 +51,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναζητήσιμου PDF – πλήρης προγραμματιστικός οδηγός
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε αναζητήσιμα PDF** αρχεία από σαρωμένες εικόνες αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλές ροές εργασίας με πολλά έγγραφα, ένα απλό PDF μόνο με εικόνες είναι αδιέξοδο για την αναζήτηση και την ευρετηρίαση.  
@@ -237,8 +233,6 @@ Searchable PDF created.
 
 ---
 
-![create searchable pdf example](image-placeholder.png "create searchable pdf example")
-
 [create searchable pdf example](image-placeholder.png "create searchable pdf example")
 
 *Το παραπάνω στιγμιότυπο (placeholder) θα έδειχνε συνήθως τον προβολέα PDF με επιλέξιμο κείμενο πάνω σε μια σαρωμένη σελίδα.*
@@ -295,10 +289,3 @@ A: Ναι. Μια δοκιμαστική άδεια λειτουργεί για 
 - [Δημιουργία Αναζητήσιμου Pdf από PNG Πλήρης Οδηγός Java](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Πώς να κάνετε OCR σε έγγραφα PDF με Aspose.OCR για Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Πώς να κάνετε OCR κειμένου εικόνας με γλώσσα χρησιμοποιώντας Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

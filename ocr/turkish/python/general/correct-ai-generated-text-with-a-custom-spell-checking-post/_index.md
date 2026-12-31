@@ -49,10 +49,6 @@ title: Özel bir yazım denetimi sonrası işleyicisiyle AI tarafından üretile
 url: /tr/python/general/correct-ai-generated-text-with-a-custom-spell-checking-post/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel bir yazım denetimi post‑processor ile AI tarafından oluşturulan metni düzeltme
 
 AI tarafından oluşturulan metni **düzeltmeniz** gerekiyorsa, bu kılavuz Python’da bunu yapmanın özlü bir yolunu gösterir. **Yazım denetimi metni** bir post‑processor olarak uygulayarak, dil modelinin üretebileceği yazım hatalarını veya dilbilgisi kaymalarını otomatik olarak temizleyebilirsiniz.
@@ -224,11 +220,4 @@ Buradan şu konuları keşfedebilirsiniz:
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı adım adım örneklerle ele alan kaynaklardır.
 
-- [Görüntüyü Metne Dönüştür: Aspose OCR (Python) Kullanarak Görüntüden Metin Çıkarma](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

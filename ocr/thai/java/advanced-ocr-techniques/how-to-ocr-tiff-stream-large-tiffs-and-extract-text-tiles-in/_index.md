@@ -20,10 +20,6 @@ title: วิธีทำ OCR ไฟล์ TIFF – สตรีม TIFF ขน�
 url: /th/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธี OCR TIFF – สตรีม TIFF ขนาดใหญ่และสกัดข้อความจากไทล์ใน Java
 
 เคยสงสัย **วิธี OCR TIFF** ไฟล์ที่ใหญ่เกินกว่าจะโหลดเข้าหน่วยความจำทั้งหมดในครั้งเดียวหรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อภาพ TIFF ของพวกเขาถูกแบ่งเป็นหลายสิบไทล์ และการเรียก `ocrEngine.recognize()` ปกติก็ทำให้โปรแกรมค้าง  
@@ -226,8 +222,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 ขั้นตอนต่อไป? ลองเปลี่ยน `"en"` เป็นภาษอื่น หรือทดลองกับรูปแบบภาพต่าง ๆ (`.png`, `.jpg`) คุณอาจส่งผลลัพธ์ OCR ตรงไปยังดัชนีการค้นหา หรือสร้าง PDF ตัวสร้างก็ได้ รูปแบบยังคงเหมือนเดิม: สตรีม, ต่อ, จดจำ  
 
 มีคำถามเกี่ยวกับการขยายเป็นหลายร้อยไทล์ หรืออยากขอคำแนะนำเรื่องการจัดการข้อผิดพลาด? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

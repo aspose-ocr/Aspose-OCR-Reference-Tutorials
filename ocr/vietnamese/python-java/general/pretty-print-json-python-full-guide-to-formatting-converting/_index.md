@@ -28,10 +28,6 @@ title: In Đẹp JSON Python – Hướng Dẫn Toàn Diện về Định Dạng
 url: /vi/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Python Định Dạng JSON Đẹp – Hướng Dẫn Toàn Diện Về Định Dạng & Chuyển Đổi
 
 Bạn đã bao giờ cần **pretty print JSON Python** và tự hỏi tại sao kết quả luôn hiển thị như một dòng duy nhất, không đọc được không? Bạn không phải là người duy nhất. Trong nhiều dự án, chuỗi JSON thô là một mớ hỗn độn, khiến việc gỡ lỗi giống như tìm kim trong bãi cỏ.  
@@ -303,8 +299,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cách sử dụng Aspose OCR để lấy kết quả JSON trong nhận dạng hình ảnh](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [Cách sử dụng Aspose OCR để nhận kết quả JSON trong nhận dạng hình ảnh (tiếng Đức)](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

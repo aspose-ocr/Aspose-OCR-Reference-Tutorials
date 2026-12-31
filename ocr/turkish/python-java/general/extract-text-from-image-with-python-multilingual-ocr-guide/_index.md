@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Aspose OCR'i Python'da kullanarak görüntüden metin çıkarın. Metni nasıl
   çıkaracağınızı, görüntüyü metne nasıl dönüştüreceğinizi ve çok dilli destekle OCR
   için görüntüyü nasıl yükleyeceğinizi öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: Python ile görüntüden metin çıkarma – Çok Dilli OCR Rehberi
 url: /tr/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python ile Görüntüden Metin Çıkarma – Çok Dilli OCR Rehberi
 
@@ -233,10 +229,3 @@ From here you might:
 Happy coding, and may your OCR pipelines be ever accurate!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

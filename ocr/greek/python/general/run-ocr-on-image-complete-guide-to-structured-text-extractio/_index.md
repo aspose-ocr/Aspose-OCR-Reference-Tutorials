@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Μάθετε πώς να εκτελείτε OCR σε εικόνα και να εξάγετε κείμενο με συντεταγμένες
   χρησιμοποιώντας δομημένη αναγνώριση OCR. Περιλαμβάνεται βήμα‑βήμα κώδικας Python.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Εκτέλεση OCR σε εικόνα – Πλήρης οδηγός για εξαγωγή δομημένου κειμένου
 url: /el/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτέλεση OCR σε εικόνα – Πλήρης Οδηγός για Εξαγωγή Δομημένου Κειμένου
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-Το alt κείμενο παραπάνω περιέχει τη **primary keyword**, ικανοποιώντας την απαίτηση SEO για τα alt attributes των εικόνων.
-
 ---
 
 ## Γιατί η Structured OCR Recognition Υπερισχύει της Απλής Εξαγωγής Κειμένου
@@ -247,8 +241,3 @@ if __name__ == "__main__":
 Τι θα κάνεις μετά; Δοκίμασε να αντικαταστήσεις τη μηχανή `aocr` με άλλη βιβλιοθήκη (Tesseract, EasyOCR) και δες πώς διαφέρουν τα δομημένα αποτελέσματά τους. Πειραματίσου με διαφορετικές στρατηγικές post‑processing, όπως ορθογραφικό έλεγχο ή προσαρμοσμένα regex φίλτρα, για να αυξήσεις την ακρίβεια στο domain σου. Και αν χτίζεις μεγαλύτερη pipeline, σκέψου την αποθήκευση των ζευγών `(text, bounds)` σε βάση δεδομένων για μελλοντική ανάλυση.
 
 Καλή προγραμματιστική δουλειά, και οι OCR προσπάθειές σου να είναι πάντα ακριβείς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

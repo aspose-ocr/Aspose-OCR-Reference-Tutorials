@@ -20,10 +20,6 @@ title: كيفية إجراء OCR للصور على دفعات – دليل سر�
 url: /ar/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية معالجة صور OCR دفعةً – دليل سريع لاستخراج النص من ملفات JPEG
 
 هل تساءلت يومًا **كيف تقوم بمعالجة صور OCR دفعةً** دون كتابة سكريبت منفصل لكل ملف؟ لست وحدك. في العديد من المشاريع—مسح الفواتير، الرقمنة الأرشيفية، أو مراقبة المحتوى—نحتاج إلى استخراج النص من العشرات أو المئات من ملفات JPEG دفعة واحدة. الخبر السار هو أنه يمكنك القيام بذلك ببضع أسطر من بايثون فقط، وستحصل على محرك قابل لإعادة الاستخدام يمكنك إدراجه في أي خط أنابيب.
@@ -208,8 +204,3 @@ for path, res in zip(jpeg_paths, results):
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال مكتبة `ocr` بـ Tesseract، جرب معالجة مسبقة مختلفة للصور (مثل العتبة أو تغيير الحجم)، أو أدخل النص المستخرج إلى نموذج معالجة لغة طبيعية لتصنيف تلقائي. السماء هي الحد، ولديك الآن أساس قوي للبناء عليه.
 
 برمجة سعيدة، ولتكن دفعات OCR خالية من الأخطاء دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python का उपयोग करके छवि पर OCR करें। सीखें कि कैसे छवि को टेक्स्ट में
   बदलें, OCR के लिए छवि लोड करें और कुछ ही मिनटों में छवि से सिरिलिक टेक्स्ट निकालें।
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert image to text python
@@ -28,10 +28,6 @@ tags:
 title: Python के साथ इमेज पर OCR करें – पूर्ण चरण‑दर‑चरण मार्गदर्शिका
 url: /hi/python/general/perform-ocr-on-image-with-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज पर OCR करने के लिए Python – पूर्ण चरण‑दर‑चरण गाइड
 
@@ -239,8 +235,3 @@ Extracted text: ПАСПОРТ РФ № 1234567890 ИМЯ ФАМИЛИЯ ДАТ�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

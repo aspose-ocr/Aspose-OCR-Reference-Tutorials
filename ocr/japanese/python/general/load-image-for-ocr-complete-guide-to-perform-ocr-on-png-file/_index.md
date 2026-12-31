@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: aocr を使用したステップバイステップの Python チュートリアルで、OCR 用に画像を読み込み、PNG に対して OCR を実行します。デバッグ、ロギング、ベストプラクティスを学びましょう。
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -40,10 +40,6 @@ tags:
 title: OCR用画像の読み込み – PNGファイルでOCRを実行する完全ガイド
 url: /ja/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR用画像のロード – PNGファイルでOCRを実行する完全ガイド
 
@@ -243,8 +239,3 @@ Happy coding, and may your OCR pipelines be ever error‑free!
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

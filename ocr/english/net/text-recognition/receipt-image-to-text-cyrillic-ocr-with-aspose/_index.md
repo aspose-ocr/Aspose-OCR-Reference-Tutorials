@@ -24,10 +24,6 @@ title: receipt image to text – Cyrillic OCR with Aspose
 url: /net/text-recognition/receipt-image-to-text-cyrillic-ocr-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # receipt image to text – Cyrillic OCR with Aspose
 
 Ever needed to turn a **receipt image to text** but the characters are all Cyrillic? You're not the only one scratching your head over this. In many retail or accounting apps, receipts come in Russian, Bulgarian, or Serbian scripts, and you still want a clean, searchable string.  
@@ -217,8 +213,3 @@ Run the program (`dotnet run` from the project folder) and you’ll get a `.txt`
 You now have a solid, end‑to‑end solution for turning a **receipt image to text**—specifically for Cyrillic scripts—using Aspose OCR. We covered how to **create OCR engine**, **load image for OCR**, **extract Cyrillic text**, and **recognize Cyrillic characters** in just a few lines of C#.  
 
 Next steps? Try processing a folder of receipts, experiment with the `ImagePreprocessor` to boost accuracy, or combine the OCR output with a database for automated bookkeeping. If you need to handle other alphabets, swap `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

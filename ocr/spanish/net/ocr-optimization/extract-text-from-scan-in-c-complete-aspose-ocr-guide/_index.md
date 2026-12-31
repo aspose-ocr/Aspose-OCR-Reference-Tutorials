@@ -19,10 +19,6 @@ title: Extraer texto de escaneo en C# – Guía completa de Aspose OCR
 url: /es/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer texto de un escaneo – Guía completa de Aspose OCR
 
 ¿Alguna vez necesitaste **extraer texto de archivos escaneados** pero obtenías resultados confusos? No eres el único. En muchos proyectos del mundo real—piensa en la digitalización de facturas o el archivo de documentos antiguos—obtener texto limpio de una imagen escaneada es el primer obstáculo. ¿La buena noticia? Con unas pocas líneas de C# y Aspose OCR puedes convertir un JPEG ruidoso en caracteres legibles, y un poco de preprocesamiento marca la diferencia entre “meh” y “¡wow!”.
@@ -191,8 +187,3 @@ Con estos bloques de construcción ya puedes integrar OCR en procesadores de fac
 - Combina la salida de OCR con procesamiento de lenguaje natural para extraer campos clave automáticamente.
 
 No dudes en dejar un comentario si encuentras algún obstáculo o descubres un truco ingenioso. ¡Feliz codificación, y que tus escaneos siempre sean cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

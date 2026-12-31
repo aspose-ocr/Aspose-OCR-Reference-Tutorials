@@ -10,10 +10,6 @@ url: /ru/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конфигурация оптического распознавания символов
 
 ## Введение
@@ -54,8 +50,6 @@ weight: 24
 Исследуйте огромный потенциал Aspose.OCR для .NET, выполняя распознавание изображений OCR со списками. Этот учебник не только повышает интерес к тексту, но и повышает продуктивность при работе с разнообразными наборами данных. Откройте эффективность оптического распознавания символов с операциями над списками.
 
 ## Учебные пособия по настройке OCR
-
-
 
 ### [OCROОперация с архивом в распознавании изображений OCR](./ocr-operation-with-archive/)
 Раскройте потенциал OCR в приложениях .NET с Aspose.OCR. Выбирайте, как извлекать текст из изображений в архивах шаг за шагом.
@@ -174,10 +168,3 @@ A: Да, объект `OcrResult` обеспечивает значения до
 **Автор:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

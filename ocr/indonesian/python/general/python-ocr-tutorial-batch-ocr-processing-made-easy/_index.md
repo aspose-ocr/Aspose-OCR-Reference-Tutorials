@@ -23,10 +23,6 @@ title: Tutorial OCR Python – Pemrosesan OCR Batch menjadi Mudah
 url: /id/python/general/python-ocr-tutorial-batch-ocr-processing-made-easy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python – Memproses OCR Batch dengan Mudah
 
 Pernah membutuhkan **python ocr tutorial** yang benar‑benar memungkinkan Anda menjalankan OCR pada puluhan file PNG tanpa membuat Anda stres? Anda tidak sendirian. Dalam banyak proyek dunia nyata Anda harus **load png image** file, memberi mereka ke mesin, dan kemudian membersihkan sumber daya AI setelah selesai.  
@@ -292,8 +288,3 @@ Letakkan folder‑folder ini di samping `batch_ocr.py` dan skrip akan berjalan, 
 Anda kini memiliki **python ocr tutorial** yang menunjukkan cara **load png image** file, melakukan **batch OCR processing**, dan mengelola **free AI resources** secara bertanggung jawab. Contoh lengkap yang dapat dijalankan ini memperlihatkan secara tepat cara **recognize text from image** objek dan membersihkan setelahnya, sehingga Anda dapat menyalin‑tempelnya ke proyek Anda sendiri tanpa harus mencari potongan kode yang hilang.
 
 Siap untuk langkah selanjutnya? Coba ganti modul `aocr` dan `ai` yang di‑stub dengan perpustakaan nyata seperti `pytesseract` dan `torchvision`. Anda juga dapat memperluas skrip untuk menghasilkan JSON, mengirim hasil ke basis data, atau mengintegrasikannya dengan bucket penyimpanan cloud. Langit adalah batasnya—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

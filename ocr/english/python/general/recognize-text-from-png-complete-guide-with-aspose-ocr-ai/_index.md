@@ -56,10 +56,6 @@ title: recognize text from png – Complete Guide with Aspose OCR & AI
 url: /python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from png – Full‑Featured Aspose OCR & AI Tutorial
 
 Ever needed to **recognize text from png** files but felt tangled in setup details? You're not the only one. Whether you're digitizing receipts, scanning forms, or turning screenshots into searchable text, mastering batch OCR images in Python can save you hours.  
@@ -97,7 +93,7 @@ If you already have these, great—you’re ready to roll. If not, the installat
 First, grab the libraries from PyPI. The command below pulls both the OCR engine and the AI helper in one go.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Pro tip:* Use a virtual environment (`python -m venv .venv`) so the packages stay isolated from your global Python install.
@@ -303,17 +299,10 @@ You should see each PNG filename followed by the extracted text, exactly as demo
 
 We’ve just walked through a complete, production‑ready workflow to **recognize text from png** files using Aspose OCR and Aspose AI in Python. By bundling the steps into a clean script, you can effortlessly **batch OCR images**, and thanks to the `set gpu layers`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

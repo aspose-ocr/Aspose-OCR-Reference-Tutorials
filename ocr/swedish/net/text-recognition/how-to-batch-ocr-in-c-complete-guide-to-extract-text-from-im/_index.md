@@ -22,10 +22,6 @@ title: Hur man batchar OCR i C# – Komplett guide för att extrahera text från
 url: /sv/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man batch‑OCR:ar i C# – Komplett guide för att extrahera text från bilder
 
 Har du någonsin undrat **hur man batch‑OCR**ar ett dussintal skannade kvitton utan att skriva ett separat program för varje fil? Du är inte ensam. I många verkliga projekt är behovet av att **extrahera text från bilder** snabbt och pålitligt ett dagligt smärtpunktsområde.  
@@ -190,8 +186,3 @@ Alla dessa tillägg bygger fortfarande på samma **c# OCR‑motor** som du just 
 Du har precis lärt dig **hur man batch‑OCR**ar i C# med Asposes `OcrEngine`. Genom att skapa motorn en gång, förbereda en lista med bildfiler och anropa `RecognizeBatch` med en enkel förhandsgransknings‑återuppringning kan du effektivt **extrahera text från bilder** i skala. Justera motorinställningarna för högre noggrannhet, lägg till felfångst, så har du en produktionsklar pipeline för **batch‑textutdragning**.
 
 Lycka till med kodandet, och må dina OCR‑körningar vara snabba och felfria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

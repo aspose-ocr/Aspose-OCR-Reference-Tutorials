@@ -50,10 +50,6 @@ title: 在 Java 中讀取 OCR 文字 – 平行影像處理完整指南
 url: /zh-hant/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中讀取 OCR 文字 – 並行影像處理完整指南
 
 曾經需要從一個滿是相片的資料夾**讀取 OCR 文字**，但感覺處理速度會慢得像爬行嗎？你不是第一個想知道 Java 能否一次處理數十張圖片的人。好消息是？使用 Aspose OCR，你可以**從影像中提取文字**、**將影像轉換為文字**，甚至只需幾行程式碼就能啟動**並行 OCR 處理**。
@@ -309,8 +305,3 @@ public class BatchOcrDemo {
 - [提取文字影像 – Aspose.OCR for Java OCR 基礎](/ocr/english/java/ocr-basics/)
 - [使用 Aspose.OCR 偵測區域模式的 Java 影像文字提取](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [如何使用 Aspose.OCR 以語言 OCR 影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

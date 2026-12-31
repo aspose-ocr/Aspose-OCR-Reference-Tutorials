@@ -24,10 +24,6 @@ title: Créer un PDF consultable à partir de fichiers numérisés avec Aspose O
 url: /fr/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF consultable à partir de fichiers numérisés avec Aspose OCR
 
 Vous avez déjà eu besoin de **créer un PDF consultable** à partir d’une pile de documents numérisés sans savoir par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils construisent des pipelines de gestion de documents. La bonne nouvelle ? Avec Aspose OCR, vous pouvez **convertir un PDF numérisé**, ajouter de l’OCR, et ajuster la qualité de l’image en quelques lignes de C# seulement.
@@ -231,8 +227,3 @@ Et après ? Essayez d’expérimenter avec :
 N’hésitez pas à laisser un commentaire si vous rencontrez un problème ou découvrez une astuce ingénieuse. Bon codage, et profitez de ces PDF instantanément consultables ! 
 
 ![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@ weight: 20
 url: /nl/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Berekening van de schuine hoek
 
 ## Invoering
@@ -61,9 +57,3 @@ Leer stap voor stap hoe u scheve afbeeldingen corrigeert met Aspose OCR in C# vo
 Leer hoe u met Aspose OCR en C# afbeeldingen kunt rechtzetten voor nauwkeurige OCR-resultaten.
 ### [OCR-gedraaid document tutorial – automatische scheefhoekcorrectie en rotatiefix in C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Leer hoe u scheve documenten automatisch corrigeert en roteert met Aspose.OCR voor .NET in C#.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

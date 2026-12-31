@@ -20,10 +20,6 @@ title: c# OCR チュートリアル – 画像からテキストを抽出し、J
 url: /ja/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – 画像からテキストを抽出し JSON にエクスポート
 
 スキャンした請求書からテキストを抽出するのに、カスタムパーサーを書いて何時間も費やすことなくできるか、考えたことはありませんか？ あなたは一人ではありません。この **c# OCR tutorial** では、OCR 用に画像をロードし、認識エンジンを実行し、そして **write JSON to file** してデータを下流システムに渡す方法を正確にお見せします。
@@ -208,8 +204,3 @@ class JsonExportDemo
 この **c# OCR tutorial** では、**load image for OCR**、**how to extract text**、結果を **OCR image to JSON** ペイロードに変換し、最終的に **write JSON to file** するまでのすべての手順を解説しました。完全なコード例は任意の .NET プロジェクトにそのまま組み込めますし、解説は実務シナリオへの適用に必要なコンテキストを提供します。
 
 自分のレシートや請求書で試してみてください—画像前処理を調整したり、言語を変えてみたりすれば、JSON 出力がどんどん豊かになります。問題が発生したら、上記の落とし穴表を再確認するか、コメントで質問してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

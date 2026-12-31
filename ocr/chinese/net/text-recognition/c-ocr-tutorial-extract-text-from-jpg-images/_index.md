@@ -20,10 +20,6 @@ title: C# OCR 教程：从 JPG 图像中提取文本
 url: /zh/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR 教程 – 将图片转换为可编辑文本
 
 是否曾经需要 **c# OCR 教程** 来快速做一个概念验证，但不确定从何入手？你并不是唯一的遇到这种情况的人。无论你是在构建收据扫描器、文档归档系统，还是仅仅在玩图像转文本的转换，从 *从图像中提取文本* 文件的能力对任何 .NET 开发者来说都是一项实用技能。
@@ -172,8 +168,3 @@ public class OcrController : ControllerBase
 - 将 OCR 输出与 **Natural Language Processing** 结合，实现文档自动标签或填充数据库。
 
 对特定场景有疑问，或想分享你如何调整流水线？在下方留言——我们很乐意帮助你充分利用 *c# OCR tutorial* 的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

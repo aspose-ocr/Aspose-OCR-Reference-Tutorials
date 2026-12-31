@@ -42,10 +42,6 @@ title: Extraire du texte d'un PDF chiffré en Java – Guide complet
 url: /fr/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d’un PDF chiffré en Java – Guide complet
 
 Vous vous êtes déjà demandé comment **extraire du texte d’un PDF chiffré** sans effort ? Peut‑être avez‑vous reçu un rapport protégé par mot de passe et avez‑vous besoin du contenu brut pour l’indexation, l’analyse ou simplement une lecture rapide. Bonne nouvelle : vous pouvez le faire en Java—sans déchiffrement manuel—en utilisant Aspose OCR.
@@ -230,8 +226,3 @@ Si vous êtes curieux d’autres façons de **convertir PDF en texte Java**, con
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

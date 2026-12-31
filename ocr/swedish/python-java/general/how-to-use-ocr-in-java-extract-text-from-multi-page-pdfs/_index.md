@@ -25,10 +25,6 @@ title: Hur man använder OCR i Java – Extrahera text från flersidiga PDF-file
 url: /sv/python-java/general/how-to-use-ocr-in-java-extract-text-from-multi-page-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR i Java – Extrahera text från flersidiga PDF‑filer
 
 **Hur man använder OCR** i ett Java‑projekt? Om du någonsin har behövt extrahera text från PDF‑filer utan att förlita dig på PDF:ens interna textlager, är du på rätt plats. Denna handledning guidar dig genom en komplett, körbar lösning som **igenkänner text från PDF**, konverterar PDF till text och även hanterar en **OCR‑flersidig PDF** med ett enda anrop.
@@ -47,8 +43,6 @@ Föreställ dig att du får ett skannat kontrakt — en 12‑sidig TIFF i en
 * En giltig **Aspose OCR‑licensfil** (`Aspose.OCR.Java.lic`). Utan den körs biblioteket i utvärderingsläge, vilket är okej för ett snabbt test men lägger till ett vattenmärke.
 
 Det är allt—inga extra OCR‑motorer, inga inhemska binärer, bara en enda JAR och en licens.
-
-![exempel på hur man använder OCR](https://example.com/ocr-demo.png "Hur man använder OCR i Java – visuell översikt av processen")
 
 *Bildtext: hur man använder OCR i Java – visuell översikt av inläsning, igenkänning och utskrift av text.*
 
@@ -211,8 +205,3 @@ Du har nu ett komplett, produktionsklart kodsnutt som du kan lägga in i vilket 
 Om du stöter på problem är Aspose‑forumen en bra plats att be om hjälp, och API‑referensen ger utförliga detaljer om varje metod som används här.
 
 Lycka till med kodningen, och njut av att förvandla de envisa skanningarna till sökbar text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

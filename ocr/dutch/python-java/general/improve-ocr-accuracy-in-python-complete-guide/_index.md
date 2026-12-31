@@ -62,10 +62,6 @@ title: Verbeter OCR-nauwkeurigheid in Python – Complete gids
 url: /nl/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter OCR-nauwkeurigheid in Python – Complete gids
 
 Heb je je ooit afgevraagd hoe je **OCR-nauwkeurigheid kunt verbeteren** wanneer de tekst die je scant vreemde symbolen, productcodes of merknamen bevat? Je bent niet de enige. In veel projecten geeft de standaardengine gewoon onzin weer, en dat is een echte productiviteitskiller.
@@ -82,7 +78,7 @@ In deze tutorial lopen we een praktisch, end‑to‑end voorbeeld door dat je la
 ### Vereisten
 
 - Python 3.8 of nieuwer geïnstalleerd op je machine.  
-- `aspose-ocr`‑pakket (installeren via `pip install aspose-ocr`).  
+- `aspose-ocr`‑pakket (installeren via `pip install aspose-ocr-python-java`).  
 - Een voorbeeldafbeelding (`technical_doc.png`) die de tekst bevat die je wilt lezen.  
 - Basiskennis van Python—geen geavanceerde kennis vereist.
 
@@ -96,7 +92,7 @@ Allereerst—laten we de bibliotheek in onze omgeving krijgen en de benodigde on
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -304,7 +300,6 @@ Heb je vragen of een vreemd randgeval? Laat een reactie achter hieronder, en vee
 
 ![improve OCR accuracy
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -312,8 +307,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hoe drempelwaarde in te stellen bij OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

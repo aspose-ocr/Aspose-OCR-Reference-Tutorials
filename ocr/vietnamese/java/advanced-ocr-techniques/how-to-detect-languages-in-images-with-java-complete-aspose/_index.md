@@ -61,10 +61,8 @@ schemas:
       API that works out‑of‑the‑box for Java. Tesseract requires you to load language
       packs manually and doesn’t provide a simple `getDetectedLanguages()` method.
     question: How does this differ from using Tesseract?
-  - answer: 'Convert the PDF page to an image first (e.g., using Aspose PDF or any
-      PDF‑to‑image library), then feed the resulting PNG/JPEG to the OCR engine. ---
-      ## Pro Tips for Production Use 1. **Cache the `OcrEngine` instance** when processing
-      many images in a batch. Creating a new engine per image adds overh'
+  - answer: Convert the PDF page to an image first (e.g., using Aspose PDF or any
+      PDF‑to‑image library), then feed the resulting PNG/JPEG to the OCR engine.
     question: My image is a PDF page—can I still use this?
   type: FAQPage
 tags:
@@ -75,10 +73,6 @@ title: Cách phát hiện ngôn ngữ trong hình ảnh bằng Java – Hướng
   OCR
 url: /vi/java/advanced-ocr-techniques/how-to-detect-languages-in-images-with-java-complete-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách phát hiện ngôn ngữ trong hình ảnh bằng Java – Hướng dẫn đầy đủ Aspose OCR
 
@@ -292,8 +286,3 @@ Bây giờ bạn đã biết **cách phát hiện ngôn ngữ** và **cách trí
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách Sử dụng OCR - Kỹ thuật nâng cao với Aspose.OCR cho Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

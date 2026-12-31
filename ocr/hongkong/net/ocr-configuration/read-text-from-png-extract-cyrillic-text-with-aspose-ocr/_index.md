@@ -20,10 +20,6 @@ title: 從 PNG 讀取文字 – 使用 Aspose OCR 提取西里爾文字
 url: /zh-hant/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 PNG 讀取文字 – 使用 Aspose OCR 提取西里爾文字
 
 需要 **從 png 讀取文字** 並提取西里爾字元嗎？在本指南中，我們將示範如何使用 Aspose OCR 從 png 讀取文字、提取西里爾文字，並在幾行 C# 程式碼內 **將影像轉換為文字**。
@@ -193,8 +189,3 @@ class Program
 試著用不同的影像來練習，玩玩 `Settings` 選項，讓你的應用程式變得可搜尋、多語言且更聰明。
 
 祝程式開發順利，若遇到任何問題，歡迎留下評論！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

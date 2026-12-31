@@ -23,10 +23,6 @@ title: Utwórz przeszukiwalny PDF z TIFF – Kompletny przewodnik C#
 url: /pl/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie przeszukiwalnego PDF z pliku TIFF – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć przeszukiwalny PDF** z zeskanowanego pliku TIFF, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Wielu programistów napotyka ten problem, gdy potrzebują przeszukiwalnych PDF‑ów do archiwizacji lub zgodności, a dobra wiadomość jest taka, że rozwiązanie jest zaskakująco proste dzięki Aspose OCR.
@@ -41,8 +37,6 @@ W tym tutorialu przejdziemy krok po kroku przez konwersję obrazu do PDF, wyodr�
 - Środowisko programistyczne (Visual Studio, VS Code, Rider… dowolne).
 
 To wszystko. Bez dodatkowych SDK‑ów, usług zewnętrznych i ukrytych kroków konfiguracyjnych.
-
-![Przykład tworzenia przeszukiwalnego PDF](image-placeholder.png "Podgląd tworzenia przeszukiwalnego PDF")
 
 ## Krok 1 – Inicjalizacja silnika OCR i załadowanie modelu języka angielskiego
 
@@ -240,8 +234,3 @@ Omówiliśmy wszystko, co potrzebne, aby **tworzyć przeszukiwalne pliki PDF** z
 ---
 
 *Miłego kodowania i niech Twoje PDF‑y zawsze będą przeszukiwalne!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

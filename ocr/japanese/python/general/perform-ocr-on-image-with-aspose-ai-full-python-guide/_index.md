@@ -47,10 +47,6 @@ title: Aspose AIで画像のOCRを実行する – 完全Pythonガイド
 url: /ja/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像でOCRを実行する – 完全なPythonチュートリアル
 
 何度も **画像でOCRを実行する** ファイルを、何十ものライブラリと格闘せずにできないかと考えたことはありませんか？ 私の経験では、問題点は主に生のOCRエンジンを扱い、そのノイズの多い出力をクリーンアップしようとすることにあります。幸い、Python 用 Aspose OCR とその AI ポストプロセッサを組み合わせれば、パイプライン全体が楽になります。
@@ -76,7 +72,7 @@ url: /ja/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 - Python 3.8 以上（コードは型ヒントを使用していますが、必須ではありません）。  
 - `aspose-ocr` と `aspose-ai` パッケージを `pip` でインストール。  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - 参照できる場所に置いたサンプル画像（PNG、JPG、または TIFF）、例: `sample_invoice.png`。  
 - （オプション）**GPU 加速** を利用したい場合は、CUDA 対応 GPU と適切なドライバーを用意。
@@ -261,16 +257,9 @@ python perform_ocr_on_image.py
 
 ## 結論
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりする際に役立ちます。
 
-- [Aspose OCR で画像からテキストを抽出する – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose.OCR を使用した言語選択付き C# 画像テキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [画像を URL から取得して OCR を実行する](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

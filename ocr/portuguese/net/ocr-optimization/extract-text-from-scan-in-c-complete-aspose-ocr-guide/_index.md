@@ -21,10 +21,6 @@ title: Extrair texto de digitalização em C# – Guia completo de OCR da Aspose
 url: /pt/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de Digitalização – Guia Completo do Aspose OCR
 
 Já precisou **extrair texto de digitalização** de arquivos, mas continuava obtendo resultados confusos? Você não está sozinho. Em muitos projetos reais — pense em digitalização de notas fiscais ou arquivamento de documentos antigos — obter texto limpo de uma imagem escaneada é o primeiro obstáculo. A boa notícia? Com algumas linhas de C# e Aspose OCR você pode transformar um JPEG ruidoso em caracteres legíveis, e um pequeno pré‑processamento faz a diferença entre “meh” e “uau”.
@@ -193,8 +189,3 @@ Com esses blocos de construção, você pode agora integrar OCR em processadores
 - Combine a saída do OCR com Processamento de Linguagem Natural para extrair campos-chave automaticamente.
 
 Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo ou descobrir um ajuste inteligente. Boa codificação, e que suas digitalizações estejam sempre cristalinas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

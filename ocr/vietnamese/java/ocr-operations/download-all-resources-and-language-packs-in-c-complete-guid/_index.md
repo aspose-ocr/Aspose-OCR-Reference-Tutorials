@@ -36,10 +36,6 @@ title: Tải xuống tất cả tài nguyên và gói ngôn ngữ trong C# – h
 url: /vi/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải xuống tất cả tài nguyên và gói ngôn ngữ trong C# – hướng dẫn đầy đủ
 
 Nếu bạn cần **tải xuống tất cả tài nguyên** cho một thư viện làm việc với dữ liệu ngôn ngữ, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C#. Dù bạn muốn **tải xuống một gói ngôn ngữ** cho OCR, thiết lập **tự động tải tài nguyên**, hay lấy các tệp cụ thể, các bước dưới đây bao phủ mọi kịch bản.
@@ -272,8 +268,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tải mô hình ngôn ngữ OCR trong C# với Aspose – Hướng dẫn đầy đủ](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [Cách kiểm tra hỗ trợ ngôn ngữ OCR trong C# – Hướng dẫn chi tiết](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

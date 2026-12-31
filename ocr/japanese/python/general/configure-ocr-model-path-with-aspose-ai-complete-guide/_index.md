@@ -31,10 +31,6 @@ title: Aspose AIでOCRモデルパスを設定する – 完全ガイド
 url: /ja/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI で OCR モデルパスを設定する – 完全ガイド
 
 OCR モデルパスの **設定** が必要だったけど、どこから始めればいいか分からないことはありませんか？ 多くのプロジェクトで、モデルの場所はバグの隠れた原因になりがちです。特に自動ダウンロードやカスタムの後処理を行いたい場合は注意が必要です。このチュートリアルでは、モデルディレクトリの設定、オンデマンドダウンロードの有効化、そして **Aspose AI OCR** ヘルパーを使ったスペルチェッカー風の後処理プラグインの手順を、ステップバイステップで解説します。
@@ -44,7 +40,7 @@ OCR モデルパスの **設定** が必要だったけど、どこから始め�
 ## 必要な環境
 
 - Python 3.8+（コードは 3.9、3.10、以降でも動作します）
-- `aspose-ocr` パッケージ（`pip install aspose-ocr` でインストール）
+- `aspose-ocr` パッケージ（`pip install aspose-ocr-python-net` でインストール）
 - モデルファイルをキャッシュしたいフォルダー（例: `./models`）
 - 任意で、RAW 結果オブジェクトを生成できる OCR エンジンインスタンス（`ocr`）
 - Python の関数と辞書に関する基本的な知識
@@ -52,12 +48,10 @@ OCR モデルパスの **設定** が必要だったけど、どこから始め�
 これらに心当たりがない場合は、まずパッケージをインストールしてください。特に問題はありません。以下を実行するだけです：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 それでは、始めましょう。
-
-![Python code snippet showing configuration of OCR model path and post‑processor registration](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR を使用した Python での OCR モデルパス設定"}
 
 ## Step 1: Aspose AI OCR ヘルパーをインポート – 準備
 
@@ -200,8 +194,3 @@ Happy coding, and may your OCR pipelines be ever accurate!
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Images Using Aspose.OCR – Allowed Characters](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

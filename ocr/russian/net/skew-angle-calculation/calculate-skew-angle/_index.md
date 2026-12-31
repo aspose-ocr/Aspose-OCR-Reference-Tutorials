@@ -57,10 +57,6 @@ url: /ru/net/skew-angle-calculation/calculate-skew-angle/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения – вычисление угла наклона для OCR
 
 Добро пожаловать в мир Aspose.OCR для .NET, мощной библиотеки, которая позволяет добавлять **ocr image preprocessing** непосредственно в ваши проекты на C#. В этом руководстве мы покажем, **как исправить наклон изображения** путем вычисления его угла наклона, что является ключевым шагом, который значительно **повышает точность OCR**. К концу вы поймёте весь рабочий процесс, от загрузки изображения до получения значения вращения и применения его к вашему документу.
@@ -191,7 +187,6 @@ A: Конечно! Скачайте пробные бинарные файлы �
 **Тестировано с:** Aspose.OCR 24.11 for .NET  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
 ```csharp
 // ExEnd:1
 Console.WriteLine("CalculateSkewAngle executed successfully");
@@ -202,8 +197,3 @@ Console.WriteLine("CalculateSkewAngle executed successfully");
 - [c# Руководство по распознаванию изображений – Вычисление угла наклона из потока](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-stream/)
 - [Как использовать OCR – Вычисление угла наклона из URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Предобработка изображений OCR с фильтрами Aspose.OCR для .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

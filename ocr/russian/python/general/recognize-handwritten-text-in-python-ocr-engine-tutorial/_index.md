@@ -4,7 +4,7 @@ date: 2026-04-26
 description: распознавать рукописный текст с помощью OCR‑движка Python. Узнайте, как
   извлекать текст из изображения, включать режим рукописного ввода и быстро читать
   рукописные заметки.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Распознавание рукописного текста в Python – учебник по OCR‑движку
 url: /ru/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # распознавание рукописного текста в Python – OCR Engine Tutorial
 
@@ -153,8 +149,6 @@ Meeting notes:
 
 ## Краткий визуальный обзор
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *На изображении показана типичная рукописная заметка, которую наш скрипт может превратить в обычный текст.*
 
 ## Полный рабочий пример (одностраничный скрипт)
@@ -199,8 +193,3 @@ python handwriting_ocr.py
 - **Интеграция UI:** Скомбинируйте с Flask или FastAPI, чтобы предложить веб‑сервис загрузки.
 
 Есть вопросы о конкретном формате изображения или нужна помощь в настройке модели? Оставляйте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Java OCR 範例 – 使用 Aspose OCR 識別文字圖像 – 完整 Java 
 url: /zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr 範例 – 文字影像辨識 – 完整 Aspose OCR Java 教程
 
 如果你在尋找 **java ocr 範例**，能快速且可靠地 **從影像檔案中擷取文字**，你來對地方了。在許多實務專案中，最大的障礙往往不是 OCR 引擎本身，而是正確的設定——尤其是當你想要使用 GPU 加速與高精度時。本教學將帶你完成一個可執行的 Java 程式，說明 **如何前處理 OCR**、運用 Aspose OCR 的流暢建構器，甚至提示日後如何 **使用 OCR 建立可搜尋的 PDF**。
@@ -55,8 +51,6 @@ url: /zh-hant/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java
 - **一張高解析度樣本影像**（`sample-highres.png`），放在可參照的資料夾，例如 `C:/ocr-demo/`。
 
 就這樣——不需要額外的原生二進位檔或複雜設定檔。
-
-![顯示使用 Aspose OCR Java 進行文字影像辨識的 OCR 流程圖](https://example.com/ocr-pipeline.png "使用 Aspose OCR Java 進行文字影像辨識")
 
 *圖片說明：使用 Aspose OCR Java 進行文字影像辨識*
 
@@ -203,8 +197,3 @@ A: `PreprocessFilter` 列舉包含 `GaussianBlur`、`MedianFilter`、`ContrastSt
 **最後更新：** 2026-02-27  
 **測試環境：** Aspose.OCR 23.10 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

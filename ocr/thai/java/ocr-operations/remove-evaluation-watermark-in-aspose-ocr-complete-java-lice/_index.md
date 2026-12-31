@@ -22,10 +22,6 @@ title: ลบลายน้ำการประเมินใน Aspose OCR �
 url: /th/java/ocr-operations/remove-evaluation-watermark-in-aspose-ocr-complete-java-lice/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบลายน้ำการประเมินผล – คู่มือการใช้งานใบอนุญาต Java อย่างสมบูรณ์
 
 เคยสงสัยไหมว่าจะ **ลบลายน้ำการประเมินผล** จากผลลัพธ์ของ Aspose OCR อย่างไรโดยไม่ต้องต่อสู้กับหน้าจอสแปลชที่ไม่มีที่สิ้นสุด? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ Java สิ่งแรกที่ปรากฏหลังจากการทดลองใช้งานคือ ลายน้ำที่ดื้อดึงนั้น ซึ่งทำให้การสาธิตดูไม่เป็นมืออาชีพอย่างรวดเร็ว
@@ -202,8 +198,3 @@ try {
 ต่อไปลองสำรวจ **วิธีโหลดใบอนุญาต** สำหรับผลิตภัณฑ์ Aspose อื่น ๆ (PDF, Words, Slides) ด้วยรูปแบบเดียวกัน, หรือเจาะลึกการตั้งค่า OCR ขั้นสูงเช่น language packs และ custom preprocessors ทั้งสองหัวข้อจะต่อยอดแนวคิดที่คุณเพิ่งเรียนรู้
 
 ขอให้เขียนโค้ดอย่างสนุกและเพลิดเพลินกับผลลัพธ์ OCR ปราศจากลายน้ำ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

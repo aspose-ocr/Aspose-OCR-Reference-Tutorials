@@ -20,10 +20,6 @@ title: Reconhecer texto de imagem em C# – incorporar licença Aspose OCR
 url: /pt/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto de imagem em C# – incorporar licença Aspose OCR
 
 Já precisou **reconhecer texto de imagem** em uma aplicação C#? Reconhecer texto de imagem usando Aspose OCR é muito fácil assim que você incorpora a licença corretamente. Neste guia também mostraremos como **extrair texto usando OCR** e responderemos à pergunta persistente **como incorporar licença** sem tocar no sistema de arquivos.
@@ -226,8 +222,3 @@ Agora você sabe como **reconhecer texto de imagem** em C# usando Aspose OCR, co
 O que vem a seguir? Experimente alimentar o motor com um lote de arquivos, experimente pacotes de idioma, ou canalize a saída OCR para um índice de busca. O mesmo padrão — incorporar‑licença → inicializar motor → carregar imagem → reconhecer — funciona para PDFs, TIFFs de múltiplas páginas e até fluxos de câmera ao vivo.
 
 Tem perguntas sobre casos extremos ou precisa de ajuda para depurar uma imagem complicada? Deixe um comentário, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

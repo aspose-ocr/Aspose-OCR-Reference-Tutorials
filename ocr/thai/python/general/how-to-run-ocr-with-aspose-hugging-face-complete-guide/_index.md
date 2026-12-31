@@ -22,10 +22,6 @@ title: วิธีใช้งาน OCR ด้วย Aspose & Hugging Face –
 url: /th/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรัน OCR ด้วย Aspose & Hugging Face – คู่มือเต็ม
 
 เคยสงสัย **วิธีรัน OCR** บนกองเอกสารที่สแกนโดยไม่ต้องใช้เวลาหลายชั่วโมงปรับตั้งค่าหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ นักพัฒนาต้องการ **จดจำข้อความจากการสแกน** อย่างรวดเร็ว แต่กลับเจอปัญหาในการดาวน์โหลดโมเดลและการประมวลผลต่อเนื่อง  
@@ -35,13 +31,11 @@ url: /th/python/general/how-to-run-ocr-with-aspose-hugging-face-complete-guide/
 ## สิ่งที่คุณต้องการ
 
 - Python 3.8+ (โค้ดใช้ f‑strings ดังนั้นเวอร์ชันเก่าจะไม่ทำงาน)
-- `aspose-ocr` package (ติดตั้งโดยใช้ `pip install aspose-ocr`)
+- `aspose-ocr` package (ติดตั้งโดยใช้ `pip install aspose-ocr-python-net`)
 - การเข้าถึงอินเทอร์เน็ตสำหรับการดาวน์โหลดโมเดลครั้งแรก  
 - โฟลเดอร์ของภาพสแกน (`.png`, `.jpg`, หรือ `.tif`)
 
 เท่านี้—ไม่มีไบนารีเพิ่มเติม ไม่มีการจัดการโมเดลด้วยตนเอง มาเริ่มกันเลย
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
 
 ## ขั้นตอนที่ 1: นำเข้า Aspose OCR Classes & ตั้งค่าสภาพแวดล้อม
 
@@ -173,8 +167,3 @@ ocr_engine.dispose()
 ---  
 
 *ขอให้สนุกกับการเขียนโค้ด! หากเจออุปสรรคใด ๆ ฝากคอมเมนต์ด้านล่างหรือดูเอกสาร Aspose OCR เพื่อดูตัวเลือกการตั้งค่าที่ลึกขึ้น.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

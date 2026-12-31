@@ -47,10 +47,6 @@ title: Cómo hacer OCR a PDF en Python – Crear PDF buscable a partir de imáge
 url: /es/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR a PDF – Convertir imágenes escaneadas en PDFs buscables
 
 ¿Alguna vez te has preguntado **cómo hacer OCR a PDF** cuando lo único que tienes es una imagen escaneada de una factura o un recibo? No eres el único. En muchas oficinas la documentación entrante llega como PNG o JPEG planos, y el siguiente paso—hacer que ese contenido sea buscable—parece una caja negra.  
@@ -276,8 +272,6 @@ En resumen, ahora sabes **cómo hacer OCR a PDF** convirtiendo una simple imagen
 
 Pruébalo con tus propias facturas, recibos o contratos escaneados. Si encuentras algún obstáculo, deja un comentario abajo o revisa la documentación oficial del SDK—generalmente está llena de ejemplos adicionales. ¡Feliz codificación y disfruta de la nueva capacidad de hacer cualquier imagen instantáneamente buscable! 
 
-![How to OCR PDF example showing original image and searchable PDF overlay](placeholder.png "How to OCR PDF example")
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funcionalidades adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -285,8 +279,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

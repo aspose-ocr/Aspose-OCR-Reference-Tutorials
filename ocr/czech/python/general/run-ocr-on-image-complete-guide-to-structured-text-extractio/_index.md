@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Naučte se, jak spustit OCR na obrázku a extrahovat text s koordináty
   pomocí strukturovaného rozpoznávání OCR. Krok za krokem je zahrnutý Python kód.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Spusťte OCR na obrázku – Kompletní průvodce extrakcí strukturovaného textu
 url: /cs/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Spusťte OCR na obrázku – Kompletní průvodce extrakcí strukturovaného textu
 
@@ -146,8 +142,6 @@ img.show()
 
 ![příklad spuštění OCR na obrázku zobrazující ohraničující rámečky](/images/ocr-bounding-boxes.png "spuštění OCR na obrázku – překrytí ohraničujících rámečků")
 
-Výše uvedený alt text obsahuje **primary keyword**, což splňuje SEO požadavek na atributy alt obrázku.
-
 ## Proč strukturované rozpoznávání OCR převažuje nad jednoduchým extrahováním textu
 
 Možná se ptáte: „Nemohu jen spustit OCR a získat text? Proč se trápit s geometrií?“
@@ -229,8 +223,3 @@ Nyní máte robustní, samostatné řešení pro **run OCR on image** a **extrac
 Co dál? Zkuste vyměnit engine `aocr` za jinou knihovnu (Tesseract, EasyOCR) a podívejte se, jak se liší jejich strukturované výstupy. Experimentujte s různými strategiemi post‑processingu, jako je kontrola pravopisu nebo vlastní regex filtry, abyste zvýšili přesnost pro vaši doménu. A pokud budujete větší pipeline, zvažte uložení dvojic `(text, bounds)` do databáze pro pozdější analýzu.
 
 Šťastné kódování a ať jsou vaše OCR projekty vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

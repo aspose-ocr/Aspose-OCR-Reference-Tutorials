@@ -59,10 +59,6 @@ title: C#でコンソールロガーを作成する – 自動ダウンロード
 url: /ja/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でコンソールロガーを作成 – 自動ダウンロードとOCRテキストの修正を有効にする完全ガイド
 
 .NET コンソール アプリで **create console logger** を作成しつつ、Aspose AI エンジンにモデルを自動的にダウンロードさせたことはありますか？ OCR の出力が不安定でお困りなら、あなただけではありません。このチュートリアルでは、シンプルなロガーを設定し、AI モデルの **enable auto download** を有効にし、最後に Aspose のスペルチェック ポストプロセッサで **correct OCR text** を行います。最後まで実行すれば、3 つすべてをワンステップで実現するサンプルが手に入ります。
@@ -351,10 +347,4 @@ This is a test
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。すべてコード例とステップバイステップの解説が付属しているので、さらに高度な API 機能や代替実装方法を自分のプロジェクトで試すことができます。
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

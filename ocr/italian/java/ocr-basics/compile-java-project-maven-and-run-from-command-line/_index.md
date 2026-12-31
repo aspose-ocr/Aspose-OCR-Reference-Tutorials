@@ -48,10 +48,6 @@ title: Compila progetto Java Maven ed esegui dalla riga di comando
 url: /it/java/ocr-basics/compile-java-project-maven-and-run-from-command-line/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compila progetto java con Maven ed esegui da riga di comando
 
 Se hai bisogno di **compile java project maven** e avviare la classe risultante direttamente da un terminale, questa guida ti mostra esattamente come. Alla fine del tutorial sarai in grado di pulire gli artefatti vecchi, compilare il codice sorgente e **execute java class command line** usando una singola catena di comandi Maven.
@@ -206,8 +202,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come usare OCR in Java – Guida completa passo‑passo](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-complete-step-by-step-guide/)
 - [Esegui OCR su immagine con Java – Guida completa Aspose OCR](/ocr/english/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
 - [Come eseguire OCR con Aspose OCR in Java – Guida passo‑passo](/ocr/english/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

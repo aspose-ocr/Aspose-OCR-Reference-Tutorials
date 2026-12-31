@@ -51,10 +51,6 @@ title: tekst herkennen uit jpg met Aspose OCR in Java
 url: /nl/java/ocr-basics/recognize-text-from-jpg-using-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen uit jpg met Aspose OCR in Java – Complete gids
 
 Heb je ooit **tekst uit jpg moeten herkennen** maar wist je niet welke bibliotheek het moeiteloos zou maken? Je bent niet de enige. Of je nu oude facturen digitaliseert, gegevens uit gescande formulieren haalt, of gewoon nieuwsgierig bent naar het omzetten van afbeeldingen in doorzoekbare strings, deze tutorial laat precies zien hoe je **afbeelding laden voor OCR**, **tekst uit afbeelding extraheren**, en **afbeelding naar tekst converteren** met Aspose OCR in Java.
@@ -246,8 +242,6 @@ my-ocr-project/
 
 **SimpleOcr.java** – (hetzelfde als het eerdere fragment, met optionele aanpassingen)
 
-
-
 ## Wat je hierna zou moeten leren
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -255,8 +249,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [tekst afbeelding herkennen met Aspose OCR – Volledige Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Hoe afbeeldingstekst OCR’en met taal met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas-modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

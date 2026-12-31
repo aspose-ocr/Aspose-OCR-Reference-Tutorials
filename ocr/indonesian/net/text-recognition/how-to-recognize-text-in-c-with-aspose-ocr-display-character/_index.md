@@ -25,10 +25,6 @@ title: Cara Mengenali Teks di C# dengan Aspose OCR – Tampilkan Jumlah Karakter
 url: /id/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenali Teks di C# dengan Aspose OCR – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengenali teks** dari sebuah foto tanpa membuat Anda stres? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka harus mengekstrak string dari kwitansi yang dipindai, kartu identitas, atau tangkapan layar, dan mereka tidak tahu API mana yang harus dipilih atau bagaimana tetap berada dalam batas evaluasi.  
@@ -193,8 +189,3 @@ Kami telah membahas **cara mengenali teks** menggunakan Aspose OCR, menunjukkan 
 Siap untuk langkah selanjutnya? Coba proses PDF (konversi setiap halaman menjadi gambar terlebih dahulu), bereksperimen dengan bahasa lain, atau integrasikan potongan kode ini ke dalam API ASP.NET Core yang mengembalikan respons JSON. Langit adalah batasnya—hanya pantau kuota evaluasi tersebut.
 
 Selamat coding, semoga OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

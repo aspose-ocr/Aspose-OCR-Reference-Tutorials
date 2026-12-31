@@ -34,10 +34,6 @@ title: Download all resources and language packs using Aspose.OCR API in C# – 
 url: /java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Download all resources and language packs in C# – complete guide
 
 If you need to **download all resources** for a library that works with language data, this guide shows you exactly how to do it in C#. Whether you're looking to **download a language pack** for OCR, set up **auto download resources**, or fetch specific files, the steps below cover every scenario.
@@ -267,12 +263,6 @@ The program demonstrates **download all resources**, **how to bulk
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Download OCR Language Model in C# with Aspose – Full Guide]({{< relref "ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide.md" >}})
-- [How to Check OCR Language Support in C# – Complete Guide]({{< relref "ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide.md" >}})
-- [Extract image text C# with language selection using Aspose.OCR]({{< relref "ocr/english/net/ocr-configuration/ocr-operation-with-language-selection.md" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [Download OCR Language Model in C# with Aspose – Full Guide](../../../net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
+- [How to Check OCR Language Support in C# – Complete Guide](../../../net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
+- [Extract image text C# with language selection using Aspose.OCR](../../../net/ocr-configuration/ocr-operation-with-language-selection/)

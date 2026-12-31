@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Képből táblázatok kinyerése és a kép táblázatfájllá konvertálása Python
   OCR használatával. Tanulja meg, hogyan töltsön be képet OCR-hez, olvassa be a táblázatokat
   és nyerje ki a táblázat adatait.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Táblázatok kinyerése képből – Lépésről‑lépésre OCR útmutató
 url: /hu/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Táblázatok kinyerése képből – Teljes OCR útmutató
 
@@ -257,8 +253,3 @@ Most már rendelkezel egy teljes, vég‑től‑végig megoldással a **tábláz
 Mi a következő lépés? Próbáld ki az OCR motort egy PDF oldal képként renderelt változatával, vagy kísérletezz különböző nyelvekkel és betűtípusokkal. A DataFrame‑eket közvetlenül adatbázisba vagy jelentéskészítő eszközbe is továbbíthatod – a képzeleted szab határt.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, csillagozd meg a SDK‑t tartalmazó repót, vagy írj kommentet a saját trükkjeiddel. Boldog kódolást, és legyenek a táblázataid mindig tökéletesen feldolgozva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

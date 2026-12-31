@@ -21,10 +21,6 @@ title: Распознавание текста с изображения в C# 
 url: /ru/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображения – Полный учебник по OCR на C#
 
 Когда‑нибудь вам нужно было распознать текст с изображения, но вы не знали, какую библиотеку выбрать? Вы не одиноки. Во многих реальных приложениях — трекерах расходов, сканерах чеков или архиваторах документов — надёжное извлечение текста является первой преградой.  
@@ -287,8 +283,3 @@ namespace ReceiptOcrDemo
 Есть ещё вопросы по OCR, Aspose или работе с JSON? Оставьте комментарий ниже, и удачной разработки! 
 
 ![Пример изображения чека для распознавания текста с изображения](receipt.jpg "Пример изображения чека")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

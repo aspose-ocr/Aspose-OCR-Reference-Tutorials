@@ -49,10 +49,6 @@ title: Afbeelding naar tekst C# – Aspose OCR met uitgeschakelde download
 url: /nl/net/ocr-configuration/image-to-text-c-aspose-ocr-with-disabled-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # afbeelding naar tekst c# – Complete Aspose OCR Gids
 
 Heb je ooit geprobeerd een gescande foto om te zetten in bewerkbare tekst met behulp van **image to text c#**, alleen om tegen een muur aan te lopen wanneer de bibliotheek probeert taalpakketten on‑the‑fly te downloaden? Je bent niet de enige. In veel productieomgevingen wil je alles offline houden — geen onverwachte netwerkoproepen, geen verborgen latentie. Daarom laat deze gids je precies zien hoe je **load image OCR** kunt gebruiken, de **disable automatic download**‑functie uitschakelt, en uiteindelijk **extract Cyrillic text** met Aspose OCR.  
@@ -230,8 +226,3 @@ De OCR‑nauwkeurigheid daalt bij slechte beeldkwaliteit. Pre‑process de afbee
 - [Afbeeldingstekst extraheren C# met taalselectie met Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [tekst in afbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Tekst uit afbeelding extraheren – OCR-optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

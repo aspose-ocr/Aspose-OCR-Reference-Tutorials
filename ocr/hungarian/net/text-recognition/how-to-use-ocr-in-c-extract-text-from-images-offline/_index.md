@@ -23,10 +23,6 @@ title: Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése képekből offl
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk OCR-t C#‑ban – Szöveg kinyerése képekből offline
 
 Gondoltad már valaha, **hogyan használjunk OCR-t** egy .NET projektben anélkül, hogy adatokat küldenénk a felhőbe? Nem vagy egyedül. Sok fejlesztőnek szüksége van *szöveg kinyerésére képfájlokból* egy biztonságos munkaállomáson, és attól tartanak, hogy a hálózati forgalom érzékeny információkat fedhet fel.  
@@ -237,10 +233,3 @@ Vedd a fenti kódot, cseréld ki a saját képad útvonalait, és kezdj el olyan
 Boldog kódolást, és nyugodtan kísérletezz – az OCR meglepően toleráns, ha a motor megfelelően van beállítva!
 
 --- 
-
-![Diagram az offline OCR munkafolyamatról – hogyan használjunk OCR‑t biztonságos környezetben](https://example.com/ocr-workflow.png "hogyan használjunk OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

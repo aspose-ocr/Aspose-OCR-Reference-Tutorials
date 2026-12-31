@@ -24,10 +24,6 @@ title: Jak vyrovnat obrázek — krok za krokem průvodce předzpracováním
 url: /cs/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opravit zkosení obrázku — Kompletní tutoriál předzpracování OCR
 
 Už jste se někdy zamysleli nad tím, **jak opravit zkosení obrázku** před tím, než jej předáte OCR enginu? Možná jste naskenovali hromadu účtenek a stránky vypadají, jako by se mírně nakláněly, nebo je sken posetý náhodnými tečkami. To je běžný problém – nakloněné, šumivé obrázky ztěžují rozpoznávání textu.  
@@ -155,8 +151,3 @@ Neváhejte experimentovat: vyzkoušejte různé strategie denoise, načtěte PDF
 - **Pokročilé filtry** – jako `setContrastStretch` nebo `setBinarization` pro skeny s nízkým kontrastem.  
 
 Máte další otázky? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

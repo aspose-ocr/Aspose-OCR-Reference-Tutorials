@@ -24,10 +24,6 @@ title: Как выполнить OCR на арабских изображени�
 url: /ru/net/text-recognition/how-to-perform-ocr-on-arabic-images-extract-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять OCR на арабских изображениях – извлечение текста в C#
 
 Когда‑то задумывались **как выполнять OCR** на арабских изображениях, не теряя волос? Вы не одиноки — разработчики постоянно сталкиваются с проблемой чтения текста на изображениях, написанного справа налево.
@@ -222,8 +218,3 @@ dotnet run --project ArabicOcrDemo.csproj
 Готовы к следующему вызову? Попробуйте переключить язык на английский, обработать PDF или интегрировать вывод с API перевода. Вы также можете исследовать **извлечение текста jpg** файлов параллельно с помощью `Parallel.ForEach` для огромных наборов данных.
 
 Есть вопросы о граничных случаях, настройке производительности или альтернативных библиотеках? Оставляйте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

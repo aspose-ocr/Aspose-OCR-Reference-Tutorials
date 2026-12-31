@@ -22,10 +22,6 @@ title: Čtení textu z PNG – extrahování cyrilického textu pomocí Aspose O
 url: /cs/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # čtení textu z png – extrahování cyrilického textu pomocí Aspose OCR
 
 Potřebujete **číst text z png** souborů a získat cyrilické znaky? V tomto návodu vám ukážeme, jak číst text z png pomocí Aspose OCR, extrahovat cyrilický text a **převést obrázek na text** během několika řádků C#.
@@ -195,8 +191,3 @@ Nyní víte, jak **číst text z png**, **extrahovat cyrilický text** a **přev
 Vyzkoušejte to s různými obrázky, experimentujte s možnostmi `Settings` a sledujte, jak se vaše aplikace stane prohledávatelnou, vícejazyčnou a mnohem inteligentnější.
 
 Šťastné kódování a klidně zanechte komentář, pokud narazíte na potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

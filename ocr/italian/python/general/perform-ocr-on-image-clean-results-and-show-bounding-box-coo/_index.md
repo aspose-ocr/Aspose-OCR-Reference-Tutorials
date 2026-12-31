@@ -25,10 +25,6 @@ title: Esegui OCR sull'immagine – Risultati puliti e mostra le coordinate del 
 url: /it/python/general/perform-ocr-on-image-clean-results-and-show-bounding-box-coo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esegui OCR su Immagine – Pulizia dei Risultati e Visualizzazione delle Coordinate delle Bounding Box
 
 Hai mai dovuto **eseguire OCR su file immagine** ma hai ottenuto testo confuso e non sai dove si trovi ogni parola nella foto? Non sei solo. In molti progetti—digitalizzazione di fatture, scansione di ricevute o semplice estrazione di testo—ottenere l'output grezzo dell'OCR è solo il primo ostacolo. La buona notizia? Puoi pulire quell'output e vedere immediatamente le coordinate della bounding box di ogni regione senza scrivere una montagna di codice boilerplate.
@@ -45,8 +41,6 @@ In questa guida vedremo **come estrarre OCR**, eseguire un **come pulire OCR** p
 > **Consiglio:** Se usi Tesseract, la funzione `pytesseract.image_to_data` fornisce già le bounding box. Puoi avvolgere il suo risultato in un piccolo adattatore che imiti l'API `engine.recognize` mostrata qui sotto.
 
 ---
-
-![perform OCR on image example](image-placeholder.png "perform OCR on image example")
 
 *Testo alternativo: diagramma che mostra come eseguire OCR su immagine e visualizzare le coordinate delle bounding box*
 
@@ -180,8 +174,3 @@ Hai appena imparato **come eseguire OCR su immagine**, pulire l'output grezzo e 
 Se incontri stranezze, ricorda che il maggior vantaggio deriva da un solido passo di post‑processing; una stringa pulita è molto più facile da gestire rispetto a un dump grezzo di caratteri.
 
 Buon coding, e che le tue pipeline OCR siano sempre ordinate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

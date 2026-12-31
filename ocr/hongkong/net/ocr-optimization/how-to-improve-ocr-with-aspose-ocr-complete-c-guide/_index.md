@@ -21,10 +21,6 @@ title: 如何使用 Aspose OCR 改善 OCR — 完整 C# 指南
 url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose OCR 改善 OCR – 完整 C# 指南
 
 有沒有想過 **how to improve OCR** 的結果，當引擎不斷誤讀醫學術語或產品代碼時？你並不是唯一遇到這種情況的人。在許多實際專案中，開箱即用的模型會遺漏領域特定的詞彙，導致 **improve OCR accuracy** 出現令人沮喪的下降。  
@@ -41,8 +37,6 @@ url: /zh-hant/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c
 - Visual Studio、VS Code，或任何你喜歡的編輯器
 
 不需要額外的 OCR 模型，也不需外部 API——只要 Aspose OCR 與少量 C# 程式碼即可。
-
-![how to improve OCR example](https://example.com/placeholder.png "how to improve OCR example – custom dictionary in action")
 
 *圖片說明：「how to improve OCR example 顯示在 Aspose OCR 中使用自訂字典的範例。」*
 
@@ -248,8 +242,3 @@ class CustomDictionaryExample
 現在你已經掌握了使用 Aspose OCR 自訂字典功能的具體解決方案，能夠 **how to improve OCR**。透過提供引擎缺少的詞彙，你可以 **improve OCR accuracy**，而不必更換引擎或支付雲端服務費用。  
 
 試著在自己的資料集上使用——將醫學術語換成法律用語、產品 SKU，或任何你需要的專業詞彙。相同的模式適用，且你會立即看到成效
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

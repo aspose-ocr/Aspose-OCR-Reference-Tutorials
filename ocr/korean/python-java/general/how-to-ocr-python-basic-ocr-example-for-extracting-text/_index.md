@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: '파이썬 OCR 방법: 기본 OCR 예제를 사용하여 이미지에서 텍스트를 추출하고 TIFF 파일을 파이썬으로 읽는 방법을 배웁니다.
   빠른 실행 가능한 코드 포함.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python으로 OCR 하는 방법 – 텍스트 추출을 위한 기본 OCR 예제
 url: /ko/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to ocr python – 텍스트 추출을 위한 기본 OCR 예제
 
@@ -186,8 +182,3 @@ OCR 백엔드를 교체하거나 전처리를 조정하거나, 결과를 후속 
 궁금한 점—예외 상황, 언어 팩, 성능 튜닝 등—이 있다면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![how to ocr python example](/images/ocr-python-example.png "Screenshot of how to ocr python script output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

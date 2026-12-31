@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: استخراج النص من الصورة باستخدام OCR في بايثون خلال دقائق. اكتشف OCR للصور
   متعددة اللغات، واكتشاف اللغة تلقائيًا، وكيفية استخراج نص OCR بدقة.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -48,10 +48,6 @@ tags:
 title: استخراج النص من الصورة باستخدام بايثون OCR – دليل كامل
 url: /ar/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج النص من صورة باستخدام Python OCR – دليل كامل
 
@@ -192,8 +188,6 @@ Welcome to our multilingual brochure.
 
 لا تتردد في استبدال `multilang_page.png` بأي صورة تحتوي نصًا بلغات أخرى—بفضل **auto detect language OCR**، سيظل السكريبت يعطك علامة لغة منطقية والنص المقابل.
 
-![مثال لاستخراج النص من صورة](https://example.com/ocr-sample.png "استخراج النص من صورة")
-
 ## الخلاصة
 
 أنت الآن تعرف بالضبط **كيفية استخراج نص OCR** من صورة، وكيفية تمكين **auto detect language OCR**، وكيفية التعامل مع سيناريوهات **OCR للصور متعددة اللغات** بأقل قدر من الكود. بإنشاء كائن محرك OCR، وتفعيل الكشف التلقائي للغة، واستدعاء `recognize_image`، يمكنك سحب كل من معرف اللغة والنص الخام بثقة.
@@ -209,8 +203,3 @@ Welcome to our multilingual brochure.
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

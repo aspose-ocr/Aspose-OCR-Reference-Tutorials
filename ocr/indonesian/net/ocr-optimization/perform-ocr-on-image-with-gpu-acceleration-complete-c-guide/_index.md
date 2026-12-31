@@ -23,10 +23,6 @@ title: Lakukan OCR pada Gambar dengan Akselerasi GPU – Panduan C# Lengkap
 url: /id/net/ocr-optimization/perform-ocr-on-image-with-gpu-acceleration-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Akselerasi GPU – Panduan Lengkap C#
 
 Pernah perlu **melakukan OCR pada gambar** tetapi CPU Anda kewalahan dengan file TIFF yang sangat besar? Anda tidak sendirian. Dalam banyak proyek dunia nyata, memproses dokumen besar dapat mengubah beberapa detik menjadi menit, dan perlambatan itu merugikan pengguna serta anggaran.  
@@ -198,8 +194,3 @@ Kami baru saja menunjukkan **cara melakukan OCR pada gambar** menggunakan mesin 
 Silakan bereksperimen—ganti `OcrLanguage.English` dengan bahasa lain, coba format gambar berbeda, atau integrasikan mesin ke API ASP.NET. Langit adalah batasnya ketika Anda **use GPU OCR** secara bertanggung jawab.
 
 Selamat coding, semoga pekerjaan OCR Anda berjalan secepat kilat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

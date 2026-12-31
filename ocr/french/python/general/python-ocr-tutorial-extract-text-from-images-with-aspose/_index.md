@@ -24,10 +24,6 @@ title: 'Tutoriel OCR Python : Extraire du texte d''images avec Aspose'
 url: /fr/python/general/python-ocr-tutorial-extract-text-from-images-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel OCR Python – Convertir des images en texte éditable
 
 Vous cherchez un **tutoriel OCR python** qui fonctionne réellement ? Dans ce guide, nous vous montrons comment extraire du texte d’une image avec Aspose OCR, afin que vous puissiez **convertir image en texte python** en quelques lignes seulement. Que la source soit un JPEG, un BMP ou un PNG difficile avec des caractères cyrilliques, les étapes restent les mêmes.
@@ -48,7 +44,7 @@ Avant de commencer, assurez‑vous d’avoir :
 * Le package `aspose-ocr` installé via pip :
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Si vous utilisez un environnement virtuel (fortement recommandé), activez‑le d’abord. Cela garde vos dépendances propres et évite les conflits de version.
@@ -191,8 +187,3 @@ Nous avons couvert un **tutoriel OCR python** de A à Z : installation d’Asp
 Et maintenant ? Essayez de remplacer Aspose par une alternative open‑source comme Tesseract pour comparer la précision, ou enchaînez l’étape OCR avec du traitement du langage naturel (NLTK, spaCy) afin d’extraire des entités de documents numérisés. Le ciel est la limite, et avec ce tutoriel en poche, vous êtes prêt à explorer.
 
 Des questions ou une image capricieuse ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

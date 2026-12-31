@@ -37,10 +37,6 @@ title: OCR için Görüntüyü Ön İşleme – Ön İşleme ile Doğruluğu Art
 url: /tr/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-accuracy-with-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR için Görüntüyü Ön İşleme – Ön İşleme ile Doğruluğu Artırın
 
 Hiç merak ettiniz mi, OCR sonuçlarınız kaynağındaki resim iyi görünmesine rağmen karışık bir karmaşa gibi neden görünüyor? Çoğu durumda suçlu görüntünün içinde gizlidir—eğrilik, gürültü, düşük kontrast—akıllı tanıyıcıları bile zorlayan şeyler. **Preprocess image for OCR** ve kalite içinde dramatik bir artış göreceksiniz.  
@@ -227,15 +223,8 @@ public class PreprocessDemo {
 
 Bunu `PreprocessDemo.java` olarak kaydedin, Aspose OCR JAR dosyasını sınıf yolunuza ekleyin (ya da Maven'de deklar edin) ve çalıştırın:
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR Detect Areas Modu ile Java'da Görüntüden Metin Çıkarma](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR Kullanarak Java'da Eğrilik Açısını Hesaplama](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

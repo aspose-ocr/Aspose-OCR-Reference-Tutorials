@@ -30,10 +30,6 @@ title: Create Searchable PDF from Images in Java – Complete Batch OCR Guide
 url: /java/advanced-ocr-techniques/create-searchable-pdf-from-images-in-java-complete-batch-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF from Images in Java – Complete Batch OCR Guide
 
 Ever needed to **create searchable PDF** files from a pile of scanned pictures? You’re not the only one—companies constantly turn paper archives into searchable PDFs so their data becomes instantly findable.  
@@ -212,17 +208,10 @@ Give it a spin, tweak the preprocessing chain, or swap the language pack for Fre
 
 If you hit any snags, drop a comment below or check Aspose’s official Java OCR documentation for deeper API insights. Happy coding, and may your PDFs always be searchable!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Reconocer texto PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Aspose OCR と AI ポストプロセッサで OCR 精度を向上させ�
 url: /ja/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR と AI ポストプロセッサで OCR 精度を向上させる
 
 高価なクラウドサービスに費やすことなく **OCR 精度を向上させ** たいですか？このチュートリアルでは、**OCR 用の画像をロード**し、Aspose OCR を実行し、**OCR テーブルを抽出**しながら、AI スペルチェックポストプロセッサを活用して結果をクリーンアップする方法をご案内します。  
@@ -84,7 +80,7 @@ url: /ja/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## OCR 精度向上 – フルワークフロー
 
-以下は完全に実行可能なスクリプトです。`ocr_enhance.py` という名前のファイルにコピー＆ペーストし、Aspose パッケージをインストールした後に実行してください（`pip install aspose-ocr aspose-ai`）。コードは意図的に冗長に書かれており、各行にコメントが付いているので **何を** しているかだけでなく **なぜ** それをしているのかが分かります。
+以下は完全に実行可能なスクリプトです。`ocr_enhance.py` という名前のファイルにコピー＆ペーストし、Aspose パッケージをインストールした後に実行してください（`pip install aspose-ocr-python-net aspose-ai`）。コードは意図的に冗長に書かれており、各行にコメントが付いているので **何を** しているかだけでなく **なぜ** それをしているのかが分かります。
 
 ```python
 # ocr_enhance.py
@@ -296,8 +292,3 @@ ai_processor.set_dictionary(custom_dict)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

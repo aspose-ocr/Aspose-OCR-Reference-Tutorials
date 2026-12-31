@@ -22,10 +22,6 @@ title: Python OCR 튜토리얼 – Aspose를 사용한 이미지에서 텍스트
 url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR tutorial – 이미지에서 텍스트 추출하기 (Aspose)
 
 흐릿한 영수증이나 스캔된 양식에서 텍스트를 추출하려고 수시간을 커스텀 정규식 작성에 투자한 적이 있나요? 당신만 그런 것이 아닙니다. 이 **python ocr tutorial**에서는 이미지를 로드하여 OCR을 수행하고, Python에서 OCR을 실행한 뒤, Aspose OCR 라이브러리를 사용해 영수증 파일에서 텍스트를 인식하는 과정을 단계별로 안내합니다.  
@@ -35,7 +31,7 @@ url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 ## What You’ll Need
 
 - Python 3.8 이상 (코드에 타입 힌트가 포함되어 있으므로 최신 인터프리터 권장)
-- `asposeocrjava` 패키지 (`pip install aspose-ocr` 로 설치)
+- `asposeocrjava` 패키지 (`pip install aspose-ocr-python-java` 로 설치)
 - 샘플 이미지 – 예시로 `receipt_noisy.jpg` 같은 일반 매장 영수증 이미지
 - (선택) 의존성을 깔끔하게 관리하기 위한 가상 환경
 
@@ -47,7 +43,7 @@ url: /ko/python-java/general/python-ocr-tutorial-extract-text-from-image-with-as
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -168,7 +164,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -205,8 +201,6 @@ if __name__ == "__main__":
 
 스크립트를 실행하면 콘솔에 영수증 내용이 표시되고, 동일한 데이터가 `receipt_output.txt` 로도 생성됩니다.
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *Image alt text:* **python ocr tutorial – sample receipt output** → **python ocr tutorial – 샘플 영수증 출력**
 
 ## Recap & Next Steps
@@ -222,8 +216,3 @@ if __name__ == "__main__":
 다중 페이지 PDF나 비라틴 문자 처리에 대한 질문이 있나요? 댓글로 남겨 주세요—도와드리겠습니다!  
 
 **Ready to level up your document automation?** 코드를 받아 다양한 이미지를 실험해 보고, OCR 엔진이 무거운 작업을 대신하게 하세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

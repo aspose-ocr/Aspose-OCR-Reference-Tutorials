@@ -26,10 +26,6 @@ title: Πώς να χρησιμοποιήσετε το Aspose – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose – Εξαγωγή κειμένου από PDF σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **how to use Aspose** για να εξάγετε κείμενο από ένα PDF αλλά δεν ήξερες από πού να ξεκινήσεις; Κατά την εμπειρία μου, το μεγαλύτερο εμπόδιο δεν είναι η βιβλιοθήκη αυτή καθ' αυτή—είναι η εύρεση της σωστής ακολουθίας κλήσεων για να λάβετε καθαρό, αναζητήσιμο κείμενο από κάθε σελίδα. Αυτό το tutorial σας δείχνει ακριβώς πώς να χρησιμοποιήσετε τη μηχανή OCR του Aspose για **extract text from PDF**, και στη συνέχεια **convert PDF to txt** με λίγες γραμμές C#.
@@ -220,10 +216,3 @@ class PdfMultiPage
 Από εδώ μπορείτε να πειραματιστείτε με επεξεργασία παρτίδων, ρυθμίσεις γλώσσας, ή να διοχετεύσετε τη συμβολοσειρά σε downstream analytics. Το μοτίβο κλιμακώνεται, και επειδή ο κώδικας είναι αυτόνομος, μπορείτε να τον αντιγράψετε‑επικολλήσετε σε οποιαδήποτε .NET console εφαρμογή ή υπηρεσία παρασκηνίου.
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση κρυπτογραφημένων PDF ή την ενσωμάτωση με Aspose.PDF για αρχεία μικτής περιεχομένου; Αφήστε ένα σχόλιο, και καλή προγραμματιστική εμπειρία!
-
-![Διάγραμμα ροής Aspose OCR](https://example.com/images/aspose-ocr-workflow.png "Διάγραμμα που δείχνει πώς να χρησιμοποιήσετε το Aspose OCR για εξαγωγή κειμένου από PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

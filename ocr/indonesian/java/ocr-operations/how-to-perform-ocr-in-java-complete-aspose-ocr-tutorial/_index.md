@@ -24,10 +24,6 @@ title: Cara Melakukan OCR di Java – Tutorial Lengkap Aspose OCR
 url: /id/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR di Java – Tutorial Lengkap Aspose OCR
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada file PNG tanpa berurusan dengan pemrosesan gambar tingkat rendah? Anda bukan satu-satunya. Dalam banyak proyek—pemindaian faktur, digitalisasi kwitansi, atau sekadar mengambil teks dari tangkapan layar—para pengembang membutuhkan cara yang dapat diandalkan untuk **mengenali teks dari gambar**. Kabar baik? Dengan Aspose OCR untuk Java Anda dapat **mengonversi gambar menjadi teks** hanya dengan beberapa baris kode.
@@ -207,7 +203,7 @@ Jalankan program, dan Anda akan melihat teks yang diekstrak dicetak ke konsol, d
 **Q: Apakah Aspose OCR bekerja pada file PDF?**  
 A: Ya. Anda dapat memberi halaman PDF sebagai gambar menggunakan `ocrEngine.recognizePdf("file.pdf", pageNumber)`. API mengembalikan objek `OcrResult` yang sama.
 
-**Q: Bagaimana jika saya perlu **mengenali teks dari gambar** aliran (streams) alih-alih file?**  
+**Q: Bagaimana jika saya perlu mengenali teks dari gambar aliran (streams) alih-alih file?**  
 A: Gunakan `ocrEngine.recognizeImage(InputStream)`—sempurna untuk unggahan web atau blob penyimpanan cloud.
 
 **Q: Bisakah saya menjalankannya di Android?**  
@@ -223,8 +219,3 @@ Kami telah membahas **cara melakukan OCR** di Java menggunakan Aspose OCR, mulai
 Silakan bereksperimen dengan bahasa yang berbeda, pengaturan DPI, dan pemrosesan batch—penyesuaian tersebut sering menjadi perbedaan antara prototipe yang goyah dan solusi tingkat produksi. Jika Anda menyukai panduan ini, lihat tutorial kami tentang **pra‑pemrosesan gambar untuk OCR** dan **mengintegrasikan hasil OCR dengan Elasticsearch** untuk arsip dokumen yang dapat dicari.
 
 Selamat coding, dan semoga hasil OCR Anda selalu jernih seperti kristal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

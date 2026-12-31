@@ -50,10 +50,6 @@ title: Utför OCR på bild i Java – Komplett steg‑för‑steg‑guide
 url: /sv/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför OCR på bild i Java – Komplett steg‑för‑steg guide
 
 Har du någonsin behövt **utföra OCR på bild**-filer men varit osäker på vilket Java‑bibliotek du ska välja? Du är inte ensam. Oavsett om du bygger en kvittescanner, ett dokumentarkiv eller bara är nyfiken på att omvandla bilder till sökbar text, är det en praktisk färdighet att lära sig hur man **utför OCR på bild** med Java.
@@ -310,8 +306,6 @@ Sedan kan du utforska:
 
 Känn dig fri att experimentera, justera parametrarna och dela dina resultat. Lycka till med kodandet, och må dina bilder alltid förvandlas till ren, sökbar text! 
 
-![Diagram som visar OCR‑arbetsflödet för att utföra OCR på bild](https://example.com/ocr-workflow.png "exempel på att utföra OCR på bild")
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -319,8 +313,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [igenkänna text bild med Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Konvertera bild till text i Java med Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Extrahera text från bild Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

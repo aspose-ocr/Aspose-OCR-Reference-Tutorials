@@ -22,10 +22,6 @@ title: แปลงรูปภาพเป็นข้อความด้ว�
 url: /th/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงรูปภาพเป็นข้อความด้วย Aspose OCR Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **แปลงรูปภาพเป็นข้อความ** แต่ผลลัพธ์ดูเหมือนเป็นการกองกันของตัวอักษรหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหาเดียวกันเมื่อผลลัพธ์จาก OCR มีการพิมพ์ผิด ตัวอักษรหาย หรือแค่เป็นข้อความที่ไม่มีความหมายเลย
@@ -242,10 +238,3 @@ public class ConvertImageToText {
 - การรวมผลลัพธ์กับดัชนีการค้นหาเช่น Elasticsearch เพื่อการดึงเอกสารอย่างรวดเร็ว
 
 หากคุณเจอปัญหาใดหรือมีไอเดียสำหรับการขยายฟีเจอร์, แสดงความคิดเห็นด้านล่างได้เลย ขอให้สนุกกับการเขียนโค้ดและสนุกกับการแปลงรูปภาพเป็นข้อความที่ค้นหาได้!
-
-![ตัวอย่างการแปลงรูปภาพเป็นข้อความ](image-placeholder.png "ตัวอย่างการแปลงรูปภาพเป็นข้อความ")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

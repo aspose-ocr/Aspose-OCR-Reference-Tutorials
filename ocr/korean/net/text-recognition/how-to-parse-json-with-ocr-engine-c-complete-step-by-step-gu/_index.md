@@ -23,10 +23,6 @@ title: OCR 엔진 C#을 사용하여 JSON을 파싱하는 방법 – 완전한 �
 url: /ko/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 엔진 C#으로 JSON 파싱하기 – 완전 단계별 가이드
 
 OCR 엔진에서 바로 나오는 **how to parse json**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 원시 JSON을 받고, 신뢰도 점수나 실제 텍스트와 같은 유용한 정보를 추출하는 최적의 방법을 찾는 데 어려움을 겪습니다. 이 가이드에서는 이미지를 OCR에 로드하고, OCR 인식을 실행한 뒤, **how to parse json**을 깔끔하고 유지보수하기 쉬운 방식으로 파싱하는 과정을 단계별로 살펴보겠습니다.
@@ -272,8 +268,3 @@ A: 네. `engine.Recognize()`를 `await engine.RecognizeAsync()`로 교체하고 
 A: `result.Text`를 가져온 뒤 `File.WriteAllText(@"output.json", result.Text);`를 호출하세요. 이후 `JObject.Parse(File.ReadAllText(...))`로 다시 로드할 수 있습니다.
 
 ## Next
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

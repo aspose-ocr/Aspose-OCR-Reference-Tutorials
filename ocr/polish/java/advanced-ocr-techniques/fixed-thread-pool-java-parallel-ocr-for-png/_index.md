@@ -55,10 +55,6 @@ title: Fixed thread pool java – równoległe OCR dla PNG
 url: /pl/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stała pula wątków java – równoległe OCR dla PNG
 
 Jeśli potrzebujesz **przyspieszyć OCR w dużej kolekcji plików PNG**, **stała pula wątków java** zapewnia potrzebną równoległość przy zachowaniu przewidywalnego zużycia zasobów. W tym samouczku dowiesz się, jak **wyodrębnić tekst z obrazów PNG** równolegle, **przekształcić tekst zeskanowanych stron** w czyste ciągi znaków oraz poprawnie **zatrzymać usługę executor**, aby Twoja aplikacja zakończyła się płynnie. Zobaczysz, dlaczego to podejście skaluje się na procesorach wielordzeniowych i jak Aspose OCR upraszcza implementację.
@@ -247,10 +243,3 @@ A: Tak, silnik jest zaprojektowany jako wątkowo‑bezpieczny, pod warunkiem że
 - [Utwórz stałą pulę wątków dla równoległego OCR w Javie](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [Batch Image Ocr w Javie – szybkie wyodrębnianie tekstu z plików PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Konwertuj obrazy na tekst w Javie – przewodnik po przetwarzaniu wsadowym OCR](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

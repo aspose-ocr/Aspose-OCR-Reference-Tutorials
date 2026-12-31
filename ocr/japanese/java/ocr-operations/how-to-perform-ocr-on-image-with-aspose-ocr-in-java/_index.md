@@ -55,10 +55,6 @@ title: JavaでAspose OCRを使用して画像のOCRを実行する方法
 url: /ja/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose OCRを使用して画像のOCRを実行する方法
 
 Javaアプリケーションで画像ファイルの**perform OCR on image**が必要な場合、このガイドは完全な、すぐに実行できるソリューションを提供します。**recognize text from JPEG**ファイル、**extract text from image**データ、そして**convert image to text**をAspose OCRの最新APIを使用して行う方法がわかります。
@@ -220,7 +216,6 @@ Hello World
 --- 
 
 *コード出力を示す画像*  
-![perform OCR on image Java example](image-placeholder.png){alt="Aspose OCR Java を使用した画像の OCR 実行"}
 
 ## 次に学ぶべきことは？
 
@@ -229,8 +224,3 @@ Hello World
 - [Aspose OCR を使用した画像テキスト認識 – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR を使用した言語別画像テキスト OCR の方法](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR を使用した Java の画像 OCR 前処理 – 精度向上とテキスト抽出](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

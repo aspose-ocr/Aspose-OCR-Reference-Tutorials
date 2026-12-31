@@ -22,10 +22,6 @@ title: How to Enhance Contrast in OCR – Complete Java Pre‑processing Guide
 url: /java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Enhance Contrast in OCR – Complete Java Pre‑processing Guide
 
 Ever wondered **how to enhance contrast** so that your OCR engine actually reads the text instead of spitting out gibberish? You're not alone. Most developers hit the wall when the source image is dim, skewed, or riddled with speckles, and the result is a frustrating “recognize text from image” failure.  
@@ -154,9 +150,7 @@ If the result still looks fuzzy, consider tweaking the `ContrastEnhancementFilte
 
 ## Step 5 – Visual Check: Before & After (Optional)
 
-Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version. The alt‑text explicitly mentions the primary keyword for SEO.
-
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
+Seeing is believing. Below is a placeholder illustration that compares the original file with the processed version.
 
 *If you run the code on your own image, you’ll notice the same dramatic lift in legibility.*
 
@@ -210,8 +204,3 @@ If you’re curious about other image‑enhancement tricks—like adaptive thres
 ### Happy Coding!
 
 Now you know **how to enhance contrast** and the whole pre‑processing story that turns a messy scan into clean, searchable text. Drop a comment if you hit any snags, or share how you’ve customized the pipeline for your own projects. Let’s keep the OCR conversation going!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

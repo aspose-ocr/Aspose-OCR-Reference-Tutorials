@@ -30,10 +30,6 @@ title: Converter Imagem em Texto em Java Usando Aspose OCR – Guia Completo
 url: /pt/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagem em Texto em Java Usando Aspose OCR – Guia Completo
 
 Já se perguntou como **converter imagem em texto** sem lutar com truques de processamento de imagem de baixo nível? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam extrair texto de arquivos escaneados ou grandes documentos TIFF, especialmente quando a origem vem de um stream em vez de um caminho de arquivo simples.  
@@ -222,9 +218,6 @@ O que vem a seguir? Experimente alimentar o motor OCR com PDFs, experimente as c
 
 Tem perguntas ou uma imagem complicada que se recusa a cooperar? Deixe um comentário abaixo, e feliz codificação! 
 
-![Diagrama mostrando o fluxo de arquivo de imagem → InputStream → OcrEngine → Saída de Texto – converter imagem em texto](https://example.com/convert-image-to-text-diagram.png "diagrama do fluxo de converter imagem em texto")
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -232,8 +225,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como extrair texto de tiff com Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Converter Imagem em Texto em Java usando Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Como fazer OCR de Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

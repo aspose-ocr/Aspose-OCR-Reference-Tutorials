@@ -29,10 +29,6 @@ title: OCR-Lizenz in Python laden – Vollständige Schritt‑für‑Schritt‑A
 url: /de/python-java/general/load-ocr-license-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-Lizenz in Python laden – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **load OCR license** ohne Neustart der Anwendung lädt? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sich die Lizenzdatei während des Laufs ändert, und sie jagen Fehlermeldungen hinterher, die hätten vermieden werden können. In diesem Tutorial gehen wir den genauen Code durch, den Sie benötigen, um eine OCR‑Lizenz zu laden, dann **apply updated license** on the fly, und schließlich **set license file** korrekt zu setzen, damit Ihre OCR‑Engine glücklich bleibt.
@@ -183,8 +179,6 @@ load_license_from_path(user_selected_path)
 
 ## Visuelle Zusammenfassung
 
-![Diagramm, das zeigt, wie man OCR‑Lizenz in Python lädt und eine aktualisierte Lizenz ohne Neustart anwendet](https://example.com/images/load-ocr-license-diagram.png "Ablauf zum Laden der OCR‑Lizenz")
-
 *Alt-Text:* **Diagramm, das zeigt, wie man OCR‑Lizenz in Python lädt** – das Bild skizziert den Ablauf vom ersten `set_license`‑Aufruf bis zum Anwenden einer aktualisierten Lizenz und der Überprüfung der Gültigkeit.
 
 ---
@@ -204,8 +198,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Aspose OCR‑Lizenz setzt und in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR erkennt](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Wie man Text aus TIFF mit Aspose.OCR für Java extrahiert](/ocr/english/java/ocr-operations/recognize-tiff/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

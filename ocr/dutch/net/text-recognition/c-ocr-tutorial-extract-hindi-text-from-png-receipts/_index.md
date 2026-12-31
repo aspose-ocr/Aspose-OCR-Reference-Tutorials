@@ -24,10 +24,6 @@ title: c# OCR-tutorial – Hindistekst extraheren uit PNG-bonnen
 url: /nl/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Hindi‑tekst extraheren uit PNG‑bonnen
 
 Heb je je ooit afgevraagd hoe je **tekst uit PNG**‑bestanden kunt lezen in een C#‑applicatie? Misschien heb je een stapel Hindi‑bonnen en wil je de bedragen automatisch ophalen. Dat is precies wat deze c# ocr‑tutorial behandelt—een afbeelding omzetten in doorzoekbare tekst met slechts een paar regels code.
@@ -203,8 +199,6 @@ Dit kleine fragment laat zien hoe je ruwe OCR‑output omvormt tot gestructureer
 
 ## Illustratie
 
-![c# ocr tutorial die Hindi‑tekst uit PNG‑ontvangstbewijs leest](https://example.com/placeholder-image.png "c# ocr tutorial – tekst uit png‑bon lezen")
-
 *De screenshot toont een Hindi‑bon vóór en na OCR‑conversie.*
 
 ---
@@ -235,8 +229,3 @@ Als je nieuwsgierig bent naar een van deze onderwerpen, bekijk dan onze tutorial
 ### Veel programmeerplezier!
 
 Voel je vrij om een reactie achter te laten als je ergens tegenaan loopt, of deel hoe jij deze **c# ocr tutorial** in je eigen projecten hebt uitgebreid. Onthoud, OCR is slechts de eerste stap—schone data is waar de echte magie gebeurt. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

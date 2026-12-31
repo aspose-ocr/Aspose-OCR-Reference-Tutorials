@@ -23,10 +23,6 @@ title: C# में Aspose OCR के साथ बहुभाषी टेक�
 url: /hi/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR के साथ बहुभाषी टेक्स्ट पहचान – पूर्ण गाइड
 
 क्या आपको कभी .NET ऐप में **multilingual text recognition** की जरूरत पड़ी है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि *extract text from image* फ़ाइलों से कैसे टेक्स्ट निकाला जाए जिसमें लैटिन और सिरीलिक दोनों लिपियाँ हों। इस ट्यूटोरियल में हम Aspose OCR का उपयोग करके एक व्यावहारिक समाधान पर चलेंगे, जिसमें **load image for OCR** से लेकर **run OCR recognition** और अंत में **recognize Cyrillic characters** तक सब कुछ शामिल है।
@@ -244,8 +240,3 @@ class Program
 ---
 
 ![बहुभाषी टेक्स्ट पहचान प्रवाह दिखाने वाला आरेख – इमेज लोड करें, भाषाएँ सेट करें, OCR चलाएँ, टेक्स्ट प्राप्त करें](/images/multilingual-ocr-flow.png "बहुभाषी टेक्स्ट पहचान प्रवाह आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

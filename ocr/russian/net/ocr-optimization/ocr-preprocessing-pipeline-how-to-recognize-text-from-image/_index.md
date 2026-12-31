@@ -24,10 +24,6 @@ title: Конвейер предобработки OCR – Как распоз�
 url: /ru/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Полное руководство C#
 
 Когда‑то вам приходилось **распознавать текст из файлов‑изображений**, которые наклонены, шумные или просто трудно читаемы? Вы не одиноки. Во многих реальных проектах необработанное фото, полученное со сканера или камеры телефона, нуждается в небольшом уходе, прежде чем OCR‑движок сможет выполнить свою работу.  
@@ -221,8 +217,3 @@ class PreprocessExample
 ---
 
 ![Диаграмма ocr preprocessing pipeline, показывающая шаги: загрузка изображения → умное выравнивание → снижение шума → OCR → вывод текста](ocr-preprocessing-pipeline.png "ocr preprocessing pipeline diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

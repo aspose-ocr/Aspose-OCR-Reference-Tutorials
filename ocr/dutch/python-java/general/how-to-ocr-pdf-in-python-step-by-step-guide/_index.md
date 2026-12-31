@@ -24,10 +24,6 @@ title: Hoe PDF OCR'en in Python – Stapsgewijze gids
 url: /nl/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF OCR’en in Python – Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je PDF OCR’t** wanneer het bestand slechts een foto van een pagina is? Je bent niet de enige. In deze tutorial lopen we de exacte stappen door om PDF‑bestanden te OCR’en, tekst uit PDF te extraheren en een gescande PDF om te zetten naar doorzoekbare tekst – allemaal met eenvoudige Python‑code.
@@ -49,7 +45,7 @@ Als je deze al hebt, prima – laten we beginnen. Zo niet, dan is het installere
 Het eerste wat je moet doen is het Aspose OCR‑module op je machine krijgen. Het pakket heet `aspose-ocr`, en je kunt het installeren via pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Gebruik een virtuele omgeving (`python -m venv venv`) zodat je afhankelijkheden netjes blijven.
@@ -109,7 +105,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 Die output bewijst dat je succesvol **extract text from PDF** en **recognize text from PDF** hebt uitgevoerd met Aspose OCR. Je kunt de strings nu doorsturen naar een database, een zoekindex, of een downstream NLP‑pipeline.
 
-![how to ocr pdf example](placeholder-image.png "how to ocr pdf example")
 *Afbeeldings‑alt‑tekst:* **voorbeeld van hoe pdf te OCR'en** – toont console‑output van herkende tekst per pagina.
 
 ## Gescande PDF naar tekst converteren – Output opslaan
@@ -209,8 +204,3 @@ Je zou console‑output moeten zien die de tekst van elke pagina bevestigt en de
 ## Conclusie
 
 We hebben behandeld **hoe je PDF OCR’t** met Python, een nette manier laten zien om **ocr pdf with python** uit te voeren, laten zien hoe je **extract text from PDF** doet, de werking van **recognize text from PDF** uitgelegd, en tenslotte een kant‑klaar fragment gegeven dat **convert scanned PDF to text** uitvoert. Het volledige proces is nu compleet
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية إجراء OCR لصورة الفاتورة في بايثون �
 url: /ar/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجراء OCR لصورة الفاتورة في بايثون وتحسين دقة OCR
 
 إذا كنت بحاجة إلى **ocr invoice image** في مشروع بايثون، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. من خلال إرفاق معالج ما بعد AI خفيف الوزن، ستحقق **تحسين دقة OCR** دون الحاجة للدفع مقابل خدمات السحابة، بفضل **free AI resources**.  
@@ -57,7 +53,7 @@ url: /ar/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Aspose OCR للبايثون موزع عبر PyPI. قم بتثبيته مع `torch` (المطلوب لنموذج AI) باستخدام pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 ستختار حزمة `torch` تلقائيًا نسخة CPU‑only، مما يتوافق مع إعدادنا `gpu_layers=0`. لا حاجة إلى برنامج تشغيل GPU، مما يجعل الإعداد خفيفًا ومتوافقًا تمامًا مع **free AI resources**.
@@ -229,17 +225,9 @@ Total Amount: $1,250.00
 
 برمجة سعيدة، واستمتع بالتحسين في موثوقية معالجة الفواتير!  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="مخطط يوضح خط أنابيب معالجة صورة الفاتورة باستخدام OCR مع معالج ما بعد AI"}
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
 - [كيفية التعرف على النص من صورة بايثون باستخدام Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [تحويل الصورة إلى نص: استخراج النص من الصورة باستخدام Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: كيفية استخراج النص من صورة باستخدام محرك OCR في](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

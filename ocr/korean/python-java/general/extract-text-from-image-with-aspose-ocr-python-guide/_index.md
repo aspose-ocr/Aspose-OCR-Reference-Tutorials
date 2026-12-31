@@ -23,10 +23,6 @@ title: Aspose OCR을 사용하여 이미지에서 텍스트 추출 – Python �
 url: /ko/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR을 사용한 이미지 텍스트 추출 – Python 가이드
 
 이미지에서 **텍스트를 추출**해야 하는데 PNG 스캔에 대해 신뢰할 수 있는 결과를 제공하는 라이브러리를 찾지 못해 고민한 적이 있나요? 여러분만 그런 것이 아닙니다—스캔된 PDF나 영수증 사진을 다룰 때 많은 개발자들이 같은 장벽에 부딪힙니다. 좋은 소식은? Aspose OCR for Python을 사용하면 PNG 파일에서 텍스트를 인식하고, 이미지‑to‑text 변환을 파이썬 스타일로 수행하며, 몇 줄의 코드만으로 OCR용 이미지를 로드할 수 있습니다.
@@ -45,7 +41,7 @@ url: /ko/python-java/general/extract-text-from-image-with-aspose-ocr-python-guid
 
 - Python 3.8 이상 설치
 - Aspose OCR for Python 라이선스(또는 무료 체험 키) – Aspose 웹사이트에서 획득 가능
-- `aspose-ocr`와 `aspose-storage` 패키지를 `pip install aspose-ocr aspose-storage` 로 설치
+- `aspose-ocr`와 `aspose-storage` 패키지를 `pip install aspose-ocr-python-java aspose-storage` 로 설치
 - 처리하려는 PNG 또는 기타 지원 이미지 파일
 
 그럼 바로 시작해 보겠습니다.
@@ -215,8 +211,3 @@ python extract_text.py
 다음 단계는? 스캔된 영수증 배치를 스크립트에 넣어 CSV로 내보내거나, OCR 단계를 더 큰 문서 처리 워크플로우(예: 데이터베이스 자동 입력)와 통합해 보세요. 또한 Aspose PDF 라이브러리를 활용해 스캔된 PDF를 검색 가능한 문서로 변환하는 것도 좋은 확장 방법이며, 이는 **스캔 이미지에서 텍스트 읽기** PDF 작업에 직접 연결됩니다.
 
 코딩을 즐기시고, 다양한 언어 설정, 이미지 전처리 기법, 혹은 Aspose OCR과 Tesseract를 결합한 하이브리드 접근법을 실험해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—함께 해결해 나갑시다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Crea PDF Ricercabile – Guida Completa C# da Immagine a PDF
 url: /it/net/text-recognition/create-searchable-pdf-complete-c-guide-for-image-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile – Guida Completa C#
 
 Hai bisogno di **creare PDF ricercabile** da un’immagine scansionata? Non sei l’unico ad aver fissato un enorme PNG chiedendoti come trasformarlo in un documento leggero e ricercabile nel testo. La buona notizia è che con Aspose.OCR puoi farlo in poche righe, e imparerai anche a **comprimere le immagini PDF**, **incorporare i font PDF**, e **riconoscere il testo dell’immagine** senza sforzo.
@@ -209,8 +205,3 @@ Abbiamo coperto tutto ciò che serve per **creare PDF ricercabile** da immagini 
 Pronto per il passo successivo? Prova ad aggiungere una filigrana, a unire più PDF ricercabili, o a integrare questa routine in una Web API così gli utenti possono caricare scansioni e ricevere immediatamente PDF ricercabili. Le possibilità sono infinite, e con le basi solide sarà facile estendere il flusso di lavoro.
 
 Buona programmazione, e che i tuoi PDF rimangano piccoli, ricercabili e perfettamente renderizzati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

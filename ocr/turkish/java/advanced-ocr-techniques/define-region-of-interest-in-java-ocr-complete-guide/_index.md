@@ -51,10 +51,6 @@ title: Java OCR Maven bağımlılığını ekleme ve ROI tanımlama
 url: /tr/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR Maven bağımlılığını ekleme ve ROI tanımlama
 
 Java'da **metin tanıma** ihtiyacınız varsa ancak taramayı bir görüntünün belirli bir kısmıyla sınırlamak istiyorsanız, ilk adım Aspose OCR için **java ocr maven dependency** eklemektir. Bu öğretici, Maven artefaktını eklemenizi, ilgi bölgesi (ROI) yapılandırmanızı ve istenen metni çıkarmanızı adım adım gösterir—makbuz, fatura veya ilgili metnin öngörülebilir bir konumda bulunduğu herhangi bir belge işleme için mükemmeldir.
@@ -193,9 +189,9 @@ Artık **java ocr maven dependency**'yi nasıl ekleyeceğinizi, ilgi bölgesini 
 
 ---
 
-**Last Updated:** 2026-12-18  
-**Tested With:** Aspose.OCR 24.10 for Java  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-12-18  
+**Test Edilen:** Aspose.OCR 24.10 for Java  
+**Yazar:** Aspose  
 
 ```
 ROI text: TOTAL $12.34
@@ -206,10 +202,3 @@ ROI text: TOTAL $12.34
 - [Aspose Ocr Java Hızlı Kılavuz ile Görüntüden Metin Çıkarma](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Java Örneği: Bir Bölgeden Metin Çıkarma](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [Görüntüyü Yükle ve Bölgeden Metin Çıkarma Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Lakukan OCR pada Gambar dengan Aspose – Panduan Lengkap C#
 url: /id/net/ocr-optimization/perform-ocr-on-image-with-aspose-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lakukan OCR pada Gambar dengan Aspose – Panduan Lengkap C# 
 
 Pernahkah Anda perlu **perform OCR on image** file tetapi hasilnya buram, karakter hilang, atau bahkan salah total? Anda tidak sendirian—memindai struk, faktur, atau catatan tulisan tangan sering menjadi permainan menebak. Dalam panduan ini kami akan membahas cara praktis untuk **load image for OCR**, membersihkannya, dan akhirnya **extract text from receipt** dengan **improve OCR accuracy** yang jelas terlihat. 
@@ -262,7 +258,6 @@ Jika tutorial ini membantu Anda melewati hambatan OCR biasanya, beri bintang di 
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda. 
@@ -270,8 +265,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/) 
 - [Cara Menggunakan AspOCR: Filter OCR Pra‑proses Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/) 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

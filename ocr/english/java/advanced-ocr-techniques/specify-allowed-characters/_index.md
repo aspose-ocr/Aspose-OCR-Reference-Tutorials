@@ -56,10 +56,6 @@ schemas:
       language packs, and advanced image preprocessing.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use OCR – Extract Text from Images with Aspose.OCR
 
 In modern Java applications, **how to use OCR** is a frequent question, especially when you need to turn scanned invoices, receipts, or printed forms into searchable text. This tutorial walks you through a complete **Aspose.OCR for Java** example: extracting text from images, restricting the output to a custom character set, and applying a temporary license for quick evaluation.
@@ -186,15 +182,8 @@ By following this **Aspose OCR Java tutorial**, you now know **how to use OCR** 
 **Tested With:** Aspose.OCR for Java 24.11  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/java/ocr-basics/set-license/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose OCR Java Example – Recognizing Lines in Images](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

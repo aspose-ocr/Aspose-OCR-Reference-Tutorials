@@ -34,10 +34,6 @@ title: Konfigurera OCR-modellens sökväg med Aspose AI – Komplett guide
 url: /sv/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera OCR-modellens sökväg med Aspose AI – Komplett guide
 
 Har du någonsin behövt **konfigurera OCR-modellens sökväg** men inte vetat var du ska börja? Du är inte ensam. I många projekt är modellens plats en dold källa till buggar, särskilt när du vill ha automatisk nedladdning och anpassad efterbehandling. Den här handledningen visar dig, steg för steg, hur du sätter modellkatalogen, aktiverar nedladdning på begäran och kopplar in en stavningskontroll‑liknande efterprocessor med **Aspose AI OCR**‑hjälpen.
@@ -47,7 +43,7 @@ Vi går igenom ett verkligt Python‑exempel, förklarar varför varje rad är v
 ## Vad du behöver
 
 - Python 3.8+ (koden fungerar på 3.9, 3.10 och nyare)
-- `aspose-ocr`‑paketet installerat via `pip install aspose-ocr`
+- `aspose-ocr`‑paketet installerat via `pip install aspose-ocr-python-net`
 - En mapp där du vill cache‑lagra modellfilerna (t.ex. `./models`)
 - Eventuellt en OCR‑motorinstans (`ocr`) som kan producera ett rått resultatobjekt
 - Grundläggande kunskap om funktioner och ordböcker i Python
@@ -55,12 +51,10 @@ Vi går igenom ett verkligt Python‑exempel, förklarar varför varje rad är v
 Om något av detta känns främmande, pausa och installera paketet först – inget stort, kör bara:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nu kör vi igång.
-
-![Python‑kodsnutt som visar konfiguration av OCR-modellens sökväg och registrering av post‑processor](https://example.com/placeholder-image.png){.align-center width=600 alt="Konfigurera OCR-modellens sökväg i Python med Aspose AI OCR"}
 
 ## Steg 1: Importera Aspose AI OCR‑hjälpen – Sätter scenen
 
@@ -196,17 +190,10 @@ Nästa steg? Prova att byta ut mock‑resultatet mot ett riktigt `ocr.recognize_
 
 Lycka till med kodandet, och må dina OCR‑pipelines alltid vara träffsäkra!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man OCR‑läser bildtext med språk med Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extrahera text från bilder med Aspose.OCR – Tillåtna tecken](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Hur man extraherar text från bild via URL med Aspose.OCR för Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

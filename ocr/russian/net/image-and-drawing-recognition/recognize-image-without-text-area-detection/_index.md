@@ -10,10 +10,6 @@ url: /ru/net/image-and-drawing-recognition/recognize-image-without-text-area-det
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь текст из PNG с помощью OCR без обнаружения текстовых областей
 
 ## Введение
@@ -151,19 +147,18 @@ A4: Посетите [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16), чт
 
 A5: Да, вы можете получить временную лицензию [here](https://purchase.aspose.com/temporary-license/) для краткосрочного тестирования или оценки.
 
-## Additional Frequently Asked Questions
-
-**Q: Как я могу **how to recognize text** из многостраничного PDF?**  
+### Q6: Как я могу how to recognize text из многостраничного PDF?
 A: Конвертируйте каждую страницу PDF в изображение (например, PNG) и выполните тот же метод `RecognizeImage` для каждой страницы.
 
-**Q: Поддерживает ли Aspose.OCR **text extraction .net** для рукописных заметок?**  
+### Q7: Поддерживает ли Aspose.OCR text extraction .net для рукописных заметок?
 A: Движок включает распознавание рукописного текста, но результаты зависят от качества изображения и разборчивости почерка.
 
-**Q: Какой лучший способ **extract text from png** файлов в массовом порядке?**  
+### Q8: Какой лучший способ extract text from png файлов в массовом порядке?
 A: Напишите цикл, который перечисляет все PNG‑файлы в папке, вызывает `RecognizeImage` для каждого и сохраняет результат в CSV или базу данных.
 
-**Q: Могу ли я настроить OCR‑движок для повышения точности под определённый шрифт?**  
-A: Да, вы можете тонко настроить распознавание, задав свойства `Language` и `RecognitionOptions` у экземпляра `AsposeOcr`.
+### Q9: Могу ли я настроить OCR‑движок для повышения точности под определённый шрифт?
+
+A9: Да, вы можете тонко настроить распознавание, задав свойства `Language` и `RecognitionOptions` у экземпляра `AsposeOcr`.
 
 ## Заключение
 
@@ -174,10 +169,3 @@ A: Да, вы можете тонко настроить распознаван�
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.OCR for .NET 24.11  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

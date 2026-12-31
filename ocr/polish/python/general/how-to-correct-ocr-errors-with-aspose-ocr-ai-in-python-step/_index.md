@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Jak poprawić błędy OCR przy użyciu Aspose OCR AI w Pythonie – szybki
   model int8 i dokładna korekta Qwen2.5 wyjaśniona dla programistów.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -24,10 +24,6 @@ title: Jak poprawić błędy OCR przy użyciu Aspose OCR AI w Pythonie – przew
 url: /pl/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak poprawić błędy OCR za pomocą Aspose OCR AI w Pythonie
 
 Zastanawiałeś się kiedyś **jak poprawić OCR** wynik bez spędzania godzin na ręcznej edycji? Nie jesteś sam. Z mojego doświadczenia wynika, że większość programistów napotyka ten sam problem: silnik OCR generuje tekst pełen literówek, a dalsza logika zatrzymuje się.  
@@ -35,8 +31,6 @@ Zastanawiałeś się kiedyś **jak poprawić OCR** wynik bez spędzania godzin n
 W tym tutorialu przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które pokazuje **jak poprawić OCR** przy użyciu Aspose OCR AI Python SDK. Zacznijmy od lekkiego modelu **int8 quantization** dla szybkich, niskopamięciowych poprawek, a potem przełączymy się na bardziej potężny model **Qwen2.5** dla dłuższych, zaszumionych akapitów. Po drodze omówimy **postprocessing OCR**, wskazówki dotyczące przyspieszenia na GPU oraz typowe pułapki, na które możesz natrafić.
 
 > **Pro tip:** Jeśli potrzebujesz wyczyścić tylko kilka słów, szybki model zazwyczaj oszczędza zarówno czas, jak i pamięć GPU. Ciężki model zostaw na przetwarzanie hurtowe.
-
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram pokazujący, jak poprawić OCR przy użyciu modeli Aspose AI")
 
 ## Czego się nauczysz
 
@@ -229,8 +223,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -25,10 +25,6 @@ title: معالجة الصورة مسبقًا للتعرف الضوئي على �
 url: /ar/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجـة الصورة مسبقًا للتعرف الضوئي على الأحرف – دليل Java كامل
 
 هل حاولت يومًا **preprocess image for OCR** وما زلت تحصل على مخرجات مشوشة؟ لست وحدك. في العديد من المشاريع الواقعية، يحتوي المسح الخام أو صورة الهاتف الذكي على ميل، ضوضاء، أو تباين منخفض يفسد حتى أكثر محركات التعرف ذكاءً. الخبر السار؟ خط أنابيب معالجة مسبقة قصير — de‑skew، denoise، binarize — يمكنه تحسين **improve OCR accuracy preprocessing** بشكل كبير.
@@ -215,8 +211,3 @@ ocrEngine.getRecognitionSettings().setLanguage(OcrLanguage.SPANISH);
 ---
 
 *هل أنت مستعد لتعزيز خط أنابيب OCR الخاص بك؟ احصل على الكود، عدّل الفلاتر، وشاهد الدقة ترتفع. إذا واجهت أي مشكلة، اترك تعليقًا أدناه — برمجة سعيدة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

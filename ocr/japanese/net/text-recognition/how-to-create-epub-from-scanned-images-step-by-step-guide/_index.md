@@ -23,10 +23,6 @@ title: スキャン画像からePubを作成する方法 – ステップバイ�
 url: /ja/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スキャン画像からePubを作成する方法 – 完全なC#チュートリアル
 
 本のページの写真から **ePubを作成する方法** を考えたことがありますか？ あなただけではありません。多くの開発者がレガシーな紙の本をデジタルePubファイルに変換する必要がありますが、そのプロセスはしばしば絵のないパズルを組み立てるように感じられます。  
@@ -285,9 +281,3 @@ Aspose ePub は EPUB 3.2 仕様に準拠しており、ほとんどの最新�
 --- 
 
 *Image illustrating the workflow (alt text: “Aspose OCR と ePub ライブラリを使用してスキャン画像から ePub を作成する方法”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

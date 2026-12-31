@@ -20,10 +20,6 @@ title: C#でOCRを行う方法 – 画像からテキストを抽出する
 url: /ja/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを実行する方法 – 画像からテキストを抽出する
 
 C#でOCRを実行する方法は、画像ファイルから**テキストを読み取る**必要がある開発者にとって一般的な質問です。このガイドでは、`OcrEngine` ライブラリを使用して画像からテキストを抽出し、数行のコードだけで画像を検索可能な文字列に変換する方法を説明します。  
@@ -252,8 +248,3 @@ You now know **how to perform OCR** in C# from start to finish, how to **extract
 質問やうまくいかない画像があれば、下にコメントを残してください。一緒にトラブルシュートしましょう。ハッピーコーディング！  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

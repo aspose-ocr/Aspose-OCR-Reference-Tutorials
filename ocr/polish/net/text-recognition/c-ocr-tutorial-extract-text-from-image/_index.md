@@ -23,10 +23,6 @@ title: c# OCR tutorial – wyodrębnianie tekstu z obrazu
 url: /pl/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Wyodrębnianie tekstu z obrazu
 
 Zastanawiałeś się kiedyś, jak wyciągnąć słowa z obrazu przy użyciu C#? Nie jesteś jedyny. W tym **c# ocr tutorial** przeprowadzimy Cię przez dokładne kroki potrzebne do **wyodrębnić tekst z obrazu** plików, niezależnie od tego, czy są to JPEGy, PNGy, czy nawet zeskanowane PDFy.  
@@ -159,8 +155,3 @@ Pamiętaj, że podstawowa idea pozostaje taka sama: **load image for OCR**, usta
 W tym **c# ocr tutorial** omówiliśmy wszystko, od instalacji Aspose.OCR po wyodrębnianie czytelnych ciągów znaków z pliku JPEG. Teraz wiesz, jak **extract text from image**, **recognize text from jpg** i **convert image to text** przy użyciu kilku linii kodu.  
 
 Wypróbuj przykład, zmień język, spróbuj innego typu pliku i szybko zobaczysz, dlaczego OCR jest tak potężnym narzędziem w nowoczesnych aplikacjach C#. Masz pytania lub trudny obraz, który nie współpracuje? zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

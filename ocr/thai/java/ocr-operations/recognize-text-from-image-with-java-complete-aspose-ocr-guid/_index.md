@@ -43,10 +43,6 @@ title: แปลงข้อความจากภาพด้วย Java – 
 url: /th/java/ocr-operations/recognize-text-from-image-with-java-complete-aspose-ocr-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรู้ข้อความจากภาพ – คู่มือ Aspose OCR ฉบับเต็ม
 
 เคยต้องการ **recognize text from image** แต่ผลลัพธ์กลับพลาดคำเฉพาะโดเมนหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่นการสแกนแผนผัง, คู่มือ, หรือ PDF ทางกฎหมาย—ตัวตรวจสอบการสะกดในตัวไม่สามารถจับคำศัพท์เฉพาะได้อย่างถูกต้อง  
@@ -202,8 +198,3 @@ Files.write(Paths.get("output.json"), json.getBytes(StandardCharsets.UTF_8));
 - [รับรู้ข้อความจากภาพด้วย Aspose OCR – คู่มือ Java OCR ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [สกัดข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [วิธี OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

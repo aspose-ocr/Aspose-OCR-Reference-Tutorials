@@ -35,10 +35,6 @@ title: 'OCR корейского языка с Aspose: преобразован�
 url: /ru/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR корейского языка с Aspose: преобразование изображения в PDF и извлечение текста на C#
 
 Когда‑то задумывались, как выполнить **OCR корейского языка** на изображении, не отправляя его в облако? Вы не одиноки. Будь то оцифровка уличных знаков, обработка чеков или построение многоязычного поискового индекса — возможность распознавать корейские символы локально экономит время, деньги и избавляет от проблем с конфиденциальностью.
@@ -273,14 +269,8 @@ Aspose.OCR позволяет задать `Language = Language.AutoDetect` ил
 
 Что дальше
 
-
 ## Похожие руководства
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

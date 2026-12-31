@@ -29,10 +29,6 @@ title: บทแนะนำ Aspose OCR Java – แก้ไขการสะ�
 url: /th/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – แก้ไขการสะกดภาพที่มีสัญญาณรบกวนอย่างรวดเร็ว
 
 เคยสงสัยไหมว่าจะเปลี่ยนสแกนที่เบลอและเต็มไปด้วยจุดรบกวนให้กลายเป็นข้อความที่คมชัดและอ่านได้ด้วย Java อย่างไร? คุณไม่ได้อยู่คนเดียว ใน **aspose ocr java tutorial** นี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อโหลดไลเซนส์ของคุณ, เปิดการแก้ไขการสะกด, และดึงข้อความที่สะอาดจากภาพที่มีสัญญาณรบกวน  
@@ -204,8 +200,3 @@ public class SpellCorrectDemo {
 - [วิธีตั้งค่าไลเซนส์และตรวจสอบ Aspose.OCR License ใน Java](/ocr/english/java/ocr-basics/set-license/)  
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR for Java](/ocr/english/java/ocr-basics/)  
 - [ดึงข้อความจากรูปภาพ Java ด้วย Aspose.OCR โหมด Detect Areas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

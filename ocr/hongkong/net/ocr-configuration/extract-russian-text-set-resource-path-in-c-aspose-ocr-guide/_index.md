@@ -20,10 +20,6 @@ title: 在 C# 中提取俄文文字並設定資源路徑 – Aspose OCR 指南
 url: /zh-hant/net/ocr-configuration/extract-russian-text-set-resource-path-in-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract russian text & set resource path in C# – Aspose OCR guide
 
 有沒有需要 **從掃描護照中提取俄文文字**，卻不知道從哪裡開始？本教學將一步步帶你完成整個流程——如何使用 Aspose OCR 提取俄文文字、如何設定資源路徑，以及如何正確載入影像，讓你快速讀取俄文護照資料。
@@ -238,8 +234,3 @@ class Program
 本指南示範了如何使用 Aspose OCR 從護照影像 **extract russian text**，一步步說明了 **set resource path**、**load image ocr** 以及最終的 **read russian passport** 資料。完整、可直接複製貼上的程式碼讓你在數分鐘內上手，而故障排除小技巧則能避免常見的卡關。
 
 歡迎自行調整範例、嘗試不同的影像品質，或將輸出整合至更大的身分驗證流程。若遇到問題，請回顧檢查清單或在下方留言——祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

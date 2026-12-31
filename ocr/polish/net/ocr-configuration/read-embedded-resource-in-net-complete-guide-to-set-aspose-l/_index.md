@@ -26,10 +26,6 @@ title: Odczyt zasobu osadzonego w .NET – Kompletny przewodnik po ustawianiu li
 url: /pl/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt Zasobu Osadzonego – Kompletny Przewodnik po Ustawianiu Licencji Aspose
 
 Czy kiedykolwiek potrzebowałeś **odczytać zasób osadzony** w czasie działania i zastanawiałeś się, jak licencjonować bibliotekę Aspose OCR bez twardego kodowania ścieżek? Nie jesteś sam. W wielu aplikacjach korporacyjnych plik licencji znajduje się wewnątrz zestawu, więc nie musisz dostarczać dodatkowych plików ani martwić się brakującymi uprawnieniami. Ten samouczek pokaże Ci dokładnie, jak odczytać osadzony zasób i ustawić licencję Aspose przy użyciu metody .NET `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ Omówiliśmy, jak **odczytać zasób osadzony** w zestawie .NET, dokładne kroki
 ---
 
 *Miłego kodowania! Jeśli napotkasz problemy, zostaw komentarz poniżej lub zajrzyj na fora Aspose po więcej przykładów.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Cách Thay Đổi Ngôn Ngữ trong OCR – Cài Đặt Ngôn Ngữ Ả R
 url: /vi/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thay Đổi Ngôn Ngữ trong OCR – Hướng Dẫn Lập Trình Toàn Diện
 
 Cách thay đổi ngôn ngữ trong các engine OCR là một rào cản thường gặp khi bạn bắt đầu làm việc với tài liệu đa ngôn ngữ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước để thiết lập ngôn ngữ OCR sang tiếng Ả Rập, kèm theo một mẫu mã có thể chạy được và giải thích cho mỗi dòng. Nếu bạn từng tự hỏi *“làm sao để đặt OCR* sang một script khác mà không làm hỏng pipeline*, bạn đang ở đúng nơi*.
@@ -72,8 +68,6 @@ Thay đổi ngôn ngữ thực chất là một quy trình ba bước:
 3. **Đặt mã ngôn ngữ** – đối với tiếng Ả Rập, mã ISO‑639‑2 là `"ar"`.
 
 Dưới đây là một script tối thiểu, có thể chạy đầy đủ, minh họa các bước trên.
-
-![How to change language in OCR screenshot](image-placeholder.png "How to change language in OCR example")
 
 ## Bước 1: Tạo Hoặc Lấy Thể Hiện Engine OCR
 
@@ -276,14 +270,8 @@ Bước tiếp theo? Hãy thử thêm hỗ trợ cho nhiều ngôn ngữ hơn, t
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ sử dụng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Trích xuất OCR – Cấu hình OCR](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

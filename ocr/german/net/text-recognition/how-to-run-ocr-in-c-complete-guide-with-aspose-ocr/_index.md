@@ -24,10 +24,6 @@ title: Wie man OCR in C# ausführt – Vollständiger Leitfaden mit Aspose OCR
 url: /de/net/text-recognition/how-to-run-ocr-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR in C# ausführt – Vollständiger Leitfaden mit Aspose OCR
 
 Haben Sie sich jemals gefragt, **wie man OCR** auf einem Foto ausführt und den Text extrahiert, ohne sich die Haare zu raufen? Sie sind nicht der Einzige. Egal, ob Sie Rechnungen digitalisieren, Quittungen scannen oder einfach ein durchsuchbares PDF erstellen möchten, die Fähigkeit, Text aus einem Bild zu extrahieren, ist für viele Entwickler ein täglicher Bedarf.  
@@ -244,8 +240,3 @@ Wir haben **wie man OCR** auf einem Bild mit Aspose OCR behandelt, von der Initi
 Nächste Schritte? Versuchen Sie, PDF‑Seiten zu verarbeiten, experimentieren Sie mit verschiedenen Sprachen (setzen Sie `ocrEngine.Config.Language = "spa"` für Spanisch) oder integrieren Sie diesen Ablauf in eine Web‑API, die Uploads on‑the‑fly verarbeitet. Der Himmel ist das Limit, und mit den besprochenen Werkzeugen sind Sie gut gerüstet, jede OCR‑Herausforderung zu meistern.
 
 Viel Spaß beim Programmieren, und möge Ihr Text immer sauber und Ihr OCR schnell sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

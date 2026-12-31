@@ -25,10 +25,6 @@ title: Förbehandla bild för OCR – öka noggrannheten i textutvinning med Jav
 url: /sv/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbehandla bild för OCR – En komplett Java-guide
 
 Har du någonsin försökt **preprocess image for OCR** och ändå fått en förvrängd utskrift? Du är inte ensam. I många verkliga projekt innehåller en råskanning eller ett foto från en smartphone skevhet, brus eller låg kontrast som stör även den smartaste igenkänningsmotorn. Den goda nyheten? En kort förbehandlingspipeline—de‑skew, denoise, binarize—kan dramatiskt **improve OCR accuracy preprocessing**.
@@ -217,8 +213,3 @@ Genom att bemästra **preprocess image for OCR**‑arbetsflödet kommer du att u
 ---
 
 *Redo att förbättra din OCR‑pipeline? Hämta koden, justera filtren och se noggrannheten öka. Om du stöter på problem, lämna en kommentar nedan—lycka till med kodandet!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

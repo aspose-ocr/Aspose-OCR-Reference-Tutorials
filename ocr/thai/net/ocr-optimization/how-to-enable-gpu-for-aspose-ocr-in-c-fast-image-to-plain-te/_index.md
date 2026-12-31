@@ -22,10 +22,6 @@ title: วิธีเปิดใช้งาน GPU สำหรับ Aspose 
 url: /th/net/ocr-optimization/how-to-enable-gpu-for-aspose-ocr-in-c-fast-image-to-plain-te/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปิดใช้งาน GPU สำหรับ Aspose OCR ใน C# – แปลงรูปภาพเป็นข้อความธรรมดาอย่างรวดเร็ว
 
 เคยสงสัย **วิธีเปิดใช้งาน GPU** เมื่อใช้ Aspose OCR เพื่อแปลงรูปภาพเป็นข้อความที่แก้ไขได้หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอข้อจำกัดด้านประสิทธิภาพเมื่อต้องประมวลผลใบแจ้งหนี้ขนาดใหญ่หรือสัญญาที่สแกนแล้ว ข่าวดีคือ การแปลงรูปภาพเป็นข้อความธรรมดาสามารถทำได้เร็วแสงเมื่อใช้การ์ดกราฟิกของคุณ
@@ -230,8 +226,3 @@ foreach (var file in files)
 <img src="gpu-ocr.png" alt="วิธีเปิดใช้งาน GPU กับ Aspose OCR ใน C# – แปลงรูปภาพเป็นข้อความธรรมดาอย่างรวดเร็ว">
 
 *Happy coding! หากเจอปัญหาใด ๆ คอมเมนต์ด้านล่างหรือเยี่ยมชมฟอรั่มอย่างเป็นทางการของ Aspose เพื่อเรียนรู้เพิ่มเติม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

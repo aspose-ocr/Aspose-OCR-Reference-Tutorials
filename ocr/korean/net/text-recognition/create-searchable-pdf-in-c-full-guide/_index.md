@@ -22,10 +22,6 @@ title: C#에서 검색 가능한 PDF 만들기 – 전체 가이드
 url: /ko/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 검색 가능한 PDF 만들기 – 전체 가이드
 
 스캔한 책에서 **검색 가능한 PDF**를 만들어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트—법률 아카이브, 연구 도서관, 혹은 개인 노트 정리—에서 래스터 PDF를 검색 가능한 형태로 변환하는 것은 필수 기술입니다.  
@@ -40,8 +36,6 @@ url: /ko/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 - 다국어 문서 처리와 흔히 발생하는 함정에 대한 팁  
 
 특별한 사전 지식은 필요 없습니다—.NET 6(이상)과 Aspose OCR 라이선스(무료 체험판으로 테스트 가능)만 있으면 됩니다. 바로 시작해 보세요.
-
-![검색 가능한 PDF 예시](https://example.com/image.png "검색 가능한 PDF 예시")
 
 ## 사전 요구 사항
 
@@ -203,8 +197,3 @@ A: OCR 엔진은 선택 가능한 텍스트가 이미 존재하는 페이지를 
 다음 단계는 무엇인가요? OCR 정확도를 높이기 위해 사용자 정의 폰트를 추가하거나, 웹 API와 연동해 사용자가 스캔을 업로드하면 즉시 검색 가능한 PDF를 반환하도록 워크플로를 확장해 보세요. 또한 OCR 후 `Aspose.PDF`를 활용해 PDF 병합, 분할, 스탬프 삽입 등 추가 작업을 수행할 수 있습니다.
 
 코딩을 즐기시고, 여러분의 PDF가 언제나 검색 가능하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

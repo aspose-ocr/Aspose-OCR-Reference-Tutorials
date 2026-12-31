@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 对图像进行 OCR – 完整 C# 指南
 url: /zh/net/text-recognition/run-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图像上运行 OCR – 完整 C# 指南
 
 是否曾需要 **在图像上运行 OCR**，但不知从何入手？在许多实际应用中——比如发票扫描器或收据跟踪器——首要难题就是从 JPEG 中获取可靠的文本。好消息是，使用 Aspose OCR，你只需几行 C# 代码即可 **在图像上运行 OCR**，并且还能学习如何 **从 jpg 中提取文本**、**为 OCR 预处理图像**、以及 **为 OCR 加载图像**，无需在零散的文档中四处寻找。
@@ -224,8 +220,3 @@ class PreprocessExample
 ---
 
 如果遇到任何问题，欢迎在下方留言或查阅 Aspose OCR 文档获取高级设置。祝编码愉快，玩转图片转可搜索文本！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

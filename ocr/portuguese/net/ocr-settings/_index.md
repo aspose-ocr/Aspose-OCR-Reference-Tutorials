@@ -15,10 +15,6 @@ url: /pt/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Extrair Texto de Imagens – Configurações de OCR com Aspose.OCR  
 
 ## Introdução  
@@ -134,18 +130,12 @@ A: A biblioteca lida confortavelmente com imagens de até **500 MB**; para arq
 
 ---  
 
-**Last Updated:** 2026-05-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Última atualização:** 2026-05-19  
+**Testado com:** Aspose.OCR 24.11 for .NET  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 
 - [Extrair Texto de Imagem – Otimização de OCR com Aspose.OCR para .NET](/ocr/net/ocr-optimization/)
 - [Definir Contagem de Threads para Melhorar a Precisão do OCR em .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [Reconhecer imagem de texto com Aspose OCR para múltiplos idiomas](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

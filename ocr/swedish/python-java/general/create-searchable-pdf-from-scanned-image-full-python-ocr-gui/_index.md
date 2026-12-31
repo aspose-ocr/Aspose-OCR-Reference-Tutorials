@@ -30,10 +30,6 @@ title: Skapa sökbar PDF från skannad bild – Fullständig Python OCR-guide
 url: /sv/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från skannad bild – Fullständig Python OCR-guide
 
 Har du någonsin undrat hur man **skapar sökbar PDF** från en skannad bild utan att betala för dyr programvara? Du är inte ensam. På många kontor kommer PDF-filer som platta bilder—svåra att söka i, omöjliga att kopiera‑klistra, och en mardröm för efterlevnadsgranskningar. De goda nyheterna? Med några rader Python kan du förvandla den statiska PNG-filen till en fullt sökbar PDF, och processen är enklare än du tror.
@@ -53,8 +49,6 @@ Ingen tidigare erfarenhet av OCR krävs—bara en fungerande Python 3‑miljö
 ---
 
 ## Skapa sökbar PDF – Översikt
-
-![Flödesdiagram för att skapa sökbar PDF](https://example.com/flowchart.png "Flödesdiagram för att skapa sökbar PDF")
 
 *Alt text: Flödesdiagram för att skapa sökbar PDF som visar motorinitiering, bildladdning, OCR‑igenkänning, PDF‑konvertering och filskrivning.*
 
@@ -273,8 +267,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man OCR‑PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konvertera bilder till PDF C# – Spara flersidigt OCR‑resultat](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

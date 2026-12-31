@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: 了解如何在 Aspose OCR 中设置许可证以及如何使用简洁的 Python 脚本验证许可证。按照一步一步的说明，轻松完成激活。
-draft: false
+draft: true
 keywords:
 - how to set license
 - how to validate license
@@ -19,10 +19,6 @@ tags:
 title: 如何在 Aspose OCR 中设置许可证 – 快速 Python 指南
 url: /zh/python-java/general/how-to-set-license-in-aspose-ocr-quick-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 Aspose OCR 中设置许可证 – 快速 Python 指南
 
@@ -186,8 +182,3 @@ License validation failed: License file not found at /path/to/Aspose.OCR.Java.li
 我们已经完整介绍了在 Aspose OCR 中 **如何设置许可证** 的全过程，演示了 **如何验证许可证**，并提供了一个完整的可运行脚本，可打印 “License OK”。通过提前处理错误并使用环境变量，你的应用既安全又稳健。
 
 对 OCR、许可证或将 Aspose 集成到更大流水线还有疑问吗？欢迎留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

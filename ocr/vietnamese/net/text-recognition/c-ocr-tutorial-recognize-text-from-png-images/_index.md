@@ -22,10 +22,6 @@ title: 'Hướng dẫn OCR C#: Nhận dạng văn bản từ ảnh PNG'
 url: /vi/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Nhận dạng Văn bản từ ảnh PNG
 
 Bạn đã bao giờ cần một **hướng dẫn c# ocr** có thể biến một hoá đơn đã quét thành văn bản có thể chỉnh sửa chỉ trong vài dòng code chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng công cụ tự động hoá thanh toán hay chỉ muốn trích xuất dữ liệu từ một ảnh chụp màn hình, việc nhận dạng văn bản từ ảnh PNG là một vấn đề phổ biến. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, cho thấy *cách trích xuất văn bản từ file ảnh*, tự động tải mô-đun ngôn ngữ Cyrillic, và in kết quả ra console.
@@ -211,8 +207,3 @@ Từ đây, bạn có thể mở rộng: tích hợp đầu ra OCR vào cơ sở
 Nếu gặp bất kỳ khó khăn nào — như thiếu DLL, thời gian chờ mạng khi tải mô-đun Cyrillic, hoặc ký tự bất thường — hãy quay lại bảng “Các Biến thể Thông thường & Trường hợp Đặc biệt”. Và dĩ nhiên, tài liệu Aspose (được liên kết trong phần chú thích của code) là nguồn tham khảo tiếp theo tuyệt vời để tùy chỉnh sâu hơn.
 
 Chúc bạn lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn trong suốt như pha lê!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

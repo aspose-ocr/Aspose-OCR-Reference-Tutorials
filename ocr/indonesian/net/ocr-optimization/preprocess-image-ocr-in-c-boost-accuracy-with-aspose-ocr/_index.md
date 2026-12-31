@@ -24,10 +24,6 @@ title: praproses gambar OCR di C# – Tingkatkan akurasi dengan Aspose OCR
 url: /id/net/ocr-optimization/preprocess-image-ocr-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # preprocess image ocr in C# – Tingkatkan Akurasi dengan Aspose OCR
 
 Pernah bertanya-tanya bagaimana **preprocess image ocr** sehingga mesin benar‑benar membaca apa yang ada di halaman? Anda tidak sendirian—banyak pengembang menemui kebuntuan ketika pemindaian yang berisik dan miring menolak bekerja. Kabar baiknya, beberapa langkah pra‑pemrosesan cerdas dapat mengubah gambar zona bencana menjadi teks bersih yang dapat dibaca.
@@ -262,8 +258,3 @@ J: Ya—cukup atur `ocrEngine.Settings.Language = OcrLanguage.Spanish;` (atau ba
 
 **T: Bagaimana cara menangani PDF multi‑halaman?**  
 J: Konversi setiap halaman menjadi gambar (Aspose.PDF dapat melakukannya) dan berikan satu per satu ke instance `OcrEngine` yang sama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

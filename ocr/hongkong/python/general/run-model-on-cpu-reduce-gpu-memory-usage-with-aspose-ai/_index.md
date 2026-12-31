@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: 在 CPU 上執行模型，並學習透過在 Aspose AI 中設定 GPU 層來減少 GPU 記憶體使用量。附有程式碼片段的逐步指南。
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -40,10 +40,6 @@ tags:
 title: 在 CPU 上執行模型 – 使用 Aspose AI 減少 GPU 記憶體使用量
 url: /zh-hant/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 CPU 上執行模型 – 使用 Aspose AI 減少 GPU 記憶體使用量
 
@@ -204,8 +200,3 @@ def switch_to_gpu(layers=12):
 - [Aspose OCR 教程 – 光學字元辨識](/ocr/english/)
 - [使用 Aspose OCR 從影像擷取文字 – 步驟說明](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 依語言執行影像文字辨識](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

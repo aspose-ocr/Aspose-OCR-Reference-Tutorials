@@ -23,10 +23,6 @@ title: Wyodrębnianie tekstu z obrazu w C# – Przewodnik krok po kroku
 url: /pl/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **wyodrębnić tekst z obrazu**, ale nie wiedziałeś, którą bibliotekę wybrać? Nie jesteś sam — programiści często pytają: „Jak przekonwertować JPG na tekst bez wysyłania danych do chmury?” Dobra wiadomość jest taka, że Aspose OCR zapewnia w pełni offline rozwiązanie, które działa bezpośrednio w Twojej aplikacji .NET.
@@ -62,8 +58,6 @@ Na wysokim poziomie proces wygląda następująco:
 4. **Wypisz** wyodrębniony ciąg znaków na konsolę lub przekaż go do własnego przepływu pracy.
 
 Poniżej szybki diagram ilustrujący przepływ danych:
-
-![Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#](https://example.com/placeholder-image.png){.align-center alt="Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR w C#"}
 
 *Diagram jest czysto ilustracyjny; to kod wykonuje ciężką pracę.*
 
@@ -226,8 +220,4 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

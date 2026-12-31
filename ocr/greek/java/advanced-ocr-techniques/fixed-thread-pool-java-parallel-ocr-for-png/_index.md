@@ -55,10 +55,6 @@ title: Fixed thread pool java – παράλληλη OCR για PNG
 url: /el/java/advanced-ocr-techniques/fixed-thread-pool-java-parallel-ocr-for-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σταθερό pool νημάτων java – παράλληλο OCR για PNG
 
 Αν χρειάζεστε να **επιταχύνετε το OCR σε μια μεγάλη συλλογή αρχείων PNG**, ένα **fixed thread pool java** σας παρέχει την ταυτόχρονη εκτέλεση που χρειάζεστε ενώ διατηρεί τη χρήση πόρων προβλέψιμη. Σε αυτό το tutorial θα μάθετε πώς να **εξάγετε κείμενο από PNG** εικόνες παράλληλα, **μετατρέψετε το κείμενο των σαρωμένων σελίδων** σε καθαρές συμβολοσειρές, και να κλείσετε σωστά το **executor service** ώστε η εφαρμογή σας να τερματίζει ομαλά. Θα δείτε γιατί αυτή η προσέγγιση κλιμακώνεται σε πολυπύρηνους επεξεργαστές και πώς το Aspose OCR κάνει την υλοποίηση απλή.
@@ -246,10 +242,3 @@ A: Ναι, η μηχανή σχεδιάστηκε ώστε να είναι threa
 - [Δημιουργία Fixed Thread Pool για Παράλληλο OCR σε Java](/ocr/java/advanced-ocr-techniques/create-fixed-thread-pool-for-parallel-ocr-in-java/)
 - [Batch Image OCR σε Java: Γρήγορη Εξαγωγή Κειμένου από Αρχεία PNG](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Μετατροπή Εικόνων σε Κείμενο σε Java: Οδηγός Batch OCR Επεξεργασίας](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Python में OCR कैसे करें और आसानी से इमेज से टेक्स्ट निकालें, स्कैन से
   टेक्स्ट पढ़ें, या एक सरल OcrEngine का उपयोग करके इनवॉइस से टेक्स्ट निकालें, यह सीखें।
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python में OCR कैसे करें – तेज़ी से टेक्स्ट निकालें
 url: /hi/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में OCR कैसे करें – तेज़ी से टेक्स्ट निकालें
 
@@ -225,8 +221,3 @@ if __name__ == "__main__":
 अगला क्या? फ़ाइलों के बैच को लूप में फीड करने की कोशिश करें, विभिन्न भाषाओं के साथ प्रयोग करें, या आउटपुट को PDF जेनरेशन लाइब्रेरी में प्लग करके सर्चेबल PDFs बनाएं। संभावनाएँ असीमित हैं, और आपने जो कोड देखा वह एक मजबूत लॉन्चपैड है।
 
 क्या आपके पास किसी विशेष फ़ाइल फ़ॉर्मेट के बारे में सवाल हैं या कॉन्फिडेंस थ्रेशोल्ड को ट्यून करने में मदद चाहिए? नीचे कमेंट डालें—हम आपके OCR पाइपलाइन को फाइन‑ट्यून करने में मदद करने के लिए खुश हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

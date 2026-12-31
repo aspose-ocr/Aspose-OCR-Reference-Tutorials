@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Futtassa a modellt GPU-n az Aspose OCR-rel. Tanulja meg, hogyan töltheti
   le a Hugging Face repót, állíthatja be a GPU rétegeket, importálhatja az Aspose
   OCR-t, és percek alatt betöltheti a Qwen2.5 modellt.
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo
@@ -24,10 +24,6 @@ tags:
 title: Modell futtatása GPU-n az Aspose OCR-rel – Lépésről lépésre útmutató
 url: /hu/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Futtassa a modellt GPU-n az Aspose OCR-rel – Teljes útmutató
 
@@ -159,8 +155,3 @@ Ha érdekel a haladó GPU hangolás, nézd meg a hivatalos Aspose OCR teljesítm
 ---
 
 *Boldog kódolást! Ha ez a tutorial segített, hogy egy modellt GPU-n futtass, jelezd a kommentekben vagy oszd meg a saját módosításaidat. Minél többet kísérletezünk együtt, annál gyorsabban tanul a közösség.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

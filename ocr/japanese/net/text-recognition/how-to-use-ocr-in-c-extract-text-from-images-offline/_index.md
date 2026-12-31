@@ -20,10 +20,6 @@ title: C#でOCRを使用する方法 – オフラインで画像からテキス
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用する方法 – オフラインで画像からテキストを抽出する
 
 .NET プロジェクトで **OCR を使用する方法** を、データをクラウドに送信せずに実現したいと考えたことはありませんか？ 同じ悩みを持つ開発者は多いです。画像ファイルからテキストを抽出したいが、ネットワークトラフィックが機密情報を漏らす可能性を恐れるケースです。  
@@ -234,10 +230,3 @@ C# で **OCR を使用する方法** を学び、画像ファイルからテキ�
 Happy coding, and feel free to experiment—OCR is surprisingly forgiving once the engine is set up correctly!
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

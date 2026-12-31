@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan postprocesszáljuk az OCR eredményeket és nyerjünk ki szöveget
   koordinátákkal. Tanuljon meg egy lépésről‑lépésre megoldást strukturált kimenet
   és AI‑korrekció használatával.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -23,10 +23,6 @@ tags:
 title: Hogyan utófeldolgozzuk az OCR‑t – Szöveg kinyerése koordinátákkal Pythonban
 url: /hu/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan kell utófeldolgozni az OCR‑t – Szöveg kinyerése koordinátákkal Pythonban
 
@@ -266,8 +262,3 @@ Ha a valódi könyvtárak telepítve vannak, a szkript feldolgozza a `input.png`
 Most már van egy szilárd, vég‑től‑végig recept a **hogyan kell utófeldolgozni az OCR**-t és megbízhatóan **szöveget kinyerni koordinátákkal**. A strukturált kimenet engedélyezésével, az eredmény AI‑korrekciós rétegen való áthaladásával és az eredeti körülhatároló dobozok megőrzésével a zajos OCR beolvasásokat tiszta, térbeli információval rendelkező szöveggé alakíthatod, amely készen áll downstream feladatokra, mint PDF generálás, adatbevitel automatizálás vagy augmentált valóság overlay‑k.
 
 Készen állsz a következő lépésre? Próbáld ki a stub AI helyett egy OpenAI `gpt‑4o‑mini` hívással, vagy integráld a pipeline‑t egy FastAPI‑ba
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,7 +5,7 @@ description: Wie man Modelle mit Aspose AI auflistet, automatisches Herunterlade
   aktiviert und ein Hugging‑Face‑Modell in Python herunterlädt. Folgen Sie diesem
   Schritt‑für‑Schritt‑Tutorial, um den Cache einzurichten und noch heute Aspose AI
   zu nutzen.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -51,10 +51,6 @@ tags:
 title: Wie man Modelle mit Aspose AI auflistet – kompletter Leitfaden
 url: /de/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man Modelle mit Aspose AI auflistet – Vollständige Anleitung
 
@@ -284,8 +280,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man OCR‑Bilder stapelt mit List in Aspose.OCR für .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Wie man Aspose OCR Lizenz setzt und in Java verifiziert](/ocr/english/java/ocr-basics/set-license/)
 - [Wie man Text aus Bild extrahiert mit Aspose.OCR für .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

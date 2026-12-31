@@ -22,10 +22,6 @@ title: สร้าง PDF ที่ค้นหาได้จาก TIF – �
 url: /th/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่สามารถค้นหาได้จากไฟล์ TIF – คู่มือเต็ม C#
 
 เคยต้อง **สร้าง PDF ที่สามารถค้นหาได้** จากใบแจ้งหนี้ที่สแกนแล้วแต่ไม่แน่ใจว่าจะทำให้ข้อความค้นหาได้และเมตาดาต้าไฟล์เป็นระเบียบอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการอัตโนมัติ PDF ต้องเป็นทั้งแบบเครื่องอ่านได้และมีการแท็กข้อมูลอย่างชื่อเรื่อง, ผู้เขียน, และเกณฑ์ความเชื่อมั่นอย่างเหมาะสม  
@@ -193,8 +189,3 @@ class Program
 ---
 
 *ขอให้สนุกกับการเขียนโค้ด! หากเจอปัญหาใด ๆ, แสดงความคิดเห็นด้านล่างหรือดูเอกสาร Aspose.OCR สำหรับการอัปเดต API ล่าสุด.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

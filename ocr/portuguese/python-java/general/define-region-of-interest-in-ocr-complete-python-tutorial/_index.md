@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Defina a região de interesse no OCR para extrair texto em espanhol de
   carteiras de identidade. Aprenda como carregar a imagem para OCR e especificar a
   ROI de forma eficiente.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Defina a região de interesse em OCR – Tutorial completo de Python
 url: /pt/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Defina a região de interesse em OCR – Tutorial Completo em Python
 
 Já se perguntou como **definir a região de interesse em OCR** para ler apenas a parte da imagem que realmente precisa? Neste tutorial vamos guiá‑lo passo a passo, além de mostrar como **carregar a imagem para OCR** e extrair texto em espanhol de um documento de identidade em apenas algumas linhas de Python.  
@@ -52,8 +48,6 @@ Se você já ficou encarando uma digitalização ruidosa e pensou: “Tem que ha
 Nenhum domínio prévio de OCR é necessário — apenas um ambiente Python 3 funcionando e um JPEG de um documento de identidade que você queira testar.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Exemplo de definição de região de interesse mostrando um retângulo destacado em uma imagem de documento de identidade"}
 
 ## Etapa 1: Instale e importe a biblioteca de OCR
 
@@ -209,8 +203,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

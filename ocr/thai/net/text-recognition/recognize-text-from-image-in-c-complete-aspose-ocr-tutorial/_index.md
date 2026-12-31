@@ -21,10 +21,6 @@ title: แยกข้อความจากภาพใน C# – บทเ�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# – คู่มือ Aspose OCR ฉบับสมบูรณ์
 
 เคยต้อง **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าคลังไหนให้ความเร็วและความแม่นยำที่ดี? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะดึงข้อความจากการสแกนโดยไม่ต้องเขียนเครือข่ายประสาทเทียมเองได้อย่างไร?” ข่าวดีคือ Aspose OCR ทำงานหนักให้คุณแล้ว และด้วยส่วนขยาย GPU คุณสามารถเร่งกระบวนการได้อย่างมหาศาล
@@ -224,8 +220,3 @@ A: ในการทดสอบส่วนใหญ่ Aspose OCR มีค�
 ![recognize text from image](/images/ocr-sample.png "recognize text from image example")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

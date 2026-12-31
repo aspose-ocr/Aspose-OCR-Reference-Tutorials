@@ -25,10 +25,6 @@ title: PDF में फ़ॉन्ट एम्बेड करें – JPEG
 url: /hi/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में फ़ॉन्ट एम्बेड करें – JPEG से सर्चेबल PDF बनाएं
 
 क्या आपको कभी स्कैन की गई इमेज से जेनरेट किए गए **PDF में फ़ॉन्ट एम्बेड** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं। अधिकांश डेवलपर्स इस समस्या का सामना करते हैं जहाँ परिणामस्वरूप PDF उनके मशीन पर ठीक दिखता है लेकिन कहीं और खोलने पर फ़ॉन्ट एम्बेड न होने के कारण टेक्स्ट गायब दिखता है।  
@@ -241,8 +237,3 @@ Aspose OCR स्वचालित रूप से टेक्स्ट द�
 5. कॉन्फ़िगर किए गए विकल्पों के साथ सेव करें।  
 
 अब आप इस फ्लो को वेब सर्विसेज़, डेस्कटॉप यूटिलिटीज़, या बैच जॉब्स में इंटीग्रेट कर सकते हैं जिन्हें तुरंत **इमेज को सर्चेबल PDF में बदलने** की आवश्यकता है। अगला कदम, आप **मल्टी‑पेज PDF या जेनरेटेड PDF** से सर्चेबल PDF बनाने के बारे में खोज सकते हैं
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: OCR-engine initialiseren – Complete gids voor PDF-tekstextractie
 url: /nl/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR-engine initialiseren – Complete gids voor PDF-tekstextractie
 
 Heb je ooit de **OCR-engine moeten initialiseren** voor een batch Vietnamese facturen, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel real‑world projecten is de eerste hindernis het laten communiceren van de OCR-bibliotheek met je PDF's, vooral wanneer je de taal, preprocessing of een aangepast woordenboek moet aanpassen.
@@ -271,8 +267,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [PDF-tekst herkennen – OCR‑operaties met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

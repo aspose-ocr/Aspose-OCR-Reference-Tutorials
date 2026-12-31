@@ -26,10 +26,6 @@ title: Créer un PDF consultable avec Aspose OCR – Guide étape par étape
 url: /fr/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF interrogeable – Tutoriel complet Aspose OCR
 
 Vous avez déjà eu besoin de **créer un PDF interrogeable** à partir d'un TIFF numérisé mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Dans de nombreux flux de travail de bureau, la capacité de **reconnaître du texte à partir d'une image** et d'incorporer les polices dans le PDF est une fonctionnalité décisive, surtout lorsque vous devez respecter la conformité PDF/A‑2b pour l'archivage.  
@@ -202,8 +198,6 @@ Chacune de ces idées s'appuie sur les concepts de base de **ocr image to pdf**,
 
 ---
 
-![Diagramme montrant le flux de l'image numérisée → moteur OCR → PDF/A‑2b avec polices incorporées](https://example.com/flow-diagram.png "flux de travail create searchable pdf")
-
 *Texte alternatif de l'image : diagramme du flux de travail create searchable pdf illustrant l'OCR, l'incorporation des polices et la sortie PDF/A‑2b.*
 
 ### TL;DR
@@ -215,8 +209,3 @@ Chacune de ces idées s'appuie sur les concepts de base de **ocr image to pdf**,
 - Vérifiez l'incorporation des polices et la conformité si nécessaire.
 
 C’est tout. Vous disposez maintenant d’une méthode fiable et prête pour la production pour **convert scanned image to pdf**, garantissant que le texte est interrogeable et que le document reste pérenne. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

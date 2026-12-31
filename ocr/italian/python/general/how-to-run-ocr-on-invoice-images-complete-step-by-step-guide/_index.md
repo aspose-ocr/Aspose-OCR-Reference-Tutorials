@@ -25,10 +25,6 @@ title: Come eseguire l'OCR su immagini di fatture – Guida completa passo passo
 url: /it/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su immagini di fatture – Guida completa passo‑passo
 
 Ti sei mai chiesto **come eseguire OCR** su una fattura scannerizzata e ottenere testo pulito e ricercabile senza passare ore a pulirlo? Non sei il solo. In molti progetti reali l'output grezzo dell'OCR è pieno di errori di riconoscimento — pensa a “O” al posto di “0”, “l” al posto di “1”, o addirittura intere parole distorte. La buona notizia? Con poche righe di Python puoi non solo **perform OCR on image** files ma anche correggere automaticamente **correct OCR errors** usando un modello leggero da Hugging Face.
@@ -50,7 +46,7 @@ Prima di immergerti, assicurati di avere:
 Puoi installare le librerie richieste con:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Se prevedi di eseguire il LLM su GPU, installa `torch` con supporto CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -263,8 +259,3 @@ Prossimi passi? Prova ad estendere il pipeline per **extract key fields** (numer
 Buon coding, e che i tuoi risultati OCR siano sempre cristallini! 
 
 ![come eseguire OCR su un'immagine di fattura](ocr_invoice_example.png "come eseguire OCR su fattura")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

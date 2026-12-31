@@ -27,10 +27,6 @@ title: Extraire le texte d’un PNG – Guide OCR parallèle pour la reconnaissa
 url: /fr/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'un PNG – Guide OCR parallèle pour la reconnaissance d'images par lots
 
 Vous avez déjà eu besoin d'**extraire du texte d'un PNG** mais vous êtes resté bloqué au moment où une seule image prend une éternité à être traitée ? Vous n'êtes pas seul. Dans de nombreux projets réels — pensez aux scanners de factures, aux numériseurs de reçus ou aux outils d'archivage — la vitesse compte, et traiter chaque PNG un par un ne suffit pas.  
@@ -59,7 +55,7 @@ En créant un thread pour chaque fichier, nous laissons le système d'exploitati
 Première chose à faire — installons la bibliothèque OCR sur votre système.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Cette seule ligne récupère les dernières binaires Aspose OCR ainsi que ses liaisons Python. Si vous rencontrez une erreur de permission, essayez d'ajouter `--user` ou d'utiliser un environnement virtuel.
@@ -274,8 +270,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

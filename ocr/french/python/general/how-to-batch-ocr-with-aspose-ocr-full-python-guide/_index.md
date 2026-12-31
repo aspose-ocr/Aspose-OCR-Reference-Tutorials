@@ -5,7 +5,7 @@ description: Comment effectuer une reconnaissance OCR par lots d’images avec A
   OCR et la vérification orthographique IA. Apprenez à extraire le texte des images,
   appliquer la vérification orthographique, libérer les ressources IA et corriger
   les erreurs d’OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -26,10 +26,6 @@ tags:
 title: Comment faire de l'OCR par lots avec Aspose OCR – Guide complet Python
 url: /fr/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Comment faire du OCR par lots avec Aspose OCR – Guide complet Python
 
@@ -210,8 +206,3 @@ Nous avons couvert l’ensemble du pipeline pour **how to batch OCR** :
 Le traitement OCR par lots n’a pas besoin d’être une corvée. En combinant Aspose OCR avec un modèle IA léger, vous obtenez une **solution tout‑en‑un** qui **extrait du texte d'images**, **applique la vérification orthographique**, **corrige les erreurs OCR**, et **libère proprement les ressources IA**. Testez le script sur un dossier d’essai, ajustez le nombre de couches GPU pour correspondre à votre matériel, et vous disposerez d’un pipeline prêt pour la production en quelques minutes.
 
 Des questions sur l’ajustement du modèle, la gestion des PDF, ou l’intégration dans un service web ? Laissez un commentaire ci‑dessous ou contactez‑moi sur GitHub. Bon codage, et que votre OCR soit toujours précis !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

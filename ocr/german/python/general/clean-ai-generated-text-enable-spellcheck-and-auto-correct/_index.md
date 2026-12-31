@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Reinige KI‑generierten Text sofort mit integrierter Rechtschreibprüfung.
   Erfahre, wie du die Rechtschreibprüfung aktivierst, einen Nachbearbeitungsprozessor
   anwendest und KI‑Text in Minuten automatisch korrigierst.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: KI-generierten Text bereinigen – Rechtschreibprüfung und Autokorrektur aktivieren
 url: /de/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Sauberer KI‑generierter Text – Rechtschreibprüfung und Auto‑Korrektur aktivieren
 
@@ -172,8 +168,6 @@ Damit bleibt der Speicherverbrauch gering und du erhältst weiterhin die gleiche
 
 Unten siehst du ein einfaches Flussdiagramm, das den Prozess von roher Ausgabe zu bereinigtem Text illustriert.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *Alt‑Text:* clean ai generated text workflow
 
 ## Zusammenfassung: Warum das wichtig ist
@@ -195,8 +189,3 @@ Experimentiere gern: Ersetze die eingebaute Rechtschreibprüfung durch eine exte
 ---
 
 *Viel Spaß beim Coden! Wenn du beim **cleaning AI generated text** auf Eigenheiten stößt, hinterlasse einen Kommentar unten oder ping mich auf Twitter. Lass uns dafür sorgen, dass die Ausgaben glänzen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

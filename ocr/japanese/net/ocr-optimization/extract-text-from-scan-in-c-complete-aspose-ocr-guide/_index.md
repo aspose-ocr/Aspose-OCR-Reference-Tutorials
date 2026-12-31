@@ -18,10 +18,6 @@ title: C#でスキャン画像からテキストを抽出 – 完全なAspose OC
 url: /ja/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スキャンからテキストを抽出 – 完全な Aspose OCR ガイド
 
 スキャンされたファイルから **スキャンからテキストを抽出** したいのに、文字化けした出力ばかりになっていませんか？ あなただけではありません。請求書のデジタル化や古文書のアーカイブ化など、実務でスキャン画像からきれいなテキストを取得することは最初のハードルです。朗報です！数行の C# と Aspose OCR さえあれば、ノイズの多い JPEG を読みやすい文字列に変換でき、ちょっとした前処理で「まあまあ」から「すごい」へと差がつきます。
@@ -190,8 +186,3 @@ Aspose OCR と C# を使って **スキャンからテキストを抽出** す�
 - OCR 出力を自然言語処理と組み合わせて、キー フィールドを自動抽出。
 
 質問や工夫があればコメントで教えてください。コーディングを楽しみながら、スキャンが常にクリアになることを願っています！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

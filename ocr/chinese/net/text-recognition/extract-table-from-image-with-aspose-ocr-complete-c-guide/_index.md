@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 从图像提取表格 – 完整 C# 指南
 url: /zh/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取表格 – 完整 C# 指南
 
 是否曾经需要**从图像中提取表格**，但不确定哪个库能够在不进行大量手动解析的情况下完成？你并不孤单。在许多发票处理或收据扫描项目中，真正的痛点是将嘈杂的位图转换为下游系统可以使用的结构化表格。
@@ -271,8 +267,3 @@ First cell value: Item
 ### 结论
 
 我们已经演示了如何使用 Aspose OCR **extract table from image**，将表格转换为整洁的 JSON，甚至反序列化为 C# 对象。相同的模式
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

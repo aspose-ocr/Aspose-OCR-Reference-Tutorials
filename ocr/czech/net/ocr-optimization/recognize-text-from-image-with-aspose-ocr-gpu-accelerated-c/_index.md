@@ -23,10 +23,6 @@ title: Rozpoznat text z obrázku pomocí Aspose OCR – GPU‑akcelerovaný C# t
 url: /cs/net/ocr-optimization/recognize-text-from-image-with-aspose-ocr-gpu-accelerated-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z obrázku – Kompletní průvodce s GPU‑akcelerovaným C# Guide
 
 Už jste někdy potřebovali **recognize text from image**, ale CPU verze byla bolestivě pomalá? Možná se snažíte **extract text from receipt** soubory a latence zabíjí uživatelský zážitek. Dobrou zprávou je, že se nemusíte spokojit s pomalým výkonem — GPU balíček Aspose OCR může proces zrychlit a kód má jen několik řádků.
@@ -183,10 +179,3 @@ Nyní máte **complete, runnable example**, který ukazuje, jak **recognize text
 Jste připraveni na další výzvu? Zkuste posílat živý video stream do `GpuOcrEngine` pro real‑time skenování dokladů, nebo integrujte výsledek do účetního API. Možnosti jsou neomezené, když spojíte rychlé GPU OCR s čistým C# designem.
 
 *Šťastné programování a ať je vaše OCR vždy rychlé!*
-
-![ukázkový screenshot rozpoznání textu z obrázku](placeholder-image.png "příklad rozpoznání textu z obrázku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

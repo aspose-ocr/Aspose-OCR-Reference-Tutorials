@@ -22,10 +22,6 @@ title: Vytvořte prohledávatelný PDF s Aspose OCR v C#
 url: /cs/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF pomocí Aspose OCR v C#
 
 Už jste někdy potřebovali **create searchable PDF** soubory z hromady naskenovaných dokumentů? Nejste jediní — mnoho týmů bojuje s převodem PDF obsahujících jen obrázky na textově prohledávatelné soubory. Dobrá zpráva? S Aspose OCR můžete **convert scanned PDF** na plně prohledávatelnou verzi během několika řádků C# kódu. V tomto průvodci projdeme celý proces, od přidání OCR do PDF až po volitelné **enable GPU acceleration** pro zvýšení rychlosti.
@@ -226,8 +222,6 @@ Tento úryvek dokazuje, že skutečně **convert pdf to searchable** formát, ne
 
 ## Příklad obrázku
 
-![Create searchable PDF output example](https://example.com/images/searchable-pdf.png "Create searchable PDF using Aspose OCR")
-
 *Alternativní text:* **create searchable pdf** příklad ukazující před (naskenovaný) a po (prohledávatelný) zobrazení.
 
 ---
@@ -238,8 +232,3 @@ Tento úryvek dokazuje, že skutečně **convert pdf to searchable** formát, ne
 - **Pokročilá podpora jazyků:** Prozkoumejte `ocrEngine.Language = Language.Multilingual` pro dokumenty obsahující smíšené skripty.
 - **Čištění po OCR:** Použijte `TextFragmentAbsorber` z Aspose.PDF k opravě častých OCR chyb (např. „0“ vs „O“).
 - **Security
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

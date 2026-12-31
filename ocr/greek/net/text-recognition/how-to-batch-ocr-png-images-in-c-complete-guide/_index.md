@@ -23,10 +23,6 @@ title: Πώς να κάνετε ομαδική OCR εικόνων PNG σε C# �
 url: /el/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εκτελέσετε Batch OCR σε εικόνες PNG σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε batch OCR** σε έναν φάκελο γεμάτο στιγμιότυπα οθόνης χωρίς να ανοίγετε κάθε αρχείο χειροκίνητα; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς πώς να κάνουν batch OCR μεγάλων συλλογών PNG, ειδικά όταν ο στόχος είναι η εξαγωγή κειμένου από αρχεία PNG για ανάλυση downstream.  
@@ -182,8 +178,3 @@ File.WriteAllText(outputPath, content);
 Τι ακολουθεί; Δοκιμάστε να αλλάξετε τον πάροχο OCR, προσθέστε πολυνηματική επεξεργασία (π.χ., ορθογραφικό έλεγχο), ή τροφοδοτήστε τα αρχεία `.txt` σε έναν δείκτη αναζήτησης. Ο ουρανός είναι το όριο μόλις κυριαρχήσετε τη ροή εργασίας batch.
 
 Έχετε μια παραλλαγή που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

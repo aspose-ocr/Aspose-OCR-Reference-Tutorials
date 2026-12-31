@@ -51,10 +51,6 @@ title: Hogyan használjuk az OcrEngine-t C#-ban – Teljes OCR útmutató
 url: /hu/net/ocr-configuration/how-to-use-ocrengine-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OcrEngine-t C#‑ban – Teljes OCR útmutató
 
 Gondolkodtál már azon, **hogyan használjuk az OcrEngine-t**, amikor egy beolvasott PDF‑ből vagy többoldalas TIFF‑ből kell szöveget kinyerni? Nem vagy egyedül – a fejlesztők gyakran ütköznek akadályba a dokumentumok digitalizálásának automatizálása során. A jó hír, hogy csak néhány C# sorral elindíthatod az OCR‑motort, rámutathatsz egy fájlra, és pillanatok alatt megkapod minden oldal szövegét.
@@ -317,8 +313,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Perform OCR on Archive Images with Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

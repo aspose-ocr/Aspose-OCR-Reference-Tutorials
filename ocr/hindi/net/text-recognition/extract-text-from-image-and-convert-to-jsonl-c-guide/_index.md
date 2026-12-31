@@ -20,10 +20,6 @@ title: इमेज से टेक्स्ट निकालें और JS
 url: /hi/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट निकालें और JSONL में बदलें – पूरा C# ट्यूटोरियल
 
 क्या आपको कभी **छवि से टेक्स्ट निकालने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी साफ़, संरचित आउटपुट देगी? आप अकेले नहीं हैं। कई रसीद‑प्रोसेसिंग या दस्तावेज़‑डिजिटलीकरण प्रोजेक्ट्स में बाधा यह होती है कि बिटमैप को खोज योग्य टेक्स्ट *और* मशीन‑पठनीय फ़ॉर्मेट में बदलना।  
@@ -47,8 +43,6 @@ url: /hi/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - आपका पसंदीदा IDE या एडिटर—Visual Studio, VS Code, Rider, आदि।
 
 कोई भारी सेट‑अप नहीं, कोई बाहरी सेवा नहीं, सिर्फ कुछ NuGet पैकेज।
-
-![C# का उपयोग करके छवि से टेक्स्ट निकालें](https://example.com/assets/ocr-sample.png)
 
 *Alt text: C# का उपयोग करके छवि से टेक्स्ट निकालें Aspose OCR के साथ*
 
@@ -251,8 +245,3 @@ namespace OcrToJsonlDemo
 अपनी रसीदों, इनवॉइसों या स्कैन किए हुए फ़ॉर्म्स के साथ इसे आज़माएँ—देखें OCR इंजन पिक्सेल को सेकंडों में खोज योग्य, लाइन‑स्ट्रक्चर्ड डेटा में बदलता है। यदि आपको किनारे के केस (जैसे तिरछी स्कैन या बहुभाषी टेक्स्ट) मिलते हैं, तो *RecognitionOptions* सेक्शन पर वापस जाएँ और भाषा या प्री‑प्रोसेसिंग स्टेप्स को ट्यून करें।
 
 हैप्पी कोडिंग, और आपके डेटा पाइपलाइन हमेशा साफ़ रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

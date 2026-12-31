@@ -22,10 +22,6 @@ title: Java OCR로 이미지에서 텍스트 인식 – 병렬 처리 가이드
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 인식하기 – Java OCR 병렬 처리 가이드
 
 이미지 파일에서 **텍스트를 인식**해야 하는데 성능 병목 현상에 부딪힌 적 있나요? 혼자가 아닙니다. 많은 개발자들이 단일 스레드 OCR 엔진이 다중 페이지 TIFF를 처리하면서 작업이 마라톤처럼 늘어나는 상황을 겪습니다.  
@@ -180,8 +176,6 @@ OcrResult part1 = engine.recognize();
 
 ## Visual Summary
 
-![이미지에서 텍스트 인식 예시](image-placeholder.png "이미지에서 텍스트 인식")
-
 *Alt text:* “Java OCR을 사용한 이미지에서 텍스트 인식 흐름을 병렬 처리로 보여주는 다이어그램”
 
 ---
@@ -197,8 +191,3 @@ OcrResult part1 = engine.recognize();
 - 온디맨드 OCR을 위한 REST 엔드포인트 뒤에 마이크로서비스 형태로 배포  
 
 코드를 직접 실행해보고, 스레드 수를 조정해 보면서 파이프라인이 얼마나 빨라지는지 확인해 보세요. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

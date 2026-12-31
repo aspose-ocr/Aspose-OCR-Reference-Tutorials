@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: OCR에서 자동 언어 감지를 쉽게 할 수 있습니다. 이미지 OCR을 로드하고 자동 언어 감지를 활성화하며 몇 단계만으로 텍스트
   이미지를 인식하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -50,10 +50,6 @@ tags:
 title: OCR을 활용한 자동 언어 감지 – 파이썬 완전 가이드
 url: /ko/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR을 이용한 자동 언어 감지 – 완전한 Python 가이드
 
@@ -213,8 +209,6 @@ python automatic_language_detection_ocr.py
 
 ## 시각적 개요
 
-![감지된 언어 코드와 추출된 다국어 텍스트를 보여주는 자동 언어 감지 예시 출력](https://example.com/auto-lang-detect.png "자동 언어 감지")
-
 *Alt text:* 감지된 언어 코드와 추출된 다국어 텍스트를 보여주는 자동 언어 감지 예시 출력.
 
 ---
@@ -236,8 +230,3 @@ python automatic_language_detection_ocr.py
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR을 사용한 언어 선택 C# 이미지 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

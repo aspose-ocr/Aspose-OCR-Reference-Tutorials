@@ -22,10 +22,6 @@ title: Maak doorzoekbare PDF met Aspose OCR in C#
 url: /nl/net/ocr-optimization/create-searchable-pdf-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken met Aspose OCR in C#
 
 Heb je ooit **zoekbare PDF**‑bestanden moeten maken van een stapel gescande documenten? Je bent niet de enige—veel teams worstelen met het omzetten van alleen‑afbeelding‑PDF's naar tekst‑zoekbare assets. Het goede nieuws? Met Aspose OCR kun je **gescande PDF** omzetten naar een volledig doorzoekbare versie in slechts een paar regels C#‑code. In deze gids lopen we het volledige proces door, van OCR toevoegen aan PDF tot optioneel **GPU‑versnelling inschakelen** voor een snelheidsboost.
@@ -224,8 +220,6 @@ Deze snippet bewijst dat je echt **pdf naar doorzoekbaar** formaat converteert, 
 
 ## Voorbeeld afbeelding
 
-![**zoekbare pdf** voorbeeld dat vóór (gescand) en na (zoekbaar) toont](https://example.com/images/searchable-pdf.png "Zoekbare PDF maken met Aspose OCR")
-
 ---
 
 ## Volgende stappen & gerelateerde onderwerpen
@@ -234,8 +228,3 @@ Deze snippet bewijst dat je echt **pdf naar doorzoekbaar** formaat converteert, 
 - **Geavanceerde taalondersteuning:** Verken `ocrEngine.Language = Language.Multilingual` voor documenten met gemengde scripts.
 - **Post‑OCR opschoning:** Gebruik Aspose.PDF’s `TextFragmentAbsorber` om veelvoorkomende OCR‑fouten te corrigeren (bijv. “0” vs “O”).
 - **Security
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

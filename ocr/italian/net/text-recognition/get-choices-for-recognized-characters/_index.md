@@ -52,10 +52,6 @@ url: /it/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elaborazione post-OCR – ottenere le scelte dei caratteri
 
 ## Introduzione
@@ -183,22 +179,20 @@ Puoi ottenere aiuto tramite il forum ufficiale della community Aspose su [Aspose
 ### Q5: È disponibile una prova gratuita per Aspose.OCR per .NET?
 Sì, è disponibile una prova gratuita completamente funzionale da scaricare dal sito Aspose. La versione di prova include tutte le funzionalità, consentendoti di valutare le capacità di scelta dei caratteri senza limitazioni, ed è contrassegnata da una filigrana solo nell'output per indicare lo stato di valutazione.
 
-## FAQ aggiuntive (AI‑friendly)
+### Q6: Come l'elaborazione post-OCR migliora l'accuratezza OCR?
+Esaminando i caratteri alternativi restituiti nell'elenco dei caratteri di riconoscimento, puoi applicare regole contestuali (ad es., controlli di dizionario) per selezionare il glifo più probabile, riducendo le errate riconoscenze.
 
-**Q: Come l'elaborazione post-OCR migliora l'accuratezza OCR?**  
-R: Esaminando i caratteri alternativi restituiti nell'elenco dei caratteri di riconoscimento, puoi applicare regole contestuali (ad es., controlli di dizionario) per selezionare il glifo più probabile, riducendo le errate riconoscenze.
+### Q7: Posso filtrare l'elenco dei caratteri di riconoscimento per includere solo le prime tre scelte?
+Sì, itera su ogni `char[]` e utilizza i primi tre elementi, che rappresentano le alternative con la più alta confidenza.
 
-**Q: Posso filtrare l'elenco dei caratteri di riconoscimento per includere solo le prime tre scelte?**  
-R: Sì, itera su ogni `char[]` e utilizza i primi tre elementi, che rappresentano le alternative con la più alta confidenza.
+### Q8: `RecognitionCharactersList` è disponibile per tutte le lingue?
+L'elenco è popolato per tutte le lingue supportate; tuttavia, la ricchezza delle alternative può variare a seconda del modello linguistico configurato in `RecognitionSettings`.
 
-**Q: `RecognitionCharactersList` è disponibile per tutte le lingue?**  
-R: L'elenco è popolato per tutte le lingue supportate; tuttavia, la ricchezza delle alternative può variare a seconda del modello linguistico configurato in `RecognitionSettings`.
+### Q9: Quali versioni di .NET sono compatibili con questo tutorial?
+Il codice funziona con .NET Framework 4.6+, .NET Core 3.1, .NET 5 e .NET 6+.
 
-**Q: Quali versioni di .NET sono compatibili con questo tutorial?**  
-R: Il codice funziona con .NET Framework 4.6+, .NET Core 3.1, .NET 5 e .NET 6+.
-
-**Q: Dove posso trovare altri esempi di Aspose OCR?**  
-R: La documentazione ufficiale di Aspose e il repository GitHub contengono esempi aggiuntivi e l'intera collezione di **tutorial Aspose OCR**.
+### Q10: Dove posso trovare altri esempi di Aspose OCR?
+La documentazione ufficiale di Aspose e il repository GitHub contengono esempi aggiuntivi e l'intera collezione di **tutorial Aspose OCR**.
 
 ## Conclusione
 
@@ -206,19 +200,12 @@ In questo **tutorial Aspose OCR**, abbiamo esplorato come **ottenere le scelte d
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
-
-{{< blocks/products/products-backtop-button >}}
+**Ultimo aggiornamento:** 2026-08-12  
+**Testato con:** Aspose.OCR 24.11 for .NET  
+**Autore:** Aspose  
 
 ## Tutorial correlati
 
 - [Come estrarre testo da immagine usando Aspose.OCR per .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Estrai testo da immagine – Ottimizzazione OCR con Aspose.OCR per .NET](/ocr/net/ocr-optimization/)
 - [Specificare i caratteri consentiti OCR – Utilizzando Aspose.OCR per .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

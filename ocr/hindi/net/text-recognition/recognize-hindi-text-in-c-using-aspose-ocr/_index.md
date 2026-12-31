@@ -24,10 +24,6 @@ title: Aspose OCR का उपयोग करके C# में हिंद�
 url: /hi/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR का उपयोग करके हिंदी टेक्स्ट को पहचानें
 
 क्या आपको कभी स्कैन किए गए रसीद से **हिंदी टेक्स्ट को पहचानने** की जरूरत पड़ी है, लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी गैर‑लैटिन स्क्रिप्ट को संभाल सकती है? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में सबसे बड़ी बाधा OCR इंजन नहीं है—बल्कि यह समझना है कि *set OCR language* ताकि सही मॉडल डाउनलोड हो और कैश हो जाए।
@@ -176,8 +172,6 @@ class LanguageModuleExample
 
 ## विज़ुअल ओवरव्यू (वैकल्पिक)
 
-![हिंदी टेक्स्ट पहचान प्रवाह आरेख](https://example.com/recognize-hindi-text-diagram.png "Aspose OCR के साथ हिंदी टेक्स्ट पहचान के प्रवाह को दिखाने वाला आरेख")
-
 *Alt text:* *हिंदी टेक्स्ट पहचान प्रवाह आरेख* – यह इमेज इंजन इनिशियलाइज़ेशन, भाषा सेटिंग, रिसोर्स डाउनलोड, और टेक्स्ट एक्सट्रैक्शन को दर्शाती है।
 
 ---
@@ -216,8 +210,3 @@ class LanguageModuleExample
 अब आप बैच प्रोसेसिंग, ट्रांसलेशन API इंटीग्रेशन, या यहाँ तक कि एक छोटा डेस्कटॉप स्कैनर बना सकते हैं जो रसीदों से स्वचालित रूप से हिंदी डेटा खींचता है।  
 
 कम गुणवत्ता वाली स्कैन या कई भाषा पैक्स को संयोजित करने के बारे में प्रश्न हैं? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

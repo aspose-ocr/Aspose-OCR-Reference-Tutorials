@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Hoe afbeeldingen in batch OCR’en met Aspose OCR en AI‑spellingscontrole.
   Leer tekst uit afbeeldingen te extraheren, spellingscontrole toe te passen, AI‑resources
   gratis te gebruiken en OCR‑fouten te corrigeren.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Hoe batch‑OCR uit te voeren met Aspose OCR – Volledige Python‑gids
 url: /nl/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe batch OCR uit te voeren met Aspose OCR – Volledige Python-gids
 
@@ -208,8 +204,3 @@ Vanaf hier kun je:
 Batch‑OCR hoeft geen zware klus te zijn. Door Aspose OCR te combineren met een lichtgewicht AI‑model krijg je een **alles‑in‑één oplossing** die **tekst uit afbeeldingen** **extraheren**, **spell‑check toepassen**, **OCR‑fouten corrigeren**, en **AI‑bronnen netjes vrijgeven**. Probeer het script op een testmap, pas het aantal GPU‑lagen aan op jouw hardware, en je hebt binnen enkele minuten een productie‑klare pipeline.
 
 Heb je vragen over het aanpassen van het model, het verwerken van PDF‑s, of het integreren in een webservice? Laat een reactie achter of ping me op GitHub. Veel programmeerplezier, en moge je OCR altijd accuraat zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: ASP.NET Core Minimal APIで画像からテキストを抽出する – �
 url: /ja/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ASP.NET Core Minimal APIで画像からテキストを抽出する – 完全ガイド
 
 重厚なフレームワークと格闘せずに **画像からテキストを抽出** したいと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、ユーザーが画像をドロップして生の文字列を取得できる迅速な方法を必要としています。レシートのスキャン、手書きメモのデジタル化、検索インデックスの構築など、さまざまな用途があります。
@@ -295,8 +291,3 @@ Got questions about handling PDFs, batch processing, or GPU tuning? Drop a comme
 - [Aspose.OCR .NET を使用した画像からテキストを抽出](/ocr/english/net/image-and-drawing-recognition/)
 - [Aspose.OCR for .NET による画像テキスト抽出 – OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR を使用した C# での画像テキスト抽出（言語選択）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

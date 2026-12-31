@@ -60,10 +60,6 @@ title: Szöveg felismerése képekből az Aspose OCR segítségével – Java p�
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képekből szöveg felismerése – Aspose OCR Java párhuzamos kötegelt bemutató
 
 Gondoltad már, hogyan **szöveget lehet felismerni képekből** úgy, hogy ne fagyjon le a felhasználói felület? Lehet, hogy van egy mappa tele beolvasott dokumentumokkal, képernyőképekkel, vagy akár PNG és JPEG fájlok keverékével, és a szöveget minél előbb szükséged van. A jó hír? Az Aspose OCR for Java-val elindíthatsz egy több szálas köteget, amely **extracts text from png** (és más formátumok) fájlokból, miközben kávét iszol.
@@ -323,8 +319,3 @@ Boldog kódolást, és legyen a szövegkinyerés gyors és pontos!
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java használatával](/ocr/english/java/ocr-basics/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Teljes Java OCR bemutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

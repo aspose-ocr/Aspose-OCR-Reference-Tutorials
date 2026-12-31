@@ -30,10 +30,6 @@ title: Tutorial Aspose OCR Java – Correggi ortograficamente le immagini rumoro
 url: /it/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – Correggi Ortograficamente Immagini Rumorose Rapidamente
 
 Ti sei mai chiesto come trasformare una scansione sfocata e piena di macchie in testo nitido e leggibile usando Java? Non sei solo. In questo **aspose ocr java tutorial** ti guideremo passo passo attraverso le operazioni per caricare la licenza, attivare la correzione ortografica e ottenere stringhe pulite da un'immagine rumorosa.  
@@ -205,8 +201,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come impostare la licenza e verificare la licenza Aspose.OCR in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Estrarre testo da immagini – Basi OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Estrarre testo da immagine Java con Aspose.OCR modalità Rileva Aree](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

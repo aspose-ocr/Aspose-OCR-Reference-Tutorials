@@ -52,12 +52,6 @@ url: /hi/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR इमेज पहचान में तालिका पहचानें
 
 ## परिचय
@@ -180,16 +174,17 @@ A4: समुदाय से जुड़ने और सहायता प�
 
 A5: हाँ, आप खरीदारी से पहले फीचर्स को एक्सप्लोर करने के लिए मुफ्त ट्रायल [here](https://releases.aspose.com/) से एक्सेस कर सकते हैं।
 
-## अक्सर पूछे जाने वाले प्रश्न
+### Q6: क्या API .NET Core के साथ काम करता है?
 
-**Q: क्या API .NET Core के साथ काम करता है?**  
-A: बिल्कुल। Aspose.OCR पूरी तरह से .NET Core, .NET 5, और बाद के संस्करणों के साथ संगत है।
+A6: बिल्कुल। Aspose.OCR पूरी तरह से .NET Core, .NET 5, और बाद के संस्करणों के साथ संगत है।
 
-**Q: क्या मैं एक ही इमेज में कई तालिकाओं को प्रोसेस कर सकता हूँ?**  
-A: हाँ। `RecognitionResult` पर इटरेट करके आप प्रत्येक पहचानी गई तालिका को अलग‑अलग निकाल सकते हैं।
+### Q7: क्या मैं एक ही इमेज में कई तालिकाओं को प्रोसेस कर सकता हूँ?
 
-**Q: क्या पहचानी गई तालिका को CSV में एक्सपोर्ट करना संभव है?**  
-A: `result.RecognitionText` प्राप्त करने के बाद, आप पंक्तियों और कॉलमों को पार्स करके मानक .NET I/O क्लासेज़ का उपयोग करके CSV फ़ाइल में लिख सकते हैं।
+A7: हाँ। `RecognitionResult` पर इटरेट करके आप प्रत्येक पहचानी गई तालिका को अलग‑अलग निकाल सकते हैं।
+
+### Q8: क्या पहचानी गई तालिका को CSV में एक्सपोर्ट करना संभव है?
+
+A8: `result.RecognitionText` प्राप्त करने के बाद, आप पंक्तियों और कॉलमों को पार्स करके मानक .NET I/O क्लासेज़ का उपयोग करके CSV फ़ाइल में लिख सकते हैं।
 
 ---
 
@@ -202,10 +197,3 @@ A: `result.RecognitionText` प्राप्त करने के बाद,
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/text-recognition/get-recognition-result/)
 - [OCR में रेक्टैंगल तैयार करके इमेज से टेक्स्ट निकालने का तरीका](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [इमेज को OCR करना – OCR इमेज पहचान में इमेज पर OCR निष्पादित करना](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

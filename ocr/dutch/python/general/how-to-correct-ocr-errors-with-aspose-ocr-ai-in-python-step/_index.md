@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Hoe OCR-fouten te corrigeren met Aspose OCR AI in Python – snelle int8‑model
   en nauwkeurige Qwen2.5‑correctie uitgelegd voor ontwikkelaars.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Hoe OCR-fouten te corrigeren met Aspose OCR AI in Python – Stapsgewijze
 url: /nl/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR-fouten te corrigeren met Aspose OCR AI in Python
 
 Heb je je ooit afgevraagd **hoe OCR**-output te corrigeren zonder uren handmatig te bewerken? Je bent niet de enige. Naar mijn ervaring stuiten de meeste ontwikkelaars op hetzelfde obstakel: de OCR-engine levert tekst vol typfouten, en de downstream‑logica komt tot stilstand.  
@@ -34,8 +30,6 @@ Heb je je ooit afgevraagd **hoe OCR**-output te corrigeren zonder uren handmatig
 In deze tutorial lopen we een volledige, uitvoerbare oplossing door die laat zien **hoe OCR** te corrigeren met de Aspose OCR AI Python SDK. We beginnen met een lichtgewicht **int8 quantization**‑model voor snelle, low‑memory correcties, en schakelen daarna over naar een krachtiger **Qwen2.5**‑model voor langere, ruisige alinea’s. Onderweg behandelen we **OCR postprocessing**, GPU‑versnellings‑tips en veelvoorkomende valkuilen.
 
 > **Pro tip:** Als je slechts een paar woorden hoeft op te schonen, bespaart het snelle model je meestal zowel tijd als GPU‑geheugen. Bewaar het zware model voor bulk‑verwerking.
-
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
 
 ## Wat je zult leren
 
@@ -228,8 +222,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

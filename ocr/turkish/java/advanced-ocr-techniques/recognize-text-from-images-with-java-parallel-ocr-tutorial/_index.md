@@ -48,10 +48,6 @@ title: Java’da paralel OCR kullanarak PNG’den metin nasıl çıkarılır
 url: /tr/java/advanced-ocr-techniques/recognize-text-from-images-with-java-parallel-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paralel OCR kullanarak Java'da PNG'den metin çıkarma
 
 Eğer **PNG dosyalarından metin çıkarmak** istiyorsanız ve bunu hızlı ve güvenilir bir şekilde yapmak istiyorsanız doğru yerdesiniz. Faturaları dijitalleştiriyor, ekran görüntülerini aranabilir kayıtlara dönüştürüyor ya da büyük ölçekli bir arşiv oluşturuyorsanız, görüntüleri metne çevirmek kritik bir adımdır. Bu öğreticide, Aspose OCR'un yerleşik paralel motorunu kullanarak **PNG dosyalarından metin çıkarma** işlemini ölçekli bir şekilde gerçekleştiren tam, çalıştırılabilir bir Java örneği bulacaksınız.
@@ -297,11 +293,3 @@ Bu öğreticide karşılaştığınız tuhaflıklar ya da eklemek istediğiniz f
 - [Aspose Ocr Java Example Convert Image To Text Fast](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Convert Images To Text In Java Batch Ocr Processing Guide](/ocr/java/ocr-operations/convert-images-to-text-in-java-batch-ocr-processing-guide/)
 - [Aspose Ocr Java Example Extract Text From Image With Gpu](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

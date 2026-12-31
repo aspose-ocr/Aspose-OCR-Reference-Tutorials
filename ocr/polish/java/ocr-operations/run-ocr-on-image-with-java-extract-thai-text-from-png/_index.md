@@ -24,10 +24,6 @@ title: Uruchom OCR na obrazie w Javie – wyodrębnij tajski tekst z PNG
 url: /pl/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uruchom OCR na obrazie w Javie – Pełny poradnik
 
 Zastanawiałeś się kiedyś, jak **uruchomić OCR na obrazie** bezpośrednio z kodu Java? Być może masz kolekcję tajskich paragonów, zeskanowanych dokumentów lub zrzutów ekranu i potrzebujesz tekstu bez ręcznego przepisywania. To częsty problem, zwłaszcza gdy źródłem jest PNG, a język nie‑łaciński.  
@@ -214,8 +210,3 @@ Od tego momentu możesz:
 Wypróbuj to na własnych obrazach — dostosuj ustawienia wstępnego przetwarzania, eksperymentuj z różnymi formatami plików i zobacz, jak solidne jest rozwiązanie w Twoim rzeczywistym przepływie pracy.
 
 Miłego kodowania i niech Twoje potoki OCR będą zawsze precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

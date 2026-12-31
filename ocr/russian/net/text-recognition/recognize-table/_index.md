@@ -53,12 +53,6 @@ url: /ru/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Распознавание таблицы в OCR распознавании изображений
 
 ## Введение
@@ -176,16 +170,14 @@ A4: Присоединяйтесь к [форуму Aspose.OCR](https://forum.as
 ### Вопрос 5: Доступна ли бесплатная пробная версия Aspose.OCR?
 A5: Да, вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/), чтобы ознакомиться с функциями перед покупкой.
 
-## Часто задаваемые вопросы
+### Вопрос 6: Работает ли API с .NET Core?
+A6: Абсолютно. Aspose.OCR полностью совместим с .NET Core, .NET 5 и более новыми версиями.
 
-**Q: Работает ли API с .NET Core?**  
-A: Абсолютно. Aspose.OCR полностью совместим с .NET Core, .NET 5 и более новыми версиями.
+### Вопрос 7: Могу ли я обработать несколько таблиц на одном изображении?
+A7: Да. Итерацией по `RecognitionResult` вы можете извлекать каждую обнаруженную таблицу отдельно.
 
-**Q: Могу ли я обработать несколько таблиц на одном изображении?**  
-A: Да. Итерацией по `RecognitionResult` вы можете извлекать каждую обнаруженную таблицу отдельно.
-
-**Q: Можно ли экспортировать распознанную таблицу в CSV?**  
-A: После получения `result.RecognitionText` вы можете разобрать строки и столбцы и записать их в CSV‑файл, используя стандартные классы ввода‑вывода .NET.
+### Вопрос 8: Можно ли экспортировать распознанную таблицу в CSV?
+A8: После получения `result.RecognitionText` вы можете разобрать строки и столбцы и записать их в CSV‑файл, используя стандартные классы ввода‑вывода .NET.
 
 ---
 
@@ -200,10 +192,3 @@ A: После получения `result.RecognitionText` вы можете ра
 - [Как извлечь текст из изображения с помощью Aspose.OCR для .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Как извлечь текст из изображения, подготавливая прямоугольники в OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Как выполнить OCR изображения – Выполнить OCR на изображении в OCR распознавании изображений](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: 'Chuyển hình ảnh sang PDF OCR bằng Aspose OCR trong C#: hướng d
 url: /vi/net/ocr-optimization/image-to-pdf-ocr-with-aspose-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi hình ảnh sang PDF OCR với Aspose OCR trong C#: hướng dẫn từng bước
 
 Nếu bạn cần **image to PDF OCR** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn thấy cách tải một hình ảnh để OCR, tiền xử lý nó, và xuất văn bản đã nhận dạng dưới dạng PDF có thể tìm kiếm. Bạn sẽ thấy một *ví dụ Aspose OCR C#* hoàn chỉnh, trích xuất văn bản Cyrillic từ một hình ảnh và lưu kết quả dưới dạng tệp PDF.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản từ hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách thực hiện OCR trong C# – Trích xuất văn bản từ hình ảnh bằng Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
 - [Cách trích xuất văn bản từ hình ảnh bằng Aspose.OCR cho .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

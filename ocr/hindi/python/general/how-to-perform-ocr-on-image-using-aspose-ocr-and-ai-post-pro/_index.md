@@ -35,10 +35,6 @@ title: Python में Aspose OCR और AI पोस्ट‑प्रोस�
 url: /hi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR और AI पोस्ट‑प्रोसेसर का उपयोग करके Python में छवि पर OCR कैसे करें
 
 यदि आपको Python में **छवि पर OCR करना** है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप सीखेंगे कि कैसे **OCR के लिए छवि लोड करें**, Aspose OCR इंजन चलाएँ, और **रसीद से टेक्स्ट पहचानें** दस्तावेज़ों को वैकल्पिक AI‑आधारित पोस्ट‑प्रोसेसिंग के साथ।
@@ -48,7 +44,7 @@ url: /hi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## आवश्यकताएँ
 
 - Python 3.8+ स्थापित हो  
-- pip के माध्यम से Aspose OCR for Python (`pip install aspose-ocr`)  
+- pip के माध्यम से Aspose OCR for Python (`pip install aspose-ocr-python-net`)  
 - वैकल्पिक AI मॉडल डाउनलोड के लिए इंटरनेट एक्सेस  
 - एक नमूना रसीद छवि (`receipt.png`) जिसे ज्ञात डायरेक्टरी में रखा गया हो  
 
@@ -57,7 +53,7 @@ url: /hi/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post
 ## चरण 1: आवश्यक पैकेज स्थापित करें
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 `aspose-ocr` पैकेज में `OcrEngine` क्लास और `AsposeAI` पोस्ट‑प्रोसेसर दोनों शामिल हैं, जिन्हें हम **छवि पर OCR करना** फ़ाइलों के लिए उपयोग करेंगे।
@@ -221,11 +217,5 @@ python ocr_receipt.py
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करती हैं।
 
-- [छवि को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [C# में OCR कैसे करें – Aspose OCR का उपयोग करके छवि से टेक्स्ट निकालें](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-using-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

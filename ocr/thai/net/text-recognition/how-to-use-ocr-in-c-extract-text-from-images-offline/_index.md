@@ -22,10 +22,6 @@ title: วิธีใช้ OCR ใน C# – แยกข้อความจ
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-images-offline/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – แยกข้อความจากรูปภาพแบบออฟไลน์
 
 เคยสงสัย **how to use OCR** ในโครงการ .NET โดยไม่ต้องส่งข้อมูลไปยังคลาวด์หรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการ *extract text from image* จากไฟล์บนเวิร์กสเตชันที่ปลอดภัย และพวกเขากลัวว่าเครือข่ายอาจเปิดเผยข้อมูลที่ละเอียดอ่อน  
@@ -216,10 +212,3 @@ class Program
 Happy coding, and feel free to experiment—OCR is surprisingly forgiving once the engine is set up correctly!  
 
 --- 
-
-![Diagram showing offline OCR workflow – how to use OCR in a secure environment](https://example.com/ocr-workflow.png "how to use OCR diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -8,10 +8,6 @@ url: /zh/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 优化
 
 ## 介绍
@@ -97,7 +93,6 @@ weight: 25
 
 ### [Prepare Rectangles in OCR Image Recognition](./prepare-rectangles/)
 通过我们的综合指南，释放 Aspose.OCR for .NET 的潜能。一步一步学习如何为图像识别准备矩形。用无缝的 OCR 集成提升您的 .NET 应用程序。
-
 
 ### [预处理图像以进行 OCR – 使用 Aspose.OCR 提升准确性](./preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/)
 通过预处理图像提升 OCR 准确率，使用 Aspose.OCR 实现高效文本识别。
@@ -349,10 +344,3 @@ A: Aspose 提供永久授权和订阅授权。请选择最符合您部署和预�
 **最后更新：** 2025-12-22  
 **测试环境：** Aspose.OCR for .NET (latest stable release)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

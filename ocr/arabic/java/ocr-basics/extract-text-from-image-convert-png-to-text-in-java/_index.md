@@ -49,10 +49,6 @@ title: استخراج النص من الصورة – تحويل PNG إلى نص 
 url: /ar/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – تحويل PNG إلى نص في جافا
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة ستمكنك من ذلك دون عناء؟ لست وحدك—المطورون يسألون باستمرار: “كيف يمكنني تحويل PNG إلى نص في جافا؟” الخبر السار هو أن Aspose OCR يجعل العملية بأكملها كأنها نزهة في الحديقة. في هذا الدليل سنستعرض **java ocr tutorial** كامل، نوضح لك كيفية **load image for OCR**، وننتهي بنص نظيف وقابل للبحث.
@@ -267,10 +263,3 @@ Happy coding, and may your next project be full of clean, searchable text!
 - [استخراج النص من صورة جافا تحميل صورة لـ OCR](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [مثال Aspose OCR جافا تحويل الصورة إلى نص بسرعة](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [معالجة دفعة صور OCR في جافا استخراج النص من ملفات PNG بسرعة](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

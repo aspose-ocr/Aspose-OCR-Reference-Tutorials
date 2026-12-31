@@ -23,10 +23,6 @@ title: Mengenali Teks Cina Secara Offline – Tutorial OCR C# Lengkap
 url: /id/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks Cina offline – Tutorial Lengkap C# OCR
 
 Pernahkah Anda perlu **mengenali teks Cina** dari PNG yang dipindai tetapi aplikasi Anda berjalan di mesin tanpa internet? Anda tidak sendirian. Dalam banyak skenario perusahaan—bayangkan server yang terisolasi atau perangkat lapangan—mengandalkan layanan cloud bukanlah pilihan.  
@@ -203,8 +199,3 @@ Jika Anda tertarik mengekstrak teks dari format gambar lain, pola yang sama dapa
 ![recognize chinese text example](/images/recognize-chinese-text.png "Screenshot showing recognize chinese text output in console")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

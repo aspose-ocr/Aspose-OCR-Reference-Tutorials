@@ -20,10 +20,6 @@ title: C# में छवि से टेक्स्ट पहचानें
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – Aspose OCR लाइसेंस एम्बेड करें
 
 क्या आपको कभी C# एप्लिकेशन में **इमेज से टेक्स्ट पहचानने** की जरूरत पड़ी है? Aspose OCR का उपयोग करके इमेज से टेक्स्ट पहचानना बहुत आसान है जब आप लाइसेंस को सही ढंग से एम्बेड करते हैं। इस गाइड में हम आपको दिखाएंगे कि **OCR का उपयोग करके टेक्स्ट कैसे निकालें** और बिना फ़ाइल सिस्टम को छुए **लाइसेंस कैसे एम्बेड करें** इस सवाल का उत्तर देंगे।
@@ -226,8 +222,3 @@ dotnet run --project OcrDemo
 अगला क्या? इंजन को फ़ाइलों के बैच में फीड करने की कोशिश करें, भाषा पैक्स के साथ प्रयोग करें, या OCR आउटपुट को सर्च इंडेक्स में पाइप करें। वही पैटर्न—embed‑license → initialize engine → load image → recognize—PDFs, मल्टी‑पेज TIFFs, और यहां तक कि लाइव कैमरा स्ट्रीम्स के लिए भी काम करता है।
 
 यदि आपके पास एज केसों के बारे में प्रश्न हैं या किसी जटिल इमेज को डिबग करने में मदद चाहिए? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

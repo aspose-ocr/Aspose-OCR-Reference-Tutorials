@@ -45,10 +45,6 @@ title: Asenkron OCR Öğreticisi – Aspose OCR ile Python asyncio
 url: /tr/python-java/general/async-ocr-tutorial-python-asyncio-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Async OCR Eğitimi – Python asyncio ile Aspose OCR
 
 Uygulamanızı engellemeden optik karakter tanıma (OCR) nasıl çalıştırılır merak ettiniz mi? Bir **async OCR tutorial**'da tam olarak bunu göreceksiniz—Python'un `asyncio` ve Aspose OCR kütüphanesini kullanarak bloklamayan metin çıkarma.
@@ -70,7 +66,7 @@ Başka bir dış araç gerekmez; her şey saf Python'da çalışır.
 İlk olarak, Aspose OCR paketini PyPI'dan alın. Bir terminal açın ve şu komutu çalıştırın:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Sanal bir ortam içinde çalışıyorsanız (şiddetle tavsiye edilir), önce onu etkinleştirin. Bu, bağımlılıkları izole eder ve sürüm çakışmalarını önler.
@@ -230,11 +226,5 @@ Kodlamaktan keyif alın, ve metin çıkarımınız her daim hızlı olsun!
 
 ## Sonra Ne Öğrenmelisiniz?
 
-- [Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Aspose OCR Eğitimi – Optik Karakter Tanıma](/ocr/english/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metni OCR Nasıl Yapılır](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

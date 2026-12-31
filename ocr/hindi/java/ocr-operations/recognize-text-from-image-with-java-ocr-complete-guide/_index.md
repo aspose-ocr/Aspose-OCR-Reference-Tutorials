@@ -31,10 +31,6 @@ title: जावा OCR के साथ छवि से पाठ पहचा
 url: /hi/java/ocr-operations/recognize-text-from-image-with-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR के साथ छवि से टेक्स्ट पहचानें – पूर्ण गाइड
 
 क्या आपको कभी **छवि से टेक्स्ट पहचानने** की जरूरत पड़ी है लेकिन यह नहीं पता था कि कौन सा Java API मिश्रित‑भाषा वाली तस्वीरों को संभाल सकता है? आप अकेले नहीं हैं—डेवलपर्स लगातार बहुभाषी स्कैन, रसीदें, या संकेत बोर्डों का सामना करते हैं जो एक ही भाषा सेटिंग को चुनौती देते हैं।  
@@ -209,7 +205,6 @@ Bonjour le monde!
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें और हम साथ में ट्रबलशूट करेंगे।*
 
-
 ## आप अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का अन्वेषण कर सकें।
@@ -217,8 +212,3 @@ Bonjour le monde!
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR के साथ इमेज टेक्स्ट पहचान – पूर्ण Java OCR ट्यूटोरियल](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ Java में इमेज से टेक्स्ट एक्सट्रैक्ट करें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

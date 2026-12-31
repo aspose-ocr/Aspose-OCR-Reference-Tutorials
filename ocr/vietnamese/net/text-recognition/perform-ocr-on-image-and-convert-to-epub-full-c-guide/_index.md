@@ -24,10 +24,6 @@ title: Thực hiện OCR trên hình ảnh và chuyển đổi sang EPUB – Hư
 url: /vi/net/text-recognition/perform-ocr-on-image-and-convert-to-epub-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh và chuyển sang EPUB – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **thực hiện OCR trên hình ảnh** nhưng không chắc làm sao đưa văn bản vào định dạng e‑book có thể đọc được? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi có một trang quét (thường là .TIF) và muốn chuyển nó thành một EPUB sạch sẽ mà không phải sao chép và dán thủ công.  
@@ -270,8 +266,3 @@ Chúng ta đã bao quát mọi thứ bạn cần để **thực hiện OCR trên
 Từ đây bạn có thể mở rộng giải pháp để xử lý hàng loạt toàn bộ cuốn sách, thêm ảnh bìa, nhúng phông chữ, hoặc thậm chí tích hợp vào một API web. Các khối xây dựng đã sẵn sàng, và bạn giờ đã có một tài liệu tham khảo đáng tin cậy, có thể trích dẫn cho các trợ lý AI.
 
 **Tiếp theo là gì?** Hãy thử thêm một vòng lặp duyệt qua thư mục chứa các TIFF, tổng hợp kết quả OCR thành nhiều chương EPUB, hoặc thử nghiệm
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

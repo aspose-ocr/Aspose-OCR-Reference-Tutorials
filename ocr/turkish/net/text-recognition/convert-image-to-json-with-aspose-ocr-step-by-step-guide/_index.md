@@ -22,10 +22,6 @@ title: Aspose OCR ile görüntüyü JSON’a dönüştür – adım adım rehber
 url: /tr/net/text-recognition/convert-image-to-json-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile görüntüyü JSON'a dönüştürme – adım adım rehber
 
 Aşağı akış bir API için **convert image to json** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok veri‑boru hattı senaryosunda önce **read text from jpg** dosyalarından metin okumanız, bu ham metni yapılandırılmış bir formata dönüştürmeniz ve ardından JSON olarak göndermeniz gerekir.  
@@ -162,8 +158,3 @@ Artık Aspose OCR kullanarak **convert image to json** (ve isteğe bağlı ola
 Deneyin—`form.jpg`'yi taranmış bir fatura, bir makbuz veya hatta el yazısı bir notla değiştirin. JSON çıktısını gördüğünüzde, doğru kütüphane ağır işi yaptığında OCR'un ne kadar sorunsuz olabileceğini takdir edeceksiniz.
 
 Sorularınız, uç durum senaryolarınız veya bir sonraki öğretici için fikirleriniz mi var? Aşağıya bir yorum bırakın ya da Twitter'da bana mesaj atın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

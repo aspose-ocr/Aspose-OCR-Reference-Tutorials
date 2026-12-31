@@ -30,10 +30,6 @@ title: 如何在 Python 中对发票图像进行 OCR 并提升识别准确率
 url: /zh/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中对发票图片进行 OCR 并提升 OCR 准确率
 
 如果你需要在 Python 项目中 **ocr invoice image**，本指南提供了一个完整、可直接运行的解决方案。通过附加轻量级的 AI 后处理器，你可以在不支付云服务费用的情况下 **improve OCR accuracy**，这得益于 **free AI resources**。  
@@ -56,7 +52,7 @@ url: /zh/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Aspose OCR for Python 通过 PyPI 分发。使用 pip 同时安装它和 `torch`（AI 模型所需）：
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` 的 wheel 会自动选择仅 CPU 的构建，这与我们的 `gpu_layers=0` 设置相匹配。无需 GPU 驱动，保持轻量并完全兼容 **free AI resources**‑friendly。
@@ -228,17 +224,9 @@ Total Amount: $1,250.00
 
 祝编码愉快，享受发票处理可靠性的提升！  
 
-![Diagram of OCR invoice image processing pipeline with AI post‑processor](placeholder.png){: .center-image alt="展示 OCR 发票图片处理流水线及 AI 后处理器的示意图"}
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [How to recognize text from image python with Aspose OCR](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: How to Extract Text from an Image with an OCR Engine in](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

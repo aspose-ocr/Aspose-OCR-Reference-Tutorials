@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: HuggingFace 모델 파이썬을 다운로드하고 이미지에서 텍스트를 추출하는 방법을 배우면서 Aspose OCR Cloud를
   사용해 OCR 정확도를 향상시키는 파이썬을 학습하세요.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python
@@ -22,10 +22,6 @@ tags:
 title: huggingface 모델 파이썬 다운로드 – 단계별 OCR 부스트 가이드
 url: /ko/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download huggingface model python – 완전 OCR 향상 튜토리얼
 
@@ -182,8 +178,3 @@ We’ve just walked through a complete, end‑to‑end example that shows you ho
 What’s next? Try swapping in a different HuggingFace model, experiment with other language packs, or feed the cleaned text into a downstream NLP pipeline (e.g., entity extraction for invoice line items). The sky’s the limit, and the foundation you just built is solid.
 
 Got questions or a tricky image that still trips the OCR? Drop a comment below, and let’s troubleshoot together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

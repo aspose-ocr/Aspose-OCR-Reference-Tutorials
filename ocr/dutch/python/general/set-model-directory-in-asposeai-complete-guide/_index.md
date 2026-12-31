@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Stel de modelmap in en download modellen automatisch met AsposeAI. Leer
   hoe je modellen efficiënt kunt cachen in slechts een paar stappen.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -45,10 +45,6 @@ tags:
 title: Modelmap instellen in AsposeAI – Complete gids
 url: /nl/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Modelmap instellen in AsposeAI – Complete gids
 
@@ -250,8 +246,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je een licentie instelt en de Aspose.OCR‑licentie verifieert in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Aantal threads instellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [Hoe je een drempelwaarde instelt in OCR‑afbeeldingsherkenning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

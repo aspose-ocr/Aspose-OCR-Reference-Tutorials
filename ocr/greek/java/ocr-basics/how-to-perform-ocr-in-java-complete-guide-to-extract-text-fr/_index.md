@@ -48,10 +48,6 @@ title: Πώς να εκτελέσετε OCR σε Java – Πλήρης οδηγ�
 url: /el/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εκτελέσετε OCR σε Java – Πλήρης Οδηγός για την Εξαγωγή Κειμένου από Εικόνες
 
 Έχετε αναρωτηθεί ποτέ **πώς να εκτελέσετε OCR** σε μια φωτογραφία που τραβήξατε με το τηλέφωνό σας; Δεν είστε ο μόνος. Είτε δημιουργείτε μια εφαρμογή σάρωσης αποδείξεων είτε απλώς χρειάζεστε να εξάγετε κείμενο από ένα σαρωμένο PDF, **πώς να εκτελέσετε OCR** σε Java είναι μια δεξιότητα που αποδίδει γρήγορα. Σε αυτόν τον οδηγό θα περάσουμε από ένα πρακτικό παράδειγμα που **εξάγει κείμενο από αρχεία εικόνας**, **μετατρέπει εικόνα σε κείμενο**, και ακόμη δείχνει πώς να **διαβάσετε κείμενο από jpg** με λίγες μόνο γραμμές κώδικα.
@@ -240,8 +236,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Πώς να OCR Κείμενο Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

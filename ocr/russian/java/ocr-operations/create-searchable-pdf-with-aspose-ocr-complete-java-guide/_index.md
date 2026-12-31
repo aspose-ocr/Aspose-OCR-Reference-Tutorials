@@ -57,10 +57,6 @@ title: Создание PDF с возможностью поиска с помо
 url: /ru/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF с помощью Aspose OCR – Полное руководство на Java
 
 Когда‑нибудь вам нужно было **create searchable PDF** из отсканированного чека, но вы не знали, какая библиотека справится с этим? Вы не одиноки — многие разработчики сталкиваются с тем же, когда пытаются превратить обычное изображение в PDF, по которому действительно можно искать.  
@@ -256,9 +252,6 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 
 Есть дополнительные вопросы о **aspose ocr pdf** или хотите более глубокий обзор настройки PDF? Оставьте комментарий, и счастливого кодинга!  
 
-![пример создания поискового pdf example](https://example.com/images/create-searchable-pdf.png "Скриншот, показывающий поисковый PDF, сгенерированный Aspose OCR")
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -266,8 +259,3 @@ engine.getPdfExportSettings().setImageQuality(80); // 0‑100
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

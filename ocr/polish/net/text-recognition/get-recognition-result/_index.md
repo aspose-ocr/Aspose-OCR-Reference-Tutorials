@@ -49,10 +49,6 @@ url: /pl/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET
 
 ## Wprowadzenie
@@ -188,20 +184,12 @@ W tym przewodniku omówiliśmy **jak wyodrębnić tekst z obrazu** przy użyciu 
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-12  
+**Testowano z:** Aspose.OCR 23.12 for .NET  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnij tekst z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/net/ocr-optimization/)
 - [Wyodrębnij tekst z obrazów – ustawienia OCR z Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

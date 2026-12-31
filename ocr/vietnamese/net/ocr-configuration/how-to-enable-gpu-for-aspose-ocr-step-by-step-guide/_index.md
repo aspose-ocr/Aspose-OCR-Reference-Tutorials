@@ -60,10 +60,6 @@ title: Cách bật GPU cho Aspose OCR – hướng dẫn đầy đủ
 url: /vi/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU cho Aspose OCR – hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách bật GPU** khi sử dụng Aspose OCR chưa? Bạn không phải là người duy nhất—các nhà phát triển phải xử lý khối lượng tài liệu khổng lồ thường gặp rào cản hiệu năng vì engine OCR bị kẹt ở CPU. Tin tốt là gì? Bật tăng tốc GPU khá đơn giản và có thể giảm vài giây cho mỗi trang. Trong hướng dẫn này chúng tôi sẽ chỉ cho bạn **cách bật GPU**, chạy **xử lý OCR hàng loạt**, trích xuất văn bản đã nhận dạng, và thậm chí chọn thiết bị GPU phù hợp. Khi kết thúc, bạn sẽ biết **cách sử dụng Aspose** để trích xuất văn bản OCR nhanh như chớp.
@@ -307,18 +303,12 @@ A: Có, bạn có thể đặt `ocrEngine.Language = Language.English | Language
 **Q: Kích thước ảnh tối đa mà GPU có thể xử lý là bao nhiêu?**  
 A: Engine truyền dữ liệu ảnh theo luồng, vì vậy bạn có thể xử lý ảnh lên tới 10.000 × 10.000 pixel mà không làm cạn bộ nhớ GPU, mặc dù hiệu năng có thể thay đổi.
 
-**Last Updated:** 2026-09-08  
-**Tested with:** Aspose.OCR 23.10 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-08  
+**Kiểm tra với:** Aspose.OCR 23.10 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Cách sử dụng OCR trong C để trích xuất văn bản từ ảnh với tăng tốc GPU](/ocr/net/ocr-optimization/how-to-use-ocr-in-c-extract-text-from-images-with-gpu-accele/)
 - [Trích xuất văn bản từ ảnh với Aspose OCR GPU C Guide](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Xóa nền OCR với Aspose OCR Hướng dẫn GPU hoàn chỉnh](/ocr/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Jak spustit OCR na souboru PNG a extrahovat text z obrázku pomocí vlastního
   slovníku pro zlepšení přesnosti OCR. Naučte se rychle načíst obrázek pro OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Jak spustit OCR – Extrahovat text z obrázku v Pythonu
 url: /cs/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak spustit OCR – Extrahovat text z obrázku v Pythonu
 
@@ -249,8 +245,3 @@ Pokud vás zajímají pokročilejší témata, podívejte se na tutoriály o **n
 Zkuste vyměnit `invoice_terms.txt` za seznam lékařské terminologie, přidejte řecké znaky nebo dejte engine nízké rozlišení fotografie, abyste viděli, jak daleko může přesnost sahat. Čím více budete experimentovat, tím lépe pochopíte kompromisy mezi předzpracováním, vlastními slovníky a nastavením engine.
 
 Šťastné programování a ať jsou vaše OCR výsledky vždy ostré!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

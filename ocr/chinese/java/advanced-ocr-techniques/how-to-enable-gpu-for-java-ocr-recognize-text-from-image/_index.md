@@ -48,10 +48,6 @@ title: 如何为 Java OCR 启用 GPU – 从图像识别文本
 url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何为 Java OCR 启用 GPU – 从图像识别文本
 
 是否曾经想过在 Java 中进行 OCR 时 **如何启用 GPU**？你并不孤单——许多开发者在处理大型高分辨率文档（如发票）时会遇到性能瓶颈。好消息是？使用 Aspose OCR，你只需切换一个开关，就能让显卡承担繁重的工作。在本教程中，我们将演示一个 **java ocr example**，加载图像、启用 GPU 处理，并快速提取发票中的文本。
@@ -245,8 +241,6 @@ public class GpuOcrDemo {
 
 ---
 
-![Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "how to enable gpu for Java OCR")
-
 [Diagram showing GPU‑accelerated OCR pipeline – how to enable GPU for Java OCR](https://example.com/images/gpu-ocr-pipeline.png "how to enable gpu for Java OCR")
 
 ---
@@ -270,20 +264,12 @@ public class GpuOcrDemo {
 
 ---
 
-**Last Updated:** 2026-10-19  
-**Tested with:** Aspose.OCR 24.11 for Java  
-**Author:** Aspose
+**最后更新：** 2026-10-19  
+**测试环境：** Aspose.OCR 24.11 for Java  
+**作者：** Aspose
 
 ## 相关教程
 
 - [提取图像文本 Java 完整 OCR 指南](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [使用 Aspose OCR Java 快速指南提取图像文本](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [如何使用 Aspose.OCR for Java 从 URL 提取图像文本](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

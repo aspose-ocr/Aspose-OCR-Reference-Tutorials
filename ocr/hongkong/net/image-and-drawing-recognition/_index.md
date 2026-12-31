@@ -8,10 +8,6 @@ url: /zh-hant/net/image-and-drawing-recognition/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR .NET 從圖像提取文字
 
 ## 簡介
@@ -103,10 +99,3 @@ A: 不需要，單一 Aspose.OCR 授權即可涵蓋所有支援的 .NET 平台�
 **最後更新：** 2025-12-17  
 **測試環境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte prohledávatelný PDF z TIF – Převod obrázku na PDF, přid�
 url: /cs/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z TIF – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenované faktury, ale nebyli jste si jisti, jak zachovat text prohledávatelný a metadata souboru úhledná? Nejste v tom sami. V mnoha automatizačních projektech musí být PDF jak strojově čitelné, tak správně označené informacemi jako název, autor a prahové hodnoty důvěry.
@@ -192,8 +188,3 @@ Spusťte program (`dotnet run` nebo stiskněte **F5** ve Visual Studiu) a uvidí
 Všechny tyto rozšíření staví na základním vzoru, který jsme právě probrali: **vytvořit prohledávatelné PDF**, **převést obrázek na PDF** a **přidat metadata PDF**.
 
 *Šťastné programování! Pokud narazíte na potíže, zanechte komentář níže nebo se podívejte do dokumentace Aspose.OCR pro nejnovější aktualizace API.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

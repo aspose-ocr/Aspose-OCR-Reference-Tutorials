@@ -34,10 +34,6 @@ title: ดาวน์โหลดทรัพยากรและแพ็ค�
 url: /th/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดาวน์โหลดทรัพยากรทั้งหมดและแพ็คเกจภาษาใน C# – คู่มือเต็ม
 
 หากคุณต้องการ **download all resources** สำหรับไลบรารีที่ทำงานกับข้อมูลภาษา คู่มือนี้จะแสดงวิธีทำใน C# อย่างละเอียด ไม่ว่าคุณจะต้องการ **download a language pack** สำหรับ OCR ตั้งค่า **auto download resources** หรือดึงไฟล์เฉพาะ ขั้นตอนต่อไปนี้ครอบคลุมทุกสถานการณ์
@@ -270,8 +266,3 @@ OCR result: The quick brown fox jumps over the lazy dog.
 - [ดาวน์โหลดโมเดลภาษาของ OCR ใน C# ด้วย Aspose – คู่มือเต็ม](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [วิธีตรวจสอบการสนับสนุนภาษาของ OCR ใน C# – คู่มือเต็ม](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [สกัดข้อความจากภาพด้วย C# พร้อมเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

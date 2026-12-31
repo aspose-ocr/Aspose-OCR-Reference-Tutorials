@@ -23,10 +23,6 @@ title: Cách cải thiện OCR với Aspose OCR – Hướng dẫn đầy đủ 
 url: /vi/net/ocr-optimization/how-to-improve-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cải Thiện OCR với Aspose OCR – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách cải thiện OCR** khi engine liên tục đọc sai thuật ngữ y tế hoặc mã sản phẩm chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, mô hình mặc định không nhận ra các từ chuyên ngành, dẫn đến việc giảm đáng kể **độ chính xác OCR**.  
@@ -41,8 +37,6 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 - Gói NuGet Aspose.OCR cho .NET (`Install-Package Aspose.OCR`)
 - Một hình ảnh mẫu (ví dụ, `medical_form.png`) chứa thuật ngữ chuyên ngành
 - Visual Studio, VS Code, hoặc bất kỳ trình soạn thảo nào bạn thích
-
-![ví dụ cải thiện OCR](https://example.com/placeholder.png "ví dụ cải thiện OCR – từ điển tùy chỉnh đang hoạt động")
 
 *Văn bản thay thế hình ảnh: “ví dụ cải thiện OCR hiển thị cách sử dụng từ điển tùy chỉnh trong Aspose OCR.”*
 
@@ -250,8 +244,3 @@ Chạy chương trình này trên một hình ảnh đã được chuẩn bị �
 Bây giờ bạn đã có câu trả lời cụ thể cho **cách cải thiện OCR** bằng tính năng từ điển tùy chỉnh của Aspose OCR. Bằng cách cung cấp cho engine từ vựng thiếu, bạn **cải thiện độ chính xác OCR** mà không cần thay đổi engine hay trả phí dịch vụ đám mây.  
 
 Hãy thử trên bộ dữ liệu của bạn—thay thế các thuật ngữ y tế bằng thuật ngữ pháp lý, mã SKU sản phẩm, hoặc bất kỳ từ vựng chuyên ngành nào bạn cần. Mẫu tương tự áp dụng, và bạn sẽ thấy ngay lập tức
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

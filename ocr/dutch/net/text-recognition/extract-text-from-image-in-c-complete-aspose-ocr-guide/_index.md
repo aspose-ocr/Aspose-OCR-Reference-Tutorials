@@ -23,10 +23,6 @@ title: Tekst extraheren uit afbeelding in C# – Complete Aspose OCR-gids
 url: /nl/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren – Complete Aspose OCR-gids
 
 Heb je ooit **tekst uit een afbeelding moeten extraheren** maar wist je niet waar te beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen die muur aan bij het werken met gescande PDF's, multi‑page TIFF's of foto‑gebaseerde bonnen. Het goede nieuws is dat je met Aspose OCR **gescande documenttekst kunt converteren** in slechts een handvol regels C#.
@@ -151,8 +147,6 @@ Je hebt nu **tekst uit afbeelding geëxtraheerd** en effectief **gescande docume
 Hieronder staat een eenvoudige stroomdiagram die het proces illustreert.  
 *Alt‑tekst:* “Diagram dat laat zien hoe tekst uit afbeelding te extraheren met Aspose OCR batch processing in C#”.
 
-![OCR Flow Diagram](placeholder-image-url.png)
-
 *(Als je deze tutorial op een statische site publiceert, vervang dan de placeholder door een echte SVG of PNG.)*
 
 ## Veelgestelde vragen
@@ -245,8 +239,3 @@ We hebben zojuist een praktische manier gedemonstreerd om **tekst uit afbeelding
 Voel je vrij om te experimenteren: probeer verschillende talen, schakel over naar JSON‑output, of integreer deze logica in een web‑API die uploads on‑the‑fly verwerkt. Het kernpatroon blijft hetzelfde—laden, herkennen, accumuleren en opslaan.
 
 Heb je meer vragen over OCR, Aspose‑licenties, of het verwerken van enorme documentbatches? Laat een reactie achter of bekijk de officiële documentatie van Aspose voor diepere duiken. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

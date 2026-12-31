@@ -54,10 +54,6 @@ title: जावा में OCR टेक्स्ट पढ़ें – स�
 url: /hi/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OCR टेक्स्ट पढ़ें – समानांतर इमेज प्रोसेसिंग के लिए पूर्ण गाइड
 
 क्या आपको कभी फ़ोटो से भरे फ़ोल्डर से **OCR टेक्स्ट पढ़ने** की ज़रूरत पड़ी, लेकिन प्रक्रिया बहुत धीमी लगती थी? आप अकेले नहीं हैं जो यह सोचते हैं कि Java एक साथ दर्जनों चित्रों को संभाल सकता है या नहीं। अच्छी खबर? Aspose OCR के साथ आप **छवियों से टेक्स्ट निकाल सकते हैं**, **छवियों को टेक्स्ट में बदल सकते हैं**, और कुछ ही कोड लाइनों से **समानांतर OCR प्रोसेसिंग** भी शुरू कर सकते हैं।  
@@ -313,8 +309,3 @@ public class BatchOcrDemo {
 - [छवियों से टेक्स्ट निकालें – Aspose.OCR for Java के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: استخراج النص من الصورة – دليل كامل لتقن�
 url: /ar/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة – دليل OCR كامل بلغة C#
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن النتائج كانت مليئة بالأخطاء؟ ربما كانت الصورة مهتزة قليلاً، الخلفية صاخبة، أو النص مائلًا قليلًا. في تجربتي، تلك العيوب الصغيرة هي أكبر المذنبين وراء نتائج OCR الضعيفة. الخبر السار؟ مع بضع خطوات معالجة مسبقة—مثل تطبيق تقليل الضوضاء وتصحيح الميل—يمكنك تحسين **دقة OCR** بشكل كبير دون تعديل سطر واحد من كود التعرف.
@@ -250,8 +246,3 @@ class Program
 هل لديك أسئلة أو لاحظت حالة خاصة غريبة؟ اترك تعليقًا أدناه؛ يسعدني مساعدتك في تحسين سير العمل. ترميز سعيد، ولتكن OCR دائمًا واضحة كالكريستال!
 
 ![مخطط يوضح خط أنابيب معالجة OCR مسبقًا – استخراج النص من الصورة بعد تقليل الضوضاء، والحد العتبي التكيفي، وتصحيح الميل](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

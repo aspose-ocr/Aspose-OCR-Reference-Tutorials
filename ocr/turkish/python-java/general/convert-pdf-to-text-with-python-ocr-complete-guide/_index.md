@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR kullanarak PDF'yi metne dönüştürün. PDF'den metin çıkarmayı,
   toplu OCR işleme yapmayı ve birkaç kolay adımda OCR için PDF yüklemeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -55,10 +55,6 @@ title: Python OCR ile PDF'yi Metne Dönüştür – Tam Kılavuz
 url: /tr/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'yi Python OCR ile Metne Dönüştür – Tam Kılavuz
 
 Hiç **convert PDF to text** yaparken zorlanmadan merak ettiniz mi? Belki taranmış sözleşmeler, faturalar veya araştırma makaleleri yığınına sahipsiniz ve indeksleme ya da analiz için düz‑metin sürümüne ihtiyacınız var. İyi haber şu ki, birkaç satır Python kodu bu işi sizin için halledebilir.
@@ -73,8 +69,6 @@ Bu öğreticide, sadece **convert pdf to text** yapmakla kalmayıp, aynı zamand
 - Büyük dosyalar, şifreli PDF'ler ve karışık dil belgeleri gibi yaygın kenar durumlarını ele alın.  
 
 Ağır GUI araçları yok, manuel kopyalama yok—sadece CI boru hattına veya bir masaüstü yardımcı programına ekleyebileceğiniz saf kod.
-
-![Python OCR ile PDF'yi Metne Dönüştür](https://example.com/images/convert-pdf-to-text.png "Python OCR ile PDF'yi Metne Dönüştür")
 
 ## Önkoşullar
 
@@ -273,8 +267,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

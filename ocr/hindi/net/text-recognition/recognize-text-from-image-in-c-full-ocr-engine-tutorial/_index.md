@@ -29,10 +29,6 @@ title: C# में इमेज से टेक्स्ट पहचाने
 url: /hi/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में इमेज से टेक्स्ट पहचानें – पूर्ण OCR इंजन ट्यूटोरियल
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सा C# लाइब्रेरी चुनें? आप अकेले नहीं हैं—डेवलपर्स लगातार स्कैन किए हुए रसीदों, स्क्रीनशॉट्स या हाथ से लिखे नोट्स को सर्चेबल टेक्स्ट में बदलने के साथ जूझते रहते हैं। अच्छी खबर? एक आधुनिक **OCR engine C#** के साथ आप यह कुछ ही लाइनों में कर सकते हैं, और फिर **इमेज को JSON में बदलें** या **इमेज को XML में बदलें** डाउनस्ट्रीम प्रोसेसिंग के लिए।
@@ -255,8 +251,3 @@ Total: $1,234.56
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

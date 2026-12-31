@@ -59,10 +59,6 @@ title: Распознавание текста на изображениях с 
 url: /ru/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # распознавание текста с изображений – Aspose OCR Java Parallel Batch Tutorial
 
 Когда‑нибудь задумывались, как **распознавать текст с изображений** так, чтобы UI не «зависал»? Возможно, у вас есть папка, полная сканов, скриншотов или даже смесь PNG и JPEG файлов, и вам нужен текст как можно быстрее. Хорошая новость: с Aspose OCR для Java вы можете запустить многопоточный пакет, который **извлекает текст из png** (и других форматов), пока вы наслаждаетесь чашкой кофе.
@@ -322,8 +318,3 @@ public class ParallelBatchDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

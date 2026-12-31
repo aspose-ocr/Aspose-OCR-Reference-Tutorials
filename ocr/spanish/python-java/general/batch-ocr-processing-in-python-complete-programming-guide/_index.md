@@ -45,10 +45,6 @@ title: Procesamiento por lotes de OCR en Python – Guía completa de programaci
 url: /es/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento por lotes de OCR en Python – Guía completa de programación
 
 ¿Alguna vez necesitaste **procesamiento por lotes de OCR** pero no sabías cómo ejecutarlo de manera eficiente en docenas de páginas escaneadas? No eres el único: los desarrolladores a menudo se topan con un obstáculo al intentar extraer texto de un lote de imágenes sin saturar su CPU.  
@@ -227,8 +223,6 @@ Ejecuta el script con `python batch_ocr.py` y observa cómo la terminal se llena
 
 ## Visión general visual
 
-![Diagrama de flujo del procesamiento por lotes de OCR](image-placeholder.png "Diagrama que ilustra los pasos del procesamiento por lotes de OCR")
-
 *Texto alternativo de la imagen:* *Diagrama de flujo del procesamiento por lotes de OCR que muestra la creación de la lista de archivos, la ejecución paralela de OCR y la summarización de resultados.*
 
 ---
@@ -251,11 +245,5 @@ Ya sea que estés digitalizando archivos, construyendo una aplicación de escane
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να κάνετε OCR σε PDF και να το κάνετε αν�
 url: /el/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να κάνετε OCR PDF και να το κάνετε Αναζητήσιμο – Οδηγός Python
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR PDF** αρχεία χωρίς να ξοδέψετε μια περιουσία σε εμπορικό λογισμικό; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να μετατρέψουν ένα σαρωμένο συμβόλαιο, ένα τιμολόγιο ή οποιοδήποτε PDF βασισμένο σε εικόνα σε ένα αναζητήσιμο έγγραφο. Τα καλά νέα; Με μερικές γραμμές Python και Aspose OCR μπορείτε να μετατρέψετε σαρωμένα PDF, να εξάγετε κείμενο PDF και τελικά να κάνετε το PDF αναζητήσιμο σε λίγα λεπτά.
@@ -55,7 +51,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Μόλις εγκατασταθεί το πακέτο, μπορείτε να ξεκινήσετε να γράφετε το script.
@@ -204,10 +200,3 @@ for src in glob.glob("scans/*.pdf"):
 Έχετε περισσότερες ερωτήσεις σχετικά με **ocr scanned pdf python** ή χρειάζεστε βοήθεια για την αντιμετώπιση μιας δύσκολης σάρωσης; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="πώς να κάνετε OCR PDF παράδειγμα"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

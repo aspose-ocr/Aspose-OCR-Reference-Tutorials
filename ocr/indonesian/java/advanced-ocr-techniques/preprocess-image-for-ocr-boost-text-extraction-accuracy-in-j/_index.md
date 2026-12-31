@@ -25,10 +25,6 @@ title: Pra-pemrosesan Gambar untuk OCR – Tingkatkan Akurasi Ekstraksi Teks di 
 url: /id/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑pemrosesan Gambar untuk OCR – Panduan Java Lengkap
 
 Pernah mencoba **preprocess image for OCR** dan masih mendapatkan output yang berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata, pemindaian mentah atau foto smartphone mengandung kemiringan, noise, atau kontras rendah yang mengacaukan bahkan mesin pengenalan paling pintar. Kabar baik? Pipeline pra‑pemrosesan singkat—de‑skew, denoise, binarize—dapat secara dramatis **meningkatkan akurasi OCR pra‑pemrosesan**.
@@ -217,8 +213,3 @@ Dengan menguasai alur kerja **preprocess image for OCR**, Anda akan menemukan ba
 ---
 
 *Siap meningkatkan pipeline OCR Anda? Ambil kode, sesuaikan filter, dan saksikan akurasi meningkat. Jika mengalami kendala, tinggalkan komentar di bawah—selamat coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

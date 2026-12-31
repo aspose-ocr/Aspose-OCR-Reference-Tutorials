@@ -21,10 +21,6 @@ title: Extrahování textu z PDF pomocí OCR – Kompletní průvodce Pythonem
 url: /cs/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z PDF pomocí OCR – Kompletní průvodce v Pythonu
 
 Už jste někdy potřebovali **extrahovat text z PDF**, ale soubor je jen naskenovaný obrázek? Nejste v tom jediní. V mnoha reálných projektech jsou PDF, která dostáváte, pouze obrázky, takže jednoduché volání „read PDF“ nic nevrátí. Zde přichází OCR a dnes vám ukážeme přesně **jak extrahovat text z PDF** pomocí Aspose OCR pro Python.
@@ -41,8 +37,6 @@ Proč je to důležité? Protože skóre důvěry vám umožní automaticky filt
 
 ---
 
-![Extrahování textu z PDF pomocí Aspose OCR](https://example.com/placeholder-image.jpg "extrahování textu z pdf")
-
 *Popisek obrázku: “extrahování textu z pdf pomocí Aspose OCR engine v Pythonu”*
 
 ## Krok 1 – Instalace a import Aspose OCR
@@ -50,7 +44,7 @@ Proč je to důležité? Protože skóre důvěry vám umožní automaticky filt
 Než spustíte jakýkoli kód, potřebujete knihovnu. Aspose OCR je distribuována jako čistý Python‑wheel, takže stačí jediný příkaz `pip`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Nyní importujte modul. Import může vypadat neobvykle (`aspose.ocr as aocr`), ale udržuje jmenný prostor přehledný.
@@ -203,7 +197,7 @@ Spuštěním tohoto skriptu se vypíše vzorové slovo s jeho důvěrou a celkov
 |----------|--------|
 | *Co když je mé PDF chráněno heslem?* | Zavolejte `ocr_engine.load_image("file.pdf", password="secret")`. Engine dešifruje před rasterizací. |
 | *Mohu zpracovávat více PDF najednou?* | Rozhodně. Zabalte volání `extract_words` do smyčky přes seznam cest k souborům. |
-| *Potřebuji instalovat další jazykové balíčky?* | Pro ne‑anglická PDF nainstalujte příslušný jazykový balíček (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Potřebuji instalovat další jazykové balíčky?* | Pro ne‑anglická PDF nainstalujte příslušný jazykový balíček (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Jak zlepšit nízké skóre důvěry?* | Před načtením PDF předzpracujte stránky (zvyšte DPI, aplikujte binarizaci) nebo povolte `ocr_engine.image_preprocessing = True`. |
 
 ## Další kroky – Co dál po základním extrahování
@@ -224,8 +218,3 @@ Každé z těchto rozšíření staví na stejném základním kódu, který jsm
 Prošli jsme kompletním, end‑to‑end řešením, které vám umožní **extrahovat text z PDF** pomocí Aspose OCR v Pythonu. Načtením PDF pro OCR, provedením strukturovaného rozpoznání a iterací přes stránky, bloky, řádky a slova získáte nejen surový text, ale i skóre důvěry pro každé slovo – klíčové pro kontrolu kvality.  
 
 Neváhejte skript upravit, přidat předzpracování nebo jej zapojit do většího workflow pro zpracování dokumentů. Pokud narazíte na problémy, zanechte komentář níže; šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

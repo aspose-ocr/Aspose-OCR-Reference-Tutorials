@@ -46,10 +46,6 @@ title: 使用 Aspose AI 对图像进行 OCR – 完整 Python 指南
 url: /zh/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 对图像执行 OCR – 完整 Python 教程
 
 是否曾想过在不需要处理大量库的情况下 **对图像文件执行 OCR**？在我的经验中，痛点通常是要同时管理原始 OCR 引擎并清理嘈杂的输出。幸运的是，Aspose OCR for Python 搭配其 AI 后处理器，使整个流程轻而易举。
@@ -75,7 +71,7 @@ url: /zh/python/general/perform-ocr-on-image-with-aspose-ai-full-python-guide/
 - Python 3.8 或更高（代码使用类型提示，但不是必需的）。  
 - 通过 `pip` 安装 `aspose-ocr` 和 `aspose-ai` 包。  
   ```bash
-  pip install aspose-ocr aspose-ai
+  pip install aspose-ocr-python-net aspose-ai
   ```  
 - 将一张示例图像（PNG、JPG 或 TIFF）放在可引用的位置，例如 `sample_invoice.png`。  
 - （可选）如果想要 **GPU 加速**，需要一块支持 CUDA 的 GPU 以及相应的驱动。
@@ -260,17 +256,9 @@ python perform_ocr_on_image.py
 
 ## 结论
 
-
 ## 接下来应该学习什么？
-
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

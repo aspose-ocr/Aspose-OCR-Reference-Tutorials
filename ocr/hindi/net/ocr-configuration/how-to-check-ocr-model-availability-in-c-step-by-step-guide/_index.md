@@ -23,10 +23,6 @@ title: C# में OCR मॉडल की उपलब्धता कैस�
 url: /hi/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR मॉडल उपलब्धता कैसे जांचें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **OCR कैसे जांचें** मॉडल उपलब्धता को स्कैन चलाने से पहले जांचना? शायद आप एक बहुभाषी ऐप बना रहे हैं और आप नहीं चाहते कि उपयोगकर्ता को रनटाइम पर बड़े डाउनलोड का इंतज़ार करना पड़े। अच्छी खबर यह है कि Aspose.OCR स्थानीय कैश की जाँच करना और आवश्यकता पड़ने पर स्वचालित रूप से डाउनलोड ट्रिगर करना आसान बनाता है।  
@@ -204,8 +200,3 @@ Downloading Hindi OCR model…
 ---
 
 *कोडिंग का आनंद लें! यदि कुछ स्पष्ट नहीं है, तो नीचे टिप्पणी छोड़ें और हम मिलकर इसे सुलझाएंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

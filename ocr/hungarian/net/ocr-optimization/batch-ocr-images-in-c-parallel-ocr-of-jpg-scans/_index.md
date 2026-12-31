@@ -25,10 +25,6 @@ title: Kötegelt OCR képek C#-ban – JPG szkennelések párhuzamos OCR-e
 url: /hu/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömeges OCR képek C#‑ban – Párhuzamos OCR JPG szkennelése
 
 Szükséged volt már **tömeges OCR képek** feldolgozására, de nem tudtad, hogyan skálázd a munkát több fájlra? Nem vagy egyedül — a fejlesztők gyakran akadnak el, amikor egyesével próbálják kiolvasni a szöveget a szkennekről. A jó hír, hogy az Aspose OCR‑val **kivonhatod a szöveget jpg** fájlokból, **kiolvashatod a szöveget a szkennekről**, és **párhuzamosan feldolgozhatod a képek listáját** néhány C#‑s sorral.
@@ -214,10 +210,3 @@ Bemutattuk, hogyan lehet egy tiszta **tömeges OCR képek** munkafolyamatot megv
 Készen állsz a következő lépésre? Próbáld ki a nyelv francia változatát, adj hozzá PDF‑kép konvertálást, vagy tárold az OCR‑szöveget egy adatbázisban. A minta ugyanaz marad: egyszer inicializálod, egy listát adsz át, és hagyod, hogy az Aspose a nehéz munkát párhuzamosan végezze.
 
 Van kérdésed, vagy szeretnél saját trükköket megosztani? Írj egy megjegyzést alul, és jó kódolást!
-
-![Batch OCR images processing flow](https://example.com/placeholder.png "Diagram illustrating batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

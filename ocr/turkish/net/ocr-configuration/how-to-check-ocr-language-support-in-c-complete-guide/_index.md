@@ -86,10 +86,6 @@ title: C#'de OCR dil desteğini kontrol edin – Adım adım rehber
 url: /tr/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR dil desteğini kontrol et – Tam rehber
 
 Gerçek dünya projelerinin çoğunda OCR motoru, taranmış görüntüleri aranabilir metne dönüştürerek arka planda çalışır. Bir çözümü dağıtmadan önce, özelliğin çalışma zamanında asla başarısız olmaması için **OCR dilini kontrol et** modüllerine güvenilir bir yol gerekir. Bu rehber, adım adım, Aspose.OCR ile C#'ta OCR dil desteğini nasıl kontrol edeceğinizi, doğrulamanın neden önemli olduğunu ve gerekli dil paketinin eksik olduğunda nasıl tepki vereceğinizi gösterir.
@@ -268,11 +264,6 @@ Kodlamaktan keyif alın, ve OCR'nuz her zaman doğru karakterleri okusun!
 **Test Edilen:** Aspose.OCR 24.10 for .NET  
 **Yazar:** Aspose  
 
-
-
-
-
-
 ```csharp
 // FullDemo.cs – complete, runnable example
 using System;
@@ -336,11 +327,3 @@ Press any key to exit...
 - [Aspose.OCR kullanarak dil seçimiyle C#'ta görüntü metni çıkarma](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose Ocr'da Lisans Uygulama Adım Adım C Rehberi](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Aspose Ocr için GPU'yu Etkinleştirme Adım Adım Rehberi](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

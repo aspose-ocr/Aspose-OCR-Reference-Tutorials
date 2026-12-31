@@ -25,10 +25,6 @@ title: Przetwarzanie obrazu przed OCR – zwiększ dokładność dzięki Aspose 
 url: /pl/net/ocr-optimization/preprocess-image-for-ocr-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie obrazu pod OCR – Kompletny samouczek C#
 
 Kiedykolwiek potrzebowałeś **przetworzyć obraz pod OCR**, ale nie byłeś pewien, które filtry naprawdę robią różnicę? Nie jesteś sam — zeskanowane strony są często pochyłe, pokryte plamkami lub po prostu szumy, co utrudnia działanie każdego silnika OCR.  
@@ -141,8 +137,6 @@ Thank you for your business!
 
 Jeśli tekst wygląda na zniekształcony, sprawdź ponownie rozdzielczość oryginalnego skanu (300 dpi to dobra podstawa) i rozważ dostosowanie siły `DenoiseFilter`.
 
-![preprocess image for OCR example](https://example.com/images/preprocess-ocr.png "preprocess image for OCR example")
-
 *Powyższy obraz ilustruje widok przed i po zastosowaniu trzech filtrów na zeskanowanej stronie.*
 
 ## Dodatkowe wskazówki, jak usuwać szumy z plików skanów
@@ -173,8 +167,3 @@ Masz teraz kompletny, gotowy do uruchomienia przykład, który **preprocess imag
 Gotowy na kolejny krok? Spróbuj przekazać wynik do zapisu CSV, wprowadzić go do indeksu wyszukiwania lub eksperymentować z innymi filtrami Aspose, takimi jak `ContrastFilter` czy `SharpenFilter`. Nie ma granic, gdy połączysz solidne przetwarzanie wstępne z potężnym silnikiem OCR.
 
 Miłego kodowania i niech Twoje skany zawsze będą wyraźne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

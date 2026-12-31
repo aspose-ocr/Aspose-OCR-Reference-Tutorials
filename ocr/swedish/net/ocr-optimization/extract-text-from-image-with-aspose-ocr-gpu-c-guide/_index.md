@@ -50,10 +50,6 @@ title: Högupplöst OCR med Aspose OCR & GPU i C#
 url: /sv/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Högupplöst OCR med Aspose OCR & GPU i C#
 
 Har du någonsin behövt **extrahera text från bild**-filer som är enorma, innehåller komplexa skript, eller helt enkelt tar evigheter att bearbeta på en CPU? Du är inte ensam—utvecklare stöter ofta på prestandagränser när de OCR‑ar högupplösta skanningar, särskilt med kinesiska tecken. Den goda nyheten är att Aspose OCR erbjuder en **high resolution ocr**‑väg som utnyttjar CUDA‑aktiverade GPU:er, vilket gör ett långsamt jobb till en nästan omedelbar operation.
@@ -239,19 +235,12 @@ Du har lärt dig hur du utför **high resolution ocr** på stora, flerspråkiga 
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-09-13  
+**Testad med:** Aspose.OCR 24.10 for .NET  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
 - [Extrahera text från bild med Aspose OCR GPU C‑guide](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/net/ocr-optimization/)
 - [Extrahera text från bilder – OCR‑inställningar med Aspose.OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

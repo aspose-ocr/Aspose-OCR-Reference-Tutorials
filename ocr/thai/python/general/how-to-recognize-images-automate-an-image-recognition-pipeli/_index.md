@@ -22,10 +22,6 @@ title: วิธีจดจำภาพ – ทำให้กระบวน�
 url: /th/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจดจำภาพ – ทำให้กระบวนการจดจำภาพเป็นอัตโนมัติ
 
 เคยสงสัย **วิธีจดจำภาพ** โดยไม่ต้องเขียนโค้ดหลายพันบรรทัดหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องประมวลผลรูปภาพหลายสิบหรือหลายร้อยรูป ข่าวดีคือ? ด้วยขั้นตอนสั้น ๆ คุณสามารถสร้าง **pipeline การจดจำภาพ** ที่ทำการแบตช์, รัน, และทำความสะอาดโดยอัตโนมัติ
@@ -238,8 +234,3 @@ free_resources()
 - เชื่อมตัวเขียน CSV เข้ากับ bucket ของคลาวด์เพื่อ **ทำให้การจดจำภาพเป็นอัตโนมัติ** ข้าม worker ที่กระจายอยู่  
 
 อย่ากลัวทดลอง, ทำให้พัง, แล้วแก้ไข—นี่คือวิธีที่คุณจะเชี่ยวชาญ pipeline การจดจำภาพอย่างแท้จริง หากเจออุปสรรคหรือมีไอเดียปรับปรุง แบ่งปันคอมเมนต์ด้านล่างได้เลย. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: GPU‑Beschleunigung für OCR in C# aktivieren – Text aus Quittungen ex
 url: /de/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU-Beschleunigung für OCR in C# aktivieren – Text aus Belegen extrahieren
 
 Haben Sie sich jemals gefragt, wie man **GPU-Beschleunigung** aktiviert, wenn man OCR auf einem Belegbild ausführt? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn ihre CPU‑gebundenen OCR‑Pipelines langsam werden, besonders bei hochauflösenden Scans.  
@@ -224,10 +220,3 @@ Jede **dieser** Ideen baut auf derselben Grundlage auf – **Bild für OCR laden
 Wir haben eine vollständige C#‑Konsolenanwendung durchgangen, die **GPU‑Beschleunigung** für Aspose.OCR **aktiviert**, **Bild für OCR lädt**, **GPU‑Gerät auswählt** und schließlich **Text aus dem Beleg extrahiert**, indem sie **Text aus Bild erkennt**. Der Code ist einsatzbereit, die Konzepte sind erklärt, und Sie **haben einen klaren Weg**, die Lösung für Stapelverarbeitung oder tiefere Datenauswertung zu erweitern.
 
 Probieren Sie es mit **Ihren eigenen** Belegen aus, passen Sie die Spracheinstellungen an und **beobachten Sie den Leistungssprung**. Wenn Sie auf Probleme stoßen, hinterlassen Sie gerne einen Kommentar – happy coding! 
-
-![Diagramm zur Aktivierung der GPU‑Beschleunigung](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

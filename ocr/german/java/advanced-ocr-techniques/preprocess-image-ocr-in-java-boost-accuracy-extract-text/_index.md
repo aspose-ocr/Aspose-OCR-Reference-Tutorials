@@ -22,10 +22,6 @@ title: Bild-OCR in Java vorverarbeiten – Genauigkeit steigern & Text extrahier
 url: /de/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild‑OCR‑Vorverarbeitung in Java – Komplettanleitung
 
 Hast du schon einmal Probleme mit der **Bild‑OCR‑Vorverarbeitung** gehabt, weil deine Scans wie ein Durcheinander aus Sprenkeln und schrägem Text aussehen? Du bist nicht allein. Die meisten Entwickler stoßen an ihre Grenzen, wenn das Rohbild verrauscht, schief oder einfach kontrastarm ist und die OCR‑Engine stattdessen Kauderwelsch ausgibt, anstatt der erwarteten Sätze.  
@@ -222,8 +218,3 @@ Wir haben gerade einen praktischen Weg gezeigt, **Bild‑OCR‑Vorverarbeitung**
 Was kommt als Nächstes? Experimentiere mit weiteren Vorverarbeitungs‑Features wie `setBinarizationThreshold` für Binärbilder oder verknüpfe mehrere Bilder zu einem Batch‑Job. Du könntest das Ergebnis zudem mit Apache Tika indexieren oder in ein Sprach‑Modell für Sentiment‑Analyse einspeisen. Sobald du die Grundlagen von **wie man OCR vorverarbeitet** beherrschst, sind deiner Kreativität keine Grenzen gesetzt.
 
 Hast du Fragen zu einem bestimmten Dateityp oder einer Sprache? Hinterlasse einen Kommentar unten – und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

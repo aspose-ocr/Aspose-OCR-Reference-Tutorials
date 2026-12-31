@@ -22,10 +22,6 @@ title: C#에서 OCR 정확도를 높이는 방법 – 완전 가이드
 url: /ko/net/ocr-optimization/how-to-improve-ocr-accuracy-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 정확도 향상 방법 – 전체 가이드
 
 텍스트가 흐릿하거나 기울어졌거나 단순히 잡음이 많은 경우 **OCR 정확도를 향상시키는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 영수증의 흔들린 사진이나 스캔된 계약서가 몇 가지 추가 단계를 거치지 않으면 종종 깨진 문자로 나타납니다.  
@@ -183,8 +179,3 @@ ocrEngine.Options.Preprocessing.Filters.Add(new BrightnessAdjustmentFilter(20));
 여기서부터는 사용자 정의 사전, 배치 처리, OCR 파이프라인을 클라우드 함수에 통합하는 등 더 고급 주제를 탐색할 수 있습니다. 자유롭게 실험해 보세요—다른 필터 조합을 시도하거나 Aspose를 다른 라이브러리로 교체하여 결과 차이를 확인해 볼 수 있습니다.
 
 **코딩 즐겁게, OCR이 항상 깨끗하게 읽히길 바랍니다!**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

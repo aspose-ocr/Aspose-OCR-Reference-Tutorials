@@ -56,10 +56,6 @@ title: 如何在 C# 中进行 OCR —— 从图像提取文本
 url: /zh/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中执行 OCR – 从图像中提取文本
 
 如果您需要在 .NET 应用程序中 **how to perform OCR**，本教程为您提供完整、可直接运行的解决方案。使用 Aspose.OCR，您可以 **extract text from image** 文件、**convert image to text**，以及 **recognize text from JPEG**，只需几行代码。
@@ -241,8 +237,3 @@ catch (Exception ex)
 - [如何在 C# 中使用 OCR – 从图像文件中提取文本](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/)
 - [使用 Aspose OCR 将图像转换为文本（C#） – 步骤指南](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [如何在 C# 中执行 OCR – 提取文本并写入 JSON](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

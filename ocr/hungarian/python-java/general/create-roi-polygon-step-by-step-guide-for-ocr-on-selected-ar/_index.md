@@ -24,10 +24,6 @@ title: ROI-polygon létrehozása – Lépésről‑lépésre útmutató a kivál
 url: /hu/python-java/general/create-roi-polygon-step-by-step-guide-for-ocr-on-selected-ar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ROI sokszög létrehozása – Teljes útmutató a kiválasztott terület OCR-hez
 
 Szükséged volt már **ROI sokszög** létrehozására, hogy csak a kép azon részén végezz OCR-t, ami tényleg érdekel? Lehet, hogy számlákat szkennelsz, és csak az összeg számít, vagy egy űrlapon csak az aláírás mezőt kell beolvasni. Ilyenkor az **ocr a kiválasztott területen** időt takarít meg és növeli a pontosságot.  
@@ -217,8 +213,3 @@ Most **ROI sokszögeket** hoztunk létre, regisztráltuk őket egy OCR motorba, 
 Próbáld ki a saját képeiddel – módosítsd a koordinátákat, adj hozzá további sokszögeket, vagy kössd össze a kimenetet egy adatbázissal. A lehetőségek korlátlanok, ha már elsajátítottad a régió‑alapú OCR‑t.  
 
 Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? Írj egy kommentet alább, és jó kódolást kívánok!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: reconocer texto de PNG usando Aspose OCR Python – aprende cómo cargar
   la imagen para OCR, convertir la imagen a texto y leer el texto de la imagen rápidamente.
-draft: false
+draft: true
 keywords:
 - recognize text from png
 - convert image to text
@@ -55,10 +55,6 @@ tags:
 title: Reconocer texto de PNG con Aspose OCR Python – Guía completa paso a paso
 url: /es/python/general/recognize-text-from-png-with-aspose-ocr-python-full-step-by/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconocer texto de png con Aspose OCR Python – Guía completa
 
@@ -274,8 +270,6 @@ Ahora dispones de un método robusto y de extremo a extremo para **reconocer tex
 
 ---
 
-![reconocer texto de png ejemplo](https://example.com/ocr-png-screenshot.png "reconocer texto de png")
-
 *La imagen muestra una ventana de terminal donde el script imprime el texto extraído de un archivo PNG.*
 
 ## ¿Qué deberías aprender a continuación?
@@ -285,8 +279,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

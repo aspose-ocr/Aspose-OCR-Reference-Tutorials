@@ -23,10 +23,6 @@ title: rozpoznat ručně psaný text v C# pomocí Aspose OCR
 url: /cs/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznání rukopisného textu v C# pomocí Aspose OCR
 
 Už jste někdy potřebovali **rozpoznat rukopisný text** z fotografie nákupního seznamu, ale výsledek vypadal jako nesmysl? Nejste v tom sami — rukopisné poznámky jsou notoricky nepořádné a většina obecných OCR nástrojů zakopává o kurzívní smyčky.  
@@ -208,8 +204,3 @@ Pokud vás zajímá zpracování dalších formátů obrázků, podívejte se na
 **Závěr:** Pouze s několika řádky C# můžete spolehlivě **rozpoznat rukopisný text** z JPEG nebo naskenovaného dokumentu, proměnit nepořádné skici v čisté, prohledávatelné řetězce. Vyzkoušejte to, upravte předzpracovací příznaky a sledujte, jak se vaše poznámky okamžitě stanou prohledávatelnými.  
 
 Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

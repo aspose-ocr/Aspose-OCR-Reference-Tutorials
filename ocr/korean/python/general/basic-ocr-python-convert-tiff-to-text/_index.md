@@ -23,10 +23,6 @@ title: 기본 OCR 파이썬 – TIFF를 텍스트로 변환
 url: /ko/python/general/basic-ocr-python-convert-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # basic ocr python – AI 후처리를 통한 TIFF 텍스트 변환
 
 스캔한 문서에서 **basic ocr python**을 수행할 방법을 찾고 계신가요? 이 가이드에서는 Aspose OCR과 AI 후처리기를 사용해 TIFF 파일을 깔끔하고 검색 가능한 텍스트로 변환하는 과정을 단계별로 살펴봅니다.  
@@ -46,7 +42,7 @@ url: /ko/python/general/basic-ocr-python-convert-tiff-to-text/
 ### 사전 요구 사항
 
 - Python 3.8+이 머신에 설치되어 있음.  
-- `aspose-ocr` 패키지 (`pip install aspose-ocr`).  
+- `aspose-ocr` 패키지 (`pip install aspose-ocr-python-net`).  
 - 옵션: **set GPU layers**를 사용하려면 최소 4 GB VRAM을 가진 GPU가 필요합니다; 그렇지 않으면 코드는 자동으로 CPU로 전환됩니다.  
 
 ---
@@ -195,8 +191,3 @@ ocr_ai.free_resources()
 - Flask 또는 FastAPI로 UI를 추가해 비기술 사용자도 파일을 업로드하고 즉시 정제된 텍스트를 받을 수 있게 하기.  
 
 행복한 코딩 되시길 바라며, OCR 결과가 언제나 선명하고 제로‑프리이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

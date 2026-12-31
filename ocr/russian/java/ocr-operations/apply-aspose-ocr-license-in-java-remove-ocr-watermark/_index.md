@@ -52,10 +52,6 @@ title: Применить лицензию Aspose OCR в Java — удалить
 url: /ru/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение лицензии Aspose OCR в Java – Удаление водяного знака OCR
 
 Когда‑нибудь задавались вопросом, как **применить лицензию Aspose OCR** в проекте Java, не получая назойливый водяной знак оценки? Вы не одиноки. Как только вы пробуете бесплатную версию, каждое отсканированное изображение помечается серой надписью «Aspose Evaluation», и это может сделать даже самый чистый документ непрофессиональным.
@@ -256,8 +252,3 @@ public class LicenseIntegrationTest {
 - [Как установить лицензию и проверить лицензию Aspose.OCR в Java](/ocr/english/java/ocr-basics/set-license/)
 - [Распознавание текста на изображении с Aspose OCR – Полный Java OCR учебник](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Вычисление угла наклона с Aspose OCR Java – Полное руководство](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

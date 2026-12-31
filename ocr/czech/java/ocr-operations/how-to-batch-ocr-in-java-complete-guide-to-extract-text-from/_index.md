@@ -46,10 +46,6 @@ title: Jak extrahovat text z obrázků v Javě pomocí dávkového OCR
 url: /cs/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak extrahovat text z obrázků v Javě pomocí hromadného OCR
 
 Pokud potřebujete **extrahovat text z obrázků** rychle a bez psaní smyčky pro každý soubor, hromadné OCR je řešení. V mnoha reálných projektech obdržíte složku plnou skenů — PNG účtenky, JPG snímky obrazovky nebo více‑stránkové TIFF — a musíte je převést na prohledávatelný text. Aspose OCR vám umožní udělat přesně to jedním voláním metody, které zpracuje PNG, JPG i TIFF soubory najednou, čímž ušetří čas vývoje i CPU cykly.
@@ -298,10 +294,3 @@ A: Jednotlivé soubory obrázků až do 200 MB jsou podporovány; větší sou
 - [Extrahovat text z obrázků – Základy OCR pro Javu](/ocr/java/ocr-basics/)
 - [Jak provést hromadné OCR v Javě – Kompletní průvodce pro extrahování textu z](/ocr/java/ocr-operations/how-to-batch-ocr-in-java-complete-guide-to-extract-text-from/)
 - [Předzpracování obrázku OCR v Javě – Zvýšení přesnosti extrahování textu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

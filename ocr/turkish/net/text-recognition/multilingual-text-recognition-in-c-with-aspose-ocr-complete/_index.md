@@ -23,10 +23,6 @@ title: Aspose OCR ile C#'ta Çok Dilli Metin Tanıma – Tam Rehber
 url: /tr/net/text-recognition/multilingual-text-recognition-in-c-with-aspose-ocr-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çok Dilli Metin Tanıma C#'ta Aspose OCR ile – Tam Kılavuz
 
 Hiç **çok dilli metin tanıma**'ya .NET uygulamasında ihtiyaç duydunuz ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak hem Latin hem de Kiril alfabesi içeren *extract text from image* dosyalarından nasıl metin çıkarılacağını soruyor. Bu öğreticide Aspose OCR kullanarak uygulamalı bir çözüm üzerinden **load image for OCR**'dan **run OCR recognition**'a ve sonunda **recognize Cyrillic characters**'a kadar her şeyi ele alacağız.
@@ -224,8 +220,3 @@ Sırada ne var? Dil maskesini değiştirerek `OcrLanguage.Greek` ya da `OcrLangu
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman kristal gibi net olsun! 
 
 ![Çok dilli metin tanıma akışını gösteren diyagram – görüntüyü yükle, dilleri ayarla, OCR çalıştır, metni al](/images/multilingual-ocr-flow.png "Çok dilli metin tanıma akış diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

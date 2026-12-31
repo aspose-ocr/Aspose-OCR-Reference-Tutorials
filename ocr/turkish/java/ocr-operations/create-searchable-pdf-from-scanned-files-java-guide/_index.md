@@ -23,10 +23,6 @@ title: Tarama Dosyalarından Aranabilir PDF Oluşturma – Java Rehberi
 url: /tr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarama Dosyalarından Aranabilir PDF Oluşturma – Java Rehberi
 
 Hiç bir yığın taranmış görüntüden **create searchable PDF** oluşturmanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—belge iş akışları metin‑arama gerektirdiğinde birçok geliştirici bu engelle karşılaşıyor. İyi haber? Birkaç satır Java ve Aspose OCR ile düz bir taranmış PDF'yi birkaç saniye içinde tamamen aranabilir bir belgeye dönüştürebilirsiniz.
@@ -190,8 +186,3 @@ Başlangıçta düz bir taranmış belgeyi gerçekten arayabileceğiniz bir şey
 * **Combine with text analytics** – çıkarılan metni otomatik sınıflandırma veya kırpma için NLP boru hatlarına besleyin.
 
 Farklı dillerle denemeler yapmaktan, GPU ayarlarını ince ayarlamaktan veya kodu mevcut belge hattınıza entegre etmekten çekinmeyin. Herhangi bir sorunla karşılaşırsanız, aşağıya bir yorum bırakın—iyi OCRlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

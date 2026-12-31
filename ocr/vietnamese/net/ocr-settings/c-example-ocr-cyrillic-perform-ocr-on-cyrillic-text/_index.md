@@ -37,10 +37,6 @@ title: ví dụ C# OCR Cyrillic – thực hiện OCR trên văn bản Cyrillic
 url: /vi/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# example ocr cyrillic – thực hiện OCR trên văn bản Cyrillic
 
 Nếu bạn cần một **c# example ocr cyrillic**, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn sẽ học cách cấu hình một thư viện OCR C#, tải một hình ảnh chứa các ký tự Cyrillic, và lấy văn bản thuần từ engine nhận dạng.
@@ -200,8 +196,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách thực hiện OCR trong C# – Nhận dạng văn bản Cyrillic với Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [đọc văn bản từ png – trích xuất văn bản Cyrillic với Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [Trích xuất văn bản từ hình ảnh trong C# – Ví dụ đầy đủ Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

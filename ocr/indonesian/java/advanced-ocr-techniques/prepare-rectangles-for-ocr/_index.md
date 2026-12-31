@@ -37,12 +37,6 @@ url: /id/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Meningkatkan Akurasi OCR dengan Mengenali Persegi Panjang Halaman di Aspose.OCR
 
 Dalam pipeline otomatisasi dokumen modern, **recognize page rectangles** adalah teknik kunci yang memungkinkan Anda memberi tahu mesin OCR secara tepat di mana harus mencari. Dengan membatasi Aspose.OCR ke area yang benar‑benar berisi teks, Anda meningkatkan kecepatan, mengurangi noise, dan mendapatkan hasil yang lebih bersih. Dalam tutorial ini kami akan membahas setiap langkah—menyiapkan pustaka, lisensi, mendefinisikan persegi panjang, dan akhirnya memanggil API OCR—sehingga Anda dapat mengekstrak teks dari gambar apa pun dengan percaya diri dan **meningkatkan akurasi OCR**.
@@ -179,10 +173,3 @@ import java.util.ArrayList;
 - [Ekstrak Teks dari Gambar Java dengan Mode Deteksi Area Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Contoh Aspose OCR Java – Mengenali Garis dalam Gambar](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Pengenalan Karakter Optik Java: Halaman OCR Spesifik](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

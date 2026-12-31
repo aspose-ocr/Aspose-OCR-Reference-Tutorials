@@ -57,10 +57,6 @@ title: Java में छवि से टेक्स्ट पहचाने�
 url: /hi/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में इमेज से टेक्स्ट पहचानें – पूर्ण Aspose OCR स्पेल‑चेक गाइड
 
 क्या आपको कभी **इमेज से टेक्स्ट पहचानने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि आउटपुट में बहुत सारी टाइपो होंगी? आप अकेले नहीं हैं। कई रसीद‑स्कैनिंग या दस्तावेज़‑डिजिटलीकरण प्रोजेक्ट्स में कच्चा OCR टेक्स्ट ऐसा दिखता है जैसे इसे किसी सुस्त बिल्ली ने टाइप किया हो। अच्छी खबर? Aspose OCR के साथ आप उस शोरगुल वाले डंप को साफ़, स्पेल‑चेक किया हुआ टेक्स्ट में बदल सकते हैं—सीधे जावा के अंदर।
@@ -275,8 +271,3 @@ Total: $12.99
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

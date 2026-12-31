@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR kullanarak Python ile görüntüden metin çıkarın. Tarama görüntüsünü
   metne dönüştürmeyi, asenkron kodla sadece birkaç dakikada öğrenin.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -19,10 +19,6 @@ tags:
 title: Python ile Görüntüden Metin Çıkarma – Asenkron OCR Rehberi
 url: /tr/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüden Metin Çıkarma Python – Async OCR Rehberi
 
@@ -40,8 +36,6 @@ Bu öğreticide, Aspose OCR’ın asenkron API’sini kullanarak **scanned image
 - `asyncio` ile temel aşinalık (eğer yoksa endişelenmeyin – her adımı açıklayacağız)
 
 Ek sistem bağımlılıkları gerekmez; Aspose OCR ihtiyacınız olan her şeyi içinde barındırır.
-
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## Adım 1 – Asenkron Yardımcı Fonksiyonu Oluşturma  
 
@@ -188,8 +182,3 @@ Kodu kendi veri akışlarınıza uyarlamaktan çekinmeyin— ister bir belge yö
 - FastAPI gibi bir web çerçevesiyle RESTful OCR servisi entegrasyonu.
 
 İyi kodlamalar, taranmış görüntülerinizi aranabilir, düzenlenebilir metne dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

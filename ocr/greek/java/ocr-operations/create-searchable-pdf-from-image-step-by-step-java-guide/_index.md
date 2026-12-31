@@ -25,10 +25,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνα –
 url: /el/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Εικόνα – Πλήρες Java Tutorial
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε αναζητήσιμο PDF** από μια σαρωμένη φωτογραφία αλλά δεν ήξερες ποια βιβλιοθήκη να επιλέξεις; Δεν είστε μόνοι. Σε πολλά έργα—σκεφτείτε αυτοματοποίηση αναφορών εξόδων ή ψηφιακή αρχειοθέτηση—η δυνατότητα να μετατρέψετε μια απλή εικόνα σε PDF που μπορείτε πραγματικά να αναζητήσετε είναι καθοριστική.
@@ -179,10 +175,3 @@ Searchable PDF created.
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε την επεξεργασία παρτίδας ενός φακέλου σαρωμένων αποδείξεων, ή συνδυάστε αυτή τη ροή εργασίας με ένα trigger αποθήκευσης στο cloud (AWS Lambda, Azure Functions) για να αυτοματοποιήσετε τις γραμμές εισαγωγής εγγράφων. Οι δυνατότητες είναι ατελείωτες—προχωρήστε και πειραματιστείτε!
 
 Αν αντιμετωπίσετε προβλήματα ή έχετε ιδέες για βελτιώσεις, αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!  
-
-![Διάγραμμα που δείχνει τη ροή: εικόνα → μηχανή OCR → αναζητήσιμο PDF](image-placeholder.png "διάγραμμα δημιουργίας αναζητήσιμου pdf")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

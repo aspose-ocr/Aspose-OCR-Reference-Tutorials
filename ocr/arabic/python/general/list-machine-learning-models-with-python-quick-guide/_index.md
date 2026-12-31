@@ -22,10 +22,6 @@ title: قائمة نماذج التعلم الآلي باستخدام بايثو
 url: /ar/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قائمة نماذج التعلم الآلي – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **list machine learning models** التي تم تثبيتها بالفعل على جهازك؟ ربما تقوم بتصحيح خط أنابيب، أو تريد فقط التأكد من أن الإصدار الصحيح من النموذج موجود قبل بدء التدريب. الخبر السار هو أنك لست بحاجة إلى البحث في المجلدات أو الاعتماد على حيل سطر الأوامر—بايثون يمكنه إخبارك بالضبط ما هو متاح، مباشرةً من سكريبتك.
@@ -186,8 +182,3 @@ import ai_engine_module as ai_engine; print("Models:", ai_engine.list_local())
 ---
 
 *برمجة سعيدة! إذا ساعدك هذا الدليل في سرد نماذجك، لا تتردد في مشاركة تعديلاتك في التعليقات. كلما زادت معرفتنا بإدارة مخزون نماذج الذكاء الاصطناعي، كلما سارت مشاريعنا بسلاسة أكبر.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

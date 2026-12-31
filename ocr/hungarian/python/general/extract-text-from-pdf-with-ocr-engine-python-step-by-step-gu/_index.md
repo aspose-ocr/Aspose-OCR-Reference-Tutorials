@@ -24,10 +24,6 @@ title: Szöveg kinyerése PDF-ből OCR motorral Pythonban – Lépésről lépé
 url: /hu/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése PDF‑ből OCR motorral Python – Teljes útmutató
 
 Szükséged volt már **szöveg kinyerésére PDF‑ből**, de a fájl csak beolvasott kép? Nem vagy egyedül. Sok valós projektben a kapott PDF nem tartalmaz kiválasztható szöveget, ezért az egyetlen megoldás a **PDF olvasása OCR‑rel**.  
@@ -261,8 +257,3 @@ Következő lépések, amelyeket érdemes felfedezni:
 - `pdf2image` integrálása a komplex elrendezésű PDF‑ek előfeldolgozásához.  
 
 Próbáld ki egy többoldalas számlakötegben, állítsd be a biztonsági küszöböt, és nézd meg, milyen gyorsan alakíthatod a beolvasott PDF‑eket kereshető, szerkeszthető szöveggé. Ha bármilyen problémába ütközöl, írj egy megjegyzést lent – jó OCR‑olást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

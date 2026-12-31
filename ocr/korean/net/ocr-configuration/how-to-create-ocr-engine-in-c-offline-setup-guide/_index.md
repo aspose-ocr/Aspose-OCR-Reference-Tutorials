@@ -22,10 +22,6 @@ title: C#에서 OCR 엔진 만들기 – 오프라인 설정 가이드
 url: /ko/net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 엔진 만들기 – 오프라인 설정 가이드
 
 인터넷에 전혀 접속하지 않는 **how to create OCR**가 궁금하셨나요? 보안이 중요한 데스크톱 앱을 만들고 있거나, 불안정한 네트워크 호출을 싫어할 수도 있습니다. 어느 쪽이든, 클라이언트 머신에 완전히 존재하는 OCR 엔진이 필요합니다.  
@@ -229,8 +225,3 @@ C# 프로젝트에서 **how to create OCR**에 대해 알아야 할 모든 것�
 다음 도전에 준비되셨나요? 영어 모델을 다른 언어로 교체하거나, 정확도를 높이기 위해 다양한 이미지 전처리 단계(그레이스케일 변환, 디스키윙)를 실험해 보세요. 동일한 패턴을 적용하면 되니, 엔진을 다른 리소스 폴더에 지정하기만 하면 됩니다.  
 
 문제가 발생하면 위의 엣지 케이스 표를 다시 확인하거나 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

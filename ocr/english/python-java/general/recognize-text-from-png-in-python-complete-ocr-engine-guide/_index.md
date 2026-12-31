@@ -50,10 +50,6 @@ title: Recognize Text from PNG in Python – Complete OCR Engine Guide
 url: /python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recognize Text from PNG in Python – Complete OCR Engine Guide
 
 Ever needed to **recognize text from PNG** files but weren’t sure which Python library to pick? You're not the only one. Whether you're digitizing scanned manuals, pulling serial numbers from product labels, or extracting data from a technical document image, a reliable OCR pipeline can save you hours of manual copy‑pasting.
@@ -77,7 +73,7 @@ In this tutorial we’ll walk through a hands‑on example that shows you how to
 First things first: we need a library that actually does the heavy lifting. Aspose OCR for Python via .NET is a commercial option that offers high accuracy out‑of‑the box, but the same pattern works with open‑source alternatives like `pytesseract`. To keep the example self‑contained we’ll use Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** If you hit permission errors on Windows, run the command from an elevated PowerShell or add `--user` to the end.
@@ -279,18 +275,11 @@ def main():
     result = run_ocr(engine, img)
 
     # ----
-
+```
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

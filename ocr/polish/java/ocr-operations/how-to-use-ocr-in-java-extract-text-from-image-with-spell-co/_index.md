@@ -23,10 +23,6 @@ title: Jak używać OCR w Javie – wyodrębnić tekst z obrazu z korektą ortog
 url: /pl/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – wyodrębnić tekst z obrazu z korektą pisowni
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby zamienić rozmyte zdjęcie paragonu w czysty, przeszukiwalny tekst? Nie jesteś sam. W wielu projektach — aplikacje do śledzenia wydatków, pipeline'y cyfryzacji faktur, czy nawet szybki skrypt do notatek — uzyskanie wiarygodnego tekstu z obrazu jest pierwszą przeszkodą.  
@@ -211,8 +207,3 @@ Od tego momentu rozważ połączenie tej logiki z zapisem do bazy danych, endpoi
 Szczęśliwego kodowania i niech wyniki OCR będą zawsze czystsze niż Twoje paragonowe plamy po kawie! 
 
 ![diagram jak używać OCR pokazujący obraz → silnik OCR → poprawiony tekst flow]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

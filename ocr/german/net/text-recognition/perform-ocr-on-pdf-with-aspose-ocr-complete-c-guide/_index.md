@@ -53,10 +53,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -67,10 +66,6 @@ tags:
 title: OCR auf PDF mit Aspose.OCR durchführen – Vollständiger C#‑Leitfaden
 url: /de/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR in PDF mit Aspose.OCR – Vollständiger C#‑Leitfaden
 
@@ -169,8 +164,6 @@ Console.WriteLine("Searchable PDF created.");
 Die Eigenschaft `Binary` enthält die rohen PDF‑Bytes. Sie könnten sie auch direkt an eine Web‑Response streamen, wenn Sie eine API bauen.
 
 ---
-
-![Diagramm, das den OCR‑Konvertierungsablauf zur Erstellung eines durchsuchbaren PDFs zeigt](https://example.com/ocr-flow.png "OCR‑in‑PDF‑Ablaufdiagramm")
 
 *Bild‑Alt‑Text: OCR‑in‑PDF‑Ablaufdiagramm, das illustriert, wie ein gescanntes PDF in ein durchsuchbares PDF umgewandelt wird.*
 
@@ -293,14 +286,8 @@ Wir haben Ihnen gezeigt, **wie man OCR in PDF**‑Dateien mit Aspose.OCR durchf�
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden demonstrierten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten erkunden können.
 
 - [PDF‑Text erkennen – OCR‑Operationen mit Aspose.OCR für Java](/ocr/english/java/ocr-operations/)
 - [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Bilder zu PDF C# – Mehrseitiges OCR‑Ergebnis speichern](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

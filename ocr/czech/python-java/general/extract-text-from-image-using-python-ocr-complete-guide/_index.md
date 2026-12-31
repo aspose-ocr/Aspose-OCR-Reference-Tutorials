@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Extrahujte text z obrázku pomocí Python OCR během několika minut. Objevte
   vícejazyčný OCR obrázků, automatické rozpoznávání jazyka OCR a jak přesně extrahovat
   OCR text.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Extrahování textu z obrázku pomocí Python OCR – Kompletní průvodce
 url: /cs/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Extrahování textu z obrázku pomocí Python OCR – Kompletní průvodce
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Klidně zaměňte `multilang_page.png` za libovolný obrázek, který obsahuje text v jiných jazycích — díky **auto detect language OCR** skript stále poskytne smysluplný jazykový tag a odpovídající text.
 
-![Příklad extrahování textu z obrázku](https://example.com/ocr-sample.png "Extrahování textu z obrázku")
-
 ## Závěr
 
 Nyní přesně víte, **jak extrahovat OCR text** z obrázku, jak povolit **auto detect language OCR** a jak zvládat **vícejazyčné OCR obrázku** scénáře s minimálním množstvím kódu. Vytvořením instance OCR enginu, zapnutím automatické detekce jazyka a voláním `recognize_image` můžete spolehlivě získat jak identifikátor jazyka, tak surový text.
@@ -211,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

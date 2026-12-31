@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Definiera intresseområde i OCR för att extrahera spansk text från ID‑kort.
   Lär dig hur du laddar bild för OCR och specificerar ROI effektivt.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -29,10 +29,6 @@ title: Definiera intresseområde i OCR – Komplett Python‑handledning
 url: /sv/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera intresseområde i OCR – Komplett Python‑handledning
 
 Har du någonsin undrat hur man **definierar intresseområde i OCR** så att du bara läser den del av en bild du faktiskt behöver? I den här handledningen går vi igenom exakt det, samt visar hur du **laddar bild för OCR** och extraherar spansk text från ett ID‑kort med bara några rader Python.  
@@ -50,8 +46,6 @@ Om du någonsin har stirrat på en brusig skanning och tänkt, “Det måste fin
 Ingen tidigare OCR‑kunskap krävs—bara en fungerande Python 3‑miljö och en JPEG av ett ID‑kort du vill testa med.
 
 ---
-
-![Illustration av intresseområde](placeholder.png){alt="Exempel på intresseområde som visar en markerad rektangel på en ID‑kortbild"}
 
 ## Steg 1: Installera och importera OCR‑biblioteket
 
@@ -207,8 +201,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera bildtext i C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

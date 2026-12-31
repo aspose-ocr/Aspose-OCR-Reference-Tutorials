@@ -25,10 +25,6 @@ title: Incrustar fuentes en PDF – Crear PDFs buscables a partir de JPEG
 url: /es/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en PDF – Crear PDFs buscables a partir de JPEG
 
 ¿Alguna vez necesitaste **incrustar fuentes en PDF** archivos que fueron generados a partir de imágenes escaneadas? No eres el único. La mayoría de los desarrolladores se topan con el problema de que el PDF resultante se ve bien en su máquina, pero muestra texto faltante al abrirlo en otro lugar porque las fuentes no fueron incrustadas.  
@@ -259,8 +255,3 @@ Hemos cubierto todo el flujo para **incrustar fuentes en PDF** mientras **recono
 5. Guardar con las opciones configuradas.
 
 Ahora puedes integrar este flujo en servicios web, utilidades de escritorio o trabajos por lotes que necesiten **convertir imagen a PDF buscable** al instante. A continuación, podrías explorar **cómo crear PDF buscable** a partir de PDFs de varias páginas o PDFs generados
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

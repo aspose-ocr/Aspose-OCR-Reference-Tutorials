@@ -23,10 +23,6 @@ title: Görselde OCR Çalıştır – PNG'den Metni Hızlıca Çıkar
 url: /tr/python-java/general/run-ocr-on-image-extract-text-from-png-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüde OCR Çalıştırma – PNG'den Metni Hızlıca Çıkarma
 
 Hiç **run OCR on image** dosyalarını çalıştırmanız gerekti, ama nereden başlayacağınızı bilmiyor muydunuz? Belki taranmış bir makaleniz `article.png` olarak kaydedildi ve sadece düz metni istiyorsunuz, ya da arşivleme için aranabilir bir PDF'ye ihtiyacınız var. Hangi durumda olursanız olun, doğru yerdesiniz. Bu öğreticide PNG'den metin çıkarmayı, metin görüntüsünü tanımayı ve hatta bu PNG'yi aranabilir bir PDF'ye dönüştürmeyi—birkaç satır kodla—adım adım göstereceğiz.
@@ -206,8 +202,3 @@ Eğer aranabilir bir sürüme ihtiyacınız varsa bu adımı OCR ile birleştiri
 Artık **run OCR on image** dosyalarını nasıl çalıştıracağınızı, **PNG'den metin çıkaracağınızı**, sonraki görevler için **metin görüntüsünü tanıyacağınızı**, **aranabilir bir PDF oluşturacağınızı** ve basit bir arşiv gerektiğinde **PNG'yi PDF'ye dönüştüreceğinizi** biliyorsunuz. Sağlanan betik, kutudan çıkar çıkmaz çalışan tam bir kopyala‑yapıştır çözümüdür ve opsiyonel bölümler çıktıyı tam iş akışınıza göre özelleştirmenizi sağlar.
 
 ### Sırada ne var?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

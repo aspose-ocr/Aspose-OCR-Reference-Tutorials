@@ -33,10 +33,6 @@ title: Wie man ein Rechnungsbild in Python OCRt und die OCR‑Genauigkeit verbes
 url: /de/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechnungsbilder in Python OCRt und die OCR‑Genauigkeit verbessert
 
 Wenn Sie **ocr invoice image** in einem Python‑Projekt benötigen, zeigt Ihnen diese Anleitung eine komplette, sofort einsatzbereite Lösung. Durch das Anbinden eines leichten KI‑Post‑Processors werden Sie **improve OCR accuracy** erreichen, ohne für Cloud‑Dienste zu bezahlen, dank **free AI resources**.  
@@ -59,7 +55,7 @@ Bevor Sie beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 Aspose OCR für Python wird über PyPI bereitgestellt. Installieren Sie es zusammen mit `torch` (erforderlich für das KI‑Modell) mittels pip:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 Das `torch`‑Wheel wählt automatisch die CPU‑only‑Version aus, die mit unserer Einstellung `gpu_layers=0` übereinstimmt. Kein GPU‑Treiber ist nötig, wodurch die Einrichtung leichtgewichtig bleibt und vollständig **free AI resources**‑freundlich ist.
@@ -231,17 +227,9 @@ Ab hier könnten Sie folgendes erkunden:
 
 Viel Spaß beim Coden und genießen Sie die verbesserte Zuverlässigkeit bei der Rechnungsverarbeitung!  
 
-![Diagramm der OCR‑Rechnungsbildverarbeitungspipeline mit KI‑Post‑Processor](placeholder.png){: .center-image alt="Diagramm, das die OCR‑Rechnungsbildverarbeitungspipeline mit KI‑Post‑Processor zeigt"}
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man Text aus Bild mit Python und Aspose OCR erkennt](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [Bild zu Text konvertieren: Text aus Bild mit Aspose OCR (Python) extrahieren](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Kostenlose KI‑Ressourcen: Wie man Text aus einem Bild mit einer OCR‑Engine extrahiert](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: C#'ta OCR kullanarak Kiril metnini nasıl çıkarabilirsiniz
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Kullanarak Kiril Metni Çıkarma
 
 If you need to **how to use OCR** in C# for extracting Cyrillic text from scanned documents, this guide shows you a complete, ready‑to‑run solution. You’ll also learn how to **preprocess image for OCR**, and how to **convert image to PDF** or **convert image to HTML** once the text has been recognized.
@@ -178,8 +174,3 @@ The following tutorials cover closely related topics that build on the technique
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [C#’ta OCR Metni Nasıl Çıkarılır – Tam Adım Adım Kılavuz](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [Aspose OCR JSON Sonucu Görüntü Tanıma İçin Nasıl Kullanılır](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

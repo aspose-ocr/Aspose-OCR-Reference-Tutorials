@@ -23,10 +23,6 @@ title: دليل C# OCR – استخراج النص من الصور وتصدير�
 url: /ar/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-as-indent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – استخراج النص من الصور وتصديره كـ JSON منسق
 
 هل احتجت يومًا إلى **c# ocr tutorial** يتحول من صورة نص إلى ملف JSON منسق بشكل جميل؟ لست وحدك. في العديد من المشاريع – مثل مسح الفواتير، تحليل الإيصالات، أو حتى استخراج نص من الميمات – ينتهي بك الأمر بملف PNG وتتساءل كيف تستخرج الكلمات دون كتابة مُعرّف مخصص.  
@@ -240,8 +236,3 @@ class JsonExportExample
 ---  
 
 ![دليل c# ocr diagram](image.png "مخطط يوضح تدفق OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

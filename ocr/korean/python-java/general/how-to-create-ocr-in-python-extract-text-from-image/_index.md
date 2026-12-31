@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: OCR을 빠르고 신뢰성 있게 만드는 방법. 이미지에서 텍스트를 추출하고, OCR을 위해 이미지를 로드하며, 사용자 정의 사전을
   사용해 PNG에 OCR을 실행하는 방법을 배웁니다.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: Python으로 OCR 만들기 – 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python에서 OCR 만들기 – 단계별 가이드
 
@@ -233,8 +229,3 @@ python run_ocr.py
 문제가 발생하면 아래에 댓글을 남겨 주세요—도와드리겠습니다. 그리고 성공 사례를 공유하는 것을 잊지 마세요; 커뮤니티는 실제 사례에서 가장 많이 배웁니다.
 
 **문서 자동화가 준비되셨나요?** 코드를 가져가 수정하고 오늘 바로 픽셀을 검색 가능한 텍스트로 변환해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

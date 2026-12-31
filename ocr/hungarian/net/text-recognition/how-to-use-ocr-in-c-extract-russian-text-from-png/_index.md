@@ -23,10 +23,6 @@ title: hogyan használjuk az OCR-t C#-ban – orosz szöveg kinyerése PNG-ből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-russian-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan használjuk az OCR-t C#-ban – Orosz szöveg kinyerése PNG-ből
 
 Valaha is elgondolkodtál már azon, **hogyan használjuk az OCR-t** egy .NET projektben anélkül, hogy heteket töltenél a megfelelő könyvtár keresésével? Nem vagy egyedül. Sok valós alkalmazásban **PNG‑ből kell szöveget olvasni** fájlokból, a képeket kereshető karakterláncokká alakítani, és néha a cirill betűket kinyerni az orosz nyelvű feldolgozáshoz.
@@ -225,8 +221,3 @@ Következő lépések?
 - Kapcsold az eredményt egy fordítási szolgáltatáshoz vagy keresőindexhez, hogy az alkalmazásod valóban többnyelvű legyen.
 
 Van kérdésed a zajos beolvasások kezelésével vagy az OCR web‑API‑ba való integrálásával kapcsolatban? Hagyj megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Как использовать AsposeAIModelConfig в Python для OCR 
 url: /ru/python/general/how-to-use-asposeaimodelconfig-in-python-for-ocr-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать AsposeAIModelConfig в Python для OCR с GPU
 
 Если вам нужно **how to use asposeaimodelconfig** для повышения точности вашего OCR‑конвейера, это руководство покажет полностью готовый, исполняемый пример. Вы увидите, как настроить модель HuggingFace, запустить часть её на GPU, добавить простой пост‑процессор и получить AI‑улучшенный текст — все это с помощью Aspose OCR Python SDK.
@@ -211,17 +207,9 @@ finally:
 
 Далее изучайте связанные темы, такие как предобработка изображений **Aspose OCR Python**, бенчмаркинг производительности **GPU layers OCR** и создание **post processor AsposeAI**, использующего языковые модели для доменно‑специфических исправлений. Экспериментируйте с более крупными моделями, пакетной обработкой и асинхронным выполнением, чтобы масштабировать решение под производственные нагрузки.
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [How to use AsposeAI for OCR post‑processing in Python](/ocr/english/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/)
 - [How to perform OCR on image using Aspose OCR and AI post‑processor in Python](/ocr/english/python/general/how-to-perform-ocr-on-image-using-aspose-ocr-and-ai-post-pro/)
 - [How to Set Language in Aspose OCR with Python – Full Guide](/ocr/english/python-java/general/how-to-set-language-in-aspose-ocr-with-python-full-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cách bật OCR trong Java với Aspose – Hướng dẫn từng bước
 url: /vi/java/ocr-operations/how-to-enable-ocr-in-java-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật OCR trong Java với Aspose – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi **cách bật OCR** trong một dự án Java mà không phải kéo vào một đống phụ thuộc khổng lồ chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần quét một hình ảnh nhiễu, trích xuất văn bản và vẫn có được chính tả hợp lý. Trong hướng dẫn này, chúng tôi sẽ trình bày chi tiết **cách bật OCR** bằng cách sử dụng thư viện Aspose OCR, tải một hình ảnh cho OCR và để bộ sửa chính tả tích hợp thực hiện phép màu của nó.
@@ -194,8 +190,6 @@ System.out.println(fullText);
 
 ## Tổng quan trực quan
 
-![screenshot ví dụ cách bật OCR](image-placeholder.png "ví dụ cách bật OCR")
-
 *Hình ảnh trên minh họa quy trình: tải hình ảnh → bật bộ sửa chính tả → nhận dạng → xuất kết quả.*
 
 ## Tóm tắt: Những gì chúng ta đã đề cập
@@ -220,8 +214,3 @@ Hãy thoải mái thử nghiệm—đổi ngôn ngữ, đưa vào các ghi chú 
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới và chúng tôi sẽ cùng bạn khắc phục.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

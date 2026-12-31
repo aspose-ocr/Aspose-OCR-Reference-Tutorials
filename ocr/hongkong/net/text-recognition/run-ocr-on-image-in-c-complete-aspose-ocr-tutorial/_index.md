@@ -19,10 +19,6 @@ title: 在 C# 中對圖像執行 OCR – 完整 Aspose OCR 教程
 url: /zh-hant/net/text-recognition/run-ocr-on-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像執行 OCR – 完整 Aspose OCR 教程
 
 是否曾需要 **對圖像執行 OCR** 卻不知從何下手？你並非唯一遇到此困境的開發者——在處理掃描文件、收據或多語言標示時，這個問題屢見不鮮。好消息是，使用 Aspose OCR 只需幾行程式碼，即可 **對圖像執行 OCR**，並取得乾淨、可搜尋的文字。
@@ -193,8 +189,3 @@ class Program
 歡迎自行嘗試——將印地語換成英文、調整前處理，或將程式碼封裝成微服務。若遇到問題，Aspose 論壇與官方文件都是深入探索的好去處。
 
 祝程式開發順利，願您的圖像永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

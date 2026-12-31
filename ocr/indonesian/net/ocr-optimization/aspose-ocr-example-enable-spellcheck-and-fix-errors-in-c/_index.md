@@ -25,10 +25,6 @@ title: Contoh Aspose OCR – Aktifkan Pemeriksaan Ejaan dan Perbaiki Kesalahan d
 url: /id/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Aspose OCR – Aktifkan Pemeriksaan Ejaan dan Perbaiki Kesalahan dalam C#
 
 Pernah membutuhkan **contoh Aspose OCR** yang tidak hanya membaca teks dari gambar tetapi juga membersihkan kesalahan ejaan yang mengganggu? Anda bukan satu‑satunya. Dalam banyak proyek dunia nyata output OCR mentah dipenuhi typo, terutama ketika gambar sumber berisi font kontras rendah atau catatan tulisan tangan.  
@@ -213,8 +209,3 @@ Anda kini memiliki **contoh lengkap Aspose OCR** yang memperlihatkan **cara meng
 Siap untuk langkah selanjutnya? Coba ganti bahasa ke Spanyol, gunakan PDF multi‑halaman, atau integrasikan output ke indeks Azure Cognitive Search yang dapat dicari. Pola yang sama tetap berlaku—cukup ubah flag bahasa dan mungkin perluas kamus khusus.
 
 Jika panduan ini membantu Anda, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar di bawah. Selamat coding, dan semoga hasil OCR Anda selalu bebas kesalahan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

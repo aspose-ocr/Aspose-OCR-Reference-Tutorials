@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Cara membuat OCR dengan cepat dan andal. Pelajari cara mengekstrak teks
   dari gambar, memuat gambar untuk OCR, dan menjalankan OCR pada PNG dengan kamus
   khusus.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Cara Membuat OCR di Python – Ekstrak Teks dari Gambar
 url: /id/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Membuat OCR di Python – Panduan Langkah‑per‑Langkah
 
@@ -237,8 +233,3 @@ Jalankan skrip tersebut, sesuaikan kamus agar cocok dengan jargon Anda, dan Anda
 Jika Anda mengalami kendala, tinggalkan komentar di bawah—kami senang membantu. Dan jangan lupa membagikan kisah sukses Anda; komunitas belajar paling baik dari contoh dunia nyata.  
 
 **Siap mengotomatisasi pekerjaan kertas Anda?** Ambil kode, sesuaikan, dan mulailah mengubah piksel menjadi teks yang dapat dicari hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

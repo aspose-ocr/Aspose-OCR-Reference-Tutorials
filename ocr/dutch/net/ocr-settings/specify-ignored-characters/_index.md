@@ -7,10 +7,6 @@ weight: 14
 url: /nl/net/ocr-settings/specify-ignored-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geef genegeerde tekens op in OCR-beeldherkenning
 
 ## Invoering
@@ -106,9 +102,3 @@ A4: Aspose.OCR ondersteunt een breed scala aan talen, waardoor het een veelzijdi
 ### V5: Kan ik een tijdelijke licentie kopen voor Aspose.OCR?
 
  A5: Ja, als u een tijdelijke licentie nodig heeft, kunt u deze verkrijgen[hier](https://purchase.aspose.com/temporary-license/) voor kortdurend gebruik.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

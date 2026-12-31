@@ -22,10 +22,6 @@ title: 画像からテキストを抽出 – ノイズ除去付き完全C# OCR�
 url: /ja/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを抽出 – 完全な C# OCR ガイド
 
 画像から**テキストを抽出**したいと思ったことはありませんか？しかし結果がミスだらけだった… たとえば写真が少し揺れていたり、背景がノイズだらけだったり、文字が少し傾いていたりすると、OCR の結果は大きく低下します。実際、これらの小さな不完全さが OCR 精度低下の最大の原因です。良いニュースは、**ノイズ除去**や**デスクュー**といった前処理を数ステップ加えるだけで、認識コードを一切変更せずに**OCR 精度を大幅に向上**させられることです。
@@ -248,8 +244,3 @@ Aspose.OCR は各ページを個別に処理できます。`PdfDocument.Pages` �
 質問や奇妙なエッジケースを見つけたらコメントを残してください。ワークフローの微調整を喜んでお手伝いします。コーディングを楽しんで、OCR が常にクリアになることを願っています！
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

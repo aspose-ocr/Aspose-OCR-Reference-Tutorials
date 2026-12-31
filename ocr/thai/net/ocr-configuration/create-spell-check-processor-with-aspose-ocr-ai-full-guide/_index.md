@@ -63,10 +63,6 @@ title: สร้างตัวประมวลผลตรวจสอบก�
 url: /th/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Spell Check Processor ด้วย Aspose OCR AI – คู่มือเต็ม
 
 เคยต้องการ **create spell check processor** สำหรับ pipeline OCR ของคุณแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลายโครงการอัตโนมัติเอกสารผลลัพธ์ OCR ดิบเต็มไปด้วยการพิมพ์ผิด และการแก้ไขด้วยตนเองทำให้เสียเป้าหมายของการอัตโนมัติ
@@ -299,8 +295,6 @@ This is an example
 
 หากโมเดลต้องดาวน์โหลด คุณจะเห็นบรรทัดล็อกสั้น ๆ เช่น:
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
@@ -308,8 +302,3 @@ This is an example
 - [ปรับปรุงความแม่นยำ OCR ด้วยการตรวจสอบการสะกดในรูปภาพ](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [ดึงข้อความจากรูปภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [วิธีดึงข้อความจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

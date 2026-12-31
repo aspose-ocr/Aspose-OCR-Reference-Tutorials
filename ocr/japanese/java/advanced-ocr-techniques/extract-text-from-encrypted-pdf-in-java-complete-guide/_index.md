@@ -42,10 +42,6 @@ title: Javaで暗号化されたPDFからテキストを抽出する – 完全�
 url: /ja/java/advanced-ocr-techniques/extract-text-from-encrypted-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 暗号化された PDF からテキストを抽出する Java 完全ガイド
 
 暗号化された PDF から **テキストを抽出** したいと思ったことはありませんか？パスワードで保護されたレポートを受け取り、インデックス作成や分析、あるいはすぐに読みたいだけの場合でも、Java で Aspose OCR を活用すれば手動で復号する必要はありません。
@@ -230,8 +226,3 @@ Java で **暗号化された PDF からテキストを抽出** する手順を�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

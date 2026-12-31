@@ -36,10 +36,6 @@ title: C#'ta Görüntü Tanıma ile OCR Nasıl Kullanılır
 url: /tr/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Görüntü Tanıma ile OCR Nasıl Kullanılır
 
 C# uygulamasında **how to use OCR**'a ihtiyacınız varsa, bu rehber sizi tüm süreç boyunca yönlendirecek. Tarama yoluyla elde edilen sözleşmeleri dijitalleştiriyor ya da fotoğraflardan bilgi çıkarıyor olun, **recognize text image** dosyalarını hızlı ve güvenilir bir şekilde tanımayı öğreneceksiniz.
@@ -184,8 +180,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Windows.Media.Ocr'ı kullanarak C#'ta metin görüntüsü tanıma – Tam OCR Rehberi](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [C#'ta OCR Kullanımı – Görüntüden Metni Asenkron Olarak Çıkarma](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [C#'ta OCR Kullanımı – Aspose OCR ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Как выполнять пакетное OCR в C# — Полное р
 url: /ru/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетный OCR – Полнофункциональное руководство на C#
 
 Вы когда‑нибудь задумывались **как выполнять пакетный OCR** для целой папки изображений без написания отдельной процедуры для каждого файла? Вы не одиноки. Во многих реальных проектах — например, обработка счетов, архивирование отсканированных книг или массовое оцифрование чеков — разработчикам нужен быстрый и надёжный способ извлекать текст из десятков и даже тысяч изображений.  
@@ -43,8 +39,6 @@ url: /ru/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-imag
 - Обработать типичные граничные случаи, такие как неподдерживаемые типы файлов, пустые папки и символы Unicode.  
 
 **Prerequisites** – Вам нужен .NET 6+ (или .NET Framework 4.7.2+), Visual Studio 2022 или любой другой предпочитаемый IDE, а также действующая лицензия Aspose.OCR (бесплатная пробная версия подходит для демонстраций). Другие сторонние библиотеки не требуются.
-
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
 
 ## Шаг 1: Установить Aspose.OCR и создать новый консольный проект
 
@@ -309,8 +303,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Заключение
 
 Теперь у вас есть **полное, готовое к продакшну решение для того, как выполнять пакетный OCR** с использованием C#. В руководстве рассмотрено всё: от установки Aspose.OCR, инициализации движка, обработки всей папки, экспорта CSV‑сводки
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

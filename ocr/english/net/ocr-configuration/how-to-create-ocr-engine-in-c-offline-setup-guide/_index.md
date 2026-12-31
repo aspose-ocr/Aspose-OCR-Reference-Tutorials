@@ -22,10 +22,6 @@ title: How to Create OCR Engine in C# – Offline Setup Guide
 url: /net/ocr-configuration/how-to-create-ocr-engine-in-c-offline-setup-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create OCR Engine in C# – Offline Setup Guide
 
 Ever wondered **how to create OCR** that never reaches out to the internet? Maybe you’re building a secure desktop app, or you simply dislike flaky network calls. Either way, you’ll want an OCR engine that lives entirely on the client machine.  
@@ -229,8 +225,3 @@ We’ve covered everything you need to know about **how to create OCR** in a C# 
 Ready for the next challenge? Try swapping the English model for another language, or experiment with different image preprocessing steps (grayscale conversion, deskewing) to boost accuracy. The same pattern applies—just point the engine at a different resource folder.
 
 If you hit any snags, revisit the edge‑case table above or drop a comment; happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

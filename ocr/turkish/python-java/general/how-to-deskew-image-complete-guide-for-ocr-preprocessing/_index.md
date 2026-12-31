@@ -30,10 +30,6 @@ title: Görüntüyü Düzeltme – OCR Ön İşleme İçin Tam Rehber
 url: /tr/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Eğriltmeyi Düzeltme – OCR Ön İşleme İçin Tam Kılavuz
 
 Hiç **görüntüyü eğriltmeyi düzeltme** dosyalarının eğri bir tarayıcıdan alınmış gibi göründüğünü merak ettiniz mi? Tek başınıza değilsiniz. Birçok gerçek dünya projesinde **görüntüden metin çıkarma** işlemine başlamadan önce yapmanız gereken ilk şey bu eğimi düzeltmektir.  
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [AspOCR Nasıl Kullanılır: .NET için Görüntü OCR Filtrelerini Ön İşleme](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Aspose.OCR Kullanarak C# ile Görüntü Metni Çıkarma ve Dil Seçimi](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüyü OCR Yapma – OCR Görüntü Tanıma’da Görüntü Üzerinde OCR Gerçekleştirme](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

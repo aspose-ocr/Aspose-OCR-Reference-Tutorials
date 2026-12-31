@@ -24,10 +24,6 @@ title: OCR futtatása képen Java-val – Thai szöveg kinyerése PNG-ből
 url: /hu/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása képen Java‑val – Teljes körű útmutató
 
 Gondolkodtál már azon, hogyan **futtathatsz OCR‑t képfájlokon** közvetlenül Java‑kódból? Lehet, hogy thai nyugta, beolvasott dokumentum vagy képernyőmentés gyűjteményed van, és a szöveget szeretnéd a gép által beolvasni anélkül, hogy kézzel gépelnéd be. Ez gyakori probléma, különösen, ha a forrás PNG, és a nyelv nem latin.
@@ -214,8 +210,3 @@ Innen tovább:
 Próbáld ki a saját képeiddel – állítsd be az előfeldolgozási opciókat, kísérletezz különböző fájlformátumokkal, és nézd meg, mennyire robusztus a megoldás a valós munkafolyamatodban.
 
 Boldog kódolást, és legyen az OCR csővezetéked mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

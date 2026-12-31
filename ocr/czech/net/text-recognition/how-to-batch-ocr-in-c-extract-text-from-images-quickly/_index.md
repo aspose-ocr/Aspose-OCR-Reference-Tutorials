@@ -22,10 +22,6 @@ title: Jak provádět hromadné OCR v C# – Rychle extrahovat text z obrázků
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** celé složky obrázků, aniž byste museli psát samostatný program pro každý soubor? Nejste v tom jediní. Mnoho vývojářů narazí na problém, když potřebují získat text z desítek – nebo dokonce tisíců – naskenovaných stránek, účtenek nebo snímků obrazovky. Dobrá zpráva? S Aspose.OCR můžete automatizovat celý proces, **extrahovat text z obrázků** a **převést obrázky na txt** pomocí několika řádků.
@@ -220,8 +216,3 @@ Pokud vás zajímá post‑processing, podívejte se na tutoriály „Parsing OC
 ---
 
 **Šťastné programování!** Klidně upravte paralelismus, přidejte další kroky předzpracování nebo zabalte celý proces do Windows služby pro kontinuální monitorování. Možnosti jsou neomezené, když spojíte batch schopnosti Aspose.OCR s trochou .NET vynalézavosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

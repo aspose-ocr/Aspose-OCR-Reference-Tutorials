@@ -24,10 +24,6 @@ title: Cara Melakukan Batch OCR di C# – Ekstrak Teks dari Gambar Secara Cepat
 url: /id/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Batch OCR di C# – Ekstrak Teks dari Gambar dengan Cepat
 
 Pernah bertanya-tanya **bagaimana cara batch OCR** ketika Anda memiliki ratusan gambar yang berada di dalam folder? Anda tidak sendirian—para pengembang terus-menerus menanyakan cara mengekstrak teks dari gambar tanpa menulis loop untuk setiap file. Kabar baiknya, Aspose.OCR memberikan cara yang bersih dan siap paralel untuk **mengonversi gambar menjadi teks** hanya dalam beberapa baris C#.
@@ -44,8 +40,6 @@ Pada tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang me
 Tidak ada layanan tambahan, tidak ada kunci cloud—hanya kode C# murni yang berjalan secara lokal.
 
 ---
-
-![alur batch OCR](placeholder.png){alt="diagram alur batch OCR"}
 
 ## Langkah 1: Siapkan Proyek dan Instal Aspose.OCR
 
@@ -259,8 +253,3 @@ Kami baru saja membahas **cara batch OCR** di C# menggunakan Aspose.OCR, menunju
 Siap untuk langkah selanjutnya? Coba ganti `OcrOutputFormat.PlainText` dengan `SearchablePdf` dan lihat betapa mudahnya menghasilkan PDF yang dapat dicari. Atau bereksperimen dengan nilai `MaxDegreeOfParallelism` yang berbeda untuk memaksimalkan setiap milidetik pada mesin multi‑core.
 
 Jika Anda mengalami masalah, periksa kembali jalur folder, pastikan gambar dapat dibaca, dan verifikasi enum bahasa cocok dengan teks dalam gambar Anda. Selamat coding, semoga batch OCR Anda cepat dan akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

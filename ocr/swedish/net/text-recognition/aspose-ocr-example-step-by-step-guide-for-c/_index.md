@@ -47,10 +47,6 @@ title: Aspose OCR‑exempel – Steg‑för‑steg guide för C#
 url: /sv/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR-exempel – Fullständig C#-genomgång
 
 Har du någonsin undrat hur **aspose ocr example** fungerar när du behöver extrahera text från en skannad faktura? Du är inte ensam. I många verkliga projekt stöter utvecklare på samma hinder: att omvandla en bild av ett dokument till sökbar, redigerbar text utan att skriva en egen igenkänningsmotor.  
@@ -83,8 +79,6 @@ På en hög nivå ser processen ut så här:
 5. **Write** JSON‑filen till disk för senare användning.
 
 Below is a diagram that visualizes the flow.  
-
-![aspose ocr exempel arbetsflödesdiagram](https://example.com/ocr-workflow.png "aspose ocr exempel arbetsflöde")
 
 *Bildtext: aspose ocr example workflow som visar motor‑skapande, bild‑laddning, igenkänning, JSON‑konvertering och fil‑sparande.*
 
@@ -257,8 +251,3 @@ Har du frågor om att finjustera igenkänningsinställningarna eller integrera J
 - [Hur man extraherar tabell från bild med Aspose.OCR för .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Hur man använder Aspose OCR för JSON‑resultat i bildigenkänning](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

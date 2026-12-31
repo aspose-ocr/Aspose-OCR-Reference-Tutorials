@@ -23,10 +23,6 @@ title: Charger une image à partir d’octets – Guide complet d’OCR Python
 url: /fr/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger une image depuis des octets – Guide complet OCR Python
 
 Vous avez déjà eu besoin de **load image from bytes** en Python mais vous n'étiez pas sûr de comment obtenir le texte à partir de celle‑ci ? Vous n'êtes pas seul. Dans de nombreux projets réels, vous recevez des images sous forme de flux d'octets bruts — pensez aux réponses d'API, aux files d'attente de messages ou aux blobs de bases de données — et l'étape suivante consiste généralement à **extract text from image**.  
@@ -48,7 +44,7 @@ Tout ce dont vous avez besoin est une installation récente de Python (3.9+ reco
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 ou plus récent | Syntaxe moderne, meilleure gestion de `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Fournit la classe `OcrEngine` utilisée dans l'exemple |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Fournit la classe `OcrEngine` utilisée dans l'exemple |
 | `requests` library | Simplifie le téléchargement de l'image depuis un point de terminaison distant |
 | Internet connection (for the image URL) | La démo récupère une image d'exemple depuis `example.com` |
 
@@ -169,7 +165,7 @@ L'exécution du script affiche le résultat de **extract text from image**, que 
 | `OcrEngine` raises `FileNotFoundError` | Le flux d'octets est vide (peut‑être un 404) | Vérifiez l'URL et contrôlez `response.status_code` |
 | Caractères illisibles dans la sortie | L'image n'est pas dans un format supporté ou est fortement compressée | Convertissez l'image en PNG/JPEG avant l'OCR, ou augmentez le DPI avec `engine.setResolution(300)` |
 | Scores de confiance faibles | Qualité d'image médiocre (flou, faible contraste) | Pré‑traitez avec OpenCV (`cv2.threshold`) avant d'alimenter le flux |
-| `ImportError: No module named asposeocrjava` | Package non installé | `pip install aspose-ocr` et assurez‑vous d'utiliser le bon environnement virtuel |
+| `ImportError: No module named asposeocrjava` | Package non installé | `pip install aspose-ocr-python-java` et assurez‑vous d'utiliser le bon environnement virtuel |
 
 ### Extension au traitement par lots
 
@@ -211,8 +207,3 @@ N'hésitez pas à modifier le code, ajouter des logs, ou l'intégrer à une API 
 --- 
 
 *Bon codage, et que vos octets se transforment toujours en texte lisible !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

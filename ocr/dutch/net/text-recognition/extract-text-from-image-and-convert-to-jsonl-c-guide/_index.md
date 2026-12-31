@@ -20,10 +20,6 @@ title: Tekst uit afbeelding extraheren en omzetten naar JSONL – C# gids
 url: /nl/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit afbeelding extraheren en converteren naar JSONL – Complete C# Tutorial
 
 Heb je ooit **tekst uit afbeelding** moeten extraheren maar wist je niet welke bibliotheek je een schone, gestructureerde output zou geven? Je bent niet de enige. In veel bon‑verwerkings- of document‑digitaliseringsprojecten is de knelpunt het omzetten van een bitmap naar doorzoekbare tekst *en* een machinaal leesbaar formaat.  
@@ -47,8 +43,6 @@ Het goede nieuws? Met Aspose OCR kun je **tekst uit afbeelding** extraheren en
 - Een IDE of editor naar keuze—Visual Studio, VS Code, Rider, enz.
 
 Geen zware setup, geen externe services, alleen een handvol NuGet‑pakketten.
-
-![tekst uit afbeelding extraheren met C# en Aspose OCR](https://example.com/assets/ocr-sample.png)
 
 *Alt text: extract text from image using C# with Aspose OCR*
 
@@ -251,8 +245,3 @@ Je hebt nu een solide, end‑to‑end oplossing voor **tekst uit afbeelding** ex
 Probeer het met je eigen bonnen, facturen of gescande formulieren—zie hoe de OCR‑engine pixels omzet in doorzoekbare, regel‑gestructureerde data in seconden. Als je tegen randgevallen aanloopt (bijv. scheve scans of meertalige tekst), bekijk dan opnieuw de *RecognitionOptions*‑sectie en pas taal of pre‑processing stappen aan.
 
 Veel programmeerplezier, en moge je datapijplijnen altijd schoon blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

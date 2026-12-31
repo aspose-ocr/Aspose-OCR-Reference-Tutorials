@@ -44,10 +44,6 @@ title: Améliorer la précision de l’OCR en Python – Guide complet étape pa
 url: /fr/python-java/general/improve-ocr-accuracy-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Améliorer la précision OCR en Python – Guide complet étape par étape
 
 Vous avez déjà essayé d'**améliorer la précision OCR** pour n'obtenir qu'un texte illisible ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur lorsque l'image brute est bruitée, inclinée ou simplement à faible contraste. Bonne nouvelle ? Quelques astuces de prétraitement peuvent transformer une capture d'écran floue en texte propre, lisible par machine.
@@ -248,11 +244,5 @@ Des questions sur un type d’image spécifique ou sur l’intégration dans un 
 
 ## Que devez‑vous apprendre ensuite ?
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

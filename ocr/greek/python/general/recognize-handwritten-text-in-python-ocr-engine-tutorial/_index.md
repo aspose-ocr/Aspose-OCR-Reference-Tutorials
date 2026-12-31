@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Αναγνωρίστε χειρόγραφο κείμενο χρησιμοποιώντας τη μηχανή OCR της Python.
   Μάθετε πώς να εξάγετε κείμενο από εικόνα, να ενεργοποιήσετε τη λειτουργία χειρογράφου
   και να διαβάζετε γρήγορα χειρόγραφες σημειώσεις.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Αναγνώριση χειρόγραφου κειμένου σε Python – Οδηγός Μηχανής OCR
 url: /el/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αναγνώριση χειρόγραφου κειμένου σε Python – Οδηγός Μηχανής OCR
 
@@ -153,8 +149,6 @@ Meeting notes:
 
 ## Σύντομη Οπτική Ανασκόπηση
 
-![recognize handwritten text example](https://example.com/handwritten-note.png "recognize handwritten text example")
-
 *Η παραπάνω εικόνα δείχνει μια τυπική χειρόγραφη σημείωση που το script μας μπορεί να μετατρέψει σε απλό κείμενο.*
 
 ## Πλήρες Παράδειγμα Εργασίας (Script ενός Αρχείου)
@@ -199,8 +193,3 @@ python handwriting_ocr.py
 - **UI integration:** Συνδυάστε με Flask ή FastAPI για να προσφέρετε μια υπηρεσία ανεβάσματος μέσω web.
 
 Έχετε ερωτήσεις σχετικά με συγκεκριμένη μορφή εικόνας ή χρειάζεστε βοήθεια στη ρύθμιση του μοντέλου; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

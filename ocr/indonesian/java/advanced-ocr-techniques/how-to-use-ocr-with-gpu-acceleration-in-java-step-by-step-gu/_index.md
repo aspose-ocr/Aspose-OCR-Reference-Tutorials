@@ -52,10 +52,6 @@ title: Cara mengenali gambar teks dengan OCR dan GPU di Java
 url: /id/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengenali gambar teks dengan OCR dan GPU di Java
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengekstrak teks dari gambar tanpa menulis jutaan baris kode? Anda tidak sendirian. Dalam banyak proyek—pemindaian faktur, pemrosesan kwitansi, atau sekadar mendigitalkan dokumen lama—para pengembang membutuhkan cara yang andal untuk **mengenali gambar teks** file, terutama PNG yang sering berisi grafik bersih dengan resolusi tinggi.  
@@ -172,8 +168,6 @@ Sekarang Anda telah menguasai **mengenali gambar teks** dan **mengekstrak teks d
 
 Ada pertanyaan lebih lanjut tentang OCR, percepatan GPU, atau fitur Aspose? Silakan tinggalkan komentar atau jelajahi dokumentasi resmi Aspose OCR untuk opsi kustomisasi yang lebih mendalam. Selamat coding! 🚀
 
-![diagram cara menggunakan ocr](https://example.com/images/ocr-gpu-diagram.png "diagram cara menggunakan ocr")
-
 ---
 
 **Terakhir diperbarui:** 2026-09-18  
@@ -253,11 +247,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Ekstrak Teks dari Gambar Java dengan Aspose.OCR Mode Deteksi Area](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Pra‑proses Gambar OCR di Java Tingkatkan Akurasi Ekstrak Teks](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-19
 description: Ορίστε τον κατάλογο μοντέλων και κατεβάστε τα μοντέλα αυτόματα με το
   AsposeAI. Μάθετε πώς να αποθηκεύετε τα μοντέλα στην κρυφή μνήμη αποδοτικά σε λίγα
   μόνο βήματα.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -47,10 +47,6 @@ tags:
 title: Ορισμός Καταλόγου Μοντέλου στο AsposeAI – Πλήρης Οδηγός
 url: /el/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ορισμός Καταλόγου Μοντέλου στο AsposeAI – Πλήρης Οδηγός
 
@@ -257,8 +253,3 @@ except Exception as e:
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

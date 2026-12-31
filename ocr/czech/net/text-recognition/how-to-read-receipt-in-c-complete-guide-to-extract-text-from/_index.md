@@ -24,10 +24,6 @@ title: Jak číst účtenku v C# – Kompletní průvodce extrakcí textu z obr�
 url: /cs/net/text-recognition/how-to-read-receipt-in-c-complete-guide-to-extract-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak číst účtenku v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak číst účtenky** z obrázků programově? Možná vytváříte aplikaci pro sledování výdajů a potřebujete získat položky z fotografie nákupní účtenky. Z mé zkušenosti je největší problém převést rozmazaný JPEG na strukturovaná data, která můžete skutečně použít. Dobrá zpráva? Několik řádků C# a Aspose OCR vám umožní **extrahovat text z obrázku**, pak **převést obrázek na JSON** téměř magickým způsobem.
@@ -269,8 +265,3 @@ Další kroky, které můžete prozkoumat:
 - **Vyměnit Aspose OCR** za jiný engine (Tesseract, Microsoft Azure OCR), pokud je licencování problém — stačí zachovat stejný vzor „load image file C#“.
 
 Klidně experimentujte, rozbíjejte věci a pak se vraťte sem pro osvěžení. Pokud narazíte na problém, komunita (a fóra Aspose) jsou skvělá místa, kde se zeptat. Šťastné kódování a užijte si převod papírových účtenek na čistá, prohledávatelná data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

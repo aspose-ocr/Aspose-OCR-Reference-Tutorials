@@ -71,10 +71,6 @@ title: كيفية تنفيذ التعرف الضوئي على الحروف با�
 url: /ar/java/ocr-operations/how-to-perform-ocr-with-aspose-ocr-in-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR باستخدام Aspose OCR في Java – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صورة التقطتها لتوك بهاتفك؟ ربما تحتاج إلى استخراج جمل هندية من إيصال ممسوح ضوئيًا أو رقمنة ملاحظة مكتوبة يدويًا. الخبر السار هو أنك لست مضطرًا لكتابة شبكة عصبية من الصفر. باستخدام Aspose OCR for Java يمكنك **استخراج النص من الصورة** في بضع أسطر من الشيفرة فقط.
@@ -279,8 +275,3 @@ public class OcrDemo {
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

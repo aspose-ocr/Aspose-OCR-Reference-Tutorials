@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Laad afbeelding OCR snel met Python. Leer hoe je een OCR‑engine maakt,
   fouten afhandelt en tekst extraheert in een stapsgewijze tutorial.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: Afbeelding Laden OCR – Creëer OCR-engine in Python – Volledige Gids
 url: /nl/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Load Image OCR – Create OCR Engine in Python
 
@@ -245,8 +241,3 @@ Onthoud: robuuste OCR draait niet alleen om de bibliotheek die je kiest; het gaa
 - Integreer de OCR‑output in een database of een zoekindex voor document‑retrieval use‑cases.
 
 Heb je vragen of ben je een eigen vreemde edge‑case tegengekomen? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

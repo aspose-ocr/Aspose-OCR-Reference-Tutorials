@@ -55,10 +55,6 @@ title: Aspose OCR ile Görüntüde OCR Yapma – Hint Rehberi
 url: /tr/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-hindi-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR ile Görüntü Üzerinde OCR Yapma – Hintçe Kılavuz
 
 Görüntü dosyalarında **görüntü üzerinde OCR gerçekleştirme** ihtiyacı hiç duydunuz mu, ancak Hintçe karakterleri çıkarmakta takıldınız mı? Yalnız değilsiniz—birçok geliştirici, Latin dışı betikleri okumaya ilk kez çalıştıklarında bu engelle karşılaşıyor. İyi haber şu ki, Aspose OCR bunu oldukça sorunsuz hâle getiriyor ve tamamen çevrim dışı olarak da yapabilirsiniz.
@@ -265,8 +261,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile çoklu diller için metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

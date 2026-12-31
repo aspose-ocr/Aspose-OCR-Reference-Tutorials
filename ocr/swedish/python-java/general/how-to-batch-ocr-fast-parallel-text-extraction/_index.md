@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: hur man batchar OCR effektivt med Python—lär dig extrahera text från
   bilder och PDF OCR‑konvertering med parallell bearbetning
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -21,10 +21,6 @@ tags:
 title: 'hur man batchar OCR: snabb parallell textutvinning'
 url: /sv/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # hur man batch OCR: snabb parallell textutvinning
 
@@ -158,8 +154,6 @@ Om du vet att det mesta av din arbetsbelastning är PDF‑filer, kan du tilldela
 
 ## Visuell översikt (valfritt)
 
-![diagram över batch OCR arbetsflöde](https://example.com/ocr-workflow.png "batch OCR arbetsflöde")
-
 *Diagrammet illustrerar flödet från filupptäckt → batch‑skapande → parallell körning → resultat‑aggregering.*
 
 ## Fullt skript du kan kopiera‑klistra in
@@ -237,8 +231,3 @@ Från och med nu kan du:
 * Ersätt den inbyggda trådpoolen med `asyncio` om ditt OCR‑bibliotek erbjuder async‑API:er.  
 
 Fortsätt experimentera—byt ut mot Tesseract, Azure Cognitive Services eller Google Vision, så ser du att samma mönster gäller. Lycka till med OCR‑andet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

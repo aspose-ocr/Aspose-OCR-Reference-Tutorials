@@ -50,10 +50,6 @@ title: Wie man OCR auf PDF in Java mit Parallelverarbeitung durchführt
 url: /de/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR auf PDF in Java mit paralleler Verarbeitung durchführt
 
 Haben Sie sich jemals gefragt **wie man OCR** verwendet, um Text aus einem gescannten Dokument zu extrahieren, ohne sich die Hände zu schmutzig zu machen? In diesem Tutorial lernen Sie, wie man **OCR‑PDF**‑Aufgaben in Java mit der integrierten Parallelverarbeitung von Aspose OCR durchführt. Der Ansatz funktioniert sowohl für PDF‑ als auch für TIFF‑Quellen, verkürzt die Verarbeitungszeit erheblich und gibt Ihnen eine feinkörnige Kontrolle über die Thread‑Nutzung. Am Ende haben Sie eine einsatzbereite Java‑Klasse, die Bildtext aus jedem gescannten PDF oder mehrseitigen TIFF in einem Bruchteil der Zeit extrahieren kann, die eine ein‑threadige Lösung benötigen würde.
@@ -247,11 +243,6 @@ A: Ja, eine gültige Aspose‑Lizenz entfernt Evaluationsbeschränkungen und akt
 **Getestet mit:** Aspose.OCR 24.10 für Java  
 **Autor:** Aspose  
 
-
-
-
-
-
 ```xml
 <!-- pom.xml -->
 <dependency>
@@ -349,11 +340,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [Wie man OCR in Java verwendet, um Text aus PDF mit Aspose OCR zu extrahieren](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [PDF-Text mit Aspose OCR in Java erkennen – Komplettanleitung](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [Wie man GPU für OCR in Java aktiviert, um Text aus Bildern zu extrahieren](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

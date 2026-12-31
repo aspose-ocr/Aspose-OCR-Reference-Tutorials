@@ -10,10 +10,6 @@ url: /ru/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оптимизация OCR
 
 ## Введение
@@ -418,12 +414,5 @@ A: Aspose предлагает бессрочные и подписные лиц
 **Последнее обновление:** 2025-12-22  
 **Тестировано с:** Aspose.OCR for .NET (последний стабильный релиз)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [Как запустить постпроцессор проверки орфографии с использованием Aspose OCR и AI](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)

@@ -22,10 +22,6 @@ title: PDF를 OCR하고 검색 가능하게 만드는 방법 – 파이썬 가�
 url: /ko/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF를 OCR하고 검색 가능하게 만들기 – Python 가이드
 
 상업용 소프트웨어에 큰 비용을 들이지 않고 **PDF를 OCR하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 스캔된 계약서, 청구서 또는 이미지 기반 PDF를 검색 가능한 문서로 변환해야 할 때 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 Python 코드와 Aspose OCR만 있으면 스캔된 PDF를 변환하고, 텍스트 PDF를 추출하며, 결국 몇 분 안에 PDF를 검색 가능하게 만들 수 있습니다.
@@ -53,7 +49,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 패키지를 설치하면 스크립트 작성을 시작할 수 있습니다.
@@ -202,10 +198,3 @@ Python에서 **PDF를 OCR하는 방법**을 다루고, 스캔을 **검색 가능
 **ocr scanned pdf python**에 대한 추가 질문이 있거나 어려운 스캔을 해결하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
 --- 
-
-![ocr pdf 예시](image-placeholder.png){alt="ocr pdf 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

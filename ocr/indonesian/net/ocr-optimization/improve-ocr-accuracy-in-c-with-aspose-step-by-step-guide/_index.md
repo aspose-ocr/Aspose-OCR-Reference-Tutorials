@@ -25,10 +25,6 @@ title: Meningkatkan Akurasi OCR di C# dengan Aspose – Panduan Langkah demi Lan
 url: /id/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Akurasi OCR di C# dengan Aspose – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya bagaimana cara **meningkatkan akurasi OCR** saat Anda mengambil teks dari dokumen yang dipindai? Anda tidak sendirian. Dalam banyak proyek dunia nyata, mesin OCR menjadi bingung karena noise, halaman yang miring, atau alfabet non‑Latin, dan hasilnya terlihat lebih seperti omong kosong daripada data yang berguna.  
@@ -141,7 +137,7 @@ Jika hasilnya mengandung simbol yang tidak diinginkan, periksa kembali bahwa And
 
 ## Gambaran Visual (Opsional)
 
-Jika Anda lebih suka diagram cepat alur, lihat gambar di bawah ini. Teks alt mencakup kata kunci utama kami, memenuhi persyaratan SEO.
+Jika Anda lebih suka diagram cepat alur, lihat gambar di bawah ini.
 
 ![Diagram alur meningkatkan akurasi OCR](/images/ocr-accuracy-flow.png "Diagram yang menunjukkan langkah-langkah untuk meningkatkan akurasi OCR")
 
@@ -169,8 +165,3 @@ Kami baru saja melewati contoh lengkap, end‑to‑end yang **meningkatkan akura
 Cobalah kode tersebut dengan gambar Anda sendiri, bereksperimen dengan filter pra‑pemrosesan, dan Anda akan segera melihat bagaimana penyesuaian kecil dapat membuat perbedaan besar dalam akurasi. Perlu menangani PDF, TIFF, atau dokumen multi‑halaman? Prinsip yang sama berlaku—cukup berikan aliran yang sesuai ke `Recognize`.
 
 Selamat coding, semoga hasil OCR Anda selalu jernih seperti kristal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

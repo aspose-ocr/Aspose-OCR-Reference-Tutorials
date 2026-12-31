@@ -22,10 +22,6 @@ title: Jak používat OCR v C# – Rychle extrahovat text ze skenů
 url: /cs/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-scans-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat OCR v C# – Rychle extrahovat text ze skenů
 
 Už jste se někdy zamysleli **jak používat OCR** k získání čitelného textu ze zásobníku naskenovaných TIFF souborů? Nejste v tom sami. V mnoha reálných projektech—například digitalizace faktur, archivace historických dokumentů nebo jednoduše zpřístupnění PDF pro vyhledávání—potřebují vývojáři spolehlivý způsob, jak **extrahovat text ze skenů** bez zbytečného úsilí.
@@ -256,8 +252,3 @@ class Program
 | **GPU nebylo detekováno**, ale `UseGpu = true` | Engine tiše přepne na CPU, ale můžete po konstrukci zkontrolovat `ocrEngine.IsGpuAvailable`. |
 | **Špatný jazykový balíček** vede k poškozenému výstupu | Vždy explicitně nastavte `ocrEngine.Language`; výchozí může být `Language.Unknown`. |
 | **Cesta k souboru obsahuje Unicode znaky** | Použijte `Path.GetFullPath` pro normalizaci, nebo předřaďte `@"\\?\"` na Windows, pokud cesty překračují |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

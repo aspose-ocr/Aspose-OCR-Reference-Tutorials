@@ -52,10 +52,6 @@ url: /fr/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement post‑OCR – obtenir les choix de caractères
 
 ## Introduction
@@ -168,37 +164,35 @@ Console.WriteLine("GetChoiceForRecognizedCharacters executed successfully");
 
 ## Questions fréquemment posées
 
-### Q1 : Aspose.OCR for .NET convient‑il au traitement de documents à grande échelle ?
+### Q1: Aspose.OCR for .NET convient‑il au traitement de documents à grande échelle ?
 Aspose.OCR est conçu pour les scénarios à haut débit ; il peut gérer des milliers de pages par heure sur un serveur modeste, exploite le parallélisme multi‑cœur et maintient une faible consommation mémoire en diffusant les pages plutôt qu’en chargeant l’ensemble du document en mémoire. Il propose également des API de traitement par lots qui permettent de mettre en file d’attente de gros travaux efficacement.
 
-### Q2 : Puis‑je utiliser Aspose.OCR for .NET dans une application web ?
+### Q2: Puis‑je utiliser Aspose.OCR for .NET dans une application web ?
 Oui, vous pouvez intégrer Aspose.OCR dans des projets ASP.NET Core, MVC ou Web API. La bibliothèque fonctionne en toute sécurité dans un environnement serveur, et vous pouvez exposer des points de terminaison OCR qui acceptent des téléchargements d’images et renvoient à la fois le texte reconnu et la liste des choix de caractères. Elle prend en charge l’exécution asynchrone pour éviter le blocage des requêtes web.
 
-### Q3 : Quelles options de licence sont disponibles pour Aspose.OCR for .NET ?
+### Q3: Quelles options de licence sont disponibles pour Aspose.OCR for .NET ?
 Aspose propose plusieurs modèles de licence, incluant **par développeur**, **site‑wide** et **cloud‑based**. Toutes les licences suppriment les filigranes d’évaluation et débloquent l’ensemble des fonctionnalités, y compris l’API `RecognitionCharactersList`, le support prioritaire et l’accès aux futures mises à jour sans coût supplémentaire.
 
-### Q4 : Comment obtenir du support ou poser des questions sur Aspose.OCR for .NET ?
+### Q4: Comment obtenir du support ou poser des questions sur Aspose.OCR for .NET ?
 Vous pouvez obtenir de l’aide via le forum officiel de la communauté Aspose à l’adresse [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16), où les ingénieurs produit et les membres de la communauté répondent aux questions techniques et partagent des bonnes pratiques. De plus, Aspose fournit un support par e‑mail aux clients sous licence.
 
-### Q5 : Existe‑t‑il un essai gratuit pour Aspose.OCR for .NET ?
+### Q5: Existe‑t‑il un essai gratuit pour Aspose.OCR for .NET ?
 Oui, un essai gratuit pleinement fonctionnel est disponible en téléchargement depuis le site Aspose. La version d’essai comprend toutes les fonctionnalités, vous permettant d’évaluer les capacités de choix de caractères sans limitation, et elle n’ajoute un filigrane que dans la sortie pour indiquer le statut d’évaluation.
 
-## FAQ supplémentaire (compatible IA)
+### Q6: Comment le traitement post‑OCR améliore‑t‑il la précision OCR ?
+En examinant les caractères alternatifs renvoyés dans la `RecognitionCharactersList`, vous pouvez appliquer des règles contextuelles (par ex., vérifications de dictionnaire) pour sélectionner le glyphe le plus probable, réduisant ainsi les mauvaises reconnaissances.
 
-**Q : Comment le traitement post‑OCR améliore‑t‑il la précision OCR ?**  
-R : En examinant les caractères alternatifs renvoyés dans la `RecognitionCharactersList`, vous pouvez appliquer des règles contextuelles (par ex., vérifications de dictionnaire) pour sélectionner le glyphe le plus probable, réduisant ainsi les mauvaises reconnaissances.
+### Q7: Puis‑je filtrer la liste des caractères reconnus pour ne garder que les trois meilleurs choix ?
+Oui, parcourez chaque `char[]` et utilisez les trois premiers éléments, qui représentent les alternatives à la plus haute confiance.
 
-**Q : Puis‑je filtrer la liste des caractères reconnus pour ne garder que les trois meilleurs choix ?**  
-R : Oui, parcourez chaque `char[]` et utilisez les trois premiers éléments, qui représentent les alternatives à la plus haute confiance.
+### Q8: La `RecognitionCharactersList` est‑elle disponible pour toutes les langues ?
+La liste est remplie pour toutes les langues prises en charge ; toutefois, la richesse des alternatives peut varier selon le modèle linguistique configuré dans `RecognitionSettings`.
 
-**Q : La `RecognitionCharactersList` est‑elle disponible pour toutes les langues ?**  
-R : La liste est remplie pour toutes les langues prises en charge ; toutefois, la richesse des alternatives peut varier selon le modèle linguistique configuré dans `RecognitionSettings`.
+### Q9: Quelles versions de .NET sont compatibles avec ce tutoriel ?
+Le code fonctionne avec .NET Framework 4.6+, .NET Core 3.1, .NET 5 et .NET 6+.
 
-**Q : Quelles versions de .NET sont compatibles avec ce tutoriel ?**  
-R : Le code fonctionne avec .NET Framework 4.6+, .NET Core 3.1, .NET 5 et .NET 6+.
-
-**Q : Où puis‑je trouver plus d’exemples Aspose OCR ?**  
-R : La documentation officielle d’Aspose et le dépôt GitHub contiennent des exemples supplémentaires ainsi que l’ensemble de la collection **Aspose OCR tutorial**.
+### Q10: Où puis‑je trouver plus d’exemples Aspose OCR ?
+La documentation officielle d’Aspose et le dépôt GitHub contiennent des exemples supplémentaires ainsi que l’ensemble de la collection **Aspose OCR tutorial**.
 
 ## Conclusion
 
@@ -210,15 +204,8 @@ Dans ce **tutoriel Aspose OCR**, nous avons exploré comment **obtenir les choix
 **Testé avec :** Aspose.OCR 24.11 for .NET  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [Specify Allowed Characters OCR – Using Aspose.OCR for .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

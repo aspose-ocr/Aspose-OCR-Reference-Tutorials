@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: استخراج النص من صورة باستخدام بايثون و Aspose OCR. تعلم كيفية تحويل الصورة
   الممسوحة ضوئياً إلى نص باستخدام الكود غير المتزامن في دقائق قليلة.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -18,10 +18,6 @@ tags:
 title: استخراج النص من الصورة باستخدام بايثون – دليل OCR غير المتزامن
 url: /ar/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # استخراج النص من صورة Python – دليل OCR غير المتزامن
 
@@ -39,8 +35,6 @@ url: /ar/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - إلمام أساسي بـ `asyncio` (إذا لم يكن لديك، لا تقلق – سنشرح كل خطوة)
 
 لا توجد تبعيات نظام إضافية مطلوبة؛ Aspose OCR يجمع كل ما تحتاجه في حزمة واحدة.
-
-![مخطط يوضح تدفق OCR غير المتزامن – استخراج النص من صورة python](https://example.com/async-ocr-diagram.png "تدفق OCR غير المتزامن – استخراج النص من صورة python")
 
 ## الخطوة 1 – إعداد الدالة المساعدة غير المتزامنة  
 
@@ -187,8 +181,3 @@ if __name__ == "__main__":
 - دمج مع إطار ويب مثل FastAPI لتوفير خدمة OCR RESTful.
 
 برمجة سعيدة، واستمتع بتحويل تلك الصور الممسوحة إلى نص قابل للبحث والتحرير!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

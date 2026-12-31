@@ -24,10 +24,6 @@ title: Jak odprostować obraz – Kompletny przewodnik C# po wstępnym przetwarz
 url: /pl/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak prostować obraz – Kompletny przewodnik C# dla wstępnego przetwarzania OCR
 
 Zastanawiałeś się kiedyś **jak prostować obraz** plików, które wyszły ze skanera pod dziwnym kątem? Nie jesteś jedyny; wielu programistów napotyka ten problem, gdy próbują podać zdjęcie do silnika OCR. Dobrą wiadomością jest to, że kilka linijek C# i Aspose OCR pozwala wyprostować, odszumieć i zwiększyć kontrast w jednej schludnej kolejce przetwarzania — bez potrzeby Photoshopa.
@@ -216,8 +212,3 @@ Gotowy na kolejne wyzwanie? Spróbuj rozszerzyć pipeline, aby obsługiwał wiel
 Masz pytania lub trudny obraz, który wciąż nie współpracuje? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania! 
 
 ![how to deskew image example](/images/deskew-example.png "Illustration of how to deskew image using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

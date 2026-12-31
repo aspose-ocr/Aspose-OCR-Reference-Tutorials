@@ -25,10 +25,6 @@ title: Создание PDF с возможностью поиска из отс
 url: /ru/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать searchable PDF – Полный C# учебник
 
 Когда‑нибудь вам нужно было **создать searchable PDF** из кучи отсканированных страниц? Возможно, вы оцифровываете старые контракты или просто хотите, чтобы ваши PDF‑файлы были доступны для поиска в Проводнике Windows. В любом случае, вы, вероятно, задаётесь вопросом, как **convert scanned PDF** в нечто, что действительно можно искать.  
@@ -254,8 +250,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 Теперь у вас есть полностью готовый, пригодный для продакшна рецепт превращения любого отсканированного документа в **create searchable pdf** шедевр. Настроив OCR‑движок, загрузив источник, запустив распознавание и сохранив результат, вы прошли весь конвейер — от сырого изображения до searchable, извлекаемого текста PDF.  
 
 Попробуйте с вашими файлами, поиграйте с DPI или языковыми настройками, и вы сможете  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

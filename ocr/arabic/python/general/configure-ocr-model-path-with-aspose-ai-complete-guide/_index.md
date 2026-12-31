@@ -33,10 +33,6 @@ title: تكوين مسار نموذج OCR باستخدام Aspose AI – دلي�
 url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين مسار نموذج OCR باستخدام Aspose AI – دليل كامل
 
 هل احتجت يومًا إلى **configure OCR model path** لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع يكون موقع النموذج مصدرًا خفيًا للأخطاء، خاصةً عندما تريد التنزيل التلقائي ومعالجة ما بعد المعالجة المخصصة. يوضح لك هذا الدليل، خطوة بخطوة، كيفية تعيين دليل النموذج، تمكين التنزيل عند الطلب، وربط معالج ما بعد المعالجة على نمط المدقق الإملائي باستخدام مساعد **Aspose AI OCR**.
@@ -46,7 +42,7 @@ url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ## ما ستحتاجه
 
 - Python 3.8+ (الكود يعمل على 3.9، 3.10، والإصدارات الأحدث)
-- حزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr`
+- حزمة `aspose-ocr` مثبتة عبر `pip install aspose-ocr-python-net`
 - مجلد ترغب في تخزين ملفات النموذج فيه مؤقتًا (مثال: `./models`)
 - اختياريًا، نسخة من محرك OCR (`ocr`) يمكنه إنتاج كائن نتيجة خام
 - إلمام أساسي بالدوال والقواميس في Python
@@ -54,12 +50,10 @@ url: /ar/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 إذا كان أي من ذلك غير مألوف لك، توقف وقم بتثبيت الحزمة أولًا—ليس بالأمر الصعب، فقط نفّذ:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 الآن، لنبدأ.
-
-![تكوين مسار نموذج OCR في Python باستخدام Aspose AI OCR](https://example.com/placeholder-image.png){.align-center width=600 alt="تكوين مسار نموذج OCR في Python باستخدام Aspose AI OCR"}
 
 ## الخطوة 1: استيراد مساعد Aspose AI OCR – إعداد المشهد
 
@@ -202,8 +196,3 @@ ai.free_resources()
 - [كيفية استخراج نص صورة باستخدام اللغة باستخدام Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

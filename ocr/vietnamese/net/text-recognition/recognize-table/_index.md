@@ -52,12 +52,6 @@ url: /vi/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Bảng trong Nhận dạng Hình ảnh OCR
 
 ## Giới thiệu
@@ -180,22 +174,23 @@ A4: Tham gia [diễn đàn Aspose.OCR](https://forum.aspose.com/c/ocr/16) để 
 
 A5: Có, bạn có thể truy cập bản dùng thử miễn phí [tại đây](https://releases.aspose.com/) để khám phá các tính năng trước khi mua.
 
-## Câu hỏi thường gặp
+### Q6: API có hoạt động với .NET Core không?
 
-**Hỏi: API có hoạt động với .NET Core không?**  
-Đáp: Chắc chắn. Aspose.OCR hoàn toàn tương thích với .NET Core, .NET 5 và các phiên bản sau.
+A6: Chắc chắn. Aspose.OCR hoàn toàn tương thích với .NET Core, .NET 5 và các phiên bản sau.
 
-**Hỏi: Tôi có thể xử lý nhiều bảng trong một hình ảnh duy nhất không?**  
-Đáp: Có. Bằng cách lặp qua `RecognitionResult` bạn có thể trích xuất từng bảng được phát hiện riêng biệt.
+### Q7: Tôi có thể xử lý nhiều bảng trong một hình ảnh duy nhất không?
 
-**Hỏi: Có thể xuất bảng đã nhận dạng ra CSV không?**  
-Đáp: Sau khi có được `result.RecognitionText`, bạn có thể phân tích các hàng và cột và ghi chúng vào tệp CSV bằng các lớp I/O tiêu chuẩn của .NET.
+A7: Có. Bằng cách lặp qua `RecognitionResult` bạn có thể trích xuất từng bảng được phát hiện riêng biệt.
+
+### Q8: Có thể xuất bảng đã nhận dạng ra CSV không?
+
+A8: Sau khi có được `result.RecognitionText`, bạn có thể phân tích các hàng và cột và ghi chúng vào tệp CSV bằng các lớp I/O tiêu chuẩn của .NET.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-19  
+**Kiểm tra với:** Aspose.OCR 24.11 for .NET  
+**Tác giả:** Aspose  
 
 ---
 
@@ -204,10 +199,3 @@ A5: Có, bạn có thể truy cập bản dùng thử miễn phí [tại đây](
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 画像の傾き補正方法 — ステップバイステップ OCR 前処
 url: /ja/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正方法 — 完全OCR前処理チュートリアル
 
 OCRエンジンに渡す前に、画像の傾き補正（**how to deskew image**）を行う方法を考えたことはありますか？ 例えば、領収書の束をスキャンしたときに、ページが少し傾いていたり、ランダムなドットが散らばっていたりするかもしれません。これは一般的な悩みで、傾いたりノイズの多い画像は文字認識を妨げます。
@@ -158,8 +154,3 @@ Median フィルタは各ピクセルを周囲の中央値に置き換えるた�
 - **高度なフィルタ** – 低コントラストスキャン向けに `setContrastStretch` や `setBinarization` など。
 
 他に質問がありますか？ コメントを残してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

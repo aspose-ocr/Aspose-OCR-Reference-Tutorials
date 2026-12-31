@@ -27,10 +27,6 @@ title: Cómo corregir la inclinación de una imagen con Aspose OCR – Guía com
 url: /es/net/skew-angle-calculation/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir la inclinación de una imagen con Aspose OCR – Guía completa en C#
 
 Corregir la inclinación de una imagen es un obstáculo frecuente cuando intentas extraer texto de una foto sesgada. Si alguna vez has tenido problemas para **preprocesar la imagen para OCR**, apreciarás un archivo limpio y recto que también **reduce el ruido** antes de **reconocer texto de la imagen**.  
@@ -212,8 +208,6 @@ System.IO.File.WriteAllText("output.txt", result.Text);
 
 A continuación se muestra una ilustración de ejemplo que presenta la imagen original sesgada a la izquierda y la versión corregida y desruida a la derecha.
 
-![Cómo corregir la inclinación de la imagen – antes y después del procesamiento](https://example.com/deskew-before-after.png "ejemplo de cómo corregir la inclinación de la imagen")
-
 *Texto alternativo:* cómo corregir la inclinación de la imagen – comparación visual de la imagen original vs. la procesada.
 
 ## Conclusión
@@ -221,8 +215,3 @@ A continuación se muestra una ilustración de ejemplo que presenta la imagen or
 Hemos cubierto **cómo corregir la inclinación de la imagen** usando Aspose OCR, recorrido **el preprocesado de la imagen para OCR** con reducción de ruido, y demostrado una forma limpia de **reconocer texto de la imagen** en C#. Al encadenar `AdaptiveDeskewFilter`, `NoiseReductionFilter` y un `ColorChannelFilter` opcional, obtienes una canalización robusta que funciona en la mayoría de fotos del mundo real.
 
 ¿Qué sigue? Prueba a sustituir el filtro de canal rojo por
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

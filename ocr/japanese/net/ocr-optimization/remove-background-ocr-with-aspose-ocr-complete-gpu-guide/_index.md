@@ -21,10 +21,6 @@ title: Aspose OCRで背景除去 OCR – 完全GPUガイド
 url: /ja/net/ocr-optimization/remove-background-ocr-with-aspose-ocr-complete-gpu-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR で remove background ocr – 完全 GPU ガイド
 
 ノイズの多いスキャンからテキストを抽出する際に **remove background ocr** が必要になることを考えたことはありますか？ あなたは一人ではありません。実際のプロジェクトでは背景のゴミが OCR 結果をほとんど読めないほどにし、通常の CPU のみのフローは非常に遅くなります。このガイドでは、GPU を活用した高速な *remove background ocr* の方法と、画像からクリーンなテキストを取得する手順を紹介します。
@@ -206,8 +202,3 @@ Aspose OCR は CUDA 対応 GPU を前提としています。レガシーカー�
 あなたは Aspose OCR と GPU を組み合わせた **remove background ocr** の技術を習得しました。適切な GPU デバイスの選択、ターゲットを絞った **preprocess image ocr** パイプラインの構成、そして認識ステップの実行により、ノイズの多いスキャンからでも確実に **extract text image** データを取得できます。上記の完全な実装例は、契約書・請求書・アーカイブ写真など、より大規模な文書処理パイプラインを構築するための堅実な基盤となります。
 
 次のチャレンジに進みませんか？この手法を Aspose の PDF 変換ツールと組み合わせて PDF ポートフォリオ全体を OCR したり、並列 GPU ストリームで大規模スループットを実現したりしてみてください。可能性は無限大です—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

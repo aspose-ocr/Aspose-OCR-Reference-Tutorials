@@ -22,10 +22,6 @@ title: Cómo hacer OCR de ROI en Python – Cómo establecer el preprocesamiento
 url: /es/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR de ROI en Python – Cómo configurar el preprocesamiento
 
 ¿Alguna vez te has preguntado **cómo hacer OCR de ROI** en una imagen de factura ruidosa sin cargar toda la página en memoria? No eres el único. En muchos proyectos del mundo real solo necesitamos un puñado de campos—nombre del cliente, dirección, totales—por lo que escanear el documento completo es excesivo.  
@@ -39,7 +35,7 @@ Al final de esta guía tendrás un script listo‑para‑ejecutar que extrae blo
 ## Lo que necesitarás
 
 - **Python 3.8+** (el código funciona en cualquier versión reciente)  
-- **Aspose OCR for Python via .NET** – instálalo con `pip install aspose-ocr`  
+- **Aspose OCR for Python via .NET** – instálalo con `pip install aspose-ocr-python-java`  
 - Una imagen de ejemplo (p. ej., `invoice.png`) colocada en una carpeta a la que puedas referenciar  
 - Familiaridad básica con funciones de Python y sintaxis orientada a objetos  
 
@@ -190,8 +186,3 @@ Ahora tienes un ejemplo completo y ejecutable que muestra **cómo hacer OCR de R
 ¿Listo para el siguiente paso? Prueba ajustando las coordenadas de ROI para un tipo de documento diferente, o experimenta con banderas de preprocesamiento adicionales como `sharpen` o `noise_reduction`. La flexibilidad de Aspose OCR significa que puedes adaptar la canalización a prácticamente cualquier calidad de imagen.
 
 Si encuentras un problema, revisa la salida de la consola para regiones vacías y vuelve a revisar la configuración de preprocesamiento. ¡Feliz codificación, y que tu OCR sea siempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

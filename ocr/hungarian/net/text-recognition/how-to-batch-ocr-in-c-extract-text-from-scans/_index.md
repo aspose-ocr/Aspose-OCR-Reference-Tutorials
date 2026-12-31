@@ -25,10 +25,6 @@ title: Hogyan végezzünk kötegelt OCR-t C#-ban – Szöveg kinyerése a beolva
 url: /hu/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk kötegelt OCR-t C#‑ban – Szöveg kinyerése szkennelt fájlokból
 
 Gondolkodtál már azon, **hogyan végezzünk kötegelt OCR‑t**, ha egy mappa tele van szkennelt PDF‑ekkel vagy JPEG‑ekkel? Nem vagy egyedül, amikor a képek hegyét nézed, és azt gondolod: „Biztos van gyorsabb módja a szöveg kinyerésének.” Ebben az útmutatóban egy gyakorlati megoldáson megyünk végig, amely nem csak **kivonja a szöveget a szkennelésből**, hanem GPU‑gyorsítással és párhuzamossággal is felgyorsítja a folyamatot.
@@ -243,8 +239,3 @@ Mi a következő? Próbáld ki ezeket az ötleteket:
 - **Csomagold a konzolalkalmazást Windows Service‑be**, hogy folyamatosan figyelje a drop‑folder‑t.
 
 Nyugodtan kísérletezz, állítsd a párhuzamossági szintet, vagy cseréld le a nyelvi modellt. Ha elakadsz, hagyj egy megjegyzést alul – jó OCR‑olást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: C#'ta OCR Ön İşleme Adımları – Aspose.OCR ile Doğruluğu Artırı
 url: /tr/net/ocr-optimization/ocr-preprocessing-steps-in-c-boost-accuracy-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Ön İşleme Adımları – Aspose.OCR ile Doğruluğu Artırın
 
 İlk seferde **ocr preprocessing steps**'i doğru yapmanın nasıl olduğunu hiç merak ettiniz mi? Eğik bir fotoğrafı bir OCR motoruna verdiğinizde karışık metinlere baktıysanız, bu acıyı biliyorsunuz. İyi haber? Birkaç ön işleme hilesi **OCR doğruluğunu** büyük ölçüde **artırabilir** ve bunları sadece birkaç C# satırıyla uygulayabilirsiniz.
@@ -234,8 +230,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Dil seçimiyle C#'ta görüntü metni çıkarma Aspose.OCR kullanarak](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [.NET'te OCR Doğruluğunu Artırmak için İş Parçacığı Sayısını Ayarlama](/ocr/english/net/ocr-settings/set-threads-count/)
 - [OCR Görüntü Ön İşleme için Eğiklik Açısını Hesaplama](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何在 C# 中批次執行 OCR – 從 PNG 提取文字
 url: /zh-hant/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中批次 OCR – 從 PNG 提取文字
 
 有沒有想過 **如何批次 OCR** 一堆螢幕截圖，而不必為每個檔案寫一個獨立程式？你並不孤單。在許多專案中，我們最終會有數十個 PNG 需要擷取文字，逐一處理實在很麻煩。  
@@ -86,8 +82,6 @@ var imagePaths = new List<string>
 ```
 
 將 `YOUR_DIRECTORY` 替換成實際的資料夾路徑。如果你的檔案集合是動態的，也可以使用 `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")`，再把結果填入清單。重點是 **extract text from PNG** 只要把正確的檔名送入佇列即可。
-
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
 
 *Image alt text: how to batch OCR workflow diagram*
 
@@ -219,8 +213,3 @@ lic.SetLicense("Aspose.OCR.lic");
 隨意調整平行度、換成自己的影像來源，或把結果匯入搜尋索引。掌握 **how to batch OCR** 在 C# 後，天地任你闊步。
 
 祝開發順利，願你的 OCR 執行快速且零錯誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

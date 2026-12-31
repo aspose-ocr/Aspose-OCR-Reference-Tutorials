@@ -24,10 +24,6 @@ title: Aspose OCR (C#) का उपयोग करके छवियों �
 url: /hi/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवियों से तालिकाएँ निकालना Aspose OCR (C#) का उपयोग करके
 
 क्या आप कभी **तालिकाएँ निकालने** के बारे में सोचते रहे हैं कि स्कैन किए गए इनवॉइस या स्प्रेडशीट की स्क्रीनशॉट से? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में हमें तालिका की तस्वीर को ऐसी चीज़ में बदलना पड़ता है जिसे हम क्वेरी कर सकें—आमतौर पर CSV या DataTable। अच्छी खबर? Aspose OCR इसे आसान बना देता है, और आप इसे केवल कुछ ही C# लाइनों में कर सकते हैं।
@@ -257,8 +253,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 विभिन्न फ़ाइल फ़ॉर्मेट्स के साथ प्रयोग करने, OCR सेटिंग्स को ट्यून करने, या CSV आउटपुट को सीधे डेटाबेस में पाइप करने में संकोच न करें। संभावनाएँ अनंत हैं।
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है या सुधार के लिए आइडिया है, तो नीचे कमेंट करें। हम साथ मिलकर समाधान निकालेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

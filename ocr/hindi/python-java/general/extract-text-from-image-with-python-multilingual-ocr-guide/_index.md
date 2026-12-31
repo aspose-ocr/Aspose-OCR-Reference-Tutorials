@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Aspose OCR का उपयोग करके Python में छवि से टेक्स्ट निकालें। सीखें कि
   टेक्स्ट कैसे निकालें, छवि को टेक्स्ट में कैसे बदलें, और बहुभाषी समर्थन के साथ OCR
   के लिए छवि कैसे लोड करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: Python के साथ छवि से टेक्स्ट निकालें – बहुभाषी OCR गाइड
 url: /hi/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python के साथ इमेज से टेक्स्ट निकालें – मल्टिलिंगुअल OCR गाइड
 
@@ -214,10 +210,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 कोडिंग का आनंद लें, और आपके OCR पाइपलाइन हमेशा सटीक रहें!  
 
 ---  
-
-![निकाले गए बहुभाषी टेक्स्ट का स्क्रीनशॉट – इमेज से टेक्स्ट निकालने का उदाहरण](image-placeholder.png "इमेज से टेक्स्ट निकालने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

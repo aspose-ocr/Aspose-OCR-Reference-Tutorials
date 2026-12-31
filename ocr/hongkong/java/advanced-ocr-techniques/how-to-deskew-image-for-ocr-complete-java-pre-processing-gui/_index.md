@@ -59,10 +59,6 @@ title: 如何在 Java 中提升 OCR 準確度 – 影像去斜與前置處理指
 url: /zh-hant/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中提升 OCR 準確度 – 影像校正與前處理指南
 
 如果你需要 **improve OCR accuracy Java** 的專案，處理掃描發票、手寫表單或保存的報紙時，首先要解決的就是影像傾斜。傾斜的掃描會干擾行分割演算法，導致遺漏字元並產生昂貴的人工校正。在本教學中，你將學會使用 Aspose OCR for Java 來校正、清理與二值化影像，然後只需幾行程式碼即可從表單中提取可靠的文字。
@@ -200,10 +196,7 @@ Total                $6.50
                  .save("cleaned_form.png");
 ```
 
-![如何校正影像範例](https://example.com/cleaned_form.png "使用 Aspose OCR 校正影像的結果")
 [如何校正影像範例](https://example.com/cleaned_form.png "使用 Aspose OCR 校正影像的結果")
-
-**alt 文字** 包含主要關鍵字，符合 SEO 要求並協助螢幕閱讀器。
 
 ## 重點回顧 – 本文涵蓋內容  
 
@@ -257,10 +250,3 @@ A: 支援 **50+ 種語言**，包括阿拉伯語、中文與印地語等。
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

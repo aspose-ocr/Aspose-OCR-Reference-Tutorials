@@ -54,10 +54,6 @@ title: OCR szöveg olvasása Java-ban – Teljes útmutató a párhuzamos képfe
 url: /hu/java/advanced-ocr-techniques/read-ocr-text-in-java-complete-guide-to-parallel-image-proce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR szöveg olvasása Java-ban – Teljes útmutató a párhuzamos képfeldolgozáshoz
 
 Valaha is szükséged volt **OCR szöveg olvasására** egy tele fotóval teli mappából, de úgy érezted, hogy a folyamat örökké tart? Nem vagy az első, aki azon tűnődik, vajon a Java képes-e egyszerre tucatnyi képet feldolgozni. A jó hír? Az Aspose OCR segítségével **szöveget nyerhetsz ki képekből**, **képeket szöveggé konvertálhatsz**, és még **párhuzamos OCR feldolgozást** is indíthatsz néhány kódsorral.  
@@ -313,8 +309,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java‑val](/ocr/english/java/ocr-basics/)
 - [Szöveg kinyerése képből Java‑ban Aspose.OCR Detect Areas móddal](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR‑eljünk képszöveget nyelv kiválasztásával az Aspose.OCR‑rel](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: load image for ocr in C# – Complete Aspose OCR & Spell‑Check Guide
 url: /net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 Ever wondered how to **load image for ocr** in a C# console app without pulling your hair out? You're not the only one. Most developers hit a wall when they try to combine raw OCR output with intelligent spell‑checking, especially when using third‑party libraries like **Aspose OCR**.
@@ -43,8 +39,6 @@ Here’s the thing: the solution is actually pretty straightforward once you und
 - An image file containing text (a receipt, a scanned page, etc.)
 
 That’s it. No extra SDKs, no cloud keys—just the two NuGet packages and a picture.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt text: load image for ocr example showing a receipt picture being processed.*
 
@@ -241,8 +235,3 @@ When you run the program against a typical receipt image, you should see a tidy 
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

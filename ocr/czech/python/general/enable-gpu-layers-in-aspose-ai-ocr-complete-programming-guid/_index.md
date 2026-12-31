@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Povolte vrstvy GPU pro zrychlení Aspose AI OCR. Naučte se, jak stáhnout
   model z HuggingFace, nakonfigurovat model LLM a zlepšit přesnost OCR pomocí post‑zpracování.
-draft: false
+draft: true
 keywords:
 - enable GPU layers
 - download model HuggingFace
@@ -29,10 +29,6 @@ tags:
 title: Povolení GPU vrstev v Aspose AI OCR – kompletní programovací průvodce
 url: /cs/python/general/enable-gpu-layers-in-aspose-ai-ocr-complete-programming-guid/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Povolení GPU vrstev v Aspose AI OCR – Kompletní programovací průvodce
 
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 
 - [Improve OCR Accuracy with Spell Checking in Images](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Improve OCR Accuracy – Detect Areas Mode in OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

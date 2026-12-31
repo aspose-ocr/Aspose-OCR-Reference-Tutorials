@@ -20,10 +20,6 @@ title: 如何校正图像倾斜并提升对比度以提高 OCR 准确率
 url: /zh/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正图像倾斜并提升对比度以获得更高的 OCR 准确率
 
 是否曾经想过 **如何校正图像**（deskew image）文件，这些文件来自扫描仪或智能手机？  
@@ -251,8 +247,3 @@ foreach (var region in ocrResult.Regions)
 --- 
 
 ![如何校正图像示例](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

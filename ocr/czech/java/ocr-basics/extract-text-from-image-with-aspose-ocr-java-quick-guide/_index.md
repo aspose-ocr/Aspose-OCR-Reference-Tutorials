@@ -70,10 +70,6 @@ title: Jak převést obrázek na řetězec pomocí Aspose OCR v Javě
 url: /cs/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak převést obrázek na řetězec pomocí Aspose OCR v Javě
 
 Pokud potřebujete **převést obrázek na řetězec** rychle a spolehlivě, Aspose OCR pro Javu je jedním z nejpřesnějších řešení připravených k okamžitému použití. Ať už máte naskenovaný doklad, PNG snímek štítku nebo vícestránkový PDF, který chcete převést na prohledávatelný text, tento tutoriál vás provede každým krokem – od přidání knihovny do projektu, načtení obrázku, rozpoznání znaků až po použití výsledného řetězce ve vaší aplikaci.
@@ -282,11 +278,3 @@ A: Ne. Aspose OCR je čistá Java knihovna; všechny nativní komponenty jsou za
 - [Aspose OCR Java Převod obrázku na HTML Kompletní krok za krokem](/ocr/java/ocr-operations/aspose-ocr-java-convert-image-to-html-full-step-by-step-guid/)
 - [Dávkový OCR obrázků v Javě – Rychlé extrahování textu z PNG souborů](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [Detekce jazyka obrázku pomocí Aspose OCR Java tutoriál](/ocr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

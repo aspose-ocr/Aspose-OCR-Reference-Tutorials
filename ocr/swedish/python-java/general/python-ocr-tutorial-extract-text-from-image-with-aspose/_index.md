@@ -23,10 +23,6 @@ title: Python OCR-handledning – Extrahera text från bild med Aspose
 url: /sv/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR‑tutorial – Extrahera text från bild med Aspose
 
 Har du någonsin undrat hur du kan plocka ut texten från ett suddigt kvitto eller ett skannat formulär utan att spendera timmar på att skriva egna regex‑uttryck? Du är inte ensam. I den här **python ocr tutorial** går vi igenom hur du laddar en bild för OCR, utför OCR i Python och slutligen känner igen text från kvittofiler med hjälp av Aspose OCR‑biblioteket.  
@@ -36,7 +32,7 @@ I slutet av den här guiden har du ett färdigt skript som läser alla stödda b
 ## Vad du behöver
 
 - Python 3.8 eller nyare (koden använder typ‑hints, så en aktuell interpreter är bäst)
-- `asposeocrjava`‑paketet installerat via `pip install aspose-ocr`
+- `asposeocrjava`‑paketet installerat via `pip install aspose-ocr-python-java`
 - En exempelbild – till exempel `receipt_noisy.jpg` som innehåller ett typiskt butikskvitto
 - (Valfritt) En virtuell miljö för att hålla beroenden organiserade
 
@@ -48,7 +44,7 @@ Först och främst, se till att Aspose OCR‑paketet är tillgängligt. Importer
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ Nedan är det kompletta skriptet som binder ihop allt. Kopiera‑klistra in det 
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Att köra skriptet bör visa kvittots innehåll i din konsol och även skapa `receipt_output.txt` med samma data.
 
-![Python OCR‑tutorial – exempel på kvittooutput](https://example.com/receipt_output.png "python ocr tutorial exempel")
-
 *Bild alt‑text:* **python ocr tutorial – exempel på kvittooutput**
 
 ## Sammanfattning & nästa steg
@@ -223,8 +217,3 @@ Vad blir nästa steg? Överväg att kedja Aspose Imaging‑filter för att förb
 Har du frågor om hantering av flersidiga PDF‑filer eller icke‑latinska skript? Lämna en kommentar – hjälper gärna till!  
 
 **Redo att ta ditt dokumentautomatisering till nästa nivå?** Hämta koden, experimentera med olika bilder, och låt OCR‑motorn göra det tunga arbetet. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

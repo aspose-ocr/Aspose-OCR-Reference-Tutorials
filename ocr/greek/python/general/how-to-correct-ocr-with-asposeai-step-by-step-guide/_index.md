@@ -25,15 +25,6 @@ title: Πώς να διορθώσετε το OCR με το AsposeAI – βήμα
 url: /el/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διορθώσετε ocr – ένα πλήρες AsposeAI tutorial
 
 Έχετε αναρωτηθεί ποτέ **πώς να διορθώσετε ocr** αποτελέσματα που μοιάζουν με ακατάστατο μπερδεμένο κείμενο; Δεν είστε οι μόνοι. Σε πολλά πραγματικά έργα το ακατέργαστο κείμενο που παράγει μια μηχανή OCR είναι γεμάτο ορθογραφικά λάθη, σπασμένες αλλαγές γραμμής και απλώς ανοησία. Τα καλά νέα; Με τον AI post‑processor του Aspose.OCR μπορείτε να το καθαρίσετε αυτόματα — χωρίς χειροκίνητη χρήση regex.
@@ -51,7 +42,7 @@ url: /el/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### Prerequisites
 
 - Python 3.8 ή νεότερη.  
-- Πακέτο `aspose-ocr` (μπορείτε να το εγκαταστήσετε με `pip install aspose-ocr`).  
+- Πακέτο `aspose-ocr` (μπορείτε να το εγκαταστήσετε με `pip install aspose-ocr-python-net`).  
 - Ένα μέτριο GPU (προαιρετικό, αλλά συνιστάται για το βήμα *set gpu layers*).  
 - Ένα αρχείο εικόνας (`invoice.png` στο παράδειγμα) που θέλετε να υποβληθεί σε OCR.
 
@@ -275,8 +266,3 @@ Try increasing `context_size` to `4096`. Longer context lets the model consider 
 
 ### 4. *Can I use a different HuggingFace model?*  
 Absolutely. Just replace `hugging_face_repo_id` with another repo that contains a GGUF file compatible with the `int8` quantization. Keep
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

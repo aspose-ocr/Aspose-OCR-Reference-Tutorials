@@ -4,7 +4,7 @@ date: 2026-06-28
 description: معالجة مسبقة للصورة لتقنية التعرف الضوئي على الأحرف مع التدوير التلقائي،
   التحويل إلى ثنائي وإزالة الضوضاء باستخدام بايثون. الحصول على مخرجات JSON منظمة باستخدام
   محرك التعرف الضوئي على الأحرف.
-draft: false
+draft: true
 keywords:
 - preprocess image for OCR
 - auto rotate image OCR
@@ -54,10 +54,6 @@ tags:
 title: معالجة مسبقة للصورة للتعرف الضوئي على الأحرف – دليل بايثون الكامل
 url: /ar/python/general/preprocess-image-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # معالجة الصورة قبل OCR – دليل بايثون كامل
 
@@ -223,8 +219,3 @@ print(f"Structured OCR result saved to {output_path}")
 - [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [استخراج النص من صورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

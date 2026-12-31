@@ -22,10 +22,6 @@ title: إنشاء PDF قابل للبحث في C# – تحويل TIFF إلى PDF
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – تحويل TIFF إلى PDF
 
 هل احتجت يوماً إلى **create searchable PDF** من مستند ممسوح ضوئياً لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من مشاريع أتمتة المكاتب المتطلب هو تحويل ملف TIFF متعدد الصفحات إلى PDF يمكنك البحث فيه، نسخه، وفهرسته.  
@@ -51,8 +47,6 @@ url: /ar/net/text-recognition/create-searchable-pdf-in-c-convert-tiff-to-pdf/
 - ملف TIFF متعدد الصفحات (`multi_page.tif`) موجود في مجلد معروف.
 
 هذا كل شيء. لا حاجة لإعدادات إضافية.
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png){: .align-center alt="Create searchable PDF example"}
 
 ## الخطوة 1 – تهيئة محرك OCR (ocr engine c#)
 
@@ -196,8 +190,3 @@ class SearchablePdfDemo
 لا تتردد في التجربة—استبدل تنسيق الإدخال، جرّب لغات OCR مختلفة، أو مرّر PDF إلى نظام إدارة مستندات. السماء هي الحد عندما تعرف كيف تقوم بـ **convert tiff to pdf** و **write pdf to file** برمجيًا.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

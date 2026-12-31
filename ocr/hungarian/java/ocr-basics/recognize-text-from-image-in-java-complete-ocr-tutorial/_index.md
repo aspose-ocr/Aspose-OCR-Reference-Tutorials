@@ -23,10 +23,6 @@ title: Szöveg felismerése képből Java-ban – Teljes OCR útmutató
 url: /hu/java/ocr-basics/recognize-text-from-image-in-java-complete-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről Java‑ban – Teljes OCR útmutató
 
 Valaha szükséged volt **szöveg felismerésére képről**, de nem tudtad, melyik Java‑könyvtár végezheti a nehéz munkát? Nem vagy egyedül. Sok fejlesztő ugyanabba a falba ütközik, amikor beolvasott számlákból vagy nyugtákból próbál adatot kinyerni.  
@@ -232,8 +228,3 @@ Most már van egy konkrét, vég‑től‑végig **java ocr tutorial**, amely me
 Mi a következő? Próbáld kibővíteni a megoldást:
 
 - A felismert szöveg feldolgozása strukturált mezőkké (
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

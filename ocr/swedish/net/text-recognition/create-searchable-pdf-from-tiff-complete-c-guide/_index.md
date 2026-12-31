@@ -22,10 +22,6 @@ title: Skapa sökbar PDF från TIFF – Komplett C#‑guide
 url: /sv/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från TIFF – Komplett C#‑guide
 
 Har du någonsin behövt **skapa sökbar PDF** från en skannad TIFF men inte vetat var du ska börja? Du är inte ensam. Många utvecklare stöter på detta hinder när de behöver sökbara PDF‑filer för arkivering eller efterlevnad, och den goda nyheten är att lösningen är förvånansvärt enkel med Aspose OCR.
@@ -40,8 +36,6 @@ I den här handledningen går vi igenom hur du konverterar en bild till PDF, ext
 - En utvecklingsmiljö (Visual Studio, VS Code, Rider… vilken som helst).
 
 Det är allt. Inga extra SDK‑ar, inga externa tjänster och inga dolda konfigurationssteg.
-
-![Skapa sökbar PDF‑exempel](image-placeholder.png "Förhandsgranskning av skapad sökbar PDF")
 
 ## Steg 1 – Initiera OCR‑motorn och ladda den engelska modellen
 
@@ -239,8 +233,3 @@ Känn dig fri att experimentera med olika språkmodeller, DPI‑inställningar o
 ---
 
 *Lycklig kodning, och må dina PDF‑er alltid vara sökbara!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

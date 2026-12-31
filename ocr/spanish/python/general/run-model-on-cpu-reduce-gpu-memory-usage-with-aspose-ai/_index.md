@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: Ejecute el modelo en CPU y aprenda a reducir el uso de memoria GPU configurando
   capas GPU en Aspose AI. Guía paso a paso con fragmentos de código.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -43,10 +43,6 @@ tags:
 title: Ejecutar modelo en CPU – Reduce el uso de memoria GPU con Aspose AI
 url: /es/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ejecutar modelo en CPU – Reducir el uso de memoria GPU con Aspose AI
 
@@ -207,8 +203,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Tutorial de Aspose OCR – Reconocimiento Óptico de Caracteres](/ocr/english/)
 - [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cómo hacer OCR de texto en imágenes con idioma usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

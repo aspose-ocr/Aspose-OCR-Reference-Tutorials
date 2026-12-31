@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Tìm hiểu cách tải mô hình từ Hugging Face bằng Aspose AI và thiết lập
   các lớp GPU để tăng tốc suy luận. Ví dụ Python đầy đủ kèm giải thích từng bước.
-draft: false
+draft: true
 keywords:
 - how to load model from hugging face
 - set gpu layers
@@ -50,10 +50,6 @@ tags:
 title: Cách tải mô hình từ Hugging Face bằng Aspose AI
 url: /vi/python/general/how-to-load-model-from-hugging-face-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách tải mô hình từ Hugging Face với Aspose AI
 
@@ -256,8 +252,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Set Aspose OCR License and Verify It in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

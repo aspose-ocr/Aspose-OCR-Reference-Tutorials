@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Εξάγετε πίνακες από εικόνα και μετατρέψτε την εικόνα σε λογιστικό φύλλο
   χρησιμοποιώντας Python OCR. Μάθετε πώς να φορτώνετε εικόνα για OCR, να διαβάζετε
   πίνακες και να εξάγετε τα δεδομένα των πινάκων.
-draft: false
+draft: true
 keywords:
 - extract tables from image
 - convert image to spreadsheet
@@ -23,10 +23,6 @@ tags:
 title: Εξαγωγή πινάκων από εικόνα – Οδηγός OCR βήμα‑βήμα
 url: /el/python-java/general/extract-tables-from-image-step-by-step-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Πινάκων από Εικόνα – Πλήρες Μάθημα OCR
 
@@ -257,8 +253,3 @@ Row2Col1   Row2Col2   Row2Col3
 Τι θα κάνετε μετά; Δοκιμάστε να τροφοδοτήσετε τη μηχανή OCR με μια σελίδα PDF που έχει μετατραπεί σε εικόνα, ή πειραματιστείτε με διαφορετικές γλώσσες και γραμματοσειρές. Μπορείτε επίσης να στέλνετε τα DataFrames κατευθείαν σε μια βάση δεδομένων ή σε εργαλείο αναφορών—η φαντασία σας είναι το όριο.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, μοιραστείτε τον, δώστε αστέρι στο αποθετήριο που φιλοξενεί το SDK, ή αφήστε ένα σχόλιο με τις δικές σας συμβουλές. Καλό coding, και εύχομαι οι πίνακές σας να είναι πάντα τέλεια αναγνωρισμένοι!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

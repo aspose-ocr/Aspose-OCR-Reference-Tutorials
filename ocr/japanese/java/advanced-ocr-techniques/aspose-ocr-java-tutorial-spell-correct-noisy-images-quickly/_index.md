@@ -27,10 +27,6 @@ title: aspose OCR Java チュートリアル – ノイズが多い画像をす�
 url: /ja/java/advanced-ocr-techniques/aspose-ocr-java-tutorial-spell-correct-noisy-images-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr java tutorial – ノイズ画像を素早くスペル修正
 
 ぼやけて斑点の多いスキャンを、Java を使って鮮明で読みやすいテキストに変える方法を考えたことはありませんか？ あなただけではありません。この **aspose ocr java tutorial** では、ライセンスのロード、スペル修正の有効化、ノイズの多い画像からクリーンな文字列を取得する正確な手順を順に説明します。
@@ -195,7 +191,6 @@ public class SpellCorrectDemo {
 
 ![Screenshot of OCR output in console – aspose ocr java tutorial](/images/ocr-console-output.png "aspose ocr java tutorial output")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく密接に関連するトピックをカバーしています。各リソースには、完全に動作するコード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -203,8 +198,3 @@ public class SpellCorrectDemo {
 - [Java で Aspose.OCR ライセンスを設定および検証する方法](/ocr/english/java/ocr-basics/set-license/)
 - [テキスト画像の抽出 – Aspose.OCR for Java による OCR 基礎](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR の検出領域モードで画像からテキストを抽出（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

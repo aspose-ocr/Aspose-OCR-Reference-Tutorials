@@ -24,10 +24,6 @@ title: Generar PDF buscable a partir de imágenes en C# – Guía paso a paso
 url: /es/net/text-recognition/generate-searchable-pdf-from-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar PDF buscable a partir de imágenes en C# – Tutorial completo
 
 ¿Alguna vez necesitaste **generar un PDF buscable** a partir de una foto escaneada pero no sabías por dónde empezar? No estás solo: la mayoría de los desarrolladores se topan con esa barrera cuando se encuentran con OCR por primera vez. ¿La buena noticia? Con Aspose OCR puedes **extraer texto de una imagen**, **obtener texto plano** y **convertir la imagen a PDF** en solo unas pocas líneas de C#.
@@ -43,8 +39,6 @@ En esta guía recorreremos todo el proceso, desde cargar un archivo PNG hasta gu
 - Consejos para manejar lotes grandes, errores comunes y dónde ajustar la configuración para mejorar la precisión.
 
 > **Prerequisites** – Necesitas .NET 6+ (o .NET Framework 4.7+), Visual Studio 2022 (o cualquier editor) y una licencia de Aspose OCR (o una prueba gratuita). No se requieren otras bibliotecas de terceros.
-
-![generate searchable pdf example](image-placeholder.png "Example of a generated searchable PDF")
 
 ## Paso 1: Instalar Aspose OCR y crear el motor
 
@@ -216,8 +210,3 @@ Siéntete libre de experimentar con diferentes resoluciones de imagen, modos de 
 ---
 
 **¡Feliz codificación!** Si encuentras algún detalle extraño, deja un comentario abajo o consulta la documentación de Aspose OCR para profundizar. Tu próximo proyecto—ya sea facturación, archivado o construcción de una base de conocimientos buscable—acaba de volverse mucho más fácil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

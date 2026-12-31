@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: How to batch OCR images using Aspose OCR and AI spell‑check. Learn to
   extract text from images, apply spell check, free AI resources and correct OCR errors.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -23,10 +23,6 @@ tags:
 title: How to Batch OCR with Aspose OCR – Full Python Guide
 url: /python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to Batch OCR with Aspose OCR – Full Python Guide
 
@@ -207,8 +203,3 @@ From here you could:
 Batching OCR doesn’t have to be a chore. By leveraging Aspose OCR together with a lightweight AI model, you get a **one‑stop solution** that **extracts text from images**, **applies spell check**, **corrects OCR errors**, and **frees AI resources** cleanly. Give the script a spin on a test folder, tweak the GPU layer count to match your hardware, and you’ll have a production‑ready pipeline in minutes.
 
 Got questions about tweaking the model, handling PDFs, or integrating this into a web service? Drop a comment below or ping me on GitHub. Happy coding, and may your OCR be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

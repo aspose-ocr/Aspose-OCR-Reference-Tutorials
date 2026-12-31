@@ -24,10 +24,6 @@ title: Jak używać OCR w Javie – szybko rozpoznawaj tekst z obrazu
 url: /pl/java/ocr-operations/how-to-use-ocr-in-java-recognize-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać OCR w Javie – Szybko rozpoznawać tekst z obrazu
 
 Zastanawiałeś się kiedyś **jak używać OCR**, aby wyciągnąć tekst ze zdjęcia paragonu? Być może próbowałeś kilku narzędzi online, tylko po to, by otrzymać zniekształcone znaki lub format, którego nie możesz przetworzyć. Dobra wiadomość jest taka, że przy kilku linijkach kodu Java możesz **rozpoznawać tekst z obrazu**, **wyodrębniać tekst z plików PNG** paragonów i nawet **konwertować paragon na JSON** do dalszego przetwarzania.  
@@ -241,8 +237,3 @@ Omówiliśmy **jak używać OCR** w Javie, aby **rozpoznawać tekst z obrazu**, 
 Następnie możesz zbadać bardziej zaawansowane scenariusze: przesyłanie JSON do Apache Kafka w celu przetwarzania w czasie rzeczywistym, stosowanie wyrażeń regularnych do wyciągania sum pozycji, lub integrację z usługą OCR w chmurze w celu skalowalności. Cokolwiek wybierzesz, podstawy, które właśnie poznałeś, pozostaną niezmienne.  
 
 Masz pytania lub napotkałeś problem podczas próby? Dodaj komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania i ciesz się przekształcaniem nieuporządkowanych zdjęć paragonów w czyste, przeszukiwalne dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

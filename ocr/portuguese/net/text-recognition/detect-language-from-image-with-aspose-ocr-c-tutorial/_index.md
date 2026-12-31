@@ -23,10 +23,6 @@ title: detectar idioma da imagem com Aspose OCR – Tutorial C#
 url: /pt/net/text-recognition/detect-language-from-image-with-aspose-ocr-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detectar idioma a partir da imagem – Guia Completo C#
 
 Já precisou **detectar idioma a partir da imagem** e se perguntou por que os resultados do seu OCR ficam confusos? Você não está sozinho; capturas de tela com múltiplos idiomas são um problema comum para desenvolvedores que trabalham com automação de documentos. Neste tutorial, vamos percorrer uma solução prática que não só **detecta idioma a partir da imagem**, mas também **extrai texto da imagem** com Aspose OCR, tudo mantendo o código claro e reutilizável.
@@ -155,8 +151,3 @@ Acabamos de percorrer um exemplo completo e executável que mostra como **detect
 Experimente com suas próprias capturas de tela, teste diferentes qualidades de imagem e deixe o motor fazer o trabalho pesado. Se encontrar alguma peculiaridade, as dicas acima devem mantê‑lo avançando sem muitos obstáculos.
 
 Boa codificação, e que seus resultados de OCR sejam sempre precisos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

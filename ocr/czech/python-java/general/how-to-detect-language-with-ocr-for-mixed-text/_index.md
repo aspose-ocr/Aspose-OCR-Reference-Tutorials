@@ -22,10 +22,6 @@ title: Jak detekovat jazyk pomocí OCR pro smíšený text
 url: /cs/python-java/general/how-to-detect-language-with-ocr-for-mixed-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak detekovat jazyk pomocí OCR pro smíšený text
 
 Detekce jazyka na obrázcích pomocí Aspose OCR je běžnou výzvou při práci s vícejazyčnými dokumenty. Už jste se někdy ptali, **how to extract text from image**, který obsahuje jak angličtinu, tak francouzštinu na stejné stránce? V tomto tutoriálu vás provedeme kompletním, spustitelným příkladem, který vám přesně ukáže, jak použít OCR k identifikaci jazyka, získání textu a zvládnutí scénářů se smíšeným jazykem bez obtíží.
@@ -136,8 +132,3 @@ Nyní víte, **how to detect language** v obrázku se smíšeným jazykem pomoc�
 - Ponořte se do složitějších případů **mixed language OCR**, jako jsou dokumenty, které přecházejí mezi třemi a více jazyky.
 
 Neváhejte upravit kód, otestovat jej na vlastních obrázcích a nechte engine udělat těžkou práci. Pokud narazíte na problémy, zanechte komentář níže — šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

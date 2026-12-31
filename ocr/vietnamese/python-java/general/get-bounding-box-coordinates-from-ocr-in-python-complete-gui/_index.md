@@ -29,7 +29,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -61,10 +61,6 @@ title: Lấy tọa độ hộp bao từ OCR trong Python – Hướng dẫn toà
 url: /vi/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Tọa Độ Hộp Bao (Bounding Box) từ OCR trong Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **lấy tọa độ hộp bao** cho mỗi từ trong một hoá đơn đã quét, nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá, bạn phải xác định vị trí văn bản trên ảnh để làm nổi bật, che khuất, hoặc đưa vào các phân tích tiếp theo. Tin tốt? Chỉ với vài dòng Python và Aspose.OCR, bạn có thể lấy cả văn bản **và** vị trí chính xác của nó trong một lần xử lý.
@@ -88,7 +84,7 @@ Bạn cũng sẽ thấy cách điều chỉnh code cho PDF đa trang, các đị
 
 - Python 3.8+ đã được cài đặt trên máy của bạn.  
 - Giấy phép Aspose.OCR for Python hoạt động hoặc bản dùng thử miễn phí (thư viện vẫn hoạt động không có giấy phép nhưng sẽ thêm watermark).  
-- `pip install aspose-ocr` (tên gói trên PyPI).  
+- `pip install aspose-ocr-python-java` (tên gói trên PyPI).  
 - Một ảnh mẫu có tên `invoice.png` đặt trong thư mục bạn có thể tham chiếu.
 
 Đó là tất cả—không cần framework nặng, không cần dịch vụ bên ngoài. Hãy bắt đầu.
@@ -100,7 +96,7 @@ Bạn cũng sẽ thấy cách điều chỉnh code cho PDF đa trang, các đị
 Đầu tiên, đảm bảo gói Aspose OCR và module tích hợp `json` đã sẵn sàng. Module `json` đã đi kèm với Python, vì vậy chúng ta chỉ cần cài đặt Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bây giờ import chúng trong script của bạn:
@@ -313,18 +309,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

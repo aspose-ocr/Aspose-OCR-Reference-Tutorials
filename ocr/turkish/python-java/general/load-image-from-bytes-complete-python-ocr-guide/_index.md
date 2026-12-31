@@ -22,10 +22,6 @@ title: Baytlardan Görüntü Yükleme – Tam Python OCR Rehberi
 url: /tr/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baytlardan Görüntü Yükleme – Tam Python OCR Rehberi
 
 Python’da **load image from bytes** yapmanız gerektiğinde ama metni nasıl çıkaracağınızdan emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde görüntüleri ham bayt akışları olarak alırsınız—API yanıtları, mesaj kuyrukları veya veritabanı blob’ları gibi—ve bir sonraki adım genellikle **extract text from image** olur.  
@@ -47,7 +43,7 @@ Tek ihtiyacınız, güncel bir Python (3.9+ önerilir) kurulumu ve aktif bir Asp
 | Requirement | Reason |
 |-------------|--------|
 | Python 3.9 or newer | Modern sözdizimi, daha iyi `io.BytesIO` işleme |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | `OcrEngine` sınıfını sağlar, örnekte kullanılır |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | `OcrEngine` sınıfını sağlar, örnekte kullanılır |
 | `requests` library | Uzak uç noktadan görüntüyü indirmeyi basitleştirir |
 | Internet connection (for the image URL) | Demo, `example.com` adresinden örnek bir görüntü çeker |
 
@@ -168,7 +164,7 @@ Betik çalıştırıldığında **extract text from image** sonucu yazdırılır
 | `OcrEngine` raises `FileNotFoundError` | Bayt akışı boş (belki 404) | URL'yi doğrulayın ve `response.status_code`'u kontrol edin |
 | Garbled characters in output | Görüntü desteklenen bir formatta değil veya aşırı sıkıştırılmış | OCR'dan önce görüntüyü PNG/JPEG'e dönüştürün veya `engine.setResolution(300)` ile DPI'yi artırın |
 | Low confidence scores | Kötü görüntü kalitesi (bulanık, düşük kontrast) | Akışı beslemeden önce OpenCV (`cv2.threshold`) ile ön‑işleme yapın |
-| `ImportError: No module named asposeocrjava` | Paket yüklü değil | `pip install aspose-ocr` ve doğru sanal ortamı kullandığınızdan emin olun |
+| `ImportError: No module named asposeocrjava` | Paket yüklü değil | `pip install aspose-ocr-python-java` ve doğru sanal ortamı kullandığınızdan emin olun |
 
 ### Toplu İşleme Genişletme
 
@@ -210,8 +206,3 @@ Kodu istediğiniz gibi değiştirmekten, günlük eklemekten veya bir Flask API'
 --- 
 
 *Kodlamaktan keyif alın, ve baytlarınız her zaman okunabilir metne dönüşsün!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

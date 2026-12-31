@@ -61,10 +61,6 @@ title: Förbättra OCR‑noggrannheten i Python – Komplett guide
 url: /sv/python-java/general/improve-ocr-accuracy-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Förbättra OCR‑noggrannhet i Python – Komplett guide
 
 Har du någonsin undrat hur du **förbättrar OCR‑noggrannhet** när texten du skannar innehåller konstiga symboler, produktkoder eller varumärkesnamn? Du är inte ensam. I många projekt ger standardmotorn bara nonsens, och det är en riktig produktivitetsböda.
@@ -81,7 +77,7 @@ I den här handledningen går vi igenom ett praktiskt, end‑to‑end‑exempel 
 ### Förutsättningar
 
 - Python 3.8 eller nyare installerat på din maskin.  
-- `aspose-ocr`‑paketet (installera via `pip install aspose-ocr`).  
+- `aspose-ocr`‑paketet (installera via `pip install aspose-ocr-python-java`).  
 - En exempelbild (`technical_doc.png`) som innehåller den text du vill läsa.  
 - Grundläggande kunskap om Python — inget avancerat krävs.
 
@@ -95,7 +91,7 @@ First things first—let’s get the library into our environment and import the
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import aspose.ocr as ocr
 ```
@@ -303,17 +299,10 @@ Got questions or a weird edge case? Drop a comment below, and happy coding!
 
 ![improve OCR accuracy
 
-
 ## Vad du bör lära dig härnäst?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [igenkänn textbild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Hur man ställer in tröskelvärde i OCR‑bildigenkänning](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Cara Menjalankan OCR pada Gambar TIFF Multi‑Halaman dengan Aspose OCR �
 url: /id/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menjalankan OCR pada Gambar TIFF Multi‑Halaman dengan Aspose OCR
 
 Pernah bertanya-tanya **bagaimana cara menjalankan OCR** pada sebuah TIFF yang dipindai dan berisi beberapa halaman? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mereka perlu mengambil teks yang dapat dicari dari dokumen lama. Kabar baiknya? Dengan Aspose OCR Anda dapat mengenali teks dari file gambar hanya dengan beberapa baris kode C#, dan Anda akan mendapatkan teks biasa yang digabungkan siap untuk diindeks atau diproses lebih lanjut.
@@ -242,8 +238,3 @@ Anda kini memiliki solusi lengkap end‑to‑end untuk **cara menjalankan OCR** 
 Siap untuk langkah selanjutnya? Cobalah menggabungkan pendekatan ini dengan layanan folder‑watcher untuk secara otomatis **melakukan OCR pada file gambar** saat mereka masuk ke folder drop, atau integrasikan output ke dalam indeks pencarian untuk pencarian teks penuh instan. Kemungkinannya tidak terbatas, dan kode yang baru saja Anda lihat adalah fondasi yang kuat.
 
 Jika Anda mengalami kendala, tinggalkan komentar di bawah atau hubungi saya di GitHub. Selamat coding, dan nikmati mengubah TIFF yang membandel menjadi teks yang dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

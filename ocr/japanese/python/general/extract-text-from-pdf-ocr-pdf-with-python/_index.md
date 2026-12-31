@@ -21,10 +21,6 @@ title: PDFからテキストを抽出 – PythonでPDFをOCR
 url: /ja/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFからテキストを抽出 – PythonでOCR PDF
 
 PDFから**テキストを抽出**したいが、ファイルが単なるスキャン画像だったことはありませんか？ あなた一人ではありません—多くの開発者がPDFを検索可能なデータに変換しようとしてこの壁にぶつかります。良いニュースは、Aspose OCR for Python を使えば、数行のコードでスキャンしたPDFのテキストを変換でき、さらに**バッチOCR PDF処理**を数十ファイルに対して実行できることです。
@@ -47,7 +43,7 @@ Before we dive in, make sure you have:
 まず、PyPI から Aspose OCR パッケージをインストールします。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ライセンスファイル（`Aspose.OCR.lic`）を持っている場合は、プロジェクトのルートに配置し、以下のように有効化します。
@@ -210,8 +206,3 @@ engine.dispose()
 ## 完全なエンドツーエンド例
 
 すべてをまとめると、以下は単一の
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

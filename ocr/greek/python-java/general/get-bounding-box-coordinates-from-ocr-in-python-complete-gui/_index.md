@@ -30,7 +30,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -62,10 +62,6 @@ title: Λάβετε Συντεταγμένες Πλαισίου Περιγράμ
 url: /el/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Συντεταγμένων Πλαισίου Περιγράμματος από OCR σε Python – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **λάβετε τις συντεταγμένες του πλαισίου περιγράμματος** για κάθε λέξη σε ένα σαρωμένο τιμολόγιο, αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης, πρέπει να εντοπίσετε το κείμενο σε μια εικόνα για να το επισημάνετε, να το διαγράψετε ή να το τροφοδοτήσετε σε επόμενες αναλύσεις. Τα καλά νέα; Με λίγες γραμμές Python και Aspose.OCR μπορείτε να εξάγετε τόσο το κείμενο **όσο και** τη ακριβή θέση του σε μία μόνο εκτέλεση.
@@ -89,7 +85,7 @@ url: /el/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 
 - Python 3.8+ εγκατεστημένο στο σύστημά σας.  
 - Ένα ενεργό license Aspose.OCR για Python ή μια δωρεάν δοκιμή (η βιβλιοθήκη λειτουργεί χωρίς άδεια αλλά προσθέτει υδατογράφημα).  
-- `pip install aspose-ocr` (το όνομα του πακέτου στο PyPI).  
+- `pip install aspose-ocr-python-java` (το όνομα του πακέτου στο PyPI).  
 - Μια δείγμα εικόνας με όνομα `invoice.png` τοποθετημένη σε φάκελο που μπορείτε να αναφέρετε.
 
 Αυτό είναι όλο—χωρίς βαριά frameworks, χωρίς εξωτερικές υπηρεσίες. Ας βουτήξουμε.
@@ -101,7 +97,7 @@ url: /el/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-com
 Πρώτα, βεβαιωθείτε ότι το πακέτο Aspose OCR και το ενσωματωμένο module `json` είναι διαθέσιμα. Το module `json` περιλαμβάνεται στο Python, οπότε χρειάζεται μόνο η εγκατάσταση του Aspose.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Τώρα εισάγετε τα στο script σας:
@@ -314,18 +310,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

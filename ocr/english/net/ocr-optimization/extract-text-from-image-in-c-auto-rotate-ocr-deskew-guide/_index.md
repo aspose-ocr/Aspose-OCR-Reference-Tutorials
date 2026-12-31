@@ -23,10 +23,6 @@ title: Extract Text from Image in C# – Auto‑Rotate OCR & Deskew Guide
 url: /net/ocr-optimization/extract-text-from-image-in-c-auto-rotate-ocr-deskew-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Text from Image in C# – Auto‑Rotate OCR & Deskew Guide
 
 Ever needed to **extract text from image** but the file came in at a strange angle?  It’s a common headache—especially when you’re dealing with scanned invoices, photographed receipts, or crooked PDFs.  The good news is you don’t have to write a custom rotation algorithm yourself.  By using Aspose OCR’s built‑in *auto rotate OCR* feature you can let the engine straighten the picture and then **extract text from image** in one smooth step.  
@@ -210,8 +206,3 @@ We’ve just demonstrated how to **extract text from image** in C# while letting
 Feel free to experiment with larger batches, different languages, or even integrate the output into a searchable PDF.  The sky’s the limit once the OCR engine handles the heavy lifting for you.
 
 **Ready to level up your document pipeline?** Grab the code, point it at your own scans, and watch the rotation angles disappear.  If you hit any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

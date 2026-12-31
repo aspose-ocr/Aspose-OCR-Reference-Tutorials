@@ -22,10 +22,6 @@ title: C#에서 OCR 사용 방법 – 이미지를 빠르게 텍스트로 추출
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 텍스트 빠르게 추출하기
 
 이미지에서 단어를 추출해야 할 때 **OCR을 어떻게 사용하는지** 궁금하셨나요? 스캔한 영수증, 표지판 스크린샷, 혹은 힌디어 신문 페이지가 있어 텍스트를 복사‑붙여넣기 할 수 없을 때가 있죠. 바로 전형적인 *이미지에서 텍스트 추출* 상황이며, 좋은 소식은 클라우드 서비스를 사용하거나 컴퓨터 비전 박사 학위가 필요 없다는 것입니다.
@@ -224,10 +220,3 @@ namespace OcrDemo
 다른 언어 팩으로 시도해 보거나 고해상도 사진을 사용해 보세요. 혹은 로직을 웹 서비스로 래핑해도 좋습니다. 이제 탄탄하고 인용 가능한 기반을 갖추었으니, 무한히 확장해 나갈 수 있습니다.
 
 ---
-
-![샘플 JPG 이미지에서 OCR 사용 방법](image-placeholder.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

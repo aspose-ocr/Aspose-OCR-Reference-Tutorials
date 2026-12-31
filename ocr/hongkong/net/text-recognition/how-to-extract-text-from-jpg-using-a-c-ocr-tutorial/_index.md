@@ -61,10 +61,6 @@ title: 如何使用 C# OCR 教學從 JPG 中提取文字
 url: /zh-hant/net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# OCR 教程從 JPG 中提取文字
 
 如果您需要在 .NET 應用程式中從 JPG 圖片提取文字，本指南會精確示範如何操作。您將載入用於 OCR 的圖片、設定 OCR 語言，並使用 Aspose.OCR 取得辨識後的文字——全部在一個獨立的 C# 程式中完成。
@@ -296,8 +292,3 @@ class Program
 - [使用 Aspose.OCR 於 C# 進行語言選擇的影像文字提取](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [在 C# 中從影像提取文字 – 使用 Aspose 的離線 OCR（逐步指南）](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [在 C# 中從影像提取文字 – 完整 Aspose OCR 指南](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

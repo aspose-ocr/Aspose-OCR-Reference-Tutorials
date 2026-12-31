@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Aspose OCR을 사용해 이미지를 텍스트로 변환하고 파이썬 방식으로 OCR 텍스트를 정리합니다. 단일 스크립트에서 이미지
   텍스트를 추출하고 후처리하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - convert image to text
 - how to extract image text
@@ -23,10 +23,6 @@ tags:
 title: Python으로 이미지 텍스트 변환 – 전체 단계별 가이드
 url: /ko/python/general/convert-image-to-text-with-python-full-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 변환 – 완전한 파이썬 튜토리얼
 
@@ -265,8 +261,3 @@ spell_checker.free_resources()
 * 결과를 벡터 데이터베이스에 저장해 의미 검색 구현하기
 
 한 번 직접 실행해보고, 모델 파라미터를 조정해보세요. OCR‑to‑text 파이프라인이 여러분의 데이터 수집 도구 상자에 꼭 필요한 요소가 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

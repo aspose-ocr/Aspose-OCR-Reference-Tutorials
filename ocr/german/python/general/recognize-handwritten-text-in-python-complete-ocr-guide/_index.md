@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Handschriftlichen Text in Python mit aocr erkennen – Schritt‑für‑Schritt‑Anleitung
   zum Konvertieren handschriftlicher Notizen und zur Durchführung von OCR auf Bildern.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -46,10 +46,6 @@ tags:
 title: Handgeschriebenen Text in Python erkennen – Vollständiger OCR-Leitfaden
 url: /de/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Handschriftlichen Text in Python erkennen – Vollständiger OCR‑Leitfaden
 
@@ -236,17 +232,10 @@ Probiere es mit deinen eigenen Notizbuch‑Schnappschüssen, passe die Vorverarb
 
 Viel Spaß beim Coden, und möge deine digitale Notiz stets klar sein!
 
-
 ## Was du als Nächstes lernen solltest
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit du weitere API‑Funktionen meistern und alternative Implementierungsansätze in deinen eigenen Projekten erkunden kannst.
 
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

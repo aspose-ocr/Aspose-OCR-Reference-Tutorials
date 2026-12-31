@@ -23,10 +23,6 @@ title: Create Searchable PDF in C# – Image to PDF OCR
 url: /net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF in C# – Image to PDF OCR
 
 Ever needed to **create searchable PDF** from a scanned document but weren't sure where to start? You're not the only one. In many office workflows a searchable PDF is the difference between a dead‑end file and a searchable archive.  
@@ -184,8 +180,6 @@ Open `output.pdf` and you should be able to type any word from the original TIFF
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="create searchable pdf example"}
-
 *The screenshot above shows a searchable PDF opened in a viewer with the hidden text layer active.*
 
 ---
@@ -239,8 +233,3 @@ If you’re ready to go further, try:
 
 * **Convert TIFF to PDF** for non‑searchable archives (just skip the OCR step).  
 * Experiment with **image to searchable pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

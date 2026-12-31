@@ -52,10 +52,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -66,10 +65,6 @@ tags:
 title: Выполните OCR в PDF с помощью Aspose.OCR – Полное руководство по C#
 url: /ru/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Выполнение OCR на PDF с Aspose.OCR – Полное руководство на C#
 
@@ -154,8 +149,6 @@ Console.WriteLine("Searchable PDF created.");
 ```
 
 Свойство `Binary` содержит необработанные байты PDF. Вы также можете напрямую передать их в веб‑ответ, если создаёте API.
-
-![Диаграмма, показывающая процесс конвертации OCR для создания поискового PDF](https://example.com/ocr-flow.png "Схема процесса OCR на PDF")
 
 *Текст изображения: Схема процесса OCR на PDF, иллюстрирующая, как отсканированный PDF превращается в поисковый PDF.*
 
@@ -273,8 +266,3 @@ class PdfOcrDemo
 - [Распознавание текста PDF — операции OCR с Aspose.OCR для Java](/ocr/english/java/ocr-operations/)
 - [Как выполнить OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Преобразование изображений в PDF C# — сохранение многостраничного результата OCR](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

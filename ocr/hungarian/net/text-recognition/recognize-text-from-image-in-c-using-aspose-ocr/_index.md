@@ -24,10 +24,6 @@ title: Szöveg felismerése képről C#-ban az Aspose OCR használatával
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről C#-ban az Aspose OCR használatával
 
 Valaha is szükséged volt **szöveg felismerésére képről**, de nem tudtad, melyik könyvtár kezeli a saját betűtípust? Nem vagy egyedül – sok fejlesztő ütközik ebbe a helyzetbe, amikor egy PNG egy saját tulajdonú betűtípust tartalmaz, amit az alapértelmezett OCR motorok nem ismernek.  
@@ -221,8 +217,6 @@ A konzolon meg kell jelennie a felismert szövegnek, ami megerősíti, hogy a **
 
 ## Bónusz: Vizuális segédlet
 
-![Diagram, amely a PNG → Egyéni ONNX modell → Aspose OCR motor → Konzol kimenet folyamatát mutatja](https://example.com/ocr-flow.png "szöveg felismerése képről folyamatábra")
-
 *Alt szöveg:* *szöveg felismerése képről folyamatábra, amely bemutatja, hogyan dolgozza fel a PNG-t egy egyéni ONNX modell az Aspose OCR használatával.*
 
 ---
@@ -234,8 +228,3 @@ Most már van egy stabil, termék‑kész recepted a **szöveg felismerésére k
 Mi a következő? Próbáld ki egy másik nyelvre cserélni az ONNX modellt, kísérletezz többoldalas TIFF-ekkel, vagy integráld az OCR hívást egy web API‑ba, hogy élőben feldolgozhass feltöltéseket. Ugyanaz a minta – motor létrehozása, `CustomModelPath` beállítása, `RecognizeImage` meghívása – minden ilyen esetben működik.
 
 Van kérdésed a modellkonverzióval, a teljesítményhangolással vagy a licenceléssel kapcsolatban? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

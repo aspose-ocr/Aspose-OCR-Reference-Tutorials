@@ -33,10 +33,6 @@ title: C#で画像認識を利用したOCRの使い方
 url: /ja/net/text-recognition/how-to-use-ocr-in-c-with-image-recognition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で OCR を使用して画像認識を行う方法
 
 C# アプリケーションで **OCR の使い方** が必要な場合、このガイドは全工程を案内します。スキャンした契約書をデジタル化する場合でも、写真から情報を抽出する場合でも、**テキスト画像** ファイルを迅速かつ確実に **認識** する方法を学べます。
@@ -181,8 +177,3 @@ class Program
 - [C# で Windows.Media.Ocr を使用してテキスト画像を認識する – 完全 OCR ガイド](/ocr/english/net/text-recognition/recognize-text-image-in-c-full-ocr-guide/)
 - [C# で OCR を使用する方法 – 画像からテキストを非同期で抽出](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-asynchronously/)
 - [C# で OCR を使用する方法 – Aspose OCR で画像からテキストを抽出](/ocr/english/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-with-aspose-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

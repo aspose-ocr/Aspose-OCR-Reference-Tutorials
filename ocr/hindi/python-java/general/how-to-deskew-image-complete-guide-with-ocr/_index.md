@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: छवि को डेस्क्यू करना, छवि से पाठ को पहचानना और स्कैन से शोर हटाने तथा
   स्कैन की गई छवि को पाठ में बदलने के लिए एक इमेज प्रीप्रोसेसिंग पाइपलाइन बनाना सीखें।
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -22,10 +22,6 @@ tags:
 title: इमेज को डेस्क्यू कैसे करें – OCR के साथ पूर्ण गाइड
 url: /hi/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज को डेस्क्यू कैसे करें – OCR के साथ पूर्ण गाइड
 
@@ -201,8 +197,3 @@ print(recognized_text)
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट छोड़ें—मैं पाइपलाइन को फाइन‑ट्यून करने में मदद करने के लिए खुश रहूँगा।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

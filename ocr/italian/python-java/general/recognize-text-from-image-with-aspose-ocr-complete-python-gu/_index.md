@@ -48,10 +48,6 @@ title: Riconoscere il testo da un'immagine con Aspose OCR – Guida completa Pyt
 url: /it/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere il testo da immagine con Aspose OCR – Guida completa Python
 
 Hai mai avuto bisogno di **recognize text from image** ma non eri sicuro quale libreria ti offrisse sia velocità che precisione? Non sei solo. Nel mondo dell'automazione dei documenti, essere in grado di **perform OCR on image** è una necessità quotidiana—che tu stia digitalizzando ricevute, scannerizzando passaporti o estraendo dati da cartelli multilingue.
@@ -61,7 +57,7 @@ In questo tutorial percorreremo un esempio pratico che mostra esattamente come *
 ## Cosa ti serve
 
 - **Python 3.8+** (il codice funziona su qualsiasi versione recente)
-- **Aspose.OCR for Python via Java** package – installalo con `pip install aspose-ocr`
+- **Aspose.OCR for Python via Java** package – installalo con `pip install aspose-ocr-python-java`
 - Un file immagine (ad es., `mixed_script.png`) che contiene il testo che desideri estrarre
 - Un IDE o editor di base—VS Code, PyCharm, o anche un semplice editor di testo andrà bene
 
@@ -73,7 +69,7 @@ Prima di tutto, scarichiamo la libreria sul tuo computer e importiamo le classi 
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -261,11 +257,5 @@ Le possibilità sono ampie quanto i documenti che devi digitalizzare. Hai un'imm
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

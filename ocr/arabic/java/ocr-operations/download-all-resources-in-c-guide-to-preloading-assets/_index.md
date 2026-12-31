@@ -33,10 +33,6 @@ title: تحميل جميع الموارد في C# – دليل لتحميل ال
 url: /ar/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنزيل جميع الموارد في C# – دليل لتحميل الأصول مسبقًا
 
 إذا كنت بحاجة إلى **تنزيل جميع الموارد** قبل بدء تشغيل تطبيقك، يوضح لك هذا الدليل حلاً كاملاً. يقلل تحميل الأصول مسبقًا من تأخير التشغيل الأول ويضمن توفر النماذج المطلوبة، مثل محركات OCR، عندما يبدأ المستخدم في إرسال طلب.
@@ -227,8 +223,3 @@ All download operations completed.
 - [كيفية استخراج OCR – إعداد OCR](/ocr/english/net/ocr-configuration/)
 - [كيفية ضبط عدد الخيوط لتحسين دقة OCR في .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [كيفية معالجة صور OCR دفعةً باستخدام List في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

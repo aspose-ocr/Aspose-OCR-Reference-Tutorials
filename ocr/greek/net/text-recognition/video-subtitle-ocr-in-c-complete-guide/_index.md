@@ -43,10 +43,6 @@ title: OCR Υπότιτλων Βίντεο σε C# – Πλήρης Οδηγός
 url: /el/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Υπότιτλων Βίντεο σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί **video subtitle ocr** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε ψηφιοποιείτε ηχογραφήσεις διαλέξεων, είτε εξάγετε υπότιτλους από εκπαιδευτικά βίντεο, είτε απλώς θέλετε να **διαβάσετε κείμενο από βίντεο** αρχεία—συμπεριλαμβανομένου του MP4—χωρίς να ψάχνετε για τρίτα εργαλεία.
@@ -268,8 +264,3 @@ Frame 2: ...
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: C#'ta Görüntüden Metin Tanıma – Tam OCR Örneği
 url: /tr/net/ocr-optimization/recognize-text-from-image-in-c-full-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Metin Tanıma C# – Tam OCR Örneği
 
 Hiç **görüntüden metin tanıma** işlemini, bulanık taramalar yüzünden saçınızı yolmadan C# uygulamasında nasıl yapabileceğinizi merak ettiniz mi? Yalnız değilsiniz. İster fişleri dijitalleştiriyor, formlardan veri çıkarıyor, ister sadece yapay zeka destekli görüntü hileleriyle oynuyor olun, temiz OCR sonuçları doğru ön işleme bağlıdır—otomatik eğikliği düzeltme (auto deskew) ve gürültü azaltma gibi.
@@ -278,8 +274,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

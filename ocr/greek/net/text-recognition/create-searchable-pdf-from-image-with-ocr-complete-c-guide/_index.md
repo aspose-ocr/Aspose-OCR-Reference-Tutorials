@@ -46,10 +46,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Εικόνα μ�
 url: /el/net/text-recognition/create-searchable-pdf-from-image-with-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PDF με δυνατότητα αναζήτησης από εικόνα με OCR – Πλήρης Οδηγός C#
 
 Κάποτε χρειάστηκε να **δημιουργήσετε PDF με δυνατότητα αναζήτησης** από μια σαρωμένη εικόνα αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να μετατρέψουν αποδείξεις PNG, πολύγλωσσες αφίσες ή παλιά PDF σε έγγραφα που μπορούν να αναζητηθούν με κείμενο.  
@@ -274,8 +270,3 @@ class PdfExportTutorial
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR के साथ .NET में PDF को OCR कैसे करें](/ocr/hindi/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

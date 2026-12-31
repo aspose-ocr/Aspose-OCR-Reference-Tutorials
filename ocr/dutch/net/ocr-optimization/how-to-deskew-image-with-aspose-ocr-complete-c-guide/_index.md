@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten met Aspose OCR – Complete C#-gids
 url: /nl/net/ocr-optimization/how-to-deskew-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe een afbeelding rechtzetten met Aspose OCR – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding moet rechtzetten** voordat je deze aan een OCR‑engine voedt? Je bent niet de enige—scheve scans, foto's genomen onder een hoek, of zelfs licht scheve PDF‑bestanden kunnen elke tekstherkenningsbibliotheek in de war brengen.  
@@ -209,8 +205,3 @@ Klaar voor de volgende uitdaging? Probeer meerdere afbeeldingen te koppelen om e
 Heb je vragen over een specifiek bestandstype of heb je hulp nodig bij het afstemmen van de `ContrastBoost`‑waarde? Laat een reactie achter hieronder of ga naar de Aspose‑forums. Veel plezier met coderen, en moge je OCR altijd perfect zijn!  
 
 ![Diagram dat de originele scheve afbeelding links toont en het rechtgezette, opgeschoonde resultaat rechts](deskew-diagram.png "Diagram dat de originele scheve afbeelding en het rechtgezette resultaat toont – voorbeeld hoe een afbeelding rechtzetten")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

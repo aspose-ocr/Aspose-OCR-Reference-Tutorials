@@ -45,10 +45,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -59,10 +58,6 @@ tags:
 title: 使用 Java 從圖像辨識文字 – GPU OCR 教學
 url: /zh-hant/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 使用 Java 進行圖像文字辨識 – GPU OCR 教學
 
@@ -242,7 +237,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit...
 
 ## 常見問答  
 
-**Q: 我可以用它 **extract text from tiff** 含有多頁的檔案嗎？**  
+**Q: 我可以用它 extract text from tiff 含有多頁的檔案嗎？**  
 A: 可以。於迴圈中使用 `new OcrImage("file.tif", pageIndex)` 逐頁載入，然後把結果串接起來。
 
 **Q: 若沒有 GPU 該怎麼辦？**  
@@ -264,14 +259,8 @@ A: Aspose OCR 在乾淨、300 DPI 的掃描件上報告超過 95 % 的準確
 
 ## 總結
 
-
 ## 接下來該學什麼？
 
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

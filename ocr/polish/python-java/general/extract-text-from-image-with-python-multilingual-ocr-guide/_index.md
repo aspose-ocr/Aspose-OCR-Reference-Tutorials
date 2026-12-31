@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Wyodrębniaj tekst z obrazu przy użyciu Aspose OCR w Pythonie. Dowiedz
   się, jak wyodrębniać tekst, konwertować obraz na tekst oraz ładować obraz do OCR
   z obsługą wielu języków.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -24,10 +24,6 @@ tags:
 title: Wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po wielojęzycznym OCR
 url: /pl/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # wyodrębnianie tekstu z obrazu w Pythonie – Przewodnik po wielojęzycznym OCR
 
@@ -220,10 +216,3 @@ Od tego momentu możesz:
 Miłego kodowania i niech Twoje potoki OCR będą zawsze precyzyjne!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "przykład wyodrębniania tekstu z obrazu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

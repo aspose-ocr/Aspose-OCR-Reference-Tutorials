@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Быстро распознавайте текст на изображении, изучив, как загружать изображение
   для OCR и извлекать данные из определённого региона. Следуйте этому практическому
   руководству.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -24,10 +24,6 @@ tags:
 title: распознавание текста с изображения – пошаговое руководство по OCR на Python
 url: /ru/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # распознавание текста с изображения – Полный обзор Python OCR
 
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - Переход на облачный OCR‑сервис (Google Vision, Azure Computer Vision), если требуется более высокая надёжность в масштабе.
 
 Попробуйте, подкорректируйте координаты прямоугольника под свои формы и наблюдайте, как автоматизация берёт всё в свои руки. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

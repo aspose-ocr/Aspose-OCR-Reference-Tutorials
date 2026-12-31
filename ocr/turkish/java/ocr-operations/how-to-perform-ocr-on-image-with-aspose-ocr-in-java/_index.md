@@ -59,10 +59,6 @@ title: Java'da Aspose OCR ile görüntüde OCR nasıl yapılır
 url: /tr/java/ocr-operations/how-to-perform-ocr-on-image-with-aspose-ocr-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR ile Görüntü Üzerinde OCR Nasıl Yapılır
 
 Java uygulamasında **perform OCR on image** dosyalarına ihtiyacınız varsa, bu kılavuz eksiksiz, çalıştırmaya hazır bir çözüm sunar. **recognize text from JPEG** dosyalarını, **extract text from image** verilerini nasıl tanıyacağınızı ve Aspose OCR’nin modern API'sini kullanarak **convert image to text** işlemini göreceksiniz.
@@ -224,7 +220,6 @@ Bundan sonra **recognize text from JPEG** toplu olarak işleme, çıktıyı bir 
 --- 
 
 *Kod çıktısını gösteren görsel*  
-![perform OCR on image Java example](image-placeholder.png){alt="Aspose OCR Java kullanarak görüntü üzerinde OCR yapma"}
 
 ## Sonra Ne Öğrenmelisiniz?
 
@@ -233,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Preprocess Image OCR in Java with Aspose OCR – Boost Accuracy & Extract Text](/ocr/english/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

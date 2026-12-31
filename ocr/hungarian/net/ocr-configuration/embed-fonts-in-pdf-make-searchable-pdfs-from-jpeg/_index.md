@@ -25,10 +25,6 @@ title: Betűtípusok beágyazása PDF-be – Kereshető PDF-ek készítése JPEG
 url: /hu/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészletek beágyazása PDF‑be – Kereshető PDF‑ek létrehozása JPEG‑ből
 
 Valaha szükséged volt **betűkészletek beágyazására PDF** fájlokba, amelyeket beolvasott képekből generáltak? Nem vagy egyedül. A legtöbb fejlesztő szembesül azzal a problémával, hogy a létrehozott PDF a saját gépén rendben néz ki, de máshol megnyitva hiányzó szöveget mutat, mert a betűkészletek nincsenek beágyazva.  
@@ -259,8 +255,3 @@ Az Aspose OCR automatikusan átváltja a szövegirányt, és a megfelelő betűk
 5. Mentsd a beállított opciókkal.
 
 Most már beépítheted ezt a folyamatot webszolgáltatásokba, asztali segédprogramokba vagy kötegelt feladatokba, amelyeknek **képet kereshető PDF‑vé kell konvertálni** valós időben. Következő lépésként érdemes lehet felfedezni, **hogyan hozzunk létre kereshető PDF‑et** többoldalas PDF‑ekből vagy generált PDF‑ekből
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

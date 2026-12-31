@@ -20,10 +20,6 @@ title: แยกข้อความจากภาพใน C# – ฝัง�
 url: /th/net/text-recognition/recognize-text-from-image-in-c-embed-aspose-ocr-license/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพใน C# – ฝังใบอนุญาต Aspose OCR
 
 เคยต้อง **จดจำข้อความจากรูปภาพ** ในแอปพลิเคชัน C# ไหม? การจดจำข้อความจากรูปภาพด้วย Aspose OCR จะง่ายดายเมื่อคุณฝังใบอนุญาตอย่างถูกต้อง ในคู่มือนี้เราจะสาธิตวิธี **ดึงข้อความด้วย OCR** และตอบคำถามที่ค้างคา **วิธีฝังใบอนุญาต** โดยไม่ต้องไปยุ่งกับระบบไฟล์
@@ -226,8 +222,3 @@ dotnet run --project OcrDemo
 ต่อไปคุณอาจลองป้อนไฟล์หลายไฟล์, ทดลองใช้ language pack, หรือส่งผลลัพธ์ OCR ไปยัง search index รูปแบบเดียวกัน—ฝัง‑ใบอนุญาต → เริ่มต้น engine → โหลดรูปภาพ → จดจำ—ทำงานได้กับ PDF, multi‑page TIFF, และแม้กระทั่งสตรีมจากกล้องสด
 
 มีคำถามเกี่ยวกับกรณีขอบหรืออยากให้ช่วยดีบักรูปภาพที่ซับซ้อน? แสดงความคิดเห็นได้เลย, Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

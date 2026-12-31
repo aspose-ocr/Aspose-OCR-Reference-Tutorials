@@ -24,10 +24,6 @@ title: Riconoscere il testo PNG con Aspose OCR – Guida completa Python
 url: /it/python-java/general/recognize-text-png-with-aspose-ocr-full-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo png con Aspose OCR – Guida Completa Python
 
 Hai mai dovuto **riconoscere testo png** ma non eri sicuro quale libreria potesse effettivamente leggere le lettere cirilliche? Non sei solo: molti sviluppatori si trovano di fronte a questo ostacolo quando cercano di estrarre testo da file immagine contenenti script non latini.  
@@ -52,7 +48,7 @@ Non è necessaria alcuna esperienza pregressa con Aspose—basta una installazio
 - I pacchetti `aspose-ocr` e `aspose-storage`, che puoi installare con pip:
 
 ```bash
-pip install aspose-ocr aspose-storage
+pip install aspose-ocr-python-java aspose-storage
 ```
 
 > **Pro tip:** Se usi un ambiente virtuale, attivalo prima—così le dipendenze rimangono ordinate.
@@ -200,8 +196,3 @@ Di seguito una piccola schermata dell’output della console. Il testo alternati
 Ora disponi di una soluzione solida, end‑to‑end, per **riconoscere testo png** con Aspose OCR, rilevare automaticamente **caratteri cirillici** e **estrarre testo da immagine** per il downstream processing. Lo script è pronto all’esecuzione, facile da estendere e include un rapido passo di verifica per assicurarti di **leggere lettere cirilliche** correttamente.
 
 Qual è il prossimo passo? Prova a inviare l’output OCR a un’API di traduzione, oppure combinalo con un generatore PDF per creare documenti ricercabili. Potresti anche esplorare gli altri moduli di Aspose—come `aspose.pdf`—per incorporare il testo estratto direttamente nei PDF. Continua a sperimentare e buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

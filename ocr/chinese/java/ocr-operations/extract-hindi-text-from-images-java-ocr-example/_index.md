@@ -21,10 +21,6 @@ title: 从图像中提取印地语文本 – Java OCR 示例
 url: /zh/java/ocr-operations/extract-hindi-text-from-images-java-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取印地语文本 – Java OCR 示例
 
 是否曾需要从扫描文档中**提取印地语文本**但不知从何入手？你并不孤单——许多开发者在处理多语言图像时都会遇到这个难题。在本教程中，我们将演示一个完整的**java ocr example**，展示如何**convert image to text**，更重要的是，如何使用 Aspose OCR **可靠地提取印地语文本**。
@@ -185,8 +181,3 @@ public class HindiOcrDemo {
 随意尝试——更换示例图像、尝试不同的语言代码，或将输出接入翻译服务。将 Aspose OCR 与 Java 生态结合，可能性无限。如果遇到任何问题，欢迎在下方留言或查阅 Aspose Java OCR 文档获取更深入的配置选项。
 
 祝编码愉快，尽情将印地语截图转换为可搜索、可编辑的文本吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Vérifier le drapeau de licence dans Aspose OCR – Guide rapide pour vé
 url: /fr/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vérifier le drapeau de licence – Vérifier la licence Aspose OCR en C#
 
 Vous êtes-vous déjà demandé comment **vérifier le drapeau de licence** pour Aspose OCR sans fouiller dans d’interminables documents ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils essaient de déterminer si leur application fonctionne avec une licence complète ou reste en mode d’évaluation. Bonne nouvelle ? C’est une seule ligne en C#, et vous verrez le résultat immédiatement.
@@ -231,8 +227,3 @@ Et après ? Essayez d’intégrer cette vérification dans un pipeline OCR plu
 Si vous avez rencontré le moindre problème, laissez un commentaire ci‑dessous. Bon codage, et que vos exécutions OCR restent pleinement licenciées ! 
 
 ![capture d’écran du drapeau de licence](/images/check-license-flag.png "capture d’écran du drapeau de licence dans la sortie console Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

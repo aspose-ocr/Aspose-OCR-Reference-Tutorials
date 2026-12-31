@@ -24,10 +24,6 @@ title: Wie man den Kontrast in OCR verbessert – Vollständiger Java‑Vorverar
 url: /de/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kontrast in OCR verbessert – Vollständiger Java‑Pre‑Processing‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man den Kontrast verbessert**, damit Ihre OCR‑Engine den Text tatsächlich liest, anstatt Kauderwelsch auszugeben? Sie sind nicht allein. Die meisten Entwickler stoßen an ihre Grenzen, wenn das Quellbild dunkel, verzerrt oder voller Sprenkel ist, und das Ergebnis ist ein frustrierender Fehlschlag beim „recognize text from image“.  
@@ -158,8 +154,6 @@ Wenn das Ergebnis immer noch unscharf aussieht, sollten Sie die Parameter des `C
 
 Sehen heißt Glauben. Unten befindet sich eine Platzhalter‑Illustration, die die Originaldatei mit der verarbeiteten Version vergleicht. Der Alt‑Text erwähnt ausdrücklich das Haupt‑Keyword für SEO.
 
-![Diagram showing how to enhance contrast in OCR preprocessing – original vs. enhanced image](https://example.com/contrast-demo.png "How to enhance contrast in OCR preprocessing")
-
 *Wenn Sie den Code mit Ihrem eigenen Bild ausführen, werden Sie die gleiche dramatische Verbesserung der Lesbarkeit bemerken.*
 
 ---
@@ -212,8 +206,3 @@ Wenn Sie neugierig auf weitere Bild‑Verbesserungs‑Tricks sind—wie adaptive
 ### Viel Spaß beim Coden!
 
 Jetzt wissen Sie **how to enhance contrast** und die gesamte Pre‑Processing‑Geschichte, die einen unordentlichen Scan in sauberen, durchsuchbaren Text verwandelt. Hinterlassen Sie einen Kommentar, wenn Sie auf Probleme stoßen, oder teilen Sie, wie Sie die Pipeline für Ihre eigenen Projekte angepasst haben. Lassen Sie die OCR‑Konversation weiterlaufen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

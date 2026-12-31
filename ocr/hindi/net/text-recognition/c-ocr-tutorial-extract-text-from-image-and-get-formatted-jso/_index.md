@@ -23,10 +23,6 @@ title: c# OCR ट्यूटोरियल – इमेज से टेक�
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-text-from-image-and-get-formatted-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – इमेज से टेक्स्ट निकालें और JSON आउटपुट फ़ॉर्मेट करें
 
 क्या आपने कभी सोचा है कि **इमेज से टेक्स्ट निकालना** C# प्रोजेक्ट में लो‑लेवल पिक्सेल प्रोसेसिंग के बिना कैसे किया जाए? यही समस्या इस *c# ocr tutorial* का समाधान है। कुछ ही मिनटों में आप देखेंगे कि **इमेज को OCR के लिए लोड** कैसे करें, Aspose OCR चलाएँ, और **JSON आउटपुट फ़ॉर्मेट** करें ताकि आप डेटा को सीधे अपने API या डेटाबेस में फीड कर सकें।
@@ -213,8 +209,3 @@ class JsonResultDemo
 यदि कोई समस्या आती है, तो इमेज पाथ सही है या नहीं और Aspose OCR लाइसेंस (यदि आपके पास है) `Recognize` कॉल करने से पहले लोड हुआ है, यह दोबारा चेक करें। हैप्पी कोडिंग, और आपका OCR परिणाम हमेशा स्पष्ट रहे!
 
 *Image illustrating the OCR flow (alt text: "c# ocr tutorial diagram showing load image, recognize text, serialize to JSON")*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

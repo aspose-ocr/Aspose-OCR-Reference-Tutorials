@@ -26,10 +26,6 @@ title: Aspose OCR-voorbeeld – Schakel spellingscontrole in en corrigeer fouten
 url: /nl/net/ocr-optimization/aspose-ocr-example-enable-spellcheck-and-fix-errors-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR‑voorbeeld – Spellingscontrole inschakelen en fouten corrigeren in C#
 
 Heb je ooit een **Aspose OCR‑voorbeeld** nodig gehad dat niet alleen tekst uit een afbeelding leest, maar ook die vervelende spelfouten opruimt? Je bent niet de enige. In veel real‑world projecten zit de ruwe OCR‑output vol typefouten, vooral wanneer de bronafbeelding lage‑contrast letters of handgeschreven notities bevat.  
@@ -214,8 +210,3 @@ Je hebt nu een **volledig Aspose OCR‑voorbeeld** dat laat zien **hoe spellings
 Klaar voor de volgende stap? Probeer de taal te wijzigen naar Spaans, voer een meer‑pagina PDF in, of integreer de output in een doorzoekbare Azure Cognitive Search‑index. Hetzelfde patroon geldt – pas alleen de taal‑vlag aan en breid eventueel het aangepaste woordenboek uit.
 
 Als je deze gids nuttig vond, geef hem dan een ster op GitHub, deel hem met collega's, of laat een reactie achter hieronder. Veel programmeerplezier, en moge je OCR‑resultaten altijd foutloos zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

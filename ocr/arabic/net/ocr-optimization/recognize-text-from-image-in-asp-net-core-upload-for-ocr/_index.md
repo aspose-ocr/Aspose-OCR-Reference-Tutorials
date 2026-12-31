@@ -46,10 +46,6 @@ title: التعرف على النص من الصورة في ASP.NET Core – رف
 url: /ar/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة في ASP.NET Core – دليل كامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** داخل واجهة برمجة تطبيقات ويب ولم تكن متأكدًا من أين تبدأ؟ لست وحدك. في العديد من المشاريع—مثل ماسحات الفواتير، متتبعي الإيصالات، أو حتى ميزة “اقرأ‑ني” البسيطة—الحصول على نتائج OCR موثوقة هو مهارة لا غنى عنها.
@@ -64,8 +60,6 @@ url: /ar/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-f
 - نظرة على كيفية توسيع الحل (عدة لغات، معالجة مسبقة للصور، إلخ).  
 
 **المتطلبات المسبقة**: .NET 6 أو أحدث، Visual Studio 2022 (أو VS Code)، ورخصة Aspose.OCR (الإصدار التجريبي المجاني يكفي للاختبار). إذا كان لديك كل ذلك، لنبدأ.
-
-![مخطط سير عمل التعرف على النص من الصورة](https://example.com/ocr-workflow.png "مخطط سير عمل التعرف على النص من الصورة")
 
 ## كيفية التعرف على النص من الصورة في ASP.NET Core
 
@@ -214,8 +208,3 @@ curl -X POST https://localhost:5001/api/ocr/recognize \
 - [كيفية استخراج نص الصورة من الدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

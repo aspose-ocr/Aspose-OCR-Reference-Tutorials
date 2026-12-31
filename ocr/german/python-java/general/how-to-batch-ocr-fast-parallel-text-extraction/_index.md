@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: Wie man OCR effizient stapelweise mit Python durchführt – lerne, Text
   aus Bildern und PDFs zu extrahieren und OCR‑Konvertierung mit Parallelverarbeitung.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -22,10 +22,6 @@ tags:
 title: 'Wie man OCR stapelt: Schnelle parallele Textextraktion'
 url: /de/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wie man OCR stapelt: schnelle parallele Textextraktion
 
@@ -163,8 +159,6 @@ Wenn Sie wissen, dass der Großteil Ihrer Arbeit PDFs sind, können Sie dafür m
 
 ## Visueller Überblick (optional)
 
-![Diagramm zum Batch-OCR-Workflow](https://example.com/ocr-workflow.png "Diagramm zum Batch-OCR-Workflow")
-
 *Das Diagramm veranschaulicht den Ablauf von Dateierkennung → Batch‑Erstellung → parallele Ausführung → Ergebnisaggregation.*
 
 ## Vollständiges Skript zum Kopieren & Einfügen
@@ -242,8 +236,3 @@ Ab hier könnten Sie:
 * Den eingebauten Thread‑Pool durch `asyncio` ersetzen, falls Ihre OCR‑Bibliothek asynchrone APIs anbietet.  
 
 Experimentieren Sie weiter – tauschen Sie Tesseract, Azure Cognitive Services oder Google Vision aus, und Sie werden das gleiche Muster anwenden. Viel Spaß beim OCR‑en!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

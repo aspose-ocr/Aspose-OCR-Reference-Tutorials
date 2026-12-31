@@ -23,10 +23,6 @@ title: C# ile PNG Görüntüleri Toplu OCR – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-batch-ocr-png-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PNG Görüntüleri Toplu OCR İşlemi – Tam Kılavuz
 
 Her zaman **toplu OCR** nasıl yapılır diye merak ettiniz mi, bir klasördeki ekran görüntülerini tek tek açmadan? Tek başınıza değilsiniz—geliştiriciler sürekli olarak büyük PNG koleksiyonlarını toplu OCR yapmanın yolunu soruyor, özellikle hedef, aşağı akış analizleri için metin PNG dosyalarını çıkarmak olduğunda.  
@@ -188,8 +184,3 @@ File.WriteAllText(outputPath, content);
 Sırada ne var? OCR sağlayıcısını değiştirin, çok‑iş parçacıklı sonrası işleme (ör. yazım denetimi) ekleyin ya da `.txt` dosyalarını bir arama indeksine besleyin. Toplu iş akışını ustalaştığınızda sınır yoktur.  
 
 Paylaşmak istediğiniz bir farklılık var mı? Yorum bırakın ve mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

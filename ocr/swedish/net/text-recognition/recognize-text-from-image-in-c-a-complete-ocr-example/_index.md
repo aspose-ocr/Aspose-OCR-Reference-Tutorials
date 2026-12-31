@@ -30,10 +30,8 @@ schemas:
       you’d need a specialized model—Aspose currently offers a separate Handwriting
       OCR package.
     question: Does Aspose.OCR support handwritten text?
-  - answer: 'Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
-      feed that image to the OCR engine. --- ## Conclusion We’ve just **recognize
-      text from image** using a concise **c# OCR example** that shows how to **set
-      OCR language**, trigger automatic resource download, and **extract text fr'
+  - answer: Convert the PDF page to an image first (e.g., using Aspose.PDF) and then
+      feed that image to the OCR engine.
     question: What if I need to extract text from a PDF page instead of a JPG?
   type: FAQPage
 tags:
@@ -43,10 +41,6 @@ tags:
 title: igenkänn text från bild i C# – ett komplett OCR‑exempel
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-a-complete-ocr-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # känna igen text från bild i C# – Komplett OCR-exempel
 
@@ -210,17 +204,10 @@ Vad blir nästa steg? Prova att byta `Language.English` mot `Language.French` el
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub, dela den med kollegor, eller lämna en kommentar nedan med dina egna OCR‑äventyr. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

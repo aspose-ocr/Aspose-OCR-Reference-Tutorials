@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aprende a corregir la inclinación de la imagen y a mejorar el contraste
   para obtener texto plano rápidamente. Incluye código Python paso a paso y consejos
   para extraer texto.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - boost image contrast
@@ -22,10 +22,6 @@ tags:
 title: Cómo enderezar una imagen – Guía de OCR acelerada por GPU
 url: /es/python-java/general/how-to-deskew-image-gpu-accelerated-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cómo **how to deskew image** – Guía OCR acelerada por GPU
 
@@ -201,8 +197,3 @@ Hemos recorrido **how to deskew image** usando un motor OCR acelerado por GPU, d
 Pruébalo con algunos de tus propios recibos, ajusta el nivel de contraste y deja que el OCR haga el trabajo pesado. Si encuentras peculiaridades, revisa la tabla de casos límite anterior—la mayoría de los problemas se resuelven con un pequeño ajuste.
 
 ¡Feliz codificación, y que tus imágenes siempre estén rectas y brillantes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

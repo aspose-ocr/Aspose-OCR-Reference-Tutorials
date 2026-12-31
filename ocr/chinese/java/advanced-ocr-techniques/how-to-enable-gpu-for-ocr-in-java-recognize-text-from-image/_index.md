@@ -66,10 +66,6 @@ title: 如何在 Java 中启用 GPU 进行 OCR – 快速从图像识别文本
 url: /zh/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中为 OCR 启用 GPU – 快速从图像识别文本
 
 在 Java OCR 应用程序中启用 GPU 加速可以显著缩短处理时间，尤其是在需要从大图像或大批量文件中提取文本时。在本教程中，您将学习**如何启用 GPU**，如何**从图像识别文本**文件，以及使用 Aspose OCR 库**从 PNG 提取文本**的具体步骤。我们还将介绍提升准确性的图像预处理选项，并解答常见的“如何识别文本”问题。
@@ -294,8 +290,3 @@ A: 设置 `ocrEngine.setDebugMode(true)`；控制台会列出所选 GPU 设备�
 - [使用 Aspose OCR 完整 Java OCR 教程识别图像文本](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/java/ocr-basics/set-license/)
 - [使用 Aspose.OCR 检测区域模式在 Java 中从图像提取文本](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

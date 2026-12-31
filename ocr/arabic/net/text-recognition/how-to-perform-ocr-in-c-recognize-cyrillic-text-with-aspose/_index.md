@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في C# – التعرف على النص الس
 url: /ar/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – التعرف على النص السيريلي باستخدام Aspose
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على صورة تحتوي على أحرف سيريلية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى استخراج النص من ملفات الصور، خاصةً عندما لا تكون اللغة مبنية على الحروف اللاتينية. الخبر السار؟ باستخدام Aspose OCR يمكنك **معالجة الصورة باستخدام OCR** في بضع أسطر فقط من كود C#، وستحصل على نص نظيف وقابل للبحث.
@@ -215,8 +211,3 @@ class Program
 الخطوات التالية؟ جرّب استبدال نموذج اللغة بـ **التعرف على النص السيريلي** إلى جانب الإنجليزية، جرب صيغ صور مختلفة، أو وجه المخرجات إلى واجهة برمجة تطبيقات ترجمة. السماء هي الحد عندما يمكنك **تحويل الصورة إلى نص** بثقة.
 
 هل لديك أسئلة حول الحالات الخاصة—مثل المسحات منخفضة الدقة أو الخلفيات المشوشة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

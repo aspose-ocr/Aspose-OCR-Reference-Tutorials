@@ -23,10 +23,6 @@ title: How to Use Threading to Load Image for OCR
 url: /python-java/general/how-to-use-threading-to-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Threading to Load Image for OCR
 
 Ever wondered **how to use threading** to load image for OCR without freezing your app? It’s a scenario that pops up whether you’re building a desktop scanner, a web service, or a simple script that processes massive pictures. The good news? A few lines of Python and the right threading pattern will keep your UI snappy while the OCR engine works its magic.
@@ -203,8 +199,4 @@ def load_image(path: str) -> Image.Image:
         img = Image.open(path)
         print(f"Image '{path}' loaded – size: {img.size}")
         return img
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

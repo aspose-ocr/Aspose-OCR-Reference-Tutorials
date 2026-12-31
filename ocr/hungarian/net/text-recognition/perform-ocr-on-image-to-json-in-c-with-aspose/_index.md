@@ -24,10 +24,6 @@ title: OCR végrehajtása képen JSON-re C#-ban az Aspose-szal
 url: /hu/net/text-recognition/perform-ocr-on-image-to-json-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR végrehajtása képen JSON-re C#-ban az Aspose-szal
 
 Valaha szükséged volt **OCR végrehajtására képen** fájlokon, de nem tudtad, hogyan juttasd az eredményeket strukturált formátumba? Nem vagy egyedül – a fejlesztők állandóan azt kérdezik: „Hogyan alakítsam át a beolvasott képet használható adatokra?” A jó hír, hogy az Aspose.OCR ezt gyerekjátékká teszi, és még **JSON fájlt is írhetsz C#‑stílusban** a bizalmi pontszámokkal együtt.
@@ -240,8 +236,3 @@ string json = JsonConvert.SerializeObject(customObj, Formatting.Indented);
 
 **Q: Streamelhetem a JSON-t közvetlenül egy web API‑nak?**  
 A: Igen. Cseréld le a `File.WriteAllText`-et egy `HttpClient` POST-ra, amely elküldi a `jsonResult
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

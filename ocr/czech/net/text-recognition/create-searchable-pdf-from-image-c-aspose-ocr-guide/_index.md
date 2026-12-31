@@ -24,10 +24,6 @@ title: Vytvořte prohledávatelný PDF z obrázku – Průvodce C# Aspose OCR
 url: /cs/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření prohledávatelného PDF z obrázku – C# Aspose OCR průvodce
 
 Už jste někdy potřebovali **vytvořit prohledávatelné PDF** ze skenovaného obrázku, ale nevedeli jste, kde začít? Možná máte PNG účtenku, JPEG smlouvy nebo jakýkoli bitmapový soubor, který chcete převést na PDF, ve kterém můžete skutečně vyhledávat. To je častý problém, zejména když pracujete se starými skeny, které leží nevyužité ve složce.
@@ -219,8 +215,6 @@ Tyto úpravy zajišťují, že **extract text from image** funguje spolehlivě n
 
 ## Vizuální výsledek
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *Výše uvedený snímek ukazuje PDF, kde je obrázek viditelný, ale textová vrstva je prohledávatelná.*
 
 ## Závěr
@@ -230,8 +224,3 @@ Nyní máte kompletní, připravený recept pro produkční nasazení k **create
 Co dál? Zkuste přidat vodoznak, šifrovat PDF nebo předat extrahovaný text do vyhledávacího indexu jako Elasticsearch. Možnosti jsou neomezené a stejný vzor – načíst → rozpoznat → uložit – vám bude dobře sloužit pro jakýkoli OCR‑řízený workflow.
 
 Pokud narazíte na problémy nebo máte zajímavý případ použití, který chcete sdílet, zanechte komentář níže. Šťastné programování a užívejte si převod těch neústupných skenů na prohledávatelné zlato!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

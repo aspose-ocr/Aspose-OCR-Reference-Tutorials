@@ -63,10 +63,6 @@ url: /id/net/ocr-settings/working-with-different-languages/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # contoh ocr c# – Mengenali Gambar Teks dengan Aspose OCR di .NET
 
 ## Pendahuluan
@@ -182,15 +178,8 @@ A: Meskipun Aspose.OCR fokus pada teks cetak, Anda dapat meningkatkan hasil deng
 **Diuji Dengan:** Aspose.OCR 24.12 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Gambar Teks – Pengaturan OCR](/ocr/net/ocr-settings/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

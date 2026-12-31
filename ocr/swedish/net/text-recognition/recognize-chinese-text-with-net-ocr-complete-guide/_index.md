@@ -30,10 +30,6 @@ title: Känn igen kinesisk text med .NET OCR – Komplett guide
 url: /sv/net/text-recognition/recognize-chinese-text-with-net-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen kinesisk text med .NET OCR – Komplett guide
 
 Har du någonsin behövt **känna igen kinesisk text** från ett skannat dokument men inte ville ha någon nätverkslatens? Du är inte ensam. Oavsett om du bygger en flerspråkig kvittoscanner eller ett verktyg för kulturarvsbevarande, är förmågan att **extrahera text från bild** lokalt ett verkligt spelväxlare.
@@ -233,8 +229,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [känna igen text i bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
 - [Extrahera text från bild – Känna igen rad med Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

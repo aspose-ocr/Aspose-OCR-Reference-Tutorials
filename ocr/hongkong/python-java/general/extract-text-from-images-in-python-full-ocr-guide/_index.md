@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: 使用 Python OCR 從圖片提取文字。於簡潔教學中學習自動語言偵測、平行處理與批次辨識。
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -41,10 +41,6 @@ title: 在 Python 中從圖片提取文字 – 完整 OCR 指南
 url: /zh-hant/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖片中擷取文字 – 完整 OCR 教學
 
 有沒有想過 **從圖片中擷取文字** 而不必手動輸入每個字？你並不是唯一有這個需求的人。無論是要數位化舊收據、建立可搜尋的文件庫，或只是想玩玩 AI 小技巧，從圖片中抽取文字都是現今 Python 開發者必備的技能。
@@ -71,8 +67,6 @@ url: /zh-hant/python-java/general/extract-text-from-images-in-python-full-ocr-gu
 4. 基本的 Python 函式與迴圈概念。
 
 就這樣——沒有繁重的相依套件，亦不需要 GPU，只要純 Python。
-
-![從圖片中擷取文字範例](https://example.com/ocr-demo.png "螢幕截圖顯示從圖片中擷取文字的輸出")
 
 *Alt text: 從圖片中擷取文字示範螢幕截圖*
 
@@ -260,7 +254,6 @@ python batch_ocr.py ./my_images 4
 
 *祝編程愉快！若遇到任何問題，歡迎在下方留言，我隨時樂於協助排除 OCR 的各種怪癖。*
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇指南的技巧密切相關，能幫助你在專案中深入探索其他 API 功能與替代實作方式，每篇皆提供完整可執行的程式碼範例與逐步說明。
@@ -268,8 +261,3 @@ python batch_ocr.py ./my_images 4
 - [使用 Aspose OCR 從圖片擷取文字 – 步驟教學](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [使用 OCR 操作資料夾批次擷取文字](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [使用 Aspose.OCR for .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

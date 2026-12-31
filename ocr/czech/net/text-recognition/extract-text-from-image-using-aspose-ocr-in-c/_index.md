@@ -82,10 +82,6 @@ title: Extrahovat text z obrázku pomocí Aspose OCR v C#
 url: /cs/net/text-recognition/extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat text z obrázku pomocí Aspose OCR v C#
 
 Pokud potřebujete **extrahovat text z obrázku** v .NET aplikaci, tento průvodce vás provede kompletním, připraveným řešením. Uvidíte, jak **načíst obrázek pro OCR**, vybrat správný jazykový modul, spustit OCR engine a nakonec **převést obrázek na text** pomocí několika řádků C#.
@@ -264,8 +260,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
 - [Jak provést extrakci textu z obrázku ze streamu pomocí Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 使用 Python OCR 將圖像轉換為文字 – 一個一步一步的 Python OCR 範例，示範如何從圖像提取文字以及如何辨識 JPG
   圖片中的文字。
-draft: false
+draft: true
 keywords:
 - convert image to text
 - extract text from image
@@ -28,10 +28,6 @@ tags:
 title: 在 Python 中將圖像轉換為文字 – 完整 OCR 引擎 Python 教學
 url: /zh-hant/python-java/general/convert-image-to-text-in-python-complete-ocr-engine-python-t/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中將圖像轉換為文字 – 完整 OCR 引擎 Python 教程
 
@@ -171,8 +167,6 @@ ocr_result = ocr_engine.recognize(clean_image)
 
 以下是完整、可直接執行的腳本，將所有步驟整合在一起。將其儲存為 `convert_image_to_text.py`，然後執行 `python convert_image_to_text.py`。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南密切相關的主題，建立在此處示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -180,8 +174,3 @@ ocr_result = ocr_engine.recognize(clean_image)
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

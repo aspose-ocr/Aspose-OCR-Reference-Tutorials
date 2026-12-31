@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Lijst lokale AI-modellen in Python snel op. Leer hoe je de initialisatie
   kunt verifiëren, automatische modeldownload kunt activeren en de modelmap kunt controleren
   met duidelijke codevoorbeelden.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Lijst lokale AI-modellen in Python – stapsgewijze handleiding
 url: /nl/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Lijst lokale AI‑modellen in Python – stapsgewijze handleiding
 
@@ -251,8 +247,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [lijst machine learning-modellen met Python – Snelle gids](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lijst machine learning-modellen met Python – Snelle gids](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [lijst machine learning-modellen met Python – Snelle gids](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

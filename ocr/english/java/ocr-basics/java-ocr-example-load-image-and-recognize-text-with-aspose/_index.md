@@ -28,10 +28,8 @@ schemas:
   - answer: Check the image resolution (≥300 dpi is ideal) and consider enabling binarization.
       Also, verify that the correct language is set.
     question: What if the OCR returns garbled characters?
-  - answer: 'Yes. `result.getWords()` returns a collection where each `OcrWord` has
-      a `getConfidence()` method. ## Conclusion You now have a solid **java ocr example**
-      that demonstrates how to **load image ocr**, **recognize text java**, and **extract
-      text aspose** from a JPEG file. The snippet runs out‑of‑the‑b'
+  - answer: Yes. `result.getWords()` returns a collection where each `OcrWord` has
+      a `getConfidence()` method.
     question: Is there a way to get confidence scores for each word?
   type: FAQPage
 tags:
@@ -41,10 +39,6 @@ tags:
 title: Java OCR Example – Load Image and Recognize Text with Aspose
 url: /java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR Example – Load Image and Recognize Text with Aspose
 
@@ -224,17 +218,10 @@ Next steps? Try feeding the engine a batch of invoices, experiment with differen
 
 Got more questions or want to share a cool use case? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

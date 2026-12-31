@@ -69,10 +69,6 @@ title: Hogyan javítható az OCR pontossága Java-val – Teljes Aspose OCR pél
 url: /hu/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan javítható az OCR pontossága Java-val – Teljes Aspose OCR példa
 
 Gondolkodtál már azon, **hogyan javítható az OCR** eredménye, amikor a szkennelt dokumentumaid egy nagy káosz? Nem vagy egyedül. Zajos dokumentumok, egyenetlen megvilágítás és alacsony kontrasztú szöveg egy tökéletes OCR motorból találgatós játékot csinálhat. A jó hír? Egy okos előfeldolgozó csővezeték képes ezeket a remegő képeket tiszta, gép‑olvasható szöveggé alakítani.
@@ -287,8 +283,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to calculate skew angle java using Aspose.OCR](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

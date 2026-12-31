@@ -30,10 +30,6 @@ title: Thực hiện OCR trên ảnh trong Python – Hướng dẫn đầy đ�
 url: /vi/python-java/general/perform-ocr-on-image-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **perform OCR on image** nhưng lại gặp khó khăn ngay từ dòng lệnh đầu tiên? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **load image for OCR**, thiết lập một **OCR engine** nhẹ, và cuối cùng **recognize text from PNG** chỉ với một vài lệnh.
@@ -191,8 +187,6 @@ Tiếp theo? Hãy thử thay đổi whitelist sang chữ thường, thử nghi�
 
 Có câu hỏi hoặc hình ảnh lạ khiến bạn gặp khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
-![Diagram illustrating the steps to perform OCR on image using Python](https://example.com/ocr-flow.png "Diagram showing how to perform OCR on image with a Python OCR engine")
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -200,8 +194,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Chuyển đổi hình ảnh thành văn bản – Thực hiện OCR trên hình ảnh từ URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Cách sử dụng AspOCR: Tiền xử lý bộ lọc OCR cho hình ảnh trong .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

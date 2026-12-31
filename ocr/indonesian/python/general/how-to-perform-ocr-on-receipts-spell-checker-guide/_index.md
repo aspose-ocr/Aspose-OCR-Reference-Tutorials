@@ -47,10 +47,6 @@ title: Cara Melakukan OCR pada Struk – Panduan Pemeriksa Ejaan
 url: /id/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Melakukan OCR pada Struk – Panduan Pemeriksa Ejaan
 
 Pernah bertanya-tanya **bagaimana melakukan OCR** pada sebuah struk tanpa membuat Anda frustasi? Anda bukan satu-satunya. Dalam banyak aplikasi dunia nyata—pelacak pengeluaran, alat pembukuan, atau bahkan pemindai daftar belanja sederhana—Anda perlu **mengekstrak teks dari struk** gambar dan memastikan teks tersebut dapat dibaca. Kabar baik? Dengan beberapa baris Python dan Aspose AI Anda dapat memperoleh string bersih yang telah diperiksa ejaannya dalam hitungan detik.
@@ -242,11 +238,5 @@ Selamat coding, dan semoga struk Anda selalu dapat dibaca!
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cara Menggunakan AspOCR: Filter Pra‑proses OCR Gambar untuk .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

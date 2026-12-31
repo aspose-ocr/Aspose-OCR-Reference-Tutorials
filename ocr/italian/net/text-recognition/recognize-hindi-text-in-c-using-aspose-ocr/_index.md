@@ -24,10 +24,6 @@ title: Riconoscere il testo hindi in C# con Aspose OCR
 url: /it/net/text-recognition/recognize-hindi-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo hindi in C# usando Aspose OCR
 
 Ti è mai capitato di dover **riconoscere testo hindi** da una ricevuta scansionata, ma non sapevi quale libreria potesse gestire script non latini? Non sei il solo. In molti progetti l'ostacolo più grande non è il motore OCR stesso, ma capire come *impostare la lingua OCR* affinché il modello corretto venga scaricato e memorizzato nella cache.  
@@ -176,8 +172,6 @@ Salva, compila (`dotnet build`) ed esegui (`dotnet run`). La console stamperà l
 
 ## Panoramica visiva (opzionale)
 
-![diagramma del flusso di riconoscimento del testo hindi](https://example.com/recognize-hindi-text-diagram.png "Diagramma che mostra il flusso di riconoscimento del testo Hindi con Aspose OCR")
-
 *Alt text:* *diagramma del flusso di riconoscimento del testo hindi* – l'immagine illustra l'inizializzazione del motore, l'impostazione della lingua, il download delle risorse e l'estrazione del testo.
 
 ---
@@ -216,8 +210,3 @@ I punti chiave sono:
 Da qui puoi sperimentare con l'elaborazione batch, integrare API di traduzione o persino costruire un piccolo scanner desktop che estrae automaticamente i dati hindi dalle ricevute.  
 
 Hai domande su come gestire scansioni di bassa qualità o combinare più pacchetti linguistici? Lascia un commento, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

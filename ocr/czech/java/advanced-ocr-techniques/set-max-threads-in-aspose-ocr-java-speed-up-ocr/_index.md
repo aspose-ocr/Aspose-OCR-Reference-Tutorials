@@ -22,10 +22,6 @@ title: Nastavte maximální počet vláken v Aspose OCR Java – Zrychlete OCR
 url: /cs/java/advanced-ocr-techniques/set-max-threads-in-aspose-ocr-java-speed-up-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nastavit maximální počet vláken v Aspose OCR Java – Zrychlit OCR
 
 Už jste se někdy zamýšleli, jak **set max threads** při používání Aspose OCR v Javě? Nastavení maximálního počtu vláken vám umožní **speed up OCR** a **extract text image** soubory mnohem rychleji na vícejádrových strojích. V tomto tutoriálu projdeme kompletním, připraveným příkladem, který přesně ukazuje, jak nakonfigurovat paralelní zpracování, proč je to důležité a co můžete očekávat jako výstup.
@@ -183,8 +179,6 @@ public class ParallelOcrDemo {
 
 ## Vizuální přehled
 
-![konfigurace nastavení maximálního počtu vláken v Aspose OCR Java](https://example.com/images/set-max-threads.png "konfigurace nastavení maximálního počtu vláken v Aspose OCR Java")
-
 *Screenshot ukazuje panel `ProcessingSettings`, kde můžete upravit počet vláken a přepnout dlaždicování.*
 
 ---
@@ -213,8 +207,3 @@ Pokud dramaticky překročíte počet fyzických jader, OS začne intenzivně p�
 
 1. **Profile First** – Proveďte základní měření bez jakýchkoli paralelních nastavení, poté povolte `setMaxParallelThreads` a porovnejte časy.  
 2. **Batch Process** – Pokud máte desítky obrázků, podávejte je sekvenčně stejným `O
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

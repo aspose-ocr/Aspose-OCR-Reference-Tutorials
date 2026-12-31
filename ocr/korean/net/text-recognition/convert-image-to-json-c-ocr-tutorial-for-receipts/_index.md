@@ -23,10 +23,6 @@ title: 이미지를 JSON으로 변환 – 영수증용 C# OCR 튜토리얼
 url: /ko/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 → JSON 변환 – 영수증용 C# OCR 튜토리얼
 
 이미지를 **JSON으로 변환**하고 싶었지만 어디서 시작해야 할지 몰랐나요? 이 가이드에서는 영수증 사진을 촬영하고, 텍스트를 인식한 뒤 깔끔한 JSON 페이로드를 출력하는 완전한 엔드‑투‑엔드 C# OCR 튜토리얼을 단계별로 안내합니다.  
@@ -184,8 +180,6 @@ Custom JSON output:
 
 ## 시각적 개요
 
-![이미지 파일 → OCR 클라이언트 → JSON 응답 → 사용자 지정 파싱 → 최종 JSON 출력 흐름을 보여주는 다이어그램](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt text:* *이미지 파일 → OCR 클라이언트 → JSON 응답 → 사용자 지정 파싱 → 최종 JSON 출력 흐름을 보여주는 다이어그램*.
 
 ## 정리
@@ -207,8 +201,3 @@ Custom JSON output:
 다양한 이미지 포맷(PNG, TIFF)이나 모바일 촬영 사진으로 **OCR로 영수증 처리** 흐름을 시험해 보세요. 신뢰할 수 있는 **이미지를 JSON으로 변환** 방법만 있으면 가능성은 무한합니다.
 
 질문이 있거나 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

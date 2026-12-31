@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cómo post‑procesar resultados de OCR y extraer texto con coordenadas.
   Aprende una solución paso a paso usando salida estructurada y corrección con IA.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Cómo post‑procesar OCR – Extraer texto con coordenadas en Python
 url: /es/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cómo post‑procesar OCR – Extraer texto con coordenadas en Python
 
@@ -252,8 +248,3 @@ Si tienes las bibliotecas reales instaladas, el script procesará tu `input.png`
 Ahora tienes una receta sólida, de extremo a extremo, para **post‑procesar OCR** y **extraer texto con coordenadas** de forma fiable. Al habilitar la salida estructurada, pasar el resultado a través de una capa de corrección de IA y preservar las cajas delimitadoras originales, puedes convertir escaneos OCR ruidosos en texto limpio y consciente del espacio, listo para tareas posteriores como generación de PDF, automatización de entrada de datos o superposiciones de realidad aumentada.
 
 ¿Listo para el siguiente paso? Prueba cambiar la IA de sustitución por una llamada a OpenAI `gpt‑4o‑mini`, o integra la canalización en un FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python Async OCR – Hư
 url: /vi/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh bằng Python Async OCR – Hướng dẫn đầy đủ
 
 Cần **trích xuất văn bản từ hình ảnh** nhanh chóng? Với async OCR của Python, bạn có thể thực hiện chỉ trong vài dòng mã. Dù bạn đang xử lý một tệp .tif khổng lồ hay một vài ảnh JPEG, hướng dẫn này sẽ chỉ cho bạn cách chuyển đổi tif sang văn bản, tải hình ảnh cho OCR, và cuối cùng nhận dạng văn bản từ hình ảnh mà không làm chặn event loop của bạn.
@@ -248,8 +244,3 @@ Aspose hỗ trợ hơn 60 ngôn ngữ; xem tài liệu để biết các định
 Bạn đã có một giải pháp **trích xuất văn bản từ hình ảnh** vững chắc, tận dụng `asyncio` của Python và API bất đồng bộ của Aspose OCR Cloud. Bằng cách làm theo các bước trên, bạn có thể **chuyển đổi tif sang văn bản**, **tải hình ảnh cho OCR**, và **nhận dạng văn bản từ hình ảnh** một cách không chặn—phù hợp cho cả công cụ dòng lệnh và các dịch vụ web có lưu lượng cao.
 
 Tiếp theo bạn có thể thử batch một thư mục các bản scan, thử nghiệm các cài đặt ngôn ngữ, hoặc đưa đầu ra OCR vào một pipeline NLP tiếp theo. Bầu trời là
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /id/net/text-recognition/get-choices-for-recognized-characters/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan Pasca OCR – Dapatkan Pilihan Karakter
 
 ## Pendahuluan
@@ -182,22 +178,20 @@ Anda dapat memperoleh bantuan melalui forum komunitas resmi Aspose di [Aspose.OC
 ### Q5: Apakah ada percobaan gratis untuk Aspose.OCR untuk .NET?
 Ya, percobaan gratis yang berfungsi penuh tersedia untuk diunduh dari situs web Aspose. Versi percobaan mencakup semua fitur, memungkinkan Anda mengevaluasi kemampuan pilihan karakter tanpa batasan, dan hanya menandai output dengan watermark untuk menunjukkan status evaluasi.
 
-## FAQ Tambahan (ramah AI)
+### Q6: Bagaimana pemrosesan pasca OCR meningkatkan akurasi OCR?
+Dengan memeriksa karakter alternatif yang dikembalikan dalam `RecognitionCharactersList`, Anda dapat menerapkan aturan berbasis konteks (misalnya, pemeriksaan kamus) untuk memilih glyph yang paling mungkin, sehingga mengurangi kesalahan pengenalan.
 
-**T: Bagaimana pemrosesan pasca OCR meningkatkan akurasi OCR?**  
-J: Dengan memeriksa karakter alternatif yang dikembalikan dalam `RecognitionCharactersList`, Anda dapat menerapkan aturan berbasis konteks (misalnya, pemeriksaan kamus) untuk memilih glyph yang paling mungkin, sehingga mengurangi kesalahan pengenalan.
+### Q7: Bisakah saya memfilter `RecognitionCharactersList` hanya ke tiga pilihan teratas?
+Ya, iterasikan setiap `char[]` dan gunakan tiga elemen pertama, yang mewakili alternatif dengan kepercayaan tertinggi.
 
-**T: Bisakah saya memfilter `RecognitionCharactersList` hanya ke tiga pilihan teratas?**  
-J: Ya, iterasikan setiap `char[]` dan gunakan tiga elemen pertama, yang mewakili alternatif dengan kepercayaan tertinggi.
+### Q8: Apakah `RecognitionCharactersList` tersedia untuk semua bahasa?
+Daftar ini terisi untuk semua bahasa yang didukung; namun, kekayaan alternatif dapat bervariasi tergantung pada model bahasa yang dikonfigurasi dalam `RecognitionSettings`.
 
-**T: Apakah `RecognitionCharactersList` tersedia untuk semua bahasa?**  
-J: Daftar ini terisi untuk semua bahasa yang didukung; namun, kekayaan alternatif dapat bervariasi tergantung pada model bahasa yang dikonfigurasi dalam `RecognitionSettings`.
+### Q9: Versi .NET apa yang kompatibel dengan tutorial ini?
+Kode ini bekerja dengan .NET Framework 4.6+, .NET Core 3.1, .NET 5, dan .NET 6+.
 
-**T: Versi .NET apa yang kompatibel dengan tutorial ini?**  
-J: Kode ini bekerja dengan .NET Framework 4.6+, .NET Core 3.1, .NET 5, dan .NET 6+.
-
-**T: Di mana saya dapat menemukan contoh Aspose OCR lainnya?**  
-J: Dokumentasi resmi Aspose serta repositori GitHub berisi contoh tambahan dan koleksi lengkap **tutorial Aspose OCR**.
+### Q10: Di mana saya dapat menemukan contoh Aspose OCR lainnya?
+Dokumentasi resmi Aspose serta repositori GitHub berisi contoh tambahan dan koleksi lengkap **tutorial Aspose OCR**.
 
 ## Kesimpulan
 
@@ -209,15 +203,8 @@ Dalam **tutorial Aspose OCR** ini, kami telah mengeksplorasi cara **mendapatkan 
 **Diuji Dengan:** Aspose.OCR 24.11 untuk .NET  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/net/ocr-optimization/)
 - [Tentukan Karakter yang Diizinkan OCR – Menggunakan Aspose.OCR untuk .NET](/ocr/net/ocr-settings/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

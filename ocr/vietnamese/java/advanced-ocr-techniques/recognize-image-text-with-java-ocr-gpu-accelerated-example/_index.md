@@ -23,10 +23,6 @@ title: Nhận dạng văn bản trong hình ảnh bằng Java OCR – Ví dụ t
 url: /vi/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản trong ảnh bằng Java OCR – Ví dụ tăng tốc GPU
 
 Bạn đã bao giờ cần **nhận dạng văn bản trong ảnh** từ một tệp PNG khổng lồ nhưng phiên bản CPU lại chậm chạp? Bạn không phải là người duy nhất. Trong nhiều quy trình thực tế—như quét hoá đơn hoặc lưu trữ tài liệu lịch sử—kích thước ảnh có thể rất lớn, và engine OCR mặc định không thể bắt kịp.  
@@ -231,8 +227,3 @@ Bạn đã có một **java ocr example** ngắn gọn, đầu‑cuối, có th�
 Sẵn sàng cho bước tiếp theo? Hãy thử đưa một thư mục các biên lai đã quét vào cùng pipeline, hoặc khám phá API `TextRegion` của Aspose để giữ nguyên bố cục gốc. Nếu gặp khó khăn, diễn đàn Aspose và Javadoc là những nguồn tài nguyên tuyệt vời—chỉ cần nhớ các kiến thức cơ bản chúng ta đã đề cập ở đây.
 
 Chúc lập trình vui vẻ, và chúc OCR của bạn chạy nhanh như chớp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

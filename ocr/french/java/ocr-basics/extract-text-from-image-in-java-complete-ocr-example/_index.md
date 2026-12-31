@@ -24,10 +24,6 @@ title: Extraire du texte d’une image en Java – Exemple complet d’OCR
 url: /fr/java/ocr-basics/extract-text-from-image-in-java-complete-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image en Java – Exemple complet d'OCR
 
 Vous vous êtes déjà demandé comment **extract text from image** sans perdre patience ? Peut‑être avez‑vous une pile de factures numérisées et avez besoin des chiffres rapidement. D’après mon expérience, la façon la plus simple est de laisser une bibliothèque OCR dédiée faire le travail lourd. Ce tutoriel montre *comment extraire du texte* d’une image de facture typique en utilisant Aspose OCR for Java, et il démontre même un **java ocr example** qui génère le texte OCR que vous pouvez acheminer vers votre système en aval.
@@ -239,8 +235,3 @@ Nous venons de couvrir comment **extract text from image** fichiers en Java en u
 Prochaines étapes ? Essayez d’étendre le ROI pour inclure les tableaux de lignes d’articles, expérimentez différents paramètres de langue, ou alimentez les chaînes extraites dans une bibliothèque de génération de PDF pour des documents interrogeables. Le ciel est la limite lorsque vous combinez l’OCR avec les outils Java modernes.
 
 Vous avez d’autres questions sur **how to extract text** d’autres types de documents, ou besoin d’aide pour ajuster le ROI pour des mises en page inhabituelles ? Laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

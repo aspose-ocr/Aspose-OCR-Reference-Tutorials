@@ -23,10 +23,6 @@ title: 'Wie man ein Bild OCRt: Kontrast erhöhen, Rauschen entfernen'
 url: /de/net/ocr-optimization/how-to-ocr-image-boost-contrast-remove-noise/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild‑OCR – Kontrast erhöhen & Bildrauschen entfernen in C#
 
 Haben Sie sich jemals gefragt, **wie man Bilddateien** OCRt, die schief, körnig oder einfach schwer lesbar sind? Sie sind nicht allein. In vielen realen Projekten – denken Sie an das Scannen von Quittungen oder das Digitalisieren alter Dokumente – ist das Rohbild selten perfekt. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose OCR können Sie **Bildrauschen entfernen**, **Kontrast erhöhen** und schließlich **Text aus dem Bild extrahieren**, ohne ins Schwitzen zu geraten.
@@ -144,8 +140,3 @@ Laden Sie das Bild mit einer geringeren Auflösung (`Image.Load(path, new LoadOp
 
 ### Kann ich das in einer Web‑API ausführen?  
 Auf jeden Fall. Verpacken Sie die gleiche Logik in einem ASP.NET‑Core‑Controller, akzeptieren Sie ein `IFormFile` und geben Sie das OCR‑Ergebnis als JSON zurück. Denken Sie daran, `Image`‑Objekte zu entsorgen, um
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

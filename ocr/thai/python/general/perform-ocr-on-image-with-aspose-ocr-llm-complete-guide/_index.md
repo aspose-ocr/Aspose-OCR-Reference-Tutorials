@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: ทำการ OCR บนภาพโดยใช้ Aspose OCR และโมเดลจาก Hugging Face. เรียนรู้วิธีดาวน์โหลดโมเดล
   Hugging Face, ดึงข้อความจากใบแจ้งหนี้, และปล่อยทรัพยากร GPU.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - download Hugging Face model
@@ -30,10 +30,6 @@ tags:
 title: ทำ OCR บนภาพด้วย Aspose OCR & LLM – คู่มือฉบับสมบูรณ์
 url: /th/python/general/perform-ocr-on-image-with-aspose-ocr-llm-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ทำ OCR บนรูปภาพด้วย Aspose OCR & LLM – คู่มือเต็ม
 
@@ -245,8 +241,3 @@ engine.dispose()
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

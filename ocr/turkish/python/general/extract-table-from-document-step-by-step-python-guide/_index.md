@@ -23,10 +23,6 @@ title: Belgeden tablo çıkarma – Adım adım Python rehberi
 url: /tr/python/general/extract-table-from-document-step-by-step-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belgeden tablo çıkarma – Tam Python Eğitimi
 
 Hiç **belgeden tablo çıkarma** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, verileri tablolar içinde gizleyen PDF'lerle çalışırken aynı duvara çarpıyor. Bu öğreticide, **pdf'den tabloları okuma** yöntemini göstermekle kalmayıp, **tablo satırlarını yineleme** yoluyla verileri istediğiniz yere yönlendirebileceğiniz pratik, uçtan uca bir çözümü adım adım inceleyeceğiz.
@@ -213,8 +209,3 @@ Bu yazıda **belgeden tablo çıkarma** sürecini, layout tespiti, iyileştirme 
 - Aynı hattı kullanarak **tabloları yeni bir PDF'e geri yazma** (ters akış).  
 
 Kendi PDF'lerinizle scripti deneyin ve statik tabloları ne kadar hızlı aksiyon alınabilir verilere dönüştürebileceğinizi görün. İyi çıkarımlar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

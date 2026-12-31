@@ -56,10 +56,6 @@ title: Buat instance AsposeAI di Python – panduan OCR singkat
 url: /id/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat instance AsposeAI di Python – panduan OCR singkat
 
 Jika Anda perlu **membuat instance AsposeAI** di Python, tutorial ini akan memandu Anda melalui langkah‑langkah yang tepat. Baik Anda sedang membangun pipeline pemrosesan dokumen maupun bereksperimen dengan OCR, Anda akan melihat cara memulai objek dengan pengaturan default maupun callback logging khusus.
@@ -83,7 +79,7 @@ Memiliki prasyarat ini memastikan kode dapat berjalan tanpa konfigurasi tambahan
 Hal pertama yang harus dilakukan adalah menambahkan SDK Aspose OCR resmi ke lingkungan Anda. Paketnya bernama `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Mengapa ini penting:** Wheel `aspose-ocr` berisi kelas `AsposeAI` dan semua dependensi native yang diperlukan untuk OCR di perangkat. Melewatkan langkah ini akan menghasilkan `ImportError` saat Anda mencoba mengimpor `AsposeAI`.
@@ -200,17 +196,8 @@ Jika file tidak ada atau gambar tidak didukung, logger akan mengeluarkan peringa
 
 ## Rec
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang dapat dijalankan dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Mengonversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Cara Log AI dengan Aspose OCR – Contoh Logger Kustom](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

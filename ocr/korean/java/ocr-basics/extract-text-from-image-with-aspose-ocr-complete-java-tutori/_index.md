@@ -53,10 +53,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – 완전한 Java 튜토�
 url: /ko/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 – Aspose OCR 완전 Java 튜토리얼
 
 이미지에서 **텍스트를 추출**해야 하는데 속도와 정확성을 모두 만족하는 라이브러리를 찾지 못하셨나요? 여러분만 그런 것이 아닙니다. 청구서 스캔, 영수증 디지털화, 다국어 문서 보관 등 많은 프로젝트에서 사진에서 바로 문자를 뽑아내는 기능은 게임 체인저가 됩니다.
@@ -296,8 +292,3 @@ OCR 신뢰도가 낮을 때는 다음과 같은 방법을 시도해 보세요:
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

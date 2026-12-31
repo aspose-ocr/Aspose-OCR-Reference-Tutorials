@@ -27,10 +27,6 @@ title: Python에서 배치 OCR 수행 방법 – 이미지에서 텍스트 추�
 url: /ko/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 배치 OCR 수행 방법 – 이미지에서 텍스트 추출 완전 가이드
 
 If you're wondering **how to batch OCR in Python**, you're in the right place. This tutorial shows you a quick way to **extract text from images** and **convert scanned pages to text** using a single OCR engine instance. No more copy‑pasting one file after another—let the code do the heavy lifting.
@@ -42,7 +38,7 @@ If you're wondering **how to batch OCR in Python**, you're in the right place. T
 * Python 3.9+가 설치되어 있어야 합니다 (코드는 3.8에서도 동작하지만, 3.9+를 사용하면 최신 타입 기능을 사용할 수 있습니다).
 * 최신 OCR 라이브러리—여기서는 **Aspose.OCR for Python via .NET**를 사용하며, 이는 원본 스니펫에 표시된 `OcrEngine` 클래스를 제공합니다.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * 스캔된 페이지가 들어 있는 폴더(`page1.png`, `page2.png`, …). Pillow가 열 수 있는 모든 형식이면 되므로 PDF, TIFF, BMP도 사용할 수 있습니다.
 * 약간의 호기심—이미지‑텍스트 자동화 경험이 없더라도 배치 OCR이 왜 게임 체인저인지 곧 알게 될 것입니다.
@@ -196,11 +192,5 @@ A: 물론입니다. 각 PDF 페이지를 먼저 이미지로 변환(`pdf2image` 
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하도록 돕습니다.
 
-- [Aspose OCR을 사용한 이미지에서 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET을 사용해 ZIP 아카이브에서 텍스트 추출 방법](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

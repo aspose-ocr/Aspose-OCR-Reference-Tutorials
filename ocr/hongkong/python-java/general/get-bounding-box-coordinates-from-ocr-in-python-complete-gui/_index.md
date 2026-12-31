@@ -26,7 +26,7 @@ schemas:
   - name: Prerequisites
     text: '- Python 3.8+ installed on your machine. - An active Aspose.OCR for Python
       license or a free trial (the library works without a license but adds a watermark).
-      - `pip install aspose-ocr` (the package name on PyPI). - A sample image called
+      - `pip install aspose-ocr-python-java` (the package name on PyPI). - A sample image called
       `invoice.png` placed in a folder you can reference.'
   - name: 1. Convert Bounding Boxes to Simple Rectangles
     text: 'If your downstream tool expects `(x, y, width, height)` instead of eight
@@ -58,10 +58,6 @@ title: 從 OCR 獲取 Python 中的邊界框座標 – 完整指南
 url: /zh-hant/python-java/general/get-bounding-box-coordinates-from-ocr-in-python-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 OCR 獲取 Python 中的邊界框座標 – 完整指南
 
 是否曾需要 **取得每個單詞的邊界框座標** 以處理掃描發票，但不知從何開始？你並不孤單。在許多自動化專案中，需要在影像上定位文字以進行標註、遮蔽或輸入後續分析。好消息是，只要幾行 Python 程式碼加上 Aspose.OCR，就能一次取得文字 **以及** 其精確位置。
@@ -85,7 +81,7 @@ url: /zh-hant/python-java/general/get-bounding-box-coordinates-from-ocr-in-pytho
 
 - 已在機器上安裝 Python 3.8+。  
 - 具備有效的 Aspose.OCR for Python 授權或免費試用版（未授權時仍可使用，但會加上浮水印）。  
-- `pip install aspose-ocr`（PyPI 上的套件名稱）。  
+- `pip install aspose-ocr-python-java`（PyPI 上的套件名稱）。  
 - 準備一張名為 `invoice.png` 的範例影像，放在可參照的資料夾內。
 
 就這樣——不需要大型框架，也不需要外部服務。讓我們開始吧。
@@ -97,7 +93,7 @@ url: /zh-hant/python-java/general/get-bounding-box-coordinates-from-ocr-in-pytho
 首先，確保已安裝 Aspose OCR 套件，且內建的 `json` 模組可用。`json` 模組隨 Python 一起提供，我們只需要安裝 Aspose。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 現在在腳本中匯入它們：
@@ -310,18 +306,11 @@ def box_to_rect(box):
     x_min, x_max = min(xs), max(xs)
     y_min, y_max = min(ys), max(ys)
     return (x_min, y_min
-
+```
 
 ## What Should You Learn Next?
 
-
 以下教學與本指南所示技術緊密相關，能進一步擴展你的應用。每個資源皆提供完整可執行的程式碼範例，並附有逐步說明，協助你掌握更多 API 功能，或在自己的專案中探索替代實作方式。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

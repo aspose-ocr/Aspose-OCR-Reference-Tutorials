@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: 구조화된 OCR 인식을 사용하여 이미지에서 OCR을 실행하고 좌표와 함께 텍스트를 추출하는 방법을 배워보세요. 단계별 파이썬
   코드가 포함되어 있습니다.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: 이미지에서 OCR 실행 – 구조화된 텍스트 추출 완전 가이드
 url: /ko/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 OCR 실행 – 구조화된 텍스트 추출 완전 가이드
 
@@ -156,8 +152,6 @@ img.show()
 
 ![이미지에서 OCR 실행 예시 – 바운딩 박스 표시](/images/ocr-bounding-boxes.png "이미지에서 OCR 실행 – 바운딩 박스 오버레이")
 
-위 alt 텍스트에는 **주요 키워드**가 포함되어 있어 이미지 alt 속성에 대한 SEO 요구사항을 충족합니다.
-
 ---
 
 ## 구조화된 OCR 인식이 단순 텍스트 추출보다 뛰어난 이유
@@ -247,8 +241,3 @@ if __name__ == "__main__":
 다음 단계는 무엇일까요? `aocr` 엔진을 Tesseract, EasyOCR 등 다른 라이브러리로 교체해 구조화된 출력이 어떻게 다른지 실험해 보세요. 도메인에 맞는 맞춤형 정규식 필터나 맞춤법 검사와 같은 후처리 전략을 추가해 정확도를 더욱 높일 수 있습니다. 또한 더 큰 파이프라인을 구축한다면 `(text, bounds)` 쌍을 데이터베이스에 저장해 추후 분석에 활용해 보세요.
 
 코딩을 즐기시고, 여러분의 OCR 프로젝트가 언제나 정확하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

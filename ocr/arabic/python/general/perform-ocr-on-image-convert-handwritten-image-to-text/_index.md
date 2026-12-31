@@ -4,7 +4,7 @@ date: 2026-03-18
 description: قم بإجراء التعرف الضوئي على الأحرف (OCR) على الصورة واستخراج النص المكتوب
   بخط اليد من صورة. تعلم كيفية تحويل صورة مكتوبة بخط اليد، استخراج النص من ملف JPG،
   والتعرف على النص من الصورة.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -24,10 +24,6 @@ title: إجراء التعرف الضوئي على الأحرف في الصور�
   نص
 url: /ar/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إجراء OCR على الصورة – استخراج النص المكتوب بخط اليد من الطرف إلى الطرف
 
@@ -224,8 +220,3 @@ Meeting notes:
 من هنا قد ترغب في **extract text from jpg** ملفات بكميات كبيرة، أو إمداد المخرجات لتطبيق تدوين ملاحظات، أو دمجها مع تحويل النص إلى كلام لزيادة إمكانية الوصول. السماء هي الحد، والكود أعلاه يمنحك أساسًا قويًا للتجربة.
 
 هل لديك طريقة مختلفة تريد مشاركتها—ربما صيغة ملف أخرى أو حيلة معالجة مسبقة غريبة؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة، واستمتع بتحويل تلك الخربشات إلى ذهب رقمي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

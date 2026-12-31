@@ -22,10 +22,6 @@ title: แยกข้อความจากภาพด้วย Aspose OCR �
 url: /th/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากรูปภาพด้วย Aspose OCR – Java Tutorial
 
 เคยต้องการ **จดจำข้อความจากรูปภาพ** แต่ไม่แน่ใจว่าจะเลือกไลบรารีใดใช่ไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น การสแกนใบแจ้งหนี้, การแปลงโน้ตมือเป็นดิจิทัล, หรือการดึงคำบรรยายจากภาพหน้าจอ—การได้ผลลัพธ์ OCR ที่แม่นยำเป็นสิ่งสำคัญ  
@@ -191,8 +187,3 @@ public class SpellCorrectDemo {
 พร้อมก้าวต่อไปหรือยัง? ลองใส่ PDF หลายหน้า, ทดลองพจนานุกรมแบบกำหนดเองสำหรับศัพท์เฉพาะอุตสาหกรรม, หรือเชื่อมต่อผลลัพธ์กับ API แปลภาษา ความเป็นไปได้ไม่มีที่สิ้นสุด, และรูปแบบหลัก—license → engine → language → spell‑corrector → input → recognize → output—ยังคงเหมือนเดิม
 
 ขอให้เขียนโค้ดสนุก, และขอให้ผลลัพธ์ OCR ของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 組み込みのスペルチェックでAI生成テキストを瞬時にクリーンアップ。スペルチェックの有効化、ポストプロセッサの適用、AIテキストの自動修正を数分で学びましょう。
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -20,10 +20,6 @@ tags:
 title: AI生成テキストのクリーンアップ – スペルチェックと自動修正を有効にする
 url: /ja/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # クリーン AI 生成テキスト – スペルチェックと自動修正を有効化
 
@@ -168,8 +164,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 以下は、生の出力からクリーンテキストへのプロセスを示すシンプルなフローダイアグラムです。
 
-![clean ai generated text ワークフロー](https://example.com/images/clean-ai-text-workflow.png "生の AI 出力がスペルチェック ポストプロセッサを通過して clean ai generated text になる様子を示す図")
-
 *Alt text:* clean ai generated text workflow
 
 ## まとめ：なぜ重要か
@@ -191,8 +185,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *ハッピーコーディング！ **cleaning AI generated text** 中に何か問題があれば、下にコメントを残すか、Twitter で私に ping してください。出力を常に輝かせましょう。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

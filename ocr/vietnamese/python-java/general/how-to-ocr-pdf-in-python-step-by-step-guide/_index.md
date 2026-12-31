@@ -24,10 +24,6 @@ title: Cách OCR PDF trong Python – Hướng dẫn từng bước
 url: /vi/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR PDF trong Python – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách OCR PDF** khi tệp chỉ là một bức ảnh của một trang chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để OCR PDF, trích xuất văn bản từ PDF và chuyển một PDF đã quét thành văn bản có thể tìm kiếm — tất cả chỉ bằng mã Python thuần.
@@ -49,7 +45,7 @@ Nếu bạn đã có những thứ này, tuyệt vời — hãy bắt đầu. N�
 Điều đầu tiên bạn phải làm là đưa mô-đun Aspose OCR vào máy của mình. Gói này có tên `aspose-ocr`, và bạn có thể cài đặt nó qua pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Mẹo chuyên nghiệp:** Sử dụng môi trường ảo (`python -m venv venv`) để các phụ thuộc của bạn luôn gọn gàng.
@@ -108,8 +104,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 Kết quả này chứng minh bạn đã **extract text from PDF** và **recognize text from PDF** thành công bằng Aspose OCR. Bây giờ bạn có thể đưa các chuỗi này vào cơ sở dữ liệu, chỉ mục tìm kiếm, hoặc bất kỳ pipeline NLP nào tiếp theo.
-
-![ví dụ cách OCR PDF](placeholder-image.png "ví dụ cách OCR PDF")
 
 *Image alt text:* **ví dụ cách OCR PDF** – hiển thị đầu ra console của văn bản đã nhận dạng cho mỗi trang.
 
@@ -210,8 +204,3 @@ Bạn sẽ thấy đầu ra console xác nhận văn bản của mỗi trang và
 ## Kết luận
 
 Chúng ta đã đề cập **cách OCR PDF** bằng Python, trình bày một cách sạch sẽ để **ocr pdf with python**, chỉ ra cách **extract text from PDF**, giải thích cơ chế phía sau **recognize text from PDF**, và cuối cùng cung cấp một đoạn mã sẵn sàng sử dụng để **convert scanned PDF to text**. Toàn bộ quy trình đã được gói gọn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

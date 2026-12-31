@@ -24,10 +24,6 @@ title: Python'da OCR Hatalarını Düzelt – OCR Metnini Temizleme Rehberi
 url: /tr/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da OCR Hatalarını Düzelt – Temiz OCR Metni Rehberi
 
 Hiç taranmış bir faturaya bakıp, *“Bu veriyi veritabanıma göndermeden önce OCR hatalarını nasıl düzeltebilirim?”* demiş miydiniz? Yalnız değilsiniz. Belge otomasyonu dünyasında tek bir yanlış okunan karakter tüm akışı bozabilir; bu yüzden **OCR çıktısını nasıl temizleyeceğinizi** öğrenmek çok önemlidir.  
@@ -216,8 +212,3 @@ Bir sonraki adımınıza hazır mısınız? Ürün kodları için bir regex doğ
 ---
 
 *Kodlamaktan keyif alın, OCR pipeline’larınız hatasız kalsın!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Spusťte OCR na obrázku s GPU v C# – Kompletní programovací průvodc
 url: /cs/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku s GPU v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **run OCR on image** soubory, ale zjistili jste, že verze pro CPU je bolestivě pomalá? Nejste v tom sami. V mnoha reálných aplikacích—například skenery faktur nebo rozsáhlé archivy dokumentů—je úzkým místem samotný OCR engine.
@@ -277,8 +273,3 @@ class GpuExample
 ## Závěr
 
 Nyní máte **complete, end‑to‑end solution** k **run OCR on image**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

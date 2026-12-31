@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Cách sửa lỗi OCR bằng Aspose OCR AI trong Python – mô hình int8 nhanh
   và sửa lỗi Qwen2.5 chính xác được giải thích cho các nhà phát triển.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Cách sửa lỗi OCR bằng Aspose OCR AI trong Python – Hướng dẫ
 url: /vi/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sửa lỗi OCR bằng Aspose OCR AI trong Python
 
 Bạn đã bao giờ tự hỏi **cách sửa lỗi OCR** mà không phải tốn hàng giờ chỉnh sửa thủ công chưa? Bạn không phải là người duy nhất. Theo kinh nghiệm của tôi, hầu hết các nhà phát triển đều gặp cùng một rào cản: engine OCR tạo ra văn bản đầy lỗi chính tả, và logic downstream dừng lại.  
@@ -34,8 +30,6 @@ Bạn đã bao giờ tự hỏi **cách sửa lỗi OCR** mà không phải tố
 Trong hướng dẫn này chúng ta sẽ đi qua một giải pháp hoàn chỉnh, có thể chạy được, cho thấy **cách sửa lỗi OCR** bằng SDK Aspose OCR AI cho Python. Chúng ta sẽ bắt đầu với mô hình **int8 quantization** nhẹ để sửa nhanh, tiêu thụ ít bộ nhớ, sau đó chuyển sang mô hình mạnh hơn **Qwen2.5** cho các đoạn văn dài, nhiễu. Trong quá trình này chúng ta sẽ đề cập tới **OCR postprocessing**, các mẹo tăng tốc GPU, và những lỗi thường gặp mà bạn có thể gặp phải.
 
 > **Pro tip:** Nếu bạn chỉ cần làm sạch một vài từ, mô hình nhanh thường sẽ tiết kiệm cả thời gian và bộ nhớ GPU cho bạn. Hãy để mô hình nặng cho việc xử lý hàng loạt.
-
-![Sơ đồ quy trình minh họa cách sửa lỗi OCR bằng các mô hình Aspose OCR AI](https://example.com/ocr-correction-workflow.png "Sơ đồ cho thấy cách sửa lỗi OCR bằng các mô hình Aspose AI")
 
 ## Những gì bạn sẽ học
 
@@ -228,8 +222,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

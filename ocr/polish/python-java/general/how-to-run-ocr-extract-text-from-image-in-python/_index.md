@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Jak uruchomić OCR na pliku PNG i wyodrębnić tekst z obrazu przy użyciu
   własnego słownika w celu zwiększenia dokładności OCR. Dowiedz się, jak szybko wczytać
   obraz do OCR.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Jak uruchomić OCR – wyodrębnić tekst z obrazu w Pythonie
 url: /pl/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak uruchomić OCR – wyodrębnić tekst z obrazu w Pythonie
 
@@ -252,8 +248,3 @@ Jeśli interesują Cię bardziej zaawansowane tematy, sprawdź tutoriale o **loa
 Spróbuj zamienić `invoice_terms.txt` na listę terminologii medycznej, dodaj greckie znaki lub podaj silnikowi zdjęcie o niskiej rozdzielczości, aby zobaczyć, jak daleko może posunąć się dokładność. Im więcej bawisz się konfiguracją, tym lepiej zrozumiesz kompromisy między wstępnym przetwarzaniem, własnymi słownikami a ustawieniami silnika.
 
 Happy coding, and may your OCR results be ever crisp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

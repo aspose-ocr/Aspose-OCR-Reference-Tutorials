@@ -19,10 +19,6 @@ title: Extrair Texto de TIFF – Guia Completo de Python
 url: /pt/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair Texto de TIFF – Guia Completo em Python
 
 Precisa **extrair texto de TIFF** em seu projeto Python? Este guia mostra como **converter TIFF em texto** usando a biblioteca Aspose OCR, e faz isso de uma forma que até um iniciante pode seguir.  
@@ -53,7 +49,7 @@ Ao final, você terá um script pronto‑para‑executar que converte qualquer T
 Primeiro de tudo: você precisa do pacote `aspose-ocr`. Ele está hospedado no PyPI, então um simples `pip` install resolve.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Dica profissional:** Use um ambiente virtual (`python -m venv venv`) para manter as dependências isoladas. Isso evita conflitos de versão com outros projetos que você possa estar gerenciando.
@@ -256,11 +252,4 @@ Tem perguntas sobre escalabilidade, licenciamento ou integração com armazename
 
 ---
 
-![Diagrama mostrando o fluxo OCR de arquivo TIFF para texto extraído](https://example.com/placeholder-image.png "Extrair texto de TIFF usando Python")
-
 *Texto alternativo da imagem: Extrair texto de TIFF usando Python*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

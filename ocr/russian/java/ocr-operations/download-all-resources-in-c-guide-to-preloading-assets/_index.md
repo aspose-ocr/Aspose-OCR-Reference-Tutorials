@@ -35,10 +35,6 @@ title: Скачивание всех ресурсов в C# — руковод�
 url: /ru/java/ocr-operations/download-all-resources-in-c-guide-to-preloading-assets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скачайте все ресурсы в C# – руководство по предзагрузке активов
 
 Если вам нужно **скачать все ресурсы** до запуска приложения, это руководство покажет полное решение. Предзагрузка активов уменьшает задержку при первом запуске и гарантирует, что необходимые модели, такие как OCR‑движки, будут доступны, когда пользователь инициирует запрос.
@@ -231,8 +227,3 @@ All download operations completed.
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [How to Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

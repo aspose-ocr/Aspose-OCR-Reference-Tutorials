@@ -21,10 +21,6 @@ title: 从 TIFF 创建可搜索 PDF – 完整 C# 指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 TIFF 创建可搜索 PDF – 完整 C# 指南
 
 是否曾需要从扫描的 TIFF **创建可搜索的 PDF**，但不知从何入手？你并不孤单。许多开发者在需要用于归档或合规的可搜索 PDF 时都会遇到这个难题，好消息是使用 Aspose OCR，解决方案出奇地简单。
@@ -39,8 +35,6 @@ url: /zh/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 - 开发环境（Visual Studio、VS Code、Rider……任意一种均可）。  
 
 就这么简单。无需额外的 SDK、外部服务，也没有隐藏的配置步骤。
-
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")
 
 ## 步骤 1 – 初始化 OCR 引擎并加载英文模型
 
@@ -238,8 +232,3 @@ class Program
 ---
 
 *祝编码愉快，愿你的 PDF 永远可搜索！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

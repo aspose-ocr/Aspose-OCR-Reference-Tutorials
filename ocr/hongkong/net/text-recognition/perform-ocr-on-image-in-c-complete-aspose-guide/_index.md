@@ -49,10 +49,6 @@ title: 在 C# 中對圖像執行 OCR – 完整 Aspose 指南
 url: /zh-hant/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中對圖像執行 OCR – 完整 Aspose 指南
 
 是否曾需要 **perform OCR on image** 檔案，但不確定哪個 .NET 函式庫能提供乾淨、結構化的結果？你並不孤單——開發者常常詢問如何 **recognize text from image** 資產，特別是在處理發票或收據時。本文將手把手示範一個完整範例，不僅 **loads image for OCR**，還能 **extract text from invoice** 並 **writes JSON to file** 供後續處理使用。
@@ -256,8 +252,3 @@ return Results.Json(ocrResult);
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – Recognize Line with Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

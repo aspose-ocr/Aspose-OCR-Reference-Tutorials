@@ -25,10 +25,6 @@ title: Ekstrak Teks dari Gambar di C# – Panduan OCR Lengkap
 url: /id/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Panduan OCR Lengkap
 
 Pernah perlu **mengekstrak teks dari gambar** tetapi tidak yakin pustaka mana yang dapat menangani TIFF raksasa tanpa macet? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan buku yang dipindai—kemampuan memuat gambar untuk OCR dan kemudian mengenali teks dari TIFF dengan cepat menjadi fitur yang menentukan keberhasilan.
@@ -45,8 +41,6 @@ Dalam panduan ini kami akan menunjukkan solusi praktis yang melakukan hal terseb
 - (Opsional) GPU yang mendukung CUDA 11+ – jika tidak ada, pustaka akan otomatis beralih ke mode CPU.
 
 Itu saja. Mari kita mulai.
-
-![Ekstrak teks dari gambar menggunakan Aspose OCR di C#](image-placeholder.png "Ekstrak teks dari gambar menggunakan Aspose OCR di C#")
 
 ## Langkah 1: Ekstrak Teks dari Gambar – Inisialisasi Mesin OCR
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 Anda kini memiliki contoh lengkap, end‑to‑end yang **mengekstrak teks dari gambar** menggunakan Aspose OCR di C#. Dengan memuat gambar untuk OCR, memanggil mesin untuk mengenali teks dari TIFF, dan menangani skenario GPU vs. CPU, tutorial ini memberi Anda fondasi siap produksi yang dapat disesuaikan untuk faktur, paspor, atau dokumen ter‑scan apa pun.
 
 Apa selanjutnya? Coba ganti TIFF dengan PDF multi‑halaman, bereksperimen dengan paket bahasa khusus, atau alirkan output ke pipeline pemrosesan bahasa alami untuk ekstraksi data otomatis. Langit adalah batasnya—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Reconnaître du texte à partir d’un PNG en Java – Guide complet d’
 url: /fr/java/ocr-operations/recognize-text-from-png-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'un png – Guide complet Aspose OCR
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir d'un png** sans savoir quelle bibliothèque vous offrirait des résultats fiables ? Vous n'êtes pas seul ; de nombreux développeurs Java rencontrent ce problème lorsqu'ils essaient d'extraire des caractères d'une capture d'écran ou d'un diagramme numérisé.  
@@ -225,8 +221,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [reconnaître du texte sur image avec Aspose OCR – Tutoriel complet Java OCR](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [image to text java : convertir une image en texte avec Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [extraire du texte d’une image Java avec Aspose.OCR mode Détection des zones](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

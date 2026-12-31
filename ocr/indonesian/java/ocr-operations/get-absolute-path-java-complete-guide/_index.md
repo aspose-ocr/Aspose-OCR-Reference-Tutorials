@@ -57,10 +57,8 @@ schemas:
   - answer: You can, as long as the Java process has read/write access to the UNC
       path. Keep in mind network latency and potential path length issues.
     question: Can I store OCR resources on a network drive?
-  - answer: 'Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
+  - answer: Most SDKs expose a similar `SetLocalPath` / `GetLocalPath` pair. Look
       for methods with the same naming pattern; the underlying logic is identical.
-      ## Pro tip Always log the resolved **absolute path Java** value at application
-      startup. This single line of output becomes invaluable when troubleshootin'
     question: What if I need the path for a different SDK component?
   type: FAQPage
 tags:
@@ -71,10 +69,6 @@ tags:
 title: Mendapatkan Path Absolut Java – Panduan Lengkap
 url: /id/java/ocr-operations/get-absolute-path-java-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Dapatkan jalur absolut java – panduan lengkap
 
@@ -257,8 +251,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengatur Lisensi Aspose OCR dan Memverifikasinya di Java](/ocr/english/java/ocr-basics/set-license/)
 - [Cara OCR Dokumen PDF dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Cara mengekstrak teks dari gambar dari URL menggunakan Aspose.OCR untuk Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

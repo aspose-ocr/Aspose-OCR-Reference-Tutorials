@@ -31,10 +31,6 @@ title: Come raddrizzare l'immagine – Guida alla preelaborazione delle immagini
 url: /it/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come correggere l'inclinazione di un'immagine – Guida al preprocessing delle immagini per OCR
 
 Ti sei mai chiesto **come correggere l'inclinazione di un'immagine** in modo che il tuo motore OCR legga effettivamente il testo? Non sei l'unico. Una scansione inclinata può trasformare un documento perfetto in un pasticcio incomprensibile, e la maggior parte degli sviluppatori si imbatte in questo problema almeno una volta.
@@ -223,8 +219,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come usare AspOCR: Filtri OCR per il preprocessing delle immagini per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calcolare l'angolo di inclinazione per il preprocessing delle immagini OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Come impostare il valore di soglia nel riconoscimento OCR delle immagini](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

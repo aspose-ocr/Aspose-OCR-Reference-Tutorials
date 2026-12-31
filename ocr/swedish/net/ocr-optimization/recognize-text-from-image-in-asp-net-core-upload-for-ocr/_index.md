@@ -46,10 +46,6 @@ title: igenkänna text från bild i ASP.NET Core – ladda upp för OCR
 url: /sv/net/ocr-optimization/recognize-text-from-image-in-asp-net-core-upload-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # känna igen text från bild i ASP.NET Core – Fullständig handledning
 
 Har du någonsin behövt **känna igen text från bild** i ett web‑API och inte vetat var du ska börja? Du är inte ensam. I många projekt—tänk fakturaskannrar, kvittospårning eller till och med en enkel “läs‑mig”‑funktion—är pålitliga OCR‑resultat en nödvändig färdighet.
@@ -64,8 +60,6 @@ I den här guiden går vi igenom ett komplett, färdigt exempel som visar hur du
 - En glimt av hur du kan utöka lösningen (flera språk, bildförbehandling osv.).  
 
 **Förutsättningar**: .NET 6 eller senare, Visual Studio 2022 (eller VS Code) och en Aspose.OCR‑licens (gratis provversion räcker för testning). Om du har detta, så kör vi igång.
-
-![recognize text from image workflow diagram](https://example.com/ocr-workflow.png "recognize text from image workflow")
 
 ## Hur du känner igen text från bild i ASP.NET Core
 
@@ -209,14 +203,8 @@ Om du glömmer att skicka en fil får du:
 
 ## Vad bör du lära dig härnäst?
 
-
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

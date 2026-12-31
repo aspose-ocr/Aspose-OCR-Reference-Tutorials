@@ -23,10 +23,6 @@ title: วิธีทำ OCR PDF ด้วย C# – คู่มือคร�
 url: /th/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text-from-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF ด้วย C# – คู่มือครบถ้วนสำหรับการสกัดข้อความจาก PDF
 
 เคยสงสัย **how to OCR PDF in C#** เมื่อคุณมีสัญญาที่สแกนแล้วไม่สามารถคัดลอก‑วางได้หรือไม่? คุณไม่ได้เป็นคนเดียว; นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องการแปลง PDF ที่เป็นภาพให้เป็นข้อความที่ค้นหาได้ ในคู่มือนี้เราจะพาคุณผ่านกระบวนการทั้งหมด—ไม่มีการอ้างอิงที่คลุมเครือ เพียงโค้ดที่ชัดเจนที่คุณสามารถนำไปใส่ในโปรเจกต์ .NET ได้ทันที ไม่ว่าคุณต้องการ **extract text from pdf**, **convert pdf to text**, หรือแค่ **recognize pdf pages**, เราพร้อมช่วยคุณ
@@ -41,8 +37,6 @@ url: /th/net/text-recognition/how-to-ocr-pdf-in-c-complete-guide-to-extract-text
 - IDE ที่คุณชื่นชอบ (Visual Studio, Rider, หรือ VS Code) – ใช้ได้ทุกตัว
 
 ไม่จำเป็นต้องใช้ไลบรารีเพิ่มเติม; Aspose จัดการการแยกวิเคราะห์ PDF และ OCR ภายใน
-
-![Diagram showing how a scanned PDF is turned into plain text – how to ocr pdf process illustration](https://example.com/ocr-pdf-diagram.png "how to ocr pdf diagram")
 
 ## ขั้นตอน 1: เริ่มต้น OCR Engine — ตั้งค่าภาษาและตัวเลือก  
 
@@ -201,15 +195,8 @@ class Program
 - **การทำงานแบบขนาน:** ใช้ `Parallel.ForEach` เพื่อ OCR หลายหน้าพร้อมกันบนเครื่องหลายคอร์
 - **การบูรณาการคลาวด์:** อัปโหลดไฟล์ `.txt` ที่สกัดออกไปยัง Azure Blob Storage หรือ AWS S3 เพื่อการวิเคราะห์ต่อไป
 
-แนวคิดทั้งหมดนี้เชื่อมโยงกับคีย์เวิร์ดหลักของเรา—**extract text from pdf**, **convert pdf to text**, **ocr pdf c#**, และ **recognize pdf pages**—เพื่อให้ SEO ของคุณยังคงทำงานขณะสร้างโซลูชันที่แข็งแรง
-
 ---
 
 ### สรุปสั้น
 
 คุณมีตัวอย่างครบวงจรของ **how to OCR PDF in C#** ด้วย Aspose OCR โค้ดจดจำแต่ละหน้า สกัดข้อความ และเขียนลงไฟล์ `.txt` ที่เป็นระเบียบ—เหมาะสำหรับการเก็บถาวร การทำดัชนี หรือป้อนเข้าสู่เครื่องมือค้นหา คุณสามารถปรับแต่งการตั้งค่าภาษา จัดการรหัสผ่าน หรือขยายวิธีนี้สำหรับการประมวลผลเป็นจำนวนมากได้ตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

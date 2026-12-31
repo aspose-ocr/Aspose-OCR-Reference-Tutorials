@@ -4,7 +4,7 @@ date: 2026-04-26
 description: التعرف على النص المكتوب بخط اليد باستخدام محرك OCR في بايثون. تعلم كيفية
   استخراج النص من الصورة، وتفعيل وضع الخط اليدوي، وقراءة الملاحظات المكتوبة بخط اليد
   بسرعة.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: التعرف على النص المكتوب بخط اليد في بايثون – دليل محرك OCR
 url: /ar/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص المكتوب بخط اليد في بايثون – دليل محرك OCR
 
@@ -153,8 +149,6 @@ Meeting notes:
 
 ## ملخص بصري سريع
 
-![مثال على التعرف على النص المكتوب بخط اليد](https://example.com/handwritten-note.png "مثال على التعرف على النص المكتوب بخط اليد")
-
 *الصورة أعلاه تُظهر ملاحظة مكتوبة بخط اليد نموذجية يمكن لسكريبتنا تحويلها إلى نص عادي.*
 
 ## مثال كامل يعمل (سكريبت ملف واحد)
@@ -199,8 +193,3 @@ python handwriting_ocr.py
 - **دمج واجهة المستخدم:** اجمع مع Flask أو FastAPI لتقديم خدمة رفع عبر الويب.  
 
 هل لديك أسئلة حول صيغة صورة معينة أو تحتاج مساعدة في ضبط النموذج؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

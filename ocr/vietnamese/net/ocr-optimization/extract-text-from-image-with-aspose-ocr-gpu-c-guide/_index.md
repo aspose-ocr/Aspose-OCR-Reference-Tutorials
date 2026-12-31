@@ -52,10 +52,6 @@ title: OCR độ phân giải cao với Aspose OCR & GPU trong C#
 url: /vi/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng ký tự quang học độ phân giải cao với Aspose OCR & GPU trong C#
 
 Bạn đã bao giờ cần **trích xuất văn bản từ hình ảnh** có kích thước lớn, chứa các script phức tạp, hoặc đơn giản là mất rất nhiều thời gian để xử lý trên CPU chưa? Bạn không đơn độc—các nhà phát triển thường gặp rào cản hiệu năng khi thực hiện OCR trên các bản quét độ phân giải cao, đặc biệt với các ký tự tiếng Trung. Tin tốt là Aspose OCR cung cấp một lộ trình **high resolution ocr** sử dụng GPU hỗ trợ CUDA, biến một công việc chậm chạp thành một thao tác gần như tức thì.
@@ -241,20 +237,12 @@ Bạn đã học cách thực hiện **high resolution ocr** trên các ảnh l�
 
 ---
 
-**Last Updated:** 2026-09-13  
-**Tested With:** Aspose.OCR 24.10 for .NET  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-13  
+**Kiểm tra với:** Aspose.OCR 24.10 for .NET  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 
 - [Trích xuất Văn bản Từ Hình ảnh Với Hướng dẫn Aspose OCR GPU C](/ocr/net/ocr-optimization/extract-text-from-image-with-aspose-ocr-gpu-c-guide/)
 - [Trích xuất Văn bản từ Hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/net/ocr-optimization/)
 - [Trích xuất Văn bản từ Hình ảnh – Cài đặt OCR với Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

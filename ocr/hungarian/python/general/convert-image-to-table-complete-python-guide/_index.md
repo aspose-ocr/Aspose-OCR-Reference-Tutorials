@@ -23,10 +23,6 @@ title: Kép konvertálása táblázattá – Teljes Python útmutató
 url: /hu/python/general/convert-image-to-table-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert image to table – Teljes Python útmutató
 
 Valaha is szükséged volt **convert image to table**-ra, de elakadtál egy homályos képernyőképnél? Nem vagy egyedül. Sok adat‑központú projektben a leggyorsabb módja a számok dataframe‑be juttatásának, ha lefotózod a nyomtatott táblázatot, és egy script végzi a nehéz munkát. A jó hír? Egy modern OCR motorral és egy apró AI post‑processzorral szinte bármely képből ki tudsz nyerni egy tiszta, strukturált táblázatot.
@@ -186,8 +182,3 @@ Készíts egy képernyőképet bármely táblázatról, irányítsd rá a script
 Készen állsz a következő kihívásra? Próbáld meg a pipeline‑t élő videókeretekkel táplálni, vagy kísérletezz nyelvi modell‑alapú post‑processzorokkal, amelyek hiányzó oszlopneveket tudnak kitalálni. A határ a csillagos ég, és most már van egy szilárd alapod a további fejlesztéshez.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

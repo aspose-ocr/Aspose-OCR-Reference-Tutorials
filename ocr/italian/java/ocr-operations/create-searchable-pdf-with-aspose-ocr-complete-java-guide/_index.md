@@ -56,10 +56,6 @@ title: Crea PDF ricercabile con Aspose OCR – Guida completa Java
 url: /it/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile con Aspose OCR – Guida Completa Java
 
 Hai mai avuto bisogno di **creare PDF ricercabile** da una ricevuta scansionata ma non eri sicuro quale libreria potesse gestirlo? Non sei solo—molti sviluppatori incontrano lo stesso ostacolo quando cercano di trasformare un'immagine semplice in un PDF che puoi effettivamente cercare.  
@@ -255,8 +251,6 @@ Ora puoi automatizzare l'elaborazione delle ricevute, archiviare contratti scans
 
 Hai altre domande su **aspose ocr pdf** o vuoi approfondire la personalizzazione dei PDF? Lascia un commento, e buona programmazione!  
 
-![esempio di PDF ricercabile creato](https://example.com/images/create-searchable-pdf.png "Screenshot che mostra un PDF ricercabile generato da Aspose OCR")
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -264,8 +258,3 @@ I seguenti tutorial trattano argomenti strettamente correlati che si basano sull
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

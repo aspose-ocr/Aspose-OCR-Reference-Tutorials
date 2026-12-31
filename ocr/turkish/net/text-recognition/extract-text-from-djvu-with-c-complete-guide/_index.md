@@ -55,10 +55,6 @@ title: C# ile DjVu'dan Metin Çıkarma – Tam Rehber
 url: /tr/net/text-recognition/extract-text-from-djvu-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile DjVu'dan Metin Çıkarma – Tam Kılavuz
 
 .NET uygulamasında **DjVu'dan metin çıkarmak** mı istiyorsunuz? Bu kılavuz, Aspose OCR kullanarak DjVu'dan metin nasıl çıkarılacağını ve ayrıca **DjVu'yu metne dönüştürmeyi** verimli bir şekilde nasıl yapacağınızı gösterir. Eski kılavuzları dijitalleştiriyor ya da taranmış kitaplardan aranabilir dizeler çekiyorsanız, aşağıdaki kod işi saniyeler içinde halleder.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.OCR for .NET Kullanarak Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

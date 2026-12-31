@@ -25,10 +25,6 @@ title: szöveg felismerése képről – Java OCR GPU-gyorsítással
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről – Java OCR GPU gyorsítással
 
 Próbált már szöveget felismerni képről, és csak összezavarodott kimenetet kapott? Nem egyedül van. Sok projektben—legyen szó nyugták digitalizálásáról, útlevelek beolvasásáról vagy termékcímkék adatainak kinyeréséről—az OCR minősége dönthet a teljes folyamat sikeréről vagy kudarcáról.
@@ -204,8 +200,3 @@ Most mindent áttekintettünk, ami szükséges a **recognize text from image** e
 Készen áll a következő kihívásra? Próbálja meg összekapcsolni ezt az OCR csővezetéket egy adatbázis‑beszúrással, vagy adja át az eredményeket egy természetes nyelvfeldolgozó modellnek az automatikus kategorizáláshoz. A lehetőségek végtelenek, és az alapminta—**load image for OCR → enable GPU → recognize → extract**—változatlan marad.
 
 Ha bármilyen akadályba ütközik, ellenőrizze újra a CUDA driver verzióját, győződjön meg róla, hogy az Aspose OCR JAR megfelel a JDK‑jának, és ne felejtse el a motor felszabadítását minden köteg után. Boldog kódolást, és legyen az OCR-ja mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

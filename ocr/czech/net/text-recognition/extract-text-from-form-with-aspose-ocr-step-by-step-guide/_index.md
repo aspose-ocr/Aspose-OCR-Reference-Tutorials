@@ -23,10 +23,6 @@ title: Extrahování textu z formuláře pomocí Aspose OCR – krok za krokem
 url: /cs/net/text-recognition/extract-text-from-form-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z formuláře pomocí Aspose OCR – krok za krokem průvodce
 
 Už jste někdy potřebovali **extrahovat text z formuláře**, ale celá stránka byla hlučným nepořádkem? Nejste v tom sami — vývojáři neustále bojují s PDF, naskenovanými fakturami nebo ručně psanými dotazníky, kde záleží jen na jednom poli. Dobrá zpráva? Můžete Aspose OCR říct, aby se podívalo jen na ten kus, který vás zajímá, a ignorovalo zbytek.
@@ -254,8 +250,3 @@ Pokud plánujete spustit toto jako službu na pozadí, zabalte logiku do `async`
 ## Závěr
 
 Nyní máte robustní, připravený k produkci způsob, jak **extrahovat text z formulářových** obrázků pomocí Aspose OCR. Zaměřením se na konkrétní obdélník
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีปรับแนวภาพสำหรับ OCR – ค�
 url: /th/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไขการเอียงของภาพสำหรับ OCR – คู่มือการเตรียมภาพด้วย Java
 
 เคยสงสัยไหมว่า **how to deskew image** ไฟล์ที่สแกนออกมามีมุมแปลก ๆ? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องดึงข้อความจากเอกสารที่มีภาพเป็นส่วนใหญ่ ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ Java และ Aspose OCR คุณก็สามารถทำให้ภาพตรง, ลดสัญญาณรบกวน, และดึงข้อความที่สะอาดได้โดยไม่ต้องเสียแรงมาก
@@ -81,8 +77,6 @@ public class PreprocessDemo {
 > **ทำไมเรื่องนี้สำคัญ:** `DeskewFilter` วิเคราะห์รูปทรงของภาพ, ประเมินมุมการหมุน, และหมุนบิตแมพกลับสู่แนวระดับ. หากข้ามขั้นตอนนี้ OCR ส่วนใหญ่จะมองอักษรที่เอียงเป็น glyph ที่แตกต่างกัน ทำให้ความพยายาม **improve OCR accuracy** ตกลงไปในหลุมดำ
 
 > **เคล็ดลับ:** หากต้องจัดการกับเอกสารที่อาจกลับหัว, เปิดฟลัก `setAutoRotate` บน `DeskewFilter` (พร้อมใช้งานในเวอร์ชันใหม่ของ Aspose). มันจะพลิก 180° อัตโนมัติเมื่อจำเป็น
-
-![Diagram showing before and after rotation – how to deskew image](https://example.com/deskew-diagram.png "how to deskew image example")
 
 *Image alt text: how to deskew image example*
 
@@ -177,8 +171,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 ---
 
 *Happy coding! If you hit a snag, drop a comment below—I'll help you fine‑tune the deskew and denoise parameters.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

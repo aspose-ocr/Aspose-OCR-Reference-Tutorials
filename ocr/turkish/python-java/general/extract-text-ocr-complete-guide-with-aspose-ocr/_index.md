@@ -24,10 +24,6 @@ title: Metin Çıkarma OCR – Aspose OCR ile Tam Kılavuz
 url: /tr/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Complete Guide with Aspose OCR
 
 Hiç **extract text ocr** işlemini titrek bir taramadan yapmaya çalıştınız ama sonuçların anlamsız harfler gibi göründüğünden şaşırdınız mı? Yalnız değilsiniz—görüntü eğimli, gürültülü ya da düşük kontrastlı olduğunda birçok geliştirici aynı sorunla karşılaşıyor. İyi haber şu ki, birkaç yapılandırma ayarıyla karışık bir resmi temiz, aranabilir metne dönüştürebilirsiniz. Bu öğreticide, ocr doğruluğunu nasıl artıracağınızı, image ocr nasıl yükleneceğini, image ocr nasıl ön‑işlemden geçirileceğini ve sonunda Aspose OCR for Python ile OCR taramasının nasıl çalıştırılacağını gösteren tam bir uçtan uca örnek üzerinden ilerleyeceğiz.
@@ -37,7 +33,7 @@ Bu rehberin sonunda, taranmış bir JPEG dosyasını okuyup otomatik olarak temi
 ## What You’ll Need
 
 - **Python 3.8+** (en yeni kararlı sürüm en iyisidir)
-- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr` ile kurun
+- **Aspose.OCR for Python via .NET** – `pip install aspose-ocr-python-java` ile kurun
 - Satın aldıysanız bir **lisans dosyası** (`Aspose.OCR.Java.lic`) (deneme sürümü test için yeterli)
 - İşlemek istediğiniz bir görüntü (ör. `skewed_scanned_doc.jpg`)
 
@@ -170,8 +166,3 @@ Aspose OCR for Python ile **extract text ocr** nasıl yapılır, motorun lisansl
 - **Toplu işleme** keşfedin—adımları bir fonksiyon içinde paketleyip bir klasördeki yüzlerce görüntüyü işleyin.
 
 Kodu istediğiniz gibi özelleştirin, kendi loglamanızı ekleyin ya da daha büyük bir belge‑yönetim hattına entegre edin. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

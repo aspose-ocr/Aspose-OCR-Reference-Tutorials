@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Python OCR का उपयोग करके छवि से टेक्स्ट निकालें। सीखें कि कैसे छवि से
   टेक्स्ट पहचाना जाए, OCR के लिए छवि लोड करें, और कुछ ही पंक्तियों में OCR भाषा सेट
   करें।
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to recognize text from image
@@ -30,10 +30,6 @@ tags:
 title: Python में छवि से टेक्स्ट निकालें – तेज़ी से टेक्स्ट पहचानें
 url: /hi/python-java/general/extract-text-from-image-in-python-recognize-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में इमेज से टेक्स्ट निकालें – तेज़ी से टेक्स्ट पहचानें
 
@@ -202,8 +198,3 @@ with open("extracted.txt", "w", encoding="utf-8") as f:
 - [Aspose OCR के साथ इमेज से टेक्स्ट निकालें – चरण‑दर‑चरण गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

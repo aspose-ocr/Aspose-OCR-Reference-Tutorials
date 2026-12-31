@@ -73,10 +73,6 @@ url: /el/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να βελτιώσετε την ακρίβεια OCR – υπολογισμός γωνίας κλίσης από URI
 
 ## Εισαγωγή
@@ -205,15 +201,8 @@ A: Ανατρέξτε στην [documentation](https://reference.aspose.com/ocr/
 **Δοκιμή με:** Aspose.OCR για .NET 24.11  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Υπολογισμός Γωνίας Κλίσης για Προεπεξεργασία Εικόνας OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/net/ocr-optimization/)
 - [Βελτίωση Ακρίβειας OCR με Ορθογραφικό Έλεγχο σε Εικόνες](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

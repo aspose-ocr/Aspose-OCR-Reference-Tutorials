@@ -25,10 +25,6 @@ title: Extraire du texte à partir d'une image en C# – Guide complet étape pa
 url: /fr/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d’une image – Tutoriel complet C#
 
 Vous avez déjà eu besoin d’**extraire du texte d’une image** mais vous êtes resté bloqué devant la question « comment le faire ? » ? Vous n’êtes pas seul. Qu’il s’agisse d’un ticket de caisse, d’un contrat numérisé ou d’une capture d’écran d’un panneau russe, transformer ces données visuelles en texte modifiable peut sembler magique.  
@@ -210,8 +206,3 @@ Chacune de ces options s’appuie sur les concepts de base que nous avons couver
 Nous avons parcouru l’ensemble du flux de travail pour extraire du texte d’une image avec C# : création du moteur OCR, téléchargement du pack de langue russe, sélection de la langue, reconnaissance du texte depuis une image de reçu, puis affichage du résultat. Cet exemple compact montre comment **convertir une image en texte**, **lire l’image du reçu**, **reconnaître le texte russe**, et **reconnaître le texte depuis un fichier** sans services externes ni configuration complexe.
 
 Essayez‑le — remplacez les images, testez d’autres langues, et constatez à quel point l’OCR peut rapidement devenir un atout puissant de votre boîte à outils .NET. En cas de problème, revenez à la section dépannage ou laissez un commentaire ci‑dessous. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

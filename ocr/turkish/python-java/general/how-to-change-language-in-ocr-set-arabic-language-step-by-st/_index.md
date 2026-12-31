@@ -44,10 +44,6 @@ title: OCR'de Dili Nasıl Değiştirilir – Arapça Dilini Adım Adım Ayarlama
 url: /tr/python-java/general/how-to-change-language-in-ocr-set-arabic-language-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'da Dil Değiştirme – Tam Programlama Rehberi
 
 OCR motorlarında dili değiştirmek, çok dilli belgelerle çalışmaya başladığınızda sıkça karşılaşılan bir engeldir. Bu öğreticide, OCR dilini Arapça olarak ayarlamak için tam adımları, çalıştırılabilir bir kod örneği ve her satırın açıklamalarıyla birlikte göstereceğiz. *“OCR'ı* farklı bir betikle nasıl ayarlayabilirim* sorusunu merak ettiyseniz, doğru yerdesiniz*.
@@ -70,8 +66,6 @@ Dili değiştirmek temelde üç adımlı bir süreçtir:
 3. **Set the language code** – Arapça için ISO‑639‑2 kodu `"ar"`'dır.
 
 Aşağıda bu adımları gösteren minimal, tamamen çalıştırılabilir bir betik bulunmaktadır.
-
-![OCR'da dil değiştirme ekran görüntüsü](image-placeholder.png "OCR'da dil değiştirme örneği")
 
 ## Adım 1: OCR Motoru Örneğini Oluşturun veya Edinin
 
@@ -279,8 +273,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

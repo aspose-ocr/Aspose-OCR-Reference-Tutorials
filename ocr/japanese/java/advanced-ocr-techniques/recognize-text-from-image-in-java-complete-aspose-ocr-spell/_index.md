@@ -53,10 +53,6 @@ title: Javaで画像からテキストを認識する – 完全なAspose OCRス
 url: /ja/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像からテキストを認識する – 完全な Aspose OCR スペルチェックガイド
 
 画像からテキストを **認識** したいけれど、出力が誤字だらけになるのが心配、ということはありませんか？ あなたは一人ではありません。レシートのスキャンや文書のデジタル化プロジェクトでは、生の OCR テキストがまるで眠そうな猫が打ったかのように見えることが多いです。良いニュースは、Aspose OCR を使えば、その騒がしいダンプをクリーンでスペルチェック済みのテキストに変換できることです—Java の中で直接行えます。
@@ -271,8 +267,3 @@ Total: $12.99
 - [Aspose OCRで画像テキストを認識する – 完全な Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR for Java で URL から画像テキストを抽出する方法](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

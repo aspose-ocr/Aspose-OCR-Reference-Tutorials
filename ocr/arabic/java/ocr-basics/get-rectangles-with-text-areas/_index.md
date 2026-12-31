@@ -37,7 +37,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -58,12 +58,6 @@ title: Image to Text Java – تحويل الصورة إلى نص واسترجا
 url: /ar/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحويل الصورة إلى نص جافا – تحويل الصورة إلى نص واسترجاع مستطيلات مناطق النص
 
@@ -163,8 +157,6 @@ for (Rectangle r : rectResult) {
 ### الخطوة 5: الحصول على المستطيلات مع مناطق النص
 استرجع المستطيلات المحيطة بكل فقرة (أو أنواع مناطق أخرى). هذه الخطوة تُعيد مجموعة من كائنات `Rectangle` التي تحيط بدقة بالكتل النصية المكتشفة، مما يتيح لك تمييز أو معالجة الأقسام الفردية بشكل إضافي.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## المشكلات الشائعة & استكشاف الأخطاء
 
 | العَرَض | السبب المحتمل | الحل |
@@ -205,10 +197,3 @@ CODE_BLOCK_PLACEHOLDER_5_END
 - [استخراج نص الصور – أساسيات OCR مع Aspose.OCR for Java](/ocr/java/ocr-basics/)
 - [استخراج النص من صورة Java باستخدام وضع اكتشاف المناطق في Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [تحويل الصورة إلى نص في Java باستخدام Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Αναγνώριση κειμένου από εικόνες με το Asp
 url: /el/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου από εικόνες – Aspose OCR Java Παράλληλο Batch Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **αναγνωρίσετε κείμενο από εικόνες** με τρόπο που δεν κλειδώνει το UI σας; Ίσως έχετε έναν φάκελο γεμάτο σκαναρίσματα, στιγμιότυπα οθόνης ή ακόμη και ένα μείγμα αρχείων PNG και JPEG, και χρειάζεστε το κείμενο άμεσα. Τα καλά νέα; Με το Aspose OCR for Java μπορείτε να δημιουργήσετε ένα πολυνηματικό batch που **εξάγει κείμενο από png** (και άλλες μορφές) ενώ πίνετε τον καφέ σας.
@@ -323,8 +319,3 @@ public class ParallelBatchDemo {
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/english/java/ocr-basics/)
 - [Πώς να κάνετε OCR Κειμένου Εικόνας με Γλώσσα Χρησιμοποιώντας Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [αναγνώριση κειμένου εικόνας με Aspose OCR – Πλήρες Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

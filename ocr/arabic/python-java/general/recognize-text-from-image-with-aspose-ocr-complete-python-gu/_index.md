@@ -46,10 +46,6 @@ title: التعرف على النص من الصورة باستخدام Aspose OC
 url: /ar/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من الصورة باستخدام Aspose OCR – دليل Python الكامل
 
 هل احتجت يومًا إلى **التعرف على النص من الصورة** لكنك لم تكن متأكدًا أي مكتبة ستوفر لك السرعة والدقة معًا؟ لست وحدك. في عالم أتمتة المستندات، القدرة على **إجراء OCR على الصورة** هي مطلب يومي — سواء كنت تقوم برقمنة الإيصالات، أو مسح جوازات السفر، أو استخراج البيانات من العلامات متعددة اللغات.
@@ -59,7 +55,7 @@ url: /ar/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 ## ما ستحتاجه
 
 - **Python 3.8+** (الكود يعمل على أي نسخة حديثة)
-- حزمة **Aspose.OCR for Python via Java** – ثبّتها باستخدام `pip install aspose-ocr`
+- حزمة **Aspose.OCR for Python via Java** – ثبّتها باستخدام `pip install aspose-ocr-python-java`
 - ملف صورة (مثال: `mixed_script.png`) يحتوي على النص الذي تريد استخراجه
 - بيئة تطوير أساسية أو محرر—VS Code، PyCharm، أو حتى محرر نص بسيط يكفي
 
@@ -71,7 +67,7 @@ url: /ar/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -255,16 +251,9 @@ ocr_engine.setLanguage(Language.Latin | Language.Cyrillic)
 
 ![مثال على التعرف على النص من الصورة](/images/ocr_example.png "التعرف على النص من الصورة – مخرجات Aspose OCR")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [كيفية ضبط قيمة العتبة في التعرف على الصورة باستخدام OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

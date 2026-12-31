@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Μάθετε πώς να εκτελείτε OCR σε PDF και να βελτιώνετε την ακρίβεια του
   OCR χρησιμοποιώντας μοντέλο Hugging Face. Ρύθμιση βήμα‑βήμα, φόρτωση PDF για OCR
   και διαμόρφωση μοντέλου Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -44,10 +44,6 @@ tags:
 title: Εκτελέστε OCR σε PDF – Πλήρης Οδηγός για την Αύξηση της Ακρίβειας
 url: /el/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εκτελέστε OCR σε PDF – Πλήρης Οδηγός για Βελτίωση Ακρίβειας
 
@@ -256,8 +252,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [Πώς να κάνετε OCR PDF σε .NET με Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Πώς να κάνετε OCR PDF σε .NET χρησιμοποιώντας Aspose.OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [Πώς να κάνετε OCR PDF σε .NET χρησιμοποιώντας Aspose.OCR](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

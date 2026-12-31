@@ -22,10 +22,6 @@ title: Jak provádět dávkové OCR v C# – Rychle extrahovat text z obrázků
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR v C# – Rychlé získávání textu z obrázků
 
 Už jste se někdy zamýšleli nad **tím, jak provádět hromadné OCR**, když máte stovky obrázků uložených ve složce? Nejste sami – vývojáři se neustále ptají, jak získat text z obrázků, aniž by museli psát smyčku pro každý soubor. Dobrou zprávou je, že Aspose.OCR vám poskytuje čistý, připravený na paralelní zpracování způsob, jak **převést obrázky na text** během několika řádků C#.
@@ -42,8 +38,6 @@ V tomto tutoriálu vás provedeme kompletním, připraveným příkladem, který
 Žádné další služby, žádné cloudové klíče – jen čistý C# kód, který běží lokálně.
 
 ---
-
-![pracovní postup hromadného OCR](placeholder.png){alt="diagram pracovního postupu hromadného OCR"}
 
 ## Krok 1: Nastavení projektu a instalace Aspose.OCR
 
@@ -257,8 +251,3 @@ Právě jsme probrali **jak provádět hromadné OCR** v C# pomocí Aspose.OCR, 
 Jste připraveni na další krok? Zkuste nahradit `OcrOutputFormat.PlainText` za `SearchablePdf` a uvidíte, jak snadno lze generovat prohledávatelné PDF. Nebo experimentujte s různými hodnotami `MaxDegreeOfParallelism`, abyste vytáhli poslední milisekundu z vícejádrového počítače.
 
 Pokud narazíte na problémy, dvakrát zkontrolujte cesty ke složkám, ujistěte se, že jsou obrázky čitelné, a ověřte, že výčet jazyků odpovídá textu na vašich obrázcích. Šťastné programování a ať jsou vaše hromadné OCR rychlé a přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

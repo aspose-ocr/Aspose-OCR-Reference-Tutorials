@@ -24,10 +24,6 @@ title: Maak doorzoekbare PDF in C# – Afbeelding naar PDF OCR
 url: /nl/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doorzoekbare PDF maken in C# – Afbeelding naar PDF OCR
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een gescand document, maar wist je niet waar te beginnen? Je bent niet de enige. In veel kantoorprocessen is een doorzoekbare PDF het verschil tussen een doodlopende file en een doorzoekbaar archief.  
@@ -185,8 +181,6 @@ Open `output.pdf` en je zou elk woord uit de oorspronkelijke TIFF in het zoekvak
 
 ---
 
-![Voorbeeld van doorzoekbare PDF](placeholder-image.png){: .align-center alt="voorbeeld van doorzoekbare pdf"}
-
 *De bovenstaande screenshot toont een doorzoekbare PDF geopend in een viewer met de verborgen tekstlaag actief.*
 
 ---
@@ -240,8 +234,3 @@ Als je klaar bent om verder te gaan, probeer dan:
 
 * **Converteer TIFF naar PDF** voor niet‑doorzoekbare archieven (sla simpelweg de OCR‑stap over).  
 * Experimenteer met **afbeelding naar doorzoekbare pdf**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Java'da Aspose OCR kullanarak görüntüyü metne dönüştürme
 url: /tr/java/advanced-ocr-techniques/detect-language-image-with-aspose-ocr-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose OCR kullanarak görüntüyü metne dönüştürme nasıl yapılır
 
 Eğer **image to text java**'ya ihtiyacınız varsa ve ayrıca resmin hangi dili içerdiğini keşfetmek istiyorsanız, Aspose OCR bunu zahmetsiz kılar. Bu öğreticide motoru nasıl yapılandıracağınızı, otomatik dil algılamayı nasıl etkinleştireceğinizi, bir PNG'den aranabilir metni nasıl çıkaracağınızı ve algılanan dil kodunu nasıl alacağınızı öğreneceksiniz — özel bir makine‑öğrenimi modeli yazmadan.
@@ -328,10 +324,3 @@ Bonjour le monde!
 Hello World!
 ¡Hola Mundo!
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

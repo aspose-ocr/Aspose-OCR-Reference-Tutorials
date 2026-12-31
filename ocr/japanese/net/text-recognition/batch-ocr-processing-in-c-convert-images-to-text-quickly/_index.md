@@ -45,10 +45,6 @@ title: C#によるバッチOCR処理 – 画像をすばやくテキストに変
 url: /ja/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# におけるバッチ OCR 処理 – 画像をテキストに素早く変換
 
 スキャンしたフォルダー全体を、ファイルごとに個別のループを書かずに **バッチ OCR 処理** できるか、考えたことはありませんか？ あなただけではありません。請求書の自動化、古い文書のアーカイブ、あるいはシンプルな個人用写真‑テキスト変換ユーティリティなど、多くのプロジェクトで **画像をテキストに変換** する必要があります。  
@@ -290,8 +286,3 @@ OCR の対象を PDF に拡張したり、マルチページ TIFF を扱う方�
 - [フォルダー上で OCR 操作を使用して画像からテキストを抽出する](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET でリストを使って画像をバッチ OCR する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

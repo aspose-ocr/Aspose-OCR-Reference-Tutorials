@@ -32,10 +32,6 @@ title: Очистка текста OCR с помощью пользовател�
 url: /ru/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Очистка OCR‑текста с помощью пользовательского пост‑процессора OCR – Полное руководство на Python
 
 Когда‑нибудь вам нужно было **очистить OCR‑текст**, но сырые результаты постоянно ломались из‑за переводов строк, лишних пробелов и символов с низкой уверенностью? Вы не одиноки. Во многих реальных конвейерах OCR‑движок выдаёт вам массив текста вместе с оценкой уверенности, и вам остаётся понять, как превратить это в нечто полезное.  
@@ -262,11 +258,5 @@ print("Structured JSON:", structured_result.text)
 
 Следующие руководства охватывают тесно связанные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
 
-- [Извлечение текста из изображения с помощью Aspose OCR – пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Как выполнять OCR текста изображения с указанием языка с помощью Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Как распознавать прямоугольники страниц для OCR‑распознавания текста в Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

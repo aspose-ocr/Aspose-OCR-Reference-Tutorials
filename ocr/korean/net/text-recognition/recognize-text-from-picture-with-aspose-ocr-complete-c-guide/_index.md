@@ -22,10 +22,6 @@ title: Aspose OCR로 사진에서 텍스트 인식 – 완전 C# 가이드
 url: /ko/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 그림에서 텍스트 인식 – 전체 C# Aspose OCR 튜토리얼
 
 그림에서 텍스트를 인식해야 했지만 실제로 무거운 작업을 수행해줄 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션—예를 들어 청구서 스캐너, 영수증 리더, 다국어 표지판 번역 도구 등—에서 JPEG나 PNG에서 문자를 추출하는 기능은 절대적으로 중요합니다.  
@@ -217,8 +213,3 @@ You now have a complete, end‑to‑end recipe for **recognize text from picture
 > **Next steps** – Try swapping `OcrLanguage.Hindi` with `OcrLanguage.Multilingual` to handle mixed‑script documents, or integrate the method into an ASP.NET Core API so users can upload pictures on the fly. You could also explore the `OcrResult` metadata to build searchable PDFs or feed the text into a translation service.
 
 If you run into any quirks, drop a comment below or check the Aspose OCR forums. Happy coding, and may your images always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

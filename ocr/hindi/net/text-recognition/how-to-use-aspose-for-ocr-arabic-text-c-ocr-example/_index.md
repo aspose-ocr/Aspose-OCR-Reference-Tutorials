@@ -25,10 +25,6 @@ title: Aspose का उपयोग करके अरबी टेक्स�
 url: /hi/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose का उपयोग करके OCR अरबी टेक्स्ट – C# OCR उदाहरण
 
 Aspose का उपयोग करके OCR अरबी टेक्स्ट कैसे किया जाए, यह अक्सर पूछे जाने वाला प्रश्न है जब आपको किसी संकेत, रसीद या किसी दाएँ‑से‑बाएँ ग्राफिक से पढ़ने योग्य अक्षर निकालने हों। यदि आपने कभी धुंधली दुकान की फोटो देखी है और सोचा है कि अक्षर गड़बड़ क्यों दिख रहे हैं, तो आप अकेले नहीं हैं। इस ट्यूटोरियल में हम एक **c# ocr example** के माध्यम से दिखाएंगे कि कैसे इमेज फ़ाइलों से टेक्स्ट निकाला जाए और Aspose OCR लाइब्रेरी का उपयोग करके अरबी टेक्स्ट को विश्वसनीय रूप से पहचानें।
@@ -221,8 +217,3 @@ Aspose OCR PDF से निकाली गई बिटमैप पर भी
 उत्तर: हाँ, Aspose.OCR .NET Framework 4.5+ को सपोर्ट करता है; बस उपयुक्त DLLs को रेफ़रेंस करें।
 
 **प्रश्न: यदि मेरी इमेज ग्रेस्केल है**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

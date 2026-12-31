@@ -27,10 +27,6 @@ title: Hogyan futtassunk OCR-t nagy dokumentumokon az Aspose OCR Java segítség
 url: /hu/java/advanced-ocr-techniques/how-to-run-ocr-on-large-documents-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Hogyan futtassuk az OCR-t nagy dokumentumokon az Aspose OCR Java-val  
 
 Az OCR futtatása többoldalas beolvasásokon korábban hosszú futású feladatokat jelentett, amelyek minden memóriát és CPU-t felhasználtak. Ma már néhány másodperc alatt **how to run OCR** egy hatalmas TIFF fájlon az Aspose OCR for Java beépített többmagos motorjának kihasználásával. Ez az útmutató végigvezet minden lépésen, elmagyarázza, miért fontos minden beállítás, és megmutatja, hogyan lehet hatékonyan kinyerni a szöveget TIFF fájlokból, miközben az alkalmazás válaszkész marad.  
@@ -243,11 +239,3 @@ Kísérletezzen különböző képformátumokkal, állítsa be a szál számát,
 - [Szöveg kinyerése képből Aspose OCR Java gyors útmutatóval](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Kötegelt képek OCR Java-ban – Szöveg kinyerése PNG fájlokból gyorsan](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
 - [GPU engedélyezése Java OCR-hoz a képről történő szövegfelismeréshez](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

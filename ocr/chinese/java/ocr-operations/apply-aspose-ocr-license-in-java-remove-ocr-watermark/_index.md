@@ -50,10 +50,6 @@ title: 在 Java 中应用 Aspose OCR 许可证 – 去除 OCR 水印
 url: /zh/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中应用 Aspose OCR 许可证 – 移除 OCR 水印
 
 是否曾想过如何在 Java 项目中 **apply Aspose OCR license** 而不出现令人头疼的评估水印？你并不是唯一遇到这种情况的人。一旦尝试免费试用，每张扫描的图像都会被灰色的 “Aspose Evaluation” 覆盖标记，这甚至会让最干净的文档看起来不专业。  
@@ -257,8 +253,3 @@ public class LicenseIntegrationTest {
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

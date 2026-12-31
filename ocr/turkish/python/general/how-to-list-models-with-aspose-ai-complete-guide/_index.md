@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Aspose AI ile modelleri nasıl listeleyeceğiniz, otomatik indirmeyi nasıl
   etkinleştireceğiniz ve Python’da Hugging Face modelini nasıl indireceğiniz. Önbelleği
   kurmak ve bugün Aspose AI’ı kullanmaya başlamak için bu adım‑adım öğreticiyi izleyin.
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -50,10 +50,6 @@ tags:
 title: Aspose AI ile modelleri listeleme – Tam Rehber
 url: /tr/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose AI ile modelleri listeleme – Tam Kılavuz
 
@@ -279,8 +275,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR for .NET'te Liste ile OCR Görüntülerini Toplu İşleme](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose OCR Lisansını Ayarlama ve Java'da Doğrulama](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR for .NET ile Görüntüden Metin Çıkarma](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

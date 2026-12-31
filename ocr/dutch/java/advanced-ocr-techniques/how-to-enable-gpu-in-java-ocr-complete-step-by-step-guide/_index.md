@@ -55,10 +55,6 @@ title: Hoe GPU in Java OCR in te schakelen – Complete stap‑voor‑stap gids
 url: /nl/java/advanced-ocr-techniques/how-to-enable-gpu-in-java-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe GPU in Java OCR in te schakelen – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **hoe je GPU** kunt inschakelen voor optische tekenherkenning in Java? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Kan ik OCR sneller maken zonder alles opnieuw te schrijven?” Het korte antwoord is ja, en het lange antwoord vind je hier. In deze tutorial lopen we een **java ocr example** door die **tekst uit JPEG**-bestanden **extraheert**, **afbeelding naar tekst converteert**, en gebruik maakt van **GPU accelerated OCR** voor razendsnelle resultaten.
@@ -237,8 +233,6 @@ Wat nu? Probeer taal‑pakketten toe te voegen, experimenteer met verschillende 
 
 Heb je meer vragen over GPU‑versnelde OCR of hulp nodig bij het afstellen van de instellingen? Laat een reactie achter, en happy coding! 
 
-![Hoe GPU in Java OCR voorbeeld](https://example.com/images/gpu-ocr-java.png "Hoe GPU in Java OCR")
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -246,8 +240,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeeldingen extraheren – OCR-basis met Aspose.OCR voor Java](/ocr/english/java/ocr-basics/)
 - [Afbeelding naar tekst converteren in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Hoe OCR-beeldtekst met taal te gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Proveďte OCR na obrázku a rychle získejte text z obrázku. Naučte se,
   jak načíst obrázek pro OCR, vytvořit OCR engine a zlepšit přesnost OCR pomocí jazykových
   možností.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -24,10 +24,6 @@ tags:
 title: Provést OCR na obrázku – krok za krokem průvodce
 url: /cs/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Proveďte OCR na obrázku – Kompletní programovací tutoriál
 
@@ -232,8 +228,3 @@ Spusťte skript a sledujte konzoli. Pokud uvidíte blok „OCR Output“ s obsah
 | **Špatný jazyk** | Výchozí jazyk může být nastaven na něco jiného než angličtinu | Zavolejte `engine.setLanguage("eng")` před `recognize()` |
 | **Chybějící termíny ve slovníku** | Doménově specifická slova se zkomolí | Přidejte je pomocí `setDictionary` jak je ukázáno v kroku 3 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

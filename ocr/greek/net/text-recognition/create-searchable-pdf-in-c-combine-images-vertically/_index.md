@@ -23,10 +23,6 @@ title: Δημιουργία Αναζητήσιμου PDF σε C# – Κατακ�
 url: /el/net/text-recognition/create-searchable-pdf-in-c-combine-images-vertically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF σε C# – Συνδυασμός Εικόνων Κατακόρυφα
 
 Σας χρειάστηκε ποτέ να **create searchable PDF** από μερικές σαρωμένες PNG αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης εγγράφων το μεγαλύτερο πρόβλημα είναι η μετατροπή μιας στοίβας αρχείων εικόνας σε ένα τακτοποιημένο, αναζητήσιμο PDF που μπορείτε να ευρετηριάσετε και να μοιραστείτε.  
@@ -221,8 +217,3 @@ canvas.Save("combined_manual.png");
 Δοκιμάστε το, πειραματιστείτε με διαφορετικά φίλτρα, και δείτε τη γραμμή αυτοματοποίησης εγγράφων σας να γίνεται πιο ομαλή. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο — καλή προγραμματιστική!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

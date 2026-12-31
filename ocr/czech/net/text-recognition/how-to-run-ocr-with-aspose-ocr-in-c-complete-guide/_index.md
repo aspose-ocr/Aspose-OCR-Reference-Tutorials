@@ -23,10 +23,6 @@ title: Jak spustit OCR s Aspose OCR v C# – Kompletní průvodce
 url: /cs/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak spustit OCR s Aspose OCR v C# – kompletní průvodce
 
 Pokud se ptáte, **jak spustit OCR** na obrázku účtenky pomocí C#, jste na správném místě. V tomto tutoriálu projdeme **extrahování textu z obrázku** a poté **převod obrázku do JSON** nebo **převod obrázku do XML** s Aspose OCR – vše v jediném, samostatném programu.
@@ -254,8 +250,3 @@ Nyní, když umíte **extrahovat text** a získat strukturovaná data, zvažte n
 - Kombinujte Aspose OCR s modelem strojového učení pro automatické kategorizování typů výdajů.
 
 Nebojte se experimentovat – vyměňte `receipt.png` za faktury, vizitky nebo ručně psané poznámky. Stejný vzor funguje napříč
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

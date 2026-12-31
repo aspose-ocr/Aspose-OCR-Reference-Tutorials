@@ -25,10 +25,6 @@ title: Cách sử dụng OCR trong C# – Xử lý hàng loạt ảnh PNG với 
 url: /vi/net/text-recognition/how-to-use-ocr-in-c-batch-process-png-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng OCR trong C# – Xử lý hàng loạt ảnh PNG với Aspose OCR
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để trích xuất văn bản từ một loạt các tệp PNG mà không cần viết một hàm riêng cho từng tệp chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **trích xuất văn bản PNG** ở quy mô lớn, đặc biệt khi các hình ảnh nằm trong một thư mục và bạn phải khởi động engine OCR cho mỗi tệp.  
@@ -218,8 +214,3 @@ Bây giờ bạn đã biết **cách sử dụng OCR** trong C# để **trích x
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi việc in ra console bằng báo cáo CSV, thử nghiệm tăng tốc GPU, hoặc đưa văn bản OCR vào chỉ mục tìm kiếm. Các khả năng là vô hạn, và mẫu pattern—khởi tạo một lần, chạy song song, xử lý lỗi mềm mại—sẽ giúp bạn trong bất kỳ pipeline xử lý ảnh nào.
 
 Chúc lập trình vui vẻ, và chúc các job OCR của bạn nhanh chóng và không lỗi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีดึงตารางจากภาพโดยใช้ 
 url: /th/net/image-and-drawing-recognition/how-to-extract-tables-from-images-using-aspose-ocr-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการสกัดตารางจากรูปภาพโดยใช้ Aspose OCR (C#)
 
 เคยสงสัย **วิธีสกัดตาราง** จากใบแจ้งหนี้ที่สแกนหรือภาพหน้าจอของสเปรดชีตหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ เราต้องแปลงรูปภาพของตารางให้เป็นข้อมูลที่สามารถสืบค้นได้—โดยทั่วไปเป็น CSV หรือ DataTable ข่าวดีคือ Aspose OCR ทำให้เรื่องนี้ง่ายเหมือนเค้ก และคุณสามารถทำได้ในไม่กี่บรรทัดของ C#  
@@ -257,8 +253,3 @@ extractedTables[0].SaveXls(@"C:\Output\invoice_table.xls");
 ---
 
 *Happy coding! หากคุณเจออุปสรรคหรือมีไอเดียปรับปรุงใด ๆ ฝากคอมเมนต์ไว้ด้านล่าง เราจะร่วมกันหาทางแก้ไข*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

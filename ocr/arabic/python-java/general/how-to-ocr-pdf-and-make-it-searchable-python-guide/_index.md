@@ -24,10 +24,6 @@ title: كيفية تحويل PDF إلى نص قابل للبحث باستخدا�
 url: /ar/python-java/general/how-to-ocr-pdf-and-make-it-searchable-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PDF إلى نص قابل للبحث باستخدام OCR – دليل بايثون
 
 هل تساءلت يومًا **كيفية تحويل PDF إلى نص باستخدام OCR** دون إنفاق ثروة على برامج تجارية؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل عقد ممسوح ضوئيًا، أو فاتورة، أو أي PDF يعتمد على الصور إلى مستند قابل للبحث. الخبر السار؟ ببضع أسطر من بايثون و Aspose OCR يمكنك تحويل PDF الممسوح ضوئيًا، استخراج نص PDF، وأخيرًا جعل PDF قابلًا للبحث في دقائق.
@@ -57,7 +53,7 @@ python -m venv venv
 source venv/bin/activate   # On Windows use `venv\Scripts\activate`
 
 # Install the Aspose OCR package
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 بعد تثبيت الحزمة، يمكنك البدء بكتابة السكريبت.
@@ -218,10 +214,3 @@ for src in glob.glob("scans/*.pdf"):
 هل لديك المزيد من الأسئلة حول **ocr scanned pdf python** أو تحتاج مساعدة في حل مشكلة مسح صعبة؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
 
 --- 
-
-![how to ocr pdf example](image-placeholder.png){alt="مثال على كيفية OCR PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

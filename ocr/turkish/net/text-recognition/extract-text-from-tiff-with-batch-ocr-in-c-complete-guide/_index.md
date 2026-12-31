@@ -25,10 +25,6 @@ title: C# ile Toplu OCR Kullanarak TIFF'ten Metin Çıkarma – Tam Rehber
 url: /tr/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF'ten Metin Çıkarma – Toplu OCR Tam Kılavuzu
 
 Hiç **TIFF** dosyalarından **extract text from TIFF** gerekti, ancak toplu‑işleme kısmında takıldıysanız? Tek başınıza değilsiniz. Birçok belge‑otomasyon projesinde, onlarca yüksek çözünürlüklü TIF görüntüsünü işlemek hız darboğazı haline gelebilir—özellikle ilerleme hakkında canlı geri bildirim istediğinizde.  
@@ -227,8 +223,3 @@ Aspose OCR ile C#'ta **process batch OCR** kullanarak **TIFF** dosyalarından 
 Buradan itibaren çıktıyı veritabanlarına entegre edebilir, aranabilir PDF'ler oluşturabilir veya metni sonraki NLP boru hatlarına aktarabilirsiniz. Sınır yok—dil ayarları, DPI ayarlamaları ve paralel yürütme ile denemeler yaparak belirli iş yükünüze uyarlayın.
 
 Sorularınız mı var ya da toplu işlemi nasıl özelleştirdiğinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

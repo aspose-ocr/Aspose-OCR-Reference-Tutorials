@@ -24,10 +24,6 @@ title: استخراج النص من الصورة في C# – مثال على OCR
 url: /ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – مثال OCR دون اتصال
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكنك علق بسبب واجهات برمجة التطبيقات التي تعتمد على الشبكة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاول خدمة OCR تنزيل حزم اللغات أثناء التشغيل، خاصةً في البيئات المقيدة.
@@ -222,8 +218,3 @@ dotnet run
 لا تتردد في تعديل الكود، إضافة المزيد من اللغات، أو ربط الناتج بقاعدة بيانات. السماء هي الحد عندما تتقن أساسيات تحميل صورة للـ OCR والتعرف على النص من صورة على نمط جواز السفر.
 
 هل لديك أسئلة أو ترغب في مشاركة تعديلك؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

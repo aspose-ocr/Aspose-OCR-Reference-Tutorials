@@ -58,10 +58,6 @@ title: Πώς να εξάγετε κείμενο από εικόνα χρησι�
 url: /el/net/text-recognition/how-to-extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε κείμενο από εικόνα χρησιμοποιώντας το Aspose.OCR σε C#
 
 Αν χρειάζεστε **εξαγωγή κειμένου από εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας οδηγεί βήμα‑βήμα σε μια πλήρη, έτοιμη προς εκτέλεση λύση. Θα δείτε πώς να **μετατρέψετε εικόνα σε κείμενο**, να φορτώσετε την εικόνα για OCR και να διαχειριστείτε χαρακτήρες κυριλλικού αλφαβήτου χωρίς επιπλέον ρυθμίσεις.
@@ -218,7 +214,6 @@ Recognized text:
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -226,8 +221,3 @@ Recognized text:
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image with Aspose OCR – C# Quickstart](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

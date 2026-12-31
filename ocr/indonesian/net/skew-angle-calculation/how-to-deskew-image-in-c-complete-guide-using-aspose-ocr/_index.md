@@ -25,10 +25,6 @@ title: Cara Menghilangkan Kemiringan Gambar di C# – Panduan Lengkap Menggunaka
 url: /id/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-guide-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengoreksi Kemiringan Gambar di C# – Panduan Lengkap Menggunakan Aspose OCR
 
 Pernah bertanya-tanya **bagaimana cara mengoreksi kemiringan gambar** yang dihasilkan dari pemindai dengan sudut aneh? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mencoba mengekstrak teks dari kwitansi, faktur, atau catatan tulisan tangan. Kabar baiknya, dengan Aspose OCR Anda dapat memperbaiki rotasi gambar dan mengambil teks bersih yang dapat dicari hanya dalam beberapa baris kode.
@@ -215,8 +211,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 - Bereksperimen dengan pengaturan OCR yang berbeda seperti `ocrEngine.Settings.Language` atau `ocrEngine.Settings.RecognitionMode` untuk meningkatkan akurasi dokumen non‑Inggris.
 
 Cobalah, sesuaikan pengaturannya, dan biarkan mesin melakukan pekerjaan berat. Seperti biasa, jika Anda menemui masalah atau memiliki optimasi cerdas untuk dibagikan, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

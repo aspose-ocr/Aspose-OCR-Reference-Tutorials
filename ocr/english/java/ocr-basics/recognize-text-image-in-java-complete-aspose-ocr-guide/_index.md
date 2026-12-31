@@ -50,10 +50,6 @@ title: recognize text image in Java – Complete Aspose OCR Guide
 url: /java/ocr-basics/recognize-text-image-in-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text image in Java – Complete Aspose OCR Guide
 
 Ever wondered how to **recognize text image** files directly from your Java application? Maybe you’ve got a batch of scanned receipts, a stack of PNG screenshots, or a PDF that’s been turned into images, and you need the raw characters without manual copy‑pasting. That’s a common pain point, especially when you’re trying to automate data entry or build a searchable archive.
@@ -280,17 +276,10 @@ public class SimpleOcr {
 
 Compile and run –
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

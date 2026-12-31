@@ -64,10 +64,6 @@ title: Δημιουργία Αναζητήσιμου PDF από Σαρωμένα
 url: /el/net/text-recognition/create-searchable-pdf-from-scanned-files-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από Σαρωμένα Αρχεία – Πλήρης Οδηγός C#
 
 Ποτέ χρειάστηκε να **δημιουργήσετε αναζητήσιμο PDF** από μια στοίβα σαρωμένων εγγράφων αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Σε πολλές εργασιακές ροές, η μετατροπή ενός σαρωμένου PDF σε αναζητήσιμο είναι το χαμένο κομμάτι που μετατρέπει στατικές εικόνες σε επεξεργάσιμο, ευρετήσιμο κείμενο.  
@@ -259,9 +255,6 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 
 Μη διστάσεις να αφήσεις ένα σχόλιο αν αντιμετωπίσεις προβλήματα ή θέλεις να μοιραστείς τις δικές σου βελτιώσεις. Καλή κωδικοποίηση!  
 
-![Διάγραμμα ροής δημιουργίας αναζητήσιμου PDF](https://example.com/images/searchable-pdf-flow.png "Διάγραμμα ροής δημιουργίας αναζητήσιμου PDF")
-
-
 ## Τι Θα Μάθεις Στη Σειρά Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσεις επιπλέον δυνατότητες API και να εξερευνήσεις εναλλακτικές προσεγγίσεις στα δικά σου έργα.
@@ -269,8 +262,3 @@ Console.WriteLine("📝 Text extracted to .txt file.");
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

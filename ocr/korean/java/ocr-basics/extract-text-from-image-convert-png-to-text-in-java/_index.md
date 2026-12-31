@@ -48,10 +48,6 @@ title: 이미지에서 텍스트 추출 – Java에서 PNG를 텍스트로 변�
 url: /ko/java/ocr-basics/extract-text-from-image-convert-png-to-text-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 – Java에서 PNG를 텍스트로 변환
 
 이미지에서 **텍스트를 추출**해야 했지만, 번거로운 과정을 거치지 않고 이를 가능하게 해줄 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 “Java에서 PNG를 텍스트로 변환하려면 어떻게 해야 하나요?”라고 묻습니다. 좋은 소식은 Aspose OCR 덕분에 전체 과정이 아주 쉬워진다는 것입니다. 이 가이드에서는 완전한 **java ocr tutorial**을 단계별로 살펴보고, **load image for OCR** 방법을 보여드리며, 깨끗하고 검색 가능한 텍스트를 얻을 수 있습니다.
@@ -266,10 +262,3 @@ A: 이 라이브러리는 JDK 8, 11, 17 및 이후 LTS 릴리스를 지원합�
 - [Java 이미지 로드로 텍스트 추출](/ocr/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/)
 - [Aspose OCR Java 예제 – 이미지 빠르게 텍스트로 변환](/ocr/java/ocr-operations/aspose-ocr-java-example-convert-image-to-text-fast/)
 - [Java 배치 이미지 OCR – PNG 파일 빠르게 텍스트 추출](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

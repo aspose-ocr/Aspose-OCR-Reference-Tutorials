@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Tanulja meg, hogyan futtasson OCR-t PDF-en, és javítsa az OCR pontosságát
   egy Hugging Face modell segítségével. Lépésről‑lépésre beállítás, PDF betöltése
   OCR-hez, és a Hugging Face modell konfigurálása.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -44,10 +44,6 @@ tags:
 title: OCR futtatása PDF-en – Teljes útmutató a pontosság növeléséhez
 url: /hu/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR futtatása PDF-en – Teljes útmutató a pontosság növeléséhez
 
@@ -191,7 +187,7 @@ Vedd észre, hogy az AI‑javított verzió kijavította a nullával kevert bet�
 
 ## Opcionális: Visualizing the Process
 
-Az alábbi egyszerű diagram ábrázolja a folyamatot. Az alt szöveg tartalmazza az elsődleges kulcsszót a SEO érdekében.
+Az alábbi egyszerű diagram ábrázolja a folyamatot.
 
 ![Diagram, amely bemutatja az OCR futtatásának lépéseit PDF-en és az OCR pontosságának javítását egy AI post‑processorrel](run-ocr-on-pdf-diagram.png)
 
@@ -258,8 +254,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 进行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

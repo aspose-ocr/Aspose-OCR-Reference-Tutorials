@@ -24,10 +24,6 @@ title: Läs in bildfil & extrahera kvittotext med GPU-OCR i C#
 url: /sv/net/ocr-configuration/load-image-file-extract-receipt-text-with-gpu-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda bildfil & extrahera kvittotext med GPU OCR i C#
 
 Har du någonsin behövt **load image file** och hämta exakt text från ett kvitto men känt dig fast vid OCR‑steget? Du är inte ensam. I många verkliga appar—utgiftsspårare, lagersystem eller till och med enkla kvitto‑skannings‑botar—kan förmågan att snabbt läsa en kvittobild vara en spelväxlare.  
@@ -228,8 +224,3 @@ gpuEngine.Language = OcrLanguage.French;
 Nu när du behärskar grunderna, överväg att utforska:
 
 * **Fine‑tuning OCR accuracy** – experimentera med `gpuEngine.RecognitionOptions` såsom `EnableDeskew` eller `ContrastEnhancement`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

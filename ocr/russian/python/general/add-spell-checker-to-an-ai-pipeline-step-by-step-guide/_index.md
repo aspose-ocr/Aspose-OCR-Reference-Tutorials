@@ -53,10 +53,6 @@ title: Добавьте проверку орфографии в AI‑конве
 url: /ru/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте проверку орфографии в конвейер ИИ – пошаговое руководство
 
 Если вам нужно **add spell checker** в конвейер ИИ, этот учебник покажет, как это сделать. Вы увидите, как установить post processor, добавить post processing и применить spell checking с минимальным количеством кода.
@@ -206,8 +202,3 @@ if __name__ == "__main__":
 - [Повышение точности OCR с помощью проверки орфографии в изображениях](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR Post Processing – Получение вариантов символов](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Как использовать AspOCR: Предобработка фильтров OCR для изображений в .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

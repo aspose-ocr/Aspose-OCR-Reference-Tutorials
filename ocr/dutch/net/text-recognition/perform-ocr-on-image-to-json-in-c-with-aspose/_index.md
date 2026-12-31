@@ -24,10 +24,6 @@ title: Voer OCR uit op afbeelding naar JSON in C# met Aspose
 url: /nl/net/text-recognition/perform-ocr-on-image-to-json-in-c-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding naar JSON in C# met Aspose
 
 Heb je ooit **OCR op afbeelding** moeten uitvoeren maar wist je niet hoe je de resultaten in een gestructureerd formaat kon krijgen? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Hoe zet ik een gescande foto om in bruikbare gegevens?” Het goede nieuws is dat Aspose.OCR dit een eitje maakt, en je zelfs **JSON‑bestand schrijven C#**‑stijl kunt doen met meegeleverde confidence‑scores.
@@ -240,8 +236,3 @@ string json = JsonConvert.SerializeObject(customObj, Formatting.Indented);
 
 **Q: Kan ik de JSON direct streamen naar een web‑API?**  
 A: Ja. Vervang `File.WriteAllText` door een `HttpClient`‑POST die `jsonResult
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Извлечение текста из PDF‑изображений – �
 url: /ru/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из PDF‑изображений – Руководство Python по конвертации отсканированных документов в текст
 
 Когда‑нибудь вам нужно было **извлечь текст из PDF‑изображений** без траты часов на переписывание? В этом руководстве мы покажем, как **конвертировать отсканированные документы в текст** с помощью простого асинхронного OCR‑рабочего процесса на Python.  
@@ -52,8 +48,6 @@ url: /ru/python-java/general/extract-text-from-images-pdf-python-guide-to-conver
 - Как собрать результаты, сопоставить их с исходными файлами и вывести чистый текст.  
 
 **Prerequisites**: Python 3.8+, базовое понимание `asyncio` или `concurrent.futures`, и OCR‑библиотека, предоставляющая класс `OcrEngine`, аналогичный примеру (например, Aspose.OCR, обёртка Tesseract или собственная обёртка). Никакой сложной настройки не требуется — просто установите библиотеку и вы готовы к работе.
-
-![извлечение текста из PDF‑изображений](https://example.com/placeholder.png "Скриншот вывода OCR – извлечение текста из PDF‑изображений")
 
 ## Извлечение текста из PDF‑изображений – Настройка OCR‑движка
 
@@ -209,11 +203,5 @@ if __name__ == "__main__":
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
-- [Извлечение текста из изображения с Aspose OCR – Пошаговое руководство](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Извлечение текста из изображений с помощью OCR‑операции по папкам](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Извлечение текста из изображений с Aspose.OCR – Разрешённые символы](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

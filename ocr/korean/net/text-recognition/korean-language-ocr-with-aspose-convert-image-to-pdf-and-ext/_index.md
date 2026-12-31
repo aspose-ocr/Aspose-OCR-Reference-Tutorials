@@ -31,10 +31,6 @@ title: 'Aspose를 이용한 한국어 OCR: 이미지를 PDF로 변환하고 C#�
 url: /ko/net/text-recognition/korean-language-ocr-with-aspose-convert-image-to-pdf-and-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 한국어 OCR: 이미지 PDF 변환 및 텍스트 추출 (C#)
 
 클라우드에 데이터를 전송하지 않고 사진에서 **Korean Language OCR**을 실행하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 거리 표지판을 디지털화하거나 영수증을 처리하거나 다국어 검색 인덱스를 구축할 때, 로컬에서 한국어 문자를 인식할 수 있으면 시간과 비용을 절감하고 프라이버시 문제를 피할 수 있습니다.
@@ -274,8 +270,3 @@ Aspose.OCR에서는 `Language = Language.AutoDetect`로 자동 감지를 사용�
 - [Aspose.OCR를 사용한 언어 선택 이미지 텍스트 추출 (C#)](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [다중 언어를 위한 Aspose OCR 이미지 텍스트 인식](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [이미지에서 텍스트 추출 – .NET용 Aspose.OCR OCR 최적화](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

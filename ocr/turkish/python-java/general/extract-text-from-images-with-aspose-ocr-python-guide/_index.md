@@ -25,10 +25,6 @@ title: Aspose OCR ile Görsellerden Metin Çıkarma – Python Rehberi
 url: /tr/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görsellerden Metin Çıkarma – Aspose OCR – Python Kılavuzu
 
 Hiç **görsellerden metin çıkarmak** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli taranmış PDF'leri, gürültülü ekran görüntülerini veya fotoğraflanmış fişleri aranabilir, düzenlenebilir string'lere dönüştürme zahmetiyle karşılaşıyor.  
@@ -71,7 +67,7 @@ Artık SDK'yı kurmaya hazırsınız.
 Aspose OCR motorunu PyPI üzerinden dağıtıyor, bu yüzden tek bir `pip` komutu yeterli:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro ipucu:** Daha sonra beklenmedik kırılma değişikliklerinden kaçınmak için sürümü sabitleyin (ör. `aspose-ocr==22.12`).
@@ -261,8 +257,3 @@ Bu rehberde, Aspose OCR for Python kullanarak **görsellerden metin çıkarma** 
 Bir sonraki adım için hazır mısınız? Bu OCR boru hattını bir PDF birleştiriciyle eşleştirerek aranabilir PDF'ler oluşturabilir veya bir bulut depolama tetikleyicisine bağlayarak her yüklenen taramayı anında işleyebilirsiniz. Ufkunuz geniş, ve artık üzerine inşa edebileceğiniz sağlam bir temeliniz var.
 
 Sorularınız veya geliştirme önerileriniz mi var? Aşağıya yorum bırakın, mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

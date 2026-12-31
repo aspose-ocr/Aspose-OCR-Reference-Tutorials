@@ -4,7 +4,7 @@ date: 2026-03-18
 description: Görselde OCR yapın ve bir fotoğraftan el yazısı metni çıkarın. El yazısı
   görüntüsünü nasıl dönüştüreceğinizi, jpg’den metin çıkarmayı ve fotoğraftan metni
   tanımayı öğrenin.
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - convert handwritten image
@@ -23,10 +23,6 @@ tags:
 title: Görüntüde OCR Yap – El Yazısı Görüntüyü Metne Dönüştür
 url: /tr/python/general/perform-ocr-on-image-convert-handwritten-image-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Görüntüde OCR Yap – Tam‑Yığın El Yazısı Metin Çıkarma
 
@@ -223,8 +219,3 @@ Eğer anlamsız karakterler görürseniz, görüntü kalitesini (iyi aydınlatma
 Bundan sonra **extract text from jpg** dosyalarını toplu işleyebilir, çıktıyı bir not‑alma uygulamasına besleyebilir veya erişilebilirlik için ses senteziyle birleştirebilirsiniz. Yukarıdaki kod, denemeleriniz için sağlam bir temel sunar.
 
 Farklı bir dosya formatı ya da ilginç bir ön‑işleme tekniği gibi bir yenilik paylaşmak ister misiniz? Yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar, ve o karalamaları dijital altına dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

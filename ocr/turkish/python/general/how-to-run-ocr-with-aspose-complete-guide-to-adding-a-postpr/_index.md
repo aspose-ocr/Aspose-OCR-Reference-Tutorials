@@ -19,10 +19,6 @@ title: Aspose ile OCR Nasıl Çalıştırılır – Post İşlemci Eklemeye Tam 
 url: /tr/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose ile OCR Çalıştırma – Postprocessör Eklemeye Dair Tam Kılavuz
 
 Hiç **OCR'ı** bir fotoğraf üzerinde, onlarca kütüphaneyle uğraşmadan çalıştırmayı merak ettiniz mi? Tek başınıza değilsiniz. Bu öğreticide, OCR çalıştırmanın yanı sıra Aspose’un AI modeli kullanarak **postprocessör eklemenin** nasıl yapılacağını gösteren bir Python çözümünü adım adım inceleyeceğiz.  
@@ -246,10 +242,3 @@ Buradan ilerleyerek:
 - Binlerce görüntünün toplu işlenmesi için bir kuyruk sistemiyle çözümü ölçeklendirebilirsiniz.
 
 Deneyin, parametreleri ayarlayın ve AI’nın OCR projelerinizdeki ağır işi üstlenmesine izin verin. İyi kodlamalar!  
-
-![Diagram illustrating the OCR engine feeding an image, then passing raw results to the AI post‑processor, finally outputting corrected text – how to run OCR with Aspose and post‑process](https://example.com/ocr-postprocess-diagram.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

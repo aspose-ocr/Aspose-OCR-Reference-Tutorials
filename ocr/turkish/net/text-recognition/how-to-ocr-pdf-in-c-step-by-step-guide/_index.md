@@ -24,10 +24,6 @@ title: C#'ta PDF'yi OCR Nasıl Yapılır – Adım Adım Rehber
 url: /tr/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF OCR Nasıl Yapılır – Adım Adım Kılavuz
 
 C# uygulamanızdan doğrudan **how to OCR PDF** dosyalarını OCR'lamak istediğinizi hiç merak ettiniz mi? Belki taranmış faturalar yığınına sahipsiniz ve metni manuel kopyala‑yapıştır yapmadan çıkarmanız gerekiyor. Bu, PDF'ler görüntü tabanlı olduğunda ve geleneksel metin çıkarma yöntemleri başarısız olduğunda sık karşılaşılan bir sorundur.  
@@ -248,10 +244,3 @@ Artık C# kullanarak **how to OCR PDF** sorusuna tam bir uçtan uca yanıtınız
 Bir sonraki adıma hazır mısınız? OCR çıktısını Lucene.NET gibi tam metin arama motoruna besleyin ya da tanınan metni orijinal görüntüler üzerine bindirerek aranabilir PDF’ler oluşturun. Ufkunuz geniş, ve bu araçlarla artık oraya ulaşabilirsiniz.
 
 ---
-
-![ocr pdf örneği](image-placeholder.png "PDF sayfasında OCR işleme illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

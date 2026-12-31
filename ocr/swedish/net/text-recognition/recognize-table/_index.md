@@ -52,12 +52,6 @@ url: /sv/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känna igen tabell i OCR-bildigenkänning
 
 ## Introduktion
@@ -180,32 +174,26 @@ A4: Gå med i [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16) för att ans
 
 A5: Ja, du kan komma åt den gratis provperioden [here](https://releases.aspose.com/) för att utforska funktionerna innan du köper.
 
-## Vanliga frågor
+### Q6: Fungerar API:et med .NET Core?
 
-**Q: Fungerar API:et med .NET Core?**  
-A: Absolut. Aspose.OCR är fullt kompatibel med .NET Core, .NET 5 och senare versioner.
+A6: Absolut. Aspose.OCR är fullt kompatibel med .NET Core, .NET 5 och senare versioner.
 
-**Q: Kan jag bearbeta flera tabeller i en enda bild?**  
-A: Ja. Genom att iterera över `RecognitionResult` kan du extrahera varje upptäckt tabell separat.
+### Q7: Kan jag bearbeta flera tabeller i en enda bild?
 
-**Q: Är det möjligt att exportera den igenkända tabellen till CSV?**  
-A: Efter att ha fått `result.RecognitionText` kan du parsra rader och kolumner och skriva dem till en CSV‑fil med standard .NET I/O‑klasser.
+A7: Ja. Genom att iterera över `RecognitionResult` kan du extrahera varje upptäckt tabell separat.
+
+### Q8: Är det möjligt att exportera den igenkända tabellen till CSV?
+
+A8: Efter att ha fått `result.RecognitionText` kan du parsra rader och kolumner och skriva dem till en CSV‑fil med standard .NET I/O‑klasser.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-19  
+**Testad med:** Aspose.OCR 24.11 for .NET  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 
 - [Hur man extraherar text från bild med Aspose.OCR för .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Hur man OCR‑ar bild – Utför OCR på bild i OCR-bildigenkänning](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

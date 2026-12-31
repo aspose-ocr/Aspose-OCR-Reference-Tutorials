@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 即時清理 AI 生成的文字，內建拼寫檢查。了解如何啟用拼寫檢查、套用後處理器，並在幾分鐘內自動校正 AI 文字。
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -20,10 +20,6 @@ tags:
 title: 清理 AI 生成文字 – 開啟拼寫檢查與自動更正
 url: /zh-hant/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 清理 AI 生成文字 – 啟用拼寫檢查與自動校正
 
@@ -168,8 +164,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 以下是一張簡易流程圖，說明從原始輸出到清理後文字的過程。
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram showing how raw AI output passes through the spell‑check post‑processor to become clean ai generated text")
-
 *替代文字：* clean ai generated text workflow
 
 ## 重點回顧：為何這很重要
@@ -191,8 +185,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *快樂寫程式！如果在 **cleaning AI generated text** 時遇到任何怪異情況，歡迎在下方留言或於 Twitter 私訊我。讓我們一起讓輸出保持閃亮。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

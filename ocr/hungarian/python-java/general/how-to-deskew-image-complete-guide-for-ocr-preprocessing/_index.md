@@ -31,10 +31,6 @@ title: Hogyan kiegyenesítsünk képet – Teljes útmutató az OCR előfeldolgo
 url: /hu/python-java/general/how-to-deskew-image-complete-guide-for-ocr-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan egyenesítsünk ki egy képet – Teljes útmutató az OCR előfeldolgozáshoz
 
 Gondolkodtál már azon, hogy **hogyan egyenesítsünk ki egy képet**, amely úgy néz ki, mintha egy ferde szkennerről származna? Nem vagy egyedül. Sok valós projektben az első dolog, amit meg kell tenni, mielőtt **kivonhatnád a szöveget a képből**, az a dőlésszög kiegyenesítése.
@@ -220,8 +216,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az AspOCR-t: Kép OCR szűrők előfeldolgozása .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Kép szövegének kinyerése C#-ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan OCR-eljünk képet – OCR végrehajtása képen az OCR Képfelismerésben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

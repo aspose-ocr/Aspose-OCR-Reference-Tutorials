@@ -31,10 +31,6 @@ title: Voer OCR uit op afbeelding met Python – Complete gids
 url: /nl/python-java/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voer OCR uit op afbeelding met Python – Complete gids
 
 Heb je ooit **OCR uitvoeren op afbeelding** bestanden moeten verwerken maar wist je niet waar je in Python moest beginnen? Je bent niet de enige. Of je nu bonnetjes digitaliseert, gegevens uit een ruisig enquêteformulier haalt, of simpelweg een gescande PDF omzet in doorzoekbare tekst, het vermogen om tekst uit een gescande formulier te extraheren is een dagelijks pijnpunt voor veel ontwikkelaars.
@@ -215,11 +211,5 @@ Probeer het script, pas de drempels aan, en zie je documenten binnen enkele minu
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe AspOCR te gebruiken: afbeelding voorbewerken met OCR-filters voor .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Afbeeldingstekst extraheren in C# met taalkeuze via Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

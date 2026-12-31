@@ -25,10 +25,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – Руководство по программированию на C#
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не были уверены, какая библиотека справится с кириллическими символами без проблем? Вы не одиноки. Во многих проектах — сканирование счетов, проверка паспортов или быстрый набор заметок — получение надёжного текста из картинки имеет решающее значение.  
@@ -193,8 +189,3 @@ namespace ExtractCyrillicDemo
 Попробуйте её на своих скриншотах, замените языковой пакет на арабский или китайский и посмотрите, как тот же шаблон работает по всему миру. Счастливого кодинга, и пусть результаты OCR всегда будут кристально чистыми! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

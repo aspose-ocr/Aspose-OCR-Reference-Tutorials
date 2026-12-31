@@ -24,10 +24,6 @@ title: Licencjelző ellenőrzése az Aspose OCR-ben – Gyors útmutató a licen
 url: /hu/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # licenc jelző ellenőrzése – Verify Aspose OCR Licensing in C#-ban
 
 Valaha is elgondolkodtál, hogyan **check license flag**-et ellenőrizheted az Aspose OCR-nél anélkül, hogy végtelen dokumentációt átböngésznél? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja kideríteni, hogy az alkalmazásuk teljes licenccel fut-e, vagy csak értékelési módban van. A jó hír? C#-ban egy soros megoldás, és az eredményt azonnal láthatod.
@@ -229,8 +225,3 @@ Mi a következő? Próbáld meg beépíteni ezt az ellenőrzést egy nagyobb OCR
 Ha bármilyen problémába ütköztél, hagyj egy megjegyzést alább. Boldog kódolást, és legyen az OCR futtatásod mindig teljesen licencelt!
 
 ![check license flag screenshot](/images/check-license-flag.png "check license flag in Aspose OCR console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

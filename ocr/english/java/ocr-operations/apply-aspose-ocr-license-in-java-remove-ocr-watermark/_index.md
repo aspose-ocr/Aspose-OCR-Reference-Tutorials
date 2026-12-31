@@ -52,10 +52,6 @@ title: Apply Aspose OCR License in Java – Remove OCR Watermark
 url: /java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Aspose OCR License in Java – Remove OCR Watermark
 
 Ever wondered how to **apply Aspose OCR license** in a Java project without hitting the dreaded evaluation watermark? You’re not the only one. The moment you try the free trial, every scanned image is stamped with that gray “Aspose Evaluation” overlay, and it can make even the cleanest document look unprofessional.  
@@ -251,17 +247,10 @@ Now you can integrate Aspose OCR into any Java project, confident that your user
 - **Combine with Aspose PDF:** Convert scanned images directly to searchable PDFs without watermark.
 - **Performance tuning
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculate Skew Angle with Aspose OCR Java – Full Guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

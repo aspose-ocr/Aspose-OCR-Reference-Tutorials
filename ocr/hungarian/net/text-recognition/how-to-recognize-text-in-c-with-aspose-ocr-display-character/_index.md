@@ -25,10 +25,6 @@ title: Hogyan ismerjünk fel szöveget C#-ban az Aspose OCR-rel – Karakterszá
 url: /hu/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismerjünk fel szöveget C#‑ban az Aspose OCR‑rel – Teljes útmutató
 
 Gondolkodtál már azon, hogy **hogyan ismerjünk fel szöveget** egy fényképről anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor beolvasott nyugtákról, személyi igazolványokról vagy képernyőképekről kell karakterláncokat kinyerni, és nem tudják, melyik API‑t válasszák, vagy hogyan maradhatnak az értékelési korlátokon belül.  
@@ -193,8 +189,3 @@ Természetesen. Csak tartsd meg ugyanazt az `ocrEngine` példányt, és hívj `R
 Készen állsz a következő lépésre? Próbáld meg PDF‑eket betáplálni (először minden oldalt konvertálj képpé), kísérletezz más nyelvekkel, vagy integráld ezt a kódrészletet egy ASP.NET Core API‑ba, amely JSON válaszokat ad. A lehetőségek végtelenek – csak figyeld az értékelési kvótát.
 
 Boldog kódolást, és legyen az OCR‑od mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

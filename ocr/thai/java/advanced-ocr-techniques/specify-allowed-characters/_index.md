@@ -57,10 +57,6 @@ url: /th/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR – แยกข้อความจากรูปภาพด้วย Aspose.OCR
 
 ในแอปพลิเคชัน Java สมัยใหม่, **how to use OCR** เป็นคำถามที่พบบ่อย, โดยเฉพาะเมื่อคุณต้องแปลงใบแจ้งหนี้, ใบเสร็จ, หรือแบบฟอร์มที่พิมพ์สแกนเป็นข้อความที่สามารถค้นหาได้. บทแนะนำนี้จะพาคุณผ่านตัวอย่าง **Aspose.OCR for Java** อย่างครบถ้วน: การแยกข้อความจากรูปภาพ, การจำกัดผลลัพธ์ให้เป็นชุดอักขระที่กำหนด, และการใช้ไลเซนส์ชั่วคราวเพื่อการประเมินอย่างรวดเร็ว.
@@ -187,14 +183,8 @@ A: ไลบรารียังรองรับการจดจำบล�
 **ทดสอบด้วย:** Aspose.OCR for Java 24.11  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีตั้งค่าไลเซนส์และตรวจสอบไลเซนส์ Aspose.OCR ใน Java](/ocr/java/ocr-basics/set-license/)
 - [แปลงรูปภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [ตัวอย่าง Aspose OCR Java – การจดจำบรรทัดในรูปภาพ](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

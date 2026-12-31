@@ -34,10 +34,6 @@ title: 如何在 C# 中使用 OCR 提取西里尔文字
 url: /zh/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 OCR 提取西里尔文文本
 
 如果您需要在 C# 中 **使用 OCR** 来从扫描文档中提取西里尔文文本，本指南将为您展示一个完整、可直接运行的解决方案。您还将学习如何 **预处理图像以进行 OCR**，以及在文本识别后如何 **将图像转换为 PDF** 或 **将图像转换为 HTML**。
@@ -174,8 +170,3 @@ class Program
 - [如何使用 AspOCR：针对 .NET 的图像 OCR 过滤器预处理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [如何在 C# 中提取 OCR 文本 – 完整分步指南](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [如何在图像识别中使用 Aspose OCR 获取 JSON 结果](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

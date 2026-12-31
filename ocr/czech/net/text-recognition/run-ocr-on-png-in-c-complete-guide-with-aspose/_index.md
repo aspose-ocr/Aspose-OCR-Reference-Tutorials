@@ -23,10 +23,6 @@ title: Spusťte OCR na PNG v C# – Kompletní průvodce s Aspose
 url: /cs/net/text-recognition/run-ocr-on-png-in-c-complete-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na PNG v C# – Kompletní průvodce s Aspose
 
 Už jste někdy potřebovali **spustit OCR na PNG** soubory, ale nebyli jste si jisti, kde začít? Nejste v tom sami — vývojáři se neustále ptají, *jak extrahovat text* z vysoce rozlišených snímků obrazovky, účtenek nebo naskenovaných diagramů. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které vám umožní **spustit OCR na PNG** pomocí knihovny Aspose.OCR, vše v čistém C#.
@@ -233,8 +229,6 @@ Ano — `ocrEngine.RecognizeWithDetails()` vrací kolekci objektů `OcrResult`
 
 <img src="https://example.com/ocr-output.png" alt="Příklad výstupu OCR na PNG zobrazující extrahovaný text faktury">
 
-*Alt text obsahuje primární klíčové slovo, splňující SEO požadavky.*
-
 ## Závěr
 
 Nyní máte robustní workflow **spustit OCR na PNG**, který funguje ihned po instalaci s Aspose.OCR. Dodržením tohoto **OCR tutorial C#** můžete **jak extrahovat text**, **číst text PNG** a **rozpoznat text PNG** během několika řádků kódu. GPU podpora enginu, načítání jazyků a jednoduché API z něj dělají ideální řešení pro každého .NET vývojáře, který potřebuje převést obrázky na prohledávatelný text.
@@ -242,8 +236,3 @@ Nyní máte robustní workflow **spustit OCR na PNG**, který funguje ihned po i
 Co dál? Zkuste vyměnit `LanguageModel.English` za jiný jazyk, experimentujte s `PreprocessOptions` pro špinavé skeny nebo integrujte výsledek do full‑textového vyhledávacího indexu. Možnosti jsou neomezené a kód, který jste právě napsali, je znovupoužitelným základem pro všechny tyto projekty.
 
 Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose pro podrobnější možnosti konfigurace. Šťastné kódování a užívejte si převod těchto neústupných PNG na editovatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

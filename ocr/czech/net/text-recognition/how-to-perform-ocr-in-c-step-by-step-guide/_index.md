@@ -24,10 +24,6 @@ title: Jak provést OCR v C# – krok za krokem průvodce
 url: /cs/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět OCR v C# – Kompletní programovací tutoriál
 
 Už jste se někdy zamysleli **jak provádět OCR** na obrázku, který jste právě pořízili telefonem? Možná potřebujete získat text pouličního značení z JPEG pro navigační aplikaci, nebo máte šarži naskenovaných smluv a chtěli byste je převést na prohledávatelný text. Stručně řečeno, chcete *extrahovat text z obrázku* bez odesílání čehokoliv do cloudu.
@@ -246,8 +242,3 @@ V tomto průvodci jsme pokryli **jak provádět OCR** pomocí Aspose.OCR, od ins
 Neváhejte upravit nastavení jazyka, dávkově zpracovávat složky nebo připojit výstup k webovému API. OCR je stavební blok; skutečná síla přichází, když jej zapojíte do větších pracovních toků.
 
 Šťastné programování a ať jsou vaše obrázky vždy krystalicky čisté!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

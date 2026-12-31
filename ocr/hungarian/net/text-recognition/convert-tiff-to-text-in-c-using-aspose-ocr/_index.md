@@ -22,10 +22,6 @@ title: TIFF konvertálása szöveggé C#-ban az Aspose OCR használatával
 url: /hu/net/text-recognition/convert-tiff-to-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF konvertálása szöveggé C#-ban az Aspose OCR használatával
 
 Szükséged van **TIFF szöveggé konvertálására** C#-ban? Nem vagy egyedül — számos fejlesztő küzd a többoldalas TIFF fájlok olvasható karakterláncokká alakításával. A jó hír, hogy az Aspose OCR C# szinte fájdalommentessé teszi a feladatot, és **az OCR szöveget** megjelenítheted a konzolon vagy átadhatod egy másik rendszernek néhány másodperc alatt.
@@ -218,8 +214,3 @@ Mindezek a kiterjesztések ugyanarra az alapmintára épülnek, amelyet most bem
 Lépésről‑lépésre végigvezettünk egy komplett C# megoldáson, amely **TIFF‑et szöveggé konvertál** az Aspose OCR C#‑val. A kód létrehozza az `OcrEngine`‑t, opcionálisan betölti a licencet, beolvassa a többoldalas TIFF‑et, futtatja az OCR‑t, és **oldalanként megjeleníti az OCR szöveget**. A mellékelt teljes példával bármely .NET projektbe beillesztheted, és azonnal elkezdheted a szövegkinyerést.
 
 Kérdésed van a teljesítményről, a nyelvi támogatásról vagy az Aspose termékek integrációjáról? Írj egy megjegyzést alább — boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

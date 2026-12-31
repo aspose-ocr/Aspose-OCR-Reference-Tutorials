@@ -24,10 +24,6 @@ title: Comment redresser une image en C# – Guide complet de prétraitement OCR
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image en C# – Guide complet de pré‑traitement OCR
 
 Vous êtes‑vous déjà demandé **how to deskew image** les fichiers avant de les envoyer à un moteur OCR ? Vous n'êtes pas le seul. Les documents numérisés sont souvent de travers, bruyants ou à faible contraste, ce qui perturbe toute tentative de reconnaissance de texte.  
@@ -240,8 +236,3 @@ Nous avons couvert **how to deskew image** avec Aspose.OCR, démontré un pipeli
 Prochaines étapes ? Essayez d’expérimenter avec différentes intensités de filtres, ajoutez un `BinarizationFilter` pour une sortie noir‑et‑blanc pure, ou alimentez l’image nettoyée dans un pipeline NLP en aval. Le même schéma fonctionne pour les reçus, passeports et documents historiques.  
 
 Vous avez d’autres questions sur **how to use OCR** dans d’autres langages ou frameworks ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

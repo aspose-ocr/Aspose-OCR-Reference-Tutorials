@@ -24,10 +24,6 @@ title: Aspose OCR के साथ चित्र से टेक्स्ट 
 url: /hi/net/text-recognition/recognize-text-from-picture-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चित्र से टेक्स्ट पहचानें – पूर्ण C# Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी चित्र से टेक्स्ट पहचानने की जरूरत पड़ी है लेकिन नहीं पता था कि कौन सी लाइब्रेरी वास्तव में भारी काम करेगी? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया के ऐप्स—जैसे इनवॉइस स्कैनर, रसीद रीडर, या बहुभाषी साइन‑अनुवाद उपकरण—में JPEG या PNG से अक्षर निकालने की क्षमता बिल्कुल आवश्यक है।  
@@ -219,8 +215,3 @@ Console.WriteLine("Annotated image saved as hindi_sample_annotated.png");
 > **Next steps** – `OcrLanguage.Hindi` को `OcrLanguage.Multilingual` से बदलने का प्रयास करें ताकि मिश्रित‑स्क्रिप्ट दस्तावेज़ों को संभाल सकें, या मेथड को ASP.NET Core API में इंटीग्रेट करें ताकि उपयोगकर्ता तुरंत चित्र अपलोड कर सकें। आप `OcrResult` मेटाडेटा का उपयोग करके सर्चेबल PDFs बना सकते हैं या टेक्स्ट को ट्रांसलेशन सर्विस में फीड कर सकते हैं।
 
 यदि आपको कोई अजीब समस्या आती है, तो नीचे टिप्पणी छोड़ें या Aspose OCR फ़ोरम देखें। कोडिंग का आनंद लें, और आपकी इमेज हमेशा स्पष्ट रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

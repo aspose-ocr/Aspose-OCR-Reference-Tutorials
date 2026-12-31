@@ -20,10 +20,6 @@ title: 使用 Python 异步 OCR 从图像提取文本 – 完整指南
 url: /zh/python-java/general/extract-text-from-image-with-python-async-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 异步 OCR 从图像提取文本 – 完整指南
 
 需要 **快速从图像中提取文本** 吗？使用 Python 的异步 OCR，只需几行代码即可实现。无论你面对的是巨大的 .tif 扫描文件，还是少量 JPEG，本教程都会教你如何将 tif 转换为文本、加载图像进行 OCR，最终在不阻塞事件循环的情况下识别图像中的文字。
@@ -244,8 +240,3 @@ Aspose 支持超过 60 种语言，具体标识请查阅文档。
 现在，你已经拥有一套利用 Python `asyncio` 与 Aspose OCR Cloud 异步 API 的 **从图像提取文本** 解决方案。通过上述步骤，你可以 **将 tif 转换为文本**、**加载图像进行 OCR**，以及 **异步识别图像文本**，实现非阻塞操作——无论是命令行工具还是高并发 Web 服务都适用。
 
 接下来可以尝试批量处理文件夹中的扫描件，实验语言设置，或将 OCR 输出管道化到下游的 NLP 流程中。前路无限广阔。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

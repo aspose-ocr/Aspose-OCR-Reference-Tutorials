@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: 'Cómo corregir errores de OCR usando Aspose OCR AI en Python: modelo
   int8 rápido y corrección precisa con Qwen2.5 explicada para desarrolladores.'
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Cómo corregir errores de OCR con Aspose OCR AI en Python – Guía paso 
 url: /es/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo corregir errores de OCR con Aspose OCR AI en Python
 
 ¿Alguna vez te has preguntado **cómo corregir OCR** sin pasar horas editando a mano? No estás solo. En mi experiencia, la mayoría de los desarrolladores se topan con el mismo obstáculo: el motor OCR genera texto lleno de errores tipográficos, y la lógica posterior se detiene.  
@@ -34,8 +30,6 @@ url: /es/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-s
 En este tutorial recorreremos una solución completa y ejecutable que muestra **cómo corregir OCR** usando el SDK Aspose OCR AI para Python. Comenzaremos con un modelo **int8 quantization** ligero para correcciones rápidas y de bajo consumo de memoria, y luego pasaremos a un modelo más potente **Qwen2.5** para párrafos largos y ruidosos. En el camino cubriremos **postprocesamiento OCR**, consejos para acelerar con GPU y trampas comunes que podrías encontrar.
 
 > **Consejo profesional:** Si solo necesitas limpiar unas pocas palabras, el modelo rápido normalmente te ahorra tiempo y memoria de GPU. Reserva el modelo pesado para procesamiento masivo.
-
-![Workflow diagram illustrating how to correct OCR using Aspose OCR AI models](https://example.com/ocr-correction-workflow.png "Diagram showing how to correct OCR using Aspose AI models")
 
 ## Qué aprenderás
 
@@ -248,8 +242,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

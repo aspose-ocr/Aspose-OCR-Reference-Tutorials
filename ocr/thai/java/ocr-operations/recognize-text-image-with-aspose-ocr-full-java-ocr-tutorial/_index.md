@@ -23,10 +23,6 @@ title: ตัวอย่าง OCR ด้วย Java – แยกข้อค�
 url: /th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # java ocr example – การจดจำข้อความจากรูปภาพ – คำแนะนำเต็มรูปแบบ Aspose OCR Java
 
 หากคุณกำลังมองหา **java ocr example** ที่ช่วยให้คุณ **extract text from image** ได้อย่างรวดเร็วและเชื่อถือได้ คุณมาถูกที่แล้ว ในหลายโครงการจริง ๆ อุปสรรคใหญ่ที่สุดไม่ได้อยู่ที่เอนจิน OCR แต่เป็นการตั้งค่าที่ถูกต้อง—โดยเฉพาะเมื่อคุณต้องการการเร่งความเร็วด้วย GPU และความแม่นยำสูง คำแนะนำนี้จะพาคุณผ่านโปรแกรม Java ที่ทำงานได้เต็มรูปแบบ ซึ่งแสดง **how to preprocess OCR**, ใช้ประโยชน์จาก fluent builder ของ Aspose OCR และแม้แต่บอกวิธีสร้าง **searchable PDF with OCR** ในภายหลัง
@@ -56,8 +52,6 @@ url: /th/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-
 - **ภาพตัวอย่างความละเอียดสูง** (`sample-highres.png`) วางไว้ในโฟลเดอร์ที่คุณอ้างอิงได้ เช่น `C:/ocr-demo/`.
 
 แค่นั้นเอง—ไม่มีไบนารีเนทีฟเพิ่มเติมหรือไฟล์การกำหนดค่าที่ซับซ้อน
-
-![แผนภาพแสดงกระบวนการ OCR สำหรับการจดจำข้อความจากรูปภาพโดยใช้ Aspose OCR Java](https://example.com/ocr-pipeline.png "จดจำข้อความจากรูปภาพโดยใช้ Aspose OCR Java")
 
 *ข้อความแทนภาพ: recognize text image using Aspose OCR Java*
 
@@ -204,8 +198,3 @@ A: enum `PreprocessFilter` มีตัวเลือกเช่น `GaussianB
 **อัปเดตล่าสุด:** 2026-02-27  
 **ทดสอบด้วย:** Aspose.OCR 23.10 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

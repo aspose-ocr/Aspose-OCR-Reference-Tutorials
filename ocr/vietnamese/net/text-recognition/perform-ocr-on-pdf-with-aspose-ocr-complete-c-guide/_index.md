@@ -52,10 +52,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -66,10 +65,6 @@ tags:
 title: Thực hiện OCR trên PDF với Aspose.OCR – Hướng dẫn C# đầy đủ
 url: /vi/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Thực hiện OCR trên PDF với Aspose.OCR – Hướng dẫn C# đầy đủ
 
@@ -168,8 +163,6 @@ Console.WriteLine("Searchable PDF created.");
 Thuộc tính `Binary` chứa các byte PDF thô. Bạn cũng có thể stream chúng trực tiếp tới phản hồi web nếu đang xây dựng một API.
 
 ---
-
-![Sơ đồ mô tả luồng chuyển đổi OCR để tạo PDF có thể tìm kiếm](https://example.com/ocr-flow.png "Sơ đồ luồng thực hiện OCR trên PDF")
 
 *Văn bản thay thế hình ảnh: Sơ đồ luồng thực hiện OCR trên PDF mô tả cách một PDF đã quét được chuyển thành PDF có thể tìm kiếm.*
 
@@ -297,8 +290,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Wyodrębnij tabelę z obrazu za pomocą Pythona OCR. Dowiedz się, jak wyodrębnić
   tabelę, przekonwertować obraz na TSV i opanuj techniki OCR tabeli w Pythonie.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -45,10 +45,6 @@ tags:
 title: Wyodrębnij tabelę z obrazu – konwertuj obraz na TSV w Pythonie
 url: /pl/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wyodrębnij tabelę z obrazu – Konwertuj obraz do TSV w Pythonie
 
@@ -260,7 +256,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## Co warto nauczyć się dalej?
 
@@ -269,8 +265,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnij tekst z obrazu za pomocą Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak wyodrębnić tabelę z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

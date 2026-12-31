@@ -24,10 +24,6 @@ title: 'Jak używać Aspose: rozpoznawanie odręcznego tekstu z obrazów'
 url: /pl/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose: Rozpoznawanie odręcznego tekstu ze zdjęć
 
 Czy kiedykolwiek potrzebowałeś **odczytać odręczne notatki**, które znajdują się na zdjęciu, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — programiści nieustannie zmagają się z przekształcaniem rozmytego szkicu ze spotkania w przeszukiwalny tekst. Dobra wiadomość? **Jak używać Aspose** do tego zadania jest dość prosta, szczególnie z biblioteką Aspose OCR dla Pythona.
@@ -38,7 +34,7 @@ W tym samouczku przeprowadzimy Cię przez konwersję obrazu odręcznego na czyst
 
 - Python 3.8 lub nowszy (kod używa f‑strings, więc starsze wersje nie wystarczą)
 - Aktywna licencja Aspose OCR lub tymczasowy klucz ewaluacyjny (pakiet Handwritten jest oddzielnym dodatkiem)
-- Pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr`
+- Pakiet `aspose-ocr` zainstalowany poleceniem `pip install aspose-ocr-python-net`
 - Przykładowy obraz (`meeting.jpg`) zawierający wyraźne odręczne notatki
 
 Jeśli którykolwiek z tych elementów jest Ci nieznany, nie panikuj — instalacja pakietu i uzyskanie klucza próbnego zajmuje tylko chwilę.
@@ -51,7 +47,7 @@ Najpierw pobierzmy bibliotekę na nasz system i zaimportujmy niezbędne klasy.
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -180,8 +176,3 @@ Gotowy na kolejne wyzwanie? Spróbuj wprowadzić wynik OCR do przeszukiwalnej ba
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

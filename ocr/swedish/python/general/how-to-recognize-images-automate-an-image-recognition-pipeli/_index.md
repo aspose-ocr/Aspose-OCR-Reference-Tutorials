@@ -22,10 +22,6 @@ title: Hur man känner igen bilder – Automatisera en bildigenkänningspipeline
 url: /sv/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man känner igen bilder – Automatisera en bildigenkänningspipeline
 
 Har du någonsin undrat **hur man känner igen bilder** utan att skriva tusen rader kod? Du är inte ensam—många utvecklare stöter på samma hinder när de för första gången måste bearbeta dussintals eller hundratals bilder. Den goda nyheten? Med några enkla steg kan du sätta upp en komplett bildigenkänningspipeline som batchar, kör och rensar upp allt automatiskt.
@@ -238,8 +234,3 @@ Vill du gå vidare? Prova dessa nästa steg:
 - Koppla CSV‑skrivaren till en molnlagrings‑bucket för att **automate image recognition** över distribuerade arbetare.  
 
 Känn dig fri att experimentera, bryta saker och sedan fixa dem—det är så du verkligen behärskar bildigenkänningspipelines. Om du stöter på problem eller har idéer för förbättringar, lämna en kommentar nedan. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

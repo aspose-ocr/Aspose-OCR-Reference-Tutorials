@@ -44,10 +44,6 @@ title: 使用 Aspose 在 Python 中进行结构化文本 OCR – 完整指南
 url: /zh/python/general/structured-text-ocr-in-python-with-aspose-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python 中的结构化文本 OCR – 完整指南
 
 是否曾想过在不花费数小时调参的情况下 **结构化文本 OCR** 手写笔记？你并不孤单。许多开发者在尝试 **加载图像 OCR** 并保持原始布局时会卡住。好消息是，Aspose OCR for Python 让这变得轻而易举，而且你甚至可以在干净的 **OCR 后处理** 步骤中加入 AI 驱动的拼写检查。
@@ -249,16 +245,9 @@ for ent in doc.ents:
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

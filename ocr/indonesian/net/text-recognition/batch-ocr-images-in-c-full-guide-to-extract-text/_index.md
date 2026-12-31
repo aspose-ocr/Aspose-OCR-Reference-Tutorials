@@ -25,10 +25,6 @@ title: Pemrosesan OCR Gambar secara Batch di C# – Panduan Lengkap untuk Mengek
 url: /id/net/text-recognition/batch-ocr-images-in-c-full-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batch OCR Images di C# – Panduan Lengkap untuk Mengekstrak Teks
 
 Pernah butuh **batch OCR images** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika pertama kali mencoba **extract text from images** secara massal. Kabar baiknya, dengan beberapa baris C# dan Aspose.OCR Anda dapat mengubah folder penuh gambar menjadi file `.txt` yang rapi dalam sekejap.
@@ -151,7 +147,7 @@ Anda kini dapat memasukkan file-file ini ke dalam indeks pencarian, menjalankan 
 **Q: Apakah ini bekerja di Linux?**  
 A: Tentu saja. Aspose.OCR bersifat lintas‑platform, dan API `System.IO` yang digunakan di sini bersifat OS‑agnostik. Cukup sesuaikan jalur folder (`/home/user/images`).
 
-**Q: Bagaimana jika saya perlu **read files from directory** secara rekursif?**  
+**Q: Bagaimana jika saya perlu read files from directory secara rekursif?**  
 A: Ubah `SearchOption.TopDirectoryOnly` menjadi `SearchOption.AllDirectories`. Perhatikan masalah izin pada folder yang lebih dalam.
 
 **Q: Seberapa akurat OCR?**  
@@ -166,8 +162,3 @@ Langkah selanjutnya? Coba tambahkan UI sederhana dengan WinForms atau WPF, integ
 Selamat coding, semoga batch OCR Anda bebas error!  
 
 ![Diagram of batch OCR images process](batch-ocr-images-diagram.png "Batch OCR images workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

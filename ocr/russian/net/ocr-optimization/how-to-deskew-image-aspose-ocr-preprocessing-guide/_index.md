@@ -24,10 +24,6 @@ title: Как выпрямить изображение – руководств
 url: /ru/net/ocr-optimization/how-to-deskew-image-aspose-ocr-preprocessing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как исправить наклон изображения – Полное руководство по Aspose OCR
 
 Когда‑нибудь задавались вопросом **как исправить наклон изображения** перед передачей его в OCR‑движок? Вы не одиноки. Кривой скан или фотография, сделанная под углом, могут испортить распознавание текста, оставив вас с искажённым выводом.  
@@ -218,8 +214,3 @@ class PreprocessDemo
 Есть вопросы или странный кейс? Оставляйте комментарий, будем разбираться вместе. Приятного кодинга!  
 
 ![пример исправления наклона изображения](deskew-example.png "пример исправления наклона изображения")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

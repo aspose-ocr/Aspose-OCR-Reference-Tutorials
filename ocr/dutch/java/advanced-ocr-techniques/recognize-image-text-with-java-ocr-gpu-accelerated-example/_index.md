@@ -22,10 +22,6 @@ title: herken afbeeldingstekst met Java OCR – GPU‑versneld voorbeeld
 url: /nl/java/advanced-ocr-techniques/recognize-image-text-with-java-ocr-gpu-accelerated-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # herken afbeeldingstekst met Java OCR – GPU‑Versnelde Voorbeeld
 
 Heb je ooit **afbeeldingstekst moeten herkennen** uit een enorme PNG en vond je dat de CPU‑versie traag was? Je bent niet de enige. In veel real‑world pipelines—denk aan factuurscanning of archivering van historische documenten—kan de afbeeldingsgrootte enorm worden, en de standaard OCR‑engine kan het simpelweg niet bijhouden.  
@@ -230,8 +226,3 @@ Je beschikt nu over een beknopt, end‑to‑end **java ocr voorbeeld** dat **afb
 Klaar voor de volgende stap? Probeer een map met gescande bonnen door dezelfde pipeline te voeren, of experimenteer met Aspose’s `TextRegion`‑API om de oorspronkelijke lay‑out intact te houden. En als je ergens vastloopt, zijn de Aspose‑forums en Javadoc uitstekende bronnen—onthoud gewoon de basisprincipes die we hier hebben behandeld.
 
 Happy coding, en moge je OCR bliksem‑snel zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

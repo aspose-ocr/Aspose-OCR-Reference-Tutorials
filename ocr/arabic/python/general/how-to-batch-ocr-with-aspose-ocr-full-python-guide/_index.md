@@ -4,7 +4,7 @@ date: 2026-05-03
 description: كيفية معالجة مجموعة من الصور باستخدام تقنية OCR من Aspose وتدقيق إملائي
   بالذكاء الاصطناعي. تعلّم استخراج النص من الصور، تطبيق التدقيق الإملائي، الاستفادة
   من موارد الذكاء الاصطناعي المجانية وتصحيح أخطاء OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: كيفية تنفيذ OCR دفعيًا باستخدام Aspose OCR – دليل بايثون الكامل
 url: /ar/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية تنفيذ OCR دفعيًا باستخدام Aspose OCR – دليل Python كامل
 
@@ -208,8 +204,3 @@ ai_processor.free_resources()
 ليس من الضروري أن تكون معالجة OCR دفعيًا مهمة شاقة. من خلال الاستفادة من Aspose OCR مع نموذج AI خفيف الوزن، تحصل على **حل شامل** يـ **يستخرج النص من الصور**، **يطبق التدقيق الإملائي**، **يصّح أخطاء OCR**، و**يحرّر موارد AI** بنظافة. جرّب السكريبت على مجلد اختبار، اضبط عدد طبقات GPU ليتناسب مع عتادك، وستحصل على خط أنابيب جاهز للإنتاج في دقائق.
 
 هل لديك أسئلة حول تعديل النموذج، معالجة ملفات PDF، أو دمجه في خدمة ويب؟ اترك تعليقًا أدناه أو راسلني على GitHub. برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

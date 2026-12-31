@@ -33,10 +33,6 @@ title: Aspose AI로 OCR 모델 경로 구성 – 완전 가이드
 url: /ko/python/general/configure-ocr-model-path-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI로 OCR Model Path 구성하기 – 완전 가이드
 
 Ever needed to **configure OCR model path** but weren’t sure where to start? You’re not alone. In many projects the model location is a hidden source of bugs, especially when you want automatic downloading and custom post‑processing. This tutorial shows you, step by step, how to set the model directory, enable on‑demand download, and plug in a spell‑checker‑style post processor using the **Aspose AI OCR** helper.
@@ -46,7 +42,7 @@ Ever needed to **configure OCR model path** but weren’t sure where to start? Y
 ## 필요한 사항
 
 - Python 3.8+ (코드는 3.9, 3.10 및 최신 버전에서도 동작합니다)
-- `aspose-ocr` 패키지를 `pip install aspose-ocr` 로 설치
+- `aspose-ocr` 패키지를 `pip install aspose-ocr-python-net` 로 설치
 - 모델 파일을 캐시할 폴더 (예: `./models`)
 - 선택 사항: 원시 결과 객체를 생성할 수 있는 OCR 엔진 인스턴스 (`ocr`)
 - Python에서 함수와 딕셔너리에 대한 기본적인 이해
@@ -54,12 +50,10 @@ Ever needed to **configure OCR model path** but weren’t sure where to start? Y
 위 항목 중 익숙하지 않은 것이 있다면, 먼저 패키지를 설치하세요—간단히 실행하면 됩니다:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 이제 시작해봅시다.
-
-![OCR 모델 경로 구성 및 post‑processor 등록을 보여주는 Python 코드 스니펫](https://example.com/placeholder-image.png){.align-center width=600 alt="Aspose AI OCR을 사용한 Python에서 OCR 모델 경로 구성"}
 
 ## 단계 1: Aspose AI OCR 헬퍼 가져오기 – 준비 단계
 
@@ -202,8 +196,3 @@ ai.free_resources()
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose.OCR을 사용해 이미지에서 텍스트 추출 – 허용 문자 지정](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
 - [Aspose.OCR for Java를 사용해 URL에서 이미지 텍스트 추출 방법](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

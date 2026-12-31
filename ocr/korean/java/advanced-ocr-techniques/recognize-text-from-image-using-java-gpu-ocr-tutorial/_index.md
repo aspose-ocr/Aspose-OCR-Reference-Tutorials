@@ -47,10 +47,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Java를 사용한 이미지 텍스트 인식 – GPU OCR 튜토리얼
 url: /ko/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java를 사용한 이미지 텍스트 인식 – GPU OCR 튜토리얼
 
@@ -242,7 +237,7 @@ OCR 엔진이 GPU를 찾지 못하면 콘솔에 경고가 표시되지만, 프�
 
 ## 자주 묻는 질문  
 
-**Q: 이 방법을 사용해 여러 페이지를 포함한 **extract text from tiff** 파일을 처리할 수 있나요?**  
+**Q: 이 방법을 사용해 여러 페이지를 포함한 extract text from tiff 파일을 처리할 수 있나요?**  
 A: 가능합니다. 루프 안에서 `new OcrImage("file.tif", pageIndex)`로 각 페이지를 로드한 뒤 결과를 연결하면 됩니다.
 
 **Q: GPU가 없으면 어떻게 하나요?**  
@@ -265,8 +260,3 @@ A: Aspose OCR은 깨끗한 300 DPI 스캔에서 95 % 이상의 정확도를 
 - [텍스트 이미지 추출 – Aspose.OCR for Java 기본 OCR](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR 감지 영역 모드로 Java 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

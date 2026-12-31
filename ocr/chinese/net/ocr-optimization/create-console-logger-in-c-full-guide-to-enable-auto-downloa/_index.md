@@ -58,10 +58,6 @@ title: 在 C# 中创建控制台日志记录器 – 完整指南：启用自动�
 url: /zh/net/ocr-optimization/create-console-logger-in-c-full-guide-to-enable-auto-downloa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建控制台日志记录器 – 完整指南：启用自动下载并纠正 OCR 文本
 
 是否曾想过在 .NET 控制台应用中 **创建控制台日志记录器**，同时让 Aspose AI 引擎自动下载其模型？如果你正为不稳定的 OCR 输出而苦恼，你并不孤单。在本教程中，我们将搭建一个简单的日志记录器，开启 **enable auto download** 以自动获取 AI 模型，最后使用 Aspose 的拼写检查后处理器 **correct OCR text**。完成后，你将拥有一个可直接运行的示例，三项功能一步到位，无需额外神秘步骤。
@@ -343,16 +339,9 @@ This is a test
 
 1. **批量处理**
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关 API 功能并探索替代实现方式：
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrahera text från bilder – OCR-inställningar med Aspose.OCR](/ocr/swedish/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

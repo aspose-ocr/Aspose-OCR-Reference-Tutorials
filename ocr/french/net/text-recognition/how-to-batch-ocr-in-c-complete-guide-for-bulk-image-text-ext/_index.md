@@ -26,10 +26,6 @@ title: Comment réaliser une OCR par lots en C# – Guide complet pour l'extract
 url: /fr/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR par lots – Un tutoriel complet en C#
 
 Vous vous êtes déjà demandé **comment faire de l'OCR par lots** sur un dossier complet d'images sans écrire une routine séparée pour chaque fichier ? Vous n'êtes pas le seul. Dans de nombreux projets réels—pensez au traitement de factures, à l'archivage de livres numérisés ou à la numérisation massive de reçus—les développeurs ont besoin d'une méthode rapide et fiable pour extraire du texte de dizaines voire de milliers d'images.  
@@ -44,8 +40,6 @@ Dans ce guide, nous parcourrons un exemple complet, prêt à l’emploi, qui mon
 - Gérer les cas limites courants comme les types de fichiers non pris en charge, les dossiers vides et les caractères Unicode.  
 
 **Prérequis** – Vous avez besoin de .NET 6+ (ou .NET Framework 4.7.2+), Visual Studio 2022 ou tout IDE de votre choix, et d’une licence valide Aspose.OCR (l’essai gratuit suffit pour les démonstrations). Aucune autre bibliothèque tierce n’est requise.
-
-![diagramme de l'OCR par lots](https://example.com/ocr-flow.png "diagramme du flux d'OCR par lots")
 
 ## Étape 1 : Installer Aspose.OCR et créer un nouveau projet console
 
@@ -310,8 +304,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Conclusion
 
 Vous disposez maintenant d’une **solution complète, prête pour la production, pour faire de l'OCR par lots** en C#. Le tutoriel a couvert tout, de l’installation d’Aspose.OCR, à l’initialisation du moteur, le traitement d’un dossier entier, jusqu’à l’export d’un résumé CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

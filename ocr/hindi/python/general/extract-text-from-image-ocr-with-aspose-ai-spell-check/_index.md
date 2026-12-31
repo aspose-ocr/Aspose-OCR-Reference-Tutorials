@@ -25,10 +25,6 @@ title: छवि से पाठ निकालें – Aspose AI स्प�
 url: /hi/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # छवि से टेक्स्ट निकालें – Complete OCR & Spell‑Check Guide
 
 क्या आपको कभी **छवि से टेक्स्ट निकालें** की जरूरत पड़ी है लेकिन आप सुनिश्चित नहीं थे कि कौन सी लाइब्रेरी आपको गति और सटीकता दोनों देगी? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे इनवॉइस प्रोसेसिंग, रसीद डिजिटाइज़ेशन, या अनुबंध स्कैनिंग—एक तस्वीर से साफ़, खोजने योग्य टेक्स्ट प्राप्त करना पहला बाधा है।
@@ -40,7 +36,7 @@ url: /hi/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ## आपको क्या चाहिए
 
 - Python 3.9 या नया (कोड टाइप हिंट्स का उपयोग करता है लेकिन पहले के 3.x संस्करणों पर भी काम करता है)
-- `aspose-ocr` और `aspose-ai` पैकेज (इंस्टॉल करने के लिए `pip install aspose-ocr aspose-ai`)
+- `aspose-ocr` और `aspose-ai` पैकेज (इंस्टॉल करने के लिए `pip install aspose-ocr-python-net aspose-ai`)
 - CUDA‑सक्षम GPU वैकल्पिक है; यदि नहीं मिला तो स्क्रिप्ट CPU पर फ़ॉल बैक हो जाएगी।
 - एक उदाहरण छवि, जैसे `sample_invoice.png`, को किसी फ़ोल्डर में रखें जिसे आप संदर्भित कर सकें।
 
@@ -203,8 +199,3 @@ if __name__ == "__main__":
 इस ट्यूटोरियल में हमने दिखाया कि कैसे Aspose OCR का उपयोग करके **छवि से टेक्स्ट निकालें**, एक छोटा AI मॉडल कॉन्फ़िगर करें, स्पेल‑चेक पोस्ट‑प्रोसेसर लागू करें, और सुरक्षित रूप से **GPU संसाधनों को रिलीज़ करें**। यह वर्कफ़्लो चित्र लोड करने से लेकर स्वयं को साफ़ करने तक सब कुछ कवर करता है, जिससे आपको **इनवॉइस से टेक्स्ट पहचानने** के परिदृश्यों के लिए एक विश्वसनीय पाइपलाइन मिलती है।
 
 अगला कदम? स्पेल‑चेक को एक कस्टम एंटिटी‑एक्सट्रैक्शन मॉडल से बदलने का प्रयास करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

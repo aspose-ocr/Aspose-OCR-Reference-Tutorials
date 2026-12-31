@@ -23,10 +23,6 @@ title: 청구서 이미지에서 OCR 실행 방법 – 완전한 단계별 가�
 url: /ko/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 청구서 이미지에서 OCR 수행하기 – 완전 단계별 가이드
 
 스캔한 청구서에서 **OCR을 실행**하고, 수시간 걸리는 정제 없이 깨끗하고 검색 가능한 텍스트를 얻는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 실제 프로젝트에서는 원시 OCR 결과에 “O”가 “0”으로, “l”이 “1”로 잘못 인식되거나 전체 단어가 뒤섞이는 경우가 흔합니다. 좋은 소식은? 몇 줄의 파이썬 코드만으로 **이미지에서 OCR 수행**은 물론, Hugging Face의 경량 모델을 이용해 자동으로 **OCR 오류를 교정**할 수 있다는 점입니다.
@@ -48,7 +44,7 @@ url: /ko/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-g
 필요한 라이브러리는 다음과 같이 설치합니다:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **팁:** GPU에서 LLM을 실행하려면 CUDA 지원 `torch`를 설치하세요 (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -261,8 +257,3 @@ model_cfg = AsposeAIModelConfig(
 코딩 즐겁게, OCR 결과가 언제나 선명하길 바랍니다! 
 
 ![청구서 이미지에서 OCR 수행 방법](ocr_invoice_example.png "청구서에서 OCR 수행 방법")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

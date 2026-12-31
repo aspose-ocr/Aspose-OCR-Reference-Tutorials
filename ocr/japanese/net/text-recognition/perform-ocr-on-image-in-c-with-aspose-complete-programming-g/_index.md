@@ -45,10 +45,6 @@ title: Aspose を使用した C# で画像の OCR を実行する – 完全プ�
 url: /ja/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像に OCR を実行する – 完全プログラミングガイド
 
 画像ファイルに **OCR を実行** したいけど、生のピクセルをテキストに変換する方法が分からない…という経験はありませんか？領収書のスキャン、パスポートからのデータ抽出、古い文書のデジタル化など、**画像に OCR を実行** できることは .NET 開発者にとって大きな変化をもたらします。
@@ -222,8 +218,6 @@ class JsonResultDemo
 
 以下の図は「画像ファイル → OCR エンジン → JSON 出力 → 保存」のデータフローを視覚化したものです。全体パイプラインの中で各ステップがどこに位置するかを把握しやすくなります。
 
-![画像に OCR を実行するワークフロー図](https://example.com/ocr-workflow.png "画像に OCR を実行する")
-
 *Alt text: Aspose OCR を使用して画像に OCR を実行し、JSON に変換してファイルに保存する流れを示す図。*
 
 ## サンプルの拡張
@@ -252,8 +246,3 @@ C# と Aspose OCR を用いて **画像に OCR を実行** し、エンジンを
 - [Aspose OCR で JSON 結果を取得する方法](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR for .NET で画像からテキストを抽出する方法](/ocr/english/net/text-recognition/get-recognition-result/)
 - [画像を URL から取得して OCR を実行する](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

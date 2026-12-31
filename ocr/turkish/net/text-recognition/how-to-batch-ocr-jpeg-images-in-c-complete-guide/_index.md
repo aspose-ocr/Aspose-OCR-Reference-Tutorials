@@ -25,10 +25,6 @@ title: C# ile JPEG Görüntüleri Toplu OCR – Tam Kılavuz
 url: /tr/net/text-recognition/how-to-batch-ocr-jpeg-images-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta JPEG Görüntülerini Toplu OCR İşlemi – Tam Kılavuz
 
 Her bir dosya için ayrı bir program yazmadan, resimlerle dolu bir klasörü **toplu OCR** yapmanın nasıl olduğunu hiç merak ettiniz mi? Bu rehberde, Aspose.OCR kullanarak JPEG dosyalarını **toplu OCR** yapmanın tam olarak nasıl yapılacağını göstereceğiz, böylece sadece birkaç satır kodla **jpg'den metin çıkarabilir** ve **jpg'yi txt'ye dönüştürebilirsiniz**.  
@@ -258,8 +254,3 @@ Daha ileri gitmeye hazırsanız, aşağıdaki adımları düşünün:
 Denemekten çekinmeyin—dili değiştirin, GPU'yu kapatın ya da metni bir veritabanına yönlendirin. Temel desen aynı kalır ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 Kodlamaktan keyif alın, ve OCR boru hatlarınız her daim hızlı ve doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

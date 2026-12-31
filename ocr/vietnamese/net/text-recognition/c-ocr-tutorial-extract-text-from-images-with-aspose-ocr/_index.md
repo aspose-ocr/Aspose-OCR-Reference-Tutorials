@@ -25,10 +25,6 @@ title: Hướng dẫn OCR C# – Trích xuất văn bản từ hình ảnh với
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-text-from-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản từ hình ảnh với Aspose OCR
 
 Bạn đã bao giờ cần một **c# ocr tutorial** thực sự hoạt động trên một tệp PNG thực tế chưa? Có thể bạn đang xây dựng một máy quét biên lai, một bộ xử lý biểu mẫu đa ngôn ngữ, hoặc chỉ đơn giản tò mò cách chuyển một bức ảnh chứa văn bản thành một chuỗi có thể tìm kiếm. Dù sao đi nữa, bạn đang ở đúng nơi.
@@ -220,10 +216,3 @@ Chúng ta vừa hoàn thành một **c# ocr tutorial** hướng dẫn bạn các
 Bước tiếp theo? Hãy thử đưa đầu ra OCR vào một chỉ mục tìm kiếm, chuyển nó tới dịch vụ dịch thuật, hoặc kết hợp với Azure Cognitive Services để có các pipeline dữ liệu phong phú hơn. Không gì là không thể khi bạn đã nắm vững các kiến thức cơ bản về chuyển đổi hình ảnh sang văn bản trong C#.
 
 Chúc lập trình vui vẻ, và đừng quên thử nghiệm với các chất lượng hình ảnh khác nhau — engine OCR của bạn sẽ cảm ơn bạn! 
-
-![hướng dẫn c# ocr – ví dụ kết quả OCR trên PNG đa script](placeholder-image.png "hướng dẫn c# ocr – ảnh chụp kết quả OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

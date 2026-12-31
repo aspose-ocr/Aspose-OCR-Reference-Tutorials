@@ -10,10 +10,6 @@ url: /tr/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Optimizasyonu
 
 ## Giriiş
@@ -132,8 +128,6 @@ Aspose.OCR for .NET ile C#’ta görüntü OCR ön işleme adımlarını adım a
 ### [Görüntüyü OCR ile İşleme: Kontrastı Artırma, Gürültüyü Kaldırma](./how-to-ocr-image-boost-contrast-remove-noise/)
 Aspose.OCR for .NET ile görüntünün kontrastını artırın ve gürültüyü temizleyerek OCR doğruluğunu yükseltin.
 
-
-
 ### [Görüntüyü Düzeltme ve Kontrastı Artırma ile Daha İyi OCR Doğruluğu](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 Görüntü eğriliğini giderin ve kontrastı yükseltin, OCR doğruluğunu artırın.
 ### [C#'ta Görüntüyü PDF'ye Dönüştürme – Tam OCR Rehberi](./convert-image-to-pdf-in-c-complete-ocr-guide/)
@@ -182,8 +176,6 @@ Aspose.OCR for .NET ile C#’ta görüntü OCR ön işleme adımlarını adım a
 ### [Görüntüyü OCR ile İşleme: Kontrastı Artırma, Gürültüyü Kaldırma](./how-to-ocr-image-boost-contrast-remove-noise/)
 Aspose.OCR for .NET ile görüntünün kontrastını artırın ve gürültüyü temizleyerek OCR doğruluğunu yükseltin.
 
-
-
 ### [Görüntüyü Düzeltme ve Kontrastı Artırma ile Daha İyi OCR Doğruluğu](./how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/)
 Görüntü eğriliğini giderin ve kontrastı yükseltin, OCR doğruluğunu artırın.
 ### [C#'ta Görüntüyü PDF'ye Dönüştürme – Tam OCR Rehberi](./convert-image-to-pdf-in-c-complete-ocr-guide/)
@@ -192,10 +184,3 @@ Aspose.OCR for .NET kullanarak C# ile görüntüyü PDF'ye dönüştürün ve OC
 
 ### [Aspose OCR ve AI ile yazım denetimi sonrası işlemciyi çalıştırma](./how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/)
 Aspose OCR ve AI kullanarak yazım denetimi sonrası işlemcisini nasıl çalıştıracağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

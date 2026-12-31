@@ -34,10 +34,6 @@ title: Proveďte OCR na obrázku a extrahujte text z obrázku pomocí Aspose
 url: /cs/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proveďte OCR na obrázku a extrahujte text z obrázku s Aspose
 
 Pokud potřebujete **perform OCR on image** soubory v Pythonu, tento průvodce vám ukáže kompletní end‑to‑end řešení. Pomocí Aspose OCR spolu s post‑procesorem Aspose AI můžete spolehlivě **extract text from image** soubory a vylepšit surový výstup OCR pomocí lehkého jazykového modelu.
@@ -64,7 +60,7 @@ Kroky fungují s libovolným rastrovým obrázkem (PNG, JPEG, BMP) a vyžadují 
 Install the SDK with:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Krok 1: Proveďte OCR na obrázku
@@ -240,16 +236,3 @@ Nyní víte, jak **perform OCR on image** soubory s Aspose OCR, poté **extrac
 * Spuštění OCR pro získání surového textu.
 * (Volitelně) konfiguraci lehkého modelu Hugging Face.
 * Přidání
-
-## Co byste se měli naučit dál?
-
-Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

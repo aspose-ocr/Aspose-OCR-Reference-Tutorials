@@ -22,10 +22,6 @@ title: Aspose와 함께 C#에서 OCR 언어 모델 다운로드 – 전체 가�
 url: /ko/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 언어 모델 다운로드 – 완전한 Aspose OCR 가이드
 
 실시간으로 **OCR 언어 모델** 파일을 다운로드해야 할 때가 있었지만 자동화 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 아라비아어, 힌디어, 러시아어 또는 다른 스크립트를 지원하려고 할 때, 리소스 팩을 직접 찾아야 하는 벽에 부딪히곤 합니다.  
@@ -42,8 +38,6 @@ url: /ko/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full
 - 각 언어 모델의 첫 다운로드를 위한 인터넷 연결  
 
 이 항목들을 모두 갖추었다면 “만약 내가 가지고 있지 않다면”이라는 부분을 건너뛰고 바로 시작할 수 있습니다.
-
-![OCR 언어 모델 다운로드 다이어그램](https://example.com/ocr-download-diagram.png "자동 OCR 언어 모델 다운로드 일러스트")
 
 ## Step 1 – NuGet을 통해 Aspose.OCR 설치
 
@@ -236,8 +230,3 @@ namespace AsposeOcrDemo
 - **Azure Blob Storage와 통합**: 여러 서버 간에 캐시된 모델을 공유합니다.  
 
 자유롭게 실험하고, 자체 오류 처리를 추가하거나 팀 전체를 위한 다운로드‑및‑캐시 로직을 추상화한 래퍼 라이브러리를 기여해 보세요. 즐거운 코딩 되시고 부드러운 OCR 경험을 만끽하시기 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

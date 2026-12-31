@@ -56,22 +56,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -81,10 +66,6 @@ tags:
 title: Увеличение контраста изображения в Java OCR – полное руководство по программированию
 url: /ru/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Увеличение контрастности изображения в Java OCR – Полное руководство по программированию
 
@@ -107,8 +88,6 @@ url: /ru/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 - Пример шумного JPEG/PNG, который вы хотите обработать OCR.
 
 Если всё это у вас есть, давайте начнём.
-
-![пример увеличения контрастности изображения Java OCR](https://example.com/ocr-contrast.png "увеличение контрастности")
 
 *Текст alt изображения: пример увеличения контрастности изображения Java OCR*
 
@@ -336,8 +315,3 @@ A: Чрезмерное повышение контраста может соз�
 
 **Q: Чем отличается подавление шума от резкости?**  
 A: Denoising сглаживает случайные пиксельные всплески, тогда как sharpening усиливает края. Выполняя их в таком порядке (den
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

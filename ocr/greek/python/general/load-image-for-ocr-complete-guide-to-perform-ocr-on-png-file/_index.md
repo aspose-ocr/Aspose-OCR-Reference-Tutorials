@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Φορτώστε εικόνα για OCR και εκτελέστε OCR σε PNG με έναν βήμα‑βήμα οδηγό
   Python χρησιμοποιώντας aocr. Μάθετε εντοπισμό σφαλμάτων, καταγραφή και βέλτιστες
   πρακτικές.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -44,10 +44,6 @@ tags:
 title: Φόρτωση εικόνας για OCR – Πλήρης οδηγός για την εκτέλεση OCR σε αρχεία PNG
 url: /el/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Φόρτωση Εικόνας για OCR – Πλήρης Οδηγός για Εκτέλεση OCR σε Αρχεία PNG
 
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

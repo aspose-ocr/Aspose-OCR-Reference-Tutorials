@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-22
 description: PythonのAI SDKを使用してキャッシュされたAIモデルを一覧表示する方法を学びます。モデルキャッシュディレクトリの取得手順や、ローカルのAIモデルを効率的に管理する方法が含まれます。
-draft: false
+draft: true
 keywords:
 - list cached ai models
 - retrieve model cache directory
@@ -56,10 +56,9 @@ schemas:
       remote registries you’d use `ai.list_remote()` (if your SDK version provides
       it).
     question: Can I list models from a remote cache?
-  - answer: 'Replace the import line with the actual package name, e.g., `import myai
+  - answer: Replace the import line with the actual package name, e.g., `import myai
       as ai`. All subsequent calls stay the same because the API contract is consistent
-      across implementations. --- ## Conclusion You now have a solid, production‑ready
-      method to **list cached AI models** using the **AI SDK Python** '
+      across implementations.
     question: What if the SDK name isn’t `ai`?
   type: FAQPage
 tags:
@@ -69,10 +68,6 @@ tags:
 title: PythonでキャッシュされたAIモデルの一覧 – 完全ガイド
 url: /ja/python/general/list-cached-ai-models-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでキャッシュされたAIモデルを一覧表示する – 完全ガイド
 
@@ -160,8 +155,6 @@ Windows では `C:\Users\you\AppData\Local\ai\models` のような表示にな�
 ---
 
 ## ビジュアルサマリー
-
-![キャッシュされたAIモデルを一覧表示し、名前を取得し、キャッシュディレクトリを特定するプロセスを示す図](https://example.com/images/list-cached-ai-models.png)
 
 *Alt text:* Python の AI SDK を使用して **キャッシュされたAIモデルを一覧表示** するプロセスを示す図
 
@@ -307,8 +300,3 @@ A: インポート行を実際のパッケージ名に置き換えてくださ�
 - [リストを使用した Aspose.OCR for .NET のバッチ OCR 画像処理](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET を使用した ZIP アーカイブからのテキスト抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: استخراج النص من الصورة في C# – دليل OCR غير
 url: /ar/net/text-recognition/extract-text-from-image-in-c-offline-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من صورة في C# – دليل OCR غير المتصل
 
 هل احتجت يوماً إلى **استخراج النص من صورة** وتكره فكرة إرسال الملفات عبر الإنترنت؟ لست وحدك. في العديد من الصناعات الخاضعة للتنظيم، لا يمكن للبيانات مغادرة الموقع، لذا يصبح حل OCR غير المتصل ضرورياً. يوضح لك هذا الدليل بالضبط كيفية استخراج النص من صورة في C# باستخدام وضع Aspose OCR غير المتصل—بدون أي استدعاءات شبكة، مجرد معالجة محلية خالصة.
@@ -188,8 +184,3 @@ class OfflineModeTutorial
 - استدعِ `Recognize()` وستكون قد **استخراجت النص من صورة** بنجاح.
 
 جرّبه، عدّل مصفوفة اللغات، وشاهد السرعة التي يمكنك بها تحويل المستندات الممسوحة ضوئياً إلى نص قابل للبحث. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

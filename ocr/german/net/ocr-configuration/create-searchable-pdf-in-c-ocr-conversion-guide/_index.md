@@ -25,10 +25,6 @@ title: Durchsuchbare PDF in C# erstellen – OCR‑Konvertierungsanleitung
 url: /de/net/ocr-configuration/create-searchable-pdf-in-c-ocr-conversion-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF in C# erstellen – Vollständiger OCR‑Konvertierungsleitfaden
 
 Haben Sie jemals **durchsuchbare PDF** aus einem gescannten Dokument erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Viele Entwickler stoßen auf dasselbe Problem, wenn sie einen Haufen PDFs oder Bilder haben, die wie Fotos statt echtem Text aussehen.  
@@ -206,8 +202,3 @@ Jetzt, wo Sie wissen, wie man **durchsuchbare PDF** mit Aspose OCR erstellt, kö
 
 - **Text programmgesteuert extrahieren** aus dem erzeugten PDF mit `Aspose.Pdf` – ideal zum Aufbau durchsuchbarer Indizes.  
 - **Batch‑Konvertierungspipelines**, die einen Ordner überwachen für
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

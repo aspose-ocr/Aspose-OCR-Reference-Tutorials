@@ -33,10 +33,6 @@ title: Распознавание текста на изображении с п
 url: /ru/net/text-recognition/perform-ocr-on-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнить OCR на изображении с Aspose.OCR – Полное руководство на C#  
 
 Ever wondered how to **perform OCR on image** files without spending hours hunting for the right library? In my experience, Aspose.OCR makes the whole process feel like a walk in the park, especially when you need to **extract text from png** files written in Cyrillic.  
@@ -44,8 +40,6 @@ Ever wondered how to **perform OCR on image** files without spending hours hunti
 In this tutorial we’ll walk through a real‑world example that not only **convert image to text** but also shows you how to **recognize text from png** and **read Russian text** reliably. By the end you’ll have a ready‑to‑run console app that prints the OCR result straight to the console.
 
 ---
-
-![perform OCR on image workflow diagram](image-placeholder.png "perform OCR on image workflow diagram")
 
 ## Выполнение OCR на изображении – пошаговая реализация
 
@@ -192,8 +186,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [распознавание текста изображения с Aspose OCR для нескольких языков](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Преобразование изображения в текст – выполнение OCR на изображении из URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

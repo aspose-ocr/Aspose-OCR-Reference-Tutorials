@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Мгновенно очищайте сгенерированный ИИ‑текст с помощью встроенной проверки
   орфографии. Узнайте, как включить проверку орфографии, применить пост‑обработку
   и автоматически исправлять ИИ‑текст за считанные минуты.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -24,10 +24,6 @@ tags:
 title: Очистить сгенерированный ИИ текст – включить проверку орфографии и автокоррекцию
 url: /ru/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Включение проверки орфографии и автокоррекции
 
@@ -172,8 +168,6 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 
 Ниже простая блок‑схема, иллюстрирующая процесс от сырого вывода до очищенного текста.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Диаграмма, показывающая, как сырой вывод AI проходит через post‑processor проверки орфографии и превращается в clean ai generated text")
-
 *Alt text:* рабочий процесс clean ai generated text
 
 ## Recap: Why This Matters
@@ -195,8 +189,3 @@ def chunk_and_clean(text: str, size: int = 500) -> str:
 ---
 
 *Happy coding! Если столкнётесь с какими‑либо нюансами при **cleaning AI generated text**, оставьте комментарий ниже или напишите мне в Twitter. Давайте сделаем выводы блестящими.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

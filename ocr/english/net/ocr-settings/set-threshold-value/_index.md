@@ -66,12 +66,6 @@ schemas:
       values for your specific image set.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Threshold Value in OCR Image Recognition
 
 Welcome to the exciting world of Aspose.OCR for .NET! In this tutorial you’ll learn **how to set threshold** in OCR image recognition, diving deep into the capabilities of Aspose.OCR—a powerful tool that makes optical character recognition a breeze in .NET applications. Whether you're a seasoned developer or just starting, we’ll walk you through every step so you can improve OCR accuracy and recognize image OCR results with confidence.
@@ -199,21 +193,24 @@ A4: Join the community at the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/
 
 A5: To unlock all features, visit the purchase page [here](https://purchase.aspose.com/buy).
 
-## Frequently Asked Questions
+### Q: Does changing the threshold affect language support?
 
-**Q: Does changing the threshold affect language support?**  
 A: No. The threshold only influences image binarization; language recognition remains unchanged.
 
-**Q: Can I set the threshold dynamically based on image analysis?**  
+### Q: Can I set the threshold dynamically based on image analysis?
+
 A: Yes. You can calculate an optimal value (e.g., using Otsu’s method) and assign it to `ThresholdValue` before calling `RecognizeImage`.
 
-**Q: Is the threshold setting available in the cloud API?**  
+### Q: Is the threshold setting available in the cloud API?
+
 A: The cloud version also supports `ThresholdValue` via the JSON request payload.
 
-**Q: What is the default threshold if I don’t specify one?**  
+### Q: What is the default threshold if I don’t specify one?
+
 A: Aspose.OCR uses an adaptive algorithm that selects a suitable threshold automatically.
 
-**Q: Will a higher threshold always improve results?**  
+### Q: Will a higher threshold always improve results?
+
 A: Not necessarily. Too high a value can erase faint characters. Test different values for your specific image set.
 
 ## Conclusion
@@ -231,10 +228,3 @@ Congratulations on completing this comprehensive tutorial on Aspose.OCR for .NET
 - [OCR Image Recognition Settings - Specify Ignored Characters](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

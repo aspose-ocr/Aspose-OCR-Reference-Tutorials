@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Trích xuất văn bản từ hình ảnh bằng Python sử dụng Aspose OCR. Tìm hiểu
   cách chuyển đổi hình ảnh đã quét thành văn bản với mã bất đồng bộ chỉ trong vài
   phút.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -20,10 +20,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Python – Hướng dẫ
 url: /vi/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh Python – Hướng dẫn OCR bất đồng bộ
 
 Bạn đã bao giờ cần **extract text from image Python** trong các script nhưng gặp khó khăn ở phần OCR chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp trở ngại khi có một tài liệu đã quét và muốn chuyển nó thành văn bản có thể tìm kiếm mà không phải đau đầu.
@@ -38,8 +34,6 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn qua một ví dụ ho
 - Kiến thức cơ bản về `asyncio` (nếu chưa, đừng lo – chúng tôi sẽ giải thích từng bước)
 
 Không cần phụ thuộc hệ thống bổ sung nào; Aspose OCR đã gói mọi thứ bạn cần.
-
-![Diagram showing async OCR flow – extract text from image python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## Bước 1 – Thiết lập hàm trợ giúp bất đồng bộ  
 
@@ -186,8 +180,3 @@ Bạn có thể tự do điều chỉnh mã cho các pipeline của mình—cho 
 - Tích hợp với framework web như FastAPI để cung cấp dịch vụ OCR dạng RESTful.
 
 Chúc lập trình vui vẻ, và tận hưởng việc biến những hình ảnh đã quét thành văn bản có thể tìm kiếm và chỉnh sửa!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

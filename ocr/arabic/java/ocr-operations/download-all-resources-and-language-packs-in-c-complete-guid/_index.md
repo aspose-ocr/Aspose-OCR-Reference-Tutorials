@@ -34,10 +34,6 @@ title: تحميل جميع الموارد وحزم اللغات في C# – دل
 url: /ar/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنزيل جميع الموارد وحزم اللغات في C# – دليل كامل
 
 إذا كنت بحاجة إلى **تنزيل جميع الموارد** لمكتبة تتعامل مع بيانات اللغة، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في C#. سواءً كنت تريد **تنزيل حزمة لغة** لـ OCR، إعداد **تنزيل الموارد تلقائيًا**، أو جلب ملفات محددة، تغطي الخطوات أدناه جميع السيناريوهات.
@@ -263,7 +259,6 @@ OCR result: The quick brown fox jumps over the lazy dog.
 
 البرنامج يوضح **download all resources**، **how to bulk**
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -271,8 +266,3 @@ OCR result: The quick brown fox jumps over the lazy dog.
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

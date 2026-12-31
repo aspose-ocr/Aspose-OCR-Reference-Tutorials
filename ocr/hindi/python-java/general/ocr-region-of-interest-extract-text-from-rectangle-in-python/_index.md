@@ -42,10 +42,6 @@ title: OCR रुचि क्षेत्र – पाइथन में आ�
 url: /hi/python-java/general/ocr-region-of-interest-extract-text-from-rectangle-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Region of Interest – आयत से टेक्स्ट निकालें Python में
 
 क्या आपने कभी सोचा है कि स्कैन किए गए इनवॉइस के किसी विशिष्ट भाग को **ocr region of interest** कैसे किया जाए बिना पूरी पेज को इंजन में फीड किए? आप पहले व्यक्ति नहीं हैं जो धुंधली रसीद को देखकर सोचते हैं, “निचले दाएँ कोने में मौजूद राशि को कैसे निकालूँ?” अच्छी खबर यह है कि आप OCR लाइब्रेरी को ठीक वही बता सकते हैं जहाँ देखना है, जिससे गति और सटीकता दोनों में काफी सुधार होता है।
@@ -238,8 +234,6 @@ Amount: 1,245.67
 
 यदि कोई समस्या आती है, तो नीचे टिप्पणी करें—हैप्पी OCRing!
 
-![ocr region of interest example](https://example.com/ocr_roi_example.png "ocr region of interest example")
-
 ## What Should You Learn Next?
 
 ## आगे आप क्या सीखें?
@@ -247,8 +241,3 @@ Amount: 1,245.67
 - [OCR में आयतें तैयार करके इमेज से टेक्स्ट निकालना कैसे करें](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [इमेज से टेक्स्ट निकालें – .NET के लिए Aspose.OCR के साथ OCR ऑप्टिमाइज़ेशन](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

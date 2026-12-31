@@ -23,10 +23,6 @@ title: igenkänn kinesisk text offline – Komplett C# OCR-handledning
 url: /sv/net/text-recognition/recognize-chinese-text-offline-complete-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Känn igen kinesisk text offline – Komplett C# OCR-handledning
 
 Har du någonsin behövt **recognize chinese text** från en skannad PNG men din app körs på en maskin utan internet? Du är inte ensam. I många företags‑scenarier—tänk luft‑avskilda servrar eller fält‑enheter—är det helt enkelt inte ett alternativ att förlita sig på molntjänster.  
@@ -201,8 +197,3 @@ Om du är intresserad av att extrahera text från andra bildformat gäller samma
 ![exempel på att känna igen kinesisk text](/images/recognize-chinese-text.png "Skärmbild som visar utdata för recognize chinese text i konsolen")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

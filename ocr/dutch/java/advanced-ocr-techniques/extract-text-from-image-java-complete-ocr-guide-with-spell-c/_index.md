@@ -75,10 +75,6 @@ title: 'Aspose OCR Java voorbeeld: tekst uit afbeelding extraheren'
 url: /nl/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java voorbeeld: tekst uit afbeelding extraheren
 
 Heb je ooit **tekst uit afbeelding java** moeten extraheren, maar kwam de output vol typfouten te staan? Je bent niet de enige. Gescande bonnetjes, ruisende screenshots en PDF’s met lage resolutie leveren allemaal rommelige resultaten op, en de meeste ontwikkelaars moeten de tekst handmatig opschonen.  
@@ -288,10 +284,3 @@ Probeer het met je eigen scans, pas de DPI aan, en experimenteer met taal‑pakk
 
 - [Tekst herkennen uit afbeelding in Java – volledige Aspose OCR spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR‑voorbeeld afbeelding laden en tekst herkennen met Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

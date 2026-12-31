@@ -26,11 +26,6 @@ title: Zwischengespeicherte Modelle auflisten – Wie man den Cache‑Ordner anz
 url: /de/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # list cached models – Schnellleitfaden zum Anzeigen des Cache-Verzeichnisses
 
 Haben Sie sich schon einmal gefragt, wie Sie **list cached models** auf Ihrem Rechner anzeigen können, ohne in obskuren Ordnern zu wühlen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie prüfen müssen, welche KI‑Modelle bereits lokal gespeichert sind, besonders wenn Speicherplatz knapp ist. Die gute Nachricht? Mit nur wenigen Zeilen Code können Sie sowohl **list cached models** als auch **show cache directory** ausführen und erhalten vollständige Sicht auf Ihren Cache‑Ordner.
@@ -204,8 +199,6 @@ Run it and you’ll instantly see both the list of cached models **and** the loc
 
 ## Visual Overview
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt text:* *list cached models – Konsolenausgabe, die gecachte Modellnamen und den Cache‑Verzeichnispfad anzeigt.*
 
 ## Conclusion
@@ -215,8 +208,3 @@ Wir haben alles behandelt, was Sie benötigen, um **list cached models**, **show
 Als Nächstes könnten Sie **how to clear the cache** programmgesteuert erkunden oder diese Aufrufe in eine größere Deployment‑Pipeline integrieren, die die Modellverfügbarkeit prüft, bevor Inferenz‑Jobs gestartet werden. So oder so haben Sie jetzt die Grundlage, um lokalen AI‑Modell‑Speicher sicher zu verwalten.  
 
 Haben Sie Fragen zu einem bestimmten AI‑SDK? Hinterlassen Sie einen Kommentar unten, und happy caching!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

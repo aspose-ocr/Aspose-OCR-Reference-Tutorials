@@ -45,10 +45,6 @@ title: تنفيذ التعرف الضوئي على الأحرف (OCR) على ص�
 url: /ar/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ OCR على صورة في C# – مثال كامل باستخدام Aspose OCR
 
 هل احتجت يوماً إلى **تنفيذ OCR على ملفات الصور** من تطبيق C# console ولم تعرف كيف تستخرج النص وتخزنه بطريقة منظمة؟ لست وحدك. في العديد من خطوط الأتمتة—مثل رقمنة الفواتير أو أرشفة المستندات متعددة اللغات—القدرة على تحويل صورة إلى نص قابل للبحث ثم **c# write json file** تُعد دفعة إنتاجية حقيقية.
@@ -279,8 +275,3 @@ JSON saved to C:\Projects\OcrDemo\result.json
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

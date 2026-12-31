@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-15
 description: 配置 Aspose OCR 模型并学习如何在 Python 中启用模型自动下载。一步一步的教程，包含完整代码和技巧。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -51,10 +51,6 @@ tags:
 title: 配置 Aspose OCR 模型 – 完整 Python 指南
 url: /zh/python/general/configure-aspose-ocr-model-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 配置 Aspose OCR 模型 – 完整 Python 指南
 
@@ -229,8 +225,3 @@ print(result.text)   # assuming the result object has a `text` attribute
 - [使用 Aspose OCR 从图像中提取文本 – 步骤指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [.NET 中使用 Aspose.OCR 提取图像文本](/ocr/english/net/text-recognition/get-recognition-result/)
 - [使用 Aspose.OCR 的 C# 图像文字提取并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

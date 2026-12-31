@@ -20,10 +20,6 @@ title: 在 C# 中进行图像 OCR 预处理 – 完整指南与滤镜
 url: /zh/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中预处理图像 OCR – 完整过滤器指南
 
 是否曾因为扫描件倾斜、颗粒感强或难以辨认而苦恼于 **预处理图像 OCR**？你并不孤单。在许多真实项目中，收据的晃动照片或噪声较大的扫描表单会让 OCR 引擎输出乱码，而不是有用的数据。  
@@ -150,8 +146,6 @@ Total: $123.45
 
 下面是一张快速示意图，展示预处理管道的工作流程。该图并非代码运行的必需，但有助于直观理解整体流程。
 
-![预处理图像 OCR 图示](https://example.com/ocr-pipeline.png "预处理图像 OCR 流程图")
-
 *Alt text: 预处理图像 OCR 流程图，展示去斜、去噪、对比度提升和自适应二值化步骤。*
 
 ---
@@ -189,8 +183,3 @@ Total: $123.45
 记住，优秀的 OCR 不仅依赖强大的引擎，更取决于干净的输入。通过降低图像噪声并正确对齐文字，你为识别器提供了最大的成功机会。
 
 欢迎尝试不同的过滤器参数、不同的图像格式，或将此方法与其他 Aspose 库结合使用。如遇到问题，欢迎在下方留言或查阅 Aspose 官方文档，深入了解各过滤器类的细节。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

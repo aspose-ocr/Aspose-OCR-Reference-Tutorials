@@ -30,10 +30,6 @@ title: Tekst herkennen uit afbeelding in C# – Volledige OCR‑engine tutorial
 url: /nl/net/text-recognition/recognize-text-from-image-in-c-full-ocr-engine-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst herkennen van afbeelding in C# – Volledige OCR Engine Tutorial
 
 Heb je ooit **tekst van afbeelding moeten herkennen** maar wist je niet welke C#-bibliotheek je moest kiezen? Je bent niet de enige—ontwikkelaars worstelen voortdurend met het omzetten van gescande bonnen, screenshots of handgeschreven notities naar doorzoekbare tekst. Het goede nieuws? Met een moderne **OCR engine C#** kun je het in slechts een paar regels doen, en dan **afbeelding naar JSON converteren** of **afbeelding naar XML converteren** voor downstream verwerking.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

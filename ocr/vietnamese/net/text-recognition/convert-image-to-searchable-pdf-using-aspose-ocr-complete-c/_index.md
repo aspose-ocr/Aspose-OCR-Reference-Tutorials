@@ -51,10 +51,6 @@ title: Chuyển Đổi Hình Ảnh Thành PDF Có Thể Tìm Kiếm Bằng Aspos
 url: /vi/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Hình Ảnh Thành PDF Có Thể Tìm Kiếm Bằng Aspose OCR – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ cần **chuyển đổi hình ảnh thành PDF có thể tìm kiếm** nhưng không chắc thư viện nào có thể xử lý cả OCR và tiêu chuẩn PDF/A‑2b? Bạn không đơn độc. Trong nhiều quy trình doanh nghiệp—như lưu trữ hợp đồng hoặc số hoá hoá đơn—khả năng biến một bức ảnh quét thành PDF có thể tìm kiếm văn bản đồng thời tuân thủ tiêu chuẩn là một bước đột phá thực sự.
@@ -281,14 +277,8 @@ Chúc lập trình vui vẻ, và mong PDF của bạn luôn có thể tìm kiế
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar PDF pesquisável a partir de arquivos escaneados – Guia passo a p
 url: /pt/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável – Tutorial completo em C#
 
 Já precisou **criar PDF pesquisável** a partir de uma pilha de páginas escaneadas? Talvez você esteja digitalizando contratos antigos, ou simplesmente queira que seus PDFs sejam pesquisáveis no Windows Explorer. De qualquer forma, provavelmente está se perguntando como **converter pdf escaneado** em algo que você realmente possa pesquisar.  
@@ -253,8 +249,3 @@ Todos esses se baseiam no conceito central de **como executar OCR** de forma efi
 Agora você tem uma receita completa e pronta para produção para transformar qualquer documento escaneado em uma obra‑prima de **criar pdf pesquisável**. Ao configurar o motor OCR, carregar a fonte, executar o reconhecimento e salvar o resultado, você cobriu todo o pipeline — da imagem bruta ao PDF pesquisável e extraível em texto.  
 
 Dê uma tentativa com seus próprios arquivos, ajuste o DPI ou as configurações de idioma, e você’ll
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: TIF에서 검색 가능한 PDF 만들기 – 이미지 PDF로 변환, PDF
 url: /ko/net/text-recognition/create-searchable-pdf-from-tif-convert-image-to-pdf-add-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIF에서 검색 가능한 PDF 만들기 – 전체 C# 워크스루
 
 스캔한 청구서에서 **검색 가능한 PDF**를 만들어야 했지만 텍스트를 검색 가능하게 유지하고 파일 메타데이터를 깔끔하게 관리하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 PDF는 기계가 읽을 수 있을 뿐만 아니라 제목, 작성자, 신뢰도 임계값과 같은 정보가 올바르게 태그되어야 합니다.  
@@ -193,8 +189,3 @@ class Program
 ---
 
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남기거나 최신 API 업데이트를 위해 Aspose.OCR 문서를 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'c# ocr öğretici: PNG Görsellerinden Metin Tanıma'
 url: /tr/net/text-recognition/c-ocr-tutorial-recognize-text-from-png-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – PNG Görsellerinden Metin Tanıma
 
 Ever needed a **c# ocr tutorial** that can turn a scanned invoice into editable text in just a few lines of code? You're not alone. Whether you're building a billing‑automation tool or just trying to pull data out of a screenshot, recognizing text from PNG images is a common pain point. In this guide we’ll walk through a complete, ready‑to‑run example that shows *how to extract text from image* files, automatically loads the Cyrillic language module, and prints the result to the console.
@@ -209,8 +205,3 @@ From here you can branch out: integrate the OCR output into a database, feed it 
 If you hit any snags—whether it’s a missing DLL, a network timeout while fetching the Cyrillic module, or unexpected characters—refer back to the “Yaygın Varyasyonlar ve Kenar Durumları” table. And of course, the Aspose documentation (linked in the comments of the code) is a solid next stop for deeper customisation.
 
 Happy coding, and may your OCR results be ever crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

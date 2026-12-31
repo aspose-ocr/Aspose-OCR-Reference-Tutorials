@@ -22,10 +22,6 @@ title: التعرف على صورة النص باستخدام Aspose OCR C# – 
 url: /ar/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على نص الصورة باستخدام Aspose OCR C# – دليل المعالجة المسبقة الكامل
 
 هل احتجت يوماً إلى **التعرف على نص الصورة** لكن النتائج بدت كأنها مجرد رموز غير مفهومة بدلاً من جمل قابلة للقراءة؟ لست وحدك—المسحات الضوضائية، الإيصالات المائلة، أو لقطات الشاشة ذات التباين المنخفض يمكن أن تحول OCR إلى لعبة تخمين. الخبر السار؟ باستخدام Aspose OCR C# يمكنك تنظيف تلك الصور المشكلة قبل أن ينظر المحرك إليها، وستصبح النتيجة أوضح بكثير.
@@ -255,8 +251,3 @@ Thank you for your business!
 خذ هذا الكود، ووجّهّه إلى مسحاتك الخاصة، واضبط العتبات، وستلاحظ نفس الارتفاع في الدقة عبر الفواتير، الإيصالات، أو الملاحظات المكتوبة يدويًا. بعد ذلك، يمكنك استكشاف ميزات **aspose ocr c#** المتقدمة مثل القواميس المخصصة، OCR القائم على المناطق، أو التكامل مع Azure Blob لتدفقات عمل واسعة النطاق.
 
 برمجة سعيدة، ولتكن نتائج OCR دائمًا واضحة كالكريستال!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

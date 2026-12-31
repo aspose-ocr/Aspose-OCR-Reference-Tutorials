@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Aspose OCR Python에서 언어를 설정하고 사용자 정의 사전을 사용하여 이미지에서 텍스트를 추출하는 방법. 개발자를
   위한 단계별 튜토리얼.
-draft: false
+draft: true
 keywords:
 - how to set language
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Aspose OCR Python에서 언어 설정 방법 – 완전 가이드
 url: /ko/python-java/general/how-to-set-language-in-aspose-ocr-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR Python에서 언어 설정 방법 – 완전 가이드
 
@@ -173,8 +169,3 @@ SKU: SKU-001
 다음 도전 과제는? `ocr.Language.ENGLISH` 을 `ocr.Language.FRENCH` 로 바꿔서 프랑스어 라벨에서 정확도가 얼마나 향상되는지 확인해 보세요. 혹은 `set_user_defined_words` 메서드를 활용해 전체 제품 카탈로그를 사전에 추가해 보세요—OCR 엔진이 모든 항목을 높은 신뢰도로 매칭해 줄 것입니다.
 
 코딩을 즐기세요, 그리고 OCR 결과가 언제나 깨끗하게 나오길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

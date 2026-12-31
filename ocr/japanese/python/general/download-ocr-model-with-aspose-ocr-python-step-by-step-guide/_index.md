@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Aspose OCR Python を使用して OCR モデルをすばやくダウンロードします。モデルディレクトリの設定方法、モデルパスの構成方法、数行でモデルをダウンロードする方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -19,10 +19,6 @@ tags:
 title: Aspose OCR PythonでOCRモデルをダウンロードする – ステップバイステップガイド
 url: /ja/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download ocr model – 完全な Aspose OCR Python チュートリアル
 
@@ -143,8 +139,6 @@ Model is ready at: C:\ocr_models\openai_gpt2
 
 ![download ocr model flow diagram showing configuration, automatic download, and local path](/images/download-ocr-model-flow.png)
 
-*Alt テキストには SEO 用の主要キーワードが含まれています。*
-
 ---
 
 ## よくあるバリエーションと対処方法
@@ -246,8 +240,3 @@ Model is ready at: C:\ocr_models\openai_gpt2
 次のステップとして、実際の OCR 呼び出し（`ocr_ai.recognize_image(...)`）を試したり、精度向上のために別の Hugging Face モデルを実験的に使用したりすると良いでしょう。いずれにせよ、ここで構築した明確な設定、自動ダウンロード、パス検証という基盤が、今後の統合をスムーズにします。
 
 エッジケースに関する質問や、クラウド展開向けにモデルディレクトリを調整した方法を共有したい方は、下にコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

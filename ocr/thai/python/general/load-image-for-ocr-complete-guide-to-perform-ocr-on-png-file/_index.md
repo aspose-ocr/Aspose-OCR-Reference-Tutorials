@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: โหลดภาพสำหรับ OCR และทำ OCR บนไฟล์ PNG ด้วยบทเรียน Python ทีละขั้นตอนโดยใช้
   aocr เรียนรู้การดีบัก การบันทึกล็อก และแนวปฏิบัติที่ดีที่สุด
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -42,10 +42,6 @@ tags:
 title: โหลดภาพสำหรับ OCR – คู่มือครบวงจรในการทำ OCR กับไฟล์ PNG
 url: /th/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # โหลดรูปภาพสำหรับ OCR – คู่มือฉบับเต็มสำหรับทำ OCR บนไฟล์ PNG
 
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

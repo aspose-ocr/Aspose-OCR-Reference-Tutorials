@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-25
 description: 使用 Aspose OCR 與 AI 提取圖像文字。學習載入圖像 OCR、提升 OCR 準確度、校正 OCR 錯誤，並有效釋放 AI 資源。
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -60,10 +60,6 @@ title: 使用 Aspose OCR 與 AI 提取文字圖像 – 完整逐步指南
 url: /zh-hant/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 與 AI 提取文字圖像 – 完整逐步指南
 
 有沒有想過如何在不花大筆雲端服務費用的情況下 **提取文字圖像** 內容？你並不孤單。許多開發者在原始 OCR 輸出看起來像是一團亂碼時卡住了，尤其是在噪點較多的掃描檔上。  
@@ -96,7 +92,7 @@ url: /zh-hant/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-
 使用以下指令安裝函式庫：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -279,8 +275,3 @@ def fix_with_formatting(text, _):
 - [從圖像提取文字 – 使用 Aspose.OCR 於 .NET 進行 OCR 最佳化](/ocr/english/net/ocr-optimization/)
 - [使用 Aspose.OCR 以語言選擇提取圖像文字 C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

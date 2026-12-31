@@ -24,10 +24,6 @@ title: 'Hoe Aspose te gebruiken: Handgeschreven tekst uit afbeeldingen herkennen
 url: /nl/python/general/how-to-use-aspose-recognize-handwritten-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken: Handgeschreven tekst herkennen uit afbeeldingen
 
 Heb je ooit **handgeschreven notities** in een foto moeten lezen, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars worstelen voortdurend met het omzetten van een wazige schets van een vergadering naar doorzoekbare tekst. Het goede nieuws? **Hoe je Aspose gebruikt** voor deze taak is best eenvoudig, vooral met de Aspose OCR‑bibliotheek voor Python.
@@ -40,7 +36,7 @@ Voordat we beginnen, zorg dat je het volgende op je machine hebt staan:
 
 - Python 3.8 of nieuwer (de code gebruikt f‑strings, dus oudere versies werken niet)
 - Een actieve Aspose OCR‑licentie of een tijdelijke evaluatiesleutel (het Handwritten‑pakket is een aparte add‑on)
-- Het `aspose-ocr`‑pakket geïnstalleerd via `pip install aspose-ocr`
+- Het `aspose-ocr`‑pakket geïnstalleerd via `pip install aspose-ocr-python-net`
 - Een voorbeeldafbeelding (`meeting.jpg`) die duidelijke handgeschreven notities bevat
 
 Als een van deze items onbekend is, geen paniek—het installeren van het pakket en het verkrijgen van een proeflicentie duurt maar een minuut.
@@ -53,7 +49,7 @@ Eerst halen we de bibliotheek op ons systeem en importeren we de benodigde klass
 
 ```python
 # Install the Aspose OCR package (run once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 import aspose.ocr as aocr
 ```
@@ -182,8 +178,3 @@ Klaar voor de volgende uitdaging? Probeer de OCR‑output in een doorzoekbare da
 ---
 
 ![how to use aspose OCR example](/images/aspose-ocr-handwriting.png "how to use aspose OCR to read handwritten notes")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

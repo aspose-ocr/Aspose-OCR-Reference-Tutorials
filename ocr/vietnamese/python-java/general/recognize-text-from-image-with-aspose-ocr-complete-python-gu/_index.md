@@ -48,10 +48,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image with Aspose OCR – Complete Python Guide
 
 Bạn đã bao giờ cần **nhận dạng văn bản từ hình ảnh** nhưng không chắc thư viện nào sẽ cho bạn cả tốc độ và độ chính xác? Bạn không phải là người duy nhất. Trong thế giới tự động hoá tài liệu, khả năng **thực hiện OCR trên hình ảnh** là yêu cầu hàng ngày—cho dù bạn đang số hoá biên lai, quét hộ chiếu, hay trích xuất dữ liệu từ các biển hiệu đa ngôn ngữ.
@@ -61,7 +57,7 @@ Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế cho
 ## What You’ll Need
 
 - **Python 3.8+** (code hoạt động trên bất kỳ phiên bản gần đây nào)
-- Gói **Aspose.OCR for Python via Java** – cài đặt bằng `pip install aspose-ocr`
+- Gói **Aspose.OCR for Python via Java** – cài đặt bằng `pip install aspose-ocr-python-java`
 - Một file ảnh (ví dụ: `mixed_script.png`) chứa văn bản bạn muốn trích xuất
 - Một IDE hoặc trình soạn thảo cơ bản—VS Code, PyCharm, hoặc thậm chí một trình soạn thảo văn bản đơn giản cũng đủ
 
@@ -73,7 +69,7 @@ Không có phụ thuộc nặng, không cần biên dịch binary gốc. Chỉ c
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -257,16 +253,9 @@ Khả năng là vô hạn như số lượng tài liệu bạn cần số hoá. 
 
 ![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

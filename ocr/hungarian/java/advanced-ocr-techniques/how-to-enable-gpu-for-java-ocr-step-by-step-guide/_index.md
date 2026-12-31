@@ -51,10 +51,6 @@ title: Hogyan engedélyezzük a GPU-t a Java OCR-hez – lépésről‑lépésre
 url: /hu/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a GPU-t a Java OCR-hez – lépésről‑lépésre útmutató
 
 Ha **hogyan engedélyezzük a GPU-t** keresel a képekből Java-val történő szövegkinyerés során, a megfelelő helyen jársz. A GPU gyorsítás csökkentheti az OCR feldolgozási időt több másodpercről egy töredék másodpercre, különösen a nagy felbontású beolvasásoknál. Ebben az útmutatóban lépésről‑lépésre bemutatjuk az Aspose OCR telepítését, a GPU eszköz konfigurálását, és egy teljes szövegkinyerő program futtatását, amely megbízhatóan működik mind GPU‑t használó, mind csak CPU‑t használó gépeken.
@@ -151,7 +147,6 @@ Helyezz el egy nagy felbontású fájlt (pl. `sample-highres.png`) egy olyan map
 
 > **Pro tipp:** Ha egy dedikált GPU nélküli laptopon tesztelsz, a kód továbbra is futtatható; a motor automatikusan visszatér a CPU-ra.
 
-![hogyan engedélyezzük a GPU-t illusztráció](placeholder.png "Diagram, amely a Java OCR csővezeték GPU gyorsítással történő működését mutatja – hogyan engedélyezzük a GPU-t")
 [hogyan engedélyezzük a GPU-t illusztráció](placeholder.png "Diagram, amely a Java OCR csővezeték GPU gyorsítással történő működését mutatja – hogyan engedélyezzük a GPU-t")
 
 ## 2. lépés – Az OCR motor létrehozása és a kép betöltése (szöveg kinyerése a képből)
@@ -261,11 +256,6 @@ V: Kereskedelmi Aspose OCR licenc szükséges a termelési környezethez; egy in
 **Tesztelve ezzel:** Aspose OCR 24.11 for Java  
 **Szerző:** Aspose  
 
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -283,11 +273,3 @@ implementation 'com.aspose:aspose-ocr:23.9'
 - [Aspose Ocr Java példa szöveg kinyerése képből GPU-val](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Szöveg felismerése képből Java OCR-rel GPU gyorsítással](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [GPU gyorsított OCR oktatóanyag Java útmutató gyors képről szövegre](/ocr/java/advanced-ocr-techniques/gpu-accelerated-ocr-tutorial-java-guide-to-fast-image-to-tex/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

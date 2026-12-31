@@ -25,10 +25,6 @@ title: Come eseguire l'OCR in C# – Guida all'estrazione di testo offline
 url: /it/net/text-recognition/how-to-perform-ocr-in-c-offline-text-extraction-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR in C# – Guida all'estrazione di testo offline
 
 Ti sei mai chiesto **come eseguire OCR** in un'applicazione C# senza inviare dati al cloud? Non sei l'unico. Molti sviluppatori hanno bisogno di un modo affidabile per *estrarre testo da immagini* mantenendo tutto in locale—soprattutto quando si trattano documenti sensibili.
@@ -202,8 +198,3 @@ Ora disponi di una risposta solida, end‑to‑end, a **come eseguire OCR** in C
 Ricorda, la chiave per un OCR di successo è avere buone risorse, una corretta pre‑elaborazione e gestire i casi limite come i documenti multi‑pagina. Sentiti libero di sperimentare con altre lingue, modificare le impostazioni del motore o integrare il codice in un flusso di lavoro più ampio.
 
 Buona programmazione, e che il tuo testo sia sempre leggibile! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

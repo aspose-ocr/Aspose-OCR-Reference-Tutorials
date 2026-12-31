@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: 'hogyan OCR Python: Tanulja meg a szöveg kinyerését képből és a TIFF
   fájl olvasását Pythonban egy egyszerű OCR példával. Gyors, futtatható kód mellékelve.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: hogyan OCR Python – Alap OCR példa a szöveg kinyeréséhez
 url: /hu/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to ocr python – Alap OCR példa szöveg kinyeréséhez
 
@@ -185,8 +181,3 @@ Nyugodtan kísérletezz – cseréld le az OCR backendet, finomítsd az előfeld
 Van kérdésed a szélsőséges esetekről, nyelvi csomagokról vagy a teljesítményhangolásról? Hagyj egy megjegyzést alább, és jó kódolást!
 
 ![hogyan OCR Python példája](/images/ocr-python-example.png "Képernyőkép a how to ocr python szkript kimenetéről")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

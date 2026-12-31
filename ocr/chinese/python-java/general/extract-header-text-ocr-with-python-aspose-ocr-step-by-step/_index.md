@@ -20,10 +20,6 @@ title: 使用 Python Aspose OCR 提取标题文本 – 步骤指南
 url: /zh/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 提取标题文本 OCR – 完整 Python Aspose OCR 教程
 
 是否曾需要从扫描的发票中 **提取标题文本 OCR**，但又不想处理整页？你并非唯一。 在许多实际流水线中，标题包含最关键的信息——发票号、日期、供应商名称——因此快速提取它可以节省大量后续工作。
@@ -56,7 +52,7 @@ url: /zh/python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step
 首先，将库添加到你的环境中。官方包名为 `aspose-ocr`。运行一次：
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 如果你使用虚拟环境（强烈推荐），请在安装前激活它。这可以确保该包不会与其他项目冲突。
@@ -232,8 +228,3 @@ A: The trial allows up to 10 pages per month. For production, purchase a license
 接下来，你可以探索 **提取特定区域文本** 用于页脚或行项目等其他区域，或将此方法与 PDF‑to‑image 转换器结合，实现全文档自动化流水线。可能性无限——只需确保 ROI 坐标准确、图像分辨率高。
 
 遇到复杂布局？在评论区分享，我们一起微调 ROI。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Kép betöltése OCR-hez, szöveg kinyerése a régióból – Java
 url: /hu/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép betöltése OCR-hez, szöveg kinyerése a régióból – Java
 
 Valaha szükséged volt **load image for OCR**-re, de nem tudtad, hogyan korlátozd a beolvasást csak arra a részre, ami érdekel? Nem vagy egyedül. Sok valós projektben—gondolj számlákra, űrlapokra vagy személyi igazolványokra—csak azt a **extract text from region**-t akarod, ami ténylegesen tartalmazza az adatot, nem az egész képet.
@@ -233,8 +229,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR for Java-val](/ocr/english/java/ocr-basics/)
 - [Szöveg kinyerése képből Java-val Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Hogyan OCR-eljünk képszöveget nyelvvel Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

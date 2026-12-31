@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Python'un OCR motorunu kullanarak el yazısı metni tanıyın. Görüntüden
   metin nasıl çıkarılır, el yazısı modu nasıl açılır ve el yazısı notları nasıl hızlıca
   okunur öğrenin.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Python'da el yazısı metni tanıma – OCR Motoru Öğreticisi
 url: /tr/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da el yazısı metni tanıma – OCR Motoru Öğreticisi
 
@@ -153,8 +149,6 @@ Yüzlerce notu toplu olarak işliyorsanız, işiniz bittiğinde `ocr_engine.disp
 
 ## Hızlı Görsel Özet
 
-![el yazısı metni tanıma örneği](https://example.com/handwritten-note.png "el yazısı metni tanıma örneği")
-
 *Yukarıdaki görüntü, betiğimizin düz metne dönüştürebileceği tipik bir el yazısı notu göstermektedir.*
 
 ## Tam Çalışan Örnek (Tek‑Dosya Betiği)
@@ -199,8 +193,3 @@ Tek, bağımsız bir betikle toplantı karalama fotoğrafından temiz, aranabili
 - **UI entegrasyonu:** Flask veya FastAPI ile birleştirerek web tabanlı bir yükleme hizmeti sunun.
 
 Belirli bir görüntü formatı hakkında sorularınız mı var ya da modeli ayarlamakta yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

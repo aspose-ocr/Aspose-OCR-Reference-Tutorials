@@ -21,10 +21,6 @@ title: 如何去除圖像傾斜 — OCR 前處理逐步指南
 url: /zh-hant/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何校正圖像傾斜 — 完整 OCR 前處理教學
 
 有沒有想過在將 **how to deskew image** 檔案送入 OCR 引擎前先進行校正？也許你掃描了一批收據，頁面看起來有點傾斜，或是掃描結果充斥著隨機的點點。這是常見的痛點——傾斜且雜訊多的圖片會讓文字辨識卡關。
@@ -164,8 +160,3 @@ Median filter 會以鄰近像素的中位數取代每個像素，保留邊緣；
 - **Advanced filters** – 如 `setContrastStretch` 或 `setBinarization`，用於低對比度的掃描。
 
 有其他問題嗎？歡迎留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

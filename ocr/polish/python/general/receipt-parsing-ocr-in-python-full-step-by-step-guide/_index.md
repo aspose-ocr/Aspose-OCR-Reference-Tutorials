@@ -31,10 +31,6 @@ title: Parsowanie paragonów OCR w Pythonie – Pełny przewodnik krok po kroku
 url: /pl/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsowanie paragonów OCR w Pythonie – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak zamienić rozmyty paragon ze sklepu spożywczego w czysty, przeszukiwalny JSON? **Receipt parsing OCR** jest odpowiedzią, a nie potrzebujesz doktoratu z wizji komputerowej, aby to uruchomić. W tym samouczku przeprowadzimy praktyczny **python ocr example**, który wczytuje obraz, wykonuje rozpoznawanie tekstu strukturalnego i zwraca ładnie sformatowany ciąg JSON — idealny do wprowadzania do oprogramowania księgowego lub potoków analitycznych.
@@ -199,17 +195,9 @@ Feel free to experiment: try different OCR engines, tweak preprocessing, or add 
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

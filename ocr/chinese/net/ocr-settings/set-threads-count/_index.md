@@ -12,10 +12,6 @@ url: /zh/net/ocr-settings/set-threads-count/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置线程计数以提升 OCR 准确性
 
 ## 介绍
@@ -127,10 +123,3 @@ Console.WriteLine(result.RecognitionText);
 **最后更新：** 2026-04-29  
 **测试环境：** Aspose.OCR 24.11 for .NET  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

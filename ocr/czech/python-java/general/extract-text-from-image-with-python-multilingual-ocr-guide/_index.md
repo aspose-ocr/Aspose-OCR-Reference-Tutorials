@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Extrahovat text z obrázku pomocí Aspose OCR v Pythonu. Naučte se, jak
   extrahovat text, převést obrázek na text a načíst obrázek pro OCR s vícejazyčnou
   podporou.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -22,10 +22,6 @@ tags:
 title: extrahování textu z obrázku pomocí Pythonu – Průvodce vícejazyčným OCR
 url: /cs/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # extrahování textu z obrázku pomocí Pythonu – Průvodce vícejazyčným OCR
 
@@ -218,10 +214,3 @@ Od sem můžete:
 Šťastné programování a ať jsou vaše OCR pipeline vždy přesné!  
 
 ---  
-
-![Screenshot of extracted multilingual text – extract text from image example](image-placeholder.png "extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

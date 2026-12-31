@@ -24,10 +24,6 @@ title: Buat PDF yang Dapat Dicari dari File yang Dipindai – Panduan Java
 url: /id/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari dari File yang Dipindai – Panduan Java
 
 Pernah perlu **membuat PDF yang dapat dicari** dari sekumpulan gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika alur kerja dokumen mereka membutuhkan kemampuan pencarian teks. Kabar baik? Dengan beberapa baris kode Java dan Aspose OCR Anda dapat mengubah PDF yang dipindai biasa menjadi dokumen yang sepenuhnya dapat dicari dalam hitungan detik.
@@ -193,8 +189,3 @@ Kami memulai dengan masalah mengubah dokumen yang dipindai menjadi sesuatu yang 
 * **Gabungkan dengan analitik teks** – alirkan teks yang diekstrak ke pipeline NLP untuk klasifikasi otomatis atau redaksi.
 
 Silakan bereksperimen dengan bahasa yang berbeda, sesuaikan pengaturan GPU, atau hubungkan kode ke pipeline dokumen Anda yang sudah ada. Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat mencoba OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

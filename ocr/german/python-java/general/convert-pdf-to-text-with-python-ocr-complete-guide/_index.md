@@ -4,7 +4,7 @@ date: 2026-07-05
 description: PDF mit Python OCR in Text umwandeln. Erfahren Sie, wie Sie Text aus
   PDFs extrahieren, eine Batch‑OCR‑Verarbeitung durchführen und PDFs für OCR in wenigen
   einfachen Schritten laden.
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -56,10 +56,6 @@ title: PDF in Text umwandeln mit Python OCR – Vollständige Anleitung
 url: /de/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF mit Python OCR in Text umwandeln – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **PDF in Text umwandelt**, ohne sich die Hände zu schmutzen? Vielleicht haben Sie einen Stapel gescannter Verträge, Rechnungen oder Forschungsarbeiten und benötigen die Nur‑Text‑Version für die Indizierung oder Analyse. Die gute Nachricht ist, dass ein paar Zeilen Python die schwere Arbeit für Sie übernehmen können.
@@ -74,8 +70,6 @@ In diesem Tutorial führen wir Sie durch eine praktische Lösung, die nicht nur 
 - Behandeln Sie gängige Sonderfälle wie große Dateien, verschlüsselte PDFs und Dokumente mit gemischten Sprachen.
 
 Keine schweren GUI‑Tools, kein manuelles Kopieren – nur reiner Code, den Sie in eine CI‑Pipeline oder ein Desktop‑Dienstprogramm einbinden können.
-
-![PDF zu Text konvertieren mit Python OCR](https://example.com/images/convert-pdf-to-text.png "PDF zu Text konvertieren mit Python OCR")
 
 ## Voraussetzungen
 
@@ -274,8 +268,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF‑Text erkennen – OCR‑Operationen mit Aspose.OCR für Java](/ocr/english/java/ocr-operations/)
 - [Wie man PDF in .NET mit Aspose.OCR OCR‑t](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Wie man Text aus ZIP‑Archiven mit Aspose.OCR für .NET extrahiert](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

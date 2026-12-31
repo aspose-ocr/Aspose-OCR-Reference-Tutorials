@@ -23,10 +23,6 @@ title: 'c# OCR útmutató: Szöveg kinyerése képekből (WebP, Fotó) – Gyors
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-images-webp-photo-quick-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Szöveg kinyerése képekből (WebP, Fotó)
 
 Valaha szükséged volt **képfájlokból szöveg kinyerésére**, de nem tudtad, hol kezdj hozzá C#‑ban? Lehet, hogy van egy WebP képernyőfotód, egy JPEG nyugta, vagy egy beolvasott PDF oldal, és csak a benne lévő szavakat szeretnéd. Ebben a **c# OCR tutorial**‑ban végigvezetünk egy teljes, azonnal futtatható példán, amely egy fotóból olvas szöveget, kezeli a WebP‑t és más modern formátumokat, és a képet egyszerű szöveggé alakítja – mind néhány sorban.
@@ -238,8 +234,3 @@ A `Windows.Media.Ocr` API csak Windowson érhető el. Nem‑Windows platformokon
 - **Convert image to text** **Tesseract**‑tel cross‑platform projektekhez.
 - **Extract text from PDF** úgy, hogy először minden oldalt képpé rendereljük.
 - **Batch OCR**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

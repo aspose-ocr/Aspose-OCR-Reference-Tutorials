@@ -50,10 +50,6 @@ title: วิธีเพิ่มการพึ่งพา Java OCR Maven แ
 url: /th/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มการพึ่งพา Java OCR Maven และกำหนด ROI
 
 ## คำตอบสั้น
@@ -205,8 +201,3 @@ ROI text: TOTAL $12.34
 - [ดึงข้อความจากภาพด้วย Aspose Ocr Java Quick Guide](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [ตัวอย่าง Aspose Ocr Java ดึงข้อความจากพื้นที่](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [โหลดภาพสำหรับ OCR ดึงข้อความจากพื้นที่ Java](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

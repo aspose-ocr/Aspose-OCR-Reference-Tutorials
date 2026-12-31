@@ -47,10 +47,6 @@ title: Thực hiện OCR trên hình ảnh với Aspose AI – Hướng dẫn to
 url: /vi/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh với Aspose AI – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **perform OCR on image** các tệp mà không phải vật lộn với các thư viện nặng? Trong nhiều ứng dụng thực tế, bạn chỉ cần lấy văn bản từ một hoá đơn hoặc biên lai đã quét, và sau đó có thể làm sạch nó bằng một bộ kiểm tra chính tả. Tin tốt là Aspose AI làm cho việc này trở nên dễ dàng, và bạn cũng có thể **extract plain text from image** trong một script đơn giản, dễ đọc.
@@ -238,11 +234,5 @@ Hãy thoải mái thử nghiệm—thay đổi hình ảnh, điều chỉnh cài
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Trích xuất Văn bản từ Hình ảnh với Aspose OCR – Hướng dẫn từng bước](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cách sử dụng Aspose OCR để nhận Kết quả JSON trong Nhận dạng Hình ảnh](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Nhận dạng văn bản trong hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

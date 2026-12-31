@@ -60,10 +60,6 @@ title: Nhận dạng văn bản từ hình ảnh bằng Aspose OCR – Hướng 
 url: /vi/java/advanced-ocr-techniques/recognize-text-from-images-with-aspose-ocr-java-parallel-bat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nhận dạng văn bản từ hình ảnh – Hướng dẫn Aspose OCR Java Parallel Batch
 
 Bạn đã bao giờ tự hỏi cách **nhận dạng văn bản từ hình ảnh** mà không làm treo UI chưa? Có thể bạn có một thư mục đầy các bản scan, ảnh chụp màn hình, hoặc thậm chí là hỗn hợp các tệp PNG và JPEG, và bạn cần văn bản ngay lập tức. Tin tốt là gì? Với Aspose OCR cho Java, bạn có thể tạo một batch đa luồng **trích xuất văn bản từ png** (và các định dạng khác) trong khi vẫn thưởng thức tách cà phê.
@@ -323,8 +319,3 @@ Chúc lập trình vui vẻ, và chúc việc trích xuất văn bản của b�
 - [Trích xuất văn bản từ hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [nhận dạng văn bản hình ảnh với Aspose OCR – Hướng dẫn Java OCR đầy đủ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

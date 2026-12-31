@@ -31,10 +31,6 @@ title: Aspose OCR Java를 사용하여 TIFF에서 텍스트 추출 – 가이드
 url: /ko/java/advanced-ocr-techniques/extract-text-from-tiff-using-aspose-ocr-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java를 사용한 TIFF 텍스트 추출 – 가이드
 
 TIFF 파일에서 **텍스트를 추출**해야 할 때, 처리 속도가 매우 느리다고 느낀 적이 있나요? 당신만 그런 것이 아닙니다. 멀티 페이지 TIFF를 단일 스레드 OCR 엔진에 넣으면, 특히 배치 처리 상황에서 대기 시간이 끝이 없을 정도로 길게 느껴질 수 있습니다.
@@ -159,8 +155,6 @@ ocrEngine.setEnableStreaming(true);
 
 단일 파일 데모는 학습에 좋지만, 실제 운영에서는 배치 처리가 필요합니다. 아래는 디렉터리를 탐색하고 스레드 풀을 생성하여 각 파일을 동시에 OCR 엔진으로 처리하는 경량 확장 예제입니다. 이는 애플리케이션 수준에서 **병렬 OCR 처리**를 보여줍니다.
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -168,8 +162,3 @@ ocrEngine.setEnableStreaming(true);
 - [이미지에서 텍스트 추출 – Aspose.OCR for Java 기본 OCR](/ocr/english/java/ocr-basics/)
 - [이미지에서 텍스트 추출 Java – Aspose.OCR Detect Areas 모드](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [URL에서 이미지 텍스트 추출 방법 – Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

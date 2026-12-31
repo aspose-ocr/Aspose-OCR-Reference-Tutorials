@@ -47,10 +47,6 @@ title: Come eseguire l'OCR su ricevute – Guida al correttore ortografico
 url: /it/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eseguire OCR su ricevute – Guida al correttore ortografico
 
 Ti sei mai chiesto **come eseguire OCR** su una ricevuta senza impazzire? Non sei l'unico. In molte app del mondo reale—tracciatori di spese, strumenti di contabilità, o anche un semplice scanner per liste della spesa—devi **estrarre testo da ricevuta** dalle immagini e assicurarti che il testo sia leggibile. La buona notizia? Con poche righe di Python e Aspose AI puoi ottenere una stringa pulita e corretta ortograficamente in pochi secondi.
@@ -242,11 +238,5 @@ Buon coding, e che le tue ricevute siano sempre leggibili!
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Estrarre testo da immagine con Aspose OCR – Guida passo‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Estrarre testo immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Come usare AspOCR: filtri di pre‑elaborazione immagine per .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

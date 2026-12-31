@@ -24,10 +24,6 @@ title: estrarre testo da immagine Java – caricare immagine per OCR
 url: /it/java/ocr-operations/extract-text-from-image-java-load-image-for-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # estrarre testo da immagine java – Guida completa
 
 Hai mai avuto bisogno di **estrarre testo da immagine java** ma non sapevi quale libreria scegliere? Non sei solo. Molti sviluppatori si trovano in difficoltà quando provano a caricare un'immagine per OCR e poi ricevono il testo grezzo in un formato difficile da gestire.  
@@ -221,11 +217,4 @@ Provalo, modifica le impostazioni per adattarle ai tuoi documenti specifici, e l
 
 ---
 
-![estrarre testo da immagine java](placeholder-image.png "estrarre testo da immagine java")
-
 *Figura: Rappresentazione visiva della pipeline OCR – dal file immagine all'output JSON.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

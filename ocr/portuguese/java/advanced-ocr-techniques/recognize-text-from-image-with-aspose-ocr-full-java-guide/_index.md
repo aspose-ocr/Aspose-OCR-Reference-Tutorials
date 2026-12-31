@@ -56,10 +56,6 @@ title: Adicionar dependência Maven do Aspose OCR para extrair texto de imagens 
 url: /pt/java/advanced-ocr-techniques/recognize-text-from-image-with-aspose-ocr-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar dependência Maven do Aspose OCR para extrair texto de imagem em Java
 
 Se você precisa **extrair texto de imagem em Java** de forma rápida e confiável, adicionar a dependência Maven do Aspose OCR é a maneira mais simples de começar. Seja construindo um pipeline de processamento de faturas, um arquivo pesquisável ou um back‑end móvel que lê formulários manuscritos, a biblioteca fornece um motor OCR pronto‑para‑uso com correção ortográfica integrada, seleção de idioma e suporte a dicionário personalizado. Neste tutorial você verá como adicionar a dependência Maven, configurar o motor e recuperar texto limpo e corrigido de qualquer formato de imagem suportado.
@@ -312,11 +308,3 @@ java -cp ".;path/to/aspose-ocr.jar" SpellCheckExample
 - [Extrair Texto de Imagens – Conceitos Básicos de OCR para Java](/ocr/java/ocr-basics/)
 - [imagem para texto java: Converter Imagem em Texto com Aspose.OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Executar OCR em Imagem com Java – Guia Completo Aspose OCR](/ocr/java/ocr-operations/run-ocr-on-image-with-java-complete-aspose-ocr-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

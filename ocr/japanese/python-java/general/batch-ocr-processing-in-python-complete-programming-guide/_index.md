@@ -41,10 +41,6 @@ title: PythonによるバッチOCR処理 – 完全プログラミングガイ�
 url: /ja/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python でのバッチ OCR 処理 – 完全プログラミングガイド
 
 大量のスキャンページを効率的に処理したい **バッチ OCR 処理** が必要だったことはありませんか？ あなただけではありません—開発者は画像バッチからテキストを抽出しようとすると、CPU がボトルネックになる壁にぶつかりがちです。
@@ -223,8 +219,6 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 ## ビジュアル概要
 
-![Batch OCR processing flow diagram](image-placeholder.png "Diagram illustrating batch OCR processing steps")
-
 *画像代替テキスト:* *バッチ OCR 処理のフロー図（ファイルリスト作成、並列 OCR 実行、結果要約を示す）*
 
 ---
@@ -247,11 +241,5 @@ YOUR_DIRECTORY/page5.png → 845 characters recognized
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを自プロジェクトに取り入れたりするのに役立ちます。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

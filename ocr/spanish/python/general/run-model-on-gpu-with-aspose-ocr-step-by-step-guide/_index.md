@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Ejecuta el modelo en GPU usando Aspose OCR. Aprende cómo descargar el
   repositorio de Hugging Face, configurar capas GPU, importar Aspose OCR y cargar
   el modelo Qwen2.5 en minutos.
-draft: false
+draft: true
 keywords:
 - run model on gpu
 - download hugging face repo
@@ -24,10 +24,6 @@ tags:
 title: Ejecutar modelo en GPU con Aspose OCR – Guía paso a paso
 url: /es/python/general/run-model-on-gpu-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ejecutar modelo en GPU con Aspose OCR – Tutorial completo
 
@@ -159,8 +155,3 @@ Si estás interesado en una afinación de GPU más avanzada, consulta la guía o
 ---
 
 *¡Feliz codificación! Si este tutorial te ayudó a ejecutar un modelo en GPU, házmelo saber en los comentarios o comparte tus propias modificaciones. Cuanto más experimentemos juntos, más rápido aprenderá la comunidad.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

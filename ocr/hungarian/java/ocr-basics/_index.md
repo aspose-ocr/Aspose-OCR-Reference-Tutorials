@@ -10,10 +10,6 @@ url: /hu/java/ocr-basics/
 weight: 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegkép Kinyerése – OCR Alapok
 
 ## Bevezetés
@@ -160,10 +156,3 @@ Fedezze fel, hogyan hajthatja végre az OCR‑t képeken Java‑ban részletes, 
 **Utolsó frissítés:** 2025-12-08  
 **Tesztelt verzió:** Aspose.OCR for Java 24.11  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

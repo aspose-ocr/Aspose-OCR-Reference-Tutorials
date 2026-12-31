@@ -32,10 +32,6 @@ title: Hogyan OCR-elj kézírást Pythonban – Kézírásos szöveg felismerés
 url: /hu/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan OCR‑elj kézírást Pythonban – Kézírásos szöveg felismerése
 
 Valaha is elgondolkodtál **hogyan OCR‑elj kézírást** egy jegyzetfüzeted fényképéről? Nem vagy egyedül. Sok projektben – legyen szó értekezési jegyzetek digitalizálásáról vagy jegyzetkészítő alkalmazás építéséről – a **kézírásos szöveg felismerése** az a hiányzó láncszem, amely egy rendezetlen képet kereshető adatokká alakít.
@@ -56,7 +52,7 @@ Mielőtt belevágnánk a kódba, győződj meg róla, hogy a következőkkel ren
 Az Aspose OCR könyvtárat a pip‑el telepítheted:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol, előbb aktiváld azt (`python -m venv venv && source venv/bin/activate`), hogy elkerüld a globális site‑packages szennyeződését.
@@ -227,8 +223,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, és a jelen
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR‑ral Java‑hoz](/ocr/english/java/ocr-basics/)
 - [Hogyan OCR‑elj képet nyelvvel az Aspose.OCR‑ban](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hogyan nyerj ki szöveget képből téglalapok előkészítésével az OCR‑ban](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

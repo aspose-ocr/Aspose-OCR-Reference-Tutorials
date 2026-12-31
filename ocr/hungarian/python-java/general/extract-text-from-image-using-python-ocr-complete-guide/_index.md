@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Néhány perc alatt szöveget nyerj ki képből Python OCR-rel. Fedezd fel
   a többnyelvű képoszályozást, az automatikus nyelvfelismerést, és megtudd, hogyan
   lehet pontosan kinyerni az OCR-szöveget.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Képből szöveg kinyerése Python OCR-rel – Teljes útmutató
 url: /hu/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kép szövegének kinyerése Python OCR-rel – Teljes útmutató
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Nyugodtan cseréld le a `multilang_page.png`‑t bármely olyan képre, amely más nyelveken is tartalmaz szöveget – a **auto detect language OCR** köszönhetően a szkript továbbra is értelmes nyelvcímkét és a megfelelő szöveget adja vissza.
 
-![Kép szövegének kinyerése példa](https://example.com/ocr-sample.png "Kép szövegének kinyerése")
-
 ## Összegzés
 
 Most már pontosan tudod, **hogyan kell OCR‑szöveget kinyerni** egy képből, hogyan kell engedélyezni a **nyelv automatikus felismerését**, és hogyan kell kezelni a **többnyelvű kép‑OCR** helyzeteket minimális kóddal. Egy OCR motor példány létrehozásával, az automatikus nyelvfelismerés bekapcsolásával, és a `recognize_image` meghívásával megbízhatóan kinyerheted a nyelvi azonosítót és a nyers szöveget.
@@ -211,8 +205,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép konvertálása szöveggé – OCR végrehajtása URL‑ről származó képen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Kép szövegének kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
 - [szöveg felismerése képen több nyelven az Aspose OCR‑rel](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

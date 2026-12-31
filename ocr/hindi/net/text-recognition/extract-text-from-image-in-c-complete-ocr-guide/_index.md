@@ -25,10 +25,6 @@ title: C# में छवि से पाठ निकालें – पू�
 url: /hi/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में छवि से टेक्स्ट निकालें – पूर्ण OCR गाइड
 
 Ever needed to **extract text from image** but weren’t sure which library would handle a gigantic TIFF without choking? You’re not alone. In many real‑world projects—think invoice digitization or archival of scanned books—the ability to load image for OCR and then recognize text from TIFF quickly becomes a make‑or‑break feature.
@@ -45,8 +41,6 @@ In this guide we’ll walk through a hands‑on solution that does exactly that 
 - (वैकल्पिक) एक GPU जो CUDA 11+ का समर्थन करता हो – यदि आपके पास नहीं है, तो लाइब्रेरी स्वचालित रूप से CPU मोड में स्विच कर देगी।
 
 बस इतना ही। चलिए शुरू करते हैं।
-
-![Aspose OCR का उपयोग करके C# में छवि से टेक्स्ट निकालें](image-placeholder.png "Aspose OCR का उपयोग करके C# में छवि से टेक्स्ट निकालें")
 
 ## चरण 1: छवि से टेक्स्ट निकालें – OCR इंजन को प्रारंभ करें
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 अब आपके पास एक पूर्ण, एंड‑टू‑एंड उदाहरण है जो Aspose OCR का उपयोग करके C# में **छवि से टेक्स्ट निकालता** है। OCR के लिए छवि लोड करके, इंजन को TIFF से टेक्स्ट पहचानने के लिए बुलाकर, और GPU बनाम CPU परिदृश्यों को संभालकर, यह ट्यूटोरियल आपको एक प्रोडक्शन‑रेडी आधार देता है जिसे आप इनवॉइस, पासपोर्ट या किसी भी स्कैन्ड दस्तावेज़ के लिए अनुकूलित कर सकते हैं।
 
 अगला क्या? TIFF को मल्टी‑पेज PDF से बदलें, कस्टम भाषा पैक्स के साथ प्रयोग करें, या आउटपुट को स्वचालित डेटा एक्सट्रैक्शन के लिए नेचुरल‑लैंग्वेज प्रोसेसिंग पाइपलाइन में पाइप करें। संभावनाएँ अनंत हैं—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

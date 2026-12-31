@@ -24,10 +24,6 @@ title: Extrahování textu z obrázků pomocí Aspose OCR – průvodce pro Pyth
 url: /cs/python-java/general/extract-text-from-images-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování textu z obrázků pomocí Aspose OCR – průvodce pro Python
 
 Už jste někdy potřebovali **extrahovat text z obrázků**, ale nevedeli jste, kde začít? Nejste v tom sami — vývojáři neustále bojují s převodem naskenovaných PDF, špinavých screenshotů nebo vyfocených účtenek na prohledávatelné, editovatelné řetězce.  
@@ -70,7 +66,7 @@ Nyní můžete nainstalovat SDK.
 Aspose distribuuje svůj OCR engine přes PyPI, takže stačí jediný příkaz `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Tip:** Připněte verzi (např. `aspose-ocr==22.12`), abyste se vyhnuli neočekávaným breaking changes později.
@@ -260,8 +256,3 @@ V tomto průvodci jsme ukázali, jak **extrahovat text z obrázků** pomocí Asp
 Jste připraveni na další krok? Zkuste spojit tento OCR pipeline s PDF slučovačem a vytvořit prohledávatelné PDF, nebo ho napojte na trigger cloud storage, aby se každý nahraný sken okamžitě zpracoval. Možnosti jsou neomezené a nyní máte pevný základ, na kterém můžete stavět.
 
 Máte otázky nebo nápady na vylepšení? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

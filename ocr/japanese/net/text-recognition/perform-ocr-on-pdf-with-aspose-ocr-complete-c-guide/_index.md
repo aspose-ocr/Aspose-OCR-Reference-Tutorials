@@ -50,10 +50,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -64,10 +63,6 @@ tags:
 title: Aspose.OCRでPDFのOCRを実行する – 完全なC#ガイド
 url: /ja/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.OCR を使用した PDF の OCR 実行 – 完全 C# ガイド
 
@@ -166,8 +161,6 @@ Console.WriteLine("Searchable PDF created.");
 `Binary` プロパティには生の PDF バイト列が格納されています。API を構築している場合は、これを直接 Web 応答のストリームに送ることも可能です。
 
 ---
-
-![検索可能 PDF を作成する OCR 変換フローを示す図](https://example.com/ocr-flow.png "PDF で OCR を実行するフローダイアグラム")
 
 *画像代替テキスト: PDF で OCR を実行するフローダイアグラム。スキャン PDF が検索可能 PDF に変換される様子を示しています。*
 
@@ -295,8 +288,3 @@ A: 精度は元データの品質に依存します。高解像度（>300 dpi�
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 'Tutorial de OCR en Python: convertir PNG a texto con Aspose'
 url: /es/python/general/python-ocr-tutorial-convert-png-to-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR en Python: convertir PNG a texto con Aspose
 
 Si necesitas un **python OCR tutorial** que convierta una imagen PNG en texto editable, esta guía te brinda una solución completa y lista‑para‑ejecutar. Verás cómo instalar la biblioteca Aspose OCR, cargar una imagen, ejecutar el motor de reconocimiento y imprimir los resultados, todo en unos pocos pasos concisos.
@@ -82,7 +78,7 @@ No necesitas un motor OCR separado ni binarios externos—Aspose OCR incluye tod
 El primer paso es agregar la biblioteca a tu entorno. Aspose ofrece un paquete puro‑Python que se puede instalar mediante pip.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Consejo profesional:** Usa un entorno virtual (`python -m venv venv`) para mantener las dependencias aisladas de otros proyectos.
@@ -210,7 +206,7 @@ Combinar todos los pasos genera un programa autónomo que puedes copiar, pegar y
 # Complete script for extracting text from a PNG image using Aspose OCR
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine
 
@@ -261,10 +257,4 @@ A partir de aquí, considera:
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Convertir imagen a texto: extraer texto de una imagen usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Tutorial de OCR en Python: extraer texto de tablas de imágenes](/ocr/english/python-java/general/python-ocr-tutorial-extract-table-text-from-images/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

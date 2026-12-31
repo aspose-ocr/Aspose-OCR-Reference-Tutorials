@@ -27,10 +27,6 @@ title: Cara Mengenali Teks dari Gambar di C# – Panduan Lengkap Aspose OCR
 url: /id/net/text-recognition/how-to-recognize-text-from-image-in-c-complete-aspose-ocr-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenali Teks dari Gambar – Panduan Lengkap Aspose OCR
 
 Pernah bertanya‑tanya **bagaimana cara mengenali teks dari gambar** ketika file-nya sangat besar dan CPU Anda terasa seperti terjebak macet? Anda bukan satu‑satunya. Dalam banyak proyek dunia nyata—misalnya pemindaian faktur atau pengarsipan dokumen secara batch—bottleneck biasanya berada pada langkah OCR, bukan pada bagian pipeline lainnya.
@@ -229,21 +225,12 @@ Cobalah, sesuaikan ukuran batch, dan saksikan throughput OCR Anda meningkat. Saa
 
 Punya pertanyaan atau gambar sulit yang menolak bekerja? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
-
-
 ![how to recognize text from image using Aspose OCR GPU](ocr_gpu_example.png)
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 如何在 C# 中使用 Aspose OCR – 从图像中提取文本
 url: /zh/net/text-recognition/how-to-use-aspose-ocr-in-c-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR – 从图像中提取文本
 
 是否曾想过 **如何使用 Aspose** 从文档的照片中提取文字？你并不是第一个为此抓耳挠腮的人。在本教程中，我们将通过一个实用的端到端示例，向你展示如何从图像中提取文本、批量运行 OCR，以及仅用几行 C# 代码识别扫描件中的文字。
@@ -131,8 +127,6 @@ Terms and Conditions
 
 这正是 **如何使用 Aspose** 将一堆扫描的 PDF 或 JPEG 转换为可搜索、可编辑文本的最佳示例。
 
-![如何使用 Aspose OCR 示例输出](image-placeholder.png "如何使用 Aspose OCR 示例输出")
-
 *图片替代文字：“如何使用 Aspose OCR 示例输出，展示从扫描件中识别的文本。”*
 
 ## 可选：微调准确度 – 当 **从图像中提取文本** 需要提升时
@@ -218,7 +212,6 @@ class Program
 
 动手试一试，调节配置标志，很快你就能将成山的纸质文档转化为可搜索的数字内容。
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -226,8 +219,3 @@ class Program
 - [使用 Aspose.OCR 在 C# 中提取图像文本并选择语言](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [在文件夹上执行 OCR 操作以提取图像文本](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [使用 Aspose.OCR 对 .NET 进行 OCR 优化](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

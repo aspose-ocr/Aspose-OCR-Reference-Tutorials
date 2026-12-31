@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Learn how to display info from AsposeAI by listing local models, showing
   model name, size, and last‑used timestamp in a clear Python example.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -21,10 +21,6 @@ tags:
 title: How to Display Info – List Local Models, Name, Size, Last Used
 url: /python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # How to Display Info – List Local Models, Name, Size, Last Used
 
@@ -178,8 +174,3 @@ From here you might:
 Remember, clear visibility into your model inventory saves time, reduces storage bloat, and keeps your AI services humming smoothly. Give the script a spin, tweak the formatting to your taste, and let it become a staple in your toolbox.
 
 Happy coding, and may your models always be fresh!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

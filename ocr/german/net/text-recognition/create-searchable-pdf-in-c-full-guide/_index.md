@@ -24,17 +24,11 @@ title: Durchsuchbares PDF in C# erstellen – Vollständige Anleitung
 url: /de/net/text-recognition/create-searchable-pdf-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF in C# erstellen – Vollständiger Leitfaden
 
 Haben Sie jemals **durchsuchbare PDF** aus einem gescannten Buch erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Projekten – Rechtsarchive, Forschungsbibliotheken oder einfach nur persönliche Notizen – ist das Umwandeln eines Raster‑PDFs in ein durchsuchbares ein unverzichtbarer Skill.  
 
 In diesem Tutorial gehen wir ein komplettes, ausführbares Beispiel durch, das zeigt, wie man **PDF in durchsuchbares konvertiert**, **OCR auf PDF ausführt** und sogar **Text aus PDF extrahiert** mit Aspose OCR für .NET. Am Ende haben Sie ein durchsuchbares PDF auf der Festplatte, bereit zum Indizieren oder Teilen.
-
-![Create searchable PDF example](https://example.com/image.png "Create searchable PDF example")
 
 ## Voraussetzungen
 
@@ -196,8 +190,3 @@ Wir haben gerade gezeigt, wie man **durchsuchbare PDFs** in C# von Anfang bis En
 Nächste Schritte? Versuchen Sie, benutzerdefinierte Schriftarten hinzuzufügen, um die OCR‑Genauigkeit zu verbessern, oder integrieren Sie den Workflow in eine Web‑API, sodass Benutzer Scans hochladen und sofort durchsuchbare PDFs erhalten können. Sie können auch andere Aspose‑Komponenten wie `Aspose.PDF` erkunden, um PDFs nach dem OCR zu zusammenzuführen, zu teilen oder zu stempeln.
 
 Viel Spaß beim Programmieren, und möge Ihre PDFs immer durchsuchbar sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

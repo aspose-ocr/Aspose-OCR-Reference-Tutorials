@@ -2,7 +2,7 @@
 category: general
 date: 2026-04-26
 description: Pythonで推論時間の測定方法を学び、Hugging FaceからGGUFモデルをロードし、GPUの使用を最適化してより高速な結果を得る方法を学びましょう。
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -20,10 +20,6 @@ tags:
 title: 推論時間の測定 – GGUFモデルをロードしてGPUを最適化
 url: /ja/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 推論時間の測定 – GGUFモデルのロードとGPU最適化
 
@@ -55,8 +51,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![推論時間測定図](https://example.com/measure-inference-time.png){alt="推論時間測定図"}
 
 ## Step 1: GGUFモデルのロード – HuggingFaceモデルの設定
 
@@ -215,8 +209,3 @@ python measure_inference.py
 - ここで使用したダミーテキストの代わりに、実際の OCR パイプラインとモデルを組み合わせる。
 
 Happy coding, and may your latency numbers always stay low!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

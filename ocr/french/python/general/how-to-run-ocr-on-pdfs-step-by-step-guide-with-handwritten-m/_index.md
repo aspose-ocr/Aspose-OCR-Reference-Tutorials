@@ -24,10 +24,6 @@ title: Comment effectuer la reconnaissance OCR sur les PDF – Guide étape par 
 url: /fr/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exécuter l’OCR sur des PDF – Tutoriel complet
 
 Vous vous êtes déjà demandé **comment exécuter l’OCR** sur un PDF multilingue contenant une écriture manuscrite désordonnée ? Vous n’êtes pas seul. Dans de nombreux projets réels—pensons à la numérisation de factures ou à l’archivage de lettres historiques—l’extraction de texte brut ne suffit tout simplement pas. Ce guide vous montre exactement comment exécuter l’OCR sur des PDF, charger le PDF OCR, passer en mode OCR manuscrit, puis affiner les résultats avec un **modèle OCR Hugging Face** pour corriger l’orthographe et la grammaire.
@@ -53,8 +49,6 @@ Nous passerons en revue tout ce dont vous avez besoin : de l’installation du
 Si vous avez déjà essayé un moteur OCR « vanilla » et obtenu du charabia sur des notes manuscrites, le drapeau « handwritten OCR mode » est le facteur décisif qui vous manquait. Et grâce au modèle Hugging Face, vous obtiendrez également une finition de niveau professionnel sans quitter votre environnement Python.
 
 ---
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *Texte alternatif de l’image : diagramme du flux de travail OCR*
 
@@ -220,8 +214,3 @@ Testez‑le avec vos propres documents, expérimentez différents modèles, ou i
 - Approfondissez les techniques de quantification Hugging Face afin de réduire encore davantage la taille du modèle.
 
 Bon hacking OCR !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

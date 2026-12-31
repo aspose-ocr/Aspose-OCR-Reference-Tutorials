@@ -24,10 +24,6 @@ title: Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn từng bướ
 url: /vi/net/text-recognition/create-searchable-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF có thể tìm kiếm trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF có thể tìm kiếm** từ một tài liệu đã quét nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc; nhiều nhà phát triển gặp phải rào cản này khi quy trình làm việc của họ yêu cầu một kho lưu trữ có thể tìm kiếm thay vì một hình ảnh phẳng. Tin tốt? Chỉ với vài dòng C# và Aspose OCR, bạn có thể chuyển bất kỳ TIFF đã quét nào (hoặc hình ảnh khác) thành tệp PDF/A‑2b có thể tìm kiếm ngay lập tức và sẵn sàng cho việc trích xuất văn bản.
@@ -195,8 +191,3 @@ Chúng ta vừa tìm hiểu cách **tạo PDF có thể tìm kiếm** trong C# b
 Tiếp theo bạn muốn làm gì? Hãy thử batch hàng chục TIFF, thử nghiệm các ngôn ngữ OCR khác nhau, hoặc tích hợp kết quả vào hệ thống quản lý tài liệu. Bạn cũng có thể khám phá việc thêm watermark, chữ ký số, hoặc nén PDF cuối cùng để tiết kiệm không gian lưu trữ.
 
 Hãy để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cách bạn mở rộng ví dụ này trong dự án của mình. Chúc lập trình vui vẻ và tận hưởng việc biến những bản quét tĩnh thành PDF có thể tìm kiếm, bền vững cho tương lai!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

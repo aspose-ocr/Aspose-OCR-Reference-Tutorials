@@ -22,10 +22,6 @@ title: 图像转文本 Java – 完整的 OCR 预处理指南
 url: /zh/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – 完整的 OCR 预处理指南
 
 是否曾需要使用 **image to text java** 将模糊、噪声的扫描图像转换为干净、可搜索的文本？你并不是唯一遇到这种情况的人——开发者们经常与倾斜的照片、斑点以及低对比度的打印件作斗争，这些都会破坏 OCR 结果。好消息是？只需几行 Aspose OCR Java 代码，你就可以显著 **improve OCR accuracy**，即使在最混乱的图片上也能提升准确率。
@@ -171,8 +167,6 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 
 ![Diagram of image to text java workflow – load image, pre‑process (deskew, binarization), OCR, output text](image-to-text-java-workflow.png)
 
-（alt 文本包含主要关键词，满足 SEO 要求。）
-
 ## 测试你的环境
 
 1. 将 `skewed_noisy.jpg` 放置在你引用的文件夹中。
@@ -188,8 +182,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 接下来该做什么？尝试将提取的文本集成到搜索索引中，喂给语言模型进行摘要，或试验其他预处理滤镜，如对比度增强。可能性无穷，有了这里奠定的基础，扩展起来轻而易举。
 
 祝编码愉快，愿你的 OCR 永远精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

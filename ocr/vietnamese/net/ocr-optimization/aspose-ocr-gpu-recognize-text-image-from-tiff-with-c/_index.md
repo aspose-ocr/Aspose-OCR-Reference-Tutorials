@@ -43,10 +43,6 @@ title: 'Aspose OCR GPU: Nhận dạng hình ảnh văn bản từ TIFF bằng C#
 url: /vi/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: Nhận dạng hình ảnh văn bản từ TIFF bằng C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **recognize text image** từ một tệp TIFF khổng lồ mà không làm CPU của bạn chậm lại không? Bạn không phải là người duy nhất. Trong nhiều quy trình xử lý tài liệu, bước OCR là nút thắt cổ chai, đặc biệt khi bạn đưa hàng gigabyte trang quét vào một engine cơ bản.  
@@ -244,8 +240,3 @@ Có câu hỏi về loại tài liệu cụ thể hoặc cần trợ giúp tích
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
 - [Cách trích xuất văn bản từ hình ảnh bằng cách chuẩn bị các hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Trích xuất văn bản từ hình ảnh – Nhận dạng dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Extraire du texte d’une image avec Aspose OCR – Cyrillique
 url: /fr/net/text-recognition/extract-text-from-image-with-aspose-ocr-cyrillic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte d'une image avec Aspose OCR – Cyrillique
 
 Vous vous êtes déjà demandé comment **extraire du texte d'une image** lorsque cette image contient des caractères cyrilliques ? Vous n'êtes pas le seul. Dans de nombreux projets—que ce soit la numérisation de passeports, la digitalisation d'archives anciennes, ou la création d'un chatbot multilingue—vous arriverez à un moment où vous devez extraire le texte cyrillique d'une image sans copier‑coller manuellement.  
@@ -199,8 +195,6 @@ public static class CyrillicOcrDemo
 
 Exécutez `CyrillicOcrDemo.RecognizeCyrillic();` depuis `Main()` et vous devriez voir les caractères cyrilliques extraits affichés dans la console.
 
-![Exemple d'extraction de texte d'une image](https://example.com/ocr-screenshot.png "Capture d'écran montrant l'extraction de texte d'une image avec Aspose OCR")
-
 *Texte alternatif de l'image : “Capture d'écran montrant l'extraction de texte d'une image avec Aspose OCR”* – cela satisfait l'exigence d'alt d'image pour le mot‑clé principal.
 
 ## Gestion des cas limites courants
@@ -256,8 +250,3 @@ using (OcrEngine engine = new OcrEngine())
 - [Extraire le texte d'une image C# avec sélection de langue utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Reconnaître le texte d'une image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extraire du texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

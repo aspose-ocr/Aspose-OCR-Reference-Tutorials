@@ -46,10 +46,6 @@ title: Reconnaître le texte à partir d'une image en C# – Convertir l'image e
 url: /fr/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconnaître du texte à partir d'une image en C# – Convertir une image en texte
 
 Vous avez déjà eu besoin de **reconnaître du texte à partir d'une image** mais vous n'étiez pas sûr de quelle bibliothèque vous permettrait de le faire sans des frais de licence élevés ? Vous n'êtes pas seul. Dans ce tutoriel, nous allons parcourir l'utilisation du mode Community gratuit d'Aspose OCR pour **convertir une image en texte**, extraire du texte de fichiers jpg, et même **définir la langue OCR** pour des scénarios multilingues.
@@ -64,8 +60,6 @@ Nous couvrirons tout, de l'installation du package NuGet à la gestion des cas l
 - Accès à Internet pour récupérer le package NuGet `Aspose.OCR`
 
 C’est tout—pas de DLL supplémentaires, pas de services externes, juste du pur C#.
-
-![exemple de reconnaissance de texte à partir d'une image](https://example.com/ocr-screenshot.png "exemple de reconnaissance de texte à partir d'une image")
 
 *(La capture d'écran montre la sortie console après la reconnaissance d'un JPG d'exemple.)*
 
@@ -237,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Extraire le texte d'une image C# avec sélection de langue en utilisant Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [reconnaître le texte d'une image avec Aspose OCR pour plusieurs langues](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extraire le texte d'une image – Optimisation OCR avec Aspose.OCR pour .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Aspose OCRで画像をJSONに変換 – 完全なC#ガイド
 url: /ja/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR を使用した画像の JSON 変換 – 完全な C# ガイド
 
 カスタムパーサーを書かずに **画像を JSON に変換** する方法を考えたことがありますか？ あなただけではありません。多くの開発者が画像からテキストを抽出し、そのデータを JSON ペイロードを期待する下流サービスに直接渡す必要があります。良いニュースは、Aspose OCR を使えば C# の数行で実現できるということです。
@@ -38,8 +34,6 @@ url: /ja/net/text-recognition/convert-image-to-json-with-aspose-ocr-complete-c-g
 - 好みの IDE – Visual Studio、Rider、または VS Code でも可  
 
 追加のライブラリは必要ありません。Aspose が裏で重い処理をすべて担当します。
-
-![convert image to json example](https://via.placeholder.com/600x300.png?text=Convert+Image+to+JSON+with+Aspose+OCR "convert image to json example")
 
 ## 手順 1 – Aspose OCR のインストールと参照
 
@@ -224,8 +218,3 @@ string plainText = ocrEngine.Recognize();
 - OCR 出力を翻訳 API と組み合わせて多言語パイプラインを構築する。
 
 自由に実験してください—入力形式を入れ替えたり、言語設定を調整したり、JSON を直接自分のデータレイクに流し込んだりできます。問題が発生したら下にコメントを残してください。一緒にトラブルシュートします。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

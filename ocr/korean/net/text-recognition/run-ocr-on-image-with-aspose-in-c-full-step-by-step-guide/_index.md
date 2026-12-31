@@ -22,10 +22,6 @@ title: C#에서 Aspose를 사용해 이미지에 OCR 실행 – 전체 단계별
 url: /ko/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose를 사용한 C# 이미지 OCR 실행 – 완전 튜토리얼
 
 이미지 파일에서 **OCR을 실행**해야 할 때, 즉시 결과를 제공하는 라이브러리를 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 이미지 전처리, 언어 팩, 그리고 가끔씩 누락된 리소스를 다루고 있습니다.
@@ -162,7 +158,7 @@ Console.WriteLine($"Text saved to {Path.GetFullPath(outputPath)}");
 
 ## 시각적 참고
 
-아래는 콘솔 출력의 자리표시자 스크린샷입니다. alt 텍스트는 SEO 목적을 위해 주요 키워드를 포함하도록 의도되었습니다.
+아래는 콘솔 출력의 자리표시자 스크린샷입니다.
 
 ![Run OCR on image 예시 출력](example.png "Run OCR on image – 콘솔 결과 (인식된 힌디어 텍스트)")
 
@@ -205,8 +201,3 @@ A: 물론입니다—`System.Drawing.Common`이 비 Windows 플랫폼에서 `lib
 ---
 
 **새로운 OCR 기술을 바로 적용해 볼 준비가 되었나요?** 다국어 표지판 몇 개를 준비하고 `Language` 속성을 조정하면 Aspose가 사진을 몇 초 만에 검색 가능한 텍스트로 변환하는 모습을 확인할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

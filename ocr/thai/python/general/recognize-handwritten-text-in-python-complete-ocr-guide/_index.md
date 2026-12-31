@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: จดจำข้อความที่เขียนด้วยมือใน Python ด้วย aocr – คู่มือขั้นตอนต่อขั้นตอนในการแปลงบันทึกมือและทำ
   OCR บนภาพ.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -45,10 +45,6 @@ tags:
 title: จดจำข้อความลายมือใน Python – คู่มือ OCR ฉบับสมบูรณ์
 url: /th/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # จดจำข้อความลายมือใน Python – คู่มือ OCR ฉบับสมบูรณ์
 
@@ -242,8 +238,3 @@ Handwritten text:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

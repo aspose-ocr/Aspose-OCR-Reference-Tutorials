@@ -57,22 +57,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -82,10 +67,6 @@ tags:
 title: Java OCR'de Görüntü Kontrastını Artırma – Tam Programlama Rehberi
 url: /tr/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR'da Görüntü Kontrastını Artırma – Tam Programlama Rehberi
 
@@ -108,8 +89,6 @@ Bu öğreticide, Aspose OCR for Java kullanarak pratik, uçtan uca bir örnek ü
 - OCR çalıştırmak istediğiniz örnek gürültülü JPEG/PNG dosyası.  
 
 Eğer bunlara sahipseniz, başlayalım.
-
-![görüntü kontrastını artır Java OCR örneği](https://example.com/ocr-contrast.png "görüntü kontrastını artır")
 
 *Görsel alt metni: görüntü kontrastını artır Java OCR örneği*
 
@@ -337,8 +316,3 @@ C: Kontrastı aşırı artırmak, özellikle yoğun yazı tiplerinde, yakın kar
 
 **S: Gürültü giderme ile keskinleştirme arasındaki fark nedir?**  
 C: Gürültü giderme rastgele piksel sıçramalarını yumuşatırken, keskinleştirme kenarları güçlendirir. Bu işlemleri bu sırayla (gürültü giderme → keskinleştirme) çalıştırmak...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

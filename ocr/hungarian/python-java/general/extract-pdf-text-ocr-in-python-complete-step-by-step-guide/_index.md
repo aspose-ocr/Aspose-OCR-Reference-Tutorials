@@ -31,10 +31,6 @@ title: PDF szöveg kinyerése OCR-rel Pythonban – Teljes lépésről‑lépés
 url: /hu/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF szöveg OCR kinyerése Pythonban – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **extract pdf text OCR**-ra, de nem tudtad, melyik könyvtár képes többoldalas PDF-eket gond nélkül kezelni? Nem vagy egyedül. Sok valós projektben – gondolj jogi szerződésekre, beolvasott számlákra vagy archivált jelentésekre – a PDF‑ből tiszta, kereshető szöveg kinyerése alapvető készség.
@@ -59,7 +55,7 @@ Ebben az útmutatóban egy **python ocr example**-et mutatunk be, amely **conver
 Mielőtt bármilyen kód futna, szükséged van az Aspose.OCR csomagra. A PyPI‑n keresztül terjesztik, így egyetlen pip parancs elég.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tipp:** Ha virtuális környezetben dolgozol (erősen ajánlott), először aktiváld azt, hogy a függőségek elkülönüljenek.
@@ -154,7 +150,7 @@ Mindent összevonva, itt a teljes, önálló szkript, amelyet beilleszthetsz egy
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -212,11 +208,5 @@ Ha problémába ütközöl, ellenőrizd újra, hogy a PDF valóban raszteres ké
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Kép szövegének kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Képek szövegének kinyerése – OCR alapok Aspose.OCR Java‑val](/ocr/english/java/ocr-basics/)
 - [Hogyan OCR‑eljünk képszöveget nyelvvel az Aspose.OCR használatával](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

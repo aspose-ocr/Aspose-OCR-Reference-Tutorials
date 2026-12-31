@@ -22,10 +22,6 @@ title: 'Como usar OCR: extrair texto de imagens em Python'
 url: /pt/python-java/general/how-to-use-ocr-extract-text-from-images-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar OCR: Extrair texto de imagens em Python
 
 Já se perguntou **como usar OCR** quando tem uma captura de tela bagunçada ou um recibo escaneado? Você não está sozinho—desenvolvedores precisam constantemente extrair texto legível de imagens, especialmente PNGs que vêm de aplicativos móveis ou uploads na web. Neste tutorial, vamos percorrer um exemplo completo e executável que mostra como **extrair texto de imagem**, **reconhecer texto de PNG** e até **carregar imagem para OCR** com apenas algumas linhas de Python.
@@ -43,8 +39,6 @@ Cobriremos tudo, desde a instalação da biblioteca correta até o tratamento de
 Se você está confortável com Python básico, está pronto. Não é necessária experiência prévia com OCR, embora uma rápida olhada na documentação da biblioteca nunca faça mal.
 
 ---
-
-![Como usar OCR em uma imagem PNG](placeholder.png "Como usar OCR em uma imagem PNG – guia passo a passo")
 
 ## Como usar OCR – Carregar imagem e reconhecer texto {#how-to-use-ocr}
 
@@ -266,8 +260,3 @@ A partir daqui você pode:
 - Adicionar pós‑processamento (por exemplo, limpeza com regex, correção ortográfica) para melhorar a precisão.
 
 Lembre‑se, a qualidade do OCR depende da clareza da imagem, dos pacotes de idioma corretos e, às vezes, de um pouco de pré‑processamento—então experimente
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

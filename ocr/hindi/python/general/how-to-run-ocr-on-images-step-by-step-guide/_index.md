@@ -23,10 +23,6 @@ title: इमेज पर OCR चलाने का तरीका – चर
 url: /hi/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR कैसे चलाएँ – सटीक टेक्स्ट एक्सट्रैक्शन के लिए पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to run OCR** किसी स्क्रीनशॉट पर जिसमें टाइपो भरपूर हों? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में, डेवलपर्स को स्कैन किए गए दस्तावेज़ों, रसीदों, या यहाँ तक कि मीम्स से साफ़, खोज योग्य टेक्स्ट निकालना होता है, और कच्चा आउटपुट अक्सर गड़बड़ हो सकता है। अच्छी खबर? कुछ ही पायथन लाइनों के साथ आप एक इमेज लोड कर सकते हैं, OCR इंजन चलाएँ, और फिर AI‑enhanced post‑processor से परिणामों को बढ़ा सकते हैं।  
@@ -183,10 +179,3 @@ python ocr_demo.py
 अगली चुनौती के लिए तैयार हैं? **extract text from image** को एक सर्चेबल डेटाबेस में इंटीग्रेट करने की कोशिश करें, या अपने डोमेन के अनुसार कस्टम पोस्ट‑प्रोसेसिंग नियमों के साथ प्रयोग करें। संभावनाएँ असीमित हैं, और सही पाइपलाइन के साथ आप शायद ही कभी टाइपो को फिर से देखेंगे।  
 
 कोडिंग का आनंद लें! 🚀
-
-![OCR चलाने का उदाहरण](https://example.com/ocr-demo.png "OCR चलाने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

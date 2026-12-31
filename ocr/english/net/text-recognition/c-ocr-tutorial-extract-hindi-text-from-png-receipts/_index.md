@@ -23,10 +23,6 @@ title: c# ocr tutorial – Extract Hindi Text from PNG Receipts
 url: /net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – Extract Hindi Text from PNG Receipts
 
 Ever wondered how to **read text from PNG** files in a C# application? Maybe you have a bunch of Hindi receipts and need to pull the amounts automatically. That’s exactly what this c# ocr tutorial tackles—turning an image into searchable text with just a few lines of code.
@@ -202,8 +198,6 @@ This tiny snippet shows how to turn raw OCR output into structured data—perfec
 
 ## Image Illustration
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *The screenshot shows a Hindi receipt before and after OCR conversion.*
 
 ---
@@ -234,8 +228,3 @@ If you’re curious about any of these, check out our tutorials on **convert ima
 ### Happy Coding!
 
 Feel free to drop a comment if you hit any snags, or share how you’ve extended this **c# ocr tutorial** in your own projects. Remember, OCR is just the first step—clean data is where the real magic happens. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

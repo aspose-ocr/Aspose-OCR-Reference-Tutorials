@@ -3,7 +3,7 @@ category: general
 date: 2026-12-03
 description: كيفية إصلاح أخطاء OCR باستخدام معالج ما بعد مخصص في بايثون. تعلّم كيفية
   التسجيل، وتنظيف نص OCR، ومعالجة المخرجات المهيكلة، وإطلاق موارد النموذج.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -35,10 +35,6 @@ tags:
 title: كيفية إصلاح أخطاء OCR باستخدام معالج لاحق مخصص في بايثون
 url: /ar/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية إصلاح أخطاء OCR باستخدام معالج ما بعد مخصص في بايثون
 
@@ -275,7 +271,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
@@ -284,8 +280,3 @@ print("After first line  :", cleaned_struct["
 - [إنشاء معالج ما بعد OCR مخصص في بايثون باستخدام Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [تنظيف نص OCR باستخدام معالج ما بعد مخصص – دليل بايثون كامل](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [كيفية تحسين دقة OCR باستخدام معالج Aspose AI ما بعد المعالجة](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

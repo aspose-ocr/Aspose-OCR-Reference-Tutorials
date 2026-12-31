@@ -55,10 +55,6 @@ url: /es/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la licencia OCR y verificarla en Java
 
 ## Introducción
@@ -214,10 +210,3 @@ R: Sí, siempre que el archivo de licencia se copie en la imagen del contenedor 
 - [Extraer texto de imágenes – Conceptos básicos de OCR con Aspose.OCR para Java](/ocr/java/ocr-basics/)
 - [Reconocer texto en imagen con el tutorial completo de Aspose OCR para Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR reconociendo documentos PDF en Aspose.OCR para Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

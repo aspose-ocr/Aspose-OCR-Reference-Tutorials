@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: اكتشاف اللغة التلقائي في OCR أصبح سهلًا. تعلّم كيفية تحميل صورة OCR،
   وتفعيل اكتشاف اللغة التلقائي، والتعرف على نص الصورة في بضع خطوات فقط.
-draft: false
+draft: true
 keywords:
 - automatic language detection
 - recognize text image
@@ -50,10 +50,6 @@ tags:
 title: الكشف التلقائي عن اللغة باستخدام OCR – دليل بايثون الكامل
 url: /ar/python-java/general/automatic-language-detection-with-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # الكشف التلقائي عن اللغة باستخدام OCR – دليل بايثون كامل
 
@@ -213,8 +209,6 @@ python automatic_language_detection_ocr.py
 
 ## نظرة بصرية عامة
 
-![مثال على الكشف التلقائي للغة](https://example.com/auto-lang-detect.png "الكشف التلقائي عن اللغة")
-
 *النص البديل:* مثال على الكشف التلقائي للغة يُظهر رمز اللغة المكتشف والنص المتعدد اللغات المستخرج.
 
 ---
@@ -236,8 +230,3 @@ python automatic_language_detection_ocr.py
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

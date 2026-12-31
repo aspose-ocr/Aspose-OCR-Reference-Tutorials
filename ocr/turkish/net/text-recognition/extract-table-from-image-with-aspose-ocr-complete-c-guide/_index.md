@@ -23,10 +23,6 @@ title: Aspose OCR ile Görüntüden Tablo Çıkarma – Tam C# Rehberi
 url: /tr/net/text-recognition/extract-table-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüden Tablo Çıkarma – Tam C# Rehberi
 
 Görüntüden **tablo çıkarmak** istediğinizde, bunu manuel ayrıştırma yığını olmadan yapabilecek bir kütüphanenin olup olmadığından emin olmadınız mı? Yalnız değilsiniz. Birçok fatura‑işleme veya fiş‑tarama projesinde asıl sorun, gürültülü bir bitmap'i, alt sisteminizin tüketebileceği yapılandırılmış bir tabloya dönüştürmektir.  
@@ -271,7 +267,4 @@ Bu konuların her biri doğal olarak **convert image to json** (tüm OCR sonucun
 
 ### Sonuç
 
-Az önce Aspose OCR kullanarak **extract table from image** nasıl yapılacağını, tabloyu temiz JSON'a dönüştürmeyi ve hatta C# nesnelerine serileştirmeyi gösterdik. Aynı desen{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+Az önce Aspose OCR kullanarak **extract table from image** nasıl yapılacağını, tabloyu temiz JSON'a dönüştürmeyi ve hatta C# nesnelerine serileştirmeyi gösterdik. Aynı desen

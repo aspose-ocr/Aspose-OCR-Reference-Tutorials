@@ -24,10 +24,6 @@ title: Comment redresser une image – Guide complet C# pour le prétraitement O
 url: /fr/net/skew-angle-calculation/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Guide complet C# pour le pré‑traitement OCR
 
 Vous vous êtes déjà demandé **comment redresser une image** provenant d'un scanner et ressemblant à une carte postale de travers ? Vous n'êtes pas seul. Dans de nombreux projets réels, les images sources sont inclinées, bruyantes ou affectées par un arrière‑plan irrégulier, ce qui fait trébucher l'OCR.  
@@ -213,8 +209,3 @@ Nous avons couvert **comment redresser une image** étape par étape, montré **
 Prêt pour le prochain défi ? Essayez d'alimenter un dossier de PDF numérisés dans ce pipeline, ou expérimentez différents réglages de débruitage pour voir comment ils affectent les scores de confiance. Plus vous jouerez avec les paramètres, mieux vous comprendrez les compromis entre vitesse et précision.
 
 Des questions ou une image récalcitrante qui ne coopère toujours pas ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage, et que vos résultats OCR soient toujours d’une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

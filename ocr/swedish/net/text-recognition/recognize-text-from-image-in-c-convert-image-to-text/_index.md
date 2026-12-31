@@ -44,10 +44,6 @@ title: Känn igen text från bild i C# – Konvertera bild till text
 url: /sv/net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # igenkänna text från bild i C# – Konvertera bild till text
 
 Har du någonsin behövt **recognize text from image** men var osäker på vilket bibliotek som skulle låta dig göra det utan en dyr licensavgift? Du är inte ensam. I den här handledningen går vi igenom hur du använder Aspose OCR:s gratis Community‑läge för att **convert image to text**, extrahera text från jpg‑filer och till och med **set OCR language** för flerspråkiga scenarier.
@@ -62,8 +58,6 @@ Vi kommer att gå igenom allt från att installera NuGet‑paketet till att hant
 - Internetåtkomst för att hämta `Aspose.OCR` NuGet‑paketet  
 
 Det är allt—inga extra DLL‑filer, inga externa tjänster, bara ren C#.
-
-![exempel på att känna igen text från bild](https://example.com/ocr-screenshot.png "exempel på att känna igen text från bild")
 
 *(Skärmbilden visar konsolutdata efter att ha känt igen ett exempel‑JPG.)*
 
@@ -237,8 +231,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera bildtext C# med språkval med Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [igenkänna text från bild med Aspose OCR för flera språk](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Memperbaiki OCR dengan AsposeAI – Panduan Langkah demi Langkah
 url: /id/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara memperbaiki ocr – tutorial lengkap AsposeAI
 
 Pernah bertanya-tanya **how to correct ocr** hasil yang tampak berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata, teks mentah yang dihasilkan mesin OCR penuh dengan salah eja, pemutusan baris yang rusak, dan sekadar kebingungan. Kabar baiknya? Dengan post‑processor AI Aspose.OCR Anda dapat membersihkannya secara otomatis—tanpa perlu melakukan regex secara manual.
@@ -46,7 +42,7 @@ Dalam panduan ini kami akan membahas semua yang perlu Anda ketahui untuk **how t
 ### Prasyarat
 
 - Python 3.8 atau lebih baru.  
-- Paket `aspose-ocr` (Anda dapat menginstalnya via `pip install aspose-ocr`).  
+- Paket `aspose-ocr` (Anda dapat menginstalnya via `pip install aspose-ocr-python-net`).  
 - GPU yang cukup (opsional, namun disarankan untuk langkah *set gpu layers*).  
 - File gambar (`invoice.png` pada contoh) yang ingin Anda OCR.
 
@@ -270,8 +266,3 @@ Coba tingkatkan `context_size` menjadi `4096`. Konteks yang lebih panjang memung
 
 ### 4. *Apakah saya dapat menggunakan model HuggingFace lain?*  
 Tentu saja. Cukup ganti `hugging_face_repo_id` dengan repositori lain yang berisi file GGUF kompatibel dengan kuantisasi `int8`. Jaga
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

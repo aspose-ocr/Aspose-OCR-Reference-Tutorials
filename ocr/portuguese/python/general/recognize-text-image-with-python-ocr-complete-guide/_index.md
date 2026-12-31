@@ -29,10 +29,6 @@ title: Reconheça texto em imagem com OCR em Python – Guia Completo
 url: /pt/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconhecer texto em imagem com Python OCR – Guia Completo
 
 Já se perguntou como **reconhecer texto em imagem** em um script Python sem usar um framework pesado? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira rápida de *carregar imagem OCR* uma captura de tela, um recibo escaneado ou um PNG simples e obter o texto de volta.  
@@ -228,18 +224,9 @@ Acabamos de percorrer uma forma compacta e pronta para produção de **reconhece
 
 Experimente com suas próprias capturas de tela, brinque com o pré‑processamento de imagens, e em breve você estará extraindo texto de qualquer PNG que lhe lançar. Tem dúvidas? Deixe um comentário — feliz OCR!
 
-![recognize text image example](placeholder.png)
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Como Realizar Extração de Texto de Imagem a partir de Stream Usando Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Converter Imagem em Texto – Executar OCR em Imagem a partir de URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

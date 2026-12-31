@@ -51,10 +51,6 @@ title: Java में OCR को सक्षम करने का तरी�
 url: /hi/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में OCR कैसे सक्षम करें – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी **how to enable OCR** को एक Java प्रोजेक्ट में बिना सिरदर्द के सक्षम करने के बारे में सोचा है? आप अकेले नहीं हैं। इनवॉइस‑प्रोसेसिंग पाइपलाइन या स्कैनिंग ऐप्स बनाने वाले डेवलपर्स लगातार उसी समस्या का सामना करते हैं: OCR इंजन काम करता है, लेकिन टेक्स्ट में टाइपो बहुत होते हैं, विशेष रूप से गैर‑अंग्रेज़ी भाषाओं के लिए।  
@@ -242,10 +238,3 @@ A: इंजन 20 MB तक की इमेज को संभाल सक
 - [Aspose OCR के साथ टेक्स्ट इमेज को पहचानें – पूर्ण Java OCR ट्यूटोरियल](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Java में इमेज से टेक्स्ट पढ़ें – पूर्ण Aspose OCR गाइड](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [Java में OCR के लिए GPU कैसे सक्षम करें – इमेज से टेक्स्ट पहचानें](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

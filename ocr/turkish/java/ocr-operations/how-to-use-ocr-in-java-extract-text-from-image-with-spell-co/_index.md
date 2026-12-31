@@ -23,10 +23,6 @@ title: Java'da OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma ve Yaz�
 url: /tr/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da OCR Nasıl Kullanılır – Görüntüden Metin Çıkarma ve Yazım Düzeltmesi
 
 Bulanık bir fiş fotoğrafını temiz, aranabilir bir metne **nasıl OCR kullanarak** dönüştürebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok projede—gider takibi uygulamaları, fatura dijitalleştirme hatları veya hızlı bir not alma betiği—bir görüntüden güvenilir metin elde etmek ilk engeldir.  
@@ -211,8 +207,3 @@ Bundan sonra bu mantığı bir veritabanına yazma, bir REST uç noktası ya da 
 İyi kodlamalar, ve OCR sonuçlarınız her zaman kahve lekeli fişlerinizden daha temiz olsun! 
 
 ![ocr kullanma diyagramı: görüntü → OCR motoru → düzeltilmiş metin akışı]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Python OCR‑Tutorial – Text aus Bild extrahieren mit Aspose
 url: /de/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR‑Tutorial – Text aus Bild extrahieren mit Aspose
 
 Haben Sie sich jemals gefragt, wie man den Text aus einem verschwommenen Kassenbon oder einem gescannten Formular extrahiert, ohne Stunden damit zu verbringen, benutzerdefinierte Regexes zu schreiben? Sie sind nicht allein. In diesem **python ocr tutorial** führen wir Sie durch das Laden eines Bildes für OCR, das Durchführen von OCR in Python und schließlich das Erkennen von Text aus Kassenbon‑Dateien mithilfe der Aspose OCR‑Bibliothek.  
@@ -36,7 +32,7 @@ Am Ende dieses Leitfadens haben Sie ein sofort einsatzbereites Skript, das jedes
 ## Was Sie benötigen
 
 - Python 3.8 oder neuer (der Code verwendet Typ‑Hints, daher ist ein aktueller Interpreter empfehlenswert)  
-- `asposeocrjava`‑Paket installiert via `pip install aspose-ocr`  
+- `asposeocrjava`‑Paket installiert via `pip install aspose-ocr-python-java`  
 - Ein Beispielbild – zum Beispiel `receipt_noisy.jpg`, das einen typischen Kassenbon enthält  
 - (Optional) Eine virtuelle Umgebung, um Abhängigkeiten sauber zu halten  
 
@@ -48,7 +44,7 @@ Zuerst stellen Sie sicher, dass das Aspose OCR‑Paket verfügbar ist. Dann impo
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ Unten finden Sie das komplette Skript, das alles zusammenführt. Kopieren Sie es
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Das Ausführen des Skripts sollte den Inhalt des Kassenbons in Ihrer Konsole anzeigen und zudem `receipt_output.txt` mit denselben Daten erzeugen.
 
-![Python OCR‑Tutorial – Beispiel für Kassenbon‑Ausgabe](https://example.com/receipt_output.png "python ocr tutorial beispiel")
-
 *Bild‑Alt‑Text:* **python ocr tutorial – sample receipt output**
 
 ## Zusammenfassung & nächste Schritte
@@ -223,8 +217,3 @@ Was kommt als Nächstes? Erwägen Sie, Aspose Imaging‑Filter zu verketten, um 
 Haben Sie Fragen zum Umgang mit mehrseitigen PDFs oder nicht‑lateinischen Skripten? Hinterlassen Sie einen Kommentar — ich helfe gern!  
 
 **Bereit, Ihre Dokumenten‑Automatisierung auf das nächste Level zu heben?** Schnappen Sie sich den Code, experimentieren Sie mit verschiedenen Bildern, und lassen Sie die OCR‑Engine die schwere Arbeit übernehmen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

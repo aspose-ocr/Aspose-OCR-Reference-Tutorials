@@ -23,10 +23,6 @@ title: Como Desinclinar Imagem para OCR – Guia de Pré‑Processamento em Java
 url: /pt/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Desinclinar Imagem para OCR – Guia de Pré‑Processamento em Java
 
 Já se perguntou **como desinclinar imagens** que saem de um scanner em um ângulo estranho? Você não está sozinho — muitos desenvolvedores enfrentam esse problema ao tentar extrair texto de documentos cheios de imagens. A boa notícia? Com algumas linhas de Java e Aspose OCR você pode endireitar, remover ruído e obter texto limpo sem esforço.
@@ -82,8 +78,6 @@ public class PreprocessDemo {
 > **Por que isso importa:** O `DeskewFilter` analisa a geometria da imagem, estima o ângulo de rotação e gira o bitmap de volta a um horizonte nivelado. Sem essa etapa, a maioria dos motores de OCR trata letras inclinadas como glifos totalmente diferentes, prejudicando seus esforços de **melhorar a precisão do OCR**.
 
 > **Dica de especialista:** Se você estiver lidando com documentos que podem estar de cabeça‑para‑baixo, habilite a flag `setAutoRotate` no `DeskewFilter` (disponível em versões mais recentes do Aspose). Ela gira automaticamente 180° quando necessário.
-
-![Diagrama mostrando antes e depois da rotação – como desinclinar imagem](https://example.com/deskew-diagram.png "exemplo de como desinclinar imagem")
 
 *Texto alternativo da imagem: exemplo de como desinclinar imagem*
 
@@ -178,8 +172,3 @@ Teste essas ideias, experimente diferentes forças de filtro e você terá em br
 ---
 
 *Feliz codificação! Se encontrar algum problema, deixe um comentário abaixo — ajudarei a ajustar os parâmetros de desinclinação e remoção de ruído.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

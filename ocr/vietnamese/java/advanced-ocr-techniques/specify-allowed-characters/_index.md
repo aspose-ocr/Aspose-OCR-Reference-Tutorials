@@ -58,10 +58,6 @@ url: /vi/java/advanced-ocr-techniques/specify-allowed-characters/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng OCR – Trích Xuất Văn Bản Từ Hình Ảnh với Aspose.OCR
 
 Trong các ứng dụng Java hiện đại, **cách sử dụng OCR** là một câu hỏi thường gặp, đặc biệt khi bạn cần chuyển đổi các hoá đơn, biên lai hoặc mẫu in đã quét thành văn bản có thể tìm kiếm. Hướng dẫn này sẽ đưa bạn qua một ví dụ đầy đủ về **Aspose.OCR for Java**: trích xuất văn bản từ hình ảnh, giới hạn đầu ra thành một tập ký tự tùy chỉnh, và áp dụng giấy phép tạm thời để đánh giá nhanh.
@@ -188,14 +184,8 @@ Bằng cách làm theo **hướng dẫn Aspose OCR Java** này, bạn đã biế
 **Kiểm tra với:** Aspose.OCR for Java 24.11  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Đặt Giấy phép và Xác minh Giấy phép Aspose.OCR trong Java](/ocr/java/ocr-basics/set-license/)
 - [Chuyển Đổi Hình Ảnh thành Văn Bản trong Java bằng Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Ví dụ Aspose OCR Java – Nhận dạng Dòng trong Hình Ảnh](/ocr/java/advanced-ocr-techniques/recognize-lines/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

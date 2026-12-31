@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Texterkennung aus Bildern mit Python OCR. Erfahren Sie, wie Sie ein Bild
   für OCR laden, den Hochpräzisionsmodus einstellen und die OCR-Erkennung ausführen,
   um das Bild in Text zu konvertieren.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -44,10 +44,6 @@ tags:
 title: Texterkennung aus Bild mit Python – Vollständige Schritt‑für‑Schritt‑Anleitung
 url: /de/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Texterkennung aus Bild – Vollständiges Python OCR‑Tutorial
 
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Anleitung](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wie man den Schwellenwert in der OCR‑Bilderkennung setzt](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Bild zu Text konvertieren – OCR auf Bild von URL ausführen](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

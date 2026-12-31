@@ -33,10 +33,6 @@ title: Cách trích xuất văn bản từ ảnh JPG bằng OCR Python
 url: /vi/python/general/how-to-extract-text-from-jpg-image-using-python-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất văn bản từ ảnh JPG bằng Python OCR
 
 Nếu bạn cần **trích xuất văn bản từ ảnh JPG** một cách nhanh chóng, hướng dẫn này sẽ cho bạn thấy một quy trình Python hoàn chỉnh kết hợp OCR cơ bản với việc chỉnh sửa dựa trên AI. Khi kết thúc tutorial, bạn sẽ có một script sẵn sàng chạy, cung cấp văn bản sạch, có thể tìm kiếm được từ bất kỳ bức ảnh JPG nào.
@@ -216,10 +212,4 @@ Chúc lập trình vui vẻ, và tận hưởng việc biến hình ảnh thành
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi Ảnh Sang Văn Bản: Trích Xuất Văn Bản Từ Ảnh Bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Cách Chạy OCR Trên Hóa Đơn – Trích Xuất Văn Bản Từ Ảnh Bằng Python](/ocr/english/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

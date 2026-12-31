@@ -23,10 +23,6 @@ title: Extrahera text från PDF med OCR-motor i Python – Steg‑för‑steg‑
 url: /sv/python/general/extract-text-from-pdf-with-ocr-engine-python-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från PDF med OCR-motor Python – Komplett handledning
 
 Har du någonsin behövt **extrahera text från PDF** men filen är bara en skannad bild? Du är inte ensam. I många verkliga projekt har PDF‑filen du får ingen markerbar text, så det enda sättet framåt är att **läsa PDF med OCR**.  
@@ -260,8 +256,3 @@ Nästa steg du kan utforska:
 - Integrera med `pdf2image` för att förbehandla PDF‑filer som innehåller komplexa layouter.  
 
 Prova det på en batch med flersidiga fakturor, justera förtroendegränsen, och se hur snabbt du kan omvandla skannade PDF‑filer till sökbar, redigerbar text. Om du stöter på problem, lämna en kommentar nedan – lycka till med OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

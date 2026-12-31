@@ -23,10 +23,6 @@ title: Převod obrázku na text pomocí Aspose OCR – krok za krokem průvodce 
 url: /cs/net/text-recognition/convert-image-to-text-with-aspose-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod obrázku na text pomocí Aspose OCR – krok za krokem průvodce v C# Guide
 
 Už jste někdy potřebovali **convert image to text**, ale nebyli jste si jisti, kde začít? Nejste sami – mnoho vývojářů narazí na problém, když obrázek obsahuje ne‑latinské znaky, jako je cyrilice. V tomto tutoriálu vás provedeme kompletním, připraveným řešením, které ukazuje, jak zaregistrovat jazykový modul, načíst obrázek pro OCR a nakonec extrahovat text z obrázku pomocí Aspose OCR pro .NET.
@@ -222,11 +218,4 @@ Ukázali jsme vám, jak **convert image to text** pomocí Aspose OCR, pokrývaj�
 
 Jste připraveni na další krok? Vyzkoušejte experimentovat s konverzí vícestránkových PDF, integrujte výstup OCR do vyhledávacího indexu nebo jej kombinujte s Azure Cognitive Services pro detekci jazyka. Možnosti jsou neomezené, jakmile ovládnete základy převodu obrázku na text.
 
-![příklad převodu obrázku na text](image-placeholder.png "příklad převodu obrázku na text")
-
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže a společně je vyřešíme.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

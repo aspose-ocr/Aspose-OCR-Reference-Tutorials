@@ -3,7 +3,7 @@ category: general
 date: 2026-07-30
 description: Maak eenvoudig een AsposeAI‑instantie in Python. Leer hoe je de Aspose
   AI‑bibliotheek instelt met standaardinstellingen en een optionele log‑callback.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -56,10 +56,6 @@ tags:
 title: Maak een AsposeAI‑instantie in Python – Snelle gids
 url: /nl/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Maak een AsposeAI‑instantie in Python – Snelle gids
 
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Tekst uit afbeelding extraheren met Aspose OCR – Stapsgewijze gids](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe afbeeldingstekst OCR‑en met taal met behulp van Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Hoe PDF‑documenten OCR‑en met Aspose.OCR voor Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

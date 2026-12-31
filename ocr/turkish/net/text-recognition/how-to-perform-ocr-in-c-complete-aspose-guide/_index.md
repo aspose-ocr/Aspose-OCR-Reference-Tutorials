@@ -22,10 +22,6 @@ title: C#'ta OCR Nasıl Yapılır – Tam Aspose Rehberi
 url: /tr/net/text-recognition/how-to-perform-ocr-in-c-complete-aspose-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta OCR Nasıl Yapılır – Tam Aspose Rehberi
 
 Bulanık bir makbuzda ya da telefonunuzla çektiğiniz rastgele bir fotoğrafta **OCR nasıl yapılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok uygulamada **fotoğraftan metin tanıma**, **tarama belgelerinden metin okuma** veya **makbuzdan metin çıkarma** gibi işlemlere ihtiyacımız var ve bunu verileri bir bulut hizmetine göndermeden yapıyoruz.  
@@ -206,8 +202,3 @@ Artık **C#'ta OCR nasıl yapılır** sorusuna kapsamlı, uçtan uca bir yanıt�
 Sonraki adımlar? İngilizce modeli el yazısı modeline değiştirin, farklı `BinarizeMethod` değerleriyle deney yapın veya OCR çağrısını anlık yükleme işleyen bir ASP.NET API'sine entegre edin. Görüntü beslediğiniz kadar çok olasılık var.
 
 OCR, görüntü ön işleme veya Aspose kütüphaneleri hakkında daha fazla sorunuz mu var? Yorum bırakın veya daha derinlemesine incelemeler için resmi Aspose.OCR belgelerine göz atın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

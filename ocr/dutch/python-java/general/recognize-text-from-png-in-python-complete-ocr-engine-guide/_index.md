@@ -51,10 +51,6 @@ title: Tekst herkennen uit PNG in Python – Complete OCR‑enginegids
 url: /nl/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst herkennen uit PNG in Python – Complete OCR Engine Gids
 
 Heb je ooit **tekst uit PNG**‑bestanden moeten herkennen, maar wist je niet welke Python‑bibliotheek je moest kiezen? Je bent niet de enige. Of je nu gescande handleidingen digitaliseert, serienummers van productetiketten haalt, of gegevens uit een technische documentafbeelding extraheert, een betrouwbare OCR‑pipeline kan je uren handmatig kopiëren‑plakken besparen.
@@ -78,7 +74,7 @@ In deze tutorial lopen we stap voor stap door een praktisch voorbeeld dat laat z
 Allereerst hebben we een bibliotheek nodig die het zware werk doet. Aspose OCR for Python via .NET is een commerciële optie die direct hoge nauwkeurigheid biedt, maar hetzelfde patroon werkt met open‑source alternatieven zoals `pytesseract`. Om het voorbeeld zelf‑voorzienend te houden gebruiken we Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** Als je op Windows permissiefouten krijgt, voer het commando dan uit vanuit een verhoogde PowerShell of voeg `--user` toe aan het einde.
@@ -218,17 +214,9 @@ Handig wanneer je **tekst extraheert uit een technische documentafbeelding** mee
 
 Hieronder vind je het complete, kant‑klaar script dat alles samenbrengt. Sla het op als `ocr_technical_doc.py` en vervang `YOUR_DIRECTORY/technical_doc.png` door het pad naar jouw PNG.
 
-
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementaties in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe tekst uit een afbeelding extraheren vanuit een stream met Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding vanaf URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

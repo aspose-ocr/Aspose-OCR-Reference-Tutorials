@@ -23,10 +23,6 @@ title: Jak vyrovnat obrázek pro OCR – krok za krokem průvodce v C#
 url: /cs/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak narovnat obrázek – Kompletní C# OCR tutoriál
 
 Už jste se někdy zamysleli nad tím, **jak narovnat obrázek**, aby váš OCR engine skutečně četl text? Nejste v tom sami. V mnoha reálných projektech – naskenované účtenky, vyfocené smlouvy nebo rozmazané účtenky z fotoaparátu telefonu – není obrázek dokonale svislý. Nakloněná stránka změní rozpoznávač znaků a výsledek je jen chaotický nesmysl.
@@ -250,8 +246,3 @@ Každý z nich lze vložit do stejného řetězce `FilterBuilder`, čímž získ
 ## Závěr
 
 Probrali jsme vše, co potřebujete vědět o **tom, jak narovnat obrázek** pro OCR, proč úprava kontrastu je levný, ale výkonný způsob, jak **zlepšit přesnost OCR**, a jak **rozpoznat text z obrázku** pomocí čistého, znovupoužitelného
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: reconocer texto hindi de imágenes – Convertir a ePub con Aspose OCR (C
 url: /es/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # reconocer texto en hindi – De Imagen a ePub en C#
 
 ¿Alguna vez necesitaste **reconocer texto en hindi** dentro de una página escaneada pero no querías pasar horas escribiendo manualmente? No estás solo. En muchos proyectos de localización, los desarrolladores se enfrentan exactamente a ese escenario: un mapa de bits lleno de caracteres Devanagari que debe convertirse en texto buscable o en un libro electrónico portátil.  
@@ -225,8 +221,3 @@ Ahora sabes cómo **reconocer texto en hindi** a partir de una imagen, **extraer
 ¿Próximos pasos? Prueba alimentar un PDF de varias páginas en la misma canalización, experimenta con diferentes formatos de exportación (PDF, DOCX), o integra el paso OCR en una API web para que los usuarios puedan subir imágenes al instante. Las posibilidades son infinitas, y el patrón central—cargar → reconocer → exportar—permanece igual.
 
 ¡Feliz codificación, y que tus resultados de OCR siempre sean cristalinos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

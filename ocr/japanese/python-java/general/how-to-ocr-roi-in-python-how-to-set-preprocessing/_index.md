@@ -20,10 +20,6 @@ title: PythonでROIをOCRする方法 – 前処理の設定方法
 url: /ja/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでROIをOCRする方法 – 前処理の設定方法
 
 ノイズの多い請求書画像で、ページ全体をメモリに読み込まずに **how to OCR ROI** できるか、考えたことはありませんか？ あなただけではありません。実際のプロジェクトでは、顧客名、住所、合計金額など、ほんの数項目だけが必要なことが多く、文書全体をスキャンするのは過剰です。  
@@ -37,7 +33,7 @@ url: /ja/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ## 必要なもの
 
 - **Python 3.8+**（コードは最近のバージョンで動作します）  
-- **Aspose OCR for Python via .NET** – `pip install aspose-ocr` でインストール  
+- **Aspose OCR for Python via .NET** – `pip install aspose-ocr-python-java` でインストール  
 - サンプル画像（例: `invoice.png`）を参照できるフォルダーに配置  
 - Python の関数とオブジェクト指向構文に関する基本的な知識  
 
@@ -206,8 +202,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 次のステップに進む準備はできましたか？別の文書タイプに合わせて ROI 座標を調整したり、`sharpen` や `noise_reduction` などの追加前処理フラグを試してみてください。Aspose OCR の柔軟性により、実質的にあらゆる画像品質にパイプラインをカスタマイズできます。
 
 問題が発生した場合は、コンソール出力で空の領域がないか確認し、前処理設定を見直してください。コーディングを楽しんで、OCR が常に正確でありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: التعرف على النص العربي باستخدام Aspose OCR –
 url: /ar/net/text-recognition/recognize-arabic-text-with-aspose-ocr-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص العربي باستخدام Aspose OCR – دليل متعدد اللغات كامل
 
 هل احتجت يومًا إلى **التعرف على النص العربي** من صورة ولكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع ذلك دون إعداد معقد؟ لست وحدك. في العديد من التطبيقات الواقعية—مثل ماسحات الفواتير، مترجمات العلامات، أو الروبوتات المتعددة اللغات—استخراج الأحرف العربية النقية من صورة هو الخطوة الأولى، وغالبًا الأصعب.
@@ -230,9 +226,3 @@ class MultiLanguageOcrDemo
 --- 
 
 *Image illustration (optional)*  
-![recognize arabic text example](https://example.com/arabic-ocr.png "Screenshot showing Arabic OCR in action")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

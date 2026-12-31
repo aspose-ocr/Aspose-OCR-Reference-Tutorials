@@ -31,10 +31,6 @@ title: كيفية الحصول على مسار الموارد في جافا وت
 url: /ar/java/ocr-basics/how-to-get-resources-path-java-and-set-download-folder/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على مسار الموارد في جافا وتعيين مجلد التحميل
 
 إذا كنت بحاجة إلى **get resources path java** لمشروع يقوم بتحميل الملفات، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم كيفية تكوين مجلد التحميل وتخزين موقع الملفات التي تم تحميلها دون ترك أي تفاصيل غير مكتملة.
@@ -178,8 +174,3 @@ public class Downloader {
 - [كيفية تعيين ترخيص Aspose OCR والتحقق منه في جافا](/ocr/english/java/ocr-basics/set-license/)
 - [كيفية قراءة النص من صورة في جافا باستخدام Aspose OCR – دليل كامل](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [كيفية تمكين OCR في جافا – دليل خطوة بخطوة](/ocr/english/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

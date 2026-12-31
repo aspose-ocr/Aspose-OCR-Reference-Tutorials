@@ -52,10 +52,6 @@ title: Java के साथ PNG टेक्स्ट को पहचाने
 url: /hi/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ टेक्स्ट PNG पहचानें – पूर्ण Aspose OCR गाइड
 
 क्या आपको कभी **recognize text png** फ़ाइलों को पहचानने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौनसी लाइब्रेरी चुनें? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं, *how do I convert image to text* बिना अपने बाल खींचे। इस ट्यूटोरियल में आप एक व्यावहारिक समाधान देखेंगे जो न केवल **recognize text png** करता है बल्कि आपको दिखाता है कि कैसे **get OCR text**, **extract text image java**, और **read image text java** को एक साफ़, पुनरुत्पादनीय तरीके से किया जाए।
@@ -211,8 +207,3 @@ try {
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

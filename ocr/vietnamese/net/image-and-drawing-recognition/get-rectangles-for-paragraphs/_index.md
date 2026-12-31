@@ -10,10 +10,6 @@ url: /vi/net/image-and-drawing-recognition/get-rectangles-for-paragraphs/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Trích Xuất Hình Chữ Nhật cho Đoạn Văn trong Nhận Diện Ảnh OCR
 
 ## Giới thiệu
@@ -128,10 +124,3 @@ Trong tutorial này, chúng tôi đã trình bày **cách trích xuất hình ch
 **Cập nhật lần cuối:** 2025-12-17  
 **Kiểm tra với:** Aspose.OCR 24.11 cho .NET  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

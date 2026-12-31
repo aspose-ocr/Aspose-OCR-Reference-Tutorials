@@ -22,10 +22,6 @@ title: PDF पर OCR कैसे चलाएँ – हस्तलेख म
 url: /hi/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFs पर OCR चलाने का तरीका – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to run OCR** को एक बहु‑भाषी PDF पर चलाने के बारे में जिसमें गंदा हस्तलेख हो? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स—जैसे इनवॉइस डिजिटलीकरण या ऐतिहासिक पत्रों का अभिलेखीयकरण—में साधारण टेक्स्ट एक्सट्रैक्शन पर्याप्त नहीं होता। यह गाइड आपको बिल्कुल दिखाएगा कि PDFs पर OCR कैसे चलाएँ, PDF OCR लोड करें, हस्तलेख OCR मोड में स्विच करें, और फिर **Hugging Face OCR मॉडल** के साथ वर्तनी और व्याकरण सुधार के लिए परिणाम को पॉलिश करें।
@@ -51,8 +47,6 @@ url: /hi/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 यदि आपने कभी एक साधारण OCR इंजन इस्तेमाल किया और हस्तलेख नोट्स पर गड़बड़ टेक्स्ट मिला, तो “handwritten OCR mode” फ़्लैग वही गेम‑चेंजर है जिसकी आपको जरूरत थी। और Hugging Face मॉडल की मदद से आप बिना Python वातावरण छोड़े ही प्रोफेशनल‑ग्रेड पॉलिश प्राप्त करेंगे।
 
 ---
-
-![how to run OCR diagram](https://example.com/ocr-workflow.png "how to run OCR")
 
 *Image alt text: OCR वर्कफ़्लो डायग्राम कैसे चलाएँ*
 
@@ -218,8 +212,3 @@ spell_corrector.free_resources()
 - मॉडल साइज को और छोटा करने के लिए Hugging Face क्वांटाइज़ेशन तकनीकों में गहराई से जाएँ।
 
 Happy OCR hacking!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

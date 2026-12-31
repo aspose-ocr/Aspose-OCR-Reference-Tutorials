@@ -20,10 +20,6 @@ title: Szöveg kinyerése képből és konvertálása JSONL formátumba – C# �
 url: /hu/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből és konvertálása JSONL formátumba – Teljes C# oktatóanyag
 
 Volt már szükséged **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár adna tiszta, strukturált kimenetet? Nem vagy egyedül. Sok számlafeldolgozó vagy dokumentum‑digitalizációs projektben a szűk keresztmetszet a bitmap átalakítása kereshető szöveggé *és* gép‑olvasható formátummá.  
@@ -47,8 +43,6 @@ A jó hír? Az Aspose OCR‑val **szöveget nyerhetsz ki képből**, és néh�
 - Egy tetszőleges IDE vagy szerkesztő – Visual Studio, VS Code, Rider, stb.
 
 Nincs nehéz beállítás, nincs külső szolgáltatás, csak néhány NuGet csomag.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt szöveg: szöveg kinyerése képből C#‑vel az Aspose OCR használatával*
 
@@ -251,8 +245,3 @@ Most már egy szilárd, végponttól végpontig terjedő megoldással rendelkeze
 Próbáld ki a saját számláiddal, bizonylataiddal vagy beolvasott űrlapjaiddal – figyeld, ahogy az OCR motor a pixeleket kereshető, sor‑struktúrájú adatokra alakítja másodpercek alatt. Ha szélhelyzetekkel (pl. ferde beolvasások vagy többnyelvű szöveg) találkozol, nézd át újra a *RecognitionOptions* részt, és finomíts a nyelven vagy az előfeldolgozási lépéseken.  
 
 Boldog kódolást, és legyenek adatszövegeid mindig tiszták!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 Python OCR 識別文字圖像 – 完整指南
 url: /zh-hant/python/general/recognize-text-image-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 識別文字圖像 – 完整指南
 
 有沒有想過如何在 Python 程式中 **recognize text image** 而不需要引入龐大的框架？你並不孤單。許多開發者需要一個快速的方式來 *load image OCR* 截圖、掃描收據或簡單的 PNG，並取得文字內容。  
@@ -238,18 +234,9 @@ Date: 2026‑06‑01
 
 試著使用自己的螢幕截圖執行，調整圖像前處理，你很快就能從任何 PNG 抽取文字。有問題嗎？留下評論——祝 OCR 順利！  
 
-![識別文字圖像範例](placeholder.png)
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
 
-- [使用 Aspose OCR 從圖像抽取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose OCR 從串流執行圖像文字抽取](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [將圖像轉換為文字 – 從 URL 執行 OCR](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 튜토리얼 – 포괄적인 가이드 및 예제
 
 ## 소개
@@ -150,10 +146,3 @@ A: 이미지를 전처리(이진화, 노이즈 제거)하고, 기울기를 계�
 - [Aspose Ocr 전체 Java Ocr 튜토리얼로 이미지 텍스트 인식](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Aspose.OCR Detect Areas Mode를 사용한 Java 이미지 텍스트 추출](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Java에서 라이선스를 설정하고 Aspose.OCR 라이선스를 확인하는 방법](/ocr/java/ocr-basics/set-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

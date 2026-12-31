@@ -120,10 +120,6 @@ url: /hu/java/ocr-operations/recognize-tiff/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése TIFF képekből az Aspose.OCR for Java használatával
 
 Ebben az átfogó útmutatóban megtanulja, **hogyan kell kinyerni a szöveget a tiff‑ből** a Aspose.OCR for Java segítségével. Akár kereshető PDF‑eket kell készítenie egy dokumentumkezelő rendszerhez, akár be szeretné indexelni a beolvasott szerződéseket, ez a tutorial minden lépésen végigvezet – a könyvtár telepítésétől az OCR eredmények kiírásáig –, így percek alatt elkezdhet TIFF képeket feldolgozni.
@@ -266,10 +262,3 @@ A: Csatlakozzon a **[Aspose.OCR forum](https://forum.aspose.com/c/ocr/16)** besz
 - [Szöveg kinyerése képekből – OCR alapok az Aspose.OCR for Java-val](/ocr/java/ocr-basics/)
 - [OCR PDF dokumentumok felismerése az Aspose.OCR for Java-ban](/ocr/java/ocr-operations/recognize-pdf/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas Mode használatával](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

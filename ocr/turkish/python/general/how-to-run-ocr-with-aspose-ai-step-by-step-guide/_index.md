@@ -25,10 +25,6 @@ title: Aspose AI ile OCR Nasıl Çalıştırılır – Adım Adım Rehber
 url: /tr/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose AI ile OCR Nasıl Çalıştırılır – Tam Kılavuz
 
 Tarayıcıyla taranmış bir faturada **OCR nasıl çalıştırılır** ve saatlerce yazım hatalarını düzeltmeden tamamen temiz sayılar elde edilir diye hiç merak ettiniz mi? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde klasik bir OCR motorundan çıkan ham metin hâlâ rastgele karakterler, bozuk para birimi sembolleri veya karışık rakamlar içerir—özellikle kaynak görüntü gürültülü olduğunda.  
@@ -221,8 +217,3 @@ ai.free_resources()
 Aspose ile **how to run OCR** konusunu, talep üzerine bir Hugging Face modeli indirmeyi, **corrects OCR errors** yapan bir istem oluşturmayı ve sonunda **free gpu memory** yaparak çalışma istasyonunuzun yanıt verebilir kalmasını ele aldık. Tüm iş akışı tek, bağımsız bir Python dosyasına sığar—harici betikler, manuel model yönetimi ve kalıcı GPU tahsisleri yok.
 
 Sonraki adımlar? `financial_prompt`'u şu şekilde değiştirmeyi deneyin:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: مثال C# على OCR للسيريلية – تنفيذ التعرف ا�
 url: /ar/net/ocr-settings/c-example-ocr-cyrillic-perform-ocr-on-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال C# على OCR السيريالي – تنفيذ OCR على النص السيريالي
 
 إذا كنت بحاجة إلى **مثال C# على OCR السيريالي**، فإن هذا الدليل سيقودك خلال العملية بالكامل. ستتعلم كيفية تكوين مكتبة OCR بلغة C#، تحميل صورة تحتوي على أحرف سيريالية، واستخراج النص العادي من محرك التعرف.
@@ -202,8 +198,3 @@ class Program
 - [كيفية تنفيذ OCR في C# – التعرف على النص السيريالي باستخدام Aspose](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/)
 - [قراءة النص من PNG – استخراج النص السيريالي باستخدام Aspose OCR](/ocr/english/net/ocr-configuration/read-text-from-png-extract-cyrillic-text-with-aspose-ocr/)
 - [استخراج النص من صورة في C# – مثال كامل على Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

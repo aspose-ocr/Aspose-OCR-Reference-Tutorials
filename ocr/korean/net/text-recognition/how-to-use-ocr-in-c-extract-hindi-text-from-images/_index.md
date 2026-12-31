@@ -23,10 +23,6 @@ title: C#에서 OCR 사용 방법 – 이미지에서 힌디어 텍스트 추출
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지에서 힌디어 텍스트 추출
 
 스캔한 영수증에서 힌디어 문장을 추출하기 위해 **OCR 사용 방법**이 궁금했나요? 당신만 그런 것이 아닙니다. 복잡한 스크립트를 사용하는 언어에 대해 *이미지를 텍스트로 변환*가 필요할 때 많은 개발자들이 난관에 부딪힙니다.  
@@ -198,8 +194,3 @@ Aspose.OCR은 인쇄된 텍스트에 초점을 맞춥니다. 필기 인식은 �
 다음 도전에 준비되셨나요? `Language.Hindi`를 `Language.Arabic` 또는 `Language.ChineseSimplified`로 바꿔 동일한 코드가 다른 스크립트에서 **텍스트를 추출**하는지 확인해 보세요. 또는 폴더에 있는 여러 이미지를 배치 처리해 보세요—파일 이름을 순회하면서 동일한 `OcrEngine` 인스턴스를 재사용하면 속도가 향상됩니다.
 
 코딩을 즐기세요, 그리고 OCR 결과가 언제나 선명하기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

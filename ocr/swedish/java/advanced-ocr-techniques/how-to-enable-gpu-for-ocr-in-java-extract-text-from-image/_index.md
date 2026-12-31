@@ -52,10 +52,6 @@ title: Hur du aktiverar GPU för OCR i Java – Extrahera text från bild
 url: /sv/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man aktiverar GPU för OCR i Java – extrahera text från bild
 
 Har du någonsin undrat **how to enable GPU** när du kör OCR på ett högupplöst foto? Du är inte ensam. Många Java‑utvecklare stöter på problem när deras OCR‑pipeline går trögt på en enbart CPU‑setup, särskilt när bildstorleken växer till flera megapixlar. Den goda nyheten? Att aktivera GPU‑acceleration med Aspose OCR är enkelt, och det låter dig **extract text from image** filer på en bråkdel av tiden.
@@ -245,7 +241,7 @@ A: Ja, så länge du har ett Metal‑kompatibelt GPU och den lämpliga Aspose OC
 **Q: Kan jag använda den gratis Community Edition?**  
 A: Community Edition innehåller endast CPU‑inferens. För att låsa upp GPU behöver du en licensierad version (eller en provversion som inkluderar GPU‑stöd).
 
-**Q: Vad händer om jag behöver **recognize text from photo** på ett annat språk än engelska?**  
+**Q: Vad händer om jag behöver recognize text from photo på ett annat språk än engelska?**  
 A: Anropa `ocrEngine.getConfig().setLanguage("spa")` för spanska, `"fra"` för franska osv. Språkpaket är medlevererade i biblioteket.
 
 **Q: Finns det ett sätt att få förtroendescore för varje ord?**  
@@ -268,14 +264,9 @@ Redo för nästa steg? Försök att mata OCR‑outputen i en naturlig språkbeha
 
 *Bild alt‑text:* "Diagram som illustrerar hur man aktiverar GPU i Aspose OCR Java‑kod – hur man aktiverar gpu"
 
-**Last Updated:** 2026-10-19  
-**Tested With:** Aspose OCR for Java 23.10  
-**Author:** Aspose  
-
-
-
-
-
+**Senast uppdaterad:** 2026-10-19  
+**Testad med:** Aspose OCR for Java 23.10  
+**Författare:** Aspose  
 
 ```xml
 <!-- Step 1: Include Aspose OCR for Java -->
@@ -291,11 +282,3 @@ Redo för nästa steg? Försök att mata OCR‑outputen i en naturlig språkbeha
 - [Hur man konfigurerar GPU för OCR‑igenkänning av text från bild](/ocr/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/)
 - [Igenkänn textbild med Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [Extrahera text från bild med Aspose OCR Java‑guide](/ocr/java/advanced-ocr-techniques/extract-text-from-image-with-aspose-ocr-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

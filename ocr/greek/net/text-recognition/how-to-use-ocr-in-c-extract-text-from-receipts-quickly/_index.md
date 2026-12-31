@@ -24,10 +24,6 @@ title: Πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή
 url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε OCR σε C# – Εξαγωγή κειμένου από αποδείξεις γρήγορα
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε OCR** για να εξάγετε δεδομένα κατευθείαν από μια φωτογραφία απόδειξης αγορών; Δεν είστε μόνοι. Σε πολλές εφαρμογές μικρών επιχειρήσεων, το στενό λαιμό είναι η μετατροπή ενός θολού PNG σε δομημένο κείμενο με το οποίο μπορείτε πραγματικά να εργαστείτε.  
@@ -53,8 +49,6 @@ url: /el/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-qui
 * Ένα δείγμα εικόνας απόδειξης – το `receipt.png` λειτουργεί καλά, αλλά οποιαδήποτε κοινή μορφή raster θα κάνει.  
 
 Αν έχετε ήδη όλα αυτά, τέλεια – ας βουτήξουμε.
-
-![παράδειγμα χρήσης OCR](https://example.com/ocr-receipt.png "παράδειγμα χρήσης OCR")
 
 ## Βήμα 1: Εγκατάσταση Aspose.OCR και δημιουργία νέου έργου
 
@@ -230,8 +224,3 @@ A: Εκκινήστε έναν βρόχο `Parallel.ForEach` και επαναχ
 
 **Q: Λειτουργεί αυτό με φωτογραφίες κινητού που έχουν ληφθεί υπό γωνία;**  
 A: Η μηχανή περιλαμβάνει βασική διόρθωση κλίσης, αλλά για πολύ κεκλιμένες εικόνες ίσως χρειαστεί προεπεξεργασία με βιβλιοθήκη επεξεργασίας εικόνας (π.χ., OpenCV) για να ευθυγραμμίσετε την απόδειξη πρώτα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

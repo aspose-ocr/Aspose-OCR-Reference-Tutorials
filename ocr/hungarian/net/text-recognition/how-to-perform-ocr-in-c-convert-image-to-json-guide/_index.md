@@ -24,10 +24,6 @@ title: Hogyan végezzünk OCR-t C#-ban – Kép JSON formátumba konvertálása 
 url: /hu/net/text-recognition/how-to-perform-ocr-in-c-convert-image-to-json-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t C#-ban – Kép JSON-re konvertálása útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy nyugta, számla vagy bármely beolvasott dokumentumon C# használatával? Nem vagy egyedül. Sok fejlesztő akad el, amikor szöveget kell kinyerni *és* megőrizni az elrendezést anélkül, hogy órákat töltene egyedi elemzők írásával.
@@ -242,8 +238,3 @@ This snippet demonstrates **extract text image c#** without the layout details�
 Mi a következő? Próbáld meg a JSON-t adatbázisba betölteni, megjeleníteni a határoló dobozokat egy UI-n, vagy több OCR futtatást láncolni kötegelt feldolgozáshoz. Kísérletezhetsz más Aspose funkciókkal is, mint például a kézírás felismerés vagy a vonalkód detektálás – mindkettő természetesen illeszkedik ugyanabba a csővezetékbe.
 
 Ha bármilyen problémába ütközöl, nézd át újra a hibaelhárítási tippeket a „Load Image File C#” szakaszban, vagy böngészd az Aspose kiterjedt dokumentációját a haladó beállításokhoz. Boldog kódolást, és élvezd a képek strukturált adatokra alakítását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

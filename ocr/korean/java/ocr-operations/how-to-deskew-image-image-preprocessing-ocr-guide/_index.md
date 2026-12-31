@@ -27,10 +27,6 @@ title: 이미지 기울기 보정 방법 – 이미지 전처리 OCR 가이드
 url: /ko/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 방법 – 이미지 전처리 OCR 가이드
 
 OCR 엔진이 실제로 텍스트를 읽을 수 있도록 **이미지 기울기 보정 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 기울어진 스캔은 완벽한 문서를 뒤죽박죽으로 만들 수 있으며, 대부분의 개발자들이 최소 한 번은 이 문제를 겪습니다.
@@ -219,8 +215,3 @@ Please remit payment within 30 days.
 - [AspOCR 사용 방법: .NET용 이미지 OCR 필터 전처리](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR 이미지 전처리를 위한 기울기 각도 계산](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [OCR 이미지 인식에서 임계값 설정 방법](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

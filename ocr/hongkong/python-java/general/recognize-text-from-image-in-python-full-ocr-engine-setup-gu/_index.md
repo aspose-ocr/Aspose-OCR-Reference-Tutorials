@@ -46,10 +46,6 @@ title: 在 Python 中從圖像辨識文字 – 完整 OCR 引擎設定指南
 url: /zh-hant/python-java/general/recognize-text-from-image-in-python-full-ocr-engine-setup-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中從圖像辨識文字 – 完整設定教學
 
 有沒有想過只用幾行 Python 就能 **從圖像辨識文字**？你並不孤單。無論你在開發收據掃描器、文件數位化工具，或是單純的興趣小專案，能從圖像提取文字都是一項快速見效的技能。  
@@ -260,11 +256,5 @@ python ocr_demo.py
 
 以下教學與本篇內容密切相關，能進一步擴充你的技巧。每篇都提供完整可執行的程式碼範例與逐步說明，協助你在專案中探索更多 API 功能與不同實作方式。
 
-- [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [從圖像提取文字 – 使用 Aspose.OCR 辨識行](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [透過 OCR 事先劃定矩形來提取文字](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

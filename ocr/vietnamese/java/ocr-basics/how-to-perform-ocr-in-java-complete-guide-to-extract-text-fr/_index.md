@@ -48,10 +48,6 @@ title: Cách thực hiện OCR trong Java – Hướng dẫn toàn diện để 
 url: /vi/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thực Hiện OCR trong Java – Hướng Dẫn Toàn Diện để Trích Xuất Văn Bản từ Hình Ảnh
 
 Bạn đã bao giờ tự hỏi **cách thực hiện OCR** trên một bức ảnh bạn chụp bằng điện thoại chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một ứng dụng quét biên lai hay chỉ cần lấy văn bản từ một tệp PDF đã quét, **cách thực hiện OCR** trong Java là một kỹ năng mang lại lợi ích nhanh chóng. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế mà **extracts text from image** files, **converts image to text**, và thậm chí chỉ cho bạn cách **read text from jpg** chỉ với vài dòng mã.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích Xuất Văn Bản Từ Hình Ảnh – Cơ Bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Chuyển Đổi Hình Ảnh Thành Văn Bản trong Java bằng Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Cách OCR Văn Bản Hình Ảnh với Ngôn Ngữ Sử Dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

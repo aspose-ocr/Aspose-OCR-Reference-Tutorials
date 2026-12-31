@@ -22,10 +22,6 @@ title: Java'da Gelişmiş Ön İşleme ile OCR'ı Nasıl İyileştiririz
 url: /tr/java/advanced-ocr-techniques/how-to-improve-ocr-with-advanced-preprocessing-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Gelişmiş Ön İşleme ile OCR'ı Nasıl İyileştirirsiniz
 
 Tarama dosyalarınız karışık göründüğünde **OCR sonuçlarını nasıl iyileştirebileceğinizi** hiç merak ettiniz mi? Belki belge döndürülmüş, grenli artefaktlarla dolu ya da okunamayacak kadar düşük kontrastlıdır. İyi haber şu ki, birkaç ön işleme adımı titrek bir görüntüyü temiz, makine‑okunur bir metne dönüştürebilir—büyüye gerek yok.
@@ -207,8 +203,3 @@ OCR ipuçlarıyla ilgili daha fazla sorunuz varsa ya da bunu daha büyük bir uy
 ![OCR ön işleme nasıl iyileştirilir](/images/ocr-preprocess-example.png "ocr nasıl iyileştirilir")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

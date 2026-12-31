@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: معالجة الملاحظات المكتوبة بخط اليد في بايثون باستخدام Aspose OCR – تعلم
   كيفية استخراج النص من صور JPG بسرعة.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -24,10 +24,6 @@ title: معالجة الملاحظات المكتوبة يدوياً باستخ�
 url: /ar/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الملاحظات المكتوبة بخط اليد باستخدام بايثون – دليل OCR للخط اليدوي
 
 إذا كنت بحاجة إلى **معالجة الملاحظات المكتوبة بخط اليد** في بايثون، فإن هذا الدليل يوضح لك بالضبط كيف تفعل ذلك. سواء كانت الملاحظات على إيصال ممسوح ضوئياً، أو صورة للسبورة في الصف، أو صورة سريعة لقائمة مهام، ستتعلم **كيفية استخراج النص** من تلك الصور دون عناء.
@@ -44,8 +40,6 @@ url: /ar/python-java/general/process-handwritten-notes-with-python-handwritten-o
 *المتطلبات المسبقة*: تثبيت Python 3.8+، وجود ترخيص صالح لـ Aspose OCR (أو تجربة مجانية)، وملف صورة باسم `handwritten_notes.jpg` في مجلد المشروع.
 
 ---
-
-![معالجة الملاحظات المكتوبة بخط اليد – صورة توضيحية تُظهر نصًا مكتوبًا بخط اليد جاهزًا لـ OCR](https://example.com/handwritten-notes.png "معالجة الملاحظات المكتوبة بخط اليد")
 
 *Alt text: معالجة الملاحظات المكتوبة بخط اليد – صورة توضيحية تُظهر نصًا مكتوبًا بخط اليد جاهزًا لـ OCR.*
 
@@ -204,8 +198,3 @@ if __name__ == "__main__":
 من هنا، جرّب تقنيات معالجة الصور المختلفة، ارفع عتبة الثقة، أو وسّع الحل لمعالجة مئات الملاحظات دفعة واحدة. لا حدود للطموح، والكود الذي تعلمته هو منصة الانطلاق الخاصة بك.
 
 *برمجة سعيدة، ولتتحول ملاحظاتك المكتوبة بخط اليد أخيرًا إلى نص قابل للبحث!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

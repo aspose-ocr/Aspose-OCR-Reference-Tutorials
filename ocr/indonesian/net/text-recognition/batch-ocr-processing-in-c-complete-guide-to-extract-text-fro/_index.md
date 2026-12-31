@@ -53,10 +53,6 @@ title: Pemrosesan OCR Batch di C# – Panduan Lengkap untuk Mengekstrak Teks dar
 url: /id/net/text-recognition/batch-ocr-processing-in-c-complete-guide-to-extract-text-fro/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan OCR Batch di C# – Panduan Lengkap untuk Mengekstrak Teks dari Gambar
 
 Pernah bertanya-tanya bagaimana cara **memproses OCR secara batch** di C# tanpa menulis loop terpisah untuk setiap gambar? Anda tidak sendirian. Ketika Anda memiliki puluhan—atau bahkan ratusan—tanda terima, faktur, atau catatan tulisan tangan yang dipindai, memberi makan setiap file ke mesin OCR secara manual dengan cepat menjadi mimpi buruk.  
@@ -265,17 +261,10 @@ Setiap topik tersebut dibangun di atas konsep inti yang telah kami bahas, sehing
 
 **Selamat coding!** Jika Anda menemui kendala atau memiliki ide perbaikan, tinggalkan komentar di bawah. Mari terus berdiskusi dan membuat otomasi OCR semakin mulus.
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

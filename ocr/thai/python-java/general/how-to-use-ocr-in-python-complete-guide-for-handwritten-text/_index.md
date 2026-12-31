@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: วิธีใช้ OCR เพื่อดึงข้อความที่เขียนด้วยมือจากรูปภาพ เรียนรู้ขั้นตอนโดยละเอียดว่าต้องจดจำข้อความที่เขียนด้วยมืออย่างไร
   รัน OCR บนไฟล์รูปภาพ และกรองผลลัพธ์ที่มีความมั่นใจสูง
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - extract handwritten text
@@ -53,10 +53,6 @@ tags:
 title: วิธีใช้ OCR ใน Python – คู่มือฉบับสมบูรณ์สำหรับข้อความลายมือ
 url: /th/python-java/general/how-to-use-ocr-in-python-complete-guide-for-handwritten-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีใช้ OCR ใน Python – คู่มือฉบับสมบูรณ์สำหรับข้อความลายมือ
 
@@ -258,8 +254,3 @@ python handwritten_ocr.py ./samples/handwritten_note.jpg
 - [วิธีใช้ AspOCR: ตัวกรองการพรี‑โปรเซสภาพ OCR สำหรับ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [วิธีดึงข้อความจากภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [ดึงข้อความจากภาพด้วย C# พร้อมการเลือกภาษาโดยใช้ Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

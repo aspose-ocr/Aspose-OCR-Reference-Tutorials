@@ -23,10 +23,6 @@ title: วิธีแก้ไข OCR ด้วย AsposeAI – คู่มื
 url: /th/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแก้ไข OCR – บทแนะนำ AsposeAI อย่างครบถ้วน
 
 เคยสงสัย **how to correct ocr** ว่าผลลัพธ์ที่ดูเหมือนเป็นการสับสนกันเป็นอย่างไรไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง ๆ ข้อความดิบที่เครื่อง OCR สร้างออกมามักเต็มไปด้วยการสะกดผิด การตัดบรรทัดที่ไม่สมบูรณ์ และความไร้สาระอย่างแท้จริง ข่าวดีคือ? ด้วย AI post‑processor ของ Aspose.OCR คุณสามารถทำความสะอาดโดยอัตโนมัติ—ไม่ต้องทำ regex ด้วยมือเลย
@@ -44,7 +40,7 @@ url: /th/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ### ข้อกำหนดเบื้องต้น
 
 - Python 3.8 หรือใหม่กว่า.  
-- แพคเกจ `aspose-ocr` (คุณสามารถติดตั้งได้โดยใช้ `pip install aspose-ocr`).  
+- แพคเกจ `aspose-ocr` (คุณสามารถติดตั้งได้โดยใช้ `pip install aspose-ocr-python-net`).  
 - GPU ขนาดปานกลาง (ไม่บังคับ แต่แนะนำสำหรับขั้นตอน *set gpu layers*).  
 - ไฟล์ภาพ (`invoice.png` ในตัวอย่าง) ที่คุณต้องการทำ OCR.
 
@@ -268,8 +264,3 @@ python correct_ocr.py
 
 ### 4. *ฉันสามารถใช้โมเดล HuggingFace อื่นได้ไหม?*  
 ได้เลย เพียงเปลี่ยน `hugging_face_repo_id` เป็น repo อื่นที่มีไฟล์ GGUF ที่เข้ากันได้กับการควอนติฟาย `int8`. คงไว้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

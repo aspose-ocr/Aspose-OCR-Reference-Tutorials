@@ -22,10 +22,6 @@ title: Hoe OCR op PDF's uit te voeren – Stapsgewijze gids met handgeschreven m
 url: /nl/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op PDF's – Volledige tutorial
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een meertalige PDF die rommelige handschrift bevat? Je bent niet de enige. In veel real‑world projecten—denk aan factuurdigitalisering of archivering van historische brieven—volledige tekstelextractie is simpelweg niet voldoende. Deze gids laat je precies zien hoe je OCR op PDF's uitvoert, PDF OCR laadt, overschakelt naar handschrift‑OCR‑modus, en vervolgens de resultaten verfijnt met een **Hugging Face OCR‑model** voor spelling‑ en grammaticacorrecties.
@@ -49,8 +45,6 @@ We lopen alles door wat je nodig hebt: van het installeren van de Aspose OCR Clo
 - AI‑bronnen opruimen om geheugenlekken te voorkomen  
 
 Als je ooit een standaard OCR‑engine hebt geprobeerd en onzin kreeg op handgeschreven notities, is de “handwritten OCR mode”‑vlag de game‑changer die je miste. En dankzij het Hugging Face‑model krijg je ook een professionele afwerking zonder je Python‑omgeving te verlaten.
-
-![hoe OCR uit te voeren diagram](https://example.com/ocr-workflow.png "hoe OCR uit te voeren")
 
 *Afbeeldingsalt‑tekst: hoe OCR‑workflowdiagram*
 
@@ -194,8 +188,3 @@ Probeer het met je eigen documenten, experimenteer met verschillende modellen, o
 - Duik dieper in Hugging Face‑kwantisatietechnieken om de modelgrootte nog verder te verkleinen.
 
 Veel plezier met OCR‑hacken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wie man Tabellen in Java OCRt – vollständige Schritt‑für‑Schritt�
 url: /de/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Tabellen in Java OCRt – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Tabellen OCRt** aus einem gescannten Dokument, ohne die gesamte Seite in den Speicher zu laden? Sie sind nicht allein. In vielen realen Projekten – denken Sie an die Rechnungsverarbeitung oder Datenmigration von Legacy‑PDFs – zählt nur der tabellarische Bereich, der Rest ist nur Rauschen.  
@@ -238,14 +234,8 @@ Viel Spaß beim Coden und fühlen Sie sich frei, Ihre Fragen oder Erfolgsgeschic
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Wie man Seitenrechtecke für OCR-Text-Erkennung in Aspose.OCR erkennt](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas Mode extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Textbild mit Aspose OCR erkennen – Vollständiges Java OCR‑Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

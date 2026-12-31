@@ -22,10 +22,6 @@ title: Come riconoscere la scrittura a mano in Python – Tutorial completo
 url: /it/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come riconoscere la scrittura a mano in Python – Tutorial completo
 
 Hai mai avuto bisogno di **come riconoscere la scrittura a mano** in un progetto Python ma non sapevi da dove cominciare? Non sei solo—gli sviluppatori chiedono continuamente, “Posso estrarre testo da una nota scansionata?” La buona notizia è che le moderne librerie OCR rendono tutto un gioco da ragazzi. In questa guida vedremo **come riconoscere la scrittura a mano** usando Aspose OCR, e imparerai anche a **estrarre testo scritto a mano** in modo affidabile.
@@ -37,7 +33,7 @@ Copriremo tutto, dall'installazione della libreria alla regolazione delle soglie
 ## Di cosa avrai bisogno
 
 - **Python 3.9+** (l'ultima versione stabile funziona al meglio)  
-- **Aspose.OCR for Python via .NET** – installa con `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installa con `pip install aspose-ocr-python-net`  
 - Un'**immagine scritta a mano** (JPEG/PNG) che desideri elaborare  
 - Opzionale: un ambiente virtuale per tenere ordinate le dipendenze  
 
@@ -55,7 +51,7 @@ Prima di tutto, ci serve il motore OCR stesso. Aspose fornisce un'API pulita che
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -151,7 +147,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -271,8 +267,3 @@ Abbiamo coperto **come riconoscere la scrittura a mano** in Python dall'inizio a
 Come prossimo passo, potresti esplorare **handwritten text recognition python** per note multilingue, o combinare OCR con elaborazione del linguaggio naturale per riassumere automaticamente i verbali delle riunioni. Il cielo è il limite—provalo e lascia che il tuo codice dia vita ai graffi.
 
 Buon coding, e sentiti libero di lasciare le tue domande nei commenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ocr หลายหน้า pdf – แปลงเป็น HTML ด้
 url: /th/net/text-recognition/ocr-multi-page-pdf-convert-to-html-with-c-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr multi page pdf – แปลงเป็น HTML ด้วย C# Aspose OCR
 
 เคยต้องการ **ocr multi page pdf** แต่ไม่แน่ใจว่าจะรักษาเลย์เอาต์เดิมได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องดึงข้อความจาก PDF พร้อมคงคอลัมน์ ตาราง และรูปภาพไว้  
@@ -203,8 +199,6 @@ public class OcrController : ControllerBase
 
 ## ภาพรวมแบบภาพ
 
-ด้านล่างเป็นแผนผังของกระบวนการ (คีย์เวิร์ดหลักปรากฏในข้อความ alt เพื่อ SEO):
-
 ![แผนผังการแปลง ocr multi page pdf](/images/ocr-multi-page-pdf-flow.png "แผนผังการแปลง ocr multi page pdf")
 
 *แผนผังแสดง: โหลด PDF → ตั้งค่าเอาต์พุตเป็น HTML → Recognize → บันทึก HTML แยกตามหน้า*
@@ -231,8 +225,3 @@ public class OcrController : ControllerBase
 ตอนนี้คุณมีโซลูชันที่ครบถ้วนและพร้อมใช้งานในระดับ production เพื่อ **ocr multi page pdf**, **convert pdf to html**, และ **extract text from pdf** ด้วย Aspose OCR ใน C# วิธีการนี้รองรับเอกสารที่มีการป้องกันด้วยรหัสผ่าน, งานประมวลผลขนาดใหญ่, และแม้กระทั่งการผสานเข้ากับ Web API อย่างราบรื่น ให้คุณมีพื้นฐานที่ยืดหยุ่นสำหรับไพป์ไลน์การประมวลผลเอกสารใด ๆ  
 
 ต่อไปคุณจะทำอะไร? ลองเพิ่มขั้นตอนหลังการประมวลผลที่ลบ CSS ที่ไม่จำเป็นออก, หรือส่ง HTML ไปยังเครื่องมือทำดัชนีการค้นหา คุณยังสามารถทดลองกับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

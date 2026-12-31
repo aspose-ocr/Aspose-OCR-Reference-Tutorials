@@ -25,10 +25,6 @@ title: C#'ta Görüntüden Aranabilir PDF Oluşturma – Tam Rehber
 url: /tr/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Görüntüden Aranabilir PDF Oluşturma – Tam Kılavuz
 
 Hiç bir avuç taranmış fotoğraftan **create searchable PDF** dosyaları oluşturmanız gerekti mi? Yalnız değilsiniz—hukuk ekipleri, muhasebeciler ve geliştiriciler, kağıt sözleşmeleri Ctrl‑F yapabileceğiniz bir şeye dönüştürmeye çalıştıklarında bu sorunla karşılaşıyor.  
@@ -247,8 +243,3 @@ Aspose OCR kullanarak C# ile taranmış görüntülerden **create searchable P
 Kendi sözleşmeleriniz, faturalarınız veya herhangi bir taranmış belgeyle deneyin. Bu akışı ustalaştıktan sonra, **convert scanned document** toplu işlemlerini, **extract text from scan** ve **perform OCR on image** işlemlerini herhangi bir veri işleme görevinde kolayca yapabileceksiniz.
 
 Bir sorunla karşılaşırsanız veya daha fazla otomasyon fikriniz varsa, aşağıya yorum bırakın. İyi kodlamalar, ve o kağıt yığınlarını aranabilir dijital varlıklara dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

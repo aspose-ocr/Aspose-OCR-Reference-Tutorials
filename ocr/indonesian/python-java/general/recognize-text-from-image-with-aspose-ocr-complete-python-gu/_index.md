@@ -48,10 +48,6 @@ title: Mengenali teks dari gambar dengan Aspose OCR – Panduan Python Lengkap
 url: /id/python-java/general/recognize-text-from-image-with-aspose-ocr-complete-python-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengenali teks dari gambar dengan Aspose OCR – Panduan Python Lengkap
 
 Pernah perlu **mengenali teks dari gambar** tetapi tidak yakin pustaka mana yang memberikan kecepatan dan akurasi? Anda tidak sendirian. Dalam dunia otomatisasi dokumen, kemampuan **melakukan OCR pada gambar** adalah kebutuhan harian—baik Anda mendigitalkan struk, memindai paspor, atau mengekstrak data dari tanda multilingual.
@@ -61,7 +57,7 @@ Dalam tutorial ini kita akan menjalankan contoh praktis yang menunjukkan secara 
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (kode berfungsi pada versi terbaru apa pun)
-- Paket **Aspose.OCR for Python via Java** – instal dengan `pip install aspose-ocr`
+- Paket **Aspose.OCR for Python via Java** – instal dengan `pip install aspose-ocr-python-java`
 - Sebuah file gambar (misalnya `mixed_script.png`) yang berisi teks yang ingin Anda ekstrak
 - IDE atau editor dasar—VS Code, PyCharm, atau bahkan editor teks sederhana sudah cukup
 
@@ -73,7 +69,7 @@ Langkah pertama, mari pasang pustaka ke mesin Anda dan impor kelas‑kelas yang 
 
 ```python
 # Install the package (run this once in your terminal)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the OCR engine and the language enumeration
 from asposeocrjava import OcrEngine, Language
@@ -257,17 +253,9 @@ Kemungkinannya seluas dokumen yang perlu Anda digitalisasi. Memiliki gambar suli
 
 ![recognize text from image example](/images/ocr_example.png "recognize text from image – Aspose OCR output")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

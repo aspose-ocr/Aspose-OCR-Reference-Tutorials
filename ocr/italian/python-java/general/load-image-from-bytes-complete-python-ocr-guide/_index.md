@@ -22,10 +22,6 @@ title: Carica immagine da byte – Guida completa all'OCR in Python
 url: /it/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carica immagine da byte – Guida completa OCR in Python
 
 Hai mai avuto bisogno di **load image from bytes** in Python ma non eri sicuro di come estrarre il testo? Non sei solo. In molti progetti reali ricevi immagini come flussi di byte grezzi—pensa a risposte API, code di messaggi o blob di database—e il passo successivo è solitamente **extract text from image**.  
@@ -47,7 +43,7 @@ Tutto ciò di cui hai bisogno è un'installazione recente di Python (consigliata
 | Requisito | Motivo |
 |-------------|--------|
 | Python 3.9 or newer | Sintassi moderna, migliore gestione di `io.BytesIO` |
-| `asposeocrjava` package (via `pip install aspose-ocr`) | Fornisce la classe `OcrEngine` usata nell'esempio |
+| `asposeocrjava` package (via `pip install aspose-ocr-python-java`) | Fornisce la classe `OcrEngine` usata nell'esempio |
 | `requests` library | Semplifica il download dell'immagine da un endpoint remoto |
 | Internet connection (for the image URL) | La demo preleva un'immagine di esempio da `example.com` |
 
@@ -168,7 +164,7 @@ Eseguendo lo script stampa il risultato di **extract text from image**, che puoi
 | `OcrEngine` raises `FileNotFoundError` | Il flusso di byte è vuoto (potrebbe essere un 404) | Verifica l'URL e controlla `response.status_code` |
 | Garbled characters in output | L'immagine non è in un formato supportato o è fortemente compressa | Converti l'immagine in PNG/JPEG prima dell'OCR, o aumenta DPI usando `engine.setResolution(300)` |
 | Low confidence scores | Qualità dell'immagine scarsa (sfocatura, basso contrasto) | Pre‑processa con OpenCV (`cv2.threshold`) prima di fornire lo stream |
-| `ImportError: No module named asposeocrjava` | Pacchetto non installato | `pip install aspose-ocr` e assicurati di usare l'ambiente virtuale corretto |
+| `ImportError: No module named asposeocrjava` | Pacchetto non installato | `pip install aspose-ocr-python-java` e assicurati di usare l'ambiente virtuale corretto |
 
 ### Estensione al processamento batch
 
@@ -210,8 +206,3 @@ Sentiti libero di modificare il codice, aggiungere logging o integrarlo in un'AP
 --- 
 
 *Buona programmazione, e che i tuoi byte si trasformino sempre in testo leggibile!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

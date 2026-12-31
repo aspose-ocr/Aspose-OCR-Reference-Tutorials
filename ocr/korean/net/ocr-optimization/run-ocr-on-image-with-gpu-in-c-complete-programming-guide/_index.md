@@ -23,10 +23,6 @@ title: C#에서 GPU로 이미지 OCR 실행 – 완전한 프로그래밍 가이
 url: /ko/net/ocr-optimization/run-ocr-on-image-with-gpu-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 GPU를 사용한 이미지 OCR 실행 – 완전한 프로그래밍 가이드
 
 이미지 파일에 **run OCR on image** 를 수행해야 했지만 CPU 버전이 너무 느리다고 느낀 적이 있나요? 혼자가 아닙니다. 실제 애플리케이션—예를 들어 청구서 스캐너나 대규모 문서 아카이브—에서 병목 현상은 OCR 엔진 자체입니다.  
@@ -273,8 +269,3 @@ class GpuExample
 ## 결론
 
 이제 **complete, end‑to‑end solution** 을 가지고 **run OCR on image** 할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

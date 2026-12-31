@@ -4,7 +4,7 @@ date: 2026-06-28
 description: Chargez rapidement un modèle GGUF en Python avec Aspose AI, et apprenez
   comment augmenter la taille du contexte du modèle tout en configurant un modèle
   Hugging Face pour des performances optimales.
-draft: false
+draft: true
 keywords:
 - load gguf model python
 - increase model context size
@@ -56,17 +56,11 @@ title: Charger le modèle GGUF Python – Configurer le modèle Hugging Face
 url: /fr/python/general/load-gguf-model-python-configure-hugging-face-model/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un modèle GGUF avec Python – Configurer le modèle Hugging Face
 
 Vous vous êtes déjà demandé comment **charger un modèle GGUF avec Python** sans vous battre avec des outils CLI obscurs ? Vous n'êtes pas le seul. Dans de nombreux projets, le principal obstacle est de faire fonctionner efficacement un fichier GGUF quantifié sur une machine locale, surtout lorsque vous avez besoin d’une fenêtre de contexte plus grande pour de longs prompts.
 
 Dans ce tutoriel, nous passerons en revue les étapes exactes pour charger un modèle GGUF en Python en utilisant le SDK Aspose AI, **augmenter la taille du contexte du modèle**, et vous montrer **comment configurer les paramètres du modèle Hugging Face** afin d’extraire chaque token possible de votre GPU. Pas de blabla, juste un exemple complet et exécutable que vous pouvez copier‑coller dès aujourd’hui.
-
-![Diagramme du chargement du modèle GGUF en Python](placeholder.png "Diagramme du chargement du modèle GGUF en Python")
 
 ## Ce que vous allez construire
 
@@ -218,8 +212,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

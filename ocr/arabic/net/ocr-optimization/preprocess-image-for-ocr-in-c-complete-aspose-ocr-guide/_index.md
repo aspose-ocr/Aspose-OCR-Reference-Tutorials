@@ -31,10 +31,6 @@ title: معالجة الصورة مسبقًا للتعرف الضوئي على �
 url: /ar/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصورة مسبقًا للتعرف الضوئي على الأحرف (OCR) في C# – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا كيف **preprocess image for OCR** بحيث يقرأ المحرك كل حرف بدقة؟ لست وحدك. في العديد من المشاريع الواقعية—مثل الإيصالات الممسوحة، صور الهوية الضبابية، أو الفواتير المائلة—الصورة الأصلية ببساطة لا تكفي. الخبر السار؟ باستخدام مكتبة Aspose OCR يمكنك تنظيف الصورة، وتصحيح الميل، وإزالة الضوضاء في بضع أسطر فقط، ثم تمريرها إلى محرك OCR للحصول على نتائج دقيقة.
@@ -219,8 +215,3 @@ Hello World
 ## الخلاصة
 
 لقد غطينا للتو كيفية **preprocess image for OCR** في C# باستخدام Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

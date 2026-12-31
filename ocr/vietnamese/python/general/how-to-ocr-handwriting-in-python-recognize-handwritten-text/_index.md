@@ -32,10 +32,6 @@ title: Cách OCR chữ viết tay trong Python – Nhận dạng văn bản vi�
 url: /vi/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách OCR Văn viết tay trong Python – Nhận dạng Văn bản viết tay
 
 Bạn đã bao giờ tự hỏi **cách OCR văn viết tay** trực tiếp từ một bức ảnh trong sổ tay của mình chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—cho dù bạn đang số hoá biên bản họp hay xây dựng một ứng dụng ghi chú—**nhận dạng văn bản viết tay** là mảnh ghép còn thiếu giúp biến một hình ảnh lộn xộn thành dữ liệu có thể tìm kiếm.
@@ -54,7 +50,7 @@ Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn qua một ví d
 Bạn có thể cài đặt thư viện Aspose OCR bằng pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Mẹo chuyên nghiệp:** Nếu bạn đang làm việc trong môi trường ảo, hãy kích hoạt nó trước (`python -m venv venv && source venv/bin/activate`) để tránh làm bẩn các site‑packages toàn cục của bạn.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Hình ảnh – Cơ bản OCR với Aspose.OCR cho Java](/ocr/english/java/ocr-basics/)
 - [Cách OCR Văn bản Hình ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Cách Trích xuất Văn bản từ Hình ảnh bằng cách Chuẩn bị Hình chữ nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

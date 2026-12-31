@@ -61,10 +61,6 @@ title: Trích xuất văn bản Hindi từ hình ảnh bằng Aspose OCR – Hư
 url: /vi/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản Hindi từ hình ảnh bằng Aspose OCR – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản Hindi** từ một bức ảnh nhưng không chắc thư viện nào đáng tin cậy? Với Aspose OCR, bạn có thể **trích xuất văn bản Hindi** chỉ trong vài dòng C# và để SDK thực hiện phần việc nặng.  
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất văn bản hình ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Nhận dạng văn bản hình ảnh với Aspose OCR cho nhiều ngôn ngữ](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Trích xuất văn bản từ hình ảnh – Tối ưu hóa OCR với Aspose.OCR cho .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

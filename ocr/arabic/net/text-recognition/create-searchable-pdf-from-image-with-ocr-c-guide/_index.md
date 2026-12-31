@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة باستخدام 
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-with-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة باستخدام OCR – دليل C#
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من صورة ممسوحة ضوئياً؟ مع Aspose OCR يمكنك القيام بذلك ببضع أسطر فقط، دون الحاجة إلى مكتبات ثقيلة. في هذا الدرس سنقوم **بتحويل الصورة إلى PDF**، وإضافة **طبقة نص OCR** فوقها، وأخيراً **كتابة بايتات PDF إلى ملف** لتنتج وثيقة PDF/A‑2b متوافقة مع المعايير يمكن للمستخدمين البحث فيها.
@@ -184,8 +180,3 @@ Aspose تقدم نسخة تجريبية مجانية بدون علامة مائ�
 *هل أنت مستعد لتحويل أرشيفاتك الممسوحة إلى PDF قابلة للبحث؟ احصل على الكود، وجهه إلى صورك، ودع Aspose يتولى العمل الشاق. برمجة سعيدة!*
 
 ![مثال على إنشاء PDF قابل للبحث](/images/create-searchable-pdf.png "توضيح PDF قابل للبحث تم إنشاؤه من صورة")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

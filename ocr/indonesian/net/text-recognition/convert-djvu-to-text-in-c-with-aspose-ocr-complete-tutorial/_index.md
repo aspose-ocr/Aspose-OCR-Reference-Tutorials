@@ -24,10 +24,6 @@ title: Mengonversi Djvu ke Teks di C# dengan Aspose OCR – Tutorial Lengkap
 url: /id/net/text-recognition/convert-djvu-to-text-in-c-with-aspose-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Djvu ke Teks di C# dengan Aspose OCR – Tutorial Lengkap
 
 Pernah membutuhkan untuk **convert Djvu to text** tetapi tidak yakin perpustakaan mana yang dapat menangani? Anda tidak sendirian. Banyak pengembang menemui kendala ini saat mencoba mengambil string yang dapat dicari dari dokumen DjVu yang dipindai. Kabar baik? Aspose OCR membuat seluruh proses menjadi sangat mudah, memungkinkan Anda **recognize text from image** file—termasuk DjVu—tanpa harus berurusan dengan manipulasi piksel tingkat rendah.
@@ -44,8 +40,6 @@ Sebelum kita mulai, pastikan Anda memiliki hal‑hal berikut di mesin Anda:
 * Visual Studio 2022 atau editor C# apa pun yang Anda sukai
 
 Itu saja—tidak ada yang eksotis. Jika Anda sudah memiliki dasar‑dasar ini, Anda siap mulai mengonversi Djvu ke teks.
-
-![convert djvu to text example](image-placeholder.png "Screenshot showing Aspose OCR extracting text from a DjVu file")
 
 ## Langkah 1: Instal Paket NuGet Aspose.OCR
 
@@ -197,8 +191,3 @@ Langit adalah batasnya setelah Anda menguasai dasar‑dasar **recognize text fro
 ---
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah—mari kita selesaikan bersama.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

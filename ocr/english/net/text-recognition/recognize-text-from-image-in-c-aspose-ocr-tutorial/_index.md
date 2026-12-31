@@ -23,10 +23,6 @@ title: recognize text from image in C# – Aspose OCR tutorial
 url: /net/text-recognition/recognize-text-from-image-in-c-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image in C# – Complete Aspose OCR Guide
 
 Ever needed to **recognize text from image** but weren’t sure which library to pick? You’re not alone—many developers hit the same wall when a photo of a document lands in their inbox. The good news? With Aspose OCR you can turn that picture into editable text in just a few lines of C# code, and even get spell‑checked results out of the box.
@@ -181,8 +177,3 @@ Each of these scenarios builds on the same foundation we covered—loading the i
 Feel free to experiment with different image formats, tweak the language settings, or plug this code into a larger workflow. If you run into hiccups, the Aspose OCR documentation is a great companion, but the code above should work out‑of‑the‑box for most everyday scenarios.
 
 Happy coding, and may your images always be crisp enough to **recognize text from image** effortlessly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

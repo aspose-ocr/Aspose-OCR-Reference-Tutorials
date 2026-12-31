@@ -20,10 +20,6 @@ title: बैच में OCR इमेज कैसे करें – JPEG �
 url: /hi/python-java/general/how-to-batch-ocr-images-fast-guide-for-extracting-text-from/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बैच OCR इमेजेज कैसे करें – JPEG फ़ाइलों से टेक्स्ट निकालने के लिए तेज़ गाइड
 
 क्या आपने कभी **बैच OCR इमेजेज** करने के बारे में सोचा है बिना प्रत्येक फ़ाइल के लिए अलग स्क्रिप्ट लिखे? आप अकेले नहीं हैं। कई प्रोजेक्ट्स—इनवॉइस स्कैनिंग, अभिलेख डिजिटलीकरण, या कंटेंट मॉडरेशन—में हमें एक ही बार में दर्जनों या सैकड़ों JPEG फ़ाइलों से टेक्स्ट निकालना पड़ता है। अच्छी खबर यह है कि आप इसे कुछ ही पंक्तियों के Python कोड से कर सकते हैं, और आपके पास एक पुन: उपयोग योग्य इंजन होगा जिसे आप किसी भी पाइपलाइन में डाल सकते हैं।
@@ -208,8 +204,3 @@ for path, res in zip(jpeg_paths, results):
 अगले कदम के लिए तैयार हैं? `ocr` लाइब्रेरी को Tesseract से बदलें, विभिन्न इमेज प्री‑प्रोसेसिंग (थ्रेशहोल्डिंग, रिसाइज़िंग) के साथ प्रयोग करें, या निकाले गए टेक्स्ट को एक नेचुरल‑लैंग्वेज‑प्रोसेसिंग मॉडल में फीड करके ऑटोमैटिक कैटेगराइज़ेशन करें। संभावनाएँ असीमित हैं, और आपके पास निर्माण के लिए एक ठोस आधार है।
 
 हैप्पी कोडिंग, और आपके OCR बैच हमेशा त्रुटि‑मुक्त रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

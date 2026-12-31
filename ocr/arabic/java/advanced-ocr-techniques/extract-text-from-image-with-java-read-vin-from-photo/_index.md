@@ -51,10 +51,6 @@ title: Aspose OCR read VIN in Java – استخراج vehicle ID number بسرع
 url: /ar/java/advanced-ocr-techniques/extract-text-from-image-with-java-read-vin-from-photo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR قراءة VIN في Java – استخراج رقم تعريف المركبة بسرعة
 
 إذا كنت بحاجة إلى **قراءة رقم تعريف المركبة (VIN) من صورة** وتعمل بلغة Java، فأنت في المكان الصحيح. في هذا الدليل سنرشدك لاستخدام **Aspose OCR قراءة VIN** لاستخراج سلسلة VIN المكوّنة من 17 حرفًا من صورة، وعزل المنطقة التي تحتويها، والتحقق من النتيجة. سواء كنت تبني لوحة تحكم لإدارة الأسطول أو أداة بحث VIN لمرة واحدة، فإن الخطوات أدناه توفر لك حلاً موثوقًا وجاهزًا للإنتاج.
@@ -261,7 +257,6 @@ for (File imgFile : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(
 
 برمجة سعيدة، ولتكن OCR دائمًا واضحة كالبلور!
 
-![extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 [extract text from image example](https://example.com/ocr-demo.png "extract text from image example")
 
 ---
@@ -274,10 +269,3 @@ for (File imgFile : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(
 - [استخراج النص من صورة Java باستخدام Aspose.OCR وضع الكشف عن المناطق](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [معالجة مسبقة لصورة OCR في Java لتعزيز الدقة واستخراج النص](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [استخراج النص من الصور باستخدام Aspose.OCR – الأحرف المسموح بها](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Criar PDF pesquisável em Java – Guia completo
 url: /pt/java/ocr-operations/create-searchable-pdf-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PDF pesquisável em Java – Guia Completo
 
 Já precisou **criar PDF pesquisável** a partir de um documento escaneado, mas ficou travado na parte “como‑faço‑isso”? Você não está sozinho. Em muitos projetos, transformar um TIFF ou JPEG em um PDF que realmente possa ser pesquisado é um recurso *essencial*, especialmente quando você também quer **compactar imagens em PDF** para manter os tamanhos de arquivo manejáveis.  
@@ -227,8 +223,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Reconhecer texto em PDF – Operações OCR com Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [OCR reconhecendo documentos PDF em Aspose.OCR para Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Como fazer OCR em PDF no .NET com Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

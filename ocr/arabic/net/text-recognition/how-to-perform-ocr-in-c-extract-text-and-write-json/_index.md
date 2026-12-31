@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في C# – استخراج النص وكتاب�
 url: /ar/net/text-recognition/how-to-perform-ocr-in-c-extract-text-and-write-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – دليل كامل
 
 تنفيذ OCR في C# هو عائق شائع عندما تحتاج إلى **استخراج النص من صورة**. في هذا الدليل سنستعرض التعرف على النص من PNG، وتصدير النتيجة التفصيلية إلى سلسلة JSON، وأخيرًا **كتابة ملف JSON C#**. هل سبق لك أن حدقت في نموذج ممسوح وتساءلت كيف تحول تلك الخطوط المتعرجة إلى نص قابل للبحث؟ لست وحدك؛ كثير من المطورين يواجهون هذه المشكلة في البداية.
@@ -216,8 +212,3 @@ ocrResult.Symbols.RemoveAll(s => s.Confidence < 0.6);
 بعد ذلك، قد تستكشف خطوط OCR الدفعية، أو دمج مخرجات JSON مع Azure Cognitive Search، أو تجربة نماذج لغة مخصصة. السماء هي الحد عندما تتقن أساسيات OCR في C#.
 
 إذا واجهت أي صعوبات أو لديك أفكار لتوسعات إضافية، اترك تعليقًا أدناه. ترميز سعيد، واستمتع بتحويل تلك المسحات البكسلية إلى بيانات نظيفة وقابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

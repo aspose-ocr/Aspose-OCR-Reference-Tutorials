@@ -22,10 +22,6 @@ title: 在 C# 中创建可搜索的 PDF – 图像转 PDF OCR
 url: /zh/net/text-recognition/create-searchable-pdf-in-c-image-to-pdf-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建可搜索 PDF – 图像转 PDF OCR
 
 是否曾需要 **创建可搜索的 PDF**，但不知从何入手？你并非唯一。在许多办公流程中，可搜索的 PDF 是死档案与可检索存档之间的区别。
@@ -183,8 +179,6 @@ Searchable PDF created at: C:\MyFolder\output.pdf
 
 ---
 
-![Create searchable PDF example](placeholder-image.png){: .align-center alt="创建可搜索 PDF 示例"}
-
 *上图展示了在查看器中打开的可搜索 PDF，隐藏的文本层已激活。*
 
 ---
@@ -238,8 +232,3 @@ pdfDoc.Save(outputPdfPath);
 
 * **Convert TIFF to PDF** 用于非可搜索的归档（跳过 OCR 步骤）。  
 * 试验 **image to searchable pdf** 的更多参数和优化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

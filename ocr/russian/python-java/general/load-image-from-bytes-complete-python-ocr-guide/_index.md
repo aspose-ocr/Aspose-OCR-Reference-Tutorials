@@ -23,10 +23,6 @@ title: Загрузка изображения из байтов — Пол�
 url: /ru/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка изображения из байтов – Полное руководство по OCR в Python
 
 Когда‑то вам нужно было **загрузить изображение из байтов** в Python, но вы не знали, как извлечь из него текст? Вы не одиноки. Во многих реальных проектах изображения приходят в виде необработанных потоков байтов — это могут быть ответы API, сообщения в очередях или BLOB‑ы в базе данных — и следующий шаг обычно состоит в **извлечении текста из изображения**.  
@@ -48,7 +44,7 @@ url: /ru/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 | Требование | Причина |
 |------------|---------|
 | Python 3.9 или новее | Современный синтаксис, лучшая работа с `io.BytesIO` |
-| Пакет `asposeocrjava` (через `pip install aspose-ocr`) | Предоставляет класс `OcrEngine`, используемый в примере |
+| Пакет `asposeocrjava` (через `pip install aspose-ocr-python-java`) | Предоставляет класс `OcrEngine`, используемый в примере |
 | Библиотека `requests` | Упрощает загрузку изображения с удалённого эндпоинта |
 | Интернет‑соединение (для URL изображения) | Демонстрация берёт пример изображения с `example.com` |
 
@@ -169,7 +165,7 @@ if __name__ == "__main__":
 | `OcrEngine` бросает `FileNotFoundError` | Поток байтов пуст (возможно 404) | Проверьте URL и статус `response.status_code` |
 | Искажённые символы в выводе | Формат изображения не поддерживается или сильно сжат | Конвертируйте изображение в PNG/JPEG перед OCR, либо увеличьте DPI через `engine.setResolution(300)` |
 | Низкие оценки уверенности | Плохое качество изображения (размытие, низкий контраст) | Предобработайте с помощью OpenCV (`cv2.threshold`) перед передачей в поток |
-| `ImportError: No module named asposeocrjava` | Пакет не установлен | Выполните `pip install aspose-ocr` и убедитесь, что используете правильное виртуальное окружение |
+| `ImportError: No module named asposeocrjava` | Пакет не установлен | Выполните `pip install aspose-ocr-python-java` и убедитесь, что используете правильное виртуальное окружение |
 
 ### Расширение до пакетной обработки
 
@@ -211,8 +207,3 @@ for txt in texts:
 --- 
 
 *Счастливого кодинга, и пусть ваши байты всегда превращаются в читаемый текст!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

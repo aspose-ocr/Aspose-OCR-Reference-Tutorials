@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖片辨識文字 – 完整 C# 指南
 url: /zh-hant/net/text-recognition/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像辨識文字 – 完整 C# 教學
 
 是否曾經需要 **從圖像辨識文字**，卻發現結果常常遺漏領域專屬的詞彙？你並不孤單。無論是發票掃描、徽章辨識，或只是從螢幕截圖中抽取說明文字，預設的 OCR 引擎往往無法正確辨識你的專有詞彙。  
@@ -191,8 +187,3 @@ Welcome to Aspose OCR Demo
 ---
 
 *祝開發順利！若遇到問題，歡迎在下方留言或查閱 Aspose.OCR 文件，了解更深入的設定選項。記住，精心打造的自訂字典往往是讓普通 OCR 變成銳利文字抽取的祕密武器。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

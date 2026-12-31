@@ -51,10 +51,6 @@ title: Jak povolit GPU pro Java OCR – Rozpoznávání textu z obrázku
 url: /cs/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak povolit GPU pro Java OCR – rozpoznání textu z obrázku
 
 Už jste se někdy ptali **jak povolit GPU** při provádění OCR v Javě? Nejste sami — mnoho vývojářů narazí na výkonovou bariéru při zpracování velkých, vysoce rozlišených dokumentů, jako jsou faktury. Dobrá zpráva? S Aspose OCR můžete přepnout jediný přepínač a nechat grafickou kartu udělat těžkou práci. V tomto tutoriálu projdeme **java ocr example**, který načte obrázek, povolí zpracování na GPU a během okamžiku extrahuje text z faktury.
@@ -248,8 +244,6 @@ Vyzkoušejte to, dolaďte předzpracování obrázku a experimentujte s dávkov�
 
 ---
 
-![Diagram ukazující OCR pipeline akcelerovanou GPU – jak povolit GPU pro Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak povolit gpu pro Java OCR")
-
 [Diagram ukazující OCR pipeline akcelerovanou GPU – jak povolit GPU pro Java OCR](https://example.com/images/gpu-ocr-pipeline.png "jak povolit gpu pro Java OCR")
 
 ---
@@ -280,10 +274,3 @@ A: Neexistuje pevný limit, ale zpracování extrémně velkých dávek může v
 - [Extrahovat text z obrázku Java Kompletní OCR průvodce](/ocr/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide/)
 - [Extrahovat text z obrázku s Aspose OCR Java Rychlý průvodce](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Jak extrahovat text z obrázku z URL pomocí Aspose.OCR pro Java](/ocr/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

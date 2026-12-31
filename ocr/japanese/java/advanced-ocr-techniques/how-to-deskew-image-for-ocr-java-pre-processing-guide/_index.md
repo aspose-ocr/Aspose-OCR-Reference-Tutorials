@@ -21,10 +21,6 @@ title: OCR用画像の傾き補正方法 – Java 前処理ガイド
 url: /ja/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-java-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 用画像の傾き補正方法 – Java 前処理ガイド
 
 スキャナーから奇妙な角度で出力される画像ファイルの**画像の傾き補正方法**を疑問に思ったことはありませんか？ あなただけではありません—画像が多い文書からテキストを抽出しようとすると、多くの開発者が同じ問題に直面します。 良いニュースは？ Java と Aspose OCR の数行で、画像を真っ直ぐにし、ノイズ除去し、スムーズにクリーンなテキストを取得できます。
@@ -79,8 +75,6 @@ public class PreprocessDemo {
 
 > **Why this matters:** `DeskewFilter` は画像の幾何情報を解析し、回転角度を推定してビットマップを水平に戻します。このステップがなければ、ほとんどの OCR エンジンは斜めの文字を全く別のグリフとして扱い、**OCR 精度の向上** の取り組みが遠回りになります。  
 > **Pro tip:** 逆さまになる可能性がある文書を扱う場合は、`DeskewFilter` の `setAutoRotate` フラグを有効にしてください（新しい Aspose リリースで利用可能）。必要に応じて自動で 180° 回転します。
-
-![回転前後の図 – 画像の傾き補正](https://example.com/deskew-diagram.png "画像の傾き補正例")
 
 *画像の代替テキスト: 画像の傾き補正例*
 
@@ -173,8 +167,3 @@ for (File file : folder.listFiles((dir, name) -> name.endsWith(".png"))) {
 これらのアイデアを試し、フィルタ強度をいろいろ変えてみれば、どんな文書デジタル化プロジェクトでも堅牢なパイプラインが構築できるでしょう。
 
 *ハッピーコーディング！ 問題が発生したら下のコメント欄に書き込んでください—傾き補正やノイズ除去のパラメータ調整をお手伝いします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

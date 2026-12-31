@@ -49,10 +49,6 @@ title: كيفية تنفيذ OCR على PDF في Java باستخدام parallel 
 url: /ar/java/advanced-ocr-techniques/how-to-use-ocr-in-java-parallel-processing-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR على PDF في Java باستخدام المعالجة المتوازية
 
 هل تساءلت يومًا **كيف تستخدم OCR** لاستخراج النص من مستند ممسوح ضوئيًا دون عناء؟ في هذا الدرس ستتعلم كيفية **perform OCR PDF** في Java باستخدام المعالجة المتوازية المدمجة في Aspose OCR. تعمل الطريقة مع كل من مصادر PDF و TIFF، وتقلل وقت المعالجة بشكل كبير، وتمنحك تحكمًا دقيقًا في استخدام الخيوط. في النهاية ستحصل على فئة Java جاهزة للتنفيذ يمكنها استخراج نص الصورة من أي PDF ممسوح ضوئيًا أو TIFF متعدد الصفحات في جزء من الوقت الذي تحتاجه الحلول أحادية الخيط.
@@ -342,10 +338,3 @@ try (DirectoryStream<Path> stream = Files.newDirectoryStream(folder, "*.{tif,tif
 - [كيفية استخدام OCR في Java لاستخراج النص من PDF باستخدام Aspose OCR](/ocr/java/advanced-ocr-techniques/how-to-use-ocr-in-java-extract-text-from-pdf-aspose-ocr/)
 - [دليل كامل للتعرف على نص PDF باستخدام Aspose OCR في Java](/ocr/java/ocr-operations/recognize-pdf-text-with-aspose-ocr-in-java-complete-guide/)
 - [كيفية تمكين GPU لـ OCR في Java لاستخراج النص من الصورة](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

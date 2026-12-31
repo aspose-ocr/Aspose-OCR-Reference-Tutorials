@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: PDFでOCRを実行し、Hugging Faceモデルを使用してOCR精度を向上させる方法を学びます。ステップバイステップのセットアップ、PDFのOCR読み込み、そしてHugging
   Faceモデルの設定。
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: PDFでOCRを実行する – 精度向上の完全ガイド
 url: /ja/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PDFでOCRを実行 – 精度向上の完全ガイド
 
@@ -189,7 +185,7 @@ AI 強化版がゼロ文字の混同（`Inv0ice` → `Invoice`）や余計な `@
 
 ## Optional: Visualizing the Process
 
-以下はフローを示すシンプルな図です。alt テキストには主要キーワードを入れて SEO に対応しています。
+以下はフローを示すシンプルな図です。
 
 ![PDFでOCRを実行し、AIポストプロセッサでOCR精度を向上させる手順を示す図](run-ocr-on-pdf-diagram.png)
 
@@ -256,8 +252,3 @@ ocr_engine.language = aocr.Language.French  # or aocr.Language.Spanish, etc.
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

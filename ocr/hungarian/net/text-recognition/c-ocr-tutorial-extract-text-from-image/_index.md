@@ -23,10 +23,6 @@ title: c# OCR útmutató – szöveg kinyerése képből
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Bemutató – Szöveg Kinyerése Képből
 
 Gondolkodtál már azon, hogyan lehet a szavakat egy képről kinyerni C#‑ban? Nem vagy egyedül. Ebben a **c# ocr tutorial**‑ban végigvezetünk a pontos lépéseken, amelyekkel **szöveget nyerhetünk ki képfájlokból**, legyen az JPEG, PNG vagy akár beolvasott PDF.  
@@ -161,8 +157,3 @@ Ne feledd, a lényeg változatlan: **load image for OCR**, állítsd be a megfel
 Ebben a **c# ocr tutorial**‑ban mindent áttekintettünk az Aspose.OCR telepítésétől a JPEG‑ből olvasható karakterláncok kinyeréséig. Most már tudod, hogyan **szöveget nyerj ki képből**, **szöveget ismerj fel jpg**‑ból, és **képet szöveggé konvertálj** néhány kódsorral.  
 
 Próbáld ki a példát, módosítsd a nyelvet, használj más fájltípust, és hamar meglátod, miért olyan erőteljes eszköz az OCR a modern C#‑alkalmazásokban. Van kérdésed vagy egy nehezen kezelhető képed? Írj egy megjegyzést lent – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tarama Görüntüsünden Aranabilir PDF Oluşturma – C# Rehberi
 url: /tr/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Taralı Görüntüden Aranabilir PDF Oluşturma – C# Kılavuzu
 
 Hiç **aranabilir PDF** dosyalarını kağıt sözleşmelerden, makbuzlardan veya eski arşivlerden oluşturmanız gerekti mi? Yalnız değilsiniz—çoğu geliştirici, bir müşterinin bir yığın TIFF taraması teslim etmesi ve son ürün olarak aranabilir bir PDF beklemesi durumunda bu engelle karşılaşır.  
@@ -182,8 +178,3 @@ Bu fikirlerle deneyler yapın, ve “bu taramayı aranabilir PDF'ye dönüştür
 ### TL;DR
 
 Artık Aspose OCR'i C# ile kullanarak taranmış görüntülerden **aranabilir PDF** dosyaları oluşturmayı biliyorsunuz. Süreç: motoru başlatın, görüntüyü yükleyin, OCR'yi çalıştırın ve `PdfSearchable` ile kaydedin. Dil ayarlarını, DPI'yi ve sıkıştırmayı kenar durumlarını yönetmek için ayarlayın ve **tarama görüntüsünü dönüştürmeye**, **görüntüden metin çıkarmaya** ve hatta **TIFF'i PDF'ye dönüştürmeye** ölçekli olarak hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

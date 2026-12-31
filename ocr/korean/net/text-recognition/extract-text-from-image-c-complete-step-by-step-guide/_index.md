@@ -23,10 +23,6 @@ title: C# 이미지에서 텍스트 추출 – 완전한 단계별 가이드
 url: /ko/net/text-recognition/extract-text-from-image-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 C# – 완전 단계별 가이드
 
 이미지에서 텍스트를 **extract text from image C#** 방법을 고민해 본 적 있나요? 여러분만 그런 것이 아닙니다. 많은 프로젝트—청구서 스캔, 영수증 디지털화, 혹은 스크린샷을 검색 가능한 텍스트로 변환하는 경우—이미지에서 단어를 추출할 수 있는 능력은 필수 기술입니다.
@@ -42,8 +38,6 @@ url: /ko/net/text-recognition/extract-text-from-image-c-complete-step-by-step-gu
 * 출력 결과를 검증하고 더 큰 워크플로에 통합하는 방법.
 
 **Prerequisites** – .NET 6 이상, Visual Studio 2022(또는 선호하는 편집기), 그리고 처리하려는 이미지 파일이 필요합니다. OCR 경험이 없어도 됩니다.
-
-![이미지에서 텍스트 추출 C# 예시](https://example.com/placeholder.png "이미지에서 텍스트 추출 C# 스크린샷")
 
 ## 단계 1: Aspose.OCR NuGet 패키지 설치
 
@@ -188,8 +182,3 @@ Preview:
 ---
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose.OCR documentation for advanced configuration options.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

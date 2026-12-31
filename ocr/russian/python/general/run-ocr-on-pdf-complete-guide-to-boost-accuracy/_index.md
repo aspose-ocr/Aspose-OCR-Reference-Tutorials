@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Узнайте, как выполнять OCR на PDF и повышать точность OCR с помощью модели
   Hugging Face. Пошаговая настройка, загрузка PDF для OCR и конфигурация модели Hugging Face.
-draft: false
+draft: true
 keywords:
 - run OCR on PDF
 - improve OCR accuracy
@@ -42,10 +42,6 @@ tags:
 title: Запуск OCR в PDF — Полное руководство по повышению точности
 url: /ru/python/general/run-ocr-on-pdf-complete-guide-to-boost-accuracy/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Запуск OCR на PDF – Полное руководство по повышению точности
 
@@ -256,8 +252,3 @@ LLM всё равно улучшит точность, если **configure Hugg
 - [Как выполнять OCR PDF в .NET с Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [如何在 .NET 中使用 Aspose.OCR 進行 PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
 - [.NET에서 Aspose.OCR을 사용하여 PDF OCR하는 방법](/ocr/korean/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

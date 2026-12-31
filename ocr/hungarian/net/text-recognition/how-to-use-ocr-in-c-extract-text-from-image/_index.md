@@ -24,10 +24,6 @@ title: Hogyan használjuk az OCR-t C#-ban – Szöveg kinyerése képből
 url: /hu/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OCR-t C#‑ban – Szöveg kinyerése képből
 
 Gondolkodtál már azon, **hogyan használjuk az OCR‑t**, amikor egy képernyőképen koreai szöveg van, és a tiszta karakterláncot szeretnéd visszakapni? Nem vagy egyedül ezzel a problémával. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan **nyerünk ki szöveget képből**, **alakítunk képet szöveggé**, és még azt is, hogyan **olvassuk el a koreai karaktereket** az Aspose.OCR segítségével.
@@ -204,8 +200,3 @@ Lépésről lépésre végigvezettünk a **hogyan használjuk az OCR‑t** C#‑
 Készen állsz a következő kihívásra? Próbálj ki más nyelvet, dolgozz PDF‑ek oldalanként, vagy integráld az OCR hívást egy web‑API‑ba, hogy a felhasználók képeket tölthessenek fel és azonnal megkapják a szöveget. A lehetőségek végtelenek, és most már szilárd alapokkal rendelkezel a további fejlesztéshez.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

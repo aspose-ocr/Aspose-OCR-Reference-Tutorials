@@ -23,10 +23,6 @@ title: Εξαγωγή κειμένου από PDF – OCR PDF με Python
 url: /el/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PDF – OCR PDF με Python
 
 Έχετε ποτέ χρειαστεί να **εξάγετε κείμενο από PDF** αλλά το αρχείο είναι μόνο μια σαρωμένη εικόνα; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν να μετατρέψουν τα PDF σε αναζητήσιμα δεδομένα. Τα καλά νέα; Με το Aspose OCR for Python μπορείτε να μετατρέψετε το κείμενο από σαρωμένα PDF με λίγες γραμμές κώδικα, και ακόμη να εκτελέσετε **batch OCR PDF processing** όταν έχετε δεκάδες αρχεία προς επεξεργασία.
@@ -49,7 +45,7 @@ url: /el/python/general/extract-text-from-pdf-ocr-pdf-with-python/
 Πρώτα, εγκαταστήστε το πακέτο Aspose OCR από το PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Αν έχετε αρχείο άδειας (`Aspose.OCR.lic`), τοποθετήστε το στη ρίζα του έργου σας και ενεργοποιήστε το ως εξής:
@@ -212,8 +208,3 @@ engine.dispose()
 ## Πλήρες Παράδειγμα Από Αρχή έως Τέλος
 
 Συνδυάζοντας όλα, εδώ είναι ένα μόνο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

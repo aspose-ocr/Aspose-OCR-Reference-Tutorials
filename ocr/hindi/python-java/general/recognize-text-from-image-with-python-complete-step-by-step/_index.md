@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: Python OCR का उपयोग करके छवि से पाठ को पहचानें। जानें कि OCR के लिए छवि
   कैसे लोड करें, उच्च सटीकता मोड सेट करें, और OCR पहचान चलाकर छवि को पाठ में बदलें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - convert image to text
@@ -42,10 +42,6 @@ tags:
 title: Python के साथ छवि से पाठ पहचानें – पूर्ण चरण-दर-चरण मार्गदर्शिका
 url: /hi/python-java/general/recognize-text-from-image-with-python-complete-step-by-step/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेक्स्ट पहचानें – पूर्ण Python OCR ट्यूटोरियल
 
@@ -256,8 +252,3 @@ if __name__ == "__main__":
 - [इमेज से टेक्स्ट निकालें Aspose OCR के साथ – स्टेप‑बाय‑स्टेप गाइड](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR इमेज रिकग्निशन में थ्रेशहोल्ड वैल्यू सेट कैसे करें](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [इमेज को टेक्स्ट में बदलें – URL से इमेज पर OCR करें](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

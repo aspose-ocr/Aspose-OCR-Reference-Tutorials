@@ -2,7 +2,7 @@
 category: general
 date: 2026-08-15
 description: 快速列出 Python 本地 AI 模型。学习如何验证初始化、触发自动模型下载，并使用清晰的代码示例检查模型目录。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -32,10 +32,6 @@ tags:
 title: 在 Python 中列出本地 AI 模型——一步步指南
 url: /zh/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中列出本地 AI 模型 – 步骤指南
 
@@ -249,8 +245,3 @@ Model directory: /home/user/.ai/models
 - [在 Python 中列出机器学习模型 – 快速指南](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Gépi tanulási modellek listázása Pythonban – Gyors útmutató](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Lista de modelos de aprendizaje automático con Python – Guía rápida](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

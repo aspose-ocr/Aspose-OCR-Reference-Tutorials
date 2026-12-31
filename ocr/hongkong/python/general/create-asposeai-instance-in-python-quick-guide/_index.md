@@ -2,7 +2,7 @@
 category: general
 date: 2026-07-30
 description: 輕鬆在 Python 中建立 AsposeAI 實例。了解如何使用預設設定以及可選的日誌回呼來設定 Aspose AI 函式庫。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -53,10 +53,6 @@ tags:
 title: 在 Python 中建立 AsposeAI 實例 – 快速指南
 url: /zh-hant/python/general/create-asposeai-instance-in-python-quick-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在 Python 中建立 AsposeAI 實例 – 快速指南
 
@@ -263,8 +259,3 @@ With Logging health: True
 - [使用 Aspose OCR 從圖像提取文字 – 步驟指南](/ocr/swedish/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [如何使用 Aspose.OCR 以語言辨識圖像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [如何使用 Aspose.OCR for Java 進行 PDF 文件的 OCR](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

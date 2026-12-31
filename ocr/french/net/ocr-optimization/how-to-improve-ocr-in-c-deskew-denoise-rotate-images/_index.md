@@ -25,10 +25,6 @@ title: Comment améliorer l'OCR en C# – Redresser, débruiter et faire pivoter
 url: /fr/net/ocr-optimization/how-to-improve-ocr-in-c-deskew-denoise-rotate-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer l'OCR en C# – Redresser, débruiter & faire pivoter les images
 
 Vous êtes-vous déjà demandé **comment améliorer l'OCR** lorsque vous traitez des numérisations irrégulières et granuleuses ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur lorsque le moteur OCR renvoie du charabia parce que l'image source est inclinée ou parsemée de taches. Bonne nouvelle : avec seulement quelques lignes de C#, vous pouvez redresser automatiquement la page, éliminer le bruit et augmenter la précision de la reconnaissance.
@@ -181,8 +177,6 @@ Vous avez maintenant un **c# ocr example** complet qui non seulement améliore l
 
 Voici un diagramme rapide illustrant le flux de l'image brute au texte nettoyé.  
 
-![exemple d'amélioration OCR – organigramme de prétraitement](https://example.com/ocr-flowchart.png)
-
 *Texte alternatif* : **exemple d'amélioration OCR – organigramme de prétraitement montrant les étapes de redressement et de débruitage**
 
 ## Questions fréquentes
@@ -211,8 +205,3 @@ Si vous êtes intéressé par les techniques **c# deskew image** au‑delà d’
 ---
 
 C’est tout ! Vous disposez maintenant d’une approche solide et prête pour la production afin de **how to improve OCR** en C#. Expérimentez avec les paramètres, ajoutez quelques images supplémentaires, et observez la qualité de reconnaissance grimper. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

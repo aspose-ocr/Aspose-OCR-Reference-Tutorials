@@ -55,10 +55,6 @@ title: Извлечение текста из изображения с помо
 url: /ru/java/ocr-basics/extract-text-from-image-with-aspose-ocr-complete-java-tutori/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения с помощью Aspose OCR – Полный учебник на Java
 
 Когда‑нибудь вам нужно было **извлечь текст из изображения**, но вы не были уверены, какая библиотека обеспечит и скорость, и точность? Вы не одиноки. Во многих проектах — например, сканирование счетов, оцифровка чеков или архивирование многоязычных документов — возможность извлекать символы непосредственно из картинки меняет правила игры.
@@ -298,8 +294,3 @@ ocrEngine.setLanguage(detected);
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

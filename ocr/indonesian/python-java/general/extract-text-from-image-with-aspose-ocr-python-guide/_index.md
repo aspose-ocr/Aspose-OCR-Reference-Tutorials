@@ -25,10 +25,6 @@ title: Ekstrak teks dari gambar dengan Aspose OCR – Panduan Python
 url: /id/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ekstrak teks dari gambar dengan Aspose OCR – Panduan Python
 
 Pernah membutuhkan untuk **ekstrak teks dari gambar** tetapi tidak yakin perpustakaan mana yang akan memberi Anda hasil yang dapat diandalkan pada pemindaian PNG? Anda tidak sendirian—banyak pengembang mengalami hal yang sama saat menangani PDF yang dipindai atau foto kwitansi. Kabar baik? Dengan Aspose OCR untuk Python Anda dapat mengenali teks dari file PNG, mengonversi gambar ke teks gaya Python, dan memuat gambar untuk OCR hanya dalam beberapa baris.
@@ -47,7 +43,7 @@ Dalam tutorial ini kami akan menelusuri contoh lengkap yang dapat dijalankan yan
 
 - Python 3.8 + terpasang di mesin Anda.
 - Lisensi Aspose OCR untuk Python (atau kunci percobaan gratis) – Anda dapat mengambilnya dari situs web Aspose.
-- Paket `aspose-ocr` dan `aspose-storage` terpasang via `pip install aspose-ocr aspose-storage`.
+- Paket `aspose-ocr` dan `aspose-storage` terpasang via `pip install aspose-ocr-python-java aspose-storage`.
 - File PNG atau file gambar lain yang didukung yang ingin Anda proses.
 
 Sekarang, mari kita mulai.
@@ -217,8 +213,3 @@ Anda kini tahu cara **ekstrak teks dari gambar** menggunakan Aspose OCR dalam 
 Langkah selanjutnya? Coba beri skrip batch kwitansi yang dipindai, ekspor hasil ke CSV, atau integrasikan langkah OCR ke alur kerja pemrosesan dokumen yang lebih besar (mis., mengisi otomatis basis data). Anda juga dapat menjelajahi perpustakaan Aspose PDF untuk mengubah PDF yang dipindai menjadi dokumen yang dapat dicari—ekstensi jelas jika Anda menangani **read text from scanned image** PDF.
 
 Selamat coding, dan silakan bereksperimen dengan pengaturan bahasa yang berbeda, trik pra‑pemrosesan gambar, atau bahkan menggabungkan Aspose OCR dengan Tesseract untuk pendekatan hibrida. Jika Anda menemui kendala, tinggalkan komentar di bawah—mari kita selesaikan bersama!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

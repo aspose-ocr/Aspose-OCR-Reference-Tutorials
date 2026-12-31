@@ -25,10 +25,6 @@ title: استخراج النص من الصورة في C# – دليل OCR الك
 url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – دليل OCR كامل
 
 هل احتجت يومًا إلى **استخراج النص من الصورة** لكن لم تكن متأكدًا أي مكتبة ستتعامل مع ملف TIFF ضخم دون أن تتعطل؟ لست وحدك. في العديد من المشاريع الواقعية—مثل رقمنة الفواتير أو أرشفة الكتب الممسوحة ضوئيًا—تصبح القدرة على تحميل الصورة لـ OCR ثم التعرف على النص من TIFF بسرعة ميزة حاسمة.
@@ -45,8 +41,6 @@ url: /ar/net/text-recognition/extract-text-from-image-in-c-complete-ocr-guide/
 - (اختياري) GPU يدعم CUDA 11+ – إذا لم يكن لديك، ستتحول المكتبة تلقائيًا إلى وضع CPU.
 
 هذا كل شيء. هيا نبدأ.
-
-![Extract text from image using Aspose OCR in C#](image-placeholder.png "Extract text from image using Aspose OCR in C#")
 
 ## الخطوة 1: استخراج النص من الصورة – تهيئة محرك OCR
 
@@ -176,8 +170,3 @@ ocrEngine.Settings.Language = Language.Russian; // example
 أصبح لديك الآن مثال كامل من البداية إلى النهاية ي **استخراج النص من ملفات الصورة** باستخدام Aspose OCR في C#. من خلال تحميل الصورة لـ OCR، واستدعاء المحرك للتعرف على النص من TIFF، ومعالجة سيناريوهات GPU مقابل CPU، يوفر لك هذا الدليل أساسًا جاهزًا للإنتاج يمكنك تكييفه مع الفواتير أو جوازات السفر أو أي مستند ممسوح.
 
 ما الخطوة التالية؟ جرّب استبدال TIFF بملف PDF متعدد الصفحات، جرب حزم لغات مخصصة، أو صلّ النتيجة إلى خط أنابيب معالجة لغة طبيعية لاستخراج البيانات تلقائيًا. السماء هي الحد—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

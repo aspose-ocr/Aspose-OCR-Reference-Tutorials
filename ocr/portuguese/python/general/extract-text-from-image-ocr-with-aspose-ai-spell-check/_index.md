@@ -25,10 +25,6 @@ title: Extrair texto de imagem – OCR com Aspose AI Spell‑Check
 url: /pt/python/general/extract-text-from-image-ocr-with-aspose-ai-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extrair texto de imagem – Guia Completo de OCR & Spell‑Check
 
 Já precisou **extrair texto de imagem** mas não sabia qual biblioteca ofereceria velocidade e precisão? Você não está sozinho. Em muitos projetos reais — pense em processamento de faturas, digitalização de recibos ou escaneamento de contratos — obter texto limpo e pesquisável a partir de uma foto é o primeiro obstáculo.
@@ -42,7 +38,7 @@ Ao final deste guia você será capaz de **reconhecer texto de faturas** em imag
 ## O que você precisará
 
 - Python 3.9 ou superior (o código usa type hints, mas funciona em versões 3.x anteriores)
-- Pacotes `aspose-ocr` e `aspose-ai` (instale via `pip install aspose-ocr aspose-ai`)
+- Pacotes `aspose-ocr` e `aspose-ai` (instale via `pip install aspose-ocr-python-net aspose-ai`)
 - Uma GPU com suporte a CUDA é opcional; o script recairá para CPU se nenhuma for encontrada.
 - Uma imagem de exemplo, por exemplo `sample_invoice.png`, colocada em uma pasta que você possa referenciar.
 
@@ -223,8 +219,3 @@ A: Aproximadamente 1,5 GB para a versão quantizada `q4_k_m`. Ele é armazenad
 Neste tutorial demonstramos como **extrair texto de imagem** usando Aspose OCR, configurar um modelo AI pequeno, aplicar um pós‑processador de correção ortográfica e liberar **recursos da GPU** com segurança. O fluxo cobre tudo, desde o carregamento da foto até a limpeza final, oferecendo um pipeline confiável para cenários de **reconhecimento de texto de fatura**.
 
 Próximos passos? Experimente substituir a correção ortográfica por um modelo personalizado de extração de entidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

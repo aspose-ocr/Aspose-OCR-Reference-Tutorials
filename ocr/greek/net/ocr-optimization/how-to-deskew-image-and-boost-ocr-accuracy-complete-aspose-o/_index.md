@@ -59,10 +59,9 @@ schemas:
   - answer: Try increasing the image resolution, or add a `SharpenFilter` before recognition.
       Also verify that the correct language pack is loaded.
     question: What if the OCR still misses characters?
-  - answer: 'Absolutely. Wrap the pipeline creation in a method and call it for each
+  - answer: Absolutely. Wrap the pipeline creation in a method and call it for each
       file path. Remember to dispose of `OcrEngine` objects or reuse a single instance
-      for performance. --- ## Next Steps & Related Topics - **Explore Aspose OCR’s
-      `CharacterWhitelist`** to restrict recognition to digits or specific a'
+      for performance.
     question: Can I process multiple images in a loop?
   type: FAQPage
 tags:
@@ -73,10 +72,6 @@ title: Πώς να διορθώσετε την κλίση της εικόνας 
   – Πλήρης οδηγός Aspose OCR
 url: /el/net/ocr-optimization/how-to-deskew-image-and-boost-ocr-accuracy-complete-aspose-o/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να διορθώσετε την κλίση της εικόνας και να βελτιώσετε την ακρίβεια του OCR – Πλήρης Οδηγός Aspose OCR
 
@@ -287,8 +282,3 @@ A: Απόλυτα. Τοποθετήστε τη δημιουργία της αλ�
 - [Προεπεξεργασία OCR εικόνας με φίλτρα Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Πώς να ορίσετε την τιμή κατωφλίου στην αναγνώριση OCR εικόνας](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [Πώς να κάνετε OCR σε εικόνα – Εκτέλεση OCR σε εικόνα στην αναγνώριση OCR εικόνας](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

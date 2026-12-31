@@ -25,10 +25,6 @@ title: Hoe JSON te parseren met OCR Engine C# – Complete stap‑voor‑stap gi
 url: /nl/net/text-recognition/how-to-parse-json-with-ocr-engine-c-complete-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JSON te parseren met OCR Engine C# – Complete Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **how to parse json** die rechtstreeks uit een OCR‑engine komt? Je bent niet de enige. De meeste ontwikkelaars lopen tegen hetzelfde probleem aan—ruwe JSON ontvangen en vervolgens de beste manier vinden om de bruikbare onderdelen zoals confidence‑scores of de eigenlijke tekst te extraheren. In deze gids lopen we door het laden van een afbeelding voor OCR, het uitvoeren van OCR‑herkenning, en uiteindelijk **how to parse json** op een schone, onderhoudbare manier.
@@ -274,8 +270,3 @@ A: Ja. Vervang `engine.Recognize()` door `await engine.RecognizeAsync()` en maak
 A: Nadat `result.Text` is opgehaald, roep je `File.WriteAllText(@"output.json", result.Text);` aan. Je kunt het later herladen met `JObject.Parse(File.ReadAllText(...))`.
 
 ## Next
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

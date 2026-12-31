@@ -24,10 +24,6 @@ title: Aspose OCR Java के साथ इमेज को टेक्स्�
 url: /hi/java/ocr-operations/convert-image-to-text-with-aspose-ocr-java-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java के साथ इमेज को टेक्स्ट में बदलें – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **इमेज को टेक्स्ट में बदलने** की जरूरत पड़ी है लेकिन परिणाम गड़बड़ लग रहे थे? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब OCR आउटपुट में टाइपो, गायब अक्षर, या बस बकवास होता है।  
@@ -244,10 +240,3 @@ public class ConvertImageToText {
 - आउटपुट को Elasticsearch जैसे सर्च इंडेक्स के साथ इंटीग्रेट करना ताकि तेज़ डॉक्यूमेंट रिट्रीवल हो सके  
 
 यदि आपको कोई समस्या आती है या आपके पास एक्सटेंशन के आइडिया हैं, तो नीचे कमेंट करें। Happy coding, और तस्वीरों को सर्चेबल टेक्स्ट में बदलने का आनंद लें! 
-
-![इमेज को टेक्स्ट में बदलने का उदाहरण](image-placeholder.png "इमेज को टेक्स्ट में बदलने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

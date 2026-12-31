@@ -23,10 +23,6 @@ title: 'Cara Membaca Cyrillic: Mengonversi Gambar ke Teks dengan Aspose OCR'
 url: /id/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membaca Cyrillic: Mengonversi Gambar ke Teks dengan Aspose OCR
 
 Pernah bertanya‑tanya **cara membaca Cyrillic** langsung dari screenshot atau dokumen yang dipindai? Anda tidak sendirian—para pengembang terus‑menerus perlu mengekstrak teks Rusia dari gambar untuk entri data, lokalisasi, atau pelatihan chatbot. Kabar baik? Dengan beberapa baris C# dan Aspose OCR Anda dapat **mengonversi gambar ke teks** dalam sekejap.
@@ -178,8 +174,3 @@ Anda baru saja mengubah PNG statis menjadi karakter Cyrillic yang dapat diedit�
 Silakan ubah kode bahasa menjadi `"uk"` untuk Ukraina atau `"bg"` untuk Bulgaria—Aspose OCR menangani seluruh keluarga Cyrillic.  
 
 Punya pertanyaan tentang kasus tepi atau optimasi performa? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

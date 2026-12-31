@@ -79,10 +79,6 @@ title: Comment extraire du texte d'une image avec Aspose OCR accéléré par GPU
 url: /fr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-fast-extraction-of-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment extraire du texte avec Aspose OCR accéléré par GPU
 
 Vous vous êtes déjà demandé **comment activer le GPU** pour l'OCR et obtenir des résultats instantanés à partir d'une photo ? Vous n'êtes pas seul. Dans de nombreux projets de vision par ordinateur, le goulot d'étranglement est l'étape OCR, surtout lorsque vous travaillez avec des fichiers PNG haute résolution. La bonne nouvelle, c'est qu'Aspose OCR vous permet d'activer l'accélération GPU avec une seule ligne de code, ce qui peut réduire le temps de traitement de façon spectaculaire. Dans ce guide, vous apprendrez à **extraire du texte d’une image**, **reconnaître le texte d’un PNG**, **lire le texte d’une photo**, et finalement **convertir une image en texte** en utilisant la bibliothèque Aspose OCR.
@@ -260,10 +256,3 @@ N'hésitez pas à expérimenter — remplacez le PNG par un PDF numérisé, acti
 - [Comment activer le GPU pour l'OCR en Java Extraire du texte d'une image](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
 - [Reconnaître le texte d'une image avec Aspose OCR GPU Java](/ocr/java/advanced-ocr-techniques/recognize-text-image-using-aspose-ocr-gpu-java/)
 - [OCR d'images par lots en Java Extraire du texte de fichiers PNG rapidement](/ocr/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

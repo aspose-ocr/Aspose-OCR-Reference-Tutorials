@@ -69,12 +69,6 @@ url: /nl/net/ocr-settings/set-threshold-value/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel drempelwaarde in OCR-beeldherkenning
 
 Welkom in de spannende wereld van Aspose.OCR voor .NET! In deze tutorial leer je **hoe je de drempel instelt** in OCR-beeldherkenning, en duik je diep in de mogelijkheden van Aspose.OCR – een krachtig hulpmiddel dat optische tekenherkenning een fluitje van een cent maakt in .NET-toepassingen. Of je nu een ervaren ontwikkelaar bent of net begint, we leiden je stap voor stap zodat je de OCR-nauwkeurigheid kunt verbeteren en OCR-resultaten van afbeeldingen met vertrouwen kunt herkennen.
@@ -202,21 +196,24 @@ A4: Word lid van de community op het [Aspose.OCR forum](https://forum.aspose.com
 
 A5: Om alle functies te ontgrendelen, bezoek de aankooppagina [hier](https://purchase.aspose.com/buy).
 
-## Veelgestelde vragen
+### Q: Heeft het wijzigen van de drempel invloed op taalondersteuning?
 
-**Q: Heeft het wijzigen van de drempel invloed op taalondersteuning?**  
 A: Nee. De drempel beïnvloedt alleen de beeldbinarisatie; taalherkenning blijft ongewijzigd.
 
-**Q: Kan ik de drempel dynamisch instellen op basis van beeldanalyse?**  
+### Q: Kan ik de drempel dynamisch instellen op basis van beeldanalyse?
+
 A: Ja. Je kunt een optimale waarde berekenen (bijv. met de Otsu‑methode) en deze toewijzen aan `ThresholdValue` vóór het aanroepen van `RecognizeImage`.
 
-**Q: Is de drempelinstelling beschikbaar in de cloud‑API?**  
+### Q: Is de drempelinstelling beschikbaar in de cloud‑API?
+
 A: De cloud‑versie ondersteunt ook `ThresholdValue` via de JSON‑verzoekpayload.
 
-**Q: Wat is de standaarddrempel als ik er geen opgeef?**  
+### Q: Wat is de standaarddrempel als ik er geen opgeef?
+
 A: Aspose.OCR gebruikt een adaptief algoritme dat automatisch een geschikte drempel selecteert.
 
-**Q: Zal een hogere drempel altijd de resultaten verbeteren?**  
+### Q: Zal een hogere drempel altijd de resultaten verbeteren?
+
 A: Niet per se. Een te hoge waarde kan vage tekens wissen. Test verschillende waarden voor jouw specifieke beeldset.
 
 ## Conclusie
@@ -234,10 +231,3 @@ Gefeliciteerd met het voltooien van deze uitgebreide tutorial over Aspose.OCR vo
 - [OCR-beeldherkenningsinstellingen - Specificeer genegeerde tekens](/ocr/net/ocr-settings/specify-ignored-characters/)
 - [Afbeelding naar tekst converteren – OCR uitvoeren op afbeelding van URL](/ocr/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

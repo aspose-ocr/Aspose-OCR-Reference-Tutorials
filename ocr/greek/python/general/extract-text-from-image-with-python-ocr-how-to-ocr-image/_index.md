@@ -4,7 +4,7 @@ date: 2026-05-31
 description: Εξάγετε κείμενο από εικόνα χρησιμοποιώντας τη βιβλιοθήκη aocr της Python.
   Μάθετε πώς να κάνετε OCR εικόνας, να φορτώνετε εικόνα για OCR και να αναγνωρίζετε
   ειδικούς χαρακτήρες σε λίγες μόνο γραμμές.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - recognize special characters
@@ -43,10 +43,8 @@ schemas:
   - answer: For typical 300 dpi scans, aocr processes a page in ~0.3 s on a modern
       laptop—roughly twice as fast as vanilla Tesseract with default settings.
     question: How fast is aocr compared to Tesseract?
-  - answer: 'Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
-      and collect results in a CSV. --- ## Conclusion You now have a solid, end‑to‑end
-      workflow to **extract text from image** using Python’s aocr library. From loading
-      the file to printing Unicode output, every step is expla'
+  - answer: Absolutely. Wrap the `main` function in a loop over `Path(folder).glob("*.png")`
+      and collect results in a CSV.
     question: Can I batch‑process a folder of images?
   type: FAQPage
 tags:
@@ -56,10 +54,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα με Python OCR – Πώς να κάνετε OCR σε εικόνα
 url: /el/python/general/extract-text-from-image-with-python-ocr-how-to-ocr-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Κειμένου από Εικόνα με Python OCR – Πώς να Κάνετε OCR σε Εικόνα
 
@@ -166,7 +160,6 @@ print(recognized_text)
 ```
 
 *Image example:*  
-![Δείγμα εξόδου εξαγωγής κειμένου από εικόνα](https://example.com/ocr-output.png "Δείγμα εξόδου εξαγωγής κειμένου από εικόνα")
 
 > **Σημείωση:** Η κλήση `print` χρησιμοποιεί κωδικοποίηση UTF‑8 εξ ορισμού σε σύγχρονα Python, έτσι θα πρέπει να βλέπετε τους ειδικούς χαρακτήρες σωστά στα περισσότερα τερματικά. Αν λάβετε ακατάστατη έξοδο, ορίστε την κονσόλα σας σε UTF‑8 ή γράψτε τη συμβολοσειρά σε αρχείο με `encoding='utf-8'`.
 
@@ -294,8 +287,3 @@ A: Απόλυτα. Τυλίξτε τη συνάρτηση `main` σε βρόχο
 - [Εξαγωγή Κειμένου από Εικόνα με Aspose OCR – Οδηγός Βήμα‑βήμα](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

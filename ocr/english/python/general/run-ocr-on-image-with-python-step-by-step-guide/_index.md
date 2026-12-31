@@ -34,10 +34,6 @@ title: Run OCR on image with Python – step‑by‑step guide
 url: /python/general/run-ocr-on-image-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Run OCR on image with Python – step‑by‑step guide
 
 If you need to **run OCR on image** files in Python, this guide walks you through the entire workflow. You’ll learn how to **extract text from image**, apply **OCR text correction**, and **improve OCR accuracy** with only a few lines of code.
@@ -56,7 +52,7 @@ Before you start, make sure you have:
 You can install the required libraries with pip:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Use a virtual environment (`python -m venv .venv`) to keep dependencies isolated.
@@ -243,17 +239,8 @@ You now know how to **run OCR on image** files in Python, extract the raw text, 
 
 Feel free to experiment with different image preprocessing techniques, different post‑processors, or alternative OCR engines. The core pattern—**run OCR on image → extract text from image → OCR text correction → improve OCR accuracy**—remains the same, giving you a robust foundation for any document‑digitization project.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Convert Image to Text: Extract Text from Image Using Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

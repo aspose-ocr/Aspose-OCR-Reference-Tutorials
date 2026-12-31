@@ -22,10 +22,6 @@ title: Trích xuất văn bản từ PDF bằng OCR – Hướng dẫn Python to
 url: /vi/python/general/extract-text-from-pdf-with-ocr-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ PDF bằng OCR – Hướng dẫn Python đầy đủ
 
 Bạn đã bao giờ cần **trích xuất văn bản từ PDF** nhưng tệp chỉ là một hình ảnh đã quét chưa? Bạn không phải là người duy nhất gặp phải rào cản này. Trong nhiều dự án thực tế, các PDF bạn nhận được chỉ là hình ảnh, vì vậy một lệnh “đọc PDF” thông thường sẽ không trả về gì. Đó là lúc OCR xuất hiện, và hôm nay chúng tôi sẽ chỉ cho bạn cách **trích xuất văn bản PDF** bằng Aspose OCR cho Python.
@@ -42,8 +38,6 @@ Tại sao lại quan trọng? Bởi vì điểm tin cậy cho phép bạn tự �
 
 ---
 
-![Extract text from PDF using Aspose OCR](https://example.com/placeholder-image.jpg "trích xuất văn bản từ pdf")
-
 *Văn bản thay thế hình ảnh: “trích xuất văn bản từ pdf bằng công cụ Aspose OCR trong Python”*
 
 ## Bước 1 – Cài đặt và Nhập Aspose OCR
@@ -51,7 +45,7 @@ Tại sao lại quan trọng? Bởi vì điểm tin cậy cho phép bạn tự �
 Trước khi bất kỳ đoạn mã nào chạy, bạn cần thư viện. Aspose OCR được cung cấp dưới dạng wheel thuần Python, vì vậy một lệnh `pip` duy nhất đã đủ.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Bây giờ nhập module. Dòng import có thể trông lạ (`aspose.ocr as aocr`) nhưng nó giúp giữ không gian tên gọn gàng.
@@ -204,7 +198,7 @@ Chạy script này sẽ in ra một từ mẫu cùng điểm tin cậy và tổn
 |----------|--------|
 | *PDF của tôi được bảo vệ bằng mật khẩu thì sao?* | Gọi `ocr_engine.load_image("file.pdf", password="secret")`. Engine sẽ giải mã trước khi raster hóa. |
 | *Có thể xử lý nhiều PDF cùng lúc không?* | Chắc chắn. Đặt lời gọi `extract_words` trong một vòng lặp qua danh sách các đường dẫn tệp. |
-| *Có cần cài đặt gói ngôn ngữ bổ sung không?* | Đối với PDF không phải tiếng Anh, cài đặt gói ngôn ngữ tương ứng (`pip install aspose-ocr‑lang‑<lang>`). |
+| *Có cần cài đặt gói ngôn ngữ bổ sung không?* | Đối với PDF không phải tiếng Anh, cài đặt gói ngôn ngữ tương ứng (`pip install aspose-ocr-python-net‑lang‑<lang>`). |
 | *Làm sao cải thiện điểm tin cậy thấp?* | Tiền xử lý các trang PDF (tăng DPI, áp dụng nhị phân hoá) trước khi tải, hoặc bật `ocr_engine.image_preprocessing = True`. |
 
 ## Bước Tiếp Theo – Vượt Qua Việc Trích xuất Cơ bản
@@ -225,8 +219,3 @@ Mỗi mở rộng này dựa trên cùng một đoạn mã cốt lõi mà chúng
 Chúng ta đã đi qua một giải pháp hoàn chỉnh, từ đầu đến cuối, cho phép bạn **trích xuất văn bản từ PDF** bằng Aspose OCR trong Python. Bằng cách tải PDF cho OCR, thực hiện nhận dạng có cấu trúc, và duyệt qua các trang, khối, dòng, và từ, bạn không chỉ nhận được văn bản thô mà còn có điểm tin cậy cho mỗi từ—rất quan trọng cho việc kiểm soát chất lượng.  
 
 Hãy tự do tùy chỉnh script, thêm tiền xử lý, hoặc kết nối nó vào quy trình xử lý tài liệu lớn hơn. Nếu gặp khó khăn, hãy để lại bình luận bên dưới; chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

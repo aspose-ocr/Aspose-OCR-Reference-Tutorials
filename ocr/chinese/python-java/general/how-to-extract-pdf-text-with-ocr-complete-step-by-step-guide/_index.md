@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 如何使用 OCR 提取 PDF 文本。学习将 PDF 加载为图像，识别 PDF 文本，并使用简单的 Python 示例从 PDF 中提取文本。
-draft: false
+draft: true
 keywords:
 - how to extract pdf
 - extract text from pdf
@@ -20,10 +20,6 @@ tags:
 title: 如何使用 OCR 提取 PDF 文本——完整的逐步指南
 url: /zh/python-java/general/how-to-extract-pdf-text-with-ocr-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 OCR 提取 PDF 文本 – 完整分步指南
 
@@ -217,8 +213,3 @@ python extract_pdf_ocr.py
 ![how to extract pdf example](images/ocr_flowchart.png){alt="如何提取 PDF 工作流图"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

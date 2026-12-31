@@ -7,10 +7,6 @@ weight: 20
 url: /es/net/skew-angle-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cálculo del ángulo de inclinación
 
 ## Introducción
@@ -61,9 +57,3 @@ Aprenda a eliminar la inclinación de imágenes en C# usando Aspose OCR con esta
 Aprenda a enderezar imágenes usando Aspose OCR en C#, paso a paso para mejorar la precisión del reconocimiento.
 ### [Tutorial de documento OCR rotado – Corrección automática de sesgo y rotación en C#](./ocr-rotated-document-tutorial-auto-skew-rotation-fix-in-c/)
 Aprenda a corregir documentos OCR rotados automáticamente, ajustando el sesgo y la rotación en C# con Aspose.OCR.
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

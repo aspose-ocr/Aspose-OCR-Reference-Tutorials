@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Aspose OCR'i Python'da kullanarak OCR hatalarını nasıl düzelteceğinizi
   ve görüntüden metin nasıl çıkaracağınızı öğrenin. Bu kılavuz, OCR için görüntünün
   nasıl yükleneceğini ve sonuçların nasıl temizleneceğini gösterir.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -23,10 +23,6 @@ title: OCR Hatalarını Nasıl Düzeltirsiniz – Aspose OCR ile Görüntüden M
   – Adım Adım Rehber
 url: /tr/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR Hatalarını Düzeltme – Aspose OCR ile Görüntüden Metin Çıkarma – Adım Adım Kılavuz
 
@@ -55,7 +51,7 @@ Aspose OCR, hızlı ve doğru bir tanıma motorunu, yazım denetimi ve temel dil
 
 ### Adım 1: Aspose OCR ve AI post‑processor’ı kurun
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -198,11 +194,6 @@ C: Görüntüleri parçalar halinde işleyin, her sonucu bir veritabanına veya 
 C: Evet. Post‑processor’ı çalıştırmadan önce `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"])` kullanarak özel bir sözlük ekleyin.
 
 ![Görüntüden metin çıkarma örneği](extract_text_image.png "Aspose OCR ile görüntüden metin çıkarma")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

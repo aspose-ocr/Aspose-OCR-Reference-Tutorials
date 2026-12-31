@@ -24,10 +24,6 @@ title: Hoe een afbeelding rechtzetten voor OCR – Stapsgewijze C#‑gids
 url: /nl/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Complete C# OCR Tutorial
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** zodat je OCR‑engine de tekst daadwerkelijk kan lezen? Je bent niet de enige. In veel real‑world projecten—gescande bonnen, gefotografeerde contracten, of wazige bonnen van een telefooncamera—staat de foto niet perfect rechtop. Een scheve pagina verstoort de tekenherkenner, en het resultaat is een wirwar van onzin.
@@ -251,8 +247,3 @@ Elk van deze kan in dezelfde `FilterBuilder`‑keten worden geplaatst, waardoor 
 ## Conclusie
 
 We hebben alles behandeld wat je moet weten over **hoe je een afbeelding rechtzet** voor OCR, waarom het aanpassen van contrast een goedkope maar krachtige manier is om **OCR‑nauwkeurigheid te verbeteren**, en hoe je **tekst uit een afbeelding herkent** met een schone, herbruikbare
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

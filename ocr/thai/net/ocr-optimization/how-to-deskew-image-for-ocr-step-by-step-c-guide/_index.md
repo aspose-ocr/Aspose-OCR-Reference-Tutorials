@@ -22,10 +22,6 @@ title: วิธีปรับแนวภาพสำหรับ OCR – ค�
 url: /th/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ภาพไม่เอียง – คู่มือ OCR ด้วย C# อย่างครบถ้วน
 
 เคยสงสัย **วิธีทำให้ภาพไม่เอียง** เพื่อให้เครื่อง OCR อ่านข้อความได้จริงหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น ใบเสร็จสแกน, สัญญาที่ถ่ายด้วยกล้อง, หรือใบเสร็จที่เบลอจากกล้องโทรศัพท์—ภาพไม่ได้ตั้งตรงอย่างสมบูรณ์ หน้าเอกสารที่เอียงทำให้ตัวจำแนกอักขระทำงานผิดพลาด และผลลัพธ์ก็เป็นข้อความที่ไม่มีความหมาย
@@ -249,8 +245,3 @@ Meeting Minutes
 ## สรุป
 
 เราได้ครอบคลุมทุกอย่างที่คุณต้องรู้เกี่ยวกับ **วิธีทำให้ภาพไม่เอียง** สำหรับ OCR, ทำไมการปรับคอนทราสต์เป็นวิธีต้นทุนต่ำแต่ทรงพลังในการ **เพิ่มความแม่นยำของ OCR**, และวิธี **จดจำข้อความจากภาพ** ด้วย pipeline ที่สะอาดและนำกลับมาใช้ใหม่ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

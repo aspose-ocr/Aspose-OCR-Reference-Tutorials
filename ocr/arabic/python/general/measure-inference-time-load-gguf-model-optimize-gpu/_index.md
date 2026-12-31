@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: تعلم كيفية قياس زمن الاستدلال في بايثون، وتحميل نموذج GGUF من Hugging
   Face، وتحسين استخدام وحدة معالجة الرسومات للحصول على نتائج أسرع.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: قياس زمن الاستدلال – تحميل نموذج GGUF وتحسين وحدة معالجة الرسومات
 url: /ar/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # قياس زمن الاستدلال – تحميل نموذج GGUF وتحسين GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![measure inference time diagram](https://example.com/measure-inference-time.png){alt="مخطط قياس زمن الاستدلال"}
 
 ## الخطوة 1: تحميل نموذج GGUF – تهيئة نموذج HuggingFace
 
@@ -219,8 +213,3 @@ python measure_inference.py
 - ربط النموذج بخط أنابيب OCR حقيقي بدلاً من النص الوهمي المستخدم هنا.
 
 برمجة سعيدة، ولتظل أرقام latency منخفضة دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

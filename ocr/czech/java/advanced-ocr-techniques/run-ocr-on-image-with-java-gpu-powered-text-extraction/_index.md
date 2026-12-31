@@ -25,10 +25,6 @@ title: Spusťte OCR na obrázku v Javě – Extrakce textu s podporou GPU
 url: /cs/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spusťte OCR na obrázku v Javě – Extrakce textu s využitím GPU
 
 Už jste někdy potřebovali **spustit OCR na obrázku** soubory, ale nebyli jste si jisti, kde v Javě začít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí získat text ze skenované účtenky nebo PNG snímku.  
@@ -206,8 +202,3 @@ Další kroky? Zkuste vypnout GPU flag a porovnat výkon, experimentujte s různ
 Happy coding, and may your receipts always be readable!  
 
 ![run OCR on image example](/images/run-ocr-on-image.png "run OCR on image – Java example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

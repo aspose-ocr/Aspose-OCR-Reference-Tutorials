@@ -4,7 +4,7 @@ date: 2026-06-25
 description: Trích xuất văn bản từ hình ảnh bằng Aspose OCR và AI. Học cách tải OCR
   hình ảnh, cải thiện độ chính xác của OCR, sửa lỗi OCR và giải phóng tài nguyên AI
   một cách hiệu quả.
-draft: false
+draft: true
 keywords:
 - extract text image
 - free ai resources
@@ -64,10 +64,6 @@ title: Trích xuất văn bản từ hình ảnh bằng Aspose OCR & AI – Hư�
 url: /vi/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất Văn bản từ Hình ảnh với Aspose OCR & AI – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **extract text image** nội dung mà không phải chi trả một khoản lớn cho các dịch vụ đám mây? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi đầu ra OCR thô trông như một mớ hỗn độn, đặc biệt trên các bản quét nhiễu.  
@@ -100,7 +96,7 @@ Khi kết thúc, bạn sẽ có một mẫu vững chắc mà bạn có thể t�
 Cài đặt các thư viện bằng:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 pip install aspose-ocr-ai
 ```
 
@@ -279,8 +275,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

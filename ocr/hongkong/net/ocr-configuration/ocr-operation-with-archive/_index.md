@@ -44,10 +44,6 @@ url: /zh-hant/net/ocr-configuration/ocr-operation-with-archive/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.OCR for .NET 從 ZIP 壓縮檔中以 OCR 提取文字
 
 在本教學中，您將學會 **使用 OCR 從 ZIP 壓縮檔中提取文字**，搭配 Aspose.OCR for .NET。無論您需要將掃描圖片轉換為可搜尋的字串、建立大量影像匯入管線，或是建立可搜尋的文件儲存庫，以下步驟皆涵蓋完整流程——從安裝函式庫到列印 ZIP 檔內每張圖片的辨識文字。
@@ -236,11 +232,3 @@ A: 每個 `RecognitionResult` 都包含 `Confidence` 屬性（0‑100 %），�
 - [使用資料夾執行 OCR 操作從影像提取文字](/ocr/net/ocr-configuration/ocr-operation-with-folder/)
 - [如何使用 List 在 Aspose.OCR for .NET 中批次 OCR 影像](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [使用 Aspose.OCR 的 OCR 設定從影像提取文字](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

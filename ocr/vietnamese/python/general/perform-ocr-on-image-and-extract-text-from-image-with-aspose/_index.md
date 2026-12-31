@@ -34,10 +34,6 @@ title: Thực hiện OCR trên hình ảnh và trích xuất văn bản từ hì
 url: /vi/python/general/perform-ocr-on-image-and-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện OCR trên hình ảnh và trích xuất văn bản từ hình ảnh bằng Aspose
 
 Nếu bạn cần **perform OCR on image** các tệp trong Python, hướng dẫn này cho bạn một giải pháp toàn diện từ đầu đến cuối. Sử dụng Aspose OCR kết hợp với bộ xử lý hậu‑xử lý Aspose AI, bạn có thể đáng tin cậy **extract text from image** các tệp và cải thiện đầu ra OCR thô bằng một mô hình ngôn ngữ nhẹ.
@@ -66,7 +62,7 @@ Trước khi bắt đầu, hãy chắc chắn bạn có:
 Cài đặt SDK bằng:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Bước 1: Thực hiện OCR trên hình ảnh
@@ -242,16 +238,3 @@ Bây giờ bạn đã biết cách **perform OCR on image** các tệp với Asp
 * Chạy OCR để lấy văn bản thô.
 * (Tùy chọn) cấu hình mô hình Hugging Face nhẹ.
 * Thêm một
-
-## Bạn nên học gì tiếp theo?
-
-Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoạt động đầy đủ với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
-
-- [Extract Text Image with Aspose OCR & AI – Full Step‑by‑Step Guide](/ocr/english/python/general/extract-text-image-with-aspose-ocr-ai-full-step-by-step-guid/)
-- [How to Correct OCR Errors – Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
-- [Extract Text from Image Python – Complete Aspose OCR Guide](/ocr/english/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: PDF được bảo vệ bằng OCR trong C# – Hướng dẫn toàn di�
 url: /vi/net/text-recognition/ocr-protected-pdf-in-c-complete-guide-to-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF được bảo vệ bằng OCR trong C# – Hướng dẫn đầy đủ để Trích xuất Văn bản
 
 Bạn đã bao giờ cần **OCR protected pdf** nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi một PDF bị khóa bằng mật khẩu và họ vẫn cần văn bản bên trong.  
@@ -284,8 +280,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách OCR PDF trong .NET với Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Chuyển Hình ảnh sang PDF C# – Lưu Kết quả OCR Đa trang](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cách sử dụng Aspose.OCR trong .NET để thực hiện PDF OCR](/ocr/hongkong/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

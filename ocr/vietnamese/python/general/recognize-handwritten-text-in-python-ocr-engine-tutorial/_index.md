@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Nhận dạng văn bản viết tay bằng công cụ OCR của Python. Tìm hiểu cách
   trích xuất văn bản từ hình ảnh, bật chế độ viết tay và đọc nhanh các ghi chú viết
   tay.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Nhận dạng văn bản viết tay trong Python – Hướng dẫn công cụ OCR
 url: /vi/python/general/recognize-handwritten-text-in-python-ocr-engine-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Nhận dạng văn bản viết tay trong Python – Hướng dẫn Engine OCR
 
@@ -153,8 +149,6 @@ Nếu bạn đang xử lý hàng trăm ghi chú trong một lô, hãy gọi `ocr
 
 ## Tóm tắt nhanh bằng hình ảnh
 
-![ví dụ nhận dạng văn bản viết tay](https://example.com/handwritten-note.png "ví dụ nhận dạng văn bản viết tay")
-
 *Hình ảnh trên cho thấy một ghi chú viết tay điển hình mà script của chúng ta có thể chuyển thành văn bản thuần.*
 
 ## Ví dụ làm việc đầy đủ (Script một file)
@@ -199,8 +193,3 @@ Trong một script tự chứa duy nhất, bạn có thể chuyển từ một b
 - **Tích hợp UI:** Kết hợp với Flask hoặc FastAPI để cung cấp dịch vụ tải lên qua web.
 
 Có câu hỏi về định dạng ảnh cụ thể hoặc cần trợ giúp tinh chỉnh mô hình? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

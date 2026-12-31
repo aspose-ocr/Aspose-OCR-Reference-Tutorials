@@ -60,10 +60,6 @@ title: إنشاء ملف PDF قابل للبحث في جافا – دليل Aspo
 url: /ar/java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في Java – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا كيف تنشئ ملفات **PDF قابلة للبحث** مباشرةً من Java دون التعامل مع العشرات من أدوات سطر الأوامر؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل ملفات PDF الممسوحة ضوئيًا إلى مستندات يمكن البحث فيها نصيًا، خاصةً عندما تمتد ملفات PDF المصدر على عدة صفحات.
@@ -192,8 +188,6 @@ public class FullFeatureDemo {
 
 فيما يلي مخطط تدفق بسيط يربط كل خطوة بالكتلة البرمجية المقابلة. يساعدك على تصور كيفية مرور ملف PDF المدخل عبر ما قبل المعالجة، OCR، وأخيرًا يتحول إلى مستند قابل للبحث.
 
-![مخطط تدفق إنشاء PDF قابل للبحث](https://example.com/flow-diagram.png "مخطط تدفق إنشاء PDF قابل للبحث")
-
 *نص البديل يحتوي على الكلمة المفتاحية الرئيسية لتلبية تحسين محركات البحث للصور.*
 
 ---
@@ -266,8 +260,3 @@ public class FullFeatureDemo {
 - [التعرف على نص PDF – عمليات OCR باستخدام Aspose.OCR لـ Java](/ocr/english/java/ocr-operations/)
 - [التعرف على مستندات PDF باستخدام OCR في Aspose.OCR لـ Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

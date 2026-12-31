@@ -31,10 +31,6 @@ title: Maak doorzoekbare PDF van gescande afbeelding – Volledige Python OCR-gi
 url: /nl/python-java/general/create-searchable-pdf-from-scanned-image-full-python-ocr-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van gescande afbeelding – Volledige Python OCR‑gids
 
 Heb je je ooit afgevraagd hoe je **doorzoekbare PDF** kunt maken van een gescande foto zonder dure software te betalen? Je bent niet de enige. In veel kantoren komen PDF’s binnen als platte afbeeldingen—moeilijk doorzoekbaar, onmogelijk te kopiëren‑plakken, en een nachtmerrie voor compliance‑audits. Het goede nieuws? Met een paar regels Python kun je die statische PNG omzetten in een volledig doorzoekbare PDF, en het proces is makkelijker dan je misschien denkt.
@@ -56,8 +52,6 @@ Geen voorafgaande ervaring met OCR vereist—alleen een werkende Python 3‑om
 ## Doorzoekbare PDF maken – Overzicht
 
 Hieronder staat een high‑level stroomdiagram van de stappen die we gaan implementeren.  
-
-![Maak doorzoekbare PDF workflow diagram](https://example.com/flowchart.png "Maak doorzoekbare PDF workflow diagram")
 
 *Alt‑tekst: Maak doorzoekbare PDF workflow diagram dat engine‑initialisatie, afbeelding‑laden, OCR‑herkenning, PDF‑conversie en bestands‑schrijven toont.*
 
@@ -276,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/hongkong/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

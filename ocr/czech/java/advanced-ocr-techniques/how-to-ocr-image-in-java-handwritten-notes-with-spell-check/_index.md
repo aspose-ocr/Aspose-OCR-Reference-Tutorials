@@ -71,10 +71,6 @@ title: Jak převést obrázek na text pomocí OCR v Javě s ručně psanými poz
 url: /cs/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR obrázku na text v Javě s ručně psanými poznámkami
 
 Už jste se někdy ptali, **jak provést OCR obrázku na text**, když je zdrojem rozcuchaný nákupní seznam nebo skica zápisu ze schůzky? Nejste sami. V mnoha reálných aplikacích vývojáři potřebují číst ručně psané poznámky a převádět je na prohledávatelný text—bez nutnosti ručního přepisování.  
@@ -313,11 +309,3 @@ Máte otázky ohledně konkrétního okrajového případu, nebo chcete sdílet,
 - [Jak OCR obrázek v Javě s ručně psanými poznámkami a kontrolou pravopisu](/ocr/java/advanced-ocr-techniques/how-to-ocr-image-in-java-handwritten-notes-with-spell-check/)
 - [Předzpracování obrázku OCR v Javě pro zvýšení přesnosti a extrakci textu](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Extrahování textu z obrázku pomocí Aspose OCR Java – rychlý průvodce](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

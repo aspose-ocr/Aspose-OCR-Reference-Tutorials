@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من ملفات ممسوحة ض
 url: /ar/net/ocr-optimization/create-searchable-pdf-from-scanned-files-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من ملفات ممسوحة ضوئياً باستخدام Aspose OCR
 
 هل احتجت يوماً إلى **create searchable PDF** من مجموعة من المستندات الممسوحة ضوئياً لكنك لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند بناء خطوط معالجة المستندات. الخبر السار؟ باستخدام Aspose OCR يمكنك **convert scanned PDF**، إضافة OCR، وضبط جودة الصورة ببضع أسطر من C# فقط.
@@ -229,8 +225,3 @@ namespace SearchablePdfDemo
 لا تتردد في ترك تعليق إذا واجهت مشكلة أو اكتشفت تعديلًا ذكيًا. نتمنى لك برمجة سعيدة، واستمتع بملفات PDF القابلة للبحث فورًا! 
 
 ![Create searchable PDF flowchart showing OCR engine → language config → PDF save options → searchable PDF output](create-searchable-pdf-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

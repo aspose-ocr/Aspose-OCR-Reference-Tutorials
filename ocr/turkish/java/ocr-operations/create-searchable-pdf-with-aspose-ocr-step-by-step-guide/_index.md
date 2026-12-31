@@ -50,10 +50,6 @@ title: Aspose OCR ile aranabilir PDF oluşturma – Adım Adım Kılavuz
 url: /tr/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aranabilir PDF Oluşturma – Tam Programlama Öğreticisi
 
 Tarama görüntülerinden **aranabilir PDF oluşturma** dosyaları oluşturmanız gerektiğinde ama nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok belge‑ağır iş akışında, yalnızca görüntü içeren bir PDF, arama ve indeksleme için bir çıkmazdır.  
@@ -236,8 +232,6 @@ Searchable PDF created.
 
 ---
 
-![aranabilir pdf örneği](image-placeholder.png "aranabilir pdf örneği")
-
 [aranabilir pdf örneği](image-placeholder.png "aranabilir pdf örneği")
 
 *Yukarıdaki ekran görüntüsü (yer tutucu) genellikle taranmış bir sayfa üzerindeki seçilebilir metni gösteren bir PDF görüntüleyiciyi gösterir.*
@@ -296,10 +290,3 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakın, iyi kodlamalar!
 - [PNG'den Aranabilir PDF Oluşturma – Tam Java Kılavuzu](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Aspose.OCR for Java ile PDF Belgelerini OCR'lamak](/ocr/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR'lamak](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

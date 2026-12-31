@@ -65,10 +65,6 @@ url: /el/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπολογίσετε τη Γωνία Στρέψης από Ροή σε C# – Εγχειρίδιο Αναγνώρισης Εικόνας
 
 ## Εισαγωγή
@@ -191,11 +187,3 @@ Console.WriteLine(angle);
 - [Υπολογισμός Γωνίας Στρέψης για Προεπεξεργασία Εικόνας OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [Πώς να Χρησιμοποιήσετε το OCR – Υπολογισμός Γωνίας Στρέψης από URI](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [Πώς να Χρησιμοποιήσετε το AspOCR: Φίλτρα Προεπεξεργασίας Εικόνας OCR για .NET](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

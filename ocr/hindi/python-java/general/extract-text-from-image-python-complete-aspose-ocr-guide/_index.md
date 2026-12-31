@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR का उपयोग करके Python में छवि से टेक्स्ट निकालें। मिश्रित लैटिन‑सिरिलिक
   समर्थन के साथ चरण‑दर‑चरण Python OCR ट्यूटोरियल सीखें।
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -21,10 +21,6 @@ tags:
 title: इमेज से टेक्स्ट निकालें Python – पूर्ण Aspose OCR गाइड
 url: /hi/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेक्स्ट निकालें Python – पूर्ण Aspose OCR गाइड
 
@@ -216,8 +212,3 @@ Aspose OCR में बिल्ट‑इन डी‑स्क्यूइं�
 ![इमेज से टेक्स्ट निकालें python उदाहरण](/images/extract-text-from-image-python.png "OCR आउटपुट दिखाता स्क्रीनशॉट – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

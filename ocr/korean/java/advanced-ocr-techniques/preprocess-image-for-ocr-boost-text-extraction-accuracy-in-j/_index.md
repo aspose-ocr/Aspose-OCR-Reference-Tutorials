@@ -23,10 +23,6 @@ title: OCR을 위한 이미지 전처리 – Java에서 텍스트 추출 정확�
 url: /ko/java/advanced-ocr-techniques/preprocess-image-for-ocr-boost-text-extraction-accuracy-in-j/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR용 이미지 전처리 – 완전한 Java 가이드
 
 이미 **OCR용 이미지 전처리**를 시도했지만 여전히 깨진 결과가 나왔나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서는 원본 스캔이나 스마트폰 사진에 기울기, 노이즈, 낮은 대비 등이 포함돼 가장 똑똑한 인식 엔진도 제대로 동작하지 못합니다. 좋은 소식은? 짧은 전처리 파이프라인—de‑skew, denoise, binarize—만으로도 **OCR 정확도 전처리**를 크게 **향상**시킬 수 있습니다.
@@ -215,8 +211,3 @@ By mastering the **preprocess image for OCR** workflow, you’ll find that extra
 ---
 
 *Ready to boost your OCR pipeline? Grab the code, tweak the filters, and watch the accuracy climb. If you hit a snag, drop a comment below—happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

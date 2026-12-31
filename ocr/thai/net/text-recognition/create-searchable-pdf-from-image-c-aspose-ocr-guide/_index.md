@@ -23,10 +23,6 @@ title: สร้าง PDF ที่ค้นหาได้จากรูป�
 url: /th/net/text-recognition/create-searchable-pdf-from-image-c-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF ที่ค้นหาได้จากรูปภาพ – คำแนะนำ C# Aspose OCR
 
 เคยต้องการ **create searchable PDF** จากรูปสแกนแต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? บางทีคุณอาจมีใบเสร็จ PNG, JPEG ของสัญญา, หรือบิตแมปใด ๆ ที่คุณต้องการแปลงเป็น PDF ที่คุณสามารถค้นหาได้ นี่เป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อคุณต้องจัดการกับสแกนเก่าที่นั่งอยู่ในโฟลเดอร์โดยไม่มีการใช้งาน
@@ -216,8 +212,6 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 
 ## ผลลัพธ์ภาพ
 
-![Searchable PDF created with Aspose OCR – create searchable PDF](https://example.com/images/searchable-pdf.png)
-
 *ภาพหน้าจอด้านบนแสดง PDF ที่ภาพมองเห็นได้ แต่เลเยอร์ข้อความสามารถค้นหาได้*
 
 ## สรุป
@@ -227,8 +221,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 ต่อไปคุณจะทำอะไร? ลองเพิ่มลายน้ำ, เข้ารหัส PDF, หรือส่งข้อความที่ดึงออกไปยังดัชนีการค้นหาอย่าง Elasticsearch ความเป็นไปได้ไม่มีที่สิ้นสุด และรูปแบบเดียวกัน—load → recognize → save—จะช่วยคุณในทุก workflow ที่ขับเคลื่อนด้วย OCR
 
 หากคุณเจอปัญหาใดหรือมีกรณีการใช้งานที่น่าสนใจอยากแชร์ คอมเมนต์ด้านล่างได้เลย ขอให้เขียนโค้ดสนุกสนานและเพลิดเพลินกับการเปลี่ยนสแกนที่ดื้อดึงให้กลายเป็นทองคำที่ค้นหาได้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

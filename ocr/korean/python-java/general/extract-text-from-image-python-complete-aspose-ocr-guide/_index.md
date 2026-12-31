@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: Aspose OCR을 사용하여 파이썬으로 이미지에서 텍스트를 추출합니다. 라틴‑키릴 혼합 지원이 포함된 단계별 파이썬 OCR
   튜토리얼을 배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - Aspose OCR Python
@@ -21,10 +21,6 @@ tags:
 title: Python으로 이미지에서 텍스트 추출 – 완전한 Aspose OCR 가이드
 url: /ko/python-java/general/extract-text-from-image-python-complete-aspose-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 텍스트 추출 Python – 완전한 Aspose OCR 가이드
 
@@ -216,8 +212,3 @@ Aspose OCR은 내장된 디스키유와 노이즈 감소 기능을 제공하지�
 ![Extract text from image python example](/images/extract-text-from-image-python.png "Screenshot showing OCR output – extract text from image python")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

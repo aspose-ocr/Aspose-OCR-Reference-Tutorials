@@ -31,10 +31,6 @@ title: Extraire du texte d'images en Python – Guide complet d'OCR en lot
 url: /fr/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire du texte à partir d'images en Python – Guide complet d'OCR par lots
 
 Vous avez déjà eu besoin d'**extraire du texte à partir d'images** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul—les développeurs sont constamment confrontés au défi de transformer des PDF numérisés, des reçus photographiés ou des captures d'écran en texte consultable. Dans ce tutoriel, nous parcourrons un exemple complet, prêt à l'exécution, qui montre comment **convertir des images numérisées en texte**, reconnaître le texte à partir d'images, et même **list image files python**‑style. À la fin, vous disposerez d'un script réutilisable qui traite un dossier entier en une seule fois.
@@ -260,11 +256,5 @@ Bon codage, et que votre texte soit toujours lisible !
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

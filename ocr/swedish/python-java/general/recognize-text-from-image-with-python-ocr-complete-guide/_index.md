@@ -3,7 +3,7 @@ category: general
 date: 2026-06-16
 description: igenkänn text från bild med en Python OCR-motor – lär dig hur du extraherar
   text från kvitto och förbättrar OCR‑noggrannheten på några minuter.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - extract text from receipt
@@ -46,10 +46,6 @@ tags:
 title: Känn igen text från bild med Python OCR – Komplett guide
 url: /sv/python-java/general/recognize-text-from-image-with-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Känn igen text från bild med Python OCR – Komplett guide
 
@@ -236,8 +232,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Extrahera text från bild med Aspose OCR – Steg‑för‑steg‑guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hur man extraherar text från bild genom att förbereda rektanglar i OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extrahera text från bild – OCR‑optimering med Aspose.OCR för .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

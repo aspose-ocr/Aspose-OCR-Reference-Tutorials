@@ -47,10 +47,6 @@ title: إنشاء ملف PDF قابل للبحث في C# – دليل كامل �
 url: /ar/net/text-recognition/create-searchable-pdf-in-c-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث في C# – دليل شامل مع Aspose OCR
 
 هل تساءلت يومًا كيف **تنشئ PDF قابل للبحث** مباشرةً من صورة دون مغادرة مشروع C# الخاص بك؟ لست وحدك. سواء كنت تقوم برقمنة مستندات متعددة اللغات أو تبني تطبيقًا لمسح الفواتير، فإن تحويل الصورة إلى PDF يمكنك البحث فيه يُعد قدرة تغير قواعد اللعبة.
@@ -260,8 +256,3 @@ Searchable PDF saved.
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

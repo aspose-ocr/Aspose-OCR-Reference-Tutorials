@@ -23,10 +23,6 @@ title: Kereshető PDF létrehozása képből az Aspose OCR segítségével C#-ba
 url: /hu/net/text-recognition/create-searchable-pdf-from-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képből kereshető PDF létrehozása Aspose OCR-rel C#-ban
 
 Valaha is szüksége volt **kereshető PDF** létrehozására egy beolvasott fényképről, de nem tudta, hol kezdje? Nem egyedül van—a fejlesztők állandóan azt kérdezik: „Hogyan alakítsam át a JPG-t egy olyan PDF-be, amelyben tényleg keresni tudok?” A jó hír, hogy az Aspose OCR-val az egész folyamat gyerekjáték. Ebben az útmutatóban pontosan megmutatjuk, hogyan **konvertálja a képet PDF-be**, hogyan nyerje ki a szöveget, és hogyan kapjon egy kereshető dokumentumot, amelyet bárkinek elküldhet.
@@ -192,8 +188,3 @@ Ha tömegesen szeretne **képet PDF‑be konvertálni**, egyszerűen adja át a 
 Nyugodtan kísérletezzen—cserélje ki a nyelvet, állítsa be a memória korlátokat, vagy láncoljon több képet egyetlen dokumentumba. A lehetőségek végtelenek, és az Aspose OCR a nehéz munkát egy tiszta, könnyen olvasható kód mögé rejti.
 
 Van még kérdése a szöveg kinyerésével vagy a formátumok konvertálásával kapcsolatban? Hagyjon megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

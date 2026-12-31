@@ -24,10 +24,6 @@ title: c# OCR οδηγός – Μαζική επεξεργασία OCR για σ
 url: /el/net/text-recognition/c-ocr-tutorial-batch-ocr-processing-for-scanned-tiffs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Tutorial – Επεξεργασία παρτίδας OCR για σαρωμένα TIFF
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από σαρωμένα έγγραφα** χωρίς να πληκτρολογείτε τα πάντα χειροκίνητα; Αυτό είναι ακριβώς αυτό που μπορεί να λύσει ένα **c# OCR tutorial**. Σε αυτόν τον οδηγό θα περάσουμε από τη μετατροπή ενός πολυσελιδικού TIFF σε κείμενο που μπορεί να αναζητηθεί, χρησιμοποιώντας μια ενιαία, καθαρή κλήση—ιδανική για επεξεργασία παρτίδας OCR.
@@ -191,8 +187,3 @@ Console.WriteLine($"OCR results saved to {outputPath}");
 Νιώστε ελεύθεροι να πειραματιστείτε—αντικαταστήστε τα δικά σας αρχεία εικόνας, προσαρμόστε τη μορφή εξόδου, ή ενσωματώστε τα αποτελέσματα σε βάση δεδομένων. Ο ουρανός είναι το όριο όταν έχετε κατακτήσει τα βασικά του OCR σε C#.
 
 Καλή προγραμματιστική, και οι σαρώσεις σας να είναι πάντα καθαρές!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

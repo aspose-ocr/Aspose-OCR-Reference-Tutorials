@@ -20,10 +20,6 @@ title: Python OCR 教程 – 使用 Aspose 從圖像提取文字
 url: /zh-hant/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python OCR 教學 – 使用 Aspose 從圖像提取文字
 
 有沒有想過在不花費數小時撰寫自訂正則表達式的情況下，從模糊的收據或掃描的表單中抽取文字？你並不孤單。在本 **python ocr tutorial** 中，我們將逐步說明如何載入圖像進行 OCR、在 Python 中執行 OCR，最後使用 Aspose OCR 函式庫辨識收據檔案中的文字。
@@ -33,7 +29,7 @@ url: /zh-hant/python-java/general/python-ocr-tutorial-extract-text-from-image-wi
 ## 需要的環境
 
 - Python 3.8 或更新版本（程式碼使用型別提示，建議使用較新的直譯器）
-- 透過 `pip install aspose-ocr` 安裝 `asposeocrjava` 套件
+- 透過 `pip install aspose-ocr-python-java` 安裝 `asposeocrjava` 套件
 - 範例圖像，例如 `receipt_noisy.jpg`，內含一般商店收據
 - （可選）使用虛擬環境以保持相依性整潔
 
@@ -45,7 +41,7 @@ url: /zh-hant/python-java/general/python-ocr-tutorial-extract-text-from-image-wi
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -166,7 +162,7 @@ with open("receipt_output.txt", "w", encoding="utf-8") as f:
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -203,8 +199,6 @@ if __name__ == "__main__":
 
 執行腳本後，主控台會顯示收據內容，同時會產生 `receipt_output.txt`，內含相同資料。
 
-![Python OCR tutorial – sample receipt output](https://example.com/receipt_output.png "python ocr tutorial example")
-
 *圖片替代文字:* **python ocr tutorial – sample receipt output**
 
 ## 重點回顧與後續步驟
@@ -220,8 +214,3 @@ if __name__ == "__main__":
 對多頁 PDF 或非拉丁文字有疑問嗎？歡迎留言，我很樂意協助！
 
 **準備好提升文件自動化層級了嗎？** 取得程式碼、嘗試不同圖像，讓 OCR 引擎幫你完成繁重工作。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Text aus Bild mit Java OCR lesen – Vollständiger Aspose OCR Leitfaden
 url: /de/java/ocr-basics/read-text-from-image-with-java-ocr-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild mit Java OCR lesen – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Text aus Bild** in einer Java‑Anwendung liest, ohne sich mit Low‑Level‑Bildverarbeitung herumzuschlagen? Sie sind nicht allein. Die meisten Entwickler stoßen an Grenzen, wenn sie gedruckte oder handgeschriebene Wörter aus Bildern extrahieren müssen, insbesondere wenn der Text mehrere Sprachen umfasst.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Text aus Bild in Java mit Aspose.OCR Detect Areas‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Bild in Text in Java konvertieren mit Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

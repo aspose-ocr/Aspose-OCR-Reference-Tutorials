@@ -2,7 +2,7 @@
 category: general
 date: 2026-12-03
 description: Pythonでカスタムポストプロセッサを使用してOCRエラーを修正する方法。登録方法、OCRテキストのクリーンアップ、構造化出力の処理、モデルリソースの解放を学びます。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -32,10 +32,6 @@ tags:
 title: Pythonでカスタムポストプロセッサを使ってOCRエラーを修正する方法
 url: /ja/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python のカスタムポストプロセッサで OCR エラーを修正する方法
 
@@ -274,7 +270,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## 次に学ぶべきこと
 
@@ -283,8 +279,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose AI を使用した Python カスタム OCR ポストプロセッサの作成](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [カスタム OCR ポストプロセッサで OCR テキストをクリーンアップ – 完全 Python ガイド](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Aspose AI ポストプロセッサで OCR 精度を向上させる方法](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

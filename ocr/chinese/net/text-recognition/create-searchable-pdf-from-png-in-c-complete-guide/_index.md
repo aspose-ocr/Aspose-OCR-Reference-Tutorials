@@ -21,10 +21,6 @@ title: 在 C# 中将 PNG 转换为可搜索的 PDF – 完整指南
 url: /zh/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 PNG 转换为可搜索 PDF – 完整指南
 
 需要 **从 PNG 文件创建可搜索的 PDF** 吗？你并不孤单——许多开发者在希望扫描图像既可查看 **又** 可文本搜索时都会遇到这个难题。在本教程中，我们将完整演示整个流程：**将图像转换为 PDF**、运行 OCR **从 png 中提取文本**，最后保存为符合 **PDF/A‑2b** 标准的可搜索文档。
@@ -37,8 +33,6 @@ url: /zh/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide
 > * 有效的 Aspose OCR 许可证（或免费试用版）。  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="使用 C# 将 PNG 转换为可搜索 PDF 示例"}
 
 ## 步骤 1 – 安装并引用 Aspose OCR for C#
 
@@ -216,8 +210,3 @@ class Program
 4. 保存文件并验证可搜索层。
 
 动手试一试，调整选项，你很快就能拥有一个稳健的管道，将任何扫描图像转换为归档就绪、可搜索的 PDF。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

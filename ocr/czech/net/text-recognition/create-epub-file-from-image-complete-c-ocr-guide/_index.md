@@ -23,10 +23,6 @@ title: Vytvořte EPUB soubor z obrázku – Kompletní C# OCR průvodce
 url: /cs/net/text-recognition/create-epub-file-from-image-complete-c-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru EPUB z obrázku – Kompletní průvodce OCR v C#
 
 Už jste někdy potřebovali **vytvořit soubor EPUB** ze skenovaného obrázku, ale nevedeli ste, kde začít? Nejste v tom sami; vývojáři se stále ptají: „Jak převést JPEG stránky na pořádnou e‑knihu?“  
@@ -295,8 +291,3 @@ Ukázali jsme, jak **vytvořit soubor EPUB** z jediného obrázku pomocí C#. Ko
 Jste připraveni na další výzvu? Zkuste přidat obálkový obrázek, experimentujte s různými OCR jazyky nebo integrujte tuto logiku do ASP.NET API, aby uživatelé mohli nahrávat obrázky a okamžitě dostávat EPUB. Možnosti pro **convert image to epub** jsou prakticky neomezené — pusťte se do tvorby něčeho úžasného.
 
 Šťastné kódování a ať vaše e‑knihy vždy perfektně vykreslují!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

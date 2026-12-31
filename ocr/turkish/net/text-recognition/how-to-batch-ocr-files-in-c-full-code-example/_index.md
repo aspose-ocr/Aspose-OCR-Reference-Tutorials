@@ -26,10 +26,6 @@ title: C#'ta OCR dosyalarını toplu işleme – Tam Kod Örneği
 url: /tr/net/text-recognition/how-to-batch-ocr-files-in-c-full-code-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta toplu OCR dosyalarını işleme – Tam Kılavuz
 
 Hiç **toplu OCR** yaparak bir yığın PDF ve görüntü taramasını ayrı ayrı döngü yazmadan işleyebileceğinizi merak ettiniz mi? Yalnız değilsiniz. Çoğu geliştirici, bir kerede onlarca sayfadan metin çekmeleri gerektiğinde bu duvara çarpar. İyi haber? Aspose OCR ile dosyalar koleksiyonunu tek bir motora besleyebilir ve ağır işi ona bırakabilirsiniz.  
@@ -217,8 +213,3 @@ Projeyi klasörden `dotnet run` komutuyla çalıştırın ve konsolda çıkarıl
 - **Alternatif kütüphaneler**: Açık kaynak bir seçenek arıyorsanız Aspose OCR'ı Tesseract.NET ile karşılaştırın—her ikisi de **taralı pdf'den metin çıkarma** yapabilir, ancak lisanslama ve kutudan çıkan doğruluk açısından farklılık gösterir.
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

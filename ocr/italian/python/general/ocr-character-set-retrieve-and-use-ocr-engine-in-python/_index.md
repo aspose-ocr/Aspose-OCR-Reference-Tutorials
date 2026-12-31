@@ -4,7 +4,7 @@ date: 2026-06-06
 description: 'Guida al set di caratteri OCR: impara come utilizzare il motore OCR
   per elencare i caratteri supportati per gli script latino e cirilico con esempi
   Python completi.'
-draft: false
+draft: true
 keywords:
 - ocr character set
 - use OCR engine
@@ -30,10 +30,6 @@ tags:
 title: Set di caratteri OCR – Recupera e utilizza il motore OCR in Python
 url: /it/python/general/ocr-character-set-retrieve-and-use-ocr-engine-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Set di Caratteri OCR – Recupera e Usa il Motore OCR in Python
 
@@ -241,7 +237,7 @@ def plot_character_grid(chars, title="OCR Character Set"):
         row = idx // cols
         col = idx % cols
         ax.text(col / cols, 1 - row / rows, ch, fontsize=14
-
+```
 
 ## Cosa Dovresti Imparare Dopo?
 
@@ -250,8 +246,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Tutorial Aspose OCR – Riconoscimento Ottico dei Caratteri](/ocr/english/)
 - [Post-elaborazione OCR – Ottenere le Scelte dei Caratteri](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Come Impostare il Valore di Soglia nel Riconoscimento Immagini OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

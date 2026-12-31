@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Come eseguire OCR batch di immagini usando Aspose OCR e il controllo
   ortografico AI. Impara a estrarre testo dalle immagini, applicare il controllo ortografico,
   risorse AI gratuite e correggere gli errori OCR.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -25,10 +25,6 @@ tags:
 title: Come eseguire OCR batch con Aspose OCR – Guida completa in Python
 url: /it/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come eseguire OCR batch con Aspose OCR – Guida completa in Python
 
@@ -207,8 +203,3 @@ Da qui potresti:
 Eseguire OCR in batch non deve essere un compito gravoso. Sfruttando Aspose OCR insieme a un modello AI leggero, ottieni una **soluzione tutto‑in‑uno** che **estrae testo dalle immagini**, **applica il controllo ortografico**, **corregge gli errori OCR** e **libera le risorse AI** in modo pulito. Prova lo script su una cartella di test, regola il conteggio dei layer GPU per adattarlo al tuo hardware, e avrai una pipeline pronta per la produzione in pochi minuti.
 
 Hai domande su come modificare il modello, gestire i PDF o integrare tutto in un servizio web? Lascia un commento qui sotto o contattami su GitHub. Buona programmazione, e che il tuo OCR sia sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

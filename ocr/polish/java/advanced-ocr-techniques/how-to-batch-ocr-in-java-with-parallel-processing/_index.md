@@ -25,10 +25,6 @@ title: Jak wykonywać wsadowe OCR w Javie z równoległym przetwarzaniem
 url: /pl/java/advanced-ocr-techniques/how-to-batch-ocr-in-java-with-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przetwarzać OCR wsadowo w Javie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak przetwarzać OCR wsadowo**, gdy masz dziesiątki zrzutów ekranu PNG patrzących na Ciebie? Nie jesteś sam. Większość programistów napotyka problem, gdy jednowymiarowa demonstracja działa, a prawdziwe obciążenie — setki plików — zaczyna dusić procesor.  
@@ -232,8 +228,3 @@ Kontynuuj eksperymenty — zamień na JPEGy, dostosuj DPI lub nawet podawaj klat
 Szczęśliwego kodowania i niech Twoje potoki OCR działają tak szybko, jak Twoja ekspres do kawy! 🚀
 
 ![Diagram przedstawiający równoległy przepływ OCR – jak przetwarzać OCR wsadowo na wielu rdzeniach CPU]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

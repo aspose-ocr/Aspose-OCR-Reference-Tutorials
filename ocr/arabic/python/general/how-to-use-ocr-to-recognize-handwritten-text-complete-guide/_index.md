@@ -4,7 +4,7 @@ date: 2026-03-28
 description: كيفية استخدام تقنية التعرف الضوئي على الأحرف (OCR) للتعرف على النص المكتوب
   يدويًا في الصور. تعلم استخراج النص المكتوب يدويًا، تحويل الصورة المكتوبة يدويًا،
   والحصول على نتائج نظيفة بسرعة.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -22,10 +22,6 @@ tags:
 title: كيفية استخدام OCR للتعرف على النص المكتوب بخط اليد – دليل شامل
 url: /ar/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية استخدام OCR للتعرف على النص المكتوب بخط اليد – دليل كامل
 
@@ -217,8 +213,3 @@ Today I went to the market and bought 5 apples, 2 bananas, and a loaf of bread.
 أظهرنا لك **كيفية استخدام OCR** للتعرف على النص المكتوب بخط اليد، استخراجّه، وتنقيته إلى سلسلة قابلة للاستخدام. السكريبت الكامل جاهز للتنفيذ، تم شرح سير العمل خطوة بخطوة، ولديك الآن قائمة تحقق للحالات الخاصة. احصل على صورة لملاحظة اجتماعك القادمة، ضعها في السكريبت، ودع الآلة تقوم بالكتابة بدلاً منك.  
 
 برمجة سعيدة، ولتظل ملاحظاتك دائمًا قابلة للقراءة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

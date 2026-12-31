@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Αναγνώριση χειρόγραφου κειμένου σε Python χρησιμοποιώντας το aocr – βήμα‑βήμα
   οδηγός για τη μετατροπή χειρόγραφων σημειώσεων και την εκτέλεση OCR σε εικόνα.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - convert handwritten notes
@@ -45,10 +45,6 @@ tags:
 title: Αναγνώριση χειρόγραφου κειμένου σε Python – Πλήρης Οδηγός OCR
 url: /el/python/general/recognize-handwritten-text-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Αναγνώριση χειρόγραφου κειμένου σε Python – Πλήρης Οδηγός OCR
 
@@ -242,8 +238,3 @@ Handwritten text:
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Convert Image to Text – Perform OCR on Image from URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'c# OCR öğreticisi: JPG Görsellerinden Metin Çıkarma'
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-jpg-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR tutorial – Resimleri Düzenlenebilir Metne Dönüştürün
 
 Hızlı bir proof‑of‑concept için **c# OCR tutorial**'a hiç ihtiyaç duydunuz mu, ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. İster bir fiş tarayıcı, bir belge arşivi oluşturuyor olun, ister sadece görüntü‑metin dönüşümüyle oynuyor olun, *extract text from image* dosyalarından metin çıkarma yeteneği herhangi bir .NET geliştiricisi için kullanışlı bir beceridir.
@@ -174,8 +170,3 @@ Burada sunulan her şey bağımsızdır; kod parçacıklarını kopyalayıp yeni
 - OCR çıktısını **Doğal Dil İşleme** ile birleştirerek belgeleri otomatik etiketleyin veya veritabanlarını doldurun.
 
 Belirli bir senaryo hakkında sorunuz mu var, yoksa pipeline'ı nasıl özelleştirdiğinizi paylaşmak mı istiyorsunuz? Aşağıya bir yorum bırakın—*c# OCR tutorial* yolculuğunuzdan en iyi şekilde yararlanmanız için yardımcı olmaktan mutluluk duyarız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

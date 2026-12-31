@@ -31,10 +31,6 @@ title: OCR pro rozpoznávání účtenek v Pythonu – Kompletní krok‑za‑kr
 url: /cs/python/general/receipt-parsing-ocr-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznávání OCR účtenek v Pythonu – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak převést rozmazanou účtenku z obchodu na čistý, prohledávatelný JSON? **Receipt parsing OCR** je odpověď a nepotřebujete PhD z počítačového vidění, abyste to rozjeli. V tomto tutoriálu projdeme praktický **python ocr example**, který načte obrázek, spustí strukturované rozpoznávání textu a vrátí hezky formátovaný JSON řetězec – ideální pro import do účetního softwaru nebo analytických pipeline.
@@ -203,11 +199,5 @@ Nebojte se experimentovat: vyzkoušejte různé OCR engine, dolaďte předzpraco
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

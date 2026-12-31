@@ -35,10 +35,6 @@ title: Java'da bir görüntüde OCR nasıl yapılır – adım adım rehber
 url: /tr/java/ocr-basics/how-to-perform-ocr-on-an-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da bir görüntüde OCR nasıl yapılır – adım adım rehber
 
 Bir resimde **OCR nasıl yapılır** ihtiyacınız varsa, bu öğretici Java’da tam, çalıştırılabilir bir çözüm gösterir. Bir görüntü dosyasını nasıl okuyacağınızı, bir OCR motorunu nasıl yapılandıracağınızı ve motorun tanıdığı metni nasıl çıkaracağınızı göreceksiniz.
@@ -216,17 +212,10 @@ Bundan sonra şunları yapabilirsiniz:
 
 İyi kodlamalar, ve resimleri aranabilir metne dönüştürmenin tadını çıkarın!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın konuları kapsayan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Use OCR in Java – Extract Text from Image with Spell Correction](/ocr/english/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/)
 - [Convert Image to Text in Java Using Aspose OCR – Full Guide](/ocr/english/java/ocr-operations/convert-image-to-text-in-java-using-aspose-ocr-full-guide/)
 - [How to Enable GPU for OCR in Java – Extract Text from Image](/ocr/english/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-extract-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

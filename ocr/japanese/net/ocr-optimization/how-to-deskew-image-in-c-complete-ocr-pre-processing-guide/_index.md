@@ -40,10 +40,6 @@ title: C#で画像の傾き補正を行う方法 – 完全OCR前処理ガイド
 url: /ja/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で画像の傾きを補正する方法 – 完全なOCR前処理ガイド
 
 OCRエンジンに渡す前に画像ファイルの**画像の傾きを補正する方法**を考えたことはありませんか？画像からテキストを認識しようとしても、写真が斜めに撮られていたために文字化けした経験があるかもしれません。これは、特にレシートやフォーム、平らでない文書をスキャンする場合に共通の悩みです。
@@ -225,8 +221,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [Aspose.OCR フィルタで .NET の画像 OCR を前処理する](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR で矩形を準備して画像からテキストを抽出する方法](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

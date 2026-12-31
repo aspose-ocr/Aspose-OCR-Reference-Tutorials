@@ -24,10 +24,6 @@ title: Como fazer OCR de árabe em C# – Guia passo a passo
 url: /pt/net/text-recognition/how-to-ocr-arabic-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como fazer OCR de Árabe em C# – Guia Completo de Programação
 
 Já se perguntou **como fazer OCR de Árabe** em uma aplicação .NET? Neste tutorial vamos percorrer os passos exatos para **extrair texto em Árabe** de uma imagem usando Aspose OCR. Seja você quem está construindo um scanner multilíngue ou apenas precisa capturar sinalização em Árabe para um banco de dados, o processo é bastante direto quando você tem as peças certas.
@@ -218,8 +214,3 @@ Cada um desses tópicos se baseia nos mesmos conceitos centrais de **carregar im
 ---
 
 *Feliz codificação! Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação do Aspose.OCR para opções de configuração mais avançadas.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

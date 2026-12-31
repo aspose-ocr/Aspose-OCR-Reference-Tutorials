@@ -21,10 +21,6 @@ title: 在 C# 中從圖片提取文字 – 完整逐步指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像提取文字 – 完整 C# 教程
 
 是否曾需要**從圖像提取文字**，卻卡在「到底要怎麼做？」的問題上？你並不孤單。無論是超市收據、掃描的合約，或是俄文招牌的螢幕截圖，將視覺資料轉換成可編輯文字常常彷彿魔法。
@@ -206,8 +202,3 @@ Aspose OCR 內建支援 JPEG、PNG、BMP、TIFF 與 GIF。若要處理 PDF，�
 我們完整示範了使用 C# 從圖像提取文字的全流程：建立 OCR 引擎、下載俄文語言包、設定語言、從收據圖像辨識文字，最後列印結果。此精簡範例展示了如何**將圖像轉換為文字**、**讀取收據圖像**、**辨識俄文文字**，以及**從檔案辨識文字**，且不依賴外部服務或複雜設定。
 
 快試試看——換上自己的圖像、切換不同語言，感受 OCR 如何迅速成為 .NET 工具箱中的強大功能。若遇到問題，請回顧故障排除章節或在下方留言。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Trích xuất văn bản từ TIFF bằng OCR hàng loạt trong C# – H
 url: /vi/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ TIFF – Hướng dẫn đầy đủ Batch OCR
 
 Bạn đã bao giờ cần **trích xuất văn bản từ TIFF** nhưng lại gặp khó khăn ở phần xử lý hàng loạt? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá tài liệu, việc xử lý hàng chục ảnh TIF độ phân giải cao có thể nhanh chóng trở thành nút thắt—đặc biệt khi bạn muốn nhận phản hồi tiến độ theo thời gian thực.  
@@ -247,8 +243,3 @@ Chúng tôi vừa trình diễn cách **trích xuất văn bản từ TIFF** m�
 Từ đây bạn có thể tích hợp đầu ra vào cơ sở dữ liệu, tạo PDF có thể tìm kiếm, hoặc đưa văn bản vào các pipeline NLP tiếp theo. Không giới hạn—hãy thử nghiệm các cài đặt ngôn ngữ, điều chỉnh DPI và thực thi song song để phù hợp với khối lượng công việc của bạn.  
 
 Có câu hỏi hoặc muốn chia sẻ cách bạn tùy chỉnh batch? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

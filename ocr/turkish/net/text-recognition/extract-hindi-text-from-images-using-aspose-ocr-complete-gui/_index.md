@@ -61,10 +61,6 @@ title: Aspose OCR ile Görsellerden Hint Metni Çıkarma – Tam Rehber
 url: /tr/net/text-recognition/extract-hindi-text-from-images-using-aspose-ocr-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Kullanarak Görsellerden Hint Metni Çıkarma – Tam Kılavuz
 
 Bir fotoğraftan **Hint metni çıkarmak** istediğinizde, hangi kütüphaneye güveneceğinizi bilemediniz mi? Aspose OCR ile sadece birkaç C# satırıyla **Hint metni çıkarabilir** ve SDK’nın ağır işi halletmesini sağlayabilirsiniz.  
@@ -208,8 +204,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili
 - [Aspose.OCR kullanarak dil seçimiyle C# görüntü metni çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose OCR ile birden çok dil için metin görüntüsü tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose.OCR for .NET ile Görselden Metin Çıkarma – OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

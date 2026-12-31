@@ -52,10 +52,6 @@ title: Appliquer la licence Aspose OCR en Java – Supprimer le filigrane OCR
 url: /fr/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer la licence Aspose OCR en Java – Supprimer le filigrane OCR
 
 Vous êtes-vous déjà demandé comment **appliquer la licence Aspose OCR** dans un projet Java sans rencontrer le redoutable filigrane d’évaluation ? Vous n’êtes pas seul. Dès que vous essayez la version d’essai gratuite, chaque image numérisée est marquée d’une superposition grise « Aspose Evaluation », ce qui peut rendre même le document le plus propre peu professionnel.  
@@ -253,14 +249,8 @@ Vous pouvez maintenant intégrer Aspose OCR dans n’importe quel projet Java, s
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment définir la licence et vérifier la licence Aspose.OCR en Java](/ocr/english/java/ocr-basics/set-license/)
 - [Reconnaître du texte sur une image avec Aspose OCR – Tutoriel complet Java](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Calculer l’angle d’inclinaison avec Aspose OCR Java – Guide complet](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

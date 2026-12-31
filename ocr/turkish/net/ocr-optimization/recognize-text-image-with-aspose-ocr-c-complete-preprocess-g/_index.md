@@ -23,10 +23,6 @@ title: Aspose OCR C# ile metin görüntüsünü tanıma – Tam Ön İşleme Kı
 url: /tr/net/ocr-optimization/recognize-text-image-with-aspose-ocr-c-complete-preprocess-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR C# ile metin görüntüsü tanıma – Tam Ön İşleme Kılavuzu
 
 Ever needed to **metin görüntüsü tanıma** but the results looked more like gibberish than readable sentences? You’re not alone—noisy scans, skewed receipts, or low‑contrast screenshots can turn OCR into a guessing game. The good news? With Aspose OCR C# you can clean up those problem pictures before the engine even looks at them, and the output becomes dramatically clearer.
@@ -260,8 +256,3 @@ Artık Aspose OCR C# kullanarak *görüntü OCR ön işleme* tekniklerini uygu
 Bu kodu alın, kendi taramalarınıza yönlendirin, eşikleri ayarlayın ve faturalar, makbuzlar ya da el yazısı notlar üzerinde aynı artışı göreceksiniz. Sonra, **aspose ocr c#** gibi özel sözlükler, bölge‑tabanlı OCR veya büyük ölçekli hatlar için Azure Blob depolama entegrasyonu gibi gelişmiş özellikleri keşfedebilirsiniz.
 
 İyi kodlamalar, ve OCR sonuçlarınız her zaman kristal gibi net olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

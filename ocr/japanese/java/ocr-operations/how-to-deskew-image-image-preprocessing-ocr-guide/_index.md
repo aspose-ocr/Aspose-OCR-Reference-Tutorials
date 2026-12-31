@@ -26,10 +26,6 @@ title: 画像の傾き補正方法 – OCRのための画像前処理ガイド
 url: /ja/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像の傾き補正方法 – OCR向け画像前処理ガイド
 
 画像の傾き補正がどうすればできるか、OCRエンジンが実際にテキストを読み取れるようになるか、考えたことはありませんか？ あなただけではありません。傾いたスキャンは完璧な文書を文字化けした混乱に変えてしまい、ほとんどの開発者が少なくとも一度はこの問題に直面します。
@@ -218,8 +214,3 @@ Please remit payment within 30 days.
 - [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [OCR 画像前処理の傾き角度計算](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [OCR 画像認識で閾値を設定する方法](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

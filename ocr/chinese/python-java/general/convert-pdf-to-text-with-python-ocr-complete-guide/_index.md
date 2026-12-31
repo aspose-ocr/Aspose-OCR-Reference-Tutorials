@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 使用 Python OCR 将 PDF 转换为文本。学习如何从 PDF 中提取文本、执行批量 OCR 处理，以及在几个简单步骤中加载 PDF
   进行 OCR。
-draft: false
+draft: true
 keywords:
 - convert pdf to text
 - extract text from pdf
@@ -54,10 +54,6 @@ title: 使用Python OCR将PDF转换为文本——完整指南
 url: /zh/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python OCR 将 PDF 转换为文本 – 完整指南
 
 有没有想过如何 **convert PDF to text** 而不费吹灰之力？也许你手头有一堆扫描的合同、发票或研究论文，需要将它们转换为纯文本以便索引或分析。好消息是，只需几行 Python 代码就能帮你完成繁重的工作。
@@ -72,8 +68,6 @@ url: /zh/python-java/general/convert-pdf-to-text-with-python-ocr-complete-guide/
 - 处理常见的边缘情况，如大文件、加密 PDF 和混合语言文档。  
 
 无需繁重的 GUI 工具，无需手动复制——只需纯代码，随时可以嵌入 CI 流水线或桌面工具。
-
-![Convert PDF to Text using Python OCR](https://example.com/images/convert-pdf-to-text.png "Convert PDF to Text using Python OCR")
 
 ## 前置条件
 
@@ -272,8 +266,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [How to Extract Text from ZIP Archives Using Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

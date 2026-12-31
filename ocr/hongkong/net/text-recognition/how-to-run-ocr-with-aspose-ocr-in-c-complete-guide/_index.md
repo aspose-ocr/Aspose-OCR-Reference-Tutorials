@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 Aspose OCR 執行 OCR – 完整指南
 url: /zh-hant/net/text-recognition/how-to-run-ocr-with-aspose-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR 執行 OCR – 完整指南
 
 如果你想了解 **如何在 C# 中執行 OCR** 以辨識收據影像，來到這裡就對了。在本教學中，我們將一步步說明 **從影像擷取文字**，以及如何使用 Aspose OCR **將影像轉換為 JSON** 或 **將影像轉換為 XML**，全部都在同一個獨立程式中完成。
@@ -252,8 +248,3 @@ class StructuredOutputDemo
 - 結合 Aspose OCR 與機器學習模型，自動分類費用類型。
 
 盡情實驗吧——把 `receipt.png` 換成發票、名片或手寫筆記。相同的模式可跨各種影像類型使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: โหลดภาพสำหรับ OCR ใน C# – คู่มื
 url: /th/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดรูปภาพสำหรับ OCR ใน C# – คู่มือเต็มของ Aspose OCR & Spell‑Check
 
 เคยสงสัยไหมว่า **โหลดรูปภาพสำหรับ OCR** ในแอปคอนโซล C# อย่างไรโดยไม่ต้องบีบหัวของคุณ? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อพยายามรวมผลลัพธ์ OCR ดิบกับการตรวจสอบการสะกดอัจฉริยะ โดยเฉพาะเมื่อใช้ไลบรารีของบุคคลที่สามอย่าง **Aspose OCR**.
@@ -43,8 +39,6 @@ url: /th/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell
 - ไฟล์รูปภาพที่มีข้อความ (เช่น ใบเสร็จ, หน้าเอกสารสแกน ฯลฯ)
 
 เท่านี้เอง ไม่ต้อง SDK เพิ่มเติม ไม่ต้องคีย์คลาวด์—แค่สองแพ็กเกจ NuGet และรูปภาพหนึ่งรูป
-
-![load image for ocr example](https://example.com/ocr-load.png "ตัวอย่างการโหลดรูปภาพสำหรับ OCR")
 
 *ข้อความแทน: ตัวอย่างการโหลดรูปภาพสำหรับ OCR แสดงภาพใบเสร็จที่กำลังประมวลผล*
 
@@ -241,8 +235,3 @@ class SpellCheckTutorial
 |----------|--------|
 | **ถ้าภาพอยู่ในสตรีมแทนไฟล์จะทำอย่างไร?** | ใช้ `OcrImage.FromStream(yourStream)` – ส่วนที่เหลือของ pipeline ยังคงเหมือนเดิม |
 | **สามารถประมวลผลหลายภาพในลูปได้ไหม?** | แน่นอน. สร้าง `OcrEngine` หนึ่งตัวและ `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

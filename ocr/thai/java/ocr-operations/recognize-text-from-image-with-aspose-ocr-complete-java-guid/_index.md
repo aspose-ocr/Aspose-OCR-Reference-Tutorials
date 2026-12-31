@@ -54,10 +54,6 @@ title: แปลงข้อความจากรูปภาพด้วย 
 url: /th/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-complete-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ Java ฉบับสมบูรณ์
 
 หากคุณต้องการ **จดจำข้อความจากภาพ** ในแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ไขที่พร้อมใช้งาน เมื่ออ่านจบคุณจะสามารถดึงข้อความจากไฟล์ jpg, แปลงภาพเป็นข้อความ, และรับค่า `ocr image to string` ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด
@@ -286,8 +282,3 @@ Happy coding, and let the text in your images work for you!
 - [วิธีทำ OCR ข้อความภาพด้วยภาษาโดยใช้ Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR โหมดตรวจจับพื้นที่](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [จดจำข้อความภาพด้วย Aspose OCR – คำแนะนำ OCR Java ฉบับเต็ม](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Cara Menggunakan OCR: Mengonversi Gambar ke HTML dalam C#'
 url: /id/net/text-recognition/how-to-use-ocr-convert-image-to-html-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan OCR: Mengonversi Gambar ke HTML dalam C#
 
 Pernah bertanya-tanya **cara menggunakan OCR** untuk mengubah foto menu menjadi HTML yang bersih dan dapat dicari? Anda tidak sendirian—para pengembang terus-menerus perlu **mengekstrak teks dari gambar** file, terutama saat menangani kwitansi, selebaran, atau PDF yang dipindai. Kabar baiknya? Dengan beberapa baris C# Anda dapat mengenali teks dari JPG, mengambil string mentahnya, dan langsung menulis halaman HTML yang bergaya.
@@ -216,8 +212,3 @@ Ingin melangkah lebih jauh? Coba:
 * Mengintegrasikan kode ini ke API ASP.NET Core sehingga klien dapat mengunggah gambar dan menerima HTML secara instan.
 
 Silakan bereksperimen, mencoba hal baru, dan ajukan pertanyaan di kolom komentar. Selamat coding, semoga petualangan OCR Anda selalu akurat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

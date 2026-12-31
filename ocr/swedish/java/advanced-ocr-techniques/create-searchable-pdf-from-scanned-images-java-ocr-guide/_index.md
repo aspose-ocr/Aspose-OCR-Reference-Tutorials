@@ -52,10 +52,6 @@ title: Skapa sökbar PDF från skannade bilder – Java OCR‑guide
 url: /sv/java/advanced-ocr-techniques/create-searchable-pdf-from-scanned-images-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från skannade bilder – Java OCR-guide
 
 Har du någonsin undrat hur man **skapar sökbar PDF** från en hög med skannade sidor utan att spendera en förmögenhet på tredjepartstjänster? Du är inte ensam. Många utvecklare stöter på samma problem när de behöver **konvertera skannade PDF**‑filer till något deras användare faktiskt kan söka i.
@@ -244,8 +240,3 @@ Följande tutorials täcker närbesläktade ämnen som bygger på teknikerna som
 - [Känn igen PDF‑text – OCR‑operationer med Aspose.OCR för Java](/ocr/english/java/ocr-operations/)
 - [OCR‑igenkänning av PDF‑dokument i Aspose.OCR för Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Hur man OCR‑ar PDF i .NET med Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

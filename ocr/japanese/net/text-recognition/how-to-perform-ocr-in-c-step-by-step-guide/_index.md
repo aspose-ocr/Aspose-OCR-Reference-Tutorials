@@ -23,10 +23,6 @@ title: C#でOCRを実行する方法 – ステップバイステップガイド
 url: /ja/net/text-recognition/how-to-perform-ocr-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCRを実行する方法 – 完全プログラミングチュートリアル
 
 スマートフォンで撮った写真で **how to perform OCR**（OCRの実行方法）を知りたくなったことはありませんか？ナビゲーションアプリ用に JPEG から道路標識のテキストを取得したり、スキャンした契約書のバッチを検索可能なテキストに変換したりしたいかもしれません。要するに、*extract text from image*（画像からテキストを抽出）をクラウドに送信せずに行いたいということです。
@@ -247,8 +243,3 @@ using (Engine ocrEngine = new Engine { ResourceFolder = @"C:\OCRResources" })
 言語設定を調整したり、フォルダーをバッチ処理したり、出力を Web API に接続したりして自由にカスタマイズしてください。OCR は基礎的なブロックであり、より大きなワークフローに組み込むことで本当の力が発揮されます。
 
 コーディングを楽しんで、画像が常にクリアでありますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

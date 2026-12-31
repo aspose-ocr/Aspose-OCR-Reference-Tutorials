@@ -57,12 +57,6 @@ url: /cs/net/ocr-settings/save-result-as-document/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit výsledek OCR jako dokument
 
 ## Úvod
@@ -170,10 +164,3 @@ A5: Připojte se ke komunitě Aspose.OCR na **[Aspose Forum](https://forum.aspos
 - [Extrahovat text z obrázku pomocí Aspose.OCR .NET](/ocr/net/image-and-drawing-recognition/)
 - [Převést obrázky na PDF C# – Uložit vícestránkový výsledek OCR](/ocr/net/ocr-optimization/save-multipage-result-as-document/)
 - [Extrahovat textové obrázky – Nastavení OCR](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

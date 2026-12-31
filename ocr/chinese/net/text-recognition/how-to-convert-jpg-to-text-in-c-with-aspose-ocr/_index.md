@@ -33,10 +33,6 @@ title: 如何使用 Aspose OCR 在 C# 中将 JPG 转换为文本
 url: /zh/net/text-recognition/how-to-convert-jpg-to-text-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose OCR 将 JPG 转换为文本
 
 如果您需要**快速将 JPG 转换为文本**，本指南将一步步演示。教程结束后，您将拥有一个可运行的 C# OCR 示例，能够加载图像、读取图像文本并提取得到的字符串——只需几行代码。
@@ -213,8 +209,3 @@ Console.WriteLine("Text saved to output.txt");
 - [How to Perform OCR in C# – Extract Text from Image Using Aspose OCR](/ocr/english/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

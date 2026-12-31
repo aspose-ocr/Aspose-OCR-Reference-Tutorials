@@ -56,10 +56,6 @@ title: Tạo đối tượng AsposeAI trong Python – hướng dẫn OCR ngắn
 url: /vi/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo đối tượng AsposeAI trong Python – hướng dẫn OCR ngắn gọn
 
 Nếu bạn cần **tạo đối tượng AsposeAI** trong Python, hướng dẫn này sẽ dẫn bạn qua các bước chính xác. Dù bạn đang xây dựng một pipeline xử lý tài liệu hay thử nghiệm với OCR, bạn sẽ thấy cách khởi tạo đối tượng này với cả cài đặt mặc định và một callback ghi log tùy chỉnh.
@@ -81,7 +77,7 @@ Có những điều kiện tiên quyết này sẽ đảm bảo mã chạy mà k
 Điều đầu tiên cần làm là thêm SDK Aspose OCR chính thức vào môi trường của bạn. Gói này có tên `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Tại sao điều này quan trọng:** Gói `aspose-ocr` wheel chứa lớp `AsposeAI` và tất cả các phụ thuộc gốc cần thiết cho OCR trên thiết bị. Bỏ qua bước này sẽ gây ra `ImportError` khi bạn cố gắng import `AsposeAI`.
@@ -202,11 +198,4 @@ Nếu tệp bị thiếu hoặc ảnh không được hỗ trợ, logger sẽ ph
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy được cùng với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Chuyển Đổi Hình Ảnh thành Văn Bản: Trích Xuất Văn Bản từ Hình Ảnh bằng Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Cách Ghi Log AI với Aspose OCR – Ví dụ Logger Tùy Chỉnh](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Cách OCR Văn Bản trong Hình Ảnh theo Ngôn Ngữ bằng Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

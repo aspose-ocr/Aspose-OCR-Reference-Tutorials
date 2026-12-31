@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Tisztítsd meg az AI által generált szöveget azonnal a beépített helyesírás-ellenőrzővel.
   Tanuld meg, hogyan aktiválhatod a helyesírás-ellenőrzést, alkalmazhatod a posztprocesszort,
   és percek alatt automatikusan javíthatod az AI szöveget.
-draft: false
+draft: true
 keywords:
 - clean ai generated text
 - how to enable spellcheck
@@ -26,10 +26,6 @@ title: AI által generált szöveg tisztítása – Helyesírás-ellenőrzés é
   javítás engedélyezése
 url: /hu/python/general/clean-ai-generated-text-enable-spellcheck-and-auto-correct/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Clean AI Generated Text – Helyesírás-ellenőrzés és automatikus javítás engedélyezése
 
@@ -174,8 +170,6 @@ This keeps memory usage low and still delivers the same **clean ai generated tex
 
 Below is a simple flow diagram illustrating the process from raw output to cleaned text.
 
-![clean ai generated text workflow](https://example.com/images/clean-ai-text-workflow.png "Diagram, amely bemutatja, hogyan halad a nyers AI kimenet a helyesírás-ellenőrző post‑processzoron keresztül, hogy clean ai generated text legyen")
-
 *Alt szöveg:* clean ai generated text workflow
 
 ## Összefoglalás: Miért fontos ez
@@ -197,8 +191,3 @@ Feel free to experiment: swap the built‑in spell‑check with an external API,
 ---
 
 *Boldog kódolást! Ha bármilyen furcsasággal találkozol a **cleaning AI generated text** során, hagyj egy megjegyzést alább, vagy írj nekem a Twitteren. Tartsuk ragyogóvá ezeket a kimeneteket.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

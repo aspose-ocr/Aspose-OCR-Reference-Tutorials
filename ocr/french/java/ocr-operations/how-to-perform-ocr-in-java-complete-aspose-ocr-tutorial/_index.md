@@ -25,10 +25,6 @@ title: Comment effectuer l'OCR en Java – Tutoriel complet Aspose OCR
 url: /fr/java/ocr-operations/how-to-perform-ocr-in-java-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer l'OCR en Java – Tutoriel complet Aspose OCR
 
 Vous vous êtes déjà demandé **comment effectuer l'OCR** sur un fichier PNG sans vous battre avec le traitement d'image de bas niveau ? Vous n'êtes pas le seul. Dans de nombreux projets—numérisation de factures, digitalisation de reçus, ou simplement extraction de texte à partir de captures d'écran—les développeurs ont besoin d'une méthode fiable pour **reconnaître le texte à partir d'une image**. La bonne nouvelle ? Avec Aspose OCR pour Java, vous pouvez **convertir une image en texte** en quelques lignes de code.
@@ -208,7 +204,7 @@ Exécutez le programme, et vous verrez le texte extrait affiché dans la console
 **Q : Aspose OCR fonctionne‑t‑il sur les fichiers PDF ?**  
 R : Oui. Vous pouvez fournir une page PDF comme image en utilisant `ocrEngine.recognizePdf("file.pdf", pageNumber)`. L'API renvoie le même objet `OcrResult`.
 
-**Q : Que faire si je dois **reconnaître le texte à partir d'une image** sous forme de flux plutôt que de fichiers ?**  
+**Q : Que faire si je dois reconnaître le texte à partir d'une image sous forme de flux plutôt que de fichiers ?**  
 R : Utilisez `ocrEngine.recognizeImage(InputStream)`—parfait pour les téléchargements web ou les blobs de stockage cloud.
 
 **Q : Puis‑je exécuter cela sur Android ?**  
@@ -224,8 +220,3 @@ Nous avons couvert **comment effectuer l'OCR** en Java avec Aspose OCR, de la li
 N'hésitez pas à expérimenter avec différentes langues, réglages DPI et traitements par lots—ces ajustements font souvent la différence entre un prototype bancal et une solution prête pour la production. Si vous avez apprécié ce guide, consultez nos tutoriels sur **le pré‑traitement d'images pour l'OCR** et **l'intégration des résultats OCR avec Elasticsearch** pour des archives de documents recherchables.
 
 Bon codage, et que vos résultats OCR soient toujours d'une clarté cristalline !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

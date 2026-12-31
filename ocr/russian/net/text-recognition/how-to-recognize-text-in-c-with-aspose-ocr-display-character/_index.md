@@ -25,10 +25,6 @@ title: Как распознать текст в C# с помощью Aspose OCR
 url: /ru/net/text-recognition/how-to-recognize-text-in-c-with-aspose-ocr-display-character/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как распознавать текст в C# с помощью Aspose OCR – Полный пошаговый гид
 
 Когда‑то задумывались **как распознавать текст** с фотографии, не теряя волосы? Вы не одиноки. Многие разработчики сталкиваются с проблемой извлечения строк из отсканированных чеков, удостоверений личности или скриншотов и не знают, какой API выбрать и как не превысить ограничения оценки.  
@@ -193,8 +189,3 @@ var result = ocrEngine.Recognize(image, OcrLanguage.English | OcrLanguage.French
 Готовы к следующему шагу? Попробуйте обрабатывать PDF (сначала конвертируйте каждую страницу в изображение), поэкспериментируйте с другими языками или интегрируйте этот фрагмент в ASP.NET Core API, возвращающий JSON‑ответы. Возможности безграничны — только следите за своей квотой оценки.
 
 Счастливого кодинга и точного OCR!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

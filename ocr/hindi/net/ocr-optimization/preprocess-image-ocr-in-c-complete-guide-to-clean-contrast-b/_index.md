@@ -24,10 +24,6 @@ title: C# में इमेज OCR का प्रीप्रोसेसि
 url: /hi/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्री‑प्रोसेस इमेज OCR – क्लीन, कॉन्ट्रास्ट‑बूस्टेड टेक्स्ट एक्सट्रैक्शन इन C#
 
 क्या आपको कभी **इमेज OCR को प्री‑प्रोसेस** करना पड़ा है क्योंकि स्रोत चित्र तिरछा, शोरयुक्त, या पढ़ने में मुश्किल था? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में—जैसे रसीदें स्कैन करना, पुराने दस्तावेज़ों को डिजिटल बनाना, या डेटा को मशीन‑लर्निंग पाइपलाइन में फीड करना—कच्ची इमेज कभी‑कभी पूरी तरह पॉलिश्ड नहीं आती।  
@@ -225,9 +221,3 @@ class Program
 ---
 
 *प्री‑प्रोसेसिंग पाइपलाइन दर्शाने वाली इमेज*  
-![preprocess image OCR workflow](https://example.com/ocr-workflow.png "preprocess image OCR workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

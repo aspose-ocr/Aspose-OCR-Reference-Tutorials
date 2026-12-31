@@ -24,10 +24,6 @@ title: Estrai testo da immagine in C# – OCR offline con Aspose (Guida passo‑
 url: /it/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre testo da un'immagine in C# – OCR offline con Aspose
 
 Hai mai dovuto **estrarre testo da un'immagine** ma ti preoccupavi della latenza di rete o dei vincoli di licenza? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono eseguire OCR su un server senza accesso a Internet, soprattutto quando la sorgente contiene sia caratteri inglesi che arabi.  
@@ -247,8 +243,3 @@ Provalo, modifica la lista delle lingue se ti servono cinese o hindi, e guarda l
 - Combina l'output OCR con **Entity Framework** per memorizzare i dati estratti in un database.
 
 Buon coding, e ricorda: i migliori risultati OCR partono da immagini pulite e dalle risorse linguistiche corrette. Se incontri difficoltà, lascia un commento qui sotto—sono felice di aiutare!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

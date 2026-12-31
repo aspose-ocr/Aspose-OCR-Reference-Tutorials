@@ -47,10 +47,6 @@ title: Como usar OCR em Python – Extrair texto de imagens
 url: /pt/python-java/general/how-to-use-ocr-in-python-extract-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar OCR em Python – Extrair Texto de Imagens
 
 Já se perguntou **como usar OCR** em um projeto Python? Você não está sozinho. Seja construindo um scanner de recibos, um arquivador de documentos ou apenas curioso sobre transformar uma captura de tela em texto editável, a capacidade de **extrair texto de arquivos de imagem** é um divisor de águas.
@@ -68,14 +64,12 @@ Antes de mergulharmos, certifique‑se de que tem o seguinte:
 - O pacote Aspose OCR instalado via `pip`:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 - Um arquivo de imagem que você deseja processar — vamos usar `sample-multi-lang.png` como demonstração.
 
 Ter esses pré‑requisitos prontos manterá o fluxo suave e evitará surpresas como “module not found” mais adiante.
-
-![Fluxo de como usar OCR em Python](https://example.com/ocr-workflow.png "Como usar OCR em Python – ilustração passo a passo")
 
 *Texto alternativo da imagem: Diagrama mostrando como usar OCR em Python para extrair texto de uma imagem.*
 
@@ -264,11 +258,5 @@ Tem dúvidas sobre fontes difíceis, desempenho de escala ou licenciamento? Deix
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
-- [Extrair Texto de Imagem com Aspose OCR – Guia Passo a Passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extrair Texto de Imagem – Otimização OCR com Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Extrair texto de imagem em C# com seleção de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

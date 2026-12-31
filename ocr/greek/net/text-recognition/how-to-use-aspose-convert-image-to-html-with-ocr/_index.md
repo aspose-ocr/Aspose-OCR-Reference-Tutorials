@@ -59,10 +59,6 @@ title: 'Πώς να χρησιμοποιήσετε το Aspose: Μετατροπ
 url: /el/net/text-recognition/how-to-use-aspose-convert-image-to-html-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το Aspose: Μετατροπή εικόνας σε HTML με OCR
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το Aspose** για να μετατρέψετε μια σαρωμένη εικόνα σε καθαρό HTML; Ίσως έχετε μια σελίδα περιοδικού, μια απόδειξη ή ένα χειρόγραφο σημείωμα και χρειάζεστε το κείμενο και τη διάταξη να διατηρηθούν για δημοσίευση στο web. Τα καλά νέα είναι ότι δεν χρειάζεται να γράψετε έναν προσαρμοσμένο parser ή να ασχοληθείτε με επεξεργασία εικόνας χαμηλού επιπέδου—το Aspose.OCR κάνει τη σκληρή δουλειά για εσάς.
@@ -272,8 +268,3 @@ foreach (var file in Directory.GetFiles(@"YOUR_DIRECTORY", "*.jpg"))
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Μετατροπή εικόνας σε κείμενο – Εκτέλεση OCR σε εικόνα από URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Αναγνώριση κειμένου εικόνας με Aspose OCR για πολλαπλές γλώσσες](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

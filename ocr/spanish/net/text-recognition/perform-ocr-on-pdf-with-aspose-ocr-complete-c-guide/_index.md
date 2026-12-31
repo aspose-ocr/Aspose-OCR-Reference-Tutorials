@@ -51,10 +51,9 @@ schemas:
   - answer: The engine will overlay the OCR text on top of existing content, so native
       text stays selectable while scanned pages become searchable.
     question: What if my PDF has both scanned pages and native text?
-  - answer: 'Accuracy hinges on source quality. Clean, high‑resolution scans (>300
+  - answer: Accuracy hinges on source quality. Clean, high‑resolution scans (>300
       dpi) give >95 % accuracy. For noisy documents, enable `PreprocessSettings` (deskew,
-      despeckle) before calling `Recognize`. --- ## Next Steps – Extending Your OCR
-      Toolkit Now that you can **recognize text from PDF** and **convert s'
+      despeckle) before calling `Recognize`.
     question: How accurate is the OCR?
   type: FAQPage
 tags:
@@ -65,10 +64,6 @@ tags:
 title: Realizar OCR en PDF con Aspose.OCR – Guía completa de C#
 url: /es/net/text-recognition/perform-ocr-on-pdf-with-aspose-ocr-complete-c-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Realizar OCR en PDF con Aspose.OCR – Guía completa en C#
 
@@ -167,8 +162,6 @@ Console.WriteLine("Searchable PDF created.");
 La propiedad `Binary` contiene los bytes crudos del PDF. También podrías transmitirlos directamente a una respuesta web si estás construyendo una API.
 
 ---
-
-![Diagrama que muestra el flujo de conversión OCR para crear PDF buscable](https://example.com/ocr-flow.png "Diagrama del flujo de OCR en PDF")
 
 *Texto alternativo de la imagen: Diagrama del flujo de OCR en PDF que ilustra cómo un PDF escaneado se convierte en un PDF buscable.*
 
@@ -296,8 +289,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Reconocer texto en PDF – Operaciones OCR con Aspose.OCR para Java](/ocr/english/java/ocr-operations/)
 - [Cómo hacer OCR en PDF en .NET con Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convertir imágenes a PDF C# – Guardar resultado OCR multipágina](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

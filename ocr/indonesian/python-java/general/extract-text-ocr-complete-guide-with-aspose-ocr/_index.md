@@ -24,10 +24,6 @@ title: Ekstrak Teks OCR – Panduan Lengkap dengan Aspose OCR
 url: /id/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # extract text ocr – Panduan Lengkap dengan Aspose OCR
 
 Pernahkah Anda perlu **extract text ocr** dari pemindaian yang miring tetapi tidak yakin mengapa hasilnya terlihat seperti omong kosong? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika gambar miring, berisik, atau hanya kontras rendah. Kabar baiknya, beberapa penyesuaian konfigurasi dapat mengubah gambar berantakan menjadi teks bersih yang dapat dicari. Dalam tutorial ini kami akan membahas contoh lengkap end‑to‑end yang menunjukkan cara **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, dan akhirnya **run OCR scan** dengan Aspose OCR untuk Python.
@@ -37,7 +33,7 @@ Pada akhir panduan ini Anda akan memiliki skrip yang dapat dijalankan yang memba
 ## Apa yang Anda Butuhkan
 
 - **Python 3.8+** (rilisan stabil terbaru paling cocok)
-- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – instal dengan `pip install aspose-ocr-python-java`
 - Sebuah **license file** (`Aspose.OCR.Java.lic`) jika Anda telah membeli (versi percobaan gratis dapat digunakan untuk pengujian)
 - Sebuah gambar yang ingin Anda proses (misalnya `skewed_scanned_doc.jpg`)
 
@@ -170,8 +166,3 @@ Kami telah membahas cara **extract text ocr** menggunakan Aspose OCR untuk Pytho
 - **Explore batch processing** untuk ratusan pemindaian—bungkus langkah‑langkah dalam sebuah fungsi dan berikan folder berisi gambar.
 
 Silakan sesuaikan kode, tambahkan logging Anda sendiri, atau sambungkan ke pipeline manajemen dokumen yang lebih besar. Jika Anda menemui kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

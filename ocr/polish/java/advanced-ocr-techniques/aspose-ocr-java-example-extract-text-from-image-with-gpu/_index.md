@@ -31,10 +31,6 @@ title: Przykład Aspose OCR w Javie – Wyodrębnianie tekstu z obrazu przy uży
 url: /pl/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR Java – Wyodrębnianie tekstu z obrazu przy użyciu GPU
 
 Zastanawiałeś się kiedyś, jak **extract text from image Java** aplikacje bez obciążania procesora do granic możliwości? Nie jesteś sam. W wielu rzeczywistych scenariuszach — myśl o skanowaniu paragonów, weryfikacji dowodów tożsamości lub masowym archiwizowaniu dokumentów — wąskim gardłem jest sam silnik OCR.  
@@ -201,8 +197,6 @@ Od tego momentu możesz swobodnie eksperymentować z różnymi wartościami `Gpu
 
 Masz pytania lub potrzebujesz pomocy w dostosowaniu ustawień pamięci do swojego sprzętu? zostaw komentarz poniżej i powodzenia w kodowaniu!
 
-![Diagram przykładu Aspose OCR Java pokazujący przepływ od wejścia obrazu → OCR przyspieszonego GPU → wyjście tekstowe](https://example.com/images/aspose-ocr-java-example-diagram.png "diagram przykładu aspose ocr java")
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -210,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić licencję i zweryfikować licencję Aspose.OCR w Javie](/ocr/english/java/ocr-basics/set-license/)
 - [Wyodrębnianie tekstu z obrazu Java przy użyciu trybu wykrywania obszarów Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Konwersja obrazu na tekst w Javie przy użyciu Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

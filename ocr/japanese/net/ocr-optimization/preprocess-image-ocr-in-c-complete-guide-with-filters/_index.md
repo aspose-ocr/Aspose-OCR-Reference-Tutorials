@@ -20,10 +20,6 @@ title: C#で画像OCRを前処理する – フィルタ付き完全ガイド
 url: /ja/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-with-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で画像 OCR を前処理する – フィルタ付き完全ガイド
 
 スキャンが歪んでいたり、粒子が多かったり、読みにくい画像で **画像 OCR の前処理** に苦労したことはありませんか？ あなただけではありません。実務では、レシートのブレた写真やノイズが多いスキャン画像が原因で、OCR エンジンが意味不明な文字列を出力してしまうことがよくあります。  
@@ -150,8 +146,6 @@ Total: $123.45
 
 以下は前処理パイプラインの簡易図です。コード実行に必須ではありませんが、フローをイメージしやすくなります。
 
-![画像 OCR 前処理パイプライン](https://example.com/ocr-pipeline.png "画像 OCR 前処理パイプライン")
-
 *Alt テキスト: 画像 OCR 前処理パイプラインは、デスクュー、デノイズ、コントラストブースト、適応二値化のステップを示しています。*
 
 ---
@@ -189,8 +183,3 @@ Total: $123.45
 優れた OCR の鍵は、強力なエンジンだけでなく「きれいな入力」にあります。画像ノイズを減らし、テキストを正しく整列させることで、認識器に最高のチャンスを与えましょう。  
 
 フィルタ値をいじってみたり、別フォーマットの画像で試したり、他の Aspose ライブラリと組み合わせたりして自由に実験してください。問題があればコメントを残すか、Aspose の公式ドキュメントで各フィルタクラスの詳細を確認してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

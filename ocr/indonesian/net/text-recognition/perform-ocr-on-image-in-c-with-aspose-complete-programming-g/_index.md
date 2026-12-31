@@ -48,10 +48,6 @@ title: Lakukan OCR pada Gambar di C# dengan Aspose – Panduan Pemrograman Lengk
 url: /id/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melakukan OCR pada Gambar di C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **melakukan OCR pada gambar** tetapi tidak yakin bagaimana mengubah piksel mentah menjadi teks yang dapat digunakan? Anda tidak sendirian. Baik Anda memindai struk, mengekstrak data dari paspor, atau mendigitalkan dokumen lama, kemampuan untuk **melakukan OCR pada gambar** secara programatik adalah pengubah permainan bagi setiap pengembang .NET.
@@ -224,8 +220,6 @@ class JsonResultDemo
 
 Berikut diagram singkat yang memvisualisasikan alur data dari file gambar → OCR engine → output JSON → penyimpanan. Ini membantu Anda melihat di mana setiap langkah cocok dalam pipeline yang lebih besar.
 
-![Diagram alur melakukan OCR pada gambar](https://example.com/ocr-workflow.png "Diagram alur melakukan OCR pada gambar")
-
 *Alt text: Diagram yang menunjukkan cara melakukan OCR pada gambar menggunakan Aspose OCR, mengonversi ke JSON dan menyimpan ke file.*
 
 ## Memperluas Contoh
@@ -254,8 +248,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menggunakan Aspose OCR untuk Hasil JSON dalam Pengenalan Gambar](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Cara Mengekstrak Teks dari Gambar Menggunakan Aspose.OCR untuk .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Konversi Gambar ke Teks – Lakukan OCR pada Gambar dari URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

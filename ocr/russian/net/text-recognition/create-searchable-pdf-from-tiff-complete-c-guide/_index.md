@@ -23,10 +23,6 @@ title: Создание PDF с возможностью поиска из TIFF 
 url: /ru/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из TIFF – Полное руководство на C#  
 
 Когда‑нибудь вам нужно было **создать поисковый PDF** из отсканированного TIFF, но вы не знали, с чего начать? Вы не одиноки. Многие разработчики сталкиваются с этой проблемой, когда им нужны поисковые PDF для архивирования или соответствия требованиям, и хорошая новость в том, что решение удивительно простое с Aspose OCR.  
@@ -41,8 +37,6 @@ url: /ru/net/text-recognition/create-searchable-pdf-from-tiff-complete-c-guide/
 - Среда разработки (Visual Studio, VS Code, Rider… подойдёт любая).  
 
 Это всё. Никаких дополнительных SDK, внешних сервисов и скрытых шагов настройки.  
-
-![Create searchable PDF example](image-placeholder.png "Create searchable PDF preview")  
 
 ## Шаг 1 – Инициализация OCR‑движка и загрузка английской модели  
 
@@ -240,8 +234,3 @@ class Program
 ---  
 
 *Счастливого кодинга, и пусть ваши PDF всегда будут поисковыми!*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

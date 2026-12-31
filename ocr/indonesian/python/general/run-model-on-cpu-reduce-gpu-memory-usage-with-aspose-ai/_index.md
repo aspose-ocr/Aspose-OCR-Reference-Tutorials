@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Jalankan model di CPU dan pelajari cara mengurangi penggunaan memori
   GPU dengan mengonfigurasi lapisan GPU di Aspose AI. Panduan langkah demi langkah
   dengan potongan kode.
-draft: false
+draft: true
 keywords:
 - run model on cpu
 - reduce gpu memory usage
@@ -43,10 +43,6 @@ tags:
 title: Jalankan Model di CPU – Kurangi Penggunaan Memori GPU dengan Aspose AI
 url: /id/python/general/run-model-on-cpu-reduce-gpu-memory-usage-with-aspose-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jalankan Model di CPU – Kurangi Penggunaan Memori GPU dengan Aspose AI
 
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Tutorial Aspose OCR – Pengenalan Karakter Optik](/ocr/english/)
 - [Ekstrak Teks dari Gambar dengan Aspose OCR – Panduan Langkah‑per‑Langkah](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Cara OCR Teks Gambar dengan Bahasa Menggunakan Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

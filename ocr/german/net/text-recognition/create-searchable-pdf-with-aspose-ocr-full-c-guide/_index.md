@@ -46,10 +46,6 @@ title: Erstellen Sie ein durchsuchbares PDF mit Aspose OCR – Vollständiger C#
 url: /de/net/text-recognition/create-searchable-pdf-with-aspose-ocr-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF mit Aspose OCR erstellen – Vollständige C#‑Anleitung
 
 Haben Sie jemals **durchsuchbare PDF** aus einem gescannten Dokument erstellen müssen, wurden dabei jedoch ständig ein Wasserzeichen angezeigt? In diesem Tutorial zeigen wir Ihnen, wie Sie **durchsuchbare PDF** mit Aspose OCR in C# **Erstellung** und **Evaluationswasserzeichen entfernen** in einem einzigen, übersichtlichen Workflow.
@@ -211,8 +207,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

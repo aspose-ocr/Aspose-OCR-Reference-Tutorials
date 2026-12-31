@@ -50,10 +50,6 @@ title: Aspose OCR के साथ खोज योग्य PDF बनाएं
 url: /hi/java/ocr-operations/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सर्चेबल PDF बनाएं – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आपको कभी स्कैन किए गए चित्रों से **create searchable PDF** फ़ाइलें बनानी पड़ी हों लेकिन शुरू करने के बारे में अनिश्चित रहे हों? आप अकेले नहीं हैं। कई दस्तावेज‑भारी कार्यप्रवाहों में, केवल छवि‑पर्याप्त PDF खोज और अनुक्रमण के लिए एक बंद रास्ता है।  
@@ -231,7 +227,6 @@ Searchable PDF created.
 
 `searchable.pdf` को किसी भी PDF व्यूअर में खोलें, टेक्स्ट चयन करने की कोशिश करें, और आप कार्रवाई में अदृश्य लेयर देखेंगे। आपने सफलतापूर्वक स्कैन की गई छवि से **create searchable pdf** बना लिया है।
 
-![सर्चेबल PDF उदाहरण बनाएं](image-placeholder.png "सर्चेबल PDF उदाहरण बनाएं")
 [सर्चेबल PDF उदाहरण बनाएं](image-placeholder.png "सर्चेबल PDF उदाहरण बनाएं")
 
 *ऊपर का स्क्रीनशॉट (प्लेसहोल्डर) आमतौर पर PDF व्यूअर को दिखाता है जिसमें स्कैन किए गए पृष्ठ पर चयन योग्य टेक्स्ट होता है।*
@@ -283,10 +278,3 @@ A: हाँ। ट्रायल लाइसेंस मूल्यां�
 - [PNG से सर्चेबल PDF बनाना – पूर्ण Java गाइड](/ocr/java/ocr-operations/create-searchable-pdf-from-png-complete-java-guide/)
 - [Aspose.OCR for Java के साथ PDF दस्तावेज़ OCR कैसे करें](/ocr/java/ocr-operations/recognize-pdf/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट OCR कैसे करें](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

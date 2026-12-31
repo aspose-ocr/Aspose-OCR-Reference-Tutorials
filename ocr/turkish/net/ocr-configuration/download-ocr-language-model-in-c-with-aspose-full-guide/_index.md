@@ -22,10 +22,6 @@ title: Aspose ile C#'ta OCR Dil Modelini İndirin – Tam Kılavuz
 url: /tr/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Dil Modeli İndir – Tam Aspose OCR Rehberi
 
 Her zaman **OCR dil modeli** dosyalarını anında indirmek istemiş ama süreci nasıl otomatikleştireceğinizi bilememiş miydiniz? Yalnız değilsiniz. Birçok geliştirici, Arapça, Hintçe, Rusça veya başka bir betiği manuel olarak kaynak paketlerini aramadan desteklemeye çalışırken bir duvara çarpar.  
@@ -42,8 +38,6 @@ Bu öğreticide Aspose OCR for .NET kullanarak temiz, uçtan‑uca bir çözü
 - Her dil modeli için ilk indirme sırasında internet bağlantısı  
 
 Eğer bunlara sahipseniz, “eğer yoksa ne yaparım” kısmını atlayıp doğrudan başlayabiliriz.
-
-![OCR dil modeli indirme diyagramı](https://example.com/ocr-download-diagram.png "Otomatik OCR dil modeli indirme illüstrasyonu")
 
 ## Adım 1 – Aspose.OCR'ı NuGet Üzerinden Yükleyin
 
@@ -236,8 +230,3 @@ Sonraki adımlarda şunları keşfedebilirsiniz:
 - **Azure Blob Storage ile bütünleştirme** önbelleğe alınmış modelleri birden fazla sunucu arasında paylaşmak için.  
 
 Denemeler yapmaktan, kendi hata yönetiminizi eklemekten veya tüm ekip için indirme‑ve‑önbellek mantığını soyutlayan bir sarmalayıcı kütüphane katkısında bulunmaktan çekinmeyin. İyi kodlamalar ve sorunsuz OCR deneyiminin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

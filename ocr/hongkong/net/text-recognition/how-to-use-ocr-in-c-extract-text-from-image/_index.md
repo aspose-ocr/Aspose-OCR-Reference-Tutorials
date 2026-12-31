@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 OCR – 從圖像提取文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 從圖像提取文字
 
 有沒有想過在截圖中充滿韓文且需要取得純文字時，**如何使用 OCR**？你並不是唯一為此抓狂的人。在本教學中，我們將逐步示範一個完整、可直接執行的範例，能**從圖像提取文字**、**將圖像轉換為文字**，甚至示範如何使用 Aspose.OCR **讀取韓文字元**。
@@ -200,8 +196,3 @@ System.IO.File.WriteAllText("output.txt", recognizedText);
 準備好接受下一個挑戰了嗎？試著換成其他語言、逐頁處理 PDF，或將 OCR 呼叫整合到 Web API，讓使用者上傳圖片即時取得文字結果。可能性無窮，而你現在已具備堅實的基礎。
 
 祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

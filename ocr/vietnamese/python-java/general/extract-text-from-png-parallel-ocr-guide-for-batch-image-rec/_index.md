@@ -27,10 +27,6 @@ title: Trích xuất văn bản từ PNG – Hướng dẫn OCR song song cho nh
 url: /vi/python-java/general/extract-text-from-png-parallel-ocr-guide-for-batch-image-rec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ PNG – Hướng dẫn OCR Song song cho Nhận dạng Hình ảnh Hàng loạt
 
 Bạn đã bao giờ cần **trích xuất văn bản từ các tệp PNG** nhưng lại cảm thấy chậm chạp khi một hình ảnh mất rất nhiều thời gian để xử lý? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế—như máy quét hoá đơn, công cụ số hoá biên lai, hoặc các công cụ lưu trữ—tốc độ rất quan trọng, và việc xử lý từng PNG một cách tuần tự sẽ không đáp ứng được nhu cầu.  
@@ -59,7 +55,7 @@ Bằng cách tạo một luồng cho mỗi tệp, chúng ta cho phép hệ đi�
 Đầu tiên, hãy đưa thư viện OCR vào hệ thống của bạn.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Dòng lệnh duy nhất này sẽ tải về các binary mới nhất của Aspose OCR và các binding Python của nó. Nếu gặp lỗi quyền, hãy thử thêm `--user` hoặc sử dụng môi trường ảo.
@@ -274,8 +270,4 @@ def main():
         threads = [
             threading.Thread(target=ocr_task, args=(path, writer))
             for path in image_files
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

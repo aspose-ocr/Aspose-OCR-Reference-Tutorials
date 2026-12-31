@@ -17,10 +17,6 @@ title: C#로 이미지에서 텍스트 추출 – 전체 가이드
 url: /ko/net/text-recognition/extract-text-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 (C#) – 전체 가이드
 
 이미지에서 텍스트를 빠르고 안정적으로 **extract text from image** 하시겠습니까? Aspose OCR을 사용하면 C# 몇 줄만으로 정확히 수행할 수 있습니다.  
@@ -270,8 +266,4 @@ public class ConsoleLogger : ILogger
 {
     public IDisposable BeginScope<TState>(TState state) => null;
     public bool
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

@@ -23,10 +23,6 @@ title: Как использовать OCR в C# — быстро извлек�
 url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать OCR в C# – быстро извлекать текст из чеков
 
 Когда‑нибудь задумывались **как использовать OCR**, чтобы сразу получить данные из фотографии кассового чека? Вы не одиноки. Во многих приложениях для малого бизнеса узким местом является преобразование размытого PNG в структурированный текст, с которым действительно можно работать.  
@@ -52,8 +48,6 @@ url: /ru/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-receipts-qui
 * Пример изображения чека – `receipt.png` подойдет, но любой распространённый растровый формат тоже подойдёт.  
 
 Если всё это уже есть, отлично – приступаем.
-
-![how to use OCR example](https://example.com/ocr-receipt.png "how to use OCR example")
 
 ## Шаг 1: Установите Aspose.OCR и создайте новый проект
 
@@ -224,8 +218,3 @@ foreach (var word in layout["Words"])
 
 **В: Работает ли это с фотографиями, снятыми под углом?**  
 О: Движок включает базовую коррекцию наклона, но для сильно искривлённых изображений имеет смысл предварительно обработать их библиотекой обработки изображений (например, OpenCV), чтобы выпрямить чек.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

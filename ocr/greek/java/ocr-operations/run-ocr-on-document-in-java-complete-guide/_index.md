@@ -51,10 +51,6 @@ title: Εκτέλεση OCR σε Έγγραφο με Java – Πλήρης Οδ�
 url: /el/java/ocr-operations/run-ocr-on-document-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε Έγγραφο με Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **εκτελέσετε OCR σε έγγραφα** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Είτε ψηφιοποιείτε παλιά αρχεία είτε εξάγετε δεδομένα από σαρωμένες φόρμες, η λήψη αξιόπιστου κειμένου από εικόνες είναι ένα συχνό πρόβλημα.
@@ -234,8 +230,3 @@ public class OcrDemo {
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to recognize tiff with Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

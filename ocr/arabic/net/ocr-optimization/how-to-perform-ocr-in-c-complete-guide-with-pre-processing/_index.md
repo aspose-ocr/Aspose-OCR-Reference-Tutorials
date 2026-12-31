@@ -22,10 +22,6 @@ title: كيفية تنفيذ OCR في C# – دليل كامل مع المعال
 url: /ar/net/ocr-optimization/how-to-perform-ocr-in-c-complete-guide-with-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنفيذ OCR في C# – دليل كامل مع ما قبل المعالجة
 
 هل تساءلت يومًا **كيف تقوم بتنفيذ OCR** على مسح ضبابي ومائل دون قضاء ساعات في تعديل الإعدادات؟ لست وحدك. في العديد من المشاريع الواقعية تكون الصورة المصدرية مليئة بالضوضاء، مائلة، أو ذات تباين منخفض ببساطة، وإدخالها مباشرةً إلى محرك OCR عادةً ما ينتج عنه نفايات.  
@@ -216,8 +212,3 @@ class Program
 هل أنت مستعد للتحدي التالي؟ جرّب تجربة مستويات فلاتر مختلفة، أضف خطوة التثن binary، أو دمج اكتشاف اللغة للتعامل مع الإيصالات متعددة اللغات. النمط نفسه يعمل مع بطاقات الهوية، جوازات السفر، وحتى الملاحظات المكتوبة يدويًا—فقط استبدل الفلاتر التي تناسب الخصائص البصرية التي تواجهها.
 
 إذا وجدت هذا الدليل مفيدًا، أعطه نجمة على GitHub، شاركه مع زميل، أو أضف تعليقًا أدناه. ترميز سعيد، ونتمنى أن يكون OCR الخاص بك دائمًا واضحًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

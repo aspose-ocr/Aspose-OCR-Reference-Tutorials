@@ -48,10 +48,6 @@ title: 如何新增 Java OCR Maven 依賴項並定義 ROI
 url: /zh-hant/java/advanced-ocr-techniques/define-region-of-interest-in-java-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何新增 Java OCR Maven 相依性並定義 ROI
 
 如果您需要在 Java 中 **辨識文字**，但想將掃描限制在影像的特定區域，第一步是為 Aspose OCR 新增 **java ocr maven dependency**。本教學將指導您如何加入 Maven 套件、設定感興趣區域 (ROI)，以及擷取所需文字——非常適合處理收據、發票或任何文字位置固定的文件。
@@ -203,10 +199,3 @@ ROI text: TOTAL $12.34
 - [使用 Aspose Ocr Java 快速指南從影像擷取文字](/ocr/java/ocr-basics/extract-text-from-image-with-aspose-ocr-java-quick-guide/)
 - [Aspose Ocr Java 範例：從區域擷取文字](/ocr/java/ocr-operations/aspose-ocr-java-example-extract-text-from-a-region/)
 - [載入影像以在 Java 中從區域擷取文字](/ocr/java/ocr-operations/load-image-for-ocr-extract-text-from-region-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

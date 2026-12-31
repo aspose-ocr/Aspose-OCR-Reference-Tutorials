@@ -25,10 +25,6 @@ title: OCR uitvoeren op afbeelding met Java – GPU-aangedreven tekstextractie
 url: /nl/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR uitvoeren op afbeelding met Java – GPU-aangedreven Tekstextractie
 
 Heb je ooit **OCR op afbeelding** bestanden moeten uitvoeren maar wist je niet waar je moet beginnen in Java? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst proberen tekst te extraheren uit een gescand bonnetje of een PNG‑screenshot.  
@@ -206,8 +202,3 @@ Volgende stappen? Probeer de GPU‑vlag uit te schakelen om het prestatieverschi
 Veel plezier met coderen, en moge je bonnetjes altijd leesbaar zijn!  
 
 ![OCR op afbeelding voorbeeld](/images/run-ocr-on-image.png "OCR op afbeelding – Java voorbeeld")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#에서 OCR 사용 방법 – 이미지 파일에서 텍스트 추출
 url: /ko/net/text-recognition/how-to-use-ocr-in-c-extract-text-from-image-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 OCR 사용 방법 – 이미지 파일에서 텍스트 추출
 
 스캔한 영수증이나 사진으로 찍은 문서에서 텍스트를 추출하기 위해 **how to use OCR**가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 계속해서 “클라우드 서비스에 보내지 않고 JPG에서 텍스트를 읽을 수 있을까?”라고 묻습니다.  
@@ -203,8 +199,3 @@ class Program
 성능, 언어 지원, 오류 처리 등에 대한 질문이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 사진을 일반 텍스트로 변환하는 재미를 누리세요!  
 
 ![how to use OCR diagram](ocr-process.png "Diagram showing the OCR workflow from image loading to text extraction")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

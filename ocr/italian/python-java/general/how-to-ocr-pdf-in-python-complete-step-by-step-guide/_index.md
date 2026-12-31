@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Come eseguire l'OCR di un PDF con Python, estrarre testo da PDF, convertire
   il testo di PDF scansionati e cambiare la lingua dell'OCR in poche righe di codice.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -29,10 +29,6 @@ tags:
 title: Come fare OCR di PDF in Python – Guida completa passo passo
 url: /it/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Come fare OCR su PDF in Python – Guida completa passo‑passo
 
@@ -213,8 +209,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

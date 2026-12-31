@@ -53,10 +53,6 @@ title: Vytvořte OCR engine v C# – Kompletní průvodce
 url: /cs/net/ocr-configuration/create-ocr-engine-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření OCR enginu v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit OCR engine** objekty v C# bez prohledávání nekonečných dokumentací? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují spustit OCR engine, ověřit, zda běží v režimu zkušební verze, a zobrazit stav licencování uživatelům.  
@@ -259,8 +255,3 @@ Vyzkoušejte je a získáte robustní OCR základ připravený pro jakoukoliv ap
 - [Jak extrahovat OCR – OCR konfigurace](/ocr/english/net/ocr-configuration/)
 - [Jak získat OCR výsledky s Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Jak OCR PDF v .NET s Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

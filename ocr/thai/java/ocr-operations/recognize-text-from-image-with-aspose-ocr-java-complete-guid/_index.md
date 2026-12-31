@@ -22,10 +22,6 @@ title: จดจำข้อความจากภาพด้วย Aspose OC
 url: /th/java/ocr-operations/recognize-text-from-image-with-aspose-ocr-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความจากภาพด้วย Aspose OCR Java – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **recognize text from image** แต่ไม่แน่ใจว่าจะเลือกไลบรารีไหน? คุณไม่ได้อยู่คนเดียว ในหลายโครงการจริง—เช่น การสแกนใบเสร็จ, การแปลงฟอร์มเป็นดิจิทัล, หรือดึงคำบรรยายจากภาพหน้าจอ—การได้ข้อความที่สะอาดและดิบจากบิตแมพเป็นงานประจำวัน  
@@ -202,8 +198,3 @@ Aspose OCR สามารถอ่านหน้า PDF โดยตรงไ�
 ต่อไป, คุณอาจต้องการสำรวจ **extract text from image** เป็นชุด, ทดลองใช้คำบ่งชี้ภาษา, หรือรวมผลลัพธ์เข้ากับดัชนีการค้นหา. ไม่ว่าคุณจะเลือกทำอะไร, พื้นฐานที่อธิบายไว้ที่นี่จะทำให้ pipeline OCR ของคุณเชื่อถือได้และง่ายต่อการบำรุงรักษา.
 
 มีไอเดียใหม่ที่คุณกำลังทดลองอยู่หรือไม่? อย่าลังเลที่จะทิ้งคอมเมนต์หรือแชร์ **Aspose OCR Java example** ของคุณเอง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

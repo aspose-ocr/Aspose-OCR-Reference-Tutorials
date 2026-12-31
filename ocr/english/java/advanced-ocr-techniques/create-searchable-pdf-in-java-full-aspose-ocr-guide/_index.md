@@ -61,10 +61,6 @@ title: Create Searchable PDF in Java – Full Aspose OCR Guide
 url: /java/advanced-ocr-techniques/create-searchable-pdf-in-java-full-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Searchable PDF in Java – Full Aspose OCR Guide
 
 Ever wondered how to **create searchable PDF** files straight from Java without juggling dozens of command‑line tools? You’re not alone. Many developers hit a wall when they need to turn scanned PDFs into text‑searchable documents, especially when the source PDFs span several pages.
@@ -193,10 +189,6 @@ If you also need the raw text—for indexing, analytics, or simply displaying on
 
 Below is a simple flow diagram that maps each step to the corresponding code block. It helps you visualize how the input PDF travels through preprocessing, OCR, and finally becomes a searchable document.
 
-![Create searchable PDF flow diagram](https://example.com/flow-diagram.png "Create searchable PDF flow diagram")
-
-*Alt text contains the primary keyword to satisfy image SEO.*
-
 ---
 
 ## Common Questions & Edge Cases
@@ -264,17 +256,10 @@ What’s next? Try experimenting with custom font embeddings, add OCR‑generate
 
 Feel free to share your experiences or ask follow‑up questions in the comments. Happy coding, and enjoy turning those static scans into fully searchable, text‑rich PDFs!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [OCR Recognizing PDF Documents in Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Reconocimiento OCR de documentos PDF en Aspose.OCR para Java](/ocr/spanish/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

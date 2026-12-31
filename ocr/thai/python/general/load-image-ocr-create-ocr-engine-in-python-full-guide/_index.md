@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: โหลด OCR รูปภาพอย่างรวดเร็วด้วย Python เรียนรู้วิธีสร้างเครื่องมือ OCR
   จัดการข้อผิดพลาด และสกัดข้อความในบทเรียนแบบทีละขั้นตอน.
-draft: false
+draft: true
 keywords:
 - load image OCR
 - create OCR engine
@@ -21,10 +21,6 @@ tags:
 title: โหลดรูปภาพ OCR – สร้างเครื่องมือ OCR ด้วย Python – คู่มือเต็ม
 url: /th/python/general/load-image-ocr-create-ocr-engine-in-python-full-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # โหลด OCR จากรูปภาพ – สร้าง OCR Engine ด้วย Python
 
@@ -245,8 +241,3 @@ if __name__ == "__main__":
 - ผสานผลลัพธ์ OCR เข้ากับฐานข้อมูลหรือดัชนีการค้นหาเพื่อใช้ในกรณีการดึงเอกสาร  
 
 มีคำถามหรือกรณีขอบที่แปลกประหลาดที่คุณเจอไหม? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

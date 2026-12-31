@@ -4,7 +4,7 @@ date: 2026-06-25
 description: إجراء التعرف الضوئي على الأحرف (OCR) لملف PDF باستخدام بايثون — تعلم
   كيفية تحميل ملف PDF للتعرف الضوئي على الأحرف، استخراج النص من صفحات PDF، ومعاينة
   النص المُعترف به بكفاءة.
-draft: false
+draft: true
 keywords:
 - perform OCR on PDF
 - extract text from PDF pages
@@ -52,10 +52,6 @@ tags:
 title: إجراء التعرف الضوئي على الحروف في ملفات PDF باستخدام بايثون – دليل شامل
 url: /ar/python/general/perform-ocr-on-pdf-with-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # إجراء OCR على ملفات PDF باستخدام Python – دليل شامل
 
@@ -289,8 +285,3 @@ A: بالطبع. استبدل استدعاءات `aocr` بـ `pytesseract.image_
 - [كيفية OCR ملفات PDF في .NET باستخدام Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [كيفية استخراج النص من صورة عبر URL باستخدام Aspose.OCR للـ Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

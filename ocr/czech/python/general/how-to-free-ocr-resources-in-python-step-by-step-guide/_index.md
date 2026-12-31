@@ -3,7 +3,7 @@ category: general
 date: 2026-02-09
 description: Naučte se, jak uvolnit zdroje OCR a jak vypsat AI modely na disku pomocí
   Aspose OCR AI v Pythonu. Rychlý, kompletní průvodce pro vývojáře.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -20,10 +20,6 @@ tags:
 title: Jak uvolnit OCR zdroje v Pythonu – krok za krokem
 url: /cs/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak uvolnit OCR zdroje v Pythonu – Kompletní průvodce
 
@@ -257,8 +253,3 @@ Jste připraveni na další výzvu? Zkuste nahradit výchozí Aspose model vlast
 Máte otázky nebo vlastní chytrý tip? Zanechte komentář, podělte se o své zkušenosti a udržujme OCR komunitu v chodu. Šťastné kódování! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

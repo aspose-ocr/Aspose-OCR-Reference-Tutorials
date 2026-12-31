@@ -64,10 +64,6 @@ title: Comment améliorer la précision de l'OCR en Java – guide de redresseme
 url: /fr/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer la précision de l'OCR en Java – redresser l'image et guide de prétraitement
 
 Si vous devez **améliorer la précision de l'OCR Java** dans des projets qui traitent des factures numérisées, des formulaires manuscrits ou des journaux archivés, la première chose à corriger est l'inclinaison de l'image. Un scan incliné perturbe les algorithmes de segmentation de lignes, entraînant des caractères manquants et des corrections manuelles coûteuses. Dans ce tutoriel, vous apprendrez à redresser, nettoyer et binariser les images en utilisant Aspose OCR pour Java, puis à extraire un texte fiable des formulaires en quelques lignes de code.
@@ -198,10 +194,7 @@ Si vous souhaitez voir l'image nettoyée avant l'OCR, vous pouvez l'exporter :
                  .save("cleaned_form.png");
 ```
 
-![exemple de redressement d'image](https://example.com/cleaned_form.png "Résultat du redressement d'image avec Aspose OCR")
 [exemple de redressement d'image](https://example.com/cleaned_form.png "Résultat du redressement d'image avec Aspose OCR")
-
-Le **texte alt** comprend le mot‑clé principal, satisfaisant l'exigence SEO et aidant les lecteurs d'écran.
 
 ## Récapitulatif – ce que nous avons couvert
 - **Comment redresser une image** avec `DeskewFilter`.  
@@ -252,10 +245,3 @@ R : Oui, elle prend en charge **plus de 50 langues**, dont l'arabe, le chinois
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

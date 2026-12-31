@@ -25,10 +25,6 @@ title: Comment corriger l’inclinaison d’une image pour l’OCR – Guide C# 
 url: /fr/net/ocr-optimization/how-to-deskew-image-for-ocr-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment redresser une image – Tutoriel complet OCR en C#
 
 Vous vous êtes déjà demandé **comment redresser une image** afin que votre moteur OCR lise réellement le texte ? Vous n'êtes pas le seul. Dans de nombreux projets réels—reçus scannés, contrats photographiés ou reçus flous pris avec un téléphone—l’image n’est pas parfaitement verticale. Une page inclinée perturbe le reconnaisseur de caractères, et le résultat est un méli‑mélange incompréhensible.
@@ -252,8 +248,3 @@ Chacune de ces étapes peut être insérée dans la même chaîne `FilterBuilder
 ## Conclusion
 
 Nous avons couvert tout ce qu’il faut savoir sur **comment redresser une image** pour l’OCR, pourquoi ajuster le contraste est une méthode économique mais puissante pour **améliorer la précision de l’OCR**, et comment **reconnaître du texte à partir d’une image** en utilisant un pipeline propre et réutilisable.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

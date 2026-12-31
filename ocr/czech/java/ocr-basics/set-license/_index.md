@@ -55,10 +55,6 @@ url: /cs/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit licenci OCR a ověřit ji v Javě
 
 ## Úvod
@@ -205,7 +201,7 @@ A: Ano, pokud je licenční soubor zkopírován do image kontejneru nebo připoj
 
 ---
 
-**Last Updated:** 2026-09-08  
+**Poslední aktualizace:** 2026-09-08  
 **Testováno s:** Aspose.OCR 24.11 for Java  
 **Autor:** Aspose
 
@@ -214,10 +210,3 @@ A: Ano, pokud je licenční soubor zkopírován do image kontejneru nebo připoj
 - [Extrahovat text z obrázků – Základy OCR s Aspose.OCR pro Java](/ocr/java/ocr-basics/)
 - [Rozpoznat textový obrázek s kompletním tutoriálem Aspose OCR pro Java](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR rozpoznávání PDF dokumentů v Aspose.OCR pro Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

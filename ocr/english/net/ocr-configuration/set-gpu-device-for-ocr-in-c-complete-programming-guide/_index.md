@@ -23,10 +23,6 @@ title: Set GPU Device for OCR in C# – Complete Programming Guide
 url: /net/ocr-configuration/set-gpu-device-for-ocr-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set GPU Device for OCR in C# – Complete Programming Guide
 
 Need to **set GPU device** for faster OCR processing? In this guide we’ll walk you through exactly how to set GPU device using Aspose OCR, then extract text from image of a receipt in just a few lines of code.  
@@ -234,8 +230,3 @@ Ready for the next step? Try experimenting with:
 Feel free to drop a comment if you hit any snags, and happy coding!
 
 ![Diagram showing how to set GPU device for OCR processing](set-gpu-device.png "set GPU device")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

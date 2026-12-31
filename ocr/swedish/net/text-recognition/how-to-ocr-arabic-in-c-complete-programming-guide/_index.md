@@ -24,10 +24,6 @@ title: Hur man OCR:ar arabiska i C# – Komplett programmeringsguide
 url: /sv/net/text-recognition/how-to-ocr-arabic-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man OCR:ar arabiska i C# – Komplett programmeringsguide
 
 Har du någonsin undrat **hur man OCR:ar arabiska** från ett skannat dokument utan att spendera timmar på att justera inställningar? Du är inte ensam – utvecklare stöter ständigt på problem när arabiska tecken blir förvrängda eller helt försvinner. Den goda nyheten? Med Aspose OCR kan du förvandla en arabisk bild till ren, sökbar text på några få rader.
@@ -210,8 +206,3 @@ Redo för nästa utmaning? Prova:
 - Integrera arbetsflödet i ett ASP.NET Core‑API så att klienter kan ladda upp bilder och få tillbaka JSON‑kodad text.
 
 Ge dessa ett försök, så blir du snabbt go‑to‑personen för arabisk OCR i ditt team. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

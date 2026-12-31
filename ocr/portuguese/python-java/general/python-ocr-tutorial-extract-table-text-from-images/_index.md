@@ -24,10 +24,6 @@ title: 'Tutorial de OCR em Python: Extrair Texto de Tabelas de Imagens'
 url: /pt/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de OCR em Python: Extrair Texto de Tabelas de Imagens
 
 Já precisou de um **python ocr tutorial** que realmente mostre como extrair uma tabela de um formulário escaneado? Você não está sozinho. A maioria dos tutoriais para na extração genérica de texto, deixando você adivinhando como isolar aquela grade organizada de dados que lhe interessa.  
@@ -56,7 +52,7 @@ Se você tem isso, vamos mergulhar — sem enrolação, apenas código acionáve
 Primeiro de tudo: você precisa da biblioteca Aspose OCR. O pacote está no PyPI, então um único comando `pip` resolve.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Agora importe o módulo e quaisquer auxiliares que você precisar.
@@ -155,7 +151,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -230,8 +226,3 @@ Agora que você dominou **como extrair tabelas** com Aspose OCR, pode explorar:
 Cada uma dessas extensões se baseia nos conceitos centrais abordados neste **python ocr tutorial**, então você está bem posicionado para escalar.
 
 *Feliz codificação! Se encontrar algum problema, deixe um comentário abaixo—terei prazer em ajudá‑lo a ajustar a extração.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

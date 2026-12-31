@@ -46,10 +46,6 @@ title: Kép előfeldolgozása OCR-hez – Teljes Aspose C# útmutató
 url: /hu/net/ocr-optimization/preprocess-image-for-ocr-complete-aspose-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép előfeldolgozása OCR-hez – Teljes Aspose C# útmutató
 
 Gondolkodtál már azon, hogyan **preprocess image for OCR**, hogy a szöveg minden alkalommal tisztán jelenjen meg? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek zajos beolvasott képekkel, alacsony kontrasztú JPEG-ekkel és kiszámíthatatlan megvilágítással. A jó hír? Néhány okos trükkel **improve OCR accuracy** drámaian növelhető, és az Aspose ezt könnyedén megoldja.
@@ -224,8 +220,3 @@ Nyugodtan kísérletezz a szűrőértékekkel, próbálj ki különböző képfo
 - [Kép előfeldolgozása OCR-hez Aspose.OCR szűrőkkel .NET-hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Szöveg kinyerése képből – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

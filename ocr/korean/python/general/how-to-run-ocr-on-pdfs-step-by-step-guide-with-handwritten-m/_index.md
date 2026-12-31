@@ -22,10 +22,6 @@ title: PDF에서 OCR 실행 방법 – 손글씨 모드 단계별 가이드
 url: /ko/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritten-m/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에서 OCR 실행 방법 – 전체 튜토리얼
 
 여러 언어가 섞이고 손글씨가 지저분한 PDF에서 **OCR을 어떻게 실행하는지** 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 청구서 디지털화나 역사적 서신 보관—에서는 단순 텍스트 추출만으로는 충분하지 않습니다. 이 가이드에서는 PDF에서 OCR을 실행하고, PDF OCR을 로드하고, 손글씨 OCR 모드로 전환한 뒤, **Hugging Face OCR 모델**을 사용해 맞춤법 및 문법을 교정하는 방법을 정확히 보여줍니다.
@@ -49,8 +45,6 @@ url: /ko/python/general/how-to-run-ocr-on-pdfs-step-by-step-guide-with-handwritt
 - 메모리 누수를 방지하기 위해 AI 리소스 정리  
 
 일반 OCR 엔진을 사용해 손글씨 메모에서 엉터리 텍스트가 나왔던 경험이 있다면, “handwritten OCR mode” 플래그가 바로 당신이 놓치고 있던 게임 체인저입니다. 또한 Hugging Face 모델 덕분에 Python 환경을 떠나지 않고도 전문가 수준의 교정을 받을 수 있습니다.
-
-![OCR 실행 흐름도](https://example.com/ocr-workflow.png "OCR 실행 흐름도")
 
 *이미지 대체 텍스트: OCR 실행 흐름도*
 
@@ -208,8 +202,3 @@ spell_corrector.free_resources()
 - 모델 크기를 더욱 줄이기 위한 Hugging Face 양자화 기법을 깊이 파고들어 보세요.
 
 즐거운 OCR 해킹 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

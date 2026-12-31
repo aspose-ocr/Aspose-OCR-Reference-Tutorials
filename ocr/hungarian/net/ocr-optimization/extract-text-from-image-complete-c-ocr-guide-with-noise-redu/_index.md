@@ -23,10 +23,6 @@ title: Képből szöveg kinyerése – Teljes C# OCR útmutató zajcsökkentéss
 url: /hu/net/ocr-optimization/extract-text-from-image-complete-c-ocr-guide-with-noise-redu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép szövegének kinyerése – Teljes C# OCR útmutató
 
 Valaha szükséged volt **kép szövegének kinyerésére**, de az eredmények tele voltak hibákkal? Lehet, hogy a kép kissé remegő volt, a háttér zajos, vagy a szöveg enyhén ferde. Tapasztalatom szerint ezek a kis hibák a legnagyobb felelősei a gyenge OCR eredményeknek. A jó hír? Néhány előfeldolgozási lépéssel – például zajcsökkentés és kiegyenesítés alkalmazásával – drámaian **javíthatod az OCR pontosságát**, anélkül, hogy egyetlen sor felismerő kódot is módosítanál.
@@ -249,8 +245,3 @@ Készen állsz a következő lépésre? Próbálj ki más nyelvet, kísérletezz
 Van kérdésed, vagy találtál egy szokatlan széljegyet? Írj kommentet alább; szívesen segítek finomhangolni a munkafolyamatot. Boldog kódolást, és legyen az OCR‑ed mindig kristálytiszta!
 
 ![Diagram showing the OCR preprocessing pipeline – extract text from image after noise reduction, adaptive threshold, and deskew](extract-text-from-image-ocr-pipeline.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: recognize text from image in C# – Convert Image to Text
 url: /net/text-recognition/recognize-text-from-image-in-c-convert-image-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text from image in C# – Convert Image to Text
 
 Ever needed to **recognize text from image** but weren’t sure which library would let you do it without a hefty license fee? You’re not alone. In this tutorial we’ll walk through using Aspose OCR’s free Community mode to **convert image to text**, extract text from jpg files, and even **set OCR language** for multilingual scenarios.
@@ -62,8 +58,6 @@ We’ll cover everything from installing the NuGet package to handling edge‑ca
 - Internet access to pull the `Aspose.OCR` NuGet package  
 
 That’s it—no extra DLLs, no external services, just pure C#.
-
-![recognize text from image example](https://example.com/ocr-screenshot.png "recognize text from image example")
 
 *(The screenshot shows the console output after recognizing a sample JPG.)*
 
@@ -230,17 +224,10 @@ Next, you might explore **extract text from jpg** at scale by integrating this c
 
 Happy coding, and may your images always be legible!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

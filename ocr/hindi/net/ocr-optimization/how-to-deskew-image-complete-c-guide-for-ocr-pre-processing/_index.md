@@ -23,10 +23,6 @@ title: छवि को डेस्क्यू कैसे करें – O
 url: /hi/net/ocr-optimization/how-to-deskew-image-complete-c-guide-for-ocr-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इमेज को डेस्क्यू कैसे करें – OCR प्री‑प्रोसेसिंग के लिए पूर्ण C# गाइड
 
 क्या आपने कभी **इमेज को डेस्क्यू कैसे करें** उन फ़ाइलों के बारे में सोचा है जो स्कैनर से अजीब कोण पर निकली थीं? आप अकेले नहीं हैं; कई डेवलपर्स को यह समस्या आती है जब वे फ़ोटो को OCR इंजन में फ़ीड करने की कोशिश करते हैं। अच्छी खबर यह है कि कुछ ही पंक्तियों के C# और Aspose OCR के साथ आप इमेज को सीधा, शोर‑मुक्त और कंट्रास्ट बढ़ा सकते हैं—फ़ोटोशॉप की ज़रूरत नहीं।
@@ -215,8 +211,3 @@ Hello World!
 कोई सवाल या ऐसी जटिल इमेज है जो अभी भी सहयोग नहीं कर रही? नीचे कमेंट डालें, और हम साथ में ट्रबलशूट करेंगे। Happy coding!
 
 ![इमेज को डेस्क्यू करने का उदाहरण](/images/deskew-example.png "Aspose OCR का उपयोग करके इमेज को डेस्क्यू करने का चित्रण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

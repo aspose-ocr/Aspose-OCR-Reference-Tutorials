@@ -23,10 +23,6 @@ title: Kötegelt képes OCR Java-ban – Szöveg gyors kinyerése PNG-fájlokbó
 url: /hu/java/ocr-operations/batch-image-ocr-in-java-extract-text-from-png-files-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömeges képes OCR Java-ban – Gyors szövegkinyerés PNG fájlokból
 
 Valaha is szükséged volt **tömeges képes OCR** futtatására egy PNG beolvasott fájlok mappájában, de aggódtál a sebesség miatt? Nem vagy egyedül. Sok valós projektben – számlák digitalizálása, beolvasott könyvek archiválása vagy nyugták feldolgozása – a fejlesztőknek gyorsan és megbízhatóan kell **szöveget kinyerni PNG** képekből.
@@ -227,8 +223,3 @@ Készen állsz a következő lépésre? Próbáld ki a nyelvet franciára cseré
 Boldog kódolást, és legyen a szövegkinyerésed gyors és pontos! 
 
 ![Diagram, amely párhuzamos OCR munkavállalókat mutat több PNG fájl kezelésére](/images/batch-ocr-diagram.png){: .center alt="Tömeges képes OCR feldolgozási diagram"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

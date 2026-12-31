@@ -71,10 +71,6 @@ url: /ar/net/skew-angle-calculation/calculate-skew-angle-from-uri/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحسين دقة OCR – حساب زاوية الانحراف من URI
 
 ## مقدمة
@@ -203,14 +199,8 @@ Console.WriteLine("CalculateSkewAngleFromUri executed successfully");
 **تم الاختبار مع:** Aspose.OCR for .NET 24.11  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [حساب زاوية الانحراف لمعالجة صورة OCR](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR for .NET](/ocr/net/ocr-optimization/)
 - [تحسين دقة OCR مع التدقيق الإملائي في الصور](/ocr/net/ocr-optimization/result-correction-with-spell-checking/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

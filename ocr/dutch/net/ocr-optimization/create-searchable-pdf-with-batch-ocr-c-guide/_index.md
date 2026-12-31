@@ -25,10 +25,6 @@ title: Maak doorzoekbare PDF met batch-OCR – C#-gids
 url: /nl/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoekbare PDF maken met batch OCR – C# gids
 
 Heb je ooit **zoekbare pdf**‑bestanden moeten maken van een berg gescande afbeeldingen, maar liep je al bij de eerste stap vast? Je bent niet de enige—de meeste ontwikkelaars stuiten op dezelfde muur bij rommelige scans, scheve pagina’s of gewoon een bulk‑conversie.  
@@ -226,8 +222,3 @@ Je hebt nu een **complete, productie‑klare** oplossing om **zoekbare pdf**‑b
 Volgende stappen? Probeer een aangepast naamgevingsschema toe te voegen, koppel een logging‑framework om OCR‑vertrouwensscores vast te leggen, of experimenteer met andere `ImageFilters` zoals `Sharpen()` voor vage tekst. De Aspose OCR‑API is flexibel genoeg om met je behoeften mee te groeien.
 
 Happy coding, en moge je PDF’s altijd doorzoekbaar zijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

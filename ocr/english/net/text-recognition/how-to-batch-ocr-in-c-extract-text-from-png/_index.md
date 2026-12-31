@@ -22,10 +22,6 @@ title: How to batch OCR in C# – Extract text from PNG
 url: /net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to batch OCR in C# – Extract text from PNG
 
 Ever wondered **how to batch OCR** a stack of screenshots without writing a separate program for each file? You're not alone. In many projects we end up with dozens of PNGs that need their text harvested, and doing it one‑by‑one is a pain.  
@@ -88,8 +84,6 @@ var imagePaths = new List<string>
 ```
 
 Replace `YOUR_DIRECTORY` with the actual folder path. If you have a dynamic set, you could also use `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` and feed the result into the list. The key point is that **extract text from PNG** is just a matter of feeding the right filenames to the queue.
-
-![How to batch OCR workflow](https://example.com/placeholder.png "Diagram illustrating how to batch OCR a collection of PNG files")
 
 *Image alt text: how to batch OCR workflow diagram*
 
@@ -221,8 +215,3 @@ You now have a complete **how to batch OCR** solution in C# that can **extract t
 Feel free to tweak the parallelism, swap in your own image sources, or plug the results into a search index. The sky’s the limit when you master **how to batch OCR** in C#.
 
 Happy coding, and may your OCR runs be fast and error‑free!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: c# OCR öğretici – Görüntülerden Metin Çıkar ve JSON'a Aktar
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-images-and-export-to-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR öğretici – Görüntülerden Metin Çıkar ve JSON Olarak Dışa Aktar
 
 Hiç taranmış bir faturadan özel ayrıştırıcılar yazarak saatler harcamadan metin çıkarmanın nasıl yapılacağını merak ettiniz mi? Yalnız değilsiniz. Bu **c# OCR tutorial** içinde bir görüntüyü OCR için nasıl yükleyeceğinizi, tanıma motorunu çalıştıracağınızı ve ardından **write JSON to file** yaparak verileri sonraki sistemlere nasıl besleyeceğinizi tam olarak göstereceğiz.
@@ -212,8 +208,3 @@ Bu uzantıların her biri, OCR için görüntü yükleme, metin çıkarma, JSON�
 Bu **c# OCR tutorial**’da **load image for OCR**, **how to extract text** adımlarını, sonucu **OCR image to JSON** yüküne dönüştürmeyi ve sonunda **write JSON to file** işlemini ayrıntılı olarak ele aldık. Tam kod örneği herhangi bir .NET projesine eklenmeye hazır ve açıklamalar, çözümü gerçek dünya senaryolarına uyarlamanız için gereken bağlamı sağlıyor.
 
 Kendi makbuz veya fatura setinizle deneyin—görüntü ön‑işlemeyi ayarlayın, farklı dillerle denemeler yapın ve JSON çıktısının büyümesini izleyin. Bir sorunla karşılaşırsanız, sorunlar tablosuna göz atın ya da aşağıya yorum bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

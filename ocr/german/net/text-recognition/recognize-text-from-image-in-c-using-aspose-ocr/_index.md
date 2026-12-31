@@ -24,10 +24,6 @@ title: Text aus Bild in C# mit Aspose OCR erkennen
 url: /de/net/text-recognition/recognize-text-from-image-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild in C# mit Aspose OCR erkennen
 
 Haben Sie jemals **Text aus Bild erkennen** müssen, waren sich aber nicht sicher, welche Bibliothek eine benutzerdefinierte Schriftart verarbeiten kann? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn ein PNG eine proprietäre Schriftart enthält, die Standard‑OCR‑Engines übersehen.  
@@ -211,8 +207,6 @@ Sie sollten den erkannten Text in der Konsole sehen, was bestätigt, dass **Text
 
 ## Bonus: Visuelle Hilfe
 
-![Diagramm, das den Ablauf von PNG → benutzerdefiniertes ONNX‑Modell → Aspose OCR‑Engine → Konsolenausgabe zeigt](https://example.com/ocr-flow.png "Diagramm zum Erkennen von Text aus Bild")
-
 *Alt‑Text:* *Diagramm zum Erkennen von Text aus Bild, das zeigt, wie ein PNG durch ein benutzerdefiniertes ONNX‑Modell mit Aspose OCR verarbeitet wird.*
 
 ## Fazit
@@ -222,8 +216,3 @@ Sie haben nun ein solides, produktionsreifes Rezept, um **Text aus Bild** in C# 
 Was kommt als Nächstes? Versuchen Sie, das ONNX‑Modell gegen ein anderes Sprachmodell auszutauschen, experimentieren Sie mit mehrseitigen TIFFs oder integrieren Sie den OCR‑Aufruf in eine Web‑API, damit Sie Uploads on‑the‑fly verarbeiten können. Das gleiche Muster – Engine erstellen, `CustomModelPath` setzen, `RecognizeImage` aufrufen – gilt für all diese Szenarien.
 
 Haben Sie Fragen zur Modellkonvertierung, Leistungsoptimierung oder Lizenzierung? Hinterlassen Sie unten einen Kommentar und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

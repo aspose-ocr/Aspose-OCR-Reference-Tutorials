@@ -56,10 +56,6 @@ title: Rozpoznat text z PNG – Kompletní průvodce s Aspose OCR a AI
 url: /cs/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat text z png – Full‑Featured Aspose OCR & AI Tutorial
 
 Už jste někdy potřebovali **rozpoznat text z png** souborů, ale ztráceli jste se v podrobnostech nastavení? Nejste v tom sami. Ať už digitalizujete účtenky, skenujete formuláře nebo převádíte snímky obrazovky na prohledávatelný text, zvládnutí dávkového OCR obrázků v Pythonu vám může ušetřit hodiny.  
@@ -97,7 +93,7 @@ Pokud už máte vše připravené, skvělé — můžete začít. Pokud ne, n�
 Nejprve stáhněte knihovny z PyPI. Níže uvedený příkaz stáhne jak OCR engine, tak AI pomocníka najednou.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Tip:* Použijte virtuální prostředí (`python -m venv .venv`), aby balíčky zůstaly izolovány od vašeho globálního Python instalace.
@@ -310,8 +306,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak dávkově OCR obrázky s List v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahovat text z obrázků pomocí OCR operace ve složkách](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Jak OCR text z obrázku s jazykem pomocí Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

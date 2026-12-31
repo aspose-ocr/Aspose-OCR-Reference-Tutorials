@@ -20,10 +20,6 @@ title: 如何在 Python 中對 ROI 進行 OCR – 如何設定前置處理
 url: /zh-hant/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocessing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中 OCR ROI – 如何設定前處理
 
 有沒有想過 **如何在嘈雜的發票圖像中 OCR ROI**，卻不必把整頁載入記憶體？你並不是唯一有此疑問的人。在許多實務專案中，我們只需要少數欄位——客戶名稱、地址、總金額——因此掃描整份文件實在是大材小用。
@@ -37,7 +33,7 @@ url: /zh-hant/python-java/general/how-to-ocr-roi-in-python-how-to-set-preprocess
 ## 需求條件
 
 - **Python 3.8+**（程式碼在任何近期版本皆可執行）  
-- **Aspose OCR for Python via .NET** – 以 `pip install aspose-ocr` 安裝  
+- **Aspose OCR for Python via .NET** – 以 `pip install aspose-ocr-python-java` 安裝  
 - 一張範例圖（例如 `invoice.png`），放在可參照的資料夾內  
 - 具備基本的 Python 函式與物件導向語法概念  
 
@@ -208,8 +204,3 @@ print(json.dumps(extract_invoice_fields("invoice.png"), indent=2))
 準備好下一步了嗎？試著為不同文件類型調整 ROI 座標，或探索額外的前處理旗標，如 `sharpen` 或 `noise_reduction`。Aspose OCR 的彈性讓你可以針對幾乎任何圖像品質自行調整管線。
 
 若遇到問題，請檢查主控台輸出是否有空的區域，並重新檢視前處理設定。祝程式開發順利，OCR 準確率節節高升！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: تعلم كيفية تنزيل نموذج HuggingFace باستخدام Python واستخراج النص من الصورة
   باستخدام Python مع تحسين دقة OCR باستخدام Python عبر Aspose OCR Cloud.
-draft: false
+draft: true
 keywords:
 - download huggingface model python
 - extract text from image python
@@ -22,10 +22,6 @@ tags:
 title: تحميل نموذج HuggingFace بايثون – دليل خطوة بخطوة لتعزيز OCR
 url: /ar/python/general/download-huggingface-model-python-step-by-step-ocr-boost-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تحميل نموذج HuggingFace بايثون – دليل تحسين OCR الكامل
 
@@ -182,8 +178,3 @@ for filename in os.listdir(image_folder):
 ما الخطوة التالية؟ جرّب استبدال نموذج HuggingFace بنموذج آخر، جرب حزم لغات مختلفة، أو أدخل النص المنقح في خط أنابيب NLP لاحق (مثل استخراج الكيانات لعناصر الفاتورة). السماء هي الحد، والأساس الذي بنيته الآن صلب.
 
 هل لديك أسئلة أو صورة معقدة لا يزال OCR يخطئ فيها؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

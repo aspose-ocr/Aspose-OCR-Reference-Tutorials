@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cách tạo OCR nhanh chóng và đáng tin cậy. Học cách trích xuất văn bản
   từ hình ảnh, tải hình ảnh cho OCR và chạy OCR trên file PNG với từ điển tùy chỉnh.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -22,10 +22,6 @@ tags:
 title: Cách tạo OCR trong Python – Trích xuất văn bản từ hình ảnh
 url: /vi/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Tạo OCR trong Python – Hướng Dẫn Từng Bước
 
@@ -236,8 +232,3 @@ Hãy chạy thử script, tùy chỉnh từ điển cho phù hợp với thuật
 Nếu gặp khó khăn, để lại bình luận bên dưới—chúng tôi sẵn sàng hỗ trợ. Đừng quên chia sẻ câu chuyện thành công của bạn; cộng đồng học hỏi tốt nhất từ những ví dụ thực tế.  
 
 **Sẵn sàng tự động hoá công việc giấy tờ?** Lấy code, tùy biến, và bắt đầu biến pixel thành văn bản có thể tìm kiếm ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

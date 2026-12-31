@@ -59,10 +59,6 @@ title: Az Aspose OCR verzió beszerzése C#-ban – Teljes útmutató
 url: /hu/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR verzió lekérése C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **kaphatod meg az Aspose OCR verzióját** a .NET projektedből? Lehet, hogy egy verzióeltérés hibaelhárításán dolgozol, vagy egyszerűen csak szeretnéd naplózni a pontos könyvtár‑buildet, amely a termelésben fut. Bármelyik ok is legyen, a megfelelő helyen vagy.
@@ -281,8 +277,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan kapjunk OCR eredményeket az Aspose.OCR .NET-hez](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Képszöveg kinyerése C#‑ban nyelvválasztással az Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan batch‑eljünk OCR képeket listával az Aspose.OCR .NET-ben](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

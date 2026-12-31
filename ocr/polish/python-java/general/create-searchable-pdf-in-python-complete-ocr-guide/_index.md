@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Utwórz przeszukiwalny PDF w Pythonie przy użyciu OCR – dowiedz się, jak
   konwertować obraz na PDF, rozpoznawać tekst w PDF i automatyzować swój przepływ
   pracy.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -55,10 +55,6 @@ tags:
 title: Tworzenie przeszukiwalnego PDF w Pythonie – Kompletny przewodnik po OCR
 url: /pl/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Utwórz przeszukiwalny PDF w Pythonie – Kompletny przewodnik OCR
 
@@ -298,8 +294,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

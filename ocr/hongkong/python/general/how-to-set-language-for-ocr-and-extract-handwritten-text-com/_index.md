@@ -20,10 +20,6 @@ title: 如何設定 OCR 語言並擷取手寫文字 – 完整指南
 url: /zh-hant/python/general/how-to-set-language-for-ocr-and-extract-handwritten-text-com/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 OCR 語言並擷取手寫文字 – 完整指南
 
 有沒有想過 **如何設定語言** 在你的 OCR 引擎上，讓它真的能理解你需要的字元？也許你有一張雜貨清單、會議筆記或是看起來模糊的圖表照片，卻無法擷取文字。好消息是？你不需要電腦視覺博士——只要幾行 Python 以及正確的旗標設定。
@@ -216,8 +212,3 @@ python handwritten_ocr.py YOUR_DIRECTORY/note_handwritten.png
 接下來，試著使用不同的語言套件、批次處理整個資料夾的圖像，或將此邏輯整合至回傳 JSON 結果的 Web 服務中。基本原則不變，而 `ocr` 函式庫的彈性讓你能因應幾乎所有使用情境。
 
 對於邊緣案例、效能或將腳本擴展至其他語言有任何問題嗎？在 GitHub 留言或私訊我吧——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

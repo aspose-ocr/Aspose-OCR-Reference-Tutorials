@@ -25,10 +25,6 @@ title: Aspose OCR के साथ खोज योग्य PDF बनाएं
 url: /hi/net/text-recognition/create-searchable-pdf-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Searchable PDF बनाएं – पूर्ण Aspose OCR ट्यूटोरियल
 
 क्या आपको कभी स्कैन किए गए TIFF से **searchable PDF बनाना** पड़ा, लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं। कई ऑफिस वर्कफ़्लो में **image से टेक्स्ट पहचानना** और PDF में फ़ॉन्ट एम्बेड करना एक महत्वपूर्ण फीचर है, ख़ासकर जब आपको आर्काइविंग के लिए PDF/A‑2b कंप्लायंस पूरा करना हो।
@@ -201,8 +197,6 @@ class Program
 
 ---
 
-![Diagram showing the flow from scanned image → OCR engine → PDF/A‑2b with embedded fonts](https://example.com/flow-diagram.png "create searchable pdf workflow")
-
 *Image alt text: create searchable pdf workflow diagram illustrating OCR, font embedding, and PDF/A‑2b output.*
 
 ---
@@ -216,8 +210,3 @@ class Program
 - आवश्यकता पड़ने पर फ़ॉन्ट एम्बेडिंग और कंप्लायंस की जाँच करें।
 
 यही पूरी कहानी है। अब आपके पास एक भरोसेमंद, प्रोडक्शन‑रेडी तरीका है **convert scanned image to pdf** का, जिससे टेक्स्ट searchable रहता है और डॉक्यूमेंट भविष्य‑प्रूफ़ बनता है। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

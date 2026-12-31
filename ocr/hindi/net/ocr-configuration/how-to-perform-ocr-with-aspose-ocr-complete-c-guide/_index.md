@@ -51,10 +51,6 @@ title: Aspose.OCR के साथ OCR कैसे करें – पूर�
 url: /hi/net/ocr-configuration/how-to-perform-ocr-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR के साथ OCR कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **how to perform OCR** को स्कैन किए गए इनवॉइस पर बहुत सारे बायलरप्लेट कोड लिखे बिना करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें इमेज से टेक्स्ट निकालना पड़ता है, विशेष रूप से जब डाउनस्ट्रीम फॉर्मेट को आसान उपयोग के लिए JSON होना चाहिए।
@@ -236,8 +232,3 @@ JSON फ़ाइल खोलें और आप निकाले गए ट
 - [Aspose OCR को इमेज रिकग्निशन में JSON परिणाम के लिए कैसे उपयोग करें](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR का उपयोग करके भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Aspose.OCR for .NET का उपयोग करके इमेज से टेक्स्ट कैसे निकालें](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

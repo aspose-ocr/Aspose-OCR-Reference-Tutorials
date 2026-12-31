@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Hogyan végezzünk kötegelt OCR-t képeken az Aspose OCR és az AI helyesírás-ellenőrzés
   segítségével. Tanulja meg, hogyan nyerjen ki szöveget a képekből, alkalmazzon helyesírás-ellenőrzést,
   használjon ingyenes AI erőforrásokat, és javítsa az OCR hibákat.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -26,10 +26,6 @@ title: Hogyan végezzünk kötegelt OCR-t az Aspose OCR segítségével – Telj
   útmutató
 url: /hu/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan végezzünk kötegelt OCR-t az Aspose OCR-rel – Teljes Python útmutató
 
@@ -196,8 +192,3 @@ Innen tovább:
 A OCR kötegelt feldolgozása nem kell, hogy munka legyen. Az Aspose OCR és egy könnyű AI modell kombinálásával egy **egyetlen megoldást** kapsz, amely **szöveget nyer ki képekből**, **alkalmazza a helyesírás-ellenőrzést**, **javítja az OCR hibákat**, és **tisztán felszabadítja az AI erőforrásokat**. Próbáld ki a szkriptet egy tesztmappán, állítsd be a GPU rétegszámot a hardveredhez, és percek alatt egy produkcióra kész folyamatod lesz.
 
 Van kérdésed a modell finomhangolásával, PDF-ek kezelésével vagy a webszolgáltatásba való integrálással kapcsolatban? Hagyj egy megjegyzést alább vagy írj nekem a GitHub‑on. Boldog kódolást, és legyen az OCR-ed mindig pontos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

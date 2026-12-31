@@ -23,10 +23,6 @@ title: Aspose OCR'ı C#'da Nasıl Kullanılır – Görsellerden Korece Metin Ta
 url: /tr/net/text-recognition/how-to-use-aspose-ocr-in-c-recognize-korean-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR'i C#'ta Nasıl Kullanılır – Görüntülerden Korece Metin Tanıma
 
 Hiç **Aspose'u** bir fotoğraftan Korece karakterleri çıkarmak için nasıl kullanacağınızı merak ettiniz mi? Belki bir sokak işaretinin ekran görüntüsü, taranmış bir fiş ya da bir memeyi aranabilir metne dönüştürmeniz gerekiyor. İyi haber şu ki Aspose OCR bu işi çocuk oyuncağı haline getiriyor ve düşük seviyeli görüntü işleme püf noktalarıyla uğraşmanıza gerek kalmıyor.
@@ -203,8 +199,3 @@ Aspose OCR, `Language = Language.Auto` ayarlandığında dili otomatik algılaya
 Şimdi bu kod parçacığını toplu işleme, belge arşivleme ya da gerçek‑zaman çeviri uygulamaları gibi daha büyük iş akışlarına entegre edebilirsiniz. Daha ileri gitmek ister misiniz? Aspose’un `Image.Preprocess()` metodlarını deneyin, farklı dillerle oynayın ya da çıktıyı Azure Cognitive Services ile çeviri için birleştirin.
 
 **Korece metin tanıma** ya da diğer Aspose özellikleri hakkında daha fazla sorunuz mu var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

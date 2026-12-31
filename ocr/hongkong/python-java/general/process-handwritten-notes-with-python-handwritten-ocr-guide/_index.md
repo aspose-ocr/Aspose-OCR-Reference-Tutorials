@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: 使用 Aspose OCR 在 Python 中處理手寫筆記——快速學習如何從 jpg 圖像提取文字。
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -21,10 +21,6 @@ title: 使用 Python 處理手寫筆記 – 手寫 OCR 指南
 url: /zh-hant/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 處理手寫筆記 – 手寫 OCR 指南
 
 如果你需要在 Python 中 **處理手寫筆記**，本指南會一步步教你如何操作。無論筆記是掃描收據、教室白板的相片，或是快速自拍的待辦清單，你都能學會 **如何從這些圖像中擷取文字**，輕鬆無壓。
@@ -39,8 +35,6 @@ url: /zh-hant/python-java/general/process-handwritten-notes-with-python-handwrit
 - 如何將腳本擴充至 PDF、多張圖像或自訂語言套件的指引。
 
 *先決條件*：已安裝 Python 3.8+、有效的 Aspose OCR 授權（或免費試用），以及專案資料夾中名為 `handwritten_notes.jpg` 的圖像檔案。
-
-![手寫筆記範例](https://example.com/handwritten-notes.png "手寫筆記")
 
 *替代文字：手寫筆記 – 顯示已準備好進行 OCR 的手寫文字範例圖像。*
 
@@ -199,8 +193,3 @@ Aspose OCR 會自動偵測格式，只需在 `image_path` 中更改檔案副檔�
 接下來，你可以嘗試不同的圖像前處理技巧、提升信心門檻，或將解決方案擴展至批次處理數百張筆記。沒有任何限制，剛學會的程式碼就是你的起飛平台。
 
 *祝程式開發順利，願你的手寫筆記最終變成可搜尋的文字！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

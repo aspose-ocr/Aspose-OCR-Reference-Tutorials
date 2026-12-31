@@ -22,10 +22,6 @@ title: Εκτελέστε OCR σε εικόνα με Python – Πλήρης Ο�
 url: /el/python/general/perform-ocr-on-image-with-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση OCR σε εικόνα με Python – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **εκτελέσετε OCR σε εικόνα** αρχεία αλλά κολλήσατε στο στάδιο λήψης μοντέλου ή εκκαθάρισης μνήμης GPU; Δεν είστε οι μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν προσπαθούν για πρώτη φορά να συνδυάσουν την οπτική αναγνώριση χαρακτήρων με μεγάλα μοντέλα γλώσσας.  
@@ -39,7 +35,7 @@ url: /el/python/general/perform-ocr-on-image-with-python-complete-guide/
 ## Τι Θα Χρειαστείτε
 
 - Python 3.9 ή νεότερη (το παράδειγμα δοκιμάστηκε σε 3.11)  
-- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr`)  
+- Πακέτο `aspose-ocr` (εγκατάσταση μέσω `pip install aspose-ocr-python-net`)  
 - Σύνδεση στο διαδίκτυο για το βήμα **download HuggingFace model python**  
 - GPU συμβατό με CUDA αν θέλετε την επιτάχυνση (προαιρετικό αλλά συνιστάται)  
 
@@ -201,8 +197,3 @@ ocr_engine.dispose()
 Τι ακολουθεί; Δοκιμάστε να αντικαταστήσετε το μοντέλο Qwen 2.5 με μια μεγαλύτερη παραλλαγή LLaMA, πειραματιστείτε με διαφορετικούς post‑processors, ή ενσωματώστε την καθαρισμένη έξοδο σε έναν αναζητήσιμο δείκτη Elasticsearch. Οι δυνατότητες είναι ατελείωτες, και τώρα έχετε μια σταθερή βάση για να χτίσετε πάνω της.
 
 Καλό coding, και εύχομαι οι OCR αλυσίδες σας να είναι πάντα καθαρές και φιλικές προς τη μνήμη!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

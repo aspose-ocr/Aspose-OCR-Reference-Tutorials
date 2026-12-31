@@ -24,10 +24,6 @@ title: C# में OCR कैसे करें – Aspose OCR के सा�
 url: /hi/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में OCR कैसे करें – Aspose OCR के साथ इमेज से टेक्स्ट निकालें
 
 क्या आपने कभी सोचा है **OCR कैसे करें** स्कैन किए गए इनवॉइस या साइन की फोटो पर? आप अकेले नहीं हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में आपको **इमेज से टेक्स्ट निकालना** पड़ता है, चाहे वह रसीद हो, पासपोर्ट स्कैन हो, या हाथ से लिखा नोट। अच्छी खबर? Aspose.OCR के साथ आप इसे कुछ ही लाइनों के C# कोड में कर सकते हैं, और साथ ही आप **हिंदी टेक्स्ट को पहचानना** भी सीखेंगे।
@@ -200,8 +196,3 @@ recognitionSettings.Language = Language.English | Language.Hindi;
 अगला कदम, `Language.Hindi` को किसी अन्य भाषा से बदलें, या OCR आउटपुट को नेचुरल‑लैंग्वेज‑प्रोसेसिंग पाइपलाइन में फीड करें ताकि इनवॉइस को स्वचालित रूप से वर्गीकृत किया जा सके। संभावनाएँ अनंत हैं, और मूल पैटर्न वही रहता है: **इमेज से टेक्स्ट पढ़ना**, फिर अपनी एप्लिकेशन की जरूरत के अनुसार उस टेक्स्ट को उपयोग करना।
 
 एज केस, प्रदर्शन ट्यूनिंग, या लाइसेंसिंग के बारे में सवाल हैं? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

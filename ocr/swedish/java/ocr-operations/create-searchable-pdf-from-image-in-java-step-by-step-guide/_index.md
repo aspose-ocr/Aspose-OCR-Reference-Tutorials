@@ -23,10 +23,6 @@ title: Skapa sökbar PDF från bild i Java – steg‑för‑steg guide
 url: /sv/java/ocr-operations/create-searchable-pdf-from-image-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sökbar PDF från bild i Java – Steg‑för‑steg‑guide
 
 Har du någonsin behövt **skapa sökbar pdf** från en skannad bild men varit osäker på vilket API du ska välja? Du är inte ensam – många utvecklare stöter på samma hinder när de första gången försöker omvandla en bitmap till en PDF som faktiskt går att söka i. Den goda nyheten? Med Aspose OCR kan du göra det på några få rader, och resultatet ser exakt ut som originalbilden samtidigt som det är text‑sökbart.
@@ -240,11 +236,4 @@ Ta nästa steg genom att experimentera med olika bildformat, justera DPI eller l
 
 Om du fann den här guiden hjälpsam, ge den ett stjärnmärke på GitHub eller lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla tråkiga skanningar till fullt sökbara dokument!  
 
-![Skapa sökbar PDF exempelskärmbild](placeholder-image.png "skapa sökbar pdf exempel")
-
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

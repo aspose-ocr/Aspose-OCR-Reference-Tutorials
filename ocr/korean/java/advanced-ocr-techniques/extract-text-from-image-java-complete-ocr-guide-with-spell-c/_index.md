@@ -73,10 +73,6 @@ title: 'Aspose OCR Java 예제: 이미지에서 텍스트 추출'
 url: /ko/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 예제: 이미지에서 텍스트 추출
 
 이미지에서 텍스트를 추출해야 할 때 **extract text from image java**(을) 필요했지만 출력에 오타가 많았나요? 혼자가 아닙니다. 스캔한 영수증, 잡음이 섞인 스크린샷, 저해상도 PDF는 모두 지저분한 결과를 만들며, 대부분의 개발자는 텍스트를 수동으로 정리하게 됩니다.  
@@ -276,11 +272,3 @@ A: Java 8 이상 모든 런타임을 지원합니다. Java 11, Java 17 및
 
 - [Java에서 이미지 텍스트 인식 완전 Aspose OCR 맞춤법](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR 예제 이미지 로드 및 텍스트 인식 Aspose와 함께](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

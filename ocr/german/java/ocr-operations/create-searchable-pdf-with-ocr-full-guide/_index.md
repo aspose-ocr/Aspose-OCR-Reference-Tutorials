@@ -45,10 +45,6 @@ title: Erstelle durchsuchbare PDF mit OCR – Vollständiger Leitfaden
 url: /de/java/ocr-operations/create-searchable-pdf-with-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Durchsuchbare PDF mit OCR erstellen – Vollständige Anleitung
 
 Haben Sie schon einmal **durchsuchbare PDFs** aus einem Stapel gescannter Bilder erstellen müssen, waren sich aber nicht sicher, welche Einstellungen Sie ändern sollten? Sie sind nicht allein – die meisten Entwickler stoßen auf dasselbe Problem, wenn das Ergebnis ein riesiger, unlesbarer Blob wird.  
@@ -65,8 +61,6 @@ In diesem Tutorial führen wir Sie Schritt für Schritt durch ein sauberes End�
 **Voraussetzungen** – Java 8+ installiert, ein kompatibles OCR‑SDK (der Code verwendet die ABBYY FineReader Engine API, die Konzepte gelten jedoch für jede Bibliothek, die `setOutputFormat` und `setPdfCompression` anbietet). Eine IDE wie IntelliJ IDEA oder Eclipse erleichtert die Arbeit, aber ein einfacher Texteditor reicht ebenfalls.
 
 ---
-
-![Workflow zur Erstellung durchsuchbarer PDFs](image-placeholder.png "Diagramm, das den Prozess zur Erstellung durchsuchbarer PDFs von gescannten Bildern bis zum finalen PDF zeigt")
 
 ## Schritt 1: OCR‑Engine auf **Durchsuchbares PDF erstellen** einstellen
 
@@ -216,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [PDF‑Text erkennen – OCR‑Operationen mit Aspose.OCR für Java](/ocr/english/java/ocr-operations/)
 - [OCR‑Erkennung von PDF‑Dokumenten in Aspose.OCR für Java](/ocr/english/java/ocr-operations/recognize-pdf/)
 - [Bilder zu PDF konvertieren C# – Mehrseitiges OCR‑Ergebnis speichern](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

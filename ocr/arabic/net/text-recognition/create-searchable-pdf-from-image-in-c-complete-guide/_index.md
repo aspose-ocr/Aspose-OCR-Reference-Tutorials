@@ -22,10 +22,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة في C# – دل�
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **إنشاء ملف PDF قابل للبحث** من عقد ممسوح ضوئيًا لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يتعاملون لأول مرة مع سير عمل يعتمد على OCR. الخبر السار هو أنه ببضع أسطر من C# و Aspose OCR يمكنك تحويل أي صورة نقطية (TIFF، JPEG، PNG…) إلى ملف PDF قابل للبحث في ثوانٍ.  
@@ -239,8 +235,3 @@ class PdfDemo
 
 * جرّب تحويل مجلد كامل من المسحات إلى PDF قابل للبحث موحد.  
 * جرب ميزات تشفير Aspose PDF لت
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

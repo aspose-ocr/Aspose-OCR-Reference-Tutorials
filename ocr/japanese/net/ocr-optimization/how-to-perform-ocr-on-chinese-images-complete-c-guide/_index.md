@@ -20,10 +20,6 @@ title: 中国語画像でOCRを実行する方法 – 完全C#ガイド
 url: /ja/net/ocr-optimization/how-to-perform-ocr-on-chinese-images-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 中国語画像でOCRを実行する方法 – 完全なC#ガイド  
 
 Ever wondered **how to perform OCR** on a picture that contains Chinese characters? You're not the only one. In many apps—scanning receipts, digitizing textbooks, or building a multilingual search engine—getting clean text out of an image is a make‑or‑break feature.  
@@ -316,8 +312,3 @@ Run the program, open `out.txt` or `out.epub`, and you’ll see clean, searchabl
 We’ve just covered **how to perform OCR** on Chinese images from start to finish, showing you how to **extract Chinese text**, **convert the result to an ePub**, and apply a handful of
 
 私たちは、最初から最後まで中国語画像で **OCR を実行する方法** をカバーし、**中国語テキストの抽出**、**結果を ePub に変換**、そしていくつかの実用的なヒントを適用する方法を示しました。  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

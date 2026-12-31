@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Jak naprawić błędy OCR przy użyciu własnego postprocesora w Pythonie.
   Dowiedz się, jak zarejestrować, oczyścić tekst OCR, obsługiwać strukturalne wyjście
   i zwolnić zasoby modelu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Jak naprawić błędy OCR przy użyciu własnego postprocesora w Pythonie
 url: /pl/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Jak naprawić błędy OCR przy użyciu własnego post‑procesora w Pythonie
 
@@ -215,8 +211,6 @@ Wdrożenie tych wskazówek pomaga utrzymać czystą bazę kodu i zapewnia, że *
 
 Poniżej znajduje się samodzielny skrypt, który łączy wszystkie kroki. Uruchom go jako `python ocr_fix_pipeline.py`.
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -224,8 +218,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz własny post‑procesor OCR w Pythonie z Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [Wyczyść tekst OCR przy użyciu własnego post‑procesora OCR – Pełny przewodnik w Pythonie](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Jak poprawić dokładność OCR przy użyciu post‑procesora Aspose AI](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

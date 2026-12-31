@@ -23,10 +23,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة ممسوحة ضو
 url: /ar/net/text-recognition/create-searchable-pdf-from-scanned-image-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF قابل للبحث من صورة ممسوحة ضوئياً – دليل C#
 
 هل احتجت يوماً إلى **إنشاء PDF قابل للبحث** من عقود ورقية أو إيصالات أو أرشيفات قديمة؟ لست وحدك—معظم المطورين يواجهون هذه العقبة عندما يسلمهم العميل كومة من مسحات TIFF ويتوقعون ملف PDF قابل للبحث كالناتج النهائي.  
@@ -181,8 +177,3 @@ namespace SearchablePdfDemo
 ### TL;DR
 
 أنت الآن تعرف كيف **إنشاء PDF قابل للبحث** من صور ممسوحة باستخدام Aspose OCR في C#. العملية هي: تهيئة المحرك، تحميل الصورة، تشغيل OCR، والحفظ باستخدام `PdfSearchable`. اضبط إعدادات اللغة، DPI، والضغط للتعامل مع الحالات الخاصة، وستكون جاهزًا **لتحويل صورة ممسوحة**, **لاستخراج النص من الصورة**, وحتى **تحويل TIFF إلى PDF** على نطاق واسع. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

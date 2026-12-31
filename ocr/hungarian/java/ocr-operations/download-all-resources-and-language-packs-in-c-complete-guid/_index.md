@@ -36,10 +36,6 @@ title: Minden erőforrás és nyelvi csomag letöltése C#-ban – teljes útmut
 url: /hu/java/ocr-operations/download-all-resources-and-language-packs-in-c-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes erőforrás és nyelvi csomag letöltése C#‑ban – teljes útmutató
 
 Ha **az összes erőforrást** szeretné letölteni egy olyan könyvtárhoz, amely nyelvi adatokat kezel, ez az útmutató pontosan megmutatja, hogyan teheti ezt C#‑ban. Akár **nyelvi csomagot** szeretne letölteni OCR‑hez, **automatikus letöltés** beállításáról, vagy konkrét fájlok lekérdezéséről van szó, az alábbi lépések minden forgatókönyvet lefednek.
@@ -272,8 +268,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Download OCR Language Model in C# with Aspose – Full Guide](/ocr/english/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/)
 - [How to Check OCR Language Support in C# – Complete Guide](/ocr/english/net/ocr-configuration/how-to-check-ocr-language-support-in-c-complete-guide/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

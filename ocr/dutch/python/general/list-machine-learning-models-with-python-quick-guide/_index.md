@@ -24,10 +24,6 @@ title: Lijst met machine learning-modellen in Python – Snelgids
 url: /nl/python/general/list-machine-learning-models-with-python-quick-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # machine learning-modellen opsommen – Een volledige Python‑tutorial
 
 Heb je je ooit afgevraagd hoe je **machine learning-modellen** kunt **opsommen** die al op je workstation geïnstalleerd zijn? Misschien ben je een pipeline aan het debuggen, of wil je gewoon bevestigen dat de juiste versie van een model aanwezig is voordat je begint met trainen. Het goede nieuws is dat je niet door mappen hoeft te speuren of giswerk met command‑line trucjes—Python kan je precies vertellen wat er beschikbaar is, direct vanuit je script.
@@ -188,8 +184,3 @@ Ben je benieuwd naar diepere integratie, kijk dan in de documentatie van de bibl
 ---
 
 *Happy coding! Als deze gids je heeft geholpen je modellen op te sommen, deel dan gerust je eigen tweaks in de reacties. Hoe meer we weten over het beheren van AI‑modelinventarissen, hoe soepeler onze projecten verlopen.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

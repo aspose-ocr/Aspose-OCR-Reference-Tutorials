@@ -28,10 +28,6 @@ title: Wie man ein Bild entzerrt – Leitfaden zur Bildvorverarbeitung für OCR
 url: /de/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Bild entneigt – Bildvorverarbeitung OCR Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Bild entneigt**, damit Ihre OCR‑Engine den Text tatsächlich liest? Sie sind nicht der Einzige. Ein schräg gescannter Scan kann ein perfektes Dokument in ein wirres Durcheinander verwandeln, und die meisten Entwickler stoßen mindestens einmal darauf.
@@ -220,8 +216,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man AspOCR verwendet: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Skew‑Winkel für OCR‑Bildvorverarbeitung berechnen](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [Wie man den Schwellenwert in OCR‑Bilderkennung festlegt](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

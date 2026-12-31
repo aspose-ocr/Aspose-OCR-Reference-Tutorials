@@ -49,10 +49,6 @@ url: /es/net/text-recognition/get-recognition-result/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer texto de una imagen usando Aspose.OCR para .NET
 
 ## Introducción
@@ -188,20 +184,12 @@ En esta guía cubrimos **cómo extraer texto de una imagen** usando Aspose.OCR p
 
 ---
 
-**Last Updated:** 2026-08-12  
-**Tested with:** Aspose.OCR 23.12 for .NET  
-**Author:** Aspose
+**Última actualización:** 2026-08-12  
+**Probado con:** Aspose.OCR 23.12 for .NET  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/net/ocr-optimization/)
 - [Extraer texto de imágenes – Configuración OCR con Aspose.OCR](/ocr/net/ocr-settings/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

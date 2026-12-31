@@ -24,10 +24,6 @@ title: อ่านทรัพยากรฝังใน .NET – คู่ม
 url: /th/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านทรัพยากรฝัง – คู่มือฉบับสมบูรณ์สำหรับตั้งค่าใบอนุญาต Aspose
 
 เคยต้อง **อ่านทรัพยากรฝัง** ขณะทำงานและสงสัยว่าจะทำให้ไลบรารี Aspose OCR ของคุณได้รับใบอนุญาตโดยไม่ต้องกำหนดเส้นทางแบบฮาร์ด‑โค้ดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันระดับองค์กร ไฟล์ใบอนุญาตจะอยู่ภายใน assembly ทำให้คุณไม่ต้องจัดส่งไฟล์เพิ่มเติมหรือกังวลเรื่องสิทธิ์ที่หายไป บทแนะนำนี้จะแสดงให้คุณเห็นวิธีอ่านทรัพยากรฝังและตั้งค่าใบอนุญาต Aspose โดยใช้เมธอด .NET `GetManifestResourceStream`
@@ -230,8 +226,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Happy coding! หากเจออุปสรรคใด ๆ คอมเมนต์ด้านล่างหรือดูฟอรั่มของ Aspose เพื่อหาตัวอย่างเพิ่มเติม*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

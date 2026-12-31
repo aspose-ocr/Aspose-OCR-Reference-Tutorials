@@ -24,10 +24,6 @@ title: 'Kostenlose KI‑Ressourcen: OCR‑Text aus PNG mit Aspose Python'
 url: /de/python/general/free-ai-resources-ocr-text-from-png-using-aspose-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kostenlose KI‑Ressourcen: OCR‑Text aus PNG mit Aspose Python
 
 Haben Sie sich jemals gefragt, wie man Text aus einem PNG extrahiert, ohne für einen Cloud‑Dienst zu bezahlen? **Kostenlose KI‑Ressourcen** machen das möglich, und mit Aspose OCR Python können Sie das lokal in nur wenigen Zeilen erledigen. In diesem Leitfaden gehen wir die gesamte Pipeline durch – Text aus PNG erkennen, ein Hugging‑Face‑Modell herunterladen und die kostenlosen KI‑Ressourcen freigeben, wenn Sie fertig sind.
@@ -37,7 +33,7 @@ Wir behandeln alles, was Sie wissen müssen: die erforderlichen Pakete, Schritt�
 ## Was Sie benötigen
 
 - **Python 3.9+** – der Code verwendet Typ‑Hints, funktioniert aber auch mit früheren 3.x‑Versionen.  
-- **Aspose.OCR for Python** (`pip install aspose-ocr`) – die Kern‑OCR‑Engine.  
+- **Aspose.OCR for Python** (`pip install aspose-ocr-python-net`) – die Kern‑OCR‑Engine.  
 - **Internet access** beim ersten Ausführen des Skripts – es lädt das Modell von Hugging Face herunter.  
 - Eine **GPU** (optional) – wir setzen `gpu_layers=20`, damit das Modell schneller läuft, wenn Sie CUDA haben.
 
@@ -210,8 +206,3 @@ Beachten Sie, wie der Ausdruck „recognize text from PNG“ nach der KI‑Nachb
 - **Integration mit FastAPI:** Stellen Sie den OCR‑Endpunkt als Mikro‑Service bereit, weiterhin nur mit kostenlosen KI‑Ressourcen.  
 
 Wenn Sie neugierig sind, **wie man Text** aus PDFs statt aus PNGs extrahiert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

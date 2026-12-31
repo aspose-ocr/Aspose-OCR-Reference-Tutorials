@@ -25,10 +25,6 @@ title: Wie man OCR mit AsposeAI korrigiert – Schritt‑für‑Schritt‑Anleit
 url: /de/python/general/how-to-correct-ocr-with-asposeai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wie man OCR korrigiert – ein vollständiges AsposeAI‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man OCR**‑Ergebnisse korrigiert, die wie ein wirres Durcheinander aussehen? Sie sind nicht allein. In vielen realen Projekten ist der Rohtext, den eine OCR‑Engine ausgibt, voller Rechtschreibfehler, kaputter Zeilenumbrüche und schlichtem Unsinn. Die gute Nachricht? Mit dem AI‑Post‑Processor von Aspose.OCR können Sie das automatisch bereinigen – ohne manuelle Regex‑Akrobatik.
@@ -46,7 +42,7 @@ In diesem Leitfaden gehen wir Schritt für Schritt durch alles, was Sie wissen m
 ### Voraussetzungen
 
 - Python 3.8 oder neuer.  
-- `aspose-ocr`‑Paket (Sie können es mit `pip install aspose-ocr` installieren).  
+- `aspose-ocr`‑Paket (Sie können es mit `pip install aspose-ocr-python-net` installieren).  
 - Eine bescheidene GPU (optional, aber empfohlen für den Schritt *set gpu layers*).  
 - Eine Bilddatei (`invoice.png` im Beispiel), die Sie OCR‑verarbeiten möchten.
 
@@ -270,8 +266,3 @@ Versuchen Sie, `context_size` auf `4096` zu erhöhen. Ein größerer Kontext lä
 
 ### 4. *Kann ich ein anderes HuggingFace‑Modell verwenden?*  
 Absolut. Ersetzen Sie einfach `hugging_face_repo_id` durch ein anderes Repository, das eine GGUF‑Datei enthält, die mit der `int8`‑Quantisierung kompatibel ist. Behalten Sie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

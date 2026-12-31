@@ -39,10 +39,6 @@ title: Buat post‑processor OCR khusus di Python dengan Aspose AI
 url: /id/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat post‑processor OCR khusus di Python dengan Aspose AI
 
 Jika Anda perlu **membuat post‑processor OCR khusus** dalam Python, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose OCR AI. Anda akan melihat cara mengaktifkan unduhan model otomatis, mendefinisikan fungsi post‑processor, mendaftarkannya, dan menjalankan alur kerja OCR yang ditingkatkan.
@@ -54,7 +50,7 @@ Pipeline OCR tipikal mengembalikan teks mentah yang sering memerlukan pembersiha
 Sebelum menulis kode apa pun, instal paket resmi Aspose OCR AI dari PyPI:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ## Inisialisasi instance AsposeAI
@@ -203,11 +199,4 @@ Ekstensi ini dibangun di atas fondasi `Aspose OCR AI` yang sama yang baru saja A
 
 Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
-- [Cara Mencatat AI dengan Aspose OCR – Contoh Logger Kustom](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
-- [Konversi Gambar ke Teks: Ekstrak Teks dari Gambar Menggunakan Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Pemrosesan Post OCR – Dapatkan Pilihan Karakter](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

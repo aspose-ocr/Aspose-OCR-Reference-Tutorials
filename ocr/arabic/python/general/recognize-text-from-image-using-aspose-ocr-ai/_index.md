@@ -4,7 +4,7 @@ date: 2026-06-06
 description: التعرف على النص من الصورة باستخدام Aspose OCR – تعلم كيفية تحميل الصورة
   للتعرف الضوئي على الحروف وتنفيذ التعرف الضوئي على الحروف على الصورة باستخدام المعالجة
   اللاحقة بالذكاء الاصطناعي في بايثون.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - perform ocr on image
@@ -71,10 +71,6 @@ tags:
 title: التعرف على النص من الصورة باستخدام Aspose OCR والذكاء الاصطناعي
 url: /ar/python/general/recognize-text-from-image-using-aspose-ocr-ai/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # التعرف على النص من الصورة باستخدام Aspose OCR & AI
 
@@ -277,8 +273,3 @@ Thank you for your business!
 - [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [تحويل الصورة إلى نص – إجراء OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [استخراج نص الصورة بلغة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 이미지 기울기 보정 및 대비 향상으로 OCR 정확도 높이�
 url: /ko/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지 기울기 보정 및 대비 향상으로 OCR 정확도 개선하기
 
 스캐너나 스마트폰에서 가져온 이미지 파일을 **how to deskew image** 하는 방법이 궁금했나요?  
@@ -251,8 +247,3 @@ Happy coding, and may your OCR results be ever crystal‑clear!
 --- 
 
 ![how to deskew image example](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

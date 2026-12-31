@@ -31,10 +31,6 @@ title: 如何在 C# 中创建控制台日志记录器并对 OCR 文本进行拼�
 url: /zh/net/text-recognition/how-to-create-console-logger-and-spell-check-ocr-text-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建控制台日志记录器并进行 OCR 文本拼写检查
 
 如果您需要 **创建控制台日志记录器** 以在处理扫描文档时输出诊断信息，本指南提供了完整的解决方案。完成本教程后，您将能够使用 Aspose AI SDK 的内置拼写检查后处理器 **纠正 OCR 文本**。
@@ -183,8 +179,3 @@ The quick brown fox jumps over the lazy dog.
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Create Searchable PDF with Aspose OCR Batch Processing – C# Guide](/ocr/english/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

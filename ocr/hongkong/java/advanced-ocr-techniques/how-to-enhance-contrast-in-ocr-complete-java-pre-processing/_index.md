@@ -20,10 +20,6 @@ title: 如何提升 OCR 對比度 – 完整的 Java 前置處理指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何提升 OCR 對比度 – 完整的 Java 前置處理指南
 
 有沒有想過 **如何提升對比度**，讓你的 OCR 引擎真的能讀取文字，而不是輸出一堆亂碼？你並不孤單。大多數開發者在面對暗淡、傾斜或充滿雜點的原始影像時，都會卡關，最終得到令人沮喪的「從影像辨識文字」失敗。  
@@ -152,9 +148,7 @@ Thank you for your business!
 
 ## 第 5 步 – 視覺檢查：前後對比（可選）
 
-眼見為實。下方示意圖比較原始檔案與處理後的版本，alt 文字已明確包含主要關鍵字以利 SEO。
-
-![示意圖：如何提升 OCR 前置處理中的對比度 – 原始 vs. 強化後影像](https://example.com/contrast-demo.png "如何提升 OCR 前置處理中的對比度")
+眼見為實。
 
 *如果你在自己的影像上執行程式碼，將會看到同樣顯著的可讀性提升。*
 
@@ -208,8 +202,3 @@ Thank you for your business!
 ### Happy Coding!
 
 現在你已掌握 **如何提升對比度** 以及完整的前置處理流程，能把雜亂的掃描檔轉換成乾淨、可搜尋的文字。若在實作過程中遇到問題，歡迎留言討論，或分享你自訂的管線如何在專案中發揮效益。讓我們一起持續推進 OCR 的應用吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

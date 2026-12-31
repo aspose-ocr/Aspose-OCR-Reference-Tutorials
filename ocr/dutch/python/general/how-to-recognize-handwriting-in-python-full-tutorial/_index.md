@@ -21,10 +21,6 @@ title: Hoe Handgeschreven Tekst te Herkennen in Python – Volledige Tutorial
 url: /nl/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Handgeschreven Tekst Herkennen in Python – Volledige Tutorial
 
 Heb je ooit **hoe handgeschreven tekst te herkennen** nodig gehad in een Python‑project, maar wist je niet waar te beginnen? Je bent niet de enige—ontwikkelaars vragen voortdurend: “Kan ik tekst uit een gescande notitie halen?” Het goede nieuws is dat moderne OCR‑bibliotheken dit een fluitje van een cent maken. In deze gids lopen we stap voor stap door **hoe handgeschreven tekst te herkennen** met Aspose OCR, en leer je ook **handgeschreven tekst extraheren** op een betrouwbare manier.
@@ -36,7 +32,7 @@ We behandelen alles, van het installeren van de bibliotheek tot het afstemmen va
 ## Wat je nodig hebt
 
 - **Python 3.9+** (de nieuwste stabiele versie werkt het beste)  
-- **Aspose.OCR for Python via .NET** – installeer met `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – installeer met `pip install aspose-ocr-python-net`  
 - Een **handgeschreven afbeelding** (JPEG/PNG) die je wilt verwerken  
 - Optioneel: een virtuele omgeving om afhankelijkheden netjes te houden  
 
@@ -54,7 +50,7 @@ Allereerst hebben we de OCR‑engine zelf nodig. Aspose biedt een nette API die 
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -150,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -270,8 +266,3 @@ We hebben **hoe handgeschreven tekst te herkennen** in Python van begin tot eind
 Volgende stap: verken **handwritten text recognition python** voor meertalige notities, of combineer OCR met natural‑language processing om vergadernotities automatisch samen te vatten. De mogelijkheden zijn eindeloos—probeer het en laat je code leven geven aan krabbels.
 
 Happy coding, en voel je vrij om je vragen in de reacties te plaatsen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

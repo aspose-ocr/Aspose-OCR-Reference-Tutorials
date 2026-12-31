@@ -24,10 +24,6 @@ title: Képek szöveggé alakítása – Teljes kötegelt OCR útmutató C# fejl
 url: /hu/net/text-recognition/convert-images-to-text-complete-batch-ocr-guide-for-c-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek szöveggé konvertálása – Teljes kötegelt OCR útmutató C# fejlesztőknek
 
 Valaha szükséged volt **képek szöveggé konvertálására**, de elakadtál a „hogyan dolgozzak fel egy egész mappát?” kérdésnél? Nem vagy egyedül. Sok valós projektben—gondolj csak a számlák digitalizálására, nyugták archiválására vagy akár kézzel írott jegyzetek beolvasására—fejlesztőknek **szöveget kell kinyerniük a képekből** tömegesen, nem egyes fájlokként.
@@ -208,8 +204,3 @@ A: Igen. Az Aspose.OCR platformfüggetlen; csak győződj meg arról, hogy a meg
 Következő lépések? Próbáld meg a generált `.txt` fájlokat egy teljes szöveges keresőmotorba, például a **Lucene.NET**‑be láncolni, vagy egy gépi tanulási folyamatba betáplálni érzelemelemzéshez. Továbbá felfedezheted a **OCR szövegként mentését** más formátumokban (CSV, JSON), hogy jobban illeszkedjenek a downstream adatmodellekhez.
 
 Boldog kódolást, és legyenek a képeid mindig tiszta, kereshető szöveggé konvertálva!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

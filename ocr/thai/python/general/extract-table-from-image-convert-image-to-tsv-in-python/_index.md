@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: ดึงตารางจากภาพด้วย Python OCR. เรียนรู้วิธีดึงตาราง, แปลงภาพเป็น TSV,
   และเชี่ยวชาญเทคนิค OCR ตารางภาพด้วย Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -44,10 +44,6 @@ tags:
 title: ดึงตารางจากรูปภาพ – แปลงรูปภาพเป็น TSV ด้วย Python
 url: /th/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # ดึงตารางจากรูปภาพ – แปลงรูปภาพเป็น TSV ด้วย Python
 
@@ -259,7 +255,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## What Should You Learn Next?
 
@@ -268,8 +264,3 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
 - [ดึงข้อความจากรูปภาพด้วย Aspose OCR – คู่มือขั้นตอนโดยขั้นตอน](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [วิธีดึงตารางจากรูปภาพโดยใช้ Aspose.OCR สำหรับ .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [วิธีดึงข้อความจากรูปภาพโดยการเตรียมสี่เหลี่ยมใน OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

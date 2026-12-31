@@ -23,10 +23,6 @@ title: Mengenali teks dari gambar di C# – Panduan Lengkap OCR dan JSON
 url: /id/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenali teks dari gambar – Tutorial C# OCR Lengkap
 
 Pernah membutuhkan untuk mengenali teks dari gambar tetapi tidak yakin pustaka mana yang harus dipilih? Anda tidak sendirian. Dalam banyak aplikasi dunia nyata—pelacak pengeluaran, pemindai struk, atau pengarsip dokumen—mengekstrak teks secara andal adalah rintangan pertama.  
@@ -291,8 +287,3 @@ Langkah selanjutnya? Cobalah mengirim JSON ke front‑end yang menggambar kotak 
 Ada pertanyaan lebih lanjut tentang OCR, Aspose, atau penanganan JSON? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![Contoh gambar struk untuk mengenali teks dari gambar](receipt.jpg "Contoh gambar struk")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

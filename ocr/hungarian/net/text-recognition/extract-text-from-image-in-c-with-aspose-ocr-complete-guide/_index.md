@@ -43,10 +43,6 @@ title: Szöveg kinyerése képből C#-ban az Aspose OCR-rel – Teljes útmutat�
 url: /hu/net/text-recognition/extract-text-from-image-in-c-with-aspose-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg kinyerése C#-ban az Aspose OCR-rel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **kérjünk ki szöveget egy képből** anélkül, hogy saját neurális hálót írnál? Nem vagy egyedül. Legyen szó beolvasott számláról, képernyőképről vagy egy homályos táblára készült fényképről, a szerkeszthető szöveggé alakítás gyakori igény. Ebben a bemutatóban pontosan megmutatjuk, hogyan **olvassunk szöveget bmp** fájlokból és hogyan **futtassunk OCR-t fényképeken** az Aspose OCR aszinkron API-jával.
@@ -265,19 +261,10 @@ Mi a következő lépés? Próbáld ki a nyelvet franciára cserélni, kísérle
 
 Ha elakadsz vagy van ötleted a fejlesztésre, nyugodtan hagyj megjegyzést alább. Jó kódolást!
 
-![Képről szöveg kinyerése Aspose OCR-rel C#-ban](https://example.com/placeholder-image.png "Képről szöveg kinyerése Aspose OCR-rel C#-ban")
-
-
 ## Mi legyen a következő tanulnivalód?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási megközelítéseket is kipróbálhass a saját projektjeidben.
 
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

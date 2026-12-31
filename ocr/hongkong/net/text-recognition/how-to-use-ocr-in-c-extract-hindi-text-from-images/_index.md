@@ -21,10 +21,6 @@ title: 如何在 C# 中使用 OCR – 從圖像中提取印地語文字
 url: /zh-hant/net/text-recognition/how-to-use-ocr-in-c-extract-hindi-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 OCR – 從圖像中提取印地語文字
 
 有沒有想過 **如何使用 OCR** 從掃描的收據中提取印地語句子？你並不是唯一有此疑問的人。許多開發人員在需要將 *convert image to text* 用於使用複雜字形的語言時，常常卡住。  
@@ -194,8 +190,3 @@ Aspose.OCR 主要針對印刷文字。手寫辨識需要其他引擎（例如 Az
 準備好接受下一個挑戰了嗎？嘗試將 `Language.Hindi` 改為 `Language.Arabic` 或 `Language.ChineseSimplified`，觀察相同程式碼如何 **extracts text** 其他文字。亦可在資料夾中批次處理多張圖像——只需迴圈檔名並重複使用同一個 `OcrEngine` 實例，即可提升速度。
 
 祝程式開發順利，願你的 OCR 結果永遠清晰如水晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

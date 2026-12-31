@@ -24,10 +24,6 @@ title: C# में Aspose के साथ इमेज पर OCR चलाए
 url: /hi/net/text-recognition/run-ocr-on-image-with-aspose-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ C# में इमेज पर OCR चलाएँ – पूर्ण ट्यूटोरियल
 
 क्या आपको कभी **run OCR on image** फ़ाइलों को प्रोसेस करना पड़ा लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी तुरंत परिणाम देगी? आप अकेले नहीं हैं—डेवलपर्स लगातार इमेज प्री‑प्रोसेसिंग, भाषा पैक्स और कभी‑कभी गायब रिसोर्सेज़ से जूझते रहते हैं।  
@@ -207,8 +203,3 @@ A: बिल्कुल—सिर्फ `libgdiplus` पैकेज इं�
 ---
 
 **नई OCR स्किल्स को काम में लगाने के लिए तैयार हैं?** कुछ मल्टी‑लैंग्वेज साइन एकत्र करें, `Language` प्रॉपर्टी को ट्यून करें, और देखें कैसे Aspose सेकंडों में इमेज को सर्चेबल टेक्स्ट में बदल देता है। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

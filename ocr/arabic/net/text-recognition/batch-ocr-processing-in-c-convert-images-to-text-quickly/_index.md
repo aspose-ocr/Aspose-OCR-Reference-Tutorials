@@ -47,10 +47,6 @@ title: معالجة OCR دفعيًا في C# – تحويل الصور إلى ن
 url: /ar/net/text-recognition/batch-ocr-processing-in-c-convert-images-to-text-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة OCR دفعة في C# – تحويل الصور إلى نص بسرعة
 
 هل تساءلت يومًا كيف تقوم بـ **معالجة OCR دفعة** لمجلد كامل من المسحات دون كتابة حلقة منفصلة لكل ملف؟ لست وحدك. في العديد من المشاريع—مثل أتمتة الفواتير، أرشفة المستندات القديمة، أو حتى أداة بسيطة لتحويل الصور إلى نص شخصيًا—تحتاج إلى **تحويل الصور إلى نص** على نطاق واسع.  
@@ -294,8 +290,3 @@ connection.Execute(
 - [استخراج النص من الصور باستخدام عملية OCR على المجلدات](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [كيفية معالجة صور OCR دفعة باستخدام قائمة في Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [كيفية استخراج النص من أرشيفات ZIP باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

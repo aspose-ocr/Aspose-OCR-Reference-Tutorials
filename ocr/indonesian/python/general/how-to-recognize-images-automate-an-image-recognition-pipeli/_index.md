@@ -24,10 +24,6 @@ title: Cara Mengenali Gambar – Mengotomatiskan Alur Pengenalan Gambar
 url: /id/python/general/how-to-recognize-images-automate-an-image-recognition-pipeli/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengenali Gambar – Mengotomatiskan Pipeline Pengenalan Gambar
 
 Pernah bertanya‑tanya **bagaimana cara mengenali gambar** tanpa menulis ribuan baris kode? Anda tidak sendirian—banyak pengembang menemui hal yang sama saat pertama kali harus memproses puluhan atau ratusan foto. Kabar baiknya? Dengan beberapa langkah rapi Anda dapat membuat pipeline pengenalan gambar yang lengkap, yang memproses batch, menjalankan, dan membersihkan semuanya secara otomatis.
@@ -240,8 +236,3 @@ Ingin melangkah lebih jauh? Coba langkah selanjutnya berikut:
 - Sambungkan penulis CSV ke bucket penyimpanan cloud untuk **mengotomatiskan pengenalan gambar** di antara pekerja terdistribusi.  
 
 Silakan bereksperimen, pecahkan masalah, dan perbaiki—itulah cara menguasai pipeline pengenalan gambar secara sejati. Jika Anda menemui kendala atau memiliki ide perbaikan, tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

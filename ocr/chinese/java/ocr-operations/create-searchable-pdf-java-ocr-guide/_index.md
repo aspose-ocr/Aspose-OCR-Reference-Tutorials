@@ -21,10 +21,6 @@ title: 创建可搜索的 PDF – Java OCR 指南
 url: /zh/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建可搜索 PDF – Java OCR 指南
 
 是否曾经需要 **创建可搜索的 PDF** 文件，却在第一步就卡住了？你并不是唯一遇到这种情况的人。大多数开发者在面对仅包含图像的 PDF，且无法被搜索工具索引时，都会碰到同样的壁垒。好消息是，只需几行 Java 代码和一个能够利用 GPU 的 OCR 引擎，就能把这些仅图像的 PDF 迅速转换为完整可搜索的文档。
@@ -237,10 +233,3 @@ for (int i = 1; i <= scannedPdf.getPages().size(); i++) {
 动手尝试，依据硬件调优设置，让可搜索的 PDF 为你分担繁重的工作。祝编码愉快！
 
 ---
-
-![创建可搜索 PDF 工作流图](https://example.com/images/create-searchable-pdf.png "创建可搜索 PDF 示例"){: alt="创建可搜索 PDF 工作流图"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

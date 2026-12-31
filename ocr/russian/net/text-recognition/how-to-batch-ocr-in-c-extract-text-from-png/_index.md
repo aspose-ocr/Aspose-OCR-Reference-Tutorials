@@ -24,10 +24,6 @@ title: Как пакетно выполнять OCR в C# – извлечен
 url: /ru/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как выполнять пакетное OCR в C# – Извлечение текста из PNG
 
 Вы когда‑нибудь задумывались **как выполнять пакетное OCR** для кучи скриншотов, не пиша отдельную программу для каждого файла? Вы не одиноки. Во многих проектах у нас оказывается десятки PNG‑файлов, из которых нужно извлечь текст, а делать это по одному — настоящая головная боль.  
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Замените `YOUR_DIRECTORY` на реальный путь к папке. Если набор файлов динамический, можно также использовать `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` и передать полученный массив в список. Главное, что **извлечение текста из PNG** сводится к передаче правильных имён файлов в очередь.
-
-![Поток работы пакетного OCR](https://example.com/placeholder.png "Диаграмма, иллюстрирующая процесс пакетного OCR набора PNG‑файлов")
 
 *Текст изображения: диаграмма процесса пакетного OCR*
 
@@ -223,8 +217,3 @@ lic.SetLicense("Aspose.OCR.lic");
 Не стесняйтесь настраивать параллелизм, менять источники изображений или интегрировать результаты в поисковый индекс. Возможности безграничны, когда вы освоили **how to batch OCR** в C#.
 
 Счастливого кодинга и пусть ваши OCR‑запуски будут быстрыми и без ошибок!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

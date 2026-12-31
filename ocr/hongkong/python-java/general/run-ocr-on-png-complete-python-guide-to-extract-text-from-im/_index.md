@@ -21,10 +21,6 @@ title: 在 PNG 上執行 OCR – 完整的 Python 圖像文字提取指南
 url: /zh-hant/python-java/general/run-ocr-on-png-complete-python-guide-to-extract-text-from-im/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PNG 上執行 OCR – 完整的 Python 指南，從圖像中提取文字
 
 曾經需要 **在 PNG 上執行 OCR**，卻不確定哪個函式庫能提供乾淨、結構化的結果嗎？你並不孤單。在許多實務專案中——例如發票自動化或收據掃描——第一步就是 **從圖像中提取文字**，而 PNG 是常見的格式，因為它保留了無損品質。
@@ -46,7 +42,7 @@ url: /zh-hant/python-java/general/run-ocr-on-png-complete-python-guide-to-extrac
 在我們能 **在 PNG 上執行 OCR** 之前，必須先在系統上安裝此函式庫。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **小技巧：** 使用虛擬環境（`python -m venv venv`）來隔離相依套件。若同時處理多個專案，可避免版本衝突。
@@ -253,8 +249,3 @@ A: 此函式庫提供帶有浮水印的免費評估模式。若要在正式環�
 試試看，調整信心門檻，讓你的文件處理流程變得輕鬆自如。還有其他問題或想分享有趣的使用案例嗎？在下方留言吧——祝 OCR 順利！
 
 ![在 PNG 上執行 OCR 範例](run-ocr-on-png.png "在 PNG 上執行 OCR – OCR 結果的視覺範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

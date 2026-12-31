@@ -31,10 +31,6 @@ title: Afbeelding laden voor OCR met Aspose OCR Java – Complete gids
 url: /nl/java/ocr-operations/load-image-for-ocr-with-aspose-ocr-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding laden voor OCR met Aspose OCR Java – Complete Gids
 
 Moet je **een afbeelding laden voor OCR** in een Java‑applicatie? Je bent niet de enige die zich daarover buigt. Gelukkig maakt Aspose OCR voor Java het hele proces bijna pijnloos, vooral wanneer je spellingscorrectie toevoegt.
@@ -170,8 +166,3 @@ Veel programmeerplezier, en moge je OCR‑resultaten altijd kristalhelder zijn!
 - [Hoe OCR‑tekst uit een afbeelding met taal te halen met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Tekst extraheren uit afbeelding Java met Aspose.OCR Detect Areas‑modus](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Afbeelding omzetten naar tekst in Java met Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

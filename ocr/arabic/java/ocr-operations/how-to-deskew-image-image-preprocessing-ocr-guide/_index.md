@@ -29,10 +29,6 @@ title: كيفية تصحيح ميل الصورة – دليل معالجة ال�
 url: /ar/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح إمالة الصورة – دليل معالجة الصور المسبقة لـ OCR
 
 هل تساءلت يومًا **how to deskew image** لكي يقرأ محرك OCR الخاص بك النص فعليًا؟ لست وحدك. يمكن للمسح المائل أن يحول مستندًا مثاليًا إلى فوضى مشوهة، وغالبًا ما يواجه معظم المطورين هذه المشكلة مرة واحدة على الأقل.
@@ -221,8 +217,3 @@ Please remit payment within 30 days.
 - [كيفية استخدام AspOCR: فلاتر معالجة صورة OCR لـ .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [حساب زاوية الإمالة لمعالجة صورة OCR](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [كيفية ضبط قيمة العتبة في التعرف على صورة OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Tekst herkennen uit afbeelding met Aspose OCR – automatische download
 url: /nl/python/general/recognize-text-from-image-using-aspose-ocr-auto-download/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tekst herkennen van afbeelding met Aspose OCR – een volledige gids
 
 Heb je ooit **tekst van een afbeelding moeten herkennen** en zagen de OCR‑resultaten eruit als een warboel? Je bent niet de enige. In veel real‑world projecten mist de ruwe output interpunctie, verwart cijfers, of faalt simpelweg bij scans van lage kwaliteit.  
@@ -60,7 +56,7 @@ Ervaring met machine‑learning modellen is niet vereist; alleen een basis Pytho
 Allereerst heb je de bibliotheek nodig die met de OCR‑engine communiceert. Open een terminal en voer uit:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Dat ene commando haalt de kern‑OCR‑binaries **en** de optionele AI‑inference runtime op. Als je Windows gebruikt, heb je mogelijk de Visual C++ redistributable nodig – meestal al aanwezig op de meeste ontwikkelmachines.
@@ -100,17 +96,9 @@ Als het bestandspad onjuist is, krijg je een duidelijke `FileNotFoundError`. Daa
 
 Hier gebeurt de magie. Door een paar eigenschappen in te stellen, instrueer je Aspose om bij de eerste uitvoering het nieuwste Qwen2.5‑3B‑Instruct‑model van Hugging Face te downloaden. Volgende runs gebruiken de gecachede kopie, dus er is geen netwerk‑penalty na de initiële download.
 
-
-
 ## Wat kun je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
-- [Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze gids](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hoe tekst uit een afbeelding via URL extraheren met Aspose.OCR voor Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
 - [Hoe OCR‑afbeeldingstekst met taal gebruiken met Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

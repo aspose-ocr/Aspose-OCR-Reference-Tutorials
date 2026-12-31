@@ -4,7 +4,7 @@ date: 2026-01-07
 description: Wie man Modelle in Aspose OCR AI mit Python auflistet – erfahren Sie,
   wie Sie den Modellpfad erhalten, installierte Modelle prüfen und in Sekunden eine
   Python‑Modellliste abrufen.
-draft: false
+draft: true
 keywords:
 - how to list models
 - get model path
@@ -23,10 +23,6 @@ tags:
 title: Wie man Modelle in Aspose OCR KI auflistet – Python‑Leitfaden
 url: /de/python/general/how-to-list-models-in-aspose-ocr-ai-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Modelle in Aspose OCR AI auflisten – Python‑Leitfaden
 
@@ -243,11 +239,4 @@ Viel Spaß beim Coden, und möge Ihre Modell‑Liste stets aktuell sein!
 
 ---
 
-![Screenshot zum Auflisten von Modellen](https://example.com/images/how-to-list-models.png "Modelle auflisten")
-
 *Bild‑Alt‑Text:* **Screenshot zum Auflisten von Modellen** (erfüllt die Anforderung des Haupt‑Keywords).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

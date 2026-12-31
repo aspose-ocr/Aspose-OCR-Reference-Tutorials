@@ -48,10 +48,6 @@ title: Como usar o exemplo de aspose ocr java para criar PDF pesquisável
 url: /pt/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar o exemplo aspose ocr java para criar PDF pesquisável
 
 Já se perguntou como **create searchable pdf** arquivos a partir de uma pilha de imagens digitalizadas? Você não está sozinho — muitos desenvolvedores encontram esse obstáculo quando precisam de documentos pesquisáveis por texto para arquivamento ou conformidade. A boa notícia é que, com algumas linhas de Java e Aspose OCR, você pode transformar qualquer PDF digitalizado em um PDF totalmente pesquisável em segundos. Este tutorial mostra um **aspose ocr java example** que orienta você na configuração, ajuste de DPI e idioma, e a chamada final de conversão.
@@ -79,7 +75,6 @@ Carregue o PDF de origem com `PdfOcrProcessor`, configure as opções de DPI e i
 
 ---
 
-![Criar exemplo de PDF pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
 [Criar exemplo de PDF pesquisável](image-placeholder.png "exemplo de pdf pesquisável")
 
 ## Visão geral da criação de PDF pesquisável
@@ -238,11 +233,3 @@ A: Existem outras ferramentas, mas o Aspose OCR oferece a API Java mais comple
 - [Como fazer OCR de documentos PDF com Aspose.OCR para Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Obter texto OCR em Java Exemplo completo Aspose Ocr](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Criar PDF pesquisável a partir de imagem com tutorial Ocr Java](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

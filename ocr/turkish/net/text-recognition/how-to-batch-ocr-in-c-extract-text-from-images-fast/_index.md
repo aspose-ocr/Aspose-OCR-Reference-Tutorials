@@ -24,10 +24,6 @@ title: C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metni Hızlıca Çıka
 url: /tr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-images-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Toplu OCR Nasıl Yapılır – Görsellerden Metin Hızlıca Çıkar
 
 Yüzlerce resmin bir klasörde biriktiği zaman **toplu OCR nasıl yapılır** diye hiç merak ettiniz mi? Yalnız değilsiniz—geliştiriciler sürekli olarak her dosya için bir döngü yazmadan görsellerden metin nasıl çıkarılır sorusunu soruyor.  İyi haber, Aspose.OCR size sadece birkaç C# satırıyla **görselleri metne dönüştürmek** için temiz, paralel‑hazır bir yol sunuyor.  
@@ -44,8 +40,6 @@ Bu öğreticide, **OCR'yi metin olarak kaydetme**, doğru dili seçme ve hızı 
 Ekstra hizmet yok, bulut anahtarı yok—sadece yerel olarak çalışan saf C# kodu.
 
 ---
-
-![how to batch OCR workflow](placeholder.png){alt="toplu OCR iş akışı diyagramı"}
 
 ## Adım 1: Projeyi Kurun ve Aspose.OCR'yi Yükleyin
 
@@ -259,8 +253,3 @@ Aspose.OCR kullanarak C#’ta **toplu OCR** nasıl yapılır, **görsellerden me
 Bir sonraki adıma hazır mısınız? `OcrOutputFormat.PlainText` yerine `SearchablePdf` kullanarak aranabilir PDF’ler üretmenin ne kadar kolay olduğunu deneyin.  Ya da çok çekirdekli bir makinede her bir milisaniyeyi sıkıştırmak için farklı `MaxDegreeOfParallelism` değerleriyle oynayın.
 
 Sorun yaşarsanız, klasör yollarını iki kez kontrol edin, görsellerin okunabilir olduğundan emin olun ve dil enum’unun resimlerinizdeki metinle eşleştiğini doğrulayın.  İyi kodlamalar, OCR toplularınız hızlı ve doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

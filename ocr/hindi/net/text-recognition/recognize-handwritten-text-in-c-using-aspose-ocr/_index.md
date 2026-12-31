@@ -23,10 +23,6 @@ title: Aspose OCR का उपयोग करके C# में हस्त�
 url: /hi/net/text-recognition/recognize-handwritten-text-in-c-using-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose OCR का उपयोग करके हस्तलिखित टेक्स्ट को पहचानें
 
 क्या आपको कभी किराने की सूची की फोटो से **हस्तलिखित टेक्स्ट को पहचानने** की जरूरत पड़ी, लेकिन परिणाम बकवास जैसा दिखा? आप अकेले नहीं हैं—हस्तलिखित नोट अक्सर बहुत गंदे होते हैं, और अधिकांश सामान्य OCR टूल कर्सिव लूप्स पर फँस जाते हैं।  
@@ -210,8 +206,3 @@ else
 **मुख्य बात:** केवल कुछ ही C# लाइनों से आप विश्वसनीय रूप से **हस्तलिखित टेक्स्ट को पहचान** सकते हैं JPEG या स्कैन किए गए दस्तावेज़ से, गंदे स्क्रैब्ल्स को साफ़, खोज योग्य स्ट्रिंग्स में बदलते हुए। इसे आज़माएँ, प्री‑प्रोसेसिंग फ्लैग्स को ट्यून करें, और देखें कि आपके नोट्स तुरंत सर्चेबल हो जाते हैं।  
 
 हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

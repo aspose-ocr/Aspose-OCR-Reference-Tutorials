@@ -21,10 +21,6 @@ title: Извлечение текста из изображения и прео
 url: /ru/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение текста из изображения и преобразование в JSONL – Полный C#‑урок
 
 Когда‑то вам нужно **извлечь текст из изображения**, но вы не знали, какая библиотека даст чистый, структурированный результат? Вы не одиноки. Во многих проектах по обработке чеков или оцифровке документов узким местом является превращение растрового изображения в поисковый текст *и* в машинно‑читаемый формат.  
@@ -48,8 +44,6 @@ url: /ru/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - Любая IDE или редактор — Visual Studio, VS Code, Rider и т.д.
 
 Никакой громоздкой настройки, никаких внешних сервисов, только несколько NuGet‑пакетов.
-
-![Извлечение текста из изображения с помощью C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: извлечение текста из изображения с помощью C# и Aspose OCR*
 
@@ -252,8 +246,3 @@ namespace OcrToJsonlDemo
 Попробуйте на своих чеках, счетах или сканированных формах — наблюдайте, как OCR‑движок превращает пиксели в поисковый, построчно‑структурированный данные за секунды. Если встретите крайние случаи (например, наклонённые сканы или многоязычный текст), вернитесь к разделу *RecognitionOptions* и подкорректируйте язык или предобработку.
 
 Удачной разработки, и пусть ваши конвейеры данных всегда остаются чистыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

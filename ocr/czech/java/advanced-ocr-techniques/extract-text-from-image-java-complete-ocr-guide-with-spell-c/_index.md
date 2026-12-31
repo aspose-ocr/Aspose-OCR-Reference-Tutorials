@@ -75,10 +75,6 @@ title: 'Aspose OCR Java příklad: extrahovat text z obrázku'
 url: /cs/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java příklad: extrahovat text z obrázku
 
 Už jste někdy potřebovali **extract text from image java**, ale výstup byl plný překlepů? Nejste v tom sami. Skenované účtenky, špinavé screenshoty a PDF s nízkým rozlišením všechny produkují nečisté výsledky a většina vývojářů takový text čistí ručně.  
@@ -284,18 +280,11 @@ A: Všechny runtime od Java 8 výše, včetně Java 11, Java 17 a novějš
 
 Vyzkoušejte to na vlastních skenech, upravte DPI a experimentujte s jazykovými balíčky. Síla OCR v Javě je na dosah — příjemné programování!
 
-**Last Updated:** 2026-11-17  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-11-17  
+**Testováno s:** Aspose OCR for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 
 - [Rozpoznat text z obrázku v Javě – kompletní Aspose OCR Spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR příklad – načíst obrázek a rozpoznat text s Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

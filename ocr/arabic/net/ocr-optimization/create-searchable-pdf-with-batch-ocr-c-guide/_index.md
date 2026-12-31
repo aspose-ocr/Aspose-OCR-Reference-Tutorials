@@ -25,10 +25,6 @@ title: إنشاء ملف PDF قابل للبحث باستخدام OCR دفعي �
 url: /ar/net/ocr-optimization/create-searchable-pdf-with-batch-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث باستخدام OCR دفعي – دليل C#
 
 هل احتجت يوماً إلى **إنشاء ملفات PDF قابلة للبحث** من مجموعة هائلة من الصور الممسوحة ضوئياً وشعرت بأنك عالق في الخطوة الأولى؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عندما تتعامل مع مسحات غير مرتبة، صفحات غير مستوية، أو مجرد تحويل جماعي عادي.  
@@ -226,8 +222,3 @@ All files processed. Searchable PDFs are ready.
 ما الخطوة التالية؟ جرّب إضافة نظام تسمية مخصص، ربط إطار تسجيل لتقارير درجات ثقة OCR، أو تجربة فلاتر `ImageFilters` أخرى مثل `Sharpen()` للنص الضعيف. واجهة Aspose OCR مرنة بما يكفي لتتطور مع احتياجاتك.
 
 برمجة سعيدة، ولتكن ملفات PDF الخاصة بك دائمًا قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

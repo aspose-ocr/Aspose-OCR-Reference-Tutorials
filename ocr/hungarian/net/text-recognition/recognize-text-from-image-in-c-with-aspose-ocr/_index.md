@@ -25,10 +25,6 @@ title: Szöveg felismerése képről C#-ban az Aspose OCR használatával
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről C#-ban az Aspose OCR-rel
 
 Valaha is szükséged volt **szöveg felismerésére képről**, de nem tudtad, hol kezdj hozzá C#-ban? Nem vagy egyedül – a legtöbb fejlesztő ugyanabba a falba ütközik, amikor először találkozik az OCR-rel. Ebben az útmutatóban egy működő megoldásba mélyedünk, amely lehetővé teszi, hogy **szöveget nyerj ki png‑ből**, **képet szöveggé alakíts**, és akár **beágyazott erőforrást olvass C#‑ban** a licenceléshez is, könnyedén.
@@ -201,8 +197,3 @@ Mindezek a kiegészítések is ugyanarra a központi mintára épülnek: licenc 
 Áttekintettünk egy teljes, éles környezetben is használható példát, amely bemutatja, hogyan **ismerjünk fel szöveget képről** C#‑ban az Aspose OCR segítségével. A licenc beágyazott erőforrásból történő beolvasásától a PNG betöltéséig, az OCR végrehajtásáig és az eredmény kiírásáig minden lépés lefedésre került.
 
 Most már **kivonhatod a szöveget png‑ből**, **képet szöveggé alakíthatsz**, és akár **beágyazott erőforrást olvashatsz C#‑ban** a licenceléshez – mindezt néhány tucat sor kóddal. Nyugodtan kísérletezz különböző nyelvekkel, nagyobb képkötetekkel, vagy integráld a kimenetet a saját dokumentumfeldolgozó csővezetékedbe. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

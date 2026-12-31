@@ -43,10 +43,6 @@ title: OCR Subtitle Video di C# – Panduan Lengkap
 url: /id/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Subtitle Video dalam C# – Panduan Lengkap
 
 Pernah membutuhkan **video subtitle ocr** tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Baik Anda sedang mendigitalkan rekaman kuliah, mengambil caption dari video pelatihan, atau hanya penasaran tentang membaca teks dari video, tutorial ini menunjukkan secara tepat cara melakukannya dengan C# dan Aspose.OCR.  
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekstrak teks gambar C# dengan pemilihan bahasa menggunakan Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Ekstrak Teks dari Gambar Menggunakan Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Ekstrak Teks dari Gambar – Optimasi OCR dengan Aspose.OCR untuk .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تحقق من علامة الترخيص في Aspose OCR – دليل سر
 url: /ar/net/ocr-configuration/check-license-flag-in-aspose-ocr-quick-guide-to-verify-licen/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من علم الترخيص – Verify Aspose OCR Licensing in C#
 
 هل تساءلت يومًا كيف **تتحقق من علم الترخيص** لـ Aspose OCR دون الغوص في مستندات لا تنتهي؟ لست وحدك. يواجه العديد من المطورين صعوبة في معرفة ما إذا كان تطبيقهم يعمل بترخيص كامل أو عالق في وضع التقييم. الخبر السار؟ إنه سطر واحد في C#، وسترى النتيجة فورًا.
@@ -225,8 +221,3 @@ Press any key to exit...
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه. برمجة سعيدة، ولتظل عمليات OCR الخاصة بك مرخصة بالكامل! 
 
 ![لقطة شاشة للتحقق من علم الترخيص](/images/check-license-flag.png "التحقق من علم الترخيص في مخرجات وحدة تحكم Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

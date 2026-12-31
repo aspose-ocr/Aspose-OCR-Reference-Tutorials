@@ -17,10 +17,6 @@ title: TIFFからテキストを抽出する – 完全なPythonガイド
 url: /ja/python-java/general/extract-text-from-tiff-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF からテキストを抽出する – 完全な Python ガイド
 
 Python プロジェクトで **TIFF からテキストを抽出** する必要がありますか？このガイドでは、Aspose OCR ライブラリを使用して **TIFF をテキストに変換** する方法を示し、初心者でも実行できるように解説します。  
@@ -51,7 +47,7 @@ Python プロジェクトで **TIFF からテキストを抽出** する必要�
 まず最初に、`aspose-ocr` パッケージが必要です。PyPI にホストされているので、シンプルな `pip` インストールで完了します。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 依存関係を分離するために仮想環境（`python -m venv venv`）を使用しましょう。他のプロジェクトとのバージョン競合を防げます。
@@ -254,11 +250,4 @@ Python と Aspose OCR を使って **TIFF からテキストを抽出** する�
 
 ---
 
-![TIFF ファイルから抽出されたテキストへの OCR フローを示す図](https://example.com/placeholder-image.png "Python を使用した TIFF からテキスト抽出")
-
 *画像の代替テキスト: Python を使用した TIFF からテキスト抽出*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,7 +38,7 @@ schemas:
     text: Retrieve the bounding rectangles for each paragraph (or other area types).
       This step returns a collection of `Rectangle` objects that precisely enclose
       the detected text blocks, enabling you to highlight or further process individual
-      sections. CODE_BLOCK_PLACEHOLDER_5_END
+      sections.
   type: HowTo
 - questions:
   - answer: Yes, Aspose.OCR works with Java 11 and later versions.
@@ -60,12 +60,6 @@ title: Image to Text Java – Μετατροπή εικόνας σε κείμε�
 url: /el/java/ocr-basics/get-rectangles-with-text-areas/
 weight: 12
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εικόνα σε Κείμενο Java – Μετατροπή Εικόνας σε Κείμενο και Ανάκτηση Ορθογωνίων Περιοχών Κειμένου
 
@@ -165,8 +159,6 @@ for (Rectangle r : rectResult) {
 ### Βήμα 5: Λήψη Ορθογωνίων με Περιοχές Κειμένου
 Αποκτήστε τα ορθογώνια περιορισμού για κάθε παράγραφο (ή άλλους τύπους περιοχών). Αυτό το βήμα επιστρέφει μια συλλογή αντικειμένων `Rectangle` που περικλείουν ακριβώς τα ανιχνευμένα μπλοκ κειμένου, επιτρέποντάς σας να τα επισημάνετε ή να τα επεξεργαστείτε περαιτέρω.
 
-CODE_BLOCK_PLACEHOLDER_5_END
-
 ## Συχνά Προβλήματα & Επίλυση
 
 | Σύμπτωμα | Πιθανή Αιτία | Διόρθωση |
@@ -207,10 +199,3 @@ A: Ναι, η βιβλιοθήκη είναι thread‑safe και μπορεί 
 - [Εξαγωγή Κειμένου από Εικόνες – Βασικά OCR με Aspose.OCR για Java](/ocr/java/ocr-basics/)
 - [Εξαγωγή Κειμένου από Εικόνα Java με Aspose.OCR Λειτουργία Ανίχνευσης Περιοχών](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Μετατροπή Εικόνας σε Κείμενο σε Java χρησιμοποιώντας Aspose.OCR BufferedImage](/ocr/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'हगिंग फेस OCR मॉडल: पाइथन के ल�
 url: /hi/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hugging Face OCR मॉडल: Python के लिए Aspose AI को कॉन्फ़िगर करें
 
 यदि आपको Python प्रोजेक्ट में Hugging Face OCR मॉडल के साथ काम करना है, तो यह ट्यूटोरियल आपको OCR को कॉन्फ़िगर करने, स्पेल‑चेक पोस्ट‑प्रोसेसर जोड़ने, और संसाधनों को साफ़ तरीके से मुक्त करने का तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो Aspose AI हेल्पर को OCR इंजन के साथ एकीकृत करता है।
@@ -48,7 +44,7 @@ url: /hi/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 शुरू करने से पहले सुनिश्चित करें कि आपके पास हैं:
 
 * Python 3.8 या उससे नया संस्करण स्थापित हो।
-* एक Aspose OCR लाइसेंस (या ट्रायल की) और `aspose-ocr` पैकेज `pip install aspose-ocr` के माध्यम से स्थापित हो।
+* एक Aspose OCR लाइसेंस (या ट्रायल की) और `aspose-ocr` पैकेज `pip install aspose-ocr-python-net` के माध्यम से स्थापित हो।
 * Hugging Face से वैकल्पिक मॉडल डाउनलोड के लिए इंटरनेट एक्सेस।
 * यदि आप GPU पर लेयर्स चलाने की योजना बना रहे हैं तो CUDA सपोर्ट वाला GPU (वैकल्पिक)।
 
@@ -59,7 +55,7 @@ url: /hi/python/general/hugging-face-ocr-model-configure-aspose-ai-for-python/
 पहले SDK को इंस्टॉल करें और फिर उन क्लासेस को इम्पोर्ट करें जो AI हेल्पर और मॉडल कॉन्फ़िगरेशन को मैनेज करती हैं।
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```python
@@ -222,16 +218,3 @@ ai_helper.free_resources()
 * **परफॉर्मेंस ट्यूनिंग** – विभिन्न `gpu_layers` मानों के साथ प्रयोग करें या उच्च सटीकता के लिए बड़े ट्रांसफ़ॉर्मर मॉडल पर स्विच करें।
 
 कोड को अपने वर्कफ़्लो के अनुसार अनुकूलित करने में संकोच न करें, और नीचे कमेंट सेक्शन में आप जो भी सुधार पाएँ उन्हें साझा करें। Happy coding!
-
-## अब आप क्या सीखें?
-
-निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
-
-- [How to Correct OCR Results with Aspose OCR and Hugging Face – Step‑by‑Step](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Cómo corregir resultados de OCR con Aspose OCR y Hugging Face – Guía paso a](/ocr/spanish/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-- [Wie man OCR-Ergebnisse mit Aspose OCR und Hugging Face korrigiert – Schritt‑für‑Schritt‑Anleitung](/ocr/german/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

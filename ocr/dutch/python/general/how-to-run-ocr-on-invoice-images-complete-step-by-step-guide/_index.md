@@ -25,10 +25,6 @@ title: Hoe OCR uit te voeren op factuurafbeeldingen – Complete stapsgewijze gi
 url: /nl/python/general/how-to-run-ocr-on-invoice-images-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren op factuurafbeeldingen – Complete stap‑voor‑stap gids
 
 Heb je je ooit afgevraagd **hoe je OCR kunt uitvoeren** op een gescande factuur en schone, doorzoekbare tekst kunt krijgen zonder uren te besteden aan opschonen? Je bent niet de enige. In veel real‑world projecten zit de ruwe OCR‑output vol met mis‑herkenningen—denk aan “O” voor “0”, “l” voor “1”, of zelfs hele woorden die verkeerd zijn. Het goede nieuws? Met een paar regels Python kun je niet alleen **OCR uitvoeren op afbeelding**‑bestanden, maar ook automatisch **OCR‑fouten corrigeren** met een lichtgewicht model van Hugging Face.
@@ -50,7 +46,7 @@ Voordat je begint, zorg dat je het volgende hebt:
 Je kunt de benodigde libraries installeren met:
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > **Pro tip:** Als je van plan bent de LLM op GPU te draaien, installeer `torch` met CUDA‑ondersteuning (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu118`).
@@ -263,8 +259,3 @@ Volgende stappen? Breid de pipeline uit om **sleutelvelden te extraheren** (fact
 Happy coding, en moge je OCR‑resultaten altijd kristalhelder zijn! 
 
 ![hoe OCR uit te voeren op een factuurafbeelding](ocr_invoice_example.png "hoe OCR uit te voeren op factuur")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

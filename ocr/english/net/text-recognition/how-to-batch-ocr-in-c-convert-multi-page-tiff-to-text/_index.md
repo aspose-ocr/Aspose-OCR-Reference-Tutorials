@@ -21,10 +21,6 @@ title: How to Batch OCR in C# – Convert Multi‑Page TIFF to Text
 url: /net/text-recognition/how-to-batch-ocr-in-c-convert-multi-page-tiff-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Batch OCR in C# – Convert Multi‑Page TIFF to Text
 
 Ever wondered **how to batch OCR** a stack of scanned pages without writing a loop for each image? You're not the only one. In many projects—think invoice processing or archival digitisation—the need to **convert TIFF to text** pops up daily, and doing it one page at a time quickly becomes a nightmare.
@@ -252,8 +248,3 @@ We’ve covered **how to batch OCR** a multi‑page TIFF using Aspose OCR in C
 Ready for the next step? Try combining this approach with a PDF generation library to produce searchable PDFs, or hook the output into a database for searchable archives. You could also experiment with other image formats (PNG, JPEG) by swapping `Image.FromMultiPageFile` for `Image.FromFile`.
 
 Got more questions about OCR, licensing, or performance tuning? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

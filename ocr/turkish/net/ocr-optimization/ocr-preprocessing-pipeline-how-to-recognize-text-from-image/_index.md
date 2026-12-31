@@ -24,10 +24,6 @@ title: OCR ön işleme boru hattı – C#'ta Görüntüden Metin Tanıma
 url: /tr/net/ocr-optimization/ocr-preprocessing-pipeline-how-to-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr preprocessing pipeline – Tam C# Kılavuzu
 
 Eğri, gürültülü veya sadece okunması zor **görüntüden metin tanıma** dosyalarıyla hiç zorlandınız mı? Yalnız değilsiniz. Gerçek dünyadaki birçok projede tarayıcı veya telefon kamerasından aldığınız ham fotoğraf, OCR motorunun işini yapabilmesi için biraz ilgiye (TLC) ihtiyaç duyar.
@@ -219,8 +215,3 @@ Bir sonraki adıma hazır mısınız? Bir dosya topluluğunu hat üzerinden geç
 Kodlamaktan keyif alın, ve OCR sonuçlarınız her zaman doğru olsun! 🚀
 
 ![ocr ön işleme hattının adımlarını gösteren diyagram: görüntüyü yükle → akıllı düzleştirme → gürültü azaltma → OCR → metni çıktıla](ocr-preprocessing-pipeline.png "ocr ön işleme hattı diyagramı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

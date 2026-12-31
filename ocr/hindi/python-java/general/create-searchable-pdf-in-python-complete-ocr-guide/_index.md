@@ -3,7 +3,7 @@ category: general
 date: 2026-06-22
 description: OCR का उपयोग करके Python में सर्चेबल PDF बनाएं – जानें कैसे इमेज को PDF
   में बदलें, टेक्स्ट PDF को पहचानें, और अपने कार्यप्रवाह को स्वचालित करें।
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -54,10 +54,6 @@ tags:
 title: Python में खोज योग्य PDF बनाएं – पूर्ण OCR गाइड
 url: /hi/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python में खोज योग्य PDF बनाएं – पूर्ण OCR गाइड
 
@@ -297,8 +293,3 @@ if __name__ == "__main__":
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

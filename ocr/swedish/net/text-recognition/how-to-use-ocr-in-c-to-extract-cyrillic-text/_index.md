@@ -36,10 +36,6 @@ title: Hur man använder OCR i C# för att extrahera kyrillisk text
 url: /sv/net/text-recognition/how-to-use-ocr-in-c-to-extract-cyrillic-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du OCR i C# för att extrahera kyrillisk text
 
 Om du behöver **how to use OCR** i C# för att extrahera kyrillisk text från skannade dokument, visar den här guiden en komplett, färdig‑att‑köra lösning. Du kommer också att lära dig hur du **preprocess image for OCR**, och hur du **convert image to PDF** eller **convert image to HTML** när texten har identifierats.
@@ -176,8 +172,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [How to Extract OCR Text in C# – Complete Step‑by‑Step Guide](/ocr/english/net/text-recognition/how-to-extract-ocr-text-in-c-complete-step-by-step-guide/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

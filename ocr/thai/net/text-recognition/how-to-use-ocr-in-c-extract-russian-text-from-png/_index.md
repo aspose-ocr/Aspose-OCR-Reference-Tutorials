@@ -21,10 +21,6 @@ title: วิธีใช้ OCR ใน C# – ดึงข้อความร
 url: /th/net/text-recognition/how-to-use-ocr-in-c-extract-russian-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ OCR ใน C# – ดึงข้อความภาษารัสเซียจาก PNG
 
 เคยสงสัย **วิธีใช้ OCR** ในโปรเจกต์ .NET โดยไม่ต้องเสียสัปดาห์ค้นหาลibrary ที่เหมาะหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง เราต้อง **อ่านข้อความจาก PNG** แปลงรูปภาพเหล่านั้นเป็นสตริงที่ค้นหาได้ และบางครั้งต้องดึงอักขระ Cyrillic สำหรับการประมวลผลภาษารัสเซีย
@@ -223,8 +219,3 @@ class Program
 - เชื่อมผลลัพธ์กับบริการแปลหรือดัชนีการค้นหา เพื่อทำให้แอปของคุณเป็นหลายภาษาอย่างแท้จริง
 
 มีคำถามเกี่ยวกับการจัดการสแกนที่มีเสียงรบกวนหรือการรวม OCR เข้า API เว็บหรือไม่? แสดงความคิดเห็นได้เลย แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

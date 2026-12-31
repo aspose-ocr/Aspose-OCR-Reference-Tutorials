@@ -52,10 +52,6 @@ title: Applicera Aspose OCR-licens i Java – Ta bort OCR‑vattenstämpel
 url: /sv/java/ocr-operations/apply-aspose-ocr-license-in-java-remove-ocr-watermark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera Aspose OCR-licens i Java – Ta bort OCR-vattenstämpel
 
 Har du någonsin undrat hur du **applicerar Aspose OCR-licens** i ett Java‑projekt utan att stöta på den fruktade utvärderingsvattnstämpeln? Du är inte ensam. Så snart du provar den kostnadsfria provversionen, blir varje skannad bild märkt med den grå “Aspose Evaluation”-överlägget, och det kan få även det renaste dokumentet att se oprofessionellt ut.  
@@ -258,8 +254,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man ställer in licens och verifierar Aspose.OCR-licens i Java](/ocr/english/java/ocr-basics/set-license/)
 - [Känna igen text i bild med Aspose OCR – Fullständig Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Beräkna snedvinkel med Aspose OCR Java – Fullständig guide](/ocr/english/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

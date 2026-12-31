@@ -56,10 +56,6 @@ title: Hogyan használjuk az OcrEngineConfig-et – OCR motor konfiguráció C#�
 url: /hu/net/ocr-configuration/how-to-use-ocrengineconfig-ocr-engine-configuration-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az OcrEngineConfig‑ot – OCR motor konfiguráció C#‑ban
 
 Az OcrEngineConfig használata gyakori kérdés a fejlesztők körében, akik finomhangolt vezérlést igényelnek OCR folyamataik felett. Akár beolvasott számlákat dolgozol fel, akár történelmi arab kéziratokat digitalizálsz, vagy többnyelvű szkennert építesz, az OCR motor konfigurációjának elsajátítása időt és fejfájást takaríthat meg.
@@ -226,8 +222,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

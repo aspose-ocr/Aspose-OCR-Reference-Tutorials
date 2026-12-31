@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Cara memproses hasil OCR dan mengekstrak teks dengan koordinat. Pelajari
   solusi langkah demi langkah menggunakan output terstruktur dan koreksi AI.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: Cara Memproses Pasca OCR – Mengekstrak Teks dengan Koordinat di Python
 url: /id/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cara Memproses Ulang OCR – Mengekstrak Teks dengan Koordinat di Python
 
@@ -264,8 +260,3 @@ Jika Anda memiliki perpustakaan nyata yang terinstal, skrip akan memproses `inpu
 Anda kini memiliki resep menyeluruh yang solid untuk **cara memproses ulang OCR** dan secara andal **mengekstrak teks dengan koordinat**. Dengan mengaktifkan output terstruktur, mengalirkan hasil melalui lapisan koreksi AI, dan mempertahankan kotak‑pembatas asli, Anda dapat mengubah pemindaian OCR yang berisik menjadi teks bersih yang sadar spasial, siap untuk tugas selanjutnya seperti pembuatan PDF, otomatisasi entri data, atau overlay realitas tertambah.
 
 Siap untuk langkah selanjutnya? Coba ganti AI stub dengan panggilan OpenAI `gpt‑4o‑mini`, atau integrasikan pipeline ke dalam FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

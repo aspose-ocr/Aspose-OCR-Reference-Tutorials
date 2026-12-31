@@ -20,10 +20,6 @@ title: 在 C# 中從圖像提取文字 – 逐步指南
 url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從圖像中提取文字（C#） – 完整程式教學
 
 是否曾需要 **從圖像中提取文字**，卻不確定該選哪個函式庫？你並不孤單——開發者常問：「如何在不將資料上傳雲端的情況下，把 JPG 轉成文字？」好消息是，Aspose OCR 提供完整的離線解決方案，直接在 .NET 應用程式內運作。
@@ -59,8 +55,6 @@ url: /zh-hant/net/text-recognition/extract-text-from-image-in-c-step-by-step-gui
 4. **輸出** 取得的字串至主控台，或自行串接到其他工作流程。
 
 以下示意圖說明資料流向：
-
-![Extract text from image using Aspose OCR in C#](https://example.com/placeholder-image.png){.align-center alt="extract text from image using Aspose OCR in C#"}
 
 *此圖僅為示意，實際的運算由程式碼完成。*
 
@@ -223,10 +217,6 @@ class Program
 
         try
         {
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```
 
 提供 ONLY the translated content, no explanations.

@@ -46,10 +46,6 @@ title: 如何在 C# 中啟用 forms c# 並使用 OCR 提取表格
 url: /zh-hant/net/image-and-drawing-recognition/how-to-enable-forms-and-extract-tables-with-ocr-in-c-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中啟用表單並使用 OCR 提取表格
 
 ## 快速解答
@@ -325,11 +321,3 @@ public class OcrDemo
 - [如何在 Aspose OCR 中逐步套用授權 C 指南](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [如何在 Aspose OCR 中逐步啟用 GPU 指南](/ocr/net/ocr-configuration/how-to-enable-gpu-for-aspose-ocr-step-by-step-guide/)
 - [使用 Aspose.OCR 以語言選擇提取影像文字 C#](/ocr/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

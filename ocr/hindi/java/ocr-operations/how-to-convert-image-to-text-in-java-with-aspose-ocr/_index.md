@@ -36,10 +36,6 @@ title: जावा में Aspose OCR के साथ इमेज को �
 url: /hi/java/ocr-operations/how-to-convert-image-to-text-in-java-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose OCR के साथ इमेज को टेक्स्ट में कैसे बदलें
 
 यदि आपको **इमेज को टेक्स्ट में बदलना** जल्दी से करना है, तो यह ट्यूटोरियल आपको वह सटीक कोड दिखाता है जिसे आप किसी भी Java प्रोजेक्ट में कॉपी‑पेस्ट कर सकते हैं। आप सीखेंगे कि **इमेज फ़ाइलों से टेक्स्ट पढ़ना** Aspose OCR लाइब्रेरी का उपयोग करके कैसे किया जाता है, OCR के लिए इमेज कैसे सेट करें, और पहचाने गए स्ट्रिंग को कैसे प्राप्त करें—सभी दस लाइनों के कोड से कम में।
@@ -231,8 +227,6 @@ public class SimpleOcrExample {
 
 प्रोग्राम चलाने पर एक्सट्रैक्टेड स्ट्रिंग कंसोल में प्रिंट होगी, जिससे **convert image to text** वर्कफ़्लो पूरा हो जाता है।
 
-![convert image to text workflow in Java](image-placeholder.png){: .align-center alt="convert image to text workflow in Java"}
-
 ## निष्कर्ष
 
 अब आप जानते हैं कि Java में Aspose OCR का उपयोग करके **इमेज को टेक्स्ट में कैसे बदलें**, इमेज सेट करने (`set image OCR`) से लेकर `recognize()` को कॉल करने और अंत में **इमेज से टेक्स्ट पढ़ने** तक। यह उदाहरण मुख्य स्टेप्स—इंजन बनाना, इमेज लोड करना, रिकग्निशन पैरामीटर्स ट्यून करना, और रिज़ल्ट हैंडल करना—को दर्शाता है, साथ ही सबसे आम एज केस भी कवर करता है।
@@ -249,8 +243,3 @@ public class SimpleOcrExample {
 - [How to Read Text from an Image in Java Using Aspose OCR – Complete Guide](/ocr/english/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [image to text java: Convert Image to Text with Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

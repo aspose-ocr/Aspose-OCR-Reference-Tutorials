@@ -25,10 +25,6 @@ title: Erstelle durchsuchbare PDF aus Bild – Schritt‑für‑Schritt Java‑A
 url: /de/java/ocr-operations/create-searchable-pdf-from-image-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines durchsuchbaren PDFs aus einem Bild – Vollständiges Java‑Tutorial
 
 Haben Sie jemals **ein durchsuchbares PDF** aus einem gescannten Foto erstellen müssen, waren sich aber nicht sicher, welche Bibliothek Sie wählen sollten? Sie sind nicht allein. In vielen Projekten – denken Sie an die Automatisierung von Spesenabrechnungen oder die digitale Archivierung – ist die Fähigkeit, ein einfaches Bild in ein PDF zu verwandeln, das Sie tatsächlich durchsuchen können, ein echter Wendepunkt.
@@ -191,10 +187,3 @@ Wir haben gerade alles behandelt, was Sie benötigen, um **create searchable PDF
 Bereit für den nächsten Schritt? Versuchen Sie, einen Ordner mit gescannten Belegen stapelweise zu verarbeiten, oder kombinieren Sie diesen Workflow mit einem Cloud‑Speicher‑Trigger (AWS Lambda, Azure Functions), um Dokumenten‑Ingest‑Pipelines zu automatisieren. Die Möglichkeiten sind endlos – probieren Sie es aus!
 
 Wenn Sie auf Probleme stoßen oder Ideen für Verbesserungen haben, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Programmieren!  
-
-![Diagram showing the flow: image → OCR engine → searchable PDF](image-placeholder.png "create searchable pdf flowchart")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

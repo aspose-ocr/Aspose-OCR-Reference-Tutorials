@@ -23,10 +23,6 @@ title: Perbaiki Kesalahan OCR dengan Aspose OCR & HuggingFace – Panduan Lengka
 url: /id/python/general/correct-ocr-errors-with-aspose-ocr-huggingface-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperbaiki Kesalahan OCR – Tutorial Lengkap Aspose OCR & HuggingFace
 
 Pernah perlu **memperbaiki kesalahan OCR** tetapi terhenti setelah output mentah? Anda tidak sendirian. Banyak pengembang mengalami karakter yang berantakan saat mengekstrak teks dari dokumen yang dipindai, terutama ketika sumbernya berisi tulisan tangan atau font dengan kontras rendah.  
@@ -154,8 +150,6 @@ Jika Anda berencana memproses folder berisi gambar, bungkus seluruh alur dalam l
 
 ---
 
-![Diagram alur memperbaiki kesalahan OCR](https://example.com/diagram.png "Diagram yang menunjukkan alur pipeline memperbaiki kesalahan OCR dari memuat gambar hingga pemrosesan AI pasca‑proses")
-
 *Teks alt gambar: "Ikhtisar pipeline memperbaiki kesalahan OCR"*
 
 ---
@@ -190,8 +184,3 @@ Selanjutnya, pertimbangkan untuk bereksperimen dengan:
 - Menggabungkan teks yang telah diperbaiki dengan tugas NLP downstream (ringkasan, ekstraksi entitas).
 
 Selamat coding, semoga hasil OCR Anda menjadi sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

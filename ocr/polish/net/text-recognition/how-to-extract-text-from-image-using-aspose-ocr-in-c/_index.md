@@ -59,10 +59,6 @@ title: Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR w C#
 url: /pl/net/text-recognition/how-to-extract-text-from-image-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR w C#
 
 Jeśli potrzebujesz **wyodrębnić tekst z obrazu** w aplikacji .NET, ten przewodnik przeprowadzi Cię przez kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **przekształcić obraz w tekst**, załadować obraz do OCR i obsłużyć znaki cyrylicy bez dodatkowej konfiguracji.
@@ -218,8 +214,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyodrębnić tekst z obrazu przy użyciu Aspose.OCR dla .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Wyodrębnij tekst z obrazu C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – szybki start C#](/ocr/english/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-quickstart/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

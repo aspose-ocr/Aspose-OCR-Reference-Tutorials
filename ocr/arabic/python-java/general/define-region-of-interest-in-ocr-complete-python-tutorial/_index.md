@@ -4,7 +4,7 @@ date: 2026-06-16
 description: حدد منطقة الاهتمام في تقنية التعرف الضوئي على الأحرف لاستخراج النص الإسباني
   من بطاقات الهوية. تعلّم كيفية تحميل الصورة للتعرف الضوئي على الأحرف وتحديد منطقة
   الاهتمام بكفاءة.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -30,10 +30,6 @@ title: تحديد منطقة الاهتمام في التعرف الضوئي ع�
 url: /ar/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعريف منطقة الاهتمام في OCR – دليل بايثون كامل
 
 هل تساءلت يومًا كيف **تعرف منطقة الاهتمام في OCR** بحيث تقرأ فقط الجزء من الصورة الذي تحتاجه فعلاً؟ في هذا الدليل سنرشدك إلى ذلك بالضبط، بالإضافة إلى إظهار كيفية **تحميل الصورة لـ OCR** واستخراج النص الإسباني من بطاقة هوية في بضع أسطر من بايثون.  
@@ -51,8 +47,6 @@ url: /ar/python-java/general/define-region-of-interest-in-ocr-complete-python-tu
 لا تحتاج إلى خبرة سابقة في OCR — فقط بيئة Python 3 تعمل وصورة JPEG لبطاقة هوية تريد اختبارها.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="مثال على تعريف منطقة الاهتمام يظهر مستطيلًا مميزًا على صورة بطاقة هوية"}
 
 ## الخطوة 1: تثبيت واستيراد مكتبة OCR
 
@@ -208,8 +202,3 @@ if __name__ == "__main__":
 - [كيفية استخراج النص من الصورة عن طريق إعداد المستطيلات في OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [استخراج نص الصورة C# مع اختيار اللغة باستخدام Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [استخراج النص من الصورة – تحسين OCR باستخدام Aspose.OCR لـ .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

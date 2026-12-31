@@ -24,10 +24,6 @@ title: Δημιουργία Αναζητήσιμου PDF από PNG σε C# – 
 url: /el/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναζητήσιμου PDF από PNG σε C# – Πλήρης Οδηγός
 
 Χρειάζεστε **να δημιουργήσετε αναζητήσιμο pdf** από ένα αρχείο PNG σε C#; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν θέλουν οι σαρωμένες εικόνες τους να είναι τόσο προβολές **και** κείμενο‑αναζητήσιμες. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία: **convert image to pdf**, εκτέλεση OCR για **extract text from png**, και τελικά αποθήκευση όλων ως **PDF/A‑2b** συμβατό αναζητήσιμο έγγραφο.  
@@ -40,8 +36,6 @@ url: /el/net/text-recognition/create-searchable-pdf-from-png-in-c-complete-guide
 > * Ένα έγκυρο άδεια Aspose OCR (ή δωρεάν δοκιμή).  
 
 ---
-
-![Create searchable PDF example](image-placeholder.png){alt="Δημιουργία αναζητήσιμου PDF από PNG χρησιμοποιώντας C#"}
 
 ## Βήμα 1 – Εγκατάσταση και Αναφορά Aspose OCR για C#
 
@@ -219,8 +213,3 @@ class Program
 4. Αποθηκεύστε το αρχείο και επαληθεύστε το αναζητήσιμο στρώμα.
 
 Δοκιμάστε το, προσαρμόστε τις επιλογές, και σύντομα θα έχετε μια ισχυρή διαδικασία για τη μετατροπή οποιασδήποτε σαρωμένης εικόνας σε ένα έτοιμο για αρχειοθέτηση, αναζητήσιμο PDF. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

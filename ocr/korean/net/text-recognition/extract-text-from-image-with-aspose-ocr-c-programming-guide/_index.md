@@ -22,10 +22,6 @@ title: Aspose OCR로 이미지에서 텍스트 추출 – C# 프로그래밍 가
 url: /ko/net/text-recognition/extract-text-from-image-with-aspose-ocr-c-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 – Aspose OCR – C# 프로그래밍 가이드
 
 이미지를 **텍스트로 추출**해야 하는데, 키릴 문자(러시아어 등)를 문제없이 처리할 수 있는 라이브러리를 찾고 계셨나요? 여러분만 그런 것이 아닙니다. 청구서 스캔, 여권 검증, 간단한 메모 기록 등 다양한 프로젝트에서 사진에서 신뢰할 수 있는 텍스트를 얻는 것은 필수입니다.  
@@ -190,8 +186,3 @@ namespace ExtractCyrillicDemo
 직접 스크린샷을 가지고 시도해 보고, 언어 팩을 아랍어·중국어 등으로 교체해 보세요. 전 세계 어디서든 같은 패턴으로 OCR 결과를 얻을 수 있습니다. 즐거운 코딩 되시고, OCR 결과가 언제나 선명하길 바랍니다! 
 
 ![Extract text from image example](extract-text-from-image.png "Extract text from image example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

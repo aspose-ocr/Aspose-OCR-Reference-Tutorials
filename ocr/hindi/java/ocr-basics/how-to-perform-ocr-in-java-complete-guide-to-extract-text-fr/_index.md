@@ -45,10 +45,6 @@ title: जावा में OCR कैसे करें – छवियो�
 url: /hi/java/ocr-basics/how-to-perform-ocr-in-java-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में OCR कैसे करें – छवियों से टेक्स्ट निकालने के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि अपने फ़ोन से ली गई तस्वीर पर **how to perform OCR** कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप रसीद‑स्कैनिंग ऐप बना रहे हों या सिर्फ़ स्कैन किए गए PDF से टेक्स्ट निकालना चाहते हों, जावा में **how to perform OCR** एक ऐसा कौशल है जो जल्दी ही फायदेमंद साबित होता है। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से चलेंगे जो **extracts text from image** फ़ाइलों को, **converts image to text**, और यहाँ तक कि आपको दिखाएगा कि **read text from jpg** को कुछ ही कोड लाइनों से कैसे किया जाए।
@@ -239,8 +235,3 @@ for (File img : new File("batchFolder").listFiles()) {
 - [छवियों से टेक्स्ट निकालें – जावा के लिए Aspose.OCR के साथ OCR बेसिक्स](/ocr/english/java/ocr-basics/)
 - [जावा में Aspose.OCR BufferedImage का उपयोग करके इमेज को टेक्स्ट में बदलें](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [Aspose.OCR का उपयोग करके भाषा के साथ इमेज टेक्स्ट को OCR कैसे करें](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

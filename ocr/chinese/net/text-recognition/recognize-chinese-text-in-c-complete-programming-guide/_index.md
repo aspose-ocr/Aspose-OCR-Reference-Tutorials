@@ -45,10 +45,6 @@ title: 在 C# 中识别中文文本 – 完整编程指南
 url: /zh/net/text-recognition/recognize-chinese-text-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中识别中文文本 – 完整编程指南
 
 是否曾需要从截图中 **识别中文文本**，但又不想依赖网络服务？你并不孤单。许多开发者在构建离线工具时都会碰到这个难题，尤其是目标语言为简体中文时。
@@ -229,8 +225,3 @@ Confidence: 98.73%
 - [使用 Aspose.OCR 进行语言选择的图像文本提取 C# 示例](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [使用 Aspose OCR 进行多语言文本识别](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [使用 Aspose.OCR for .NET 提取图像文本的完整指南](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

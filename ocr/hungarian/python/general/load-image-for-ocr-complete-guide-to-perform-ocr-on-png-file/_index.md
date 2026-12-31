@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: Tölts be képet OCR-hez, és végezz OCR-t PNG-n egy lépésről‑lépésre Python
   oktatóval az aocr használatával. Tanulj hibakeresést, naplózást és a legjobb gyakorlatokat.
-draft: false
+draft: true
 keywords:
 - load image for OCR
 - perform OCR on PNG
@@ -43,10 +43,6 @@ tags:
 title: Kép betöltése OCR-hez – Teljes útmutató a PNG fájlok OCR-hez
 url: /hu/python/general/load-image-for-ocr-complete-guide-to-perform-ocr-on-png-file/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Kép betöltése OCR-hez – Teljes útmutató PNG fájlok OCR végrehajtásához
 
@@ -246,8 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Képből szöveg kinyerése Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Hogyan OCR‑elj képet – OCR végrehajtása képen az OCR Image Recognition‑ben](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
 - [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR‑rel .NET‑hez](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

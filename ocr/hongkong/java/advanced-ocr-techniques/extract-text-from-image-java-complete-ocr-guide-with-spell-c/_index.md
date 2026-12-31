@@ -72,10 +72,6 @@ title: Aspose OCR Java 範例：從圖像提取文字
 url: /zh-hant/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java 範例：從影像提取文字
 
 是否曾需要 **extract text from image java** 但輸出充斥錯字？你並不孤單。掃描收據、雜訊螢幕截圖以及低解析度的 PDF 都會產生雜亂的結果，多數開發者最終需要手動清理文字。  
@@ -283,10 +279,3 @@ A: 支援所有 Java 8 以上的執行環境，包括 Java 11、Java 17 �
 
 - [在 Java 中完整使用 Aspose OCR 拼寫校正辨識影像文字](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR 範例：載入影像並使用 Aspose 辨識文字](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

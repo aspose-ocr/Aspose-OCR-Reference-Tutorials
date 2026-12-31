@@ -22,10 +22,6 @@ title: 바이트에서 이미지 로드 – 완전한 파이썬 OCR 가이드
 url: /ko/python-java/general/load-image-from-bytes-complete-python-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 바이트에서 이미지 로드 – 완전한 Python OCR 가이드
 
 Python에서 **load image from bytes**가 필요했지만 텍스트를 어떻게 추출해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다. 실제 프로젝트에서는 이미지가 원시 바이트 스트림 형태로 제공되는 경우가 많습니다—예를 들어 API 응답, 메시지 큐, 데이터베이스 BLOB 등—그리고 다음 단계는 보통 **extract text from image**를 수행하는 것입니다.  
@@ -47,7 +43,7 @@ Python에서 **load image from bytes**가 필요했지만 텍스트를 어떻게
 | 요구 사항 | 이유 |
 |-----------|------|
 | Python 3.9 이상 | 최신 문법, 향상된 `io.BytesIO` 처리 |
-| `asposeocrjava` 패키지 (`pip install aspose-ocr`) | 예제에서 사용하는 `OcrEngine` 클래스 제공 |
+| `asposeocrjava` 패키지 (`pip install aspose-ocr-python-java`) | 예제에서 사용하는 `OcrEngine` 클래스 제공 |
 | `requests` 라이브러리 | 원격 엔드포인트에서 이미지 다운로드를 간소화 |
 | 인터넷 연결(이미지 URL용) | 데모가 `example.com`에서 샘플 이미지를 가져옵니다 |
 
@@ -168,7 +164,7 @@ if __name__ == "__main__":
 | `OcrEngine`가 `FileNotFoundError`를 발생 | 바이트 스트림이 비어 있음(404 가능성) | URL을 확인하고 `response.status_code`를 검사 |
 | 출력에 깨진 문자 | 이미지 포맷이 지원되지 않거나 과도하게 압축됨 | OCR 전 PNG/JPEG로 변환하거나 `engine.setResolution(300)`으로 DPI 상승 |
 | 낮은 신뢰도 점수 | 이미지 품질 저조(흐림, 저대비) | OCR 전 OpenCV(`cv2.threshold`) 등으로 전처리 |
-| `ImportError: No module named asposeocrjava` | 패키지 미설치 | `pip install aspose-ocr` 실행 후 올바른 가상 환경 사용 |
+| `ImportError: No module named asposeocrjava` | 패키지 미설치 | `pip install aspose-ocr-python-java` 실행 후 올바른 가상 환경 사용 |
 
 ### 배치 처리로 확장하기
 
@@ -210,8 +206,3 @@ for txt in texts:
 --- 
 
 *행복한 코딩 되세요, 바이트가 언제나 읽을 수 있는 텍스트로 변환되길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: C#'ta TIFF'i Metne Dönüştür – Tam Batch OCR Rehberi
 url: /tr/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta TIFF'i Metne Dönüştür – Tam Batch OCR Kılavuzu
 
 Hiç **TIFF'i metne dönüştürmek** gerektiğinde nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz—birçok geliştirici taranmış belgelerle çalışırken batch OCR'da takılıp kalıyor. Bu öğreticide, Aspose.OCR kullanarak **TIFF dosyalarından metin çıkaran** uygulamalı bir çözümü adım adım inceleyeceğiz ve bunu paralel olarak yapacağız, böylece büyük klasörler saniyeler içinde tamamlanacak.
@@ -195,8 +191,3 @@ Bir deneyin, paralelliği ayarlayın ve yeni oluşturulan metin dosyalarını ih
 - [Klasörlerde OCR İşlemi Kullanarak Görüntülerden Metin Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Görüntüden Metin Çıkarma – Aspose.OCR for .NET ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR Kullanarak Dil Seçimiyle Görüntü Metni Çıkarma C#](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: इमेज से टेक्स्ट को जल्दी पहचानें, OCR के लिए इमेज को लोड करना सीखें और
   किसी विशिष्ट क्षेत्र से डेटा निकालें। इस व्यावहारिक गाइड का पालन करें।
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -22,10 +22,6 @@ tags:
 title: छवि से टेक्स्ट पहचानें – चरण-दर-चरण पायथन OCR ट्यूटोरियल
 url: /hi/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # इमेज से टेक्स्ट पहचानें – पूर्ण Python OCR वॉकथ्रू
 
@@ -198,8 +194,3 @@ if __name__ == "__main__":
 - स्केल पर अधिक विश्वसनीयता की आवश्यकता होने पर क्लाउड‑आधारित OCR सेवा (Google Vision, Azure Computer Vision) पर स्विच करना।
 
 इसे आज़माएँ, अपने फ़ॉर्म के अनुसार आयताकार निर्देशांक को समायोजित करें, और देखें कि ऑटोमेशन कैसे काम करता है। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

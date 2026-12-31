@@ -48,10 +48,6 @@ title: Logger létrehozása az Aspose OCR-hez – Teljes lépésről‑lépésre
 url: /hu/net/ocr-configuration/create-logger-aspose-ocr-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzon létre Logger Aspose OCR – Teljes lépésről‑lépésre útmutató
 
 Valaha szüksége volt **logger Aspose OCR** létrehozására, de nem tudta, hol illeszkedik a logger az AI csővezetékbe? Nem egyedül van. Sok valós projektben az OCR motor végzi a nehéz munkát, de megfelelő logger nélkül értékes diagnosztikát veszít el, különösen, ha hozzáadja a **Aspose OCR AI** helyesírás‑ellenőrző utófeldolgozót.
@@ -286,8 +282,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Aspose OCR Tutorial – Optical Character Recognition](/ocr/english/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

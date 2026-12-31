@@ -21,10 +21,6 @@ title: 如何下載 OCR 資源並在 C# 中辨識圖像文字
 url: /zh-hant/net/text-recognition/how-to-download-ocr-resources-and-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中下載 OCR 資源並從圖像辨識文字
 
 有沒有想過 **如何下載 OCR** 模組，讓你可以在沒有網路連線的情況下執行 OCR？你並不是唯一遇到這個問題的開發者——許多開發者在需要於遠端筆記本電腦上處理圖像時，都會卡在這裡。好消息是 Aspose OCR 讓你輕鬆取得所需的語言套件，將引擎指向本機資料夾，然後 **從圖像辨識文字**。  
@@ -190,8 +186,3 @@ class OfflineOcrDemo
 接下來，你可以探索將 **印地語圖像文字** 轉成 PDF，或將 OCR 輸出與翻譯 API 結合。無論哪種情況，剛才下載的離線資源都能讓你的應用保持快速且可靠，即使在沒有網路的環境下也能順利運作。
 
 有任何問題或卡關嗎？歡迎在下方留言，我們一起快樂寫程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

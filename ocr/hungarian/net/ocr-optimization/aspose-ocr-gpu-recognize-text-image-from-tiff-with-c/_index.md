@@ -44,10 +44,6 @@ title: 'Aspose OCR GPU: Szöveg felismerése TIFF képről C#-val'
 url: /hu/net/ocr-optimization/aspose-ocr-gpu-recognize-text-image-from-tiff-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR GPU: Szöveges kép felismerése TIFF-ből C#-al
 
 Gondoltad már, hogyan **szövegképet lehet felismerni** egy hatalmas TIFF-fájlból anélkül, hogy a CPU-dat leállítaná? Nem vagy egyedül. Sok dokumentumfeldolgozó csővezetékben a szűk keresztmetszet az OCR lépés, különösen, ha gigabájtoknyi beolvasott oldalt dobunk egy egyszerű motorra.  
@@ -239,8 +235,3 @@ Van kérdésed egy konkrét dokumentumtípussal kapcsolatban, vagy segítségre 
 - [Képből szöveg kinyerése – OCR optimalizálás Aspose.OCR-rel .NET-hez](/ocr/english/net/ocr-optimization/)
 - [Hogyan nyerjünk ki szöveget képből téglalapok előkészítésével OCR-ben](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Képből szöveg kinyerése – Sor felismerése Aspose.OCR-rel](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

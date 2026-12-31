@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-28
 description: Python OCR 教學示範如何使用 Aspose OCR Cloud 從圖像提取文字。學習載入圖像進行 OCR，並在數分鐘內將圖像轉換為純文字。
-draft: false
+draft: true
 keywords:
 - python ocr tutorial
 - extract text image python
@@ -19,10 +19,6 @@ tags:
 title: Python OCR 教學 – 從圖像提取文字
 url: /zh-hant/python/general/python-ocr-tutorial-extract-text-from-images/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python OCR 教學 – 從圖像提取文字
 
@@ -222,8 +218,3 @@ if __name__ == "__main__":
 歡迎自行實驗：嘗試不同的圖像格式、調整對比度或切換語言。OCR 的應用範圍相當廣泛，你剛學會的技能是任何文件自動化專案的堅實基礎。
 
 祝程式開發順利，願你的文字永遠清晰可讀！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#'ta görüntüden metin tanıma – Tam Aspose OCR Öğreticisi
 url: /tr/net/text-recognition/recognize-text-from-image-in-c-complete-aspose-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # görüntüden metin tanıma – Tam Aspose OCR Öğreticisi
 
 Hiç **görüntüden metin tanıma** ihtiyacı duydunuz mu ama hem hız hem de doğruluk sağlayacak kütüphaneyi bulamadınız mı? Tek başınıza değilsiniz—geliştiriciler sürekli olarak “Özel bir sinir ağı yazmadan taramadan metin nasıl çıkarabilirim?” sorusunu soruyor. İyi haber şu ki Aspose OCR bu işi üstleniyor ve GPU uzantısı sayesinde süreci turbo‑şarjlayabilirsiniz.
@@ -224,8 +220,3 @@ Bir sonraki meydan okumaya hazır mısınız? Görüntüleri paralel olarak topl
 ![görüntüden metin tanıma](/images/ocr-sample.png "görüntüden metin tanıma örneği")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

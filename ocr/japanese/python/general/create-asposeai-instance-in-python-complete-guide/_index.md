@@ -2,7 +2,7 @@
 category: general
 date: 2026-06-19
 description: PythonでAsposeAIインスタンスを素早く作成し、デフォルトのモデル構成と、より深い洞察のためのカスタムロギングコールバックをカバーします。
-draft: false
+draft: true
 keywords:
 - create asposeai instance
 - AsposeAI default instance
@@ -45,10 +45,6 @@ tags:
 title: PythonでAsposeAIインスタンスを作成する – 完全ガイド
 url: /ja/python/general/create-asposeai-instance-in-python-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでAsposeAIインスタンスを作成する – 完全ガイド
 
@@ -224,8 +220,3 @@ if __name__ == "__main__":
 - [How to Extract OCR – OCR Configuration](/ocr/english/net/ocr-configuration/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

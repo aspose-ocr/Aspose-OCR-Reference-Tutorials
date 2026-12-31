@@ -24,10 +24,6 @@ title: Ekstrak Teks dari Gambar di C# – Contoh OCR Offline
 url: /id/net/text-recognition/extract-text-from-image-in-c-offline-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Gambar di C# – Contoh OCR Offline
 
 Pernah perlu **ekstrak teks dari gambar** tetapi terhambat oleh API yang bergantung pada jaringan? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika layanan OCR mencoba mengunduh paket bahasa saat runtime, terutama di lingkungan yang terbatas.
@@ -220,8 +216,3 @@ Kami baru saja menunjukkan cara **extract text from image** menggunakan pipeline
 Silakan ubah kode, tambahkan lebih banyak bahasa, atau sambungkan output ke basis data. Tidak ada batasan setelah Anda menguasai dasar‑dasar memuat gambar untuk OCR dan mengenali teks dari foto bergaya paspor.
 
 Ada pertanyaan atau ingin berbagi modifikasi Anda? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

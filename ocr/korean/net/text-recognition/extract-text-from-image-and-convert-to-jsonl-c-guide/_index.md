@@ -19,10 +19,6 @@ title: 이미지에서 텍스트 추출 및 JSONL 변환 – C# 가이드
 url: /ko/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출 및 JSONL 변환 – 완전한 C# 튜토리얼
 
 이미 **이미지에서 텍스트를 추출**해야 하는데 어떤 라이브러리가 깔끔하고 구조화된 출력을 제공할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 영수증 처리나 문서 디지털화 프로젝트에서 가장 큰 병목은 비트맵을 검색 가능한 텍스트 *및* 기계가 읽을 수 있는 형식으로 변환하는 것입니다.  
@@ -46,8 +42,6 @@ url: /ko/net/text-recognition/extract-text-from-image-and-convert-to-jsonl-c-gui
 - 원하는 IDE 또는 편집기—Visual Studio, VS Code, Rider 등
 
 설정이 복잡하지 않으며 외부 서비스도 필요 없습니다. NuGet 패키지만 있으면 됩니다.
-
-![Extract text from image using C#](https://example.com/assets/ocr-sample.png)
 
 *Alt text: Aspose OCR을 사용한 C# 이미지 텍스트 추출*
 
@@ -250,8 +244,3 @@ Aspose OCR과 C#을 이용해 **이미지에서 텍스트를 추출**하고 **
 자신만의 영수증, 청구서 또는 스캔된 양식으로 직접 실행해 보세요—OCR 엔진이 픽셀을 몇 초 만에 검색 가능하고 라인‑구조화된 데이터로 변환하는 모습을 확인할 수 있습니다. 스캔이 기울어졌거나 다국어 텍스트가 포함된 경우 *RecognitionOptions* 섹션을 다시 검토하고 언어 또는 전처리 단계를 조정하면 됩니다.
 
 행복한 코딩 되시길, 그리고 데이터 파이프라인이 언제나 깨끗하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Wyodrębnij tekst tamilski – samouczek konwersji obrazu na tekst z Aspo
 url: /pl/java/ocr-basics/image-to-text-tutorial-extract-tamil-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst tamilski – samouczek konwersji obrazu na tekst z Aspose OCR
 
 W tym samouczku **wyodrębnisz tekst tamilski** z obrazu przy użyciu Aspose OCR for Java. Po zakończeniu przewodnika będziesz mieć działający program, który zamieni każdy wyraźny obraz znaku w języku tamilskim na edytowalne znaki Unicode, bez korzystania z zewnętrznych usług w chmurze.  
@@ -262,11 +258,3 @@ Miłego kodowania i niech Twoje obrazy zawsze zamieniają się w idealny, przesz
 - [Jak wykonać OCR tekstu obrazu z wyborem języka przy użyciu Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Pobierz tekst OCR w Javie – kompletny przykład Aspose OCR](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Wyodrębnij tekst z obrazów przy użyciu Aspose.OCR – dozwolone znaki](/ocr/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

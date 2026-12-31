@@ -20,10 +20,6 @@ title: 如何在 OCR 中增强对比度——完整的 Java 预处理指南
 url: /zh/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 OCR 中增强对比度 – 完整的 Java 预处理指南
 
 有没有想过 **如何增强对比度**，让你的 OCR 引擎真的能读取文本，而不是输出乱码？你并不孤单。大多数开发者在源图像暗淡、倾斜或充满噪点时都会卡住，结果就是令人沮丧的 “recognize text from image” 失败。  
@@ -152,9 +148,7 @@ Thank you for your business!
 
 ## 第 5 步 – 目视检查：前后对比（可选）
 
-眼见为实。下面是一张占位示意图，比较原始文件与处理后版本。alt 文本已明确包含主要关键词以利 SEO。
-
-![展示如何在 OCR 预处理中增强对比度 – 原始图像 vs. 增强后图像](https://example.com/contrast-demo.png "如何在 OCR 预处理中增强对比度")
+眼见为实。下面是一张占位示意图，比较原始文件与处理后版本。
 
 *如果你在自己的图像上运行代码，会发现可读性同样有显著提升。*
 
@@ -208,8 +202,3 @@ Thank you for your business!
 ### Happy Coding!
 
 现在你已经掌握 **如何增强对比度** 以及完整的预处理流程，能够把杂乱的扫描件转化为干净、可搜索的文本。遇到问题欢迎留言，或者分享你为项目定制的流水线。让我们一起推动 OCR 的进步吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

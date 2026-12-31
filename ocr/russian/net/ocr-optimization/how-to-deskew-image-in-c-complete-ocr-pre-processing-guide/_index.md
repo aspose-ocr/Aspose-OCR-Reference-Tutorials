@@ -45,10 +45,6 @@ title: Как выровнять изображение в C# – Полное 
 url: /ru/net/ocr-optimization/how-to-deskew-image-in-c-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как исправить наклон изображения в C# – Полное руководство по предобработке OCR
 
 Задумывались ли вы когда‑нибудь **как исправить наклон изображения** перед тем, как передать его OCR‑движку? Возможно, вы пытались распознать текст с изображения, но получили искажённый результат, потому что фото было сделано под углом. Это распространённая проблема, особенно когда речь идёт о сканированных чеках, формах или любом документе, который не идеально плоский.
@@ -230,8 +226,3 @@ Console.WriteLine($"Clean confidence: {cleanConfidence:P2}");
 - [Предобработка изображения OCR с фильтрами Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Как извлечь текст из изображения, подготовив прямоугольники в OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Как установить пороговое значение в распознавании изображений OCR](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

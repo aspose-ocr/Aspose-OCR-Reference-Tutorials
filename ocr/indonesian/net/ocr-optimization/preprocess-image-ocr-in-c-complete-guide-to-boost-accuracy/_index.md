@@ -23,10 +23,6 @@ title: Pra-pemrosesan OCR Gambar di C# – Panduan Lengkap untuk Meningkatkan Ak
 url: /id/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pra‑proses OCR Gambar di C# – Panduan Lengkap untuk Meningkatkan Akurasi
 
 Pernah bertanya-tanya bagaimana cara **preprocess image OCR** sehingga ekstraksi teks menjadi tepat? Anda bukan satu-satunya. Foto yang berisik dan miring dapat mengubah mesin OCR yang sempurna menjadi permainan tebak‑tebakan, dan itu membuat frustrasi ketika Anda membutuhkan data yang dapat diandalkan dengan cepat. Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya *loads image C#* tetapi juga **improve OCR accuracy** dengan menerapkan filter cerdas sebelum Anda **run OCR on image** file.
@@ -182,8 +178,3 @@ Cobalah dengan pemindaian berisik Anda—sesuaikan parameter filter, mungkin tam
 Selamat coding, semoga OCR Anda selalu jernih!
 
 ![preprocess image OCR example](/images/ocr-preprocess-example.png "Illustration of preprocessing steps for OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

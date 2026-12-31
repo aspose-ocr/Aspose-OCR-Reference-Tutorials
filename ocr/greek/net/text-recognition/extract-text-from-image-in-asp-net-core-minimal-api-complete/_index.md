@@ -56,10 +56,6 @@ title: Εξαγωγή κειμένου από εικόνα σε ASP.NET Core Min
 url: /el/net/text-recognition/extract-text-from-image-in-asp-net-core-minimal-api-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε ASP.NET Core Minimal API – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε κείμενο από εικόνα** χωρίς να παλεύετε με βαριές πλατφόρμες; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν γρήγορο τρόπο για να επιτρέπουν στους χρήστες να ανεβάζουν μια φωτογραφία και να λαμβάνουν πίσω τους ακατέργαστους χαρακτήρες, είτε πρόκειται για σάρωση αποδείξεων, ψηφιοποίηση χειρόγραφων σημειώσεων, είτε για τροφοδοσία ενός ευρετηρίου αναζήτησης.
@@ -297,8 +293,3 @@ app.Run();
 - [Εξαγωγή Κειμένου από Εικόνα Χρησιμοποιώντας Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Εξαγωγή Κειμένου από Εικόνα – Βελτιστοποίηση OCR με Aspose.OCR για .NET](/ocr/english/net/ocr-optimization/)
 - [Εξαγωγή κειμένου εικόνας C# με επιλογή γλώσσας χρησιμοποιώντας Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

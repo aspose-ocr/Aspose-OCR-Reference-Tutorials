@@ -50,10 +50,6 @@ title: Jak uruchomić OCR na obrazie i rozpoznawać odręczny tekst
 url: /pl/java/advanced-ocr-techniques/recognize-handwritten-text-complete-guide-to-boost-ocr-accur/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uruchomić OCR na obrazie i rozpoznać odręczny tekst
 
 Czy kiedykolwiek potrzebowałeś **rozpoznać odręczny tekst** ze zdjęcia, ale otrzymywałeś jedynie bełkot? Nie jesteś jedyny. W wielu projektach — aplikacje do pobierania paragonów, aplikacje do notatek lub narzędzia archiwizacyjne — OCR odręczny może przypominać gonienie ruchomego celu.  
@@ -314,10 +310,3 @@ for (String path : imagePaths) {
 - [Przykład Aspose Ocr Java Rozpoznawanie Tekstu z Obrazu Java](/ocr/java/ocr-operations/aspose-ocr-java-example-recognize-text-from-image-java/)
 - [Wstępne przetwarzanie obrazu OCR w Javie zwiększające dokładność i wyodrębniające tekst](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
 - [Jak włączyć GPU dla OCR w Javie i rozpoznawać tekst z obrazu](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

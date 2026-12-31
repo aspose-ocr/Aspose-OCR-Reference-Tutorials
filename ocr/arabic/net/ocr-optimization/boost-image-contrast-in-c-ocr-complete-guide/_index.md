@@ -22,10 +22,6 @@ title: زيادة تباين الصورة في OCR باستخدام C# – دل�
 url: /ar/net/ocr-optimization/boost-image-contrast-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعزيز تباين الصورة في OCR باستخدام C# – دليل كامل
 
 هل جربت يومًا **تعزيز تباين الصورة** على مسح غير ثابت فحصلت على نص مشوش؟ لست وحدك. في العديد من المشاريع الواقعية تكون الصورة مائلة، مليئة بالضوضاء، ومملة ببساطة، مما يجعل OCR يتعثر. الخبر السار؟ بعض الفلاتر الموضوعة بشكل صحيح يمكنها تحويل تلك الفوضى إلى نص نظيف وقابل للقراءة. في هذا الدرس سنستعرض خطوة بخطوة كيفية **تعزيز تباين الصورة**، **إزالة ضوضاء الصورة**، و**تحسين دقة OCR** باستخدام Aspose OCR في C#. في النهاية ستعرف كيف **تحمّل صورة OCR**، تشغل خط الأنابيب، وتجيب أخيرًا على السؤال القديم “**how to OCR C#**?” دون عناء.
@@ -228,8 +224,3 @@ ocrEngine.Language = Language.Spanish; // or Language.French, etc.
 ما الخطوات التالية؟ جرّب استبدال `ContrastBoostFilter` بـ `GammaCorrectionFilter` إذا كنت تحتاج إلى تحكم أدق، أو جرب **قواميس مخصصة للغة** لرفع الدقة أكثر. يمكنك أيضًا استكشاف حفظ الصورة المنقحة إلى القرص (`inputImage.Save("cleaned.png")`) قبل التعرف—مفيد للتصحيح.
 
 لا تتردد في تعديل خط الأنابيب لبياناتك الخاصة، وبرمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه—دعنا نحلها معًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

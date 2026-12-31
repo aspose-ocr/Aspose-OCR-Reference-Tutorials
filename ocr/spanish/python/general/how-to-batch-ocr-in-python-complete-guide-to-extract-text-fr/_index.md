@@ -29,10 +29,6 @@ title: Cómo realizar OCR por lotes en Python – Guía completa para extraer te
 url: /es/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo hacer OCR por lotes en Python – Guía completa para extraer texto de imágenes
 
 Si te preguntas **cómo hacer OCR por lotes en Python**, estás en el lugar correcto. Este tutorial te muestra una forma rápida de **extraer texto de imágenes** y **convertir páginas escaneadas a texto** usando una única instancia del motor OCR. No más copiar‑pegar archivo por archivo—deja que el código haga el trabajo pesado.
@@ -44,7 +40,7 @@ Recorreremos todo lo que necesitas: instalar la biblioteca, cargar una carpeta c
 * Python 3.9+ instalado (el código también funciona en 3.8, pero 3.9+ te brinda las funciones de tipado más recientes).
 * Una biblioteca OCR moderna—aquí usamos **Aspose.OCR for Python via .NET**, que expone la clase `OcrEngine` mostrada en el fragmento original.  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * Una carpeta con páginas escaneadas (`page1.png`, `page2.png`, …). Cualquier formato que Pillow pueda abrir funcionará, así que PDFs, TIFF o BMP también son válidos.
 * Un poco de curiosidad—si nunca has automatizado la conversión de imagen a texto, estás a punto de ver por qué el OCR por lotes es un cambio de juego.
@@ -198,11 +194,5 @@ A: Por supuesto. Convierte cada página PDF a una imagen primero (p.ej., usando 
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
-- [Extraer texto de una imagen con Aspose OCR – Guía paso a paso](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extraer texto de imágenes usando la operación OCR en carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Cómo extraer texto de archivos ZIP usando Aspose.OCR para .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

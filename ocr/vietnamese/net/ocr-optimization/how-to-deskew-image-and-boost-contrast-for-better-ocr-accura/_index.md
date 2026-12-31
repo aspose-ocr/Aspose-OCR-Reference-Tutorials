@@ -23,10 +23,6 @@ title: Cách chỉnh nghiêng ảnh và tăng độ tương phản để cải t
 url: /vi/net/ocr-optimization/how-to-deskew-image-and-boost-contrast-for-better-ocr-accura/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xử Lý Độ Nghiêng Ảnh và Tăng Độ Tương Phản Để Cải Thiện Độ Chính Xác OCR
 
 Bạn đã bao giờ tự hỏi **cách xử lý độ nghiêng ảnh** từ máy quét hoặc điện thoại thông minh chưa?  
@@ -254,8 +250,3 @@ Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn luôn tro
 --- 
 
 ![ví dụ cách chỉnh nghiêng ảnh](deskew_example.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

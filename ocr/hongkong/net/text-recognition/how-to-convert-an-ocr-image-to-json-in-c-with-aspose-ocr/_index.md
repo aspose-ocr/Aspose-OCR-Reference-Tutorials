@@ -45,10 +45,8 @@ schemas:
       the OCR engine itself works on raster images. Convert PDFs to images first,
       then **load image for ocr**.
     question: Does the engine support PDF input?
-  - answer: 'Set `ocrEngine.Language = OcrLanguage.Arabic`. The JSON includes the
-      correct text direction, which you can render in UI frameworks that support RTL.
-      ## Conclusion You now have a complete solution for **ocr image to json** in
-      C#. By loading an image, configuring the language, running the OCR engine, '
+  - answer: Set `ocrEngine.Language = OcrLanguage.Arabic`. The JSON includes the correct
+      text direction, which you can render in UI frameworks that support RTL.
     question: How do I handle right‑to‑left scripts like Arabic?
   type: FAQPage
 tags:
@@ -59,10 +57,6 @@ tags:
 title: 如何在 C# 中使用 Aspose.OCR 將 OCR 圖像轉換為 JSON
 url: /zh-hant/net/text-recognition/how-to-convert-an-ocr-image-to-json-in-c-with-aspose-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何在 C# 中使用 Aspose.OCR 將 OCR 圖像轉換為 JSON
 
@@ -279,8 +273,3 @@ A: 設定 `ocrEngine.Language = OcrLanguage.Arabic`。JSON 會包含正確的文
 - [recognize text from image in C# – Complete Guide to OCR and JSON](/ocr/english/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/)
 - [Convert Image to Text in C# with Aspose OCR – Step‑by‑Step Guide](/ocr/english/net/text-recognition/convert-image-to-text-in-c-with-aspose-ocr-step-by-step-guid/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

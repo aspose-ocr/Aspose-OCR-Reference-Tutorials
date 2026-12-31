@@ -26,10 +26,6 @@ title: kínai szöveg felismerése offline – Teljes C# útmutató
 url: /hu/net/ocr-configuration/recognize-chinese-text-offline-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # kínai szöveg felismerése offline – Teljes C# útmutató
 
 Szükséged volt már **kínai szöveg felismerésére** egy beolvasott dokumentumból, de az alkalmazásod egy internetkapcsolat nélküli gépen fut? Nem vagy egyedül ezzel a problémával. Sok vállalati vagy perem‑eszköz környezetben a hálózat vagy tűzfal mögött van, vagy egyszerűen nem elérhető, ezért az OCR motor teljesen offline kell, hogy működjön.  
@@ -208,8 +204,3 @@ Van még olyan szituáció, ami érdekel – például többoldalas PDF‑ek kez
 ---  
 
 ![Képernyőkép a konzol kimenetéről, amely felismerte a kínai szöveget](/images/recognize-chinese-text-console.png "recognize chinese text console output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

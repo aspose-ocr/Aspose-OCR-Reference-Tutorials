@@ -56,10 +56,6 @@ title: Riconoscere il testo da PNG – Guida completa con Aspose OCR e AI
 url: /it/python/general/recognize-text-from-png-complete-guide-with-aspose-ocr-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # riconoscere testo da png – Tutorial completo Aspose OCR & AI
 
 Hai mai dovuto **riconoscere testo da file png** ma ti sei impantanato nei dettagli di configurazione? Non sei il solo. Che tu stia digitalizzando ricevute, scansionando moduli o trasformando screenshot in testo ricercabile, padroneggiare il batch OCR di immagini in Python può farti risparmiare ore.  
@@ -97,7 +93,7 @@ Se li hai già, ottimo—sei pronto a partire. Altrimenti, i passaggi di install
 Per prima cosa, scarica le librerie da PyPI. Il comando qui sotto installa sia il motore OCR sia l’aiuto AI in un’unica operazione.
 
 ```bash
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 *Consiglio:* Usa un ambiente virtuale (`python -m venv .venv`) così i pacchetti rimangono isolati dalla tua installazione globale di Python.
@@ -305,14 +301,8 @@ Abbiamo appena percorso un flusso di lavoro completo, pronto per la produzione, 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Batch OCR Images with List in Aspose.OCR for .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

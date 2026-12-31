@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Hogyan lehet hatékonyan kötegelt OCR-t végezni Pythonban — tanulj meg
   szöveget kinyerni képekből és PDF-ekből OCR-konverzióval párhuzamos feldolgozás
   segítségével.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -23,10 +23,6 @@ tags:
 title: 'Hogyan végezzünk kötegelt OCR-t: gyors párhuzamos szövegkivonás'
 url: /hu/python-java/general/how-to-batch-ocr-fast-parallel-text-extraction/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan kötegelt OCR: gyors párhuzamos szövegkinyerés
 
@@ -164,8 +160,6 @@ Ha tudod, hogy a munkaterhed túlnyomórészt PDF‑ekből áll, több szálat o
 
 ## Vizuális áttekintés (opcionális)
 
-![hogyan kötegelt OCR munkafolyamat diagram](https://example.com/ocr-workflow.png "hogyan kötegelt OCR munkafolyamat")
-
 *A diagram illusztrálja a folyamatot a fájlok felfedezésétől → köteg létrehozásáig → párhuzamos végrehajtásig → eredmény aggregálásig.*
 
 ## Teljes szkript, amit másolhatsz‑beilleszthetsz
@@ -243,8 +237,3 @@ Innen tovább:
 * Cseréld le a beépített thread pool‑t `asyncio`-ra, ha az OCR könyvtárad async API‑kat kínál.  
 
 Folytasd a kísérletezést – cseréld le Tesseract‑ra, Azure Cognitive Services‑re vagy Google Vision‑ra, és ugyanazt a mintát fogod látni. Boldog OCR‑zést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

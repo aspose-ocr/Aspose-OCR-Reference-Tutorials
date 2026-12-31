@@ -47,10 +47,6 @@ title: Hogyan végezzünk OCR-t a nyugtákon – Helyesírás-ellenőrző útmut
 url: /hu/python/general/how-to-perform-ocr-on-receipts-spell-checker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan végezzünk OCR-t nyugtákon – Helyesírás-ellenőrző útmutató
 
 Gondolkodtál már azon, **hogyan végezzünk OCR-t** egy nyugtán anélkül, hogy a hajadba húznád a kezed? Nem vagy egyedül. Sok valós alkalmazásban – költségkövetők, könyvelőeszközök vagy akár egy egyszerű bevásárlólista‑szkenner – **szöveget kell kinyerni a nyugta** képekről, és biztosítani kell, hogy a szöveg olvasható legyen. A jó hír? Néhány Python‑sorral és az Aspose AI‑val már másodpercek alatt tiszta, helyesírás‑ellenőrzött karakterláncot kaphatsz.
@@ -242,11 +238,5 @@ Boldog kódolást, és legyenek a nyugtáid mindig olvashatóak!
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy könnyedén elsajátíthasd az API további funkcióit és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
-- [Szöveg kinyerése képből Aspose OCR‑rel – Lépésről‑lépésre útmutató](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Kép szövegének kinyerése C#‑ban nyelvválasztással Aspose.OCR használatával](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Hogyan használjuk az AspOCR‑t: Kép előfeldolgozó OCR szűrők .NET‑hez](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

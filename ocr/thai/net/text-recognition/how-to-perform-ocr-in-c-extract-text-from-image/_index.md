@@ -21,10 +21,6 @@ title: วิธีทำ OCR ใน C# – แยกข้อความจา
 url: /th/net/text-recognition/how-to-perform-ocr-in-c-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – แยกข้อความจากรูปภาพ
 
 การทำ OCR ใน C# เป็นคำถามที่พบบ่อยสำหรับนักพัฒนาที่ต้อง **อ่านข้อความจากรูปภาพ** ไฟล์ ในคู่มือนี้เราจะพาคุณผ่านการแยกข้อความจากรูปภาพโดยใช้ไลบรารี `OcrEngine` เปลี่ยนรูปภาพให้เป็นสตริงที่สามารถค้นหาได้ด้วยเพียงไม่กี่บรรทัดของโค้ด  
@@ -231,8 +227,3 @@ class Program
 มีคำถามหรือรูปภาพที่ยากต่อการประมวลผล? แสดงความคิดเห็นด้านล่าง แล้วเรามาแก้ไขปัญหาร่วมกัน ขอให้เขียนโค้ดสนุก!  
 
 ![how to perform OCR example](images/ocr-example.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

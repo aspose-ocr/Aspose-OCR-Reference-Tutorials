@@ -50,10 +50,6 @@ title: Import Aspose OCR Library in Python – Complete Guide
 url: /python/general/import-aspose-ocr-library-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import Aspose OCR Library in Python – Complete Guide
 
 Ever wondered how to **import Aspose OCR library** into a Python project without hitting a wall? You're not alone. Many developers hit the same snag when they first try to bring powerful OCR capabilities into their apps, especially when licensing comes into play.  
@@ -76,7 +72,7 @@ In this tutorial we’ll walk through the exact steps to get the **Aspose OCR** 
 The first thing you need is the actual Python package. If you haven’t installed it yet, run:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 Once installed, the import is straightforward:
@@ -221,17 +217,10 @@ Next steps? Try feeding real scanned documents, experiment with language packs, 
 
 Happy coding, and may your OCR results be crystal‑clear!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [How to Use Aspose OCR for JSON Result in Image Recognition](/ocr/english/net/text-recognition/get-result-as-json/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

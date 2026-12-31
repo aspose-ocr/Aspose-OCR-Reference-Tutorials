@@ -8,9 +8,7 @@ title: 识别 PDF 文本 – 使用 Aspose.OCR for Java 进行 OCR 操作
 url: /zh/java/ocr-operations/
 weight: 21
 ---
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
+
 # 使用 Aspose.OCR for Java 识别 PDF 文本
 ## 介绍
 您准备好提升文本提取水平了吗？使用 Aspose.OCR for Java **Recognize PDF text**，快速且准确地识别 PDF 文本。在本指南中，我们将带您了解关键的 OCR 操作，从检测图像中的特定区域到选择合适的语言，当然还有将 PDF 转换为可搜索、可编辑的内容。无论您需要 **convert PDF searchable** 文件、**extract image text Java** 风格，还是仅仅提升 OCR 准确率，本教程都能满足您的需求。
@@ -137,7 +135,3 @@ weight: 21
 ### [使用 Aspose OCR 创建可搜索 PDF – 步骤指南](./create-searchable-pdf-with-aspose-ocr-step-by-step-guide/)
 ### [如何使用 Java OCR 识别 PNG 文本图像](./how-to-recognize-text-png-images-with-java-ocr/)
 演示在 Java 环境中使用 Aspose.OCR 识别 PNG 图像中的文本并提取内容的完整步骤。
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: 使用 Java 辨識 PNG 文本 – 完整 Aspose OCR 指南
 url: /zh-hant/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # recognize text png with Java – 完整 Aspose OCR 指南
 
 是否曾經需要 **recognize text png** 檔案，但不確定該選擇哪個函式庫？你並非唯一的開發者——大家常常會問 *how do I convert image to text*，而不至於抓狂。在本教學中，你將看到一個實作範例，不僅能 **recognize text png**，還會示範如何 **get OCR text**、**extract text image java** 與 **read image text java**，以乾淨且可重現的方式完成。
@@ -70,8 +66,6 @@ url: /zh-hant/java/ocr-operations/recognize-text-png-with-java-complete-aspose-o
 ---
 
 ## 使用 Aspose OCR 在 Java 中 recognize text png
-
-此第一個 H2 包含主要關鍵字，符合 SEO 規則，並立即告訴搜尋機器人與 AI 助手本節的內容。
 
 ### 步驟 1：將 Aspose OCR 函式庫加入專案
 
@@ -219,8 +213,3 @@ try {
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

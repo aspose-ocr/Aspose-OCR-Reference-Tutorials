@@ -75,10 +75,6 @@ title: Δημιουργία PDF με δυνατότητα αναζήτησης �
 url: /el/java/advanced-ocr-techniques/create-searchable-pdf-java-guide-to-convert-scanned-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναζητήσιμου PDF – Οδηγός Java για μετατροπή σαρωμένων PDF
 
 Έχετε χρειαστεί ποτέ να **create searchable PDF** από ένα σωρό σαρωμένων εγγράφων; Είναι ένα κοινό πρόβλημα—τα PDF σας φαίνονται καλά, αλλά δεν μπορείτε να πατήσετε *Ctrl + F* για να βρείτε τίποτα. Τα καλά νέα; Με μερικές γραμμές Java και Aspose OCR μπορείτε να μετατρέψετε αυτά τα PDF που περιέχουν μόνο εικόνες σε πλήρως αναζητήσιμα αρχεία, **convert scanned PDF** σε κείμενο, και ακόμη να μειώσετε το αποτέλεσμα **compressing PDF images**.  
@@ -116,8 +112,6 @@ Aspose OCR υποστηρίζει **50+ languages**, μπορεί να επε�
 Καμία βαριά πλατφόρμα, καμία εξωτερική υπηρεσία—μόνο καθαρή Java και ένα μόνο τρίτο JAR.
 
 ---
-
-![create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
 [create searchable pdf example](placeholder-image.png "Illustration of a searchable PDF created from a scanned document")
 
@@ -292,11 +286,3 @@ public class PdfToSearchableDemo {
 - [Εξαγωγή και Αναγνώριση Κειμένου PDF Χρησιμοποιώντας Aspose.OCR Java API](/ocr/java/ocr-operations/)
 - [Συμπίεση Εικόνων PDF με Java Πλήρης Batch OCR σε Οδηγό PDF](/ocr/java/advanced-ocr-techniques/compress-pdf-images-with-java-full-batch-ocr-to-pdf-guide/)
 - [Δημιουργία Μηχανής OCR Java για Αναγνώριση Κειμένου από Μεγάλες Εικόνες](/ocr/java/advanced-ocr-techniques/create-ocr-engine-java-recognize-text-from-large-images/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

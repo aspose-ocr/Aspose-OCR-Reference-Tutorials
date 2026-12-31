@@ -24,10 +24,6 @@ title: Jak provádět dávkové OCR v C# – Kompletní průvodce pro hromadnou 
 url: /cs/net/text-recognition/how-to-batch-ocr-in-c-complete-guide-for-bulk-image-text-ext/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provádět hromadné OCR – Kompletní C# tutoriál
 
 Už jste se někdy zamýšleli **jak provádět hromadné OCR** na celou složku obrázků, aniž byste museli psát samostatnou rutinu pro každý soubor? Nejste v tom sami. V mnoha reálných projektech—například zpracování faktur, archivace naskenovaných knih nebo hromadná digitalizace účtenek—potřebují vývojáři rychlý a spolehlivý způsob, jak extrahovat text z desítek nebo i tisíců obrázků.  
@@ -42,8 +38,6 @@ V tomto průvodci projdeme kompletním, připraveným příkladem, který ukazuj
 - Zvládnout běžné okrajové případy, jako jsou nepodporované typy souborů, prázdné složky a Unicode znaky.  
 
 **Požadavky** – Potřebujete .NET 6+ (nebo .NET Framework 4.7.2+), Visual Studio 2022 nebo jakékoli IDE dle preference a platnou licenci Aspose.OCR (bezplatná zkušební verze stačí pro ukázky). Žádné další knihovny třetích stran nejsou vyžadovány.
-
-![how to batch ocr diagram](https://example.com/ocr-flow.png "how to batch ocr flow diagram")
 
 ## Krok 1: Nainstalujte Aspose.OCR a vytvořte nový konzolový projekt
 
@@ -308,8 +302,3 @@ license.SetLicense("Aspose.OCR.lic");
 ## Závěr
 
 Nyní máte **kompletní, připravené řešení pro hromadné OCR** v C#. Tutoriál pokryl vše od instalace Aspose.OCR, inicializace engine, zpracování celé složky až po export souhrnu do CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,17 +53,11 @@ title: Aspose OCR के साथ छवियों को टेक्स्�
 url: /hi/net/text-recognition/convert-images-to-text-with-aspose-ocr-batch-processing-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR के साथ इमेज को टेक्स्ट में बदलें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **इमेज को टेक्स्ट में कैसे बदलें** बिना प्रत्येक फ़ाइल को मैन्युअल रूप से खोले? आप अकेले नहीं हैं। कई डेवलपर्स को स्केल पर **OCR के साथ इमेज प्रोसेस** करने की जरूरत पड़ने पर दिक्कत आती है, विशेष रूप से जब आउटपुट की आवश्यकता केवल प्रत्येक दस्तावेज़ की पहली पंक्ति की होती है।  
 
 इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड समाधान के माध्यम से चलेंगे जो Aspose OCR के `BatchRecognizer` का उपयोग करके **बैच OCR प्रोसेसिंग** करता है, प्रोग्रेस इवेंट्स से जुड़ता है, और अंत में हर इमेज के लिए **पहली पंक्ति का टेक्स्ट आउटपुट** करता है। कोई फालतू बातें नहीं, सिर्फ वह कोड जो आप आज ही एक कंसोल ऐप में डालकर चला सकते हैं।
-
-> ![convert images to text using Aspose OCR](https://example.com/convert-images-to-text.png "Illustration of converting images to text with Aspose OCR")
 
 ## आप क्या सीखेंगे
 
@@ -205,8 +199,3 @@ Meeting Minutes – 2024
 - [Aspose.OCR for .NET में लिस्ट के साथ बैच OCR इमेज कैसे करें](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [फ़ोल्डर्स पर OCR ऑपरेशन का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR के साथ भाषा चयन के साथ C# में इमेज टेक्स्ट निकालें](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

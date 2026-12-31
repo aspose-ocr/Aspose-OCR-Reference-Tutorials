@@ -21,10 +21,6 @@ title: 使用 Aspose 在 C# 中提升 OCR 准确率 – 步骤指南
 url: /zh/net/ocr-optimization/improve-ocr-accuracy-in-c-with-aspose-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose 在 C# 中提升 OCR 准确率 – 步骤指南
 
 有没有想过在从扫描文档中提取文本时**提升 OCR 准确率**？你并不是唯一的困惑者。在许多真实项目中，OCR 引擎会被噪声、倾斜页面或非拉丁字母表弄糊涂，结果往往像乱码而非有用数据。
@@ -139,7 +135,7 @@ Console.WriteLine(ocrResult);
 
 ## 可视化概览（可选）
 
-如果你更喜欢快速的流程图，请查看下方图片。Alt 文本已包含我们的主要关键词，满足 SEO 要求。
+如果你更喜欢快速的流程图，请查看下方图片。
 
 ![提升 OCR 准确率流程图](/images/ocr-accuracy-flow.png "Diagram showing steps to improve OCR accuracy")
 
@@ -167,8 +163,3 @@ Console.WriteLine(ocrResult);
 请使用自己的图像运行代码，尝试不同的预处理过滤器，你会快速看到微小调节带来的巨大准确率提升。需要处理 PDF、TIFF 或多页文档？同样的原理适用——只需将相应的流传递给 `Recognize` 即可。
 
 祝编码愉快，愿你的 OCR 结果始终晶莹剔透！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

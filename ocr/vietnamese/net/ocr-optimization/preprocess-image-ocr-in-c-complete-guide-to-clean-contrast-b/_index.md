@@ -24,10 +24,6 @@ title: Tiền xử lý OCR hình ảnh trong C# – Hướng dẫn toàn diện 
 url: /vi/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-clean-contrast-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý OCR hình ảnh – Trích xuất văn bản sạch, tăng độ tương phản trong C#
 
 Bạn đã bao giờ cần **tiền xử lý OCR hình ảnh** vì ảnh nguồn bị nghiêng, nhiễu, hoặc chỉ đơn giản là khó đọc? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế — như quét biên lai, số hoá tài liệu cũ, hoặc đưa dữ liệu vào quy trình máy học — hình ảnh thô hiếm khi xuất hiện hoàn hảo.  
@@ -203,9 +199,3 @@ Bước tiếp theo? Hãy thử thay `DenoiseFilter` bằng `GaussianBlurFilter`
 Chúc lập trình vui vẻ, và hy vọng kết quả OCR của bạn sẽ trong suốt như pha lê!  
 
 *Hình ảnh minh họa quy trình tiền xử lý OCR*  
-![quy trình tiền xử lý OCR hình ảnh](https://example.com/ocr-workflow.png "quy trình tiền xử lý OCR hình ảnh")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: detekce jazyka obrázku v C# – Kompletní průvodce OCR a extrakcí tex
 url: /cs/net/text-recognition/detect-image-language-in-c-complete-guide-to-ocr-text-extrac/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # detekce jazyka obrázku v C# – Kompletní průvodce OCR a extrakcí textu
 
 Už jste někdy potřebovali zjistit jazyk obrázku, než z něj vytáhnete text? Nejste v tom sami. V mnoha reálných aplikacích – například skenery účtenek nebo čtečky vícejazyčných značek – musíte nejprve vědět, *jaký* jazyk obrázek obsahuje, a pak můžete bezpečně extrahovat znaky.  
@@ -42,8 +38,6 @@ V tomto tutoriálu vám ukážeme přesně, jak **detekovat jazyk obrázku** a
 - Oblíbené IDE (Visual Studio, Rider, VS Code – vyberte si to, co vám vyhovuje).
 
 To je vše. Pokud už máte tyto komponenty, můžete rovnou přejít ke kódu.
-
-![detect image language using Aspose OCR in C#](https://example.com/aspose-ocr-demo.png "detect image language using Aspose OCR in C#")
 
 ## Krok 1: Nastavení OCR enginu (detekce jazyka obrázku)
 
@@ -241,8 +235,3 @@ Nyní máte solidní end‑to‑end příklad, který **detekuje jazyk obrázku*
 Dále zkuste zaměnit `Language.Ukrainian` za jiné podporované jazyky nebo předat výstup OCR do překladového API. Chcete zpracovávat PDF nebo skenované dokumenty? Stejný vzor platí – stačí předat bitmapu extrahovanou ze stránky PDF.
 
 Neváhejte experimentovat, sdílet své poznatky nebo klást otázky v komentářích. Šťastné kódování a ať jsou vaše OCR projekty vždy přesné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

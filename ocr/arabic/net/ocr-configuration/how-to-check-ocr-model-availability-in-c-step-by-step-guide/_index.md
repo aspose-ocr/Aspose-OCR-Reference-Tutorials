@@ -23,10 +23,6 @@ title: كيفية التحقق من توفر نموذج OCR في C# – دليل
 url: /ar/net/ocr-configuration/how-to-check-ocr-model-availability-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التحقق من توفر نموذج OCR في C# – دليل شامل
 
 هل تساءلت يومًا **كيف تتحقق من توفر نموذج OCR** قبل تشغيل عملية المسح؟ ربما تقوم ببناء تطبيق متعدد اللغات ولا تريد أن ينتظر المستخدم تحميلًا ضخمًا في وقت التشغيل. الخبر السار هو أن Aspose.OCR يجعل من السهل فحص الذاكرة المؤقتة المحلية، وإذا لزم الأمر، تشغيل التحميل تلقائيًا.  
@@ -204,8 +200,3 @@ Downloading Hindi OCR model…
 ---
 
 *برمجة سعيدة! إذا كان هناك أي غموض، اترك تعليقًا أدناه وسنساعدك.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

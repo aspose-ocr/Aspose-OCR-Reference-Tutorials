@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: كيفية ما بعد معالجة نتائج التعرف الضوئي على الأحرف واستخراج النص مع الإحداثيات.
   تعلّم حلاً خطوة بخطوة باستخدام الإخراج المُنظم وتصحيح الذكاء الاصطناعي.
-draft: false
+draft: true
 keywords:
 - how to post‑process OCR
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: كيفية ما بعد معالجة OCR – استخراج النص مع الإحداثيات في بايثون
 url: /ar/python/general/how-to-post-process-ocr-extract-text-with-coordinates-in-pyt/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # كيفية ما بعد معالجة OCR – استخراج النص مع الإحداثيات في بايثون
 
@@ -263,8 +259,3 @@ python ocr_postprocess_demo.py
 أصبح لديك الآن وصفة شاملة من البداية إلى النهاية لـ **how to post‑process OCR** واستخراج النص مع الإحداثيات بشكل موثوق. من خلال تمكين الإخراج المُنظم، تمرير النتيجة عبر طبقة تصحيح AI، والحفاظ على الصناديق المحيطة الأصلية، يمكنك تحويل مسحات OCR الصاخبة إلى نص نظيف ومُدرك مكانيًا جاهز للمهام اللاحقة مثل توليد PDF، أتمتة إدخال البيانات، أو تراكب الواقع المعزز.
 
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال نموذج AI الاحتياطي بـ استدعاء OpenAI `gpt‑4o‑mini`، أو دمج خط الأنابيب في FastAPI
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

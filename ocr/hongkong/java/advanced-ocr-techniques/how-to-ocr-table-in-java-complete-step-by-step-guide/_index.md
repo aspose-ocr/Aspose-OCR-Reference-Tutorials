@@ -53,10 +53,6 @@ title: 如何在 Java 中 OCR 表格 – 完整逐步指南
 url: /zh-hant/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中如何 OCR 表格 – 完整逐步指南
 
 有沒有想過 **how to ocr table** 從掃描文件中，而不必將整頁載入記憶體？你並不是唯一有此疑問的人。在許多實務專案中——例如發票處理或從舊版 PDF 進行資料遷移——只有表格區域是關鍵，其餘則是雜訊。  
@@ -241,8 +237,3 @@ Happy coding, and feel free to drop your questions or success stories in the com
 - [如何在 Aspose.OCR 中為 OCR 文字辨識準備頁面矩形](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [使用 Aspose.OCR 的偵測區域模式從影像中擷取文字（Java）](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [使用 Aspose OCR 進行完整 Java OCR 教學 – 文字影像辨識](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

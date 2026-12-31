@@ -45,10 +45,6 @@ title: Aspose OCR の例 – C# 用ステップバイステップガイド
 url: /ja/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 例 – 完全な C# ウォークスルー
 
 スキャンした請求書からテキストを抽出する必要があるとき、**aspose ocr example** がどのように機能するか不思議に思ったことはありませんか？ あなただけではありません。多くの実務プロジェクトで、開発者は同じ壁に直面しています。ドキュメントの画像を検索可能で編集可能なテキストに変換すること、カスタム認識エンジンを書かずに行うことです。  
@@ -79,8 +75,6 @@ url: /ja/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 3. **実行** 詳細認識を行い `RecognitionResult` を取得します。  
 4. **シリアライズ** 結果を見やすいインデント付き JSON 文字列に変換します。  
 5. **書き込み** JSON をディスクに保存し、後で利用できるようにします。
-
-![Aspose OCR 例 ワークフロー図](https://example.com/ocr-workflow.png "Aspose OCR 例 ワークフロー")
 
 *画像の代替テキスト: エンジンの作成、画像のロード、認識、JSON への変換、ファイル保存を示す aspose ocr example workflow*
 
@@ -252,8 +246,3 @@ C# を使用した **aspose ocr example** を通じて、**how to ocr image**、
 - [Aspose.OCR for .NET を使用して画像からテーブルを抽出する方法](/ocr/english/net/text-recognition/recognize-table/)
 - [画像認識で JSON 結果を取得するための Aspose OCR の使用方法](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Aspose.OCR を使用した言語選択付き画像テキスト抽出（C#）](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

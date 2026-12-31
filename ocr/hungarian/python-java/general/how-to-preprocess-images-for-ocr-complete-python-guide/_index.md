@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Hogyan előfeldolgozzuk a képeket OCR-hez Python használatával. Tanulja
   meg, hogyan binarizálja a képet Otsu módszerrel, hogyan korrigálja a beolvasott
   dokumentumok dőlését, és hogyan javítsa az OCR pontosságát német szövegek esetén.
-draft: false
+draft: true
 keywords:
 - how to preprocess images for OCR
 - binarize image using otsu
@@ -51,10 +51,6 @@ tags:
 title: Hogyan előfeldolgozzuk a képeket OCR-hez – Teljes Python útmutató
 url: /hu/python-java/general/how-to-preprocess-images-for-ocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan előfeldolgozzuk a képeket OCR-hez – Teljes Python útmutató
 
@@ -227,8 +223,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
 - [How to OCR Image – Perform OCR on Image in OCR Image Recognition](/ocr/english/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

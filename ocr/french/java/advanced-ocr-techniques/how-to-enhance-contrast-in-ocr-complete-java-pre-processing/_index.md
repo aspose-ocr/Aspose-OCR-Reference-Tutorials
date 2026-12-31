@@ -25,10 +25,6 @@ title: Comment améliorer le contraste dans l’OCR – Guide complet de prétra
 url: /fr/java/advanced-ocr-techniques/how-to-enhance-contrast-in-ocr-complete-java-pre-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment améliorer le contraste dans l'OCR – Guide complet de pré‑traitement Java
 
 Vous êtes-vous déjà demandé **comment améliorer le contraste** afin que votre moteur OCR lise réellement le texte au lieu de produire du charabia ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur lorsque l'image source est sombre, inclinée ou parsemée de taches, et le résultat est un échec frustrant de “reconnaître le texte à partir de l'image”.  
@@ -157,9 +153,7 @@ Si le résultat reste flou, envisagez d’ajuster les paramètres du `ContrastEn
 
 ## Étape 5 – Vérification visuelle : avant & après (optionnel)
 
-Voir, c’est croire. Ci‑dessous se trouve une illustration factice qui compare le fichier original à la version traitée. Le texte alternatif mentionne explicitement le mot‑clé principal pour le SEO.
-
-![Diagramme montrant comment améliorer le contraste dans le pré‑traitement OCR – image originale vs. image améliorée](https://example.com/contrast-demo.png "Comment améliorer le contraste dans le pré‑traitement OCR")
+Voir, c’est croire. Ci‑dessous se trouve une illustration factice qui compare le fichier original à la version traitée.
 
 *Si vous exécutez le code sur votre propre image, vous remarquerez la même amélioration spectaculaire de la lisibilité.*
 
@@ -213,8 +207,3 @@ Si vous êtes curieux d’autres astuces d’amélioration d’image—comme le 
 ### Bon codage !
 
 Vous savez maintenant **comment améliorer le contraste** et toute l’histoire de pré‑traitement qui transforme un scan désordonné en texte propre et interrogeable. Laissez un commentaire si vous rencontrez des difficultés, ou partagez comment vous avez personnalisé le pipeline pour vos propres projets. Continuons la conversation autour de l’OCR !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

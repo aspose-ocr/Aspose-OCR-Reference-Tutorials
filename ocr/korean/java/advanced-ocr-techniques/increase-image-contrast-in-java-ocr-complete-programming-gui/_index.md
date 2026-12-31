@@ -55,22 +55,7 @@ schemas:
       especially in dense scripts. Stick to a moderate factor (1.1‑1.3) and test on
       a sample set.
     question: Does increasing image contrast ever hurt OCR accuracy?
-  - answer: 'Denoising smooths random pixel spikes, while sharpening enhances edges.
-      Running them in this order (den ## What Should You Learn Next?
-
-
-      The following tutorials cover closely related topics that build on the techniques
-      demonstrated in this guide. Each resource includes complete working code examples
-      with step-by-step explanations to help you master additional API features and
-      explore alternative implementation approaches in your own projects.
-
-      - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
-      - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-      - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
-
-      {{< /blocks/products/pf/tutorial-page-section >}} {{< /blocks/products/pf/main-container
-      >}} {{< /blocks/products/pf/main-wrap-class >}} {{< blocks/products/products-backtop-button
-      >}}'
+  - answer: Denoising smooths random pixel spikes, while sharpening enhances edges.
     question: How does denoising differ from sharpening?
   type: FAQPage
 tags:
@@ -80,10 +65,6 @@ tags:
 title: Java OCR에서 이미지 대비 높이기 – 완전한 프로그래밍 가이드
 url: /ko/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-complete-programming-gui/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Java OCR에서 이미지 대비 증가 – 완전 프로그래밍 가이드
 
@@ -106,8 +87,6 @@ url: /ko/java/advanced-ocr-techniques/increase-image-contrast-in-java-ocr-comple
 - OCR을 실행하고 싶은 샘플 노이즈 JPEG/PNG 파일.  
 
 위 조건을 갖췄다면, 바로 시작해봅시다.
-
-![이미지 대비 증가 Java OCR 예시](https://example.com/ocr-contrast.png "이미지 대비 증가")
 
 *이미지 대체 텍스트: 이미지 대비 증가 Java OCR 예시*
 
@@ -335,8 +314,3 @@ A: 과도한 대비 상승은 문자 간 경계를 합쳐 버리는 강한 가�
 
 **Q: 디노이징과 샤프닝은 어떻게 다르나요?**  
 A: 디노이징은 무작위 픽셀 스파이크를 부드럽게 만들고, 샤프닝은 가장자리를 강조합니다. 이 순서대로 실행하면 (디
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

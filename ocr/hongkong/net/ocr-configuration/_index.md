@@ -8,10 +8,6 @@ url: /zh-hant/net/ocr-configuration/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR 配置
 
 ## 簡介
@@ -52,8 +48,6 @@ Extracting OCR 意味著將影像（或影像集合）傳遞給 Aspose.OCR，該
 探索 Aspose.OCR for .NET 的廣闊潛能，輕鬆使用清單執行 OCR 影像辨識。本教學不僅提升文字擷取效率，亦提升處理多樣資料集的生產力，讓您體驗清單操作下的 OCR 效能。
 
 ## OCR 設定教學課程
-
-
 
 ### [OCR 影像辨識中對清單檔案的 OCR 操作](./ocr-operation-with-list/)
 釋放 Aspose.OCR for .NET 的潛能。輕鬆實現清單的 OCR 影像辨識。提升應用程式的效率和資料提取速度。
@@ -160,14 +154,8 @@ Extracting OCR 意味著將影像（或影像集合）傳遞給 Aspose.OCR，該
 ### [在 C# 中設定 Aspose 授權 – 完整指南](./how-to-set-aspose-license-in-c-complete-guide/)
 本教學說明如何在 C# 應用程式中設定 Aspose 授權，確保功能完整運作。
 
-
-
-
 ### [如何在 Aspose OCR 中套用授權 – 步驟式 C# 指南](./how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 了解如何在 Aspose OCR 中使用 C# 設定授權，以確保您的應用程式合法運行。
-
-
-
 
 ## 常見問題解答
 
@@ -191,10 +179,3 @@ Extracting OCR 意味著將影像（或影像集合）傳遞給 Aspose.OCR，該
 ## OCR 設定教學
 ### [如何在 C# 中檢查 OCR 語言支援 – 完整指南](./how-to-check-ocr-language-support-in-c-complete-guide/)
 了解如何在 C# 使用 Aspose.OCR 檢查支援的語言清單，確保正確設定 OCR 語言。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

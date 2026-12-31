@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Εξαγωγή κειμένου από εικόνα χρησιμοποιώντας το Aspose OCR σε Python.
   Μάθετε πώς να εξάγετε κείμενο, να μετατρέπετε την εικόνα σε κείμενο και να φορτώνετε
   την εικόνα για OCR με πολυγλωσσική υποστήριξη.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract text
@@ -23,10 +23,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα με Python – Οδηγός Πολυγλωσσικού OCR
 url: /el/python-java/general/extract-text-from-image-with-python-multilingual-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # εξαγωγή κειμένου από εικόνα με Python – Οδηγός Πολυγλωσσικού OCR
 
@@ -219,10 +215,3 @@ ocr_engine.image = aocr.Image.load("document.pdf", page_number=1)
 Καλό κώδικα, και εύχομαι οι OCR pipelines σας να είναι πάντα ακριβείς!  
 
 ---  
-
-![Στιγμιότυπο οθόνης του εξαγόμενου πολυγλωσσικού κειμένου – παράδειγμα εξαγωγής κειμένου από εικόνα](image-placeholder.png "παράδειγμα εξαγωγής κειμένου από εικόνα")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

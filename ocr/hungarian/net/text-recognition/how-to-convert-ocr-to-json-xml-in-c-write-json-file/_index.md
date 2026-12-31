@@ -24,10 +24,6 @@ title: Hogyan konvertáljuk az OCR-t JSON-re és XML-re C#-ban – JSON fájl í
 url: /hu/net/text-recognition/how-to-convert-ocr-to-json-xml-in-c-write-json-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljuk az OCR-t JSON-re és XML-re C#‑ban – JSON fájl írása
 
 **How to convert OCR** eredmények átalakítása valamire, amit tényleg használhatsz, sok fejlesztő kérdése. Ebben az útmutatóban megmutatjuk, hogyan lehet szöveget kinyerni egy képből, az OCR kimenetet szépen formázott JSON‑ra és XML‑re alakítani, majd ezeket a fájlokat lemezre írni C#‑ban.
@@ -193,8 +189,3 @@ Futtasd a programot, és két új fájlt találsz – `invoice.json` és `invoic
 Most már tudod, hogyan **convert OCR** eredményeket JSON‑ra és XML‑re konvertálni C#‑ban. A fenti lépéseket követve **extract text from image** tudsz, majd **write JSON file C#** és **write XML file C#** csak néhány sorral. Ez a megközelítés gyors, megbízható, és bármilyen, az Aspose.OCR által támogatott képtípussal működik.
 
 Készen állsz a következő kihívásra? Próbáld meg a következőt betáplálni a
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

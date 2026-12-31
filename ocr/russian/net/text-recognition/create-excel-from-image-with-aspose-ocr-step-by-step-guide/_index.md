@@ -25,10 +25,6 @@ title: Создание Excel из изображения с помощью Aspo
 url: /ru/net/text-recognition/create-excel-from-image-with-aspose-ocr-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel из изображения с помощью Aspose OCR – Полный учебник
 
 Когда‑то вам нужно **создать Excel из изображения**, но вы не знали, какая библиотека надежно справится с таблицами? Вы не одиноки — многие разработчики сталкиваются с проблемой, пытаясь превратить отсканированный чек или график, экспортированный из PDF, в аккуратную таблицу.  
@@ -243,8 +239,3 @@ wb.Save(@"C:\Output\styled_table.xlsx");
 ![Пример создания Excel из изображения](image.png "Создание Excel из изображения — вывод Aspose OCR")
 
 *Подпись к изображению: Сгенерированный файл Excel точно воспроизводит оригинальную таблицу, захваченную в PNG.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

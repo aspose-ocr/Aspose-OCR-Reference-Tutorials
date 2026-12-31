@@ -68,10 +68,6 @@ url: /java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Image to Text in Java: OCR on BufferedImage with Aspose.OCR
 
 ## Introduction
@@ -173,29 +169,12 @@ Load the image into a `BufferedImage` using `ImageIO.read(File)`. This method su
 | Garbled characters | Wrong language settings | Use `api.setLanguage(Language.<desired>)` before `RecognizePage` |
 | Slow performance on large images | Image resolution too high | Resize the image or pass a scaled `BufferedImage` to the API |
 
-## Frequently Asked Questions (Additional)
-
-**Q1: Can Aspose.OCR handle multiple languages?**  
-A: Yes – it supports 70+ languages out of the box. Set the target language with `api.setLanguage(Language.English)` (or any other supported language).
-
-**Q2: Is Aspose.OCR compatible with different image formats?**  
-A: Absolutely. PNG, JPEG, BMP, TIFF, and GIF are all supported.
-
-**Q3: How frequently is Aspose.OCR updated?**  
-A: Aspose releases regular updates. Check the latest release notes on the [documentation page](https://reference.aspose.com/ocr/java/).
-
-**Q4: Can I try Aspose.OCR before purchasing?**  
-A: Yes – a free trial is available via the Aspose OCR free trial download.
-
-**Q5: Where can I get community support for Aspose.OCR?**  
-A: Join the discussion on the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – quick reference for java OCR tutorial
 
-**Q: What is the easiest way to start a **java ocr tutorial**?**  
+**Q: What is the easiest way to start a java ocr tutorial?**  
 A: Install the JDK, add the Aspose.OCR JAR to your project, and follow the three‑step code pattern shown above.
 
-**Q: Can I use this approach to **process scanned documents** in bulk?**  
+**Q: Can I use this approach to process scanned documents in bulk?**  
 A: Yes. Loop over files in a directory, reuse the same `AsposeOCR` instance, and collect each result.
 
 **Q: Do I need to set a language for English text?**  
@@ -207,24 +186,32 @@ A: The engine is lightweight; typical images (<2 MB) are processed in under a 
 **Q: How do I handle licensing in production?**  
 A: Load your license file with `License license = new License(); license.setLicense("Aspose.OCR.lic");` before creating the `AsposeOCR` instance.
 
+**Q: Can Aspose.OCR handle multiple languages?**  
+Yes – it supports 70+ languages out of the box. Set the target language with `api.setLanguage(Language.English)` (or any other supported language).
+
+**Q: Is Aspose.OCR compatible with different image formats?**  
+Absolutely. PNG, JPEG, BMP, TIFF, and GIF are all supported.
+
+**Q: How frequently is Aspose.OCR updated?**  
+Aspose releases regular updates. Check the latest release notes on the [documentation page](https://reference.aspose.com/ocr/java/).
+
+**Q: Can I try Aspose.OCR before purchasing?**  
+Yes – a free trial is available via the Aspose OCR free trial download.
+
+**Q: Where can I get community support for Aspose.OCR?**  
+Join the discussion on the [Aspose.OCR forum](https://forum.aspose.com/c/ocr/16).
+
 ---
 
 **Last Updated:** 2026-07-18  
 **Tested With:** Aspose.OCR for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
-- [Extract Text Images – OCR Basics with Aspose.OCR for Java]({{< relref "/ocr/java/ocr-basics/" >}})
-- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode]({{< relref "/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/" >}})
-- [How to OCR Image Text with Language Using Aspose.OCR]({{< relref "/ocr/java/ocr-operations/perform-ocr-language-selection/" >}})
-
-
-
-
-
+- [Extract Text Images – OCR Basics with Aspose.OCR for Java](../../../ocr/java/ocr-basics/)
+- [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](../../../ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
+- [How to OCR Image Text with Language Using Aspose.OCR](../../../ocr/java/ocr-operations/perform-ocr-language-selection/)
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;
@@ -261,10 +248,3 @@ try {
     e.printStackTrace();
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

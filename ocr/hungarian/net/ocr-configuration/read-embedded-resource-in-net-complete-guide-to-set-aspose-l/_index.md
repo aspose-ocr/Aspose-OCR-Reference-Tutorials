@@ -25,10 +25,6 @@ title: Beágyazott erőforrás olvasása .NET-ben – Teljes útmutató az Aspos
 url: /hu/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott erőforrás olvasása – Teljes útmutató az Aspose licenc beállításához
 
 Valaha szükséged volt **beágyazott erőforrás** futásidőben történő **olvasására**, és azon tűnődtél, hogyan licencelheted az Aspose OCR könyvtárat anélkül, hogy keménykódolt útvonalakat használnál? Nem vagy egyedül. Sok vállalati alkalmazásban a licencfájl az assembly-ben él, így nem kell extra fájlokat szállítanod vagy aggódnod a hiányzó jogosultságok miatt. Ez az útmutató pontosan megmutatja, hogyan olvass be egy beágyazott erőforrást, és állítsd be az Aspose licencet a .NET `GetManifestResourceStream` metódus segítségével.
@@ -229,8 +225,3 @@ string json = await reader.ReadToEndAsync();
 Nyugodtan kísérletezz – talán több licencet ágyazol be különböző modulokhoz, vagy konfiguráció‑alapú erőforrás nevet használsz. A lehetőségek végtelenek.
 
 *Boldog kódolást! Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg az Aspose fórumokat további példákért.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Java OCR için GPU'yu nasıl etkinleştirirsiniz – Tam Kılavuz
 url: /tr/java/advanced-ocr-techniques/how-to-enable-gpu-for-java-ocr-complete-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java OCR için GPU'yu nasıl etkinleştirirsiniz – Tam Kılavuz
 
 Bir resimden metin çıkarmaya çalışırken **how to enable gpu**'yi merak ettiniz mi? Yüksek çözünürlüklü bir tarama üzerinde OCR çalıştırmanız gerektiğinde CPU'nun durma noktasına geldiğini hissettiyseniz, yalnız değilsiniz. Bu rehberde, sadece metin çıkarmayı göstermekle kalmayıp aynı zamanda deneysel GPU desteğini açarak **recognize text image java**‑stilinde en hızlı yolu gösteren bir **java ocr tutorial** üzerinden geçeceğiz.
@@ -231,8 +227,3 @@ Aspose OCR, görüntü akışlarıyla çalışır; bu nedenle önce her PDF sayf
 Sırada ne var? Görüntüleri bir döngüde toplu olarak işleyin, farklı dillerle deney yapın veya Apache Tika ile birleştirerek çıkarılan metni otomatik olarak indeksleyin. GPU‑hızlandırmalı OCR'yi diğer Java kütüphaneleriyle birleştirdiğinizde sınır yoktur.
 
 **how to extract text**'den zor görüntülerle ilgili sorularınız mı var, ya da **recognize text image java** püf noktalarını daha fazla öğrenmek mi istiyorsunuz? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

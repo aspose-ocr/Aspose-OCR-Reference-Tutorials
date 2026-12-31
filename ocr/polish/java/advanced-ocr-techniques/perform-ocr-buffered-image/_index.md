@@ -68,10 +68,6 @@ url: /pl/java/advanced-ocr-techniques/perform-ocr-buffered-image/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj obraz na tekst w Javie: OCR na BufferedImage z Aspose.OCR
 
 ## Wprowadzenie
@@ -173,29 +169,12 @@ Wczytaj obraz do `BufferedImage` używając `ImageIO.read(File)`. Ta metoda obs�
 | Garbled characters | Nieprawidłowe ustawienia języka | Użyj `api.setLanguage(Language.<desired>)` przed `RecognizePage` |
 | Slow performance on large images | Zbyt wysoka rozdzielczość obrazu | Zmniejsz rozmiar obrazu lub przekaż skalowany `BufferedImage` do API |
 
-## Najczęściej zadawane pytania (dodatkowe)
-
-**Q1: Czy Aspose.OCR obsługuje wiele języków?**  
-A: Tak – obsługuje ponad 70 języków od razu. Ustaw docelowy język za pomocą `api.setLanguage(Language.English)` (lub dowolnego innego obsługiwanego języka).
-
-**Q2: Czy Aspose.OCR jest kompatybilny z różnymi formatami obrazów?**  
-A: Zdecydowanie. Obsługiwane są PNG, JPEG, BMP, TIFF i GIF.
-
-**Q3: Jak często aktualizowany jest Aspose.OCR?**  
-A: Aspose wydaje regularne aktualizacje. Sprawdź najnowsze notatki wydania na [stronie dokumentacji](https://reference.aspose.com/ocr/java/).
-
-**Q4: Czy mogę wypróbować Aspose.OCR przed zakupem?**  
-A: Tak – darmowa wersja próbna jest dostępna [tutaj](https://releases.aspose.com/).
-
-**Q5: Gdzie mogę uzyskać wsparcie społeczności dla Aspose.OCR?**  
-A: Dołącz do dyskusji na [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16).
-
 ## FAQ – szybkie odniesienie do samouczka Java OCR
 
-**Q: Jaki jest najłatwiejszy sposób, aby rozpocząć **java ocr tutorial**?**  
+**Q: Jaki jest najłatwiejszy sposób, aby rozpocząć java ocr tutorial?**  
 A: Zainstaluj JDK, dodaj plik JAR Aspose.OCR do swojego projektu i postępuj zgodnie z trójstopniowym wzorcem kodu przedstawionym powyżej.
 
-**Q: Czy mogę użyć tego podejścia do **przetwarzania zeskanowanych dokumentów** hurtowo?**  
+**Q: Czy mogę użyć tego podejścia do przetwarzania zeskanowanych dokumentów hurtowo?**  
 A: Tak. Iteruj po plikach w katalogu, ponownie używaj tej samej instancji `AsposeOCR` i zbieraj wyniki.
 
 **Q: Czy muszę ustawiać język dla tekstu angielskiego?**  
@@ -207,24 +186,32 @@ A: Silnik jest lekki; typowe obrazy (<2 MB) są przetwarzane w mniej niż seku
 **Q: Jak obsłużyć licencjonowanie w produkcji?**  
 A: Załaduj plik licencji przy użyciu `License license = new License(); license.setLicense("Aspose.OCR.lic");` przed utworzeniem instancji `AsposeOCR`.
 
+**Q: Czy Aspose.OCR obsługuje wiele języków?**  
+Tak – obsługuje ponad 70 języków od razu. Ustaw docelowy język za pomocą `api.setLanguage(Language.English)` (lub dowolnego innego obsługiwanego języka).
+
+**Q: Czy Aspose.OCR jest kompatybilny z różnymi formatami obrazów?**  
+Zdecydowanie. Obsługiwane są PNG, JPEG, BMP, TIFF i GIF.
+
+**Q: Jak często aktualizowany jest Aspose.OCR?**  
+Aspose wydaje regularne aktualizacje. Sprawdź najnowsze notatki wydania na [stronie dokumentacji](https://reference.aspose.com/ocr/java/).
+
+**Q: Czy mogę wypróbować Aspose.OCR przed zakupem?**  
+Tak – darmowa wersja próbna jest dostępna [tutaj](https://releases.aspose.com/).
+
+**Q: Gdzie mogę uzyskać wsparcie społeczności dla Aspose.OCR?**  
+Dołącz do dyskusji na [forum Aspose.OCR](https://forum.aspose.com/c/ocr/16).
+
 ---
 
 **Ostatnia aktualizacja:** 2026-07-18  
 **Testowano z:** Aspose.OCR for Java 24.11 (latest at time of writing)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Wyodrębnianie tekstu z obrazów – podstawy OCR z Aspose.OCR dla Java](/ocr/java/ocr-basics/)
 - [Wyodrębnianie tekstu z obrazu w Javie z trybem wykrywania obszarów Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Jak wykonać OCR tekstu obrazu z językiem przy użyciu Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 package com.aspose.ocr.examples.OcrFeatures;

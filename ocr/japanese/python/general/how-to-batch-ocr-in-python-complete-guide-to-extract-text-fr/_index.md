@@ -26,10 +26,6 @@ title: PythonでバッチOCRを行う方法 – 画像からテキストを抽�
 url: /ja/python/general/how-to-batch-ocr-in-python-complete-guide-to-extract-text-fr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでバッチOCRを行う方法 – 画像からテキストを抽出する完全ガイド
 
 If you're wondering **how to batch OCR in Python**, you're in the right place. This tutorial shows you a quick way to **extract text from images** and **convert scanned pages to text** using a single OCR engine instance. No more copy‑pasting one file after another—let the code do the heavy lifting.
@@ -41,7 +37,7 @@ If you're wondering **how to batch OCR in Python**, you're in the right place. T
 * Python 3.9+ がインストールされていること（コードは 3.8 でも動作しますが、3.9+ では最新の型ヒント機能が利用できます）。
 * 最新の OCR ライブラリ—ここでは **Aspose.OCR for Python via .NET** を使用し、元のスニペットに示された `OcrEngine` クラスを公開しています。  
   ```bash
-  pip install aspose-ocr
+  pip install aspose-ocr-python-net
   ```
 * スキャンしたページが入ったフォルダー（`page1.png`、`page2.png`、…）。Pillow が開ける形式であれば PDF、TIFF、BMP でも問題ありません。
 * 少しだけ好奇心—画像からテキストへの自動化をまだ行ったことがなければ、バッチOCRがなぜゲームチェンジャーになるかをご覧いただけます。
@@ -193,11 +189,5 @@ A: もちろんです。まず各 PDF ページを画像に変換（例：`pdf2i
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Aspose OCR を使用した画像からテキスト抽出 – ステップバイステップガイド](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [フォルダー上で OCR 操作を使用して画像からテキストを抽出](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Aspose.OCR for .NET を使用して ZIP アーカイブからテキストを抽出する方法](/ocr/english/net/ocr-configuration/ocr-operation-with-archive/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

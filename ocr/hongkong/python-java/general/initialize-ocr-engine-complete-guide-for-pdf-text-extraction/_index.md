@@ -43,10 +43,6 @@ title: 初始化 OCR 引擎 – PDF 文字提取完整指南
 url: /zh-hant/python-java/general/initialize-ocr-engine-complete-guide-for-pdf-text-extraction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 初始化 OCR 引擎 – PDF 文字提取完整指南
 
 曾經需要 **初始化 OCR 引擎** 來處理一批越南發票，但不知從何開始嗎？你並不孤單。在許多實務專案中，第一道障礙往往是讓 OCR 函式庫能夠順利讀取 PDF，尤其當你必須調整語言、前處理或自訂字典時。
@@ -286,8 +282,3 @@ for page_index, page in enumerate(pages, start=1):
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [recognize text image with Aspose OCR for multiple languages](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-05-31
 description: Aocr을 사용하여 손글씨 텍스트를 빠르게 인식합니다. 손글씨 추가 기능을 활성화하고, OCR을 위해 이미지를 로드하며, 이미지에서
   텍스트를 추출하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - recognize handwritten text
 - extract text from image
@@ -48,10 +48,9 @@ schemas:
   - answer: Check the image path, ensure the file exists, and verify that the handwriting
       is legible. Pre‑processing (contrast boost) often fixes empty results.
     question: What if I get an empty string?
-  - answer: 'Aocr’s `recognize()` returns plain text, but the library also offers
-      `recognize_with_boxes()` which yields coordinates for each detected token—useful
-      for highlighting in UI. ## Conclusion We’ve just **recognize handwritten text**
-      using Aocr, from installing the package to printing the final string. '
+  - answer: Aocr’s `recognize()` returns plain text, but the library also offers `recognize_with_boxes()`
+      which yields coordinates for each detected token—useful for highlighting in
+      UI.
     question: Can I get bounding boxes for each word?
   type: FAQPage
 tags:
@@ -61,10 +60,6 @@ tags:
 title: Aocr로 손글씨 인식 – 완전 파이썬 가이드
 url: /ko/python/general/recognize-handwritten-text-with-aocr-complete-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aocr로 손글씨 텍스트 인식 – 완전 Python 가이드
 
@@ -270,8 +265,3 @@ A: `recognize()`는 순수 텍스트만 반환하지만, `recognize_with_boxes()
 - [이미지에서 텍스트 추출 – Aspose OCR 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [OCR에서 사각형 영역을 준비해 텍스트 추출하기](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Java에서 Aspose.OCR Detect Areas Mode로 이미지 텍스트 추출](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

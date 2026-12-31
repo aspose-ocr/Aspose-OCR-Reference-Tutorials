@@ -24,10 +24,6 @@ title: Создание PDF с возможностью поиска из отс
 url: /ru/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание поискового PDF из отсканированных файлов – Руководство по Java
 
 Когда‑то вам нужно было **create searchable PDF** из кучи отсканированных изображений, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда их документооборот требует возможности поиска по тексту. Хорошая новость: с несколькими строками кода на Java и Aspose OCR вы можете превратить обычный отсканированный PDF в полностью поисковый документ за секунды.
@@ -193,8 +189,3 @@ public class PdfToSearchableDemo {
 * **Комбинируйте с аналитикой текста** — передавайте извлечённый текст в NLP‑конвейеры для автоматической классификации или редактирования.
 
 Экспериментируйте с разными языками, настраивайте параметры GPU или подключайте код к существующему документообороту. Если возникнут вопросы, оставляйте комментарий ниже — удачной OCR‑работы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

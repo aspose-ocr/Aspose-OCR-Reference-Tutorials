@@ -32,10 +32,6 @@ title: Text aus Bild‑PDFs extrahieren – Python‑Leitfaden zum Konvertieren 
 url: /de/python-java/general/extract-text-from-images-pdf-python-guide-to-convert-scanned/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text aus Bild‑PDFs extrahieren – Python‑Leitfaden zum Konvertieren gescannter Dokumente in Text
 
 Haben Sie jemals **Text aus Bild‑PDFs extrahieren** müssen, ohne stundenlang abzutippen? In diesem Leitfaden zeigen wir Ihnen, wie Sie **gescannte Dokumente in Text konvertieren** können, indem Sie einen einfachen asynchronen OCR‑Workflow in Python verwenden.  
@@ -50,8 +46,6 @@ Wenn Sie jemals auf einen Stapel gescannter PDFs gestarrt haben und dachten: „
 - Wie man die Ergebnisse abruft, sie den Quelldateien zuordnet und eine saubere Ausgabe druckt.  
 
 **Voraussetzungen**: Python 3.8+, ein grundlegendes Verständnis von `asyncio` oder `concurrent.futures` und eine OCR‑Bibliothek, die eine `OcrEngine`‑Klasse ähnlich der im Beispiel bereitstellt (z. B. Aspose.OCR, Tesseract‑Wrapper oder ein benutzerdefinierter Wrapper). Keine aufwändige Einrichtung nötig – einfach die Bibliothek installieren und Sie können loslegen.
-
-![Text aus Bild‑PDFs extrahieren](https://example.com/placeholder.png "Screenshot der OCR‑Ausgabe – Text aus Bild‑PDFs extrahieren")
 
 ## Text aus Bild‑PDFs extrahieren – Einrichtung der OCR‑Engine
 
@@ -207,11 +201,5 @@ Haben Sie eine Variante, die Sie teilen möchten – vielleicht OCR für handges
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
-- [Text aus Bild mit Aspose OCR extrahieren – Schritt‑für‑Schritt‑Leitfaden](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Text aus Bildern mit OCR‑Operation in Ordnern extrahieren](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Text aus Bildern mit Aspose.OCR extrahieren – Erlaubte Zeichen](/ocr/english/java/advanced-ocr-techniques/specify-allowed-characters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: OCR इमेज को एक्सेल में – स्कैन 
 url: /hi/net/image-and-drawing-recognition/ocr-image-to-excel-complete-guide-to-convert-scanned-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR Image to Excel – स्कैन किए गए टेबल को Excel में बदलने का पूरा गाइड
 
 क्या आपने कभी सोचा है कि **OCR image to Excel** कैसे किया जाए बिना घंटों डेटा टाइप किए? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब क्लाइंट स्कैन किया हुआ टेबल देता है और एक साफ़ स्प्रेडशीट की उम्मीद करता है। अच्छी खबर? कुछ ही लाइनों के C# और Aspose.OCR कोड से आप उस तस्वीर को सेकंडों में एक साफ़ Excel वर्कबुक में बदल सकते हैं।
@@ -232,8 +228,3 @@ class ExcelOutputExample
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

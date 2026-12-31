@@ -48,10 +48,9 @@ schemas:
       The API stays the same, and you’ll still be able to **recognize text from image**,
       just at a lower speed.
     question: What if I don’t have a GPU?
-  - answer: 'Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy
-      images, pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
-      before calling `recognize()`. --- ## Next steps and related topics - **Post‑processing**:
-      Use regular expressions to clean up line breaks or ext'
+  - answer: Aspose OCR reports >95 % accuracy on clean, 300 DPI scans. For noisy images,
+      pre‑process with filters (`inputImage.applyFilter(OcrFilter.NOISE_REDUCTION)`)
+      before calling `recognize()`.
     question: How accurate is the OCR on scanned documents?
   type: FAQPage
 tags:
@@ -62,10 +61,6 @@ tags:
 title: reconhecer texto de imagem usando Java – tutorial de OCR com GPU
 url: /pt/java/advanced-ocr-techniques/recognize-text-from-image-using-java-gpu-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # reconhecer texto de imagem usando Java – tutorial de OCR com GPU
 
@@ -243,7 +238,7 @@ Se o motor OCR não conseguir localizar a GPU, você verá um aviso no console, 
 
 ## Perguntas frequentes  
 
-**Q: Posso usar isso para **extrair texto de tiff** de arquivos que contêm várias páginas?**  
+**Q: Posso usar isso para extrair texto de tiff de arquivos que contêm várias páginas?**  
 A: Sim. Carregue cada página com `new OcrImage("file.tif", pageIndex)` dentro de um loop, então concatene os resultados.
 
 **Q: E se eu não tiver uma GPU?**  
@@ -266,8 +261,3 @@ A: Aspose OCR relata >95 % de precisão em digitalizações limpas de 300 DP
 - [Extrair Texto de Imagens – Conceitos Básicos de OCR com Aspose.OCR para Java](/ocr/english/java/ocr-basics/)
 - [Extrair Texto de Imagem Java com Aspose.OCR Modo Detectar Áreas](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Como OCR Texto de Imagem com Idioma Usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

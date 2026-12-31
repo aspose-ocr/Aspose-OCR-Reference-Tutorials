@@ -24,10 +24,6 @@ title: Hoe OCR op afbeeldingen uit te voeren – Stapsgewijze handleiding
 url: /nl/python/general/how-to-run-ocr-on-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe OCR uit te voeren – Complete tutorial voor nauwkeurige teksterkenning
 
 Heb je je ooit afgevraagd **hoe je OCR** kunt uitvoeren op een screenshot vol typefouten? Je bent niet de enige. In veel projecten moeten ontwikkelaars schone, doorzoekbare tekst halen uit gescande documenten, bonnen of zelfs memes, en de ruwe output kan rommelig zijn. Het goede nieuws? Met een paar regels Python kun je een afbeelding laden, de OCR‑engine laten draaien en vervolgens de resultaten verbeteren met een AI‑verbeterde post‑processor.  
@@ -200,10 +196,3 @@ Je weet nu **hoe je OCR** uitvoert op elke afbeelding, van het laden van de afbe
 Klaar voor de volgende uitdaging? Probeer **tekst uit afbeelding extraheren** te integreren in een doorzoekbare database, of experimenteer met aangepaste post‑processing‑regels die zijn afgestemd op jouw domein. De mogelijkheden zijn eindeloos, en met de juiste pijplijn zie je zelden meer een typefout doorglippen.
 
 Happy coding! 🚀
-
-![how to run OCR example](https://example.com/ocr-demo.png "how to run OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

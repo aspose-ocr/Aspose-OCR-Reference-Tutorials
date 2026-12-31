@@ -49,10 +49,6 @@ title: Hoe je aspose ocr java-voorbeeld gebruikt om een searchable PDF te maken
 url: /nl/java/ocr-operations/create-searchable-pdf-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gebruik je het aspose ocr java voorbeeld om een doorzoekbare PDF te maken
 
 Ever wondered how to **create searchable pdf** files from a stack of scanned images? You’re not alone—many developers hit this roadblock when they need text‑searchable documents for archiving or compliance. The good news is that with a few lines of Java and Aspose OCR you can turn any scanned PDF into a fully searchable PDF in seconds. This tutorial shows an **aspose ocr java example** that walks you through setup, DPI and language tuning, and the final conversion call.
@@ -80,7 +76,6 @@ Laad de bron‑PDF met `PdfOcrProcessor`, configureer optionele DPI en taalinste
 
 ---
 
-![Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "voorbeeld van doorzoekbare pdf maken")
 [Voorbeeld van doorzoekbare PDF maken](image-placeholder.png "voorbeeld van doorzoekbare pdf maken")
 
 ## Maak doorzoekbare pdf – overzicht
@@ -230,20 +225,12 @@ A: Andere tools bestaan, maar Aspose OCR biedt de meest complete Java‑API me
 
 ---
 
-**Last Updated:** 2026-09-18  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-18  
+**Getest met:** Aspose OCR for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 
 - [Hoe PDF-documenten OCR'en met Aspose.OCR voor Java](/ocr/java/ocr-operations/recognize-pdf/)
 - [Ocr-tekst ophalen in Java – volledige Aspose Ocr‑voorbeeld](/ocr/java/ocr-basics/get-ocr-text-in-java-complete-aspose-ocr-example/)
 - [Doorzoekbare PDF maken van afbeelding met Ocr Java‑tutorial](/ocr/java/ocr-operations/create-searchable-pdf-from-image-with-ocr-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

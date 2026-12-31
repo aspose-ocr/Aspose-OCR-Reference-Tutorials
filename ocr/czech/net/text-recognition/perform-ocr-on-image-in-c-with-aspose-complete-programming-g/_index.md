@@ -47,10 +47,6 @@ title: Provést OCR na obrázku v C# s Aspose – Kompletní programovací prův
 url: /cs/net/text-recognition/perform-ocr-on-image-in-c-with-aspose-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění OCR na obrázku v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **perform OCR on image** soubory, ale nebyli jste si jisti, jak převést surové pixely na použitelné texty? Nejste v tom sami. Ať už skenujete účtenky, extrahujete data z pasů nebo digitalizujete staré dokumenty, schopnost **perform OCR on image** data programově je průlomová pro každého vývojáře .NET.
@@ -221,8 +217,6 @@ class JsonResultDemo
 
 Níže je rychlý diagram, který vizualizuje tok dat od souboru obrázku → OCR engine → JSON výstup → úložiště. Pomáhá vám vidět, kde každý krok zapadá do většího pipeline.
 
-![Diagram pracovního postupu provádění OCR na obrázku](https://example.com/ocr-workflow.png "Provádění OCR na obrázku")
-
 *Alt text: Diagram ukazující, jak provést OCR na obrázku pomocí Aspose OCR, převést na JSON a uložit do souboru.*
 
 ## Rozšíření příkladu
@@ -251,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrazu](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Jak extrahovat text z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Převod obrázku na text – provést OCR na obrázku z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

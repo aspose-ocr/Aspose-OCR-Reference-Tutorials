@@ -53,10 +53,6 @@ title: Cara menjalankan postprocessor pemeriksaan ejaan menggunakan Aspose OCR d
 url: /id/net/ocr-optimization/how-to-run-spellcheck-postprocessor-using-aspose-ocr-and-ai/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menjalankan postprocessor pemeriksaan ejaan menggunakan Aspose OCR dan AI
 
 Jika Anda perlu **menjalankan postprocessor pemeriksaan ejaan** pada output OCR, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Baik Anda membersihkan faktur yang dipindai, memproses formulir, atau meningkatkan teks yang diekstrak dari foto, langkah‑langkah di bawah ini memungkinkan Anda melampirkan processor pemeriksaan ejaan berbasis AI dari Aspose ke objek `OcrResult` mana pun.
@@ -84,8 +80,6 @@ Sebelum memulai, pastikan Anda memiliki:
 * Membuang engine AI dengan benar untuk membebaskan sumber daya native  
 
 Anda akan selesai dengan aplikasi konsol yang dapat dijalankan dan mencetak teks OCR yang telah diperbaiki ke konsol.
-
-![Run spellcheck postprocessor example](https://example.com/diagram.png){alt="Diagram yang menunjukkan cara menjalankan postprocessor pemeriksaan ejaan pada hasil OCR menggunakan Aspose OCR"}
 
 ## Langkah 1: Instal paket NuGet yang diperlukan
 
@@ -300,8 +294,3 @@ Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan
 - [Buat Processor Pemeriksaan Ejaan dengan Aspose OCR AI – Panduan Lengkap](/ocr/english/net/ocr-configuration/create-spell-check-processor-with-aspose-ocr-ai-full-guide/)
 - [Cara Menjalankan OCR dengan Aspose – Panduan Lengkap Menambahkan Postprocessor](/ocr/english/python/general/how-to-run-ocr-with-aspose-complete-guide-to-adding-a-postpr/)
 - [cara menjalankan OCR dengan Aspose AI – Panduan Langkah‑demi‑Langkah](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

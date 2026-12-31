@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Πώς να κάνετε OCR PDF με Python, να εξάγετε κείμενο από PDF, να μετατρέψετε
   το κείμενο σκαναρισμένου PDF και να αλλάξετε τη γλώσσα OCR με λίγες μόνο γραμμές
   κώδικα.
-draft: false
+draft: true
 keywords:
 - how to ocr pdf
 - extract text from pdf
@@ -30,10 +30,6 @@ tags:
 title: Πώς να κάνετε OCR σε PDF με Python – Πλήρης Οδηγός Βήμα‑προς‑Βήμα
 url: /el/python-java/general/how-to-ocr-pdf-in-python-complete-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Πώς να κάνετε OCR PDF σε Python – Πλήρης Οδηγός Βήμα‑βήμα
 
@@ -214,8 +210,3 @@ In the beginning God created the heavens and the earth. Now the earth was formle
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

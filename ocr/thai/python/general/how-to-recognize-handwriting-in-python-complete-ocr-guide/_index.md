@@ -3,7 +3,7 @@ category: general
 date: 2026-06-25
 description: เรียนรู้วิธีการจดจำลายมือด้วย Python OCR ตัวอย่าง Python OCR นี้จะพาคุณผ่านขั้นตอนการสกัดข้อความลายมือและการโหลดภาพเพื่อทำ
   OCR.
-draft: false
+draft: true
 keywords:
 - how to recognize handwriting
 - extract handwritten text
@@ -40,10 +40,6 @@ tags:
 title: วิธีจดจำลายมือใน Python – คู่มือ OCR ฉบับสมบูรณ์
 url: /th/python/general/how-to-recognize-handwriting-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # วิธีการจดจำลายมือใน Python – คู่มือ OCR ฉบับเต็ม
 
@@ -211,8 +207,3 @@ if __name__ == "__main__":
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

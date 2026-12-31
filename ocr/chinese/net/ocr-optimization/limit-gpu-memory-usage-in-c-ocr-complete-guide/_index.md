@@ -21,10 +21,6 @@ title: 在 C# OCR 中限制 GPU 内存使用 – 完整指南
 url: /zh/net/ocr-optimization/limit-gpu-memory-usage-in-c-ocr-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# OCR 中限制 GPU 内存使用 – 完整指南
 
 是否曾在处理一批收据时需要**限制 GPU 内存使用**？你并不是唯一遇到这种情况的人——开发者经常在 GPU 被要求一次处理太多图像时遇到内存不足错误。好消息是 Aspose.OCR 让你只需一行代码就能限制内存占用**并**启动 GPU 加速。  
@@ -217,8 +213,3 @@ A: 可以，只要你的系统装有支持 CUDA 11+ 的 NVIDIA GPU。代码无�
 接下来，你可以深入探索更高级的 **c# OCR tutorial** 主题——例如批处理、自定义语言包，或将结果集成到数据库中。尝试不同的 `GpuMemoryLimitMb` 值，以找到适合工作负载的最佳平衡，并关注 memory‑used 诊断以避免意外。
 
 祝编码愉快，愿你的 GPU 保持凉爽，OCR 始终精准！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Samouczek OCR w Pythonie – Rozpoznawanie tekstu na obrazie z przyspiesz
 url: /pl/python-java/general/python-ocr-tutorial-recognize-image-text-with-gpu-accelerati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Python OCR – Rozpoznawanie tekstu na obrazie z przyspieszeniem GPU
 
 Zastanawiałeś się kiedyś, jak **rozpoznawać tekst na obrazie** w skrypcie Pythona, nie spędzając godzin na dopasowywaniu ustawień? Nie jesteś jedyny. W tym **python ocr tutorial** pokażemy Ci czysty, kompleksowy sposób na wyodrębnienie hiszpańskiego tekstu z obrazu wysokiej rozdzielczości oraz dodamy przyspieszenie GPU, aby proces działał błyskawicznie.
@@ -287,17 +283,9 @@ print(final_text)
 
 **Oczekiwany wynik (przykład):**
 
-
-
 ## Co warto się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
-- [Wyodrębnij tekst z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak rozpoznawać tekst obrazu w języku przy użyciu Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Jak rozpoznawać prostokąty stron dla rozpoznawania tekstu OCR w Aspose.OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

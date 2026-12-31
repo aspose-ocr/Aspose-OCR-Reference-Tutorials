@@ -66,10 +66,6 @@ title: Rozpoznání textu z PNG pomocí Aspose OCR – Kompletní průvodce C#
 url: /cs/net/text-recognition/recognize-text-from-png-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznání textu z PNG pomocí Aspose OCR – Kompletní průvodce C#
 
 Už jste někdy potřebovali **rozpoznat text z png** souborů v .NET aplikaci? S Aspose OCR můžete rychle **extrahovat text ze skenovaných stránek** a **provádět OCR na obrázcích** bez boje s nízkoúrovňovým zpracováním obrazu. V tomto tutoriálu projdeme připravený C# příklad, vysvětlíme, proč je každá řádka důležitá, a ukážeme, jak jej přizpůsobit pro reálné projekty.
@@ -202,7 +198,6 @@ Thank you for your purchase!
 Pokud získáte prázdný řetězec, zkontrolujte, že obrázky obsahují **rozpoznatelný text** (jasný kontrast, ne fotografie rozmazaného nápisu). Aspose OCR funguje nejlépe s vysoce kvalitními skeny – např. 300 dpi nebo vyšší.
 
 > **Příklad obrázku**  
-> ![recognize text from png example output](https://example.com/ocr-output.png "recognize text from png – console output")
 
 ## Krok 4: Časté problémy při **extrahování textu ze skenovaných stránek**
 
@@ -288,8 +283,3 @@ Prošli jsme celý životní cyklus **rozpoznání textu z PNG** pomocí Aspose 
 - [Extrahovat text z obrázku C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extrahovat text z obrázku – Rozpoznat řádek pomocí Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Extrahovat text z obrázku – Optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

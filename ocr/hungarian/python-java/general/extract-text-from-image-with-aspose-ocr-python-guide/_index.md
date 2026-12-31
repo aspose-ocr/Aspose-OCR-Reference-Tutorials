@@ -25,10 +25,6 @@ title: Szöveg kinyerése képből az Aspose OCR-rel – Python útmutató
 url: /hu/python-java/general/extract-text-from-image-with-aspose-ocr-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kinyerése képből Aspose OCR‑rel – Python útmutató
 
 Valaha is szükséged volt **szöveg kinyerésére képből**, de nem tudtad, melyik könyvtár ad megbízható eredményt egy PNG‑szkennelt fájlon? Nem vagy egyedül — sok fejlesztő ütközik ebbe a helyzetbe, amikor beolvasott PDF‑ekkel vagy nyugták fényképeivel dolgozik. A jó hír? Az Aspose OCR for Python segítségével szöveget ismerhetsz fel PNG‑fájlokból, konvertálhatod a képet szöveggé Python‑stílusban, és betöltheted a képet OCR‑ra néhány sor kóddal.
@@ -47,7 +43,7 @@ Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, 
 
 - Python 3.8 + telepítve a gépeden.
 - Aspose OCR for Python licenc (vagy ingyenes próbaverzió kulcs) – letöltheted az Aspose weboldaláról.
-- A `aspose-ocr` és `aspose-storage` csomagok telepítve a `pip install aspose-ocr aspose-storage` paranccsal.
+- A `aspose-ocr` és `aspose-storage` csomagok telepítve a `pip install aspose-ocr-python-java aspose-storage` paranccsal.
 - Egy PNG vagy bármely más támogatott képfájl, amelyet feldolgozni szeretnél.
 
 Most vágjunk bele.
@@ -217,8 +213,3 @@ Most már tudod, hogyan **kivonhatod a szöveget képből** az Aspose OCR hasz
 Mi a következő lépés? Próbáld ki a szkriptet egy köteg beolvasott nyugtával, exportáld az eredményeket CSV‑be, vagy integráld az OCR lépést egy nagyobb dokumentum‑feldolgozó munkafolyamatba (pl. automatikus adatbázis‑feltöltés). Érdemes megvizsgálni az Aspose PDF könyvtárat is, hogy a beolvasott PDF‑eket kereshető dokumentumokká alakítsd — nyilvánvaló kiterjesztés, ha **szöveget olvasol be beolvasott képből** PDF‑ek esetén.
 
 Jó kódolást, és bátran kísérletezz különböző nyelvi beállításokkal, kép‑előfeldolgozási trükkökkel, vagy akár kombináld az Aspose OCR‑t a Tesseract‑tal egy hibrid megközelítéshez. Ha elakadsz, írj egy megjegyzést alul — oldjuk meg együtt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

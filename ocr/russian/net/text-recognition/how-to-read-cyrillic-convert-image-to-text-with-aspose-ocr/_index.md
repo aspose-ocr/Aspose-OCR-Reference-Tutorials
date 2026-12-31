@@ -24,10 +24,6 @@ title: 'Как читать кириллицу: преобразовать из�
 url: /ru/net/text-recognition/how-to-read-cyrillic-convert-image-to-text-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать кириллицу: преобразовать изображение в текст с помощью Aspose OCR
 
 Когда‑нибудь задавались вопросом **как читать кириллицу** напрямую из скриншота или отсканированного документа? Вы не одиноки — разработчикам постоянно нужно извлекать русский текст из изображений для ввода данных, локализации или обучения чат‑ботов. Хорошая новость? С несколькими строками C# и Aspose OCR вы можете **преобразовать изображение в текст** мгновенно.
@@ -179,8 +175,3 @@ public async Task<IActionResult> Upload(IFormFile image)
 Не стесняйтесь менять код языка на `"uk"` для украинского или `"bg"` для болгарского — Aspose OCR поддерживает всю кириллическую семью.
 
 Есть вопросы о крайних случаях или настройке производительности? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

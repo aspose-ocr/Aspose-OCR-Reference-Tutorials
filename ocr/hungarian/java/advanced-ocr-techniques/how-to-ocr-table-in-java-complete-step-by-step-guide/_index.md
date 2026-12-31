@@ -57,10 +57,6 @@ title: Hogyan OCR-eljünk táblázatot Java-ban – Teljes lépésről‑lépés
 url: /hu/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan OCR táblázatot Java-ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan OCR táblázatot** szkennelt dokumentumból anélkül, hogy az egész oldalt a memóriába töltenéd? Nem vagy egyedül. Sok valós projektben – gondolj a számlafeldolgozásra vagy az örökölt PDF-ek adatátvitelére – csak a táblázatos terület számít, a többi csak zaj.
@@ -222,7 +218,6 @@ Boldog kódolást, és nyugodtan oszd meg kérdéseidet vagy sikertörténeteide
 
 ![how to ocr table example](ocr-table-diagram.png "how to ocr table example")
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -230,8 +225,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan ismerjünk fel oldal téglalapokat OCR szövegfelismeréshez az Aspose.OCR-ban](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Szöveg kinyerése képből Java-val az Aspose.OCR Detect Areas mód használatával](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [szöveg kép felismerése Aspose OCR-rel – Teljes Java OCR útmutató](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

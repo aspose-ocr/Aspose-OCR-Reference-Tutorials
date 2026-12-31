@@ -3,7 +3,7 @@ category: general
 date: 2026-03-26
 description: PNG 파일에서 OCR을 실행하고 사용자 정의 사전을 사용해 이미지에서 텍스트를 추출하여 OCR 정확도를 높이는 방법. OCR을
   빠르게 수행하기 위해 이미지를 로드하는 방법을 배워보세요.
-draft: false
+draft: true
 keywords:
 - how to run OCR
 - extract text from image
@@ -21,10 +21,6 @@ tags:
 title: OCR 실행 방법 – 파이썬에서 이미지에서 텍스트 추출
 url: /ko/python-java/general/how-to-run-ocr-extract-text-from-image-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # OCR 실행 방법 – 파이썬에서 이미지에서 텍스트 추출하기
 
@@ -251,8 +247,3 @@ python run_ocr.py
 `invoice_terms.txt`를 의료 용어 목록으로 교체하고, 그리스 문자를 추가하거나, 저해상도 사진을 엔진에 입력해 정확도가 얼마나 향상되는지 확인해 보세요. 실험을 많이 할수록 전처리, 사용자 정의 어휘, 엔진 설정 간의 트레이드오프를 더 잘 이해하게 됩니다.
 
 코딩 즐겁게 하시고, OCR 결과가 언제나 선명하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

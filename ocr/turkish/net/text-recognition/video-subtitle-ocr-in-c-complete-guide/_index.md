@@ -43,10 +43,6 @@ title: C#'ta Video Altyazı OCR – Tam Kılavuz
 url: /tr/net/text-recognition/video-subtitle-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Video Altyazı OCR – Tam Kılavuz
 
 Hiç **video subtitle ocr**'a ihtiyaç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Yalnız değilsiniz. İster ders kayıtlarını dijitalleştiriyor, ister eğitim videolarından altyazı çekiyor, ister sadece videodan metin okumaya meraklı olun, bu öğretici size C# ve Aspose.OCR ile tam olarak nasıl yapılacağını gösteriyor.  
@@ -272,8 +268,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image Using Aspose.OCR .NET](/ocr/english/net/image-and-drawing-recognition/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

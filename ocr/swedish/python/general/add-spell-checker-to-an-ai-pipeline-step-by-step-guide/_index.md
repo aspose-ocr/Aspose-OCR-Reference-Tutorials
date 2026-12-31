@@ -54,10 +54,6 @@ title: Lägg till stavningskontroll i en AI-pipeline – steg‑för‑steg‑gu
 url: /sv/python/general/add-spell-checker-to-an-ai-pipeline-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till stavningskontroll i en AI-pipeline – steg‑för‑steg‑guide
 
 Om du behöver **add spell checker** till en AI-pipeline visar den här handledningen exakt hur du gör det. Du kommer att se hur du ställer in en post‑processor, lägger till post‑processing och tillämpar stavningskontroll med minimal kod.
@@ -211,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Förbättra OCR‑noggrannhet med stavningskontroll i bilder](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR‑post‑processing – Hämta teckenval](/ocr/english/net/text-recognition/get-choices-for-recognized-characters/)
 - [Hur du använder AspOCR: Förprocessa bild‑OCR‑filter för .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

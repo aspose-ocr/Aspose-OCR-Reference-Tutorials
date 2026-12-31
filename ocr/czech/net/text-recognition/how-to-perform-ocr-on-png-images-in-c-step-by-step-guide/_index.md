@@ -22,10 +22,6 @@ title: Jak provést OCR na PNG obrázcích v C# – průvodce krok za krokem
 url: /cs/net/text-recognition/how-to-perform-ocr-on-png-images-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak provést OCR na PNG obrázcích v C# – Kompletní tutoriál
 
 Už jste někdy potřebovali **perform OCR** na snímku obrazovky nebo naskenovaném dokumentu, ale nebyli jste si jisti, kde v C# začít? Nejste jediní. Vývojáři se neustále ptají: „Jak přečíst text z PNG souborů, aniž bychom je odesílali externí službě?“ Dobrou zprávou je, že s Aspose.OCR můžete **extract Russian text**, **read text from png**, a získat čistý řetězec během několika řádků kódu.
@@ -229,8 +225,3 @@ Probrali jsme **how to perform OCR** na PNG obrázcích pomocí C#, od instalace
 Připraveni na další výzvu? Zkuste předat výstup OCR do knihovny pro detekci jazyka, nebo jej zkombinovat s Azure Cognitive Services pro překlad. Možnosti jsou neomezené, když spojíte spolehlivý OCR engine s výkonným ekosystémem C#.
 
 Pokud vám tento **c# ocr tutorial** přišel užitečný, dejte hvězdičku, sdílejte ho s kolegy, nebo zanechte komentář s vlastními tipy. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

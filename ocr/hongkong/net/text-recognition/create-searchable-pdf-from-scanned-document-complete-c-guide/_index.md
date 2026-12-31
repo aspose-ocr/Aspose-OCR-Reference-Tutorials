@@ -20,10 +20,6 @@ title: 從掃描文件建立可搜尋的 PDF – 完整 C# 指南
 url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-document-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從掃描文件建立可搜尋 PDF – 完整 C# 指南
 
 有沒有曾經需要**create searchable PDF**（建立可搜尋 PDF）從紙本掃描檔，但不知從何下手？你並不孤單；許多開發者在第一次面對一堆只有影像的 PDF 時，都會卡在這裡。好消息是，只要幾行 C# 程式碼加上 Aspose OCR，就能**convert scanned PDF**（轉換掃描的 PDF），擷取隱藏的文字，最終得到一個行為如同原生 PDF 的檔案。  
@@ -38,8 +34,6 @@ url: /zh-hant/net/text-recognition/create-searchable-pdf-from-scanned-document-c
 - 你慣用的 IDE（Visual Studio、Rider 或 VS Code）  
 
 就這樣——不需要外部服務，也不需要繁雜的指令列工具。讓我們開始吧。
-
-![Create searchable PDF example](https://example.com/create-searchable-pdf.png "create searchable pdf example")
 
 ## 步驟 1 – 設定專案並安裝 Aspose.OCR
 
@@ -240,8 +234,3 @@ Console.WriteLine("✅ Plain text saved to extracted_text.txt");
 接下來可以做什麼？嘗試在背景服務中批次處理、實驗自訂影像前處理，或將抽取的文字匯入全文搜尋引擎。只要掌握了**how to OCR PDF**的基礎，想像空間無限。  
 
 如果你覺得本指南有幫助，歡迎分享、留下使用案例評論，或探索我們其他關於 PDF 操作與文件自動化的教學。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

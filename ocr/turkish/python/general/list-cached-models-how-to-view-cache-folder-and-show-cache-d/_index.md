@@ -27,12 +27,6 @@ title: önbelleğe alınan modelleri listele – önbellek klasörünü nasıl g
 url: /tr/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # önbelleğe alınmış modelleri listeleme – önbellek dizinini görüntüleme hızlı rehberi
 
 İş istasyonunuzda **list cached models** komutunu kullanarak gizli klasörlere bakmadan önbelleğe alınmış modelleri **listelemek** istediğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle disk alanı sınırlı olduğunda, hangi AI modellerinin zaten yerel olarak depolandığını doğrulamak zorunda kaldığında bir çıkmaza giriyor. İyi haber? Birkaç satır kodla hem **list cached models** hem de **show cache directory** komutlarını çalıştırarak önbellek klasörünüzü tamamen görebilirsiniz.
@@ -206,8 +200,6 @@ if __name__ == "__main__":
 
 ## Görsel Özet
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Alt metin:* *list cached models – önbelleğe alınmış model adlarını ve önbellek dizin yolunu gösteren konsol çıktısı.*
 
 ## Sonuç
@@ -217,8 +209,3 @@ if __name__ == "__main__":
 Sonraki adım olarak **cache'i programlı olarak temizleme** yöntemlerini keşfedebilir ya da bu çağrıları, model kullanılabilirliğini doğrulayan daha büyük bir dağıtım hattına entegre edebilirsiniz. Hangi yolu seçerseniz seçin, artık yerel AI model depolamanızı güvenle yönetebileceksiniz.
 
 Belirli bir AI SDK'sı hakkında sorularınız mı var? Aşağıya yorum bırakın, mutlu önbellekleme!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

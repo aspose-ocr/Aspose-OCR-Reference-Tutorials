@@ -3,7 +3,7 @@ category: general
 date: 2026-01-07
 description: Python'da Aspose OCR AI kullanarak OCR hatalarını nasıl düzelteceğiniz
   – hızlı int8 modeli ve doğru Qwen2.5 düzeltmesi geliştiriciler için açıklandı.
-draft: false
+draft: true
 keywords:
 - how to correct OCR
 - OCR postprocessing
@@ -23,10 +23,6 @@ title: Aspose OCR AI ile Python’da OCR Hatalarını Düzeltme – Adım Adım 
 url: /tr/python/general/how-to-correct-ocr-errors-with-aspose-ocr-ai-in-python-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR AI ile Python'da OCR Hatalarını Nasıl Düzeltirsiniz
 
 Saatlerce elle düzenleme yapmadan **OCR çıktısını nasıl düzelteceğinizi** merak ettiniz mi? Tek başınıza değilsiniz. Benim deneyimime göre, çoğu geliştirici aynı engelle karşılaşıyor: OCR motoru typo dolu metinler üretiyor ve sonraki mantık duraklıyor.  
@@ -34,8 +30,6 @@ Saatlerce elle düzenleme yapmadan **OCR çıktısını nasıl düzelteceğinizi
 Bu öğreticide, Aspose OCR AI Python SDK'sını kullanarak **OCR'ı nasıl düzelteceğinizi** gösteren tam, çalıştırılabilir bir çözümü adım adım inceleyeceğiz. Hızlı, düşük bellekli bir **int8 kuantizasyon** modeliyle başlayıp, daha uzun ve gürültülü paragraflar için daha güçlü bir **Qwen2.5** modeline geçeceğiz. Yol boyunca **OCR sonrası işleme**, GPU hızlandırma ipuçları ve karşılaşabileceğiniz yaygın tuzakları ele alacağız.
 
 > **Pro ipucu:** Yalnızca birkaç kelimeyi temizlemeniz gerekiyorsa, hızlı model genellikle hem zamanınızı hem de GPU belleğinizi tasarruf ettirir. Ağır modeli toplu işleme için saklayın.
-
-![Aspose OCR AI modelleri kullanarak OCR hatalarını nasıl düzelteceğinizi gösteren iş akışı diyagramı](https://example.com/ocr-correction-workflow.png "Aspose AI modelleri kullanarak OCR hatalarını nasıl düzelteceğinizi gösteren diyagram")
 
 ## Öğrenecekleriniz
 
@@ -248,8 +242,4 @@ def main():
     # -------------------------------------------------
     accurate_cfg = AsposeAIModelConfig(
         hugging_face_repo_id="Qwen/Qwen2.5-3B-Instruct
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+```

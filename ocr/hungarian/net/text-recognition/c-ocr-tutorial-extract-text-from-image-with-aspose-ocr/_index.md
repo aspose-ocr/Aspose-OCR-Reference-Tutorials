@@ -22,10 +22,6 @@ title: 'c# OCR útmutató: Szöveg kinyerése képből az Aspose OCR-rel'
 url: /hu/net/text-recognition/c-ocr-tutorial-extract-text-from-image-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR Bemutató – Szöveg kinyerése képből az Aspose OCR-rel
 
 Egy **c# ocr tutorial**-ra van szükséged, ami tényleg működik? Ebben az útmutatóban megmutatjuk, hogyan **nyerheted ki a szöveget egy képből** és hogyan **végezhetsz OCR-t JPG** fájlokon az Aspose.OCR könyvtár segítségével. Akár egy nyugtavizsgáló, egy dokumentumarchíváló rendszert építesz, vagy egyszerűen csak kíváncsi vagy a képeken lévő szöveg olvasására, az alábbi lépések néhány perc alatt a nulláról működő kódig vezetnek.
@@ -196,8 +192,3 @@ Most befejeztél egy **c# ocr tutorial**-t, amely megmutatja, hogyan **nyerheted
 Készen állsz a következő lépésre? Próbáld megcserélni a `OcrLanguage.Russian`-t `OcrLanguage.English`-re, hogy angol nyugtákat ismerjen fel, vagy kísérletezz az `OcrEngine.Settings` beállításokkal (pl. `PageSegmentationMode`, `ImagePreprocessing`) a pontosság finomhangolásához. Az eredményt be is illesztheted egy adatbázisba, generálhatsz PDF-eket, vagy továbbíthatod egy fordító API-hoz.
 
 Ha bármilyen problémába ütközöl, nézd meg az Aspose.OCR dokumentációt vagy hagyj egy megjegyzést alább. Boldog kódolást, és legyen az OCR eredményed mindigálytiszta!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Εξαγωγή κειμένου από εικόνα σε C# – c# εικ
 url: /el/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using-aspose-oc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από Εικόνα σε C# – Πλήρης Οδηγός Aspose OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από εικόνα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν έχουν ένα στιγμιότυπο PNG, ένα σαρωμένο τιμολόγιο ή μια πολυγλωσσική πινακίδα και θέλουν να μετατρέψουν τα pixel σε αναζητήσιμο κείμενο.  
@@ -51,8 +47,6 @@ url: /el/net/text-recognition/extract-text-from-image-in-c-c-image-to-text-using
 - Πακέτο NuGet **Aspose.OCR** (εγκατάσταση με `dotnet add package Aspose.OCR`)  
 
 Αν έχετε όλα αυτά, ας ξεκινήσουμε.
-
-![Extract text from image using Aspose OCR in C#](https://example.com/aspsoe-ocr-demo.png "extract text from image using Aspose OCR")
 
 ## Βήμα 1 – Φόρτωση της Εικόνας για OCR
 
@@ -223,8 +217,3 @@ ocrEngine.Language = OcrLanguage.English | OcrLanguage.Cyrillic;
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να τροφοδοτήσετε τη διαγνωσμένη συμβολοσειρά σε έναν δείκτη αναζήτησης, να τη μεταφράσετε με το Azure Cognitive Services, ή να δημιουργήσετε ένα αναζητήσιμο PDF με το ίδιο επίπεδο κειμένου. Οι δυνατότητες είναι ατελείωτες, και τώρα έχετε μια σταθερή βάση για οποιοδήποτε έργο **c# image to text**.
 
 Πειραματιστείτε, προσαρμόστε τις ρυθμίσεις γλώσσας, ή ενσωματώστε αυτό το απόσπασμα σε μια μεγαλύτερη εφαρμογή. Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

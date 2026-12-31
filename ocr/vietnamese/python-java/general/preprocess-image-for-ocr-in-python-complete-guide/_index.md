@@ -65,10 +65,6 @@ title: Tiền xử lý hình ảnh cho OCR trong Python – Hướng dẫn toàn
 url: /vi/python-java/general/preprocess-image-for-ocr-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý hình ảnh cho OCR trong Python – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **preprocess image for OCR** sao cho văn bản xuất ra sạch sẽ và đáng tin cậy? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp rắc rối tương tự khi trang quét bị nghiêng hoặc độ tương phản quá kém. Tin tốt là chỉ cần vài dòng Python là có thể làm thẳng bức ảnh, nhị phân hoá hình ảnh và trả lại cho bạn văn bản rõ ràng, có thể tìm kiếm được.
@@ -261,11 +257,5 @@ Chúc lập trình vui vẻ, và hy vọng OCR của bạn luôn sắc nét!
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ, ví dụ hoạt động và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

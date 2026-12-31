@@ -10,10 +10,6 @@ url: /ar/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التعرف الضوئي على الأحرف في الصورة – تنفيذ التعرف الضوئي على الأحرف في الصورة في التعرف الضوئي على الصور
 
 ## المقدمة
@@ -140,10 +136,3 @@ Console.WriteLine("PerformOCROnImage executed successfully");
 **آخر تحديث:** 2026-02-22  
 **تم الاختبار مع:** Aspose.OCR for .NET 24.12 (أحدث إصدار وقت الكتابة)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

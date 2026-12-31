@@ -24,10 +24,6 @@ title: Comment effectuer une OCR par lots en C# – Extraire le texte d’un PNG
 url: /fr/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment faire de l'OCR par lots en C# – Extraire du texte à partir de PNG
 
 Vous vous êtes déjà demandé **comment faire de l'OCR par lots** sur une pile de captures d'écran sans écrire un programme séparé pour chaque fichier ? Vous n'êtes pas seul. Dans de nombreux projets, nous nous retrouvons avec des dizaines de PNG dont il faut extraire le texte, et le faire un par un est fastidieux.  
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Remplacez `YOUR_DIRECTORY` par le chemin réel du dossier. Si vous avez un ensemble dynamique, vous pouvez également utiliser `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` et alimenter la liste avec le résultat. L’essentiel est que **extraire du texte à partir de PNG** ne consiste qu’à fournir les bons noms de fichiers à la file.
-
-![Flux d'OCR par lots](https://example.com/placeholder.png "Diagramme illustrant comment faire de l'OCR par lots sur une collection de fichiers PNG")
 
 *Texte alternatif de l'image : diagramme du flux d'OCR par lots*
 
@@ -223,8 +217,3 @@ Vous disposez maintenant d’une solution complète **comment faire de l'OCR par
 N’hésitez pas à ajuster le parallélisme, à remplacer vos propres sources d’images, ou à brancher les résultats dans un index de recherche. Le ciel est la limite quand vous maîtrisez **comment faire de l'OCR par lots** en C#.
 
 Bon codage, et que vos exécutions OCR soient rapides et sans erreur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

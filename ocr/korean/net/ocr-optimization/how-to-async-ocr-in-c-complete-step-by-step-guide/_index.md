@@ -23,10 +23,6 @@ title: C#에서 비동기 OCR 구현 방법 – 완전 단계별 가이드
 url: /ko/net/ocr-optimization/how-to-async-ocr-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 비동기 OCR 수행 방법 – 완전 단계별 가이드
 
 Ever wondered **how to async OCR in C#** without blocking your UI thread? You're not the only one. When you need to pull text from scanned documents while keeping a responsive app, asynchronous OCR is the secret sauce. In this tutorial we’ll walk through the exact steps to perform async OCR with Aspose OCR, explain why each piece matters, and give you a ready‑to‑run sample that you can drop into any .NET project.
@@ -212,8 +208,3 @@ Got questions about **Aspose OCR async** or need help tweaking the code for your
 **Aspose OCR async**에 대한 질문이 있거나 특정 사용 사례에 맞게 코드를 조정하는 데 도움이 필요하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
 ![Screenshot of console output showing async OCR completed and text length](/images/async-ocr-output.png "async OCR console result")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

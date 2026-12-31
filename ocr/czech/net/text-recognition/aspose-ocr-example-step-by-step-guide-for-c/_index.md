@@ -47,10 +47,6 @@ title: Příklad Aspose OCR – Krok za krokem průvodce pro C#
 url: /cs/net/text-recognition/aspose-ocr-example-step-by-step-guide-for-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Example – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, jak **aspose ocr example** funguje, když potřebujete extrahovat text ze skenované faktury? Nejste jediní. V mnoha reálných projektech vývojáři čelí stejnému problému: převést obrázek dokumentu na prohledávatelný, editovatelný text bez psaní vlastního rozpoznávacího enginu.  
@@ -85,8 +81,6 @@ Na vysoké úrovni proces vypadá takto:
 5. **Write** JSON na disk pro pozdější použití.
 
 Níže je diagram, který vizualizuje tok.  
-
-![diagram pracovního postupu aspose ocr example](https://example.com/ocr-workflow.png "aspose ocr example workflow")
 
 *Image alt text: diagram pracovního postupu aspose ocr example ukazující vytvoření enginu, načtení obrázku, rozpoznání, konverzi do JSON a uložení souboru.*
 
@@ -259,8 +253,3 @@ Máte otázky ohledně ladění nastavení rozpoznávání nebo integrace JSON v
 - [Jak extrahovat tabulku z obrázku pomocí Aspose.OCR pro .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Jak použít Aspose OCR pro JSON výsledek v rozpoznávání obrázků](/ocr/english/net/text-recognition/get-result-as-json/)
 - [Extrahovat text z obrázku v C# s výběrem jazyka pomocí Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

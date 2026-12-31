@@ -10,10 +10,6 @@ url: /vi/net/ocr-optimization/
 weight: 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 #Tối ưu hóa OCR
 
 ## Giới thiệu
@@ -324,10 +320,3 @@ A: Cung cấp giấy phép vĩnh viễn và giấy phép thuê bao. bạn có th
 **Cập nhật lần cuối:** 22-12-2025
 **Đã thử nghiệm với:** Aspose.OCR cho .NET (bản phát hành ổn định mới nhất)
 **Tác giả:** Giả định
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: OCR hibák javítása Pythonban – OCR szöveg tisztítási útmutató
 url: /hu/python/general/fix-ocr-errors-in-python-clean-ocr-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR hibák javítása Pythonban – OCR szöveg tisztítási útmutató
 
 Volt már, hogy egy beolvasott számlát nézve azt gondoltad, *„Hogyan javítsam ki az OCR hibákat, mielőtt az adatbázisba tölteném?”* Nem vagy egyedül. A dokumentumautomatizálás világában egyetlen félreolvasott karakter is tönkreteheti az egész folyamatot, ezért elengedhetetlen megtanulni, **hogyan tisztítsuk meg az OCR** kimenetet.
@@ -216,8 +212,3 @@ Készen állsz a következő lépésre? Próbálj meg egy regex validátort hozz
 ---
 
 *Boldog kódolást, és legyenek az OCR pipeline-jaid hibamentesek!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

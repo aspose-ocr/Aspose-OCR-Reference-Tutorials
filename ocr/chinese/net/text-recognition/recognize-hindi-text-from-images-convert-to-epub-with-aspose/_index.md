@@ -22,10 +22,6 @@ title: 识别图像中的印地语文本 – 使用 Aspose OCR 将其转换为 e
 url: /zh/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 识别印地语文本 – 从图像到 ePub（C#）
 
 是否曾经需要在扫描页中**识别印地语文本**，但又不想花费数小时手动输入？你并不孤单。在许多本地化项目中，开发者正面临这样的情形：一张充满天城文字符的位图必须转换为可搜索的文本或可携带的电子书。  
@@ -222,8 +218,3 @@ class Demo
 下一步？尝试将多页 PDF 输入同一流水线，实验不同的导出格式（PDF、DOCX），或将 OCR 步骤集成到 Web API 中，让用户实时上传图像。可能性无限，而核心模式——加载 → 识别 → 导出——保持不变。  
 
 祝编码愉快，愿你的 OCR 结果始终清晰如晶！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

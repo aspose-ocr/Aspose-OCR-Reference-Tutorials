@@ -24,17 +24,11 @@ title: Aspose OCR ile Tarama Görüntülerinden Aranabilir PDF Oluştur
 url: /tr/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tarayıcı Görüntülerinden Aspose OCR ile Aranabilir PDF Oluşturma
 
 Hiç kağıt‑only bir faturadan **aranabilir PDF** oluşturmanız gerekti, ancak nereden başlayacağınızı bilmiyor muydunuz? Aspose OCR ile sadece birkaç C# satırıyla **aranabilir PDF** oluşturabilirsiniz—harici hizmetlere gerek yok, manuel kopyala‑yapıştırmaya gerek yok.  
 
 Bu rehberde, **tarayıcı pdf** dosyalarını tamamen aranabilir PDF'lere **dönüştürmek** için ihtiyacınız olan her şeyi adım adım inceleyecek, her adımın neden önemli olduğunu açıklayacak ve PDF çıktısı yerine ham string'leri tercih ederseniz **pdf'den metin çıkarma** nasıl yapılır gösterileceğiz. Sonunda, yaygın “sadece görüntü PDF” sorununu ele alan yeniden kullanılabilir bir kod parçacığı ve kenar durumları için birkaç ipucu elde edeceksiniz.
-
-![Aspose OCR kullanarak aranabilir PDF oluşturma](image-placeholder.png "Aspose OCR kullanarak aranabilir PDF oluşturma")
 
 ## Gereksinimler
 
@@ -201,8 +195,3 @@ C: Ücretsiz deneme sürümü belge başına 20 sayfa ile sınırlıdır. Tam li
 ## Sonuç
 
 Artık **aranabilir PDF** nasıl oluşturulacağını biliyorsunuz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

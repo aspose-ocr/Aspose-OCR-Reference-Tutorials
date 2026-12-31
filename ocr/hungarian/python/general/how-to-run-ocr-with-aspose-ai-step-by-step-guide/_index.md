@@ -25,10 +25,6 @@ title: Hogyan futtassunk OCR-t az Aspose AI-val – Lépésről lépésre útmut
 url: /hu/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan futtassuk az OCR-t az Aspose AI-val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan futtassunk OCR-t** egy beolvasott számlán, és tiszta számokat kapjunk anélkül, hogy órákat töltenénk a hibák javításával? Nem vagy egyedül. Sok valós projektben a klasszikus OCR motorból származó nyers szöveg még mindig tartalmaz felesleges karaktereket, hibás pénznem szimbólumokat vagy összekuszálódott számjegyeket – különösen, ha a forráskép zajos.  
@@ -233,8 +229,3 @@ ai.free_resources()
 Áttekintettük, **how to run OCR** az Aspose-szal, igény szerint letöltöttük a Hugging Face modellt, összeállítottunk egy promptot, amely **corrects OCR errors**, és végül **free gpu memory**, hogy a munkaállomásod reagálékész maradjon. A teljes munkafolyamat egyetlen, önálló Python fájlba illeszkedik – nincs külső szkript, nincs manuális modellkezelés, és nincs maradó GPU lefoglalás.
 
 Következő lépések? Próbáld meg cserélni a `financial_prompt`-ot egy
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

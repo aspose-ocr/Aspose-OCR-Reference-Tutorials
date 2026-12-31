@@ -4,7 +4,7 @@ date: 2026-01-02
 description: Aspose OCR के साथ कस्टम लॉगर का उपयोग करके AI को लॉग करना सीखें। यह गाइड
   कस्टम लॉगर का उदाहरण, Aspose OCR को इम्पोर्ट करने और कस्टम लॉगर सेट करने को कवर
   करता है।
-draft: false
+draft: true
 keywords:
 - how to log ai
 - use custom logger
@@ -23,10 +23,6 @@ tags:
 title: Aspose OCR के साथ AI को लॉग कैसे करें – कस्टम लॉगर उदाहरण
 url: /hi/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR के साथ AI को लॉग कैसे करें – कस्टम लॉगर उदाहरण
 
@@ -230,8 +226,3 @@ def file_logger(message: str):
 ---
 
 ![how to log ai screenshot](image.png "how to log ai example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

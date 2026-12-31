@@ -4,7 +4,7 @@ date: 2026-05-03
 description: Aspose OCR ve AI imla kontrolü kullanarak toplu OCR görüntüleri nasıl
   işlenir. Görüntülerden metin çıkarmayı, imla kontrolü uygulamayı, ücretsiz AI kaynaklarından
   yararlanmayı ve OCR hatalarını düzeltmeyi öğrenin.
-draft: false
+draft: true
 keywords:
 - how to batch ocr
 - extract text from images
@@ -24,10 +24,6 @@ tags:
 title: Aspose OCR ile Toplu OCR Nasıl Yapılır – Tam Python Rehberi
 url: /tr/python/general/how-to-batch-ocr-with-aspose-ocr-full-python-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose OCR ile Toplu OCR Nasıl Yapılır – Tam Python Rehberi
 
@@ -208,8 +204,3 @@ Bundan sonra şunları yapabilirsiniz:
 Toplu OCR bir zahmet olmak zorunda değil. Aspose OCR’u hafif bir AI modeliyle birleştirerek **görüntülerden metin çıkar**, **yazım denetimi uygula**, **OCR hatalarını düzelt** ve **AI kaynaklarını temiz** bir çözüm elde edersiniz. Betiği bir test klasöründe çalıştırın, GPU katman sayısını donanımınıza göre ayarlayın ve dakikalar içinde üretime hazır bir işlem hattına sahip olun.
 
 Modeli özelleştirme, PDF işleme ya da bu çözümü bir web servisine entegre etme konularında sorularınız mı var? Aşağıya yorum bırakın ya da GitHub’da bana mesaj atın. İyi kodlamalar, OCR’unuz her zaman doğru olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

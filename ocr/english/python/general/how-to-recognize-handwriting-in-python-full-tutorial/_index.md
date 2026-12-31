@@ -21,10 +21,6 @@ title: How to Recognize Handwriting in Python – Full Tutorial
 url: /python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Recognize Handwriting in Python – Full Tutorial
 
 Ever needed **how to recognize handwriting** in a Python project but weren’t sure where to start? You’re not alone—developers constantly ask, “Can I pull text out of a scanned note?” The good news is that modern OCR libraries make this a piece of cake. In this guide we’ll walk through **how to recognize handwriting** using Aspose OCR, and you’ll also learn to **extract handwritten text** reliably.
@@ -36,7 +32,7 @@ We’ll cover everything from installing the library to tweaking confidence thre
 ## What You’ll Need
 
 - **Python 3.9+** (the latest stable version works best)  
-- **Aspose.OCR for Python via .NET** – install with `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – install with `pip install aspose-ocr-python-net`  
 - A **handwritten image** (JPEG/PNG) you want to process  
 - Optional: a virtual environment to keep dependencies tidy  
 
@@ -54,7 +50,7 @@ First things first, we need the OCR engine itself. Aspose provides a clean API t
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -150,7 +146,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -270,8 +266,3 @@ We’ve covered **how to recognize handwriting** in Python from start to finish,
 Next up, you might explore **handwritten text recognition python** for multilingual notes, or combine OCR with natural‑language processing to auto‑summarize meeting minutes. The sky’s the limit—give it a try and let your code give life to scribbles.
 
 Happy coding, and feel free to drop your questions in the comments!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: TIFFから検索可能なPDFを作成する – 完全C#ガイド
 url: /ja/net/text-recognition/create-searchable-pdf-from-tiff-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF から検索可能な PDF を作成 – 完全 C# ガイド
 
 スキャンした TIFF から **検索可能な PDF** を作成したいと思ったことはありませんか？しかし、どこから始めればいいか分からないことも多いでしょう。検索エンジンでインデックス可能な PDF/A‑2b ドキュメントが必要な開発者は多く、この壁にぶつかります。このチュートリアルでは、必要なコードを正確に解説し、各行がなぜ重要かを説明し、**convert tiff to pdf** をテキストを失うことなく行う方法を示します。
@@ -181,8 +177,6 @@ namespace SearchablePdfDemo
 
 ## ビジュアル概要
 
-![Create searchable PDF from TIFF example](https://example.com/images/create-searchable-pdf.png "Create searchable PDF from TIFF example")
-
 *The screenshot shows the PDF opened in Acrobat with the search bar highlighting found text.*
 
 ---
@@ -221,8 +215,3 @@ Aspose.OCR を使用してマルチページ TIFF から **searchable PDF** を�
 次のステップは？請求書のバッチ処理に挑戦したり、言語設定を変えてみたり、ドキュメント管理システムと統合したりしてください。**create searchable pdf** をスケールで実装できれば、可能性は無限です。
 
 問題や改善アイデアがあればぜひコメントを残してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

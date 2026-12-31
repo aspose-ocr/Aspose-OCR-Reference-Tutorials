@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: Lär dig hur du mäter inferenstid i Python, laddar en GGUF-modell från
   Hugging Face och optimerar GPU-användning för snabbare resultat.
-draft: false
+draft: true
 keywords:
 - measure inference time
 - load gguf model
@@ -22,10 +22,6 @@ tags:
 title: Mät inferenstid – Ladda GGUF-modell & optimera GPU
 url: /sv/python/general/measure-inference-time-load-gguf-model-optimize-gpu/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Mät inferenstid – Ladda GGUF-modell & Optimera GPU
 
@@ -57,8 +53,6 @@ pip install asposeai  # replace with the actual package name if different
 ```
 
 ---
-
-![mäta inferenstid diagram](https://example.com/measure-inference-time.png){alt="mäta inferenstid diagram"}
 
 ## Steg 1: Ladda GGUF‑modellen – Konfigurera HuggingFace‑modell
 
@@ -219,8 +213,3 @@ Nästa steg kan vara att:
 - Kombinera modellen med en riktig OCR‑pipeline istället för den dummy‑text vi använde här.
 
 Lycka till med kodandet, och må dina latens‑tal alltid hålla sig låga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

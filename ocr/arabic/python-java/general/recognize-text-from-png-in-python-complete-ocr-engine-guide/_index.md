@@ -49,10 +49,6 @@ title: التعرف على النص من PNG في بايثون – دليل شا
 url: /ar/python-java/general/recognize-text-from-png-in-python-complete-ocr-engine-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعرف على النص من PNG في بايثون – دليل كامل لمحرك OCR
 
 هل احتجت يومًا إلى **التعرف على النص من PNG** ولكن لم تكن متأكدًا أي مكتبة بايثون تختار؟ لست الوحيد. سواءً كنت تقوم برقمنة الأدلة الممسوحة ضوئيًا، أو استخراج أرقام السيريال من ملصقات المنتجات، أو استخراج البيانات من صورة مستند تقني، فإن خط أنابيب OCR موثوق يمكنه توفير ساعات من النسخ واللصق اليدوي.
@@ -76,7 +72,7 @@ url: /ar/python-java/general/recognize-text-from-png-in-python-complete-ocr-engi
 أولاً وقبل كل شيء: نحتاج إلى مكتبة تقوم بالعمل الشاق فعليًا. Aspose OCR لبايثون عبر .NET هو خيار تجاري يقدم دقة عالية مباشرةً، لكن النمط نفسه يعمل مع بدائل مفتوحة المصدر مثل `pytesseract`. للحفاظ على المثال مستقلًا، سنستخدم Aspose OCR.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **نصيحة احترافية:** إذا واجهت أخطاء أذونات على Windows، شغّل الأمر من PowerShell بامتيازات إدارية أو أضف `--user` في النهاية.
@@ -214,17 +210,9 @@ engine.language = ocr.Language.German
 
 فيما يلي السكربت الكامل الجاهز للتنفيذ الذي يجمع كل شيء معًا. احفظه باسم `ocr_technical_doc.py` واستبدل `YOUR_DIRECTORY/technical_doc.png` بمسار PNG الخاص بك.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
 
-- [استخراج النص من صورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخراج نص الصورة من تدفق باستخدام Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
 - [تحويل الصورة إلى نص – تنفيذ OCR على صورة من URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

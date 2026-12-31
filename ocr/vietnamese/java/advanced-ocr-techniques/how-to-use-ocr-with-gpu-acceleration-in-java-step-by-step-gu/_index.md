@@ -52,10 +52,6 @@ title: Cách nhận dạng hình ảnh văn bản bằng OCR và GPU trong Java
 url: /vi/java/advanced-ocr-techniques/how-to-use-ocr-with-gpu-acceleration-in-java-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhận dạng ảnh văn bản bằng OCR và GPU trong Java
 
 Bạn đã bao giờ tự hỏi **cách sử dụng OCR** để trích xuất văn bản từ một bức ảnh mà không phải viết hàng triệu dòng mã chưa? Bạn không phải là người duy nhất. Trong nhiều dự án—quét hoá đơn, xử lý biên lai, hoặc chỉ đơn giản là số hoá tài liệu cũ—các nhà phát triển cần một cách đáng tin cậy để **nhận dạng ảnh văn bản** , đặc biệt là các file PNG thường chứa đồ họa sạch, độ phân giải cao.  
@@ -172,8 +168,6 @@ Giờ bạn đã thành thạo **nhận dạng ảnh văn bản** và **trích x
 
 Có thêm câu hỏi về OCR, tăng tốc GPU, hay các tính năng của Aspose? Hãy để lại bình luận hoặc khám phá tài liệu chính thức của Aspose OCR để tùy chỉnh sâu hơn. Chúc bạn lập trình vui! 🚀
 
-![how to use ocr diagram](https://example.com/images/ocr-gpu-diagram.png "sơ đồ cách sử dụng ocr diagram")
-
 ---
 
 **Cập nhật lần cuối:** 2026-09-18  
@@ -253,11 +247,3 @@ java -cp ".:path/to/aspose-ocr.jar" GpuExample
 - [Trích xuất văn bản từ ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Cách OCR Văn bản Ảnh với Ngôn ngữ Sử dụng Aspose.OCR](/ocr/java/ocr-operations/perform-ocr-language-selection/)
 - [Tiền xử lý ảnh OCR trong Java để tăng độ chính xác và trích xuất văn bản](/ocr/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

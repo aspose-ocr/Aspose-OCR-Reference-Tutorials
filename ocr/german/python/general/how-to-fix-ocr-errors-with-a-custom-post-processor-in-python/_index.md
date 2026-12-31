@@ -4,7 +4,7 @@ date: 2026-12-03
 description: Wie man OCR‑Fehler mit einem benutzerdefinierten Post‑Processor in Python
   behebt. Lernen Sie, wie man registriert, OCR‑Text bereinigt, strukturierte Ausgaben
   verarbeitet und Modellressourcen freigibt.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -37,10 +37,6 @@ tags:
 title: Wie man OCR‑Fehler mit einem benutzerdefinierten Post‑Processor in Python behebt
 url: /de/python/general/how-to-fix-ocr-errors-with-a-custom-post-processor-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # So beheben Sie OCR-Fehler mit einem benutzerdefinierten Post‑Processor in Python
 
@@ -277,7 +273,7 @@ cleaned_struct = ai.run_postprocessor(ocr_result_struct)
 print("\n--- Structured output cleaning ---")
 print("Before first line :", ocr_result_struct["pages"][0]["lines"][0]["text"])
 print("After first line  :", cleaned_struct["
-
+```
 
 ## Was sollten Sie als Nächstes lernen?
 
@@ -286,8 +282,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen eines benutzerdefinierten OCR‑Post‑Processors in Python mit Aspose AI](/ocr/english/python/general/create-a-custom-ocr-post-processor-in-python-with-aspose-ai/)
 - [OCR‑Text mit einem benutzerdefinierten OCR‑Post‑Processor bereinigen – Vollständiger Python‑Leitfaden](/ocr/english/python/general/clean-ocr-text-with-a-custom-ocr-post-processor-full-python/)
 - [Wie man die OCR‑Genauigkeit mit dem Aspose AI‑Post‑Processor verbessert](/ocr/english/python/general/how-to-improve-ocr-accuracy-with-aspose-ai-post-processor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

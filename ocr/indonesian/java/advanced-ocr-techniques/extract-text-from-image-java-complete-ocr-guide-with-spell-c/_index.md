@@ -75,10 +75,6 @@ title: 'Contoh Aspose OCR Java: mengekstrak teks dari gambar'
 url: /id/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Aspose OCR Java: ekstrak teks dari gambar
 
 Pernah membutuhkan **extract text from image java** tetapi outputnya penuh dengan typo? Anda tidak sendirian. Resi yang dipindai, screenshot berisik, dan PDF beresolusi rendah semuanya menghasilkan hasil yang berantakan, dan kebanyakan pengembang akhirnya membersihkan teks secara manual.  
@@ -294,10 +290,3 @@ Cobalah dengan pemindaian Anda sendiri, sesuaikan DPI, dan bereksperimen dengan 
 
 - [Mengenali Teks Dari Gambar Di Java Lengkap Aspose Ocr Spell](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Contoh Java Ocr Muat Gambar Dan Kenali Teks Dengan Aspose](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

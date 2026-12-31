@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Wyodrębnij tekst z obrazów przy użyciu Python OCR. Poznaj automatyczne
   wykrywanie języka, przetwarzanie równoległe i rozpoznawanie wsadowe w zwięzłym tutorialu.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -44,10 +44,6 @@ title: Wyodrębnianie tekstu z obrazów w Pythonie – pełny przewodnik OCR
 url: /pl/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wyodrębnianie tekstu z obrazów w Pythonie – Pełny przewodnik OCR
 
 Zastanawiałeś się kiedyś, jak **wyodrębnić tekst z obrazów** bez ręcznego przepisywania każdego słowa? Nie jesteś jedyny. Niezależnie od tego, czy digitalizujesz stare paragony, tworzysz przeszukiwalne archiwum dokumentów, czy po prostu bawisz się ciekawymi sztucznymi inteligencjami, umiejętność wyciągania tekstu ze zdjęć jest niezbędna dla każdego programisty Pythona współcześnie.
@@ -72,8 +68,6 @@ Nie potrzebujesz żadnej zewnętrznej dokumentacji — wszystko, czego potrzebuj
 4. Podstawowa znajomość funkcji i pętli w Pythonie.
 
 To wszystko — brak ciężkich zależności, żadnej magii GPU, po prostu czysty Python.
-
-![przykład wyodrębniania tekstu z obrazów](https://example.com/ocr-demo.png "Zrzut ekranu pokazujący wynik wyodrębniania tekstu z obrazów")
 
 *Alt text: zrzut ekranu demonstracji wyodrębniania tekstu z obrazów*
 
@@ -268,8 +262,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – Przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Wyodrębnianie tekstu z obrazów przy użyciu operacji OCR na folderach](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Wyodrębnianie tekstu z obrazu – Optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

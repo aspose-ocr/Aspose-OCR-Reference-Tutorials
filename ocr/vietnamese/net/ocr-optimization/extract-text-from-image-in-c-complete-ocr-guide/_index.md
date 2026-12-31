@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR
 url: /vi/net/ocr-optimization/extract-text-from-image-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ hình ảnh trong C# – Hướng dẫn OCR toàn diện
 
 Bạn đã bao giờ cần **extract text from image** nhưng kết quả trông như vô nghĩa chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng thực tế—như quét biên lai, số hoá ghi chú, hoặc di chuyển tài liệu cũ—việc lấy văn bản sạch từ một bức ảnh là rào cản đầu tiên, và thường là khó khăn nhất.
@@ -235,8 +231,3 @@ Nếu bạn muốn biết cách chuyển các chuỗi đã trích xuất thành 
 ## Kết luận
 
 Chúng tôi vừa trình diễn một cách thực tế để **extract text from image** trong C# bằng Aspose OCR, đồng thời chỉ ra cách **load image for OCR**, **improve OCR accuracy**, và **fix OCR errors** với trình kiểm tra chính tả tích hợp và một bước làm sạch regex nhỏ. Ví dụ đầy đủ chạy ngay mà không cần cấu hình thêm, chỉ yêu cầu một gói NuGet duy nhất, và có thể mở rộng để phù hợp với hầu hết mọi kịch bản số hoá tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

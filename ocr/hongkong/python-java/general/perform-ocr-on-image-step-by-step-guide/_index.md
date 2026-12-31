@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-18
 description: 快速對圖像執行光學字符辨識，提取文字。了解如何載入圖像進行 OCR、建立 OCR 引擎，並透過語言選項提升辨識準確度。
-draft: false
+draft: true
 keywords:
 - perform OCR on image
 - extract text from image
@@ -20,10 +20,6 @@ tags:
 title: 對圖像執行 OCR – 步驟指南
 url: /zh-hant/python-java/general/perform-ocr-on-image-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 在圖像上執行 OCR – 完整程式教學
 
@@ -228,8 +224,3 @@ if __name__ == "__main__":
 | **Wrong language** | 預設語言可能不是英文 | 在 `recognize()` 前呼叫 `engine.setLanguage("eng")` |
 | **Missing dictionary terms** | 領域特定詞彙會變成亂碼 | 如第 3 步所示，使用 `setDictionary` 加入詞彙 |
 | **Blacklisted characters cause
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

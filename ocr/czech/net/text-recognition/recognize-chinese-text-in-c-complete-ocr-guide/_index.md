@@ -22,10 +22,6 @@ title: Rozpoznání čínského textu v C# – Kompletní průvodce OCR
 url: /cs/net/text-recognition/recognize-chinese-text-in-c-complete-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rozpoznat čínský text v C# – Kompletní průvodce OCR
 
 Už jste někdy potřebovali **rozpoznat čínský text** ze skenovaného dokumentu, ale nevedeli jste, kde začít? Nejste v tom sami — vývojáři často narazí na tuto překážku při práci s vícejazyčnými obrázky. Dobrá zpráva? Několika řádky C# a Aspose.OCR můžete převést JPG na text, extrahovat text z obrázku a přečíst text z jpg během chvilky.
@@ -209,8 +205,3 @@ Nyní máte solidní, kompletní příklad, který **rozpozná čínský text** 
 Jste připraveni na další výzvu? Zkuste zpracovat složku obrázků, experimentovat s různými jazykovými balíčky nebo propojit výstup OCR s překladovým API. Možnosti jsou neomezené, když spojíte Aspose.OCR s dalšími .NET knihovnami.
 
 Pokud se vám tento průvodce hodil, sdílejte ho, zanechte komentář nebo prozkoumejte naše další tutoriály o zpracování obrazu a automatizaci dokumentů. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

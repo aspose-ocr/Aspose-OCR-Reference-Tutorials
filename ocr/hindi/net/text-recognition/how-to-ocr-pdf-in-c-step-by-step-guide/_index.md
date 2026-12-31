@@ -23,10 +23,6 @@ title: C# में PDF को OCR कैसे करें – चरण-द�
 url: /hi/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में PDF को OCR कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **how to OCR PDF** फ़ाइलों को सीधे अपने C# एप्लिकेशन से कैसे प्रोसेस किया जाए? शायद आपके पास स्कैन किए हुए इनवॉइसों का ढेर है और आपको टेक्स्ट को मैन्युअल कॉपी‑पेस्ट किए बिना निकालना है। यह एक आम समस्या है, विशेष रूप से जब PDFs इमेज‑बेस्ड होते हैं और पारंपरिक टेक्स्ट एक्सट्रैक्शन विफल हो जाता है।
@@ -252,10 +248,3 @@ foreach (var region in ocrResult.Regions)
 अगले कदम के लिए तैयार हैं? OCR आउटपुट को Lucene.NET जैसे फुल‑टेक्स्ट सर्च इंजन में फीड करें, या मूल इमेजेज़ पर पहचाने गए टेक्स्ट को ओवरले करके सर्चेबल PDFs जनरेट करें। संभावनाएँ असीमित हैं, और अब आपके पास उन्हें हासिल करने के टूल्स हैं।
 
 ---
-
-![how to ocr pdf उदाहरण](image-placeholder.png "PDF पेज पर OCR प्रोसेसिंग का चित्रण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

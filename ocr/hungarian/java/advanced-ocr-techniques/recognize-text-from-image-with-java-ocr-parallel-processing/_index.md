@@ -24,10 +24,6 @@ title: Képről szöveg felismerése Java OCR-rel – Párhuzamos feldolgozási 
 url: /hu/java/advanced-ocr-techniques/recognize-text-from-image-with-java-ocr-parallel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # szöveg felismerése képről Java OCR-rel – Párhuzamos feldolgozási útmutató
 
 Valaha is szükséged volt **szöveg felismerésére képről** fájlokból, de a teljesítmény szűk keresztmetszetben ragadtál? Nem vagy egyedül. Sok fejlesztő elakad, amikor egy egy‑szálas OCR motor átfut a többoldalas TIFF-eken, és egy gyors feladatot maratonná változtat.  
@@ -182,8 +178,6 @@ OcrResult part1 = engine.recognize();
 
 ## Vizuális összefoglaló
 
-![szöveg felismerése képről példa](image-placeholder.png "szöveg felismerése képről")
-
 *Alt text:* “Diagram, amely a szöveg felismerésének folyamatát mutatja képről Java OCR-rel párhuzamos feldolgozás mellett”
 
 ---
@@ -199,8 +193,3 @@ Ezután érdemes lehet felfedezni:
 - A megoldás telepítése mikroszolgáltatásként egy REST végpontra, igény szerinti OCR-hez.
 
 Próbáld ki, finomhangold a szálak számát, és nézd meg, mennyivel gyorsabb lesz a folyamatod. Ha bármilyen problémába ütközöl, írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

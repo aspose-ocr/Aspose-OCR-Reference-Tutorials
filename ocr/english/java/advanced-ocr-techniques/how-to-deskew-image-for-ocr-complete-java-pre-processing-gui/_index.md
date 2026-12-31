@@ -61,10 +61,6 @@ title: How to improve OCR accuracy in Java – deskew image and preprocess guide
 url: /java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to improve OCR accuracy in Java – deskew image and preprocess guide
 
 If you need to **improve OCR accuracy Java** projects that deal with scanned invoices, handwritten forms, or archived newspapers, the first thing to address is image skew. A tilted scan confuses line‑segmentation algorithms, leading to missed characters and costly manual correction. In this tutorial you’ll learn how to straighten, clean, and binarize images using Aspose OCR for Java, then extract reliable text from forms in just a few lines of code.
@@ -202,10 +198,7 @@ If you’d like to see the cleaned image before OCR, you can export it:
                  .save("cleaned_form.png");
 ```
 
-![how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
 [how to deskew image example](https://example.com/cleaned_form.png "Result of how to deskew image using Aspose OCR")
-
-The **alt text** includes the primary keyword, satisfying the SEO requirement and helping screen readers.
 
 ## Recap – what we covered  
 
@@ -261,10 +254,3 @@ A: Yes, it supports **50+ languages**, including Arabic, Chinese, and Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

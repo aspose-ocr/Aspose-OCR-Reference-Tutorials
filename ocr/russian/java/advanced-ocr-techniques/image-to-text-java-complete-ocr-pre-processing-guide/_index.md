@@ -25,10 +25,6 @@ title: Изображение в текст Java – Полное руковод
 url: /ru/java/advanced-ocr-techniques/image-to-text-java-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # image to text java – Полное руководство по предобработке OCR
 
 Когда‑нибудь нужно было превратить дрожащий, шумный скан в чистый, поисковый текст с помощью **image to text java**? Вы не одиноки — разработчики постоянно борются с наклонёнными фотографиями, пятнами и низкоконтрастными отпечатками, которые портят результаты OCR. Хорошая новость? С несколькими строками кода Aspose OCR Java вы можете значительно **повысить точность OCR**, даже на самых плохих изображениях.
@@ -191,8 +187,3 @@ ocrEngine.setLanguage(OcrLanguage.FRENCH); // or OcrLanguage.GERMAN, etc.
 Что дальше? Попробуйте интегрировать извлечённый текст в поисковый индекс, передать его в суммаризатор на базе языковой модели или поэкспериментировать с другими фильтрами предобработки, такими как повышение контрастности. Возможностей бесконечно много, а благодаря заложенной здесь основе их будет легко реализовать.
 
 Счастливого кодинга, и пусть ваш OCR всегда будет точным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

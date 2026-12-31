@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: Python OCR을 사용하여 이미지에서 표를 추출합니다. 표를 추출하고 이미지를 TSV로 변환하는 방법을 배우며, OCR
   표 이미지 파이썬 기술을 마스터하세요.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -44,10 +44,6 @@ tags:
 title: 이미지에서 표 추출 – 파이썬으로 이미지를 TSV로 변환
 url: /ko/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 이미지에서 표 추출 – Python으로 이미지 → TSV 변환
 
@@ -216,8 +212,6 @@ Banana	5	0.30	1.50
 
 아래는 논의된 모든 단계를 포함한 완전한 실행 가능한 스크립트입니다. `extract_table.py`라는 이름으로 저장하고 `python extract_table.py`를 실행하세요.
 
-
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 보여준 기술을 기반으로 하는 관련 주제를 다룹니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -225,8 +219,3 @@ Banana	5	0.30	1.50
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [How to extract table from image using Aspose.OCR for .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

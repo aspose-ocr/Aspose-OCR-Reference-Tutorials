@@ -23,10 +23,6 @@ title: Hur du använder OCR i Java – Extrahera text från en bild med stavning
 url: /sv/java/ocr-operations/how-to-use-ocr-in-java-extract-text-from-image-with-spell-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder OCR i Java – Extrahera text från bild med stavningskorrigering
 
 Har du någonsin undrat **hur man använder OCR** för att förvandla ett suddigt kvittosfoto till ren, sökbar text? Du är inte ensam. I många projekt—utgiftsspårningsappar, fakturadigitaliseringspipelines eller till och med ett snabbt anteckningsskript—är det första hindret att få pålitlig text från en bild.  
@@ -211,8 +207,3 @@ Från och med nu kan du överväga att kedja denna logik med en databasskrivning
 Lycka till med kodningen, och må dina OCR‑resultat alltid vara renare än dina kaffefläckade kvitton! 
 
 ![diagram som visar bild → OCR‑motor → korrigerad textflöde]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

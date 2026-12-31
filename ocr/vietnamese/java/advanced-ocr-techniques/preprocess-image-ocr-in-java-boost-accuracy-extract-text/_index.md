@@ -21,10 +21,6 @@ title: Tiền xử lý OCR hình ảnh trong Java – Tăng độ chính xác & 
 url: /vi/java/advanced-ocr-techniques/preprocess-image-ocr-in-java-boost-accuracy-extract-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tiền xử lý OCR hình ảnh trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ gặp khó khăn với **preprocess image OCR** vì các bản scan của mình trông như một đống đốm và văn bản nghiêng không đúng? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp bế tắc khi ảnh gốc bị nhiễu, lệch góc, hoặc chỉ có độ tương phản thấp, và engine OCR lại trả về những ký tự vô nghĩa thay vì các câu mong đợi.  
@@ -221,8 +217,3 @@ Chúng ta vừa đi qua một cách thực tế để **preprocess image OCR** t
 Tiếp theo bạn muốn làm gì? Hãy thử nghiệm các tính năng tiền xử lý khác như `setBinarizationThreshold` cho ảnh nhị phân, hoặc xâu chuỗi nhiều ảnh thành một batch job. Bạn cũng có thể tích hợp kết quả với Apache Tika để đánh chỉ mục, hoặc đưa vào mô hình ngôn ngữ để phân tích cảm xúc. Khi đã nắm vững các nguyên tắc cơ bản của **how to preprocess OCR**, mọi khả năng đều mở ra.
 
 Có câu hỏi về loại file hay ngôn ngữ cụ thể? Hãy để lại bình luận bên dưới, và chúc bạn coding vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

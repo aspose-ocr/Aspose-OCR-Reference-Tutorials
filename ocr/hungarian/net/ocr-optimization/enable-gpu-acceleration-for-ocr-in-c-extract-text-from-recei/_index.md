@@ -24,10 +24,6 @@ title: GPU-gyorsítás engedélyezése OCR-hez C#-ban – Szöveg kinyerése nyu
 url: /hu/net/ocr-optimization/enable-gpu-acceleration-for-ocr-in-c-extract-text-from-recei/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GPU gyorsítás engedélyezése OCR-hez C#-ban – Szöveg kinyerése nyugtákról
 
 Gondolkodtál már azon, hogyan **engedélyezheted a GPU gyorsítást**, amikor nyugta képen futtatod az OCR-t? Nem vagy egyedül. Sok fejlesztő szembesül azzal, hogy a CPU‑alapú OCR folyamatok lassúak, különösen nagy felbontású beolvasások esetén.  
@@ -224,10 +220,3 @@ Mindegyik azonos alapokra épül – **kép betöltése OCR-hez**, **GPU eszköz
 Áttekintettük egy teljes C# konzolalkalmazás lépéseit, amely **GPU gyorsítást engedélyez** az Aspose.OCR‑ben, **betölti a képet OCR-hez**, **kiválasztja a GPU eszközt**, és végül **kinyeri a szöveget a nyugtáról** a **szöveg felismerése a képről** segítségével. A kód készen áll a futtatásra, a koncepciók érthetőek, és van egy világos út a megoldás bővítéséhez kötegelt feldolgozás vagy mélyebb adatkinyerés esetén.
 
 Próbáld ki a saját nyugtáiddal, finomítsd a nyelvi beállításokat, és figyeld, ahogy a teljesítmény ugrik. Ha elakadsz, nyugodtan hagyj megjegyzést – jó kódolást! 
-
-![Enable GPU acceleration diagram](https://example.com/gpu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

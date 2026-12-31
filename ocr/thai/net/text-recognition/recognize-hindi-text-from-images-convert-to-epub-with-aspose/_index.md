@@ -24,10 +24,6 @@ title: แยกข้อความฮินดีจากภาพ – แ�
 url: /th/net/text-recognition/recognize-hindi-text-from-images-convert-to-epub-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จดจำข้อความภาษาฮินดี – จากรูปภาพเป็น ePub ใน C#
 
 เคยต้อง **จดจำข้อความภาษาฮินดี** ในหน้าที่สแกนแล้วไม่อยากเสียเวลาพิมพ์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการแปลภาษา นักพัฒนาต้องเผชิญกับสถานการณ์เช่นนี้: bitmap ที่เต็มไปด้วยอักขระ Devanagari ที่ต้องกลายเป็นข้อความที่สามารถค้นหาได้หรือเป็น e‑book พกพา  
@@ -224,8 +220,3 @@ class Demo
 ขั้นตอนต่อไป? ลองป้อน PDF หลายหน้าเข้าสู่ pipeline เดียวกัน, ทดลองฟอร์แมตส่งออกอื่น ๆ (PDF, DOCX), หรือรวมขั้นตอน OCR เข้าใน Web API เพื่อให้ผู้ใช้อัปโหลดรูปภาพได้ทันที ความเป็นไปได้ไม่มีที่สิ้นสุด และรูปแบบหลัก—load → recognize → export—ยังคงเหมือนเดิม  
 
 Happy coding, and may your OCR results always be crystal‑clear!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

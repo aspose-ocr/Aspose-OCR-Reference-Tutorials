@@ -21,10 +21,6 @@ title: Javaで画像のOCRを実行 – PNGからタイ語テキストを抽出
 url: /ja/java/ocr-operations/run-ocr-on-image-with-java-extract-thai-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで画像のOCRを実行 – フル機能チュートリアル
 
 Javaコードから直接 **run OCR on image** ファイルを実行したことがありますか？タイ語のレシート、スキャンした文書、スクリーンショットなどを多数持っていて、手動で入力せずにテキストが欲しいというケースはよくあります。特にソースが PNG で言語がラテン文字以外の場合、これは大きな痛点です。
@@ -211,8 +207,3 @@ Java で **run OCR on image** ファイルを実行し、PNG から **extract Th
 ぜひ自分の画像で試してみてください。前処理設定を調整したり、異なるファイル形式で実験したりして、実務フローでどれだけ頑健に動作するか確認してみましょう。
 
 Happy coding, and may your OCR pipelines be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

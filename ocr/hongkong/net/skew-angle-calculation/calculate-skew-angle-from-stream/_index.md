@@ -61,10 +61,6 @@ url: /zh-hant/net/skew-angle-calculation/calculate-skew-angle-from-stream/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中從串流計算傾斜角度 – 圖像辨識教學
 
 ## 介紹
@@ -187,11 +183,3 @@ A: Aspose.OCR 社群 [論壇](https://forum.aspose.com/c/ocr/16) 是提問與分
 - [計算 OCR 圖像前處理的傾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle/)
 - [如何使用 OCR – 從 URI 計算傾斜角度](/ocr/net/skew-angle-calculation/calculate-skew-angle-from-uri/)
 - [如何使用 AspOCR：.NET 圖像 OCR 前處理濾鏡](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

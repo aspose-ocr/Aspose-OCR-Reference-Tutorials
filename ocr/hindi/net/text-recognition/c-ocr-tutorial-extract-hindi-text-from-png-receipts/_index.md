@@ -23,10 +23,6 @@ title: c# OCR ट्यूटोरियल – PNG रसीदों से �
 url: /hi/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr tutorial – PNG रसीदों से हिंदी टेक्स्ट निकालें
 
 क्या आप कभी सोचते थे कि C# एप्लिकेशन में **PNG से टेक्स्ट पढ़ना** कैसे किया जाए? शायद आपके पास कई हिंदी रसीदें हैं और आपको स्वचालित रूप से राशि निकालनी है। यही इस c# ocr ट्यूटोरियल का उद्देश्य है—इमेज को कुछ ही लाइनों के कोड से सर्चेबल टेक्स्ट में बदलना।
@@ -202,8 +198,6 @@ if (amountMatch.Success)
 
 ## इमेज इल्युस्ट्रेशन
 
-![c# ocr tutorial PNG रसीद से हिंदी टेक्स्ट पढ़ रहा है](https://example.com/placeholder-image.png "c# ocr tutorial – PNG रसीद से टेक्स्ट पढ़ें")
-
 *स्क्रीनशॉट में OCR कन्वर्ज़न से पहले और बाद की हिंदी रसीद दिखायी गई है।*
 
 ---
@@ -232,8 +226,3 @@ if (amountMatch.Success)
 ### कोडिंग का आनंद लें!
 
 यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ें, या बताएं कि आपने इस **c# ocr tutorial** को अपने प्रोजेक्ट्स में कैसे विस्तारित किया। याद रखें, OCR सिर्फ पहला कदम है—साफ़ डेटा वह जगह है जहाँ असली जादू होता है। 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

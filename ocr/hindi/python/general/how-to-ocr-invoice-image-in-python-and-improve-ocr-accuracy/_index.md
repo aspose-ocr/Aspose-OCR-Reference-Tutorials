@@ -32,10 +32,6 @@ title: Python में इनवॉइस इमेज को OCR कैसे 
 url: /hi/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में इनवॉइस इमेज को OCR कैसे करें और OCR सटीकता सुधारें
 
 यदि आपको Python प्रोजेक्ट में **ocr invoice image** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तुरंत चलाने योग्य समाधान दिखाता है। एक हल्के AI पोस्ट‑प्रोसेसर को जोड़कर आप **improve OCR accuracy** को क्लाउड सेवाओं के लिए भुगतान किए बिना सुधार सकते हैं, **free AI resources** की बदौलत।  
@@ -56,7 +52,7 @@ url: /hi/python/general/how-to-ocr-invoice-image-in-python-and-improve-ocr-accur
 Aspose OCR for Python PyPI के माध्यम से वितरित किया जाता है। इसे `torch` (AI मॉडल के लिए आवश्यक) के साथ pip का उपयोग करके इंस्टॉल करें:
 
 ```bash
-pip install aspose-ocr torch
+pip install aspose-ocr-python-net torch
 ```
 
 `torch` व्हील स्वचालित रूप से CPU‑only बिल्ड चुन लेगा, जो हमारे `gpu_layers=0` सेटिंग के अनुरूप है। GPU ड्राइवर की आवश्यकता नहीं है, जिससे सेटअप हल्का रहता है और पूरी तरह **free AI resources**‑फ्रेंडली बनता है।
@@ -228,17 +224,9 @@ Total Amount: $1,250.00
 
 कोडिंग का आनंद लें, और इनवॉइस‑प्रोसेसिंग की विश्वसनीयता में वृद्धि का आनंद उठाएँ!  
 
-![OCR इनवॉइस इमेज प्रोसेसिंग पाइपलाइन के साथ AI पोस्ट‑प्रोसेसर का आरेख](placeholder.png){: .center-image alt="OCR इनवॉइस इमेज प्रोसेसिंग पाइपलाइन को दिखाता आरेख AI पोस्ट‑प्रोसेसर के साथ"}
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ का पता लगाने में मदद करती हैं।
 
 - [Aspose OCR के साथ Python में इमेज से टेक्स्ट कैसे पहचानें](/ocr/english/python/general/how-to-recognize-text-from-image-python-with-aspose-ocr/)
-- [इमेज को टेक्स्ट में बदलें: Aspose OCR (Python) का उपयोग करके इमेज से टेक्स्ट निकालें](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
 - [Free AI Resources: OCR इंजन के साथ इमेज से टेक्स्ट कैसे निकालें](/ocr/english/python/general/free-ai-resources-how-to-extract-text-from-an-image-with-an/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

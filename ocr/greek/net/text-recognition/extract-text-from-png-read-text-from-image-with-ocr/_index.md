@@ -24,10 +24,6 @@ title: Εξαγωγή κειμένου από PNG – Ανάγνωση κειμ�
 url: /el/net/text-recognition/extract-text-from-png-read-text-from-image-with-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Κειμένου από PNG – Ανάγνωση Κειμένου από Εικόνα με OCR
 
 Έχετε χρειαστεί ποτέ να **εξάγετε κείμενο από PNG** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα σας δώσει αξιόπιστα αποτελέσματα; Δεν είστε οι μόνοι—οι προγραμματιστές ρωτούν συνεχώς: «Πώς διαβάζω κείμενο από αρχεία εικόνας όπως αποδείξεις χωρίς να γράψω ένα προσαρμοσμένο νευρωνικό δίκτυο;» Τα καλά νέα είναι ότι το Aspose OCR κάνει το σκληρό έργο για εσάς, και μπορείτε ακόμη να ενεργοποιήσετε την GPU για επιπλέον ταχύτητα.
@@ -252,8 +248,3 @@ namespace ReceiptOcrDemo
 Πειραματιστείτε ελεύθερα—το OCR είναι ένα απρόσμενα ευέλικτο εργαλείο μόλις γνωρίζετε τα σωστά κουμπιά. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την αναφορά API του Aspose OCR για πιο βαθιές πληροφορίες.
 
 Καλό coding, και απολαύστε τη μετατροπή εκείνων των επίμονων PNG αποδείξεων σε αναζητήσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

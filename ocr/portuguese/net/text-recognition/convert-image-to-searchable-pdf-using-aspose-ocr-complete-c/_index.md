@@ -48,10 +48,6 @@ title: Converter imagem em PDF pesquisável usando Aspose OCR – Guia completo 
 url: /pt/net/text-recognition/convert-image-to-searchable-pdf-using-aspose-ocr-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter Imagem em PDF Pesquisável usando Aspose OCR – Guia Completo em C#
 
 Já precisou **converter imagem em PDF pesquisável** mas não sabia qual biblioteca poderia lidar tanto com OCR quanto com os padrões PDF/A‑2b? Você não está sozinho. Em muitos fluxos de trabalho corporativos—pense em arquivamento de contratos ou digitalização de notas fiscais—a capacidade de transformar uma foto escaneada em um PDF pesquisável enquanto permanece em conformidade é um verdadeiro divisor de águas.
@@ -276,17 +272,10 @@ Pronto para evoluir? Experimente adicionar detecção automática de idioma OCR,
 
 Happy coding, and may your PDFs always stay searchable!
 
-
 ## O Que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo‑a‑passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
 - [Cómo hacer OCR a PDF en .NET con Aspose.OCR](/ocr/spanish/net/text-recognition/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

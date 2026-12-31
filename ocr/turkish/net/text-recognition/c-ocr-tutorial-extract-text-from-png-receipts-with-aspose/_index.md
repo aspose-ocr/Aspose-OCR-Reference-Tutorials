@@ -49,10 +49,6 @@ title: 'c# OCR öğreticisi: Aspose ile PNG makbuzlarından metin çıkarma'
 url: /tr/net/text-recognition/c-ocr-tutorial-extract-text-from-png-receipts-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# OCR öğretici – PNG Makbuzlarından Metin Çıkarma Aspose ile
 
 Ever needed a **c# OCR tutorial** that actually gets the job done without endless Googling? You're in the right place. In this guide we'll **load image file c#**, **recognize png text**, and **read receipt OCR** results, all while showing you how to **perform OCR image** processing with Aspose OCR.
@@ -214,8 +210,3 @@ Happy coding, and may your receipts always be readable!
 - [Aspose.OCR kullanarak dil seçimiyle C# Görüntü Metni Çıkarma](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Görüntüden Metin Çıkarma – .NET için Aspose.OCR ile OCR Optimizasyonu](/ocr/english/net/ocr-optimization/)
 - [OCR Nasıl Kullanılır - Metin Alanı Algılamadan Görüntü Tanıma](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

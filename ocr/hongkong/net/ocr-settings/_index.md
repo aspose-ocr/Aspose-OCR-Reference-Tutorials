@@ -14,10 +14,6 @@ url: /zh-hant/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 從圖像提取文字 – Aspose.OCR OCR 設定  
 
 ## 簡介  
@@ -142,9 +138,3 @@ A: 此函式庫可輕鬆處理最高 **500 MB** 的圖像；若檔案更大，
 - [從圖像提取文字 – 使用 Aspose.OCR for .NET 進行 OCR 優化](/ocr/net/ocr-optimization/)
 - [設定執行緒數量以提升 .NET 中的 OCR 準確度](/ocr/net/ocr-settings/set-threads-count/)
 - [使用 Aspose OCR 辨識多語言文字圖像](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

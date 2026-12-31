@@ -23,10 +23,6 @@ title: cara menjalankan OCR pada formulir – mengekstrak teks dari gambar
 url: /id/python-java/general/how-to-run-ocr-on-a-form-extract-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menjalankan ocr pada formulir – mengekstrak teks dari gambar
 
 Pernah bertanya-tanya **cara menjalankan ocr** pada dokumen yang dipindai tanpa menghabiskan berjam‑jam bermain‑main dengan perpustakaan yang tidak jelas? Anda tidak sendirian. Dalam banyak proyek—baik itu mendigitalkan faktur, mengarsipkan kontrak, atau mengambil data dari formulir tulisan tangan—kemampuan **mengekstrak teks dari gambar** menjadi titik sakit harian.
@@ -152,8 +148,3 @@ Kami telah membahas semua yang Anda perlukan untuk **cara menjalankan ocr** pada
 Langkah selanjutnya? Coba ganti JPEG dengan TIFF multi‑halaman, bereksperimen dengan ambang kepercayaan yang berbeda, atau integrasikan output ke basis data untuk entri data otomatis. Kemungkinannya seluas dokumen yang harus Anda proses.
 
 Ada pertanyaan lebih lanjut tentang OCR, pra‑pemrosesan gambar, atau lisensi? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

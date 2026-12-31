@@ -24,10 +24,6 @@ title: Αναγνώριση κινεζικού κειμένου με χρήση 
 url: /el/net/text-recognition/recognize-chinese-text-using-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αναγνώριση κινεζικού κειμένου με Aspose OCR σε C#
 
 Ποτέ χρειάστηκε να **αναγνωρίσετε κινεζικό κείμενο** από μια φωτογραφία αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη να επιλέξετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν συναντούν για πρώτη φορά πινακίδες, αποδείξεις ή σαρωμένα έγγραφα στα Μανδαρινικά. Τα καλά νέα; Με το Aspose OCR μπορείτε να **αναγνωρίσετε κινεζικό κείμενο** εντελώς offline, και όλη η διαδικασία χωράει σε λίγες γραμμές C#.
@@ -255,8 +251,3 @@ Parallel.ForEach(imageFiles, file =>
 --- 
 
 ![Διάγραμμα που δείχνει τη ροή OCR για αναγνώριση κινεζικού κειμένου](ocr-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

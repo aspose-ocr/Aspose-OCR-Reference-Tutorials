@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: تعلم كيفية تشغيل OCR على الصورة واستخراج النص مع الإحداثيات باستخدام
   التعرف المهيكل على OCR. يتضمن كود بايثون خطوة بخطوة.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: تشغيل التعرف الضوئي على الأحرف في الصورة – دليل شامل لاستخراج النص المهيكل
 url: /ar/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # تشغيل OCR على الصورة – دليل كامل لاستخراج النص المهيكل
 
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 ما الخطوة التالية؟ جرّب استبدال محرك `aocr` بمكتبة أخرى (Tesseract، EasyOCR) وانظر كيف تختلف مخرجاتهما المهيكلة. جرب استراتيجيات معالجة لاحقة مختلفة، مثل التدقيق الإملائي أو مرشحات regex مخصصة، لتعزيز الدقة في مجالك. وإذا كنت تبني خط أنابيب أكبر، فكر في تخزين أزواج `(text, bounds)` في قاعدة بيانات للتحليلات المستقبلية.
 
 برمجة سعيدة، ولتكن مشاريع OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

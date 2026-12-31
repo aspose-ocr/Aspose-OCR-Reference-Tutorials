@@ -4,7 +4,7 @@ date: 2026-07-05
 description: Estrai la tabella da un'immagine usando OCR in Python. Impara come estrarre
   la tabella, convertire l'immagine in TSV e padroneggiare le tecniche OCR per tabelle
   in Python.
-draft: false
+draft: true
 keywords:
 - extract table from image
 - how to extract table
@@ -46,10 +46,6 @@ tags:
 title: Estrai tabella da immagine – Converti immagine in TSV con Python
 url: /it/python/general/extract-table-from-image-convert-image-to-tsv-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Estrarre una tabella da un'immagine – Convertire immagine in TSV in Python
 
@@ -261,7 +257,7 @@ def main(image_path: str, output_tsv: str = "extracted_table.tsv"):
     # Step 6 – Write TSV
     with open(output_tsv, "w", newline="", encoding="utf-8") as tsv_file:
         writer = csv.writer(tsv_file, delimiter="\
-
+```
 
 ## Cosa dovresti imparare dopo?
 
@@ -270,8 +266,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrarre testo da immagine con Aspose OCR – Guida passo‑a‑passo](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Come estrarre una tabella da immagine usando Aspose.OCR per .NET](/ocr/english/net/text-recognition/recognize-table/)
 - [Come estrarre testo da immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

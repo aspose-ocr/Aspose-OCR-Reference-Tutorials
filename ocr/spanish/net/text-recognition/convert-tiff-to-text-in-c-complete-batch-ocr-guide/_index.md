@@ -47,10 +47,6 @@ title: Convertir TIFF a texto en C# – Guía completa de OCR por lotes
 url: /es/net/text-recognition/convert-tiff-to-text-in-c-complete-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir TIFF a Texto en C# – Guía Completa de OCR por Lotes
 
 ¿Alguna vez necesitaste **convertir TIFF a texto** pero no sabías por dónde empezar? No estás solo—muchos desarrolladores tropiezan con el OCR por lotes al trabajar con documentos escaneados. En este tutorial recorreremos una solución práctica que **extrae texto de archivos TIFF** usando Aspose.OCR, y lo haremos en paralelo para que carpetas grandes terminen en segundos.
@@ -196,8 +192,3 @@ Pruébala, ajusta el paralelismo y comienza a alimentar esos archivos de texto r
 - [Extraer Texto de Imágenes Usando la Operación OCR en Carpetas](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extraer Texto de Imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

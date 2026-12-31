@@ -3,7 +3,7 @@ category: general
 date: 2026-06-06
 description: Wyodrębnij tekst z obrazu odręcznego przy użyciu OCR w Pythonie. Dowiedz
   się, jak szybko i niezawodnie przekształcić zdjęcie odręczne w tekst.
-draft: false
+draft: true
 keywords:
 - extract text from handwritten image
 - convert handwritten photo to text
@@ -30,17 +30,11 @@ title: Wyodrębnij tekst z obrazu odręcznego za pomocą Python OCR – przewodn
 url: /pl/python/general/extract-text-from-handwritten-image-with-python-ocr-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie tekstu z obrazu odręcznego przy użyciu Python OCR – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak rozpoznać odręczny tekst** na zdjęciu zrobionym telefonem? Nie jesteś sam. W wielu projektach — czy to digitalizacja notatek z wykładów, czy wyciąganie danych z podpisanych formularzy — potrzebujesz **wyodrębnić tekst z obrazu odręcznego** szybko i bez problemów.  
 
 W tym tutorialu przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokaże dokładnie, jak **przekształcić zdjęcie odręczne w tekst** przy użyciu popularnej biblioteki Python OCR. Bez niejasnych odniesień, tylko konkretny kod, wyjaśnienia i wskazówki, które możesz skopiować i wkleić już dziś.
-
-![wyodrębnij tekst z obrazu odręcznego](https://example.com/placeholder-handwritten.jpg "wyodrębnij tekst z obrazu odręcznego")
 
 ## Co będzie potrzebne
 
@@ -209,8 +203,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu przy użyciu Aspose OCR – przewodnik krok po kroku](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak rozpoznać prostokąty stron dla rozpoznawania tekstu OCR w Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Jak używać OCR – rozpoznawanie obrazu bez wykrywania obszaru tekstowego](/ocr/english/net/image-and-drawing-recognition/recognize-image-without-text-area-detection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

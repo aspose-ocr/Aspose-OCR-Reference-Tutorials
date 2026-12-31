@@ -22,10 +22,6 @@ title: πώς να κάνετε OCR σε TIFF – Ροή μεγάλων TIFF κ�
 url: /el/java/advanced-ocr-techniques/how-to-ocr-tiff-stream-large-tiffs-and-extract-text-tiles-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να κάνετε OCR σε TIFF – Ροή μεγάλων TIFF και εξαγωγή πλακιδίων κειμένου σε Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να κάνετε OCR σε TIFF** αρχεία που είναι πολύ μεγάλα για να φορτωθούν στη μνήμη ταυτόχρονα; Δεν είστε ο μόνος. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν οι εικόνες TIFF τους χωρίζονται σε δεκάδες πλακίδια, και η συνηθισμένη κλήση `ocrEngine.recognize()` απλώς αποτυγχάνει.  
@@ -228,8 +224,3 @@ java -cp ".:path/to/aspose-ocr.jar" StreamingExample
 Τι θα κάνετε στη συνέχεια; Δοκιμάστε να αντικαταστήσετε το `"en"` με άλλη γλώσσα ή πειραματιστείτε με διαφορετικές μορφές εικόνας (`.png`, `.jpg`). Μπορείτε επίσης να στέλνετε το αποτέλεσμα OCR κατευθείαν σε ευρετήριο αναζήτησης ή σε δημιουργό PDF. Το μοτίβο παραμένει το ίδιο: ροή, σύνδεση, αναγνώριση.
 
 Έχετε ερωτήσεις σχετικά με την κλιμάκωση σε εκατοντάδες πλακίδια ή χρειάζεστε βοήθεια με τη διαχείριση σφαλμάτων; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

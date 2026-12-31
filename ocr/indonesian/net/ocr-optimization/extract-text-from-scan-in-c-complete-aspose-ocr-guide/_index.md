@@ -21,10 +21,6 @@ title: Ekstrak Teks dari Pemindaian di C# – Panduan Lengkap Aspose OCR
 url: /id/net/ocr-optimization/extract-text-from-scan-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Teks dari Scan – Panduan Lengkap Aspose OCR
 
 Pernahkah Anda **mengekstrak teks dari scan** file tetapi terus mendapatkan output yang berantakan? Anda tidak sendirian. Dalam banyak proyek dunia nyata—misalnya digitalisasi faktur atau pengarsipan dokumen lama—mendapatkan teks bersih dari gambar yang dipindai adalah rintangan pertama. Kabar baiknya? Dengan beberapa baris C# dan Aspose OCR Anda dapat mengubah JPEG yang berisik menjadi karakter yang dapat dibaca, dan sedikit pra‑pemrosesan membuat perbedaan antara “meh” dan “wow”.
@@ -193,8 +189,3 @@ Dengan blok‑blok bangunan ini Anda kini dapat mengintegrasikan OCR ke dalam pe
 - Menggabungkan output OCR dengan Natural Language Processing untuk mengekstrak bidang kunci secara otomatis.
 
 Jangan ragu meninggalkan komentar jika Anda mengalami kendala atau menemukan trik cerdas. Selamat coding, dan semoga scan Anda selalu jernih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

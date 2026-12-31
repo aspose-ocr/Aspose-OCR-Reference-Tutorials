@@ -24,10 +24,6 @@ title: تضمين الخطوط في PDF – إنشاء ملفات PDF قابلة
 url: /ar/net/ocr-configuration/embed-fonts-in-pdf-make-searchable-pdfs-from-jpeg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في PDF – إنشاء ملفات PDF قابلة للبحث من JPEG
 
 هل احتجت يومًا إلى **embed fonts in PDF** للملفات التي تم إنشاؤها من صور ممسوحة ضوئيًا؟ لست وحدك. يواجه معظم المطورين المشكلة حيث يبدو ملف PDF الناتج جيدًا على جهازهم ولكنه يظهر نصًا مفقودًا عند فتحه في مكان آخر لأن الخطوط لم تُضمّن.  
@@ -240,8 +236,3 @@ ocrEngine.Recognize();
 5. حفظ باستخدام الخيارات المكوّنة.
 
 الآن يمكنك دمج هذا التدفق في خدمات الويب، أدوات سطح المكتب، أو وظائف الدُفعات التي تحتاج إلى **convert image to searchable PDF** مباشرة. الخطوة التالية قد تستكشف **how to create searchable PDF** من ملفات PDF متعددة الصفحات أو PDFs مُولدة
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

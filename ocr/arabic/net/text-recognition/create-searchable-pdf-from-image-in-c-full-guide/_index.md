@@ -24,10 +24,6 @@ title: إنشاء ملف PDF قابل للبحث من صورة في C# – دل�
 url: /ar/net/text-recognition/create-searchable-pdf-from-image-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف PDF قابل للبحث من صورة في C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء ملفات PDF قابلة للبحث** من مجموعة من الصور الممسوحة ضوئياً؟ لست وحدك—ففرق القانونية، والمحاسبين، والمطورين يواجهون هذه المشكلة عندما يحاولون تحويل العقود الورقية إلى شيء يمكنك البحث فيه باستخدام Ctrl‑F.  
@@ -248,8 +244,3 @@ class Program
 جرّبه مع عقودك، فواتيرك، أو أي مستند ممسوح. بمجرد إتقانك لهذه العملية، ستجد أنه من السهل **تحويل دفعات المستندات الممسوحة**، **استخراج النص من المسح**، و**إجراء OCR على الصورة** لأي مهمة معالجة بيانات لاحقة.  
 
 إذا واجهت مشكلة أو كان لديك أفكار لأتمتة إضافية، اترك تعليقاً أدناه. برمجة سعيدة، واستمتع بتحويل أكوام الورق إلى أصول رقمية قابلة للبحث!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

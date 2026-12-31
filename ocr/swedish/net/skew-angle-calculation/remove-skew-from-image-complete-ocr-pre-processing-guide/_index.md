@@ -23,10 +23,6 @@ title: Ta bort skevhet från bilden – Komplett guide för OCR‑förbehandling
 url: /sv/net/skew-angle-calculation/remove-skew-from-image-complete-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort skevhet i bild – Komplett OCR-förbehandlingsguide
 
 Har du någonsin behövt **remove skew from image** innan du matar in den i en OCR‑motor? Du är inte ensam—skannade dokument, foton av kvitton eller skärmbilder kommer ofta snett, och den lilla vinkeln kan sabotera textigenkänning.  
@@ -240,8 +236,3 @@ Vi har visat hur man **remove skew from image**, **reduce noise in image** och *
 Redo för nästa steg? Prova att lägga till ett `BinarizeFilter` för att tvinga svart‑vit output, eller experimentera med olika `ContrastBoostFilter`‑nivåer för att se hur de påverkar igenkänningsnoggrannheten. Ju mer du leker med pipelinen, desto bättre förstår du hur varje filter bidrar till ett rent OCR‑resultat.
 
 Lycka till med kodandet, och må dina bilder alltid förbli raka!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Bild für OCR in C# vorverarbeiten – Vollständiger Aspose-OCR-Leitfade
 url: /de/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild für OCR in C# vorverarbeiten – Vollständiger Aspose OCR Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **preprocess image for OCR** so vorbereitet, dass die Engine jedes Zeichen fehlerfrei liest? Sie sind nicht allein. In vielen realen Projekten – denken Sie an gescannte Quittungen, unscharfe Ausweisfotos oder gedrehte Rechnungen – reicht das Rohbild einfach nicht aus. Die gute Nachricht? Mit der Aspose OCR‑Bibliothek können Sie ein Bild in wenigen Zeilen bereinigen, entzerren und entrauschen und es dann an die OCR‑Engine für präzise Ergebnisse übergeben.
@@ -216,8 +212,3 @@ Selbst wenn das Originalbild um 12° gedreht und mit Sprenkeln übersät war, wi
 ## Fazit
 
 Wir haben gerade gezeigt, wie man **preprocess image for OCR** in C# mit der Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

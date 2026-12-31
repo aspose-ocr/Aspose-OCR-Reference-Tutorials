@@ -44,10 +44,6 @@ title: Dávkové zpracování OCR v Pythonu – Kompletní programovací průvod
 url: /cs/python-java/general/batch-ocr-processing-in-python-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dávkové zpracování OCR v Pythonu – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **dávkové zpracování OCR**, ale nebyli jste si jisti, jak to efektivně spustit na desítky naskenovaných stránek? Nejste v tom sami — vývojáři často narazí na problém, když se snaží extrahovat text z dávky obrázků, aniž by přetížili CPU.  
@@ -227,8 +223,6 @@ Spusťte skript pomocí `python batch_ocr.py` a sledujte, jak se terminál zapln
 
 ## Vizualizace
 
-![Diagram dávkového zpracování OCR](image-placeholder.png "Diagram ilustrující kroky dávkového zpracování OCR")
-
 *Text obrázku:* *Diagram dávkového zpracování OCR zobrazující vytvoření seznamu souborů, paralelní spuštění OCR a sumarizaci výsledků.*
 
 ---
@@ -251,11 +245,5 @@ Máte otázky ohledně nastavení jazyka, předzpracování obrázků nebo nasaz
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohly zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
-- [Extrahovat text z obrázku pomocí Aspose OCR – krok za krokem průvodce](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Jak dávkově OCR obrázky pomocí seznamu v Aspose.OCR pro .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [Extrahovat text z obrázku – optimalizace OCR s Aspose.OCR pro .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Come estrarre testo da JPG usando un tutorial OCR in C#
 url: /it/net/text-recognition/how-to-extract-text-from-jpg-using-a-c-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come estrarre testo da JPG usando un tutorial OCR in C#
 
 Se hai bisogno di estrarre testo da immagini JPG in un'applicazione .NET, questa guida ti mostra esattamente come farlo. Caricherai un'immagine per l'OCR, imposterai la lingua dell'OCR e otterrai il testo riconosciuto con Aspose.OCR—tutto in un unico programma C# autonomo.
@@ -299,8 +295,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Estrarre testo da immagine C# con selezione della lingua usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Estrarre testo da immagine in C# – OCR offline con Aspose (Guida passo‑passo)](/ocr/english/net/text-recognition/extract-text-from-image-in-c-offline-ocr-with-aspose-step-by/)
 - [Estrarre testo da immagine in C# – Guida completa Aspose OCR](/ocr/english/net/text-recognition/extract-text-from-image-in-c-complete-aspose-ocr-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

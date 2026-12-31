@@ -4,7 +4,7 @@ date: 2026-03-28
 description: Görüntülerde el yazısı metni tanımak için OCR nasıl kullanılır. El yazısı
   metni çıkarmayı, el yazısı görüntüsünü dönüştürmeyi öğrenin ve hızlıca temiz sonuçlar
   elde edin.
-draft: false
+draft: true
 keywords:
 - how to use OCR
 - recognize handwritten text
@@ -23,10 +23,6 @@ tags:
 title: El Yazısı Metni Tanımak İçin OCR Nasıl Kullanılır – Tam Rehber
 url: /tr/python/general/how-to-use-ocr-to-recognize-handwritten-text-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # El Yazısı Metni Tanımak İçin OCR Nasıl Kullanılır – Tam Kılavuz
 
@@ -136,7 +132,7 @@ else:
 
 ## Görsel Genel Bakış
 
-Aşağıda, fotoğraflanmış bir nottan temiz metne kadar iş akışını gösteren bir yer tutucu görüntü bulunmaktadır. Alt metin, birincil anahtar kelimeyi içerir ve görüntüyü SEO‑dostu yapar.
+Aşağıda, fotoğraflanmış bir nottan temiz metne kadar iş akışını gösteren bir yer tutucu görüntü bulunmaktadır.
 
 ![el yazısı not görüntüsü üzerinde OCR nasıl kullanılır](/images/handwritten_ocr_flow.png "el yazısı not görüntüsü üzerinde OCR nasıl kullanılır")
 
@@ -218,8 +214,3 @@ Bu fikirlerin tümü hâlâ **recognize handwritten text**, **extract handwritte
 Size **how to use OCR**'ı gösterdik; el yazısı metni tanıma, çıkartma ve sonucu kullanılabilir bir dizeye parlatma. Tam betik çalıştırmaya hazır, iş akışı adım adım açıklandı ve artık yaygın kenar durumları için bir kontrol listeniz var. Bir sonraki toplantı notunuzun fotoğrafını çekin, betiğe ekleyin ve makinenin sizin yerinize yazmasını sağlayın.  
 
 Kodlamaktan keyif alın, ve notlarınız her zaman okunaklı olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

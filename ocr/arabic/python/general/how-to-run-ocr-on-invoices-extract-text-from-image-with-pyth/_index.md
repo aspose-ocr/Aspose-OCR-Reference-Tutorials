@@ -22,10 +22,6 @@ title: كيفية تشغيل OCR على الفواتير – استخراج ال
 url: /ar/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-pyth/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تشغيل OCR على الفواتير – استخراج النص من الصورة باستخدام بايثون
 
 هل تساءلت يومًا **كيفية تشغيل OCR** على فاتورة ممسوحة ضوئيًا والحصول على نص نظيف وقابل للبحث؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون ناتج OCR الخام مليئًا بالأخطاء الإملائية، وانقطاع أسطر، وفقدان علامات الترقيم. في هذا الدرس سنستعرض حلًا متكاملًا لا يقتصر فقط على **استخراج النص من الصورة** بل أيضًا **تحسين دقة OCR** من خلال معالجة ما بعد باستخدام نموذج Aspose AI.
@@ -44,7 +40,7 @@ url: /ar/python/general/how-to-run-ocr-on-invoices-extract-text-from-image-with-
 
 ```bash
 # Install Aspose OCR and AI packages
-pip install aspose-ocr aspose-ai
+pip install aspose-ocr-python-net aspose-ai
 ```
 
 > نصيحة احترافية: إذا كنت تخطط لاستخدام تسريع GPU، ثبّت `torch` بدعم CUDA (`pip install torch --extra-index-url https://download.pytorch.org/whl/cu121`).
@@ -280,8 +276,3 @@ ai.set_post_processor([simple_spell_check, extract_totals], None)
 جرّبه مع عدة تنسيقات فواتير مختلفة — ربما إيصال مكتوب يدويًا أو عقد ممسوح. نفس خط الأنابيب يتكيف مع تعديلات قليلة، مما يثبت أن الجمع بين OCR و AI هو أداة متعددة الاستخدامات لأي مشروع أتمتة مستندات.
 
 إذا وجدت هذا الدليل مفيدًا، فكر في مشاركته مع زملائك أو وضع نجمة على المستودع الذي يستضيف حزم Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

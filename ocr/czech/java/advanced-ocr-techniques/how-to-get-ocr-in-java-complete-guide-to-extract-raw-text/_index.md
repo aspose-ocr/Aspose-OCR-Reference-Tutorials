@@ -43,10 +43,6 @@ title: Jak získat OCR v Javě – Kompletní průvodce extrakcí surového text
 url: /cs/java/advanced-ocr-techniques/how-to-get-ocr-in-java-complete-guide-to-extract-raw-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat OCR v Javě – Kompletní průvodce extrakcí surového textu
 
 Už jste se někdy zamysleli nad tím, **jak získat OCR** výsledky bez automatického čištění knihovny? Možná pracujete s ručně psanou poznámkou a potřebujete přesně ty znaky, které engine viděl, a ne „hezky naformátovanou“ verzi. V tomto tutoriálu projdeme praktickým příkladem, který ukazuje přesně **jak získat OCR** výstup, jak **extrahovat surový text** a proč byste mohli chtít **vypnout opravu pravopisu** při rozpoznávání ručně psaného textu. Na konci také budete vědět, **jak načíst obrázek** do Aspose OCR enginu bez problémů.
@@ -283,8 +279,3 @@ Vyzkoušejte to a neváhejte položit otázky v komentářích. Šťastné kódo
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [recognize text image with Aspose OCR – Full Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

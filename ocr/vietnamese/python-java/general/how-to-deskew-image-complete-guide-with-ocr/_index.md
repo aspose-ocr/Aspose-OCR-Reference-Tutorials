@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Học cách chỉnh nghiêng ảnh, nhận dạng văn bản từ ảnh và xây dựng quy
   trình tiền xử lý ảnh để loại bỏ nhiễu trong bản quét và chuyển ảnh đã quét thành
   văn bản.
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -23,10 +23,6 @@ tags:
 title: Cách chỉnh nghiêng ảnh – Hướng dẫn toàn diện với OCR
 url: /vi/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Cách Định Thẳng Ảnh – Hướng Dẫn Đầy Đủ Với OCR
 
@@ -202,8 +198,3 @@ Hãy thoải mái thử nghiệm các ngưỡng, bán kính giảm nhiễu khác
 ---
 
 *Chúc lập trình vui vẻ! Nếu gặp khó khăn, hãy để lại bình luận bên dưới—tôi sẽ sẵn sàng giúp bạn tinh chỉnh pipeline.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

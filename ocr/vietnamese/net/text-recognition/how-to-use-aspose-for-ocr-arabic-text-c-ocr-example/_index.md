@@ -25,10 +25,6 @@ title: Cách sử dụng Aspose để OCR văn bản tiếng Ả Rập – Ví d
 url: /vi/net/text-recognition/how-to-use-aspose-for-ocr-arabic-text-c-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose để OCR Văn bản tiếng Ả Rập – Ví dụ OCR C#
 
 Cách sử dụng Aspose để OCR văn bản tiếng Ả Rập là một câu hỏi thường gặp khi bạn cần trích xuất các ký tự có thể đọc được từ một biển hiệu, một hoá đơn, hoặc bất kỳ đồ họa nào viết từ phải sang trái. Nếu bạn đã bao giờ nhìn chằm chằm vào một bức ảnh cửa hàng mờ và tự hỏi tại sao các chữ cái trông như vô nghĩa, bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua một **c# ocr example** để trích xuất văn bản từ các tệp hình ảnh và nhận dạng tiếng Ả Rập một cách đáng tin cậy bằng thư viện Aspose OCR.
@@ -213,7 +209,7 @@ Aspose OCR có thể làm việc trên bitmap được trích xuất từ PDF. �
 
 ![how to use aspose OCR example](/images/aspose-ocr-arabic.png "how to use aspose OCR example – C# code screenshot")
 
-Ảnh chụp màn hình trên cho thấy đầu ra console sau khi chạy ví dụ đầy đủ. Văn bản thay thế (alt) bao gồm từ khóa chính, đáp ứng yêu cầu SEO.
+Ảnh chụp màn hình trên cho thấy đầu ra console sau khi chạy ví dụ đầy đủ.
 
 ## Câu hỏi Thường gặp
 
@@ -221,8 +217,3 @@ Aspose OCR có thể làm việc trên bitmap được trích xuất từ PDF. �
 A: Có, Aspose.OCR hỗ trợ .NET Framework 4.5+; chỉ cần tham chiếu đúng các DLL.
 
 **Q: Nếu hình ảnh của tôi là grayscale
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

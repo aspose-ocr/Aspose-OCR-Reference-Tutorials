@@ -48,10 +48,6 @@ title: ทำ OCR บนภาพใน Java – คู่มือขั้น�
 url: /th/java/ocr-basics/perform-ocr-on-image-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำ OCR บนรูปภาพใน Java – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **perform OCR on image** ไฟล์แต่ไม่แน่ใจว่าจะเลือกไลบรารี Java ใด? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะสร้างสแกนเนอร์ใบเสร็จ, ระบบจัดเก็บเอกสาร, หรือแค่สนใจการแปลงรูปภาพให้เป็นข้อความที่ค้นหาได้ การเรียนรู้วิธี **perform OCR on image** ด้วย Java เป็นทักษะที่มีประโยชน์
@@ -308,8 +304,6 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 
 ทดลองปรับพารามิเตอร์ต่าง ๆ ได้ตามต้องการและแบ่งปันผลการค้นพบของคุณ ขอให้เขียนโค้ดอย่างสนุกและภาพของคุณแปลงเป็นข้อความที่สะอาดและค้นหาได้เสมอ!
 
-![Diagram showing the OCR workflow to perform OCR on image](https://example.com/ocr-workflow.png "perform OCR on image example")
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบทางเลือกในโปรเจกต์ของคุณ
@@ -317,8 +311,3 @@ if (image.getWidth() == 0 || image.getHeight() == 0) {
 - [จดจำข้อความจากภาพด้วย Aspose OCR – คู่มือ OCR Java เต็มรูปแบบ](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [แปลงภาพเป็นข้อความใน Java ด้วย Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [ดึงข้อความจากภาพ Java ด้วย Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

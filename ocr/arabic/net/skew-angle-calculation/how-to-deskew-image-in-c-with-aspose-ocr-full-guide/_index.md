@@ -22,10 +22,6 @@ title: كيفية تصحيح ميل الصورة في C# باستخدام Aspose
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح انحراف الصورة في C# – دليل Aspose OCR الكامل
 
 هل تساءلت يومًا **كيفية تصحيح انحراف الصورة** التي تأتي من ماسح ضوئي غير مستوي قليلًا؟ لست وحدك. في العديد من المشاريع الواقعية تكون الصورة الأصلية مائلة بضع درجات، مليئة بضوضاء من نوع الملح والفلفل، ولا يزال يلزم قراءتها كنص عادي.  
@@ -48,8 +44,6 @@ url: /ar/net/skew-angle-calculation/how-to-deskew-image-in-c-with-aspose-ocr-ful
 ## كيفية تصحيح انحراف الصورة – نظرة عامة خطوة بخطوة
 
 فيما يلي نقسم العملية إلى خطوات منطقية. كل خطوة لها عنوان واضح، مقتطف شفرة، وفقرة قصيرة توضح “السبب” حتى تفهم المنطق وراء الاستدعاء.
-
-![مثال على تصحيح انحراف الصورة](https://example.com/deskew-demo.png "مثال على تصحيح انحراف الصورة")
 
 ### الخطوة 1: إعداد محرك OCR
 
@@ -228,8 +222,3 @@ class Preprocess
 - دمج كشف اللغة للمستندات متعددة اللغات.
 
 جرّب هذه الأفكار، ولا تتردد في تعديل معلمات المرشحات لتناسب مسحاتك الخاصة. برمجة سعيدة، ولتكون صورك دائمًا مستقيمة تمامًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

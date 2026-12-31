@@ -25,10 +25,6 @@ title: Buat PDF yang Dapat Dicari di C# – Panduan Pemrograman Lengkap
 url: /id/net/ocr-optimization/create-searchable-pdf-in-c-full-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **create searchable PDF** dari gambar yang dipindai tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami hal yang sama ketika pertama kali mencoba mengubah PNG yang berisik menjadi PDF yang dapat dicari dan dapat diarsipkan. Kabar baik? Dengan Aspose OCR Anda dapat melakukannya dalam beberapa baris kode, dan Anda juga akan belajar cara **convert image to PDF**, **set PDF metadata**, dan **improve OCR accuracy** sekaligus.
@@ -213,8 +209,3 @@ Langkah selanjutnya yang mungkin Anda pertimbangkan:
 Silakan bereksperimen, memecahkan sesuatu, lalu memperbaikinya—itulah cara kode terbaik lahir. Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa forum komunitas Aspose; komunitas cukup responsif.
 
 Selamat coding, dan nikmati mengubah pemindaian statis menjadi PDF yang dapat dicari, dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

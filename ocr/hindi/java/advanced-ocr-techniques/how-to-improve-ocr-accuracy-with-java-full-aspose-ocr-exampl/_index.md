@@ -68,10 +68,6 @@ title: जावा के साथ OCR की सटीकता कैसे 
 url: /hi/java/advanced-ocr-techniques/how-to-improve-ocr-accuracy-with-java-full-aspose-ocr-exampl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ OCR सटीकता कैसे बढ़ाएँ – पूर्ण Aspose OCR उदाहरण
 
 क्या आपने कभी सोचा है **OCR को कैसे बेहतर बनाएं** जब आपके स्कैन एक गड़बड़ की तरह दिखते हैं? आप अकेले नहीं हैं। शोरयुक्त दस्तावेज़, असमान प्रकाश और कम‑कॉन्ट्रास्ट वाला टेक्स्ट एक परिपूर्ण OCR इंजन को भी अनुमान लगाने का खेल बना सकता है। अच्छी खबर? एक स्मार्ट प्री‑प्रोसेसिंग पाइपलाइन उन धुंधले चित्रों को साफ, मशीन‑पठनीय टेक्स्ट में बदल सकती है।
@@ -278,8 +274,3 @@ Aspose OCR प्री‑प्रोसेसिंग पाइपलाइ�
 - [जावा में Aspose.OCR लाइसेंस सेट करें और सत्यापित करें](/ocr/english/java/ocr-basics/set-license/)
 - [Aspose.OCR डिटेक्ट एरिया मोड के साथ जावा में इमेज से टेक्स्ट निकालें](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose.OCR का उपयोग करके जावा में स्क्यू एंगल कैसे गणना करें](/ocr/english/java/ocr-basics/calculate-skew-angle/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

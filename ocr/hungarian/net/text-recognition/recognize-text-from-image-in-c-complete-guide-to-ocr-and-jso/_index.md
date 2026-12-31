@@ -23,10 +23,6 @@ title: Szöveg felismerése képről C#-ban – Teljes útmutató az OCR-hez és
 url: /hu/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képről szöveg felismerése – Teljes C# OCR útmutató
 
 Valaha szükséged volt már arra, hogy képről szöveget ismerj fel, de nem tudtad, melyik könyvtárat válaszd? Nem vagy egyedül. Sok valós alkalmazásban – költségkövetők, nyugtabeolvasók vagy dokumentumarchívumok – a szöveg megbízható kinyerése az első akadály.
@@ -291,8 +287,3 @@ Következő lépések? Próbáld meg a JSON‑t egy front‑endbe betáplálni, 
 További kérdéseid vannak az OCR‑rel, az Aspose‑szal vagy a JSON kezelésével kapcsolatban? Írj egy megjegyzést alább, és jó kódolást! 
 
 ![Nyugta kép példa a szöveg felismeréséhez képről](receipt.jpg "Nyugta kép példa")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

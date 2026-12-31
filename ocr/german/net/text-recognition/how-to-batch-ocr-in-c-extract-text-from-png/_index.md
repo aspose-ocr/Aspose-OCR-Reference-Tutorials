@@ -24,10 +24,6 @@ title: Wie man OCR stapelweise in C# durchführt – Text aus PNG extrahieren
 url: /de/net/text-recognition/how-to-batch-ocr-in-c-extract-text-from-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man OCR stapelweise in C# – Text aus PNG extrahieren
 
 Haben Sie sich jemals gefragt, **wie man OCR stapelweise** auf einen Stapel von Screenshots anwendet, ohne für jede Datei ein separates Programm zu schreiben? Sie sind nicht allein. In vielen Projekten landen wir mit Dutzenden von PNGs, deren Text extrahiert werden muss, und das einzeln zu erledigen ist mühsam.  
@@ -90,8 +86,6 @@ var imagePaths = new List<string>
 ```
 
 Ersetzen Sie `YOUR_DIRECTORY` durch den tatsächlichen Ordnerpfad. Wenn Sie ein dynamisches Set haben, können Sie auch `Directory.GetFiles(@"YOUR_DIRECTORY", "*.png")` verwenden und das Ergebnis in die Liste einfügen. Der entscheidende Punkt ist, dass **extract text from PNG** nur bedeutet, die richtigen Dateinamen in die Warteschlange zu geben.
-
-![Ablaufdiagramm für stapelweise OCR](https://example.com/placeholder.png "Diagramm, das den Ablauf der stapelweisen OCR einer Sammlung von PNG‑Dateien veranschaulicht")
 
 *Bild‑Alt‑Text: Diagramm zum Ablauf der stapelweisen OCR*
 
@@ -223,8 +217,3 @@ Sie haben nun eine vollständige **how to batch OCR**‑Lösung in C#, die **ext
 Passen Sie die Parallelität nach Belieben an, tauschen Sie eigene Bildquellen aus oder integrieren Sie die Ergebnisse in einen Suchindex. Der Himmel ist die Grenze, wenn Sie **how to batch OCR** in C# beherrschen.
 
 Viel Spaß beim Programmieren, und mögen Ihre OCR‑Durchläufe schnell und fehlerfrei sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

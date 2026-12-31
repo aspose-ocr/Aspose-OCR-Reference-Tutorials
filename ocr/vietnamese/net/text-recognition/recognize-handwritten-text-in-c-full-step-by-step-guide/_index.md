@@ -31,10 +31,6 @@ title: Nhận dạng văn bản viết tay trong C# – Hướng dẫn chi tiế
 url: /vi/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng Văn bản viết tay trong C# – Hướng dẫn Chi tiết Từng Bước
 
 Bạn đã bao giờ cần **nhận dạng văn bản viết tay** nhưng không chắc nên chọn API nào? Bạn không đơn độc—các ghi chú viết tay hiện hữu khắp nơi, từ những ghi chép trong cuộc họp đến bảng trắng trong lớp học, và việc chuyển chúng thành các chuỗi có thể tìm kiếm có thể giống như phép thuật.  
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Trích xuất Văn bản từ Ảnh – Nhận dạng Dòng với Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Trích xuất văn bản ảnh C# với lựa chọn ngôn ngữ bằng Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Cách Trích xuất Văn bản từ Ảnh bằng cách Chuẩn bị Các Hình Chữ Nhật trong OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

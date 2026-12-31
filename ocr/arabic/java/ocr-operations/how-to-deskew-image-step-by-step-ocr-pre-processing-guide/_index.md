@@ -25,10 +25,6 @@ title: كيفية تصحيح إمالة الصورة — دليل خطوة بخ�
 url: /ar/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح ميلان الصورة — دورة شاملة لمعالجة ما قبل OCR
 
 هل تساءلت يوماً **how to deskew image** قبل تمرير الملفات إلى محرك OCR؟ ربما قمت بمسح مجموعة من الإيصالات، وتبدو الصفحات وكأنها مائلة قليلاً، أو أن المسح مليء بنقاط عشوائية. هذه مشكلة شائعة—الصور المائلة والضوضائية تجعل التعرف على النص يتعثر.  
@@ -166,8 +162,3 @@ ocrEngine.getPreprocessing().apply(); // modifies the internal copy
 - **فلاتر متقدمة** – مثل `setContrastStretch` أو `setBinarization` للمسحات ذات التباين المنخفض.  
 
 هل لديك أسئلة أخرى؟ اترك تعليقاً، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

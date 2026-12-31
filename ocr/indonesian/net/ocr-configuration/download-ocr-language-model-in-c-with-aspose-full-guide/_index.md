@@ -22,10 +22,6 @@ title: Unduh Model Bahasa OCR di C# dengan Aspose – Panduan Lengkap
 url: /id/net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unduh Model Bahasa OCR – Panduan Lengkap Aspose OCR
 
 Pernah membutuhkan untuk **mengunduh file model bahasa OCR** secara langsung tetapi tidak yakin cara mengotomatisasi prosesnya? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba mendukung bahasa Arab, Hindi, Rusia, atau skrip lain tanpa harus mencari paket sumber daya secara manual.  
@@ -42,8 +38,6 @@ Dalam tutorial ini kami akan membahas solusi bersih, end‑to‑end menggunakan 
 - Koneksi internet untuk pengunduhan pertama setiap model bahasa  
 
 Jika Anda sudah memiliki semua ini, kita dapat melewati bagian “bagaimana jika saya tidak memilikinya” dan langsung masuk.
-
-![Diagram unduhan model bahasa OCR](https://example.com/ocr-download-diagram.png "Ilustrasi pengunduhan otomatis model bahasa OCR")
 
 ## Langkah 1 – Instal Aspose.OCR via NuGet
 
@@ -236,8 +230,3 @@ Selanjutnya, Anda mungkin ingin menjelajahi:
 - **Integrasi dengan Azure Blob Storage** untuk berbagi model yang di‑cache di antara beberapa server.  
 
 Silakan bereksperimen, tambahkan penanganan error Anda sendiri, atau bahkan kontribusikan pustaka wrapper yang mengabstraksi logika unduh‑dan‑cache untuk seluruh tim. Selamat coding, dan nikmati pengalaman OCR yang mulus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

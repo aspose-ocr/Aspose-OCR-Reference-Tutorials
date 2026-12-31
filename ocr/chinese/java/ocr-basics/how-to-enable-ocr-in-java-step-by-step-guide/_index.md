@@ -47,10 +47,6 @@ title: 如何在 Java 中启用 OCR – 完整教程
 url: /zh/java/ocr-basics/how-to-enable-ocr-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中启用 OCR – 完整教程
 
 Ever wondered **how to enable OCR** in a Java project without pulling your hair out? You're not the only one. Developers building invoice‑processing pipelines or scanning apps constantly hit the same wall: the OCR engine works, but the text is riddled with typos, especially for non‑English languages.  
@@ -241,11 +237,3 @@ Montant TTC: 1 250,00 €
 - [使用 Aspose OCR 完整 Java OCR 教程识别图像文本](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [在 Java 中读取图像文本的完整 Aspose OCR 指南](/ocr/java/ocr-basics/read-text-from-image-in-java-complete-aspose-ocr-guide/)
 - [如何在 Java 中为 OCR 启用 GPU 以识别图像文本](/ocr/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

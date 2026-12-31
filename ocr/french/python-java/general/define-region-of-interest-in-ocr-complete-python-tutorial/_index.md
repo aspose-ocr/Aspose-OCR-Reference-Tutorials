@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Définissez la région d'intérêt dans l'OCR pour extraire le texte espagnol
   des cartes d'identité. Apprenez comment charger l'image pour l'OCR et spécifier
   la ROI efficacement.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Définir la région d'intérêt dans l'OCR – Tutoriel complet Python
 url: /fr/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la région d'intérêt dans l'OCR – Tutoriel complet Python
 
 Vous êtes-vous déjà demandé comment **définir la région d'intérêt dans l'OCR** afin de ne lire que la partie d'une image dont vous avez réellement besoin ? Dans ce tutoriel, nous vous guiderons pas à pas, et nous vous montrerons également comment **charger une image pour l'OCR** et extraire du texte espagnol d'une carte d'identité en quelques lignes de Python.  
@@ -52,8 +48,6 @@ Si vous avez déjà fixé votre regard sur un scan bruyant en pensant « Il do
 Aucune maîtrise préalable de l'OCR n'est requise — seulement un environnement Python 3 fonctionnel et un fichier JPEG d'une carte d'identité que vous souhaitez tester.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Exemple de définition de région d'intérêt montrant un rectangle mis en évidence sur l'image d'une carte d'identité"}
 
 ## Étape 1 : Installer et importer la bibliothèque OCR
 
@@ -204,14 +198,8 @@ Bon codage !
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
 
 - [How to Extract Text from Image by Preparing Rectangles in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

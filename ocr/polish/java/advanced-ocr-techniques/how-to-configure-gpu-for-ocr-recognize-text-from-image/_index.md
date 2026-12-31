@@ -46,10 +46,6 @@ title: Włącz przyspieszenie GPU dla OCR, rozpoznawaj tekst z obrazów
 url: /pl/java/advanced-ocr-techniques/how-to-configure-gpu-for-ocr-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Włącz przyspieszenie GPU dla OCR, rozpoznawaj tekst z obrazów
 
 Jeśli potrzebujesz **włączyć przyspieszenie GPU** w swoim potoku OCR, jesteś we właściwym miejscu. Ten przewodnik pokazuje, krok po kroku, jak włączyć obsługę GPU w Aspose OCR dla Javy, ustawić bezpieczny limit pamięci i wyodrębnić tekst z plików PNG lub JPEG w ułamku czasu, jaki zajmuje to wyłącznie na CPU.
@@ -88,7 +84,6 @@ gpuSettings.setMemoryLimitMb(2048);    // Optional: cap GPU memory at 2 GB
 
 > **Pro tip:** If you encounter out‑of‑memory errors, lower the memory limit or split large images into smaller tiles before recognition.
 
-![how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")  
 [how to configure gpu diagram](https://example.com/placeholder.png "Diagram showing GPU configuration steps – how to configure gpu")
 
 ## How to inject GPU settings into the OCR engine
@@ -239,18 +234,12 @@ Miłego kodowania, niech Twój GPU pozostaje chłodny, a OCR szybki!
 
 ---
 
-**Last Updated:** 2026-12-29  
-**Tested With:** Aspose OCR for Java 24.12  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-12-29  
+**Testowano z:** Aspose OCR for Java 24.12  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 
 - [Rozpoznaj tekst z obrazu Java OCR z przyspieszeniem GPU](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-java-ocr-with-gpu-acceleration/)
 - [Przykład Aspose OCR Java – wyodrębnianie tekstu z obrazu z GPU](/ocr/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-image-with-gpu/)
 - [Uruchom OCR na obrazie z Java i przyspieszeniem GPU](/ocr/java/advanced-ocr-techniques/run-ocr-on-image-with-java-gpu-powered-text-extraction/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

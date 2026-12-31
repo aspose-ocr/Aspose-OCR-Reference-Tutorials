@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Python OCR을 사용해 이미지에서 텍스트를 추출합니다. 자동 언어 감지, 병렬 처리 및 배치 인식을 간결한 튜토리얼에서
   배워보세요.
-draft: false
+draft: true
 keywords:
 - extract text from images
 - Python OCR library
@@ -43,10 +43,6 @@ title: Python에서 이미지에서 텍스트 추출 – 전체 OCR 가이드
 url: /ko/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이미지에서 텍스트 추출하기 – 전체 OCR 가이드
 
 이미지를 **텍스트로 추출**하는 방법을 고민해 본 적 있나요? 직접 타이핑하지 않아도 되는 편리함을 원한다면 당신만 그런 것이 아닙니다. 오래된 영수증을 디지털화하거나, 검색 가능한 문서 아카이브를 구축하거나, 멋진 AI 트릭을 즐기고 싶을 때, 사진에서 텍스트를 뽑아내는 능력은 오늘날 모든 Python 개발자에게 필수 스킬입니다.
@@ -73,8 +69,6 @@ url: /ko/python-java/general/extract-text-from-images-in-python-full-ocr-guide/
 4. Python 함수와 루프에 대한 기본 지식
 
 그게 전부입니다—무거운 의존성도, GPU도 필요 없고 순수 Python만 있으면 됩니다.
-
-![extract text from images example](https://example.com/ocr-demo.png "Screenshot showing extract text from images output")
 
 *대체 텍스트: extract text from images demo screenshot*
 
@@ -269,8 +263,3 @@ Python으로 **이미지에서 텍스트를 추출**하는 기본을 마스터�
 - [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text from Images Using OCR Operation on Folders](/ocr/english/net/ocr-configuration/ocr-operation-with-folder/)
 - [Extract Text from Image – OCR Optimization with Aspose.OCR for .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

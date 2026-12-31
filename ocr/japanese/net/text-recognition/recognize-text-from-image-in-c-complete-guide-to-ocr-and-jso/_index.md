@@ -20,10 +20,6 @@ title: C#で画像からテキストを認識する – OCRとJSONの完全ガ�
 url: /ja/net/text-recognition/recognize-text-from-image-in-c-complete-guide-to-ocr-and-jso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像からテキストを認識する – 完全な C# OCR チュートリアル
 
 画像からテキストを認識したいが、どのライブラリを選べばよいか分からなかったことはありませんか？ あなたは一人ではありません。実際のアプリ（費用トラッカー、レシートスキャナー、ドキュメントアーカイバーなど）では、テキストを確実に抽出することが最初のハードルです。
@@ -288,8 +284,3 @@ namespace ReceiptOcrDemo
 OCR、Aspose、JSON の取り扱いについてさらに質問がありますか？以下にコメントを残してください。コーディングを楽しんで！
 
 ![画像からテキストを認識するためのレシート画像例](receipt.jpg "レシート画像例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

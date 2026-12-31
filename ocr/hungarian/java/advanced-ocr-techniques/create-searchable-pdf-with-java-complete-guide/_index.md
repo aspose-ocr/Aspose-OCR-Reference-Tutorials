@@ -50,10 +50,6 @@ title: Hogyan használjunk egy Java PDF OCR könyvtárat kereshető PDF-ek létr
 url: /hu/java/advanced-ocr-techniques/create-searchable-pdf-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjunk Java PDF OCR könyvtárat kereshető PDF-ek létrehozásához
 
 Ha képekkel csak PDF-eket szeretne szövegkereshető dokumentumokká alakítani, egy **Java PDF OCR library** a legmegbízhatóbb módja ennek. Az Aspose OCR segítségével betölthet egy beolvasott PDF-et, beállíthatja az optimális felbontást, és néhány Java sorral kereshető PDF-et állíthat elő. Ez az útmutató végigvezeti Önt minden lépésen – telepítés, konfiguráció és konvertálás – hogy olyan kereshető PDF-eket tudjon szállítani, amelyeket a felhasználók azonnal indexelhetnek, másolhatnak és kereshetnek.
@@ -195,7 +191,6 @@ Ez a kis változtatás drámaian csökkentheti a feldolgozási időt nagy szerz�
 
 Az alábbi egyszerű diagram mutatja a folyamatot a beolvasott PDF-től a kereshető PDF-ig. Az alt szöveg tartalmazza az elsődleges kulcsszót, segítve a keresőmotorokat és az AI modelleket a kép kontextusának megértésében.
 
-![Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 [Create searchable PDF example](https://example.com/images/create-searchable-pdf.png "create searchable pdf workflow")
 
 ## Teljes működő példa (másolás-beillesztés kész)
@@ -255,18 +250,12 @@ Most már rendelkezik egy teljes, termelés‑kész munkafolyamattal a **kereshe
 
 ---
 
-**Last Updated:** 2026-12-23  
-**Tested With:** Aspose OCR for Java 24.11  
-**Author:** Aspose
+**Utolsó frissítés:** 2026-12-23  
+**Tesztelve:** Aspose OCR for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 
 - [Kereshető PDF létrehozása beolvasott fájlokból Java útmutató](/ocr/java/ocr-operations/create-searchable-pdf-from-scanned-files-java-guide/)
 - [Hogyan futtassunk OCR-t nagy felbontású képeken – Teljes Java útmutató](/ocr/java/advanced-ocr-techniques/how-to-run-ocr-on-high-resolution-images-complete-java-guide/)
 - [Vegyes nyelvű OCR Java-ban – Teljes lépésről‑lépésre útmutató](/ocr/java/advanced-ocr-techniques/mixed-language-ocr-in-java-complete-step-by-step-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

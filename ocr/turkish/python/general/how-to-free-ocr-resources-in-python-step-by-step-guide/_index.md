@@ -4,7 +4,7 @@ date: 2026-02-09
 description: Aspose OCR AI'yi Python'da kullanarak OCR kaynaklarını nasıl serbest
   bırakacağınızı ve disk üzerindeki AI modellerini nasıl listeleyeceğinizi öğrenin.
   Geliştiriciler için hızlı ve eksiksiz bir rehber.
-draft: false
+draft: true
 keywords:
 - how to free ocr
 - how to list ai
@@ -22,10 +22,6 @@ tags:
 title: Python'da OCR Kaynaklarını Serbest Bırakma – Adım Adım Kılavuz
 url: /tr/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python'da OCR Kaynaklarını Serbest Bırakma – Tam Kılavuz
 
@@ -316,8 +312,3 @@ Bir sonraki meydan okumaya hazır mısınız? Varsayılan Aspose modelini özel 
 Got questions or a clever tip of your own? Drop a comment, share your experience, and let’s keep the OCR community humming. Happy coding! 
 
 ![Diagram showing how to free ocr resources after processing](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: استخراج النص عبر OCR – دليل كامل مع Aspose OCR
 url: /ar/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص عبر OCR – دليل كامل مع Aspose OCR
 
 هل احتجت يومًا إلى **extract text ocr** من مسح غير ثابت ولكنك لم تكن متأكدًا لماذا تبدو النتائج كهراء؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما تكون الصورة مائلة، أو مشوشة، أو ذات تباين منخفض. الخبر السار هو أن بعض التعديلات على الإعدادات يمكن أن تحول صورة فوضوية إلى نص نظيف قابل للبحث. في هذا الدرس سنستعرض مثالًا كاملاً من البداية إلى النهاية يوضح لك كيفية **improve ocr accuracy**, **load image ocr**, **preprocess image ocr**, وأخيرًا **run OCR scan** باستخدام Aspose OCR للغة Python.
@@ -35,7 +31,7 @@ url: /ar/python-java/general/extract-text-ocr-complete-guide-with-aspose-ocr/
 ## ما ستحتاجه
 
 - **Python 3.8+** (أحدث إصدار مستقر هو الأفضل)
-- **Aspose.OCR for Python via .NET** – تثبيت باستخدام `pip install aspose-ocr`
+- **Aspose.OCR for Python via .NET** – تثبيت باستخدام `pip install aspose-ocr-python-java`
 - ملف **license** (`Aspose.OCR.Java.lic`) إذا قمت بشرائه (الإصدار التجريبي المجاني يعمل للاختبار)
 - صورة تريد معالجتها (مثال: `skewed_scanned_doc.jpg`)
 
@@ -168,8 +164,3 @@ processed_image.save("processed_debug.png")
 - **استكشاف المعالجة الدفعية** لمئات المسحات—غلف الخطوات في دالة ومرر لها مجلدًا من الصور.
 
 لا تتردد في تعديل الكود، إضافة سجلاتك الخاصة، أو دمجه في خط أنابيب إدارة مستندات أكبر. إذا واجهت أي مشاكل، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

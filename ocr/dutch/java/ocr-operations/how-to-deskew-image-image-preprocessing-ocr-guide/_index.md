@@ -28,10 +28,6 @@ title: Hoe een afbeelding rechtzetten – Gids voor beeldvoorbewerking bij OCR
 url: /nl/java/ocr-operations/how-to-deskew-image-image-preprocessing-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding rechtzetten – Beeldvoorbewerking OCR-gids
 
 Heb je je ooit afgevraagd **hoe je een afbeelding rechtzet** zodat je OCR-engine de tekst daadwerkelijk kan lezen? Je bent niet de enige. Een scheve scan kan een perfect document veranderen in een warboel, en de meeste ontwikkelaars lopen die hindernis minstens één keer tegen.
@@ -220,8 +216,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use AspOCR: Preprocess Image OCR Filters for .NET](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [Calculate Skew Angle for OCR Image Preprocessing](/ocr/english/net/skew-angle-calculation/calculate-skew-angle/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

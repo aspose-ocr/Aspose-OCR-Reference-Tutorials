@@ -20,10 +20,6 @@ title: 画像でOCRを実行 – 完全なPython OCR例
 url: /ja/python-java/general/run-ocr-on-image-complete-python-ocr-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 画像で OCR を実行する – 完全な Python OCR 例
 
 画像で **run OCR on image** が必要だったことはありますか？しかし、どこから始めればよいか分からないことも多いでしょう。あなたは一人ではありません。多くの開発者がスキャンした文書からテキスト抽出に取り組む際に同じ壁にぶつかります。このチュートリアルでは、**Python OCR example** を通じて、**recognize text from PNG** ファイル、**load image for OCR**、そして **extract words from image** を信頼度スコアと共に数行のコードで実行する方法を紹介します。
@@ -226,8 +222,3 @@ print(full_text)
 ### TL;DR
 
 簡潔な **python OCR example** を示し、**load image for OCR**、**run OCR on image**、**extract words from image** を信頼度と共に実演しました。完全なスクリプトはすぐに実行可能で、**recognize text from PNG**（または他の形式）が必要な任意のプロジェクトに適用できる知識が得られました。ぜひ試してみて、信頼度閾値を調整し、数分でアプリケーションをテキスト認識対応にしましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

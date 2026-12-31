@@ -24,10 +24,6 @@ title: konversi gambar ke teks dengan Aspose OCR – panduan C#
 url: /id/net/text-recognition/convert-image-to-text-with-aspose-ocr-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # mengonversi gambar menjadi teks dengan Aspose OCR – Panduan C# 
 
 Ingin **mengonversi gambar menjadi teks** dalam aplikasi C#? Mengonversi gambar menjadi teks adalah tugas umum, terutama ketika Anda perlu **mengekstrak teks dari gambar** file yang berisi skrip non‑Latin. Dalam tutorial ini kami akan membahas contoh lengkap yang siap dijalankan yang menunjukkan **cara mengekstrak teks Arab**, cara **memuat gambar untuk OCR**, dan langkah‑langkah tepat yang Anda perlukan untuk **mengenali karakter Arab** menggunakan pustaka Aspose.OCR.
@@ -209,7 +205,7 @@ Jalankan program dengan `dotnet run` dan Anda akan melihat teks Arab tercetak di
 
 ## Ringkasan visual
 
-Berikut adalah tangkapan layar placeholder yang menggambarkan output konsol. **Teks alt** mencakup kata kunci utama untuk kepatuhan SEO.
+Berikut adalah tangkapan layar placeholder yang menggambarkan output konsol. **
 
 ![contoh mengonversi gambar menjadi teks – konsol menampilkan hasil OCR Arab](convert-image-to-text-example.png)
 
@@ -228,8 +224,3 @@ Dengan pengetahuan ini, Anda kini dapat mengintegrasikan OCR ke dalam proyek .NE
 - Gunakan properti `ocrResult.Confidence` untuk menyaring baris dengan kepercayaan rendah sebelum menyimpannya.
 
 Punya pertanyaan tentang kasus tepi atau penyetelan kinerja? Tinggalkan komentar atau sampaikan di thread diskusi. Selamat coding, dan semoga gambar Anda selalu menghasilkan teks yang bersih dan dapat dicari!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

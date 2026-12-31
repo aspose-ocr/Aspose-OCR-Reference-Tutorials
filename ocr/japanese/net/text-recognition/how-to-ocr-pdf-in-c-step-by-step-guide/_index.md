@@ -20,10 +20,6 @@ title: C#でPDFをOCRする方法 – ステップバイステップガイド
 url: /ja/net/text-recognition/how-to-ocr-pdf-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PDF を OCR する方法 – ステップバイステップガイド
 
 あなたは C# アプリケーションから直接 **PDF を OCR する方法** を考えたことがありますか？スキャンした請求書が山ほどあり、手動でコピー＆ペーストせずにテキストを抽出したいときに便利です。PDF が画像ベースで従来のテキスト抽出が失敗する場合、これはよくある悩みです。
@@ -247,10 +243,3 @@ foreach (var region in ocrResult.Regions)
 これで C# を使って **PDF を OCR する方法** の完全なエンドツーエンドの解答が手に入りました。チュートリアルでは Aspose.OCR のインストール、特定ページの選択、テキスト抽出、一般的なエッジケースの処理まで網羅しました。この基盤があれば、*PDF からテキストを抽出*、*PDF をテキストに変換*、*C# で PDF ページを読む* といった任意の文書処理パイプラインを構築できます。
 
 次のステップに進む準備はできましたか？OCR の出力を Lucene.NET などの全文検索エンジンに流し込んだり、認識したテキストを元画像に重ねて検索可能な PDF を生成したりしてみてください。可能性は無限大です。今手に入れたツールでその一歩を踏み出しましょう。
-
-![OCR 処理の例](image-placeholder.png "PDF ページ上の OCR 処理のイラスト")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

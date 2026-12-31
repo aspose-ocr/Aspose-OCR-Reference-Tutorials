@@ -16,10 +16,6 @@ url: /nl/net/ocr-settings/
 weight: 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-{{< blocks/products/pf/main-container >}}  
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Tekst extraheren uit afbeeldingen – OCR-instellingen met Aspose.OCR  
 
 ## Inleiding  
@@ -144,9 +140,3 @@ A: De bibliotheek verwerkt moeiteloos afbeeldingen tot **500 MB**; voor groter
 - [Tekst extraheren uit afbeelding – OCR‑optimalisatie met Aspose.OCR voor .NET](/ocr/net/ocr-optimization/)
 - [Aantal threads instellen om OCR‑nauwkeurigheid te verbeteren in .NET](/ocr/net/ocr-settings/set-threads-count/)
 - [tekstafbeelding herkennen met Aspose OCR voor meerdere talen](/ocr/net/ocr-settings/working-with-different-languages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-{{< /blocks/products/pf/main-container >}}  
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

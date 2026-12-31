@@ -21,10 +21,6 @@ title: 如何从扫描图像创建 ePub – 步骤指南
 url: /zh/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从扫描图像创建 ePub – 完整 C# 教程
 
 是否曾想过 **如何从书页照片创建 ePub**？你并不是唯一有此想法的人。许多开发者需要将传统纸质书籍转换为数字 ePub 文件，但这个过程常常感觉像在没有参考图的情况下拼拼图。  
@@ -283,9 +279,3 @@ Aspose ePub 遵循 EPUB 3.2 规范，已被大多数现代阅读器支持。�
 --- 
 
 *Image illustrating the workflow (alt text: “使用 Aspose OCR 和 ePub 库从扫描图像创建 epub 的工作流”)*
-![使用 Aspose OCR 和 ePub 库从扫描图像创建 epub 的工作流](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

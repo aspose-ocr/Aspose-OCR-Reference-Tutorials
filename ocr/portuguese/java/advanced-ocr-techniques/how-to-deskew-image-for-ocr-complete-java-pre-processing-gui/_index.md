@@ -65,10 +65,6 @@ title: Como melhorar a precisão do OCR em Java – guia de correção de inclin
 url: /pt/java/advanced-ocr-techniques/how-to-deskew-image-for-ocr-complete-java-pre-processing-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como melhorar a precisão do OCR em Java – endireitar imagem e guia de pré‑processamento
 
 Se você precisa **melhorar a precisão do OCR Java** em projetos que lidam com faturas digitalizadas, formulários manuscritos ou jornais arquivados, a primeira coisa a ser tratada é a inclinação da imagem. Uma digitalização inclinada confunde os algoritmos de segmentação de linhas, levando a caracteres perdidos e correções manuais caras. Neste tutorial você aprenderá como endireitar, limpar e binarizar imagens usando Aspose OCR para Java, e então extrair texto confiável de formulários em apenas algumas linhas de código.
@@ -200,7 +196,6 @@ Se você quiser ver a imagem limpa antes do OCR, pode exportá‑la:
                  .save("cleaned_form.png");
 ```
 
-![exemplo de como endireitar imagem](https://example.com/cleaned_form.png "Resultado de como endireitar imagem usando Aspose OCR")
 [exemplo de como endireitar imagem](https://example.com/cleaned_form.png "Resultado de como endireitar imagem usando Aspose OCR")
 
 O **texto alt** inclui a palavra‑chave principal, atendendo ao requisito de SEO e ajudando leitores de tela.
@@ -255,10 +250,3 @@ A: Sim, suporta **mais de 50 idiomas**, incluindo Árabe, Chinês e Hindi.
     <version>23.12</version>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

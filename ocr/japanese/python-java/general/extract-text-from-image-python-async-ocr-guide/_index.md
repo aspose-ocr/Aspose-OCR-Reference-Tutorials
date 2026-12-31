@@ -2,7 +2,7 @@
 category: general
 date: 2026-01-12
 description: Aspose OCR を使用して Python で画像からテキストを抽出します。非同期コードでスキャン画像をテキストに変換する方法を数分で学びましょう。
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -16,10 +16,6 @@ tags:
 title: 画像からテキストを抽出する Python – 非同期 OCR ガイド
 url: /ja/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 画像からテキストを抽出する Python – 非同期 OCR ガイド
 
@@ -37,8 +33,6 @@ url: /ja/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - `asyncio` の基本的な知識（なくても大丈夫です – 各ステップで説明します）
 
 追加のシステム依存関係は不要です。Aspose OCR が必要なものはすべてバンドルしています。
-
-![非同期 OCR フローを示す図 – 画像からテキストを抽出する Python](https://example.com/async-ocr-diagram.png "非同期 OCR フロー – 画像からテキストを抽出する Python")
 
 ## 手順 1 – 非同期ヘルパー関数のセットアップ  
 
@@ -185,8 +179,3 @@ if __name__ == "__main__":
 - FastAPI などのウェブフレームワークと統合し、RESTful OCR サービスを提供する。
 
 コーディングを楽しみながら、スキャン画像を検索可能で編集可能なテキストに変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

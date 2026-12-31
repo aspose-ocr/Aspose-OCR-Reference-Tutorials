@@ -52,10 +52,6 @@ url: /ja/net/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.OCR for .NET を使用した画像からのテキスト抽出方法
 
 ## はじめに
@@ -169,10 +165,3 @@ Aspose.OCR for .NET の OCR 設定チュートリアルでその力を引き出�
 - [画像からテキスト抽出 – Aspose.OCR for .NET の OCR 最適化](/ocr/net/ocr-optimization/)
 - [テキスト画像抽出 – OCR 設定](/ocr/net/ocr-settings/)
 - [Aspose.OCR フィルタで .NET の画像 OCR を前処理](/ocr/net/ocr-optimization/preprocessing-filters-for-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

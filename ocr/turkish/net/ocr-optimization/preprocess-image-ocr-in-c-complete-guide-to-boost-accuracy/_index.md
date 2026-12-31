@@ -24,10 +24,6 @@ title: C#'ta Görüntü OCR Ön İşleme – Doğruluğu Artırmak İçin Tam K�
 url: /tr/net/ocr-optimization/preprocess-image-ocr-in-c-complete-guide-to-boost-accuracy/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntü OCR Ön İşleme C# – Doğruluğu Artırmak İçin Tam Kılavuz
 
 Hiç **preprocess image OCR**'yi nasıl yapacağınızı ve metin çıkarımının kusursuz olmasını merak ettiniz mi? Tek başınıza değilsiniz. Gürültülü, eğik bir fotoğraf mükemmel bir OCR motorunu tahmin oyununa dönüştürebilir ve bu, güvenilir verilere hızlıca ihtiyacınız olduğunda sinir bozucu olur. Bu öğreticide, sadece *loads image C#* değil, aynı zamanda **improve OCR accuracy** için akıllı filtreler uygulayarak **run OCR on image** dosyalarından önce pratik bir çözüm üzerinden geçeceğiz.
@@ -185,8 +181,3 @@ Kendi gürültülü taramalarınızla deneyin—filtre parametrelerini ayarlayı
 Kodlamaktan keyif alın, ve OCR'ınız her zaman kristal gibi net olsun! 
 
 ![görüntü OCR ön işleme örneği](/images/ocr-preprocess-example.png "OCR ön işleme adımlarının illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

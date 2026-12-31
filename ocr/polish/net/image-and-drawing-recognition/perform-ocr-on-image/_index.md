@@ -11,10 +11,6 @@ url: /pl/net/image-and-drawing-recognition/perform-ocr-on-image/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać OCR obrazu – Przeprowadź OCR na obrazie w rozpoznawaniu obrazu OCR
 
 ## Wprowadzenie
@@ -141,10 +137,3 @@ Postępując zgodnie z powyższymi krokami, teraz wiesz, **jak wykonać OCR obra
 **Ostatnia aktualizacja:** 2026-02-22  
 **Testowano z:** Aspose.OCR dla .NET 24.12 (najnowsza w momencie pisania)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

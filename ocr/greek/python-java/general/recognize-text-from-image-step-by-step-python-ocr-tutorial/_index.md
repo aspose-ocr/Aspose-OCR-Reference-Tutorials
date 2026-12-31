@@ -4,7 +4,7 @@ date: 2026-03-26
 description: Αναγνωρίστε κείμενο από εικόνα γρήγορα, μαθαίνοντας πώς να φορτώνετε
   την εικόνα για OCR και να εξάγετε δεδομένα από μια συγκεκριμένη περιοχή. Ακολουθήστε
   αυτόν τον πρακτικό οδηγό.
-draft: false
+draft: true
 keywords:
 - recognize text from image
 - load image for ocr
@@ -24,10 +24,6 @@ tags:
 title: Αναγνώριση κειμένου από εικόνα – Οδηγός Python OCR βήμα προς βήμα
 url: /el/python-java/general/recognize-text-from-image-step-by-step-python-ocr-tutorial/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # αναγνώριση κειμένου από εικόνα – Πλήρης Οδηγός Python OCR
 
@@ -200,8 +196,3 @@ if __name__ == "__main__":
 - Μετάβαση σε υπηρεσία OCR βασισμένη στο cloud (Google Vision, Azure Computer Vision) όταν χρειάζεστε μεγαλύτερη αξιοπιστία σε κλίμακα.
 
 Δοκιμάστε το, προσαρμόστε τις συντεταγμένες του ορθογωνίου ώστε να ταιριάζουν στις δικές σας φόρμες, και παρακολουθήστε την αυτοματοποίηση να παίρνει τη θέση της. Καλό προγραμματισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

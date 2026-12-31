@@ -32,10 +32,6 @@ title: Rozpoznawanie odręcznego tekstu w C# – Pełny przewodnik krok po kroku
 url: /pl/net/text-recognition/recognize-handwritten-text-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie odręcznego tekstu w C# – Pełny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **rozpoznawać odręczny tekst**, ale nie wiedziałeś, które API wybrać? Nie jesteś sam — odręczne notatki są wszędzie, od zapisków ze spotkań po tablice w klasie, a przekształcenie ich w przeszukiwalne ciągi znaków może wydawać się magią.  
@@ -243,8 +239,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazu — rozpoznawanie linii przy użyciu Aspose.OCR](/ocr/english/net/image-and-drawing-recognition/recognize-line/)
 - [Wyodrębnianie tekstu z obrazu w C# z wyborem języka przy użyciu Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Jak wyodrębnić tekst z obrazu przygotowując prostokąty w OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 使用 Aspose OCR 從圖像辨識文字 – 完整 C# 指南
 url: /zh-hant/net/ocr-configuration/recognize-text-from-image-with-aspose-ocr-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose OCR 從圖像辨識文字 – 完整 C# 教學
 
 有沒有曾經需要**從圖像辨識文字**，卻卡在設定細節上？你並不孤單。許多開發者在 OCR 引擎嘗試於執行時下載語言套件，或是無法從招牌照片中擷取中文字符時，會碰到瓶頸。
@@ -197,8 +193,3 @@ class Program
 上述完整且可執行的程式碼示範了一個實用的工作流程，能直接套用於實際專案。接下來，你可以嘗試不同的圖像品質、加入錯誤處理，或將輸出整合至更大的系統。可能性幾乎無限。
 
 對其他語言、效能調校或雲端部署有任何疑問嗎？歡迎留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

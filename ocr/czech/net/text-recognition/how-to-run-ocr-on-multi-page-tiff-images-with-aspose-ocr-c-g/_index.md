@@ -26,10 +26,6 @@ title: Jak spustit OCR na vícestránkových TIFF obrázcích s Aspose OCR – p
 url: /cs/net/text-recognition/how-to-run-ocr-on-multi-page-tiff-images-with-aspose-ocr-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak spustit OCR na vícestránkových TIFF obrázcích s Aspose OCR
 
 Už jste se někdy zamysleli **jak spustit OCR** na naskenovaném TIFFu, který obsahuje několik stránek? Nejste sami – mnoho vývojářů narazí na tento problém, když potřebují získat prohledávatelný text ze starých dokumentů. Dobrá zpráva? S Aspose OCR můžete rozpoznat text z obrazových souborů během několika řádků C# kódu a získáte prostý spojený text připravený k indexaci nebo dalšímu zpracování.
@@ -242,8 +238,3 @@ Nyní máte kompletní, end‑to‑end řešení pro **jak spustit OCR** na víc
 Připraveni na další krok? Zkuste kombinovat tento přístup s folder‑watcher službou, která automaticky **provádí OCR na obrázku** souborech, jakmile se objeví ve složce, nebo integrujte výstup do vyhledávacího indexu pro okamžité full‑textové vyhledávání. Možnosti jsou neomezené a kód, který jste právě viděli, je solidní základ.
 
 Pokud narazíte na nějaké problémy, zanechte komentář níže nebo mě kontaktujte na GitHubu. Šťastné programování a užívejte si převod těch neústupných TIFFů na prohledávatelný text!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: วิธีจดจำลายมือใน Python – บทเร�
 url: /th/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการจดจำลายมือใน Python – บทเรียนเต็ม
 
 เคยต้องการ **วิธีการจดจำลายมือ** ในโปรเจกต์ Python แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนามักถามว่า “ฉันสามารถดึงข้อความจากโน้ตสแกนได้หรือไม่?” ข่าวดีคือไลบรารี OCR สมัยใหม่ทำให้เรื่องนี้ง่ายมาก ในคู่มือนี้เราจะอธิบาย **วิธีการจดจำลายมือ** ด้วย Aspose OCR และคุณจะได้เรียนรู้วิธี **ดึงข้อความลายมือ** อย่างแม่นยำ
@@ -35,7 +31,7 @@ url: /th/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 ## สิ่งที่คุณต้องมี
 
 - **Python 3.9+** (เวอร์ชันล่าสุดที่เสถียรที่สุดทำงานได้ดีที่สุด)  
-- **Aspose.OCR for Python via .NET** – ติดตั้งด้วย `pip install aspose-ocr`  
+- **Aspose.OCR for Python via .NET** – ติดตั้งด้วย `pip install aspose-ocr-python-net`  
 - **ภาพลายมือ** (JPEG/PNG) ที่คุณต้องการประมวลผล  
 - ตัวเลือก: สภาพแวดล้อมเสมือน (virtual environment) เพื่อจัดการ dependencies ให้เป็นระเบียบ  
 
@@ -53,7 +49,7 @@ url: /th/python/general/how-to-recognize-handwriting-in-python-full-tutorial/
 
 ```python
 # Install the package (run this in your terminal if you haven't already)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 # Import the required OCR classes
 from aspose.ocr import OcrEngine, HandwritingMode
@@ -149,7 +145,7 @@ Date: 2026-04-29
 """
 
 # Install the library first if you haven't already:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-net
 
 from aspose.ocr import OcrEngine, HandwritingMode
 
@@ -269,8 +265,3 @@ Aspose OCR สามารถจัดการกับหน้า PDF ได�
 ต่อไปคุณอาจสำรวจ **handwritten text recognition python** สำหรับโน้ตหลายภาษา, หรือผสาน OCR กับการประมวลผลภาษาธรรมชาติเพื่อสรุปบันทึกการประชุมโดยอัตโนมัติ ไม่จำกัดอะไร—ลองทำดูและให้โค้ดของคุณทำให้รอยเขียนกลายเป็นข้อมูล
 
 ขอให้สนุกกับการเขียนโค้ด, และอย่าลังเลที่จะฝากคำถามในคอมเมนต์!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

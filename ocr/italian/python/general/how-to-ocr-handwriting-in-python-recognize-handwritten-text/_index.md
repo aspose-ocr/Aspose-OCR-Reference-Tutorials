@@ -34,10 +34,6 @@ title: Come fare OCR della scrittura a mano in Python – Riconoscere il testo s
 url: /it/python/general/how-to-ocr-handwriting-in-python-recognize-handwritten-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come fare OCR alla scrittura a mano in Python – Riconoscere il testo scritto a mano
 
 Ti sei mai chiesto **come fare OCR alla scrittura a mano** direttamente da una foto del tuo taccuino? Non sei solo. In molti progetti—che tu stia digitalizzando verbali di riunioni o creando un'app per prendere appunti—**riconoscere il testo scritto a mano** è il pezzo mancante che trasforma un'immagine confusa in dati ricercabili.
@@ -56,7 +52,7 @@ In questo tutorial passeremo in rassegna un esempio completo, pronto‑all'uso, 
 Puoi installare la libreria Aspose OCR con pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Consiglio professionale:** se lavori all'interno di un ambiente virtuale, attivalo prima (`python -m venv venv && source venv/bin/activate`) per evitare di inquinare i tuoi site‑packages globali.
@@ -227,8 +223,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Estrai testo dalle immagini – Nozioni di base OCR con Aspose.OCR per Java](/ocr/english/java/ocr-basics/)
 - [Come fare OCR al testo di un'immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Come estrarre testo da un'immagine preparando rettangoli in OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

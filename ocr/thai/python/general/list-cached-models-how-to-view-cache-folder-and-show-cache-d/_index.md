@@ -23,10 +23,6 @@ title: รายการโมเดลที่แคช – วิธีด�
 url: /th/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายการโมเดลที่แคช – คู่มือเร็วสำหรับดูไดเรกทอรีแคช
 
 เคยสงสัยไหมว่า **รายการโมเดลที่แคช** อยู่ที่ไหนบนเครื่องของคุณโดยไม่ต้องค้นหาโฟลเดอร์ที่ซับซ้อน? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนมักเจออุปสรรคเมื่อต้องตรวจสอบว่าโมเดล AI ใดบ้างที่ถูกเก็บไว้ในเครื่องแล้ว โดยเฉพาะเมื่อพื้นที่ดิสก์มีจำกัด ข่าวดีคือ? เพียงไม่กี่บรรทัดคุณก็สามารถ **รายการโมเดลที่แคช** และ **แสดงไดเรกทอรีแคช** ได้พร้อมกัน ทำให้คุณมองเห็นโฟลเดอร์แคชของคุณได้อย่างเต็มที่
@@ -200,8 +196,6 @@ if __name__ == "__main__":
 
 ## ภาพรวมแบบภาพ
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *ข้อความแทนภาพ:* *list cached models – แสดงผลคอนโซลของชื่อโมเดลที่แคชและเส้นทางไดเรกทอรีแคช*
 
 ## สรุป
@@ -211,8 +205,3 @@ if __name__ == "__main__":
 ต่อไปคุณอาจสำรวจ **วิธีล้างแคช** ผ่านโปรแกรม หรือผสานคำสั่งเหล่านี้เข้าไปใน pipeline การปรับใช้ที่ตรวจสอบความพร้อมของโมเดลก่อนเริ่มงาน inference ไม่ว่าคุณจะทำอย่างไร คุณก็มีพื้นฐานที่มั่นคงในการจัดการการเก็บโมเดล AI ในเครื่องของคุณแล้ว  
 
 มีคำถามเกี่ยวกับ SDK AI ใดเป็นพิเศษ? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการแคช!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

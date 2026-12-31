@@ -27,10 +27,6 @@ title: 在 Python 中提取 PDF 文本 OCR（光學字符辨識）—完整逐�
 url: /zh-hant/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Python 中提取 PDF 文字 OCR – 完整逐步指南
 
 有沒有曾經需要 **extract pdf text OCR**，卻不確定哪個函式庫能輕鬆處理多頁 PDF？你並不孤單。在許多實務專案中——例如法律合約、掃描發票或存檔報告——從 PDF 取得乾淨、可搜尋的文字是一項必備技能。
@@ -55,7 +51,7 @@ url: /zh-hant/python-java/general/extract-pdf-text-ocr-in-python-complete-step-b
 在執行任何程式碼之前，你需要先安裝 Aspose.OCR 套件。它透過 PyPI 發佈，只需一條 pip 指令即可完成。
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **專業提示：** 如果你在虛擬環境中工作（強烈建議），請先啟動它，以保持相依性隔離。
@@ -150,7 +146,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -208,11 +204,5 @@ python extract_pdf_text_ocr.py
 
 以下教學涵蓋與本指南緊密相關的主題，建立在已示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
 
-- [使用 Aspose OCR 從影像提取文字 – 逐步指南](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [提取文字影像 – 使用 Aspose.OCR for Java 的 OCR 基礎](/ocr/english/java/ocr-basics/)
 - [如何使用 Aspose.OCR 以語言辨識影像文字](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

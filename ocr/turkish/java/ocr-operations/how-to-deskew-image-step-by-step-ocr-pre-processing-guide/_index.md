@@ -24,10 +24,6 @@ title: Görüntüyü Eğri Düzeltme — Adım Adım OCR Ön İşleme Rehberi
 url: /tr/java/ocr-operations/how-to-deskew-image-step-by-step-ocr-pre-processing-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü Eğikliği Düzeltme — Tam OCR Ön İşleme Eğitimi
 
 Bir OCR motoruna beslemeden önce **görüntüyü eğikliği düzeltme** işlemini nasıl yapacağınızı hiç merak ettiniz mi? Belki bir grup makbuzu taradınız ve sayfalar hafifçe yana yatmış gibi görünüyor ya da tarama rastgele noktalara sahip. Bu yaygın bir sorun—eğik ve gürültülü fotoğraflar metin tanıma sürecini zorlaştırır.  
@@ -165,8 +161,3 @@ Deney yapmaktan çekinmeyin: farklı gürültü giderme stratejileri deneyin, PD
 - **Gelişmiş filtreler** – düşük kontrastlı taramalar için `setContrastStretch` veya `setBinarization` gibi seçenekler.  
 
 Başka sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

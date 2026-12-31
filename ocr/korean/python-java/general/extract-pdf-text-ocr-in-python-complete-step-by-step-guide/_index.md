@@ -29,10 +29,6 @@ title: Python에서 PDF 텍스트 OCR 추출 – 완전한 단계별 가이드
 url: /ko/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 PDF 텍스트 OCR 추출 – 완전 단계별 가이드
 
 다양한 페이지를 가진 PDF에서 **extract pdf text OCR**을 해야 하는데 어떤 라이브러리를 써야 할지 고민한 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 법률 계약서, 스캔된 청구서, 보관된 보고서—에서 PDF에서 깨끗하고 검색 가능한 텍스트를 얻는 것은 필수 기술입니다.
@@ -59,7 +55,7 @@ url: /ko/python-java/general/extract-pdf-text-ocr-in-python-complete-step-by-ste
 코드를 실행하기 전에 Aspose.OCR 패키지가 필요합니다. PyPI를 통해 배포되므로 한 줄의 pip 명령으로 설치하면 됩니다.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **Pro tip:** 가상 환경(강력히 권장) 안에서 작업한다면 먼저 환경을 활성화하여 의존성을 격리하세요.
@@ -154,7 +150,7 @@ print(f"All pages saved to {output_path}")
 import aspose.ocr as ocr
 
 def main():
-    # 1️⃣ Install the library via `pip install aspose-ocr` before running.
+    # 1️⃣ Install the library via `pip install aspose-ocr-python-java` before running.
     # 2️⃣ Set the path to your PDF.
     pdf_path = "YOUR_DIRECTORY/contract.pdf"
     output_path = "YOUR_DIRECTORY/contract_extracted.txt"
@@ -212,11 +208,5 @@ python extract_pdf_text_ocr.py
 
 다음 튜토리얼들은 이번 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 다른 구현 방식을 탐색하는 데 도움이 됩니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
 
-- [Aspose OCR을 사용한 이미지 텍스트 추출 – 단계별 가이드](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [텍스트 이미지 추출 – Aspose.OCR for Java OCR 기본](/ocr/english/java/ocr-basics/)
 - [Aspose.OCR을 사용한 언어별 이미지 텍스트 OCR 방법](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

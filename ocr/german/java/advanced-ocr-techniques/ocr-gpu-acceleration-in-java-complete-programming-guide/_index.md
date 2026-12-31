@@ -55,10 +55,6 @@ title: OCR‑GPU‑Beschleunigung in Java – Vollständiger Programmierleitfade
 url: /de/java/advanced-ocr-techniques/ocr-gpu-acceleration-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR‑GPU‑Beschleunigung in Java – Vollständiger Programmierleitfaden
 
 Haben Sie sich schon einmal gefragt, wie **ocr gpu acceleration** Sekunden aus Ihrer Text‑Extraktions‑Pipeline sparen kann? Wenn Sie manuell durch Seiten gescannter PDFs gescrollt haben oder mit langsamer CPU‑nur OCR zu kämpfen hatten, sind Sie nicht allein. Mit ein paar Zeilen Java können Sie **recognize text from image**‑Dateien im Handumdrehen verarbeiten, selbst wenn es sich um große JPGs handelt.
@@ -252,8 +248,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Texterkennung Bild mit Aspose OCR – Vollständiges Java OCR Tutorial](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Text aus Bild in Java mit Aspose.OCR Erkennungs‑Bereichs‑Modus extrahieren](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Wie man Bildtext mit Sprache mittels Aspose.OCR OCR‑t.](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

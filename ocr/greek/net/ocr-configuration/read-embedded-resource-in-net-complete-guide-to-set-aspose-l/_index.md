@@ -26,10 +26,6 @@ title: Ανάγνωση ενσωματωμένου πόρου στο .NET – Π
 url: /el/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση Ενσωματωμένου Πόρου – Πλήρης Οδηγός για Ορισμό Άδειας Aspose
 
 Κάποτε χρειάστηκε να **διαβάσετε ενσωματωμένο πόρο** κατά το χρόνο εκτέλεσης και αναρωτηθήκατε πώς να ενεργοποιήσετε την άδεια της βιβλιοθήκης Aspose OCR χωρίς να κωδικοποιήσετε σκληρά διαδρομές; Δεν είστε ο μόνος. Σε πολλές εταιρικές εφαρμογές το αρχείο άδειας βρίσκεται μέσα στο assembly, ώστε να μην χρειάζεται να διανείμετε επιπλέον αρχεία ή να ανησυχείτε για ελλιπείς άδειες. Αυτό το tutorial σας δείχνει ακριβώς πώς να διαβάσετε έναν ενσωματωμένο πόρο και να ορίσετε την άδεια Aspose χρησιμοποιώντας τη μέθοδο .NET `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ string json = await reader.ReadToEndAsync();
 ---
 
 *Καλή προγραμματιστική! Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε τα φόρουμ του Aspose για περισσότερα παραδείγματα.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

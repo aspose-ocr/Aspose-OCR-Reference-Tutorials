@@ -2,7 +2,7 @@
 category: general
 date: 2026-09-19
 description: AsposeAI を使用して、OCR 結果を自動モデルダウンロードとカスタムポストプロセッサで処理する方法。フルコードで各ステップを学びましょう。
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -32,10 +32,6 @@ tags:
 title: PythonでAsposeAIを使用したOCR後処理の方法
 url: /ja/python/general/how-to-use-asposeai-for-ocr-post-processing-in-python/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Python で AsposeAI を使用した OCR 後処理の方法
 
@@ -208,8 +204,3 @@ Happy coding!
 - [Aspose AI で OCR を実行する方法 – ステップバイステップ ガイド](/ocr/english/python/general/how-to-run-ocr-with-aspose-ai-step-by-step-guide/)
 - [Aspose OCR と Hugging Face を使って OCR 結果を修正する方法 – ステップバイステップ](/ocr/english/python/general/how-to-correct-ocr-results-with-aspose-ocr-and-hugging-face/)
 - [Python で OCR リソースを解放する方法 – ステップバイステップ ガイド](/ocr/english/python/general/how-to-free-ocr-resources-in-python-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

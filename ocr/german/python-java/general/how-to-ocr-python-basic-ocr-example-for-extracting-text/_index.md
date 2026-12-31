@@ -4,7 +4,7 @@ date: 2026-04-26
 description: 'Wie man OCR in Python verwendet: Lernen Sie, Text aus Bildern zu extrahieren
   und TIFF-Dateien in Python mit einem einfachen OCR‑Beispiel zu lesen. Schneller,
   ausführbarer Code enthalten.'
-draft: false
+draft: true
 keywords:
 - how to ocr python
 - extract text from image
@@ -25,10 +25,6 @@ title: Wie man OCR in Python verwendet – Einfaches OCR‑Beispiel zum Extrahie
   Text
 url: /de/python-java/general/how-to-ocr-python-basic-ocr-example-for-extracting-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # how to ocr python – Grundlegendes OCR‑Beispiel zum Extrahieren von Text
 
@@ -188,8 +184,3 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie das OCR‑Backend aus,
 Haben Sie Fragen zu Randfällen, Sprachpaketen oder Performance‑Optimierung? Hinterlassen Sie unten einen Kommentar und happy coding! 
 
 ![how to ocr python Beispiel](/images/ocr-python-example.png "Screenshot des how to ocr python Skriptausgabe")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

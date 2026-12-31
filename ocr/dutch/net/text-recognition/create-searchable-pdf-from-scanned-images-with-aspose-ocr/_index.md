@@ -24,17 +24,11 @@ title: Maak een doorzoekbare PDF van gescande afbeeldingen met Aspose OCR
 url: /nl/net/text-recognition/create-searchable-pdf-from-scanned-images-with-aspose-ocr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak doorzoekbare PDF van gescande afbeeldingen met Aspose OCR
 
 Heb je ooit een **doorzoekbare PDF** moeten maken van een factuur die alleen op papier bestaat, maar wist je niet waar te beginnen? Met Aspose OCR kun je **doorzoekbare PDF** maken in slechts een paar regels C#—geen externe services, geen handmatig kopiëren‑plakken.  
 
 In deze gids lopen we alles door wat je nodig hebt om **gescande pdf**‑bestanden om te zetten naar volledig doorzoekbare PDF’s, leggen we uit waarom elke stap belangrijk is, en laten we zelfs zien hoe je **tekst uit pdf** kunt extraheren als je ruwe strings verkiest boven een PDF‑output. Aan het einde heb je een herbruikbare snippet die het veelvoorkomende “alleen‑afbeelding PDF”‑probleem oplost en een reeks tips voor randgevallen.
-
-![doorzoekbare pdf maken met Aspose OCR](image-placeholder.png "doorzoekbare pdf maken met Aspose OCR")
 
 ## Wat je nodig hebt
 
@@ -203,8 +197,3 @@ Dat is een volledige **convert image pdf** → **searchable PDF**‑workflow, al
 ## Conclusie
 
 Je weet nu hoe je **doorzoekbare PDF** kunt maken
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

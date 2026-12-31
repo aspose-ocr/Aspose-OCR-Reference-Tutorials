@@ -3,7 +3,7 @@ category: general
 date: 2026-05-03
 description: เรียนรู้วิธีทำ OCR บนภาพและดึงข้อความพร้อมพิกัดโดยใช้การจดจำ OCR แบบโครงสร้าง
   พร้อมโค้ด Python ทีละขั้นตอน.
-draft: false
+draft: true
 keywords:
 - run OCR on image
 - extract text with coordinates
@@ -22,10 +22,6 @@ tags:
 title: ทำ OCR บนภาพ – คู่มือฉบับสมบูรณ์สำหรับการสกัดข้อความเชิงโครงสร้าง
 url: /th/python/general/run-ocr-on-image-complete-guide-to-structured-text-extractio/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Run OCR on image – Complete Guide to Structured Text Extraction
 
@@ -156,8 +152,6 @@ img.show()
 
 ![run OCR on image example showing bounding boxes](/images/ocr-bounding-boxes.png "run OCR on image – bounding box overlay")
 
-ข้อความ alt ด้านบนมี **primary keyword** อยู่แล้ว เพื่อตรงตามข้อกำหนด SEO ของ attribute alt รูปภาพ
-
 ---
 
 ## Why Structured OCR Recognition Beats Simple Text Extraction
@@ -247,8 +241,3 @@ if __name__ == "__main__":
 ต่อไปคุณอาจลองสลับ `aocr` engine กับไลบรารีอื่น (Tesseract, EasyOCR) แล้วเปรียบเทียบผลลัพธ์ structured ของพวกมัน ทดลองกลยุทธ์ post‑processing ต่าง ๆ เช่นการตรวจสอบการสะกดหรือ regex เฉพาะโดเมน เพื่อเพิ่มความแม่นยำสำหรับงานของคุณ และหากคุณกำลังสร้าง pipeline ขนาดใหญ่ คิดถึงการเก็บคู่ `(text, bounds)` ลงฐานข้อมูลเพื่อการวิเคราะห์ต่อไป  
 
 Happy coding, and may your OCR projects be ever accurate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

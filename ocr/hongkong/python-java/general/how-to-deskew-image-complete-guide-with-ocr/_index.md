@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: 學習如何校正圖像傾斜、辨識圖像文字，並建立影像前置處理流程以去除掃描噪點，將掃描圖像轉換為文字。
-draft: false
+draft: true
 keywords:
 - how to deskew image
 - recognize text from image
@@ -19,10 +19,6 @@ tags:
 title: 如何校正圖像傾斜 – OCR 完整指南
 url: /zh-hant/python-java/general/how-to-deskew-image-complete-guide-with-ocr/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何校正影像傾斜 – 完整 OCR 指南
 
@@ -198,8 +194,3 @@ print(recognized_text)
 ---
 
 *祝編程愉快！若有任何問題，歡迎在下方留言，我會很樂意協助你微調管線。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /ko/net/ocr-configuration/ocr-operation-with-folder/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 폴더에서 OCR 작업을 사용하여 이미지에서 텍스트 추출
 
 ## 소개
@@ -235,10 +229,3 @@ A: 커뮤니티 지원은 [Aspose.OCR 포럼](https://forum.aspose.com/c/ocr/16)
 - [Aspose.OCR for .NET에서 리스트를 사용한 배치 OCR 이미지 처리 방법](/ocr/net/ocr-configuration/ocr-operation-with-list/)
 - [Aspose.OCR for .NET을 사용하여 ZIP 아카이브에서 텍스트 추출하는 방법](/ocr/net/ocr-configuration/ocr-operation-with-archive/)
 - [이미지에서 텍스트 추출 – Aspose.OCR OCR 설정](/ocr/net/ocr-settings/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

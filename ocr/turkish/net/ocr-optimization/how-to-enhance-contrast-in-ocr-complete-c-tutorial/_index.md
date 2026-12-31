@@ -22,10 +22,6 @@ title: OCR'de Kontrastı Nasıl Artırılır – Tam C# Öğreticisi
 url: /tr/net/ocr-optimization/how-to-enhance-contrast-in-ocr-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR'da Kontrastı Artırma – Tam C# Öğreticisi
 
 OCR'da **kontrastı nasıl artıracağınızı** hiç merak ettiniz mi, böylece bulanık bir tarama aniden kristal netliğine kavuşur? Yalnız değilsiniz. Birçok gerçek dünya projesinde, mütevazı bir kontrast artırımı bozuk bir dize ile tamamen okunabilir metin arasındaki fark olabilir.  
@@ -233,8 +229,3 @@ Bir OCR boru hattında **kontrastı nasıl artıracağınızı** adım adım inc
 Denemekten çekinmeyin—filtre parametrelerini ayarlayın, diğer Aspose filtreleriyle değiştirin veya bu kodu daha büyük bir belge‑yutma hizmetine entegre edin. Burada öğrendiğiniz kavramlar, makbuz tarama, pasaport işleme veya aranabilir bir arşiv oluşturma gibi herhangi bir .NET OCR senaryosunda taşınabilir.
 
 Daha fazla sorunuz mu var? Bir yorum bırakın, “Aspose ile Toplu OCR” sonraki öğreticisini deneyin veya dil paketleri ve özel sözlükler gibi gelişmiş özellikler için resmi Aspose.OCR belgelerini inceleyin. Kodlamaktan keyif alın ve OCR sonuçlarınızdaki yeni netliğin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

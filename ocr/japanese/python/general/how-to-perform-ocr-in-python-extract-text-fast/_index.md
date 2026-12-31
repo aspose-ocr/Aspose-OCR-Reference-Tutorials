@@ -2,7 +2,7 @@
 category: general
 date: 2026-03-26
 description: PythonでOCRを実行し、画像からテキストを簡単に抽出したり、スキャンからテキストを読み取ったり、請求書からテキストを抽出したりする方法を、シンプルなOcrEngineを使って学びましょう。
-draft: false
+draft: true
 keywords:
 - how to perform OCR
 - extract text from image
@@ -19,10 +19,6 @@ tags:
 title: PythonでOCRを実行する方法 – テキストを高速に抽出
 url: /ja/python/general/how-to-perform-ocr-in-python-extract-text-fast/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # PythonでOCRを実行する方法 – テキストを高速抽出
 
@@ -227,8 +223,3 @@ if __name__ == "__main__":
 次は何をすべきでしょうか？ ファイルをバッチでループ処理したり、異なる言語を試したり、出力をPDF生成ライブラリに組み込んで検索可能なPDFを作成したりしてみてください。可能性は無限で、今回のコードは堅実な出発点です。
 
 特定のファイル形式について質問がある、または信頼度閾値の調整が必要ですか？ 下にコメントを残してください—OCRパイプラインの微調整を喜んでお手伝いします！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

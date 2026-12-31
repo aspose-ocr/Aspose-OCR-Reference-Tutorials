@@ -25,10 +25,6 @@ title: пример aspose ocr – преобразовать текст изо�
 url: /ru/net/text-recognition/aspose-ocr-example-convert-image-text-to-json-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose ocr example – Преобразование текста изображения в JSON на C#
 
 Когда‑нибудь вам нужен был **aspose ocr example**, который не только читает изображение, но и выдаёт аккуратный JSON для дальнейшей обработки? Вы не одиноки. Во многих проектах — автоматизация счетов, сканирование чеков или даже простое архивирование документов — разработчики сталкиваются с одной и той же проблемой: «Как получить результат OCR в формате, который любит мой API?»
@@ -221,8 +217,6 @@ The example focuses on a single image, but you can loop through each page image,
 - **JSON size:** If you only need the text, drop the `Regions` property to keep the payload tiny.  
 - **Version check:** This tutorial was tested with Aspose.OCR 23.9.0; newer versions keep the same API surface, but always glance at the release notes for breaking changes.
 
-![Пример вывода OCR JSON – пример aspose ocr](https://example.com/sample-ocr-json.png "предпросмотр JSON aspose ocr example")
-
 ## Заключение
 
 We’ve walked through a complete **aspose ocr example** that reads an image, extracts its text, and writes the result to a JSON file using pure C#. The solution is self‑contained, production‑ready, and easy to extend—whether you want to add language support, tweak confidence thresholds, or feed the JSON into a downstream service.
@@ -230,8 +224,3 @@ We’ve walked through a complete **aspose ocr example** that reads an image, ex
 If you’re looking for the next step, try chaining this tutorial with a **C# OCR tutorial** that uploads the JSON to Azure Cognitive Search, or experiment with extracting tables from invoices. The sky’s the limit once you have the JSON in hand.
 
 Got a twist you’d like to share? Drop a comment, fork the repo, or ping me on GitHub. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

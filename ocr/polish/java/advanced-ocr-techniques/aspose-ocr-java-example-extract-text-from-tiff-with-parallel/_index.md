@@ -45,10 +45,6 @@ title: Przykład Aspose OCR w Javie – Wyodrębnianie tekstu z pliku TIFF przy 
 url: /pl/java/advanced-ocr-techniques/aspose-ocr-java-example-extract-text-from-tiff-with-parallel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przykład Aspose OCR Java – Wyodrębnianie tekstu z TIFF przy użyciu przetwarzania równoległego
 
 Zastanawiałeś się kiedyś **jak wyodrębnić tekst** z ogromnych zeskanowanych dokumentów, nie powodując zatrzymania aplikacji? Nie jesteś sam. W tym **przykładzie Aspose OCR Java** przeprowadzimy konfigurację silnika OCR, uruchomimy przetwarzanie równoległe i wyciągniemy czysty tekst Unicode z wielomegabajtowego pliku TIFF — wszystko w kilku linijkach.
@@ -119,7 +115,6 @@ public class ParallelOcrDemo {
 > ```
 
 > **Ilustracja obrazu**  
-> ![Przykład przetwarzania obrazu Aspose OCR Java](https://example.com/images/aspose-ocr-java-example.png)
 
 > *Tekst alternatywny:* Przykład Aspose OCR Java pokazujący przetwarzanie równoległe obrazu TIFF.
 
@@ -238,8 +233,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wyodrębnianie tekstu z obrazów – Podstawy OCR z Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [Jak rozpoznawać TIFF przy użyciu Aspose.OCR for Java](/ocr/english/java/ocr-operations/recognize-tiff/)
 - [Jak używać OCR – Zaawansowane techniki z Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

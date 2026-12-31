@@ -4,7 +4,7 @@ date: 2026-01-12
 description: Hogyan OCR-eljünk képet Pythonban, és nyerjünk ki szöveget a képből.
   Tanulja meg, hogyan konvertáljon jegyzetet szöveggé egy Python OCR példával az Aspose
   OCR Cloud használatával.
-draft: false
+draft: true
 keywords:
 - how to ocr image
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Hogyan OCR-eljünk képet Pythonban – Kézírásos jegyzet szöveggé konvertálása
 url: /hu/python/general/how-to-ocr-image-in-python-convert-handwritten-note-to-text/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan OCR-eljünk képet Pythonban – Kézírásos jegyzet konvertálása szöveggé
 
@@ -286,8 +282,3 @@ V: Próbáld meg előfeldolgozni a képet: növeld a kontrasztot, alkalmazz medi
 ## Összegzés
 
 Megválaszoltuk a **hogyan OCR-eljünk képet** kérdést Pythonban, bemutattuk, hogyan **szöveget nyerjünk ki képből**, és egy gyakorlati módot mutattunk be a **jegyzet szöveggé konvertálására** egy tömör **python OCR példával**. A motor átkapcsolásával
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

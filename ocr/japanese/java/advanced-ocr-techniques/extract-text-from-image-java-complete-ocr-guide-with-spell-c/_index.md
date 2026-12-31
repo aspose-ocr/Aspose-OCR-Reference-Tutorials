@@ -73,10 +73,6 @@ title: 'Aspose OCR Java サンプル: 画像からテキストを抽出'
 url: /ja/java/advanced-ocr-techniques/extract-text-from-image-java-complete-ocr-guide-with-spell-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR Java の例: 画像からテキストを抽出
 
 Ever needed to **extract text from image java** but the output was riddled with typos? You're not alone. Scanned receipts, noisy screenshots, and low‑resolution PDFs all produce messy results, and most developers end up cleaning the text manually.  
@@ -282,10 +278,3 @@ A: Java 8 以降のすべてのランタイムをサポートしています�
 ## 関連チュートリアル
 - [Java で画像からテキストを認識する 完全版 Aspose OCR スペル](/ocr/java/advanced-ocr-techniques/recognize-text-from-image-in-java-complete-aspose-ocr-spell/)
 - [Java OCR 例 画像をロードしてテキストを認識する Aspose 使用](/ocr/java/ocr-basics/java-ocr-example-load-image-and-recognize-text-with-aspose/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

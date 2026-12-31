@@ -52,10 +52,6 @@ title: Nhận dạng văn bản PNG bằng Java – Hướng dẫn đầy đủ 
 url: /vi/java/ocr-operations/recognize-text-png-with-java-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng văn bản PNG với Java – Hướng dẫn đầy đủ Aspose OCR
 
 Bạn đã bao giờ cần **recognize text png** nhưng không chắc thư viện nào nên dùng? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi, *làm sao tôi có thể convert image to text* mà không phải rối rắm. Trong hướng dẫn này, bạn sẽ thấy một giải pháp thực tế không chỉ **recognize text png** mà còn chỉ cho bạn cách **get OCR text**, **extract text image java**, và **read image text java** một cách sạch sẽ và có thể tái sử dụng.
@@ -74,8 +70,6 @@ Chúng ta sẽ đi qua cách cài đặt Aspose OCR, tải một file PNG, chạ
 ---
 
 ## Cách recognize text png với Aspose OCR trong Java
-
-Tiêu đề H2 này chứa từ khóa chính, đáp ứng quy tắc SEO và ngay lập tức cho cả bot tìm kiếm và trợ lý AI biết phần này nói về gì.
 
 ### Bước 1: Thêm thư viện Aspose OCR vào dự án
 
@@ -223,8 +217,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Convert Image to Text in Java using Aspose.OCR BufferedImage](/ocr/english/java/advanced-ocr-techniques/perform-ocr-buffered-image/)
 - [How to OCR Image Text with Language Using Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Extract Text from Image Java with Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: 'OCR Basitleştirilmiş Çince: C#''ta Aspose ile Çevrimdışı OCR – 
 url: /tr/net/text-recognition/ocr-chinese-simplified-offline-ocr-with-aspose-in-c-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocr chinese simplified: Aspose ile C#'ta Çevrimdışı OCR – Tam Kılavuz
 
 Tarayıcıyla taranmış bir TIFF dosyasından **ocr chinese simplified** metni elde etmeniz gerektiğinde ancak internet bağlantısına güvenmek istemediğiniz oldu mu? Tek başınıza değilsiniz. Birçok kurumsal senaryoda ağ ya kısıtlanıyor ya da tamamen engelleniyor, bu yüzden çevrimdışı bir OCR motoru bir zorunluluk haline geliyor.  
@@ -280,8 +276,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.OCR Kullanarak Dil ile Görüntü Metnini OCR Yapma](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
 - [Aspose OCR ile Çoklu Diller için Metin Görüntüsü Tanıma](/ocr/english/net/ocr-settings/working-with-different-languages/)
 - [Aspose OCR ile Metin Görüntüsü Tanıma – Tam Java OCR Öğreticisi](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

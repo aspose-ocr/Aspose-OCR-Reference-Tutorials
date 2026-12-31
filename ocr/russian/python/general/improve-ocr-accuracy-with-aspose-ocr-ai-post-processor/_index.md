@@ -62,10 +62,6 @@ title: Улучшите точность OCR с помощью Aspose OCR и AI�
 url: /ru/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Улучшение точности OCR с помощью Aspose OCR и AI пост‑процессора
 
 Хотите **улучшить точность OCR** без траты денег на дорогие облачные сервисы? В этом руководстве мы покажем, как **загрузить изображение для OCR**, запустить Aspose OCR и **извлечь OCR‑таблицы**, используя AI‑проверку орфографии в качестве пост‑процессора для очистки результатов.  
@@ -86,7 +82,7 @@ url: /ru/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 
 ## Улучшение точности OCR – Полный рабочий процесс
 
-Ниже приведён полный, исполняемый скрипт. Скопируйте его в файл с именем `ocr_enhance.py` и запустите после установки пакетов Aspose (`pip install aspose-ocr aspose-ai`). Код намеренно подробный: каждая строка прокомментирована, чтобы вы понимали *почему* мы это делаем, а не только *что* делаем.
+Ниже приведён полный, исполняемый скрипт. Скопируйте его в файл с именем `ocr_enhance.py` и запустите после установки пакетов Aspose (`pip install aspose-ocr-python-net aspose-ai`). Код намеренно подробный: каждая строка прокомментирована, чтобы вы понимали *почему* мы это делаем, а не только *что* делаем.
 
 ```python
 # ocr_enhance.py
@@ -288,8 +284,3 @@ ai_processor.set_dictionary(custom_dict)
 - [Извлечение текста из изображения — оптимизация OCR с Aspose.OCR для .NET](/ocr/english/net/ocr-optimization/)
 - [Улучшение точности OCR с проверкой орфографии в изображениях](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [Улучшение точности OCR — режим обнаружения областей в OCR](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-04-26
 description: Hogyan készítsünk OCR-t gyorsan és megbízhatóan. Tanulja meg, hogyan
   lehet szöveget kinyerni képből, betölteni a képet OCR-hez, és futtatni az OCR-t
   PNG-n egy egyéni szótárral.
-draft: false
+draft: true
 keywords:
 - how to create OCR
 - extract text from image
@@ -23,10 +23,6 @@ tags:
 title: Hogyan készítsünk OCR-t Pythonban – Szöveg kinyerése képből
 url: /hu/python-java/general/how-to-create-ocr-in-python-extract-text-from-image/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hogyan hozzunk létre OCR-t Pythonban – Lépésről‑lépésre útmutató
 
@@ -235,8 +231,3 @@ Próbáld ki a szkriptet, finomítsd a szótárat a saját zsargonodhoz, és egy
 Ha bármilyen problémába ütköztél, írj egy megjegyzést alább – szívesen segítek. És ne felejtsd el megosztani a sikertörténeteidet; a közösség a valós példákból tanul a legjobban.  
 
 **Készen állsz a papírmunka automatizálására?** Szerezd meg a kódot, igazítsd a saját igényeidhez, és kezdj el ma pixelből kereshető szöveget varázsolni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

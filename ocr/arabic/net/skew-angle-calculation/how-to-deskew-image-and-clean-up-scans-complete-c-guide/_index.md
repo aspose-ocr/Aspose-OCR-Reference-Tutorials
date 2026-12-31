@@ -23,10 +23,6 @@ title: كيفية تصحيح إمالة الصورة وتنظيف المسحات
 url: /ar/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصحيح ميل الصورة – دليل OCR كامل بلغة C#
 
 هل تساءلت يومًا **كيفية تصحيح ميل الصورة** للملفات التي تبدو كأنها مأخوذة من ماسح ضوئي غير ثابت؟ لست وحدك. يواجه معظم المطورين هذه المشكلة عندما يكون ملف TIFF الأصلي مائلًا قليلًا، وتصبح نتائج OCR فوضى. الخبر السار؟ ببضع أسطر من C# يمكنك تسوية الصورة، القضاء على الخلفية المحببة، واستخراج نص نظيف قابل للبحث مباشرة من الملف.
@@ -206,8 +202,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![مثال على تصحيح ميل الصورة](https://example.com/deskew-demo.png "مثال على تصحيح ميل الصورة")
-
 *نص بديل للصورة:* **مثال على تصحيح ميل الصورة** – يُظهر قبل/بعد لملف TIFF مائل تم تصحيحه بواسطة AutoDeskewFilter.
 
 ---
@@ -219,8 +213,3 @@ corrected.Save(@"output/deskewed_cleaned.tif");
 مستعد للخطوة التالية؟ جرّب استبدال `AutoDeskewFilter` بـ `AutoRotateFilter` إذا كانت مستنداتك مقلوبة، أو جرب `ContrastEnhancementFilter` للطبعات الباهتة. النمط نفسه—المحرك → الفلاتر → التحميل → التعرف—ينطبق على جميع سيناريوهات Aspose OCR، لذا يمكنك إعادة استخدام هذا الهيكل للـ PDFs، PNGs، أو حتى صور الكاميرا.
 
 برمجة سعيدة، ولتكن OCR دائمًا دقيقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

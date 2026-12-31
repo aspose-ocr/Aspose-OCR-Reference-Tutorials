@@ -4,7 +4,7 @@ date: 2026-02-27
 description: Leer hoe je OCR‑fouten corrigeert en tekst uit een afbeelding haalt met
   Aspose OCR in Python. Deze gids laat zien hoe je een afbeelding laadt voor OCR en
   de resultaten opschoont.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - load image for ocr
@@ -24,10 +24,6 @@ title: Hoe OCR-fouten te corrigeren – Tekst extraheren uit afbeelding met Aspo
   – Stapsgewijze handleiding
 url: /nl/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Hoe OCR-fouten te corrigeren – Tekst extraheren uit afbeelding met Aspose OCR – Stapsgewijze handleiding
 
@@ -56,7 +52,7 @@ Aspose OCR combineert een snelle, nauwkeurige herkenningsengine met een optionel
 
 ### Stap 1: Installeer Aspose OCR en de AI post‑processor
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 ```bash
@@ -203,13 +199,8 @@ A: Ja. Gebruik `ai_processor.set_custom_dictionary(["Invoice", "VAT", "Subtotal"
 
 ![Voorbeeld van tekst extraheren uit afbeelding](extract_text_image.png "Extract text from image with Aspose OCR")
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
-
 ---
 
-**Last Updated:** 2026-02-27  
-**Tested With:** Aspose OCR 23.12, Aspose OCR AI 23.12  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-02-27  
+**Getest met:** Aspose OCR 23.12, Aspose OCR AI 23.12  
+**Auteur:** Aspose

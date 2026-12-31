@@ -3,7 +3,7 @@ category: general
 date: 2026-06-19
 description: Ustaw katalog modeli i pobieraj modele automatycznie za pomocą AsposeAI.
   Dowiedz się, jak efektywnie buforować modele w kilku prostych krokach.
-draft: false
+draft: true
 keywords:
 - set model directory
 - download models automatically
@@ -45,10 +45,6 @@ tags:
 title: Ustaw katalog modelu w AsposeAI – Kompletny przewodnik
 url: /pl/python/general/set-model-directory-in-asposeai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Ustaw katalog modeli w AsposeAI – Kompletny przewodnik
 
@@ -255,8 +251,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Set License and Verify Aspose.OCR License in Java](/ocr/english/java/ocr-basics/set-license/)
 - [Set Threads Count to Improve OCR Accuracy in .NET](/ocr/english/net/ocr-settings/set-threads-count/)
 - [How to Set Threshold Value in OCR Image Recognition](/ocr/english/net/ocr-settings/set-threshold-value/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,12 +53,6 @@ url: /el/net/text-recognition/recognize-table/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση Πίνακα στην OCR Αναγνώριση Εικόνας
 
 ## Εισαγωγή
@@ -174,22 +168,20 @@ A4: Εγγραφείτε στο [φόρουμ Aspose.OCR](https://forum.aspose.c
 ### Ε5: Υπάρχει δωρεάν δοκιμή διαθέσιμη για το Aspose.OCR;
 A5: Ναι, μπορείτε να αποκτήσετε δωρεάν δοκιμή [εδώ](https://releases.aspose.com/) για να εξερευνήσετε τις δυνατότητες πριν από την αγορά.
 
-## Συχνές Ερωτήσεις
+### Ε6: Λειτουργεί το API με .NET Core;
+A6: Απόλυτα. Το Aspose.OCR είναι πλήρως συμβατό με .NET Core, .NET 5 και μεταγενέστερες εκδόσεις.
 
-**Ε: Λειτουργεί το API με .NET Core;**  
-Α: Απόλυτα. Το Aspose.OCR είναι πλήρως συμβατό με .NET Core, .NET 5 και μεταγενέστερες εκδόσεις.
+### Ε7: Μπορώ να επεξεργαστώ πολλαπλούς πίνακες σε μία εικόνα;
+A7: Ναι. Με την επανάληψη πάνω στο `RecognitionResult` μπορείτε να εξάγετε κάθε ανιχνευμένο πίνακα ξεχωριστά.
 
-**Ε: Μπορώ να επεξεργαστώ πολλαπλούς πίνακες σε μία εικόνα;**  
-Α: Ναι. Με την επανάληψη πάνω στο `RecognitionResult` μπορείτε να εξάγετε κάθε ανιχνευμένο πίνακα ξεχωριστά.
-
-**Ε: Είναι δυνατόν να εξάγω τον αναγνωρισμένο πίνακα σε CSV;**  
-Α: Αφού λάβετε το `result.RecognitionText`, μπορείτε να αναλύσετε τις γραμμές και τις στήλες και να τις γράψετε σε αρχείο CSV χρησιμοποιώντας τις τυπικές κλάσεις I/O του .NET.
+### Ε8: Είναι δυνατόν να εξάγω τον αναγνωρισμένο πίνακα σε CSV;
+A8: Αφού λάβετε το `result.RecognitionText`, μπορείτε να αναλύσετε τις γραμμές και τις στήλες και να τις γράψετε σε αρχείο CSV χρησιμοποιώντας τις τυπικές κλάσεις I/O του .NET.
 
 ---
 
-**Last Updated:** 2026-06-19  
-**Tested With:** Aspose.OCR 24.11 for .NET  
-**Author:** Aspose  
+**Τελευταία ενημέρωση:** 2026-06-19  
+**Δοκιμή με:** Aspose.OCR 24.11 for .NET  
+**Συγγραφέας:** Aspose  
 
 ---
 
@@ -198,10 +190,3 @@ A5: Ναι, μπορείτε να αποκτήσετε δωρεάν δοκιμή
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Χρησιμοποιώντας Aspose.OCR για .NET](/ocr/net/text-recognition/get-recognition-result/)
 - [Πώς να Εξάγετε Κείμενο από Εικόνα Προετοιμάζοντας Ορθογώνια στην OCR](/ocr/net/ocr-optimization/prepare-rectangles/)
 - [Πώς να Κάνετε OCR Εικόνας – Εκτέλεση OCR σε Εικόνα στην OCR Αναγνώριση Εικόνας](/ocr/net/image-and-drawing-recognition/perform-ocr-on-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -3,7 +3,7 @@ category: general
 date: 2026-07-05
 description: 如何使用 Aspose AI 列出模型、启用自动下载，并在 Python 中下载 Hugging Face 模型。请按照本分步教程设置缓存，立即开始使用
   Aspose AI。
-draft: false
+draft: true
 keywords:
 - how to list models
 - enable auto download
@@ -48,10 +48,6 @@ tags:
 title: 如何使用 Aspose AI 列出模型 – 完整指南
 url: /zh/python/general/how-to-list-models-with-aspose-ai-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # 如何使用 Aspose AI 列出模型 – 完整指南
 
@@ -281,8 +277,3 @@ if __name__ == "__main__":
 - [如何在 Aspose.OCR for .NET 中使用列表批量 OCR 图像](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
 - [如何在 Java 中设置 Aspose OCR 许可证并验证](/ocr/english/java/ocr-basics/set-license/)
 - [如何使用 Aspose.OCR for .NET 从图像中提取文本](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

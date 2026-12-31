@@ -20,10 +20,6 @@ title: c# OCR 教學 – 將圖像轉換為可搜尋的 PDF
 url: /zh-hant/net/text-recognition/c-ocr-tutorial-turn-images-into-searchable-pdfs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# ocr 教程 – 將圖像轉換為可搜尋的 PDF
 
 有沒有想過如何在 C# 專案中 **recognize text image** 檔案，而不必尋找第三方服務？你並不孤單。在許多實際應用中——例如發票掃描器、收據追蹤器或多語言文件檔案庫——開發人員需要一個可靠、內部部署的 OCR 引擎，且能輸出信心分數。  
@@ -218,10 +214,3 @@ dotnet run
 - 可選擇寫入可搜尋的 PDF（**image to pdf ocr**）。  
 
 以上全部僅需幾行程式碼、免費的 Aspose.OCR 試用版，即可完成。試著執行、調整語言清單，你將在數分鐘內擁有可投入生產的 OCR 流程。
-
-![c# ocr 教程範例圖](https://example.com/placeholder-image.jpg "c# ocr 教程範例圖")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

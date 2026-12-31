@@ -26,10 +26,6 @@ title: Ingebedde resource lezen in .NET – Complete gids voor het instellen van
 url: /nl/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedded Resource lezen – Complete gids voor het instellen van de Aspose‑licentie
 
 Heb je ooit **embedded resource lezen** nodig gehad tijdens runtime en je afgevraagd hoe je je Aspose OCR‑bibliotheek kunt licentiëren zonder paden hard‑coded? Je bent niet de enige. In veel bedrijfsapplicaties bevindt het licentiebestand zich binnen de assembly, zodat je geen extra bestanden hoeft mee te leveren of je geen zorgen hoeft te maken over ontbrekende rechten. Deze tutorial laat je precies zien hoe je een embedded resource leest en de Aspose‑licentie instelt met de .NET‑methode `GetManifestResourceStream`.
@@ -232,8 +228,3 @@ Voel je vrij om te experimenteren—misschien embed je meerdere licenties voor v
 ---
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose forums for more examples.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

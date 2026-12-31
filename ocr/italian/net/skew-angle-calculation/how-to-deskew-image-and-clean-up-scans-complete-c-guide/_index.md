@@ -26,10 +26,6 @@ title: Come correggere l'inclinazione delle immagini e pulire le scansioni – G
 url: /it/net/skew-angle-calculation/how-to-deskew-image-and-clean-up-scans-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come raddrizzare un'immagine – Tutorial completo OCR in C#
 
 Ti sei mai chiesto **come raddrizzare un'immagine** che sembra sia stata scattata da uno scanner traballante? Non sei solo. La maggior parte degli sviluppatori si imbatte in questo problema quando il TIFF di origine è un po' storto e i risultati OCR diventano un caos. La buona notizia? Con un paio di righe di C# puoi raddrizzare l'immagine, eliminare lo sfondo granuloso e estrarre testo pulito e ricercabile direttamente dal file.
@@ -197,8 +193,6 @@ var corrected = ocrEngine.Settings.FiltersResult;
 corrected.Save(@"output/deskewed_cleaned.tif");
 ```
 
-![esempio di come raddrizzare un'immagine](https://example.com/deskew-demo.png "esempio di come raddrizzare un'immagine")
-
 *Testo alternativo dell'immagine:* **esempio di come raddrizzare un'immagine** – mostra un prima/dopo di un TIFF ruotato corretto da AutoDeskewFilter.
 
 ## Conclusione
@@ -208,8 +202,3 @@ Abbiamo coperto **come raddrizzare un'immagine**, **come ridurre il rumore**, e 
 Pronto per il passo successivo? Prova a sostituire `AutoDeskewFilter` con `AutoRotateFilter` se i tuoi documenti sono capovolti, o sperimenta con `ContrastEnhancementFilter` per stampe sbiadite. Lo stesso schema—engine → filtri → load → recognize—vale per tutti gli scenari Aspose OCR, così puoi riutilizzare questa struttura per PDF, PNG o anche foto scattate con la fotocamera.
 
 Buona programmazione, e che il tuo OCR sia sempre preciso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

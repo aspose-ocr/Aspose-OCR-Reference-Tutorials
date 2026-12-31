@@ -4,7 +4,7 @@ date: 2026-08-15
 description: Rychle vylistujte lokální AI modely v Pythonu. Naučte se, jak ověřit
   inicializaci, spustit automatické stažení modelu a zkontrolovat adresář modelu pomocí
   přehledných ukázek kódu.
-draft: false
+draft: true
 images:
 - PLACEHOLDER_URL/og-image.png
 keywords:
@@ -36,10 +36,6 @@ tags:
 title: Seznam lokálních AI modelů v Pythonu – krok za krokem průvodce
 url: /cs/python/general/list-local-ai-models-in-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Seznam lokálních AI modelů v Pythonu – krok za krokem
 
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/english/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Seznamování modelů strojového učení v Pythonu – rychlý návod](/ocr/hungarian/python/general/list-machine-learning-models-with-python-quick-guide/)
 - [Seznam modelů strojového učení v Pythonu – rychlý průvodce](/ocr/spanish/python/general/list-machine-learning-models-with-python-quick-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Comment effectuer la reconnaissance OCR en C# – Reconnaître le texte c
 url: /fr/net/text-recognition/how-to-perform-ocr-in-c-recognize-cyrillic-text-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment effectuer de l'OCR en C# – Reconnaître le texte cyrillique avec Aspose
 
 Vous vous êtes déjà demandé **how to perform OCR** sur une image contenant des lettres cyrilliques ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent extraire du texte à partir de fichiers image, surtout lorsque la langue n'est pas basée sur l'alphabet latin. Bonne nouvelle ? Avec Aspose OCR vous pouvez **process image with OCR** en quelques lignes de code C#, et vous obtiendrez du texte propre et interrogeable.
@@ -218,8 +214,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **how to perform OCR** sur
 Prochaines étapes ? Essayez de remplacer le modèle de langue pour **recognize cyrillic text** aux côtés de l’anglais, expérimentez différents formats d’image, ou canalisez la sortie vers une API de traduction. Le ciel est la limite quand vous pouvez **convert image to text** de manière fiable.
 
 Des questions sur des cas particuliers — comme des scans basse résolution ou des arrière‑plans bruyants ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

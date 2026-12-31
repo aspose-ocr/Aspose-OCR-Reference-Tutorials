@@ -48,10 +48,6 @@ title: C#でOCR用画像前処理 – 完全ガイド
 url: /ja/net/ocr-optimization/preprocess-image-for-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でOCR用画像の前処理 – 完全ガイド
 
 ソース写真はかなりはっきりしているのに、OCR の結果が文字化けしたように見えることはありませんか？実際、ほとんどの OCR エンジン（Aspose OCR を含む）は、きれいで整列された画像を期待しています。**Preprocess image for OCR** は、揺れた低コントラストのスキャンを鮮明で機械が読めるテキストに変える最初のステップです。
@@ -174,8 +170,3 @@ The quick brown fox jumps over the lazy dog.
 - [AspOCR の使い方: .NET 用画像 OCR フィルタの前処理](/ocr/english/net/ocr-optimization/preprocessing-filters-for-image/)
 - [画像からテキスト抽出 – Aspose.OCR for .NET を使用した OCR 最適化](/ocr/english/net/ocr-optimization/)
 - [Aspose.OCR for .NET を使用した画像からテキスト抽出方法](/ocr/english/net/text-recognition/get-recognition-result/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Buat PDF yang dapat dicari dari file hasil pemindaian – Panduan C# lang
 url: /id/net/text-recognition/create-searchable-pdf-from-scanned-files-step-by-step-c-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF yang Dapat Dicari – Tutorial Lengkap C#
 
 Pernahkah Anda perlu **membuat PDF yang dapat dicari** dari tumpukan halaman yang dipindai? Mungkin Anda sedang mendigitalkan kontrak lama, atau Anda hanya ingin PDF Anda dapat dicari di Windows Explorer. Bagaimanapun, Anda mungkin bertanya-tanya bagaimana cara **mengonversi pdf yang dipindai** menjadi sesuatu yang benar‑benar dapat Anda cari.  
@@ -240,8 +236,3 @@ Semua ini dibangun di atas konsep inti **cara menjalankan OCR** secara efisien s
 Anda kini memiliki resep lengkap dan siap produksi untuk mengubah dokumen yang dipindai menjadi karya **membuat pdf yang dapat dicari**. Dengan mengonfigurasi mesin OCR, memuat sumber, menjalankan pengenalan, dan menyimpan hasil, Anda telah mencakup seluruh alur—dari gambar mentah hingga PDF yang dapat dicari dan dapat diekstrak teksnya.  
 
 Berikan coba dengan file Anda sendiri, sesuaikan pengaturan DPI atau bahasa, dan Anda akan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: JavaでテーブルをOCRする方法 – 完全ステップバイステ�
 url: /ja/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでテーブルをOCRする方法 – 完全ステップバイステップガイド
 
 スキャンした文書全体をメモリに読み込まずに、**how to ocr table**（テーブルをOCRする方法）を知りたくなったことはありませんか？ あなただけではありません。実際のプロジェクト—たとえば請求書処理やレガシーPDFからのデータ移行—では、テーブル領域だけが重要で、残りはノイズにすぎません。  
@@ -234,7 +230,6 @@ public class TableOcrDemo {
 
 ![テーブルOCR例](ocr-table-diagram.png "テーブルOCR例")
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自プロジェクトで試したりするのに役立ちます。
@@ -242,8 +237,3 @@ public class TableOcrDemo {
 - [Aspose.OCRでOCRテキスト認識のためのページ矩形を認識する方法](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Aspose.OCR Detect Areas Mode を使用した Java での画像からテキスト抽出](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR を使用した画像テキスト認識 – 完全 Java OCR チュートリアル](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

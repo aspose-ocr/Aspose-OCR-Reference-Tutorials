@@ -23,10 +23,6 @@ title: วิธีทำ OCR PDF ด้วย Python – คู่มือข�
 url: /th/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR PDF ด้วย Python – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **วิธีทำ OCR PDF** เมื่อไฟล์เป็นแค่รูปของหน้าเอกสารหรือไม่? คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนทั้งหมดเพื่อทำ OCR PDF, ดึงข้อความจาก PDF, และแปลง PDF ที่สแกนเป็นข้อความที่ค้นหาได้ – ทั้งหมดด้วยโค้ด Python ธรรมดา
@@ -48,7 +44,7 @@ url: /th/python-java/general/how-to-ocr-pdf-in-python-step-by-step-guide/
 สิ่งแรกที่ต้องทำคือดึงโมดูล Aspose OCR มาติดตั้งบนเครื่องของคุณ แพ็กเกจชื่อ `aspose-ocr` และคุณสามารถติดตั้งได้ผ่าน pip:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 > **เคล็ดลับ:** ใช้ virtual environment (`python -m venv venv`) เพื่อให้การจัดการ dependencies เป็นระเบียบ
@@ -107,8 +103,6 @@ Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 ```
 
 ผลลัพธ์นี้พิสูจน์ว่าคุณได้ **extract text from PDF** และ **recognize text from PDF** ด้วย Aspose OCR สำเร็จแล้ว คุณสามารถส่งสตริงเหล่านี้ต่อไปยังฐานข้อมูล, ดัชนีการค้นหา, หรือ pipeline NLP ใด ๆ ก็ได้
-
-![ตัวอย่างการทำ ocr pdf](placeholder-image.png "ตัวอย่างการทำ ocr pdf")
 
 *ข้อความแทนรูป:* **ตัวอย่างการทำ ocr pdf** – แสดงผลลัพธ์บนคอนโซลของข้อความที่จดจำได้ต่อหน้า
 
@@ -209,8 +203,3 @@ python ocr_pdf.py
 ## สรุป
 
 เราได้ครอบคลุม **วิธีทำ OCR PDF** ด้วย Python, แสดงวิธี **ocr pdf with python** อย่างสะอาด, สอน **extract text from PDF**, อธิบายกลไกของ **recognize text from PDF**, และสุดท้ายให้โค้ดพร้อมใช้ที่ **convert scanned PDF to text** ทั้งหมดนี้ถูกห่อหุ้มไว้ในขั้นตอนเดียว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

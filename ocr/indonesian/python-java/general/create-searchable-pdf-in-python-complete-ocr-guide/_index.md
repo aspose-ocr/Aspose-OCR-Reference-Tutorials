@@ -4,7 +4,7 @@ date: 2026-06-22
 description: Buat PDF yang dapat dicari dengan Python menggunakan OCR – pelajari cara
   mengonversi gambar menjadi PDF, mengenali teks PDF, dan mengotomatiskan alur kerja
   Anda.
-draft: false
+draft: true
 keywords:
 - create searchable pdf
 - convert image to pdf
@@ -55,10 +55,6 @@ tags:
 title: Buat PDF yang Dapat Dicari di Python – Panduan OCR Lengkap
 url: /id/python-java/general/create-searchable-pdf-in-python-complete-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Buat PDF yang dapat dicari di Python – Panduan OCR Lengkap
 
@@ -284,8 +280,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Kenali Teks PDF – Operasi OCR dengan Aspose.OCR untuk Java](/ocr/english/java/ocr-operations/)
 - [Cara OCR PDF di .NET dengan Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Konversi Gambar ke PDF C# – Simpan Hasil OCR Multi‑halaman](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

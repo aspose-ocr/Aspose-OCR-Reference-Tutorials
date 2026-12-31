@@ -23,10 +23,6 @@ title: Hướng dẫn OCR C# – Trích xuất văn bản Hindi từ biên lai P
 url: /vi/net/text-recognition/c-ocr-tutorial-extract-hindi-text-from-png-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn c# ocr – Trích xuất văn bản Hindi từ biên lai PNG
 
 Bạn đã bao giờ tự hỏi cách **đọc văn bản từ PNG** trong một ứng dụng C# chưa? Có thể bạn có một loạt biên lai Hindi và cần tự động lấy các số tiền. Đó chính là mục tiêu của **hướng dẫn c# ocr** này — chuyển đổi hình ảnh thành văn bản có thể tìm kiếm chỉ với vài dòng mã.
@@ -202,8 +198,6 @@ if (amountMatch.Success)
 
 ## Minh hoạ hình ảnh
 
-![c# ocr tutorial reading Hindi text from PNG receipt](https://example.com/placeholder-image.png "c# ocr tutorial – read text from png receipt")
-
 *Ảnh chụp màn hình cho thấy một biên lai Hindi trước và sau khi chuyển đổi OCR.*
 
 ---
@@ -234,8 +228,3 @@ Nếu bạn tò mò về bất kỳ mục nào trên, hãy xem các hướng d�
 ### Chúc bạn lập trình vui!
 
 Hãy để lại bình luận nếu bạn gặp khó khăn, hoặc chia sẻ cách bạn đã mở rộng **hướng dẫn c# ocr** này trong dự án của mình. Nhớ rằng, OCR chỉ là bước đầu tiên — dữ liệu sạch là nơi phép màu thực sự xảy ra. 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

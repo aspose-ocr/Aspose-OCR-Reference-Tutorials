@@ -53,10 +53,6 @@ url: /th/java/ocr-basics/set-license/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งค่าใบอนุญาต OCR และตรวจสอบใน Java
 
 ## บทนำ
@@ -212,10 +208,3 @@ try (InputStream licStream = getClass().getResourceAsStream("/Aspose.OCR.lic")) 
 - [ดึงข้อความจากรูปภาพ – พื้นฐาน OCR ด้วย Aspose.OCR สำหรับ Java](/ocr/java/ocr-basics/)
 - [จดจำข้อความในรูปภาพด้วย Aspose OCR – บทแนะนำ Java OCR เต็มรูปแบบ](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [OCR จดจำเอกสาร PDF ใน Aspose.OCR สำหรับ Java](/ocr/java/ocr-operations/recognize-pdf/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

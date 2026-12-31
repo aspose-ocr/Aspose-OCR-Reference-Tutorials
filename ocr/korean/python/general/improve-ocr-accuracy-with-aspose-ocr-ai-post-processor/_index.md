@@ -60,10 +60,6 @@ title: Aspose OCR 및 AI 후처리기로 OCR 정확도 향상
 url: /ko/python/general/improve-ocr-accuracy-with-aspose-ocr-ai-post-processor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose OCR 및 AI 포스트‑프로세서를 활용한 OCR 정확도 향상
 
 비싼 클라우드 서비스를 사용하지 않고 **OCR 정확도를 향상**시키고 싶으신가요? 이 튜토리얼에서는 **이미지를 OCR용으로 로드**하고, Aspose OCR을 실행한 뒤 **OCR 테이블을 추출**하면서 AI 맞춤법 검사 포스트‑프로세서를 활용해 결과를 정리하는 방법을 단계별로 안내합니다.  
@@ -84,7 +80,7 @@ Aspose OCR 및 Aspose AI 외에 별도의 무거운 의존성은 필요 없�
 
 ## OCR 정확도 향상 – 전체 워크플로우
 
-아래는 완전하고 실행 가능한 스크립트입니다. `ocr_enhance.py`라는 파일에 복사‑붙여넣기한 뒤 Aspose 패키지를 설치(`pip install aspose-ocr aspose-ai`)하고 실행하세요. 코드가 의도적으로 자세히 주석 처리되어 있어 *무엇을* 하는지뿐 아니라 *왜* 하는지도 이해할 수 있습니다.
+아래는 완전하고 실행 가능한 스크립트입니다. `ocr_enhance.py`라는 파일에 복사‑붙여넣기한 뒤 Aspose 패키지를 설치(`pip install aspose-ocr-python-net aspose-ai`)하고 실행하세요. 코드가 의도적으로 자세히 주석 처리되어 있어 *무엇을* 하는지뿐 아니라 *왜* 하는지도 이해할 수 있습니다.
 
 ```python
 # ocr_enhance.py
@@ -296,8 +292,3 @@ ai_processor.set_dictionary(custom_dict)
 - [이미지에서 텍스트 추출 – Aspose.OCR for .NET을 활용한 OCR 최적화](/ocr/english/net/ocr-optimization/)
 - [이미지 내 맞춤법 검사를 통한 OCR 정확도 향상](/ocr/english/net/ocr-optimization/result-correction-with-spell-checking/)
 - [OCR 정확도 향상 – 영역 감지 모드](/ocr/english/net/text-recognition/ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

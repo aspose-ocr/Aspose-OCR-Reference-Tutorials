@@ -22,10 +22,6 @@ title: Download OCR Language Model in C# with Aspose – Full Guide
 url: /net/ocr-configuration/download-ocr-language-model-in-c-with-aspose-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Download OCR Language Model – Complete Aspose OCR Guide
 
 Ever needed to **download OCR language model** files on the fly but weren’t sure how to automate the process? You’re not alone. Many developers hit a wall when they try to support Arabic, Hindi, Russian, or any other script without manually hunting down resource packs.  
@@ -42,8 +38,6 @@ In this tutorial we’ll walk through a clean, end‑to‑end solution using Asp
 - Internet connection for the first download of each language model  
 
 If you’ve got these, we can skip the “what‑if‑I‑don’t‑have‑them” part and dive straight in.
-
-![Download OCR language model diagram](https://example.com/ocr-download-diagram.png "Illustration of automatic OCR language model download")
 
 ## Step 1 – Install Aspose.OCR via NuGet
 
@@ -236,8 +230,3 @@ Next, you might explore:
 - **Integrating with Azure Blob Storage** to share the cached models across multiple servers.  
 
 Feel free to experiment, add your own error handling, or even contribute a wrapper library that abstracts the download‑and‑cache logic for the whole team. Happy coding, and enjoy the smooth OCR experience!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

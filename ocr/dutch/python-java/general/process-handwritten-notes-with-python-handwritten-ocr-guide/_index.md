@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Verwerk handgeschreven notities in Python met Aspose OCR – leer hoe je
   snel tekst uit jpg‑afbeeldingen kunt extraheren.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -23,10 +23,6 @@ title: Verwerk handgeschreven notities met Python – Handgeschreven OCR-gids
 url: /nl/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handgeschreven notities verwerken met Python – Handgeschreven OCR‑gids
 
 Als je **handgeschreven notities** moet verwerken in Python, laat deze gids je precies zien hoe. Of de notities nu op een gescande bon, een foto van een klaslokaal‑whiteboard, of een snelle selfie van een takenlijst staan, je leert **hoe je tekst kunt extraheren** uit die afbeeldingen zonder moeite.
@@ -43,8 +39,6 @@ We lopen elke stap door – het importeren van de Aspose OCR‑bibliotheek, het 
 *Voorwaarden*: Python 3.8+ geïnstalleerd, een geldige Aspose OCR‑licentie (of een gratis proefversie), en een afbeeldingsbestand genaamd `handwritten_notes.jpg` in je projectmap.
 
 ---
-
-![Voorbeeld van handgeschreven notities verwerken](https://example.com/handwritten-notes.png "handgeschreven notities verwerken")
 
 *Alt‑tekst: handgeschreven notities verwerken – voorbeeldafbeelding met handgeschreven tekst klaar voor OCR.*
 
@@ -203,8 +197,3 @@ Je beschikt nu over een solide, end‑to‑end‑oplossing voor **handgeschreven
 Vanaf hier kun je experimenteren met verschillende beeld‑pre‑processing‑technieken, de vertrouwensdrempel verhogen, of de oplossing opschalen naar batch‑verwerking van honderden notities. De mogelijkheden zijn eindeloos, en de code die je nu kent is je lanceerplatform.
 
 *Veel programmeerplezier, en moge je handgeschreven notities eindelijk doorzoekbare tekst worden!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Extract Header Text OCR with Python Aspose OCR – Step‑by‑Step Guide
 url: /python-java/general/extract-header-text-ocr-with-python-aspose-ocr-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Header Text OCR – Full Python Aspose OCR Tutorial
 
 Ever needed to **extract header text OCR** from a scanned invoice but didn’t want to process the whole page? You’re not the only one. In many real‑world pipelines the header contains the most critical information—invoice number, date, vendor name—so pulling it out fast can save a lot of downstream work.
@@ -58,7 +54,7 @@ By the end you’ll be able to drop this code into any project that needs to **e
 First, add the library to your environment. The official package is `aspose-ocr`. Run this once:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 If you’re using a virtual environment (highly recommended), activate it before installing. This ensures the package won’t clash with other projects.
@@ -240,8 +236,3 @@ You now have a **complete, citation‑worthy** guide for **extract header text O
 Next, you might explore **extract specific area text** for other zones like footers or line‑items, or combine this approach with a PDF‑to‑image converter to automate full‑document pipelines. The possibilities are endless—just remember to keep your ROI coordinates accurate and your images high‑resolution.
 
 Got a tricky layout? Share it in the comments and we’ll tweak the ROI together. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

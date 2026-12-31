@@ -23,10 +23,6 @@ title: C#에서 배치 OCR 이미지 – JPG 스캔의 병렬 OCR
 url: /ko/net/ocr-optimization/batch-ocr-images-in-c-parallel-ocr-of-jpg-scans/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배치 OCR 이미지 – JPG 스캔의 병렬 OCR
 
 배치 OCR 이미지를 수행해야 했지만 여러 파일에 작업을 확장하는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 스캔을 하나씩 읽으려고 할 때 종종 벽에 부딪칩니다. 좋은 소식은 Aspose OCR을 사용하면 **extract text from jpg** 파일, **read text from scans**, 그리고 **process image list** 항목을 C# 몇 줄만으로 병렬 처리할 수 있다는 것입니다.
@@ -212,10 +208,3 @@ class BatchDemo
 다음 단계가 준비되셨나요? 언어를 프랑스어로 바꾸거나 PDF‑to‑image 변환을 추가하거나 OCR 텍스트를 데이터베이스에 저장해 보세요. 패턴은 동일합니다: 한 번 초기화하고, 목록을 전달하고, Aspose가 병렬로 무거운 작업을 수행하도록 합니다.
 
 질문이 있거나 직접 만든 팁을 공유하고 싶다면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
-
-![배치 OCR 이미지 처리 흐름](https://example.com/placeholder.png "배치 OCR 이미지 워크플로우를 설명하는 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

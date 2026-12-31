@@ -28,10 +28,6 @@ title: 使用 Python 从图像中提取文本 – 完整批量 OCR 指南
 url: /zh/python-java/general/extract-text-from-images-in-python-full-batch-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从图像中提取文本（Python） – 完整批量 OCR 指南
 
 是否曾需要 **从图像中提取文本**，却不知从何入手？你并不孤单——开发者经常面临将扫描的 PDF、拍摄的收据或截图转换为可搜索文本的挑战。在本教程中，我们将演示一个完整、可直接运行的示例，展示如何 **将扫描图像转换为文本**、从图片中识别文字，甚至 **以 python 方式列出图像文件**。完成后，你将拥有一个可一次性处理整个文件夹的可复用脚本。
@@ -273,16 +269,9 @@ Price: $4.50
 
 祝编码愉快，愿你的文本永远清晰可读！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索替代实现方式。
 
-- [Extract Text from Image with Aspose OCR – Step‑by‑Step Guide](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [Extract Text Images – OCR Basics with Aspose.OCR for Java](/ocr/english/java/ocr-basics/)
 - [How to extract text from image from URL using Aspose.OCR for Java](/ocr/english/java/advanced-ocr-techniques/perform-ocr-image-from-url/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Выполнить OCR изображения в C# – Полное р
 url: /ru/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение OCR на изображении в C# – Полное руководство по Aspose OCR
 
 Когда‑нибудь вам нужно было **perform OCR on image** файлы, но вы не знали, какую библиотеку выбрать для проекта на C#? Вы не одиноки. Во многих реальных приложениях — подумайте о сканерах чеков, считывателях многоязычных вывесок или оцифровке архивов — возможность **extract text from image** быстро меняет правила игры.  
@@ -44,8 +40,6 @@ url: /ru/net/text-recognition/perform-ocr-on-image-in-c-complete-aspose-ocr-guid
 - Как **extract text from image** и отобразить его, получив готовую к использованию строку для дальнейшей обработки.  
 
 > **Требования:** .NET 6.0 или новее, Visual Studio (или любая IDE для C#) и пакет Aspose OCR NuGet. Предыдущий опыт работы с OCR не требуется.
-
-![perform OCR on image example](https://example.com/placeholder-image.png "perform OCR on image example")
 
 ## Шаг 1: Установить пакет Aspose OCR NuGet
 
@@ -198,8 +192,3 @@ ocrEngine.Settings.Language = Language.English; // or Language.Hindi, etc.
 Отсюда вы можете исследовать пакетную обработку, интегрировать вывод OCR с API перевода или сохранять результаты в поисковую базу данных. Какой бы ни был ваш следующий шаг, основной шаблон остаётся тем же: инициализировать движок, настроить язык, передать ему изображение и прочитать текст.
 
 Есть дополнительные вопросы об OCR, поддержке нескольких языков или настройке производительности? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

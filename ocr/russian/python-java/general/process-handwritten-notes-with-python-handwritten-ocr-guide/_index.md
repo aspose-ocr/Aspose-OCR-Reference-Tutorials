@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Обрабатывайте рукописные заметки в Python с помощью Aspose OCR — узнайте,
   как быстро извлекать текст из JPG‑изображений.
-draft: false
+draft: true
 keywords:
 - process handwritten notes
 - how to extract text
@@ -24,10 +24,6 @@ title: Обрабатывайте рукописные заметки с пом�
 url: /ru/python-java/general/process-handwritten-notes-with-python-handwritten-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка рукописных заметок с помощью Python – Руководство по рукописному OCR
 
 Если вам нужно **обрабатывать рукописные заметки** в Python, это руководство покажет вам, как это сделать. Независимо от того, находятся ли заметки на отсканированном чеке, на фотографии доски в классе или на быстрой селфи‑фотографии списка дел, вы узнаете **как извлекать текст** из этих изображений без усилий.
@@ -44,8 +40,6 @@ url: /ru/python-java/general/process-handwritten-notes-with-python-handwritten-o
 *Prerequisites*: установлен Python 3.8+, действующая лицензия Aspose OCR (или бесплатный пробный период) и файл изображения `handwritten_notes.jpg` в папке проекта.
 
 ---
-
-![Process handwritten notes example](https://example.com/handwritten-notes.png "process handwritten notes")
 
 *Alt text: process handwritten notes – пример изображения, показывающего рукописный текст, готовый к OCR.*
 
@@ -204,8 +198,3 @@ Aspose OCR автоматически определяет формат, поэ�
 Дальше экспериментируйте с различными методами предобработки изображений, повышайте порог уверенности или масштабируйте решение для пакетной обработки сотен заметок. Возможности безграничны, а полученный код — это ваш стартовый блок.
 
 *Счастливого кодинга, и пусть ваши рукописные заметки наконец‑то станут поисковым текстом!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

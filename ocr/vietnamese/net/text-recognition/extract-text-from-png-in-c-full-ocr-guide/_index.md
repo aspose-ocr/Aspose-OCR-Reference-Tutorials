@@ -24,10 +24,6 @@ title: Trích xuất văn bản từ PNG trong C# – Hướng dẫn OCR đầy 
 url: /vi/net/text-recognition/extract-text-from-png-in-c-full-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ PNG trong C# – Hướng dẫn OCR đầy đủ
 
 Bạn đã bao giờ cần **extract text from PNG** nhưng không chắc bắt đầu từ đâu? Bạn không đơn độc—hầu hết các nhà phát triển gặp khó khăn này khi lần đầu đối mặt với đồ họa đã quét hoặc ảnh chụp màn hình cần chuyển thành văn bản có thể tìm kiếm. Tin tốt? Chỉ với vài dòng C# và Aspose OCR, bạn có thể biến bất kỳ PNG nào thành chuỗi có thể chỉnh sửa ngay lập tức.
@@ -249,8 +245,3 @@ Nếu bạn đã sẵn sàng bước tiếp, hãy thử đưa các tệp JPEG ho
 Có câu hỏi về các trường hợp biên, tối ưu hiệu năng, hoặc giấy phép? Để lại bình luận hoặc liên hệ cộng đồng Aspose—chúc lập trình vui!  
 
 ![Extract text from PNG example](extract-text-png.png "Extract text from PNG using Aspose OCR")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

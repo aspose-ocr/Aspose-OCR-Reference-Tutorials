@@ -22,10 +22,6 @@ title: PNG에서 텍스트 추출 – 완전한 C# 배치 OCR 튜토리얼
 url: /ko/net/text-recognition/extract-text-from-png-complete-c-batch-ocr-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG에서 텍스트 추출 – 완전한 C# 배치 OCR 튜토리얼
 
 PNG 파일에서 **텍스트를 추출**해야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—스크린샷 폴더에 OCR을 처음 적용할 때 많은 개발자들이 이 장벽에 부딪히곤 합니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose OCR만 있으면 이미지를 텍스트로 변환하고, PNG 파일을 읽으며, 이미지를 순회하고, 모든 작업을 한 번에 배치 처리할 수 있다는 점입니다.
@@ -272,8 +268,3 @@ class Program
 다음 단계가 궁금하다면 시도해 보세요:
 
 - **다른 포맷** (JPG, BMP 등)에서도 **이미지를 텍스트로 변환**하기
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

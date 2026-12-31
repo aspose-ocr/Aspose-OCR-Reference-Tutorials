@@ -34,12 +34,6 @@ url: /zh-hant/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何透過在 Aspose.OCR 中辨識頁面矩形來提升 OCR 準確度
 
 在現代文件自動化流程中，**recognize page rectangles** 是讓您告訴 OCR 引擎精確搜尋位置的關鍵技術。透過將 Aspose.OCR 限制在實際包含文字的區域，您可以提升速度、減少雜訊，並獲得更乾淨的結果。在本教學中，我們將逐步說明每個步驟——設定函式庫、授權、定義矩形，最後呼叫 OCR API——讓您能自信地從任何影像中擷取文字，並**improve OCR accuracy**。
@@ -174,10 +168,3 @@ import java.util.ArrayList;
 - [使用 Aspose.OCR 偵測區域模式的 Java 影像文字擷取](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Aspose OCR Java 範例 – 影像中線條辨識](/ocr/java/advanced-ocr-techniques/recognize-lines/)
 - [Java 光學字元辨識：特定頁面 OCR](/ocr/java/advanced-ocr-techniques/perform-ocr-on-page/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

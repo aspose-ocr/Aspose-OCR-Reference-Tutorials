@@ -25,10 +25,6 @@ title: Wie man das OCR‑Sprachpaket für Russisch herunterlädt – Komplettanl
 url: /de/net/ocr-configuration/how-to-download-ocr-language-pack-for-russian-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das OCR‑Sprachpaket für Russisch herunterlädt – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man OCR**‑Sprachdaten herunterlädt, damit Ihre App kyrillischen Text lesen kann? Sie sind nicht allein. In vielen Projekten ist das erste Hindernis, das passende Sprachpaket zu erhalten, besonders wenn Sie **russische** Zeichen erkennen wollen, ohne jedes Mal eine Internetverbindung zu benötigen.  
@@ -187,8 +183,3 @@ Wenn Sie an Strategien zum **Herunterladen von Sprachpaketen** für großflächi
 ---
 
 *Viel Spaß beim Coden! Wenn Sie beim **Herunterladen von OCR**‑Sprachpaketen auf Probleme stoßen oder Hilfe zu einem bestimmten Bild benötigen, hinterlassen Sie einen Kommentar unten. Ich melde mich schneller zurück, als ein neuronales Netzwerk ein Label inferieren kann.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Membuat ePub dari Gambar yang Dipindai – Panduan Langkah demi Lang
 url: /id/net/text-recognition/how-to-create-epub-from-scanned-images-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat ePub dari Gambar Pindai – Tutorial C# Lengkap
 
 Pernah bertanya-tanya **bagaimana cara membuat ePub** dari foto halaman buku? Anda bukan satu-satunya. Banyak pengembang perlu mengubah buku kertas lama menjadi file ePub digital, tetapi prosesnya sering terasa seperti menyusun puzzle tanpa gambar.  
@@ -287,9 +283,3 @@ Selanjutnya, coba kembangkan tutorial: tambahkan daftar isi, sematkan pemindaian
 --- 
 
 *Image illustrating the workflow (alt text: “how to create epub from scanned image using Aspose OCR and ePub libraries”)*
-![how to create epub from scanned image using Aspose OCR and ePub libraries](https://example.com/placeholder-image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

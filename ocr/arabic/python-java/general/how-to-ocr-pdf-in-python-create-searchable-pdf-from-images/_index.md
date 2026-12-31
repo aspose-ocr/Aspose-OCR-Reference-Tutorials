@@ -47,10 +47,6 @@ title: كيفية إجراء OCR لملف PDF باستخدام بايثون – 
 url: /ar/python-java/general/how-to-ocr-pdf-in-python-create-searchable-pdf-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PDF إلى نص قابل للبحث – تحويل الصور الممسوحة ضوئياً إلى ملفات PDF قابلة للبحث
 
 هل تساءلت يومًا **كيف تقوم بعمل OCR لملفات PDF** عندما يكون لديك فقط صورة ممسوحة ضوئيًا لفاتورة أو إيصال؟ لست وحدك. في العديد من المكاتب تصل الأوراق الواردة كملفات PNG أو JPEG مسطحة، والخطوة التالية—جعل المحتوى قابلًا للبحث—تبدو كصندوق أسود.
@@ -276,8 +272,6 @@ if __name__ == "__main__":
 
 جرّبه على فواتيرك، إيصالاتك، أو عقودك الممسوحة. إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع الوثائق الرسمية للـ SDK—غالبًا ما تكون مليئة بأمثلة إضافية. Happy coding, and enjoy the newfound ability to make any image instantly searchable! 
 
-![مثال على كيفية OCR PDF يظهر الصورة الأصلية وطبقة PDF القابلة للبحث](placeholder.png "مثال على كيفية OCR PDF")
-
 ## ما الذي ينبغي أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شرح خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -285,8 +279,3 @@ if __name__ == "__main__":
 - [How to OCR PDF in .NET with Aspose.OCR](/ocr/english/net/text-recognition/recognize-pdf/)
 - [Recognize PDF Text – OCR Operations with Aspose.OCR for Java](/ocr/english/java/ocr-operations/)
 - [Convert Images to PDF C# – Save Multipage OCR Result](/ocr/english/net/ocr-optimization/save-multipage-result-as-document/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

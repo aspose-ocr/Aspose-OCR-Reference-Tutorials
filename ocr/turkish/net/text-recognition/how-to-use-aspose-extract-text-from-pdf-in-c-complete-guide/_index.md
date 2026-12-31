@@ -23,10 +23,6 @@ title: Aspose Nasıl Kullanılır – C#'ta PDF'den Metin Çıkarma – Tam Rehb
 url: /tr/net/text-recognition/how-to-use-aspose-extract-text-from-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Nasıl Kullanılır – PDF'den Metin Çıkarma C# – Tam Kılavuz
 
 PDF'den metin çıkarmak için **how to use Aspose**'a hiç ihtiyaç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Benim deneyimime göre, en büyük engel kütüphane değil—her sayfadan temiz, aranabilir metin elde etmek için doğru çağrı sırasını bulmak. Bu öğreticide, Aspose'un OCR motorunu **extract text from PDF** için nasıl kullanacağınızı ve ardından birkaç C# satırıyla **convert PDF to txt** işlemini göstereceğiz.
@@ -217,10 +213,3 @@ Programı çalıştırın, `book.txt` dosyasını açın ve Aspose kullanarak **
 Buradan, toplu işleme, dil ayarları veya çıkarılan dizeyi sonraki analizlere yönlendirme gibi deneyler yapabilirsiniz. Desen ölçeklenebilir ve kod kendi içinde olduğu için herhangi bir .NET konsol uygulamasına veya arka plan servisine kopyalayıp yapıştırabilirsiniz.
 
 Şifreli PDF'lerle başa çıkma veya karışık içerikli dosyalar için Aspose.PDF entegrasyonu hakkında sorularınız mı var? Yorum bırakın, iyi kodlamalar!
-
-![Aspose OCR workflow diagram](https://example.com/images/aspose-ocr-workflow.png "Diagram showing how to use Aspose OCR to extract text from PDF")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

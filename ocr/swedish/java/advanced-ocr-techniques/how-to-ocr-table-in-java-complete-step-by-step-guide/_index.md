@@ -57,10 +57,6 @@ title: Hur man OCR:ar en tabell i Java – komplett steg‑för‑steg‑guide
 url: /sv/java/advanced-ocr-techniques/how-to-ocr-table-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man OCR:ar tabell i Java – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man OCR:ar tabell** från ett skannat dokument utan att ladda hela sidan i minnet? Du är inte ensam. I många verkliga projekt—tänk fakturabehandling eller datamigrering från äldre PDF‑filer—är bara den tabellära regionen viktig, resten är bara brus.  
@@ -238,17 +234,10 @@ Lycka till med kodandet, och tveka inte att lämna dina frågor eller framgångs
 
 ![exempel på hur man OCR:ar tabell](ocr-table-diagram.png "exempel på hur man OCR:ar tabell")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Hur man känner igen sidrektanglar för OCR‑textigenkänning i Aspose.OCR](/ocr/english/java/advanced-ocr-techniques/prepare-rectangles-for-ocr/)
 - [Extrahera text från bild i Java med Aspose.OCR Detect Areas Mode](/ocr/english/java/ocr-operations/perform-ocr-detect-areas-mode/)
 - [Känna igen textbild med Aspose OCR – Full Java OCR‑handledning](/ocr/english/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

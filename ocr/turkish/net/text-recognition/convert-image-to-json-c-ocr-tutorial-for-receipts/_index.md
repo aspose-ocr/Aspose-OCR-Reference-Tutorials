@@ -24,10 +24,6 @@ title: Görüntüyü JSON'a Dönüştür – Fişler İçin C# OCR Öğreticisi
 url: /tr/net/text-recognition/convert-image-to-json-c-ocr-tutorial-for-receipts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görüntüyü JSON'a Dönüştür – Fişler İçin C# OCR Öğreticisi
 
 Hiç **convert image to JSON** yapmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Bu rehberde, bir fiş fotoğrafını alıp metni tanıyan ve düzenli bir JSON yükü üreten eksiksiz, uçtan uca bir C# OCR öğreticisini adım adım göstereceğiz.  
@@ -185,8 +181,6 @@ Eğer *401 Unauthorized* gibi bir hata alırsanız, API anahtarınızın geçerl
 
 ## Görsel Genel Bakış
 
-![Diagram showing the flow from image file → OCR client → JSON response → custom parsing → final JSON output](https://example.com/ocr-flow-diagram.png "convert image to json")
-
 *Alt metin:* *convert image to json akış diyagramı, bu öğreticide ele alınan adımları gösterir.*
 
 ## Özet
@@ -208,8 +202,3 @@ Ana noktalar:
 Farklı görüntü formatları (PNG, TIFF) ile deney yapmaktan ya da mobil çekim fotoğraflarıyla **process receipt with OCR** akışını denemekten çekinmeyin. Güvenilir bir **convert image to JSON** yolunuz olduğunda, sınır yoktur.
 
 Sorularınız mı var ya da takıldığınız bir nokta mı oldu? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

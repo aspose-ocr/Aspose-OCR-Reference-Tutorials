@@ -47,10 +47,6 @@ title: إجراء التعرف الضوئي على الحروف في الصور�
 url: /ar/python/general/perform-ocr-on-image-with-aspose-ai-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إجراء OCR على الصورة باستخدام Aspose AI – دليل كامل
 
 هل تساءلت يومًا كيف **تُجري OCR على الصورة** دون التعامل مع مكتبات ثقيلة؟ في العديد من التطبيقات الواقعية تحتاج فقط إلى استخراج النص من فاتورة أو إيصال ممسوح ضوئيًا، ثم ربما تنظيفه باستخدام مدقق إملائي. الخبر السار هو أن Aspose AI يجعل ذلك سهلًا للغاية، ويمكنك أيضًا **استخراج النص العادي من الصورة** في سكريبت واحد واضح.
@@ -236,11 +232,5 @@ ai.free_resources()
 
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
-- [استخراج النص من الصورة باستخدام Aspose OCR – دليل خطوة بخطوة](/ocr/english/python/general/extract-text-from-image-with-aspose-ocr-step-by-step-guide/)
 - [كيفية استخدام Aspose OCR للحصول على نتيجة JSON في التعرف على الصور](/ocr/english/net/text-recognition/get-result-as-json/)
 - [التعرف على نص الصورة باستخدام Aspose OCR لعدة لغات](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

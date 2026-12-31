@@ -25,10 +25,6 @@ title: استخراج النص من الصورة في C# – التحويل إل
 url: /ar/net/text-recognition/extract-text-from-image-in-c-convert-to-json-xml/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج النص من الصورة في C# – التحويل إلى JSON & XML
 
 هل احتجت يوماً إلى **استخراج النص من الصورة** في مشروع .NET لكن شعرت بالحيرة حول “كيف أحصل على البيانات فعلياً؟” لست وحدك. في العديد من التطبيقات الواقعية—مثل معالجة الفواتير، مسح الإيصالات، أو التحقق من البطاقات—استخراج الأحرف الخام من صورة هو الخطوة الأولى والحاسمة.  
@@ -295,8 +291,3 @@ ocrEngine.Language = Language.English | Language.French | Language.German;
 ```
 
 كن على علم أن مجموعات اللغات الأوسع قد
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

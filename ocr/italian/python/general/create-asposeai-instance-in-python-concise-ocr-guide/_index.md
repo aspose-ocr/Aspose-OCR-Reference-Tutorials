@@ -56,10 +56,6 @@ title: Crea un'istanza AsposeAI in Python – guida concisa all'OCR
 url: /it/python/general/create-asposeai-instance-in-python-concise-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un'istanza AsposeAI in Python – guida OCR concisa
 
 Se hai bisogno di **creare un'istanza AsposeAI** in Python, questo tutorial ti guida passo passo. Che tu stia costruendo una pipeline di elaborazione documenti o sperimentando con l'OCR, vedrai come avviare l'oggetto sia con le impostazioni predefinite sia con un callback di logging personalizzato.
@@ -81,7 +77,7 @@ Avere questi prerequisiti garantisce che il codice venga eseguito senza configur
 La prima cosa da fare è aggiungere l'SDK ufficiale Aspose OCR al tuo ambiente. Il pacchetto si chiama `aspose-ocr`.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 > **Perché è importante:** la ruota `aspose-ocr` contiene la classe `AsposeAI` e tutte le dipendenze native necessarie per l'OCR on‑device. Saltare questo passo genera un `ImportError` quando provi a importare `AsposeAI`.
@@ -202,11 +198,4 @@ Se il file manca o l'immagine non è supportata, il logger emetterà un avviso e
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
-- [Converti immagine in testo: estrai testo da immagine usando Aspose OCR (Python)](/ocr/english/python/general/convert-image-to-text-extract-text-from-image-using-aspose-o/)
-- [Come registrare l'AI con Aspose OCR – Esempio di logger personalizzato](/ocr/english/python/general/how-to-log-ai-with-aspose-ocr-custom-logger-example/)
 - [Come fare OCR di testo immagine con lingua usando Aspose.OCR](/ocr/english/java/ocr-operations/perform-ocr-language-selection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

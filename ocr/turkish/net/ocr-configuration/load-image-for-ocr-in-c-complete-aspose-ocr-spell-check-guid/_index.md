@@ -23,10 +23,6 @@ title: C#'ta OCR için görüntü yükleme – Tam Aspose OCR ve Yazım Denetimi
 url: /tr/net/ocr-configuration/load-image-for-ocr-in-c-complete-aspose-ocr-spell-check-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # load image for ocr in C# – Full Aspose OCR & Spell‑Check Tutorial
 
 Hiç **load image for ocr** işlemini bir C# konsol uygulamasında nasıl yapacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Çoğu geliştirici, ham OCR çıktısını akıllı bir yazım denetimiyle birleştirmeye çalışırken özellikle **Aspose OCR** gibi üçüncü‑taraf kütüphanelerini kullanırken bir duvara çarpar.
@@ -43,8 +39,6 @@ Aslında çözüm, iki temel bileşeni anladığınızda oldukça basit: ham met
 - Metin içeren bir resim dosyası (bir fiş, taranmış bir sayfa vb.)
 
 Hepsi bu. Ek SDK, bulut anahtarı vb. yok—sadece iki NuGet paketi ve bir fotoğraf.
-
-![load image for ocr example](https://example.com/ocr-load.png "load image for ocr example")
 
 *Alt metin: load image for ocr örneği, işlenen bir fiş resmini gösteriyor.*
 
@@ -241,8 +235,3 @@ Programı tipik bir fiş resmiyle çalıştırdığınızda, daha önce gösteri
 |----------|--------|
 | **What if the image is in a stream instead of a file?** | Use `OcrImage.FromStream(yourStream)` – the rest of the pipeline stays identical. |
 | **Can I process multiple images in a loop?** | Absolutely. Create one `OcrEngine` and one `Asp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

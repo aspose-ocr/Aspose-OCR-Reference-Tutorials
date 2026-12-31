@@ -27,10 +27,6 @@ title: 파이썬으로 JSON 예쁘게 출력하기 – 포맷팅 및 변환 완�
 url: /ko/python-java/general/pretty-print-json-python-full-guide-to-formatting-converting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON Python 예쁘게 출력 – 포맷팅 및 변환 전체 가이드
 
 JSON Python을 **예쁘게 출력**해야 할 때가 있었고, 출력이 항상 한 줄의 읽기 어려운 형태로 보이는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 원시 JSON 문자열은 뒤얽힌 혼란스러운 형태여서 디버깅이 마치 건초 더미에서 바늘을 찾는 것처럼 느껴집니다.  
@@ -302,8 +298,3 @@ python pretty_json_demo.py
 - [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법](/ocr/english/net/text-recognition/get-result-as-json/)
 - [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (스페인어)](/ocr/spanish/net/text-recognition/get-result-as-json/)
 - [이미지 인식에서 JSON 결과를 얻기 위한 Aspose OCR 사용 방법 (독일어)](/ocr/german/net/text-recognition/get-result-as-json/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

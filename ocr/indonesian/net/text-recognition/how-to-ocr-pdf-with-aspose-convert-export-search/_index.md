@@ -24,10 +24,6 @@ title: 'Cara OCR PDF dengan Aspose: Konversi, Ekspor & Pencarian'
 url: /id/net/text-recognition/how-to-ocr-pdf-with-aspose-convert-export-search/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara OCR PDF dengan Aspose: Konversi, Ekspor & Pencarian
 
 Pernah bertanya-tanya **bagaimana cara OCR PDF** tanpa menghabiskan banyak uang pada layanan pihak ketiga? Anda tidak sendirian. Dalam banyak proyek—misalnya otomatisasi faktur, pengarsipan dokumen lama, atau sekadar membuat kontrak yang dipindai dapat dicari—Anda memerlukan cara yang andal untuk mengekstrak teks dari gambar yang tersembunyi di dalam PDF.  
@@ -268,8 +264,3 @@ Langkah selanjutnya yang dapat Anda jelajahi:
 - Gabungkan OCR dengan API rangkuman AI untuk menghasilkan ringkasan cepat dari kontrak panjang.
 
 Cobalah, sesuaikan opsi agar cocok dengan skenario Anda, dan biarkan otomatisasi melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

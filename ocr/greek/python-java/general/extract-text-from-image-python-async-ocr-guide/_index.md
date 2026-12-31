@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: Εξάγετε κείμενο από εικόνα με Python χρησιμοποιώντας το Aspose OCR. Μάθετε
   πώς να μετατρέπετε σκαναρισμένη εικόνα σε κείμενο με ασύγχρονο κώδικα σε λίγα λεπτά.
-draft: false
+draft: true
 keywords:
 - extract text from image python
 - convert scanned image to text
@@ -19,10 +19,6 @@ tags:
 title: Εξαγωγή κειμένου από εικόνα με Python – Οδηγός Async OCR
 url: /el/python-java/general/extract-text-from-image-python-async-ocr-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Εξαγωγή Κειμένου από Εικόνα με Python – Οδηγός Async OCR
 
@@ -40,8 +36,6 @@ url: /el/python-java/general/extract-text-from-image-python-async-ocr-guide/
 - Βασική εξοικείωση με `asyncio` (αν δεν την έχετε, μην ανησυχείτε – θα εξηγήσουμε κάθε βήμα)
 
 Δεν απαιτούνται πρόσθετες εξαρτήσεις συστήματος· το Aspose OCR περιλαμβάνει όλα όσα χρειάζεστε.
-
-![Διάγραμμα που δείχνει τη ροή async OCR – εξαγωγή κειμένου από εικόνα Python](https://example.com/async-ocr-diagram.png "async OCR flow – extract text from image python")
 
 ## Βήμα 1 – Ρύθμιση της Ασύγχρονης Βοηθητικής Συνάρτησης  
 
@@ -188,8 +182,3 @@ if __name__ == "__main__":
 - Ενσωμάτωση με web framework όπως FastAPI για υπηρεσία OCR τύπου REST.
 
 Καλή προγραμματιστική και απολαύστε τη μετατροπή των σαρωμένων εικόνων σε αναζητήσιμο, επεξεργάσιμο κείμενο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

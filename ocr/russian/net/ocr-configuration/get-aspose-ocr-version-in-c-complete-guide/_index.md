@@ -57,10 +57,6 @@ title: Получить версию Aspose OCR в C# – Полное руко
 url: /ru/net/ocr-configuration/get-aspose-ocr-version-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить версию Aspose OCR в C# – Полное руководство
 
 Вы когда‑нибудь задумывались, как **получить версию Aspose OCR** из вашего проекта .NET? Возможно, вы устраняете несоответствие или просто хотите записать точную сборку библиотеки, работающую в продакшене. Какова бы ни была причина, вы попали в нужное место.
@@ -273,8 +269,3 @@ namespace OcrVersionDemo
 - [Как получить результаты OCR с Aspose.OCR для .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Извлечение текста из изображения C# с выбором языка с помощью Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Как пакетно обрабатывать изображения OCR со списком в Aspose.OCR для .NET](/ocr/english/net/ocr-configuration/ocr-operation-with-list/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

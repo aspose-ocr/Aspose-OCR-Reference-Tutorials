@@ -22,10 +22,6 @@ title: วิธีทำ OCR ใน C# – คู่มือหลายภา
 url: /th/net/ocr-configuration/how-to-perform-ocr-in-c-multi-language-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ OCR ใน C# – คู่มือหลายภาษา
 
 เคยสงสัย **วิธีทำ OCR** กับภาพที่มีหลายภาษาหรือไม่? บางทีคุณอาจมีใบเสร็จเป็นภาษารัสเซียและใบปลิวเป็นภาษาฮินดีอยู่เคียงข้างกัน และต้องการดึงข้อความจากทั้งสองโดยไม่ต้องสลับเครื่องมือหลายครั้ง นั่นเป็นปัญหาที่พบบ่อยสำหรับผู้ที่ต้องจัดการกับเอกสารระหว่างประเทศ  
@@ -233,8 +229,3 @@ Hindi: नमस्ते दुनिया! यह एक परीक्ष�
 ขอให้เขียนโค้ดอย่างสนุกและการสกัดข้อความของคุณปราศจากข้อผิดพลาด!
 
 ![how to perform OCR example](/images/ocr-demo.png "how to perform OCR example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

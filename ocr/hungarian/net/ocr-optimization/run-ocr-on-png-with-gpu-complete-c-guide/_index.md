@@ -24,10 +24,6 @@ title: OCR futtatása PNG-en GPU-val – Teljes C# útmutató
 url: /hu/net/ocr-optimization/run-ocr-on-png-with-gpu-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OCR futtatása PNG-n GPU-val – Teljes C# útmutató
 
 Valaha is szükséged volt **OCR futtatására PNG** fájlokon, de a teljesítmény határnál elakadtál? Nem vagy egyedül. Sok valós világú folyamatban egyetlen nagy felbontású PNG lelassíthatja a csak CPU‑t használó OCR motorokat, így egy gyors keresés egy perces várakozássá válik.  
@@ -268,8 +264,3 @@ Innen tovább:
 Ne feledd, a kulcs nem csak a kódban, hanem abban is rejlik, hogy miért fontos minden beállítás. Ha tudod, mikor kell **GPU memória korlátot beállítani**, és mikor kell visszaesni CPU‑ra, akkor olyan OCR megoldásokat építhetsz, amelyek méretezhetőek és megbízhatóak.
 
 Van kérdésed egy konkrét PNG mérettel, többoldalas TIFF‑ekkel vagy GPU hibák hibaelhárításával kapcsolatban? Írj kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

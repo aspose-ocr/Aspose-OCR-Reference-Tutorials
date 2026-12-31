@@ -3,7 +3,7 @@ category: general
 date: 2026-01-12
 description: AsposeAI'dan bilgi görüntülemeyi, yerel modelleri listeleyerek, model
   adını, boyutunu ve son kullanılan zaman damgasını net bir Python örneğiyle öğrenin.
-draft: false
+draft: true
 keywords:
 - how to display info
 - list local models
@@ -23,10 +23,6 @@ tags:
 title: Bilgi Nasıl Görüntülenir – Yerel Modelleri, İsim, Boyut, Son Kullanılan
 url: /tr/python/general/how-to-display-info-list-local-models-name-size-last-used/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Bilgi Görüntüleme – Yerel Modelleri, İsim, Boyut, Son Kullanım Tarihini Listeleme
 
@@ -180,8 +176,3 @@ Bundan sonra şunları yapabilirsiniz:
 Unutmayın, model envanterinizin net görünürlüğü zaman kazandırır, depolama şişkinliğini azaltır ve AI hizmetlerinizin sorunsuz çalışmasını sağlar. Betiği deneyin, biçimlendirmeyi zevkinize göre ayarlayın ve araç kutunuzun vazgeçilmez bir parçası haline getirin.
 
 İyi kodlamalar, modelleriniz hep taze olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

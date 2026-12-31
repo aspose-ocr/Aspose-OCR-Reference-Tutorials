@@ -36,10 +36,6 @@ title: Αναγνώριση κειμένου σε εικόνα με Aspose OCR �
 url: /el/net/text-recognition/recognize-text-image-with-aspose-ocr-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αναγνώριση κειμένου σε εικόνα με Aspose OCR σε C#
 
 Αν χρειάζεστε **αναγνώριση κειμένου σε εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.OCR. Είτε δημιουργείτε έναν σαρωτή εγγράφων, μια υπηρεσία επεξεργασίας αποδείξεων ή ένα πολύγλωσσο chatbot, τα παρακάτω βήματα σας επιτρέπουν να φορτώσετε μια εικόνα, να εκτελέσετε OCR και να εξάγετε το προκύπτον κείμενο—όλα σε καθαρό C#.
@@ -268,8 +264,3 @@ class OcrDemo
 - [How to Extract Text from Image Using Aspose.OCR for .NET](/ocr/english/net/text-recognition/get-recognition-result/)
 - [Extract image text C# with language selection using Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [How to Perform Image Text Extraction from Stream Using Aspose OCR](/ocr/english/net/image-and-drawing-recognition/recognize-image-from-stream/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

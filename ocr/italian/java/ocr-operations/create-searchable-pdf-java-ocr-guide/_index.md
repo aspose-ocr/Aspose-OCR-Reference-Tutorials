@@ -24,10 +24,6 @@ title: Crea PDF Ricercabile – Guida OCR Java
 url: /it/java/ocr-operations/create-searchable-pdf-java-ocr-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea PDF Ricercabile – Guida Java OCR
 
 Mai avuto bisogno di **create searchable PDF** file da una pila di libri scansionati ma ti sei bloccato al primo ostacolo? Non sei l'unico. La maggior parte degli sviluppatori si imbatte nello stesso muro quando i loro PDF sembrano immagini statiche e non possono essere indicizzati dagli strumenti di ricerca. La buona notizia? Con poche righe di Java e un motore OCR che può sfruttare la tua GPU, puoi trasformare quei PDF solo immagine in documenti completamente ricercabili in un attimo.
@@ -244,10 +240,3 @@ Da qui potresti esplorare:
 Provalo, regola le impostazioni per adattarle al tuo hardware, e lascia che i PDF ricercabili facciano il lavoro pesante per te. Buon coding!  
 
 ---
-
-![Diagramma PDF ricercabile](https://example.com/images/create-searchable-pdf.png "Esempio di PDF ricercabile"){: alt="diagramma del flusso di lavoro del PDF ricercabile"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'Hướng dẫn OCR Python: Trích xuất văn bản bảng từ hình �
 url: /vi/python-java/general/python-ocr-tutorial-extract-table-text-from-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Python OCR: Trích Xuất Văn Bản Bảng Từ Hình Ảnh
 
 Bạn đã bao giờ cần một **python ocr tutorial** thực sự chỉ cho bạn cách lấy một bảng ra từ mẫu quét chưa? Bạn không phải là người duy nhất. Hầu hết các hướng dẫn chỉ dừng lại ở việc trích xuất văn bản chung, để bạn phải đoán cách tách lưới dữ liệu gọn gàng mà bạn quan tâm.  
@@ -54,7 +50,7 @@ Nếu bạn đã có những thứ này, hãy bắt đầu—không có phần t
 Đầu tiên: bạn cần thư viện Aspose OCR. Gói này có trên PyPI, vì vậy một lệnh `pip` duy nhất sẽ thực hiện công việc.
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-java
 ```
 
 Bây giờ nhập mô-đun và bất kỳ trợ giúp nào bạn cần.
@@ -153,7 +149,7 @@ using Aspose OCR for Python.
 """
 
 # Install the library first:
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocr as ocr
 
@@ -228,8 +224,3 @@ Bây giờ bạn đã thành thạo **how to extract table** dữ liệu với A
 Mỗi phần mở rộng này dựa trên các khái niệm cốt lõi trong **python ocr tutorial** này, vì vậy bạn đã sẵn sàng để mở rộng.
 
 *Chúc lập trình vui vẻ! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—tôi sẽ sẵn sàng giúp bạn tinh chỉnh quá trình trích xuất.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

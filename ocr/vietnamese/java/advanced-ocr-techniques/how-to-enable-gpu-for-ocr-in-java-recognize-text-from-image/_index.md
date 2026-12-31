@@ -68,10 +68,6 @@ title: Cách bật GPU cho OCR trong Java – Nhận dạng văn bản từ hìn
 url: /vi/java/advanced-ocr-techniques/how-to-enable-gpu-for-ocr-in-java-recognize-text-from-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách bật GPU cho OCR trong Java – Nhận dạng văn bản từ hình ảnh nhanh
 
 Kích hoạt tăng tốc GPU trong một ứng dụng OCR bằng Java có thể giảm thời gian xử lý đáng kể, đặc biệt khi bạn cần trích xuất văn bản từ các hình ảnh lớn hoặc các lô dữ liệu khối lượng cao. Trong hướng dẫn này, bạn sẽ học **cách bật GPU**, cách **nhận dạng văn bản từ hình ảnh** và các bước chính xác để **trích xuất văn bản từ PNG** bằng thư viện Aspose OCR. Chúng tôi cũng sẽ hướng dẫn các tùy chọn tiền xử lý hình ảnh giúp cải thiện độ chính xác và trả lời các câu hỏi thường gặp “cách nhận dạng văn bản” trong quá trình.
@@ -298,8 +294,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử thay thế mô hình tiếng Anh
 - [Nhận dạng Văn bản Hình ảnh với Aspose OCR Toàn bộ Hướng dẫn Java OCR](/ocr/java/ocr-operations/recognize-text-image-with-aspose-ocr-full-java-ocr-tutorial/)
 - [Cách Đặt Giấy phép Aspose OCR và Xác minh trong Java](/ocr/java/ocr-basics/set-license/)
 - [Trích xuất Văn bản từ Hình ảnh Java với Aspose.OCR Chế độ Phát hiện Khu vực](/ocr/java/ocr-operations/perform-ocr-detect-areas-mode/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

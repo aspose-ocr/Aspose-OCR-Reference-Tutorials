@@ -4,7 +4,7 @@ date: 2026-06-06
 description: Wyodrębnij tekst z obrazu za pomocą Python OCR w kilka minut. Odkryj
   wielojęzyczne OCR obrazów, automatyczne wykrywanie języka w OCR oraz jak dokładnie
   wyodrębnić tekst z OCR.
-draft: false
+draft: true
 keywords:
 - extract text from image
 - how to extract OCR text
@@ -50,10 +50,6 @@ tags:
 title: Wyodrębnianie tekstu z obrazu przy użyciu OCR w Pythonie – Kompletny przewodnik
 url: /pl/python-java/general/extract-text-from-image-using-python-ocr-complete-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Wyodrębnianie tekstu z obrazu przy użyciu Python OCR – Kompletny przewodnik
 
@@ -194,8 +190,6 @@ Welcome to our multilingual brochure.
 
 Śmiało zamień `multilang_page.png` na dowolny obraz zawierający tekst w innych językach — dzięki **auto detect language OCR** skrypt nadal zwróci sensowny znacznik języka oraz odpowiadający mu tekst.
 
-![Extract text from image example](https://example.com/ocr-sample.png "Extract text from image")
-
 ## Zakończenie
 
 Teraz wiesz dokładnie **jak wyodrębnić tekst OCR** z obrazu, jak włączyć **auto detect language OCR** oraz jak radzić sobie z **wielojęzycznym OCR obrazu** przy minimalnym kodzie. Tworząc instancję silnika OCR, włączając automatyczne wykrywanie języka i wywołując `recognize_image`, możesz niezawodnie uzyskać zarówno identyfikator języka, jak i surowy tekst.
@@ -211,8 +205,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Konwertuj obraz na tekst – wykonaj OCR na obrazie z URL](/ocr/english/net/ocr-optimization/perform-ocr-on-image-from-url/)
 - [Wyodrębnianie tekstu z obrazu – optymalizacja OCR z Aspose.OCR dla .NET](/ocr/english/net/ocr-optimization/)
 - [rozpoznawanie tekstu na obrazie przy użyciu Aspose OCR dla wielu języków](/ocr/english/net/ocr-settings/working-with-different-languages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -4,7 +4,7 @@ date: 2026-06-16
 description: Define la región de interés en OCR para extraer texto en español de tarjetas
   de identificación. Aprende cómo cargar la imagen para OCR y especificar la ROI de
   manera eficiente.
-draft: false
+draft: true
 keywords:
 - define region of interest
 - load image for ocr
@@ -31,10 +31,6 @@ title: Definir región de interés en OCR – Tutorial completo de Python
 url: /es/python-java/general/define-region-of-interest-in-ocr-complete-python-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir región de interés en OCR – Tutorial completo de Python
 
 ¿Alguna vez te has preguntado cómo **definir región de interés en OCR** para leer solo la parte de una imagen que realmente necesitas? En este tutorial te guiaremos paso a paso, además de mostrarte cómo **cargar imagen para OCR** y extraer texto en español de una tarjeta de identificación con solo unas pocas líneas de Python.  
@@ -52,8 +48,6 @@ Si alguna vez has mirado un escaneo ruidoso y pensado, “Debe haber una forma m
 No se requiere dominio previo de OCR, solo un entorno Python 3 funcional y un JPEG de una tarjeta de identificación que quieras probar.
 
 ---
-
-![Define region of interest illustration](placeholder.png){alt="Ejemplo de definición de región de interés que muestra un rectángulo resaltado en una imagen de tarjeta de identificación"}
 
 ## Paso 1: Instalar e Importar la Biblioteca OCR
 
@@ -209,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo extraer texto de una imagen preparando rectángulos en OCR](/ocr/english/net/ocr-optimization/prepare-rectangles/)
 - [Extraer texto de imagen C# con selección de idioma usando Aspose.OCR](/ocr/english/net/ocr-configuration/ocr-operation-with-language-selection/)
 - [Extraer texto de imagen – Optimización OCR con Aspose.OCR para .NET](/ocr/english/net/ocr-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

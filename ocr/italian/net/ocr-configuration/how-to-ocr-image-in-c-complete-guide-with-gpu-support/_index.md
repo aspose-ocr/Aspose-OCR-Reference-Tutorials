@@ -25,10 +25,6 @@ title: Come fare OCR di un'immagine in C# – Guida completa con supporto GPU
 url: /it/net/ocr-configuration/how-to-ocr-image-in-c-complete-guide-with-gpu-support/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come fare OCR di un'immagine in C# – Guida completa con supporto GPU
 
 Ti sei mai chiesto **come fare OCR di un'immagine** direttamente dalla tua app .NET? Non sei l'unico—gli sviluppatori hanno costantemente bisogno di estrarre testo da PDF, TIFF e foto, soprattutto quando si tratta di grandi documenti scansionati. La buona notizia? Con Aspose.OCR puoi **estrarre il testo dell'immagine** in poche righe, e puoi anche **abilitare l'accelerazione GPU** per una elaborazione più veloce.
@@ -198,8 +194,3 @@ We’ve walked through a complete, end‑to‑end example of **how to OCR image*
 Provalo su un gruppo di tue scansioni—sperimenta con diversi formati immagine, attiva/disattiva il flag GPU, e osserva come cambia le prestazioni. Quando sei pronto, esplora le funzionalità avanzate come i dizionari di lingua o l'estrazione di bounding‑box per rendere la tua soluzione ancora più intelligente.
 
 Buon coding, e che le tue pipeline OCR siano veloci, accurate e senza problemi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

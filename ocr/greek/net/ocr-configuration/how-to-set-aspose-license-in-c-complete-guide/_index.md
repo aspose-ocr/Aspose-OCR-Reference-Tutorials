@@ -62,10 +62,6 @@ title: Πώς να ορίσετε την άδεια Aspose σε C# – οδηγ�
 url: /el/net/ocr-configuration/how-to-set-aspose-license-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε την άδεια Aspose σε C# – βήμα‑βήμα οδηγός
 
 Αν χρειάζεται να **ορίσετε την άδεια Aspose σε C#** χωρίς να αφήσετε ένα ξεχωριστό αρχείο `.lic` δίπλα στο εκτελέσιμο σας, βρίσκεστε στο σωστό μέρος. Η ενσωμάτωση της άδειας μέσα στη συναρμολόγησή σας διατηρεί τις αναπτύξεις καθαρές, προστατεύει την άδεια από τυχαία απώλεια και εγγυάται ότι η μηχανή OCR λειτουργεί σε πλήρως ενεργοποιημένη λειτουργία κάθε φορά. Σε αυτό το μάθημα θα μάθετε πώς να ενσωματώσετε το αρχείο άδειας, να ανακτήσετε τη ροή πόρου manifest και να εφαρμόσετε την άδεια στο `OcrEngine` – όλα σε καθαρό C#.
@@ -297,8 +293,3 @@ License active: True
 - [Διαβάστε ενσωματωμένο πόρο σε .NET – Πλήρης οδηγός για τη ρύθμιση Aspose L](/ocr/net/ocr-configuration/read-embedded-resource-in-net-complete-guide-to-set-aspose-l/)
 - [Πώς να εφαρμόσετε άδεια στο Aspose OCR – Βήμα‑βήμα οδηγός C](/ocr/net/ocr-configuration/how-to-apply-license-in-aspose-ocr-step-by-step-c-guide/)
 - [Πώς να εκτελέσετε batch OCR σε C με το Aspose OCR Engine](/ocr/net/ocr-optimization/how-to-batch-ocr-in-c-with-aspose-ocr-engine/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

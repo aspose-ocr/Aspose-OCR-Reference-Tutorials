@@ -26,17 +26,6 @@ title: Listar modelos en caché – cómo ver la carpeta de caché y mostrar el 
 url: /es/python/general/list-cached-models-how-to-view-cache-folder-and-show-cache-d/
 ---
 
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # listar modelos en caché – guía rápida para ver el directorio de caché
 
 ¿Alguna vez te has preguntado cómo **listar modelos en caché** en tu estación de trabajo sin tener que hurgar en carpetas obscuras? No eres el único. Muchos desarrolladores se topan con un muro cuando necesitan verificar qué modelos de IA ya están almacenados localmente, especialmente cuando el espacio en disco es limitado. ¿La buena noticia? En solo unas cuantas líneas puedes **listar modelos en caché** y **mostrar el directorio de caché**, dándote total visibilidad de tu carpeta de caché.
@@ -210,8 +199,6 @@ Ejecuta el script y verás al instante tanto la lista de modelos en caché **com
 
 ## Visión general visual
 
-![list cached models screenshot](https://example.com/images/list-cached-models.png "list cached models – console output showing models and cache path")
-
 *Texto alternativo:* *list cached models – salida de consola que muestra nombres de modelos en caché y la ruta del directorio de caché.*
 
 ## Conclusión
@@ -221,8 +208,3 @@ Hemos cubierto todo lo necesario para **listar modelos en caché**, **mostrar el
 A continuación, podrías explorar **cómo limpiar la caché** programáticamente, o integrar estas llamadas en una canalización de despliegue más grande que valide la disponibilidad de modelos antes de lanzar trabajos de inferencia. Sea como sea, ahora tienes la base para gestionar el almacenamiento local de modelos de IA con confianza.
 
 ¿Tienes preguntas sobre un SDK de IA específico? Deja un comentario abajo, ¡y feliz caché!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

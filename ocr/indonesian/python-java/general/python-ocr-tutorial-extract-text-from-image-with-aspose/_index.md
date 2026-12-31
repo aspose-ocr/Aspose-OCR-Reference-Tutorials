@@ -23,10 +23,6 @@ title: Tutorial OCR Python – Ekstrak Teks dari Gambar dengan Aspose
 url: /id/python-java/general/python-ocr-tutorial-extract-text-from-image-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial OCR Python – Ekstrak Teks dari Gambar dengan Aspose
 
 Pernah bertanya-tanya bagaimana cara mengambil teks dari kwitansi yang buram atau formulir yang dipindai tanpa menghabiskan berjam‑jam menulis regex khusus? Anda tidak sendirian. Dalam **python ocr tutorial** ini kami akan membahas cara memuat gambar untuk OCR, melakukan OCR di Python, dan akhirnya mengenali teks dari file kwitansi menggunakan perpustakaan Aspose OCR.  
@@ -36,7 +32,7 @@ Pada akhir panduan ini Anda akan memiliki skrip siap‑jalankan yang membaca for
 ## Apa yang Anda Butuhkan
 
 - Python 3.8 atau lebih baru (kode menggunakan type hints, jadi interpreter terbaru lebih baik)
-- Paket `asposeocrjava` yang diinstal melalui `pip install aspose-ocr`
+- Paket `asposeocrjava` yang diinstal melalui `pip install aspose-ocr-python-java`
 - Gambar contoh – misalnya `receipt_noisy.jpg` yang berisi kwitansi toko tipikal
 - (Opsional) Lingkungan virtual untuk menjaga ketergantungan tetap rapi
 
@@ -48,7 +44,7 @@ Pertama, pastikan paket Aspose OCR tersedia. Kemudian impor kelas‑kelas yang k
 
 ```python
 # Install the package (run once)
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 # Import the required Aspose OCR modules
 import asposeocrjava as ocr
@@ -169,7 +165,7 @@ Berikut adalah skrip lengkap yang menggabungkan semuanya. Salin‑tempel ke dala
 # -------------------------------------------------
 
 # 1️⃣ Install the package (run once):
-# pip install aspose-ocr
+# pip install aspose-ocr-python-java
 
 import asposeocrjava as ocr
 from asposeocrjava import OcrEngineMode, OcrEngine, OcrResult
@@ -206,8 +202,6 @@ if __name__ == "__main__":
 
 Menjalankan skrip akan menampilkan isi kwitansi di konsol Anda dan juga membuat `receipt_output.txt` dengan data yang sama.
 
-![tutorial ocr python – contoh output kwitansi](https://example.com/receipt_output.png "contoh tutorial ocr python")
-
 *Teks alt gambar:* **tutorial ocr python – contoh output kwitansi**
 
 ## Ringkasan & Langkah Selanjutnya
@@ -223,8 +217,3 @@ Apa selanjutnya? Pertimbangkan menggabungkan filter Aspose Imaging untuk meningk
 Ada pertanyaan tentang penanganan PDF multi‑halaman atau skrip non‑Latin? Tinggalkan komentar—senang membantu!  
 
 **Siap meningkatkan otomatisasi dokumen Anda?** Ambil kode, coba dengan gambar berbeda, dan biarkan engine OCR melakukan pekerjaan berat. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

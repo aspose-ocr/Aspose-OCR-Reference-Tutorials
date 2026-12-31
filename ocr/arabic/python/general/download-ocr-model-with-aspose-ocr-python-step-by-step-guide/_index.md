@@ -3,7 +3,7 @@ category: general
 date: 2026-04-26
 description: قم بتنزيل نموذج OCR بسرعة باستخدام Aspose OCR Python. تعلّم كيفية تعيين
   دليل النموذج، وتكوين مسار النموذج، وكيفية تنزيل النموذج في بضع أسطر.
-draft: false
+draft: true
 keywords:
 - download ocr model
 - how to download model
@@ -21,10 +21,6 @@ tags:
 title: تنزيل نموذج OCR باستخدام Aspose OCR Python – دليل خطوة بخطوة
 url: /ar/python/general/download-ocr-model-with-aspose-ocr-python-step-by-step-guide/
 ---
-
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # download ocr model – دليل Aspose OCR الكامل للبايثون
 
@@ -248,8 +244,3 @@ Model is ready at: C:\ocr_models\openai_gpt2
 بعد ذلك، قد ترغب في استكشاف استدعاء OCR الفعلي (`ocr_ai.recognize_image(...)`) أو تجربة نموذج Hugging Face مختلف لتحسين الدقة. مهما كان المسار الذي تختاره، فإن الأساس الذي بنيناه هنا—إعداد واضح، تحميل تلقائي، والتحقق من المسار—سيجعل أي تكامل مستقبلي سهلًا.
 
 هل لديك أسئلة حول حالات الحافة، أو تريد مشاركة طريقة تعديل دليل النموذج للنشر السحابي؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

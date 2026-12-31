@@ -25,10 +25,6 @@ title: Jak zlepšit OCR pomocí Aspose OCR a AI – krok za krokem průvodce
 url: /cs/python/general/how-to-improve-ocr-with-aspose-ocr-ai-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zlepšit OCR – Kompletní tutoriál Aspose OCR & AI
 
 Už jste se někdy zamýšleli **jak zlepšit OCR** výsledky při skenování špinavých faktur nebo nízkokvalitních účtenek? Nejste v tom sami. V mnoha reálných projektech je surový text, který OCR vygeneruje, plný překlepů, chybějících znaků nebo dokonce nesmyslů. Dobrá zpráva? Spojením Aspose OCR s jeho AI post‑processorem můžete dramaticky zvýšit přesnost, aniž byste museli měnit stávající pipeline.
@@ -46,7 +42,7 @@ V tomto průvodci projdeme praktickým příkladem, který ukazuje **jak zlepši
 **Předpoklady** – Potřebujete Python 3.8+ a aktivní Aspose OCR licenci (nebo bezplatnou zkušební verzi). Nainstalujte balíček pomocí:
 
 ```bash
-pip install aspose-ocr
+pip install aspose-ocr-python-net
 ```
 
 A to je vše. Pojďme na to.
@@ -178,8 +174,3 @@ Nyní máte kompletní, end‑to‑end příklad, který ukazuje **jak zlepšit 
 Jste připraveni na další krok? Vyzkoušejte nahradit ukázkovou fakturu ručně psaným formulářem, experimentujte s větším modelem, nebo integrujte tento tok do webové služby, která zpracovává nahrané soubory za běhu. Možnosti jsou neomezené a základní vzorec – surový OCR ➜ AI korekce – zůstává stejný.
 
 Šťastné kódování a ať vám OCR vždy čte jako člověk!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

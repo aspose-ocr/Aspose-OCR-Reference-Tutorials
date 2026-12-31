@@ -21,10 +21,6 @@ title: 使用 C# 以批次 OCR 從 TIFF 提取文字 – 完整指南
 url: /zh-hant/net/text-recognition/extract-text-from-tiff-with-batch-ocr-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 TIFF 提取文字 – 批次 OCR 完整指南
 
 曾經需要 **從 TIFF 檔案提取文字**，卻在批次處理階段卡住嗎？你並不孤單。在許多文件自動化專案中，處理數十張高解析度的 TIF 圖片很快就會成為瓶頸——尤其是當你想即時看到處理進度時。
@@ -243,8 +239,3 @@ class BatchDemo
 接下來，你可以把輸出整合到資料庫、產生可搜尋的 PDF，或將文字送入下游的 NLP 流程。只要調整語言設定、DPI 或平行執行，即可因應各種工作負載。
 
 有任何問題或想分享你自訂的批次處理方式嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
